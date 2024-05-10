@@ -4,458 +4,458 @@ var _AvatarFetterConfig_ = {
     "60": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Liyue's Ministry of Civil Affairs is an organization marked by transparency — from ordinary staff members of the Eight Trades to prominent officials of Yujing Terrace, every employee has their basic information documented in the Ministry's lists.<br>Yelan, despite claiming to work for the Ministry, is the sole exception. Most of her colleagues have never heard of her, nor is her name anywhere to be found on any rosters.<br>This does say something about her character — elusive, enigmatic, and erratic.<br>She is a ghost who walks in the middle of many crises under various names. But before the storms can come to an end, she has already disappeared without a trace.<br>Sometimes, she will pick a side in some conflict to offer her help, but those who receive her aid would be fools to celebrate prematurely, for they soon find that the same help has been extended to their opponents.<br>Having stepped into her trap, many have vowed to take revenge, yet none are able to tell what she is planning, let alone know where she stands.<br>Many believe that she is a spy who works for some mysterious organization, and that her forte is stirring things up in the dark, which she then relies on to attain what she wants.<br>Some even go as far as saying that she is a frenetic follower of disorder who neither serves any organization nor holds any meaningful purposes.<br>Even if she does, all she wants is to add fuel to the already spreading flame and drag everyone down into a world of madness created by her.<br>With so many theories and guesses circulating, she has become a mystery. As for the truth, you could only hope to get an answer from Yelan herself.<br>But unfortunately, this is no easy task either — for it is always she who finds you when she wishes to, not the other way around.",
+                "Title": "캐릭터 상세정보",
+                "Content": "리월 총무부의 업무는 모든 것이 투명하다. 옥경대의 고관에서부터 8부서의 말단 직원에 이르기까지 전부 정무 명단에 기본 정보가 기록되어 있다.<br>다만 총무부 소속이라 자칭하고 있는 야란만은 예외이다. 이곳에서 일하는 동료 대부분은 그녀의 이름을 들어본 적도, 명단에서 기록을 확인한 적도 없다.<br>이는 야란의 성격——신출귀몰, 변화무쌍과도 매우 잘 어울리는 상황이다.<br>그녀는 마치 유령처럼 천의 얼굴로 각종 사건의 중심에 나타났다가, 혼란의 폭풍이 멈추기 직전에 홀연히 사라진다.<br>가끔은 그녀의 도움을 받은 세력이 기뻐하고 있는 사이, 상대편에 나타나 그에 상응하는 협력을 제공하기도 한다.<br>그녀에게 당한 자들은 전부 이를 갈며 분노하지만 그녀의 진정한 의도가 무엇인지, 어떤 세력을 위해 이런 일을 행했는지 아는 자는 아무도 없다.<br>누군가 말하기로는, 야란은 특정의 신비한 세력의 첩보 업무를 담당하는 자로, 사건을 더 크게 키운 다음 거기에서 원하는 바를 취한다고 한다.<br>그러나 그녀를 어느 조직에도 속하지 않은, 그저 광기에 찬 무질서, 무목적의 인물로 평가하는 자도 있다.<br>설령 목적이 있더라도 그건 더 이상 헤어 나올 수 없는 지경, 곧 그녀가 창조해낸 광기의 세계로 모두를 끌어들이려는 것에 불과하다는 것이다.<br>모두의 의견이 분분한 가운데, 그녀와 관련된 일은 모두 수수께끼가 되고 말았다. 과연 진상이 무엇인지는 야란 본인만이 그 답을 알고 있다.<br>다만 그런 일은 쉽게 일어나지 않는다는 게 아쉬울 뿐. 그녀가 누군가의 앞에 나타나려 하기 전에는, 상대는 영원히 그녀를 찾아낼 수 없다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Pharmacies in Liyue Harbor occasionally receive curious patients.<br>On some days, it might be a Sumeru mercenary, on other days, a Fontaine adventurer, and there might even be some Mondstadt fisher who accidentally fell into water and bumped her head against a rock...<br>These people are of different ages, statuses, and origins, but there is something equally peculiar to them, that is, they all share a slight addiction to pain.<br>They like the stinging sensation when pharmacists apply herbal remedies to their wounds and enjoy the dull pain caused by pressure on their bruises.<br>They even seem to care little if anesthetic is used or not when they are put through painful therapies.<br>Surprised by their extraordinary endurance, novice pharmacists are sufficiently distracted, such that they fail to notice that all their patients are actually the same person.<br>They are, all of them, Yelan in disguise. A master in this art, she always manages to avoid attention.<br>As for the wounds on her person, these are the inevitable result of her constant exposure to danger from mission to mission.<br>Despite the curious job, Yelan herself is not very curious about the world.<br>She eats, sleeps, and lives just like everyone else, but few things can really pique her interest.<br>She is well-read, but she is no avid reader. She always knows what to say to achieve the best result, yet she takes no pleasure in playing mind games.<br>She travels far and roams the lands, yet the traveling and roaming are bland to her.<br>In Yelan's eyes, these things are not hobbies, but a means to an end.<br>She even prefers to roll the dice to decide how she will pass the time.<br>Just as someone who is so used to spicy food might lose the ability to enjoy ordinary dishes, Yelan finds that only spicy cuisine can bring her satisfaction.<br>\"Blandness is synonymous with blindness, while thrills afford clarity.\"<br>Acting upon said philosophy, she chooses an acute style of life, venturing into many places while hiding in the shadows.<br>She dances with danger, secrets, and a strong sense of achievement — these are the vivid proof of her existence.",
+                "Title": "캐릭터 스토리1",
+                "Content": "리월항 약재 상점에는 가끔 이상한 환자들이 나타나곤 한다.<br>어쩔 땐 수메르 용병, 또 어쩔 땐 폰타인 모험가, 가끔은 물에 빠져 암초에 머리를 부딪혔다는 몬드의 낚시꾼까지…<br>나이도 신분도, 심지어 출신지도 다른 이들에게 한 가지 이상한 공통점이 있다면, 그건 바로 다소 통증에 중독된 듯하다는 것이다.<br>그들은 멍든 곳을 눌러줄 때의 묵직함, 상처에 약초를 바를 때의 따가운 고통을 좋아한다.<br>심지어 꽤 심한 고통을 동반하는 치료 과정을 마취 없이 진행하는 것도 아랑곳하지 않는다.<br>초보 약사들은 환자들의 이런 엄청난 인내력에 당황해 그곳을 찾는 이들이 실은 전부 한 사람이라는 사실을 놓치고 만다.<br>그들은 모두 야란이 변장한 것이었다. 상상을 뛰어넘는 변장 기술로 그녀는 늘 상대의 눈과 귀를 속인다.<br>물론 그녀의 상처는 끊임없는 위험한 임무 중에 입은 것들이다.<br>특이한 일을 하는 그녀지만, 야란은 이 세계에 그다지 관심이 없다.<br>일반인들처럼 밥을 먹고 잠을 자지만, 지금껏 그녀는 무엇에 흥미를 느낀 일이 거의 없었다.<br>춤사위를 펼치는 것, 그것은 사람의 마음을 홀리기 위한 취미가 아니다. 서적을 탐독하는 것, 그것은 책을 친구로 삼아서가 아니다.<br>다양한 국가와 장소를 돌아다니지만, 먼 곳으로 여행을 떠나는 것 또한 관심의 대상이 아니다.<br>야란에게 있어 반드시 완수해야 하는 일은 취미가 될 수 없는 것이다.<br>심지어 가끔 그녀는 주사위를 던져 시간을 어떻게 보낼 것인지 결정하곤 한다.<br>이건 마치 매운맛을 즐기는 사람은 매운 요리 외에는 아무 요리에도 매력을 느끼지 못하는 것과 같다.<br>「평범함엔 무뎌졌어. 날 깨울 수 있는 건 짜릿함뿐이야.」<br>이런 이념을 지닌 그녀는 은밀히 각지를 돌아다니며 더욱 위험한 생활 방식을 고수했다.<br>위험, 비밀, 그리고 강렬한 성취감… 이런 생활을 통해서만 그녀는 자신의 존재를 절실히 느낄 수 있었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Shorn of her masks, Yelan is a special intelligence officer who reports directly to the Tianquan Ningguang.<br>The title itself is not entirely accurate, for it only covers the scope of her work but not her relationship with the Tianquan.<br>Deep in her heart, Yelan does not think of herself as anyone's subordinate. The way she sees it, she is not so much working for Ningguang as making good on her end of the deal, or rather... she is honoring a certain pact.<br>She plucks the fruits of intelligence from the tree of danger for Ningguang, and in return, all she asks for is danger itself and the sense of achievement.<br>None know when their collaboration began.<br>The only thing certain is that Yelan has long made her presence felt in lands outside Liyue.<br>From other nations in Teyvat to even the perilous Abyss...<br>Every secret and perilous demesne shall become a garden where orchids bloom.<br>Stealthily she roams the night, stars shining upon her in the skies.",
+                "Title": "캐릭터 스토리2",
+                "Content": "모든 가면을 벗어던진 야란의 실제 신분은 천권성 응광의 특별 정보관이다.<br>그러나 정보관이라는 칭호만으로는 정확히 그녀의 신분을 설명할 수 없다. 이는 단지 그녀의 업무를 칭할 뿐, 그녀와 천권 사이의 관계를 설명하기에는 턱없이 부족하다.<br>야란은 그 어느 누구도 자신의 상관으로 마음속에 받아들여 본 적이 없다. 응광과의 협력은 상관과 부하의 관계라기보다는 거래에 더 가깝다. 아니면… 모종의 계약 관계라고 하는 것이 정확할지도 모른다.<br>응광을 위한 위험한 정보 수집을 통해 그녀가 얻으려 하는 것은 위험과 성취감 본연에 불과하다.<br>이러한 협력 관계가 어떻게 시작되었는지는 아무도 알지 못한다.<br>유일하게 단정 지을 수 있는 사실은 한참 전부터 리월 외부의 지역에도 야란의 발자취가 남겨졌다는 것이다.<br>티바트 대륙 위의 기타 국가, 심지어 위험이 도사리는 심연까지…<br>비밀이 깊숙이 숨겨져 있는 위험한 동굴이라면 어디든 난꽃이 활짝 피어난 꽃밭이 존재하고 있을 가능성이 있다.<br>천성이 깃드는 곳이라면 어디든 유객의 발자취가 함께 한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Yelan spends much of her time patrolling and roaming The Chasm, where she often stares into the darkness deep below.<br>Her family's history dates far back into an ancient age, and her ancestors once fought in The Chasm against a great cataclysm.<br>Wanton death was dealt during that battle, and even a yaksha met their end there. Only a few survived the grueling bloodshed.<br>One of her ancestors died, while the other went insane, constituting a huge blow to her family.<br>Yelan has always wanted to find out what happened back then. Despite her better judgment, she can't help feeling attracted to The Chasm.<br>It almost feels like something that runs in her blood — something inexplicably ominous — has been summoning her to The Chasm.<br>Perhaps she will plunge into that darkness one day, and the ill fate that once befell her ancestors shall find her too.<br>The ominous calling that runs in the family shuts down her fear and turns on her craving for danger. This may be the reason for the peculiarities in her character, Yelan presumed.<br>She had never doubted it until she came of age, until the seal on The Chasm was lifted.<br>With the help of her companions, she unveiled the hidden past of her ancestors.<br>That moment marked a new chapter in her life:<br>In the past, she was a wild beast driven by pure instinct. Drawn to danger, she walked into darkness.<br>From that moment on, she has found the true meaning of her instinct.<br>That which hides inside her, that constant calling, is not only a source of worry but also a light of guidance.<br>It is the blood of heroes which has been howling for 500 years.<br>She has no fear, for the courage within her makes her strong. She craves danger, for the heir of heroes is meant for a great adventure.<br>Some day, she will embark on the path her ancestors once took.<br>She is the descendant of heroes, and she shall become the hero for many who will come after her.",
+                "Title": "캐릭터 스토리3",
+                "Content": "야란은 층암거연 일대를 자주 배회하며 가장 깊숙한 곳의 암흑을 응시하고 있다.<br>오래된 고대의 가문 출신인 그녀의 선조는 이곳에서 거대한 재앙에 맞서 싸웠었다.<br>그 전투로 인해 수많은 사람들과 선중야차가 피를 흘리고 쓰러져 이곳에 묻혔다. 악전고투를 마친 후 결국 겨우 몇 명만이 살아남을 수 있었을 뿐이다.<br>그녀의 선조 중 한 명은 죽고 한 명은 살아남았다. 그러나 살아남은 자도 미쳐버려 야란의 가문에 씻을 수 없는 흠집을 남겨주었다.<br>야란은 당시 무슨 일이 발생했는지 알고 싶어 했다. 그곳에 가까이 가면 안 된다는 이성의 명령을, 그녀의 본능은 받아들이지 않았다.<br>설명할 수 없는 불길함이 피에 각인된 것처럼, 정체를 알 수 없는 그 무언가가 그녀를 층암거연으로 불러내고 있었다.<br>어쩌면 언젠가, 그녀도 그 암흑의 땅에 떨어지지 않을까? 당시 그녀의 선조를 옭아매었던 재앙이 이제는 그녀를 향할지도 모른다.<br>그녀는 이런 과거가 지금의 독특한 성격이 있게 한 원천이라 여겼다. 핏속을 들끓는 정체 모를 그 느낌은, 그녀가 아무런 두려움 없이 위험을 향해 나아가도록 이끌고 있었다.<br>그녀는 어른이 되면 층암거연의 봉인을 해제하는 날이 올 거라 믿어왔다.<br>여러 동료들의 도움에 힘입어, 드디어 선조의 발자취가 그녀의 눈앞에 뚜렷이 나타났다.<br>그것은 일생일대의 분수령의 순간이었다——<br>그전까지는 그저 본능에 이끌려 위험을 뒤쫓는 야수와도 같은 삶을 살아왔을 뿐이다.<br>이후 그녀는 그 본능의 진정한 의미가 무엇인지 알게 되었다.<br>그녀의 피에 각인된 알 수 없는 근심 속에 끊임없이 자신을 소환하던 존재.<br>그것은 오백 년을 외쳐왔던 영웅의 피였던 것이다.<br>두려워하지 않는 건 굳건한 용기가 있기 때문이며, 위험을 향한 갈망은 영웅의 피가 평범함을 거부하기 때문이다.<br>결국 그녀는 선조와 같은 길을 걷게 될 것이다.<br>영웅의 후손이자, 후손들의 영웅이 되는 것이 곧 그녀의 운명이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Perilous Trail\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「위험한 길, 수상한 발자취」 스토리 완료하기"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The Ministry of Civil Affairs has a Special Attention List.<br>The list isn't long, but everyone on it is truly extraordinary:<br>For instance, the unbound and forthright leader of the armed fleet and the capable outland traveler with a broad range of skills.<br>The list even includes some reclusive adepti in Liyue whose names still bear great weight today...<br>These people could easily bring storms upon Liyue, their intentions notwithstanding.<br>As such, the Ministry of Civil Affairs, ever on guard against risk, still watches them closely.<br>On top of that, there is also a more classified Secret Intelligence List.<br>Those on it are the real threats to Liyue.<br>So who are they exactly?<br>The Fatui Harbingers? Figures from the Abyss Order?<br>Or perhaps, are even the names of gods listed there?<br>Other than the Qixing, Yelan is likely to be the only one who can answer these questions, for she is the very person who compiled the two lists.<br>The results of such work please her greatly, and day after day, she perfects the lists, as crows embellishing their nests with shining trinkets.<br>That said, while both are equally obsessed with collecting, Yelan must sweat and even bleed to secure what she is after, while crows need only flap their wings to achieve their aim.<br>Fortunately, this does not bother her at all, for she believes that the intelligence is worth whatever cost she is going to pay.<br>One day, the information will come in handy — Liyue will never plunge into disaster without any clue of the danger like it once did 500 years ago.<br>She will see to it that Liyue is not caught unprepared.",
+                "Title": "캐릭터 스토리4",
+                "Content": "총무부에는 특별 감시 명단이 존재한다.<br>명단에 오른 자는 많지 않으나, 누구 하나 할 것 없이 전부 범상치 않은 능력을 지닌 자들이다——<br>호탕한 무장 함대의 함장, 가히 전지전능한 능력을 지닌 이방인 여행자.<br>심지어 세상의 손길이 닿지 않는 곳에서 은거하고 있지만, 여전히 예전의 명성이 건재한 선인까지…<br>이들은 자신의 의도와는 상관없이 언제든지 리월을 폭풍 속에 몰아넣을 수 있는 능력을 가진 자들이다.<br>혹시 모를 상황을 대비해, 총무부는 그들에 대한 감시를 게을리하지 않고 있다.<br>그리고 이 명단 외에도, 비밀 등급이 훨씬 높은 첩보 명단이 하나 존재한다.<br>이 명단에 기록된 자들이야말로 진정으로 리월을 위협하는 위험인물들인 것이다.<br>과연 여기에 기록된 자들은 누구일까?<br>우인단의 집행관들? 아니면 신비한 심연의 세력?<br>그것도 아니면, 설마… 신? <br>칠성 외에 이 질문에 답할 수 있는 사람은, 오직 명단을 직접 작성한 야란밖에 없을 것이다.<br>마치 자신의 둥지 안에 쉬지 않고 반짝반짝 빛나는 목표물을 물어오는 까마귀처럼, 야란은 자신의 성과물을 뿌듯해했다.<br>까마귀는 날개를 펼쳐 하늘을 날기만 하면 목표를 달성할 수 있지만, 야란은 이를 위해 수많은 피와 땀을 흘려야 했다.<br>그러나 야란에게 이런 희생은 아무것도 아니었다. 그녀는 어떤 대가를 치르더라도 정보의 가치에는 비할 수 없다고 여겼다.<br>언젠가는 반드시 중요한 곳에 쓰이리라——리월이 아무런 준비 없이 오백 년 전의 재앙에 다시 한 번 빠지는 것은 용납할 수 없다.<br>야란이 존재하는 한, 그런 일은 일어나지 않을 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Perilous Trail\""
+                    "호감도 Lv.5 달성 후 개방",
+                    "「위험한 길, 수상한 발자취」 스토리 완료하기"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Don't play dice at Yanshang Teahouse.<br>If you can't help yourself, play with someone you know.<br>If a lady whom you've never seen before invites you to a game, just ignore her.<br>Heed this earnest advice from veteran gamblers.<br>Do not try your luck with that terrifying woman unless you want to have a gloomy day.<br>The invincible lady of Yanshang Teahouse is none other than Yelan herself, and one of her guises is that of the owner of this teahouse.<br>A while ago when she came back from abroad, Liyue had just weathered the Osial crisis, and the Fatui who had occupied Yanshang Teahouse were now largely out of the game.<br>Yelan seized the opportunity to take it over, turning the teahouse into a secret base.<br>On the one hand, with people from all walks of life to be found here, the teahouse serves as an ideal source of intel. On the other hand, as Yelan has no issue with occasionally giving herself a break, she will pretend to be a regular customer, drinking some tea and playing a few rounds of some game.<br>Every round of finger-guessing is a tiny adventure, and every roll of dice sends sporadic thrills down her spine. Even the smallest challenge is something she can never get enough of.<br>As an intelligence operative, Yelan takes pride in her skills — she is confident that she can read her opponents' eyes and roll the dice such that they fall outside the rules but well within her designs.<br>If there is a draw, that could only mean one thing: Her opponents are cheating too.<br>Don't try to reason with her. The very concept of \"reasoning\" is simply foreign to the Yanshang Teahouse, nor does it exist in Yelan's vocabulary.<br>Be good and choose between the pain of losing and the disgrace of cheating.<br>You want to have neither, huh? Then why don't you turn the clock back to the very beginning? <br>Don't play dice at Yanshang Teahouse!",
+                "Title": "캐릭터 스토리5",
+                "Content": "함부로 암상 찻집에서 주사위를 던지지 말라.<br>단지 게임을 즐기고 싶은 것이라면 잘 아는 사람과 플레이하는 것이 나을 것이다.<br>만약 처음 보는 여자가 주사위 게임을 하자고 하면 반드시 거절해야 한다.<br>이건 사정을 잘 아는 이의 진심 어린 충고이다.<br>그날의 기분을 망치고 싶은 게 아니라면 절대로 그 무서운 여자와 대결해서는 안 된다.<br>이 찻집의 상승장군이 바로 야란이다. 암상 찻집 주인——야란의 또 다른 신분이기도 하다.<br>외국에서 막 돌아온 그녀는 리월에 들이닥친 소용돌이의 마신이 초래한 위기를 겪었다. 이 일이 발생한 후, 암상 찻집을 차지하던 우인단이 제거된다.<br>이 기회를 틈타 암상 찻집의 주인이 된 야란은 이곳을 비밀 임무를 수행하는 사무실로 개조한다.<br>이곳은 각양각색의 방문객들을 통해 중요한 정보를 수집할 수 있을 뿐만 아니라, 그녀가 단골손님으로 변장해 차를 마시며 잠시 주사위 게임을 즐길 수 있는 환경을 제공해 준다.<br>위험의 본질은 본디 그 불확실성에 있다. 야란에게는 이 주사위 게임도 마찬가지이다.<br>주사위 게임은 작은 모험과도 같아 관중들의 함성 소리를 통해 짜릿함을 느낄 수 있다. 자그마한 도전 하나에도 그녀는 최선의 노력을 기울인다.<br>첩보 임무를 수행하는 정보관인 그녀는 상대방의 눈빛 하나도 놓치지 않고 정보를 읽어내고 가볍게 주사위를 던져 상대의 허를 찌르는 점수를 내곤 한다.<br>만에 하나 야란과 무승부를 이룬다면 그건 분명——상대방이 속임수를 썼다는 얘기다.<br>트집을 잡는 것은 용납되지 않는다. 암상 찻집에선, 그리고 그 여자에게는 더더욱 불가능한 일이다.<br>잠자코 「패배자」와 「빌어먹을 사기꾼」 사이에서 하나를 선택하라.<br>선택하고 싶지 않다고? 그럼 모든 것을 처음으로 되돌려 놓는 수밖에.<br>——함부로 암상 찻집에서 주사위를 던지지 말라",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Perilous Trail\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「위험한 길, 수상한 발자취」 스토리 완료하기"
                 ]
             },
             {
-                "Title": "The Fascinating Bracelet and the Whitesilk Mantle",
-                "Content": "Throughout Yelan's intelligence career so far, there has been one memorable operation that fuses both failure and success together.<br>One could say that it was a failure because she lost a family heirloom named the \"Fascinating Bracelet\" during that operation.<br>The inside of the jade bracelet is engraved with a spell passed through her line that turns the heirloom into a simple communication device. However, the spell requires a pair of such vessels to work. Now that only one bracelet is left, it is no more than a mere accessory.<br>However, the operation also proved a success for Yelan because her enemy did not get the upper hand, either. And this enemy of hers was no ordinary character — it was none other than \"Regrator,\" Ninth of the Fatui Harbingers.<br>Yelan infiltrated a secret trade route that was run by Regrator behind the scenes, intercepting the goods and picking the most precious one of them as compensation for her bracelet.<br>Now, there once existed a strange mystical beast in times of old. A robe made from its fur would be worth a fortune, and due to its rarity, such a robe is exceptionally hard to procure.<br>In fact, the beast is so powerful that although it died centuries ago, its body remains intact today, and its fur still emits a mysterious fragrance.<br>Regrator had intended it as an offer to the Tsaritsa, yet Yelan unexpectedly intercepted it.<br>Not only that, she also rejected the style that Snezhnayans had chosen for their Tsaritsa — she yanked the fur off, combined it with Liyue's Ramie yarn, and made a rather fashionable sleeved mantle for herself.<br>This series of happenings could be seen as significant or insignificant — depending on one's perspective. Ultimately, it all boils down to three words: gains and losses.<br>The cycle of gaining and losing is a rather accurate summary of Yelan's life.<br>None of that really bothers her though. Instead, she takes immense pleasure from it.",
+                "Title": "기묘한 팔찌와 흰 모시 어깨덮개",
+                "Content": "야란은 정보원 임무 수행 중 실패와 성공의 의미를 동시에 지닌, 잊지 못할 특별한 경험을 겪은 적이 있다.<br>실패인 이유는, 임무 수행 중 가문 대대로 내려오는「기묘한 팔찌」를 잃어버렸기 때문이다.<br>가문의 술법이 각인된 그 옥팔찌는 간단한 메시지를 발송할 수 있다. 하지만 이런 소형 법구는 보통 한 쌍으로 제작되어 두 개가 있을 때에만 효과가 있으며, 만약 한 개 밖에 없다면 그건 단지 장식에 불과하다.<br>성공인 이유는, 상대에게도 마찬가지로 별다른 소득이 없었기 때문이다. 그녀의 상대는 특별한 신분의 소유자로 현재 우인단 집행관 서열 9위인——「판탈로네」였다.<br>「판탈로네」는 몰래 배치해놓은 비밀 상로를 야란에게 급습당해 화물을 빼앗기고 만다. 그리고 옥팔찌를 가져간 대가로 그중 가장 진귀한 소장품도 야란의 차지가 된다.<br>세상에 단 몇 벌밖에 존재하지 않는 엄청난 가치의 고대 돌연변이 마수의 가죽과 털로 만든 외투가 바로 그것이다.<br>비록 수백 년의 세월이 흘렀지만 마수의 엄청난 힘이 깃든 가죽과 털은 여전히 특별한 향기를 풍긴다.<br>야란은 원래 여왕에게 바치려던 이 공물을 탈취했다.<br>뿐만 아니라, 스네즈나야 사람들이 여왕을 위해 세심히 준비한 스타일을 바꿔 버리기까지 했다.<br>그녀는 마수의 가죽을 그대로 벗겨낸 다음 리월의 모시풀을 더해 팔이 달린 망토로 만들었다.<br>야란이 벌인 일련의 사건들은 다음의 두 글자로 정리할 수 있다. 득(得)과 실(失).<br>야란의 인생처럼 얻으면 잃게 되고, 잃으면 얻게 된다.<br>그녀는 끊임없이 반복되는 이 순환의 고리를 즐기고 있는 듯하다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Perilous Trail\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「위험한 길, 수상한 발자취」 스토리 완료하기"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Yelan wasn't always on her own. Many years ago, she once had a team who watched each others' backs.<br>There were a small group of people who for various reasons chose to tread a path in the dark with her.<br>But back then, Yelan had not yet realized that her clever tricks and ingenious traps, the skills that she took pride in, could not solve everything for her.<br>Enemies with a strong sense of self-control would not bite her bait, opponents with cunning and calculating minds would not fall for her schemes, and those with overwhelming power would simply strong-arm their way out of her traps.<br>Therefore, Yelan and her team paid the price — one by one, they perished along the way, though they had long foreseen and prepared themselves for such a fate...<br>Still, after a mission to investigate the Abyss, Yelan eventually found herself left alone. For the first time in her life, she stopped, for a long, long time.<br>This state of affairs persisted until one day, when Ningguang visited her in her wood hut personally.<br>\"You haven't been back to Liyue Harbor for a while. Something must've happened. I can understand if you want to quit.\"<br>Ningguang stood outside the door, with a serious look on her face but her voice still casual and relaxed.<br>\"But it's alright. I work with those I trust, and I trust those I work with. I'm willing to believe that you're here trying to find a way out. All postures, aggressive or defensive, are all means to an end, anyway.\"<br>There was no response, but only a suffocating silence. A long time passed before Ningguang finally heard an answer from behind her:<br>\"We both made a mistake: We shouldn't have involved ordinary folk in what we do.\"<br>\"Ordinary folk?\"<br>Even as Ningguang was formulating thoughts, a flash of blue shot towards her, stopping as it passed her by.<br>In a display of great control from the archer, the arrow quickly shattered into pearls of water and broke into glistening shards of light before touching the ground.<br>Ningguang turned around and saw Yelan walking up, a bow in hand, blood dripping down from her fingertips.<br>One could only imagine the days and nights of grueling training in archery Yelan had gone through for all her fingers to bleed.<br>Knowing Yelan well, Ningguang also understood that she must have been through an uncommonly tough situation. Only that could explain Yelan's uncommon determination to lock herself up for this grueling re-training.<br>Yelan aimed at the mountain in the distance, a gesture that was also an answer to Ningguang.<br>She released the arrow. Like lightning it shot into the skies, piercing through clouds with might that could shatter the dome of heaven itself. As if responding to the call of an unknown power, waters in the mountains growled and howled, then swirled their way upward in the form of countless arrows.<br>When they met halfway in the sky, they exploded into a curtain of water, bringing down a squalling shower like those that adorned summer nights.<br>As the sky cleared, there was no rainbow, no butterflies to be seen, only a faint pillar of light that fell into Yelan's palm.<br>According to Ningguang, the Vision carries a message: \"From today onward, leave all matters to the extraordinary Yelan.\"",
+                "Title": "신의 눈",
+                "Content": "야란이 항상 혼자 행동하는 건 아니다. 아주 오래전, 그녀에게도 서로 진심을 터놓을 수 있는 동료가 있었다.<br>세상에는 각자의 다양한 이유로 인해 야란과 함께 암흑 속으로 뛰어들려는 소수의 사람이 존재한다.<br>당시 야란은 자신이 잘 다룰 줄 아는——음모, 미끼, 함정… 이런 것들만으로는 모든 적을 상대해낼 수 없다는 것을 모르고 있었다.<br>강한 자제력을 지닌 적은 미끼에 당하지 않는다. 교활한 적은 음모에 빠져들지 않는다. 그리고 엄청난 실력을 지닌 적은 함정에 걸려들지 않는다.<br>이로 인해 그들은 대가를 치러야만 했다. 동료는 더 이상 그녀와 함께할 수 없게 되었다. 이 길을 걷기로 한 그날부터 각오는 되어있었지만…<br>어느 심연의 조사 임무를 마친 후로 다시 혼자가 된 야란은, 결국 발걸음을 멈추고 오랫동안 침묵의 시간을 가진다.<br>그러던 어느 날, 응광이 직접 그녀가 머무는 오두막을 방문한다.<br>「오랫동안 리월항에 돌아오지 않는 걸 보니, 무슨 일이 있을 거라 짐작했어. 그만두고 싶다면 분명 거기에는 그럴 만한 이유가 있는 거겠지.」<br>심각한 표정으로 문 앞에 선 응광은 애써 여유로운 말투로 얘기했다.<br>「하지만 괜찮아. 난 내 안목을 믿거든. 넌 지금 길을 찾는 중이라고 생각해. 앞으로 나아가는 것과 뒤로 물러서는 것 모두 하나의 길이니까.」<br>집 안에는 여전히 정적이 흐르고 있었다. 한참이 지난 뒤, 그녀가 응광의 등 뒤를 향해 대답했다——<br>「우린 잘못을 범했어요. 평범한 사람에게 우리가 하는 일을 맡기면 안 되었던 거죠.」<br>「평범한 사람?」<br>응광이 무언가를 생각하는 순간, 푸른색의 빛줄기가 허공을 가르고 날아와 그녀의 머리를 스쳐 지나갔다.<br>정교하게 조준된 화살은 옥구슬 같은 물방울로 흩어지며 땅 위에 화려한 빛을 남겼다.<br>뒤로 돌아선 응광의 눈앞에는 야란이 피가 흐르는 손가락으로 활을 쥐고 서 있었다.<br>전력을 다해 밤낮으로 궁술을 연마하는 궁수의 열 손가락에는 피가 흐른다.<br>야란의 성격으로 볼 때 분명 심히 고통스러운 일을 겪어 쉽지 않은 결심을 해야 했기에 바깥세상에 나오지 않고 궁술을 연마했다는 걸, 응광은 알 수 있었다.<br>응광의 질문에 대답이라도 하듯 야란은 먼 산을 겨냥해 화살을 발사했다.<br>그 화살에는 비뢰와 하얀 무지개같이 하늘을 꿰뚫는 힘이 실려 있었다. 일순간, 산속 샘물이 용솟음치더니 무형의 힘에 이끌린 물화살 여러 발이 하늘로 솟아올랐다.<br>그 화살들은 허공에서 한데 뒤엉킨 다음 한여름의 비바람과 같은 물의 장벽을 뿜어냈다.<br>비가 내린 땅에 나비나 무지개는 나타나지 않았다. 다만 옅은 빛을 띤 빛 기둥이 야란의 손 위에 떨어졌을 뿐이었다.<br>응광의 말을 빌리자면, 이 「신의 눈」은 「오늘부로 모든 일을 더 이상 평범하지 않은 야란에게 맡긴다」라는 신호와도 같은 의미였다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hello, Traveler. Call me Yelan. I think you may need my help, and I just so happen to be interested in some information you have. In other words — you scratch my back, I'll scratch yours.",
+                "Title": "첫 만남…",
+                "Content": "안녕, 여행자, 야란이라고 불러줘. 내 도움이 필요해 보이네. 마침 나도 네가 가진 정보에 관심 있거든. 어쨌든, 서로 도우면서 사이좋게 지내보자고",
                 "Tips": []
             },
             {
-                "Title": "Chat: Tip-Off",
-                "Content": "I got a new letter from an informant. Looks like the situation has changed again.",
+                "Title": "잡담 · 첩보",
+                "Content": "정보원한테서 연락이 왔어. 흠, 또 새로운 변수가 생긴 모양이야",
                 "Tips": []
             },
             {
-                "Title": "Chat: Truancy",
-                "Content": "Good roll... Alright, maybe I'll take one more day off, and knock out the rest of the work once I'm feeling up to it.",
+                "Title": "잡담 · 무단결근",
+                "Content": "숫자가 괜찮게 나왔네. 그럼 오늘도 계속해서 땡땡이나 쳐볼까나. 일은 컨디션이 좋은 날에 한꺼번에 해치우자고",
                 "Tips": []
             },
             {
-                "Title": "Chat: Identity",
-                "Content": "Navigating the world is a whole lot easier with a few different identities to choose from. Need me to come up with some for you?",
+                "Title": "잡담 · 신분",
+                "Content": "이 세상에서 살다 보면 「신분」이 많은 게 편하지. 필요하면 몇 개 만들어 줄까?",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "It's raining again? Oh, this isn't good... If the rain washes away the traces, it's gonna set us back a long way...",
+                "Title": "비가 올 때…",
+                "Content": "또 비야? 귀찮게 됐네…. 흔적이 빗물에 씻기면 복원하는 데 오래 걸린다고…",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Only innocent children and timid adults are scared of thunder. But you're not either of those... are you?",
+                "Title": "번개가 칠 때…",
+                "Content": "천둥 번개를 무서워하는 건 순수한 아이들이거나, 뭔가 찔리는 구석이 있는 사람이야. 넌 둘 다 아니겠지?",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "It's getting a little cold... Time to bundle up.",
+                "Title": "눈이 올 때…",
+                "Content": "좀 춥네…. 겉옷을 걸치고만 있을 게 아니군",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "This blinding sunlight is such a pain... No way I can get a nap in this weather.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "햇살이 눈 부신 건 정말 성가셔. 제대로 눈 붙일 수가 없잖아",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "There's a restlessness in the wind... Hmm...",
+                "Title": "강풍이 불 때…",
+                "Content": "바람에서 불안한 기운이 느껴져… 흐음…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Mmm~ So early... I usually get up at noon if I don't have any urgent work.",
+                "Title": "아침 인사…",
+                "Content": "하암~ 일찍 일어났네? 난 중요한 업무가 없으면 점심까지 푹 자는 편이야",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Ah, I'm getting sleepy. Think I'll take a nap... Don't wake me. I'll wake up naturally when it's time to work.",
+                "Title": "점심 인사…",
+                "Content": "아, 졸려. 조금 자야겠어. 깨워줄 필요 없어. 일할 시간이 되면 알아서 눈 뜰 거니까",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. Have you had dinner? What did you have, how was it? Oh... Just making conversation. Don't think anything of it.",
+                "Title": "저녁 인사…",
+                "Content": "안녕, 저녁은 먹었어? 뭐 먹었어? 아… 그냥 물어본 거니까 신경 쓰지 않아도 돼",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Come on now, drink your milk and go to sleep. What? You're not a kid? Hehe... Alright, well, I'll just leave it right here, it's yours if you want it. I usually fall asleep well after midnight. Full disclosure — if you're a sleep talker, I can't promise I won't take notes, kay?",
+                "Title": "굿나잇…",
+                "Content": "우유 먹고 코 자렴. 응? 넌 꼬맹이가 아니라고? 후후… 그럼 여기 놔둘 테니까 마시고 싶으면 마셔. 난 보통 새벽에 자는 편이야. 너한테 잠꼬대하는 습관이 있다면 내가 몰래 적어둘지도 몰라",
                 "Tips": []
             },
             {
-                "Title": "About Yelan: Duties",
-                "Content": "The Qixing know Liyue like the back of their hands. But there's certain information out there that can only be obtained using more specialized methods. That's my area of expertise, so I generally take care of all those assignments myself.",
+                "Title": "야란 자신에 대해 · 직책",
+                "Content": "칠성은 리월 각지의 상황을 손금 보듯 꿰고 있어. 하지만 가끔 특별한 방법으로 정보를 수집해야 할 때도 있지. 난 그 분야에서 나름 프로니까 그런 일은 거의 내가 맡는 편이야",
                 "Tips": []
             },
             {
-                "Title": "About Yelan: Rumors",
-                "Content": "Some say the boss of Yanshang Teahouse is a young entrepreneur who got rich overnight; some say there's a sickly and frail senior employee of the Ministry of Civil Affairs living as a hermit outside the city; others say you should stay away from restricted areas, or you'll get haunted by a blue ghost... Obviously, most civilians have never heard the name Yelan before. So you can safely laugh off all these rumors.",
+                "Title": "야란 자신에 대해 · 소문",
+                "Content": "암상 찻집의 현 주인이 젊은 졸부 상인이라고 하는 사람도 있고, 총무부에 성 밖에서 은거하는 병약한 고위 직원이 있다는 사람도 있어. 또 기밀 관련 지역에 접근하면 푸른색 귀신이 달라붙는다고 말하는 사람도 있지…. 물론, 대부분의 일반인은 「야란」이라는 이름을 한 번도 들어본 적 없을 거야. 그러니까 그런 소문은 그냥 우스갯소리로 들으면 돼",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Relationship",
-                "Content": "Huh? What's that look on your face for? You don't have to be on guard around me. I never scheme against people who have my stamp of approval.",
+                "Title": "우리에 대해 · 관계",
+                "Content": "응? 표정이 왜 그래? 나랑 있을 때 그렇게 경계하지 않아도 돼. 난 말이지, 한번 인정한 사람은 절대 속이지 않거든",
                 "Tips": []
             },
             {
-                "Title": "About Us: Deception",
-                "Content": "Don't be too ready to believe people when they cross their heart and hope to die. Sweet talkers only say what you want to hear. And think twice before meeting someone else's gaze — your eyes speak volumes about what you're thinking. When it comes down to it, we're friends, and if somebody ever conned you, I'd feel like I'd been cheated, too.",
+                "Title": "우리에 대해 · 기만",
+                "Content": "다른 사람의 「진심 어린 말」을 너무 기대하지 않는 게 좋아. 사기꾼들은 네가 듣기 좋아하는 말만 골라서 하거든. 눈빛에서 생각이 가장 쉽게 드러나니까 다른 사람과 함부로 시선을 맞추는 것도 금물이야. 어쨌든 우린 친구니까, 네가 속으면 괜히 나까지 당한 기분일걸",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Wherever there's important information to be found, the stakes involved in extracting it are often fatal. It doesn't matter how big or reliable the team under you may be, you can never completely rule out the risk. The bottom line is, have enough force at your fingertips to control the situation. I got lucky — I got my Vision just a few days after realizing that. Otherwise... you'd probably be talking to a very disheveled-looking ghost right now.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "중요한 정보가 있는 장소에는 종종 치명적인 살기가 숨겨져 있어. 믿음직한 부하가 아무리 많아도 리스크를 완벽하게 배제할 순 없지. 그러니까 가장 중요한 건 상황을 타파할 수 있는 무력이야. 난 그 이치를 깨닫고 얼마 지나지 않아 「신의 눈」을 얻었으니 운이 좋은 편이지. 그렇지 않았다면 여기서 너와 얘길 나누는 건… 꾀죄죄하고 추레한 귀신이었을 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Anything to Share: Blocking Out Noise",
-                "Content": "If you grind Loach Pearls down to size, they make excellent earplugs. They're very sound-proof — you can sleep away blissfully even when there's someone screaming right in your ear... Of course, I hope for your sake that you don't ever need them for that kind of reason.",
+                "Title": "하고 싶은 이야기 · 소음 차단",
+                "Content": "추추 보옥은 잘 다듬으면 귀마개로 사용할 수 있을 만큼 방음 효과가 좋아. 누가 네 귓가에서 울부짖어도 절대 단잠에서 깨어나지 않을 정도랄까…. 물론, 넌 이걸 사용할 일이 없길 바라",
                 "Tips": []
             },
             {
-                "Title": "Anything to Share: Fascinating Bracelet",
-                "Content": "The bracelet on my right hand? I suppose there's no harm in telling you... It contains a kind of magic used by our clan, and it can send simple messages. The meaning of those messages is buried in the blue light, and only I can decipher them.",
+                "Title": "하고 싶은 이야기 · 기묘한 팔찌",
+                "Content": "오른손의 팔찌? 너한테는 알려줘도 상관없겠지…. 이 팔찌에는 우리 가문의 술법이 담겨 있어. 간단한 정보를 전달할 수 있지. 정보의 의미는 이 푸른빛 속에 숨겨져 있어. 그 의미를 알아볼 수 있는 사람은 나뿐이야",
                 "Tips": []
             },
             {
-                "Title": "Anything to Share: Pursuing the Target",
-                "Content": "When I'm tracking a target, I like to put psychological pressure on them. In the process of trying to shake me off, they will start to panic, bring in reinforcements, alter their plan... they keep going like this until eventually, they've exposed everything I need to know. Heh...",
+                "Title": "하고 싶은 이야기 · 타깃 추적",
+                "Content": "난 타깃을 추적할 때 상대방에게 심리적인 압박을 가하는 경향이 있어. 적들은 도망치는 과정에서 대개 당황하며 지원을 요청하거나 계획을 변경하거든…. 그러다가 내막을 전부 털어놓게 되는 거야, 훗…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Do you know much about Weasel Thieves? They're not especially intelligent creatures, but once you tame them, they can be trained to steal things and even pick locks. Pretty clear-cut case, isn't it — if even animals can be used as pawns with the right methods, the same has to be all the more true of people, who are constantly plotting and scheming against one another to begin with.",
+                "Title": "흥미있는 일…",
+                "Content": "혹시 보물 사냥 족제비 알아? 지능이 뛰어나진 않지만 훈련을 거치면 반복적인 절도는 물론, 자물쇠도 열 수 있어. 정말 생생한 예시지? 방법만 맞으면 동물도 알맞은 장기말로 쓰일 수 있는데, 암투를 벌이는 인간들은 어떻겠어?",
                 "Tips": []
             },
             {
-                "Title": "About Ningguang: Relationship",
-                "Content": "I got to know Ningguang a long time ago, before she was a Qixing, and we worked together for a while. Maybe I'm partly to thank for the fact that she became a Qixing so quickly. Hehe, who can say? Anyway, she was the one who recommended this job to me. It was a good choice, I'm very well-suited to it.",
+                "Title": "응광에 대해 · 관계",
+                "Content": "응광과는 그녀가 칠성이 아니었을 때부터 아는 사이였어. 한동안 같이 일했던 적도 있었고. 응광이 예정보다 일찍 칠성이 된 건, 어느 정도 내 덕일지도? 후후, 누가 알겠어? 어쨌든, 지금 이 일은 응광이 추천해 준 거야. 확실히 나한테 잘 맞는 직업이지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang: Expectations",
-                "Content": "Ningguang is good to work with. But I have to be mindful of our identities when I'm out in public. When I meet a Qixing as an employee of the Ministry of Civil Affairs, they're \"Sir\" or \"Lady\" to me.",
+                "Title": "응광에 대해 · 기대",
+                "Content": "응광은 꽤 괜찮은 협력 파트너야. 하지만 평소에는 신분을 신경 쓰면서 행동해야 돼. 총무부 직원이 칠성을 보면 예우를 갖춰야 하니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Ah, the secretary... I could never work non-stop like she does, certainly not at that level of efficiency. I guess being half-adeptus must have its perks. Imagine not needing sleep to regain your energy levels...",
+                "Title": "감우에 대해…",
+                "Content": "그 비서 말이구나…. 난 그 비서처럼 종일 업무에 매달릴 순 없어. 게다가 그녀의 업무 효율도 흠잡을 데 없잖아. 인간과 신수의 혼혈이라는 혈통이 꽤 편리한 모양이야. 잠을 안 자도 체력을 유지할 수 있잖아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "I don't really like people who cram their schedules full, because it doesn't leave any room for negotiation. If something happens that they didn't anticipate, it throws their plans into oblivion, impacting not just themselves but their coworkers, too. But the Yuheng is different. She works in a very methodical way. I always enjoy working with her.",
+                "Title": "각청에 대해…",
+                "Content": "난 일정을 빼곡하게 채우는 사람을 별로 좋아하지 않아. 그런 사람들은 대개 일정을 조율할 여지를 남겨두지 않아서 돌발 상황이 생기면 당황해서 동료들한테 민폐 끼치기 십상이지. 하지만 「옥형」은 예외야. 항상 일사불란하게 일을 처리하거든. 함께 일할 때마다 아주 즐거웠던 기억이 나",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yanfei",
-                "Content": "I like Yanfei a lot. And I'm not talking about our friendship — as a high-profile legal consultant, important intel in Liyue Harbor is constantly flowing in her direction. Whenever I help her out, I always get some invaluable leads in return. I gotta say though, sometimes I think she respects me a little too much.",
+                "Title": "연비에 대해…",
+                "Content": "연비? 꽤 마음에 들어. 과거의 친분을 떠나서 명성이 자자한 법률 자문가인 연비에게 리월항의 수많은 정보가 모이기 마련이지. 매번 연비를 도와 사건을 해결할 때마다 귀한 단서를 얻을 수 있어. 다만 나한테 너무 깍듯하게 대하는 것 같아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "The elders in my clan once said that we must always show the utmost respect to the Vigilant Yaksha. Apparently, the only time that our ancestor would gain some temporary relief from his insanity was when passing by the Wangshu Inn. It must have been the comforting effect of his presence that wards off evil spirits. That said, if I ever have the honor of fighting side by side with the Conqueror of Demons, I will focus only on the mission. I cannot let myself be distracted by concerns about his status.",
+                "Title": "소에 대해…",
+                "Content": "가문의 어르신들은 「호법야차」에게 최고의 경외심을 가져야 한다고 하셨어. 정신이 오락가락하시는 그 선조조차 망서 객잔을 지날 때면 보기 드물게 얌전해지셨다고 해. 악한 것들을 퇴치하는 호법야차의 위압에 잠깐의 평안을 얻으신 게 분명해. 하지만 언젠가 그 「항마대성」의 옆에서 싸울 기회가 온다면, 난 그의 신분을 신경 쓰지 않고 임무를 최우선으로 할 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Ah, Xiangling, the lovely little chef. Her ingredients are always top quality, easily as good as Liuli Pavilion and Xinyue Kiosk. Sometimes I go to her for dried Jueyun Chilis... She doesn't seem to understand why I eat them in the way that I do, and I don't feel like trying to explain it to her, either. It's just a family tradition.",
+                "Title": "향릉에 대해…",
+                "Content": "향릉은 아주 기특한 요리사지. 식재료를 고르는 기준도 유리정과 신월헌 못지않아. 향릉한테서 바람에 말린 절운고추를 사곤 하는데, 그 애는 내가 매운 걸 먹는 방식이 이해 안 가는 모양이야. 물론 구태여 설명하고 싶진 않아. 우리 가문의 전통이거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "Of course I remember him — the young master of the Feiyun Commerce Guild. I have dealings with his family all the time. Who knows... maybe one day, he'll be outsmarting everyone around him, too.",
+                "Title": "행추에 대해…",
+                "Content": "누군지 기억나. 비운 상회의 작은 도련님이잖아. 그 가문과는 왕래가 잦은 편이야. 어쩌면 그도 나중에 많은 걸 꿰뚫어 보는 사람이 될지도 모르지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Tartaglia",
-                "Content": "The Fatui harbinger? He helped me out once — unwittingly. I was planning a deep-reaching investigation into the former owner of the Yanshang Teahouse, but our harbinger friend got to him first. He showed up demanding payment of his debt, and also exposed his accounting fraud, which got him thrown in jail. That made it very easy for me to take over Yanshang Teahouse myself, and it's proven to be a very useful base.",
+                "Title": "타르탈리아에 대해…",
+                "Content": "그 우인단의 집행관? 그 사람 덕에 의도치 않게 이득을 봤어. 「암상 찻집」의 전임 사장을 자세히 조사하려고 한 적이 있는데, 그 집행관이 더 빨리 움직였더라고. 찾아가서 빚 갚으라고 협박하고, 그 사장이 만든 가짜 장부를 공개해서 옥살이까지 시키더라. 덕분에 난 암상 찻집을 이어받아서 좋은 거점을 얻게 됐지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yelan: I",
-                "Content": "The reason I'm willing to bet on you is because of your special status. I think it'll bring me a lot of leads that can get me closer to the truth... Heh, so, got any news for me today?",
+                "Title": "야란에 대해 알기 · 첫 번째",
+                "Content": "너한테 베팅을 걸고 싶은 이유는 네 특수한 신분을 염두에 뒀기 때문이야. 넌 내게 「진실」로 향하는 단서를 많이 가져다줄 수 있을 것 같거든…. 후후, 오늘은 어떤 소식을 가져왔어?",
                 "Tips": []
             },
             {
-                "Title": "More About Yelan: II",
-                "Content": "Exchanging information has to be a two-way thing, so I guess I can tell you something about my past. Thanks to my family's connections, I learned some useful skills from the Millelith scouts very early on. Although there are things working against you every step of the way when you're gathering intelligence, as long as I keep myself alive, I'll always emerge as the winner in the end...",
+                "Title": "야란에 대해 알기 · 두 번째",
+                "Content": "정보를 교환할 땐 평등이 중요해. 너한테 과거에 있었던 일을 얘기해도 상관없겠지. 난 가문 덕에 천암군의 척후 부대에서 다양한 재주를 배웠어. 그래서 어릴 적부터 이쪽 업계에 발 들이게 됐지. 정보를 수집하는 과정에서 수많은 방해가 있었지만, 목숨을 잃지만 않는다면 최후의 승자는 항상 나였어…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yelan: III",
-                "Content": "Clues are links in a chain. You have to trace them all the way back to where everything began before there can be a resolution. To that end, I need to keep my eyes and ears on every part of society, and often, that means having to be more than one person. People sometimes describe me as \"one person, many faces\" and so on... I take it as a compliment.",
+                "Title": "야란에 대해 알기 · 세 번째",
+                "Content": "단서들은 서로 단단히 맞물려 있어. 그것들을 끊임없이 따라가서 모든 것의 근원을 찾아내야 비로소 사건을 매듭지을 수 있지. 그러기 위해서는 각 업계에 눈과 귀를 퍼뜨려야 해. 그 과정에서 난 자연스럽게 여러 가지 역할을 연기하게 되지. 그래서 내가 「천 가지 얼굴」을 가졌다고 하는 사람도 있더라고. 어쨌든 칭찬으로 받아들이고 있어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yelan: IV",
-                "Content": "Someone once warned me to be careful about digging up certain things from the past. Dig too deep and you might find yourself standing in your own grave, they say... Well, I'm not about to stop, least of all because of anything anyone else has to say. Sure, I can't change the facts, but if it's a choice between the cold, hard truth and blissful unawareness, I'll take the former. What about you? Which would you choose?",
+                "Title": "야란에 대해 알기 · 네 번째",
+                "Content": "과거에 있었던 일을 섣불리 조사하다가 목숨을 잃을 수도 있다고 나한테 경고한 사람이 있었지…. 흥, 하지만 난 그만두지 않을 거야. 다른 사람의 말 때문에는 더더욱 멈추지도 않을 거고. 설령 사실을 못 바꾼다고 해도, 안개에 휩싸인 채로 살고 싶진 않아. 너라면, 어떤 선택을 할 거지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Yelan: V",
-                "Content": "Tell me something. If I'm gonna stay around, what kind of person do you want me to be to you? Someone you work with? A competitor, who challenges you to sharpen your game? Just another name on your long list of acquaintances, or... somebody more important than that? Depending on what you're hoping for, I can either play that part or become that person.",
+                "Title": "야란에 대해 알기 · 다섯 번째",
+                "Content": "그러고 보니, 넌 네 곁에 있는 내가 어떤 사람이었으면 좋겠어? 단순한 협력 파트너? 널 단련시킬 수 있는 경쟁 상대? 많고 많은 지인 중 한 명… 아니면… 중요한 동료? 네 기대와 태도에 따라 난 어떤 역할이든 「연기」하거나 「되어줄」 수 있어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Yelan's Hobbies",
-                "Content": "In my free time, I live life completely at random. It's quite simple: I make a list of things to do, then I roll the dice to decide which one I'm going to do next. It's a surprisingly fun game, and it's really broadened my mind... in that sense, it's been quite helpful where my job is concerned.",
+                "Title": "야란의 취미…",
+                "Content": "한가할 땐 즉흥적으로 일정을 정하는 편이야. 방법은 간단해. 리스트를 만들고 주사위를 던져서 다음 일정을 결정하는 거지. 이런 심심풀이는 의외의 재미도 있지만, 사고의 경계도 넓혀주거든…. 내 본업에도 적잖게 도움이 되고",
                 "Tips": []
             },
             {
-                "Title": "Yelan's Troubles",
-                "Content": "My physical fitness isn't actually that great compared with some trained martial artists. It's a hereditary thing that runs in my family. So before getting into really important work, I adjust my schedule to make sure I get enough rest, wait till I have built up enough energy, then strive to finish everything that needs doing in one go. Outside of work, I try my best to live life at a calm and carefree pace. So I'll always decline to take on any strenuous physical labor.",
+                "Title": "야란의 고민…",
+                "Content": "일부 무인들에 비하면 사실 내 체력이 그리 좋은 편은 아니야. 이건 우리 가문의 유전적인 문제지. 소홀히 할 수 없는 업무를 처리하기 전에는 생활 패턴을 조절하고 힘을 비축해서 될수록 한 번에 처리하려고 노력하고 있어. 그 외의 시간에는 최대한 여유로운 생활 리듬을 유지하고 있지. 그러니까, 몸 쓰는 일은 사절이야",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I like to grind dried Jueyun Chilis and Violetgrass stamens into powder, mix them in with some Yunlai White Tea leaves, and then brew a strong pot of tea. It has the most powerful fragrance that makes you instantly fall in love with it. I prefer drinks like this with a long-lasting aftertaste to things like coffee and spirits.",
+                "Title": "좋아하는 음식…",
+                "Content": "바람에 말린 절운고추와 유리주머니의 꽃술을 함께 갈아 가루로 만든 다음, 운래 백호차에 골고루 섞어서 진하게 우려내면, 그윽한 향기에 분명 취해버릴걸? 난 커피나 독한 술보다, 이런 여운이 남는 음료를 더 선호해",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "You have to be very careful with sweets. That powerful sense of satisfaction... it weakens your willpower and makes you relaxed. It only takes a few bites to get addicted, and with long-term consumption, you'll slowly but surely lose your edge.",
+                "Title": "싫어하는 음식…",
+                "Content": "단 음식은 항상 조심해야 돼. 그 강렬한 만족감은… 사람의 의지력을 흐트러뜨리고 경각심을 풀어버리거든. 몇 번만 먹어도 푹 빠지기 쉽다니까. 오랫동안 단 걸 즐기면 자기도 모르는 사이에 둔해질지도 몰라",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Hm, not bad. Almost good enough to bribe me with.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "음, 솜씨가 제법인데? 하마터면 이 뇌물에 넘어갈 뻔했어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Once you get accustomed to spicy food, everything else tastes bland. That's just the way it is.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "매운맛에 익숙해진 뒤로 다른 요리는 뭔가 부족한 느낌이야. 어쩔 수 없지",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Shall we roll some dice? Whoever gets the lowest number... gets to eat it.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "주사위 한번 던져 볼래? 나보다 작은 숫자가 나오면… 네가 먹는 걸로?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "If I was to tell you that maybe you shouldn't celebrate too hard today, because you'll let your guard down, and someone out there might just be waiting for that moment to make their move on you... it probably wouldn't go down very well. So, relax and take it easy today. Oh, and you should stop by the Yanshang Teahouse — I whipped up some treats especially for you. Not sweet ones, of course. Just the tiniest little hint of chili.",
+                "Title": "생일…",
+                "Content": "이런 날까지 「축하하는 분위기에 휩쓸려서 경계를 늦추지 마. 당할 수도 있으니까」라고 경고하는 건 너무 분위기 깨지? 어쨌든, 오늘은 편하게 즐겨. 「암상 찻집」에 내가 특별히 준비한 디저트 먹으러 올래? 물론, 달진 않아. 아주 조금 매울 뿐이야",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "In my line of work, combat skills are essential.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "내가 하는 일에 전투 기술은 빠질 수 없어",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Sometimes, you have to strike hard and fast at just the right moment to expose the lies while avoiding any unwanted interference.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "필요한 순간에 빠르고 정확하게 손을 써야 거짓을 밝히고 방해를 배제할 수 있지",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Finding the truth might sound simple, but it takes perseverance to stick to the trail of clues and it takes strength to follow them deep into dangerous territory.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "「진실」을 찾는 게 듣기에는 쉬워 보여도, 단서를 장시간 물고 늘어지는 의지력과 위험한 상황에 깊게 파고들 수 있는 실력이 필요해",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I have long regarded you as my most important informant. Naturally, I need to be fully prepared to face whatever risks come with the final answer when you bring it to me. Come on, let's go get it!",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "난 널 가장 중요한 정보원으로 생각하고 있어. 그러니까 네가 나한테 최후의 해답을 가져다줄 때 따르게 될 위험을 맞이할 만반의 준비를 해야지. 가자, 그 답을 찾으러!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Busted.",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "회수",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Gotcha.",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "잡았다",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Quietly now.",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "아프다고 울지 마",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Game's up, fun's over!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "마무리~ 작업 끝!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Here comes the catch.",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "얽혀들어라",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Things are about to get dicey.",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "어떤 수가 나오려나?",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Take it easy.",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "조급해할 것 없어",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Easy money.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "보물찾기에 일가견 있네",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Treasure... one way to draw your target out of hiding.",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "보물상자는 미끼로도 쓸 수 있어",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "A chest full of valuables... and a trove of potential clues.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "흩어진 재물은 소리 없는 단서지",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "What a drag...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "흥이 다 깨져버렸잖아…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Winging it wasn't the best idea...",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "대충 넘기긴 글렀군…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I didn't factor this in...",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "새로운 변수야…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Get back, I'll finish this job.",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "거기까지. 이만 물러서",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "You're running cold, allow me.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "마무리는 나한테 맡겨",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "What are... the odds?",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "어디서부터… 잘못된 거지?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "How was I... so wrong...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "이런 말도 안 되는… 실수를…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "But the truth... is still unknown...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "진실은… 아직 밝혀지지 않았어…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Gutsy.",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "대단한 배짱이군",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "No...",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "아니…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Who's our target this time?",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "타깃이 걸려들었구나?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "It's time to pull the trigger.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "이제 그물을 걷으러 가자고",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's go get ourselves some answers.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "새로운 소식 좀 알아보러 갈까?",
                 "Tips": []
             }
         ]
@@ -467,8 +467,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "The Waning Point",
-                "Desc": "Yelan's outfit. It has lurked alongside its wearer in the shadows over many a year, to the point where the outfit almost has a mysterious temper of its own, like an orchid blooming at midnight.",
+                "Name": "가물거리는 그림자",
+                "Desc": "야란의 코스튬. 주인과 함께 오랜 세월 동안 어둠 속에 잠들어 있던 의복으로 한밤중에 피어난 난과 같은 신비로운 분위기를 풍긴다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -476,9 +476,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108389,
             "JD": 108196,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Shield Strength by 35% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Yelan's specialty. Amongst the ingredients here is the new tea, Dipped Dew, delivered from Qiaoying Village right to the Teahouse, which was then quickly fried together with freshly-caught river shrimp. The look is sightly, the scent of distant tea, and the taste both tender and springy... Wait a moment. Why's she coming over with that plate of chilli?",
+            "Name": "<b>소스를 묻힌 새우살</b>",
+            "Eff": "파티 내 모든 캐릭터의 보호막 강화 효과가 35% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "야란의 특제 요리. 교영 마을에서 찻집에 보내온 새로운 차 소스에, 막 잡은 민물새우를 빠르게 볶아낸 요리다. 아름다운 색깔에 우러나는 차 향기가 일품이다. 입에 넣으면, 부드럽고 씹는 맛이…. 잠깐, 왜 고추를 가져오는 거지?",
             "Recipe": {
                 "100093": 4,
                 "110001": 3,
@@ -486,8 +486,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"Dice are always quite hard to make 'fair.' That goes double for dice with shoddier workmanship. The weighting on each numbered side will almost certainly be unbalanced.\"",
+            "Name": "<b>야란·일척</b>",
+            "Desc": "명함 스킨.<br>「공정한 주사위를 만드는 건 애초에 어려운 일이야. 조잡한 주사위는 새겨진 숫자마다 무게가 조금씩 다르지」",
             "Pic": "UI_NameCardPic_Yelan_P"
         }
     }

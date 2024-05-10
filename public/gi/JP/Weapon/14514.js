@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "HP上限+ <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> 。現在HPが増減する時、重撃ダメージ+ <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>22%</color> / <color style='color:#99FFFFFF'>26%</color> / <color style='color:#99FFFFFF'>30%</color> 。継続時間4秒、最大3層まで。0.3秒毎に1回のみ発動可能。3層まで重ねた時、または3層の継続時間がリセットされた時、元素エネルギーを <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>12</color> ポイント回復する。この方法による元素エネルギーの回復は、12秒毎に1回のみ。"
                 ]
             }
         }

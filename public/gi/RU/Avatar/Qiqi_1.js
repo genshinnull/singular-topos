@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Ancient Sword Art",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Облачный меч",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "37.754%",
                                     "40.827%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "38.872%",
                                     "42.036%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "24.166%+24.166%",
                                     "26.133%+26.133%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "24.682%+24.682%",
                                     "26.691%+26.691%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "63.038%",
                                     "68.169%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "64.328%+64.328%",
                                     "69.564%+69.564%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Adeptus Art: Herald of Frost",
-                        "Desc": "Using the Icevein Talisman, Qiqi brings forth the Herald of Frost, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to surrounding opponents.<br><br><color style='color:#FFD780;'>Herald of Frost</color><br> · On hit, Qiqi's Normal and Charged Attacks regenerate HP for your own party members and nearby teammates. Healing scales based on Qiqi's ATK.<br> · Periodically regenerates your active character's HP.<br> · Follows the character around, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in their path.<br><br><i>I use this to prevent warming and rot... of Dr. Bai's precious ingredients. Yes.</i>",
+                        "Name": "Искусство Адепта: Вестник стужи",
+                        "Desc": "Ци Ци использует талисман Ледяной крови для того, чтобы призвать Вестника стужи, и наносит <color style='color:#99FFFF;'>Крио урон</color> окружающим врагам.<br><br><color style='color:#FFD780;'>Вестник стужи:</color><br> ·  Попадания Ци Ци обычной или заряженной атакой восстанавливают определённое количество HP членам отряда и ближайшим союзникам. Количество HP зависит от силы атаки Ци Ци;<br> ·  Регулярно восстанавливает HP вашему персонажу;<br> ·  Следует за активным персонажем и наносит <color style='color:#99FFFF;'>Крио урон</color> врагам, которых касается.<br><br><i>Я использую этот талисман, чтобы предотвратить нагревание и разложение... драгоценных ингредиентов господина Бая. Да.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Qiqi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -231,47 +231,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Regeneration on Hit",
+                                "Desc": "Лечение/попадание",
                                 "ParamLevelList": [
-                                    "10.56% ATK+67.40786",
-                                    "11.352% ATK+74.14957",
-                                    "12.144% ATK+81.45311",
-                                    "13.2% ATK+89.31845",
-                                    "13.992% ATK+97.74561",
-                                    "14.784% ATK+106.73457",
-                                    "15.84% ATK+116.28535",
-                                    "16.896% ATK+126.39793",
-                                    "17.952% ATK+137.07233",
-                                    "19.008% ATK+148.30853",
-                                    "20.064% ATK+160.10654",
-                                    "21.12% ATK+172.46637",
-                                    "22.44% ATK+185.388",
-                                    "23.76% ATK+198.87144",
-                                    "25.08% ATK+212.9167"
+                                    "10.56% атаки + 67.40786",
+                                    "11.352% атаки + 74.14957",
+                                    "12.144% атаки + 81.45311",
+                                    "13.2% атаки + 89.31845",
+                                    "13.992% атаки + 97.74561",
+                                    "14.784% атаки + 106.73457",
+                                    "15.84% атаки + 116.28535",
+                                    "16.896% атаки + 126.39793",
+                                    "17.952% атаки + 137.07233",
+                                    "19.008% атаки + 148.30853",
+                                    "20.064% атаки + 160.10654",
+                                    "21.12% атаки + 172.46637",
+                                    "22.44% атаки + 185.388",
+                                    "23.76% атаки + 198.87144",
+                                    "25.08% атаки + 212.9167"
                                 ]
                             },
                             {
-                                "Desc": "Continuous Regeneration",
+                                "Desc": "Регенерация",
                                 "ParamLevelList": [
-                                    "69.6% ATK+450.55069",
-                                    "74.82% ATK+495.612",
-                                    "80.04% ATK+544.42847",
-                                    "87.0% ATK+597.0",
-                                    "92.22% ATK+653.32666",
-                                    "97.44% ATK+713.40845",
-                                    "104.4% ATK+777.2453",
-                                    "111.36% ATK+844.83734",
-                                    "118.32% ATK+916.18445",
-                                    "125.28% ATK+991.28662",
-                                    "132.24% ATK+1070.14392",
-                                    "139.2% ATK+1152.75635",
-                                    "147.9% ATK+1239.1239",
-                                    "156.6% ATK+1329.24658",
-                                    "165.3% ATK+1423.12439"
+                                    "69.6% атаки + 450.55069",
+                                    "74.82% атаки + 495.612",
+                                    "80.04% атаки + 544.42847",
+                                    "87.0% атаки + 597.0",
+                                    "92.22% атаки + 653.32666",
+                                    "97.44% атаки + 713.40845",
+                                    "104.4% атаки + 777.2453",
+                                    "111.36% атаки + 844.83734",
+                                    "118.32% атаки + 916.18445",
+                                    "125.28% атаки + 991.28662",
+                                    "132.24% атаки + 1070.14392",
+                                    "139.2% атаки + 1152.75635",
+                                    "147.9% атаки + 1239.1239",
+                                    "156.6% атаки + 1329.24658",
+                                    "165.3% атаки + 1423.12439"
                                 ]
                             },
                             {
-                                "Desc": "Herald of Frost DMG",
+                                "Desc": "Урон Вестника стужи",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -291,56 +291,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Adeptus Art: Preserver of Fortune",
-                        "Desc": "Qiqi releases the adeptus power sealed within her body, marking nearby opponents with a Fortune-Preserving Talisman that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Fortune-Preserving Talisman</color><br>When opponents affected by this Talisman take DMG, the character that dealt this DMG regenerates HP.<br><br><i>\"I am the Fortune Preserver, the Maiden of Resurrection.\"</i><br><i>— Qiqi does not remember these words.</i>",
+                        "Name": "Искусство Адепта: Хранитель Фортуны",
+                        "Desc": "Ци Ци выпускает на волю запечатанную в её теле мощь Адептов, помечая ближайших врагов талисманом Фортуны, который наносит им <color style='color:#99FFFF;'>Крио урон</color>.<br><br><color style='color:#FFD780;'>Талисман Фортуны</color><br>Помеченные талисманом Фортуны враги при получении урона восстанавливают HP нанёсшего урон персонажа.<br><br><i>«Я хранитель Фортуны, бессмертный ребёнок»</i><br><i>Слова, давно позабытые Ци Ци.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Qiqi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "284.8%",
                                     "306.16%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Healing",
+                                "Desc": "Лечение",
                                 "ParamLevelList": [
-                                    "90.0% ATK+577.33881",
-                                    "96.75% ATK+635.08069",
-                                    "103.5% ATK+697.63446",
-                                    "112.5% ATK+765.0",
-                                    "119.25% ATK+837.17737",
-                                    "126.0% ATK+914.16656",
-                                    "135.0% ATK+995.96765",
-                                    "144.0% ATK+1082.58044",
-                                    "153.0% ATK+1174.00513",
-                                    "162.0% ATK+1270.2417",
-                                    "171.0% ATK+1371.29004",
-                                    "180.0% ATK+1477.15015",
-                                    "191.25% ATK+1587.82214",
-                                    "202.5% ATK+1703.30591",
-                                    "213.75% ATK+1823.60156"
+                                    "90.0% атаки + 577.33881",
+                                    "96.75% атаки + 635.08069",
+                                    "103.5% атаки + 697.63446",
+                                    "112.5% атаки + 765.0",
+                                    "119.25% атаки + 837.17737",
+                                    "126.0% атаки + 914.16656",
+                                    "135.0% атаки + 995.96765",
+                                    "144.0% атаки + 1082.58044",
+                                    "153.0% атаки + 1174.00513",
+                                    "162.0% атаки + 1270.2417",
+                                    "171.0% атаки + 1371.29004",
+                                    "180.0% атаки + 1477.15015",
+                                    "191.25% атаки + 1587.82214",
+                                    "202.5% атаки + 1703.30591",
+                                    "213.75% атаки + 1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Life-Prolonging Methods",
-                        "Desc": "When a character under the effects of <color style='color:#FFD780;'>Adeptus Art: Herald of Frost</color> triggers an Elemental Reaction, their Incoming Healing Bonus is increased by 20% for 8s.",
+                        "Name": "Долголетие",
+                        "Desc": "Когда персонаж, находящийся под эффектами навыка <color style='color:#FFD780;'>Искусство Адепта: Вестник стужи</color>, совершает элементальную реакцию, его бонус получаемого лечения увеличивается на 20% в течение 8 сек.",
                         "Icon": "UI_Talent_S_Qiqi_05"
                     },
                     {
-                        "Name": "A Glimpse Into Arcanum",
-                        "Desc": "When Qiqi hits opponents with her Normal and Charged Attacks, she has a 50% chance to apply a Fortune-Preserving Talisman to them for 6s. This effect can only occur once every 30s.",
+                        "Name": "Созерцание тайн волшебства",
+                        "Desc": "При попадании обычной и заряженной атакой у Ци Ци есть 50% шанс применить на них талисман Фортуны на 6 сек. Может возникнуть раз в 30 сек.",
                         "Icon": "UI_Talent_S_Qiqi_06"
                     },
                     {
-                        "Name": "Former Life Memories",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Liyue</color> on the mini-map.",
+                        "Name": "Пыльные воспоминания",
+                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Ли Юэ</color> на мини-карте.",
                         "Icon": "UI_Talent_Collect_Local_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Ascetics of Frost",
-                        "Desc": "When the Herald of Frost hits an opponent marked by a Fortune-Preserving Talisman, Qiqi regenerates 2 Energy.",
+                        "Name": "Зима близко",
+                        "Desc": "Когда Вестник стужи попадает по цели, помеченной талисманом Фортуны, Ци Ци восстанавливает 2 ед. энергии.",
                         "Icon": "UI_Talent_S_Qiqi_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Frozen to the Bone",
-                        "Desc": "Qiqi's Normal and Charge Attack DMG against opponents affected by <color style='color:#99FFFF;'>Cryo</color> is increased by 15%.",
+                        "Name": "Мороз до костей",
+                        "Desc": "Увеличивает урон обычной и заряженной атаки Ци Ци по противникам с эффектом <color style='color:#99FFFF;'>Крио</color> на 15%.",
                         "Icon": "UI_Talent_S_Qiqi_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ascendant Praise",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Adeptus Art: Preserver of Fortune</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Хвала небесам",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Искусство Адепта: Хранитель Фортуны</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Qiqi_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Divine Suppression",
-                        "Desc": "Targets marked by the Fortune-Preserving Talisman have their ATK decreased by 20%.",
+                        "Name": "Божественное подавление",
+                        "Desc": "Уменьшает силу атаки врагов, помеченных талисманом Фортуны, на 20%.",
                         "Icon": "UI_Talent_S_Qiqi_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Crimson Lotus Bloom",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Adeptus Art: Herald of Frost</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Цветение красного лотоса",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Искусство Адепта: Вестник стужи</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Qiqi_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Rite of Resurrection",
-                        "Desc": "Using <color style='color:#FFD780;'>Adeptus Art: Preserver of Fortune</color> revives all fallen party members nearby and regenerates 50% of their HP.<br>This effect can only occur once every 15 mins.",
+                        "Name": "Возвращение к жизни",
+                        "Desc": "Использование навыка <color style='color:#FFD780;'>Искусство Адепта: Хранитель Фортуны</color> воскрешает ближайших павших персонажей вашего отряда и восстанавливает им 50% HP.<br>Может возникнуть раз в 15 мин.",
                         "Icon": "UI_Talent_S_Qiqi_04"
                     }
                 ]

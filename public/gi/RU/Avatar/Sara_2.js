@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "56": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The blood of the tengu runs through Kujou Sara's veins, but she does not dwell in the forests and mountains as they do. She was fostered from a young age by the Kujou Clan and has served since then as part of the Tenryou Commission.<br>The Tenryou Commission is one arm of the Tri-Commission, and is in charge of the security of Inazuma. Today, Sara is a general of the Tenryou Commission, and hers is the vital task of maintaining order within Inazuma City itself.<br>She governs well and is ever determined to set a good example for her subordinates. No matter how tough the issue, if it falls under the Tenryou Commission's jurisdiction, Sara can solve it in good time.<br>Sara smiles little and is swift and resolute in the pursuit of her missions, and so many Inazumans consider her an inaccessible, stone-cold military person.<br>However, such an assessment might be too surface-level for someone like Sara, who seems cool on the outside but burns within.",
+                "Title": "О персонаже",
+                "Content": "В жилах Кудзё Сары течёт кровь тэнгу, но она не живет в лесах и горах, как они. С раннего детства она воспитывалась кланом Кудзё, чтобы войти в состав комиссии Тэнрё.<br>Комиссия Тэнрё является одним из подразделений Трикомиссии и отвечает за безопасность Инадзумы. Сегодня Сара - генерал комиссии Тэнрё, и в её обязанности входит поддержание порядка в самом городе Инадзума.<br>Она хорошо справляется с обязанностями и всегда стремится подавать хороший пример своим подчиненным. Неважно, насколько сложна проблема, если она относится к юрисдикции Комиссии Тэнрё, Сара может решить её в срок.<br>Она мало улыбается, быстро и решительно выполняет свои задачи, поэтому многие инадзумцы считают её неприступной и холодной.<br>Эта оценка слишком поверхностна для человека с таким горячим сердцем, как у Сары.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "In Inazuma, the Vision Hunt Decree is the manifestation of the Raiden Shogun's will to pursue Eternity, and Sara is the main enforcer of that decree.<br>Sara believes that Visions, in the hands of those with incorrectly-aligned minds, will destabilize the foundations of Inazuma, thus necessitating the Vision Hunt Decree.<br>However, this does not mean that Sara will stoop to any means necessary to enforce it.<br>When citizens are inevitably affected as the decree is carried out, she will expend the utmost patience and sincerity to attempt to explain the Almighty Shogun's long-term goals.<br>She has also given clear orders forbidding the harming or exploiting of civilians during the pursuit of the decree, as such evil deeds will only drag the great name of the Archon through the mud.<br>Unfortunately, the vast ideals of the Archon are too great for mortals to perceive, and resentment arises nonetheless, with some even uniting to resist those who enforce the decree.<br>In such circumstances, where she has no choice but to take action, Sara often sighs helplessly before facing the enemy.",
+                "Title": "История персонажа 1",
+                "Content": "В Инадзуме указ об Охоте на Глаза Бога является проявлением воли сёгуна Райдэн в стремлении к вечности, и Сара является главным исполнителем этого указа.<br>Сара считает, что Глаза Бога в руках тех, кто неправильно настроен, дестабилизируют основы Инадзумы, и поэтому Охота на Глаза Бога необходима.<br>Однако это не означает, что Сара прибегнет к любым средствам, необходимым для его исполнения.<br>Когда граждане неизбежно страдают в ходе выполнения указа, она проявляет максимум терпения и искренности, чтобы попытаться объяснить долгосрочные цели всемогущего сёгуна.<br>Она также отдала чёткий приказ, запрещающий причинять вред или эксплуатировать гражданских лиц во время выполнения указа, так как эти действия могут замарать великое имя Архонта.<br>К сожалению, идеалы Архонта слишком велики для восприятия смертными, периодически возникает недовольство, а некоторые даже объединяются для сопротивления тем, кто исполняет указ.<br>В ситуациях, когда у неё нет иного выбора, кроме как действовать, Сара встречает врага с ноткой безысходности и вздохом облегчения.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The Shogun's Army has Kujou Sara's leadership to thank in large part for the fearlessness and unity of its soldiery.<br>Surveying battle lines, setting up training plans, selecting weapons and armor... Unlike many generals who prefer to strategize and plan from the rear, Sara prefers to do such things herself.<br>Sara is very harsh on herself during training, with her personal regimen being over ten times tougher than that which the ordinary troops go through. Even when night has fallen and the world has gone to sleep, one can still hear the sounds of her bow being drawn echoing through the dojo.<br>On the battlefield, she has always been at the tip of the spear, leading the troops with absolute heroism and awe-inspiring fighting spirit.<br>When the dust has settled, she will also personally see to the wounded, and give reward and mete out punishment based on merit. Every step of the battle that passes through her hands is managed well, with missteps being very few and far between.<br>Sara's troops are all witnesses to her words and deeds. No one who has fought alongside her does not hold her in the highest regard.<br>The general is the soul of the army, and fine generals are hard to find. Small wonder, then, that Sara has always been the pride of the Shogun's Army.",
+                "Title": "История персонажа 2",
+                "Content": "Армия сёгуна во многом обязана Кудзё Саре за бесстрашие и единство своих солдат.<br>Разведка боевых линий, составление планов подготовки, выбор оружия и доспехов... В отличие от многих генералов, которые предпочитают разрабатывать стратегии и планы в тылу, Сара предпочитает заниматься этим сама.<br>Сара очень требовательна к себе во время тренировок, её личный режим в десять раз жёстче, чем у обычных солдат. Даже когда наступает ночь и мир погружается в сон, в додзё слышны звуки тетивы.<br>На поле боя она всегда бесстрашно бросается в бой, ведя войска с абсолютным героизмом.<br>Когда пыль сражения оседает, она лично ухаживает за ранеными, награждает и наказывает по заслугам. Она контролирует каждое действие войск на поле боя, и делает чрезвычайно мало ошибок.<br>Войска Сары - свидетели её слов и поступков. Все, кто сражался с ней рядом, отзываются о ней с большим уважением.<br>Генерал - это душа армии, а хороших генералов трудно найти. Поэтому неудивительно, что Сара всегда была гордостью армии сёгуна.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Even when she is not training, Sara brings her austere, strict nature into her daily life.<br>Her life seems to follow some sort of eternal, unchanging rule. She wakes up on the dot, trains on the dot, eats a fixed amount...<br>From things as large as training regimens to things as small as food consumption, Sara has her own perspective and pursues her self-created standards to the last letter.<br>\"Miscellaneous objects are to be sorted by category, and furnishings are to be arrayed in straight lines. There is to neither be dirt in any corner, nor on the ground.\"<br>These are the standards Sara holds her dwelling up to.<br>She views excellence in such matters to also be a part of her training, and handles them herself, not requiring the aid of any servants.<br>That said, how could her servants ever just stand idly by? Every time they meet Sara, they will implore her to put the cleaning cloth down and leave the matter to them.<br>Having repeatedly declined their offers to no avail, Sara eventually took to cleaning up behind closed doors, posting up this sign outside her room—<br>\"Training in Progress, Do Not Disturb.\"",
+                "Title": "История персонажа 3",
+                "Content": "Даже когда она не тренируется, Сара привносит свой строгий и суровый характер в повседневную жизнь.<br>Её жизнь, кажется, следует каким-то вечным, неизменным правилам. Она просыпается по расписанию, тренируется по расписанию, ест определенное количество пищи...<br>Начиная с таких больших вещей, как режим тренировок, и заканчивая такими маленькими вещами, как потребление пищи, Сара имеет свою собственную точку зрения и придерживается созданных ею самой стандартов до последней буквы.<br>«Разные предметы должны быть рассортированы по категориям, а мебель расставлена по прямым линиям. Ни в одном углу, ни на земле не должно быть грязи».<br>Это стандарты, которым Сара соответствует в своём доме.<br>Она считает, что совершенство в таких вопросах - это часть её воспитания, и занимается ими сама, не прибегая к помощи слуг.<br>Но как могут её слуги просто стоять в стороне? Каждый раз, когда они встречают Сару, они умоляют её положить тряпку и оставить это дело им.<br>После неоднократного отказа от их предложений, в конце концов, Сара стала убираться за закрытыми дверями, повесив табличку у своей комнаты:<br>«Идёт обучение, не беспокоить».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Although she has grown up amongst humans, Sara still maintains the various habits of the tengu. When she leaves the Tenryou Commission Headquarters on occasion, it is mostly to go to the mountains.<br>She knows them like the back of her hand, and has witnessed many strange creatures not often told of in human tales.<br>Among them are many fierce and evil things, but there are also little creatures that mean no harm. To Sara, however, these are just differences in form.<br>There was a time when a sizable spate of thefts was reported to the police station in quick succession, and they could not find the culprit. Walking through the woods on higher alert than usual, Sara quickly espied the bake-danuki running along hurriedly while carrying their plunder.<br>Of course, bake-danuki are not evil by nature, but only steal food out of gluttony.<br>Capturing the creatures, Sara had only this to say as she reclaimed their ill-gotten gains:<br>\"Hiding in the mountains will not let you escape judgment. Listen closely, for this is your final warning. Do not make yourself a nuisance to civilians again, or else...\"<br>The bake-danuki were chilled to the bone, nodding as they balled up in a corner. After this, they would keep to that agreement and did not again do such ill.<br>As for the sharp-tongued Sara, she would bring various melons and fruits that could keep for a longer period up to the mountains while training there, making sure to deposit them in the bake-danuki's dwelling whenever she passed through.<br>She did not explain herself, and in any case, did not consider this any sort of gift. If she had to describe it... then perhaps a sort of consolation to those who had turned from an unrighteous path might be the best description for such things.",
+                "Title": "История персонажа 4",
+                "Content": "Хотя она выросла среди людей, Сара сохранила различные привычки тэнгу. Когда она покидает штаб-квартиру комиссии Тэнрё, то обычно идёт в горы.<br>Она знает их как свои пять пальцев и видела много странных существ, о которых нечасто рассказывают в человеческих сказках.<br>Среди них много свирепых и злых созданий, но есть и маленькие существа, которые не желают никому зла. Для Сары это всего лишь внешние различия.<br>Как-то раз в полицейский участок поступило много сообщений о кражах. Преступника найти не удавалось. Прогуливаясь по лесу в состоянии повышенной бдительности, Сара быстро заметила бакэ-дануки, которые торопливо бежали, неся свою добычу.<br>Бакэ-дануки не злые по своей природе и воруют пищу только от обжорства.<br>Поймав этих существ, Сара сказала им следующее:<br>«Прячась в горах, вы не сможете избежать суда. Слушайте внимательно, ибо это ваше последнее предупреждение. Больше не доставляйте хлопот мирным жителям, иначе...»<br>Бакэ-дануки до смерти перепугались и кивнули, забившись в угол. После этого они стали соблюдать договор и больше не причиняли вреда.<br>Что касается Сары, то во время тренировок она приносила в горы разные фрукты долгого хранения и складывала их возле жилища бакэ-дануки, когда проходила мимо.<br>Она не объяснялась и в любом случае не считала это каким-то подарком. Если бы ей нужно было описать это... то, возможно, она назвала бы это утешением для тех, кто свернул с неправедного пути.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Sara has been training with the Shogun's Army ever since she was taken in by the Tenryou Commission. The soldiers actually thought that she was a boy at first due to her coming to train at an early age, and they took care of her very well.<br>Having been a little frightened of crowds at first, Sara became much more outgoing due to this warm reception, and would even play games with the other troops.<br>However, the soldiers she played alongside were severely punished by the Clan Head, while she was merely given a cold chastening.<br>\"Not following military law and neglecting your training... I did not take you in just to have you do such pointless things.\"<br>Since then, Sara would be conscientious in maintaining a certain distance from others. Rather than blending in with the crowd, she sought first to attain surpassing martial prowess, bearing in mind at all times that she would someday take command.<br>\"The Raiden Shogun's helper. An example to the Tenryou Commission. The pride of the Clan Head.\"<br>None of these three identities put her first in any way. But to Sara, this was her. She was a warrior whose being was calm and austerity.<br>No one ever told her that she should give herself more consideration, and Sara did not necessarily lack such concerns either.<br>Her chains as an adopted child and the solitude of a non-human had always accompanied her mission and status.<br>But to stop due to such obstacles is the dilemma of the weak, and being Kujou Sara, her path would not end here. She would be the Electro Archon's staunchest adherent and the most clear-headed of her generals.",
+                "Title": "История персонажа 5",
+                "Content": "Сара тренировалась в армии сёгуна с тех пор, как её взяла к себе комиссия Тэнрё. Солдаты сначала приняли её за мальчика, потому что она пришла на тренировку в раннем возрасте, и они очень хорошо о ней заботились.<br>Поначалу Сара немного боялась толпы, но после такого тёплого приема она стала более общительной и даже играла в игры с другими солдатами.<br>Но солдаты, с которыми она играла, были сурово наказаны главой клана, в то время как она получила лишь лёгкое наказание.<br>«Несоблюдение военного закона и пренебрежение тренировками... Я взял тебя не для того, чтобы ты занималась такими бессмысленными вещами».<br>С тех пор Сара старалась держаться на расстоянии от других. Вместо того чтобы быть как все, она стремилась достичь высшего боевого мастерства, постоянно помня о том, что когда-нибудь ей предстоит принять командование.<br>Помощник сёгуна Райдэн. Пример для комиссии Тэнрё. Гордость главы клана.<br>Ни одна из этих трёх личностей ни в коей мере не ставила её на первое место. Она была спокойным и строгим воином.<br>Никто никогда не говорил ей, что она должна уделять себе больше внимания, и Сара не испытывала недостатка в такой заботе.<br>Её оковы приёмного ребёнка и одиночество нечеловека всегда сопровождали её.<br>Но останавливаться из-за таких препятствий - дилемма слабых, и будучи Кудзё Сарой, её путь на этом не закончится. Она будет самым верным приверженцем Электро Архонта и самым умным генералом.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Statue of Her Excellency, the Almighty Narukami Ogosho, God of Thunder",
-                "Content": "Out of their worship and love for the Raiden Shogun, many merchants have created and sold artwork related to her.<br>The most popular product among them is the \"Statue of Her Excellency, the Almighty Narukami Ogosho, God of Thunder,\" a lacquerware doll made using the deity's image as its template.<br>Sara rose early the day it went on the market, easily becoming first in the queue to purchase the statue. This became something of a hot topic for a while.<br>Sara would make no retort concerning any such stories. From her perspective, she bought that item with pious respect in her heart.<br>In all matters related to the Shogun, she had never once committed a perfunctory or negligent act. Indeed, she went forth personally to select and purchase a statue and even personally prepared a shrine within which it might be kept upon her return.<br>She placed five such statues in specially-placed display cases, and would clean them whenever she returned home. If she could not be there, she would arrange for artisans to perform that maintenance instead...<br>To someone like Sara who lacks friends and who is too busy to have much of a private life, the Raiden Shogun is not merely a deity, but also a form of repose.<br>The Shogun is her will, her future, her strength... even the harbinger of her fate — the confluence of all that is noble. Sara's adherence is one born out of recognition and trust.<br>The intricately-made Archon statue makes Sara feel like the Almighty Shogun is not far off in her Tenshukaku, but is a wisdom, an ideal, a strength of heart that supports her every step of the way.<br>These moments of tranquility bring her indescribable enjoyment.",
+                "Title": "Статуэтка Её Превосходительства Наруками Огосё, Электро Архонта",
+                "Content": "Многие торговцы создают и продают произведения искусства, связанные с сёгуном Райдэн, выражая этим свою любовь и преданность. Самым популярным подобным товаром является лаковая «Статуэтка её превосходительства, всемогущей Наруками Огосё, Электро Архонта», сделанная по образу и подобию божества. В день, когда она появилась в продаже, Сара проснулась раньше всех и стала первой в очереди на покупку. Появление генерала вызвало бурное обсуждение, но Сара проигнорировала досужую молву. Она купила изделие, и её сердце наполнилось благочестивым уважением. В вопросах, связанных с сёгуном, Сара ни разу не допустила даже малейшей небрежности. Действительно, она лично отправлялась выбирать и покупать статуэтку и даже лично готовила святилище, в котором та могла бы стоять. У каждой из пяти статуэток всемогущей Наруками, есть сделанная на заказ стойка, которую Сара лично очищает. Если у неё не удавалось найти время для регулярной уборки, она поручала это дело специально приглашённым мастерам... У Сары нет ни друзей, ни личной жизни, и сёгун Райдэн для неё не просто божество, но и своеобразная форма отдыха. Сёгун олицетворяет волю, амбиции, силу... Как знак судьбы, для Сары сёгун является слиянием всего благородного. Приверженность Сары рождается из признания и доверия. Искусно выполненная статуэтка Архонта заставляет Сару чувствовать, что всемогущий сёгун не скрывается далеко в своём Тэнсюкаку, а является мудростью, идеалом, силой сердца, которая поддерживает её на каждом шагу. В такие моменты спокойствия Сара Кудзё испытывает неописуемое наслаждение.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "When she obtained her Vision, she had not yet been given a name or surname.<br>She originally lived in a quiet mountain forest that had, from a time unknown, become plagued by great evils that robbed it of its former peace.<br>Though she had the strength of the tengu, she was still young and could not stand against the monsters alone, and was hurled from a cliff during the battle, her wings having been damaged prior.<br>Plummeting from the heights, and unable to unfurl her injured wings, she seemed fated to fall to her death.<br>\"No! It can't end like this! I... I always believed that I could protect this place forever with my strength...\"<br>When day dawned the next day, some passers-by discovered an unconscious girl by the roadside. She looked a little worse for the wear but seemed otherwise unharmed, adding to the mystery of how she had ended up here.<br>Astonished, the people brought her back to the city and reported the matter to the Tenryou Commission immediately.<br>That was when the Kujou Clan Head, Kujou Takayuki, noticed that the glowing item in her hand was a Vision — a thing that many desired but few ever gained.<br>Realizing that she this child had gained the attention of an Archon even at her young age, Takayuki believed that she was a destined child, sent to the Tenryou Commission by the heavens.<br>Taking her in, he named her \"Sara,\" and would train her to become an all-around warrior, asking that she serve the Shogun and fight for Inazuma.<br>Kujou Takayuki believed that in raising such an excellent general, the status and future of the Kujou Clan would become more secure. And indeed, all that he had hoped would steadily come to pass.<br>Sara, armed with her Vision, would swiftly distinguish herself, rising through the ranks to become a general of the Tenryou Commission at a young age, just as many had hoped.<br>Yet it was precisely because she possessed a Vision that Sara knew this better than anyone: her surviving that fall unscathed was due to the Archon looking upon her with favor in that instant.<br>In but a single glance, she had been given the power that sustained her life. Everything she had, therefore, could be described as existing by the Almighty Shogun's grace.<br>Fighting for the Shogun...<br>Sara believed that this was neither her duty nor a result of her foster father's schemes, but was instead her truest calling.",
+                "Title": "Глаз Бога",
+                "Content": "Когда она получила свой Глаз Бога, у неё ещё не было ни имени, ни фамилии.<br>Она жила в тихом горном лесу, который с незапамятных времён был поражён великим злом, лишившим его прежнего покоя.<br>Хотя она и обладала силой тэнгу, но была ещё молода и не могла в одиночку противостоять монстрам. В результате одной из битв она была сброшена со скалы, предварительно повредив крылья.<br>После падения с высоты, не имея возможности расправить поврежденные крылья, она, казалось, была обречена на смерть.<br>«Нет! Это не может так закончиться! Я... я всегда верила, что смогу защитить это место своей силой...»<br>На рассвете следующего дня жители деревни, проходившие мимо, увидели её лежащей на обочине дороги. Девушка была в плачевном состоянии, но никаких признаков катастрофы не было, поэтому они не знали, как она туда попала.<br>Поражённые, люди принесли её обратно в город и немедленно сообщили об этом в комиссию Тэнрё.<br>Тогда глава клана Кудзё, Кудзё Такаюки, заметил, светящийся предмет в её руке - Глаз Бога - то, что многие желали, но немногие получали.<br>Понимая, что этот ребёнок привлёк внимание Архонта в столь юном возрасте, Такаюки поверил, что она - дитя судьбы, посланное небесами в комиссию Тэнрё.<br>Удочерив её, он назвал её Сарой и стал готовить её как универсального воина, требуя, чтобы она служила сёгуну и сражалась за Инадзуму.<br>Кудзё Такаюки верил, что, вырастив такого превосходного генерала, статус и будущее клана Кудзё станут более надёжными. И действительно, всё, на что он надеялся, неуклонно сбывалось.<br>Сара, вооруженная Глазом Бога, быстро отличилась, поднялась по служебной лестнице и стала самым молодым генералом комиссии Тэнрё, как многие и надеялись.<br>Сара лучше других знала, что пережила то падение благодаря тому, что Архонт в тот миг посмотрела на неё благосклонно.<br>Один лишь взгляд дал ей силу, которая поддерживала в ней жизнь. Всё, что она имела, можно было назвать милостью всемогущего сёгуна.<br>Сражаться за сёгуна...<br>Сара считала, что это не было её долгом или результатом планов её приемного отца, а было её истинным призванием.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Kujou Sara. You may forget my name, but this you must know: On my watch, Inazuma will always be defended, and the will of the Shogun will always be done. Deity or demon, if you make an enemy of me you will be struck down! Oh, ahem... Don't be so nervous. I have agreed to fight by your side, and I will honor that commitment. I may be uncompromising on matters of great importance, but on most other things, you will find me quite easygoing.",
+                "Title": "Привет...",
+                "Content": "Я Кудзё Сара. Ты можешь забыть моё имя, но тебе следует знать одно: пока я жива, Инадзума всегда будет защищена, а воля сёгуна - исполнена. Я уничтожу любого врага - пусть даже им будет божество или демон! Тебе не о чем переживать, я согласилась сражаться на твоей стороне, и я выполню это обязательство. Меня не волнует ничего, кроме долга.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Target",
-                "Content": "To strike your foe takes unity between mind, arrow, and bow.",
+                "Title": "Поболтаем: Цель",
+                "Content": "Только сохраняя триединство сердца, лука и стрелы, можно поразить цель.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Eternity",
-                "Content": "To manifest Eternity per the Almighty Shogun's will — that is what I aspire to.",
+                "Title": "Поболтаем: Вечность",
+                "Content": "Добиться «вечности» для сёгуна - вот моё «желание».",
                 "Tips": []
             },
             {
-                "Title": "Chat: Duty",
-                "Content": "The duty of a tengu warrior is to watch over the mountains and forests, while that of the Kujou Clan is to guard Inazuma. These two are of the same ilk.",
+                "Title": "Поболтаем: Миссия",
+                "Content": "Нет никакой разницы между долгом тэнгу защищать лес и горы и миссией клана Кудзё защищать Инадзуму.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "The sound of rain masks the enemy's footsteps. Stay alert.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Капли дождя могут заглушить звук шагов, будь внимательнее.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Listen. Thunder speaks the will of the Almighty Shogun.",
+                "Title": "Когда гремит гром...",
+                "Content": "Слышал{F#а}? Гром - это воля сёгуна.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "I would like to catch a snowflake, but once you have them in the palm of your hand, they melt away all the more quickly.",
+                "Title": "Когда идёт снег...",
+                "Content": "Мне бы хотелось удержать снежинку, но она так быстро тает в руке.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The skies are clear and the sun is bright. Fine weather for a showdown.",
+                "Title": "Когда светит солнце...",
+                "Content": "Ясная погода идеально подходит для Военной игры.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning...? You mean you only just got out of bed? This is already quite late by my standards. I typically rise well before daybreak.",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро? Для меня это не утро. Обычно, когда я открываю глаза, ещё не рассвело.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I am not in the habit of resting at noon. But if you wish to do so, I will wait for you.",
+                "Title": "Добрый день...",
+                "Content": "Я не сплю после обеда, но если ты устал{F#а}, то я могу подождать тебя.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. You know, in Hanamizaka, the sight of the Sakura by night is quite splendid. I never tire of it.",
+                "Title": "Добрый вечер...",
+                "Content": "Добрый вечер. Кстати, ночное цветение сакуры в Ханамидзаке - редкое зрелище.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Go and rest. I will stay here and keep watch.",
+                "Title": "Спокойной ночи...",
+                "Content": "Отдыхай, я присмотрю за всем здесь.",
                 "Tips": []
             },
             {
-                "Title": "About Kujou Sara: Tenryou Commission",
-                "Content": "I am grateful to Takayuki. The Tenryou Commission is all I've ever had to rely on, and I will do everything within my power to defend my family's honor. Hmm? You want to know about the Tenryou Commission's code of conduct? Loyalty to the Raiden Shogun, of course! That is also my life's creed.",
+                "Title": "О Саре: Комиссия Тэнрё",
+                "Content": "Я в долгу перед главой клана, и комиссия Тэнрё - единственное, на что я могу положиться. Я сделаю всё, чтобы защитить честь клана. Хм? Хочешь узнать о принципах работы комиссии Тэнрё? Я предана сёгуну Райдэн. Это единственный жизненный принцип Кудзё Сары.",
                 "Tips": []
             },
             {
-                "Title": "About Kujou Sara: Preparing for War",
-                "Content": "Am I ready to depart? Let me put it to you like this. If you were to make a habit of asking me this question every time before you move out, you would find that you only receive an answer from me one time out of 10. The other nine times, I would already be fighting fiercely on the front line. Not because I am foolhardy, nor because I lack courtesy, but because the battle never waits till you are ready.",
+                "Title": "О Саре: Подготовка к бою",
+                "Content": "«Готова?» Если у тебя есть привычка задавать этот вопрос перед тем, как отправиться в бой, боюсь, что только один раз из десяти ты услышишь мой ответ. Остальные девять раз я вихрем врывалась на передовую и сражалась не оглядываясь назад. Это не безрассудная храбрость или нечестность, просто поле боя никогда не оставляет времени на передышку.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara: Aspiration",
-                "Content": "My aspirations? I thought you already knew: To assist the Almighty Shogun in manifesting Eternity. That is what I aspire to. Hmm? Personal aspirations? It's not something I have ever thought about before...",
+                "Title": "Сара: Желание",
+                "Content": "Моё желание? Я думала, ты знаешь, что моё желание - помочь сёгуну в достижении «вечности». Хм? Чего я желаю для себя? Об этом я не думала...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Observation",
-                "Content": "Though you present an unstable factor in the Almighty Shogun's Eternity, unstable does not have to mean a threat. So I am not your enemy — but I will be watching you at all times.",
+                "Title": "О нас: Наблюдения",
+                "Content": "Хотя ты являешься «нестабильным» фактором для «вечности» сёгуна, «нестабильный» необязательно означает «угрожающий». Я не буду враждовать с тобой, но я не спущу с тебя глаз.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Experiences",
-                "Content": "When I confiscated people's Visions, I trampled on their ambitions. Now that the Vision Hunt Decree has been repealed, I must atone for my actions. I am led to believe that you can hear those ambitions...The ones echoing within the Visions embedded on the Statue of the Omnipresent God? I'd like you to tell me more about them. Also... your own ambitions, I would like to hear about those as well.",
+                "Title": "О нас: Впечатление",
+                "Content": "Когда я конфисковывала Глаза Бога, я игнорировала желания людей. Теперь, когда охота закончилась, мой долг - загладить свою вину. Я слышала, что около статуи всевидящего божества можно услышать желания этих Глаз Бога. Пожалуйста, расскажи мне об этом. И... расскажи мне о своём желании тоже, я хочу его знать.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Only if the gods cast their gaze upon you will you receive a Vision. Since my own Vision was granted by the Almighty Shogun, I shall return it to her in the end, without hesitation and with no regrets.",
+                "Title": "Глаз Бога...",
+                "Content": "Глаз Бога можно получить, только если привлечь внимание божества. Поскольку мой Глаз Бога был дан мне сёгуном, я верну его сёгуну без жалоб и сожалений.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Spinning Top",
-                "Content": "During a previous assignment, a vendor in Hanamizaka gifted me a kind of spinning top called the \"Solo.\" It's a toy that you can play with when you're by yourself. I was quite taken with it, so I kept it. ...You want to play with it together? But that would defy the principle on which the Solo is based... Respectfully, I must decline.",
+                "Title": "Давай поделимся: Юла",
+                "Content": "Во время моего последнего задания торговец в Ханамизаке подарил мне гироскоп под названием Ханамидзака, игрушку, с которой «можно играть одному». Я нашла её интересной и оставила у себя. Ты хочешь... поиграть вместе? Это противоречит принципу одиночной игры, поэтому, пожалуйста, позвольте мне отказаться.",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Local Specialty",
-                "Content": "Do you know what the most distinctively Inazuman item of all is? No, it is not a blade of any sort. It is a lacquerware carving of the Statue of Her Excellency, the Almighty Narukami Ogosho, God of Thunder. They are hand-made by old and skilled lacquerware craftspeople, and nearly every single home in the city has one. My house, you ask? I have five.",
+                "Title": "Давай поделимся: диковинки",
+                "Content": "Ты знаешь, какие диковинки есть в Инадзуме? Нет, не ножи. Это лаковые фигурки её превосходительства Наруками Огосё, изготовленные руками опытных мастеров. Почти в каждом доме Инадзумы есть такие. Есть ли у меня фигурки? Пять штук.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Whenever something is bothering me inside, I stand beneath the Sacred Sakura, close my eyes, and try to calm my mind. When I open my eyes again, the falling blossoms will guide my path.",
+                "Title": "Интересные вещи...",
+                "Content": "Когда передо мной стоит сложная задача, я встаю под Священной сакурой и закрываю глаза, а когда открываю их, опадающие лепестки указывают мне направление.",
                 "Tips": []
             },
             {
-                "Title": "About Thoma",
-                "Content": "The Tenryou Commission's estate is very large. It would serve us well to have a fine housekeeper like Thoma who could keep all the numerous and disparate household affairs in order. If he ever tires of working for the Kamisato Clan, I would very much like for him to come to us... though I doubt that day will ever come.",
+                "Title": "О Томе...",
+                "Content": "Резиденция комиссии Тэнрё очень большая, и было бы хорошо иметь такого хорошего управляющего, как Тома, который мог бы содержать дом в порядке. Если однажды он перестанет служить клану Камисато, я очень надеюсь, что он будет работать с нами. Возможно, этот день никогда не наступит.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "In the Kujou household, normally the only sound to be heard is that of soldiers training in the dojo. But in the Kamisato household, there is the sound of music, dance, bickering, and laughter... I have heard that Miss Kamisato is skilled in the game of Go, and have always hoped for an occasion to pay her a visit, but... I also worry that someone of a serious demeanor like myself may not quite fit in there.",
+                "Title": "О Камисато Аяке...",
+                "Content": "Обычно в клане Кудзё слышны только звуки тренировок воинов в додзё, а вот когда я прохожу мимо клана Камисато, то слышу танцы, игры и смех. Я жду подходящего момента, чтобы посетить клан Камисато, говорят, что их старшая дочь отлично играет в го. Но я беспокоюсь, что... такой серьёзный человек, как я, не впишется в атмосферу.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "As long as she is not setting off fireworks in my camp, I will cause her no trouble. Heh, yes, I know — all else aside, her fireworks are spectacular and brilliant, and she deserves all the praise she gets. The issue for me is that fireworks are fleeting in nature. After one brief moment of dazzling light, all that remains is the pitch-black night sky, the same as before. So I often have to caution myself not to become too captivated by this illusory spectacle. It is transient, but Inazuma is eternal, and my mission is to protect Inazuma.",
+                "Title": "О Ёимии...",
+                "Content": "Пока она не устраивает беспорядочные фейерверки в моём лагере, я не буду ей мешать. Не считая всего остального, фейерверки, которые она устраивает, действительно выше всякой похвалы. Просто фейерверки непостоянны, и когда мгновенное сияние заканчивается, на ночном небе остаётся лишь темнота. Поэтому я часто напоминаю себе, что если я хочу выполнить свою миссию по защите Инадзумы, я не должна погружаться в эти иллюзорные огни.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Shikanoin and I may be colleagues, but I have few positive words to say about him. He seems preoccupied with his personal schemes while official duties take second place. The only reason I have not sought to bring him into line so far is that his investigations deliver results... <br>*sigh* He is such a headache.",
+                "Title": "О Сиканоине Хэйдзо...",
+                "Content": "Сиканоин... Хотя он мой товарищ по службе, у меня плохое предчувствие на его счёт. Я чувствую, что у него много собственных планов, и он не ставит дела организации на первое место. Если бы не его детективная деятельность, он был бы более дисциплинирован.<br>Ох, от него сплошная головная боль.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Trust",
-                "Content": "As I'm sure you've heard many times before, the Almighty Shogun seeks Eternity — an existence beyond the dominion of thought and longing. \"Abandon mortal ties, strive for an unchanging Eternity\"... The Almighty Shogun's manner is always resolute, and I do not always fully grasp the meaning of her words. But this is her decision, and I trust her.",
+                "Title": "О сёгуне Райдэн: Доверие",
+                "Content": "Ты наверняка много слышал{F#а} об этом, верно? Её превосходительство стремится к вечности, в которой нет мыслей и привязанностей, нет навязчивых идей и которая никогда не изменится. Я не понимаю каждого действия и решения её превосходительства, но я беспрекословно ей доверяю.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Service",
-                "Content": "So, the Vision Hunt Decree was repealed... Yes, it seems that you were right. ...Ahem, but this is not to say that the Almighty Shogun made a mistake. She has simply chosen to pursue eternity by a different route. I do not know whether the Shogun has finally found inner peace after protecting Inazuma over all these millennia. All I know is that however perilous the road ahead may become, I will follow her as I have always done.",
+                "Title": "О сёгуне Райдэн: Следование",
+                "Content": "Отмена «Охоты на Глаза Бога»... что ж, похоже, что ты прав{F#а}. Но это не значит, что сёгун не права. Просто путь к «вечности» скоро изменится. Я не знаю, может ли её превосходительство сёгун, охранявший Инадзуму на протяжении тысяч лет, чувствовать себя спокойно. Я знаю только одно: сколько бы препятствий ни было на пути, я всегда буду следовать за ней.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Guuji Yae's actions often leave me with many questions... Nevertheless, the fact that she is the head shrine maiden of the Grand Narukami Shrine clearly shows the level of trust and approval that the Shogun places in her, and for this reason I also greatly respect her. But... if there ever comes a day when she disobeys the Shogun's will, then please accept my apologies in advance.",
+                "Title": "О Яэ Мико...",
+                "Content": "Я не всегда правильно понимаю действия Гудзи Яэ... но поскольку она - верховная жрица Великого храма Наруками, нетрудно заметить доверие и молчаливое одобрение, которое её превосходительство сёгун питает к ней, и я, естественно, буду уважать её. Но если однажды она сделает что-то против воли сёгуна, то простите меня, если я поступлю с ней грубо.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi",
-                "Content": "She is more proficient as a military strategist than a priestess. The way she uses directives to wage war is almost unheard of. I wonder if I should adopt this technique for commanding the Shogun's Army? Hmm... but this could lead us to a situation whereby war is waged at the negotiation table, each side with their pack of strategy cards, playing them one by one until a victor emerges... Then again, perhaps not.",
+                "Title": "О Сангономии Кокоми...",
+                "Content": "Она более талантлива как военачальник, чем как жрица. До неё никто не воевал директивами. Это неслыханно! Следует ли мне также научиться использовать этот метод, чтобы давать указания армии сёгуна? Хм... Боюсь, что это может оказаться тем случаем, когда обе стороны выкладывают комплекты на стол и играют ими друг против друга, как картами... Не думаю, что этот метод верен.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gorou",
-                "Content": "Gorou is to Sangonomiya Kokomi as I am to the Raiden Shogun. He is fiercely loyal, and I have great respect for this. It's a shame we're on opposing sides, so we'll never get to work together... Still, I am glad to have an admirable foe. Also... I hear he's a fifth-born son. That just makes it even better.",
+                "Title": "О Горо...",
+                "Content": "Горо для Сангономии Кокоми - это как я для сёгуна Райдэн. Его преданность не знает границ, и я очень уважаю его за это. Жаль, что мы находимся по разные стороны фронта, поэтому нам никогда не удастся поработать вместе... Тем не менее я рада, что у меня есть достойный восхищения противник. Кроме того... Горо - хорошее имя.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Tsk... I can't help but get a little irate when his name comes up. He kicked up a big fuss when I confiscated his Vision, by far the noisiest person... no, the noisiest oni I've ever encountered. He showed he was enough of a man to admit defeat, but the rematch he insisted upon... Tsk... To this day, I still don't want to talk about it. If you really must know, you can go and ask him yourself.",
+                "Title": "Об Аратаки Итто...",
+                "Content": "...Я не могу держать себя в руках, когда всплывает его имя. Он поднял большой шум, когда я конфисковала его Глаз Бога. Он показал, что достаточно мужественен, чтобы признать поражение, но его обещание отомстить... По сей день я не хочу об этом говорить. Если ты действительно хочешь знать, то спроси его.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "With her talent and qualifications, it's a shame she decided to join the Arataki gang. I must concede, however, that at the very least, her presence has effectively prevented idlers from stirring up trouble and disturbing the public, reducing the burden on the Tenryou Commission.",
+                "Title": "О Куки Синобу...",
+                "Content": "С её талантом и знаниями очень жаль, что она решила присоединиться к банде Аратаки. Но, стоит признать, что она эффективно мешает бездельникам создавать проблемы и беспокоить общественность, что здорово уменьшает нагрузку на комиссию Тэнрё.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "Recently, I often feel a mysterious gaze from the shadows that disappears as soon as I turn to look. What an absurd prank... Huh? A nekomata, you say? Huh... She should've just come right up to me if she needed something.",
+                "Title": "О Кираре...",
+                "Content": "В последнее время я часто чувствую, что кто-то втайне за мной наблюдает. Но стоит мне обернуться - и рядом никого нет. Что за нелепая шутка... Хм, нэкомата, говоришь? Она могла бы просто подойти ко мне, если ей что-то нужно.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kujou Sara: I",
-                "Content": "You want to know more about me? ...Know what, exactly? I can't discuss Tenryou Commission business with you, that's strictly confidential, and I certainly can't divulge anything relating to the Almighty Shogun. What exactly are you trying to achieve? Hmm? Me on a personal level...? I suppose that's not out of the question, just... unprecedented.",
+                "Title": "Узнать больше о Саре I",
+                "Content": "Хочешь узнать обо мне больше? Что именно? Я не могу обсуждать дела комиссии Тэнрё, это строго конфиденциально. И уж точно не могу разглашать ничего, связанного с её превосходительством. Чего именно ты пытаешься добиться? Хочешь узнать лично обо мне? Полагаю, это не исключено, просто... беспрецедентно.",
                 "Tips": []
             },
             {
-                "Title": "More About Kujou Sara: II",
-                "Content": "I lead a relatively simple life when I'm not leading an army into battle. I always get out of bed at 5:05 on the dot. Then I go to the courtyard where I take five deep breaths before walking five laps around it. For breakfast, I typically eat five mouthfuls... Five is my lucky number, so I do things in fives. Do you have some objection to that?",
+                "Title": "Узнать больше о Саре II",
+                "Content": "У меня довольно простой образ жизни. Когда не надо вести армию в бой, я встаю в 5:05. Затем я иду во двор, где делаю пять глубоких вдохов, прежде чем пройти пять кругов вокруг него. На завтрак я обычно съедаю пять кусочков еды... Пять - моё счастливое число, поэтому я все делаю по пять. У тебя есть какие-то возражения по этому поводу?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kujou Sara: III",
-                "Content": "The thing that gave me the most trouble when enforcing the Vision Hunt Decree was those officers of the Shogun's Army who would abuse their authority to be heavy-handed with those we detained. The will of the Almighty Shogun must be executed, but I do not condone violence against innocent people! I have expressly forbidden such behavior on countless occasions but judging by the outcome, it seems difficult to root out. If you have any ideas on how to tackle it, please share them with me.",
+                "Title": "Узнать больше о Саре III",
+                "Content": "Больше всего проблем при исполнении указа об Охоте на Глаза Бога мне доставляли те офицеры армии сёгуна, которые злоупотребляли своими полномочиями, применяя грубую силу к тем, кого мы задерживали. Воля всемогущего сёгуна должна быть исполнена, но я не потворствую насилию над невинными людьми! Я неоднократно прямо запрещала подобное поведение, но, судя по результатам, это трудно искоренить. Если у тебя есть идеи, как с этим бороться, пожалуйста, поделись ими со мной.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kujou Sara: IV",
-                "Content": "Although I was fully adopted by the Kujou Clan, I know that Takayuki does not look at me the same way he looks at Kamaji. I might be a little stone-faced sometimes, but even I get lonely... especially when I catch sight of one of my subordinates sharing an intimate moment with their family. ...<br>I'm sorry, I have nothing but gratitude for Takayuki. How could I be so disrespectful...",
+                "Title": "Узнать больше о Саре IV",
+                "Content": "Хотя меня удочерил клан Кудзё, я знаю, что Такаюки смотрит на меня по-другому. Возможно, иногда я бываю немного упрямой, но даже мне бывает одиноко... особенно когда я вижу, как один из моих подчинённых проявляет близость при встрече с семьёй.<br>Прости, я не испытываю ничего, кроме благодарности к Такаюки. Как я могу быть такой неблагодарной...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kujou Sara: V",
-                "Content": "Now that I think about it, you and I are a good example of achieving concord through conflict. We were on opposite sides — diametrically opposed, you could say. I never imagined I would end up alongside you, either in battle or in long conversation... Fate has been kind to me, no, sorry, ignore that.",
+                "Title": "Узнать больше о Саре V",
+                "Content": "Когда я думаю об этом, мы с тобой являемся хорошим примером достижения согласия через конфликт. Мы были на противоположных сторонах - можно сказать, диаметрально противоположных. Я и представить себе не могла, что окажусь рядом с тобой в бою или у нас состоится долгая беседа... Судьба была ко мне благосклонна... прости, не обращайте внимания.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Kujou Sara's Hobbies",
-                "Content": "To this day, not a day goes by without bow exercises and target practice. From adopting the stance, to aiming, to hearing the twang of the bowstring, none of this is dry and repetitive for me — it is about transcending the me of yesterday! I wouldn't call it a hobby so much as a lifelong discipline.",
+                "Title": "Хобби Сары...",
+                "Content": "И поныне ни один день не обходится без упражнений с луком и тренировок с мишенью. От принятия стойки до прицеливания и звона тетивы - для меня это не скучная рутина, а выход за пределы себя вчерашней! Я бы назвала это не столько хобби, сколько дисциплиной длиною в жизнь.",
                 "Tips": []
             },
             {
-                "Title": "Kujou Sara's Troubles",
-                "Content": "The existence of a tengu warrior's wings is an objective fact, as is the reality that they will take up a certain amount of space when standing side-by-side. So when you say \"come closer,\" I fail to see how exactly I am supposed to achieve that.",
+                "Title": "Беспокойство Сары...",
+                "Content": "Существование крыльев у воина тэнгу - объективный факт, как и то, что они занимают определённое пространство. Поэтому, когда ты говоришь подойти ближе, я не понимаю, как именно я должна это сделать.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I have always had a preference for easy-to-carry foods that provide quick and ample sustenance, such as Onigiri. The top choice for replenishing your stamina in the middle of a battle! But that's just a personal preference. I don't dictate what my subordinates have to eat.",
+                "Title": "Любимая еда...",
+                "Content": "Я всегда предпочитала лёгкие в транспортировке продукты, которые быстро и в достаточном количестве обеспечивают пропитание, такие как онигири. Лучший выбор для восполнения выносливости в разгар битвы! Но это всего лишь мои личные предпочтения. Я не указываю своим подчинённым, что им есть.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I generally avoid sweet foods, not that I have a strong aversion to them. Why? Well, sweet things put your mind and body at rest, so if I ever eat sweet things it's easy to... Ahem, essentially, I mustn't slack off and that's the end of it. No further questions on this topic!",
+                "Title": "Нелюбимая еда...",
+                "Content": "Не то чтобы я их ненавижу, но обычно я избегаю сладких продуктов. Почему? Сладкое приводит ум и тело в состояние покоя, поэтому после него так легко... Кхм, по сути, я не должна расслабляться, и на этом всё. Вопрос закрыт!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "So, there is a dish that tastes even better than Onigiri? Then I shall be sure to remember its name.",
+                "Title": "Подарок I",
+                "Content": "Что? Оказывается, существует блюдо вкуснее, чем онигири? Нужно обязательно запомнить его название.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I have eaten my fill. Thank you for your hospitality.",
+                "Title": "Подарок II",
+                "Content": "Я наелась. Спасибо за гостеприимство.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "No need for dessert...",
+                "Title": "Подарок III",
+                "Content": "Десерт не нужен...",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Excellent timing. I will dispense with the formalities and get straight to the point — do you have a birthday wish? Providing that it does not conflict with the Almighty Shogun's grand cause, I will make every effort to see it come to fruition. To show that I am being completely serious, I will allow you to make not one, but five birthday wishes.",
+                "Title": "День рождения...",
+                "Content": "Ты вовремя. Я обойдусь без формальностей и сразу перейду к делу - есть ли у тебя заветное желание в день рождения? Если оно не противоречит великой цели её превосходительства, я приложу все усилия, чтобы оно исполнилось. Чтобы показать всю серьёзность намерения, я позволю тебе загадать не одно, а пять желаний в день рождения.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "My bow sounds in peak condition. One shot is all I need.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Мой лук в отличной форме. Один выстрел - это всё, что мне нужно.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Power duly assimilated. Ready to receive instruction.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Сила вошла в меня и готова повиноваться.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The Shogun's Army might as well just be me!",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Я - армия сёгуна!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The responsibility for honing my strength and advancing my martial abilities lies with me, and yet you have so diligently and willingly helped me... I will become worthy of this power by harnessing it for a higher cause! Also... the favor of the tengu will always be with you!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Моим долгом было совершенствоваться и оттачивать боевые искусства, но ты {F#помогла}{M#помог} мне от чистого сердца... Я не потерплю поражения и буду использовать эту силу для высшего блага! Любовь тэнгу с тобой!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Quiver!",
+                "Title": "Элементальный навык I",
+                "Content": "Движение перьев!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Strike!",
+                "Title": "Элементальный навык II",
+                "Content": "Удар!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Flash!",
+                "Title": "Элементальный навык III",
+                "Content": "Вспышка!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Glory to the Shogun!",
+                "Title": "Взрыв стихии I",
+                "Content": "Слава сёгуну, да будет она править вечно!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "No turning back!",
+                "Title": "Взрыв стихии II",
+                "Content": "Удар молнии... без сожалений!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Storm the front!",
+                "Title": "Взрыв стихии III",
+                "Content": "Тысячи молний!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Excellent. These spoils will boost morale.",
+                "Title": "Открытие сундука I",
+                "Content": "Превосходно! Это сокровище поднимет боевой дух.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Good. Leave nothing of value behind.",
+                "Title": "Открытие сундука II",
+                "Content": "Отлично. Здесь не осталось ничего ценного.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Restock and press onward!",
+                "Title": "Открытие сундука III",
+                "Content": "Пополните запасы и продолжайте наступление!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "To the bitter end!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Я пойду до конца...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I will overcome!",
+                "Title": "Низкий уровень HP II",
+                "Content": "Надо найти точку прорыва!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I'm at my limit...",
+                "Title": "Низкий уровень HP III",
+                "Content": "Почти на пределе...",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Regroup!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Перегруппироваться!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Retreat!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Назад!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Life is not eternal.",
+                "Title": "Без сознания I",
+                "Content": "Жизнь не вечна.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I willingly yield...",
+                "Title": "Без сознания II",
+                "Content": "Никаких сожалений...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Huh, I am defeated.",
+                "Title": "Без сознания III",
+                "Content": "Я побеждена.",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Again!",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Ещё раз!",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: II",
-                "Content": "A worthy adversary...",
+                "Title": "Получен лёгкий удар II",
+                "Content": "Достойный противник...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Impossible!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Невозможно!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "They're gaining the upper hand...",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Противник берёт верх...",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I will lead us to victory.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Я приведу тебя к победе.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Hm. Let's do this.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Подходи.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "With you all the way!",
+                "Title": "Присоединяется к группе III",
+                "Content": "Рядом с тобой!",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Solemn Purity",
-                "Desc": "Kujou Sara's outfit. Prim and proper, it is a garment worthy of an Archon's devout servant.",
+                "Name": "Платье справедливости",
+                "Desc": "Костюм Кудзё Сары. Светлый и чистый наряд, достойный быть надетым на встречу с божеством.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,17 +501,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108341,
             "JD": 108266,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Kujou Sara's specialty. Forget calling it a dish, this is really more like a snack. The sweet, fluffy flavor really doesn't seem to suit Sara's own preferences. Wait a moment. That symbol on the snack — does this have to do with a certain other person's tastes instead?",
+            "Name": "<b>Вечная вера</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 10% от макс. HP + 150 HP.",
+            "Desc": "Фирменное блюдо Кудзё Сары. Это скорее закуска, чем блюдо. Сладкий и мягкий вкус сильно отличается от предпочтений самой Сары. Подождите, может ли метка на нём быть связана с её сюзереном?",
             "Recipe": {
                 "100062": 1,
                 "110006": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Kujou Sara may have forsaken the arrogant life of the tengu race, but she has never neglected their brilliance with the sword or their supernatural might.",
+            "Name": "<b>Тэнгу</b>",
+            "Desc": "Именная карта.<br>Кудзё Сара отказалась от высокомерного образа жизни тэнгу, но не перестала оттачивать своё мастерство владения мечом и божественные способности.",
             "Pic": "UI_NameCardPic_Sara_P"
         }
     }

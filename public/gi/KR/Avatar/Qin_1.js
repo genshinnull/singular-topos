@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Favonius Bladework",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of stamina to launch an opponent using the power of wind.<br>Launched opponents will slowly fall to the ground.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 페보니우스 검술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 바람 원소의 힘이 깃들어있는 올려베기를 발동한다.<br>날아간 적은 짧은 시간 내에 천천히 추락한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "48.332%",
                                     "52.266%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "45.58%",
                                     "49.29%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "60.286%",
                                     "65.193%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "65.876%",
                                     "71.238%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "79.206%",
                                     "85.653%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "162.024%",
                                     "175.212%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Gale Blade",
-                        "Desc": "Focusing the might of the formless wind around her blade, Jean releases a miniature storm, launching opponents in the direction she aims at, dealing massive <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>At the cost of continued stamina consumption, Jean can command the whirlwind to pull surrounding opponents and objects towards her front.<br>Direction can be adjusted.<br>Character is immobile during skill duration.<br><br><i>That which follows Jean, the wholehearted defender, is a guardian wind that can banish danger from her comrades' presence.</i>",
+                        "Name": "풍압검",
+                        "Desc": "형체가 없는 바람의 힘을 검에 모아 작은 폭풍을 만든 후 적을 조준한 방향으로 날려 대량의 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>지속해서 스태미나를 소모하여 회오리바람이 주변의 적과 물체를 앞으로 끌어당긴다.<br>방향을 조절할 수 있다.<br>스킬을 발동하는 동안 이동할 수 없다.<br><br><i>지키고자 하는 마음뿐인 진과 동행하는 것은 모든 위험을 동료의 곁에서 몰아내는 수호의 바람이다</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Qin_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "292.0%",
                                     "313.9%",
@@ -231,76 +231,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Stamina Consumption",
+                                "Desc": "스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s"
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt",
+                                    "초당 20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "최대 지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Dandelion Breeze",
-                        "Desc": "Calling upon the wind's protection, Jean creates a swirling Dandelion Field, launching surrounding opponents and dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br>At the same time, she instantly regenerates a large amount of HP for all party members. The amount of HP restored scales off Jean's ATK.<br><br><color style='color:#FFD780;'>Dandelion Field</color><br> · Continuously regenerates HP of characters within the AoE and continuously imbues them with <color style='color:#80FFD7;'>Anemo</color>.<br> · Deals <color style='color:#80FFD7;'>Anemo DMG</color> to opponents entering or exiting the Dandelion Field.<br><br><i>Jean's magnanimity is as vast as the dandelion fields, and it is the root of her wish to protect others.</i>",
+                        "Name": "민들레 바람",
+                        "Desc": "바람의 가호를 소환해 천풍이 세차게 부는 민들레 영역을 만들어내 주변의 적을 넉백시키고 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br>또한 파티 내 모든 캐릭터의 HP를 순간적으로 대량 회복하고 회복량은 진의 공격력의 영향을 받는다.<br><br><color style='color:#FFD780;'>민들레 영역</color><br> · 영역 안의 캐릭터의 HP를 지속해서 회복한다.<br> · 영역 안의 캐릭터는 지속해서 <color style='color:#80FFD7;'>바람 원소의 영향을 받는다</color>.<br> · 영역을 출입하는 적에게 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><i>바람의 은총은 대지에 흩뿌려진 민들레와 같다. 이것이 바로 진의 수호의 근원과 마음이다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Qin_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Burst DMG",
+                                "Desc": "버스트 피해",
                                 "ParamLevelList": [
                                     "424.8%",
                                     "456.66%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Field Entering/Exiting DMG",
+                                "Desc": "영역 출입 피해",
                                 "ParamLevelList": [
                                     "78.4%",
                                     "84.28%",
@@ -340,67 +340,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Field Activation Healing",
+                                "Desc": "영역 발동 치유량",
                                 "ParamLevelList": [
-                                    "251.2% ATK+1540.32483",
-                                    "270.04% ATK+1694.37878",
-                                    "288.88% ATK+1861.27051",
-                                    "314.0% ATK+2041.0",
-                                    "332.84% ATK+2233.56738",
-                                    "351.68% ATK+2438.97266",
-                                    "376.8% ATK+2657.21558",
-                                    "401.92% ATK+2888.29639",
-                                    "427.04% ATK+3132.21509",
-                                    "452.16% ATK+3388.97168",
-                                    "477.28% ATK+3658.56592",
-                                    "502.4% ATK+3940.99805",
-                                    "533.8% ATK+4236.26807",
-                                    "565.2% ATK+4544.37598",
-                                    "596.6% ATK+4865.32129"
+                                    "공격력의 251.2%+1540.32483",
+                                    "공격력의 270.04%+1694.37878",
+                                    "공격력의 288.88%+1861.27051",
+                                    "공격력의 314.0%+2041.0",
+                                    "공격력의 332.84%+2233.56738",
+                                    "공격력의 351.68%+2438.97266",
+                                    "공격력의 376.8%+2657.21558",
+                                    "공격력의 401.92%+2888.29639",
+                                    "공격력의 427.04%+3132.21509",
+                                    "공격력의 452.16%+3388.97168",
+                                    "공격력의 477.28%+3658.56592",
+                                    "공격력의 502.4%+3940.99805",
+                                    "공격력의 533.8%+4236.26807",
+                                    "공격력의 565.2%+4544.37598",
+                                    "공격력의 596.6%+4865.32129"
                                 ]
                             },
                             {
-                                "Desc": "Continuous Regeneration",
+                                "Desc": "지속 치유",
                                 "ParamLevelList": [
-                                    "25.12% ATK+154.03249/s",
-                                    "27.004% ATK+169.43788/s",
-                                    "28.888% ATK+186.12704/s",
-                                    "31.4% ATK+204.1/s",
-                                    "33.284% ATK+223.35674/s",
-                                    "35.168% ATK+243.89726/s",
-                                    "37.68% ATK+265.72156/s",
-                                    "40.192% ATK+288.82965/s",
-                                    "42.704% ATK+313.2215/s",
-                                    "45.216% ATK+338.89716/s",
-                                    "47.728% ATK+365.8566/s",
-                                    "50.24% ATK+394.09979/s",
-                                    "53.38% ATK+423.6268/s",
-                                    "56.52% ATK+454.43759/s",
-                                    "59.66% ATK+486.53214/s"
+                                    "초당 공격력의 25.12%+154.03249",
+                                    "초당 공격력의 27.004%+169.43788",
+                                    "초당 공격력의 28.888%+186.12704",
+                                    "초당 공격력의 31.4%+204.1",
+                                    "초당 공격력의 33.284%+223.35674",
+                                    "초당 공격력의 35.168%+243.89726",
+                                    "초당 공격력의 37.68%+265.72156",
+                                    "초당 공격력의 40.192%+288.82965",
+                                    "초당 공격력의 42.704%+313.2215",
+                                    "초당 공격력의 45.216%+338.89716",
+                                    "초당 공격력의 47.728%+365.8566",
+                                    "초당 공격력의 50.24%+394.09979",
+                                    "초당 공격력의 53.38%+423.6268",
+                                    "초당 공격력의 56.52%+454.43759",
+                                    "초당 공격력의 59.66%+486.53214"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Wind Companion",
-                        "Desc": "On hit, Jean's Normal Attacks have a 50% chance to regenerate HP equal to 15% of Jean's ATK for all party members.",
+                        "Name": "바람과 함께",
+                        "Desc": "진의 일반 공격 명중 시 50%의 확률로 파티 내 모든 캐릭터의 HP를 진 공격력의 15%만큼 회복한다",
                         "Icon": "UI_Talent_S_Qin_05"
                     },
                     {
-                        "Name": "Let the Wind Lead",
-                        "Desc": "Using <color style='color:#FFD780;'>Dandelion Breeze</color> will regenerate 20% of its Energy.",
+                        "Name": "바람의 인도",
+                        "Desc": "<color style='color:#FFD780;'>민들레 바람</color> 사용 후 원소 에너지를 20% 회복한다",
                         "Icon": "UI_Talent_S_Qin_06"
                     },
                     {
-                        "Name": "Guiding Breeze",
-                        "Desc": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
+                        "Name": "인도의 바람",
+                        "Desc": "회복류 요리를 완벽 조리하면 12% 확률로 요리량의 2배를 획득한다",
                         "Icon": "UI_Talent_Cook_Heal"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Spiraling Tempest",
-                        "Desc": "Increases the pulling speed of <color style='color:#FFD780;'>Gale Blade</color> after holding for more than 1s, and increases the DMG dealt by 40%.",
+                        "Name": "검척에 흐르는 폭풍",
+                        "Desc": "<color style='color:#FFD780;'>풍압검</color>을 1초 이상 홀드하면 끌어당기는 속도가 상승하고 주는 피해가 40% 증가한다",
                         "Icon": "UI_Talent_S_Qin_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "People's Aegis",
-                        "Desc": "When Jean picks up an Elemental Orb/Particle, all party members have their Movement SPD and ATK SPD increased by 15% for 15s.",
+                        "Name": "모든 이를 수호하는 방패",
+                        "Desc": "진이 원소 구슬 혹은 원소 입자 획득 시 파티 내 모든 캐릭터의 공격 속도와 이동 속도가 15% 증가한다. 지속 시간: 15초",
                         "Icon": "UI_Talent_S_Qin_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "When the West Wind Arises",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dandelion Breeze</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "서풍이 스칠 무렵",
+                        "Desc": "<color style='color:#FFD780;'>민들레 바람</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Qin_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Lands of Dandelion",
-                        "Desc": "Within the Field created by <color style='color:#FFD780;'>Dandelion Breeze</color>, all opponents have their <color style='color:#80FFD7;'>Anemo RES</color> decreased by 40%.",
+                        "Name": "민들레의 국토",
+                        "Desc": "<color style='color:#FFD780;'>민들레 바람</color> 영역 내에서 모든 적의 <color style='color:#80FFD7;'>바람 원소 내성</color>이 40% 감소한다",
                         "Icon": "UI_Talent_S_Qin_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Outbursting Gust",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Gale Blade</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "삽시간의 열풍",
+                        "Desc": "<color style='color:#FFD780;'>풍압검</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Qin_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Lion's Fang, Fair Protector of Mondstadt",
-                        "Desc": "Incoming DMG is decreased by 35% within the Field created by <color style='color:#FFD780;'>Dandelion Breeze</color>. Upon leaving the Dandelion Field, this effect lasts for 3 attacks or 10s.",
+                        "Name": "만민을 보살피는 사자의 이빨",
+                        "Desc": "<color style='color:#FFD780;'>민들레 바람</color> 영역 내에서 캐릭터가 받는 피해가 35% 감소한다.<br>영역을 벗어난 후 해당 효과는 3번 피격 혹은 10초 후 사라진다",
                         "Icon": "UI_Talent_S_Qin_04"
                     }
                 ]

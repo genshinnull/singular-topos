@@ -4,427 +4,427 @@ var _AvatarFetterConfig_ = {
     "20": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Razor is a boy whose identity is shrouded in mystery. He lives in Wolvendom and is rarely spotted by the citizens of Mondstadt.<br>According to a handful of eyewitness accounts, Razor has keen senses and is highly agile, traversing the forest at breakneck speed. He is often seen in the company of his wolf pack, while generally avoiding contact with humans.<br>Some speculate that he was an orphan raised by the wolves, while others say he is a wolf spirit that has taken on a human form.<br>Such rumors only add to the mystery of the \"Wolf Boy,\" as the denizens of Mondstadt call him.<br>Meanwhile, Razor the Wolf Boy stands all the while on the hilltops with his head held high, basking in the warm sunlight.",
+                "Title": "О персонаже",
+                "Content": "Рэйзор - таинственный мальчик, живущий в Вольфендоме. О нём может рассказать всего лишь горстка мондштадтцев.<br>Однако если верить очевидцам, Рэйзор чрезвычайно проворен и путешествует вместе со стаей волков, вдали от людей.<br>Некоторые говорят, что он сирота, которого воспитали волки.<br>Другие говорят, что он дух волка, принявший человеческую форму.<br>Окружающие «мальчика-волка» слухи только добавляют ему таинственности.<br>Но самому мальчику-волку по имени Рэйзор всё равно. Он продолжает купаться в лучах солнечного света на вершинах холмов.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Razor lives among the wolves night and day.<br>All of them are as close with Razor as they could possibly be. Which wolf has the loudest howl, which wolf runs the fastest, which wolf is the best at ambushing — there isn't a wolf Razor doesn't know.<br>He can sense the mood of the wind, smell a scent from miles away, and knows many practical applications for plants of all kinds. The one thing he can't bring to mind is the faces of his parents.<br>What kind of people were they? No matter how hard he tries, he cannot remember.<br>His memory starts after his life with the wolves had already begun. The wolves took him in as part of their \"Lupical\" — a word he was taught by someone else, which means family.",
+                "Title": "История персонажа 1",
+                "Content": "Рэйзор днём и ночью живёт с волками.<br>Он знает каждого волка в стае, знает, чей вой громче, чей бег быстрее, и кто может незаметно напасть на свою жертву.<br>Он чувствует эмоции ветра, может учуять любой запах за километр и знает, для чего нужна та или иная трава. Но он не помнит своих настоящих родителей.<br>Какими они были? Как бы ни пытался Рэйзор, он не может их вспомнить.<br>Сколько он себя помнит, Рэйзор живёт среди волков, и волки считают его своим Лупикал, что значит «семья». Этому слову его научил один человек.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Tiny singing things are flying in the sky.<br>The clouds are long and fluffy, like a wolf's tail.<br>Razor's world is a simple one.<br>On a sunny day, you run around hunting or try and beat your prey to the ripe fruits. On a rainy day, you hide out in a hollow tree and fall asleep hugging a furry lupine friend, with some grass and leaves for a pillow.<br>Eat as much as you can and drink plenty of water. Cool off in the lake when you're hot, and go find some juicy berries when you're thirsty.<br>Razor looks at his body and then at the bodies of his kin.<br>He knows he is different from them.<br>But there's nothing wrong with that, as far as Razor is concerned.",
+                "Title": "История персонажа 2",
+                "Content": "В небе летают крошечные поющие существа.<br>Плывущие облака похожи на пушистый волчий хвост.<br>Мир Рэйзора очень прост.<br>Бегай и охоться, когда солнце. Прячься в дупле и спи в обнимку с волчатами, когда идёт дождь.<br>Ешь мясо и пей воду сколько влезет. Прыгай в озеро и плавай, если тебе жарко. Нарви сочных ягод, если хочется чего-нибудь вкусненького.<br>Иногда Рэйзор сравнивает свои руки с лапами своих сородичей.<br>Он знает, что он другой, но имеет ли это какое-то значение?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "One day, a tall man came to the mountains and disrupted Razor's peaceful life.<br>Razor did not know who the man was, only that he was a human. Seeing the confused look on Razor's face, the man gave him a friendly smile.<br>\"Hey buddy! Why don't you come back down to Mondstadt with me?\"<br>The man offered his hand to Razor as he spoke.<br>But neither Razor nor the wolves understood the gesture. Feeling protective, the wolves placed themselves between Razor and the man to keep him away.<br>Razor ducked down beneath the wolves' furry tails. He looked at his body, and then peered out through the gaps in the wolf fur to get a look at the man's.<br>Razor knew he wasn't the most intelligent of beings, and was at a loss to answer the question that has been in his mind ever since that day.<br>\"Am I a human, or a wolf?\"",
+                "Title": "История персонажа 3",
+                "Content": "Мирной и спокойной жизни настал конец, когда в горы к Рэйзору поднялся большой мужчина.<br>Рэйзор не знал его, он знал только, что это был человек.<br>Мужчина улыбнулся и протянул ему руку: «Мальчик, пойдём домой в Мондштадт?»<br>Ни Рэйзор, ни его стая не поняли его жеста.<br>Чтобы защитить мальчика, волки заслонили его от этого мужчины, но, выглядывая из-за шерсти своих родичей, Рэйзор изучал конечности человека, сравнивая их со своими.<br>Рэйзор понимает, что он не самое умное существо, но с того самого дня в его голове вертится всего лишь один вопрос: «Волк я, или человек?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "It was that man who gave Razor his name.<br>The simple Wolf Boy could not understand the intricacies of human language, but he knew from the look on the man's face when he produced this sound that the man was giving him a name.<br>\"Rae-zer.\"<br>The shadows cast by the trees of Wolvendom grew short, and then grew long again.<br>The man taught Razor how to swing a sword. Unwieldy though this steel claw may be, thought Razor, it was at least sharp enough to cut through tree branches.<br>\"Now you can protect your friends.\"<br>\"Fr-ren-dzz...\"<br>Razor imitated the sounds the man made, without understanding what they meant.<br>Similarly, he did not understand why the names of things were all that important in the first place. After all, he never learned the name of that man before he left.",
+                "Title": "История персонажа 4",
+                "Content": "Рэйзор получил своё имя от этого человека.<br>Простодушный мальчик-волк не понимал тонкостей человеческого языка, но смотря на выражение лица этого мужчины, произносящего слова, Рэйзор понимал, что это его имя.<br>«Рэй-зар».<br>Тени деревьев Вольфендома то росли, то снова становились короткими, день сменяла ночь.<br>Мужчина научил Рэйзора махать мечом.<br>Неуклюжий «стальной коготь» был настолько острым, что мог разрубить ветку пополам.<br>«Защищай себя и своих друзей».<br>«Дру... зей?», повторил за мужчиной Рэйзор, не понимая смысла его слов.<br>Он не понимал, почему имена так важны, ведь таинственный человек так и не сказал ему своё.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "\"Master, what is... 'friends'?\"<br>Razor once asked of his new mentor, working at the limits of his vocabulary.<br>His purple-clothed mentor seemed to know it all, from how to make hash browns from potatoes in the ground, to the name of the brightest star in the summer night sky.<br>However, Lisa simply smiled and yawned without answering him.<br>Razor thought about it when the wind blew, when the rain fell — even when Wolfhook berries got stuck in his fur. He just couldn't figure it out.<br>Until one day, Razor met a bright-red, 'burny' girl.<br>They stood in the wind together, got soaked in the rain together — she even rolled around in Wolfhook bushes with him.<br>Her name was Klee. When Razor played with her, it was like being a wolf pup again.<br>\"Friends... is... Lupical.\"<br>Razor may not understand the complexity of human relationships, but he has an honest, primal loyalty to him.<br>\"So... protect friends... Lupical... with life.\"<br>The wolf pack howls in the distance, summoning him home.<br>Razor still does not know if he is a human or a wolf.<br>But he is happy either way.",
+                "Title": "История персонажа 5",
+                "Content": "«Что такое... друзья?», - попытался однажды спросить Рэйзор у своего нового наставника, используя свой скудный словарный запас.<br>Его наставник в пурпурном знала всё, будь то как приготовить оладушки из картофеля в земле, или название самой яркой звезды летнего неба.<br>Однако в ответ на его вопрос Лиза только улыбаясь зевнула.<br>Рэйзор думал над этим вопросом каждый день, каждую ночь, и в дождь, и в бурю, и даже когда ягоды волчьего крюка цеплялись за его волосы, но так и не мог понять.<br>Затем он повстречал зажигательную девочку в красном.<br>Они были вместе и в дождь, и в бурю, и вместе бегали по кустам волчьего крюка.<br>И звали эту девочку - Кли. Резвясь вместе с ней, Рэйзор снова чувствовал себя маленьким волчонком.<br>«Друзья... это... Лупикал».<br>Рэйзору тяжело было научиться запутанным человеческим взаимоотношениям, но он, несомненно, обладал преданностью зверя.<br>«Лупикал... защищать! Друзья... защищать! Отдать... жизнь!»<br>Вдалеке послышался вой стаи, зов вернуться домой.<br>И всё же Рэйзор не был уверен, волк он или человек... Но какая разница?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Razor's Crude Wooden Crate",
-                "Content": "In a box so crudely made that one has to be extra careful when opening it lies Razor's greatest treasures.<br>The broken-off hilt of a greatsword, a children's storybook called The Wolf and the Windwheel Aster, and a dry, withered four-leaf clover.<br>Though he understands neither the intricacies of human relations nor the ways of the world, Razor knows that these are gifts from the ones known as 'friends' — and that is what makes them his most treasured possessions of all.",
+                "Title": "Деревянный ящик Рэйзора",
+                "Content": "Эту грубо сбитую коробку с сокровищами Рэйзора следует открывать осторожно, чтобы не загнать себе занозу.<br>Отломанная рукоять двуручного меча, книжка с детскими сказками «Ветряная астра и волк», высохший четырёхлистный клевер.<br>Для Рэйзора, который о жизни и людях ничего не смыслит, эти вещи - подарки друзей, и потому ценнее их нет ничего на свете.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The story of how Razor got his Vision is one of the few memories that he wishes he could forget.<br>One day, during a lightning storm, an Abyss Mage ambushed Razor from behind and dragged him away. The wolf pack ran to his aid and put up a fearless fight, but every last one of them was defeated by the Abyss Mage.<br>As he looked on helplessly at his dear companions being harmed, Razor let out an almighty roar like that of a cornered animal.<br>\"Lupical!\"<br>Fueled by his almighty fury, a lightning-like power grew inside, and suddenly an overload of elemental energy was flowing within him.<br>He was ready to protect. He was ready to avenge.<br>He threw off his shackles and raised his weapon.<br>The Abyss Mage was overwhelmed and defeated by a wild, unfettered frenzy of Electro energy, but this time it was too late to save Razor's wolven companions.<br>...<br>Though he had obtained a Vision, Razor was still unable to manipulate Electro energy with finesse. One day many moons later, when he met the Witch of Purple Rose, Lisa, he began to study human knowledge.<br>\"Friends, hurt... Never again! I will... protect them.\"<br>With each day, Razor grew more skilled in the use of his Vision. He made a silent promise to himself: \"I will become stronger. I will become the strongest of them all.\"<br>Because the day may come when his Lupical faces another threat, and this time, he will protect them.",
+                "Title": "Глаз Бога",
+                "Content": "Тот день, когда Рэйзор получил Глаз Бога, он предпочёл бы забыть.<br>Тогда гремела и секла тяжёлыми каплями землю гроза. Маг Бездны подкрался к Рэйзору со спины, схватил его и куда-то поволок. Стая волков поспешила ему на помощь и бесстрашно бросилась на обидчика, но каждого из них маг сшиб своими заклинаниями.<br>Беспомощно наблюдая, как страдают его друзья, Рэйзор, подобно загнанному зверю, издал мощный рёв.<br>«Лупикал!»<br>Его наполнила безмерная мощь стихии, и по его телу пробежали яростные разряды.<br>Он был готов защищать. Он был готов мстить.<br>Сорвав оковы, он поднял оружие.<br>Неистовые удары Электро ошеломили и сокрушили Мага Бездны, но спасать павших компаньонов уже было слишком поздно.<br>...<br>Он хоть и обрёл Глаз Бога, но как обуздать такую силу, Рэйзор не знал. Много лун спустя повстречал он Пурпурную ведьму, Лизу, и начал учиться у неё человеческим знаниям.<br>«Друзья, больно... Никогда! Я... защищать их».<br>Рэйзор владел Глазом Бога всё увереннее с каждым днём. Про себя он решился: «Я буду сильнее. Стану самым сильным!»<br>И в момент опасности он обязательно защитит своих Лупикал.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "You smell... *sniff* nice! Let's hunt.",
+                "Title": "Привет...",
+                "Content": "Ты вкусно пахнешь... Давай охотиться вместе!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Scent",
-                "Content": "*sniff* I smell rabbit.",
+                "Title": "Поболтаем: Запах",
+                "Content": "Ммм, кролик...",
                 "Tips": []
             },
             {
-                "Title": "Chat: Hunger",
-                "Content": "I'm hungry. Let's hunt.",
+                "Title": "Поболтаем: Голод",
+                "Content": "Голоден. Давай охотиться.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Wind-gazing",
-                "Content": "I keep watch. You leave, you call me.",
+                "Title": "Поболтаем: Буревестник",
+                "Content": "Я охранять. Уйдёшь - позови меня.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes: Warning",
-                "Content": "If you're scared of lightning, hide now.",
+                "Title": "Когда гремит гром: Напоминание",
+                "Content": "Боишься грома - прячься.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes: Guidance",
-                "Content": "Avoid the trees. Follow me.",
+                "Title": "Когда гремит гром: Провожать",
+                "Content": "Обходи деревья, иди за мной!",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Wind... I like the wind.",
+                "Title": "Когда дует ветер...",
+                "Content": "Ветер... Да... Нравится.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "The wind... bites hard.",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Ветер сильный... Кусает больно.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "The sun is up. Time to hunt.",
+                "Title": "Доброе утро...",
+                "Content": "Солнце высоко. Пора охотиться.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I had a big lunch. Lots of meat. Mm, I'm happy.",
+                "Title": "Добрый день...",
+                "Content": "Я наелся. Большие куски мяса. Мне хорошо!",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Go to sleep. I watch the moon.",
+                "Title": "Добрый вечер...",
+                "Content": "Посмотрю на луну... Спи!",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "You sleep now. I keep watch.",
+                "Title": "Спокойной ночи...",
+                "Content": "Ты спи, я сторожить.",
                 "Tips": []
             },
             {
-                "Title": "About Razor",
-                "Content": "I have no human family. I am a wolf.",
+                "Title": "О Рэйзоре...",
+                "Content": "Я волк. Люди, семья - нет.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Friends",
-                "Content": "You are my friend. We can hunt. Together!",
+                "Title": "О нас: Друзья",
+                "Content": "Ты мой друг. Мы охотимся. Вместе.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Weapons",
-                "Content": "I have iron claws and teeth of thunder. I protect you.",
+                "Title": "О нас: Оружие",
+                "Content": "У меня железные когти и громовые клыки. Я буду защищать тебя.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Vision helps Razor... fight with lightning tooth! Protect Lupical!",
+                "Title": "Глаз Бога...",
+                "Content": "Учитель и Глаз Бога помогают. Громовой клык защищает Лупикал.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I like the stars at night. So many stars. In the sky, in the lake. And in the city.",
+                "Title": "Давай поделимся...",
+                "Content": "Я люблю звёзды. Много звёзд. В небе, в воде. И в городе.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "The wolves are my Lupical. My family.",
+                "Title": "Интересные вещи...",
+                "Content": "Волчья стая - это моя Лупикал... Моя семья.",
                 "Tips": []
             },
             {
-                "Title": "About Lisa",
-                "Content": "Lisa lightning makes the sky black. She is strong. She is scary.",
+                "Title": "О Лизе...",
+                "Content": "Учитель бьёт молнией, небо темнеет. Она сильная. Я боюсь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Meaning of Lupical\""
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "Shining Barbara is a good child. Very good child.",
+                "Title": "О Барбаре...",
+                "Content": "Барбара, яркая девушка. Очень добрая.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc",
-                "Content": "Diluc is red and black. Hot and cold.",
+                "Title": "О Дилюке...",
+                "Content": "Дилюк красный и чёрный. Холодный и горячий.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Razor doesn't know poems, but... Lupical likes them.",
+                "Title": "О Венти...",
+                "Content": "Стихи? Не понимаю. Не понимаю, но Лупикал любит.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Bennett",
-                "Content": "Bennett... Much talking. Eat with him, never full.",
+                "Title": "О Беннете...",
+                "Content": "Беннет, говорит много. Кушаем вместе, всегда мало.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Klee, friend! Friend, but... big hassle.",
+                "Title": "О Кли...",
+                "Content": "Кли - друг! Друг, но... шумная.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Meaning of Lupical\""
                 ]
             },
             {
-                "Title": "About Varka: Stranger",
-                "Content": "Varka? Razor doesn't know...",
+                "Title": "О Варке: Незнакомец",
+                "Content": "Варка? Не знаю...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka: Memory",
-                "Content": "Oh, Varka is... a name. That man big. Big steelclaw, Razor's name — Varka gave him. Oh... want to see him.",
+                "Title": "О Варке: Воспоминания",
+                "Content": "Ох... Варка - это имя. Тот мужчина, большой. Моё имя, Рэйзор, стальные когти, он дал. Хочу увидеться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "More About Razor: I",
-                "Content": "*sniff* Hmm... You smell kind. Do you like meat?",
+                "Title": "Узнать больше о Рэйзоре I",
+                "Content": "Твой запах, добрый. Любишь мясо?",
                 "Tips": []
             },
             {
-                "Title": "More About Razor: II",
-                "Content": "You are strong. Like a wolf. I like to hunt with you. We catch a lot.",
+                "Title": "Узнать больше о Рэйзоре II",
+                "Content": "Ты сильн{F#ая}{M#ый}. Как волк. Хочу охотиться с тобой. Мы много поймаем.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Razor: III",
-                "Content": "Lupical means wolf home— no, Lupical means wolf family. My Lupical lives in the woods. They say I am their Lupical.",
+                "Title": "Узнать больше о Рэйзоре III",
+                "Content": "«Лупикал» - это волчий дом. Нет, это волчья семья. Моя Лупикал живёт в лесу. Они говорят, я их Лупикал.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Razor: IV",
-                "Content": "My Lupical is my only family. But I don't have four legs, not like them. Because I'm not a real wolf. Sometimes, this makes me sad.",
+                "Title": "Узнать больше о Рэйзоре IV",
+                "Content": "У меня есть только Лупикал. Но у меня не четыре ноги, не как у них. Потому что я не настоящий волк. Иногда мне грустно.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Razor: V",
-                "Content": "When I run with you, when I hunt with you, I am happy. With you, I am not a wolf, I am not a boy, I am just me. I am Razor. Because you are my friend. You are my Lupical. I hope you feel happy, too!",
+                "Title": "Узнать больше о Рэйзоре V",
+                "Content": "Когда я бегаю с тобой, когда я охочусь с тобой, мне хорошо. С тобой я не волк и не человек, я просто я, Рэйзор. Потому что ты мой друг. Ты моя Лупикал. Надеюсь, тебе тоже хорошо.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Razor's Hobbies",
-                "Content": "I like Lupical. I like the woods. I like my friend. I like to run!",
+                "Title": "Хобби Рэйзора...",
+                "Content": "Я люблю Лупикал. Я люблю лес. Я люблю друзей. Я люблю бегать!",
                 "Tips": []
             },
             {
-                "Title": "Razor's Troubles",
-                "Content": "Talking makes me tired. Talking is... hard. But... I have to try.",
+                "Title": "Беспокойство Рэйзора...",
+                "Content": "Много разговоров, я устаю. Разговаривать тяжело. Но я буду пытаться.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I like meat, and... I like potatoes.",
+                "Title": "Любимая еда...",
+                "Content": "Мне нравится мясо и картошка.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Greens are bad. Animal eats green things. Then I eat animal!",
+                "Title": "Нелюбимая еда...",
+                "Content": "Трава невкусная. Животные едят траву. Я ем животных.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Smells good, also tastes good, I like it.",
+                "Title": "Подарок I",
+                "Content": "Запах хороший. Вкус хороший. Мне нравится.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Eating this gives me energy, makes me happy.",
+                "Title": "Подарок II",
+                "Content": "Еда даёт энергию. Приносит счастье.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Eating it, bad. Not eating it, also bad. I'm a bit sad.",
+                "Title": "Подарок III",
+                "Content": "Есть - плохо. Не есть - плохо. Грустно.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Today is your day. You were born on this day, many moons ago. I want to make you happy today. Can we eat meat together?",
+                "Title": "День рождения...",
+                "Content": "Сегодня твой день. Ты родил{F#ась}{M#ся} сегодня, много лун прошло. Я хочу сделать тебе хорошо. Пошли вместе есть мясо?",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Arms... bigger!",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Руки... больше?",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Grr! Sharpen claws. Sharpen teeth. Become stronger!",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Ррр! Острые когти. Острые клыки. Ещё сильнее!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Run... Hunt... No. No! Must... become stronger!",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Бегать, охотиться... Мало, надо ещё, надо сильнее!",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Teeth. Claws. Legs. All bigger. All stronger! To protect you.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Клыки, когти, ноги, всё больше, всё сильнее! Чтобы защитить тебя.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Get back!",
+                "Title": "Элементальный навык I",
+                "Content": "Вернись!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Ah!",
+                "Title": "Элементальный навык II",
+                "Content": "А!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Heyah!",
+                "Title": "Элементальный навык III",
+                "Content": "Ой!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Keep back!",
+                "Title": "Элементальный навык IV",
+                "Content": "Назад!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Raaaarrr!",
+                "Title": "Взрыв стихии I",
+                "Content": "Ар-р-р!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "*howls*",
+                "Title": "Взрыв стихии II",
+                "Content": "Блиц!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "*roars*",
+                "Title": "Взрыв стихии III",
+                "Content": "*рычит*",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: IV",
-                "Content": "Rar!",
+                "Title": "Взрыв стихии IV",
+                "Content": "Рар-р-р!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "These things... useful?",
+                "Title": "Открытие сундука I",
+                "Content": "Эти штуки... полезны?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Empty chest... good for storage.",
+                "Title": "Открытие сундука II",
+                "Content": "Пустой сундук... Можно хранить.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Smell of treasure... strange.",
+                "Title": "Открытие сундука III",
+                "Content": "Запах сокровищ... странный.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Argh!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Ар-р!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "*grunt* A-a-awoooo!",
+                "Title": "Низкий уровень HP II",
+                "Content": "Ау-у-у-у!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I kill you!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Я убью тебя!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "No!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Нет!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Wake up!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Очнись!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Can't... breathe...",
+                "Title": "Без сознания I",
+                "Content": "Не могу... дышать...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Take me back...",
+                "Title": "Без сознания II",
+                "Content": "Заберите меня...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Lupical... my Lupical...",
+                "Title": "Без сознания III",
+                "Content": "Лупикал... моя Лупикал...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "I taste blood...",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Я чувствую вкус крови...",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I'll scout ahead.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Я на разведку.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "We're going to hunt!",
+                "Title": "Присоединяется к группе II",
+                "Content": "Мы идём на охоту!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "I'll watch your back.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Я прикрою тебя.",
                 "Tips": []
             }
         ]
@@ -436,8 +436,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Wild Sprint",
-                "Desc": "Razor's outfit. Rough and ready clothes suited for running out in the wilderness.",
+                "Name": "Дикий бег",
+                "Desc": "Наряд Рэйзора. Простая одежда, в которой удобно мчаться по просторам.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -445,9 +445,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108048,
             "JD": 108047,
-            "Name": "<b></b>",
-            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
-            "Desc": "Razor's specialty. Carefully shaped to resemble a wolf's paw. You can really feel the effort he has put into trying human cooking.",
+            "Name": "<b>Картофельные оладьи «Волчьи лапки»</b>",
+            "Eff": "Восстанавливает выбранному персонажу 40% от макс. HP + 2350 HP.",
+            "Desc": "Особое блюдо Рэйзора. Каждый оладушек вылеплен в форме волчьей лапки. Каждый съеденный оладушек даёт понять, сколько усилий вложил Рэйзор в приготовление человеческой еды.",
             "Recipe": {
                 "100020": 2,
                 "100080": 1,
@@ -455,8 +455,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>It's quite a sight to behold Razor and the wolves prepare their dinner, but they won't let Klee or the Traveler see the slightly gruesome affair.",
+            "Name": "<b>Дух волка</b>",
+            "Desc": "Именная карта.<br>Рэйзор и волчья стая готовят ужин с очень гордым видом. Но Кли и {M#путешественнику}{F#путешественнице} видеть этого нельзя.",
             "Pic": "UI_NameCardPic_Razor_P"
         }
     }

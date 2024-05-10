@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Использование элементального навыка увеличивает урон обычной и заряженной атаки на <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  в течение 12 сек. Эффект может складываться до 2 раз."
                 ]
             }
         }

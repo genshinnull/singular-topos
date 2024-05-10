@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Secret Spear of Wangsheng",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Скрытое копьё «Ваншэн»",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До шести ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "46.886%",
                                     "50.083%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "48.254%",
                                     "51.544%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "61.05%",
                                     "65.212%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "65.641%",
                                     "70.117%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "33.274%+35.2%",
                                     "35.542%+37.6%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "Урон атаки 6",
                                 "ParamLevelList": [
                                     "85.958%",
                                     "91.819%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "135.96%",
                                     "145.23%",
@@ -162,27 +162,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "65.419%",
                                     "69.88%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "130.811%/163.39%",
                                     "139.73%/174.53%",
@@ -224,54 +224,54 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Guide to Afterlife",
-                        "Desc": "Only an unwavering flame can cleanse the impurities of this world.<br>Hu Tao consumes a set portion of her HP to knock the surrounding enemies back and enter the Paramita Papilio state.<br><br><color style='color:#FFD780;'>Paramita Papilio</color><br> · Increases Hu Tao's ATK based on her Max HP at the time of entering this state. ATK Bonus gained this way cannot exceed 400% of Hu Tao's Base ATK.<br> · Converts attack DMG to <color style='color:#FF9999;'>Pyro DMG</color>, which cannot be overridden by any other elemental infusion.<br> · Charged Attacks apply the Blood Blossom effect to the enemies hit.<br> · Increases Hu Tao's resistance to interruption.<br><br><color style='color:#FFD780;'>Blood Blossom</color><br>Enemies affected by Blood Blossom will take <color style='color:#FF9999;'>Pyro DMG</color> every 4s. This DMG is considered Elemental Skill DMG.<br>Each enemy can be affected by only one Blood Blossom effect at a time, and its duration may only be refreshed by Hu Tao herself.<br><br><color style='color:#FFD780;'>Paramita Papilio</color> ends when its duration is over, or Hu Tao has left the battlefield or fallen.<br><br><i>Hu Tao's Secret Spear technique is based on several rules, the first of which is: \"The spear opens the path to the afterlife, and the butterflies bridge this world and the next.\"</i>",
+                        "Name": "Путеводитель по загробной жизни",
+                        "Desc": "Лишь непоколебимое пламя может очистить этот мир.<br>Ху Тао потребляет определённое количество HP, откидывает окружающих её противников и входит в состояние Танец бабочки.<br><br><color style='color:#FFD780;'>Танец бабочки:</color><br> ·  Сила атаки Ху Тао в этом состоянии увеличивается в зависимости от её макс. HP. Полученный таким образом бонус силы атаки не может превышать 400% от базовой силы атаки Ху Тао.<br> ·  Конвертирует урон от атак в <color style='color:#FF9999;'>Пиро урон</color>, этот эффект не может быть отменён какой-либо элементальной инфузией.<br> ·  Заряженные атаки накладывают на врагов эффект Кровавого цветка.<br> ·  Повышает сопротивление Ху Тао к прерыванию.<br><br><color style='color:#FFD780;'>Кровавый цветок:</color><br>Противники с эффектом Кровавого цветка будут получать <color style='color:#FF9999;'>Пиро урон</color> каждые 4 сек., который считается уроном элементального навыка.<br>Каждый противник может иметь только один эффект Кровавого цветка, и его длительность может быть обновлена только самой Ху Тао.<br><br><color style='color:#FFD780;'>Танец бабочки</color> заканчивается, если истёк срок действия, Ху Тао покинула поле боя или повержена.<br><br><i>Техника скрытого копья Ху Тао основывается на нескольких правилах, первое из которых гласит: «На тот свет дорогу открывает копьё, идут вслед за бабочками умерших души».</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Hutao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Activation Cost",
+                                "Desc": "Потребление навыка",
                                 "ParamLevelList": [
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP"
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP",
+                                    "30.0% текущего HP"
                                 ]
                             },
                             {
-                                "Desc": "ATK Increase",
+                                "Desc": "Увеличение силы атаки",
                                 "ParamLevelList": [
-                                    "3.841% Max HP",
-                                    "4.071% Max HP",
-                                    "4.301% Max HP",
-                                    "4.6% Max HP",
-                                    "4.83% Max HP",
-                                    "5.06% Max HP",
-                                    "5.359% Max HP",
-                                    "5.658% Max HP",
-                                    "5.957% Max HP",
-                                    "6.256% Max HP",
-                                    "6.555% Max HP",
-                                    "6.854% Max HP",
-                                    "7.153% Max HP",
-                                    "7.452% Max HP",
-                                    "7.751% Max HP"
+                                    "3.841% макс. HP",
+                                    "4.071% макс. HP",
+                                    "4.301% макс. HP",
+                                    "4.6% макс. HP",
+                                    "4.83% макс. HP",
+                                    "5.06% макс. HP",
+                                    "5.359% макс. HP",
+                                    "5.658% макс. HP",
+                                    "5.957% макс. HP",
+                                    "6.256% макс. HP",
+                                    "6.555% макс. HP",
+                                    "6.854% макс. HP",
+                                    "7.153% макс. HP",
+                                    "7.452% макс. HP",
+                                    "7.751% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Blood Blossom DMG",
+                                "Desc": "Урон Кровавого цветка",
                                 "ParamLevelList": [
                                     "64.0%",
                                     "68.8%",
@@ -291,76 +291,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Blood Blossom Duration",
+                                "Desc": "Длительность Кровавого цветка",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s"
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Spirit Soother",
-                        "Desc": "Commands a blazing spirit to attack, dealing <color style='color:#FF9999;'>Pyro DMG</color> in a large AoE.<br>Upon striking the enemy, regenerates a percentage of Hu Tao's Max HP. This effect can be triggered up to 5 times, based on the number of enemies hit.<br>If Hu Tao's HP is below or equal to 50% when the enemy is hit, both the DMG and HP Regeneration are increased.<br><br><i>Supernatural activity by those who have already left this world is a source of great anxiety for the Wangsheng Funeral Parlor. In such cases, cremation always lets Hu Tao find peace of mind. The more anxious she feels, the stronger the flame.</i>",
+                        "Name": "Упокоение духов",
+                        "Desc": "Приказывает пылающему духу атаковать, нанося <color style='color:#FF9999;'>Пиро урон</color> по большой площади.<br>При попадании по врагу восстанавливает некоторый процент макс. HP Ху Тао. Этот эффект может активироваться до 5 раз, в зависимости от количества задетых противников.<br>Если HP Ху Тао равно или ниже 50% в момент попадания по противнику, наносимый урон и количество восстановленного HP увеличиваются.<br><br><i>Сверхъестественная активность тех, кто уже покинул этот мир, является источником больших переживаний в похоронном бюро «Ваншэн». В подобных случаях кремация всегда помогает Ху Тао обрести душевный покой. Чем больше она тревожится, тем сильнее пламя.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Hutao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "303.272%",
                                     "321.432%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low HP Skill DMG",
+                                "Desc": "Урон навыка при низком HP",
                                 "ParamLevelList": [
                                     "379.09%",
                                     "401.79%",
@@ -400,67 +400,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Skill HP Regeneration",
+                                "Desc": "Лечение навыка",
                                 "ParamLevelList": [
-                                    "6.262% Max HP",
-                                    "6.638% Max HP",
-                                    "7.012% Max HP",
-                                    "7.5% Max HP",
-                                    "7.875% Max HP",
-                                    "8.25% Max HP",
-                                    "8.737% Max HP",
-                                    "9.225% Max HP",
-                                    "9.713% Max HP",
-                                    "10.2% Max HP",
-                                    "10.688% Max HP",
-                                    "11.175% Max HP",
-                                    "11.663% Max HP",
-                                    "12.15% Max HP",
-                                    "12.638% Max HP"
+                                    "6.262% макс. HP",
+                                    "6.638% макс. HP",
+                                    "7.012% макс. HP",
+                                    "7.5% макс. HP",
+                                    "7.875% макс. HP",
+                                    "8.25% макс. HP",
+                                    "8.737% макс. HP",
+                                    "9.225% макс. HP",
+                                    "9.713% макс. HP",
+                                    "10.2% макс. HP",
+                                    "10.688% макс. HP",
+                                    "11.175% макс. HP",
+                                    "11.663% макс. HP",
+                                    "12.15% макс. HP",
+                                    "12.638% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Low HP Skill Regeneration",
+                                "Desc": "Лечение навыка при низком HP",
                                 "ParamLevelList": [
-                                    "8.35% Max HP",
-                                    "8.85% Max HP",
-                                    "9.35% Max HP",
-                                    "10.0% Max HP",
-                                    "10.5% Max HP",
-                                    "11.0% Max HP",
-                                    "11.65% Max HP",
-                                    "12.3% Max HP",
-                                    "12.95% Max HP",
-                                    "13.6% Max HP",
-                                    "14.25% Max HP",
-                                    "14.9% Max HP",
-                                    "15.55% Max HP",
-                                    "16.2% Max HP",
-                                    "16.85% Max HP"
+                                    "8.35% макс. HP",
+                                    "8.85% макс. HP",
+                                    "9.35% макс. HP",
+                                    "10.0% макс. HP",
+                                    "10.5% макс. HP",
+                                    "11.0% макс. HP",
+                                    "11.65% макс. HP",
+                                    "12.3% макс. HP",
+                                    "12.95% макс. HP",
+                                    "13.6% макс. HP",
+                                    "14.25% макс. HP",
+                                    "14.9% макс. HP",
+                                    "15.55% макс. HP",
+                                    "16.2% макс. HP",
+                                    "16.85% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Flutter By",
-                        "Desc": "When a <color style='color:#FFD780;'>Paramita Papilio</color> state activated by <color style='color:#FFD780;'>Guide to Afterlife</color> ends, all allies in the party (excluding Hu Tao herself) will have their CRIT Rate increased by 12% for 8s.",
+                        "Name": "Порхай как бабочка",
+                        "Desc": "После окончания состояния <color style='color:#FFD780;'>Танец бабочки</color> навыка <color style='color:#FFD780;'>Путеводитель по загробной жизни</color> шанс крит. попадания всех членов отряда (кроме самой Ху Тао) увеличивается на 12% в течение 8 сек.",
                         "Icon": "UI_Talent_S_Hutao_05"
                     },
                     {
-                        "Name": "Sanguine Rouge",
-                        "Desc": "When Hu Tao's HP is equal to or less than 50%, her <color style='color:#FF9999;'>Pyro DMG Bonus</color> is increased by 33%.",
+                        "Name": "Кровавая сангина",
+                        "Desc": "Даёт Ху Тао 33% <color style='color:#FF9999;'>бонус Пиро урона</color>, когда её HP меньше или равно 50%.",
                         "Icon": "UI_Talent_S_Hutao_06"
                     },
                     {
-                        "Name": "The More the Merrier",
-                        "Desc": "When Hu Tao cooks a dish perfectly, she has a 18% chance to receive an additional \"Suspicious\" dish of the same type.",
+                        "Name": "Чем больше, тем лучше",
+                        "Desc": "При приготовлении идеального блюда имеет 18% шанс получить дополнительное «странное» блюдо того же типа.",
                         "Icon": "UI_Talent_Cook_ExtraFailedItem"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Crimson Bouquet",
-                        "Desc": "While in a <color style='color:#FFD780;'>Paramita Papilio</color> state activated by <color style='color:#FFD780;'>Guide to Afterlife</color>, Hu Tao's Charged Attacks do not consume Stamina.",
+                        "Name": "Алый букет",
+                        "Desc": "Заряженные атаки Ху Тао перестают потреблять выносливость в состоянии <color style='color:#FFD780;'>Танец бабочки</color> навыка <color style='color:#FFD780;'>Путеводитель по загробной жизни</color>.",
                         "Icon": "UI_Talent_S_Hutao_03"
                     },
                     {
                         "Level": 2,
-                        "Name": "Ominous Rainfall",
-                        "Desc": "Increases the <color style='color:#FFD780;'>Blood Blossom</color> DMG by an amount equal to 10% of Hu Tao's Max HP at the time the effect is applied.<br>Additionally, <color style='color:#FFD780;'>Spirit Soother</color> will also apply the <color style='color:#FFD780;'>Blood Blossom</color> effect.",
+                        "Name": "Зловещий дождь",
+                        "Desc": "Увеличивает урон <color style='color:#FFD780;'>Кровавого цветка</color> на 10% от макс. HP Ху Тао на момент наложения эффекта.<br>Навык <color style='color:#FFD780;'>Упокоение духов</color> также накладывает эффект <color style='color:#FFD780;'>Кровавого цветка</color>.",
                         "Icon": "UI_Talent_S_Hutao_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Lingering Carmine",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guide to Afterlife</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Плавный кармин",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Путеводитель по загробной жизни</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Hutao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Garden of Eternal Rest",
-                        "Desc": "Upon defeating an enemy affected by a <color style='color:#FFD780;'>Blood Blossom</color> that Hu Tao applied herself, all nearby allies in the party (excluding Hu Tao herself) will have their CRIT Rate increased by 12% for 15s.",
+                        "Name": "Сады вечного покоя",
+                        "Desc": "После победы над противником, находящимся под эффектом <color style='color:#FFD780;'>Кровавого цветка</color>, наложенным самой Ху Тао, шанс крит. попадания всех окружающих членов отряда (кроме самой Ху Тао) увеличивается на 12% в течение 15 сек.",
                         "Icon": "UI_Talent_S_Hutao_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Floral Incense",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Soother</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Цветочные благовония",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Упокоение духов</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Hutao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Butterfly's Embrace",
-                        "Desc": "Triggers when Hu Tao's HP drops below 25%, or when she suffers a lethal strike:<br>Hu Tao will not fall as a result of the DMG sustained. Additionally, for the next 10s, her All Elemental and Physical RES is increased by 200%, her CRIT Rate is increased by 100%, and her resistance to interruption is greatly increased.<br>This effect triggers automatically when Hu Tao has 1 HP left.<br>Can only occur once every 60s.",
+                        "Name": "Объятья бабочки",
+                        "Desc": "Активируется, когда HP Ху Тао опускается ниже 25% или когда она получает летальный урон:<br>Ху Тао не погибает от полученного урона. Напротив, на следующие 10 сек. все её элементальные сопротивления и физическое сопротивление повышаются на 200%, её шанс крит. попадания увеличивается на 100%, а также сильно повышается её сопротивление к прерыванию.<br>Этот эффект активируется автоматически, когда у Ху Тао остаётся 1 HP.<br>Может возникнуть раз в 60 сек.",
                         "Icon": "UI_Talent_S_Hutao_04"
                     }
                 ]

@@ -4,280 +4,280 @@ var _AvatarFetterConfig_ = {
     "52": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Since the dawn of life, humankind has always borne an intense yearning for and curiosity about the world. This is the anchor point of their cognition and is the foundation of all reason.<br>The world of the people of Inazuma is also thus. There, thunder, lightning, wind, and rain were primordial facts of life, as well as light, and the sea... and the Raiden Shogun.<br>Babes nestling in their mothers' arms hear tales of the Shogun's slaying of many gods and conquering of other races.<br>When young men and women roam the islands, they see the gorge split asunder by a blade of lightning and the pale, still-standing bones of the giant snake.<br>Soldiers take to the battlefield with \"glory to the Shogun and her everlasting reign!\" upon their lips.<br>The people work in contentment and peace, knowing that the Shogun and her loyal Tri-Commission are there.<br>The great name of the Raiden Shogun has long shaken off the shackles of mere life, becoming the eternal traditional belief of Inazuma.<br>People trust in this great name and its might, believing that their descendants shall witness the same sights, that the same faith will form the foundations of their inner worlds, and that this will pass on from generation to generation.<br>This is the eternal paradise that the Almighty Shogun promised her people.",
+                "Title": "О персонаже",
+                "Content": "С рождения человечество смотрит на окружающий мир с любопытством. С любопытства начинается познание, в нём же заключена основа разума. Жители Инадзумы не исключение. Здесь грозы и молнии существуют испокон веков, так же как и свет, океан и... сёгун Райдэн. Матери, баюкающие детей, рассказывают им легенды о том, как сёгун повергала божеств, покоряла другие народы. Путешествуя по архипелагу, молодые инадзумцы видят созданное молнией ущелье и гигантские белые кости змея. Солдаты рвутся в бой с кличем «Слава сёгуну, да будет она править вечно!». Люди мирно живут и трудятся благодаря сёгуну и Трикомиссии. Великое имя сёгуна Райдэн давно сбросило оковы бренности и стало вечной верой, передаваемой в Инадзуме из поколения в поколение. Величие и могущество Архонта дарует жителям Инадзумы уверенность, что и их потомки увидят те же пейзажи и построят свой мир вокруг той же веры, которую они продолжат передавать следующим поколениям. Это и есть вечная утопия, что сёгун Райдэн обещала своему народу.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The true name of the Raiden Shogun is \"Raiden Ei.\"<br>In her long road, she has witnessed the price that Inazuma has had to pay for progress over the hundreds and thousands of years.<br>The happiest years of her life had passed her by, and those she once considered friends became her foes. In the end, she even lost the reason for which she had wielded her sword.<br>\"Where there is progress, there must be loss.\"<br>Ei believed that this was the iron-clad rule of the world, with time as its merciless enforcer.<br>The greatest and most prosperous nation of men collapsed overnight, and even that most ancient Liyue Harbor would say farewell to its Geo Archon. The winds of parting came whistling in from the outer edge of time.<br>However resounding the Raiden Shogun's name, centuries later, millennia later... Someday, Inazuma would lose the protection of its deity.<br>As a warrior, she was wary of all foes. Even if that enemy was a crisis as intangible as time's passage, she had to find a countermeasure, a weapon she could use to defeat it in time.<br>Her answer? \"Eternity.\" Only Eternity could freeze all things under the sky, make Inazuma truly deathless.<br>\"Then, while things are still good, let us have stillness... Let us march towards Eternity.\"",
+                "Title": "История персонажа 1",
+                "Content": "Настоящее имя сёгуна Райдэн - Райдэн Эи. Она своими глазами видела всё, чем тысячелетия жертвовала Инадзума ради движения вперёд. Самые счастливые её годы остались в прошлом, а старые друзья превратились во врагов. В конце концов у неё не осталось причин брать в руки меч. «Движение вперёд приносит потери». По словам Эи, это незыблемый закон для всего мира, а время - его безжалостный исполнитель. Самая процветающая нация людей распалась в одночасье. Ли Юэ, самый долгоживущий город из всех, вынужден был проститься с Гео Архонтом. Ветер расставания задул с изнанки времени. Слава сёгуна Райдэн ещё не отзвучала, но настанет день, через сотни или тысячи лет, когда Инадзума утратит защиту своего Архонта. Как и подобает воину, Эи всегда бдительно следит за врагом, и даже если это угроза, неосязаемая словно течение времени, она поспешит найти оружие, которым нанесёт ответный удар. Для неё это - вечность. Только вечность позволит всему остановиться, и Инадзума никогда не будет уничтожена. «Так останемся в покое, пока всё хорошо... Останемся в вечности».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "Уровень дружбы 2",
+                    "Завершите главу «Всевидящий бог, бренный мир»."
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "For beings with a perishable form of flesh to pursue Eternity, they must first solve the unavoidable problem of lifespan.<br>This limited time troubled Ei greatly, until one day when a mysterious technique came before her eyes as if by a stroke of fate.<br>Using such techniques, one could create intricate puppets indistinguishable from true life.<br>In theory, this puppet could perfectly imitate everything about Ei. It could surpass the limits of her lifespan and defend Inazuma forever. Yet, how could creating a copy of an Archon be a simple affair?<br>Ei conducted countless experiments to this effect, discarded a great many failed products, and spent an unimaginable amount of time and resources—<br>But at last, by her dogged pursuit and warrior's spirit, she was able to create a flawless puppet.<br>The newborn Raiden Shogun sat there silently, listening to Ei speak all about her, \"her,\" and even about them. The future of Inazuma was here, inscribed upon a gorgeous blueprint.<br>The automaton had but one question to ask Ei: \"There is no turning back from forsaking your form. Do you regret nothing?\"<br>\"Your existence is my answer.\"<br>Then, Ei transferred her consciousness into her blade, and thus was born the Plane of Euthymia.",
+                "Title": "История персонажа 2",
+                "Content": "Даже если существо в бренном теле устремится к вечности, ему не преодолеть продолжительности своей жизни. Эи угнетала ограниченность времени, пока однажды волею судеб она не познала тайную технику. С её помощью можно было создавать искусных марионеток, неотличимых от настоящих людей. Так марионетка могла стать идеальной копией Эи. Она могла бы преодолеть предел срока жизни и вечно защищать Инадзуму. Но легко ли создать копию Архонта? Эи провела бесчисленное количество экспериментов, выбросила множество неудачных моделей, потратила невообразимое количество времени и ресурсов. Благодаря своей одержимости и воле воина, она создала идеальную марионетку. Новорожденная сёгун Райдэн молча слушала, как Эи рассказывала ей всё о себе, о ней, о них. Вот оно, будущее Инадзумы, перенесённое на прекрасный чертёж. Лишь один вопрос она задала Эи:<br>- Покинув тело, назад ты вернуться не сможешь. Ты уверена, что не пожалеешь об этом?<br>- Твоё существование - мой ответ.<br>Эи стала сознанием, сокрытым в мече. Так возникло Царство эвтюмии.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "Уровень дружбы 3",
+                    "Завершите главу «Всевидящий бог, бренный мир»."
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Before Raiden Ei became the Shogun, she was a samurai responsible for seeing that the previous Shogun's orders were carried out.<br>The previous Electro Archon, Raiden Makoto, was no great fighter, and the things Ei had charge over were mostly matters of warfare and slaughter. However, Ei also had moments of repose away from battle, sitting with her friends under the sakura trees and playing karuta.<br>Due to her character, Ei was always the most wooden player. She was never the final victor, nor did she ever have a taste of the prizes that the Kitsune Saiguu reserved for the winners.<br>Thus, she poured the effort that she put into swordsmanship into karuta practice, often pestering Makoto or Mikoshi Chiyo for karuta matches, or spending much time by moonlight reading the poetry inscribed on the cards out loud.<br>At last, the day came that under a sakura tree's shade, Ei would defeat opponent after opponent. Even the mighty tengu would be felled after a hard-fought battle, and thus was she crowned the champion.<br>Ei let out a victorious whoop at her victory, only to be greeted by the sounds of her friends' laughter. Only then did she realize that she had lost her usual composure entirely, before snapping both arms back down and reverting to her usual cool facade.<br> Of course, her friends did not intend to make sport of her. Indeed, they understood her character and the manner in which she had worked ever so hard to come out on top.<br>As for the Kitsune Saiguu, oh, how amused she looked as she presented Ei with some pastries.<br>\"I said it was a reward, yes, but it was simply some hand-made cakes of mine. I didn't think that you would be so concerned about it, Ei. Well then, enjoy the spoils of your victory to your heart's content.\"<br>Ei was hardly one to be greedy for snacks. But as a samurai, she firmly believed that what she lost must be reclaimed. These pastries were more akin to a vindication of her desire to win.<br>—But it was not long before that cool demeanor of hers broke into a smile again. The cakes were lovely — just like the taste of victory. As for her clumsy attempts to hide that smile, one could only say that it was an entertaining sight all around for her friends.<br>To this day, Ei still often remembers that sakura tree.<br>...Even though she has not gone to see it in a long time, and even though no one sits under it anymore, she wishes that time might stop forever.",
+                "Title": "История персонажа 3",
+                "Content": "До того как Райдэн Эи стала сёгуном, она была самураем и следила за исполнением приказов своей предшественницы. Предыдущий Электро Архонт, Райдэн Макото, не была сильным бойцом, и Эи занималась делами войны. Но кроме сражений выпадали и минуты отдыха, когда Эи с друзьями играли в каруту, сидя под сакурой. Из-за своего характера Эи всегда была самым неумелым игроком. Она никогда не побеждала и не получала призов, которые кицунэ Сайгу специально готовила для победителя. Поэтому Эи углубилась в изучение каруты с таким же сосредоточением, что вкладывала в тренировки боевым искусствам. То она донимала Макото или Микоси Тиё просьбами поиграть с ней, то лунными ночами в одиночку читала вслух стихи на картах. И вот настал день, когда под сакурой Эи побеждала противника за противником. Даже могучий тэнгу был повержен после тяжёлой битвы, и наконец она стала чемпионкой. Эи издала ликующий возглас, и победа её была встречена смехом друзей. Только тогда она поняла, что утратила самообладание, и, опустив руки, вернулась к своему обычному холодному облику. Друзья, конечно, вовсе не насмехались над ней. Они понимали её характер и то, как она старалась, чтобы завоевать первое место. А кицунэ Сайгу, сияя улыбкой, поднесла ей пирожные: «Вот и приз победителю, хоть это и просто домашние пирожные. Не думала, что это тебя так взволнует. Что ж, насладись трофеями своей победы сполна». Эи вряд ли можно было назвать жадной до сладостей, но, как самурай, она твёрдо верила, что, проиграв, непременно нужно отыграться. Эти пирожные были скорее подтверждением её стремления к победе. Но вскоре её холодное выражение лица снова сменилось улыбкой. Пирожные были прекрасны - как и вкус победы. А её неуклюжие попытки скрыть улыбку были презабавным зрелищем для её друзей. По сей день Эи часто вспоминает ту сакуру. Хотя она давно не ходила к ней... и никто больше не сидит под деревом, Эи всё равно хочет, чтобы время остановилось навсегда.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Всевидящий бог, бренный мир»."
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Ei still remembers the way in which Makoto greatly loved the scenery of Inazuma, its cuisine, and the stories of its people — and how she loved telling Ei all about them.<br>Though they both understood the concept of erosion well, Makoto was unlike Ei, who worried about the future more often. Instead, Makoto's energies were focused on the present.<br>\"It is precisely because we know that this scene is but a fleeting shadow that we should enjoy it all the more.\"<br>Then, Ei could only smile wryly, realizing that she, the kagemusha, was even more old-fashioned than the real Raiden Shogun. She thought to herself that she must learn to be more leisurely, just like Makoto.<br>Yet the times changed all too quickly, all but catching Ei off guard. Before she knew it, her hands already held the blade that the dying Raiden Makoto had passed on to her.<br>This day, the kagemusha was now the true Raiden Shogun.<br>And it was on this day that Ei truly felt the agony of erosion.<br>As time marched forward inexorably, even this blade, this sakura... All life on Inazuma would fade before her eyes.<br>This was the foundation of Inazuma, and it was the thing that the Raiden Shogun must defend.<br>\"If you look at it this way, thinking ahead is not meaningless, nor is it vain arrogance.\"<br>Having resolved herself, her life exceeded its mortal shell, and eternity descended upon the mortal plane.",
+                "Title": "История персонажа 4",
+                "Content": "Эи до сих пор помнит, как Макото любила пейзажи Инадзумы, её кухню и истории её жителей, и как она любила рассказывать Эи обо всём этом. Хотя они обе хорошо понимали, что такое эрозия, Макото была не похожа на Эи, которая чаще беспокоилась о будущем. Макото была сосредоточена на настоящем. «Раз мы знаем, что «сейчас» - это лишь мимолётная тень, мы должны им наслаждаться». Тогда Эи лишь горько усмехнулась, понимая, что она, кагэмуся, ещё более старомодна, чем сёгун Райдэн. Она подумала, что должна научиться быть более непринуждённой, как Макото. Но день перемен пришёл слишком быстро, застав Эи врасплох. Не успела она опомниться, как в руках уже сжимала клинок, переданный умирающей Райдэн Макото. В этот день кагэмуся стала настоящим сёгуном Райдэн. Именно тогда Эи по-настоящему ощутила всю ту боль, что несла эрозия. Время неумолимо продолжило свой ход, и даже этот клинок, эта сакура... всё живое в Инадзуме угаснет у неё на глазах. Это основа Инадзумы, это то, что сёгун Райдэн должна защищать. «Отсюда видно, что думать наперёд - не бессмысленное занятие, и не пустая самонадеянность». Она приняла решение, и жизнь освободилась от плоти, вечность опустилась на бренный мир.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "Уровень дружбы 5",
+                    "Завершите главу «Всевидящий бог, бренный мир»."
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "One night, Raiden Ei entered a beautiful dreamscape while meditating.<br>Here, there was nothing left between heaven and earth but her, and a \"her\" that was akin to looking into a mirror.<br>The automaton's voice flowed into her ears like a sigh: \"the eternity you resolved to establish in your heart has been shaken by the countless wishes of the people. Thus, you have become my enemy.\"<br>Back when she was creating the puppet, Ei had considered all the hidden risks involved.<br>She believed that anything was possible — including the worst-case scenario... in which she too would someday become a threat to Eternity.<br>But she had to press on. She had to reach Eternity. This, she would not permit to be stayed by any outside force.<br>The puppet's words were something that she had asked herself long ago:<br>\"You believe your present self has greater certainty than your former self. Thus, you believe your present self is correct. Don't you?\"<br>\"But have you really been enlightened with new ideas? Or have you been degraded by irreversible erosion?\"<br>Their faces were the same, but they spoke of different ideals. The battle with herself, with her past, would come someday.<br>But it was not this day. Ei knew well that she was not yet ready.<br>Her heart had been clear, and she would have remained in that state, but hearing the cries of her people, she had to command her feet to stop.<br>The sky above the mirror was no longer empty, and all about the silent halls, she heard the cry of crows. Dawn was coming. The samurai must take up her sword.<br>This dream was ever so real, and it, too, passed like a shadow.",
+                "Title": "История персонажа 5",
+                "Content": "<br>Однажды ночью, во время медитации, Райдэн Эи очутилась в прекрасном видении. Казалось, меж небом и землёй осталась только она и, будто существующая в отражении, другая «она». Голос марионетки, как вздох, проник в её уши: «Бесчисленные желания людей поколебали вечность, что ты решила опустить на этот мир. Теперь ты - мой враг». Создавая марионетку, Эи думала и об опасностях. Она считала, что возможно всё, а в худшем случае... она сама однажды может стать угрозой для вечности. Но она должна была продолжать. Она должна была достичь вечности. Она не могла позволить внешним силам остановить её. Слова марионетки были тем, о чём она давно уже спрашивала себя: «Ты полагаешь, ты нынешняя права, потому что больше исполнена решимости, чем ты прошлая. Не так ли? Но действительно ли ты начала мыслить иначе? Или тебя необратимо изъедает эрозия?». Их лица были одинаковыми, но они говорили о разной воле. Битва с собой - со своим прошлым - была неизбежна. Но не сегодня. Эи хорошо понимала, что ещё не готова. Её сердце было чисто, и она бы предпочла ничего не менять, но, заслышав плач своего народа, она была вынуждена очнуться. Небо над зеркалом более не было ясным, и некогда безмолвные залы заполнились криками ворон. Приближается рассвет, и самурай должен взять в руки меч. Этот сон был таким настоящим, но он исчез словно тень.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Reflections of Mortality\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Размышления о бренности»"
                 ]
             },
             {
-                "Title": "Musou Isshin",
-                "Content": "A sword that, once passed on, has accompanied Ei to this day.<br>This sword has had two wielders, and has witnessed both time and eternity.<br>It was born from Raiden Makoto's divine might, but it was never once sharpened. It took after its owner, of course, for Makoto was not one for battle. It was but a symbol, a sign of true peace.<br>The day Makoto passed on, it was given into Ei's hands. The sword was stained with blood, then, and as the blade drew its first taste of crimson, the dripping ichor was blown aside by wild winds and blazing thunder.<br>Makoto gave it the name Musou Isshin, and desired to have it witness an Inazuma as lovely as a dream and the noble hearts that dwell in this world.<br>Ei did not change its name. For she, too, had looked out over that vast scene of beauty, and the sight of it had engendered a stronger, purer dream in her own heart.<br>The aesthetic of lightning is precisely to capture that which is precious amidst fleeting transience.",
+                "Title": "«Мусо иссин»",
+                "Content": "Меч, неразлучный с Эи словно тень. Меч, у которого было два хозяина, который видел время и вечность. Он был рождён божественной силой Райдэн Макото, и никогда не затачивался. Макото не умела сражаться, и меч, как и она, ни разу не познал битвы. Он был знаком власти, символом истинного мира. Но Макото покинула этот мир, и меч попал в руки Эи. Когда меч обагрился и с клинка упала первая капля крови, его отбросило в сторону порывом дикого ветра и раскатом грома. Макото дала ему имя Мусо иссин - она хотела, чтобы меч стал свидетелем прекрасной, как сон, Инадзумы и благородных сердец, живущих в этом мире. Эи не стала его переименовывать. Ведь она тоже видела эту бескрайнюю красоту, и в её сердце зародилось более сильное, более чистое желание. Эстетика молнии именно в том, чтобы запечатлеть мимолётную драгоценность сердца в видении бренного мира.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Всевидящий бог, бренный мир»."
                 ]
             },
             {
-                "Title": "Gnosis",
-                "Content": "Before she came to dwell in the Plane of Euthymia permanently, Ei was troubled for a time concerning where she might store her Gnosis.<br>She no longer had any need of it, but such an important item could not simply be placed anywhere. She had initially intended to have it modified into a energy supply device, but no matter what she did, her techniques had no effect on the Gnosis at all.<br>And that was when she thought of someone: the cunning and clever Yae Miko. She was not precisely someone to be trusted, but she was in many ways also Ei's best choice.<br>Upon hearing this request, Miko could not help but joke: \"Aren't you afraid that I might just sell this off?\"<br>\"You understand the value of a Gnosis. Even if you sold it, I trust that you would have exchanged it for something of equal value, and that is no easy price to pay.\"<br>With someone of Yae Miko's character, it would be no surprise if she ever sold the Gnosis, yes, but she would not allow herself to lose out in any such exchange.<br>Such, then, was the tacit agreement between the two old friends. Yae Miko understood Ei's intent and took the precious Gnosis with a smile.<br>\"Well, this is your idea, not mine. Don't end up regretting this, now.\"",
+                "Title": "Сердце Бога",
+                "Content": "Перед тем, как навсегда перейти в Царство эвтюмии, Эи долгое время размышляла о том, где сохранить Сердце Бога. Она больше не нуждалась в нём, но не так просто найти место для такой ценности. Вначале она хотела переделать его в устройство для подачи энергии, но, что бы она ни делала, все её техники оказались бессильны изменить Сердце Бога. Потом она вспомнила о лукавой умнице Яэ Мико. Несмотря на легкомысленность кицунэ, она подходила Эи как никто другой. Услышав просьбу, Мико не преминула пошутить:<br>- А ты не боишься, что я просто продам его?<br>- Тебе ли не знать ценности Сердца Бога. Захочешь продать - затребуешь равноценный обмен, а найти такую вещь непросто.<br>И в самом деле, даже вздумай Яэ продать Сердце Бога, не в её привычках оставаться внакладе при сделке. Так двое закадычных подруг пришли к соглашению. Понимая, что у Эи на душе, Яэ взяла драгоценное Сердце Бога. «Это твоя идея, не моя. Смотри не пожалей об этом».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Всевидящий бог, бренный мир»."
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "No salutations needed. My exalted status shall not be disclosed as we travel among the common folk. I acknowledge that you are a person of superior ability. Henceforth, you will be my guard. Worry not. Should any danger arise, I shall dispose of it.",
+                "Title": "Привет...",
+                "Content": "Нет нужды в приветствии. Это тело благородно, но я хочу тайно попутешествовать среди людей. Мне приглянулись твои навыки, и теперь ты мой личный телохранитель. Не волнуйся, в случае опасности я помогу.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Idleness",
-                "Content": "Inactivity serves no purpose whatsoever. Hmph.",
+                "Title": "Поболтаем: Тщетность",
+                "Content": "Бездействие ни к чему не приводит. Хм.",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Mortal World",
-                "Content": "The world remains constant over the centuries. But human life is like the dew at dawn or a bubble rising through water. Transitory.",
+                "Title": "Поболтаем: Бренность",
+                "Content": "Пейзаж бренности не меняется веками, но жизнь человека подобна осенней росе или пузырю на воде. Небытие.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Worldly Beauty",
-                "Content": "All the world holds dear is but a backdrop of constant motion. I stand before it alone and unchanging.",
+                "Title": "Поболтаем: Красота мира",
+                "Content": "Всё дорогое миру лишь движущийся фон. Он только оттеняет моё неизменное тело.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rainfall alone does not constitute a storm. Thunder is required.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Что за беда с простыми каплями дождя. Ещё даже гром не прогремел.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Dear me, that didn't frighten you, did it? After all, you are in the presence of the most supreme and terrifying incarnation of lightning in the whole of Teyvat.",
+                "Title": "Когда гремит гром...",
+                "Content": "Ты ведь не боишься? Совершенно очевидно, что рядом с тобой стоит самое необычное и страшное воплощение Электро в этом мире.",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "When It Snows",
-                "Content": "The Winter Shogun approaches.",
+                "Title": "Когда идёт снег...",
+                "Content": "Сёгун зимы тоже здесь.",
                 "Tips": []
             },
             {
-                "Title": "On a Clear Day",
-                "Content": "Clear skies can do nothing to hide the brilliance of lightning. Divine bolts can strike even in the absence of rain. Do you see that tree? Wait... you understand? So... demonstration is not required? Good.",
+                "Title": "Когда небо чистое...",
+                "Content": "Чистое небо не может скрыть блеск молний. Божественные молнии могут ударить даже в отсутствие дождя. Видишь это дерево? Понял{F#а}, говоришь? Значит... демонстрация не требуется? Хорошо.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Yawning without covering your mouth? Uncouth. I will pardon your rudeness this time. Good morning to you, too.",
+                "Title": "Доброе утро...",
+                "Content": "Ты зевнул{F#а}, пожелав доброго утра. На этот раз я прощаю твою невоспитанность. Доброе утро!",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Time for dessert. What? Why not? What do you mean, \"Entrées come first\"? ...They were only indulging me because I am the Shogun? Huh, interesting.",
+                "Title": "Добрый день...",
+                "Content": "Хочется чего-то сладкого. А почему бы и нет? Что значит не время для десерта? Раньше они меня баловали, потому что я была сёгуном? Вот оно что...",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Good Evening",
-                "Content": "Do you wish to know the truth about the shooting stars at night? Haha, they are but fleeting moments of luminosity. Uh, you used to be one of them? Are you a tengu warrior?",
+                "Title": "Добрый вечер...",
+                "Content": "Хочешь узнать правду о падающих ночью звёздах? На самом деле это лишь затянувшееся мгновение света. Говоришь, на самом деле это ты? Ты тоже тэнгу?",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Good Night",
-                "Content": "I command the thunder in all corners of the world to cease. Rest well tonight.",
+                "Title": "Спокойной ночи...",
+                "Content": "Я повелеваю грому по всему миру умолкнуть. Спи спокойно.",
                 "Tips": []
             },
             {
-                "Title": "About the Raiden Shogun: Transience",
-                "Content": "Thunder's roar and lightning's flash. So ephemeral. This is why reaching Eternity is desirable. ...Actually, no — this is why reaching Eternity is necessary.",
+                "Title": "О сёгуне Райдэн: Мгновение",
+                "Content": "Гром и молния быстротечны. Именно поэтому я хочу запечатлеть вечность. Нет... поэтому я обязана овладеть вечностью.",
                 "Tips": []
             },
             {
-                "Title": "About the Raiden Shogun: Eternity",
-                "Content": "Erosion is a terrible thing. This body's purpose is to withstand wear and tear, that the one within might achieve Eternity.",
+                "Title": "О сёгуне Райдэн: Вечность",
+                "Content": "Эрозия - это ужасная вещь. Смысл рождения этого тела заключается в том, чтобы подвергаться износу. Таким образом, внутреннее может прикоснуться к вечности.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Okuzumeshuu",
-                "Content": "I declare you my chamberlain. In other words, according to my judgment, you are useful to the Shogunate and loyal to me.",
+                "Title": "О нас: Окудзумэсю",
+                "Content": "Теперь ты мой помощник. То есть, по моему мнению, ты человек, полезный для сёгуната и преданный мне.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Protector",
-                "Content": "Despite serving as my guard during this journey, you need not shield me from danger. The Shogun's constitution is rather robust, and in the event she does break down, we can simply get a replacement. In an emergency, just send her into the fray.",
+                "Title": "О нас: Телохранитель",
+                "Content": "Хотя ты и мой телохранитель в этом путешествии, не вздумай закрывать меня собой от удара. Сёгун довольно прочная, и если она сломается, её можно легко заменить. В случае опасности просто отправь её в бой.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Us: Legacy",
-                "Content": "The Inazuman arts of polearm and sword combat, as well as the blade-forging process itself, primarily originated with me. Since then, they have branched out and blossomed into a variety of techniques according to each master's individual aptitude. <br>What would you say to another sparring session? If you emerge unscathed again, I'll let you found your own martial arts tradition in Inazuma. Ah, the drive to advance and evolve in the martial arts is truly unstoppable.",
+                "Title": "О нас: Преемственность",
+                "Content": "Инадзумское искусство боя на нагинатах и мечах, а также сам процесс ковки клинков зародились в первую очередь благодаря мне. С тех пор оно разветвилось и превратились во множество техник в соответствии с индивидуальными способностями каждого мастера.<br>Как насчёт спарринга? Если ты снова останешься {F#невредимой}{M#невредимым}, я позволю тебе основать собственную традицию боевых искусств в Инадзуме. Стремление к развитию и совершенствованию в боевых искусствах поистине неудержимо.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Really? So in all this time, no new Electro Visions have appeared in the outside world? Well, what I can say on this topic is subject to certain constraints, but... it is not by my will that Visions are granted or denied. The key is people's desire, and... well, there's another side to it too.",
+                "Title": "Глаз Бога...",
+                "Content": "Неужели во внешнем мире уже давно не появлялись Электро Глаза Бога? Хотя я не могу объяснить это из-за некоторых ограничений... Дарование Глаза Бога не имеет ничего общего с моей волей. Самым главным остаётся желание человека и...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "No, I have nothing to share with you at this time. But you... You use elemental energy without the aid of a Vision. How is this possible? Please enlighten me.",
+                "Title": "Давай поделимся...",
+                "Content": "Хочу ли чем-то поделиться? Ничем. А вот ты... Как ты используешь элементальные силы без Глаза Бога? Расскажи мне.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Her body may have perished, but she became the Sacred Sakura. This, too, is a form of Eternity.",
+                "Title": "Интересные вещи...",
+                "Content": "Хотя её тело увяло, а мечты рассыпались, она превратилась в Священную сакуру. Это тоже вечность.",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Ah, that girl... She used to be the kind of person who could easily be swayed with some Fried Tofu. It's a relief to see how shrewd and resourceful she's now become. Still, I have to admit that I was a little upset to become the target of her scheming myself. I know it was for my own good, but I'm afraid she will mock me next time we meet... Perhaps I should take the initiative and strike her first? Hmm, she'll dodge it anyway.",
+                "Title": "О Яэ Мико...",
+                "Content": "О, сначала она была человеком, которого можно соблазнить жареным тофу. Радует, что теперь она более находчивая. Но всё равно неприятно, когда она подставляет тебя. Боюсь, она будет смеяться надо мной, когда я увижу её в следующий раз... Поэтому я совершу превентивный удар, чтобы урезонить её. Она в любом случае сможет увернуться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "Kamisato... One of the most distinguished clans in all of Inazuma. Despite Ayato's trickery in regard to the Tri-Commission's affairs, he is nevertheless a loyal subject. His past misdeeds shall be excused.",
+                "Title": "О Камисато Аято...",
+                "Content": "У клана Камисато достойная репутация в Инадзуме. Несмотря на то, что Аято и раньше не раз пускался на хитрости в делах Трикомиссии, его преданность очевидна. Больше не нужно расплачиваться за ошибки прошлого.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "Kamisato... One of the most distinguished clans in all of Inazuma. Eh? That's exactly what the Shogun said? Well, A—Ayaka's also well-versed in the art of the sword.",
+                "Title": "О Камисато Аяке...",
+                "Content": "У клана Камисато достойная репутация в Инадзуме. Ты говоришь, что сёгун дала такую же оценку? Аяка тоже хорошо владеет мечом.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "A loyal and righteous subject, and an accomplished warrior. She is worthy to be called a hero. With an heir of such great promise, the future prosperity of the Kujou Clan is assured.",
+                "Title": "О Кудзё Саре...",
+                "Content": "Она верный и праведный человек, на высшем уровне владеющий боевыми искусствами. Можно сказать, что она герой. С ней клан Кудзё может по-прежнему процветать.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Who? Ah, the firework maker. A manufacturer of fleeting illusions, enamored with the realm of fantasy and imagination, but a subject of mine nonetheless. <br>Hmm? Fireworks were released on Tenryou Commission property? By whom... her?",
+                "Title": "О Ёимии...",
+                "Content": "Кто это? А, мастер фейерверков. Та, кто создаёт иллюзии, и та, кто предаётся иллюзиям лета, хотя является моей подданной. <br>Кто тогда взорвал фейерверки на территории комиссии Тэнрё? Это была она?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Thoma",
-                "Content": "I can't deny that I am somewhat culpable in the events that led to him being almost stripped of his Vision, but I rather think the Shogun should be the one to extend a formal apology to him... Okay, fine. I'll give it some more thought.",
+                "Title": "О Томе...",
+                "Content": "Хотя я не могу сказать, что я не совершила ошибку, едва не лишив его Глаза Бога. Извинения лучше оставить ей, сёгуну... Что ж, я подумаю над этим.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi",
-                "Content": "Indeed. It was I who slew Orobaxi. But I also allowed the people of Sangonomiya to continue worshiping it as the Watatsumi Omikami, so that it might enjoy their offerings. Now, Sangonomiya has destroyed the local Narukami Shrine and rebels against the Shogunate. As the Divine Priestess representing the Watatsumi Omikami, she must be held accountable.",
+                "Title": "О Сангономии Кокоми...",
+                "Content": "Оробаси действительно был обезглавлен. Но я позволила людям Сангономии продолжить ритуал во имя Ватацуми Омиками, чтобы он мог насладиться жертвоприношением. Теперь Сангономия разбила отделение Наруками и восстала против сёгуната. Как нынешняя жрица, она должна нести ответственность.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kunikuzushi",
-                "Content": "He came about as a byproduct of creating the Shogun. Perhaps it's because I feel like I owe him something, but I do not wish to assert control over him.",
+                "Title": "О Куникудзуси...",
+                "Content": "Он появился как побочный продукт создания сёгуна. Возможно, именно потому, что я чувствую, что чем-то ему обязана, я и не хочу устанавливать над ним контроль.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Who?",
+                "Title": "Об Аратаки Итто...",
+                "Content": "Кто это?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Morax",
-                "Content": "I had an opportunity to feast with him once, back when I was just a kagemusha attending a gathering of the gods. So he's made his choice. Be that as it may, I don't believe his story is anywhere near finished yet.",
+                "Title": "О Мораксе...",
+                "Content": "Мы как-то выпивали вместе, когда я была всего лишь кагэмуся, удостоенная чести оказаться за одним столом с божествами. Сделал ли он этот выбор? Однако я думаю, что он по-прежнему будет общаться с людьми в следующую эпоху.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Hmm. So, the Anemo Archon still goes by that name among mortals these days? Truth be told, from the very first moment I met him, I could somehow sense that we were not going to get along. Also, he sure can drink a lot.",
+                "Title": "О Венти...",
+                "Content": "Воплощение Анемо Архонта всё ещё носит это имя? Честно говоря, при первой встрече с ним я почувствовала, что от него исходит аура, с которой мне не ужиться. Кроме того, он не прочь выпить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Buer",
-                "Content": "I admire her humility; it is a sign of true wisdom. With the power she holds, Buer is capable of doing many things beyond our wildest imaginations... and yet, she uses her power only to right wrongs and to protect. She is a truly gentle god.",
+                "Title": "О Буер...",
+                "Content": "Я восхищаюсь её скромностью. Это признак истинной мудрости. С её властью она могла бы вершить дела за пределами нашего воображения, но Буер использует свою силу только, чтобы «исправлять и защищать». Она поистине ласковая богиня.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "For five centuries I dueled the Raiden Shogun in my personal realm of consciousness, to confirm the steadfastness of my will. Yet this Furina you speak of, though possessing only a frail human body, committed herself to acting out her part every second of every day for five hundred years — a true battle of the spirit. Her willpower has indeed reached the level of a god.",
+                "Title": "О Фурине...",
+                "Content": "Чтобы подтвердить непоколебимость моей воли, я на протяжении пяти веков сражалась с сёгуном Райдэн в моей личной сфере сознания. Фурина же, о которой ты говоришь, обладая лишь хрупким человеческим телом, в течение пяти столетий каждую секунду каждого дня посвящала себя духовной битве ради исполнения выбранной роли. Её воля поистине божественна.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\"",
@@ -285,247 +285,247 @@ var _AvatarFetterConfig_ = {
                 ]
             },
             {
-                "Title": "More About the Raiden Shogun: I",
-                "Content": "State your query. To the point.",
+                "Title": "Узнать больше о сёгуне Райдэн I",
+                "Content": "Если тебе есть что сказать, говори прямо.",
                 "Tips": []
             },
             {
-                "Title": "More About the Raiden Shogun: II",
-                "Content": "On stormy days, the people of Inazuma chant \"kuwabara, kuwabara,\" believing that this will protect themselves from being struck by lightning. You need not worry about any storm summoned by my own hand — they will bring you no harm. Lightning storms that occur naturally, however, can be more unpredictable.",
+                "Title": "Узнать больше о сёгуне Райдэн II",
+                "Content": "Существует поверье, что если во время грозы произнести «кувабара-кувабара», то вы будете в безопасности. Если гроза вызвана моими мыслями, она не причинит вам вреда. Однако то же самое нельзя сказать о грозах, вызванных естественной погодой.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Ei: III",
-                "Content": "The account given in the book \"Treasured Tales\" is largely an accurate one. At that time, she was preoccupied with various domestic matters within the island, so as her kagemusha, I assumed her identity and joined the troops dispatched to pacify Watatsumi. After this point, however, the story turns into mere wishful thinking. Back then, I was just a martial artist wrapped up in all the fighting, not a social reformer or a moral leader.",
+                "Title": "Узнать больше об Эи III",
+                "Content": "Описанное в книге «Драгоценные сказания», в основном правдиво. В то время она была занята различными домашними делами на острове, поэтому я, как её кагэмуся, приняла её облик и присоединилась к войскам, отправленным для усмирения Ватацуми. Однако после этого история превращается в простую попытку выдать желаемое за действительное. В то время я была просто мастером боевых искусств, втянутым во все эти бои, а не реформатором или лидером.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Ei: IV",
-                "Content": "Perhaps my pursuit of Eternity is nothing more than a form of escapism. In the end, the path I took was like that of a turtle who hides in its shell. Still, turtles have always been a symbol of longevity. Perhaps in order to reach Eternity, one has to follow their example.",
+                "Title": "Узнать больше об Эи IV",
+                "Content": "Возможно, моё стремление к «вечности» - не более чем форма эскапизма. Мой путь был похож на путь черепахи, которая прячется в своём панцире. Тем не менее черепаха всегда была символом долголетия. Возможно, чтобы достичь «вечности», нужно следовать её примеру.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Ei: V",
-                "Content": "I'm fearful because of what I witnessed five hundred years ago — her demise and... that thing. But, if... If it were you, everyone would be safe. You would've saved the world. Just like I cherish the memories of everything in Inazuma, if you remember me, I'll live forever.",
+                "Title": "Узнать больше об Эи V",
+                "Content": "Я боюсь того, чему была свидетелем пятьсот лет назад - её гибели и той штуки. Но, если бы... Если бы это был{F#а} ты, все были бы в безопасности. Ты бы спас{F#ла} мир. Так же, как я лелею воспоминания обо всём в Инадзуме, если ты запомнишь меня, я буду жить вечно.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "The Raiden Shogun's Hobbies",
-                "Content": "Foolish question. There are only two kinds of things — those that must be done and those that must not.",
+                "Title": "Хобби сёгуна Райдэн...",
+                "Content": "Глупый вопрос. Есть только то, что должно быть сделано, и то, что не должно быть сделано.",
                 "Tips": []
             },
             {
-                "Title": "Ei's Troubles",
-                "Content": "Don't try and get me to cook. I can take care of anything else, but not that.",
+                "Title": "Беспокойство Эи...",
+                "Content": "Не проси меня готовить. Я могу всё, но только не готовить.",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Oh, don't listen to the Shogun. Desserts! Cavities are no big deal — you can just replace your teeth. Anyway, I just don't see how desserts can pose a serious obstacle to my pursuit of Eternity.",
+                "Title": "Любимая еда...",
+                "Content": "Не слушайте сёгуна. Сладости! Зубы можно просто поменять. Как это может повлиять на стремление к вечности?",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Foolish question. There are only two kinds of foods — those that must be consumed to nourish the body and those that harm it.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Глупый вопрос. Есть только то, что нужно для поддержания организма, и то, что вредит ему.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "A familiar flavor... Acceptable.",
+                "Title": "Подарок I",
+                "Content": "Знакомый вкус... Приемлемо.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Leave it here, and I shall sample it.",
+                "Title": "Подарок II",
+                "Content": "Оставь здесь. Я попробую позже.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Consuming this would be physically detrimental. Remove it from my presence.",
+                "Title": "Подарок III",
+                "Content": "Потребление этого блюда ухудшит физическое самочувствие. Убери его.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: IV",
-                "Content": "Delicious. I feel much better after that. Thank you.",
+                "Title": "Подарок IV",
+                "Content": "Вкусно. Теперь я чувствую себя намного лучше, спасибо.",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Receiving a Gift: V",
-                "Content": "Doesn't look too bad, how did you make it?",
+                "Title": "Подарок V",
+                "Content": "Выглядит неплохо. Как ты это приготовил{F#а}?",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Receiving a Gift: VI",
-                "Content": "Allow me to decline.",
+                "Title": "Подарок VI",
+                "Content": "Позволь мне отказаться.",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Birth Date",
-                "Content": "Is today the day of your creation? Return to the city with me. I will read out a speech for you in front of all my attendants. \"Embarrassing\"? ...Understood.",
+                "Title": "День рождения...",
+                "Content": "Сегодня твой день рождения по циклическому гороскопу? Следуй за мной в город, и я прочту поздравительное послание на всех транспарантах. Эм? «Это слишком стыдно, не будь такой...» Ладно.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Let's celebrate together and make it a moment to remember for the whole year until your next birthday celebration, and so on and so forth. Then, you shall have an eternity of happiness.",
+                "Title": "День рождения...",
+                "Content": "С днем рождения! Давай отпразднуем его вместе и сделаем этот день прекрасным моментом, который запомнится на целый год. Затем дождись следующего года и продолжай праздновать. Так ты сможешь обрести вечное счастье.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "The initial stage of my journey, or Shoden, involves learning the nine-way sword slash and the foundations of the art of the polearm. There is no great variation from other traditions at this point. Or rather, it is the other traditions that do not differ from mine.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Начальный этап моего пути, или «сёдэн», включает в себя изучение девятистороннего колющего удара тати и основ искусства владения нагинатой. На этом этапе нет больших отличий от других традиций. Вернее, это другие традиции не отличаются от моей.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "At the intermediate stage of my journey, or Chuuden, the art of the sword focuses on the study of various stances and transitions. The art of the polearm — slashes and backslashes.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "На промежуточной стадии моего пути, или «тюдэн», Тати Дзюцу сосредоточено на изучении различных стоек и переходов. Искусство нагинаты - косые и обратные удары.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The final stage of my journey, or Kaiden, is the study of the most profound techniques. Unavoidably, these draw heavily on elemental power, rendering them beyond the capabilities of most mortals. Most practitioners of other traditions are unable to ever reach this level.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Последний этап моего пути, или «кайдэн», - это изучение самых глубоких техник. Неизбежно, они в значительной степени опираются на силу стихий, что делает их недоступными для большинства смертных. Большинство практиков других традиций никогда не смогут достичь этого уровня.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The profoundest of the profound is the Musou no Hitotachi. A sword art without parallel in all the world. With you as my sparring partner, I can perfect that technique even further.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Самое тайное из всех искусств - Мусо но хитотати. Искусство меча, не имеющее аналогов во всём мире. С тобой, как с моим партнёром по спаррингу, я смогу ещё больше усовершенствовать эту технику.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Shine down!",
+                "Title": "Элементальный навык I",
+                "Content": "Беспощадный могучий свет!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "There is no escape!",
+                "Title": "Элементальный навык II",
+                "Content": "Тебе не спрятаться!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Illusion shattered!",
+                "Title": "Элементальный навык III",
+                "Content": "Иллюзия разрушена!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Torn to oblivion!",
+                "Title": "Взрыв стихии I",
+                "Content": "Разорван в клочья!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Now, you shall perish!",
+                "Title": "Взрыв стихии II",
+                "Content": "Ты погибнешь!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Inazuma shines eternal!",
+                "Title": "Взрыв стихии III",
+                "Content": "Инадзума сияет вечно!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Take them. I have no need.",
+                "Title": "Открытие сундука I",
+                "Content": "Бери. Мне это не нужно.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "...But a momentary distraction.",
+                "Title": "Открытие сундука II",
+                "Content": "Всего лишь минутное отвлечение...",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hmm?",
+                "Title": "Открытие сундука III",
+                "Content": "Хм?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "...Transcend all constraints.",
+                "Title": "Низкий уровень HP I",
+                "Content": "...Преодолеть все ограничения.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "...Erase all threats.",
+                "Title": "Низкий уровень HP II",
+                "Content": "...Стереть все угрозы.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "...Remove all obstacles.",
+                "Title": "Низкий уровень HP III",
+                "Content": "...Устранить все препятствия.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Fall back and await my orders.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Отступи и жди моих указаний.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Step aside.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Назад.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "The mortal plane... A fleeting dream...",
+                "Title": "Без сознания I",
+                "Content": "Смертный мир... мимолётный сон...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Detached from the world...",
+                "Title": "Без сознания II",
+                "Content": "В отрыве от мира...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "The thunder falls silent...",
+                "Title": "Без сознания III",
+                "Content": "Гром смолкает...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Insolent!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Какое нахальство...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Absurd!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Вздор...",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "What is the situation?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Как обстановка?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Stay close and you will live.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Держись ближе, и будешь жить.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "The campaign begins.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Пришло время битвы.",
                 "Tips": []
             }
         ]
@@ -537,16 +537,16 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Narukami's Law",
-                "Desc": "The Raiden Shogun's outfit. This kimono has been adorned with the Electro Mitsudomoe, granting it the highest honor in the land.",
+                "Name": "Церемония Наруками Огосё",
+                "Desc": "Костюм сёгуна Райдэн. Кимоно украшено знаком Электро мицудомоэ, а потому ему оказывается несравненное почтение.",
                 "Icon": "",
                 "Quality": 0
             }
         ],
         "Dish": {},
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Not simply Ei, and not merely the Raiden Shogun. Observe yourself also with one stormy eye, and you will someday reach a breakthrough.",
+            "Name": "<b>Просветление</b>",
+            "Desc": "Именная карта.<br>Не только Эи, и не просто сёгун Райдэн. Дай оку грома наблюдать за тобой, и однажды ты достигнешь просветления.",
             "Pic": "UI_NameCardPic_Shougun_P"
         }
     }

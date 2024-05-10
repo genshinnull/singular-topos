@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Dance on Fire",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 염무",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 대검을 휘두르며 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "76.54%",
                                     "82.77%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "73.96%",
                                     "79.98%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "95.46%",
                                     "103.23%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "115.842%",
                                     "125.271%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "강공격 순환 피해",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "강공격 종결 피해",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "최대 지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Sweeping Fervor",
-                        "Desc": "Xinyan brandishes her instrument, dealing <color style='color:#FF9999;'>Pyro DMG</color> on nearby opponents, forming a shield made out of her audience's passion.<br>The shield's DMG Absorption scales based on Xinyan's DEF and on the number of opponents hit.<br> · Hitting 0–1 opponents grants Shield Level 1: Ad Lib.<br> · Hitting 2 opponents grants Shield Level 2: Lead-In.<br> · Hitting 3 or more opponents grants Shield Level 3: Rave, which will also deal intermittent <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br>The shield has the following special properties:<br> · When unleashed, it infuses Xinyan with <color style='color:#FF9999;'>Pyro</color>.<br> · It has 250% DMG Absorption effectiveness against <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><i>Xinyan insists that these pyrotechnics are the apex of performative art, and that they are physical phenomena that have nothing to do with her Vision.</i>",
+                        "Name": "정열의 연주",
+                        "Desc": "신염이 악기를 휘둘러 주변의 적에게 <color style='color:#FF9999;'>불 원소 피해</color>를 주고 관중의 열정을 빌려 보호막을 생성한다.<br>보호막의 피해 흡수량은 신염의 방어력과 명중한 적의 숫자에 영향을 받는다.<br> · 적을 명중하지 못하거나 1명 명중: 1급 보호막 ·  변칙 리듬<br> · 적 2명 명중: 2급 보호막 · 선창 리듬<br> · 적 3명 이상 명중: 3급 보호막 · 댄스 리듬을 생성하며, 피해 흡수뿐만 아니라 간헐적으로 주변의 적에게 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br>보호막은 아래의 효과를 가진다:<br> · 발동하는 순간 신염에게 <color style='color:#FF9999;'>불 원소를 부착</color>한다.<br> · <color style='color:#FF9999;'>불 원소 피해</color>에 대해 250%의 흡수 효과가 있다.<br><br><i>신염은 이 불꽃들은 자신의 연주 스킬이 극한에 도달하여 생긴 물리 현상으로 신의 눈과는 관련이 없다고 주장한다</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Xinyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Swing DMG",
+                                "Desc": "휘두르기 피해",
                                 "ParamLevelList": [
                                     "169.6%",
                                     "182.32%",
@@ -251,67 +251,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield Level 1 DMG Absorption",
+                                "Desc": "1급 보호막 흡수량",
                                 "ParamLevelList": [
-                                    "104.04% DEF+500.55273",
-                                    "111.843% DEF+550.61499",
-                                    "119.646% DEF+604.84906",
-                                    "130.05% DEF+663.255",
-                                    "137.853% DEF+725.83276",
-                                    "145.656% DEF+792.58246",
-                                    "156.06% DEF+863.50391",
-                                    "166.464% DEF+938.59729",
-                                    "176.868% DEF+1017.86249",
-                                    "187.272% DEF+1101.29956",
-                                    "197.676% DEF+1188.90845",
-                                    "208.08% DEF+1280.68921",
-                                    "221.085% DEF+1376.64185",
-                                    "234.09% DEF+1476.76624",
-                                    "247.095% DEF+1581.06262"
+                                    "방어력의 104.04%+500.55273",
+                                    "방어력의 111.843%+550.61499",
+                                    "방어력의 119.646%+604.84906",
+                                    "방어력의 130.05%+663.255",
+                                    "방어력의 137.853%+725.83276",
+                                    "방어력의 145.656%+792.58246",
+                                    "방어력의 156.06%+863.50391",
+                                    "방어력의 166.464%+938.59729",
+                                    "방어력의 176.868%+1017.86249",
+                                    "방어력의 187.272%+1101.29956",
+                                    "방어력의 197.676%+1188.90845",
+                                    "방어력의 208.08%+1280.68921",
+                                    "방어력의 221.085%+1376.64185",
+                                    "방어력의 234.09%+1476.76624",
+                                    "방어력의 247.095%+1581.06262"
                                 ]
                             },
                             {
-                                "Desc": "Shield Level 2 DMG Absorption",
+                                "Desc": "2급 보호막 흡수량",
                                 "ParamLevelList": [
-                                    "122.4% DEF+588.88556",
-                                    "131.58% DEF+647.78235",
-                                    "140.76% DEF+711.58716",
-                                    "153.0% DEF+780.3",
-                                    "162.18% DEF+853.92096",
-                                    "171.36% DEF+932.44995",
-                                    "183.6% DEF+1015.88696",
-                                    "195.84% DEF+1104.23206",
-                                    "208.08% DEF+1197.48523",
-                                    "220.32% DEF+1295.64648",
-                                    "232.56% DEF+1398.71582",
-                                    "244.8% DEF+1506.69312",
-                                    "260.1% DEF+1619.57861",
-                                    "275.4% DEF+1737.37207",
-                                    "290.7% DEF+1860.07361"
+                                    "방어력의 122.4%+588.88556",
+                                    "방어력의 131.58%+647.78235",
+                                    "방어력의 140.76%+711.58716",
+                                    "방어력의 153.0%+780.3",
+                                    "방어력의 162.18%+853.92096",
+                                    "방어력의 171.36%+932.44995",
+                                    "방어력의 183.6%+1015.88696",
+                                    "방어력의 195.84%+1104.23206",
+                                    "방어력의 208.08%+1197.48523",
+                                    "방어력의 220.32%+1295.64648",
+                                    "방어력의 232.56%+1398.71582",
+                                    "방어력의 244.8%+1506.69312",
+                                    "방어력의 260.1%+1619.57861",
+                                    "방어력의 275.4%+1737.37207",
+                                    "방어력의 290.7%+1860.07361"
                                 ]
                             },
                             {
-                                "Desc": "Shield Level 3 DMG Absorption",
+                                "Desc": "3급 보호막 흡수량",
                                 "ParamLevelList": [
-                                    "144.0% DEF+692.80658",
-                                    "154.8% DEF+762.09686",
-                                    "165.6% DEF+837.16132",
-                                    "180.0% DEF+918.0",
-                                    "190.8% DEF+1004.61285",
-                                    "201.6% DEF+1097.0",
-                                    "216.0% DEF+1195.16113",
-                                    "230.4% DEF+1299.09656",
-                                    "244.8% DEF+1408.80615",
-                                    "259.2% DEF+1524.29004",
-                                    "273.6% DEF+1645.54797",
-                                    "288.0% DEF+1772.5802",
-                                    "306.0% DEF+1905.3866",
-                                    "324.0% DEF+2043.96716",
-                                    "342.0% DEF+2188.32202"
+                                    "방어력의 144.0%+692.80658",
+                                    "방어력의 154.8%+762.09686",
+                                    "방어력의 165.6%+837.16132",
+                                    "방어력의 180.0%+918.0",
+                                    "방어력의 190.8%+1004.61285",
+                                    "방어력의 201.6%+1097.0",
+                                    "방어력의 216.0%+1195.16113",
+                                    "방어력의 230.4%+1299.09656",
+                                    "방어력의 244.8%+1408.80615",
+                                    "방어력의 259.2%+1524.29004",
+                                    "방어력의 273.6%+1645.54797",
+                                    "방어력의 288.0%+1772.5802",
+                                    "방어력의 306.0%+1905.3866",
+                                    "방어력의 324.0%+2043.96716",
+                                    "방어력의 342.0%+2188.32202"
                                 ]
                             },
                             {
-                                "Desc": "DoT",
+                                "Desc": "지속 피해",
                                 "ParamLevelList": [
                                     "33.6%",
                                     "36.12%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "보호막 지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Riff Revolution",
-                        "Desc": "Strumming rapidly, Xinyan launches nearby opponents and deals Physical DMG to them, hyping up the crowd.<br>The sheer intensity of the atmosphere will cause explosions that deal <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br><i>Xinyan used to end all her performances with this move. She didn't stop because it was dangerous, however, but because she didn't have a more epic finale in case someone shouted \"Encore!\"</i>",
+                        "Name": "반항의 피치카토",
+                        "Desc": "빠른 피치카토로 생긴 음파로 적을 넉백시키고 주변의 적에게 물리 피해를 주며 「무대」 분위기를 띄운다.<br>뜨거운 분위기로 인해 생긴 화염은 주변의 적에게 <color style='color:#FF9999;'>불 원소 지속 피해</color>를 준다.<br><br><i>신염은 공연이 끝날 때마다 이런 짓을 했다. 나중에 그만두게 된 이유는 관중들이 「앵콜」하면 이보다 더 멋진 엔딩을 만들 자신이 없었기 때문이다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Xinyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "340.8%",
                                     "366.36%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Pyro DoT",
+                                "Desc": "불 원소 지속 피해",
                                 "ParamLevelList": [
                                     "40.0%",
                                     "43.0%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s"
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초",
+                                    "2.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "\"The Show Goes On, Even Without an Audience...\"",
-                        "Desc": "Decreases the number of opponents <color style='color:#FFD780;'>Sweeping Fervor</color> must hit to trigger each level of shielding.<br> · Shield Level 2: Lead-In requirement reduced to 1 opponent hit.<br> · Shield Level 3: Rave requirement reduced to 2 opponents hit or more.",
+                        "Name": "「청중이 없어도 연주해야 돼…」",
+                        "Desc": "<color style='color:#FFD780;'>정열의 연주</color>의 보호막에 필요한 적 명중 수량 감소:<br> · 2급 보호막 · 선창 리듬: 적 1명 명중<br> · 3급 보호막 · 댄스 리듬: 적 2명 이상 명중",
                         "Icon": "UI_Talent_S_Xinyan_05"
                     },
                     {
-                        "Name": "\"...Now That's Rock 'N' Roll!\"",
-                        "Desc": "Characters shielded by <color style='color:#FFD780;'>Sweeping Fervor</color> deal 15% increased Physical DMG.",
+                        "Name": "「…이것이 로큰롤!」",
+                        "Desc": "<color style='color:#FFD780;'>정열의 연주</color> 보호막의 보호를 받고 있는 캐릭터가 주는 물리 피해가 15% 증가한다",
                         "Icon": "UI_Talent_S_Xinyan_06"
                     },
                     {
-                        "Name": "A Rad Recipe",
-                        "Desc": "When a Perfect Cooking is achieved on a DEF-boosting dish, Xinyan has a 12% chance to obtain double the product.",
+                        "Name": "로큰롤 레시피",
+                        "Desc": "방어류 요리를 완벽 조리하면 12% 확률로 요리량의 2배를 획득한다",
                         "Icon": "UI_Talent_Cook_Defense"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Fatal Acceleration",
-                        "Desc": "Upon scoring a CRIT Hit, increases ATK SPD of Xinyan's Normal and Charged Attacks by 12% for 5s.<br>Can only occur once every 5s.",
+                        "Name": "절명의 가속",
+                        "Desc": "신염이 치명타를 발생시킨 후 5초 동안 일반 공격과 강공격의 공격 속도가 12% 증가한다.<br>해당 효과는 5초마다 1회만 발동한다",
                         "Icon": "UI_Talent_S_Xinyan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Impromptu Opening",
-                        "Desc": "<color style='color:#FFD780;'>Riff Revolution</color>'s Physical DMG has its CRIT Rate increased by 100%, and will form a shield at Shield Level 3: Rave when cast.",
+                        "Name": "오프닝 즉흥연주",
+                        "Desc": "<color style='color:#FFD780;'>반항의 피치카토</color>로 주는 물리 피해 치명타 확률이 100% 증가하고 발동 시 3급 보호막 · 댄스 리듬을 생성한다",
                         "Icon": "UI_Talent_S_Xinyan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Double-Stop",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sweeping Fervor</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "더블 스탑",
+                        "Desc": "<color style='color:#FFD780;'>정열의 연주</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Xinyan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Wildfire Rhythm",
-                        "Desc": "<color style='color:#FFD780;'>Sweeping Fervor</color>'s swing DMG decreases opponent's Physical RES by 15% for 12s.",
+                        "Name": "리듬의 전염",
+                        "Desc": "<color style='color:#FFD780;'>정열의 연주</color>의 휘두르기 피해는 적의 물리 내성을 15% 감소시킨다. 지속 시간: 12초",
                         "Icon": "UI_Talent_S_Xinyan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Screamin' for an Encore",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Riff Revolution</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "앵콜의 함성",
+                        "Desc": "<color style='color:#FFD780;'>반항의 피치카토</color> 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Xinyan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Rockin' in a Flaming World",
-                        "Desc": "Decreases the Stamina Consumption of Xinyan's Charged Attacks by 30%. Additionally, Xinyan's Charged Attacks gain an ATK Bonus equal to 50% of her DEF.",
+                        "Name": "지옥의 연주",
+                        "Desc": "신염의 강공격의 스태미나 소모량이 30% 감소한다. 강공격 시 공격력 보너스를 방어력의 50%만큼 획득한다",
                         "Icon": "UI_Talent_S_Xinyan_04"
                     }
                 ]

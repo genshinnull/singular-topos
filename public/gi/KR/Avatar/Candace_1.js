@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Gleaming Spear - Guardian Stance",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 섬광 창술 · 수호 태세",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하여 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "60.802%",
                                     "65.751%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "61.146%",
                                     "66.123%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "35.488%+43.374%",
                                     "38.377%+46.905%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "94.944%",
                                     "102.672%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "124.184%",
                                     "134.292%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,163 +184,163 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Sacred Rite: Heron's Sanctum",
-                        "Desc": "Candace's fighting style is capable of warding off an entire tide of foes.<br><br><color style='color:#FFD780;'>Tap</color><br>Rushes forward with her shield, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to opponents in front of her.<br><br><color style='color:#FFD780;'>Hold</color><br>Raises her shield to block incoming attacks from nearby opponents, forming a barrier that absorbs DMG based on her Max HP and absorbs <color style='color:#80C0FF;'>Hydro DMG</color> 250% more effectively. This barrier lasts until the Elemental Skill is unleashed.<br>After holding for a certain period of time, Candace will finish charging, and when the skill button is released, the skill duration expires, or when the barrier is broken, she will perform a leaping strike that deals <color style='color:#80C0FF;'>Hydro DMG</color> to opponents in front of her.<br><br><i>The oath of the guardians is more stalwart yet than the shields they inherit.</i>",
+                        "Name": "성스러운 의식 · 푸른빛 새의 비호",
+                        "Desc": "캔디스의 전투 스타일은 홍수처럼 밀려오는 적의 기세를 막아낼 수 있다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>방패를 들고 돌격해 전방에 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>방패를 들고 주변 적의 공격을 막아내고 보호막을 생성한다. 피해 흡수량은 캔디스 HP 최대치의 영향을 받으며, <color style='color:#80C0FF;'>물 원소 피해</color>에 대해 250%의 흡수 효과를 가진다. 보호막은 원소전투 스킬이 종료될 때까지 지속된다.<br>일정 시간 동안 홀드하면 차지가 완료되며, 스킬 버튼에서 손을 떼거나 지속 시간이 종료 혹은 보호막이 파괴되면 점프 공격을 가해 전방의 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><i>수호자들이 물려받은 맹세는 그들이 물려받은 방패보다 강인하다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Candace_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Shield DMG Absorption",
+                                "Desc": "보호막 흡수량",
                                 "ParamLevelList": [
-                                    "12.0% Max HP+1155.56287",
-                                    "12.9% Max HP+1271.13525",
-                                    "13.8% Max HP+1396.33862",
-                                    "15.0% Max HP+1531.17297",
-                                    "15.9% Max HP+1675.63843",
-                                    "16.8% Max HP+1829.73486",
-                                    "18.0% Max HP+1993.4624",
-                                    "19.2% Max HP+2166.8208",
-                                    "20.4% Max HP+2349.81055",
-                                    "21.6% Max HP+2542.43115",
-                                    "22.8% Max HP+2744.68262",
-                                    "24.0% Max HP+2956.56519",
-                                    "25.5% Max HP+3178.07886",
-                                    "27.0% Max HP+3409.22363",
-                                    "28.5% Max HP+3650.0"
+                                    "HP 최대치의 12.0%+1155.56287",
+                                    "HP 최대치의 12.9%+1271.13525",
+                                    "HP 최대치의 13.8%+1396.33862",
+                                    "HP 최대치의 15.0%+1531.17297",
+                                    "HP 최대치의 15.9%+1675.63843",
+                                    "HP 최대치의 16.8%+1829.73486",
+                                    "HP 최대치의 18.0%+1993.4624",
+                                    "HP 최대치의 19.2%+2166.8208",
+                                    "HP 최대치의 20.4%+2349.81055",
+                                    "HP 최대치의 21.6%+2542.43115",
+                                    "HP 최대치의 22.8%+2744.68262",
+                                    "HP 최대치의 24.0%+2956.56519",
+                                    "HP 최대치의 25.5%+3178.07886",
+                                    "HP 최대치의 27.0%+3409.22363",
+                                    "HP 최대치의 28.5%+3650.0"
                                 ]
                             },
                             {
-                                "Desc": "Basic DMG",
+                                "Desc": "기본 피해",
                                 "ParamLevelList": [
-                                    "12.0% Max HP",
-                                    "12.9% Max HP",
-                                    "13.8% Max HP",
-                                    "15.0% Max HP",
-                                    "15.9% Max HP",
-                                    "16.8% Max HP",
-                                    "18.0% Max HP",
-                                    "19.2% Max HP",
-                                    "20.4% Max HP",
-                                    "21.6% Max HP",
-                                    "22.8% Max HP",
-                                    "24.0% Max HP",
-                                    "25.5% Max HP",
-                                    "27.0% Max HP",
-                                    "28.5% Max HP"
+                                    "HP 최대치의 12.0%",
+                                    "HP 최대치의 12.9%",
+                                    "HP 최대치의 13.8%",
+                                    "HP 최대치의 15.0%",
+                                    "HP 최대치의 15.9%",
+                                    "HP 최대치의 16.8%",
+                                    "HP 최대치의 18.0%",
+                                    "HP 최대치의 19.2%",
+                                    "HP 최대치의 20.4%",
+                                    "HP 최대치의 21.6%",
+                                    "HP 최대치의 22.8%",
+                                    "HP 최대치의 24.0%",
+                                    "HP 최대치의 25.5%",
+                                    "HP 최대치의 27.0%",
+                                    "HP 최대치의 28.5%"
                                 ]
                             },
                             {
-                                "Desc": "Charged Up DMG",
+                                "Desc": "차지 완료 피해",
                                 "ParamLevelList": [
-                                    "19.04% Max HP",
-                                    "20.468% Max HP",
-                                    "21.896% Max HP",
-                                    "23.8% Max HP",
-                                    "25.228% Max HP",
-                                    "26.656% Max HP",
-                                    "28.56% Max HP",
-                                    "30.464% Max HP",
-                                    "32.368% Max HP",
-                                    "34.272% Max HP",
-                                    "36.176% Max HP",
-                                    "38.08% Max HP",
-                                    "40.46% Max HP",
-                                    "42.84% Max HP",
-                                    "45.22% Max HP"
+                                    "HP 최대치의 19.04%",
+                                    "HP 최대치의 20.468%",
+                                    "HP 최대치의 21.896%",
+                                    "HP 최대치의 23.8%",
+                                    "HP 최대치의 25.228%",
+                                    "HP 최대치의 26.656%",
+                                    "HP 최대치의 28.56%",
+                                    "HP 최대치의 30.464%",
+                                    "HP 최대치의 32.368%",
+                                    "HP 최대치의 34.272%",
+                                    "HP 최대치의 36.176%",
+                                    "HP 최대치의 38.08%",
+                                    "HP 최대치의 40.46%",
+                                    "HP 최대치의 42.84%",
+                                    "HP 최대치의 45.22%"
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "짧은 터치 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "홀드 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Sacred Rite: Wagtail's Tide",
-                        "Desc": "Raising her weapon on high, Candace calls upon a divine blessing that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on her Max HP and continuously confers the Prayer of the Crimson Crown on your active character.<br><br><color style='color:#FFD780;'>Prayer of the Crimson Crown</color><br>This effect has the following properties:<br> · Characters deal increased Elemental DMG with their Normal Attacks.<br> · Whenever a character takes the field, they will unleash a rippling wave of water that deals <color style='color:#80C0FF;'>Hydro DMG</color> to nearby opponents. There is a limited number of waves that can be triggered in the duration of this skill.<br> · Sword, Claymore, and Polearm-wielding characters under this effect will obtain a <color style='color:#80C0FF;'>Hydro Infusion</color>.<br><br><i>This secret rite has been passed down through Candace's clan from generation to generation. Though the old faiths have become lost over the years, the sands still protect the heirs of the ancient realm.</i>",
+                        "Name": "성스러운 의식 · 회색빛 새의 물결",
+                        "Desc": "무기를 높이 들고 신의 가호를 소환한다. 캔디스의 HP 최대치에 기반하여 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 주고, 현재 필드 위에 있는 자신의 캐릭터에게 지속적으로 「적색 왕관의 축복」 상태를 부여한다.<br><br><color style='color:#FFD780;'>적색 왕관의 축복</color><br>아래의 특성을 가진다.<br> · 캐릭터의 일반 공격이 적에게 원소 피해를 줄 때, 주는 피해가 증가한다.<br> · 캐릭터 등장 시, 물결 충격을 발동해 주변 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다. 해당 효과는 지속 시간 동안 발동 횟수가 제한된다.<br> · 해당 상태인 한손검, 양손검, 장병기 캐릭터는 <color style='color:#80C0FF;'>물 원소 부여</color> 효과를 얻는다.<br><br><i>캔디스 가문에서 전해져 내려온 비밀 의례이다. 천년의 세월이 흘러 오래된 신앙은 사라졌지만 모래바다는 여전히 고대 국가의 후손들을 지켜주고 있다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Candace_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
-                                    "6.61% Max HP",
-                                    "7.106% Max HP",
-                                    "7.602% Max HP",
-                                    "8.263% Max HP",
-                                    "8.759% Max HP",
-                                    "9.255% Max HP",
-                                    "9.916% Max HP",
-                                    "10.577% Max HP",
-                                    "11.238% Max HP",
-                                    "11.899% Max HP",
-                                    "12.56% Max HP",
-                                    "13.221% Max HP",
-                                    "14.047% Max HP",
-                                    "14.873% Max HP",
-                                    "15.7% Max HP"
+                                    "HP 최대치의 6.61%",
+                                    "HP 최대치의 7.106%",
+                                    "HP 최대치의 7.602%",
+                                    "HP 최대치의 8.263%",
+                                    "HP 최대치의 8.759%",
+                                    "HP 최대치의 9.255%",
+                                    "HP 최대치의 9.916%",
+                                    "HP 최대치의 10.577%",
+                                    "HP 최대치의 11.238%",
+                                    "HP 최대치의 11.899%",
+                                    "HP 최대치의 12.56%",
+                                    "HP 최대치의 13.221%",
+                                    "HP 최대치의 14.047%",
+                                    "HP 최대치의 14.873%",
+                                    "HP 최대치의 15.7%"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초"
                                 ]
                             },
                             {
-                                "Desc": "DMG Bonus",
+                                "Desc": "피해 보너스",
                                 "ParamLevelList": [
                                     "20.0%",
                                     "20.0%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Wave Impact DMG",
+                                "Desc": "물결 충격 피해",
                                 "ParamLevelList": [
-                                    "6.61% Max HP",
-                                    "7.106% Max HP",
-                                    "7.602% Max HP",
-                                    "8.263% Max HP",
-                                    "8.759% Max HP",
-                                    "9.255% Max HP",
-                                    "9.916% Max HP",
-                                    "10.577% Max HP",
-                                    "11.238% Max HP",
-                                    "11.899% Max HP",
-                                    "12.56% Max HP",
-                                    "13.221% Max HP",
-                                    "14.047% Max HP",
-                                    "14.873% Max HP",
-                                    "15.7% Max HP"
+                                    "HP 최대치의 6.61%",
+                                    "HP 최대치의 7.106%",
+                                    "HP 최대치의 7.602%",
+                                    "HP 최대치의 8.263%",
+                                    "HP 최대치의 8.759%",
+                                    "HP 최대치의 9.255%",
+                                    "HP 최대치의 9.916%",
+                                    "HP 최대치의 10.577%",
+                                    "HP 최대치의 11.238%",
+                                    "HP 최대치의 11.899%",
+                                    "HP 최대치의 12.56%",
+                                    "HP 최대치의 13.221%",
+                                    "HP 최대치의 14.047%",
+                                    "HP 최대치의 14.873%",
+                                    "HP 최대치의 15.7%"
                                 ]
                             },
                             {
-                                "Desc": "Wave Instances",
+                                "Desc": "물결 충격 발동 횟수",
                                 "ParamLevelList": [
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0",
-                                    "3.0"
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회",
+                                    "3.0회"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Aegis of Crossed Arrows",
-                        "Desc": "If Candace is hit by an attack in the Hold duration of <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color>, that skill will finish charging instantly.",
+                        "Name": "흐르는 깃털의 보호",
+                        "Desc": "캔디스가 <color style='color:#FFD780;'>성스러운 의식 · 푸른빛 새의 비호</color> 홀드 중 공격을 받을 경우 즉시 차지가 완료된다",
                         "Icon": "UI_Talent_S_Candace_05"
                     },
                     {
-                        "Name": "Celestial Dome of Sand",
-                        "Desc": "Characters affected by the Prayer of the Crimson Crown caused by <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> will deal 0.5% increased DMG to opponents for every 1,000 points of Candace's Max HP when they deal Elemental DMG with their Normal Attacks.",
+                        "Name": "모래 아치",
+                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 회색빛 새의 물결</color>의 적색 왕관의 축복 상태인 캐릭터의 일반 공격이 적에게 원소 피해를 줄 때, 캔디스의 HP 최대치의 1,000pt당 이번 피해가 0.5% 증가한다",
                         "Icon": "UI_Talent_S_Candace_06"
                     },
                     {
-                        "Name": "To Dawn's First Light",
-                        "Desc": "Decreases climbing Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "여명을 향한 첫 빛줄기",
+                        "Desc": "파티 내 자신의 캐릭터의 등반 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
                         "Icon": "UI_Talent_Explosion_Climb"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Returning Heiress of the Scarlet Sands",
-                        "Desc": "The duration of Prayer of the Crimson Crown effect triggered by <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> is increased by 3s.",
+                        "Name": "돌아온 적색 사막의 후예",
+                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 회색빛 새의 물결</color>의 적색 왕관의 축복 상태의 지속 시간이 3초 증가한다",
                         "Icon": "UI_Talent_S_Candace_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Moon-Piercing Brilliance",
-                        "Desc": "When <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color> hits opponents, Candace's Max HP will be increased by 20% for 15s.",
+                        "Name": "달을 꿰뚫는 빛",
+                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 푸른빛 새의 비호</color>가 적에게 명중하면 캔디스의 HP 최대치가 20% 증가한다. 지속 시간: 15초",
                         "Icon": "UI_Talent_S_Candace_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Hunter's Supplication",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "수렵의 제사",
+                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 회색빛 새의 물결</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Candace_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Sentinel Oath",
-                        "Desc": "Shortens the Hold CD of <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color> to be the same as that of the Tapping CD.",
+                        "Name": "수호의 맹세",
+                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 푸른빛 새의 비호</color>의 홀드 재사용 대기시간이 짧은 터치 재사용 대기시간과 같아질 만큼 감소한다",
                         "Icon": "UI_Talent_S_Candace_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Heterochromatic Gaze",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sacred Rite: Heron's Sanctum</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "금빛의 푸른 눈동자",
+                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 푸른빛 새의 비호</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Candace_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "The Overflow",
-                        "Desc": "When characters (excluding Candace herself) affected by the Prayer of the Crimson Crown caused by <color style='color:#FFD780;'>Sacred Rite: Wagtail's Tide</color> deal Elemental DMG to opponents using Normal Attacks, an attack wave will be unleashed that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> equal to 15% of Candace's Max HP.<br>This effect can trigger once every 2.3s and is considered Elemental Burst DMG.",
+                        "Name": "범람하는 조석",
+                        "Desc": "<color style='color:#FFD780;'>성스러운 의식 · 회색빛 새의 물결</color>의 적색 왕관의 축복 상태인 현재 필드 위 캐릭터(캔디스 자신 제외)가 일반 공격으로 적에게 원소 피해를 줄 때, 파도 충격을 발동해 캔디스 HP 최대치의 15%에 해당하는 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br>해당 효과는 2.3초마다 최대 1회 발동되고, 주는 피해는 원소폭발 피해로 간주한다",
                         "Icon": "UI_Talent_S_Candace_04"
                     }
                 ]

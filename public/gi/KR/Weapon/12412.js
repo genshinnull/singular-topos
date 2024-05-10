@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "원소폭발로 주는 피해가 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  증가한다. 원소폭발이 적을 명중하면, 100% 확률로 참다랑어를 소환해 공격력 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>150%</color> / <color style='color:#99FFFFFF'>175%</color> / <color style='color:#99FFFFFF'>200%</color> 의 범위 피해를 준다. 해당 효과는 15초마다 최대 1회 발동한다"
                 ]
             }
         }

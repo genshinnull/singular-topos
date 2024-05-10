@@ -57,14 +57,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Invitation to a Beheading",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina, dashing toward a nearby opponent and cleaving once.<br>Continuously holding this button will cause Arlecchino to consume Stamina and engage in up to 5s of high-speed movement.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.<br><br><color style='color:#FFD780;'>Masque of the Red Death</color><br>When Arlecchino has a Bond of Life equal to or greater than 30% of her Max HP, she will enter the \"Masque of the Red Death\" state, where her Normal, Charged, and Plunging Attacks will be converted to deal <color style='color:#FF9999;'>Pyro DMG</color>. This cannot be overridden.<br>When in the \"Masque of the Red Death\" state, Arlecchino's Normal Attacks will deal extra DMG to opponents on hit that scales off her ATK multiplied by a certain ratio of her current Bond of Life percentage. This will consume 7.5% of said current Bond of Life. Her Bond of Life can be consumed this way every 0.03s. When her Bond of Life is consumed in this manner, All Is Ash's CD will decrease by 0.8s.",
+                        "Name": "Приглашение на казнь",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До шести ударов копьём подряд.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости, совершает рывок к врагу поблизости и наносит удар.<br>При продолжительном нажатии Арлекино продолжает потреблять выносливость на стремительное перемещение, которое длится до 5 сек.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.<br><br><color style='color:#FFD780;'>Маска Красной Смерти</color><br>Когда Арлекино обладает Долгом жизни, который равен или превышает 30% от её макс. HP, она входит в состояние Маски Красной Смерти: урон её обычных атак, заряженных атак и атак в падении конвертируется в <color style='color:#FF9999;'>Пиро урон</color>. Этот эффект не может быть отменён какой-либо элементальной инфузией.<br>Когда Арлекино пребывает в состоянии Маски Красной Смерти, удары её обычной атаки при попадании наносят противнику дополнительный урон, пропорциональный силе атаки Арлекино, умноженной на процентное соотношение текущего Долга жизни, и потребляет 7,5% данного Долга жизни. Долг жизни таким образом может потребляться не чаще одного раза каждые 0,03 сек. Потребление Долга жизни таким способом сокращает откат элементального навыка Всё превращается в прах на 0,8 сек.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Masque of the Red Death Increase",
+                                "Desc": "Усиление Маски Красной Смерти",
                                 "ParamLevelList": [
                                     "120.4%",
                                     "130.2%",
@@ -84,7 +84,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "47.5%",
                                     "51.367%",
@@ -104,7 +104,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "52.106%",
                                     "56.347%",
@@ -124,7 +124,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "65.386%",
                                     "70.708%",
@@ -144,7 +144,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "37.145%+37.145%",
                                     "40.169%+40.169%",
@@ -164,7 +164,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "69.982%",
                                     "75.678%",
@@ -184,7 +184,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "Урон атаки 6",
                                 "ParamLevelList": [
                                     "85.378%",
                                     "92.328%",
@@ -204,7 +204,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "90.816%",
                                     "98.208%",
@@ -224,47 +224,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "High-Speed Movement Stamina Cost",
+                                "Desc": "Потребление выносливости на стремительное перемещение",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -284,7 +284,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -306,14 +306,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "All Is Ash",
-                        "Desc": "Summons forth Balemoon Bloodfire, dealing <color style='color:#FF9999;'>Pyro DMG</color> to multiple nearby opponents and performing a dash-cleave against one of them, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>Opponents hit by the aforementioned attack will have a Blood-Debt Directive applied to them.<br><br><color style='color:#FFD780;'>Blood-Debt Directive</color><br> ·  Lasts 30s. Every 5s, it will deal 1 instance of <color style='color:#FF9999;'>Pyro DMG</color> to the opponent. Max 2 instances. This DMG will be considered Elemental Skill DMG.<br> ·  When Arlecchino uses a Charged Attack or her Elemental Burst, Balemoon Rising, she will absorb and clear nearby Blood-Debt Directives. Each Directive absorbed grants her a Bond of Life worth 65% of her Max HP.<br> ·  The maximum value of the Bond of Life she can be granted through Blood-Debt Directives within 35s after using her Elemental Skill is 145% of her Max HP. Using the Elemental Skill again during this duration will restart the count on duration and the limit on the value of Bond of Life she may gain from Blood-Debt Directives.<br><br><i>As she sees it, not every grain of wheat that falls upon the earth will grow into an ear, while those who obstruct her, once burned to ashes, can certainly be used to nourish flowers.</i>",
+                        "Name": "Всё превращается в прах",
+                        "Desc": "Призывает Пламя роковой луны, нанося нескольким противникам поблизости <color style='color:#FF9999;'>Пиро урон</color>, и против одного из них выполняет выпад, который наносит <color style='color:#FF9999;'>Пиро урон по площади</color>. На поражённых такой атакой врагов накладывается Веление кровавого долга.<br><br><color style='color:#FFD780;'>Веление кровавого долга</color><br> ·  Длится 30 сек. Каждые 5 сек. наносит врагу однократный <color style='color:#FF9999;'>Пиро урон</color>. Такой урон наносится до 2 раз и считается уроном элементального навыка.<br> ·  Применяя заряженную атаку или взрыв стихии Восхождение роковой луны, Арлекино поглощает и снимает Веления кровавого долгаЪЪЪ поблизости. Каждое поглощённое Веление кровавого долга наделяет её Долгом жизни, равным 65% от её макс. HP.<br> ·  В течение 35 сек. после активации элементального навыка Арлекино с помощью Веления кровавого долга может получить Долг жизни, не превышающий 145% от её макс. HP. Если в это время применить элементальный навык повторно, расчёт длительности и максимума значения Долга жизни от Веления кровавого долга начнётся сначала.<br><br><i>В её понимании, одинокое пшеничное зерно, упавшее в землю, не всегда прорастает колосом и может беззвучно сгнить. А если всех тех, кто встанет у неё на пути, сжечь дотла, оставшийся от них пепел станет пищей цветам.</i>",
                         "Num": 1,
                         "Lock": 12.0,
                         "Icon": "Skill_S_Arlecchino_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Spike DMG",
+                                "Desc": "Урон шипов",
                                 "ParamLevelList": [
                                     "14.84%",
                                     "15.953%",
@@ -333,7 +333,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cleave DMG",
+                                "Desc": "Урон выпада",
                                 "ParamLevelList": [
                                     "133.56%",
                                     "143.577%",
@@ -353,7 +353,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Blood-Debt Directive DMG",
+                                "Desc": "Урон Веления кровавого долгаЪЪЪ",
                                 "ParamLevelList": [
                                     "31.8%",
                                     "34.185%",
@@ -373,36 +373,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Balemoon Rising",
-                        "Desc": "Arlecchino's great wings of Balemoon Bloodfire beat, absorbing and clearing Blood-Debt Directives around her, and dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> before clearing the CD of All Is Ash and healing her. The healing is based on her Bond of Life value and ATK.<br><br><i>It is commonly believed throughout Teyvat that moon phases other than the full moon are mere metaphors of ill-omen, used only by those who practice alchemy and astrology.<br>She saw this crimson moon in her dreams many times. Were those portents of disaster? Indeed they were, but the destined catastrophes belonged to those who enraged her.</i>",
+                        "Name": "Восхождение роковой луны",
+                        "Desc": "Арлекино взмахивает великими крыльями Пламени роковой луны, поглощает и снимает Веления кровавого долга поблизости, нанося <color style='color:#FF9999;'>Пиро урон по площади</color>, после чего сбрасывает откат элементального навыка Всё превращается в прах и восстанавливает HP пропорционально значению собственного Долга жизни и силы атаки.<br><br><i>Все фазы луны, за исключением полнолуния, в Тейвате считаются дурными предзнаменованиями, которые используют лишь алхимики и астрологи.<br>Сколько раз являлась багровая луна ей во снах... Сулила ли она бедствия? Да, но выпадали они на долю тех, кто приводил её в ярость.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Arlecchino_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "370.4%",
                                     "398.18%",
@@ -422,47 +422,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Amount of HP Restored",
+                                "Desc": "Восстанавливаемое HP",
                                 "ParamLevelList": [
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK"
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки",
+                                    "150.0% Долга жизни +150.0% силы атаки"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -486,56 +486,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Agony Alone May Be Repaid",
-                        "Desc": "<color style='color:#FFD780;'>Blood-Debt Directives</color> have the following characteristics:<br> ·  When defeating an opponent with a Directive, Arlecchino will be granted a Life Bond worth 130% of her Max HP.<br> ·  5s after a Directive is applied, it will be upgraded to a Blood-Debt Due. When absorbed, it will instead grant Arlecchino a Bond of Life worth 130%.<br>A Bond of Life created in the aforementioned ways cannot exceed the original limit on the value of Bonds of Life obtained through <color style='color:#FFD780;'>All Is Ash</color>.",
+                        "Name": "Лишь страдания искупят",
+                        "Desc": "<color style='color:#FFD780;'>Веление кровавого долгаЪЪЪ</color> обладает следующими характеристиками:<br> ·  Победа над врагом с Велением кровавого долгаЪЪЪ даёт Арлекино Долг жизни, равный 130% от её макс. HP.<br> ·  Через 5 сек. после наложения он повышается до Кровавого долга: Взыскание, который при поглощении наделяет Арлекино Долгом жизни в размере 130%.<br>Количество Долга жизни, получаемого этими способами, не может превышать исходного лимита навыка <color style='color:#FFD780;'>Всё превращается в прах</color>.",
                         "Icon": "UI_Talent_S_Arlecchino_05"
                     },
                     {
-                        "Name": "Strength Alone Can Defend",
-                        "Desc": "Arlecchino gains 1% All Elemental and Physical RES for every 100 ATK she has in excess of 1,000. The maximum RES increase she can gain this way for each is 20%.",
+                        "Name": "Лишь сила защитит",
+                        "Desc": "За каждые 100 ед. силы атаки свыше 1000 ед. Арлекино получает 1% сопротивления всем элементам и физ. сопротивления. Максимум сопротивления всем элементам и физ. сопротивления, которое Арлекино может получить таким образом, не превышает 20%.",
                         "Icon": "UI_Talent_S_Arlecchino_06"
                     },
                     {
-                        "Name": "The Balemoon Alone May Know",
-                        "Desc": "While in combat, Arlecchino gains a 40% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and can only be healed through <color style='color:#FFD780;'>Balemoon Rising</color>.",
+                        "Name": "Лишь роковой луне известно",
+                        "Desc": "В бою Арлекино получает 40% <color style='color:#FF9999;'>бонус Пиро урона</color> и может исцеляться только <color style='color:#FFD780;'>Восхождением роковой луны</color>.",
                         "Icon": "UI_Talent_S_Arlecchino_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"All Reprisals and Arrears Are Mine to Bear...\"",
-                        "Desc": "Masque of the Red Death is further enhanced, the value of the increase is 100%. Additionally, Arlecchino's interruption resistance is increased when she performs Normal Attacks while affected by the Masque of the Red Death.",
+                        "Name": "«Все возмездия и повинности понесу я...»",
+                        "Desc": "Маска Красной Смерти дополнительно усиливается на 100%. Кроме того, когда Арлекино со статусом Маски Красной Смерти выполняет обычные атаки, её сопротивление прерыванию увеличивается.",
                         "Icon": "UI_Talent_S_Arlecchino_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"All Rewards and Retribution, Mine to Bestow...\"",
-                        "Desc": "<color style='color:#FFD780;'>Blood-Debt Directives</color> are now already Blood-Debt Due when first applied.<br>When Arlecchino absorbs such a Due, she unleashes Balemoon Bloodfire in front of her, dealing 900% of her ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>. This effect can trigger once every 10s.<br>You must first unlock the Passive Talent \"Agony Alone May Be Repaid.\"",
+                        "Name": "«За добрые деяния и прегрешения воздам я...»",
+                        "Desc": "Налагаемое <color style='color:#FFD780;'>Веление кровавого долгаЪЪЪ</color> теперь становится Кровавым долгом: Взыскание.<br>Поглощая Кровавый долг: Взыскание, Арлекино выпускает перед собой Пламя роковой луныЪЪЪ, которое наносит <color style='color:#FF9999;'>Пиро урон по площади</color>, равное 900% от её силы атаки. Этот эффект может возникнуть один раз в 10 сек.<br>Требуется разблокировать пассивный талант «Лишь страдания искупят».",
                         "Icon": "UI_Talent_S_Arlecchino_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"You Shall Become a New Member of Our Family...\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Invitation to a Beheading</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«Ты станешь новым членом нашей семьи...»",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Приглашение на казнь</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Arlecchino_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"You Shall Love and Protect Each Other Henceforth...\"",
-                        "Desc": "When Arlecchino successfully absorbs a Blood-Debt Directive, <color style='color:#FFD780;'>Balemoon Rising</color>'s CD will decrease by 2s and 15 Energy will be restored to her. This effect can occur once every 10s.",
+                        "Name": "«Впредь любите и защищайте друг друга...»",
+                        "Desc": "Когда Арлекино поглощает Веление кровавого долгаЪЪЪ, откат <color style='color:#FFD780;'>Восхождения роковой луны</color> сокращается на 2 сек., и 15 ед. её энергии восстанавливается. Эффект может возникнуть один раз в 10 сек.",
                         "Icon": "UI_Talent_S_Arlecchino_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"For Alone, We Are as Good as Dead...\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Balemoon Rising</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«По одиночке мы всё равно что мертвы»",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Восхождение роковой луны</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Arlecchino_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"From This Day On, We Shall Delight in New Life Together.\"",
-                        "Desc": "The DMG of <color style='color:#FFD780;'>Balemoon Rising</color> is increased by Arlecchino's ATK multiplied by 700% of Arlecchino's current Life Bond percentage.<br>For 20s after Arlecchino uses <color style='color:#FFD780;'>All Is Ash</color>, both her Normal Attacks and Elemental Burst gain 10% increased CRIT Rate and 70% increased CRIT DMG. This effect can be triggered up to once every 15s.",
+                        "Name": "«Возрадуемся новой жизни вместе»",
+                        "Desc": "Урон навыка <color style='color:#FFD780;'>Восхождение роковой луны</color> увеличивается пропорционально силе атаки Арлекино, умноженной на 700% текущего Долга жизни.<br>В течение 20 сек. после использования навыка <color style='color:#FFD780;'>Всё превращается в прах</color> шанс крит. попадания и крит. уронЪЪЪ её обычной атаки и взрыва стихии повышается на 10% и 70% соответственно. Эффект может возникнуть один раз в 15 сек.",
                         "Icon": "UI_Talent_S_Arlecchino_04"
                     }
                 ]

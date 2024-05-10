@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Flowing Eddies",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Меч водоворотов",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "84.238%",
                                     "91.094%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "80.676%",
                                     "87.242%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "101.904%",
                                     "110.198%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "123.805%",
                                     "133.882%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "Урон вращающейся атаки",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "Финальный урон заряженной атаки",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек.",
+                                    "40.0 ед/сек."
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "Макс. длительность",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Pressurized Floe",
-                        "Desc": "Performs an upward thrust that deals <color style='color:#99FFFF;'>Cryo DMG</color> and causes Freminet to enter Pers Timer for 10s.<br>While Pers Timer is active, his Elemental Skill will turn into Shattering Pressure.<br><br><color style='color:#FFD780;'>Shattering Pressure</color><br>Executes different sorts of attacks based on the Pressure Level of Pers Timer, and then cancels Pers Timer.<br> · Level 0: Unleashes a vertical cut, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · Levels 1 to 3: Unleashes a vertical cut alongside Pers, dealing <color style='color:#99FFFF;'>Cryo DMG</color> and Physical DMG. DMG dealt scales based on Pressure Level.<br> · Level 4: Borrows the power of a fully-pressurized Pers to deal Physical DMG. Meanwhile, Normal Attack: Flowing Eddies will be replaced by Shattering Pressure.<br><br><color style='color:#FFD780;'>Pers Timer</color><br>When Freminet uses Normal Attacks, he will also unleash waves of frost that deal <color style='color:#99FFFF;'>Cryo DMG</color> and increase Pers's Pressure Level.<br>The accompanying <color style='color:#99FFFF;'>Cryo DMG</color> dealt this way is considered Elemental Skill DMG.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, after using the upward thrust, a Spiritbreath Thorn in the form of another upward thrust will be created, dealing Pneuma-aligned <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>To immobilize one's opponent without taking their life can also be considered something of a \"survival\" strategy that one may choose.</i><br><i>\"Pers... I leave the rest to you.\"</i>",
+                        "Name": "Давление дрейфующего льда",
+                        "Desc": "Фремине атакует восходящим ударом, нанося <color style='color:#99FFFF;'>Крио урон</color>, и на 10 сек. переходит в состояние Таймера Пера.<br>В этом состоянии его элементальный навык превращается в Дробящее давление.<br><br><color style='color:#FFD780;'>Дробящее давление</color><br>В зависимости от уровня давления Таймера Пера производит различные атаки, после чего состояние завершается:<br> ·  Уровень 0: вертикальным взмахом наносит <color style='color:#99FFFF;'>Крио урон</color>.<br> ·  Уровни 1-3: выполняет вертикальный взмах вместе с Пером, нанося <color style='color:#99FFFF;'>Крио урон</color> и физический урон. Наносимый урон зависит от уровня давления.<br> ·  Уровень 4: заимствуя силу Пера под максимальным давлением, наносит физ. урон. При этом обычная атака Меч водоворотов сменяется на Дробящее давление.<br><br><color style='color:#FFD780;'>Таймер Пера</color><br>Вместе с обычными атаками Фремине выпускает волны мороза, которые наносят <color style='color:#99FFFF;'>Крио урон</color> и повышают уровень давления Таймера Пера.<br>Наносимый при этом <color style='color:#99FFFF;'>Крио урон</color> считается уроном элементального навыка.<br><br><color style='color:#FFD780;'>Архэ: Пневма</color><br>С некоторым интервалом, после выполнения восходящего удара создаётся Игла дыхания душ и наносит <color style='color:#99FFFF;'>Крио урон</color> пневмы в форме ещё одного удара вверх.<br><br><i>Обездвижить противника, не лишив его жизни, - одна из стратегий выживания.</i><br><i>«Пер... Остальное поручаю тебе».</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Freminet_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Upward Thrust DMG",
+                                "Desc": "Урон воздушной атаки",
                                 "ParamLevelList": [
                                     "83.04%",
                                     "89.268%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Frost DMG",
+                                "Desc": "Урон мороза",
                                 "ParamLevelList": [
                                     "7.16%",
                                     "7.697%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Level 0 Shattering Pressure DMG",
+                                "Desc": "Урон 0 уровня Дробящего давления",
                                 "ParamLevelList": [
                                     "200.48%",
                                     "215.516%",
@@ -291,67 +291,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Level 1 Shattering Pressure DMG",
+                                "Desc": "Урон 1 уровня Дробящего давления",
                                 "ParamLevelList": [
-                                    "100.24% Cryo + 48.688% Physical",
-                                    "107.758% Cryo + 52.34% Physical",
-                                    "115.276% Cryo + 55.991% Physical",
-                                    "125.3% Cryo + 60.86% Physical",
-                                    "132.818% Cryo + 64.512% Physical",
-                                    "140.336% Cryo + 68.163% Physical",
-                                    "150.36% Cryo + 73.032% Physical",
-                                    "160.384% Cryo + 77.901% Physical",
-                                    "170.408% Cryo + 82.77% Physical",
-                                    "180.432% Cryo + 87.638% Physical",
-                                    "190.456% Cryo + 92.507% Physical",
-                                    "200.48% Cryo + 97.376% Physical",
-                                    "213.01% Cryo + 103.462% Physical",
-                                    "225.54% Cryo + 109.548% Physical",
-                                    "238.07% Cryo + 115.634% Physical"
+                                    "100.24% Крио + 48.688% физ.",
+                                    "107.758% Крио + 52.34% физ.",
+                                    "115.276% Крио + 55.991% физ.",
+                                    "125.3% Крио + 60.86% физ.",
+                                    "132.818% Крио + 64.512% физ.",
+                                    "140.336% Крио + 68.163% физ.",
+                                    "150.36% Крио + 73.032% физ.",
+                                    "160.384% Крио + 77.901% физ.",
+                                    "170.408% Крио + 82.77% физ.",
+                                    "180.432% Крио + 87.638% физ.",
+                                    "190.456% Крио + 92.507% физ.",
+                                    "200.48% Крио + 97.376% физ.",
+                                    "213.01% Крио + 103.462% физ.",
+                                    "225.54% Крио + 109.548% физ.",
+                                    "238.07% Крио + 115.634% физ."
                                 ]
                             },
                             {
-                                "Desc": "Level 2 Shattering Pressure DMG",
+                                "Desc": "Урон 2 уровня Дробящего давления",
                                 "ParamLevelList": [
-                                    "70.168% Cryo + 85.204% Physical",
-                                    "75.431% Cryo + 91.594% Physical",
-                                    "80.693% Cryo + 97.985% Physical",
-                                    "87.71% Cryo + 106.505% Physical",
-                                    "92.973% Cryo + 112.895% Physical",
-                                    "98.235% Cryo + 119.286% Physical",
-                                    "105.252% Cryo + 127.806% Physical",
-                                    "112.269% Cryo + 136.326% Physical",
-                                    "119.286% Cryo + 144.847% Physical",
-                                    "126.302% Cryo + 153.367% Physical",
-                                    "133.319% Cryo + 161.888% Physical",
-                                    "140.336% Cryo + 170.408% Physical",
-                                    "149.107% Cryo + 181.059% Physical",
-                                    "157.878% Cryo + 191.709% Physical",
-                                    "166.649% Cryo + 202.36% Physical"
+                                    "70.168% Крио + 85.204% физ.",
+                                    "75.431% Крио + 91.594% физ.",
+                                    "80.693% Крио + 97.985% физ.",
+                                    "87.71% Крио + 106.505% физ.",
+                                    "92.973% Крио + 112.895% физ.",
+                                    "98.235% Крио + 119.286% физ.",
+                                    "105.252% Крио + 127.806% физ.",
+                                    "112.269% Крио + 136.326% физ.",
+                                    "119.286% Крио + 144.847% физ.",
+                                    "126.302% Крио + 153.367% физ.",
+                                    "133.319% Крио + 161.888% физ.",
+                                    "140.336% Крио + 170.408% физ.",
+                                    "149.107% Крио + 181.059% физ.",
+                                    "157.878% Крио + 191.709% физ.",
+                                    "166.649% Крио + 202.36% физ."
                                 ]
                             },
                             {
-                                "Desc": "Level 3 Shattering Pressure DMG",
+                                "Desc": "Урон 3 уровня Дробящего давления",
                                 "ParamLevelList": [
-                                    "40.096% Cryo + 121.72% Physical",
-                                    "43.103% Cryo + 130.849% Physical",
-                                    "46.11% Cryo + 139.978% Physical",
-                                    "50.12% Cryo + 152.15% Physical",
-                                    "53.127% Cryo + 161.279% Physical",
-                                    "56.134% Cryo + 170.408% Physical",
-                                    "60.144% Cryo + 182.58% Physical",
-                                    "64.154% Cryo + 194.752% Physical",
-                                    "68.163% Cryo + 206.924% Physical",
-                                    "72.173% Cryo + 219.096% Physical",
-                                    "76.182% Cryo + 231.268% Physical",
-                                    "80.192% Cryo + 243.44% Physical",
-                                    "85.204% Cryo + 258.655% Physical",
-                                    "90.216% Cryo + 273.87% Physical",
-                                    "95.228% Cryo + 289.085% Physical"
+                                    "40.096% Крио + 121.72% физ.",
+                                    "43.103% Крио + 130.849% физ.",
+                                    "46.11% Крио + 139.978% физ.",
+                                    "50.12% Крио + 152.15% физ.",
+                                    "53.127% Крио + 161.279% физ.",
+                                    "56.134% Крио + 170.408% физ.",
+                                    "60.144% Крио + 182.58% физ.",
+                                    "64.154% Крио + 194.752% физ.",
+                                    "68.163% Крио + 206.924% физ.",
+                                    "72.173% Крио + 219.096% физ.",
+                                    "76.182% Крио + 231.268% физ.",
+                                    "80.192% Крио + 243.44% физ.",
+                                    "85.204% Крио + 258.655% физ.",
+                                    "90.216% Крио + 273.87% физ.",
+                                    "95.228% Крио + 289.085% физ."
                                 ]
                             },
                             {
-                                "Desc": "Level 4 Shattering Pressure DMG",
+                                "Desc": "Урон 4 уровня Дробящего давления",
                                 "ParamLevelList": [
                                     "243.44%",
                                     "261.698%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn DMG",
+                                "Desc": "Урон Иглы дыхания душ",
                                 "ParamLevelList": [
                                     "14.4%",
                                     "15.48%",
@@ -391,56 +391,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn Interval",
+                                "Desc": "Интервал Иглы дыхания душ",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Shadowhunter's Ambush",
-                        "Desc": "Unleashes a wave of untouchable cold, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>, resetting the CD of the Elemental Skill \"Pressurized Floe,\" and causing Freminet to enter the Subnautical Hunter mode for 10s.<br><br>While in Subnautical Hunter mode, Freminet's resistance to interruption will increase, and his Elemental Skill \"Pressurized Floe\" will obtain the following buffs:<br> · CD is decreased by 70%.<br> · Normal Attacks will increase the Pers Timer by 1 additional Pressure Level, and the frost released by his Normal Attacks deal 200% of their original DMG.<br><br>These effects will be canceled when Freminet leaves the field.<br><br><i>\"Now... I have no need of any extraneous noise.\"</i>",
+                        "Name": "Засада теневого охотника",
+                        "Desc": "Выпускает волну холода, к которому невозможно прикоснуться, нанося <color style='color:#99FFFF;'>Крио урон по площади</color>, сбрасывая откат элементального навыка Давление дрейфующего льда и на 10 сек. переводя Фремине в режим Подводной охоты.<br><br>В режиме Подводной охоты сопротивление прерыванию Фремине повышается, а Давление дрейфующего льда получает следующие усиления:<br> ·  Время отката сокращается на 70%.<br> ·  Обычные атаки дают Таймеру Пера 1 дополнительный уровень давления, а волны мороза обычных атак наносят 200% от их исходного урона.<br><br>Этот эффект перестаёт действовать, когда Фремине покидает поле боя.<br><br><i>«Теперь... мне лишний шум ни к чему».</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Freminet_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "318.4%",
                                     "342.28%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Saturation Deep Dive",
-                        "Desc": "When Freminet unleashes <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color>, if Pers Timer has yet to reach Pressure Level 4, the CD of Pressurized Floe will be decreased by 1s.",
+                        "Name": "Насыщенное глубоководное погружение",
+                        "Desc": "Если при использовании навыка <color style='color:#FFD780;'>Давление дрейфующего льда: Дробящее давление</color> у Таймера Пера менее 4 уровней давления, откат Давления дрейфующего льда уменьшается на 1 сек.",
                         "Icon": "UI_Talent_S_Freminet_05"
                     },
                     {
-                        "Name": "Parallel Condensers",
-                        "Desc": "When Freminet triggers Shatter against opponents, the DMG dealt by <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color> will be increased by 40% for 5s.",
+                        "Name": "Параллельные конденсаторы",
+                        "Desc": "Когда Фремине активирует на противнике реакцию Разбит, урон навыка <color style='color:#FFD780;'>Давление дрейфующего льда: Дробящее давление</color> увеличивается на 40% на 5 сек.",
                         "Icon": "UI_Talent_S_Freminet_06"
                     },
                     {
-                        "Name": "Deepwater Navigation",
-                        "Desc": "Decreases Aquatic Stamina consumption for your own party members by 35%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "Глубоководная навигация",
+                        "Desc": "Уменьшает потребление водной выносливости своих персонажей на 35%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
                         "Icon": "UI_Talent_S_Freminet_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Dreams of the Foamy Deep",
-                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color> will be increased by 15%.",
+                        "Name": "Сны пены и глубин",
+                        "Desc": "Увеличивает шанс крит. попадания навыка <color style='color:#FFD780;'>Давление дрейфующего льда: Дробящее давление</color> на 15%.",
                         "Icon": "UI_Talent_S_Freminet_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Penguins and the Land of Plenty",
-                        "Desc": "Unleashing <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color> will restore 2 Energy to Freminet. If a Pressure Level 4 Shattering Pressure is unleashed, this will restore 3 Energy.",
+                        "Name": "Пингвины и царство изобилия",
+                        "Desc": "Активация навыка <color style='color:#FFD780;'>Давление дрейфующего льда: Дробящее давление</color> восстанавливает Фремине 2 ед. энергии. Если Дробящее давление использовано на 4 уровне давления, восстанавливается 3 ед. энергии.",
                         "Icon": "UI_Talent_S_Freminet_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Song of the Eddies and Bleached Sands",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Flowing Eddies</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Песнь водоворотов и песка",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Меч водоворотов</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Freminet_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Dance of the Snowy Moon and Flute",
-                        "Desc": "After Freminet triggers Frozen, Shatter, or Superconduct against opponents, his ATK will be increased by 9% for 6s. Max 2 stacks. This can be triggered once every 0.3s.",
+                        "Name": "Танец луны и свирели",
+                        "Desc": "После того как Фремине активирует реакции Заморозка, Разбит или Сверхпроводник на врагах, его сила атаки увеличится на 9% на 6 сек. Эффект складывается до 2 раз и может возникнуть один раз в 0,3 сек.",
                         "Icon": "UI_Talent_S_Freminet_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Nights of Hearth and Happiness",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Pressurized Floe</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Ночи очага и веселья",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Давление дрейфующего льда</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Freminet_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Moment of Waking and Resolve",
-                        "Desc": "After Freminet triggers Frozen, Shatter, or Superconduct against opponents, his CRIT DMG will be increased by 12% for 6s. Max 3 stacks. This can be triggered once every 0.3s.",
+                        "Name": "Мгновения грёз и решительности",
+                        "Desc": "После того как Фремине активирует реакции Заморозка, Разбит или Сверхпроводник на врагах, его крит. урон увеличится на 12% на 6 сек. Эффект складывается до 3 раз и может возникнуть один раз в 0,3 сек.",
                         "Icon": "UI_Talent_S_Freminet_04"
                     }
                 ]

@@ -504,7 +504,7 @@ var _skills = {
     "11113": {
         "_id": 11113,
         "Name": "ガンメタル · ウルフバイト",
-        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color></color></b>を <b>3</b> 与え、<color style='color:#FFFFFFFF'>余威の氷柱JP0H</color>を生成する。<br><color style='color:#FFFFFFFF'>本ラウンドで、このキャラがダメージ、または治療効果を2回受けるたびに、</color>このスキルに必要な元素サイコロの数-1（最大で-2となる）JP0H",
+        "Desc": "<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>余威の氷柱</color>を生成する。<br><color style='color:#FFFFFFFF'>本ラウンドで、このキャラがダメージ、または治療効果を2回受けるたびに、</color>このスキルに必要な元素サイコロの数-1（最大で-2となる）JP0H",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -541,8 +541,8 @@ var _skills = {
     },
     "11116": {
         "_id": 11116,
-        "Name": "Darkgold Wolfbite",
-        "Desc": "<color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> Elemental Burst costs 1 less Elemental Die (Max 2 less Cost).",
+        "Name": "ガンメタル · ウルフバイト",
+        "Desc": "<color style='color:#FFFFFFFF'>本ラウンドで、このキャラがダメージ、または治療効果を2回受けるたびに、</color>元素爆発に必要な元素サイコロの数-1（最大で-2となる）JP0H",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -999,7 +999,7 @@ var _skills = {
     "12093": {
         "_id": 12093,
         "Name": "深謀玲瓏賽",
-        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>1</b> 与え、<color style='color:#FFFFFFFF'>玲瓏一擲</color>を生成する。",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>3</b> 与え、<color style='color:#FFFFFFFF'>玲瓏一擲</color>を生成する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -1109,7 +1109,7 @@ var _skills = {
     "12112": {
         "_id": 12112,
         "Name": "サロン · ソリティア",
-        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Ousia state. Summons <color style='color:#FFFFFFFF'>Salon Members</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Pneuma state, she will summon <color style='color:#FFFFFFFF'>Singer of Many Waters</color> instead)",
+        "Desc": "<color style='color:#FFFFFFFF'>Furina</color> is currently in the [b]3504[a]Arkhe: Ousia state. Summons <color style='color:#FFFFFFFF'>Salon Members</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Pneuma state, she will summon <color style='color:#FFFFFFFF'>Singer of Many Waters</color> instead)",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -1125,12 +1125,12 @@ var _skills = {
     "12113": {
         "_id": 12113,
         "Name": "万民のカルナバル",
-        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>3</b> 与え、<color style='color:#FFFFFFFF'>もろびとこぞりて</color>を生成する。",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>もろびとこぞりて</color>を生成する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
         "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_DICE_HYDRO": 4,
             "GCG_COST_ENERGY": 2
         },
         "SP": 0,
@@ -1151,8 +1151,8 @@ var _skills = {
     },
     "12115": {
         "_id": 12115,
-        "Name": "Arkhe: Seats Sacred and Secular",
-        "Desc": "(Passive) When battle begins, create 1 <color style='color:#FFFFFFFF'>Seats Sacred and Secular</color> card in your Hand.",
+        "Name": "アルケー：聖俗の座客",
+        "Desc": "【固有】戦闘開始時、手札<color style='color:#FFFFFFFF'>聖俗の座客</color>を生成する。JP0H",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -1181,7 +1181,7 @@ var _skills = {
     "12122": {
         "_id": 12122,
         "Name": "サロン · ソリティア",
-        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Pneuma state. Summons <color style='color:#FFFFFFFF'>Singer of Many Waters</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Ousia state, she will summon <color style='color:#FFFFFFFF'>Salon Members</color> instead)",
+        "Desc": "<color style='color:#FFFFFFFF'>Furina</color> is currently in the [b]3504[a]Arkhe: Pneuma state. Summons <color style='color:#FFFFFFFF'>Singer of Many Waters</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Ousia state, she will summon <color style='color:#FFFFFFFF'>Salon Members</color> instead)",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -1735,7 +1735,7 @@ var _skills = {
     "13122": {
         "_id": 13122,
         "Name": "情熱の薙ぎ払い",
-        "Desc": "<b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color></color></b>を <b>2</b> 与え、ランダムで元素サイコロのコストが最も高い手札を1枚し、<color style='color:#FFFFFFFF'>情熱シールドJP0H</color>を生成する。JP0H",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color></color></b>, randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card with the highest original Elemental Dice Cost in your Hand, and creates 1 <color style='color:#FFFFFFFF'>Shield of Passion</color>.",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -1750,7 +1750,7 @@ var _skills = {
     "13123": {
         "_id": 13123,
         "Name": "反逆の弾き",
-        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>, deals 2 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Piercing DMG</color></color> to all opposing characters on standby; <color style='color:#FFFFFFFF'>Discard</color> all cards in your Hand, creates 1 <color style='color:#FFFFFFFF'>Festive Fires</color>.",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>3</b> 与え、相手の待機キャラ全員に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>貫通ダメージ</color></color>を2与える。味方のすべての手札を<color style='color:#FFFFFFFF'>破棄</color>JP0Hし、<color style='color:#FFFFFFFF'>烈火のオーラ</color>を生成する。JP0H",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -3010,7 +3010,7 @@ var _skills = {
     "16072": {
         "_id": 16072,
         "Name": "旋雲開相",
-        "Desc": "<color style='color:#FFFFFFFF'>飛雲旗陣</color>を生成し、本キャラに<color style='color:#FFFFFFFF'>旋雲シールドJP0H</color>を付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>長槍開相JP0H</color>。JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>飛雲旗陣</color>を生成し、本キャラに<color style='color:#FFFFFFFF'>旋雲シールド</color>を付与し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'>長槍開相JP0H</color>。JP0H",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3026,7 +3026,7 @@ var _skills = {
     "16073": {
         "_id": 16073,
         "Name": "破嶂の旌儀",
-        "Desc": "<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>飛雲旗陣</color>を3層生成する。JP0H",
+        "Desc": "<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>飛雲旗陣</color>を3層生成する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -3042,7 +3042,7 @@ var _skills = {
     "16074": {
         "_id": 16074,
         "Name": "長槍開相JP0H",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color></color></b>. If you have <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> at least 1 card this Round, this deals +1 DMG.",
+        "Desc": "<b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>岩元素ダメージ</color></color></b>を <b>2</b> 与える。本ラウンドで味方が1枚以上のカードを<color style='color:#FFFFFFFF'>破棄</color>JP0Hまたは<color style='color:#FFFFFFFF'>調和</color>JP0Hした場合、このダメージ+1。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3406,7 +3406,7 @@ var _skills = {
     "17082": {
         "_id": 17082,
         "Name": "精緻なる絵図",
-        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>炸裂スキャンJP0H</color>を生成する。",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>炸裂スキャン</color>を生成する。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3421,7 +3421,7 @@ var _skills = {
     "17083": {
         "_id": 17083,
         "Name": "ムカルナスの描像",
-        "Desc": "Deals <b>3</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Mehrak's Assistance</color>, creating 2 stacks of<color style='color:#FFFFFFFF'>Burst Scan</color>.",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color></color></b>を <b>3</b> 与え、このキャラに<color style='color:#FFFFFFFF'>メラックアシスト</color>を付与し、<color style='color:#FFFFFFFF'>炸裂スキャン</color>を2層生成する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -3919,7 +3919,7 @@ var _skills = {
     },
     "22041": {
         "_id": 22041,
-        "Name": "Shattering Waves",
+        "Name": "波を打ち砕く跳躍",
         "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
@@ -3933,8 +3933,8 @@ var _skills = {
     },
     "22042": {
         "_id": 22042,
-        "Name": "Starfall Shower",
-        "Desc": "Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. This character deals +1 DMG for every 3 <color style='color:#FFFFFFFF'>Anomalous Anatomy</color> they have (Max +4.) After this, <color style='color:#FFFFFFFF'>Discard</color> the card with the highest Elemental Dice Cost in your Hand.",
+        "Name": "降り注ぐ星の雨",
+        "Desc": "Deals <b>1</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. This character deals +1 DMG for every 3 additional max HP provided by <color style='color:#FFFFFFFF'>Insatiable Appetite</color> (Max +4.) After this, <color style='color:#FFFFFFFF'>Discard</color> 1 card with the highest original Elemental Dice Cost in your Hand.",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3942,14 +3942,12 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3
         },
         "SP": 1,
-        "C": [
-            122042
-        ]
+        "C": []
     },
     "22043": {
         "_id": 22043,
-        "Name": "Ravaging Devourer",
-        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>1</b> 与え、相手の待機キャラ全員に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与える。<color style='color:#FFFFFFFF'>黒き幻影JP0H</color>を召喚する。",
+        "Name": "横行する鯨の呑噬",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>1</b> 与え、相手の待機キャラ全員に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与える。<color style='color:#FFFFFFFF'>黒き幻影</color>を召喚する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -3964,8 +3962,8 @@ var _skills = {
     },
     "22044": {
         "_id": 22044,
-        "Name": "Insatiable Appetite",
-        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>呑噬の領域JP0H</color>を生成する。",
+        "Name": "底なしの食欲",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>呑噬の領域</color>を生成する。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -4662,7 +4660,7 @@ var _skills = {
     },
     "24051": {
         "_id": 24051,
-        "Name": "Scorpion Strike",
+        "Name": "サソリの挟み撃ち",
         "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
@@ -4676,8 +4674,8 @@ var _skills = {
     },
     "24052": {
         "_id": 24052,
-        "Name": "Stinging Spine",
-        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>3</b> 与える。<br><color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を1枚生成し、ランダムで味方のデッキの一番上にある2枚のカードのうちに配置する。JP0H",
+        "Name": "サソリの尻尾刺し",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>3</b> 与える。<br><color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>を1枚生成し、ランダムで味方のデッキの一番上にある2枚のカードのうちに配置する。JP1M",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -4691,8 +4689,8 @@ var _skills = {
     },
     "24053": {
         "_id": 24053,
-        "Name": "Thunderbore Blast",
-        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>3</b> 与え、手札から<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を最大3枚まで破棄し、相手のフィールドに<color style='color:#FFFFFFFF'>雷棘トラップJP0H</color>を生成する。JP0H",
+        "Name": "雷刺乱落",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>3</b> 与え、手札から<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>を最大3枚まで破棄し、相手のフィールドに<color style='color:#FFFFFFFF'>雷棘トラップ</color>を生成する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -4708,8 +4706,8 @@ var _skills = {
     },
     "24054": {
         "_id": 24054,
-        "Name": "Immortal Remnants: Electro",
-        "Desc": "【固有】ラウンド終了時、<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を2枚生成し、ランダムで味方のデッキの一番上にある10枚のカードのうちに配置する。JP0H",
+        "Name": "朽ちぬ亡骸 · 雷",
+        "Desc": "【固有】ラウンド終了時、<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>を2枚生成し、ランダムで味方のデッキの一番上にある10枚のカードのうちに配置する。JP0H",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -4859,7 +4857,7 @@ var _skills = {
     },
     "25031": {
         "_id": 25031,
-        "Name": "Whirling Tail",
+        "Name": "尻尾回転アタック",
         "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
@@ -4873,8 +4871,8 @@ var _skills = {
     },
     "25032": {
         "_id": 25032,
-        "Name": "Swirling Squall",
-        "Desc": "Deal <b>2</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b> and draw 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> card. Draw 1 card for each <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> card in your Hand (Up to 2 cards per Round).",
+        "Name": "旋風の吸引",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>を1枚引く。さらに、手札にある<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>1枚につき、手札を1枚引く。（各ラウンド最大2枚まで）",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -4888,8 +4886,8 @@ var _skills = {
     },
     "25033": {
         "_id": 25033,
-        "Name": "Scattershot Vortex",
-        "Desc": "Deals <b>2</b> <b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>Anemo DMG</color></color></b>. <color style='color:#FFFFFFFF'>Discard</color> all <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> cards in your Hand. Double the DMG dealt once for every 2 cards you <color style='color:#FFFFFFFF'>Discard</color>.",
+        "Name": "入り乱れる渦",
+        "Desc": "<b><color style='color:#80FFD7;'>[b]2105[a]<color style='color:#80FFD7FF'>風元素ダメージ</color></color></b>を <b>2</b> 与え、手札にある<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>を全て<color style='color:#FFFFFFFF'>破棄</color>JP0Hする。2枚<color style='color:#FFFFFFFF'>破棄</color>JP0Hするたび、ダメージが倍になる。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -4904,8 +4902,8 @@ var _skills = {
     },
     "25034": {
         "_id": 25034,
-        "Name": "Immortal Remnants: Anemo",
-        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place them evenly into your deck.",
+        "Name": "朽ちぬ亡骸 · 風",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>を6枚生成し、均等にデッキに配置する。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -4917,8 +4915,8 @@ var _skills = {
     },
     "25035": {
         "_id": 25035,
-        "Name": "Immortal Remnants: Anemo",
-        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place them evenly into your deck.",
+        "Name": "朽ちぬ亡骸 · 風",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>を6枚生成し、均等にデッキに配置する。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -5157,7 +5155,7 @@ var _skills = {
     },
     "27021": {
         "_id": 27021,
-        "Name": "Strike of the Dispossessed",
+        "Name": "ノスタルジックショック",
         "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
@@ -5171,8 +5169,8 @@ var _skills = {
     },
     "27022": {
         "_id": 27022,
-        "Name": "Life Stream",
-        "Desc": "Deals <b>2</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>, draw 1 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> card and create 1 stack of <color style='color:#FFFFFFFF'>Oasis Nourishment</color>.",
+        "Name": "生命の流れ",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color></color></b>を <b>2</b> 与え、<color style='color:#FFFFFFFF'>眷属召喚</color>を1枚引く。また、<color style='color:#FFFFFFFF'>オアシスの養分供給</color>を1層生成する。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -5187,8 +5185,8 @@ var _skills = {
     },
     "27023": {
         "_id": 27023,
-        "Name": "The End Falls",
-        "Desc": "Deals <b>4</b> <b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color></color></b>, draw 1 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> card and create 2 stacks of <color style='color:#FFFFFFFF'>Oasis Nourishment</color>.",
+        "Name": "終景の崩落",
+        "Desc": "<b><color style='color:#99FF88;'>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color></color></b>を <b>4</b> 与え、<color style='color:#FFFFFFFF'>眷属召喚</color>を1枚引く。また、<color style='color:#FFFFFFFF'>オアシスの養分供給</color>を2層生成する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -5204,8 +5202,8 @@ var _skills = {
     },
     "27024": {
         "_id": 27024,
-        "Name": "Invokation of Propagation",
-        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> and randomly place them into your deck. After you summon 4 <color style='color:#FFFFFFFF'>Proliferated Organism</color>, this character gains <color style='color:#FFFFFFFF'>Reignited Heart of Oasis</color> and obtains 2 <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>Shield</color></color>.",
+        "Name": "繁殖召喚",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>眷属召喚</color>を6枚生成し、ランダムにデッキに配置する。味方が<color style='color:#FFFFFFFF'>増殖生命体</color>を4体召喚した後、本キャラに<color style='color:#FFFFFFFF'>蘇るオアシスの心</color>を付与し、<color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color></color>を2獲得する。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -5598,8 +5596,8 @@ var _skills = {
     },
     "30081": {
         "_id": 30081,
-        "Name": "Ram",
-        "Desc": "Deals <b>1</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "タックル",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>1</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -5611,8 +5609,8 @@ var _skills = {
     },
     "30082": {
         "_id": 30082,
-        "Name": "Brutal Ram",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "強力タックル",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -5624,8 +5622,8 @@ var _skills = {
     },
     "30083": {
         "_id": 30083,
-        "Name": "Charging Up",
-        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b> and causes this character to be restored to their original Pneuma/Ousia form.",
+        "Name": "エネルギーチャージ",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>3</b> 与え、キャラが元の「ウーシア」/「プネウマ」状態に戻る。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -5638,8 +5636,8 @@ var _skills = {
     },
     "30091": {
         "_id": 30091,
-        "Name": "Ram",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "タックル",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -5651,8 +5649,8 @@ var _skills = {
     },
     "30092": {
         "_id": 30092,
-        "Name": "Energy Boost: Ousia",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Ousia</color>.",
+        "Name": "エネルギー増幅 · ウーシア",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与え、本キャラに<color style='color:#FFFFFFFF'>エネルギー強化 · ウーシア</color>を付与する。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -5666,8 +5664,8 @@ var _skills = {
     },
     "30093": {
         "_id": 30093,
-        "Name": "Energy Burst: Ousia",
-        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Ousia</color>.",
+        "Name": "エネルギー爆発 · ウーシア",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>3</b> 与え、本キャラに<color style='color:#FFFFFFFF'>エネルギー強化 · ウーシア</color>を付与する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -5682,8 +5680,8 @@ var _skills = {
     },
     "30094": {
         "_id": 30094,
-        "Name": "Frame Enhancement: Ousia",
-        "Desc": "Your characters deal +1 DMG.",
+        "Name": "機体強化 · ウーシア",
+        "Desc": "味方キャラの与えるダメージ+1。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -5693,8 +5691,8 @@ var _skills = {
     },
     "30095": {
         "_id": 30095,
-        "Name": "Arkhe: Ousia",
-        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3505[a]Arkhe: Pneuma,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Name": "エネルギー特徴：ウーシア",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3505[a]アルケー：プネウマ」を持つキャラからのダメージを受けた後</color>、本キャラは<color style='color:#FFFFFFFF'>「無力化状態」</color>にチェンジする。本ラウンド終了まで<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -5704,8 +5702,8 @@ var _skills = {
     },
     "30101": {
         "_id": 30101,
-        "Name": "Ram",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "タックル",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -5718,7 +5716,7 @@ var _skills = {
     "30102": {
         "_id": 30102,
         "Name": "Energy Boost: Pneuma",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与え、本キャラに<color style='color:#FFFFFFFF'>エネルギー強化 · プネウマ</color>を付与する。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -5732,8 +5730,8 @@ var _skills = {
     },
     "30103": {
         "_id": 30103,
-        "Name": "Energy Burst: Pneuma",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
+        "Name": "エネルギー爆発 · プネウマ",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>3</b> 与え、本キャラに<color style='color:#FFFFFFFF'>エネルギー強化 · プネウマ</color>を付与する。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -5748,8 +5746,8 @@ var _skills = {
     },
     "30104": {
         "_id": 30104,
-        "Name": "Frame Repair: Pneuma",
-        "Desc": "<color style='color:#FFFFFFFF'>After youe character uses a Skill:</color> Heal your most injured character for 1 HP.",
+        "Name": "機体修復 · プネウマ",
+        "Desc": "<color style='color:#FFFFFFFF'>味方のキャラがスキルを発動した後</color>、HPを最も多く失った味方キャラのHPを1回復する。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -5759,8 +5757,8 @@ var _skills = {
     },
     "30105": {
         "_id": 30105,
-        "Name": "Arkhe: Pneuma",
-        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3504[a]Arkhe: Ousia,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Name": "エネルギー特徴：プネウマ",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3504[a]アルケー：ウーシア」を持つキャラからのダメージを受けた後</color>、本キャラは<color style='color:#FFFFFFFF'>「無力化状態」</color>にチェンジする。本ラウンド終了まで<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -5770,8 +5768,8 @@ var _skills = {
     },
     "30111": {
         "_id": 30111,
-        "Name": "Light Strike",
-        "Desc": "Deals <b>1</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "ライトストライク",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>1</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -5783,8 +5781,8 @@ var _skills = {
     },
     "30112": {
         "_id": 30112,
-        "Name": "Piercing Blow",
-        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "軍刺直撃",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>3</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -5796,8 +5794,8 @@ var _skills = {
     },
     "30113": {
         "_id": 30113,
-        "Name": "Slash Kick",
-        "Desc": "Deals <b>4</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "スラッシュキック",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>4</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -6663,8 +6661,8 @@ var _skills = {
     },
     "32081": {
         "_id": 32081,
-        "Name": "Vicious Kicks",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "ヴィシャスキック",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -6677,8 +6675,8 @@ var _skills = {
     },
     "32082": {
         "_id": 32082,
-        "Name": "Whirling Legblades",
-        "Desc": "Deals <b>3</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>.",
+        "Name": "ブレイドダンス",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>3</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -6690,8 +6688,8 @@ var _skills = {
     },
     "32083": {
         "_id": 32083,
-        "Name": "Bladed Waltz",
-        "Desc": "Deals <b>5</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>.",
+        "Name": "ブレイドワルツ",
+        "Desc": "<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color></color></b>を <b>5</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -6704,8 +6702,8 @@ var _skills = {
     },
     "32084": {
         "_id": 32084,
-        "Name": "Support Unit: Ousia",
-        "Desc": "(Passive) When battle begins, create 1 initial <color style='color:#FFFFFFFF'>Area Alert Mek - Ousia</color>.",
+        "Name": "支援ユニット · ウーシア",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>マシナリー · 区域警戒型 · ウーシア</color>を生成する。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -6718,7 +6716,7 @@ var _skills = {
     "32085": {
         "_id": 32085,
         "Name": "Arkhe: Ousia",
-        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3505[a]Arkhe: Pneuma,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3505[a]アルケー：プネウマ」を持つキャラからのダメージを受けた後</color>、本キャラは<color style='color:#FFFFFFFF'>「無力化状態」</color>にチェンジする。本ラウンド終了まで<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -7770,8 +7768,8 @@ var _skills = {
     },
     "34111": {
         "_id": 34111,
-        "Name": "Piercing Blow",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>.",
+        "Name": "軍刺直撃",
+        "Desc": "<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color></color></b>を <b>2</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -7784,8 +7782,8 @@ var _skills = {
     },
     "34112": {
         "_id": 34112,
-        "Name": "Lightning Raid",
-        "Desc": "Deals <b>3</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.",
+        "Name": "雷霆の襲撃JP0H",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>3</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -7797,8 +7795,8 @@ var _skills = {
     },
     "34113": {
         "_id": 34113,
-        "Name": "Leaping Thunder",
-        "Desc": "Deals <b>5</b> <b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color></color></b>.",
+        "Name": "跳躍せし雷霆の襲撃",
+        "Desc": "<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color></color></b>を <b>5</b> 与える。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -7811,8 +7809,8 @@ var _skills = {
     },
     "34114": {
         "_id": 34114,
-        "Name": "Support Unit: Pneuma",
-        "Desc": "(Passive) When battle begins, create 1 initial <color style='color:#FFFFFFFF'>Area Alert Mek - Pneuma</color>.",
+        "Name": "支援ユニット · プネウマ",
+        "Desc": "【固有】戦闘開始時、<color style='color:#FFFFFFFF'>マシナリー · 区域警戒型 · プネウマ</color>を生成する。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -7825,7 +7823,7 @@ var _skills = {
     "34115": {
         "_id": 34115,
         "Name": "Arkhe: Pneuma",
-        "Desc": "<color style='color:#FFFFFFFF'>After being damaged by characters with \"[b]3504[a]Arkhe: Ousia,\"</color> this character will become <color style='color:#FFFFFFFF'>Deactivated</color>, and <color style='color:#FFFFFFFF'>cannot use skills</color> until this Round ends.",
+        "Desc": "<color style='color:#FFFFFFFF'>「[b]3504[a]アルケー：ウーシア」を持つキャラからのダメージを受けた後</color>、本キャラは<color style='color:#FFFFFFFF'>「無力化状態」</color>にチェンジする。本ラウンド終了まで<color style='color:#FFFFFFFF'>スキルを発動できなくなる</color>。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -8668,13 +8666,13 @@ var _ref = {
     "111111": {
         "_id": 111111,
         "Name": "烈霜の懲戒",
-        "Desc": "<color style='color:#FFFFFFFF'>キャラが通常攻撃を行う時</color>、キャラのHPが6以上の場合、このスキルに必要な[b]1101[a]<color style='color:#99FFFFFF'>氷元素</color>-1、ダメージ+2。また、自身に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与える。<br>キャラのHPが5以下の場合、このダメージ+1、スキル処理完了後、キャラのHPを2回復する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>キャラが通常攻撃を行う時</color>、キャラのHPが6以上の場合、このスキルに必要な[b]1101[a]<color style='color:#99FFFFFF'>氷元素</color>-1、ダメージ+2。また、自身に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与える。<br>キャラのHPが5以下の場合、このダメージ+1、スキル処理完了後、キャラのHPを2回復する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
         "Tag": [],
         "Cost": {}
     },
     "111112": {
         "_id": 111112,
-        "Name": "余威の氷柱JP0H",
+        "Name": "余威の氷柱",
         "Desc": "<color style='color:#FFFFFFFF'>味方がアクションをする前に</color>、[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>",
         "Tag": [],
         "Cost": {}
@@ -8817,28 +8815,28 @@ var _ref = {
     "112101": {
         "_id": 112101,
         "Name": "源水の雫",
-        "Desc": "<color style='color:#FFFFFFFF'>ヌヴィレットが通常攻撃を発動した後</color>、キャラのHPを2回復し、<color style='color:#FFFFFFFF'>スキル準備</color>に入る：<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>衡平な裁量</color></color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大3まで重ねられる）",
+        "Desc": "<color style='color:#FFFFFFFF'>After Neuvillette uses a Normal Attack:</color> Heals Neuvillette for 2 HP. If Neuvillette is your active character, then <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Equitable Judgment</color></color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 3 stacks.)",
         "Tag": [],
         "Cost": {}
     },
     "112111": {
         "_id": 112111,
         "Name": "サロンメンバー",
-        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。味方にHPが6以上のキャラが存在する場合、被ダメージが最も少ない味方キャラ1人に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、さらに[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>（最大4まで重ねられる）JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。味方にHPが6以上のキャラが存在する場合、被ダメージが最も少ない味方キャラ1人に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、さらに[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>（最大4まで重ねられる）",
         "Tag": [],
         "Cost": {}
     },
     "112112": {
         "_id": 112112,
         "Name": "衆の水の歌い手",
-        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>味方のチーム全員のHPを1回復する。味方にHPが5以下のキャラが存在する場合、さらに、HPを最も多く失ったキャラのHPを1回復する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>（最大4まで重ねられる）JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>味方のチーム全員のHPを1回復する。味方にHPが5以下のキャラが存在する場合はさらに、HPを最も多く失ったキャラのHPを1回復する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>（最大4まで重ねられる）",
         "Tag": [],
         "Cost": {}
     },
     "112113": {
         "_id": 112113,
         "Name": "聖俗の座客",
-        "Desc": "「[b]3504[a]アルケー：ウーシア」と「[b]3505[a]アルケー：プネウマ」のうち、フリーナの状態を切り替える。<br>味方のフィールドに<color style='color:#FFFFFFFF'></color>または<color style='color:#FFFFFFFF'>が存在する場合</color>、その形態も切り替える。JP0H",
+        "Desc": "「[b]3504[a]アルケー：ウーシア」と「[b]3505[a]アルケー：プネウマ」のうち、フリーナの状態を切り替える。<br>味方のフィールドに<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>サロンメンバー</color></color>または<color style='color:#FFFFFFFF'>が存在する場合<color style='color:#FFFFFFFF'>衆の水の歌い手</color></color>、その形態も切り替える。",
         "Tag": [],
         "Cost": {},
         "Ref": 3,
@@ -8847,7 +8845,7 @@ var _ref = {
     "112114": {
         "_id": 112114,
         "Name": "もろびとこぞりて",
-        "Desc": "<color style='color:#FFFFFFFF'>味方の出撃キャラがダメージ、または治療を受けた後</color>、<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>テンション</color>JP0H</color>を1重ねる。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>継続ラウンド数</color>：2</color>JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>味方の出撃キャラがダメージ、または治療を受けた後</color>、<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>テンション</color>JP0H</color>を1蓄積する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>継続ラウンド数</color>：2</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -8974,7 +8972,7 @@ var _ref = {
     },
     "113121": {
         "_id": 113121,
-        "Name": "情熱シールドJP0H",
+        "Name": "情熱シールド",
         "Desc": "味方の出撃キャラは<color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2</color>獲得する。",
         "Tag": [
             "GCG_TAG_SHEILD"
@@ -8983,8 +8981,8 @@ var _ref = {
     },
     "113123": {
         "_id": 113123,
-        "Name": "烈火のオーラJP0H",
-        "Desc": "<color style='color:#FFFFFFFF'>味方がラウンド終了宣言をする時</color>、味方の手札の数が1枚以下の場合、[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>JP0H",
+        "Name": "烈火のオーラ",
+        "Desc": "<color style='color:#FFFFFFFF'>味方がラウンド終了宣言をした時</color>、味方の手札の数が1枚以下の場合、[b]2103[a]<color style='color:#FF9999FF'>炎元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：2</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -9005,7 +9003,7 @@ var _ref = {
     "114031": {
         "_id": 114031,
         "Name": "雷楔",
-        "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：刻晴を出撃キャラにチェンジし、直ちに星辰帰位を発動する。この星辰帰位は刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える。ただし、雷楔は生成しない。<br>（刻晴が星辰帰位を発動する時、このカードが手札にある場合：雷楔が生成されない代わりに、このカードをし、刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える）",
+        "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：刻晴を出撃キャラにチェンジし、直ちに星辰帰位を発動する。この星辰帰位は刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える。ただし、雷楔は生成しない。<br>（刻晴が星辰帰位を発動する時、このカードが手札にある場合：雷楔が生成されない代わりに、このカードを<color style='color:#FFFFFFFF'>破棄</color>JP0Hし、刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える）",
         "Tag": [
             "GCG_TAG_TALENT",
             "GCG_TAG_SLOWLY"
@@ -9313,7 +9311,7 @@ var _ref = {
     },
     "116071": {
         "_id": 116071,
-        "Name": "旋雲シールドJP0H",
+        "Name": "旋雲シールド",
         "Desc": "スキル準備期間中：[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2提供し、付与されたキャラを守る。",
         "Tag": [
             "GCG_TAG_SHEILD"
@@ -9323,7 +9321,7 @@ var _ref = {
     "116073": {
         "_id": 116073,
         "Name": "飛雲旗陣",
-        "Desc": "味方のキャラが通常攻撃を行う時、与えるダメージ+1。<br>味方の手札の数が1枚以下の場合、このスキルの必要な元素サイコロの数-1。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大4回まで重ねられる）JP0H",
+        "Desc": "味方のキャラが通常攻撃を行う時、与えるダメージ+1。<br>味方の手札の数が1枚以下の場合、このスキルの必要な元素サイコロの数-1。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大4回まで重ねられる）",
         "Tag": [],
         "Cost": {}
     },
@@ -9424,15 +9422,15 @@ var _ref = {
     },
     "117081": {
         "_id": 117081,
-        "Name": "メラックの助けJP0H",
-        "Desc": "キャラの「通常攻撃」の与えるダメージ+1、かつ[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>が[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>へと変わる。<br><color style='color:#FFFFFFFF'>キャラが通常攻撃を発動した後</color>、を生成する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>継続ラウンド数</color>：2</color>JP0H",
+        "Name": "メラックアシスト",
+        "Desc": "キャラの「通常攻撃」の与えるダメージ+1、かつ[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>が[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>へと変わる。<br><color style='color:#FFFFFFFF'>キャラが通常攻撃を発動した後</color>、<color style='color:#FFFFFFFF'>炸裂スキャン</color>を生成する。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>継続ラウンド数</color>：2</color>",
         "Tag": [],
         "Cost": {}
     },
     "117082": {
         "_id": 117082,
-        "Name": "炸裂スキャンJP0H",
-        "Desc": "<color style='color:#FFFFFFFF'>双方がアクションをする前に</color>、味方のフィールドに草原核または豊穣の核が存在する場合、その<color style='color:#FFFFFFFF'>使用可能回数</color>-1、味方デッキの一番上のカードを1枚する。その後、したカードの元素サイコロのコスト+1の[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>を与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大3回まで重ねられる）JP0H",
+        "Name": "炸裂スキャン",
+        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Core or Bountiful Core, -1 to their <color style='color:#FFFFFFFF'>Usage(s)</color>, and <color style='color:#FFFFFFFF'>Discard</color> the card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the original Elemental Dice Cost of the card you <color style='color:#FFFFFFFF'>Discard</color> +1.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 3 stacks)",
         "Tag": [],
         "Cost": {}
     },
@@ -9559,21 +9557,14 @@ var _ref = {
     },
     "122041": {
         "_id": 122041,
-        "Name": "呑噬の領域JP0H",
-        "Desc": "またはされた味方のカードは呑み込まれる。<br>3枚のカードを呑み込むたびに、呑星の鯨のHP上限+1。3枚のカードのうち、元素サイコロのコストが同じのカードがある場合、さらにHP上限+1。3枚とも同じだった場合、さらにHP上限+1。JP0H",
-        "Tag": [],
-        "Cost": {}
-    },
-    "122042": {
-        "_id": 122042,
-        "Name": "怪異の躰JP0H",
-        "Desc": "1層につき、<color style='color:#FFFFFFFF'>呑星の鯨</color>の最大HP+1。JP0H",
+        "Name": "呑噬の領域",
+        "Desc": "Cards you have <color style='color:#FFFFFFFF'>Discard</color>ed or used for <color style='color:#FFFFFFFF'>Tune</color> will be consumed.<br><color style='color:#FFFFFFFF'>For every 3 cards consumed</color>, the All-Devouring Narwhal gains 1 extra Max HP. If there are any 2 Cards amongst these that have the same original Cost, gain 1 extra Max HP. If 3 Cards are the same, gain an additional 1 extra Max HP.",
         "Tag": [],
         "Cost": {}
     },
     "122043": {
         "_id": 122043,
-        "Name": "黒き幻影JP0H",
+        "Name": "黒き幻影",
         "Desc": "<color style='color:#FFFFFFFF'>登場時</color>、味方が吞み込まれたカードの中で元素サイコロのコストが最も高いカードのコストに相当する「攻撃力」と、呑み込んだ該当コストのカードの枚数分の<color style='color:#FFFFFFFF'>使用可能回数</color>を獲得する。<br><color style='color:#FFFFFFFF'>エンドフェーズまたは味方が終了宣言をした時</color>、「攻撃力」分の[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を与える。<br><color style='color:#FFFFFFFF'>味方の出撃キャラがダメージを受けた時</color>、このカードの<color style='color:#FFFFFFFF'>使用可能回数</color>が3以上の場合、<color style='color:#FFFFFFFF'>使用可能回数</color>を1消費してダメージを1相殺してくれる。ダメージを相殺した後、このカードの<color style='color:#FFFFFFFF'>使用可能回数</color>-1。JP0H",
         "Tag": [],
         "Cost": {}
@@ -9738,8 +9729,8 @@ var _ref = {
     },
     "124051": {
         "_id": 124051,
-        "Name": "喰骸エネルギークラスターJP0H",
-        "Desc": "元素サイコロのコストが最も高い手札をランダムで1枚し、味方の出撃キャラの元素タイプに応じた元素サイコロを1個生成する。味方の出撃キャラが「[b]3506[a]聖骸獣」キャラの場合、<color style='color:#FFFFFFFF'>[b]1110[a]チャージ</color>を1獲得する。（各ラウンドで1枚のみ使用可能）JP0H",
+        "Name": "喰骸エネルギークラスター",
+        "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card from your Hand whose original Elemental Dice Cost is the highest and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, then they gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>. (Can play 1 such card per Round)",
         "Tag": [],
         "Cost": {},
         "Ref": 3,
@@ -9747,8 +9738,8 @@ var _ref = {
     },
     "124052": {
         "_id": 124052,
-        "Name": "雷棘トラップJP0H",
-        "Desc": "<color style='color:#FFFFFFFF'>チームのキャラがスキルを発動した後</color>、そのチームの出撃キャラに[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'>使用可能回数</color>：使用時に破棄された<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>の枚数に相当する。（最大3まで重ねられる）JP0H",
+        "Name": "雷棘トラップ",
+        "Desc": "<color style='color:#FFFFFFFF'>チームのキャラがスキルを発動した後</color>、そのチームの出撃キャラに[b]2104[a]<color style='color:#FFACFFFF'>雷元素ダメージ</color>を2与える。<br><color style='color:#FFFFFFFF'>使用可能回数</color>：使用時に破棄された<color style='color:#FFFFFFFF'>喰骸エネルギークラスター</color>の枚数に相当する。（最大3まで重ねられる）",
         "Tag": [],
         "Cost": {}
     },
@@ -9810,8 +9801,8 @@ var _ref = {
     },
     "127021": {
         "_id": 127021,
-        "Name": "眷属召喚JP0H",
-        "Desc": "<color style='color:#FFFFFFFF'>このカードを使用、またはする時</color>、独立した増殖生命体JP0Hを1体召喚する。JP0H",
+        "Name": "眷属召喚",
+        "Desc": "<color style='color:#FFFFFFFF'>このカードを使用、または<color style='color:#FFFFFFFF'>破棄</color>JP0Hする時</color>、独立した増殖生命体を1体召喚する。",
         "Tag": [],
         "Cost": {
             "GCG_COST_DICE_DENDRO": 2
@@ -9821,22 +9812,22 @@ var _ref = {
     },
     "127022": {
         "_id": 127022,
-        "Name": "増殖生命体JP0H",
+        "Name": "増殖生命体",
         "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>",
         "Tag": [],
         "Cost": {}
     },
     "127026": {
         "_id": 127026,
-        "Name": "オアシスの養分供給JP0H",
-        "Desc": "<color style='color:#FFFFFFFF'>味方が眷属召喚JP0Hを使用する時</color>、必要な元素サイコロの数-1。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大3まで重ねられる）JP0H",
+        "Name": "オアシスの養分供給",
+        "Desc": "<color style='color:#FFFFFFFF'>味方が眷属召喚を使用する時</color>、必要な元素サイコロの数-1。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：1</color>（最大3まで重ねられる）",
         "Tag": [],
         "Cost": {}
     },
     "127027": {
         "_id": 127027,
-        "Name": "蘇るオアシスの心JP0H",
-        "Desc": "付与されたキャラの与えるダメージ+3。<color style='color:#FFFFFFFF'>付与されたキャラがスキルを発動した後</color>、味方のフィールド上の<color style='color:#FFFFFFFF'>オアシスの養分供給JP0H</color>を取り除く。1層につき、付与されたキャラのHPを1回復する。JP0H",
+        "Name": "蘇るオアシスの心",
+        "Desc": "付与されたキャラの与えるダメージ+3。<color style='color:#FFFFFFFF'>付与されたキャラがスキルを発動した後</color>、味方のフィールド上の<color style='color:#FFFFFFFF'>オアシスの養分供給</color>を取り除く。1層につき、付与されたキャラのHPを1回復する。",
         "Tag": [],
         "Cost": {}
     },
@@ -9849,15 +9840,15 @@ var _ref = {
     },
     "130091": {
         "_id": 130091,
-        "Name": "エネルギー強化 · ウーシアJP0H",
-        "Desc": "付与されたキャラのが発動する時、味方キャラの与えるダメージがさらに+1。JP0H",
+        "Name": "エネルギー強化 · ウーシア",
+        "Desc": "付与されたキャラの機体強化 · ウーシアが発動する時、味方キャラの与えるダメージがさらに+1。",
         "Tag": [],
         "Cost": {}
     },
     "130101": {
         "_id": 130101,
-        "Name": "エネルギー強化 · プネウマJP0H",
-        "Desc": "付与されたキャラがを発動する時、与える回復量+1。JP0H",
+        "Name": "エネルギー強化 · プネウマ",
+        "Desc": "付与されたキャラが機体修復 · プネウマを発動する時、与える回復量+1。",
         "Tag": [],
         "Cost": {}
     },
@@ -9961,7 +9952,7 @@ var _ref = {
     "132081": {
         "_id": 132081,
         "Name": "マシナリー · 区域警戒型 · ウーシア",
-        "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを3枚使用した後</color>、[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'>「[b]3505[a]アルケー：プネウマ」を帯びたダメージを受けた後</color>、この効果は解除される。JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを3枚使用した後</color>、[b]2101[a]<color style='color:#99FFFFFF'>氷元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'>「[b]3505[a]アルケー：プネウマ」を帯びたダメージを受けた後</color>、この効果は解除される。",
         "Tag": [],
         "Cost": {}
     },
@@ -10075,7 +10066,7 @@ var _ref = {
     "134111": {
         "_id": 134111,
         "Name": "マシナリー · 区域警戒型 · プネウマ",
-        "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを3枚使用した後</color>、[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'>「[b]3504[a]アルケー：ウーシア」を帯びたダメージを受けた後</color>、この効果は解除される。JP0H",
+        "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを3枚使用した後</color>、[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'>「[b]3504[a]アルケー：ウーシア」を帯びたダメージを受けると</color>、この効果は解除される。",
         "Tag": [],
         "Cost": {}
     },
@@ -10302,15 +10293,15 @@ var _ref = {
     },
     "402025": {
         "_id": 402025,
-        "Name": "Mysterious Weakening",
-        "Desc": "<color style='color:#FFFFFFFF'>When character(s) on this side of the playing field use Skills:</color> They must spend 1 extra Elemental Die.",
+        "Name": "謎の衰弱",
+        "Desc": "<color style='color:#FFFFFFFF'>チームのキャラがスキルを発動する時</color>、必要な元素サイコロの数+1。",
         "Tag": [],
         "Cost": {}
     },
     "402026": {
         "_id": 402026,
-        "Name": "Mysterious Enervation",
-        "Desc": "<color style='color:#FFFFFFFF'>When character(s) on this side of the playing field use Skills:</color> They must spend 2 extra Elemental Die.",
+        "Name": "原因不明の死因",
+        "Desc": "<color style='color:#FFFFFFFF'>チームのキャラがスキルを発動する時</color>、必要な元素サイコロの数+2。",
         "Tag": [],
         "Cost": {}
     },
@@ -10400,12 +10391,12 @@ var _keyword = {
         "Desc": "<color style='color:#FFFFFFFF'>キャラはスキルを発動できなくなる。</color>（ラウンド終了まで続く）"
     },
     "56": {
-        "Name": "<color style='color:#FFFFFFFF'>Discard</color>",
-        "Desc": "Use Action Cards or Character Skill effects to Discard Action Cards from Hand or Deck."
+        "Name": "<color style='color:#FFFFFFFF'>破棄</color>JP0H",
+        "Desc": "アクションカードまたはキャラのスキル効果により、手札またはデッキからアクションカードを破棄する。JP0H"
     },
     "57": {
-        "Name": "<color style='color:#FFFFFFFF'>Tune</color>",
-        "Desc": "Discard Action Cards from Hand to initiate Elemental Tuning"
+        "Name": "<color style='color:#FFFFFFFF'>調和</color>JP0H",
+        "Desc": "元素調和を行うために、アクションカードを手札から破棄する。JP0H"
     },
     "100": {
         "Name": "[b]2100[a]<color style='color:#FFFFFFFF'>物理ダメージ</color>",
@@ -10669,23 +10660,23 @@ var _keyword = {
     },
     "1029": {
         "Name": "<color style='color:#FFFFFFFF'>テンション</color>JP0H",
-        "Desc": "味方の与えるダメージ+1。<br><color style='color:#FFFFFFFF'>使用可能回数：1</color>（重ねられる上限はない）JP0H"
+        "Desc": "Your side deals +1 DMG. (Including Swirl DMG triggered by Characters)<br><color style='color:#FFFFFFFF'>Usages: 1</color> (Can stack. No stack limit)"
     },
     "1030": {
-        "Name": "<color style='color:#FFFFFFFF'>Center of Attention</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> dealt by the character is converted to [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.If the character is in the [b]3504[a]Ousia state, heal all of your characters on standby for 1 HP. If the character is in the [b]3505[a]Pneuma state, +2 DMG for this instance, but deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG.<br><color style='color:#FFFFFFFF'>Usage(s): 1</color>"
+        "Name": "<color style='color:#FFFFFFFF'>万民のまなざし</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> dealt by the character is converted to [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>. If the character is in the [b]3504[a]Ousia state, heal all of your characters on standby for 1 HP. If the character is in the [b]3505[a]Pneuma state, deal +2 DMG for this instance, but deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG.<br><color style='color:#FFFFFFFF'>Usage(s): 1</color>"
     },
     "1031": {
-        "Name": "<color style='color:#FFFFFFFF'>Salon Members</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Deal 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>. If your side has characters with at least 6 HP, deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG, and deal another 1 [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.<br><color style='color:#FFFFFFFF'>Usages: 2</color> (Can stack. Max 4 stacks)"
+        "Name": "<color style='color:#FFFFFFFF'>サロンメンバー</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。味方にHPが6以上のキャラが存在する場合、被ダメージが最も少ない味方キャラ1人に<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、さらに[b]2102[a]<color style='color:#80C0FFFF'>水元素ダメージ</color>を1与える。<br><color style='color:#FFFFFFFF'>使用可能回数：2</color>（最大4まで重ねられる）JP0H"
     },
     "1032": {
-        "Name": "<color style='color:#FFFFFFFF'>Singer of Many Waters</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>End Phase:</color> Heal all your characters for 1 HP. If your side has characters with no more than 5 HP, heal the most injured character for an additional 1 HP.<br><color style='color:#FFFFFFFF'>Usages: 2</color> (Can stack. Max 4 stacks)"
+        "Name": "<color style='color:#FFFFFFFF'>衆の水の歌い手</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>エンドフェーズ：</color>味方のチーム全員のHPを1回復する。味方にHPが5以下のキャラが存在する場合、さらに、HPを最も多く失ったキャラのHPを1回復する。<br><color style='color:#FFFFFFFF'>使用可能回数：2</color>（最大4まで重ねられる）JP0H"
     },
     "1033": {
-        "Name": "<color style='color:#FFFFFFFF'>Burst Scan</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Cores or Bountiful Cores, -1 to their <color style='color:#FFFFFFFF'>Usages</color>, and <color style='color:#FFFFFFFF'>Discard</color> 1 card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the Elemental Dice Cost of the destroyed card +1.<br><color style='color:#FFFFFFFF'>Usage: 1</color> (Can stack. Max 3 stacks)"
+        "Name": "<color style='color:#FFFFFFFF'>炸裂スキャン</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>双方がアクションをする前に</color>、味方のフィールドに草原核または豊穣の核が存在する場合、その<color style='color:#FFFFFFFF'>使用可能回数</color>-1、味方デッキの一番上のカードを1枚<color style='color:#FFFFFFFF'>破棄</color>する。その後、<color style='color:#FFFFFFFF'>破棄</color>したカードの元素サイコロのコスト+1の[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>を与える。<br><color style='color:#FFFFFFFF'>使用可能回数：1</color>（最大3回まで重ねられる）JP0H"
     },
     "2001": {
         "Name": "太郎丸の貯金",
@@ -10701,7 +10692,7 @@ var _keyword = {
     },
     "2004": {
         "Name": "禁忌の知識",
-        "Desc": "コスト：0[b]1108[a]<br>このカードは元素調和に使用できない。「禁忌の知識」は各ラウンドで1枚のみ使用可能。<br>味方の出撃キャラに貫通ダメージを1与え、手札を1枚引く。JP0H"
+        "Desc": "コスト：0[b]1108[a]<br>このカードは元素調和に使用できない。「禁忌の知識」は各ラウンドで1枚のみ使用可能。<br>味方の出撃キャラに貫通ダメージを1与え、手札を1枚引く。"
     }
 }
 
@@ -10724,7 +10715,7 @@ var _tag = {
     "GCG_TAG_CAMP_MONSTER": "魔物",
     "GCG_TAG_CAMP_KAIRAGI": "海乱鬼",
     "GCG_TAG_CAMP_EREMITE": "エルマイト旅団",
-    "506": "Consecrated Beast",
+    "506": "聖骸獣",
     "GCG_TAG_WEAPON_NONE": "他の武器",
     "GCG_TAG_WEAPON_CATALYST": "法器",
     "GCG_TAG_WEAPON_BOW": "弓",

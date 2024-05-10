@@ -4,409 +4,409 @@ var _AvatarFetterConfig_ = {
     "98": {
         "StoryList": [
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             },
             {
-                "Title": "???",
-                "Content": "???",
+                "Title": "？？？",
+                "Content": "？？？",
                 "Tips": []
             }
         ]
@@ -418,8 +418,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sword of Honor",
-                "Desc": "Clorinde's outfit. Without the strength to enforce its authority, the dignity of the law and the order of justice start to seem fragile indeed. And Clorinde in her work uniform is the ultimate guarantor.",
+                "Name": "栄光の剣JP0G",
+                "Desc": "クロリンデの衣装。力によるバックアップがなければ、法律の尊厳や正義の秩序も脆弱に感じられてしまう。制服姿のクロリンデは、まさにその力の最適な代弁者である。JP0G",
                 "Icon": "",
                 "Quality": 0
             }
@@ -427,17 +427,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108678,
             "JD": 108677,
-            "Name": "<b></b>",
-            "Eff": "Restores 80 Stamina.",
-            "Desc": "Clorinde's specialty. It consists of freshly caught Fowl that has been but only very slightly roasted. Your initial apprehension quickly vanishes after experiencing its tender texture and refreshing aftertaste for yourself. Anyway, Clorinde already took a bite herself. Surely your digestive system is as robust as a seasoned hunter's is... right?",
+            "Name": "<b>「狩りの収穫」</b>",
+            "Eff": "スタミナを80回復する。",
+            "Desc": "クロリンデのオリジナル料理。獲れたての鳥肉を軽く焼いただけの料理。柔らかい口当たりと美味しい後味は、日の通りに対する疑いもすっかり消し去ってしまう——だって、クロリンデが先に食べていたのだから。旅人も…狩人のような胃袋を持ってるはず。",
             "Recipe": {
                 "101230": 2,
                 "100064": 2
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "???",
+            "Name": "<b>？？？</b>",
+            "Desc": "？？？",
             "Pic": "UI_NameCardPic_Clorinde_P"
         }
     }

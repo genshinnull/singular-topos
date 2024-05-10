@@ -4,422 +4,422 @@ var _AvatarFetterConfig_ = {
     "38": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Alchemy is an ancient art, and many of its secrets have been lost to history. The few commonly known alchemy techniques of today are but enough to put some broken odds and ends together, saving you the money you would have otherwise spent on glue.<br>\"Nay, alchemy is not so ignoble an art!\" Or so most alchemists would protest.<br>But as far as the average citizen of Mondstadt was concerned, that was alchemy.<br>At least until the day Albedo suddenly appeared and decided to stay in Mondstadt.<br>This young man displayed the true prowess of alchemy to all, bringing with him a massive corpus of wisdom that even the Sumeru Akademiya did not possess.<br>\"The universe is heaven reversed, and the earth is a dream lost to time. This is dust, the most basic form of complex life.\"<br>As if to provide evidence for this claim, Albedo lifted the burnt ash of the flower that once grew atop a Dendro Slime's head.<br>Seconds later, a Cecilia sprouted forth from the ash in his hand.<br>\"And this... is new life.\"",
+                "Title": "캐릭터 상세정보",
+                "Content": "「연금」은 오랜 역사를 가지고 있지만, 이미 상당 부분이 유실되었다. 오늘날 널리 알려진 연금 기법은 겨우 물건의 조각들을 이어 붙이는 접착제 값을 아끼는 역할 정도로밖에 쓰이지 않는다.<br>만약 이런 얘기를 연금술사가 듣는다면 분명 이렇게 외칠 것이다: 연금술은 그런 형편 없는 학문이 아니야!<br>하지만 안타깝게도 몬드 주민들이 생각하는 연금술의 본질이 바로 그러했다.<br>그러던 어느 날, 알베도라는 소년이 갑자기 몬드에 나타나 정착했다.<br>이 젊은이는 놀라운 기술로 사람들에게 연금술의 진정한 경지를 보여주었다.<br>수메르 아카데미아에서조차 제대로 파악하지 못한 연금술의 방대한 지식 체계를, 소년은 흥미롭게 풀어냈다.<br>「우주는——뒤바뀐 하늘. 지층은——시간마저 잊어버린 꿈. 이것은 재, 생명이라는 복잡한 구조의 가장 단순한 형태지.」<br>이 기묘한 논리를 증명이라도 하듯, 알베도는 풀 슬라임 머리에 있던 꽃의 타버린 재를 손에 움켜쥐었다.<br>몇 초 후, 그의 손에 있던 잿더미에서 세실리아꽃 한 송이가 피어났다.<br>「이건, 새로운 생명이야」",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Albedo has a very important job within the Knights of Favonius but does not often appear in public.<br>Still, he does not have the strange and eccentric temper that people tend to assume of academics. In fact, he is earnest in all his dealings.<br>He is, however, of the persuasion that it requires more energy to maintain relationships established on excessive enthusiasm.<br>As a result, Albedo's equivalent of friendship involves maintaining an appropriate degree of distance.<br>On days when he shuts himself away in his laboratory to focus on his work, or heads out into the wild to gather materials, no one in Mondstadt will be able to find him.<br>Yet Albedo's tendency to avoid social interactions does not make him a cold-hearted person.<br>He delights in giving guidance to his assistants, Timaeus and Sucrose.<br>He finds pleasure in giving his sketches to the citizens of Mondstadt.<br>Yet he cannot help but feel sincere disappointment that Lisa, for all her great talents, has chosen to remain a mere Librarian.",
+                "Title": "캐릭터 스토리1",
+                "Content": "알베도는 기사단에서 상당히 중요한 직책을 맡고 있지만 좀처럼 얼굴을 내비치지 않는다.<br>그가 학자의 괴팍한 기질을 가지고 있어서는 아니다. 그는 오히려 사람과 사물을 진지하고 성실하게 대한다.<br>다만 과한 열정으로 다져진 친밀함은 오래 가지 못하고, 이를 유지하기 위해선 더 많은 에너지를 쏟아야 하므로 알베도는 타인과 적절한 거리를 유지한다.<br>그가 공방을 닫고 외출하거나 재료를 찾으러 나갈 때면, 몬드성의 그 누구도 그가 어디 있는지 모른다.<br>하지만 사람들과 거리를 유지한다고 해서, 그가 마음이 차가운 사람이라는 건 아니다.<br>조수 데마로우스와 설탕을 지도할 때, 그는 진심으로 기뻐한다.<br>몬드 시민들에게 방금 그린 스케치를 가져다줄 때 역시 그는 진심으로 기뻐한다.<br>그리고 누가 봐도 재능있는 리사 씨가 스스로 도서관 사서로 남기로 택한 것에 대해서도… 그는 마음속으로 깊이 아쉬워한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "\"Albedo got into Mondstadt because of his master's recommendation letter.\"<br>This statement is technically true. But Monstadt's gates are open to everyone, and he would have been quite welcome even without the recommendation letter.<br>In fact, Albedo's life in Mondstadt may even have been more comfortable without it.<br>This is because the recipient of the letter was the famed travel writer, Alice, an old friend of Albedo's master, Rhinedottir.<br>After receiving the letter, Alice considered its requests.<br>\"So, Rhine said that you'll need a laboratory... And not one of a size that a civilian could build, either. Hmm... I know!\"<br>And just like that, she threw him into the Knights of Favonius.<br>The work of the Knights was actually quite easy for Albedo, requiring only five percent of his energy.<br>The rest of his energy could be spent on experiments, with the Knights' full range of apparatus at his disposal, he thought.<br>And yet...<br>Alice has a daughter, named Klee.<br>Yes, \"that\" Klee.<br>\"We'll be a family from now on, treat her like a real younger sister!\"<br>From that day forth, cleaning up after Klee would come to take up most of Albedo's remaining energy...",
+                "Title": "캐릭터 스토리2",
+                "Content": "「알베도는 스승의 추천으로 몬드에 정착할 수 있었다.」<br>틀린 말은 아니지만 몬드성은 누구든지 환영하기 때문에 추천서의 유무는 별로 중요하지 않다.<br>오히려 이 추천서가 없었다면 알베도는 몬드성에서 더 편하게 지냈을 것이다.<br>——그 이유는, 추천서의 수취인이 알베도의 스승 라인도티르의 오랜 친구이자 저명한 여행 작가인 앨리스였기 때문이다.<br>앨리스는 추천서를 읽더니 한참 동안 생각에 잠겼다.<br>「레인이 널 위한 실험실을 하나 내어 달라고 했는데… 민간 인력으로 지을 수 있는 규모는 아니네. 음… 그래 이렇게 하자!」<br>그렇게 알베도는 앨리스에 의해 페보니우스 기사단에 던져졌다.<br>기사단 업무는 아주 쉬웠다. 알베도가 5%의 노력만 기울여도 일을 완벽하게 해낼 수 있었다.<br>원래 그 이외의 에너지는 기사단의 실험실을 마음껏 사용하면서 전부 실험에 쏟아부으려고 했다.<br>하지만, 앨리스에겐 클레라는 딸이 있었다.<br>…그렇다. 바로 「그」 클레다.<br>「우린 앞으로 한 가족이나 마찬가지니, 클레를 네 친동생처럼 생각하렴!」<br>그때부터 알베도는 클레가 친 사고를 수습하는데 남은 에너지의 대부분을 써야 했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Albedo has no memory of any blood relations. From as far back as he can remember, he was already adventuring deep within domains with his master.<br>Of course, Miss Alice, the Knights of Favonius, and that traveler who had a sense of the stellar depths about them... They are all important people. And yet his master is unquestionably the most special to him.<br>For Albedo, she is his only kin.<br>She was a cold and strict woman who raised him and taught him the secrets of alchemy.<br>\"The universe is the sable essence of the true starry sky... Earth is the accumulated memory of time and being...<br>Chalk: that is you. Soil is where alchemy derives its name, and is the basis of all life. And this...\"<br>She demonstrated her technique before him as a huge life form burst from its culture tank in a shower of shattered fragments.<br>\"...This is new birth.\"",
+                "Title": "캐릭터 스토리3",
+                "Content": "알베도는 친가족에 대한 기억이 없다. 철이 들었을 무렵부터 그는 스승과 함께 비경의 깊은 곳들을 탐험했다.<br>기사단의 모두, 앨리스 아줌마 그리고 별바다의 기운을 가진 여행자까지, 모두 중요한 사람들이지만 알베도의 삶에서 가장 특별하고 중요한 사람은 스승님이다.<br>알베도에게 있어 그녀는 유일한 가족이다.<br>스승님은 차갑고 엄격한 사람이었다. 그녀는 알베도를 키우고 그에게 연금술의 신비를 알려줬다.<br>「우주는——진실된 별하늘의 바탕인 검은색의 본질이야. 지층은——시간과 생명이 퇴적된 기록이야.<br>백악은——너고, 흑토는——연금술의 어원이자 생명의 뿌리지. 그리고 이것은——」<br>그녀는 알베도를 위해 그녀의 기법을 보여줬다. 거대한 생명이 알을 깨고 나왔고, 배양조의 파편은 바닥에 흩어졌다.<br>「이것이 탄생이다」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Albedo once led a simple and content existence.<br>There was no need for him to contemplate anything. Life was uneventful, its meaning consisted of nothing more than accompanying his teacher, doing what she asked of him, and meeting her expectations.<br>But one day, deep in the heart of a dungeon, master and apprentice discovered an artifact known as The Heart of Naberius.<br>And with that, his master disappeared, leaving naught but a note, a recommendation letter, and a classical text behind.<br>Upon the note was written: \"Albedo, go to Mondstadt. Find my old friend, Alice, and give her the recommendation letter. Then, complete your final assignment.\"<br>The classical text was one of the last extant manuscripts of the Opus Magnum from his master's collection.<br>If one were to push the definition a little, she had left him another gift — the title of Kreideprinz, and with it, a written acknowledgment that she had nothing further to teach him.<br>In the past, Albedo's assignments had always been very difficult.<br>He had always believed wholeheartedly that his master would make good on her threat to leave him, should he fail.<br>But this assignment she had left to him was far too hard, far beyond the limit of his abilities.<br>Did this mean, then, that he was fated to never complete it, and thus never see his master again?<br>\"Your final assignment: show me the truth and the meaning of this world.\"",
+                "Title": "캐릭터 스토리4",
+                "Content": "지금까지 알베도는 단순하고 즐거운 삶을 살았다.<br>그는 무언갈 깊이 생각할 필요가 없었다. 알베도에게 삶의 의미란 스승님을 모시고, 스승님의 분부를 완수하고, 스승님의 기대에 부응하는 것뿐이었기 때문이다.<br>그러던 어느 날, 그와 스승은 세계의 깊은 곳에서 「나베리우스의 심장」이라는 이름을 가진 성유물을 찾았다.<br>그 후, 스승은 사라졌다. 쪽지 한 장과 추천서 한 통, 그리고 책 한 권만을 남긴 채 말이다.<br>쪽지엔 몬드로 가서 그녀의 오랜 친구인 앨리스를 찾아 추천서를 전달하고 마지막 과제를 수행하라고 적혀 있었다.<br>책은 스승님이 소중히 보관하고 있던 「대의비전」의 일부분이었다.<br>이 외에 특별한 선물이 하나 더 있었다. 스승님은 알베도가 제자로서의 수행을 모두 마쳤다는 증명서와 함께 그에게 「백악의 아이」라는 칭호를 부여했다.<br>알베도가 지금까지 당면했던 과제들은 모두 어려웠다.<br>그리고 그는 「만약 해내지 못한다면 너를 버리겠어」라는 스승님의 위협이 진지하게 하는 말이라는 걸 알고 있었다.<br>하지만 지금 알베도 눈앞의 이 과제는 너무 어려워서 그가 감당할 수 있는 한계를 넘어선 것 같았다….<br>이건 설마 앞으로 과제를 완수하지 못해 다시는 스승님과 만날 수 없다는 뜻일까?<br>「마지막 과제: 내게 이 세계의 진실과 의미를 보여주렴」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The alchemy that Albedo commands is wholly different from any of the arts practiced in the Seven Nations of Teyvat.<br>Its lineage can be traced back to the nation of Khaenri'ah.<br>Khaenri'ah was an underground realm, with precious few natural fauna. As such, its alchemy focused more heavily on the creation of life.<br>This art of creation was known as \"The Art of Khemia.\"<br>Albedo had learned of this in his youth from reading his master's notes.<br> The next stage after \"soil\" is \"chalk,\" which was also something his master had mentioned.<br>\"Chalk is the spotless soil, and was used to make primordial man.\"<br>Now, Albedo understands alchemy in far greater depth than he did in the beginning, and his knowledge on the subject is far more comprehensive.<br>\"From soil was birthed chalk.\"<br>The profundity of this statement is well understood by Albedo now.<br>Such ineffable secrets are bound up with his fond memories of his master.<br>She was not his birth mother, but there is no doubt that his life stems from her.<br>\"I hope this isn't just wishful thinking, but... when parents speak to their children about 'the meaning of this world'... surely they just mean the pursuit of a happy life?\"<br>From time to time, Albedo finds himself musing on this sentiment.",
+                "Title": "캐릭터 스토리5",
+                "Content": "알베도가 사용하는 「연금술」은 티바트 7개국의 그 어떤 기술과도 같지 않다.<br>그가 전수 받은 것은 7개국 외의 나라인 「켄리아」에서 왔다.<br>켄리아는 지하 깊은 곳에 있어 동물의 종류가 아주 적다. 따라서 그들의 「연금술」은 「생명 창조」 분야에 치중되어 있다.<br>이렇게 생명을 창조하는 기법은 「흑토술」이라고 한다.<br>어린 알베도는 스승의 노트에서 이를 알게 되었다.<br> 「흑토」의 다음 단계는 「백악」이라는 것 또한 전에 스승님이 얘기한 적 있었다.<br>「백악은 무구의 흙이자, 최초의 인간의 질료야.」<br>지금의 알베도는 연금술에 대한 조예가 깊어졌으며, 지식에 대한 이해 역시 훨씬 완벽해졌다.<br>「흑토는 백악을 탄생시킨다.」<br>그는 이미 이 말의 의미를 완벽하게 이해했다.<br>이 말할 수 없는 신비는 스승님에 대한 그리움과 굳게 연결되어 있다.<br>스승은 그의 생모가 아니지만, 알베도의 생명은 의심할 여지 없이 그녀에게서 비롯되었다.<br>「휴, 나 혼자만의 착각이려나…. 부모가 자식에게 말하는 『세계의 의미』는… 분명 행복한 삶을 산다라는 거겠지?」<br>알베도는 가끔 이렇게 생각하곤 한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Albedo's Artwork",
-                "Content": "Albedo's interest in drawing and painting began back in the days of traveling with his master.<br>At first, he would simply illustrate his notes with basic sketches. But he soon noticed that the process of rendering things in great detail helped him to intimately understand their physical makeup, which was of great utility to his alchemical studies.<br>Additionally, it also allowed him to enter into a pleasant state of clarity, in which he needed only to focus on observation and creating his artwork, and nothing else.<br>Eventually, Albedo became a master artist without ever having received formal tuition.<br>When strolling through Mondstadt, he enjoys sketching and painting all manner of living things, but particularly people in moments of joy.<br>Sometimes, he even gifts his artwork to his unsuspecting models, believing that when a work of art captures a transient moment of enjoyment, it is something worth treasuring.<br>Albedo continued to refine his skills in this manner, going from strength to strength — until one day, when he was taken aback by illustrations from Inazuma.<br>How was it that drawings of such generality could possess such narrative power?<br>Amazed, he decided to give it a go himself.<br>...Eventually, after collaborating with a certain novelist by the name of Xingqiu, \"A Legend of Sword\" was printed and published.<br>Unfortunately, it received lukewarm reviews, being lambasted as \"a dictionary with divine illustrations.\"",
+                "Title": "알베도의 스케치",
+                "Content": "알베도가 그림을 그리는 습관은 스승을 따라 여행하던 시절에 생긴 것이다.<br>처음엔 기록용 도면을 그리는 법만 배웠다. 나중에 그는 그림을 디테일하게 그리면 물체의 구조와 법칙을 더 쉽게 이해할 수 있고, 연금술을 배우는 데도 큰 도움이 된다는 것을 깨달았다.<br>그리고 그림을 그릴 땐 마음에 잡념이 없어지고 관찰과 붓을 움직이는 것 외에 아무것도 고민할 필요가 없어 아주 편안했다.<br>결국 알베도는 선생님도 없이 독학으로 그림의 달인이 됐다.<br>알베도는 몬드성을 거닐 때면 항상 그림을 그린다. 그는 사람들의 행복한 순간을 기록하는 걸 좋아한다.<br>때로는 아무것도 모르는 「모델」에게 그림을 선물하기도 한다. 그는 찰나의 행복이 새겨져 있는 화면은 간직할만한 가치가 있다고 생각하기 때문이다.<br>시간은 빠르게 흘러갔고, 알베도의 그림 실력 역시 나날이 좋아졌다. 그러나 「이나즈마 삽화」를 처음 보고 그는 큰 충격을 받았다.<br>이 세상에 그림만으로 이렇게 많은 이야기를 전달할 수 있는 작품이 있다니!<br>너무 신기해서 알베도는 꼭 한번 시도해 보고 싶었다.<br>…후에, 행추라는 소설작가와 협업해 《침추습검록》이 출판됐다.<br>그러나 아쉽게도 이 소설은 인기를 끌지 못했고, 「엄청난 삽화가 딸린 사전」이라고만 평가됐다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Gaining a Vision came as no great surprise to Albedo.<br>When he received it, he gave it a single glance before continuing to engross himself in his work.<br>He barely felt any wave of emotion at all, as if this was something to be taken for granted.<br>As far as he is concerned, his Vision is merely a tool with which he can more conveniently conduct his research.<br>What truly sparks joy within him is turning the unknown into the known.<br>One day, he will understand all there is to know about this world — and Visions are no exception.",
+                "Title": "신의 눈",
+                "Content": "알베도는 「신의 눈」을 얻은 것에 대해 별로 놀라워하지 않았다.<br>신의 눈을 얻었던 순간 알베도는 신의 눈을 힐끗 바라보곤 하던 일을 계속했다.<br>그는 신의 눈을 얻은 것이 흡사 당연한 일이라는 것처럼 아무런 감정적 동요가 없었다.<br>알베도에게 신의 눈은 그저 연구에 도움이 되는 물건일 뿐이다.<br>그에게 있어 진정한 기쁨은 바로 \"미지\"의 영역을 깨닫는 것이다.<br>언젠가, 그는 세상의 모든 신비와 지혜를 깨닫게 될 것이다——물론 「신의 눈」도 그중 하나다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Albedo, Chief Alchemist of the Knights of Favonius. You carry the aura of the stars, interesting... I would like to study you, if you do not mind. I'm certain we will have many opportunities to be alone in the future.",
+                "Title": "첫 만남…",
+                "Content": "난 페보니우스 기사단의 수석 연금술사, 알베도야. 네 몸에 있는 별바다의 기운을 가까이서 연구해보고 싶어. 앞으로 너랑 단둘이 자주 볼 것 같네",
                 "Tips": []
             },
             {
-                "Title": "Chat: Still Life",
-                "Content": "What a view... How about a quick break so I can sketch this beautiful scenery?",
+                "Title": "잡담 · 사생",
+                "Content": "경치 좋군~ 쉬어갈 겸 그림으로 남겨야겠어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Investigation",
-                "Content": "\"The truth of this world\"... *sigh* What could it be?",
+                "Title": "잡담 · 탐구",
+                "Content": "「세계의 진실」은… 도대체 뭘까?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Reminiscing",
-                "Content": "Going out into the world and investigating, turning the \"unknown\" into the \"known.\" ...Ahhh, I missed this feeling.",
+                "Title": "잡담 · 회고",
+                "Content": "두 발로 직접 땅을 측량해 「미지의 영역」을 알아가는… 그 느낌이 그립군",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "The soil is moist, ideal for collecting the roots of Boom Blossoms. No please, allow me to handle this.",
+                "Title": "비가 올 때…",
+                "Content": "땅이 촉촉해서 폭탄열매 뿌리를 채집하기 좋겠어. 괜찮아, 내가 하면 돼",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Master...",
+                "Title": "눈이 올 때…",
+                "Content": "스승님…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ample light... active biological organisms... Yes, this is a good place to sketch.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "빛도 잘 들고 생물들의 움직임도 활발해. 흠, 그림 그리기 딱 좋군",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. Are we going to search for ancient relics today?",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침, 고대 유물 찾으러 갈 준비 됐어?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Good afternoon. I heard your footsteps. My, it certainly is lively outside of the workshop.",
+                "Title": "점심 인사…",
+                "Content": "안녕, 네 발소리를 들었어. 공방 밖은 너무 시끌벅적하다니깐",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "*sigh* It's gotten quiet outside...",
+                "Title": "저녁 인사…",
+                "Content": "밖이 드디어 조용해졌네, 후",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night, you go ahead and rest. I will just finish one last experiment before bed... If you are interested in the results, I can discuss them with you tomorrow.",
+                "Title": "굿나잇…",
+                "Content": "잘자, 먼저 가서 쉬어. 난 마지막 실험도 끝내버리려고. 그렇게 궁금하면…내일 다시 왔을 때, 실험 결과에 대해 토론해보자",
                 "Tips": []
             },
             {
-                "Title": "About Albedo: Genius",
-                "Content": "Genius? ...A number of people call me that. But I don't think I'm any \"genius.\"",
+                "Title": "알베도 자신에 대해 · 천재",
+                "Content": "천재? 사람들이 날 그렇게 부르지만… 사실 난 그렇게 생각하지 않아",
                 "Tips": []
             },
             {
-                "Title": "About Albedo: Socializing",
-                "Content": "Relationships are... *sigh* quite troublesome. Once you establish a relation with someone, you must continue to maintain it; if you lose contact, you must reestablish the relation. This taxing cycle requires...a lot of time.",
+                "Title": "알베도 자신에 대해 · 인간관계",
+                "Content": "사람 사귀는 건… 귀찮아. 한번 맺은 관계는 꾸준히 신경 써야지 연락이라도 끊겼다간 다시 회복하는데 더 많은 시간이 걸린다고…",
                 "Tips": []
             },
             {
-                "Title": "About Us: Experiments",
-                "Content": "You... want to accompany me while I experiment? I'm honored.<br>Oh, don't be nervous. My experiments may be dangerous, but no one gets hurt... most of the time.",
+                "Title": "우리에 대해 · 실험",
+                "Content": "너… 나랑 실험하려는 거야? 영광인걸?<br>아, 긴장하지 마. 내 실험은 위험하지만 애꿎은 사람들은 보통 안 다쳐",
                 "Tips": []
             },
             {
-                "Title": "About Us: Assistant",
-                "Content": "Would you oblige me by serving as my assistant? After observing so many experiments, you surely know a good deal about alchemy by now. Relax, we will work together. I don't think you will have any problems. I have faith in my ability to instruct you, and even more faith in your exceptional talents.",
+                "Title": "우리에 대해 · 조수",
+                "Content": "내 조수가 되어줄래? 옆에서 여러 번 지켜봤으니 분명 잘할 거야. 걱정 마, 처음이어도 내가 옆에 있으니까 괜찮을 거야. 내가 좀 잘 가르치거든, 물론 네 천부적인 재능도 믿어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "My Vision? Ah, that's nothing more than a tool to aid in my experiments, no different from a beaker or crucible. The one thing about it that really intrigues me is the principle behind how it works... One day, I will uncover its secrets. It's only a matter of time.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "「신의 눈」? 비커랑 도가니와 다를 바 없는 그냥 실험 도구일 뿐이야. 단 하나, 흥미로운 점은 그 원리인데… 언젠가 연구해서 밝힐 거야. 그저 시간문제일 뿐이지~",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "There's something I've always wanted to ask you, but feared rejection and disappointment...<br>Ahem... I am very interested in your... little floating companion. May I borrow her to investigate for a short while?",
+                "Title": "하고 싶은 이야기…",
+                "Content": "네가 거절하면 속상할 것 같아서 말을 꺼내기 어려웠어…<br>음…네 옆에 날아다니는 그 녀석이 궁금한데 내가 연구 좀 해봐도 될까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "You would like to know more about petrified trees? Um... ahem. Actually, the petrified trees you have come across in domains aren't that ancient. Truly ancient trees usually grow to around one or two miles in height? Oh, and there's a kind of large spider that lives around their roots — if you tie one up in cape jasmine and lemongrass and sprinkle on some cardamom, smoke it for a few hours — you get a fragrant taste that's simply... unforgettable.",
+                "Title": "흥미있는 일…",
+                "Content": "석화 고목에 관한 걸 더 많이 알고 싶다고? 음… 인근 비경에서 네가 봤다던 나무는 사실 그리 오래된 게 아니야. 잘 여문 나무는 보통 2~3km까지 자랄 수 있고, 뿌리에 큰 거미가 모이지. 그 거미를 치자와 레몬그라스에 묶고 백두구를 발라 몇 시간 동안 훈연하면 그 향기는 정말이지…잊을 수가 없어",
                 "Tips": []
             },
             {
-                "Title": "About Family",
-                "Content": "Family? Although Alice has always asked me to call her \"Mother,\" when I think of the idea of \"family,\" my master comes to mind first. My earliest memories in life are of going on adventures with her. She taught me the art of alchemy and much knowledge about the world. Perhaps... even the words \"family\" and \"master\" are incapable of fully expressing her meaning to me.",
+                "Title": "가족에 대해…",
+                "Content": "가족? 앨리스 아줌마는 내가 엄마라 부르길 바랐지만…. 흠, 가족을 생각했을 때 가장 먼저 떠오르는 분은 그래도 스승님이야. 내가 기억할 무렵부터 난 스승님과 함께 탐험했고, 스승님은 연금술과 무수한 세상의 지식을 가르쳐 주셨어. …「가족」 혹은 「스승님」이란 두 단어로는 내 마음을 다 표현할 수 없지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Sucrose: Direction",
-                "Content": "Sucrose? I think I more or less understand why she is so dedicated to her research in bio-alchemy... Either way, I'm happy to see her succeed more and more in her endeavors.",
+                "Title": "설탕에 대해 · 방향",
+                "Content": "설탕? 「생물 연금술」에 왜 그렇게 집착하는지 알 것 같아…. 아무튼 연구가 잘 돼가는 것 같아서 나도 기뻐",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sucrose: Habits",
-                "Content": "Working with Sucrose on alchemy research is quite pleasant, but she has some... stubborn qualities in regards to certain aspects unrelated to research. For example, I have told her numerous times to just call me \"Albedo\" since we are hardly generations apart, but she insists on addressing me in an excessively formal manner. *sigh* ...Whatever she prefers, I guess.",
+                "Title": "설탕에 대해 · 고집",
+                "Content": "학문적으로 협력하는 건 즐거웠지만 연구할 때 말고는 설탕도 고집이 엄청나. 난 우리가 또래니까 그냥 알베도라 부르라고 했지만 계속 존칭을 고집한다니깐. 휴, 어쩔 수 없지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Lisa? I always am impressed by the valuable perspectives she brings to discussions. But is a person with her talents satisfied with such a basic occupation as librarian? There must be some hidden reason for this.",
+                "Title": "리사에 대해…",
+                "Content": "리사? 그녀와 토론하면 항상 값진 의견을 얻게 돼. 그런 재주로 도서관 사서라는 직책에 만족하다니. 분명 그 재주와 맞먹는 엄청난 사연이 숨겨져 있을 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Indeed, I view Klee as my younger sister. Whenever she gets herself into some explosive sort of trouble, I can only console myself with the fact that her current destructiveness is nothing compared to that of Miss Alice.",
+                "Title": "클레에 대해…",
+                "Content": "난 클레를 친동생처럼 생각해. 클레가 문제를 일으킬 때마다 그 파괴력이 앨리스 아줌마보다 약한 거로 위안을 삼을 수밖에 없어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "Jean? She has served exceptionally well as Acting Grand Master. One can even say she is more reliable than Grand Master Varka. Perhaps in our hearts, we all eagerly await the day she can become the official Grand Master herself.",
+                "Title": "진에 대해…",
+                "Content": "진? 그녀는 훌륭한 단장 대행이야. 단장님보다 더 믿음직스럽다니깐…. 아마 모두 그녀가 정식 단장이 되는 날을 고대하고 있을걸?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "Oh, Xingqiu? I find his written works quite interesting. The Yae Publishing House in Inazuma has been asking that I cooperate with a different author for greater royalties. Hmph, do I seem the type to be swayed by a few extra Mora?",
+                "Title": "행추에 대해…",
+                "Content": "행추? 그의 소설은 정말 재밌어. 이나즈마의 「야에 출판사」는 계속 나보고 다른 저자와 집필하면 인세 수입이 더 오를 거라고 빙빙 돌려 설득하네. 흥, 그깟 돈이 대수야?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "Barbara? She's a very earnest Deaconess. I once had the opportunity to sketch her a simple portrait... What happened to the sketch? Ah yes... Albert offered to purchase it, but I rejected his bid and gave it to the Acting Grand Master. Social relations... really require a lot of effort.",
+                "Title": "바바라에 대해…",
+                "Content": "그 진지한 바바라 부제? 예전에 우연한 기회로 스케치했던 적이 있어…. 그림이 어디 있냐고? 음… 엘버트 씨가 값을 불렀는데 거절하고 단장 대행님께 보냈어. 인맥관리는… 정말 힘들어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Albedo: I",
-                "Content": "Have a question for me? Go ahead, ask. It doesn't take too long to ask a single question, does it? I'm about to begin the final stage of an experiment...",
+                "Title": "알베도에 대해 알기 · 첫 번째",
+                "Content": "나한테 질문 있어? 말해봐. 아, 미안하지만 오래 걸리는 건 아니지? 지금 하고 있는 연구가 곧 막바지라…",
                 "Tips": []
             },
             {
-                "Title": "More About Albedo: II",
-                "Content": "Oh, by the way. Did you know that without human manipulation, you would need to harness the power of a sun eight times the size of our own in order to naturally create gold?",
+                "Title": "알베도에 대해 알기 · 두 번째",
+                "Content": "아, 그냥 하는 말인데, 황금은 인위적인 방법이 아니면 8배나 큰 태양을 갈라야지만 자연적으로 생성돼",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Albedo: III",
-                "Content": "The time required to sketch portraits closely correlates with one's mood. I could spend half a day sketching Huffman, while I might only need three strokes of the pencil to sketch Kaeya — one for the face, one for the eyepatch string... and one for the eyepatch.",
+                "Title": "알베도에 대해 알기 · 세 번째",
+                "Content": "인물화를 그리는 데 걸리는 시간은 기분에 따라 달라. 호프만 씨를 그릴 땐 반나절이 걸릴 수도 있고, 케이아 씨는 3획만으로 그릴 수도 있지. 이 동그란 얼굴, 이건 안대의 끈, 그리고 이건 안대야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Albedo: IV",
-                "Content": "What do I do besides sketching and research...? I will occasionally read novels from Inazuma and Liyue. They contain many fascinating ideas which can sometimes provide me with unexpected inspirations for my own creations.",
+                "Title": "알베도에 대해 알기 · 네 번째",
+                "Content": "그림 그리기랑 연구하는 것 말고는… 가끔 이나즈마와 리월의 소설을 봐. 재밌는 아이디어를 얻을 수 있고, 때로는 창작에 생각지도 못한 영감을 주기도 하거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Albedo: V",
-                "Content": "Even now, I find the nigredo processing stage of alchemy passed down by my master to be full of mystery. What did my master want to create using this technique...? My research is far from over. I will require your help to investigate further.",
+                "Title": "알베도에 대해 알기 · 다섯 번째",
+                "Content": "지금도 스승님이 가르쳐 주신 「흑토술」은 미스터리야. 스승님은 이걸로 대체 뭘 만들려 하신 걸까…? 아직 연구가 끝나려면 멀었어. 괜찮다면 나랑 함께 계속 탐구해줘",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Albedo's Hobbies",
-                "Content": "Hmm... Besides research, the activity I spend most of my time on is probably sketching. At first I saw it simply as a way to better study the structure of living things and materials so as to aid me in my experiments, but it eventually became a hobby of mine. Indeed, it is a very good way to relax.",
+                "Title": "알베도의 취미…",
+                "Content": "음…연구 말고 내가 제일 하고 싶은 건 당연히 그림 그리기지. 처음엔 물체와 재료가 어떻게 이루어졌나 알아보려고 시작했는데 이젠 취미가 됐어. 음, 스트레스 해소에도 좋아",
                 "Tips": []
             },
             {
-                "Title": "Albedo's Troubles",
-                "Content": "There's just never enough time, is there? Even when I remove the most troublesome matters from my schedule, I still can't find enough time for everything.",
+                "Title": "알베도의 고민…",
+                "Content": "시간이 정말 부족해. 번거로운 일들은 대부분 미뤄뒀는데도 시간이 부족할 것 같아",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I really do enjoy having dessert. How can I put it...? When both physical and mental capacity are spent, high-energy materials further provide a kind of primordial, highly-effective boost.",
+                "Title": "좋아하는 음식…",
+                "Content": "난 디저트를 좋아해. 뭐랄까… 체력과 정신이 고갈됐을 때, 고칼로리 음식은 원시적이지만 효과가 좋거든",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "What food do I dislike? ...Large portions of meat at restaurants. I have a rather small appetite, so a meal like that only ends up in tragedy — either I overeat and the joy of the taste is lost, or I don't finish it and the food is wasted. I decided to simply not go to restaurants, although that has also meant I must spend more time preparing my own food...",
+                "Title": "싫어하는 음식…",
+                "Content": "싫어하는 음식이라… 식당에서 파는 양 많은 고기는 별로야. 난 입이 짧아서 「낭비」하거나 「입맛이 없어」지더라구. 그래서 지금은 아예 식당에 안 가. 그만큼 요리에 더 많은 시간을 쓴다는 뜻이기도 하지…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "If flavors were colors... this one would be gold.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "맛에서 색채가 느껴져… 아마 금색 같아",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "You're willing to spend so much time on improving your cooking, and that's precisely how you're able to make it taste so good.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "이런 맛을 낼 수 있는 건, 네가 요리에 많은 시간을 할애해서 그런 거겠지?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "This is more than I can manage... maybe we could split it between us?",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "양이 좀 많은데… 같이 먹을래?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday. You look especially happy, would you mind if I sketched you? The capacity of our brains is limited, so we are bound to forget things. But when an image is transferred onto paper or canvas, the sketch becomes an extension of our memory. We can remember that past feeling when we later look at the sketch.",
+                "Title": "생일…",
+                "Content": "생일 축하해. 정말 기분 좋아 보는데 내가 솜씨 좀 발휘해도 될까? 사람의 기억력엔 한계가 있어. 하지만 그림을 그려두면 기억이 더 오래갈 수 있고, 나중에 그림을 보면 당시의 느낌을 되살릴 수 있지",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Nigredo is the first step in alchemy, drawing from primordial forms. As beings who live in this world, we must find our own meaning.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "「흑토」는 연금술의 어원이자 최초의 상태를 말해. 이 세상의 구성원으로서 난 반드시 의미를 찾아야 해",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Albedo is the step in which change begins. Clearing away the excess so we can take on all the knowledge that is available. Would you like to investigate this world with me?",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "「백악」은 변화의 시작이야. 잡다한 생각은 버리고 지식을 받아들일 준비가 됐어. 나랑 같이 세계를 탐험해볼래?",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Rubedo in alchemy refers to the refining of feeling. I feel the refining of my own emotions is also thanks to you.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "연금술에서 「적성」은 감정의 정화를 의미해. 내 붉은색은 아마 너에게서 나온 것 같아",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Citrinitas is the final stage of the alchemical transmutation process. The meaning of the object being transmuted has finally been brought to light, becoming gold and revealing its true value... I too have found my own meaning.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "「황금」은 연금술의 마지막 단계야. 하찮던 것들이 마침내 제 의미를 찾고 황금으로 변화하는 거지. 나도 의미를 찾았어",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Burst forth.",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "피어나라",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Come into being!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "모조 태양꽃",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Live.",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "생명 창조의 법칙",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Moment of birth.",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "지금이 바로 탄생의 순간",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Feel this ancient power.",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "명왕누대가 여기서 재현되리",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Witness my great undertaking.",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "위업을 지켜보거라",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "This world holds many a rare treasure.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "대지의 보물이군",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "If this treasure could talk...",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "무언의 서사야",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Although it's not gold, it certainly glitters.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "「황금」 정도는 아니지만, 나름 가치 있어",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "My calculations were off...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "계산 착오…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Time to reassess...",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "다시 평가해야겠어…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "A new strategy's required.",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "전략을 바꿔야겠어",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "I'll take over from here.",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "내게 맡겨",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "This is too dangerous for you.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "나랑 바꾸자, 너무 위험해",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Ashes to ashes, dust to dust...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "다 부질없군…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "My... experiment... failed...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "실험이 실패한 건가?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Seems my research... is over...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "내 연구는 끝났어…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Still within my threshold.",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "허용 범위 이내야…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "A miscalculation...",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "예측이 빗나갔어…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Understood.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "오케이",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Some in-the-field research?",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "과제 개척인가?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's investigate this further.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "같이 탐구하자",
                 "Tips": []
             }
         ]
@@ -431,8 +431,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Newmoon Starlight",
-                "Desc": "Albedo's outfit. The Knights of Favonius alchemist's uniform that Albedo often wears when conducting his experiments.",
+                "Name": "신월의 별빛",
+                "Desc": "알베도의 코스튬. 알베도가 실험할 때마다 입는 페보니우스 기사단의 연금술사 제복이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -440,9 +440,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108214,
             "JD": 108209,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Shield Strength by 35% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Albedo's specialty. The fruits and vegetables are laid out like grass, and they stand tall like trees. In this miniature world-in-a-plate, you circle the mottled city wall, follow brown alleys, and enter the light orange castle. A sweet, tender taste then bursts forth like a blooming flower. You open your eyes. There is a smile in the white-haired prince's eyes.",
+            "Name": "<b>「숲의 꿈」</b>",
+            "Eff": "파티 내 모든 캐릭터의 보호막 강화 효과가 35% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "알베도의 특제 요리. 야채와 과일이 풀이되고 나무가 된다. 알록달록한 성벽을 돌고 갈색 오솔길을 따라 주황색 성으로 들어선 세계가 담겨있다. 꽃이 핀 듯 부드럽고 달콤한 맛에 백발의 왕자가 웃음을 머금는다",
             "Recipe": {
                 "110004": 3,
                 "100084": 3,
@@ -451,8 +451,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Allow me to bear witness to this miracle.",
+            "Name": "<b>알베도·태양꽃</b>",
+            "Desc": "명함 스킨.<br>내가 이 기적의 증인이 되어줄게",
             "Pic": "UI_NameCardPic_Albedo_P"
         }
     }

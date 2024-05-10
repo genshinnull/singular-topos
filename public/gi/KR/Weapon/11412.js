@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    " <color style='color:#99FFFFFF'>다음 플랫폼에서만 적용:</color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>일반 공격과 강공격 명중 후 <color style='color:#99FFFFFF'>50%</color> 의 확률로 작은 범위 내에 공격력 <color style='color:#99FFFFFF'>200%</color> 의 피해를 준다. 해당 효과는 10초마다 1회 발동한다. 또한 여행자가 강림의 검을 장착하면 공격력이 <color style='color:#99FFFFFF'>66</color> pt 증가한다"
                 ]
             }
         }

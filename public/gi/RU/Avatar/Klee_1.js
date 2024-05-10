@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Kaboom!",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Throws things that go boom when they hit things! Performs up to 3 explosive attacks, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and deals <color style='color:#FF9999;'>AoE Pyro DMG</color> to opponents after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the power of Pyro, Klee plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FF9999;'>AoE Pyro DMG</color> upon impact with the ground.",
+                        "Name": "Бабах!",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Кли любит взрывать всё вокруг! Она бросает до трёх бомб, наносящих <color style='color:#FF9999;'>Пиро урон по площади</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#FF9999;'>Пиро урон по площади</color>, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию огня, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#FF9999;'>Пиро урон по площади</color>.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "72.16%",
                                     "77.572%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "62.4%",
                                     "67.08%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "89.92%",
                                     "96.664%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "157.36%",
                                     "169.162%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Jumpy Dumpty",
-                        "Desc": "Jumpy Dumpty is tons of boom-bang-fun! <br>When thrown, Jumpy Dumpty bounces thrice, igniting and dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> with every bounce.<br><br>On the third bounce, the bomb splits into many mines.<br>The mines will explode upon contact with opponents, or after a short period of time, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br>Starts with 2 charges.<br><br><i>Jumpy Dumpty is Klee's good friend! She can't help but introduce him to everyone.</i>",
+                        "Name": "Прыг-скок бомба",
+                        "Desc": "Прыг-скок бомбы - сплошное взрывное веселье!<br>Бросает мощную Прыг-скок бомбу, которая три раза отскакивает от поверхностей и взрывается, нанося <color style='color:#FF9999;'>Пиро урон по площади</color> при каждом отскоке.<br><br>После третьего отскока бомба взрывается и распадается на мины.<br>Мины взрываются через некоторое время, либо при касании врагов. Взрыв наносит <color style='color:#FF9999;'>Пиро урон по площади</color>.<br>Изначально имеет два заряда.<br><br><i>Прыг-скок - это хороший друг Кли! Она не может не представить его всем присутствующим.</i>",
                         "Num": 2,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Klee_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Jumpy Dumpty DMG",
+                                "Desc": "Урон от бомбы",
                                 "ParamLevelList": [
                                     "95.2%",
                                     "102.34%",
@@ -191,7 +191,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Mine DMG",
+                                "Desc": "Урон от мины",
                                 "ParamLevelList": [
                                     "32.8%",
                                     "35.26%",
@@ -211,56 +211,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Mine Duration",
+                                "Desc": "Длительность мины",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Sparks 'n' Splash",
-                        "Desc": "Klee's Blazing Delight! For the duration of this ability, continuously summons Sparks 'n' Splash to attack nearby opponents, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>The knights all believe that Klee must have a lucky star watching over her to have never been hurt by any of her own bombs...</i>",
+                        "Name": "Грохот и искры",
+                        "Desc": "Кли жжёт по полной! На время действия навыка Кли призывает Грохот и искры, которые наносят окружающим врагам <color style='color:#FF9999;'>Пиро урон по площади</color>.<br><br><i>Рыцари Ордо Фавониус считают, что, должно быть, за Кли присматривает счастливая звезда, ведь ни одна из её собственных бомб никогда не нанесла ей вреда...</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Klee_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Sparks 'n' Splash DMG",
+                                "Desc": "Урон от искр",
                                 "ParamLevelList": [
                                     "42.64%",
                                     "45.838%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Pounding Surprise",
-                        "Desc": "When <color style='color:#FFD780;'>Jumpy Dumpty</color> and Normal Attacks deal DMG, Klee has a 50% chance to obtain an Explosive Spark.<br>This Explosive Spark is consumed by the next Charged Attack, which costs no Stamina and deals 50% increased DMG.",
+                        "Name": "Тук-тук, кто там?",
+                        "Desc": "При нанесении урона навыком <color style='color:#FFD780;'>Прыг-скок бомба</color> или обычной атакой, Кли имеет 50% шанс получить Взрывную искру.<br>Взрывная искра тратится при следующей заряженной атаке, которая наносит на 50% больше урона и не потребляет выносливость.",
                         "Icon": "UI_Talent_S_Klee_05"
                     },
                     {
-                        "Name": "Sparkling Burst",
-                        "Desc": "When Klee's Charged Attack results in a CRIT Hit, all party members gain 2 Elemental Energy.",
+                        "Name": "Искры без границ",
+                        "Desc": "При критическом попадании заряженной атакой Кли все члены отряда получают 2 ед. элементальной энергии.",
                         "Icon": "UI_Talent_S_Klee_06"
                     },
                     {
-                        "Name": "All Of My Treasures!",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Mondstadt</color> on the mini-map.",
+                        "Name": "Всюду сокровища!",
+                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Мондштадта</color> на мини-карте.",
                         "Icon": "UI_Talent_Collect_Local_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Chained Reactions",
-                        "Desc": "Attacks and Skills have a certain chance to summon sparks that bombard opponents, dealing DMG equal to 120% of <color style='color:#FFD780;'>Sparks 'n' Splash</color>'s DMG.",
+                        "Name": "Цепные реакции",
+                        "Desc": "Исполнение атак и навыков имеет шанс забросать врагов искрами, нанося урон, равный 120% от урона навыка <color style='color:#FFD780;'>Грохот и искры</color>.",
                         "Icon": "UI_Talent_S_Klee_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Explosive Frags",
-                        "Desc": "Being hit by <color style='color:#FFD780;'>Jumpy Dumpty</color>'s mines decreases opponents' DEF by 23% for 10s.",
+                        "Name": "Осколочные мины",
+                        "Desc": "Мины навыка <color style='color:#FFD780;'>Прыг-скок бомба</color> уменьшают защиту коснувшихся их врагов на 23% в течение 10 сек.",
                         "Icon": "UI_Talent_S_Klee_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Exquisite Compound",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Jumpy Dumpty</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Фирменный ингредиент",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Прыг-скок бомба</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Klee_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Sparkly Explosion",
-                        "Desc": "If Klee leaves the field during the duration of <color style='color:#FFD780;'>Sparks 'n' Splash</color>, her departure triggers an explosion that deals 555% of her ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>.",
+                        "Name": "Взрывоопасно",
+                        "Desc": "Если Кли покидает поле боя во время навыка <color style='color:#FFD780;'>Грохот и искры</color>, активируется взрыв, который наносит 555% её силы атаки в качестве <color style='color:#FF9999;'>Пиро урона по площади</color>.",
                         "Icon": "UI_Talent_S_Klee_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Nova Burst",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sparks 'n' Splash</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Сверхновая звезда",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Грохот и искры</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Klee_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Blazing Delight",
-                        "Desc": "While under the effects of <color style='color:#FFD780;'>Sparks 'n' Splash</color>, Klee will regenerate 3 Energy for all members of the party (excluding Klee) every 3s.<br>When <color style='color:#FFD780;'>Sparks 'n' Splash</color> is used, all party members will gain a 10% <color style='color:#FF9999;'>Pyro DMG Bonus</color> for 25s.",
+                        "Name": "Пламенный восторг",
+                        "Desc": "Когда навык <color style='color:#FFD780;'>Грохот и искры</color> активен, Кли каждые 3 сек. восстанавливает 3 ед. элементальной энергии другим членам отряда.<br>Активация навыка <color style='color:#FFD780;'>Грохот и искры</color> даёт всем членам отряда 10% <color style='color:#FF9999;'>бонус Пиро урона</color> на 25 сек.",
                         "Icon": "UI_Talent_S_Klee_04"
                     }
                 ]

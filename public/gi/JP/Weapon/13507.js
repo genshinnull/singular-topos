@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "全元素ダメージ+ <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> 。元素スキルを発動すると、継続時間20秒の「円頓」を獲得し、1秒毎に攻撃力が <color style='color:#99FFFFFF'>3.2%</color> / <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>4.8%</color> / <color style='color:#99FFFFFF'>5.6%</color> / <color style='color:#99FFFFFF'>6.4%</color> アップする。この効果は最大6回まで重ね掛け可能。この武器を装備したキャラクターが待機中の時、「円頓」による攻撃力アップ効果は2倍になる。"
                 ]
             }
         }

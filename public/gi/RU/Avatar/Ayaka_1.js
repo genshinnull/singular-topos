@@ -53,14 +53,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Kamisato Art - Kabuki",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a flurry of sword ki.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging enemies along the path and dealing AoE DMG upon impact.",
+                        "Name": "Искусство Камисато: Нанамэ",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Создаёт продолжительный град из клинков, для которого тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "45.725%",
                                     "49.447%",
@@ -80,7 +80,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "48.685%",
                                     "52.647%",
@@ -100,7 +100,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "62.622%",
                                     "67.719%",
@@ -120,7 +120,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "22.646%×3",
                                     "24.49%×3",
@@ -140,7 +140,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "78.182%",
                                     "84.545%",
@@ -160,7 +160,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "55.126%×3",
                                     "59.613%×3",
@@ -180,27 +180,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -220,7 +220,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -242,14 +242,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Hyouka",
-                        "Desc": "Summons blooming ice to launch nearby opponents, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"Clouds shroud the moonlit night. Longing descends like a fog, filling the one detained with wanderlust.\"</i>",
+                        "Name": "Искусство Камисато: Хёка",
+                        "Desc": "Призывает цветущий лёд, который подбрасывает ближайших противников в воздух и наносит им <color style='color:#99FFFF;'>Крио урон</color>.<br><br><i>«Облака окутывают лунную ночь. Тоска опускается, словно туман, наполняя заключённого страстью к путешествиям».</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Ayaka_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "239.2%",
                                     "257.14%",
@@ -269,36 +269,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Soumetsu",
-                        "Desc": "Summons forth a snowstorm with flawless poise, unleashing a Frostflake Seki no To that moves forward continuously.<br><br><color style='color:#FFD780;'>Frostflake Seki no To</color><br> · A storm of whirling icy winds that slashes repeatedly at every enemy it touches, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · The snowstorm explodes after its duration ends, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"The blizzard veils the heron's thoughts, pity heavy in its heart.\"</i>",
+                        "Name": "Искусство Камисато: Сомэцу",
+                        "Desc": "Безупречным движением вызывает снежную бурю и выпускает непрерывно движущийся вперёд Морозный сэки но то.<br><br><color style='color:#FFD780;'>Морозный сэки но то</color><br> ·  Пронзающий холодный ветер непрерывно кромсает противников и наносит им <color style='color:#99FFFF;'>Крио урон</color>.<br> ·  По истечении времени действия взрывается и наносит <color style='color:#99FFFF;'>Крио урон по площади</color>.<br><br><i>«Метель заносит снегом мысли цапли, в сердце её тяжёлая грусть».</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ayaka",
                         "ParamDesc": [
                             {
-                                "Desc": "Cutting DMG",
+                                "Desc": "Режущий урон",
                                 "ParamLevelList": [
                                     "112.3%",
                                     "120.722%",
@@ -318,7 +318,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bloom DMG",
+                                "Desc": "Урон цветения",
                                 "ParamLevelList": [
                                     "168.45%",
                                     "181.084%",
@@ -338,47 +338,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -400,28 +400,28 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Senho",
-                        "Desc": "<color style='color:#FFD780;'>Alternate Sprint</color><br>Ayaka consumes Stamina and cloaks herself in a frozen fog that moves with her.<br><br>In Senho form, she moves swiftly upon water.<br>When she reappears, the following effects occur:<br> · Ayaka unleashes frigid energy to apply <color style='color:#99FFFF;'>Cryo</color> on nearby opponents.<br> · Coldness condenses around Ayaka's blade, infusing her attacks with <color style='color:#99FFFF;'>Cryo</color> for a brief period.<br><br><i>\"Feathers fleeting wet / the white heron treads water / a sight without flaw\"</i>",
+                        "Name": "Искусство Камисато: Сэнхо",
+                        "Desc": "<color style='color:#FFD780;'>Заменяет спринт</color><br>Аяка потребляет выносливость и скрывается в стремительном потоке мокрого снега, который движется вместе с ней.<br><br>Форма Сэнхо позволяет ей двигаться по воде с большой скоростью.<br>После окончания формы Сэнхо и при повторном появлении происходят следующие эффекты:<br> ·  Высвобождается холодная энергия, которая накладывает <color style='color:#99FFFF;'>эффект Крио</color> на ближайших противников.<br> ·  Холод собирается вдоль лезвия Аяки, на короткое время наделяя её атаки <color style='color:#99FFFF;'>инфузией Крио</color>.<br><br><i>«Перья мокрые исчезают,<br>Как же цапля может ступать по воде?»</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Ayaka_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Activation Stamina Consumption",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "10.0"
+                                    "10.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Stamina Drain",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "15.0/s"
+                                    "15.0 ед/сек"
                                 ]
                             },
                             {
-                                "Desc": "Infusion Duration",
+                                "Desc": "Длительность инфузии",
                                 "ParamLevelList": [
-                                    "5.0s"
+                                    "5.0 сек."
                                 ]
                             }
                         ]
@@ -429,56 +429,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Amatsumi Kunitsumi Sanctification",
-                        "Desc": "After using <color style='color:#FFD780;'>Kamisato Art: Hyouka</color>, Kamisato Ayaka's Normal and Charged Attacks deal 30% increased DMG for 6s.",
+                        "Name": "Освящение амацуми куницуми",
+                        "Desc": "После использования навыка <color style='color:#FFD780;'>Искусство Камисато: Хёка</color> урон обычных и заряженных атак Аяки увеличивается на 30% в течение 6 сек.",
                         "Icon": "UI_Talent_S_Ayaka_05"
                     },
                     {
-                        "Name": "Kanten Senmyou Blessing",
-                        "Desc": "When the Cryo application at the end of <color style='color:#FFD780;'>Kamisato Art: Senho</color> hits an opponent, Kamisato Ayaka gains the following effects:<br> · Restores 10 Stamina<br> · Gains 18% <color style='color:#99FFFF;'>Cryo DMG Bonus</color> for 10s.",
+                        "Name": "Благословение кантэн сэммё",
+                        "Desc": "Когда Крио эффект в конце действия навыка <color style='color:#FFD780;'>Искусство Камисато: Сэнхо</color> поражает противника, Камисато Аяка получает следующие эффекты:<br> ·  Восстанавливает 10 ед. выносливости.<br> ·  Получает 18% <color style='color:#99FFFF;'>бонус Крио урона</color> на 10 сек.",
                         "Icon": "UI_Talent_S_Ayaka_06"
                     },
                     {
-                        "Name": "Fruits of Shinsa",
-                        "Desc": "When Ayaka crafts Weapon Ascension Materials, she has a 10% chance to receive double the product.",
+                        "Name": "Плоды синса",
+                        "Desc": "При создании материалов возвышения оружия имеет 10% шанс создать дополнительный предмет.",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Snowswept Sakura",
-                        "Desc": "When Kamisato Ayaka's Normal or Charged Attacks deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents, it has a 50% chance of decreasing the CD of <color style='color:#FFD780;'>Kamisato Art: Hyouka</color> by 0.3s. This effect can occur once every 0.1s.",
+                        "Name": "Укутанная снегом сакура",
+                        "Desc": "Когда обычные атаки или заряженные атаки Аяки наносят <color style='color:#99FFFF;'>Крио урон</color> противникам, есть 50% шанс уменьшить время отката навыка <color style='color:#FFD780;'>Искусство Камисато: Хёка</color> на 0,3 сек. Этот эффект может возникнуть раз в 0,1 сек.",
                         "Icon": "UI_Talent_S_Ayaka_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Blizzard Blade Seki no To",
-                        "Desc": "When casting <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color>, unleashes 2 smaller additional Frostflake Seki no To, each dealing 20% of the original storm's DMG.",
+                        "Name": "Лезвие бури сэки но то",
+                        "Desc": "Навык <color style='color:#FFD780;'>Искусство Камисато: Сомэцу</color> создаёт два дополнительных Морозных сэки но то поменьше, каждый из которых наносит урон, равный 20% от основного урона.",
                         "Icon": "UI_Talent_S_Ayaka_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Frostbloom Kamifubuki",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Ледяной цветок камифубуки",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Искусство Камисато: Сомэцу</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Ayaka_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Ebb and Flow",
-                        "Desc": "Opponents damaged by <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color>'s Frostflake Seki no To will have their DEF decreased by 30% for 6s.",
+                        "Name": "Приливы и отливы",
+                        "Desc": "Понижает защиту противников, получивших урон от Морозного сэки но то навыка <color style='color:#FFD780;'>Искусство Камисато: Сомэцу</color>, на 30% в течение 6 сек.",
                         "Icon": "UI_Talent_S_Ayaka_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Blossom Cloud Irutsuki",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Hyouka</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Цветущее облако ируцуки",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Искусство Камисато: Хёка</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Ayaka_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Dance of Suigetsu",
-                        "Desc": "Kamisato Ayaka gains Usurahi Butou every 10s, increasing her Charged Attack DMG by 298%. This buff will be cleared 0.5s after Ayaka's Charged ATK hits an opponent, after which the timer for this ability will restart.",
+                        "Name": "Танец суигэцу",
+                        "Desc": "Каждые 10 сек. Камисато Аяка получает эффект Усурахи буто, который повышает урон её заряженных атак на 298%. Через 0,5 сек после попадания заряженной атакой по врагу этот эффект пропадает, и отсчёт начинается заново.",
                         "Icon": "UI_Talent_S_Ayaka_04"
                     }
                 ]

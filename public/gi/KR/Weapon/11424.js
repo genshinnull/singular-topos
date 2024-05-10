@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "원소전투 스킬과 원소폭발로 주는 피해가 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color>  증가한다. 원소전투 스킬이 적에게 명중 시, 원소전투 스킬의 치명타 확률이 <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.5%</color> / <color style='color:#99FFFFFF'>4%</color>  증가한다. 원소폭발이 적에게 명중 시, 원소폭발의 치명타 확률이 <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.5%</color> / <color style='color:#99FFFFFF'>4%</color>  증가한다. 상술한 두 가지 효과는 각각 10초 동안 지속되며 0.1초마다 최대 1회 발동된다. 최대 중첩수: 4회"
                 ]
             }
         }

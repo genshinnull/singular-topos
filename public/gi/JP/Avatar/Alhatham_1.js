@@ -49,14 +49,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Abductive Reasoning",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · リトロダクション",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "49.526%",
                                     "53.557%",
@@ -76,7 +76,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "50.749%",
                                     "54.88%",
@@ -96,7 +96,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "34.179%+34.179%",
                                     "36.961%+36.961%",
@@ -116,7 +116,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "66.768%",
                                     "72.202%",
@@ -136,7 +136,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "83.851%",
                                     "90.676%",
@@ -156,7 +156,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "55.255%+55.255%",
                                     "59.752%+59.752%",
@@ -176,7 +176,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -196,7 +196,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -216,7 +216,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -238,283 +238,283 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Universality: An Elaboration on Form",
-                        "Desc": "Rushes forward, dealing <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents when the rush ends, causing a Chisel-Light Mirror to form.<br>Holding this skill will cause it to behave differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode to adjust the direction of Alhaitham's rush attack.<br><br><color style='color:#FFD780;'>Chisel-Light Mirror</color><br>When this skill is unleashed, Alhaitham will generate 1 Chisel-Light Mirror. If there are no Mirrors at this time, he will generate 1 additional Mirror. Chisel-Light Mirrors will have the following properties:<br> · When he possesses Chisel-Light Mirrors, Alhaitham's Normal, Charged, and Plunging Attacks will be converted to <color style='color:#99FF88;'>Dendro DMG</color>. This cannot be overridden.<br> · When attacks of the aforementioned kind hit opponents, the Chisel-Light Mirrors will unleash a Projection Attack that deals <color style='color:#99FF88;'>AoE Dendro DMG</color> based on the number of Mirrors on the field.<br> · A total of 3 Chisel-Light Mirrors can exist at once.<br> · The Chisel-Light Mirrors will disappear one after the other over time, and will all disappear when Alhaitham leaves the field.<br><br><i>\"Truth inherently exists amidst uncertainty. Even the greatest of scholars are not immune to error.\"</i>",
+                        "Name": "共相 · イデア模写",
+                        "Desc": "素早く突進し、終了時に周囲の敵に<color style='color:#99FF88;'>草元素ダメージ</color>を与え、「琢光鏡」を凝集する。<br>長押しによって攻撃方法が変わる。<br><br><color style='color:#FFD780;'>長押し</color><br>照準モードに入り、突進する方向を調整する。<br><br><color style='color:#FFD780;'>琢光鏡</color><br>発動時、アルハイゼンは琢光鏡を1枚生成する。この時、琢光鏡を所持していない場合、追加でもう1枚生成される。琢光鏡は下記の効果を持つ。<br> · 琢光鏡を所持している時、アルハイゼンの通常攻撃、重撃、落下攻撃ダメージは、元素付与によって他の元素に変化しない<color style='color:#99FF88;'>草元素ダメージ</color>へと変わる。<br> · 上記の攻撃が敵に命中すると、琢光鏡は光幕攻撃を行い、琢光鏡の数を基に<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。<br> · 琢光鏡は最大同時に3枚まで所持可能。<br> · 琢光鏡は時間の経過と共に1枚ずつ消えていき、アルハイゼンが退場する時にクリアされる。<br><br><i>「真理は元より不確実性の中に存在し、いかに偉大な学者であっても誤謬を免れることはできない。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Alhatham_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Rush Attack DMG",
+                                "Desc": "突進攻撃のダメージ",
                                 "ParamLevelList": [
-                                    "193.6% ATK+154.88% Elemental Mastery",
-                                    "208.12% ATK+166.496% Elemental Mastery",
-                                    "222.64% ATK+178.112% Elemental Mastery",
-                                    "242.0% ATK+193.6% Elemental Mastery",
-                                    "256.52% ATK+205.216% Elemental Mastery",
-                                    "271.04% ATK+216.832% Elemental Mastery",
-                                    "290.4% ATK+232.32% Elemental Mastery",
-                                    "309.76% ATK+247.808% Elemental Mastery",
-                                    "329.12% ATK+263.296% Elemental Mastery",
-                                    "348.48% ATK+278.784% Elemental Mastery",
-                                    "367.84% ATK+294.272% Elemental Mastery",
-                                    "387.2% ATK+309.76% Elemental Mastery",
-                                    "411.4% ATK+329.12% Elemental Mastery",
-                                    "435.6% ATK+348.48% Elemental Mastery",
-                                    "459.8% ATK+367.84% Elemental Mastery"
+                                    "193.6%攻撃力+154.88%元素熟知",
+                                    "208.12%攻撃力+166.496%元素熟知",
+                                    "222.64%攻撃力+178.112%元素熟知",
+                                    "242.0%攻撃力+193.6%元素熟知",
+                                    "256.52%攻撃力+205.216%元素熟知",
+                                    "271.04%攻撃力+216.832%元素熟知",
+                                    "290.4%攻撃力+232.32%元素熟知",
+                                    "309.76%攻撃力+247.808%元素熟知",
+                                    "329.12%攻撃力+263.296%元素熟知",
+                                    "348.48%攻撃力+278.784%元素熟知",
+                                    "367.84%攻撃力+294.272%元素熟知",
+                                    "387.2%攻撃力+309.76%元素熟知",
+                                    "411.4%攻撃力+329.12%元素熟知",
+                                    "435.6%攻撃力+348.48%元素熟知",
+                                    "459.8%攻撃力+367.84%元素熟知"
                                 ]
                             },
                             {
-                                "Desc": "Projection Attack Interval",
+                                "Desc": "光幕攻撃の間隔",
                                 "ParamLevelList": [
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s",
-                                    "1.6s"
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒",
+                                    "1.6秒"
                                 ]
                             },
                             {
-                                "Desc": "1-Mirror Projection Attack DMG",
+                                "Desc": "1枚光幕攻撃のダメージ",
                                 "ParamLevelList": [
-                                    "67.2% ATK+134.4% Elemental Mastery",
-                                    "72.24% ATK+144.48% Elemental Mastery",
-                                    "77.28% ATK+154.56% Elemental Mastery",
-                                    "84.0% ATK+168.0% Elemental Mastery",
-                                    "89.04% ATK+178.08% Elemental Mastery",
-                                    "94.08% ATK+188.16% Elemental Mastery",
-                                    "100.8% ATK+201.6% Elemental Mastery",
-                                    "107.52% ATK+215.04% Elemental Mastery",
-                                    "114.24% ATK+228.48% Elemental Mastery",
-                                    "120.96% ATK+241.92% Elemental Mastery",
-                                    "127.68% ATK+255.36% Elemental Mastery",
-                                    "134.4% ATK+268.8% Elemental Mastery",
-                                    "142.8% ATK+285.6% Elemental Mastery",
-                                    "151.2% ATK+302.4% Elemental Mastery",
-                                    "159.6% ATK+319.2% Elemental Mastery"
+                                    "67.2%攻撃力+134.4%元素熟知",
+                                    "72.24%攻撃力+144.48%元素熟知",
+                                    "77.28%攻撃力+154.56%元素熟知",
+                                    "84.0%攻撃力+168.0%元素熟知",
+                                    "89.04%攻撃力+178.08%元素熟知",
+                                    "94.08%攻撃力+188.16%元素熟知",
+                                    "100.8%攻撃力+201.6%元素熟知",
+                                    "107.52%攻撃力+215.04%元素熟知",
+                                    "114.24%攻撃力+228.48%元素熟知",
+                                    "120.96%攻撃力+241.92%元素熟知",
+                                    "127.68%攻撃力+255.36%元素熟知",
+                                    "134.4%攻撃力+268.8%元素熟知",
+                                    "142.8%攻撃力+285.6%元素熟知",
+                                    "151.2%攻撃力+302.4%元素熟知",
+                                    "159.6%攻撃力+319.2%元素熟知"
                                 ]
                             },
                             {
-                                "Desc": "2-Mirror Projection Attack DMG",
+                                "Desc": "2枚光幕攻撃のダメージ",
                                 "ParamLevelList": [
-                                    "(67.2% ATK+134.4% Elemental Mastery)×2",
-                                    "(72.24% ATK+144.48% Elemental Mastery)×2",
-                                    "(77.28% ATK+154.56% Elemental Mastery)×2",
-                                    "(84.0% ATK+168.0% Elemental Mastery)×2",
-                                    "(89.04% ATK+178.08% Elemental Mastery)×2",
-                                    "(94.08% ATK+188.16% Elemental Mastery)×2",
-                                    "(100.8% ATK+201.6% Elemental Mastery)×2",
-                                    "(107.52% ATK+215.04% Elemental Mastery)×2",
-                                    "(114.24% ATK+228.48% Elemental Mastery)×2",
-                                    "(120.96% ATK+241.92% Elemental Mastery)×2",
-                                    "(127.68% ATK+255.36% Elemental Mastery)×2",
-                                    "(134.4% ATK+268.8% Elemental Mastery)×2",
-                                    "(142.8% ATK+285.6% Elemental Mastery)×2",
-                                    "(151.2% ATK+302.4% Elemental Mastery)×2",
-                                    "(159.6% ATK+319.2% Elemental Mastery)×2"
+                                    "（67.2%攻撃力+134.4%元素熟知）×2",
+                                    "（72.24%攻撃力+144.48%元素熟知）×2",
+                                    "（77.28%攻撃力+154.56%元素熟知）×2",
+                                    "（84.0%攻撃力+168.0%元素熟知）×2",
+                                    "（89.04%攻撃力+178.08%元素熟知）×2",
+                                    "（94.08%攻撃力+188.16%元素熟知）×2",
+                                    "（100.8%攻撃力+201.6%元素熟知）×2",
+                                    "（107.52%攻撃力+215.04%元素熟知）×2",
+                                    "（114.24%攻撃力+228.48%元素熟知）×2",
+                                    "（120.96%攻撃力+241.92%元素熟知）×2",
+                                    "（127.68%攻撃力+255.36%元素熟知）×2",
+                                    "（134.4%攻撃力+268.8%元素熟知）×2",
+                                    "（142.8%攻撃力+285.6%元素熟知）×2",
+                                    "（151.2%攻撃力+302.4%元素熟知）×2",
+                                    "（159.6%攻撃力+319.2%元素熟知）×2"
                                 ]
                             },
                             {
-                                "Desc": "3-Mirror Projection Attack DMG",
+                                "Desc": "3枚光幕攻撃のダメージ",
                                 "ParamLevelList": [
-                                    "(67.2% ATK+134.4% Elemental Mastery)×3",
-                                    "(72.24% ATK+144.48% Elemental Mastery)×3",
-                                    "(77.28% ATK+154.56% Elemental Mastery)×3",
-                                    "(84.0% ATK+168.0% Elemental Mastery)×3",
-                                    "(89.04% ATK+178.08% Elemental Mastery)×3",
-                                    "(94.08% ATK+188.16% Elemental Mastery)×3",
-                                    "(100.8% ATK+201.6% Elemental Mastery)×3",
-                                    "(107.52% ATK+215.04% Elemental Mastery)×3",
-                                    "(114.24% ATK+228.48% Elemental Mastery)×3",
-                                    "(120.96% ATK+241.92% Elemental Mastery)×3",
-                                    "(127.68% ATK+255.36% Elemental Mastery)×3",
-                                    "(134.4% ATK+268.8% Elemental Mastery)×3",
-                                    "(142.8% ATK+285.6% Elemental Mastery)×3",
-                                    "(151.2% ATK+302.4% Elemental Mastery)×3",
-                                    "(159.6% ATK+319.2% Elemental Mastery)×3"
+                                    "（67.2%攻撃力+134.4%元素熟知）×3",
+                                    "（72.24%攻撃力+144.48%元素熟知）×3",
+                                    "（77.28%攻撃力+154.56%元素熟知）×3",
+                                    "（84.0%攻撃力+168.0%元素熟知）×3",
+                                    "（89.04%攻撃力+178.08%元素熟知）×3",
+                                    "（94.08%攻撃力+188.16%元素熟知）×3",
+                                    "（100.8%攻撃力+201.6%元素熟知）×3",
+                                    "（107.52%攻撃力+215.04%元素熟知）×3",
+                                    "（114.24%攻撃力+228.48%元素熟知）×3",
+                                    "（120.96%攻撃力+241.92%元素熟知）×3",
+                                    "（127.68%攻撃力+255.36%元素熟知）×3",
+                                    "（134.4%攻撃力+268.8%元素熟知）×3",
+                                    "（142.8%攻撃力+285.6%元素熟知）×3",
+                                    "（151.2%攻撃力+302.4%元素熟知）×3",
+                                    "（159.6%攻撃力+319.2%元素熟知）×3"
                                 ]
                             },
                             {
-                                "Desc": "Chisel-Light Mirror Removal Interval",
+                                "Desc": "琢光鏡の消失間隔",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Particular Field: Fetters of Phenomena",
-                        "Desc": "Creates a Particular Binding Field and deals multiple instances of <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br>If Chisel-Light Mirrors exist when this ability is unleashed, all such Mirrors will be consumed and increase the number of DMG instances dealt.<br>2s after this ability is unleashed, if 0/1/2/3 Mirrors were consumed, Alhaitham will generate 3/2/1/0 new Mirrors in turn.<br><br><i>\"If a researcher makes wisdom their goal, then they should be prepared to make an enemy of every word they read. Only then can they avoid bias.\"</i>",
+                        "Name": "殊境 · 顕象結縛",
+                        "Desc": "特殊縛境を創造し、<color style='color:#99FF88;'>草元素範囲ダメージ</color>を複数回与える。<br>発動時、琢光鏡を所持している場合、すべての琢光鏡を消費して与えるダメージ回数を増やす。<br>発動完了から2秒後、発動時に琢光鏡が0/1/2/3枚消費された場合、アルハイゼンに3/2/1/0枚の琢光鏡を生成する。<br><br><i>「学者の目的が知恵の追求であるのならば、自らが読む一つ一つの文字を敵に回さなければならない。そうすることで、偏見を取り払うことができるだろう。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Alhatham_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Single-Instance DMG",
+                                "Desc": "1回のダメージ",
                                 "ParamLevelList": [
-                                    "121.6% ATK+97.28% Elemental Mastery",
-                                    "130.72% ATK+104.576% Elemental Mastery",
-                                    "139.84% ATK+111.872% Elemental Mastery",
-                                    "152.0% ATK+121.6% Elemental Mastery",
-                                    "161.12% ATK+128.896% Elemental Mastery",
-                                    "170.24% ATK+136.192% Elemental Mastery",
-                                    "182.4% ATK+145.92% Elemental Mastery",
-                                    "194.56% ATK+155.648% Elemental Mastery",
-                                    "206.72% ATK+165.376% Elemental Mastery",
-                                    "218.88% ATK+175.104% Elemental Mastery",
-                                    "231.04% ATK+184.832% Elemental Mastery",
-                                    "243.2% ATK+194.56% Elemental Mastery",
-                                    "258.4% ATK+206.72% Elemental Mastery",
-                                    "273.6% ATK+218.88% Elemental Mastery",
-                                    "288.8% ATK+231.04% Elemental Mastery"
+                                    "121.6%攻撃力+97.28%元素熟知",
+                                    "130.72%攻撃力+104.576%元素熟知",
+                                    "139.84%攻撃力+111.872%元素熟知",
+                                    "152.0%攻撃力+121.6%元素熟知",
+                                    "161.12%攻撃力+128.896%元素熟知",
+                                    "170.24%攻撃力+136.192%元素熟知",
+                                    "182.4%攻撃力+145.92%元素熟知",
+                                    "194.56%攻撃力+155.648%元素熟知",
+                                    "206.72%攻撃力+165.376%元素熟知",
+                                    "218.88%攻撃力+175.104%元素熟知",
+                                    "231.04%攻撃力+184.832%元素熟知",
+                                    "243.2%攻撃力+194.56%元素熟知",
+                                    "258.4%攻撃力+206.72%元素熟知",
+                                    "273.6%攻撃力+218.88%元素熟知",
+                                    "288.8%攻撃力+231.04%元素熟知"
                                 ]
                             },
                             {
-                                "Desc": "Basic Attack Instances",
+                                "Desc": "基本の攻撃回数",
                                 "ParamLevelList": [
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0",
-                                    "4.0"
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回",
+                                    "4.0回"
                                 ]
                             },
                             {
-                                "Desc": "1-Mirror Attack Instances",
+                                "Desc": "1枚の攻撃回数",
                                 "ParamLevelList": [
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0",
-                                    "6.0"
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回",
+                                    "6.0回"
                                 ]
                             },
                             {
-                                "Desc": "2-Mirror Attack Instances",
+                                "Desc": "2枚の攻撃回数",
                                 "ParamLevelList": [
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0",
-                                    "8.0"
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回",
+                                    "8.0回"
                                 ]
                             },
                             {
-                                "Desc": "3-Mirror Attack Instances",
+                                "Desc": "3枚の攻撃回数",
                                 "ParamLevelList": [
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0",
-                                    "10.0"
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回",
+                                    "10.0回"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -538,56 +538,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Four-Causal Correction",
-                        "Desc": "When Alhaitham's Charged or Plunging Attacks hit opponents, they will generate 1 Chisel-Light Mirror. This effect can be triggered once every 12s.",
+                        "Name": "四因是正",
+                        "Desc": "アルハイゼンの重撃または落下攻撃が敵に命中すると、琢光鏡が1枚生成される。この効果は12秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Alhatham_05"
                     },
                     {
-                        "Name": "Mysteries Laid Bare",
-                        "Desc": "Each point of Alhaitham's Elemental Mastery will increase the DMG dealt by Projection Attacks and <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> by 0.1%.<br>The DMG of both aforementioned abilities can be increased by a maximum of 100% this way.",
+                        "Name": "謎林説破",
+                        "Desc": "アルハイゼンの元素熟知の数値が1につき、光幕のダメージおよび<color style='color:#FFD780;'>殊境 · 顕象結縛</color>によるダメージ+0.1%。<br>この方法でアップできる光幕のダメージおよび殊境 · 顕象結縛によるダメージは100%までとなる。",
                         "Icon": "UI_Talent_S_Alhatham_06"
                     },
                     {
-                        "Name": "Law of Reductive Overdetermination",
-                        "Desc": "When Alhaitham crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
+                        "Name": "超越還元律",
+                        "Desc": "武器突破素材を合成する時、10%の確率でアイテムを2倍獲得する。",
                         "Icon": "UI_Talent_S_Alhatham_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Intuition",
-                        "Desc": "When a Projection Attack hits an opponent, <color style='color:#FFD780;'>Universality: An Elaboration on Form</color>'s CD is decreased by 1.2s. This effect can be triggered once every 1s.",
+                        "Name": "イントゥイション",
+                        "Desc": "光幕攻撃が敵に命中すると、<color style='color:#FFD780;'>共相 · イデア模写</color>のクールタイム-1.2秒。この効果は1秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Alhatham_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Debate",
-                        "Desc": "When Alhaitham generates a Chisel-Light Mirror, his Elemental Mastery will be increased by 50 for 8 seconds, max 4 stacks. Each stack's duration is counted independently. This effect can be triggered even when the maximum number of Chisel-Light Mirrors has been reached.",
+                        "Name": "ディベート",
+                        "Desc": "アルハイゼンが琢光鏡を生成する時、生成された琢光鏡の数が1につき、自身の元素熟知+50、継続時間8秒。層ごとに継続時間のカウントは独立しており、最大4層まで。琢光鏡の数が上限に達している場合にも効果を発動できる。",
                         "Icon": "UI_Talent_S_Alhatham_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Negation",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Universality: An Elaboration on Form</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "ネゲーション",
+                        "Desc": "<color style='color:#FFD780;'>共相 · イデア模写</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Alhatham_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Elucidation",
-                        "Desc": "When <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> is unleashed, the following effects will become active based on the number of Chisel-Light Mirrors consumed and created this time around:<br> · Each Mirror consumed will increase the Elemental Mastery of all other nearby party members by 30 for 15s.<br> · Each Mirror generated will grant Alhaitham a 10% <color style='color:#99FF88;'>Dendro DMG Bonus</color> for 15s.<br><br>The pre-existing duration of the aforementioned effects will be cleared if you use Particular Field: Fetters of Phenomena again while they are in effect.",
+                        "Name": "エルシデーション",
+                        "Desc": "<color style='color:#FFD780;'>殊境 · 顕象結縛</color>を発動時、このスキルによって消費 · 生成された琢光鏡の数に応じて、以下の効果を発動する。<br> · 琢光鏡を1枚消費する毎に、周囲にいるチーム内の他キャラクターの元素熟知+30、継続時間15秒。<br> · 琢光鏡を1枚生成する毎に、アルハイゼンの<color style='color:#99FF88;'>草元素ダメージ</color>+10%、継続時間15秒。<br><br>継続時間中、殊境 · 顕象結縛を再発動すると、既存の上記効果が先にクリアされる。",
                         "Icon": "UI_Talent_S_Alhatham_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Sagacity",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "サギャシティ",
+                        "Desc": "<color style='color:#FFD780;'>殊境 · 顕象結縛</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Alhatham_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Structuration",
-                        "Desc": "Alhaitham gains the following effects:<br> ·  2 seconds after <color style='color:#FFD780;'>Particular Field: Fetters of Phenomena</color> is unleashed, he will generate 3 Chisel-Light Mirrors regardless of the number of mirrors consumed.<br> ·  If Alhaitham generates Chisel-Light Mirrors when their numbers have already maxed out, his CRIT Rate and CRIT DMG will increase by 10% and 70% respectively for 6s. If this effect is triggered again during its initial duration, the duration remaining will be increased by 6s.",
+                        "Name": "ストラクタレーション",
+                        "Desc": "アルハイゼンは下記効果を獲得する。<br> · <color style='color:#FFD780;'>殊境 · 顕象結縛</color>発動完了から2秒後、消費した琢光鏡の数に関係なく、3枚の琢光鏡を生成する。<br> · アルハイゼンが琢光鏡を生成する時、琢光鏡の数がすでに上限に達している場合、アルハイゼンの会心率+10%、会心ダメージ+70%、継続時間6秒。<br>この効果が継続時間内に再び発動されると、残りの継続時間+6秒。",
                         "Icon": "UI_Talent_S_Alhatham_04"
                     }
                 ]

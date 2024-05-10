@@ -19,7 +19,7 @@ var _WeaponAffixPConfig_ = {
             },
             "3": {
                 "Affix": [
-                    " "
+                    "装備者は「療護」効果を獲得できる。療護効果が1/2/3層ある時、HP上限がそれぞれ+ <color style='color:#99FFFFFF'>12%/24%/40%</color> / <color style='color:#99FFFFFF'>15%/30%/50%</color> / <color style='color:#99FFFFFF'>18%/36%/60%</color> / <color style='color:#99FFFFFF'>21%/42%/70%</color> / <color style='color:#99FFFFFF'>24%/48%/80%</color> 。以下の状況において、装備者はそれぞれ1層の療護を獲得する。元素スキル発動時：継続時間25秒。「命の契約」数値増加時：継続時間25秒。治療実行時：継続時間20秒。装備者が待機している場合にも効果を発動できる。この療護効果の継続時間は層ごとに独立してカウントされる。その他、療護が3層の時、元素爆発の会心率+ <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color> 、この効果は療護が3層未満になった4秒後に解除される。"
                 ]
             }
         }

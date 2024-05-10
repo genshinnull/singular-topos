@@ -918,14 +918,14 @@ var _AvatarSkillPConfig_ = {
             "3": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Targeted Treatment",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive attacks.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Hydro will continually accumulate on the arrow. After fully charging, Sigewinne will periodically fire slow-moving Mini-Stration Bubbles toward the target, dealing <color style='color:#80C0FF;'>Hydro DMG</color>. When released, an arrow imbued with torrential energy will deal <color style='color:#80C0FF;'>Hydro DMG</color> to the opponent hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · ターゲットセラピー",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大3段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、水元素の力が矢先に集まる。チャージが完了してからは、シグウィンは目標方向へゆっくり移動する「思いやりバブル」を一定時間ごとに放ち、<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。発動時、激流を込めた矢が敵に命中する時に<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "52.614%",
                                     "56.897%",
@@ -945,7 +945,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "51.071%",
                                     "55.228%",
@@ -965,7 +965,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "78.291%",
                                     "84.663%",
@@ -985,7 +985,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -1005,7 +1005,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "114.08%",
                                     "122.636%",
@@ -1025,7 +1025,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Mini-Stration Bubble DMG",
+                                "Desc": "思いやりバブルのダメージ",
                                 "ParamLevelList": [
                                     "22.816%",
                                     "24.527%",
@@ -1045,7 +1045,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -1065,7 +1065,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -1087,203 +1087,203 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Rebound Hydrotherapy",
-                        "Desc": "Blows a <color style='color:#FFD780;'>Bolstering Bubblebalm</color> that can stimulate blood flow and help patients drift off to sleep using a bubblegun specially made in the Fortress of Meropide.<br>Bolstering Bubblebalms will bounce between nearby opponents, dealing <color style='color:#80C0FF;'>Hydro DMG</color> based on Sigewinne's max HP to opponents it hits. When it hits an opponent, it will restore HP to all nearby party members except Sigewinne herself. The amount healed is based on Sigewinne's max HP.<br>After bouncing 5 times, the Bolstering Bubblebalm will disappear and restore HP to Sigewinne based on her max HP value.<br>When no opponents are present, the Bolstering Bubblebalm will bounce nearby. Only one Bolstering Bubblebalm created by a Sigewinne may exist at once.<br>When Held, the Bolstering Bubblebalm can be boosted to an even bigger size.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode to begin blowing an even bigger, even more breathtaking Bolstering Bubblebalm!<br>The Bolstering Bubblebalm will grow bigger the longer the skill is Held, until it grows up to two tiers in size. Each tier it grows increases its DMG by 5% and healing by 5%. When a Bolstering Bubblebalm bounces, it will drop down a tier in size, until it returns to being a normal Bolstering Bubblebalm.<br>After weaker opponents are hit by big Bolstering Bubblebalms, they will be imprisoned and will be unable to move.<br><br>In addition, 2 Sourcewater Droplets will be created near Sigewinne when she uses this Skill. Each Sourcewater Droplet Sigewinne collects will grant her a Bond of Life worth 10% of her Max HP.<br>When Sigewinne's Bond of Life is cleared, she regains 1 Elemental Energy for every 2,000 HP worth of the Bond of Life that was cleared. Sigewinne can regain up to 5 Elemental Energy in this way.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Bolstering Bubblebalms periodically call down a Surging Blade on the position they hit an opponent, dealing Ousia-aligned <color style='color:#80C0FF;'>Hydro DMG</color> based on Sigewinne's max HP.<br><br><i>\"What do you think? Not only can this kind of hydrotherapy stimulate the circulatory system, but it can also cheer patients up, ooh, and that's not all, it can even help patients who ought to get some rest have a nice nap...\"</i>",
+                        "Name": "ぴょんぴょんハイドロセラピー",
+                        "Desc": "メロピデ要塞特製のバブルガンで、血液循環を刺激し患者を安心させ、眠らせる<color style='color:#FFD780;'>ヒーリングバブル</color>を撃つ。<br>ヒーリングバブルは近くの敵の間をバウンドし、敵に命中するとシグウィンのHP上限を基とした<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。命中時、付近にいるチーム内キャラクター（シグウィン自身を除く）のHPを回復する。回復量はシグウィン自身のHP上限によって決まる。<br>5回バウンドするとヒーリングバブルは消え、シグウィン自身のHP上限を基にシグウィンのHPを回復する。<br>敵がいない場合、ヒーリングバブルは近くでバウンドする。シグウィン自身が作り出したヒーリングバブルは、同時に1つのみ存在可能。<br>長押しすると、チャージでヒーリングバブルを放つ。<br><br><color style='color:#FFD780;'>長押し</color><br>チャージしながら照準モードに入り、より大きく強力なヒーリングバブルを撃つ。<br>ヒーリングバブルは長押し時間に伴って大きくなり、最大2段階サイズアップする。ヒーリングバブルが1段階大きくなるにつき、与えるダメージ+5%、回復量+5%。また、バウンドするたびに、普通サイズのヒーリングバブルに戻るまで1段階ずつ小さくなる。<br>弱い敵が比較的大きいヒーリングバブルに命中すると、捕まって行動不能になる。<br><br>また、発動時にはシグウィンの近くに源水の雫を2個生成し、拾った源水の雫1個につき、シグウィン自身にHP上限の10%の命の契約を付与する。<br>シグウィンの命の契約が2000減るたび、シグウィンの元素エネルギーは1ポイント回復する。この方法で回復できるシグウィンの元素エネルギーは最大5ポイントまで。<br><br><color style='color:#FFD780;'>アルケー：ウーシア</color><br>ヒーリングバブルは命中した位置に迸発の刃を召喚し、シグウィンのHP上限を基に、ウーシアを帯びた<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。一定時間ごとに発動が可能。<br><br><i>「どう？このハイドロセラピーは、体内の循環を刺激してくれるのよ。リハビリ中の患者さんには楽しい体験をしてもらえるし、睡眠が必要な患者さんにはぐっすり眠ってもらえるのよね…」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sigewinne_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Bolstering Bubblebalm DMG",
+                                "Desc": "ヒーリングバブルのダメージ",
                                 "ParamLevelList": [
-                                    "2.28% Max HP",
-                                    "2.451% Max HP",
-                                    "2.622% Max HP",
-                                    "2.85% Max HP",
-                                    "3.021% Max HP",
-                                    "3.192% Max HP",
-                                    "3.42% Max HP",
-                                    "3.648% Max HP",
-                                    "3.876% Max HP",
-                                    "4.104% Max HP",
-                                    "4.332% Max HP",
-                                    "4.56% Max HP",
-                                    "4.845% Max HP",
-                                    "5.13% Max HP",
-                                    "5.415% Max HP"
+                                    "HP上限2.28%",
+                                    "HP上限2.451%",
+                                    "HP上限2.622%",
+                                    "HP上限2.85%",
+                                    "HP上限3.021%",
+                                    "HP上限3.192%",
+                                    "HP上限3.42%",
+                                    "HP上限3.648%",
+                                    "HP上限3.876%",
+                                    "HP上限4.104%",
+                                    "HP上限4.332%",
+                                    "HP上限4.56%",
+                                    "HP上限4.845%",
+                                    "HP上限5.13%",
+                                    "HP上限5.415%"
                                 ]
                             },
                             {
-                                "Desc": "Bolstering Bubblebalm Healing",
+                                "Desc": "ヒーリングバブルの回復量",
                                 "ParamLevelList": [
-                                    "2.8% Max HP+269.63141",
-                                    "3.01% Max HP+296.5983",
-                                    "3.22% Max HP+325.81244",
-                                    "3.5% Max HP+357.2738",
-                                    "3.71% Max HP+390.98242",
-                                    "3.92% Max HP+426.93826",
-                                    "4.2% Max HP+465.14136",
-                                    "4.48% Max HP+505.59167",
-                                    "4.76% Max HP+548.28925",
-                                    "5.04% Max HP+593.23407",
-                                    "5.32% Max HP+640.42615",
-                                    "5.6% Max HP+689.86542",
-                                    "5.95% Max HP+741.55194",
-                                    "6.3% Max HP+795.48572",
-                                    "6.65% Max HP+851.66675"
+                                    "HP上限2.8%+269.63141",
+                                    "HP上限3.01%+296.5983",
+                                    "HP上限3.22%+325.81244",
+                                    "HP上限3.5%+357.2738",
+                                    "HP上限3.71%+390.98242",
+                                    "HP上限3.92%+426.93826",
+                                    "HP上限4.2%+465.14136",
+                                    "HP上限4.48%+505.59167",
+                                    "HP上限4.76%+548.28925",
+                                    "HP上限5.04%+593.23407",
+                                    "HP上限5.32%+640.42615",
+                                    "HP上限5.6%+689.86542",
+                                    "HP上限5.95%+741.55194",
+                                    "HP上限6.3%+795.48572",
+                                    "HP上限6.65%+851.66675"
                                 ]
                             },
                             {
-                                "Desc": "Final Bounce Healing",
+                                "Desc": "跳ね終わった時の回復量",
                                 "ParamLevelList": [
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP"
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%",
+                                    "HP上限50.0%"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "迸発の刃ダメージ",
                                 "ParamLevelList": [
-                                    "0.684% Max HP",
-                                    "0.735% Max HP",
-                                    "0.787% Max HP",
-                                    "0.855% Max HP",
-                                    "0.906% Max HP",
-                                    "0.958% Max HP",
-                                    "1.026% Max HP",
-                                    "1.094% Max HP",
-                                    "1.163% Max HP",
-                                    "1.231% Max HP",
-                                    "1.3% Max HP",
-                                    "1.368% Max HP",
-                                    "1.453% Max HP",
-                                    "1.539% Max HP",
-                                    "1.624% Max HP"
+                                    "HP上限0.684%",
+                                    "HP上限0.735%",
+                                    "HP上限0.787%",
+                                    "HP上限0.855%",
+                                    "HP上限0.906%",
+                                    "HP上限0.958%",
+                                    "HP上限1.026%",
+                                    "HP上限1.094%",
+                                    "HP上限1.163%",
+                                    "HP上限1.231%",
+                                    "HP上限1.3%",
+                                    "HP上限1.368%",
+                                    "HP上限1.453%",
+                                    "HP上限1.539%",
+                                    "HP上限1.624%"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "迸発の刃の間隔",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Super Saturated Syringing",
-                        "Desc": "Take out a special Fortress of Meropide-made syringe and assault the area in front with waves of kindness and medicine, dealing <color style='color:#80C0FF;'>AoE Hydro DMG.</color><br>In addition, Sigewinne absorbs up to 2 nearby Sourcewater Droplets within a certain range right before using the skill.<br><br><i>\"Hey, overdosing on medicine is no different from poison, you know, it's real dangerous! But patients need care and concern, and nobody can overdose on that!\"</i>",
+                        "Name": "過飽和真心お注射",
+                        "Desc": "取り出したメロピデ要塞特製の注射器で、たっぷりの思いやりと薬剤を前方エリアにうち、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を持続的に与える。<br>また、発動時、シグウィンは近くの一定範囲内から最大2個の源水の雫を吸収する。<br><br><i>「あら、用量を超えた薬は毒と同じでとても危険だけど、患者さんへの思いやりとケアは、いくらあってもいいものなのよ。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sigewinne_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
-                                    "11.771% Max HP",
-                                    "12.654% Max HP",
-                                    "13.536% Max HP",
-                                    "14.714% Max HP",
-                                    "15.596% Max HP",
-                                    "16.479% Max HP",
-                                    "17.656% Max HP",
-                                    "18.833% Max HP",
-                                    "20.01% Max HP",
-                                    "21.187% Max HP",
-                                    "22.365% Max HP",
-                                    "23.542% Max HP",
-                                    "25.013% Max HP",
-                                    "26.484% Max HP",
-                                    "27.956% Max HP"
+                                    "HP上限11.771%",
+                                    "HP上限12.654%",
+                                    "HP上限13.536%",
+                                    "HP上限14.714%",
+                                    "HP上限15.596%",
+                                    "HP上限16.479%",
+                                    "HP上限17.656%",
+                                    "HP上限18.833%",
+                                    "HP上限20.01%",
+                                    "HP上限21.187%",
+                                    "HP上限22.365%",
+                                    "HP上限23.542%",
+                                    "HP上限25.013%",
+                                    "HP上限26.484%",
+                                    "HP上限27.956%"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s"
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -1307,56 +1307,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Requires Appropriate Rest",
-                        "Desc": "Sigewinne grants herself the \"Semi-Strict Bedrest\" effect for 18s after using <color style='color:#FFD780;'>Rebound Hydrotherapy</color>: Sigewinne gains an 8% <color style='color:#80C0FF;'>Hydro DMG Bonus</color> and 10 stacks of Convalescence. When the Elemental Skills of your own characters on standby other than Sigewinne deal DMG, consume 1 stack of Convalescence, and increase the DMG dealt by this instance of Elemental Skill DMG. Every 1,000 HP Sigewinne has above 30,000 increases the DMG by 80. The maximum DMG increase for Elemental Skills that can be gained in this way is 2,800.",
+                        "Name": "休息は適度に取るのよ",
+                        "Desc": "<color style='color:#FFD780;'>ぴょんぴょんハイドロセラピー</color>発動時、シグウィンは自身に継続時間18秒の「半強制的静養」効果を付与する。継続期間中、シグウィンの<color style='color:#80C0FF;'>水元素ダメージ</color>+8%、静養カウントを10層獲得する。自身の待機中のキャラクター（シグウィンを除く）の元素スキルがダメージを与えた時、静養カウントを1層消費し、その回の元素スキルによるダメージを次のようにアップする——シグウィンのHP上限が30000を超えている時、上限が1000を超えるごとにダメージ+80。この方法でアップできるダメージは最大2800まで。",
                         "Icon": "UI_Talent_S_Sigewinne_05"
                     },
                     {
-                        "Name": "Detailed Diagnosis, Thorough Treatment",
-                        "Desc": "When Sigewinne performs healing, the amount healed is increased based on the total current value of the Bonds of Life on all party members: For each 1,000 HP worth of Bonds of Life, the outgoing healing is increased by 3%. The amount of healing provided can be increased by up to 30% in this way.",
+                        "Name": "丁寧な診療",
+                        "Desc": "シグウィンが治療を行う時、チーム全員の現在の命の契約の合計を基に、回復量をアップする。命の契約1000につき、回復量+3%。この方法でアップできる回復量は最大30%まで。",
                         "Icon": "UI_Talent_S_Sigewinne_06"
                     },
                     {
-                        "Name": "Emergency Dose",
-                        "Desc": "While underwater, heal your active character over 2.5s when their HP falls under 50%. The amount healed is equal to 50% of their Max HP, and their All Elemental RES and Physical RES will be decreased by 10% for 10s. This effect can be triggered up to once every 20s.",
+                        "Name": "緊急時の投与量",
+                        "Desc": "水中にいる時、フィールド上の自身のキャラクターのHPが50%以下になると、2.5秒の間、該当キャラクターのHPを持続的に回復する。総回復量は該当キャラクターのHP上限の50%に相当。このとき、10秒間、該当キャラクターの全元素耐性と物理耐性-10%。この効果は20秒毎に最大1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Sigewinne_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"Can the Happiest of Spirits Understand Anxiety?\"",
-                        "Desc": "<color style='color:#FFD780;'>Rebound Hydrotherapy</color>'s Bolstering Bubblebalm can bounce 3 extra times, and the first 3 bounces will not cause big Bubblebalms to become smaller.<br>The Passive Talent \"Requires Appropriate Rest\" is enhanced: Each Bubblebalm bounce adds 1 stack to her Convalescence tally, and the values for the Convalesence stacks' DMG bonus will be modified to: Every 1,000 max HP Sigewinne has above 30,000 increases the DMG by 100. The maximum DMG increase for Elemental Skills that can be gained in this way is 3,500. You must first unlock the Passive Talent \"Requires Appropriate Rest.\"",
+                        "Name": "「とびきり楽しい精霊さんにも、不安は理解できるのかしら」",
+                        "Desc": "<color style='color:#FFD780;'>ぴょんぴょんハイドロセラピー</color>のヒーリングバブルが追加で3回までバウンドするようになる。また、最初の3回のバウンドではヒーリングバブルのサイズが縮小しなくなる。<br>また、固有天賦「休息は適度に取るのよ」の効果が強化され、ヒーリングバブルがバウンドする時、シグウィンに静養カウントを1層付与し、静養カウントが提供するダメージアップ効果を以下のように変更する——シグウィンのHP上限が30000を超えている時、その上限が1000超えるごとにダメージ+100。この方法でアップできるダメージは最大3500まで。固有天賦「休息は適度に取るのよ」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Sigewinne_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"Can the Most Merciful of Spirits Defeat Its Foes?\"",
-                        "Desc": "When using <color style='color:#FFD780;'>Rebound Hydrotherapy</color> and <color style='color:#FFD780;'>Super Saturated Syringing</color>, Sigewinne can create a Bubbly Shield worth 30% of her Max HP that absorbs <color style='color:#80C0FF;'>Hydro DMG</color> with 250% efficiency.<br>Additionally, after Rebound Hydrotherapy's Bolstering Bubblebalm or Super Saturated Syringing hits an opponent, that opponent's <color style='color:#80C0FF;'>Hydro RES</color> will be decreased by 35% for 8s.",
+                        "Name": "「とびきり優しい精霊さんなら、恨みを昇華できるのかしら」",
+                        "Desc": "<color style='color:#FFD780;'>ぴょんぴょんハイドロセラピー</color>と<color style='color:#FFD780;'>過飽和の気持ち注射</color>を発動時、HP上限の30%に相当するバブルシールドを生成し、ダメージを吸収する。このシールドは<color style='color:#80C0FF;'>水元素ダメージ</color>に対して250%の吸収効果を持ち、発動完了まで継続する。<br>また、ぴょんぴょんハイドロセラピーによるヒーリングバブルか過飽和の気持ち注射が敵に命中した後、その敵の<color style='color:#80C0FF;'>水元素耐性</color>-35%、継続時間8秒。",
                         "Icon": "UI_Talent_S_Sigewinne_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"Can the Healthiest of Spirits Cure Fevers?\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rebound Hydrotherapy</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「とびきり元気な精霊さんなら、熱中症を治せるかしら」",
+                        "Desc": "<color style='color:#FFD780;'>ぴょんぴょんハイドロセラピー</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sigewinne_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"Can the Loveliest of Spirits Keep Decay at Bay?\"",
-                        "Desc": "The duration of <color style='color:#FFD780;'>Super Saturated Syringing</color> is extended by 3s.",
+                        "Name": "「とびきり綺麗な精霊さんなら、老衰だって避けられるかしら」",
+                        "Desc": "<color style='color:#FFD780;'>過飽和まごころお注射</color>の継続時間+3秒。",
                         "Icon": "UI_Talent_S_Sigewinne_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"Can the Most Joyful of Spirits Alleviate Agony?\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Super Saturated Syringing</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「とびきり幸せな精霊さんなら、苦痛をなくしてあげられるかしら」",
+                        "Desc": "<color style='color:#FFD780;'>過飽和まごころお注射</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sigewinne_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"Can the Most Radiant of Spirits Pray For Me?\"",
-                        "Desc": "When Sigewinne performs healing, she will increase the CRIT Rate and CRIT DMG of her <color style='color:#FFD780;'>Super Saturated Syringing</color> based on her Max HP. Every 1,000 Max HP she has will increase CRIT Rate by 0.4% and CRIT DMG by 2.2% for 15s. The maximum increase achievable this way is 20% CRIT Rate and 110% CRIT DMG.",
+                        "Name": "「とびきり輝く精霊さんは、私に祈ってくれるかしら」",
+                        "Desc": "シグウィンが治療を行う時、HP上限を基に自身の<color style='color:#FFD780;'>過飽和の気持ち注射</color>の会心率と会心ダメージを以下のようにアップする。HP上限1000ごとに会心率+0.4%、会心ダメージ+2.2%、継続時間15秒。この方法でアップできる会心率は最大20%まで、会心ダメージは最大110%まで。",
                         "Icon": "UI_Talent_S_Sigewinne_04"
                     }
                 ]

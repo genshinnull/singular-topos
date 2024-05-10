@@ -26,14 +26,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Ripping Fang Fletching",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, stone crystals will accumulate on the arrowhead. A fully charged crystalline arrow will deal <color style='color:#FFE699;'>Geo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 獣牙裂扇矢",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、岩晶を矢先に凝集させ、岩晶に満ちた矢で敵に<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "37.754%",
                                     "40.827%",
@@ -53,7 +53,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "37.152%",
                                     "40.176%",
@@ -73,7 +73,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "49.45%",
                                     "53.475%",
@@ -93,7 +93,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "58.996%",
                                     "63.798%",
@@ -113,7 +113,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -133,7 +133,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -153,7 +153,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -173,7 +173,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -195,14 +195,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Inuzaka All-Round Defense",
-                        "Desc": "Deals <color style='color:#FFE699;'>AoE Geo DMG</color> and sets up a General's War Banner.<br><br><color style='color:#FFD780;'>General's War Banner</color><br>Provides up to 3 buffs to active characters within the skill's AoE based on the number of <color style='color:#FFE699;'>Geo</color> characters in the party at the time of casting:<br> ·  1 Geo character: Adds \"Standing Firm\" - DEF Bonus.<br> ·  2 Geo characters: Adds \"Impregnable\" - Increased resistance to interruption.<br> ·  3 Geo characters: Adds \"Crunch\" - <color style='color:#FFE699;'>Geo DMG Bonus</color>.<br><br>Gorou can deploy only 1 General's War Banner on the field at any one time. Characters can only benefit from 1 General's War Banner at a time. When a party member leaves the field, the active buff will last for 2s.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjust the location of the skill.<br><br><i>\"Take up this formation and we'll be safe — I guarantee it!\" As a general and a leader of troops, the last thing Gorou wants is to see is those who follow him getting hurt.</i>",
+                        "Name": "犬坂の遠吠え方円陣",
+                        "Desc": "<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与え、大将の旗指物を掲げる。<br><br><color style='color:#FFD780;'>大将の旗指物</color><br>発動時、チームにいる<color style='color:#FFE699;'>岩元素</color>タイプキャラクターの人数に応じて、領域内のフィールド上キャラクターに下記効果を与える。<br> · 1人の時 · 「堅牢」：防御力がアップ。<br> · 2人の時 · 「破耐」：上記効果に加え、中断耐性がアップ。<br> · 3人の時 · 「粉砕」：上記効果に加え、<color style='color:#FFE699;'>岩元素ダメージ</color>がアップ。<br><br>ゴロー自身が創造した大将の旗指物は、同時に最大1つまで存在可能。キャラクターが獲得できる大将の旗指物の効果は1種のみ。キャラクターが領域を出た後、領域による効果は2秒続く。<br><br><color style='color:#FFD780;'>長押し</color><br>スキルの発動位置を調整できる。<br><br><i>「この陣の中にいれば、命の安全を保障しよう！」いつどこであろうとゴローが避けたいこと、それは仲間が傷つくことだ。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Gorou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "107.2%",
                                     "115.24%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DEF Increase",
+                                "Desc": "防御力アップ",
                                 "ParamLevelList": [
                                     "206.16",
                                     "221.62199",
@@ -242,7 +242,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Geo DMG Bonus",
+                                "Desc": "岩元素ダメージアップ",
                                 "ParamLevelList": [
                                     "15.0%",
                                     "15.0%",
@@ -262,136 +262,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Juuga: Forward Unto Victory",
-                        "Desc": "Displaying his valor as a general, Gorou deals <color style='color:#FFE699;'>AoE Geo DMG</color> and creates a field known as General's Glory to embolden his comrades.<br><br><color style='color:#FFD780;'>General's Glory</color><br>This field has the following properties:<br> ·  Like the General's War Banner created by Inuzaka All-Round Defense, provides buffs to active characters within the skill's AoE based on the number of <color style='color:#FFE699;'>Geo</color> characters in the party. Also moves together with your active character.<br> ·  Generates 1 Crystal Collapse every 1.5s that deals <color style='color:#FFE699;'>AoE Geo DMG</color> to 1 opponent within the skill's AoE.<br> ·  Pulls 1 elemental shard in the skill's AoE to your active character's position every 1.5s (elemental shards are created by Crystallize reactions).<br><br>If a General's War Banner created by Gorou currently exists on the field when this ability is used, it will be destroyed. In addition, for the duration of General's Glory, Gorou's Elemental Skill \"Inuzaka All-Round Defense\" will not create the General's War Banner.<br> If Gorou falls, the effects of General's Glory will be cleared.<br><br><i>\"We have the high ground!\" Gorou can ever so slightly change the terrain of the battlefield to help win victory. This technique has seen him through many battles against seemingly superior opposition.</i>",
+                        "Name": "獣牙突撃陣形戦法",
+                        "Desc": "大将の威厳を示し、<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与え、大将威儀の領域を展開して周囲の戦友を鼓舞する。<br><br><color style='color:#FFD780;'>大将威儀</color><br>大将威儀は以下の特性を持つ。<br> · 領域は元素スキル「犬坂の遠吠え方円陣」が創造した大将の旗指物と同じ効果を持つ。発動時、チームにいる<color style='color:#FFE699;'>岩元素</color>タイプキャラクターの人数に応じて、領域内のフィールド上キャラクターに効果を与える。また、領域はフィールド上キャラクターと共に移動する。<br> · 1.5秒毎に岩晶崩滅を発動し、領域内の敵1体に<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br> · 1.5秒毎に領域内の結晶反応で生成した結晶の欠片を1つ、キャラクターの位置に引き寄せる。<br><br>発動時、ゴロー自身の大将の旗指物が存在する場合、それは破壊される。また、大将威儀の継続時間内、ゴロー自身が元素スキル「犬坂の遠吠え方円陣」を発動しても、大将の旗指物は創造されない。<br>ゴローが戦闘不能になった時、ゴロー自身の大将威儀効果はクリアされる。<br><br><i>「地の利を得たぞ！」ゴローは戦場の地勢を僅かに変えることができる。強敵に立ち向かう彼が用いる、勝利への秘訣だ。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Gorou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
-                                    "98.216% DEF",
-                                    "105.582% DEF",
-                                    "112.948% DEF",
-                                    "122.77% DEF",
-                                    "130.136% DEF",
-                                    "137.502% DEF",
-                                    "147.324% DEF",
-                                    "157.146% DEF",
-                                    "166.967% DEF",
-                                    "176.789% DEF",
-                                    "186.61% DEF",
-                                    "196.432% DEF",
-                                    "208.709% DEF",
-                                    "220.986% DEF",
-                                    "233.263% DEF"
+                                    "98.216%防御力",
+                                    "105.582%防御力",
+                                    "112.948%防御力",
+                                    "122.77%防御力",
+                                    "130.136%防御力",
+                                    "137.502%防御力",
+                                    "147.324%防御力",
+                                    "157.146%防御力",
+                                    "166.967%防御力",
+                                    "176.789%防御力",
+                                    "186.61%防御力",
+                                    "196.432%防御力",
+                                    "208.709%防御力",
+                                    "220.986%防御力",
+                                    "233.263%防御力"
                                 ]
                             },
                             {
-                                "Desc": "Crystal Collapse DMG",
+                                "Desc": "岩晶崩滅ダメージ",
                                 "ParamLevelList": [
-                                    "61.3% DEF",
-                                    "65.898% DEF",
-                                    "70.495% DEF",
-                                    "76.625% DEF",
-                                    "81.222% DEF",
-                                    "85.82% DEF",
-                                    "91.95% DEF",
-                                    "98.08% DEF",
-                                    "104.21% DEF",
-                                    "110.34% DEF",
-                                    "116.47% DEF",
-                                    "122.6% DEF",
-                                    "130.262% DEF",
-                                    "137.925% DEF",
-                                    "145.588% DEF"
+                                    "61.3%防御力",
+                                    "65.898%防御力",
+                                    "70.495%防御力",
+                                    "76.625%防御力",
+                                    "81.222%防御力",
+                                    "85.82%防御力",
+                                    "91.95%防御力",
+                                    "98.08%防御力",
+                                    "104.21%防御力",
+                                    "110.34%防御力",
+                                    "116.47%防御力",
+                                    "122.6%防御力",
+                                    "130.262%防御力",
+                                    "137.925%防御力",
+                                    "145.588%防御力"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -415,56 +415,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Heedless of the Wind and Weather",
-                        "Desc": "After using <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color>, all nearby party members' DEF is increased by 25% for 12s.",
+                        "Name": "風雨を恐れず",
+                        "Desc": "<color style='color:#FFD780;'>獣牙突撃陣形戦法</color>を発動した後の12秒間、周囲のチーム全員の防御力+25%。",
                         "Icon": "UI_Talent_S_Gorou_05"
                     },
                     {
-                        "Name": "A Favor Repaid",
-                        "Desc": "Gorou receives the following DMG Bonuses to his attacks based on his DEF:<br> ·  <color style='color:#FFD780;'>Inuzaka All-Round Defense</color>: Skill DMG increased by 156% of DEF<br> ·  <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color>: Skill DMG and Crystal Collapse DMG increased by 15.6% of DEF",
+                        "Name": "報恩の守護",
+                        "Desc": "防御力を基準に、ゴローの下記攻撃のダメージが増加する。<br> · <color style='color:#FFD780;'>犬坂の遠吠え方円陣</color>のスキルダメージが防御力156%分アップする。<br> · <color style='color:#FFD780;'>獣牙突撃陣形戦法</color>のスキルダメージと岩晶崩滅のダメージが防御力15.6%分アップする。",
                         "Icon": "UI_Talent_S_Gorou_06"
                     },
                     {
-                        "Name": "Seeker of Shinies",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Inazuma</color> on the mini-map.",
+                        "Name": "キラキラ発見術",
+                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>稲妻地域の特産</color>の位置を表示する。",
                         "Icon": "UI_Talent_S_Gorou_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Rushing Hound: Swift as the Wind",
-                        "Desc": "When characters (other than Gorou) within the AoE of Gorou's <color style='color:#FFD780;'>General's War Banner</color> or <color style='color:#FFD780;'>General's Glory</color> deal Geo DMG to opponents, the CD of Gorou's <color style='color:#FFD780;'>Inuzaka All-Round Defense</color> is decreased by 2s.<br>This effect can occur once every 10s.",
+                        "Name": "犬瞬 · 疾きこと風の如く",
+                        "Desc": "ゴロー自身による<color style='color:#FFD780;'>大将の旗指物</color>または<color style='color:#FFD780;'>大将威儀</color>の領域にいるフィールド上キャラクター（ゴロー自身を除く）が敵に岩元素ダメージを与えると、ゴロー自身の<color style='color:#FFD780;'>犬坂の遠吠え方円陣</color>のクールタイム-2秒。<br>この効果は10秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Gorou_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Sitting Hound: Steady as a Clock",
-                        "Desc": "While <color style='color:#FFD780;'>General's Glory</color> is in effect, its duration is extended by 1s when a nearby active character obtains an Elemental Shard from a Crystallize reaction. <br>This effect can occur once every 0.1s. Max extension is 3s.",
+                        "Name": "犬座 · 確固たること鐘の如く",
+                        "Desc": "<color style='color:#FFD780;'>大将威儀</color>の持続時間内、近くのフィールド上キャラクターが結晶反応による結晶の欠片を獲得すると、ゴロー自身の大将威儀の継続時間+1秒。<br>0.1秒毎に1回のみ発動可能、この方法で最大3秒まで延長できる。",
                         "Icon": "UI_Talent_S_Gorou_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Mauling Hound: Fierce as Fire",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Inuzaka All-Round Defense</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "犬爪 · 圧すること火の如く",
+                        "Desc": "<color style='color:#FFD780;'>犬坂の遠吠え方円陣</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Gorou_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Lapping Hound: Warm as Water",
-                        "Desc": "When <color style='color:#FFD780;'>General's Glory</color> is in the \"Impregnable\" or \"Crunch\" states, it will also heal active characters within its AoE by 50% of Gorou's own DEF every 1.5s.",
+                        "Name": "犬舌 · 優しきこと水の如く",
+                        "Desc": "<color style='color:#FFD780;'>大将威儀</color>が「破耐」または「粉砕」効果を持つ時、1.5秒毎に領域内のフィールド上キャラクターのHPを回復する。回復量はゴロー自身の防御力50%分に相当する。",
                         "Icon": "UI_Talent_S_Gorou_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Striking Hound: Thunderous Force",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "犬突 · 動くこと雷の如く",
+                        "Desc": "<color style='color:#FFD780;'>獣牙突撃陣形戦法</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Gorou_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Valiant Hound: Mountainous Fealty",
-                        "Desc": "For 12s after using <color style='color:#FFD780;'>Inuzaka All-Round Defense</color> or <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color>, increases the CRIT DMG of all nearby party members' <color style='color:#FFE699;'>Geo DMG</color> based on the buff level of the skill's field at the time of use:<br> ·  \"Standing Firm\": +10%<br> ·  \"Impregnable\": +20%<br> ·  \"Crunch\": +40%<br><br>This effect cannot stack and will take reference from the last instance of the effect that is triggered.",
+                        "Name": "犬勇 · 忠に厚きこと山の如く",
+                        "Desc": "<color style='color:#FFD780;'>犬坂の遠吠え方円陣</color>または<color style='color:#FFD780;'>獣牙突撃陣形戦法</color>発動後の12秒間、発動時の領域状態に基づき、周囲チーム全員の<color style='color:#FFE699;'>岩元素ダメージ</color>の会心ダメージをアップする。<br> · 「堅牢」：10%アップ。<br> · 「破耐」：20%アップ。<br> · 「粉砕」：40%アップ。<br><br>この効果は重ね掛けできず、最後に発動したものが反映される。",
                         "Icon": "UI_Talent_S_Gorou_04"
                     }
                 ]

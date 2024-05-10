@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "燃焼、原激化、超激化、草激化、開花、超開花、または烈開花反応を起こすと、キャラクターの周囲に最大10秒間継続する「唯識の葉」を生成する。「唯識の葉」を拾ったキャラクターは、元素熟知+ <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>75</color> / <color style='color:#99FFFFFF'>90</color> / <color style='color:#99FFFFFF'>105</color> / <color style='color:#99FFFFFF'>120</color> 、継続時間12秒。この方法で生成できる「唯識の葉」は20秒毎に1つのみ。キャラクターが待機中でも発動できる。「唯識の葉」効果は重ね掛けできない。"
                 ]
             }
         }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Firework Flare-Up",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will accumulate on the arrowhead before being fired off as an attack. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off a flaming arrow that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br> · Charge Level 2: Generates a maximum of 3 Kindling Arrows based on time spent charging, releasing them as part of this Aimed Shot. Kindling Arrows will home in on nearby opponents, dealing <color style='color:#FF9999;'>Pyro DMG</color> on hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Вспышка фейерверка",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания на наконечнике стрелы накапливается пламя. Эффект зависит от длительности заряда стрелы:<br> ·  Уровень заряда 1: Выпускает огненную стрелу, наносящую <color style='color:#FF9999;'>Пиро урон</color>.<br> ·  Уровень заряда 2: В зависимости от длительности заряда выпускает до 3 Зажигательных стрел. Зажигательные стрелы самостоятельно находят ближайшую цель и при попадании наносят <color style='color:#FF9999;'>Пиро урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "35.64%×2",
                                     "38.07%×2",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "68.376%",
                                     "73.038%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "88.889%",
                                     "94.949%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "46.42%×2",
                                     "49.585%×2",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "105.864%",
                                     "113.082%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Kindling Arrow DMG",
+                                "Desc": "Урон зажигательной стрелы",
                                 "ParamLevelList": [
                                     "16.4%",
                                     "17.63%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,83 +224,83 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Niwabi Fire-Dance",
-                        "Desc": "Yoimiya waves a sparkler and causes a ring of saltpeter to surround her.<br><br><color style='color:#FFD780;'>Niwabi Enshou</color><br>During this time, arrows fired by Yoimiya's Normal Attack will be Blazing Arrows, and their DMG will be increased and converted to <color style='color:#FF9999;'>Pyro DMG</color>. During this time, Normal Attack: Firework Flare-Up will not generate Kindling Arrows at Charge Level 2.<br><br>This effect will deactivate when Yoimiya leaves the field.<br><br><i>\"Niwabi\" is a form of incense firework created by Yoimiya herself. Its ability to be lit without any prior training or preparation has made it a real hit. After many fire-related incidents, the Tenryou Commission ordered the use of \"Niwabi\" banned, but small, bright sparks can often still be seen springing up at night. If seen from above, they look almost like little twinkling stars.</i>",
+                        "Name": "Огненный танец Ниваби",
+                        "Desc": "Ёимия взмахивает ниваби и окружает себя кольцом горящей селитры.<br><br><color style='color:#FFD780;'>Ниваби энсё</color><br>Пока навык активен, стрелы, выпущенные обычной атакой Ёимии, становятся Зажигательными стрелами, а их урон увеличивается и конвертируется в <color style='color:#FF9999;'>Пиро урон</color>. Однако второй уровень заряда обычной атаки Вспышка фейерверка не будет генерировать Зажигательные стрелы.<br><br>Этот эффект перестаёт действовать, когда Ёимия покидает бой.<br><br><i>Ниваби - это особый вид фейерверка с благовониями, который придумала сама Ёимия. Хитом продаж его сделало то, насколько легко его использовать без предварительной подготовки и каких-либо знаний. После множества случаев непредумышленных поджогов комиссия Тэнрё приказала запретить ниваби, но в ночи всё равно часто можно увидеть искрящиеся огоньки. Если смотреть с высоты, они похожи на мерцающие звёздочки.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Yoimiya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Blazing Arrow DMG",
+                                "Desc": "Урон зажигательной стрелы",
                                 "ParamLevelList": [
-                                    "137.909% Normal Attack DMG",
-                                    "140.179% Normal Attack DMG",
-                                    "142.449% Normal Attack DMG",
-                                    "145.4% Normal Attack DMG",
-                                    "147.67% Normal Attack DMG",
-                                    "149.94% Normal Attack DMG",
-                                    "152.891% Normal Attack DMG",
-                                    "155.842% Normal Attack DMG",
-                                    "158.793% Normal Attack DMG",
-                                    "161.744% Normal Attack DMG",
-                                    "164.695% Normal Attack DMG",
-                                    "167.646% Normal Attack DMG",
-                                    "170.597% Normal Attack DMG",
-                                    "173.548% Normal Attack DMG",
-                                    "176.499% Normal Attack DMG"
+                                    "137.909% от урона обычной атаки",
+                                    "140.179% от урона обычной атаки",
+                                    "142.449% от урона обычной атаки",
+                                    "145.4% от урона обычной атаки",
+                                    "147.67% от урона обычной атаки",
+                                    "149.94% от урона обычной атаки",
+                                    "152.891% от урона обычной атаки",
+                                    "155.842% от урона обычной атаки",
+                                    "158.793% от урона обычной атаки",
+                                    "161.744% от урона обычной атаки",
+                                    "164.695% от урона обычной атаки",
+                                    "167.646% от урона обычной атаки",
+                                    "170.597% от урона обычной атаки",
+                                    "173.548% от урона обычной атаки",
+                                    "176.499% от урона обычной атаки"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Ryuukin Saxifrage",
-                        "Desc": "Yoimiya leaps into the air along with her original creation, the \"Ryuukin Saxifrage,\" and fires forth blazing rockets bursting with surprises that deal <color style='color:#FF9999;'>AoE Pyro DMG</color> and mark one of the hit opponents with Aurous Blaze.<br><br><color style='color:#FFD780;'>Aurous Blaze</color><br>All Normal/Charged/Plunging Attacks, Elemental Skills, and Elemental Bursts by any party member other than Yoimiya that hit an opponent marked by Aurous Blaze will trigger an explosion, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>When an opponent affected by Aurous Blaze is defeated before its duration expires, the effect will pass on to another nearby opponent, who will inherit the remaining duration.<br><br>One Aurous Blaze explosion can be triggered every 2s. When Yoimiya is down, Aurous Blaze effects created through her skills will be deactivated.<br><br><i>Fireworks are man-made starlight, comets fired into the sky. Though they last for but an instant, the memory of their brilliance shall surely live on.</i>",
+                        "Name": "Камнеломка Рюкин",
+                        "Desc": "Ёимия взмывает в воздух со своим изобретением, Камнеломкой Рюкин, которая запускает пылающие ракеты, полные сюрпризов, и наносит <color style='color:#FF9999;'>Пиро урон по площади</color>, помечая одного из поражённых противников Золотым сиянием.<br><br><color style='color:#FFD780;'>Золотое сияние</color><br>Обычные атаки, заряженные атаки, атаки в падении, элементальные навыки и взрывы стихии любого члена отряда, кроме Ёимии, поражающие помеченного Золотым сиянием врага, вызывают взрывы, которые наносят <color style='color:#FF9999;'>Пиро урон по площади</color>.<br>Если противник, помеченный Золотым сиянием, погибает во время действия навыка, эффект и его оставшаяся длительность передаются другому ближайшему противнику.<br><br>Каждые 2 сек. может возникнуть только один взрыв Золотого сияния. Если Ёимия погибает в бою, эффекты Золотого сияния, вызванные её навыком, перестанут действовать.<br><br><i>Фейерверки - это искусственный свет звёзд, это запускаемые в небо кометы. Они живут лишь мгновение, но память об их сиянии, несомненно, будет жить вечно.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_E_Yoimiya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "127.2%",
                                     "136.74%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aurous Blaze Explosion DMG",
+                                "Desc": "Урон взрыва золотого сияния",
                                 "ParamLevelList": [
                                     "122.0%",
                                     "131.15%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Tricks of the Trouble-Maker",
-                        "Desc": "During <color style='color:#FFD780;'>Niwabi Fire-Dance</color>, shots from Yoimiya's Normal Attack will increase her <color style='color:#FF9999;'>Pyro DMG Bonus</color> by 2% on hit. This effect lasts for 3s and can have a maximum of 10 stacks.",
+                        "Name": "Трюки нарушителя порядка",
+                        "Desc": "Во время действия навыка <color style='color:#FFD780;'>Огненный танец Ниваби</color> попадания обычной атакой Ёимии будут давать ей 2% <color style='color:#FF9999;'>бонус Пиро урона</color>. Этот эффект длится 3 сек. и может складываться до 10 раз.",
                         "Icon": "UI_Talent_S_Yoimiya_05"
                     },
                     {
-                        "Name": "Summer Night's Dawn",
-                        "Desc": "Using <color style='color:#FFD780;'>Ryuukin Saxifrage</color> causes nearby party members (not including Yoimiya) to gain a 10% ATK increase for 15s. Additionally, a further ATK Bonus will be added on based on the number of \"Tricks of the Trouble-Maker\" stacks Yoimiya possesses when using <color style='color:#FFD780;'>Ryuukin Saxifrage</color>. Each stack increases this ATK Bonus by 1%.",
+                        "Name": "Летняя заря",
+                        "Desc": "Использование навыка <color style='color:#FFD780;'>Камнеломка Рюкин</color> увеличивает силу атаки ближайших членов отряда (кроме Ёимии) на 10% в течение 15 сек. Имеющиеся на момент активирования навыка <color style='color:#FFD780;'>Камнеломка Рюкин</color> уровни складывания «Трюков нарушителя порядка» Ёимии дополнительно повышают бонус силы атаки. Каждый уровень повышает бонус силы атаки на 1%.",
                         "Icon": "UI_Talent_S_Yoimiya_06"
                     },
                     {
-                        "Name": "Blazing Match",
-                        "Desc": "When Yoimiya crafts Decoration, Ornament, and Landscape-type Furnishings, she has a 100% chance to refund a portion of the materials used.",
+                        "Name": "Горящая спичка",
+                        "Desc": "При создании элементов декора типа «отделка», «украшение» и «пейзаж» имеет 100% шанс восстановить часть использованных материалов.",
                         "Icon": "UI_Talent_S_Yoimiya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Agate Ryuukin",
-                        "Desc": "The Aurous Blaze created by <color style='color:#FFD780;'>Ryuukin Saxifrage</color> lasts for an extra 4s.<br>Additionally, when an opponent affected by Aurous Blaze is defeated within its duration, Yoimiya's ATK is increased by 20% for 20s.",
+                        "Name": "Агатовый рюкин",
+                        "Desc": "Длительность Взрыва золотого сияния, вызванного навыком <color style='color:#FFD780;'>Камнеломка Рюкин</color>, увеличена на 4 сек.<br>Также победа над противником, находящимся под эффектом Взрыва золотого сияния, во время длительности этого эффекта увеличивает силу атаки Ёимии на 20% в течение 20 сек.",
                         "Icon": "UI_Talent_S_Yoimiya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "A Procession of Bonfires",
-                        "Desc": "When Yoimiya's <color style='color:#FF9999;'>Pyro DMG</color> scores a CRIT Hit, Yoimiya will gain a 25% <color style='color:#FF9999;'>Pyro DMG Bonus</color> for 6s.<br>This effect can be triggered even when Yoimiya is not the active character.",
+                        "Name": "Шествие тысячи огней",
+                        "Desc": "Крит. попадание <color style='color:#FF9999;'>Пиро уроном</color> Ёимии даёт ей 25% <color style='color:#FF9999;'>бонус Пиро урона</color> на 6 сек.<br>Этот эффект может быть активирован, даже когда Ёимия не является активным персонажем.",
                         "Icon": "UI_Talent_S_Yoimiya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Trickster's Flare",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Niwabi Fire-Dance</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Пламя трюкача",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Огненный танец Ниваби</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Yoimiya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Pyrotechnic Professional",
-                        "Desc": "When Yoimiya's own Aurous Blaze triggers an explosion, <color style='color:#FFD780;'>Niwabi Fire-Dance</color>'s CD is decreased by 1.2s.",
+                        "Name": "Профессиональный пиротехник",
+                        "Desc": "Когда Взрыв золотого сияния Ёимии вызывает взрыв, время отката навыка <color style='color:#FFD780;'>Огненный танец Ниваби</color> уменьшается на 1,2 сек.",
                         "Icon": "UI_Talent_S_Yoimiya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "A Summer Festival's Eve",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ryuukin Saxifrage</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Канун летнего фестиваля",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Камнеломка Рюкин</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Yoimiya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Naganohara Meteor Swarm",
-                        "Desc": "During <color style='color:#FFD780;'>Niwabi Fire-Dance</color>, Yoimiya's Normal Attacks have a 50% chance of firing an extra Blazing Arrow that deals 60% of its original DMG. This DMG is considered Normal Attack DMG.",
+                        "Name": "Падающие звёзды Наганохары",
+                        "Desc": "Во время действия навыка <color style='color:#FFD780;'>Огненный танец Ниваби</color> обычные атаки Ёимии имеют 50% шанс пустить дополнительную зажигательную стрелу, которая наносит 60% от первоначального урона. Этот урон считается уроном обычной атаки.",
                         "Icon": "UI_Talent_S_Yoimiya_04"
                     }
                 ]

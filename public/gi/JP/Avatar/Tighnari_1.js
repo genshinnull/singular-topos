@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Khanda Barrier-Buster",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Dendro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an arrow carrying the power of flora that deals <color style='color:#99FF88;'>Dendro DMG</color>.<br> · Charge Level 2: Fires off a Wreath Arrow that deals <color style='color:#99FF88;'>Dendro DMG</color>. Upon hit, the Wreath Arrow will create 4 Clusterbloom Arrows that will track nearby opponents automatically and deal <color style='color:#99FF88;'>Dendro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 蔵蘊散悩",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、植物の力が矢先に集まり、攻撃と共に発射される。チャージの時間により、異なる効果を発動する。<br> · 1段チャージ：草元素が集まった矢を放ち、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br> · 2段チャージ：花筐の矢を放ち、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。命中後、近くの敵を自動追尾し、<color style='color:#99FF88;'>草元素ダメージ</color>を与える蔵蘊の花矢を4本生成する。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "44.634%",
                                     "48.267%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "41.968%",
                                     "45.384%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "26.445%×2",
                                     "28.598%×2",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "68.628%",
                                     "74.214%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Level 1 Aimed Shot",
+                                "Desc": "1段フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Wreath Arrow DMG",
+                                "Desc": "花筐の矢ダメージ",
                                 "ParamLevelList": [
                                     "87.2%",
                                     "93.74%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Clusterbloom Arrow DMG",
+                                "Desc": "蔵蘊の花矢ダメージ",
                                 "ParamLevelList": [
                                     "38.6%",
                                     "41.495%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Vijnana-Phala Mine",
-                        "Desc": "Tighnari throws a Vijnana Stormheart ahead that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>, creating a Vijnana-Khanda Field that creates mysterious illusions that taunt opponents and draw their fire.<br>Additionally, Tighnari gains the Vijnana Suffusion effect, which will decrease the Wreath Arrow's charging time by 2.4s. This effect will dissipate once the skill duration ends or after Tighnari has fired 3 Wreath Arrows.<br><br><i>\"If seeds wither apart from the soil, they will remain a single seed. But if returned to the soil, they shall multiply ten-million fold.\"</i>",
+                        "Name": "識果榴弾",
+                        "Desc": "識種の心榴弾を前方へ投げ、<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。そして、識蘊の領域を生成し、不思議な幻像が領域内にいる敵を挑発し、攻撃を引き付ける。<br>また、ティナリは「通塞識」効果を獲得し、花筐の矢のチャージ時間-2.4秒。この効果は継続時間終了、またはティナリが花筐の矢を3回発射した後になくなる。<br><br><i>「種が土の外で枯れ死ぬと、それは一粒のまま。けど土に帰れば、千万もの種を生むことができる。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Tighnari_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "149.6%",
                                     "160.82%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Vijnana-Khanda Field Duration",
+                                "Desc": "識蘊の領域継続時間",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Vijnana Suffusion Duration",
+                                "Desc": "通塞識継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Fashioner's Tanglevine Shaft",
-                        "Desc": "Combines the power of all seeds to fire 6 Tanglevine Shafts that can track opponents and deal <color style='color:#99FF88;'>Dendro DMG</color>.<br>After they hit, the Tanglevine Shafts will create a secondary wave of Tanglevine Shafts that can also track nearby opponents and deal <color style='color:#99FF88;'>Dendro DMG</color> on hit.<br><br><i>\"Do not seek to escape so easily. The vines grow and regrow ever on. Things might get dicey if you don't clear every last one of them out.\"</i>",
+                        "Name": "造生 · 蔓纏いの矢",
+                        "Desc": "すべての種の力を集め、敵を自動追尾し、<color style='color:#99FF88;'>草元素ダメージ</color>を与える蔓纏いの矢を6本発射する。<br>蔓纏いの矢が命中すると、次級 · 蔓纏いの矢を生成し、近くの敵を自動追尾する。敵に命中すると<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br><br><i>「安易に抜け出そうとしないほうがいいよ。ツル草はツル草を生むから、完全に排除しないと大変なことになる。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Tighnari_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tanglevine Shaft DMG",
+                                "Desc": "蔓纏いの矢ダメージ",
                                 "ParamLevelList": [
                                     "55.62%",
                                     "59.791%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Secondary Tanglevine Shaft DMG",
+                                "Desc": "次級 · 蔓纏いの矢ダメージ",
                                 "ParamLevelList": [
                                     "67.98%",
                                     "73.079%",
@@ -360,27 +360,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Keen Sight",
-                        "Desc": "After Tighnari fires a <color style='color:#FFD780;'>Wreath Arrow</color>, his Elemental Mastery is increased by 50 for 4s.",
+                        "Name": "深き眼識",
+                        "Desc": "ティナリが<color style='color:#FFD780;'>花筐の矢</color>を発射する後、元素熟知+50、継続時間4秒。",
                         "Icon": "UI_Talent_S_Tighnari_05"
                     },
                     {
-                        "Name": "Scholarly Blade",
-                        "Desc": "For every point of Elemental Mastery Tighnari possesses, his Charged Attack and <color style='color:#FFD780;'>Fashioner's Tanglevine Shaft</color> DMG are increased by 0.06%.<br>The maximum DMG Bonus obtainable this way is 60%.",
+                        "Name": "草樹精通",
+                        "Desc": "ティナリの元素熟知の数値が1につき、自身の重撃と<color style='color:#FFD780;'>造生 · 蔓纏いの矢</color>によるダメージ+0.06%。<br>この方法でアップできる上記攻撃によるダメージは60%までとなる。",
                         "Icon": "UI_Talent_S_Tighnari_06"
                     },
                     {
-                        "Name": "Encyclopedic Knowledge",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Sumeru</color> on the mini-map.",
+                        "Name": "広き見聞",
+                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>スメール地域の特産</color>の位置を表示する。",
                         "Icon": "UI_Talent_S_Tighnari_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Beginnings Determined at the Roots",
-                        "Desc": "Tighnari's Charged Attack CRIT Rate is increased by 15%.",
+                        "Name": "根から判断する原初",
+                        "Desc": "ティナリの重撃の会心率+15%。",
                         "Icon": "UI_Talent_S_Tighnari_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Origins Known From the Stem",
-                        "Desc": "When there are opponents within the Vijnana-Khanda Field created by <color style='color:#FFD780;'>Vijnana-Phala Mine</color>, Tighnari gains 20% <color style='color:#99FF88;'>Dendro DMG Bonus</color>.<br>The effect will last up to 6s if the field's duration ends or if it no longer has opponents within it.",
+                        "Name": "茎から分析する由来",
+                        "Desc": "<color style='color:#FFD780;'>識果榴弾</color>の識蘊の領域に敵がいる時、ティナリの<color style='color:#99FF88;'>草元素ダメージ</color>+20%。<br>識蘊の領域の継続時間終了、または敵がいなくなった後、この効果は最大で6秒間持続できる。",
                         "Icon": "UI_Talent_S_Tighnari_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Fortunes Read Amongst the Branches",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fashioner's Tanglevine Shaft</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "枝から知る進化",
+                        "Desc": "<color style='color:#FFD780;'>造生 · 蔓纏いの矢</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Tighnari_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Withering Glimpsed in the Leaves",
-                        "Desc": "When <color style='color:#FFD780;'>Fashioner's Tanglevine Shaft</color> is unleashed, all nearby party members gain 60 Elemental Mastery for 8s. If the Fashioner's Tanglevine Shaft triggers a Burning, Bloom, Quicken, or Spread reaction, their Elemental Mastery will be further increased by 60. This latter case will also refresh the buff state's duration.",
+                        "Name": "葉から垣間見る盛衰",
+                        "Desc": "<color style='color:#FFD780;'>造生 · 蔓纏いの矢</color>を放つと、周囲のチーム全員の元素熟知+60、継続時間8秒。造生 · 蔓纏いの矢が燃焼、開花、原激化、または草激化反応を起こすと、元素熟知がさらに60アップし、継続時間がリセットされる。",
                         "Icon": "UI_Talent_S_Tighnari_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Comprehension Amidst the Flowers",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Vijnana-Phala Mine</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "花から知る覚悟",
+                        "Desc": "<color style='color:#FFD780;'>識果榴弾</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Tighnari_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Karma Adjudged From the Leaden Fruit",
-                        "Desc": "<color style='color:#FFD780;'>Wreath Arrow</color>'s charging time is decreased by 0.9s, and will produce 1 additional Clusterbloom Arrow upon hit. This arrow deals 150% of Tighnari's ATK as DMG.",
+                        "Name": "実から判断される因果",
+                        "Desc": "<color style='color:#FFD780;'>花筐の矢</color>のチャージ時間-0.9秒、命中時に蔵蘊の花矢を1本追加で生成し、ティナリの攻撃力150%分のダメージを与える。",
                         "Icon": "UI_Talent_S_Tighnari_04"
                     }
                 ]

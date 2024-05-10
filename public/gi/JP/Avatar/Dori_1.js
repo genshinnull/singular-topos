@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Marvelous Sword-Dance (Modified)",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · マーベラスソードダンス · 改",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大3段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、大剣を振り回して周囲の敵を攻撃する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "90.214%",
                                     "97.557%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "41.074%+43.12%",
                                     "44.417%+46.63%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "128.398%",
                                     "138.849%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Spinning DMG",
+                                "Desc": "連続重撃ダメージ",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "重撃終了ダメージ",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -122,47 +122,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Spirit-Warding Lamp: Troubleshooter Cannon",
-                        "Desc": "Directs a Spirit-Warding Lamp to fire off a Troubleshooter Shot at opponents, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br>After the Troubleshooter Shot hits, it will create 2 After-Sales Service Rounds that will automatically track nearby opponents and deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><i>It is said that Dori can fix any problem for you... for the right price.</i>",
+                        "Name": "ジンニーランプ · トラブルシューター",
+                        "Desc": "トラブルシューター砲を発射するようジンニーランプに合図を出し、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>トラブルシューター砲が命中すると、近くの敵を自動追尾するアフターサービス弾を2発生成し、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><i>ドリーに十分な料金を支払えば、どんな悩みでも解決してくれるらしい。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Dori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Troubleshooter Shot DMG",
+                                "Desc": "トラブルシューター砲ダメージ",
                                 "ParamLevelList": [
                                     "147.28%",
                                     "158.326%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "After-Sales Service Round DMG",
+                                "Desc": "アフターサービス弾ダメージ",
                                 "ParamLevelList": [
                                     "31.56%",
                                     "33.927%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Alcazarzaray's Exactitude",
-                        "Desc": "Summons forth the Jinni within the lamp to give the client various kinds of aid.<br><br><color style='color:#FFD780;'>Jinni</color><br>Connects to a nearby character. The connected character will:<br> ·  Continuously restore HP based on Dori's Max HP.<br> ·  Continuously regenerate Energy.<br> ·  Be affected by <color style='color:#FFACFF;'>Electro</color>.<br>When the connector between the Jinni and the character touches opponents, it will deal one instance of <color style='color:#FFACFF;'>Electro DMG</color> to them every 0.4s.<br><br>Only one Jinni can exist at one time.<br><br><i>\"Hmm? You'll pick this lamp, will you? Oh my, you've got good taste! Unfortunately, there's no price on this treasure — comparable, I'd say, to how you will not sell that mascot by your side for any price in the world.\"</i>",
+                        "Name": "アルカサルザライの極上サービス",
+                        "Desc": "ランプの精を召喚し、お客様に様々なサポートを提供する。<br><br><color style='color:#FFD780;'>ランプの精</color><br>近くにいるキャラクターとリンクする。ランプの精とリンクしているキャラクターに下記効果を与える。<br> · 持続的にHPを回復する。HPの回復量はドリーのHP上限によって決まる。<br> · 持続的に元素エネルギーを獲得する。<br> · <color style='color:#FFACFF;'>雷元素付着状態</color>になる。<br><br>キャラクターとランプの精の間のリンクが敵に触れると、0.4秒毎に敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を1回与える。<br><br>ランプの精は同時に最大1つまで存在可能。<br><br><i>「ん？お客様がこのランプを選んだのです？あらら…素晴らしいセンスですの！ただ、これはプライスレスなお宝でして。例えば、あなたの隣のマスコットも、いくらモラを出しても売りませんよね？」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Dori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Connector DMG",
+                                "Desc": "リンクダメージ",
                                 "ParamLevelList": [
                                     "15.882%",
                                     "17.074%",
@@ -300,27 +300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Continuous Healing",
+                                "Desc": "持続回復量",
                                 "ParamLevelList": [
-                                    "6.67% Max HP+641.97955",
-                                    "7.17% Max HP+706.18646",
-                                    "7.671% Max HP+775.7439",
-                                    "8.338% Max HP+850.65192",
-                                    "8.838% Max HP+930.91052",
-                                    "9.338% Max HP+1016.51971",
-                                    "10.0% Max HP+1107.47949",
-                                    "10.672% Max HP+1203.78979",
-                                    "11.339% Max HP+1305.45068",
-                                    "12.006% Max HP+1412.46216",
-                                    "12.673% Max HP+1524.82422",
-                                    "13.34% Max HP+1642.53687",
-                                    "14.174% Max HP+1765.6",
-                                    "15.008% Max HP+1894.01379",
-                                    "15.841% Max HP+2027.77808"
+                                    "6.67%HP上限+641.97955",
+                                    "7.17%HP上限+706.18646",
+                                    "7.671%HP上限+775.7439",
+                                    "8.338%HP上限+850.65192",
+                                    "8.838%HP上限+930.91052",
+                                    "9.338%HP上限+1016.51971",
+                                    "10.0%HP上限+1107.47949",
+                                    "10.672%HP上限+1203.78979",
+                                    "11.339%HP上限+1305.45068",
+                                    "12.006%HP上限+1412.46216",
+                                    "12.673%HP上限+1524.82422",
+                                    "13.34%HP上限+1642.53687",
+                                    "14.174%HP上限+1765.6",
+                                    "15.008%HP上限+1894.01379",
+                                    "15.841%HP上限+2027.77808"
                                 ]
                             },
                             {
-                                "Desc": "Energy Regeneration",
+                                "Desc": "元素エネルギー回復",
                                 "ParamLevelList": [
                                     "1.6",
                                     "1.7",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "An Eye for Gold",
-                        "Desc": "After a character connected to the <color style='color:#FFD780;'>Jinni</color> triggers an Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or an Electro Swirl or Crystallize reaction, the CD of <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> is decreased by 1s.<br>This effect can be triggered once every 3s.",
+                        "Name": "ゴールドマイニング",
+                        "Desc": "<color style='color:#FFD780;'>ランプの精</color>とリンクしているキャラクターが感電、超電導、過負荷、原激化、超激化、超開花、雷元素拡散または雷元素結晶反応を起こすと、<color style='color:#FFD780;'>ジンニーランプ · トラブルシューター</color>のクールタイム-1秒。<br>この効果は3秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Dori_05"
                     },
                     {
-                        "Name": "Compound Interest",
-                        "Desc": "When the Troubleshooter Shots or After-Sales Service Rounds from <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> hit opponents, Dori will restore 5 Elemental Energy for every 100% Energy Recharge possessed.<br>Per Spirit-Warding Lamp: Troubleshooter Cannon, only one instance of Energy restoration can be triggered and a maximum of 15 Energy can be restored this way.",
+                        "Name": "砂だるま式利子",
+                        "Desc": "<color style='color:#FFD780;'>ジンニーランプ · トラブルシューター</color>のトラブルシューター砲またはアフターサービス弾が敵に命中すると、ドリーの元素チャージ効率を基準にし、その100%の元素チャージ効率毎にドリーの元素エネルギーを5回復する。<br>ジンニーランプ · トラブルシューター1回につき、元素エネルギーは1度だけ回復できる。回復量は最大15まで。",
                         "Icon": "UI_Talent_S_Dori_06"
                     },
                     {
-                        "Name": "Unexpected Order",
-                        "Desc": "Has a 25% chance to recover some of the materials used when crafting Character and Weapon Materials.",
+                        "Name": "予期せぬオーダー",
+                        "Desc": "キャラクターと武器の育成素材を合成する時、25%の確率で一部の材料が返還される。",
                         "Icon": "UI_Talent_S_Dori_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Additional Investment",
-                        "Desc": "The number of After-Sales Service Rounds created by <color style='color:#FFD780;'>Troubleshooter Shots</color> is increased by 1.",
+                        "Name": "追加投資",
+                        "Desc": "<color style='color:#FFD780;'>トラブルシューター砲</color>命中後に生成するアフターサービス弾+1発。",
                         "Icon": "UI_Talent_S_Dori_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Special Franchise",
-                        "Desc": "When you are in combat and the <color style='color:#FFD780;'>Jinni</color> heals the character it is connected to, it will fire a Jinni Toop from that character's position that deals 50% of Dori's ATK DMG.",
+                        "Name": "スペシャルフランチャイズ",
+                        "Desc": "戦闘状態において、<color style='color:#FFD780;'>ランプの精</color>がリンクしているキャラクターに治療を行う時、そのキャラクターからジンニー砲が発射され、ドリーの攻撃力50%分のダメージを与える。",
                         "Icon": "UI_Talent_S_Dori_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Wonders Never Cease",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Alcazarzaray's Exactitude</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "百技千巧",
+                        "Desc": "<color style='color:#FFD780;'>アルカサルザライの極上サービス</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Dori_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Discretionary Supplement",
-                        "Desc": "The character connected to the <color style='color:#FFD780;'>Jinni</color> will obtain the following buffs based on their current HP and Energy:<br> · When their HP is lower than 50%, they gain 50% Incoming Healing Bonus.<br> · When their Energy is less than 50%, they gain 30% Energy Recharge.",
+                        "Name": "益をとって損を補う",
+                        "Desc": "<color style='color:#FFD780;'>ランプの精</color>とリンクしているキャラクターは、その時のHPと元素エネルギーに応じて、以下の強化効果を獲得する。<br> · HPが50%未満の場合、受ける治療効果+50%。<br> · 元素エネルギーが50%未満の場合、元素チャージ効率+30%。",
                         "Icon": "UI_Talent_S_Dori_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Value for Mora",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "お値段以上",
+                        "Desc": "<color style='color:#FFD780;'>ジンニーランプ · トラブルシューター</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Dori_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Sprinkling Weight",
-                        "Desc": "Dori gains the following effects for 3s after using <color style='color:#FFD780;'>Spirit-Warding Lamp: Troubleshooter Cannon</color>:<br> · <color style='color:#FFACFF;'>Electro Infusion</color>.<br> · When Normal Attacks hit opponents, all nearby party members will heal HP equivalent to 4% of Dori's Max HP. This type of healing can occur once every 0.1s.",
+                        "Name": "大金ばら撒き",
+                        "Desc": "ドリーが<color style='color:#FFD780;'>ジンニーランプ · トラブルシューター</color>を発動した後の3秒間、下記効果を獲得する。<br> · <color style='color:#FFACFF;'>雷元素付与</color>状態を獲得する。<br> · 通常攻撃が敵に命中すると、周囲のチーム全員のHPをドリーのHP上限4%分回復する。この方法でのHP回復は、0.1秒毎に1回のみ可能。",
                         "Icon": "UI_Talent_S_Dori_04"
                     }
                 ]

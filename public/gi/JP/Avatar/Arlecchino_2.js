@@ -501,8 +501,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Moonglare",
-                "Desc": "Arlecchino's outfit. The ancient balemoon rises once more from dreams, casting a cold, crimson candescence that cocoons her completely. With this moonlight as her witness, she shall drink deep of life's chalice until her jagged fate comes to an end.",
+                "Name": "月光",
+                "Desc": "アルレッキーノの衣装。古き凶月が夢の中で再び昇り、冷たく赤い月光が彼女を包み込む。この月光を証に、険しき運命が終焉を迎えるまで、彼女は命の杯を満たして飲む。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -510,9 +510,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108674,
             "JD": 108541,
-            "Name": "<b></b>",
-            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
-            "Desc": "Arlecchino's specialty. The raw meat, bereft of any excessive seasoning, brings a rush of both blood and brutal freshness, engraving an elegant ensemble of flavors on your tongue. The final aftertaste is cleaner and neater still, a mirror reflection of how its maker handles certain situations...",
+            "Name": "<b>炉火の昔語り</b>",
+            "Eff": "選択したキャラのHP上限の40%を回復し、さらにHPを2350回復する。",
+            "Desc": "アルレッキーノのオリジナル料理。余計な味付けがされていない生肉には、血の匂いと旨味があり、舌に高らかな交響曲を刻む。最後に残る余韻はさらにあっさりとしたもので、料理人のある瞬間における「処理」のスタイルを彷彿させる…",
             "Recipe": {
                 "100061": 3,
                 "100062": 3,
@@ -521,7 +521,7 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
+            "Name": "<b>???</b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Arlecchino_P"
         }

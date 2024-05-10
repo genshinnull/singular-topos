@@ -4,447 +4,447 @@ var _AvatarFetterConfig_ = {
     "61": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "If you ask anyone in Inazuma which delivery company is the most reliable, the name \"Komaniya Express\" will surely be mentioned.<br>If you were to continue the line of inquiry and ask just what about their service left the deepest impression, you would see a smile creep onto their lips as they tell you of a certain special courier...<br>That adorable, vivacious young youkai with two twin twirling tails. After you thank her for delivering your package, she will bow deeply while wearing an expression of unadulterated bliss, as though she was the one receiving the gift.<br>If you're willing to spend the time to leave a 5-star rating on the feedback board or give her a few snacks, you may even see stars of joy shoot from this youkai's eyes as her tails swish back and forth.<br>Ah! But the same people who tell you this will also warn you that this nekomata isn't some weak little thing you can pick on. If you have designs on packages that don't belong to you or get carried away and try to touch her tails... Well, then you'll have to face the consequences.<br>After hearing all this, it's hard to resist going to Komaniya Express...<br>\"Excuse me, I have a package to deliver, and I was hoping the neko—\"<br>Without waiting for you to finish, the owner turns around and shouts \"Kirara! Another one for you!\" as though it were an everyday occurrence.<br>At that moment, a beaming girl will bound towards you, quickly fix her hair and adjust her clothes, and say with a smile—<br>\"Welcome, and thank you for choosing Komaniya Express!\"",
+                "Title": "О персонаже",
+                "Content": "Кого ни спроси в Инадзуме, какая служба доставки самая надёжная, - получишь один ответ: «Комания экспресс». Если же вы захотите узнать, почему услуги именно этой компании оставили у собеседника столь яркие впечатления, он невольно улыбнётся и расскажет об особенном курьере. Это очень милая и жизнерадостная девочка-подросток с двумя вертлявыми хвостами. Принимая благодарность за доставку, она всегда глубоко кланяется с выражением неземного блаженства на лице - словно это она получила подарок. Если же оставить ей отзыв с пятью звёздами или чем-нибудь угостить, то глаза малышки-ёкая засветятся радостью, а хвосты начнут радостно кружить туда-сюда. Ах да! Некоторые добавят и предупреждение: эта нэкомата не так безобидна, как кажется. Если кто-то захочет добраться до чужих посылок или увлечётся попытками потрогать её хвосты... что ж, пусть пеняет на себя. После подобных отзывов трудно удержаться от визита в «Команию экспресс»... «Прошу прощения, мне нужно доставить посылку, если свободна госпожа нэко...» Не дождавшись окончания фразы, начальник обернётся и крикнет: «Кирара! Это опять к тебе!» - словно подобное здесь не редкость. К вам тут же подойдёт сияющая от радости девушка, поправляя на ходу причёску. Она улыбнётся и скажет: «Добро пожаловать, спасибо, что выбрали \"Команию экспресс\"!»",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Kirara's earliest memories are of wandering the wilds of Inazuma.<br>Back then, she was a nameless kitten with but one tail, and woke every morning with an empty, growling stomach. After a stretch, a yawn, and a single \"meow\" as though to bellyache about her circumstances, she would begin to hunt for breakfast. The menu often included finches that had let down their guard, or overly curious young fish too near the shore.<br>Whenever she encountered adventurers out in the wilderness, she would lie down at a safe distance and watch intently as they fished out all kinds of marvelous instruments from their packs. Fwoosh! Suddenly there was a fire roaring. Bong! A strange cauldron was set over the fire. And then, with a bubbling sound, an intoxicating scent would occasionally waft over on the breeze...<br>Observing this process with wide eyes, to her it was as if she had witnessed magic. Thus a yearning for human society began to flutter about in her chest, as though a butterfly had flown into her heart.<br>During a frigid winter night with the biting winds howling, Kirara, still a small kitten, was frozen to the point of being unable to feel her tail.<br>\"Gotta find a warm place to hide. Even a hollow in a tree will do...\" She thought to herself. But when she was able to look up, she saw a cluster of warm lights flickering not too far away...<br>This was the first time Kirara entered a human home, and while she was curious about everything around her, she was also frightened. The owner of the house seemed not to notice the kitten that had found its way into her home, but Kirara paid little notice. She found a small square box near the entryway into which she snugly fit, and into it did she sit, falling asleep almost immediately.<br>\"I'll just rest the night, just one night...\" were her last thoughts before dreams took her...<br>Yet when she awoke, she found a warm fire crackled away next to her, and beside it was a fragrant bowl of nekomanma. Directly across from her was an old lady in the middle of knitting a woolen sweater. The old lady seemed to be trying to say something, as though encouraging her to eat. With her tail down and guard raised, she cautiously took a bite of that aromatic nekomanma in front of her that she was so curious about...<br>It was the most delicious thing she had ever eaten, to the point she began to doubt whether or not she was still dreaming!<br>And so, she stayed in that cozy little home for one winter after another, and heard story after story from that kind old woman...<br>On occasion, when Kirara thinks back to that first night, she'll cock her head and ask herself:<br>\"Strange... what was I thinking about before I fell asleep again...?\"",
+                "Title": "История персонажа 1",
+                "Content": "Судя по её первым воспоминаниям, в детстве Кирара была бездомным котёнком в инадзумской глуши. Тогда у неё не было имени, имелся лишь один хвост, и каждое её утро начиналось с урчания голодного животика. Потянувшись, зевнув и жалобно мяукнув, кошечка принималась охотиться за завтраком. В её меню чаще всего входили неосторожные зяблики и подплывшие слишком близко к берегу любопытные рыбки. Всякий раз, когда ей встречались искатели приключений, она залегала в отдалении и внимательно наблюдала с безопасного расстояния, как люди достают из рюкзаков всевозможные чудесные приспособления. «Клац!» - и разгорелся костёр. «Бам!» - на огонь поставили большой котёл. А когда вода начинала бурлить, ветер разносил по округе пьянящие ароматы... Кошка наблюдала за всем этим, широко раскрыв глаза, как будто рядом с ней вершилось волшебство. В её груди, словно бабочка, трепетало желание присоединиться к людям. Однажды холодной зимней ночью под завывания ледяного ветра маленькая Кирара так замёрзла, что даже хвоста своего больше не чувствовала. «Скорее! Надо найти теплое укрытие. Подойдёт даже дупло...» - подумала она. Но когда кошка подняла голову, то увидела впереди скопление мерцающих неподалёку тёплых огоньков... Так она впервые попала в человеческое жилище. Ей было интересно и страшно. Хозяйка дома словно бы не заметила, что внутрь забрёл котёнок, но Кирара не обратила на это внимания. Она нашла коробку возле входа и прошмыгнула туда, после чего сразу же уснула. В голове успело мелькнуть только: «Это всего на одну ночь, мне просто нужно отдохнуть...» Когда кошка проснулась, то обнаружила, что неподалёку тепло потрескивает огонь, а рядом в миске источает аппетитные запахи нэкомамма. Прямо напротив сидела старушка и что-то вязала. Старушка, кажется, пыталась что-то сказать ей, словно приглашая её угоститься. Опустив хвост, Кирара насторожённо подошла и с любопытством попробовала немного нэкомаммы... Она никогда не ела ничего вкуснее! Кошка даже засомневалась, не снится ли ей это. Она осталась в домике на одну зиму, а потом на другую, слушая истории старушки... Порой Кирара вспоминает ту, самую первую, ночь и, наклонив голову, спрашивает себя: «Хм... о чём же я думала тогда, перед тем как уснуть?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Kirara enjoys human cities, with their fireworks, marketplaces and scattered eaves. There is always something she's never seen before, waiting to be discovered.<br>When she first became a nekomata, she used her youkai powers to enter Inazuma City in a human form. She eagerly explored every nook and cranny in the city, and not even the roof of the Almighty Shogun's Tenshukaku was immune from her curiosity. This is the reason that the Tenryou Commission is one of the addresses she is most familiar with.<br>Though the Tenryou Commission taught her rules like \"don't climb on other people's roofs\" and \"don't eat the ornamental koi\", then she learned \"how to be a good youkai in human society\" from none other than the Lady Kitsune of the Grand Narukami Shrine. Kirara has caught the eye of \"the greatest and coolest youkai,\" as she calls her, and Yae Miko, for her part, has been willing to impart all her experience upon her lively and interesting junior. Upon learning that Kirara felt the streets and alleys of Inazuma City were priceless treasures, Miko recommended that she seek employment at Komaniya Express.<br>\"If you want to blend into human society, then you must work like an ordinary human. This is most important.\" Thus spoke the Lady Kitsune.<br>\"Ah, yes,\" the illustrious priestess appended, \"Packages addressed to Guuji Yae at the Grand Narukami Shrine must be given the utmost priority. This is even more paramount than what I just said before!\"",
+                "Title": "История персонажа 2",
+                "Content": "Кираре нравятся человеческие города с их курящимися очагами рынков и сплетающимися в единый узор карнизами. Став нэкоматой, она воспользовалась силой ёкая, чтобы принять облик человека и войти в город Инадзуму. Кирара жадно исследовала каждый уголок города, и даже крыша резиденции сёгуна Тэнсюкаку не укрылась от её любопытства. Так она свела знакомство с адресом комиссии Тэнрё. Там девушке-кошке преподали такие важные уроки, как «нельзя лазить по чужим крышам» и «не следует есть декоративных рыбок». А вот тому, как хороший ёкай должен вести себя в человеческом обществе, её обучила госпожа кицунэ из Великого храма Наруками. Кирара привлекла внимание «сильнейшей и величайшей из ёкаев», как нэкомата её называет, и Яэ Мико захотела поделиться своим опытом с бойкой и забавной девушкой. Узнав, что улицы Инадзумы для Кирары подобны ценнейшим из сокровищ, Мико посоветовала ей устроиться на работу в службу доставки «Комания экспресс». «Если хочешь влиться в человеческое общество, то тебе нужна человеческая работа. Это очень важно», - сказала Яэ Мико. «Ах да, - добавила она, - кстати, посылки для Гудзи Великого храма Наруками всегда должны иметь наивысший приоритет. Это даже важнее того, что я сказала прежде».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Sometimes, bandits with less than honorable intentions will covet those bulging parcels. Hiding beside the paths that the deliveries must take, they carefully eye the passing couriers.<br>If the delivery person looks tough, or is in a group, the bandits won't risk it. After all, it's just another day with an empty stomach at most.<br>But when they chance upon a courier like Kirara, appearing delicate and traveling alone, their hearts leap with joy and anticipation. They can nearly taste the Mora that has fallen neatly into their laps.<br>When Kirara passes, the bandits emerge from concealment and surround her, maliciously blocking her way forward.<br>\"Huh? Do you need something?\" Kirara stops uncertainly.<br>Upon closer inspection, this young lady has two tails. Strange, to be sure, but she looks frail and her face is kind — the perfect prey, through and through. Even better, the pack she carries is bursting with thick packages. Truly, this is a good day for a robbery!<br>\"Uhm... If you have packages you'd like to deliver, please visit our Inazuma City offi—\"<br>Most bandits don't even let her finish before brandishing their blades. The more polite sort will attempt to persuade her to put down her delivery pack willingly for her own safety. The desperate will simply swarm her, hands outstretched to plunder.<br>But whatever their methods, the result is always the same—<br>The next morning, several large boxes will have appeared on the doorstep of the Tenryou Commission. Under the \"Type of Goods Delivered\" section of the delivery slip sealing the packages, a single word will be written: \"Meanies.\"",
+                "Title": "История персонажа 3",
+                "Content": "Порой вид увесистых посылок пробуждает в бандитах не самые благородные намерения. Разбойники прячутся рядом с обычными маршрутами службы доставки и внимательно следят за проходящими курьерами. Бандиты не рискуют нападать на тех, кто выглядят опасным противником или путешествует с группой. А вот при виде Кирары - хрупкой девушки, путешествующей в одиночку - злоумышленники радостно потирают руки в предвкушении лёгкой добычи. Стоит ей пройти мимо, как бандиты выскакивают из укрытия и берут её в кольцо, отрезая пути отступления. «А? Я могу вам чем-то помочь?» - Кирара останавливается в замешательстве. При ближайшем рассмотрении оказывается, что у девушки два хвоста. Довольно необычно. Но, несмотря на это, она по-прежнему выглядит идеальной жертвой - хрупкая фигура и приветливое лицо. И полная сумка туго набитых свёртков. Вот так удача для бандитов! «Если вас интересует доставка посылок, вам следует обратиться в наш офис в Инадзуме...» - часто разбойники даже не дают ей договорить фразу и обнажают клинки. Более вежливые грабители предлагают ей отдать посылки добровольно и уйти подобру-поздорову. А самые отчаянные бросаются на курьера, пытаясь отобрать добычу. Но какой бы тактики не придерживались грабители, итог всегда один. На следующее утро на пороге комиссии Тэнрё появляется несколько крупных коробок. В приложенной накладной в разделе «Тип доставляемого товара» вписано одно слово: «Грубияны».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "When she first moved to Inazuma City, Kirara would often lie by the roadside, observing the pedestrians passing by.<br>\"Oh! So this is how human girls dress...\" Her wish to join human society made her very conscious of her own outfit, and whether or not it was similar to those around her.<br>In the springtime, girls would often pluck a flower to place behind their ear or in their hair... Soon after, a special accessory became quite popular... Then everyone began flocking to some particular style of bracelet...<br>Kirara accepted every style without question, imitating every trend as she saw it. She never thought there was anything wrong with what she was doing, just that all those accessories would occasionally restrict her movement and make it hard to climb up and down. It was so different from being a kitten out in the countryside!<br>This persisted one day, when she was delivering a package to an old customer named Chiori, and she received a serious dressing down...<br>At the time, Kirara had politely knocked on the door before gently pushing her way inside. But she couldn't have known that Chiori would glare at Kirara as though she were a cat that had fallen into a bucket of paints...<br>This Inazuman fashion designer who had opened a famous design label in Fontaine was already quite familiar with Kirara, and so she spoke directly—<br>\"Utter insanity! What did you do on the way here? Fight Specters? What kind of garbage have you covered yourself in? How did that garish flower get stuck in your hair? It's assaulting my eyeballs. Really, the only thing on your entire body with a speck of taste is those shoes...\"<br>\"Um, Chiori, y—you know th—those are just m—my feet...\" Kirara managed to stammer nervously.<br>Chiori buried her face in her hands, and immediately picked up her scissors and some cloth before pulling Kirara into a changing room.<br>\"Now don't you misunderstand! It's just that I'd be embarrassed to let anyone see you walking out of my shop looking like THAT!\"<br>The dressing down became a dressing up, and after the sound of snapping scissors and swift needlework faded to silence, Kirara had the outfit she now wears today.<br>From then on, she had a new task when delivering packages: answering client's questions about just where she got that delightful outfit. Thus did the reputation of Chiori's shop spread far and wide.<br>\"Hmph. I told you my judgment was immaculate.\" On this delivery run to Fontaine, Kirara found her friend in seemingly much better spirits.<br>\"Other than the clothing orders, is there anything else?\" Inquired Chiori.<br>\"Yes, there is, it's just that...\"<br>\"Come on, out with it, stop beating around the bush!\"<br>\"The customers are asking... if you, that is, your shop... Can you release a shoe design that looks like a cat's paw pads?\"",
+                "Title": "История персонажа 4",
+                "Content": "После переезда в город Инадзуму Кирара часто ложилась рядом с дорогой, чтобы понаблюдать за проходящими мимо пешеходами. «Ах! Так вот как одеваются человеческие девушки...» - Ей так хотелось стать своей среди людей, что она принялась сравнивать свою манеру одеваться с чужими. Весной многие девушки стали закладывать за ухо цветы... Вскоре все принялись украшать себя особыми подвесками... А потом в моду вошли браслеты определённого стиля... Кирара следовала всем модным тенденциям, не испытывая ни малейших сомнений. Ей казалось, что в этом нет ничего дурного, хотя иногда украшения стесняли её движения и мешали карабкаться туда-сюда. До чего это было непохоже на её прошлую жизнь котёнком в деревне! Но однажды Кирара доставила в Фонтейн посылку для своей старой знакомой Тиори, и та устроила ей выволочку. Кирара вежливо постучалась в двери и вошла. Она вовсе не ожидала, что Тиори взглянет на неё, словно на кошку, упавшую в ведро с краской... Тиори - инадзумка-кутюрье, открывшая в Фонтейне известный модный дом - была давно знакома с Кирарой, а потому высказала ей всё напрямик: «Что с тобой стряслось? По пути ты сражалась с призраком и проиграла схватку? Что на тебе за мусор? А этот ужасный цветок в волосах? Смотреть больно... Единственная сколько-то стильная вещь во всём наряде - это туфли...» - «Тиори, ты же знаешь: это не туфли, просто мои ноги так выглядят...» - нервно заикнулась Кирара. Тиори горестно обхватила лицо руками, но вскоре уже схватила ткань и ножницы и потянула Кирару в примерочную. «Не пойми меня неправильно, но мне будет стыдно, если ты выйдешь от меня в таком виде!» - спустя какое-то время, заполненное стрекотом швейной машинки и щёлканьем ножниц, Кирара получила наряд, который носит и поныне. С тех пор к числу её задач при доставке добавилась ещё одна: отвечать на вопросы клиентов о том, где она взяла эту восхитительную одежду. Так слава Тиори разнеслась далеко по свету. «Ха, я же говорила, что мой вкус безупречен», - при следующей их встрече в Фонтейне подруга Кирары была в куда лучшем расположении духа. «Есть ли ещё какие-то новости, кроме заказов на одежду?» - спросила Тиори. - «Есть кое-что, вот только...» - «Ну же, не тяни кота за хвост!» - «Клиенты спрашивают... можно ли заказать в твоём ателье.... Можете ли вы начать выпускать туфельки в виде кошачьих лапок?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "To Kirara, every delivery is a priceless treasure. Each package takes her to different places, and allows her to see all kinds of scenery.<br>After work, Kirara would go to the \"Undelivered Packages\" section of the warehouse, and see all the myriad reasons that packages couldn't be delivered to their recipients.<br>\"Filled in wrong address,\" \"recipient moved,\" \"wrong name\"...<br>Each stranded package was like a fish bone lodged in her throat, choking her slowly. Thus, she began to quietly record the details of each package, and used her routes during work and spare time to discover the whereabouts of each recipient.<br>This resulted in the reputation of Komaniya Express increasing by the day, as customers rushed to praise the reliability and quality of their service: No package was undeliverable.<br>When the owner of Komaniya Express heard of this, they spent all night designing a new title to issue to Kirara: Gold Level Courier.<br>\"Actually, when I saw that the 'Undelivered Packages' section was empty, I thought we'd been robbed...\" confided the owner.<br>For Kirara, her greatest happiness is the moment she delivers a package into the hands of the recipient. After a long day making deliveries, she likes to climb to a high place, taking in the sights of the city while listening to the sounds of mirth drifting upward from the markets.<br>This is when she recalls her days as a kitten, listening to stories on the lap of that old lady. The twists and turns and sudden reveals, the fantastic beasts and monsters, all gently follow Kirara's memories like the cool evening breeze, blowing gently into her heart.<br>And just like the old days, she gently closes her eyes as the stories intermingle with her dreams, welcoming the arrival of tomorrow with contentment.",
+                "Title": "История персонажа 5",
+                "Content": "Для Кирары всякая посылка - бесценное сокровище, ведь каждый заказ приводит её в новое место, где можно полюбоваться окрестностями. После работы у Кирары вошло в привычку наведываться в хранилище недоставленных посылок и выяснять, по каким причинам они не нашли адресата. «Указан неверный адрес», «Получатель переехал», «Неправильное написание имени»... Каждый не пришедший по назначению пакет ощущался Кирарой словно рыбья кость в горле, которая не даёт нормально дышать. А потому девушка стала записывать подробные сведения о таких посылках. А после - за работой или в свободное время - она опрашивала встреченных ею людей о возможном местонахождении получателей. В результате репутация «Комании экспресс» росла как на дрожжах, а клиенты не уставали нахваливать надёжность и качество услуг компании. Когда об этом узнал владелец службы доставки, он не спал всю ночь, а после придумал для Кирары специальный титул - «Золотой курьер». «Вообще-то, когда я увидел, что раздел недоставленных посылок пуст, я решил, что нас ограбили», - признался владелец. Для Кирары нет ничего прекраснее момента вручения посылки получателю. А когда долгий рабочий день подходит к концу, она любит забраться куда-нибудь повыше, где можно сполна насладиться видами города и крикливым разноголосьем рынков. Там она вспоминает о тех днях, когда была котёнком и, лёжа на коленях у старушки, слушала разные истории. Причудливые повороты сюжетов, неожиданные открытия, фантастические потусторонние существа - всё это вплетается в воспоминания Кирары, овевая её душу, подобно нежному ветерку. И как в старые добрые времена, она легко прикрывает глаза, когда истории переплетаются со сновидениями, в счастливом ожидании нового дня.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Mystery Packages",
-                "Content": "Some clients of Komaniya Express may be surprised to discover a mysterious package at their door. Most of these packages are small and exquisite, and beautifully decorated.<br>Cupping the parcel in their hands and shaking their heads, they might think it strange, as they haven't bought anything recently, nor is there any writing on the package. But they may have already forgotten that in the not-too-distant past, they gave some snacks to that courier with two tails.<br>Each package usually contains a lovely little gift, such as a dried flower of the Nilotpala Lotus, a Starconch ornament, or if the household has young children, a Scarab with peculiar patterns on its shell!<br>These are all items that Kirara has collected while out on her deliveries. To her, each is a novel and fascinating treasure, and perfect as thank-you gifts. Unfortunately, the rules of Komaniya Express forbid any transactions between employees and clients. Thus, Kirara must make each small box herself, adding cute decorations, and quietly placing them on the recipients' doorsteps.<br>However, the beneficiary of by far the most \"mystery packages\" is a small home in the Inazuman countryside...<br>Though Kirara is quick to say she never wants to go back being some \"great youkai\" roaming the mountains and valleys, whenever she has time, she will always run back to that old house from that frigid winter's night. Leaving a present at the door, if she happens to find the old woman sunning herself in the yard, she'll immediately return to being a cat. \"Meow, meow,\" she'll call, jumping up onto the woman's knees, curling up into a ball and pouting for attention.<br>\"Ah! Back, are we, Kirara?\" The old woman smiles and laughs. She doesn't know that this little cat is already a renowned courier. All she knows is that she often goes out to \"play\" for ever longer periods.<br>\"You really are growing up so fast. I remember when I found you in the box, you were such a tiny little thing...\" Scratching Kirara's head, the old woman fishes out a round, shimmering pearl and places it on her paw pads.<br>\"See? This is that Sango Pearl from the story. Now, I don't know who it's from, but there it was on the doorstep, along with some snacks, too.\" The old woman also quietly observes to herself: \"When I wake up, the house is so clean and orderly, and breakfast is already prepared. How very odd...\"<br>\"Why, you haven't grown into a youkai who takes care of me in my old age, have you, little cat?\"<br>Whenever Kirara hears this, she stretches innocently, letting out a contented yawn as she pretends to have no idea what the old woman is saying.<br>After speaking, the old woman falls silent and just smiles warmly. The two of them then continue to enjoy a leisurely afternoon bathed in sunshine.",
+                "Title": "Таинственная посылка",
+                "Content": "Порой клиенты «Комании экспресс» с удивлением обнаруживают у дверей загадочные посылки. По большей части эти послания отличаются небольшим размером и изысканным оформлением. Кому-то из получателей это может показаться странным, ведь они давно ничего не заказывали, да и на коробках нет никаких надписей, которые могли бы что-то подсказать. Возможно, эти люди уже забыли, как недавно чем-то угостили курьера с двумя хвостами. Обычно в посылке лежит небольшой милый подарок. Например, цветок лотоса нилотпала или подвеска из звёздной ракушки. А если в семье есть дети, то и изукрашенный необычными узорами скарабей! Все эти предметы Кирара собирает во время своих странствий. Каждая из этих мелочей кажется ей очаровательной драгоценностью, которая отлично годится на роль благодарственного подарка. К сожалению, правила «Комании экспресс» запрещают любые сделки между сотрудниками и клиентами. Поэтому Кирара сама втайне оформляет эти маленькие коробочки, добавляет милые украшения и тихонько кладёт на порог получателей. Но подобные посылки приходят и ещё по одному адресу - на крыльцо маленького домика в глуши Инадзумы... Хотя Кирара и утверждает, что жизнь бродячего ёкая ей пришлась совсем не по нутру, но в свободную минутку она часто наведывается в тот дом, что приютил её холодной зимней ночью. Она оставляет у дверей подарок, а если видит греющуюся на солнышке во дворе старушку, то тут же оборачивается кошкой. «Мяу-мяу», - зовёт она и запрыгивает на колени к немолодой женщине, чтобы свернуться там в клубочек. «А, вернулась, Кирара?» - смеётся старушка. Ей невдомёк, что кошечка давно стала известным курьером. Старушка знает только, что её мохнатая подружка часто убегает погулять. «Как быстро ты растёшь... А когда я нашла тебя в коробке, помню, ты была совсем крошкой...» - почесав Кирару за ушком, женщина достаёт круглую мерцающую жемчужину и прикладывает её к подушечкам кошачьих лап. «Видишь? Это Жемчужина Санго из старых легенд. Не знаю, чей это подарок, но она лежала на пороге вместе с угощеньями». Старушка тихо добавляет: «Когда я проснулась утром, в доме стояла чистота и завтрак был уже готов. Как странно... Ты ведь не выросла в ёкая, который заботится обо мне на старости лет, правда, кошечка?» Слыша это, Кирара невинно потягивается и удовлетворённо зевает, притворяясь, что не понимает, о чём речь. Тогда старушка замолкает и тепло улыбается. После чего они продолжают наслаждаться неспешным течением времени, греясь в солнечных лучах.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "One night in the depths of midwinter, Kirara was lying down by the coals, taking a nap. But try as she might, she simply couldn't sleep well.<br>The charcoal had long burned out, and even the smoldering embers had gasped their final breath as the chill wind rattled in through cracks in window frames and seeped under the doors. Kirara involuntarily curled up tightly, hugging her tail close. Lately, her tail was always itchy and restless, and no matter how much she licked it, it was never enough to calm it.<br>\"Strange, Granny left this morning, she's been gone way too long...\" she quietly mewed to herself.<br>The final lingering ember became darkened ash, and even the residual warmth it had provided was snuffed out. Kirara stretched out and looked out uneasily at the snowflakes falling outside the house, and then quietly leaped out the window.<br>The snowflakes under her feet were chilly, and her paw pads soon ached from the cold. Climbing onto the roof, she gazed out towards the city. But the moon was totally obscured this night, and the surroundings were pitch black without even a speck of light.<br>\"I remember there was a really, really tall tree nearby...\"<br>Kirara's tail seemed even more anxious than she was. As she climbed, it repeatedly refused to obey her mental commands and nearly caused her to fall.<br>The tree stretched ever upward, so tall it seemed without end. Kirara did not think about just how high she had climbed. Instead, stories of youkai and humans raced across her mind. It seemed as if she wasn't climbing a tree but pursuing days gone by, and if she was but a step too slow, all might slip away forever...<br>\"Faster, just a bit faster...\"<br>Finally, she reached the crown of the tree, and all the world lay spread beneath her. In the distance, a dazzling light suddenly lit the blackness before her eyes like a firefly — the light from the city at night.<br>In that moment, it was as if something dormant in Kirara's heart was ignited, and all the fantastical stories of the past had finally become reality, a thousand rays of shimmering light streaming into that galaxy of fireworks. The stories that had once seemed so far away were now so close she could almost reach out and touch them, and she now yearned as never before to bask in that glow.<br>\"Ah! I see her!\"<br>Somehow, an unseen power helped Kirara pick out the one person she desired to see amongst the dazzling stream of lights.<br>When she safely alighted back on the ground, the clouds parted and the moonlight cast her shadow upon the snow, a shadow that now boasted two tails...<br>\"Are you sure you don't want to stay the night? The snow has only just stopped, and getting back won't be easy,\" urged the landlord.<br>\"No, no, I couldn't! I have a little cat at home, waiting for my return, haha...\" laughed the old woman as she stood before the entryway.<br>\"If that's the case, I'll take you back!\" A young female voice suddenly rang out from outside.<br>The landlord and old woman peered outside, and there they saw a youthful lady with two restless tails, and a shining Vision dangling from her waist.",
+                "Title": "Глаз Бога",
+                "Content": "Однажды в середине зимы Кирара задремала у затухающего очага. Огонь давно прогорел, и даже угли уже испустили свой последний беспомощный вздох, когда сквозь щели дверей и окон в дом ворвался холодный ветер. Кирара невольно свернулась калачиком, хорошенько укрывшись хвостом. В последнее время хвост всё время чесался и шевелился против её воли. Сколько она его ни вылизывала, он никак не желал угомониться. «Странно, бабуля ушла ещё утром, долго её нет...» - тихо мяукнула она себе под нос. Последний уголёк обернулся пеплом, и развеялись последние остатки исходящего от очага тепла. Кирара потянулась, с тревогой посмотрела на снегопад за окном и тихонько выпрыгнула на улицу через окно. Земля была холодной от снега, и скоро подушечки её лап разболелись от холода. Кирара забралась на крышу и посмотрела в сторону города. Но луна скрылась, и в округе царила кромешная тьма без единого проблеска света. «Помнится, здесь неподалёку было одно высокое дерево...» Хвост Кирары казался ещё более беспокойным, чем она сама. Он отказывался подчиняться её командам, когда она забиралась на дерево, так что она чуть не упала. Дерево поднималось всё выше и выше, и казалось, что оно никогда не кончится. Кирара старалась не думать о том, как высоко она поднялась. В голове её проносились истории о людях и ёкаях. Она словно бы не взбиралась на дерево, а двигалась в прошлое. У неё было чувство, что если она хоть на миг остановится, то всё, чем полна её голова, тут же исчезнет. «Быстрее, ещё быстрее...» Она достигла верхушки дерева, внизу простирался целый мир. Далёкое сияние, подобно светлячку, внезапно озарило черноту перед её глазами - это был свет ночного города. В тот момент словно бы зажглось что-то, дремавшее в сердце Кирары, все чудесные истории прошлого стали реальностью и, обратившись снопом сияющего света, влились в мерцание огоньков далёкого города. Истории, которые казались бесконечно далёкими, теперь были так близко, что она могла до них дотянуться. И она жаждала найти приют среди этих огней, как никогда раньше. «Ах! Я вижу её!» - чудесная сила неведомым образом помогла Кираре выбрать среди ослепительного потока огней ту, кого она хотела найти. Когда Кирара благополучно спустилась на землю, облака разошлись, и лунный свет отбросил на снег её тень. У тени было два хвоста... «Вы точно не хотите остаться на ночь? После снегопада дорога назад будет нелёгкой». - «Нет-нет, я не могу остаться. Дома меня ждёт кошка, ха-ха...» - рассмеялась старушка, стоя у дверей. «Тогда я вас провожу!» - раздался снаружи юный женский голос. Хозяин дома и старушка выглянули на улицу и увидели у дверей молодую девушку с двумя беспокойными хвостами, на поясе у которой висел сверкающий Глаз Бога.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm Kirara, a courier for Inazuma's Komaniya Express. Rest assured, there's no destination I can't deliver to! Huh? My tails? Oh, I have 'em because I'm a youkai — a nekomata, to be specific.",
+                "Title": "Привет...",
+                "Content": "Меня зовут Кирара, я курьер инадзумской службы доставки «Комания экспресс». Можешь не сомневаться, доставлю товар в любое место! А? Откуда у меня хвосты? А, ну тут дело в том, что я ёкай. Точнее говоря, нэкомата.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Packages",
-                "Content": "I wonder what's inside this package... No no no, no peeking at my customer's stuff...",
+                "Title": "Поболтаем: Посылки",
+                "Content": "Интересно, что в этом пакете... Нет-нет-нет, нельзя заглядывать в посылки клиентов.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Orders",
-                "Content": "Let me see... Okay, let's get going. The next location on my list is really far away.",
+                "Title": "Поболтаем: Заказы",
+                "Content": "Так, что у меня в списке заказов?.. Ага, надо двигаться дальше. Следующий пункт назначения неблизко.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Work",
-                "Content": "Whoa, the scenery here is wonderful. Hehe, I've landed the perfect job.",
+                "Title": "Поболтаем: Работа",
+                "Content": "Ух ты, какая здесь красота! Хи-хи, у меня идеальная работа.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Agh...! Now my fur's all wet. Do you want a box to hide in too?",
+                "Title": "Когда идёт дождь...",
+                "Content": "Ой! Теперь у меня вся шерсть мокрая. Ты тоже ищешь коробку, чтобы спрятаться?",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Meeoww! Phew... I almost forgot how to speak like a human...",
+                "Title": "Когда гремит гром...",
+                "Content": "Мяу! Фух... От страха я чуть не забыла, как говорить по-человечески...",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "It's so cold, my tails are turning into ice pops... I should've stayed inside near the fireplace. My fur won't get singed as long as I don't get too close to it, right?",
+                "Title": "Когда идёт снег...",
+                "Content": "Так холодно, что чуть хвосты не превратились в ледышки... Надо было остаться возле камина. Я ведь не подпалю мех, если не буду ложиться слишком близко, правда?",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The sunlight feels really cozy. Napping in a tree would be nice... Ohh, just the thought of it is making me sleepy.",
+                "Title": "Когда светит солнце...",
+                "Content": "Как хорошо на солнышке. Неплохо было бы подремать на дереве... Ах, от одной мысли об этом тянет в сон.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Oh no! The smaller parcels are gonna get blown away!",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "О нет! Маленькие посылки сейчас разлетятся!",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Sand's getting wedged into my paw pads... Feels kinda weird...",
+                "Title": "В пустыне...",
+                "Content": "Между подушечками лап забился песок... Какое странное чувство...",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning! I saw that you hadn't woken up yet, so I went out and got you some food. Oh, don't worry, there aren't any squirrels or finches in it. Even though they're delicious too...",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро! Я видела, что ты ещё спишь, поэтому сама сходила тебе за едой. Не волнуйся, в этот завтрак не входят ни белки, ни зяблики. Хотя они тоже очень вкусные...",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "*yawn* Let me sleep a little longer... I can't even lift my tails right now...",
+                "Title": "Добрый день...",
+                "Content": "Мм... Дай мне ещё немного поспать... Сейчас я даже хвосты поднять не могу...",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening, I'm all ready to head out. Huh? What do you mean it's time for bed? Nighttime's when I'm the most alive! I can travel faster and see better, and there are fewer people on the road, too.",
+                "Title": "Добрый вечер...",
+                "Content": "Добрый вечер, я готова к выходу. А? Что значит «пора спать»? Ночь - моё любимое время, можно бежать быстрее и лучше всё видеть, к тому же на дорогах меньше людей.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night, sweet dreams! That said, without two tails to bother you at night, I'm sure you have sweet dreams all the time.",
+                "Title": "Спокойной ночи...",
+                "Content": "Спокойной ночи, сладких снов! Хотя тебе и так, наверное, всегда снятся отличные сны - у тебя ведь нет двух хвостов, которые вечно путаются во сне.",
                 "Tips": []
             },
             {
-                "Title": "About Kirara: Paw Pads",
-                "Content": "My boots? Oh, they're my paws, actually. I can use my youkai powers to turn them into human feet, but I feel way more at ease walking with my claws and paw pads. Um, don't touch them, please! They're ticklish!",
+                "Title": "О Кираре: Лапки",
+                "Content": "Моя обувь? О, вообще-то это мои лапы. Я могу превратить их в человеческие ноги силой ёкая, но с когтями и подушечками куда удобнее. Только не трогай их, пожалуйста! Щекотно!",
                 "Tips": []
             },
             {
-                "Title": "About Kirara: Name",
-                "Content": "Granny named me Kirara. Back when I still had only one tail, Granny would give me head pats and chin scratches and tell me how bright and pretty my eyes were.",
+                "Title": "О Кираре: Имя",
+                "Content": "Кирарой меня назвала бабуля. Когда у меня был всего один хвост, она часто гладила меня и чесала подбородок, приговаривая, какие у меня красивые и яркие глаза.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Journey",
-                "Content": "You travel far and wide, and I deliver packages all across the world. That makes us similar, don't you think? But although we both travel from one place to the next, my travel expenses are covered, while you have to pay for everything out of pocket... Huh? N—No! I didn't mean to brag!",
+                "Title": "О нас: Путешествие",
+                "Content": "Ты много путешествуешь, а я доставляю посылки по всему миру. В этом мы похожи, правда? Но хотя и ты, и я проводим много времени в дороге, мои расходы на проезд покрывает компания, а тебе приходится платить из своего кармана... Что? Н-нет, я вовсе не собиралась хвастаться!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Encounters",
-                "Content": "I've met all sorts of people through delivery work. Some have become regulars of Komaniya Express, while others have become my friends... and I feel so lucky for that. Each delivery ends with the package reaching its destination, but our bonds with each other live on. If you ask me, friendships between youkai and humans aren't all that difficult to form.",
+                "Title": "О нас: Встречи",
+                "Content": "За время работы в службе доставки я познакомилась с самыми разными людьми. Некоторые стали постоянными клиентами «Комании экспресс», другие - моими друзьями... Думаю, что мне очень повезло. У каждой посылки есть финальный пункт назначения, а вот отношения и связи остаются. Как по мне, ёкаю не так уж сложно подружиться с людьми.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I still remember the first time I tried shape-shifting into human form using my youkai powers, thrilled at the thought of finally being able to experience the human world for myself. And before I knew it, my Vision had appeared at my waist. Hmm... Did this god have a profound desire to travel to all sorts of places, too?",
+                "Title": "Глаз Бога...",
+                "Content": "Я всё ещё помню, как впервые воспользовалась силой ёкая, чтобы превратиться в человека. Я пришла в восторг от мысли, что наконец-то смогу проникнуть в мир людей и всё как следует осмотреть. И не успела я опомниться, как у меня на талии появился Глаз Бога. Хм, может, этому божеству тоже интересно увидеть мир?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Hunting",
-                "Content": "Weapons forged by humans aren't bad at all, but I'd rather rely on my feline instincts sometimes. I mean, when there's a little finch right before your eyes, don't you just want to creep up from behind, crouch really low on the ground, wait for the right moment... then pounce right on it? Not even successful package deliveries can compare with the satisfaction I get from hunting down prey!",
+                "Title": "Давай поделимся: Охота",
+                "Content": "У людей неплохо выходит ковать оружие, но иногда я предпочитаю полагаться на кошачьи инстинкты. Ведь когда видишь зяблика, сразу хочется подкрасться к нему со спины, прижаться к земле, выждать подходящий момент... и прыгнуть на него! От охоты я получаю даже больше удовольствия, чем от доставки посылок!",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Box",
-                "Content": "Granny told me that this was my favorite box to sleep in when I was little. Hehe, it's kinda funny — back then, all I knew about Komaniya Express was that their boxes were big and comfy, and if you'd told me that one day, I'd make a living out of giving all their boxes away to other people, I'd have never believed you. Hehe, although it is definitely more of a squeeze trying to fit inside their boxes these days... What? What do you mean, all the stuff in there already...? Ugh, no, I mean their empty boxes! I'd never open a customer's parcel!",
+                "Title": "Давай поделимся: Коробки",
+                "Content": "Бабуля говорит, что в детстве я просто обожала спать в коробке. Забавно, в те времена я знала о «Комании экспресс» только то, что у них большие удобные коробки. Если бы мне кто-то сказал тогда, что однажды я буду зарабатывать на жизнь раздачей коробок другим людям, я бы ни за что не поверила. Хи-хи, правда в последнее время их картонки стали мне тесноваты... Что? Ну разумеется, речь о пустых коробках, я бы никогда не стала забираться в посылку клиента!",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Tree Houses",
-                "Content": "Did you know that some houses in Sumeru are built atop trees? Oh, it'd be so nice to bathe in sunlight all day without having to climb down for food. Huh? You already knew? Okay then... do you also happen to know how they're built? I have claws and all, and even so, I felt really exhausted climbing up one of those tall trees to deliver a package. How were the building materials and furniture delivered up there when the people of Sumeru didn't even have claws to begin with... I don't get it...",
+                "Title": "Интересные вещи: Дома на деревьях",
+                "Content": "Представляешь, в Сумеру есть дома, построенные на верхушках деревьев! Ах, как здорово было бы весь день нежиться на солнышке и даже за едой не спускаться. Что? Ты уже знаешь? Ладно... А ты случайно не знаешь, как их строят? У меня, конечно, есть когти и всё такое, но даже я устаю, когда приходится карабкаться на высокое дерево, чтобы доставить посылку. А у жителей Сумеру ведь даже когтей нет, как же они поднимали туда строительные материалы и мебель?.. Никак не возьму в толк...",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Big Houses",
-                "Content": "I got to see lots of big houses while delivering packages, ones that were even bigger than Granny's house! Palace this, temple that... And there were countless smaller rooms in each of them. Wouldn't living in such a huge place make you feel a little empty inside, though? Having a place to eat in the morning, a place to sunbathe at noon, and a little box to rest in at night is more than enough for me. Huh. Does that mean big houses are just larger boxes for humans?",
+                "Title": "Интересные вещи: Большие дома",
+                "Content": "Доставляя посылки, я насмотрелась на дома людей, многие из них такие большие - больше, чем бабушкин дом! Всякие там дворцы, храмы... И в каждом много маленьких комнат! Но разве жить в таком большом доме не тоскливо? Как по мне, лишь бы хватило места, чтобы перекусить с утра, погреться на солнышке днём и отдохнуть ночью. Хм. Может, для людей дома - это что-то вроде коробок, и чем больше коробка, тем лучше?",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Lady Miko is a widely renowned kitsune youkai in Inazuma, so it's natural for young youkai like myself to approach her with reverence. But contrary to my expectations, she was surprisingly amiable. She even came to visit me in person and taught me lots of useful stuff about how to survive in human society! Things like proper human etiquette, ways to approach people, and different fried tofu recipes... Huh? That last one was just for her?",
+                "Title": "О Яэ Мико...",
+                "Content": "Госпожа Мико - одна из самых известных ёкаев в Инадзуме. Я же совсем юный ёкай, а потому питаю к ней вполне законное почтение. Но я совсем не ожидала, что она окажется такой приветливой! Она лично меня навестила и преподала мне немало полезных уроков о поведении в человеческом обществе - как соблюдать нормы вежливости, как находить подход к людям, как готовить жареный тофу... Что? Последнее пригодится только в общении с самой Мико?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Parcels sent to Tenshukaku are all packaged intricately with multiple layers of wrapping. Maybe that's what they call a package fit for the Almighty Shogun. Some of them smell really good... I wonder what's inside.",
+                "Title": "О сёгуне Райдэн...",
+                "Content": "Пакеты в Тэнсюкаку всегда так хитро упакованы в несколько слоёв. Сразу видно, что они для сёгуна. Некоторые так хорошо пахнут... Интересно, что там внутри?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "I crossed paths with that detective a long while back. Once he learned that I was a nekomata, he started asking me to investigate the whereabouts of missing cats. I was happy to help at first, but then I'd hear the cats say things like \"I just want to see the outside world!\" or \"I get so bored when I'm at home,\" I felt bad for them. So I lied, telling him that I hadn't seen any cat at all. But it seemed like he could see right through me...",
+                "Title": "О Сиканоине Хэйдзо...",
+                "Content": "Мы с этим детективом давно знакомы. Когда он узнал, что я нэкомата, то попросил меня о помощи с поисками пропавших кошек. Сначала я с радостью согласилась. Но выслушав от найденных кошек, что им просто хочется повидать мир и что дома им очень скучно, я пожалела бедняжек. Так что детективу я соврала, что никаких кошек не видела. Но кажется, он обо всём догадался...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "I've always wanted to have a chat with the Lady Tengu. Maybe it's because she's the general of the Tenryou Commission, but I find her quite intimidating, so I've only ever watched her from afar. I—I'm just curious about her wings, you know? Are they ever an inconvenience? How does she deal with shedding feathers? Mm... Speaking of the feathers, I think lining my box with them would be super comfy.",
+                "Title": "О Кудзё Саре...",
+                "Content": "Мне всегда хотелось побеседовать с госпожой тэнгу. Но, может, из-за того, что она генерал комиссии Тэнрё, я её опасаюсь, поэтому только наблюдаю издалека. Мне просто любопытно больше узнать о её крыльях, понимаешь? Не доставляют ли они ей неудобств? Что она делает с перьями во время линьки? Хм... Если уж зашла речь о перьях, неплохо было бы выстелить ими мою коробку.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "He's an oni, but he gets along with humans perfectly — he even has his own gang! Oh, I'm so jealous. Maybe I should go ask him for some advice.",
+                "Title": "Об Аратаки Итто...",
+                "Content": "Хоть Итто и óни, но отлично ладит с людьми - у него даже есть своя банда! Я так ему завидую. Может, мне стоит спросить у него совета?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney",
-                "Content": "So I met this magician in Fontaine who could make anything disappear, then make it reappear out of thin air! He must've used some kind of youkai power to make that happen, right? Hmm... Is he a youkai too, then?",
+                "Title": "О Лини...",
+                "Content": "Я видела в Фонтейне одного мага, он мог сделать так, чтобы вещь исчезла, а потом снова появилась из воздуха! Наверное, он использовал для этого силу ёкая? Хм... Выходит, он тоже ёкай?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chiori",
-                "Content": "She's really nice to me. I often ran into her in the past when she was out researching ways to make fabrics and develop color palettes. She was always worried that I'd leave claw marks all over her beautiful textiles, but come on, why would I do that to her? She's running a store in Fontaine now and sometimes asks me to deliver stuff to her. Hehe, she even helped me tailor the clothes I'm wearing now.",
+                "Title": "О Тиори...",
+                "Content": "Она очень добра ко мне. Раньше я часто встречала Тиори, когда она выбиралась из дома, чтобы изучить способы производства и окраски тканей. Она всё переживала, что мои когти могут оставить следы на её прекрасных тканях, но зачем бы мне портить красивые вещи? Сейчас у неё свой модный дом в Фонтейне, и она иногда просит меня что-то ей доставить. Хи-хи, она даже сшила для меня наряд, который я сейчас ношу.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kirara: I",
-                "Content": "Granny told me many stories when I was a little kitten. About the youkai of Inazuma, the festivals held in the city, the delicacies of other nations... I would curl up on her lap and listen until I fell asleep. Even now, I still can't tell which parts of the stories were real, and which were a part of my dreams...",
+                "Title": "Узнать больше о Кираре I",
+                "Content": "Когда я была котёнком, бабуля рассказывала мне много историй. О ёкаях Инадзумы, городских праздниках, вкусных угощениях из других стран... Я сворачивалась калачиком у неё на коленях, слушала и постепенно засыпала. И по сей день я не знаю, что было частью истории, а что мне просто приснилось...",
                 "Tips": []
             },
             {
-                "Title": "More About Kirara: II",
-                "Content": "Being a courier is the perfect job for me. The Lady Kitsune told me that those who don't work can't fit into human society, and I'm not having any of that! That's why I've decided to take every delivery seriously. I—I'm not going back to the boonies, even if it means I get to be a Great Youkai or whatever!",
+                "Title": "Узнать больше о Кираре II",
+                "Content": "Моя работа идеально мне подходит. Госпожа кицунэ сказала, что если у меня не будет работы, я не смогу вписаться в человеческое общество. Ну уж нет, это не по мне! Вот почему я отношусь к каждой доставке очень серьёзно. Не собираюсь возвращаться в глушь, даже если там я могу стать Великим ёкаем или ещё кем-нибудь в этом духе!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Kirara: III",
-                "Content": "Maybe it's because I look like an easy target, but I often run into bandits when I'm on the road — but I always manage to chase them off! I don't go all out, though, because if the company was held liable for the injuries I caused... Well, I'd get canned!",
+                "Title": "Узнать больше о Кираре III",
+                "Content": "Может, дело в том, что я выгляжу лёгкой добычей, но мне часто приходится сталкиваться с бандитами. Хорошо, что у меня каждый раз получается их прогнать! Но я всегда действую с осторожностью, потому что если ответственность за причинённый вред понесёт компания... Ну, меня уволят!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kirara: IV",
-                "Content": "Whenever I set foot in a new city, I always climb somewhere high up and gaze down at the scenery. Sometimes a breeze will pick up and the petals will float like Crystalflies from one end of the street to the other. And when the sun begins to set, I'll find a nice spot to watch the city lights come on. From high up above, they look like flickering specks of sunlight dancing beneath the forest shade at noon. I could stay up there all day if I wasn't in a hurry to deliver my packages... *sigh* I wish I could take Granny with me and show her all these things.",
+                "Title": "Узнать больше о Кираре IV",
+                "Content": "Когда я попадаю в новый город, первым делом всегда забираюсь куда-нибудь повыше и любуюсь видами. Иногда поднимается лёгкий ветерок, и лепестки цветов порхают туда-сюда, словно кристальные бабочки. А на закате я выбираю местечко, откуда видно, как загораются городские огни. С высоты они похожи на пятна полуденного света, танцующие под ветвями деревьев. Если бы мне не нужно было доставлять посылки, я могла бы провести там весь день... Эх, хотелось бы мне показать это бабушке.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Kirara: V",
-                "Content": "It's really important to enjoy your life! In the last few days of a long-distance trip, or on a night when all my work’s done, I'll always have a hearty meal at the busiest restaurant, then look for the most comfortable rooftop and feel the breeze on my face until I fall sound asleep... There are so many little joys in the world that deserve to be savored, and it'd be such a great loss if I didn't relish every one of them. Which is why I always pick the bones clean when I'm eating fish!",
+                "Title": "Узнать больше о Кираре V",
+                "Content": "Наслаждаться жизнью очень важно! В конце долгого путешествия или вечером после того, как все дела сделаны, я захожу в шумный ресторанчик за чем-нибудь вкусным, затем выбираю крышу поудобней и устраиваюсь там, ощущая дуновение ветерка, а потом засыпаю... В мире так много маленьких радостей, которые заслуживают нашего внимания. Было бы очень грустно не насладиться ими сполна. Вот почему когда я ем рыбу, от неё остаются одни косточки!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Kirara's Hobbies",
-                "Content": "I like delivering packages across the world. Whenever I see an address I've never been to before, I get so excited that I can't sleep. I mean, I just wish that I could be there right this instant. I grew up surrounded by forests and shrubs, and it gets boring pretty quickly. But things are different out here. There are so many things I've never seen before, and it feels like there's something new waiting for me around every corner!",
+                "Title": "Хобби Кирары...",
+                "Content": "Мне нравится доставлять посылки по всему миру. Каждый раз, когда вижу новый адрес, я так волнуюсь, что не могу уснуть - мне просто не терпится скорее туда отправиться. В моём детстве вокруг вечно были одни кусты и деревья, на такое быстро устаёшь смотреть. Но сейчас все по-другому. Вокруг так много всего, что я ещё не видела, и кажется, что за каждым углом меня ждёт что-то новое!",
                 "Tips": []
             },
             {
-                "Title": "Kirara's Troubles",
-                "Content": "The life of a human may be full of surprises, but there are so many rules too. Humans can't sleep on a roof, catch fish from a pond, or find a nice place to scratch and sharpen their claws... But as soon as I revert to my original form, no one bats an eye over any of these things. The trouble is that my nekomata form attracts a lot of attention, so I can't just walk into a restaurant and order food the way a human would...",
+                "Title": "Беспокойство Кирары...",
+                "Content": "В жизни людей много всего удивительного, но и правил в ней тоже хватает. Люди не могут спать на крыше, ловить рыбу в пруду или чесаться и точить когти, где им вздумается... Но если принять мой изначальный вид, никто и глазом не моргнет по этому поводу. Вот только в форме нэкоматы я привлекаю слишком много внимания и не могу просто зайти в ресторан и сделать заказ, как человек...",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "When I was still a cat, I loved everything Granny made for me — I could gobble up an entire bowl in one go! As for now... Sashimi Platters are my go-to staple! With tender and fresh fish directly served on a plate, I don't even have to go through the hassle of removing the bones and scales! But the restaurant staff always gives me this strange look whenever I start working my way through the fish heads...",
+                "Title": "Любимая еда...",
+                "Content": "Когда я ещё была кошкой, я обожала всё, что бабуля для меня готовила - могла целую миску проглотить за раз! А сейчас... Моя любимая еда - ассорти из сашими! Нежная и свежая рыба уже очищена и разделана, не нужно даже убирать кости и чешую! Правда работники ресторана всегда странно на меня поглядывают, когда я принимаюсь за рыбьи головы...",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Once, I was catching fish by the ocean when a crab caught me off guard and pinched my tails from behind. It hurt so bad, I thought they were gonna get snipped off! Ugh, why do people like eating crab anyway? They have so little meat, and their shells are so unbelievably thick — I can't even open them with my claws. Oh, and I can't stand anything hot either. I could hardly believe it when I learned there's a dish called \"Butter Crab.\" How do humans manage to eat something so hard AND hot?",
+                "Title": "Нелюбимая еда...",
+                "Content": "Однажды, когда я ловила рыбу на берегу моря, ко мне подкрался краб и ущипнул за хвосты! Было так больно, казалось, они сейчас отвалятся! И почему людям нравится есть крабов? Мяса мало, а панцирь такой крепкий, что даже мои когти не могут с ним справиться. А ещё я терпеть не могу горячее. Я поверить не могла, когда узнала, что есть такое блюдо, как «краб в масле». Как люди умудряются есть что-то настолько твёрдое и обжигающее?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Whoa, this is amazing! I've never tasted anything like this before! You... you wouldn't happen to be the great youkai of cooking or something, would you?",
+                "Title": "Подарок I",
+                "Content": "Ух ты, это просто потрясающе! Никогда не пробовала ничего подобного! Ты... ты случайно не великий ёкай кулинарии или что-то вроде этого?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Mm-hm, delicious! Is there more? I wanna take some with me on the road!",
+                "Title": "Подарок II",
+                "Content": "Ммм, вкусно! А есть ещё? Я хочу взять немного с собой в дорогу!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Um, this... reminds me of life in the wilderness...",
+                "Title": "Подарок III",
+                "Content": "Кхм... Навевает воспоминания о жизни на лоне дикой природы...",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! It doesn't matter if you're a human or a youkai, coming into this world is always worth celebrating! If you want, I can take you to the place I grew up in. It's not bustling with people, and it's not all that interesting, but it always makes me feel relaxed. Oh, and I'll let you sleep inside my favorite box, too! Having a nap inside it always feels great!",
+                "Title": "День рождения...",
+                "Content": "С днём рождения! Человек ты или ёкай, всегда стоит отпраздновать день, когда ты появился на свет! Если хочешь, можем сходить туда, где я выросла. Там мало людей, да и посмотреть особо не на что, но в том месте я всегда могу расслабиться. О, я даже разрешу тебе поспать в моей любимой коробке! В ней так приятно вздремнуть!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Ooh! I can feel my youkai powers growing!",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "О, я чувствую, как моя сила ёкая растёт!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Huh? Are my tails getting longer too?",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Что? Мои хвосты стали длиннее?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "My body feels lighter! I feel like I could deliver ten different packages in one go!",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Какая лёгкость во всём теле! Теперь я могу доставить десять посылок за раз!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Whoa... With this much power, I think even that kitsune youkai might need to watch out... Hehe, just kidding! It's not a competition, after all. I'm just happy as long as I get to keep every customer's package safe. And you too, for always staying by my side. Oh, by the way, wanna try touching my tails? I'm pretty sure they've gotten longer!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Ух ты... Теперь у меня столько силы, что даже госпоже кицунэ стоит поберечься... Ха-ха, я шучу! Это ведь не соревнование. Просто я счастлива, что теперь смогу защитить посылки клиентов от чего угодно. И тебя заодно, ведь ты всегда на моей стороне. Кстати, хочешь погладить мои хвосты? Уверена, они стали ещё длиннее!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Phew!",
+                "Title": "Элементальный навык I",
+                "Content": "Хоп!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Scratch that!",
+                "Title": "Элементальный навык II",
+                "Content": "Почешем коготки!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Coming through~",
+                "Title": "Элементальный навык III",
+                "Content": "Уступи дорогу!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Express delivery~!",
+                "Title": "Взрыв стихии I",
+                "Content": "Заказ доставлен!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Service with a smile!",
+                "Title": "Взрыв стихии II",
+                "Content": "Рада быть полезной!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Sign here please~ Meow!",
+                "Title": "Взрыв стихии III",
+                "Content": "Распишитесь, пожалуйста. Мяу!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Wow! I've never seen half the stuff in here before!",
+                "Title": "Открытие сундука I",
+                "Content": "Ух ты! Половину из этого я ни разу в жизни не видела!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Did someone drop their package?",
+                "Title": "Открытие сундука II",
+                "Content": "Кто-то потерял посылку?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Maybe I could curl up inside this box...",
+                "Title": "Открытие сундука III",
+                "Content": "Наверное, я могла бы свернуться здесь калачиком...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Gotta watch the packages...",
+                "Title": "Низкий уровень HP I",
+                "Content": "Нужно проследить за посылками...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Gotta find another route...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Мне лучше найти другой путь...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Meow...",
+                "Title": "Низкий уровень HP III",
+                "Content": "Мяу...",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Come hide in my box!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Прячься в моей коробке!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I'll lend you a hand!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Я протяну тебе руку помощи!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Customers... are still waiting...",
+                "Title": "Без сознания I",
+                "Content": "Клиенты... ждут...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'll be... in my box...",
+                "Title": "Без сознания II",
+                "Content": "Я буду... в моей коробке...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I'm gonna get fired...",
+                "Title": "Без сознания III",
+                "Content": "Меня могут уволить...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ow!",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Ай!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "My tails!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Мои хвостики!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Hey! Watch the packages!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Эй, пригляди за посылками!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Anything you need delivered?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Нужно что-нибудь доставить?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Thank you for choosing Komaniya Express!",
+                "Title": "Присоединяется к группе II",
+                "Content": "Спасибо, что выбрали услуги «Комании экспресс»!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "All-expenses-paid travel? Count me in!",
+                "Title": "Присоединяется к группе III",
+                "Content": "Путешествие с оплатой всех расходов? Я в деле!",
                 "Tips": []
             }
         ]
@@ -456,8 +456,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Whirling Bloom",
-                "Desc": "Kirara's outfit. The famous designer Chiori followed the principle of \"comfortably wearing a beautiful flower upon one's body\" when creating this outfit for Kirara.",
+                "Name": "Игра цветов",
+                "Desc": "Наряд Кирары. Создавая его, известный дизайнер Тиори следовала принципу «с комфортом носить на себе прекрасные цветы».",
                 "Icon": "",
                 "Quality": 0
             }
@@ -465,9 +465,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108511,
             "JD": 108320,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Kirara's specialty. A human-friendly bento box Kirara put in a great deal of effort to prepare. By observing the preferences of human girls, she came up with this combination of well-balanced side dishes and adorable cat-shaped rice balls. It's just like a carefully wrapped package... You could receive one every day and never get tired of it!",
+            "Name": "<b>Бодрящий бэнто</b>",
+            "Eff": "Восстанавливает 34% от макс. HP выбранному персонажу, затем в течение 30 сек. каждые 5 сек. восстанавливает 980 HP.",
+            "Desc": "Особое блюдо Кирары. Кираре пришлось немало потрудиться, чтобы сделать столь подходящее для людей блюдо в коробочке. Понаблюдав за человеческими девушками, она придумала это сбалансированное сочетание закусок и очаровательных рисовых шариков в форме кошки... Вы не устанете наслаждаться им каждый день!",
             "Recipe": {
                 "100084": 4,
                 "100061": 2,
@@ -476,8 +476,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"To Kirara, the smiles on her customers' faces are the best rewards possible.\"",
+            "Name": "<b>Посылка нэко</b>",
+            "Desc": "Именная карта.<br>«Довольные улыбки получателей - лучшая награда для Кирары».",
             "Pic": "UI_NameCardPic_Kirara_P"
         }
     }

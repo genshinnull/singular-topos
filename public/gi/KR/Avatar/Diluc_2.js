@@ -4,461 +4,461 @@ var _AvatarFetterConfig_ = {
     "16": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "As the city of ballads and wines, Mondstadt's alcohol industry is renowned all over Teyvat.<br>As owner of the Dawn Winery, Diluc is essentially in charge of half the industry. This means he has a huge stream of revenue and an entire network of information, in the form of tavern patrons' gossip, right at his fingertips.<br>In a way, he is the uncrowned king of Mondstadt.",
+                "Title": "캐릭터 상세정보",
+                "Content": "노래와 술의 성으로 몬드의 주류업은 그 유명세를 떨치고 있다.<br>「다운 와이너리」의 주인인 다이루크는 몬드 주류업의 절반을 장악하고 있다. 이는 그가 돈의 흐름과 술집의 가십거리를 장악하고 있다는 걸 의미한다.<br>어떤 의미에선 몬드 무관의 제왕이라고도 할 수 있다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The scent of wine always lingers in the air in Mondstadt.<br>If one were to follow the scent to its source, one would invariably arrive at Diluc's Dawn Winery.<br>A wooden plaque proudly announces the winery’s name, and beneath it is written the winery's motto:<br>\"Shine True.\"<br>Most interpret this to mean that the wines are brewed for consistency of taste, with time-honored techniques and that same healthy dose of sunny optimism that the dawn brings.<br>Meanwhile, the more pragmatic Knights of Favonius are reminded of the long history of mutual support between the winery and the city.<br>The winery holds festivities from time to time. These events are routinely attended by enthusiastic fathers, eager to introduce their wonderful daughters to the young and single winery master.<br>This is all highly entertaining to the other guests, who watch on and comment, mockingly:<br>\"We'd much rather Master Diluc stays married to the winery, given how good this wine is!\"<br>Diluc deals impeccably with all situations, no matter who or what comes his way.<br>Diluc is a fine young gentleman in every conceivable respect.<br>",
+                "Title": "캐릭터 스토리1",
+                "Content": "몬드의 공기엔 은은한 술향이 퍼져있다.<br>만일 술향의 근원을 찾는다면 술향이 당신을 다이루크 어르신의 「다운 와이너리」로 이끌 것이다.<br>과일나무로 만든 간판이 와이너리의 이름을 자랑스럽게 알리고 있고 밑에는 조그마한 글씨가 적혀있다:<br>「처음과 끝을 잊지 마라」.<br>사람들은 이 격언이 아침마다 뜨는 태양처럼 와이너리의 한결 같은 술맛에 대한 고집을 말하고 있다 생각한다.<br>하지만 실속있는 페보니우스 기사단은 와이너리와 몬드성이 오랫동안 상부상조한 역사를 떠올린다.<br>가끔 와이너리에서 연회를 진행한다. 아름다운 연회에서 몇몇 사람은 아직 미혼인 귀공자에게 자신의 딸을 소개한다.<br>하지만 결과는 늘 똑같다:<br>「다이루크 어르신이 사업과 결혼해서 우리가 이렇게 맛있는 술을 마실 수 있는 것 아니겠어?」<br>누가 무슨 일로 찾아오든 그는 늘 완벽한 태도로 실수 없이 대한다.<br>여러가지 의미로 다이루크 어르신은 완벽하고 훌륭한 신사라고 할 수 있다<br>",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Diluc avoids talking about the past.<br>\"If only Diluc were still a member of the Knights...\"<br>After a few drinks, senior knights will say words to this effect with a sigh.<br>They refer to events from a long time ago, back when Diluc's father, Master Crepus, was still the owner of the winery. Master Crepus' wish was for his son to become the most esteemed knight of all and safeguard Mondstadt, the City of Freedom.<br>As per his father’s wishes, Diluc trained rigorously to make himself worthy of the Ragnvindr name. Sure enough, he passed the Knights of Favonius' trials, swore the oath of protection to Mondstadt, and entered their ranks. Before long, he received an early promotion which saw him become the youngest-ever Cavalry Captain.<br>Over the course of his missions and patrols, the denizens of Mondstadt gradually came to know this young and passionate Cavalry Captain.<br>No matter what the missions demanded from him, he always maintained his composure and his passion. No matter how big the challenge before him, his boundless courage always led him to the front line. The praise he received from his comrades and citizens spurred him on.<br>But the words of praise he valued most of all were:<br>\"Good job. Now, that's my son.\"<br>His father's words fueled the fire inside his heart and served as his greatest motivation.<br>His faith was an unquenchable fire that burned strong and bright inside him.<br>Diluc was so young back then.",
+                "Title": "캐릭터 스토리2",
+                "Content": "다이루크 어르신은 과거에 대해 말하길 꺼린다.<br>「만약 다이루크 어르신이 아직 기사단에 있었으면 얼마나 좋을까」<br>베테랑 기사들은 술을 많이 마시면 가끔 이렇게 탄식한다.<br>그건 아주 오래전의 일이다. 다이루크의 부친인 다운 와이너리의 전 주인 클립스 어르신은 아들이 가장 뛰어난 기사가 되어 자유의 도시 몬드를 수호하길 바랐다.<br>다이루크는 아버지의 기대에 부응하고자 기사의 자질을 연마했고 라겐펜더 가문의 규칙에 맞춰 엄격하게 자신을 단련했다. 기사단의 시험과 몬드 수호를 맹세한 후 순조롭게 기사가 됐고 뛰어난 활약으로 가장 젊은 기병대장이 된다.<br>무수히 많은 임무와 순찰로 몬드 사람들은 젊고 열정적인 기병대장 다이루크를 알게 된다.<br>임무가 얼마나 고되든 기사도와 열정은 절대 퇴색되지 않았다. 얼마나 고된 도전이든 날카로운 검처럼 최전방에서 활약했다. 기사단 동료와 몬드 시민의 웃음과 칭찬은 이 빨간 머리의 소년을 끊임없이 정진하게 했다.<br>하지만 가장 중요한 것은 역시——<br>「아주 잘했어. 역시 내 아들이야」<br>클립스의 칭찬은 다이루크 마음속의 꺼지지 않는 불을 밝혀 계속해서 나아가게 했다.<br>「신념」은 마치 영원히 꺼지지 않는 불꽃처럼 그의 마음속에서 타올랐다.<br>——그때의 다이루크는 이런 소년이었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "\"Sometimes, life can change in an instant.\"<br>The day that Crepus spoke these words to Diluc would turn out to be the latter's last as a Knight of Favonius.<br>For on that day, a horrific monster attacked the transport fleet he and his father were traveling with.<br>There was no time for Diluc to send for help. The monster was stronger than any foe the young Cavalry Captain had ever encountered, and overpowered him.<br>Diluc could never have anticipated the way this battle would end: His father, who had been denied admittance into the Knights and who was shunned by the gods, defeated the monster with an unknown evil power — before that same power backfired, mortally wounding Crepus himself. Crepus died shortly after in his son's arms.<br>With a heavy heart, Diluc returned to the Knights' headquarters, only to receive an unthinkable order from Inspector Eroch: \"Conceal the truth.\"<br>Eroch insisted that the incident must be portrayed as an unfortunate accident in order to maintain the reputation of the Knights of Favonius in the eyes of the public.<br>Such was the sheer outrageousness of this request that Diluc did not think it was even worth trying to argue.<br>Diluc's father had once said to him that the world would never turn its back on the faithful.<br>But now, the Knights of Favonius trampled on his faith like it was nothing. He couldn't help but wonder: What was his father's view on faith in his final moments?<br>Diluc resigned from the Knights that day and left everything behind, including his Vision.<br>He swore to avenge his father's death, and to find the source of that occult power which had caused his father's demise.",
+                "Title": "캐릭터 스토리3",
+                "Content": "「사람의 인생은 한순간에 바뀔 수 있다.」<br>다이루크의 기사 인생은 아버지의 이런 말 이후로 끝나게 된다.<br>그날 마물이 그의 아버지를 태우고 있던 운송 행렬을 습격했다.<br>너무 갑작스럽게 발생한 일이라 페보니우스 기사단에 연락하기엔 너무 늦어버렸다. 마물이 너무 강력하여 젊은 기병대장은 속수무책으로 당할 수밖에 없었다.<br>이 불행한 만남은 다이루크에게 예상 밖의 결과를 가져온다. 신에게 인정받지 못해 기사가 되지 못한 아버지가 정체불명의 힘을 사용해 마물을 물리치고 그 힘에 잠식되어 다이루크의 품 안에서 숨을 거두고 만다.<br>슬픔과 의혹에 빠진 다이루크는 페보니우스 기사단으로 돌아갔지만 감찰장으로부터 「진실 은폐」라는 명령을 받는다.<br>일록은 기사단의 명예를 지키기 위해서 그의 아버지는 반드시 「불행한 사고」로 사망했다고 알려야 한다고 한다.<br>다이루크는 이런 황당한 명령을 받고 변명할 마음도 생기지 않았다.<br>그의 아버지는 세상은 절대로 신념이 있는 사람을 저버리지 않는다고 말했었다.<br>하지만 왜 그의 신념이 페보니우스 기사단에게 버려지고 짓밟히는 것인가? 그리고 아버지는 마지막에 「신념」을 뭐라고 생각했을까?<br>다이루크는 「신의 눈」을 포함한 모든 것을 단호히 버리고 기사단에서 나간다.<br>그는 아버지를 위해 복수하고 아버지가 사용한 그 사악한 힘이 어디에서 온 건지 찾고자 한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "After Diluc resigned and discarded his Vision, he handed the running of the Dawn Winery over to the head housemaid and left Mondstadt altogether.<br>Diluc traveled all across the seven nations of Teyvat in search of the truth.<br>All clues pointed toward a behemoth of an organization: The Fatui. He learned that they made counterfeit Visions in secret, calling them \"Delusions.\" A Delusion could amplify the power of its bearer to its extreme, but also carried the risk of backfiring. That was what had caused his father's death.<br>Was it possible that his father could have obtained such a sacrilegious item in order to do good?<br>Diluc knew he may never know the full truth, but that could never stop him from pursuing it.<br>Like an eagle scouring the wilderness, he set off on his hunt for the truth. Determination burned like fire in his heart, unfathomable enigmas and unending battles could not sway him from his course. He pressed on relentlessly, scarred but undeterred, like a fiery tornado burning through the dense fog of mystery.<br>The Fatui's rulers, the Harbingers, monitored Diluc's progress from the shadows. The prowess with which he laid waste to numerous Fatui strongholds caught their attention and forced them to take action.<br>Diluc narrowly escaped death at the hands of the Harbingers thanks to a third-party observer from the north, who was part of a vast underground intelligence network. The observer claimed to have been watching Diluc for some time, and approved of his methods.<br>After his close encounter with death, Diluc took a long hard look at his past and the anger he had harbored for so long. Acknowledging his shortcomings, he decided to join the underground intelligence network.<br>Just like when he first joined the Knights of Favonius, Diluc committed himself fully to his work. His talents and skills saw him rise steadily through the ranks into the upper echelons of the network.<br>The network was made up of volunteers, and many of its members had willingly given up their prior positions and reputations to join. Some had even abandoned their names.<br>Could working with these new comrades finally restore the faith he once clung to? The faith that had been all but destroyed in the events surrounding his father's death?",
+                "Title": "캐릭터 스토리4",
+                "Content": "기사의 자격과 「신의 눈」을 버린 다이루크는 와이너리의 일을 하녀장에게 맡기고 홀로 몬드를 떠난다.<br>칠국을 돌아다니던 여정에서 다이루크는 그가 알고 싶어 하던 비밀에 한 발짝 다가가게 된다.<br>모든 단서가 「우인단」이라는 괴물같이 거대한 조직을 가리킨다. 그들은 어둠 속에서 「신의 눈」을 모방한 「사안」을 만들어냈다. 이러한 장치는 사용자의 능력을 극대화하고 잠식의 위험을 불러온다. 이게 바로 클립스를 죽게 한 원흉이다.<br>아버지가 이런 죄악과도 같은 물건을 구한 건 정의를 관철하기 위한 힘을 가지기 위해서일까?<br>지금 당장은 진실을 알 방법이 없다. 하지만 진실을 완전히 알기 전엔 다이루크는 절대 물러나지 않을 것이다.<br>황야의 독수리처럼 그는 전투와 추격을 시작한다. 신비한 단서와 무수히 많은 전투로 온몸엔 상처가 가득했으나 그의 마음은 시종일관 변하지 않았다. 그의 의지는 회오리치는 불꽃처럼 열기를 내뿜었다.<br>그러나 어둠 속에서 「우인단」을 통솔하는 11 집행관은 진실을 파헤치는 사람을 조용히 기다리고 있었다. 우인단의 거점을 여러 차례 파괴하는 데 성공한 다이루크를 막기 위해 집행관이 직접 나서게 됐다.<br>생사의 고비에서 그는 북대륙의 지하 정보망에서 온 관찰자에게 구해진다. 관찰자는 다이루크를 오랫동안 「관찰」해왔으며, 그의 행동 스타일을 인정한다고 밝혔다.<br>살아남은 다이루크는 오래된 분노 속에서 깨어나 자신의 과거를 돌이켜본다. 그는 자신의 약점을 깨닫게 되고 지하 정보망 조직에 가입한다.<br>기사단에 처음 들어갔을 때처럼 다이루크는 가장 진지한 태도로 모든 걸 대하고 천부적인 재능으로 조직의 고위층이 된다.<br>조직엔 자진해서 명예와 신분, 심지어 이름도 버린 전사들로 가득했다.<br>이런 동료들과 함께라면 아버지의 죽음으로 인해 좌절된 신념을 다시 회복할 수 있지 않을까…?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "\"Shine True.\" The background to this motto is hotly contested, but to Diluc it has one simple, clear meaning.<br>\"Evil cannot go unpunished.<br>Never settle for mediocrity. Never forget that the dawn will one day come.\"<br>Diluc's solitary sojourn lasted for three years.<br>Four years on, Diluc had returned to Mondstadt and taken over as head of the family winery, now a young man.<br>In the space of these four years, Eroch had been purged from the Knights of Favonius after being shown to be a traitor, while Grand Master Varka had left on an expedition, leaving Master Jean to assume the role of Acting Grand Master.<br>The return of the Dawn Winery's master should have been a momentous occasion for Mondstadt, but strangely it went completely unnoticed.<br>The reason? Mondstadt's citizens were far too busy pondering the mysterious case of an unknown \"Guardian of Mondstadt.\"<br>All that was known about the anonymous guardian was that the smell of burning would follow in his wake, and that a flash of red flames would reveal his silhouette for but a moment in the darkness of the night, before he disappeared in an instant.<br>The bodies of monsters that had plagued Mondstadt for an age now lay dead in the wilderness... Mondstadt's most wanted thieves suddenly appeared bound and gagged, hanging from their feet in the statue plaza... All the Knights of Favonius were dispatched to reckon, once and for all, with the Abyss Mage behind countless crimes in the city, but they arrived only to discover that he had long since been killed...<br>Aided by wine-fueled conversations, word of the mysterious guardian spread swiftly, and he came to be known as the \"Darknight Hero.\"<br>In public, Diluc appeared to hold this hero in contempt, his face curling up in disgust every time the name was uttered.<br>Elzer of the Mondstadt Wine Guild was one of the select few who was in the know, and once queried Diluc about this: Was his disapproval of the Darknight Hero just an act, intended to throw the knights off his trail and protect his anonymity?<br>But Diluc simply frowned once more, and curtly replied: \"It's just a stupid name.\"",
+                "Title": "캐릭터 스토리5",
+                "Content": "「처음과 끝을 잊지 마라」——사람들은 이 격언의 뒷이야기에 대해 이런저런 말들을 많이 했다. 하지만 다이루크에게 이 격언의 의미는 간단하고도 유일하다.<br>「죄악을 청산해야 한다.<br>번잡함 속에서도 잊어버리지 않아야만 진정한 새벽이 올 것이다」<br>다이루크는 홀로 3년 동안 떠돌아다녔다.<br>4년 후 청년이 된 다이루크는 몬드성으로 돌아와 가업을 물려받고 「다운 와이너리」의 새로운 장주가 됐다.<br>4년 동안 일록은 변절자임이 들통나 기사단에서 숙청됐다. 그리고 대단장 바르카는 원정을 떠나 신임 부단장 진이 「단장 대행」 직을 맡게 됐다.<br>「다운 와이너리」의 주인이 돌아온 것은 원래라면 몬드를 떠들썩하게 해야 했으나 아무런 풍파도 일으키지 못했다.<br>왜냐하면 이 당시에 몬드 사람들은 신비한 몬드성 「수호자」에게 이목이 집중되어 있었던 상태였기 때문이다.<br>그에 대해 아는 특징이라곤 오직 가끔 탄내가 나고 어두운 밤에 순식간에 지나가는 붉은색 그림자뿐이었다.<br>몬드를 오랫동안 괴롭히던 마물의 시체가 성 밖에 나뒹굴었고 오래된 현상수배범이 신상 앞에 거꾸로 매달려 있었으며, 페보니우스 기사단 전체가 오랫동안 악명을 떨친 심연 메이지를 처치하러 갔을 때 이미 죽어있는 걸 발견하는 등….<br>이 수호자가 한 일들은 순식간에 몬드성에 울려펴졌다. 최근 그는 「다크 히어로」 호칭도 얻게 됐다.<br>다이루크 어르신은 다른 사람들 앞에선 이 영웅을 싫어하는 것처럼 대한다. 그는 이 이름을 들을 때마다 눈썹을 찡그렸다.<br>주류협회의 엘저는 사실을 아는 극소수의 인물 중 한 명이다. 그는 사적으로 다이루크 어르신에게 이렇게 물은 적이 있다: 「다크 히어로」를 싫어하는 척하는 건 기사단에게 신분이 들통날까 봐 연기하시는 거죠?<br>다이루크 어르신은 눈썹을 찡그리며 삐딱하게 답했다:<br>「칭호가 너무 촌스럽잖아」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Dawn Winery's Apple Cider",
-                "Content": "Diluc may hold the whole wine industry in the palm of his hand, but he himself is not fond of wine.<br>At Diluc's request, the Dawn Winery developed several alcohol-free beverages, a decision which was met with resounding approval from those in Mondstadt who could not drink alcohol but still wanted to partake in the drinking culture.<br>One of those alcohol-free beverages is Mondstadt's Apple Cider, the success of which is on a par with Dandelion Wine in terms of monthly sales volumes.<br>Some think that Diluc must have such high standards when it comes to wine that he is never seen drinking the mediocre-quality beverages that are available to the public.<br>Others think that drinking wine must surely remind him of his father, and that that is why he does not touch it.<br>When pressed about his drinking habits, he responds by saying that alcohol clouds his thoughts, and consuming it would impact his day-to-day work.<br>But the thing that people don't understand is: What kind of day-to-day work does a winery master do, if it requires him to never touch a drop of alcohol?",
+                "Title": "다운 와이너리의 무알코올 사과주",
+                "Content": "다이루크 어르신은 주류업에서 종사하나 본인은 술 마시는 걸 싫어한다.<br>다이루크의 요구에 따라 「다운 와이너리」는 무알코올 음료를 몇 개 개발했다. 이는 몬드성에서 술을 마시지 못하나 마시고 싶어 하는 사람들에게 호평을 받았다.<br>이 음료들 중 「무알코올 사과주」라 불리는 과일 맛 음료가 있는데 이 음료의 매달 판매량은 거의 민들레주에 육박한다.<br>사람들은 다이루크 어르신이 술에 대한 요구가 너무 높아 평범하기 그지없는 술을 마시기 싫어하는 것 때문이라 여기고 있다.<br>또 어떤 이는 술은 다이루크 어르신의 아버지가 생각나게 만들어 마시지 않는 것이라 여기고 있다.<br>계속된 질문에 다이루크는 \"알코올은 머리를 어지럽게 해서 그의 「일상 업무」에 방해가 된다\"라고 답했다.<br>이상한 점은 와이너리 주인의 일상생활 중 대체 어떤 업무가 그로 하여금 술을 마시지 않게 하냐는 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Crepus had two regrets in life. One was never becoming a knight, and the other was never obtaining a Vision.<br>For this reason, in the moment that Diluc received his Vision, he took it as a recognition by the gods of his and his father's shared ambition — finally, he could make his father proud.<br>Just a few years later, his father died on a dark and gloomy day. The hopes and dreams that burned bright in Diluc's Vision were extinguished in the torrential rain that fell on that night.<br>No matter how upright and good-hearted a person may be, death will still come to them without warning.<br>Is this where the tale of justice ends? Just like that?<br>It seemed to him that his Vision and his status as a knight were both equally ineffectual at enabling him to protect the things that he treasured most. It was time to discard them both, he decided.<br>When he recognized his own powerlessness, his Vision became but a burden, of no greater service than a Delusion.<br>Empty titles were of no interest to him. He sought after ardent flames that would burn brighter than any other, and an unshakable resolve. Only a firm resolve can drive the truth-seeker forward, and only ardent flames can vanquish the ice that freezes the hand of justice.<br>On the day that Diluc returned to Mondstadt, he took up his Vision once more. The events of his years away had purged him of his childish immaturity, and turned him into a hero ready to shoulder his father's will once more. Each night, from the shadows, he fought for Mondstadt.<br>He did not discuss the past. But he did not deny the past, either.<br>To the lost, perhaps a Vision is a beacon of light given by the gods to help them find the path forward.<br>But to those with conviction, a Vision is simply an extension of their strength, a medium for channeling their willpower, a tribute to the experiences that have shaped them, and a testament to the story of their life so far.",
+                "Title": "신의 눈",
+                "Content": "클립스의 일생에는 한스러운 일이 두 개 있다. 하나는 기사가 되지 못한 것이고 다른 하나는 「신의 눈」을 얻지 못한 것이다.<br>따라서 다이루크는 「신의 눈」을 얻던 순간 신이 자신과 그의 아버지가 함께 꿈꿔왔던 걸 인정하여 아버지의 기대에 부응할 수 있게 됐다고 여겼다.<br>몇 년 뒤 아버지가 음침한 날에 죽게 됐고 「신의 눈」에서 타오르던 기대와 꿈은 그날 밤의 폭우 속에서 소멸했다.<br>사람이 얼마나 정직하고 착하든 아무 징조도 없이 죽는 건 똑같았다. 정의를 지키겠다는 건 그저 여기서 멈춰야 하는 건가?<br>「신의 눈」을 가져도 기사가 되는 것처럼 쓸모없다. 귀중한 걸 지키지 못한다면 포기하는 것이 맞다.<br>자신의 나약함을 깨닫는 순간 「신의 눈」은 사안처럼 번거로운 물건이 됐다.<br>그는 거짓된 명성은 원하지 않는다. 그저 모든 걸 태울 수 있는 화염과 확고부동한 신념만을 원할 뿐. 신념만이 진실을 탐구하는 자를 각성시킬 수 있고 불꽃만이 정의가 봉인된 얼음을 녹일 수 있다.<br>다시 몬드로 돌아온 그 날 「신의 눈」도 다이루크에게 돌아오게 된다. 몇 년의 경험은 다이루크로 하여금 앳됨을 벗고 아버지의 의지를 잇는 영웅으로 성장시켰다. 매일 밤 그는 몬드성을 위해 암암리에 싸운다.<br>그는 과거를 말하지도 않고 과거를 부정하지도 않는다.<br>길을 판별하지 못하는 사람에게 「신의 눈」은 어쩌면 신이 내린 길을 밝혀주는 등불일지도….<br>신념이 확고한 사람에게 이건 그저 힘의 연장선이자, 의지의 모형이고 무한한 경험에 대한 보상과 걸어온 길을 돌아볼 수 있게 하는 표식이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Darknight Hero's Alibi\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「다크 히어로의 알리바이」 스토리 클리어"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Diluc, of Mondstadt. Not interested in idle chit-chat. If you have things you want to get done, let me know.",
+                "Title": "첫 만남…",
+                "Content": "몬드성의 다이루크, 약속을 지키러 왔다. 잡담엔 낄 생각 없어. 큰일을 해볼 생각이라면 구미가 좀 당기는군",
                 "Tips": []
             },
             {
-                "Title": "Chat: Relax",
-                "Content": "Guess we can rest a bit.",
+                "Title": "잡담 · 휴식",
+                "Content": "가끔 여유를 부리는 것도 괜찮지",
                 "Tips": []
             },
             {
-                "Title": "Chat: Knights of Favonius",
-                "Content": "You should really bring the Knights of Favonius with you next time.",
+                "Title": "잡담 · 기사단",
+                "Content": "기사단 녀석들에게 같이 있어 달라고 해",
                 "Tips": []
             },
             {
-                "Title": "Chat: Wine Guild",
-                "Content": "I still have a lot to do at the Guild. How about you take a rest while I go back?",
+                "Title": "잡담 · 협회",
+                "Content": "협회에 할 일이 많으니까 자넨 여기서 쉬어. 난 돌아가 볼게",
                 "Tips": []
             },
             {
-                "Title": "Chat: Preparation",
-                "Content": "We should prepare while we can, then make a preemptive strike against the enemy.",
+                "Title": "잡담 · 준비",
+                "Content": "미리 준비해서 상대보다 먼저 공격하자고",
                 "Tips": []
             },
             {
-                "Title": "Chat: Planning",
-                "Content": "Let's take a moment to rest and plan our next move.",
+                "Title": "잡담 · 계획",
+                "Content": "휴식을 취할 때 앞으로의 계획을 고민해 볼 수 있어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Warning",
-                "Content": "Every course of action has its risks. Be careful.",
+                "Title": "잡담 · 당부",
+                "Content": "모든 행동에는 위험이 뒤따르는 법. 반드시 조심해야 해",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Umbrella",
-                "Content": "I don't need an umbrella, but you can use one if you need.",
+                "Title": "비가 올 때 · 우산",
+                "Content": "난 우산 필요 없어. 자넨 편할 대로 해",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Cleansing",
-                "Content": "Rain... If only it could cleanse the corrupt souls of this world.",
+                "Title": "비가 올 때 · 청소",
+                "Content": "비는 안타깝지만 더러워진 마음을 씻어내진 못하지",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Listen, as long as you stick to your own path, it doesn't matter what Mother Nature throws at you.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "자신이 가야 할 길을 굳게 믿으면, 날씨 따윈 상관없어",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Some use the wind's whistling to drown out the sound of their crimes.",
+                "Title": "강풍이 불 때…",
+                "Content": "울부짖는 바람 소리는 범죄의 흔적을 가리는 데 이용되지",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "No need for small talk. All that matters is that you were safe last night.",
+                "Title": "아침 인사…",
+                "Content": "인사치레는 관두고, 어젯밤 무사히 보냈으면 됐어",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Would you like to try the secret menu?",
+                "Title": "점심 인사…",
+                "Content": "히든 메뉴, 한번 마셔 보겠나?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Night has fallen.",
+                "Title": "저녁 인사…",
+                "Content": "밤이 됐네",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Alright, see you next time. I'll make sure you leave safely.",
+                "Title": "굿나잇…",
+                "Content": "음, 다음에 보자고. 네가 안전히 떠나는 걸 지켜볼게",
                 "Tips": []
             },
             {
-                "Title": "About Diluc",
-                "Content": "The legend of the \"Darknight Hero\"? An interesting rumor.",
+                "Title": "다이루크 자신에 대해…",
+                "Content": "「다크 히어로」 전설? 재미있는 전설이지",
                 "Tips": []
             },
             {
-                "Title": "About Us: Needs",
-                "Content": "Just say the word if you need anything. For reimbursements, ask Elzer.",
+                "Title": "우리에 대해 · 필요",
+                "Content": "필요한 게 있으면 바로 말해. 비용 처리는 엘저를 찾아가",
                 "Tips": []
             },
             {
-                "Title": "About Us: Proof",
-                "Content": "You have already proven your determination. Well then, it is now time for you to witness my resolve.",
+                "Title": "우리에 대해 · 증명",
+                "Content": "넌 이미 결심을 증명해 보였어, 그럼 이제 내 의지를 증명하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Visions are a light in the sea of darkness that surrounds those who have lost their way. But for those who have faith, they are little more than badges of conviction.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "앞길이 잘 보이지 않는 사람에게 「신의 눈」은 신이 내린 등불일 수도 있지. 하지만 신념을 가진 사람에겐 그저 있으나 마나 한 표창일 뿐이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Occasionally I'll work the bar at Angel's Share. The tavern is known for being the center of information in Mondstadt.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "난 가끔 「천사의 몫」에서 직접 술을 만들어, 술집은 정보가 거래되는 곳이기 때문이지",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "What? Why do you ask? ...It's an owl, quietly watching its prey from the darkness, waiting for the perfect moment to strike... Flawless.",
+                "Title": "흥미있는 일…",
+                "Content": "…부엉이야. 어둠 속에서 사냥감을 관찰하는 새, 최적의 타이밍에만 움직이고 빈틈이 전혀 없어",
                 "Tips": []
             },
             {
-                "Title": "About Kaeya",
-                "Content": "Kaeya? You can only trust half of what he says... at best.",
+                "Title": "케이아에 대해…",
+                "Content": "케이아… 그자가 하는 말은 반밖에 못 믿겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "I believe Lisa has the potential to become the most reliable of the knights. If she's willing.",
+                "Title": "리사에 대해…",
+                "Content": "리사, 기사단에서 가장 의지할 수 있는 일원이 될 수 있지. 그녀가 원한다면",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean: Enemies",
-                "Content": "Trifling matters can become Jean's greatest enemy.",
+                "Title": "진에 대해 · 적",
+                "Content": "무의미한 잡일은 진의 가장 큰 적이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean: Responsibilities",
-                "Content": "Her unparalleled sense of responsibility is the sole reason why she still hasn't found her true calling.",
+                "Title": "진에 대해 · 의무",
+                "Content": "그녀는 과한 책임감 때문에 자신의 진정한 직책을 제대로 모르고 있어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Mona",
-                "Content": "The land of Mondstadt, by the Anemo Archon's grace, is bountiful. I see no need for the harvest forecasts of astrologers.",
+                "Title": "모나에 대해…",
+                "Content": "몬드의 땅은 바람 신의 은총이 넘쳐서 점성술사를 동원해 수확을 예측할 필요가 없겠지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diona",
-                "Content": "Diona's attitude towards me is... how should I put it? Rather rigid. I've yet to find the opportunity to speak with her properly. I'm not sure if it's an issue with my family line or— Oh? It's not? She simply despises alcohol? Huh... I never thought I'd come across another bartender like myself in Mondstadt.",
+                "Title": "디오나에 대해…",
+                "Content": "디오나가 퉁명하게 굴어서 말 붙일 기회를 잡지 못했어. 가족의 원한이 걸린 거라면…. 음, 아냐? 그냥 술이 싫은 거라고? 몬드에서 술을 싫어하는 바텐더가 있을 줄이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "Grand Master Varka... While I understand his disposition, I can make no sense of his actions. ...I—I've said too much already. I've long since left the Knights of Favonius. Forget I said anything.",
+                "Title": "바르카에 대해…",
+                "Content": "바르카 대단장, 나는 그의 입장을 이해할 수 있지만, 그의 방식은 인정할 수 없어. 흠… 내가 실언했네. 난 이젠 페보니우스 기사단의 기사가 아니니 내가 한 말은 잊어버려",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Ah, yes... I've heard about her. She has her own convictions. Her determination to liberate herself from the shackles of her clan is praiseworthy. But, she's... joined the Knights of Favonius.",
+                "Title": "유라에 대해…",
+                "Content": "그녀에 대해 들어본 적 있어. 자기만의 이념이 확고하더군. 가문의 속박에서부터 벗어나려는 기세도 인정할만해. 그런데… 그 페보니우스 기사단에 들어갔다니",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Diluc: I",
-                "Content": "You have business to attend to?",
+                "Title": "다이루크에 대해 알기 · 첫 번째",
+                "Content": "무슨 일이야?",
                 "Tips": []
             },
             {
-                "Title": "More About Diluc: II",
-                "Content": "Huh? Knights of Favonius? ...I have nothing to say about them. We have different views is all.",
+                "Title": "다이루크에 대해 알기 · 두 번째",
+                "Content": "응, 기사단? 흥… 별로 할 말이 없어. 가려는 길이 다른 것뿐이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Diluc: III",
-                "Content": "It's been a long while since I played chess with anyone but my butler. I just so happen to have a moment. Care to play a round?",
+                "Title": "다이루크에 대해 알기 · 세 번째",
+                "Content": "집사 말고 다른 사람과 대국을 하는 건 오랜만이군. 모처럼 한가한데, 한 판 하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Diluc: IV",
-                "Content": "Checkmate! ...Still, it's been a while since someone tested me this much.",
+                "Title": "다이루크에 대해 알기 · 네 번째",
+                "Content": "체크메이트, 날 이렇게 몰아붙이다니, 제법이군",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Diluc: V",
-                "Content": "Not bad. Be it chess or combat, you always seem to surprise me. Hm, working with you is quite the novelty. So... I look forward to continuing to work with you, partner.",
+                "Title": "다이루크에 대해 알기 · 다섯 번째",
+                "Content": "자네 꽤 실력 있군. 체스도 그렇고, 함께하는 전투도 아주 믿음직해. 아니… 이런 협력관계는 나한테도 신기해…. 그럼 앞으로도 함께하지, 「친구」",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Diluc's Hobbies",
-                "Content": "The artwork in the manor? It's not mine. It's a collection that belonged to my late father.",
+                "Title": "다이루크의 취미…",
+                "Content": "와이너리의 그 예술품? 그건 내 것이 아니야. 선친께서 수집하신 것들이지",
                 "Tips": []
             },
             {
-                "Title": "Diluc's Troubles",
-                "Content": "The darkness that seethes with evil, full of demons that must be vanquished, will take more than a blade to be torn asunder.",
+                "Title": "다이루크의 고민…",
+                "Content": "정말로 쓰러뜨려야 할 적, 죄악으로 뒤덮인 「어둠」은 검이 아닌 다른 수단으로 절단해야 하지…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "You want to know what's in my glass? It's... grape juice. My drink of choice.",
+                "Title": "좋아하는 음식…",
+                "Content": "잔에 든 게 무슨 술이냐고? 포도 주스일세, 보통 이걸 마시지",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I don't like alcohol. It's just... I don't like how it feels in my mouth...",
+                "Title": "싫어하는 음식…",
+                "Content": "난 술을 좋아하지 않아. 그냥… 술맛이 싫어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Exquisite. Unforgettable flavors.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "정교한 요리군. 계속 생각날 맛이야",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I can see the chef put their heart into this one. A fine dish.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "요리사의 노력이 느껴져. 나쁘지 않아",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "...Umm, thanks.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "…고마워",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday. This is an important day for you. So tell me, what is it you wish for? If it is within my power to bestow it upon you, I will give it my consideration.",
+                "Title": "생일…",
+                "Content": "생일 축하해. 오늘은 너의 소중한 날이야. 네 소원을 말해봐. 내가 할 수 있는 일이라면 한번 생각해보지",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Power is necessary if we are to meet our objectives.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "목표 달성을 위해 힘은 반드시 필요해",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "What lies in wait for us? I rarely stop to think about it.<br>No matter what dares to stand in my way, I must press forward.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "나아가는 길에 뭐가 있냐고? 그런 건 별로 신경쓰지 않아.<br>누가 앞을 가로막고 있다 해도 난 전진해야 돼",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I've become stronger... Though it is still not enough, I will always face the darkness.<br>For dawn to come, there must be those who dare to pierce the darkness with their light.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "힘이 강해졌어…. 아직 부족하지만, 전방을 향한 탐색은 멈출 수 없어.<br>「여명」이 오기 전 「어둠」을 조금이라도 밝힐 사람이 있어야 해",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I used to believe... if I was to stamp out evil, I would have to walk alone in darkness. However, seeing your perseverance, I know I was wrong. Friend... I owe you my thanks.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "난 악을 소탕하려면 기나긴 밤을 홀로 걸어야 한다고 생각했어.<br>하지만 네 의지에 내가 틀렸다는 걸 또 한 번 깨달았지. 「동료」, 고마워",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Hmph.",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "흠",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Hah!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "핫",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Haah!——",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "찻!——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Huh!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "하앗!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Hyah!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "하",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Haah!—",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "촤앗!——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Your verdict is...!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "지금——선고한다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Burn!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "불꽃이여——타올라라",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Time for — retribution!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "심판한다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Flames, purge!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "이곳에서——청산한다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Lay waste to the wicked!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "화염이여——불살라라!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Dawn, break forth!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "여명이여——강림하라!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Hmph, better than nothing.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "흠, 티끌 모아 태산이라고 생각하지",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "I suppose this will do.",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "나쁘지 않군",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "We'll need more where that came from.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "조금씩 저축하지",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Is that all you've got?",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "이 정도로는…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Darn you!",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "젠장…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "You will pay for that!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "반드시 대가를 치르게 해주마",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Careful!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "…조심해",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Don't burn yourself out! Retreat!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "컨디션이 별로면 가서 쉬어도 돼",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Where did I go wrong...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "잘못… 계산한 건가…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "There can be no excuse... for defeat...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "패자는… 말이 없지…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "My flame... has been... extinguished...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "소멸하는 건가…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Urgh!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "망할",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Let's go.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "출발하지",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "What's our objective?",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "이번 임무의 목표는…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's finish this, swiftly.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "어서 해치워버리자고",
                 "Tips": []
             }
         ]
@@ -470,15 +470,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340004,
-                "Name": "Red Dead of Night",
-                "Desc": "One of the outfits Diluc wears during covert actions, it resembles a flame dancing in the shadows. The crimson red traces it leaves behind at the edges of the enemy's vision will scar their nightmares forever.",
+                "Name": "진홍빛 종야",
+                "Desc": "다이루크가 은밀한 행동을 할 때 착용하는 코스튬 중 하나. 그림자 속에서 활활 타오르는 불꽃과도 같다. 적의 시야 끝에 진홍빛 잔흔을 남겨서 영원히 잊지 못할 악몽을 선사한다",
                 "Icon": "UI_AvatarIcon_DilucCostumeFlamme",
                 "Quality": 5
             },
             {
                 "ID": 0,
-                "Name": "Darknight Blaze",
-                "Desc": "Diluc's outfit. A smart and tasteful suit fit for a nobleman.",
+                "Name": "어둠 속 불꽃",
+                "Desc": "다이루크의 코스튬. 화려하지 않지만 기품을 살려주는 귀족 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -486,9 +486,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108058,
             "JD": 108057,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' CRIT Rate by 20% and CRIT DMG by 20% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Diluc's specialty. Feast your eyes and then your stomach upon this delicacy as the soft ribs melt in your mouth. Who knew Diluc was able to cook this well?",
+            "Name": "<b>「몬드의 과거」</b>",
+            "Eff": "파티 내 모든 캐릭터의 치명타 확률이 20%, 치명타 피해가 20% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "다이루크의 특제 요리. 우선 눈으로 정교하고 섬세한 플레이팅을 음미한 후, 입에 넣으면 부드러운 고기가 입에서 살살 녹는다. 흠… 어르신이 이런 솜씨가 있을 줄은 몰랐네?",
             "Recipe": {
                 "100061": 3,
                 "100080": 3,
@@ -497,8 +497,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Master Crepus painted many eagles during his lifetime, but he never could've foreseen creating an eagle with such fire.",
+            "Name": "<b>다이루크·연소</b>",
+            "Desc": "명함 스킨.<br>클립스 어르신은 생전에 매를 자주 그렸다. 하지만 이렇게 불타오르는 매가 자신의 손에서 펼쳐질지는 전혀 예상하지 못했을 것이다",
             "Pic": "UI_NameCardPic_Diluc_P"
         }
     }

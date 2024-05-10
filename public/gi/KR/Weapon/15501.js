@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "치명타 피해+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> . 공격 명중 시 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color> 의 확률로 공격력 125%의 범위 물리 피해를 준다. 해당 효과는 <color style='color:#99FFFFFF'>4초</color> / <color style='color:#99FFFFFF'>3.5초</color> / <color style='color:#99FFFFFF'>3초</color> / <color style='color:#99FFFFFF'>2.5초</color> / <color style='color:#99FFFFFF'>2초</color> 마다 1번 발동한다"
                 ]
             }
         }

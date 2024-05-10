@@ -45,7 +45,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
             "Title": "Wisdom's End: Guardian of Apep's Oasis",
-            "Story": "Apep found itself swallowed alone amidst the scenery of the catastrophe. All the people, gods, dragons, beasts, birds, and fish. All memories, wisdom, words, and hatred were ground into colorless dust, and the last of the moonlight burned away into a rain of pale fire, falling on the barren land.<br>...<br>Apep once deemed the bottom of the sea of sand to be its grave, not the palace of a dispossessed king. The poison of \"wisdom\" would soon free Apep from the hatred and anger festering within it over countless moons. Apep had grown weary of the colorless apocalypse. Then, finally, the young god and the golden Traveler let it recall once again, even though the verdant land it once ruled had been reduced to this gilded wasteland, even though Apep and its many offspring had grown twisted and wretched to secure their continued survival therein, Apep still treasured the sight and scenes of the oasis, sparkling in its heart.",
+            "Story": "Apep found itself swallowed alone amidst the scenery of the catastrophe. All the people, gods, dragons, beasts, birds, and fish. All memories, wisdom, words, and hatred were ground into colorless dust, and the last of the moonlight burned away into a rain of pale fire, falling on the barren land.<br>...<br>Apep once deemed the bottom of the sea of sand to be its grave, not the palace of a dispossessed king. The poison of \"wisdom\" would soon free Apep from the hatred and anger festering within it over countless moons. Apep had grown weary of the colorless apocalypse. Then, finally, the young god and the golden Traveler let it recall once again, even though the verdant land it once ruled had been reduced to this gilded wasteland, even though Apep and its many offspring had grown twisted and wretched to secure their continued survival therein, Apep still treasured the sight and scenes of the oasis sparkling in its heart.",
             "K": [
                 107,
                 100,
@@ -97,10 +97,11 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_ScorpionSacred",
-            "Title": "Venomous Remains: Consecrated Scorpion",
+            "Title": "Remnant Venom: Consecrated Scorpion",
             "Story": "A poisonous scorpion that became twisted and warped by eating some great being. It now commands perilous lightning.",
             "K": [
                 104,
+                56,
                 100
             ]
         },
@@ -122,7 +123,7 @@ var _card = [
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
             "Title": "Cryptic Creature: All-Devouring Narwhal",
-            "Story": "In the most fantastical of fables, or perhaps in the most rabid of ravings, the true stars in the depths of cosmos are full of life, just as it is on Teyvat, while the universe is akin to an ocean.<br>Perhaps the universe's infiltration of Teyvat has never ceased, and perhaps the drawing of borders around this world was the work of a higher will, meant to protect it.",
+            "Story": "In the most fantastical of fables, or perhaps in the most rabid of ravings, the true stars in the depths of cosmos are just as full of life as on Teyvat, while the universe itself is akin to an ocean.<br>Perhaps the universe's infiltration of Teyvat has never ceased, and perhaps the drawing of borders around this world was the work of a higher will, meant to protect it.",
             "K": [
                 56,
                 100,
@@ -2406,7 +2407,7 @@ var _card = [
                 27023,
                 27024
             ],
-            "HP": 20,
+            "HP": 15,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
             "K": [
@@ -2453,7 +2454,7 @@ var _card = [
                 22043,
                 22044
             ],
-            "HP": 12,
+            "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
             "K": [
@@ -4930,7 +4931,7 @@ var _card = [
         {
             "_id": 322026,
             "Name": "Sir Arthur",
-            "Desc": "<color style='color:#FFFFFFFF'>After you <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> 1 card:</color> This card gains 1 <color style='color:#FFFFFFFF'>News Lead</color> point. (Max 2 points)<br><color style='color:#FFFFFFFF'>End Phase:</color> If this card already has 2 News Lead points, deduct 2 points, then copy 1 card at the top of your opponent's deck and add it to your Hand.",
+            "Desc": "<color style='color:#FFFFFFFF'>After you <color style='color:#FFFFFFFF'>Discard</color> or use 1 card for <color style='color:#FFFFFFFF'>Tune</color>:</color> This card gains 1 <color style='color:#FFFFFFFF'>News Lead</color> point. (Max 2 points)<br><color style='color:#FFFFFFFF'>End Phase:</color> If this card already has 2 <color style='color:#FFFFFFFF'>News Lead</color> points, deduct 2 points, then copy 1 card at the top of your opponent's deck and add it to your Hand.",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -4945,7 +4946,7 @@ var _card = [
         {
             "_id": 321021,
             "Name": "Central Laboratory Ruins",
-            "Desc": "<color style='color:#FFFFFFFF'>After you <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> 1 card:</color> This card gains 1 <color style='color:#FFFFFFFF'>Experimental Progress</color> point. When you reach 3, 6, and 9 points, you will gain 1 Omni Die. After that, if <color style='color:#FFFFFFFF'>Experimental Progress</color> is at least 9, discard this card.",
+            "Desc": "<color style='color:#FFFFFFFF'>After you <color style='color:#FFFFFFFF'>Discard</color> or use 1 card for <color style='color:#FFFFFFFF'>Tune</color>:</color> This card gains 1 <color style='color:#FFFFFFFF'>Experimental Progress</color> point. When you reach 3, 6, and 9 points, you will gain 1 Omni Die. After that, if <color style='color:#FFFFFFFF'>Experimental Progress</color> is at least 9, discard this card.",
             "Tag": [
                 "GCG_TAG_PLACE"
             ],
@@ -4962,7 +4963,7 @@ var _card = [
         {
             "_id": 321020,
             "Name": "The Mausoleum of King Deshret",
-            "Desc": "<color style='color:#FFFFFFFF'>After your opponent draws 4 cards cumulatively:</color> Discard this card and create 2 <color style='color:#FFFFFFFF'>Forbidden Knowledge</color> in your opponent's deck. After that, until this Round ends, for every 2 cards your opponent draws, 1 <color style='color:#FFFFFFFF'>Forbidden Knowledge</color> will be created at the top of their deck.",
+            "Desc": "<color style='color:#FFFFFFFF'>After your opponent draws 4 cards cumulatively:</color> Discard this card and create 2 <color style='color:#FFFFFFFF'>Forbidden Knowledge</color> at the top of your opponent's deck. After that, until this Round ends, for every 2 cards your opponent draws, 1 <color style='color:#FFFFFFFF'>Forbidden Knowledge</color> will be created at the top of their deck.",
             "Tag": [
                 "GCG_TAG_PLACE"
             ],
@@ -5018,7 +5019,7 @@ var _card = [
         {
             "_id": 422056,
             "Name": "Ley Line Disorder: Cunning Command",
-            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 2 of your opponent's Hand cards with the highest Elemental Dice cost. If your opponent has less than 2 cards in their Hand, they will lose 2 Elemental Dice instead.",
+            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 2 cards from your opponent's Hand with the highest original Elemental Dice cost. If your opponent has less than 2 cards in their Hand, they will lose 2 Elemental Dice instead.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5030,7 +5031,7 @@ var _card = [
         {
             "_id": 422055,
             "Name": "Ley Line Disorder: Cunning Leadership",
-            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 1 of your opponent's Hand cards with the highest Elemental Dice cost. If your opponent has no cards in their Hand, they will lose 1 Elemental Die instead.",
+            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 1 card from your opponent's Hand with the highest original Elemental Dice cost. If your opponent has no cards in their Hand, they will lose 1 Elemental Die instead.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5062,7 +5063,7 @@ var _card = [
         {
             "_id": 422052,
             "Name": "Ley Line Disorder: Induced Enervation",
-            "Desc": "<color style='color:#FFFFFFFF'>When the battle begins:</color> Create 1 Mysterious Enervation on your opponent's play area. (Using Skills will cost 2 more Elemental Dice)",
+            "Desc": "<color style='color:#FFFFFFFF'>When the battle begins:</color> Create 1 Mysterious Enervation on your opponent's play area. (Causing Skills to cost 2 more Elemental Dice)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5074,7 +5075,7 @@ var _card = [
         {
             "_id": 422051,
             "Name": "Ley Line Disorder: Induced Weakness",
-            "Desc": "<color style='color:#FFFFFFFF'>When the battle begins:</color> Create 1 Mysterious Weakening on your opponent's play area. (Using Skills will cost 1 more Elemental Die)",
+            "Desc": "<color style='color:#FFFFFFFF'>When the battle begins:</color> Create 1 Mysterious Weakening on your opponent's play area. (Causing Skills to cost 1 more Elemental Die)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5086,7 +5087,7 @@ var _card = [
         {
             "_id": 422050,
             "Name": "Ley Line Disorder: Arrogant Bluster",
-            "Desc": "<color style='color:#FFFFFFFF'>When your opponent plays an Action Card:</color> Gain 4 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> to protect your active character. (Can stack)",
+            "Desc": "<color style='color:#FFFFFFFF'>When your opponent plays an Action Card:</color> Gain 4 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points to protect your active character. (Can stack)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5098,7 +5099,7 @@ var _card = [
         {
             "_id": 422049,
             "Name": "Ley Line Disorder: Prideful Bluster",
-            "Desc": "<color style='color:#FFFFFFFF'>When your opponent plays an Action Card:</color> Gain 2 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> to protect your active character. (Can stack)",
+            "Desc": "<color style='color:#FFFFFFFF'>When your opponent plays an Action Card:</color> Gain 2 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> points to protect your active character. (Can stack)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5110,7 +5111,7 @@ var _card = [
         {
             "_id": 323007,
             "Name": "Lumenstone Adjuvant",
-            "Desc": "<color style='color:#FFFFFFFF'>After you play an Action Card:</color> If, while this card is on the field, you have already played 3 Action Cards this Round, draw 1 card and create 1 Omni Die. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>After you play an Action Card:</color> If, while this card is on the field, you have already played 3 Action Cards this Round, draw 1 card and create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -5120,6 +5121,7 @@ var _card = [
             },
             "C": [],
             "K": [
+                411,
                 3
             ]
         },
@@ -5305,7 +5307,7 @@ var _card = [
         {
             "_id": 322019,
             "Name": "Setaria",
-            "Desc": "<color style='color:#FFFFFFFF'>After you perform any action, if you have 0 cards in your hand: </color>Draw 1 card.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>After either player performs any action, if you have 0 cards in your hand: </color>Draw 1 card.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -7253,7 +7255,7 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Artifact_ZhuYingDa",
             "Cost": {
-                "GCG_COST_DICE_VOID": 3
+                "GCG_COST_DICE_SAME": 3
             },
             "C": [],
             "K": []
@@ -7278,7 +7280,7 @@ var _card = [
         {
             "_id": 311307,
             "Name": "Forest Regalia",
-            "Desc": "<color style='color:#FFFFFFFF'>The character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>After entering play:</color> When the character to which this is attached next uses a Normal Attack during this Round: Create 2 Elemental Dice of this character's Elemental Type.<br>(<color style='color:#FFFFFFFF'>Only [b]3203[a]Claymore Characters</color> can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
+            "Desc": "<color style='color:#FFFFFFFF'>The character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>When played:</color> When the character to which this is attached next uses a Normal Attack during this Round: Create 2 Elemental Dice of this character's Elemental Type.<br>(<color style='color:#FFFFFFFF'>Only [b]3203[a]Claymore Characters</color> can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_CLAYMORE"
@@ -7293,7 +7295,7 @@ var _card = [
         {
             "_id": 311207,
             "Name": "End of the Line",
-            "Desc": "<color style='color:#FFFFFFFF'>After you play an Action Card that was not in your initial deck:</color> This card gains 1 <color style='color:#FFFFFFFF'>Catch</color> point. (Max 2 stacks)<br><color style='color:#FFFFFFFF'>When a character uses a Skill:</color> If there are <color style='color:#FFFFFFFF'>Catch</color> points already, consume all points for this Skill to deal +1 DMG, then draw 1 card for each point consumed.<br>(Only <color style='color:#FFFFFFFF'>[b]3202[a]</color>Bow Characters can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
+            "Desc": "<color style='color:#FFFFFFFF'>After you play an Action Card and no cards of the same name were in your initial deck:</color> This card gains 1 <color style='color:#FFFFFFFF'>Catch</color> point. (Max 2 stacks)<br><color style='color:#FFFFFFFF'>When a character uses a Skill:</color> If there are <color style='color:#FFFFFFFF'>Catch</color> points already, consume all points for this Skill to deal +1 DMG, then draw 1 card for each point consumed.<br>(Only <color style='color:#FFFFFFFF'>[b]3202[a]</color>Bow Characters can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_BOW"
@@ -7325,7 +7327,7 @@ var _card = [
         {
             "_id": 227021,
             "Name": "A Thousand Young",
-            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Create 4 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> cards and randomly place them in your deck.<br>When your Guardian of Apep's Oasis, who has this card equipped, is on the field: Your Proliferated Organism deals +1 DMG.",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Create 4 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> cards and randomly place them in your deck.<br>When your <color style='color:#FFFFFFFF'>Guardian of Apep's Oasis</color>, who has this card equipped, is on the field: Your <color style='color:#FFFFFFFF'>Proliferated Organism</color> deals +1 DMG.<br>(You must have Guardian of Apep's Oasis in your deck to add this card to your deck)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7342,7 +7344,7 @@ var _card = [
         {
             "_id": 225031,
             "Name": "Deathly Cyclone",
-            "Desc": "<color style='color:#FFFFFFFF'>When played: </color>Create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place it into your Hand.<br>When your Consecrated Flying Serpent, who has this card equipped, is on the field and after you play Bonecruncher's Energy Block: The next time you switch characters this Round, create 1 Elemental Die of your active character's Elemental Type.",
+            "Desc": "<color style='color:#FFFFFFFF'>When played: </color>Create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place it into your Hand.<br>When your <color style='color:#FFFFFFFF'>Consecrated Flying Serpent</color>, who has this card equipped, is on the field and after you play <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color>: The next time you switch characters this Round, create 1 Elemental Die of your active character's Elemental Type.<br>(You must have Consecrated Flying Serpent in your deck to add this card to your deck)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7358,7 +7360,7 @@ var _card = [
         {
             "_id": 224051,
             "Name": "Fatal Fulmination",
-            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place it into your Hand.<br>When your Consecrated Scorpion, who has this card equipped, is on the field and after you play Bonecruncher's Energy Block: Draw 1 card, then create 1 Bonecruncher's Energy Block and randomly place it into your deck.",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place it into your Hand.<br>When your <color style='color:#FFFFFFFF'>Consecrated Scorpion</color>, who has this card equipped, is on the field and after you play <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color>: Draw 1 card, then create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and randomly place it into your deck.<br>(You must have Consecrated Scorpion in your deck to add this card to your deck)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7373,8 +7375,8 @@ var _card = [
         },
         {
             "_id": 222041,
-            "Name": "Lightless Predation",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>All-Devouring Narwhal</color>, equip this card.<br>After All-Devouring Narwhal equips this card, immediately use <color style='color:#FFD780FF'>Starfall Shower</color> once.<br>After your All-Devouring Narwhal, who has this card equipped, uses <color style='color:#FFFFFFFF'>Starfall Shower</color> to <color style='color:#FFFFFFFF'>Discard</color> 1 card: Heal this character for this card's Elemental Dice Cost (Once per Round)<br>(You must have All-Devouring Narwhal in your deck to add this card to your deck.)",
+            "Name": "Lightless Feeding",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>All-Devouring Narwhal</color>, equip this card.<br>After All-Devouring Narwhal equips this card, immediately use <color style='color:#FFD780FF'>Starfall Shower</color> once.<br>After your All-Devouring Narwhal, who has this card equipped, uses <color style='color:#FFFFFFFF'>Starfall Shower</color> to <color style='color:#FFFFFFFF'>Discard</color> 1 card: Heal this character for that card's Elemental Dice Cost (Once per Round)<br>(You must have All-Devouring Narwhal in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7392,7 +7394,7 @@ var _card = [
         {
             "_id": 217081,
             "Name": "The Art of Budgeting",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>：When your active character is <color style='color:#FFFFFFFF'>Kaveh</color>, equip this card.<br>After Kaveh equips this card, immediately use <color style='color:#FFD780FF'>Artistic Ingenuity</color> once.<br>When <color style='color:#FFFFFFFF'>Kaveh</color>, who has this card equipped, is your active character, and after you trigger Burst Scan's effects: Add 1 copy of the <color style='color:#FFFFFFFF'>Discard</color> card into your Hand. If this card is a [b]3104[a]Location Card, then the next [b]3104[a]Location Card you play this Round will cost 2 less Elemental Dice. (Once per Round)<br>(You must have Kaveh in your deck to add this card to your deck.)",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>：When your active character is <color style='color:#FFFFFFFF'>Kaveh</color>, equip this card.<br>After Kaveh equips this card, immediately use <color style='color:#FFD780FF'>Artistic Ingenuity</color> once.<br>When <color style='color:#FFFFFFFF'>Kaveh</color>, who has this card equipped, is on the field, and after you trigger <color style='color:#FFFFFFFF'>Burst Scan</color>'s effects: Add 1 copy of the <color style='color:#FFFFFFFF'>Discard</color>ed card into your Hand. If this card is a [b]3104[a]Location Card, then the next [b]3104[a]Location Card you play this Round will cost 2 less Elemental Dice. (Once per Round)<br>(You must have Kaveh in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7412,7 +7414,7 @@ var _card = [
         {
             "_id": 216071,
             "Name": "Decorous Harmony",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Yun Jin</color>, equip this card.<br>After Yun Jin equips this card, immediately use <color style='color:#FFD780FF'>Cliffbreaker's Banner</color>.<br>When Yun Jin, who has this card equipped, is on the field, and if you have no cards in your Hand, Flying Cloud Flag Formationwill cause your Normal Attack to deal +2 additional DMG.<br>(You must have Yun Jin in your deck to add this card to your deck.)",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Yun Jin</color>, equip this card.<br>After Yun Jin equips this card, immediately use <color style='color:#FFD780FF'>Cliffbreaker's Banner</color>.<br>When Yun Jin, who has this card equipped, is on the field, and if you have no cards in your Hand, <color style='color:#FFFFFFFF'>Flying Cloud Flag Formation</color> will cause your Normal Attack to deal +2 additional DMG.<br>(You must have Yun Jin in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -9654,15 +9656,15 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Yoyimiya",
             "Cost": {
-                "GCG_COST_DICE_PYRO": 2
+                "GCG_COST_DICE_PYRO": 1
             },
             "C": [
                 113051
             ],
             "K": [
                 1,
-                3,
-                103
+                103,
+                3
             ]
         },
         {
@@ -9984,7 +9986,7 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Qiqi",
             "Cost": {
-                "GCG_COST_DICE_CRYO": 5,
+                "GCG_COST_DICE_CRYO": 4,
                 "GCG_COST_ENERGY": 3
             },
             "C": [],
@@ -10014,7 +10016,7 @@ var _card = [
         {
             "_id": 211061,
             "Name": "Wellspring of War-Lust",
-            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Eula</color>, equip this card.<br>After Eula equips this card, immediately use <color style='color:#FFD780FF'>Glacial Illumination</color> once.<br>When your Eula, who has this card equipped, uses <color style='color:#FFFFFFFF'>Icetide Vortex</color>, this will generate 1 more <color style='color:#FFFFFFFF'>Zeal</color> for <color style='color:#FFFFFFFF'>Lightfall Sword</color>.<br>(You must have Eula in your deck to add this card to your deck.)",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Eula</color>, equip this card.<br>After Eula equips this card, immediately use <color style='color:#FFD780FF'>Glacial Illumination</color> once.<br>When your Eula, who has this card equipped, uses <color style='color:#FFFFFFFF'>Icetide Vortex</color>, this will generate 1 more <color style='color:#FFFFFFFF'>Zeal</color> stack for <color style='color:#FFFFFFFF'>Lightfall Sword</color>.<br>(You must have Eula in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -10250,7 +10252,7 @@ var _card = [
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_WaterJustice",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_VOID": 2
             },
             "C": [],
             "K": []
@@ -10316,7 +10318,7 @@ var _card = [
         {
             "_id": 301020,
             "Name": "Forbidden Knowledge",
-            "Desc": "Cannot use this card in Elemental Tuning, and only one copy of \"Forbidden Knowledge\" can be played each round.<br>Deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your opponent's active character and draw 1 card.",
+            "Desc": "Cannot use this card in Elemental Tuning, and only one copy of \"Forbidden Knowledge\" can be played each round.<br>Deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your active character and draw 1 card.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
@@ -10344,7 +10346,7 @@ var _card = [
         {
             "_id": 124051,
             "Name": "Bonecruncher's Energy Block",
-            "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 Card with the highest Cost in your Hand and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color> instead. (Can play 1 such card per Round)",
+            "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card from your Hand whose original Elemental Dice Cost is the highest and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, then they gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>. (Can play 1 such card per Round)",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
@@ -10582,7 +10584,7 @@ var _card = [
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_SAME": 2
             },
             "C": [],
             "K": [

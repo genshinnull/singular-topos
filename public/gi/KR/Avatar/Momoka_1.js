@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Boxcutter",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 3 rapid claw strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 종이상자 절단술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 3번 할퀸다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "47.902%",
                                     "51.801%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "46.354%",
                                     "50.127%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "25.422%+38.132%",
                                     "27.491%+41.236%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "73.272%",
                                     "79.236%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "22.377%+44.754%+44.754%",
                                     "24.199%+48.397%+48.397%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Meow-teor Kick",
-                        "Desc": "<color style='color:#FFD780;'>Press</color><br>Leaps into the air with all the agility of a cat passing through the bushes, and thwacks her foes with a flying kick that deals <color style='color:#99FF88;'>AoE Dendro DMG</color> while creating a Shield of Safe Transport. This will also briefly <color style='color:#99FF88;'>apply Dendro</color> to Kirara. The shield will absorb <color style='color:#99FF88;'>Dendro DMG</color> with 250% effectiveness. The shield's DMG absorption will be based on Kirara's Max HP and will not exceed a certain percentage of that Max HP. The remaining DMG absorption on a Shield of Safe Transport will stack on a new one when it is created, and its duration will reset.<br><br><color style='color:#FFD780;'>Hold</color><br>Out of her desire to \"deliver within half a day,\" Kirara deploys a Shield of Safe Transport identical to the one that can be created by pressing the skill. She will also curl up into a special express delivery box, entering the Urgent Neko Parcel state in order to move and fight more swiftly.<br><br><color style='color:#FFD780;'>Urgent Neko Parcel</color><br> ·  Deals <color style='color:#99FF88;'>Dendro DMG</color> to opponents she crashes into. This effect can be triggered once on each opponent every 0.5s.<br> ·  When in this state, Kirara's movement speed, climbing speed, and jumping power are all increased, and her Stamina Consumption from climbing is increased.<br> ·  When the duration ends or the skill is used again, a Flipclaw Strike more powerful than the attack in the Press Mode will be unleashed, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br> ·  The Urgent Neko Parcel state lasts a maximum of 10s. When the state ends, the skill will enter CD. The longer Kirara spends in this state, the longer the CD will be.<br> ·  Sprinting or actively canceling climbing will end this state early.<br><br><i>\"So you wanna know the secret to speedy deliveries? Well, it's all in the legs!\"</i>",
+                        "Name": "냥냥 골목 누비기",
+                        "Desc": "<color style='color:#FFD780;'>짧은 터치</color><br>꽃밭을 질주하는 고양이의 몸놀림으로 도약하여 꼬리 텀블링 킥으로 적을 공격해 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다. 동시에 안전 배송 보호막을 펼쳐 키라라에게 잠시 <color style='color:#99FF88;'>풀 원소 부착</color>을 부여한다. 안전 배송 보호막은 <color style='color:#99FF88;'>풀 원소 피해</color>에 대해 250%의 흡수 효과가 있다. 보호막의 피해 흡수량은 키라라 HP 최대치의 영향을 받으며, 키라라 HP 최대치의 일정 비율을 넘을 수 없다. 남은 피해 흡수량은 새로운 안전 배송 보호막을 획득할 때마다 중첩되며 지속 시간도 갱신된다.<br><br><color style='color:#FFD780;'>홀드</color><br>「당일 배송」할 기세로 짧은 터치와 동일한 안전 배송 보호막을 펼친 다음, 특제 택배 상자로 들어가 냥냥 특급 배송 상태에 진입해 더 빠른 이동과 전투를 펼친다.<br><br><color style='color:#FFD780;'>냥냥 특급 배송 상태</color><br> · 충돌한 적에게 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다. 해당 효과는 각 적에게 0.5초마다 최대 1번만 발동한다.<br> · 해당 상태에서 키라라의 이동 속도, 등반 속도, 점프 능력이 증가하고, 등반 시 소모되는 스태미나가 증가한다.<br> · 지속 시간이 종료되거나 스킬을 다시 발동하면, 짧은 터치보다 더 강력한 냥냥 할퀴기를 발동해 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br> · 냥냥 특급 배송 상태는 최대 10초 지속되며, 해당 효과 종료 시 스킬은 재사용 대기시간에 진입한다. 냥냥 특급 배송 상태 지속 시간이 길어질수록 재사용 대기시간도 길어진다.<br> · 지속 시간 내 대시하거나 등반을 직접 종료하면 냥냥 특급 배송 상태가 조기 종료된다.<br><br><i>「음, 빠른 배송의 비결을 알고 싶다고? 당연히 다리 힘이지!」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Momoka_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tail-Flicking Flying Kick DMG",
+                                "Desc": "꼬리 텀블링 킥 피해",
                                 "ParamLevelList": [
                                     "104.0%",
                                     "111.8%",
@@ -211,67 +211,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield DMG Absorption",
+                                "Desc": "보호막 흡수량",
                                 "ParamLevelList": [
-                                    "10.0% Max HP+962.23132",
-                                    "10.75% Max HP+1058.4679",
-                                    "11.5% Max HP+1162.72412",
-                                    "12.5% Max HP+1275.0",
-                                    "13.25% Max HP+1395.29565",
-                                    "14.0% Max HP+1523.61096",
-                                    "15.0% Max HP+1659.94604",
-                                    "16.0% Max HP+1804.30078",
-                                    "17.0% Max HP+1956.67529",
-                                    "18.0% Max HP+2117.06934",
-                                    "19.0% Max HP+2285.4834",
-                                    "20.0% Max HP+2461.91699",
-                                    "21.25% Max HP+2646.37036",
-                                    "22.5% Max HP+2838.84326",
-                                    "23.75% Max HP+3039.33594"
+                                    "HP 최대치의 10.0%+962.23132",
+                                    "HP 최대치의 10.75%+1058.4679",
+                                    "HP 최대치의 11.5%+1162.72412",
+                                    "HP 최대치의 12.5%+1275.0",
+                                    "HP 최대치의 13.25%+1395.29565",
+                                    "HP 최대치의 14.0%+1523.61096",
+                                    "HP 최대치의 15.0%+1659.94604",
+                                    "HP 최대치의 16.0%+1804.30078",
+                                    "HP 최대치의 17.0%+1956.67529",
+                                    "HP 최대치의 18.0%+2117.06934",
+                                    "HP 최대치의 19.0%+2285.4834",
+                                    "HP 최대치의 20.0%+2461.91699",
+                                    "HP 최대치의 21.25%+2646.37036",
+                                    "HP 최대치의 22.5%+2838.84326",
+                                    "HP 최대치의 23.75%+3039.33594"
                                 ]
                             },
                             {
-                                "Desc": "Max Shield DMG Absorption",
+                                "Desc": "보호막 흡수량 최대치",
                                 "ParamLevelList": [
-                                    "16.0% Max HP+1541.07959",
-                                    "17.2% Max HP+1695.20886",
-                                    "18.4% Max HP+1862.18237",
-                                    "20.0% Max HP+2042.0",
-                                    "21.2% Max HP+2234.66162",
-                                    "22.4% Max HP+2440.16748",
-                                    "24.0% Max HP+2658.51758",
-                                    "25.6% Max HP+2889.71167",
-                                    "27.2% Max HP+3133.74976",
-                                    "28.8% Max HP+3390.63208",
-                                    "30.4% Max HP+3660.3584",
-                                    "32.0% Max HP+3942.92896",
-                                    "34.0% Max HP+4238.34375",
-                                    "36.0% Max HP+4546.60254",
-                                    "38.0% Max HP+4867.70508"
+                                    "HP 최대치의 16.0%+1541.07959",
+                                    "HP 최대치의 17.2%+1695.20886",
+                                    "HP 최대치의 18.4%+1862.18237",
+                                    "HP 최대치의 20.0%+2042.0",
+                                    "HP 최대치의 21.2%+2234.66162",
+                                    "HP 최대치의 22.4%+2440.16748",
+                                    "HP 최대치의 24.0%+2658.51758",
+                                    "HP 최대치의 25.6%+2889.71167",
+                                    "HP 최대치의 27.2%+3133.74976",
+                                    "HP 최대치의 28.8%+3390.63208",
+                                    "HP 최대치의 30.4%+3660.3584",
+                                    "HP 최대치의 32.0%+3942.92896",
+                                    "HP 최대치의 34.0%+4238.34375",
+                                    "HP 최대치의 36.0%+4546.60254",
+                                    "HP 최대치의 38.0%+4867.70508"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "보호막 지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Urgent Neko Parcel Hit DMG",
+                                "Desc": "냥냥 특급 배송 충돌 피해",
                                 "ParamLevelList": [
                                     "33.6%",
                                     "36.12%",
@@ -291,27 +291,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Max Urgent Neko Parcel Duration",
+                                "Desc": "냥냥 특급 배송 상태 최대 지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "Flipclaw Strike DMG",
+                                "Desc": "냥냥 할퀴기 피해",
                                 "ParamLevelList": [
                                     "144.0%",
                                     "154.8%",
@@ -331,36 +331,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s"
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초",
+                                    "8.0초~12.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Secret Art: Surprise Dispatch",
-                        "Desc": "Smash opponents with a Special Delivery Package used for punishing parcel thieves, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>. After the Special Delivery Package explodes, it will split up into many <color style='color:#FFD780;'>Cat Grass Cardamoms</color> that will explode either upon contact with opponents or after a period of time, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br><br><i>\"Hehe, that's right, this stuff was made to deal with those parcel thieves! Remember to leave a 5-star rating once you've received yours!\"</i>",
+                        "Name": "비법 · 깜짝 배달",
+                        "Desc": "도둑을 혼내주는 깜짝 택배 상자로 적을 공격해 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다. 깜짝 택배 상자는 폭발 후 여러 개의 <color style='color:#FFD780;'>카다멈 열매</color>로 분열한다. 카다멈 열매는 적과 접촉하거나 일정 시간이 지나면 폭발해 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 준다.<br><br><i>「헤헤, 이건 너희 같은 택배 도둑을 위해 준비한 거야. 받았으면 좋은 평가 부탁할게!」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Momoka_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "570.24%",
                                     "613.008%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cat Grass Cardamom Explosion DMG",
+                                "Desc": "카다멈 열매 폭발 피해",
                                 "ParamLevelList": [
                                     "35.64%",
                                     "38.313%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cat Grass Cardamom Duration",
+                                "Desc": "카다멈 열매 지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Bewitching, Betwitching Tails",
-                        "Desc": "When Kirara is in the Urgent Neko Parcel state of <color style='color:#FFD780;'>Meow-teor Kick</color>, each impact against an opponent will grant her a stack of <color style='color:#FFD780;'>Reinforced Packaging</color>. This effect can be triggered once for each opponent hit every 0.5s. Max 3 stacks. When the Urgent Neko Parcel state ends, each stack of Reinforced Packaging will create 1 Shield of Safe Transport for Kirara. The shields that are created this way will have 20% of the DMG absorption that the Shield of Safe Transport produced by <color style='color:#FFD780;'>Meow-teor Kick</color> would have. If Kirara is already protected by a Shield of Safe Transport created by Meow-teor Kick, its DMG absorption will stack with these shields and its duration will reset.",
+                        "Name": "네코마타 괴담",
+                        "Desc": "키라라가 <color style='color:#FFD780;'>냥냥 골목 누비기</color>의 냥냥 특급 배송 상태 시, 적과 충돌할 때마다 <color style='color:#FFD780;'>포장 강화</color>를 1스택 획득한다. 해당 효과는 각 적에게 0.5초마다 최대 1번 발동된다. 최대 중첩수: 3스택. 냥냥 특급 배송 상태 종료 시, 포장 강화 스택마다 키라라에게 안전 배송 보호막을 1개 생성한다. 해당 방식으로 생성된 보호막의 피해 흡수량은 <color style='color:#FFD780;'>냥냥 골목 누비기</color>로 생성된 안전 배송 보호막의 20%에 해당한다. 키라라가 이미 냥냥 골목 누비기의 안전 배송 보호막의 보호를 받고 있으면 남은 피해 흡수량은 중첩되고 지속 시간이 갱신된다",
                         "Icon": "UI_Talent_S_Momoka_05"
                     },
                     {
-                        "Name": "Pupillary Variance",
-                        "Desc": "Every 1,000 Max HP Kirara possesses will increase the DMG dealt by <color style='color:#FFD780;'>Meow-teor Kick</color> by 0.4%, and the DMG dealt by <color style='color:#FFD780;'>Secret Art: Surprise Dispatch</color> by 0.3%.",
+                        "Name": "적응하는 동공",
+                        "Desc": "키라라 HP 최대치에 기반하여, HP 최대치의 1000pt마다 <color style='color:#FFD780;'>냥냥 골목 누비기</color>로 주는 피해가 0.4% 증가하고 <color style='color:#FFD780;'>비법 · 깜짝 배달</color>로 주는 피해가 0.3% 증가한다",
                         "Icon": "UI_Talent_S_Momoka_06"
                     },
                     {
-                        "Name": "Cat's Creeping Carriage",
-                        "Desc": "When Kirara is in the party, animals who produce Fowl, Raw Meat, or Chilled Meat will not be startled when party members approach them.",
+                        "Name": "냥냥 걸음",
+                        "Desc": "키라라가 파티에 합류하면, 파티 내 자신의 캐릭터가 새고기, 짐승고기, 냉동 생고기를 드랍하는 동물에게 접근해도 동물들이 놀라지 않는다",
                         "Icon": "UI_Talent_S_Aloy_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Material Circulation",
-                        "Desc": "Every 8,000 Max HP Kirara possesses will cause her to create 1 extra <color style='color:#FFD780;'>Cat Grass Cardamom</color> when she uses <color style='color:#FFD780;'>Secret Art: Surprise Dispatch</color>. A maximum of 4 extra can be created this way.",
+                        "Name": "물류 흐름",
+                        "Desc": "<color style='color:#FFD780;'>비법 · 깜짝 배달</color> 발동 시, 키라라 HP 최대치의 8000pt마다 추가로 <color style='color:#FFD780;'>카다멈 열매</color>를 1개 생성한다. 해당 방식으로 카다멈 열매를 추가로 최대 4개 생성할 수 있다",
                         "Icon": "UI_Talent_S_Momoka_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Perfectly Packaged",
-                        "Desc": "When Kirara is in the Urgent Neko Parcel state of <color style='color:#FFD780;'>Meow-teor Kick</color>, she will grant other party members she crashes into Critical Transport Shields.<br>The DMG absorption of Critical Transport Shield is 40% of the maximum absorption <color style='color:#FFD780;'>Meow-teor Kick</color>'s normal Shields of Safe Transport are capable of, and will absorb <color style='color:#99FF88;'>Dendro DMG</color> with 250% effectiveness.<br>Critical Transport Shields last 12s and can be triggered once on each character every 10s.",
+                        "Name": "완벽 포장술",
+                        "Desc": "키라라가 <color style='color:#FFD780;'>냥냥 골목 누비기</color>의 냥냥 특급 배송 상태인 경우, 충돌한 파티 내 다른 캐릭터에게 안전 배송 보호막 · 중요를 부여한다.<br>안전 배송 보호막 · 중요의 피해 흡수량은 <color style='color:#FFD780;'>냥냥 골목 누비기</color>의 안전 배송 보호막 피해 흡수량 최대치의 40%에 해당하며, <color style='color:#99FF88;'>풀 원소 피해</color>에 대해 250%의 흡수 효과가 있다.<br>안전 배송 보호막 · 중요 지속 시간: 12초. 해당 효과는 10초마다 각 캐릭터에게 최대 1회 발동한다",
                         "Icon": "UI_Talent_S_Momoka_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Universal Recognition",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Meow-teor Kick</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "길 찾기 전문가",
+                        "Desc": "<color style='color:#FFD780;'>냥냥 골목 누비기</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Momoka_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Steed of Skanda",
-                        "Desc": "After active character(s) protected by <color style='color:#FFD780;'>Shields of Safe Transport</color> or <color style='color:#FFD780;'>Critical Transport Shields</color> hit opponents with Normal, Charged, or Plunging Attacks, Kirara will perform a coordinated attack with them using <color style='color:#FFD780;'>Small Cat Grass Cardamoms</color>, dealing 200% of her ATK as <color style='color:#99FF88;'>Dendro DMG</color>. DMG dealt this way is considered Elemental Burst DMG. This effect can be triggered once every 3.8s. This CD is shared between all party members.",
+                        "Name": "질주하는 이다텐",
+                        "Desc": "<color style='color:#FFD780;'>안전 배송 보호막</color> 또는 <color style='color:#FFD780;'>안전 배송 보호막 · 중요</color> 상태인 현재 필드 위 캐릭터의 일반 공격, 강공격, 낙하 공격이 적에게 명중 후 키라라는 <color style='color:#FFD780;'>작은 카다멈 열매</color>로 협동 공격을 해 키라라 공격력의 200%만큼 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다. 해당 방식으로 주는 피해는 원소폭발 피해로 간주한다. 해당 효과는 3.8초마다 최대 1회 발동하며 파티 내 모든 캐릭터가 재사용 대기시간을 공유한다",
                         "Icon": "UI_Talent_S_Momoka_04"
                     },
                     {
                         "Level": 5,
-                        "Name": "A Thousand Miles in a Day",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Art: Surprise Dispatch</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "일일천리",
+                        "Desc": "<color style='color:#FFD780;'>비법 · 깜짝 배달</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Momoka_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Countless Sights to See",
-                        "Desc": "All nearby party members will gain 12% All Elemental DMG Bonus within 15s after Kirara uses her Elemental Skill or Burst.",
+                        "Name": "배송 중의 경치",
+                        "Desc": "키라라가 원소전투 스킬 또는 원소폭발 발동 후 15초 동안 근처에 있는 파티 내 모든 캐릭터가 모든 원소 피해 보너스를 12% 획득한다",
                         "Icon": "UI_Talent_S_Momoka_03"
                     }
                 ]

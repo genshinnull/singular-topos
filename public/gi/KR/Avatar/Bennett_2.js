@@ -4,462 +4,462 @@ var _AvatarFetterConfig_ = {
     "32": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Benny's Adventure Team is an exception to the norm in the Adventurers' Guild, Mondstadt Branch.<br>Initially, the team mechanism requiring at least 3 or 4 regulars in each team was set up to promote mutual support and prevent accidents.<br>As for Benny's Adventure Team, however, its only regular member has been Bennett himself.<br>The lack of team members essentially has everything to do with Bennett's infamous bad luck.<br>However, being the passionate adventurer he is, Bennett never feels lonely.<br>Well, maybe once or twice, sometimes...",
+                "Title": "캐릭터 상세정보",
+                "Content": "「베니 모험단」은 모험가 길드 몬드 지부의 특별 케이스다.<br>서로 돕고, 변수를 줄이기 위해 만들어진 「모험단」이라는 시스템은 한 팀 당 최소 3~4명의 모험가가 상주해야 한다.<br>하지만 베넷이 단장으로 있는 「베니 모험단」은 단장 한 명인 상태로 오랫동안 유지되어 왔다.<br>단원이 없는 이유는 바로 단장 베넷의 「악운」 체질 때문이다.<br>그러나 모험에 열정이 넘치는 베넷은 그것 때문에 외로움을 느끼지 않는다——<br>아마 가끔 마음속으로는 한두 번 느꼈을지도 모르겠다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The adventurer Jack was the first victim of Benny's Adventure Team.<br>Just a few feet away from the treasure, an extremely rare Geo Turbulence occurred, tearing the ground apart and opening a bottomless chasm right before everyone's eyes.<br>\"So close, yet so far... like love.\"<br>Jack only suffered minor injuries, but he was never the same as an adventurer thereafter. The event seemed to have left him with a broken heart.<br>Another member, Royce, heard someone shout \"Heyo!\" before losing consciousness in a huge explosion. The culprit, Klee, was sent to the confinement room for seven days for mistaking the cave the adventurers were still exploring in for a giant rabbit hole and blowing it up.<br>Heckler suffered from a severe bout of diarrhea for a week after joining the team. Although it turned out to be food poisoning, he insisted it was because of Bennett's bad luck.<br>\"They'll be back! They're just... on leave. Please don't invalidate my team's registration with the Guild...\"<br>Seeing Bennett beg and plead before her eyes, Katheryne sighed and decided to spare him the truth that his \"teammates\" had long jumped ship.",
+                "Title": "캐릭터 스토리1",
+                "Content": "모험가 잭은 「베니 모험단」의 첫 번째 피해자였다.<br>보물이 바로 눈앞에 있는 시점에서 갑자기 백 년에 한 번 볼까 말까 한 바위 원소 난류로 강력한 지진이 발생해 모두의 앞에 깊은 골짜기가 생겨버렸다.<br>「가깝고도 멀리 있는 것 같은 느낌… 마치 사랑과도 같았지」<br>잭은 암석 균열에서 찰과상을 입은 정도에 그치긴 했지만, 그 일로 인해 그의 모험 인생은 시련 당한 것처럼 큰 타격을 입은 듯했다.<br>단원 로이스는 비경을 탐험하던 중 「읏챠」하는 소리를 들었고, 잠시 뒤 엄청나게 큰 소리와 함께 정신을 잃었다.<br>사건의 장본인인 클레는 모험가가 탐색 중이던 비경을 거대한 토끼굴로 착각하고 폭파시켰다는 이유로 7일 감금당했다.<br>허클러는 「베니 모험단」에 가입한 후, 곧바로 일주일 동안 심각한 설사에 시달렸다. 명백한 식중독 증상이었지만 허클러는 단장의 악운을 탓했다.<br>「다들 잠시 휴가 간 것뿐이에요. 곧 돌아온다니까요? 하하… 부탁이에요. 제발 베니 모험단을 삭제하지 말아줘요…」<br>베넷의 간절한 요구에 캐서린은 한숨을 쉬며 이미 다른 팀으로 가버린 단원들의 일을 눈감아 주기로 했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "There was once a predicament of incomparable despair.<br>A predicament that had all but swallowed an old adventurer.<br>The scorching flames scalded his skin, the deafening thunder almost ruptured his eardrums, and the hollering winds threatened to rip his soul from him.<br>At the end of his hellish journey, what awaited him was... a baby.<br>The old adventurer thought he was the first living thing to pass through this arduous ordeal. But how could he explain that which lay before him?<br>In that moment, it hit him, and he believed it to be true.<br>\"This baby must be... a child abandoned by the world itself.\"<br>Though there were no mighty artifacts, jewelry, or gold, the old man's face did not seem disappointed in the slightest, for he regarded this baby, whose life hung by a mere thread, to be his treasure.<br>\"This child is what I was meant to find on this journey,\" he thought as he took the baby into his arms.<br>Even if what he was about to do opposed the will of the world itself, he was unafraid.",
+                "Title": "캐릭터 스토리2",
+                "Content": "어느 곳과도 비교할 수 없을 만큼 절망적인 곳이 있었다.<br>한 늙은 모험가가 그곳 깊숙이 들어갔다.<br>화염이 그의 피부를 태웠고, 천둥소리가 고막을 뚫을 듯했으며, 광풍이 그의 영혼을 갈기갈기 찢어놓았다.<br>지옥 같던 여정의 끝에 그를 기다리고 있던 것은… 뜻밖에도 한 아기였다.<br>모험가는 자신이 이 「사경」에 첫발을 디딘 생명이라고 생각했지만, 도저히 눈앞의 광경을 설명할 방법이 없었다.<br>그때, 갑자기 한 가지 생각이 떠올랐고, 그는 그게 진실이라 믿었다.<br>「이 아기는… 세상으로부터 버려진 아이구나」<br>신의 병기나 금은보화는 얻지 못했지만, 금방이라도 꺼져버릴 것만 같은 눈앞의 조그만 녀석이 「보물」이라는 듯 노인은 실망한 기색이 전혀 없었다.<br>「이번 모험에도 분명 의미가 있겠지」 노인은 그렇게 생각하며 아기를 품에 안았다.<br>설령 그가 한 일이 세상의 의지에 반하는 것이라 해도 말이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The old adventurer died from severe injuries before being able to tell this story, leaving only the child he had saved.<br>On his deathbed, he only managed four final words: \"will,\" \"adventure,\" and \"final treasure.\"<br>Several single, childless, old adventurers in the Adventurers' Guild in Mondstadt raised the child as their own and named him Bennett.<br>Being raised by the Guild, Bennett referred to everyone as \"Dad.\"<br>\"Dad, your dentures fell into the bowl!\" \"Dad, you should stop wearing that old leather armor. Where are the undergarments I bought you?\" \"Dad, it's raining, better keep your distance from me so you don't get struck by lightning!\"<br>Taking care of all his aging dads who have no family has taken up most of his time outside of adventuring.<br>\"The dads certainly have found a treasure, haha!\"<br>Cyrus, the current Guild Master, laughed, giving Bennett a pat on the back.<br>Though he is unlucky himself, he can at least try to bring luck to those he cares about. At least, that's how Bennett feels.<br>Bennett the Unlucky still strives to find his own lucky treasure through his series of unfortunate events.",
+                "Title": "캐릭터 스토리3",
+                "Content": "노인은 그 모험담을 직접 말할 겨를도 없이 심한 부상으로 세상을 떠났고, 「사경」에서 구한 아이만이 홀로 남게 됐다.<br>노인은 임종 직전에 이런 말을 남겼다: 「의지」, 「모험」과 「그 끝의 보물」.<br>모험가 길드 몬드 지부엔 아직 가정을 꾸리지 않은 구세대 모험가들이 몇 명 있었는데, 그들은 아이에게 「베넷」이라는 이름을 지어주고 친자식처럼 아끼고 보살피며 그를 키웠다.<br>그리고 일찍 철이 든 베넷 또한 그들을 친근하게 「아버지」라 불렀다.<br>「아버지, 틀니가 그릇에 떨어졌잖아요!」, 「아버지, 그 낡은 갑옷 좀 그만 입어요. 내가 사준 셔츠는 어디 갔대!?」, 「비 오는 날엔 저한테 가까이 붙지 마요, 아버지. 번개 맞는다구요!」<br>그렇게 베넷은 지금도 의지할 곳 없는 「아버지」들을 돌보는 일에 모험 외의 모든 시간을 쏟고 있다.<br>「아버지들이 보물을 하나 주웠구만, 하하」 현임 회장 사이러스는 그렇게 말하며 다짜고짜 거칠고 큰 손으로 베넷의 등을 토닥였다.<br>자신에게 운이 없다면 최소한 자신이 사랑하는 사람들에게 행운을 가져다줘야 한다고 베넷은 생각했다.<br>엄청난 불행의 모험가 베넷은 오늘도 「행운」을 상징하는 보물을 찾기 위해 노력한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Oz the Raven, Fischl's familiar, said Bennett is \"the most tenacious young man in the world.\"<br>Indeed, Bennett's share of bad luck throughout his life can be seen from his scars, old and new.<br>Attacked by monsters, buried in collapsed ruins, falling from cliffs... A wealth of \"unfortunate events\" has taught Bennett how to deal with more of them in the future.<br>Barbara, the Deaconess at the Church of Favonius, was once surprised by how skilled Bennett is at treating dislocated joints.<br>Another gift from his ordeals is his jaw-dropping talent for combat.<br>\"Look at his moves... Doesn't that hurt?\" Grand Master Varka of the Knights was extremely intrigued after seeing Bennett in combat.<br>It's not that Bennett doesn't feel pain — he has simply gotten used to it. He adapted to the pain as others would to pungent smells or blinding light.<br>Therefore, the way Bennett dives into battles head-on without reservation has become a signature of his.",
+                "Title": "캐릭터 스토리4",
+                "Content": "피슬의 권속, 까마귀 오즈는 베넷을 「세계에서 가장 완강한 소년」이라고 말한다.<br>베넷의 몸에 난 흉터들을 보면 그가 경험한 수많은 곤경이 어느 정도인지 가늠할 수 있다.<br>몬스터의 습격, 유적의 붕괴, 절벽에서의 추락…. 이런 「불행한 경험」이 풍부한 베넷은 항상 위기에 대처할 수 있는 방법을 찾을 수 있다.<br>성당의 바바라 부제도 그의 능숙한 탈골 치료 솜씨에 놀란 적이 있다.<br>불행이 가져온 또 다른 선물은 다소 「병적」인 전투 특성이다.<br>「저 아이의 움직임을 봐…. 설마 고통을 못 느끼는 건가?」 기사단의 바르카 대단장은 베넷의 전투를 보고 굉장한 호기심이 생겼다.<br>고통을 못 느끼는 게 아니라 이미 고통에 적응해 일상적인 감각이 되어버린 것뿐이다.<br>베넷에게 있어 격렬한 고통은 그저 코를 찌르는 듯한 냄새나 눈을 자극하는 빛과 같다.<br>때문에 인체의 극한을 초월한 전투 방식과 몸을 사리지 않는 공격 동작은 모험가 베넷의 상징이 됐다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "What does death mean, exactly? Always walking the thin line between life and death, Bennett can't help but wonder.<br>Bennett knows that the old adventurer who saved him has left many praiseworthy stories and legends after his death.<br>He knows that adventurers will not have weeping at their funerals, only toasts made in their names by old comrades.<br>He knows, to the adventurers of Mondstadt, a \"good death\" comes at the end of a life given to the pursuit of treasure and the secrets of the world. Once over, their souls are brought back to their homeland by Barbatos.<br>He once feared death.<br>However, after pondering on this matter some more, he now feels death may be something fortunate for an adventurer...<br>Not that fortune has anything to do with him.<br>\"Onto the next treasure!\" And with that, Bennett puts this thinking business behind him.",
+                "Title": "캐릭터 스토리5",
+                "Content": "죽음이란 대체 무엇일까? 언제나 죽음의 문턱을 넘나드는 베넷은 항상 이런 생각을 한다.<br>베넷은 안다. 자신을 「주워」온 모험가 「아버지」가 돌아가신 후에 사람들의 칭송을 받는 수많은 모험 전설들을 남겼다는 것을.<br>베넷은 안다. 혈혈단신인 모험가의 장례식엔 슬픔의 눈물 대신 오직 술잔을 기울이며 그를 떠나보내는 오랜 친구들만이 있었다는 것을.<br>그리고 베넷은 안다. 몬드의 모험가에게 가장 의미 있는 죽음은 보물이나 대지의 비밀을 추구하기 위해 그 몸을 바쳐 바람 신에 의해 영혼을 고향으로 데려가는 것이란 걸.<br>과거의 그는 죽음을 두려웠했다.<br>하지만 어느 순간부터, 베넷은 죽음이 모험가에게 있어 행운일 수도 있겠다는 생각이 들었다.<br>——하지만 행운은 나와 무관하잖아?<br>「가자, 보물을 찾으러!」 그렇게 베넷은 생각하는 것을 포기했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Adhesive Bandage",
-                "Content": "Whenever he suffers severe injuries such as fractures or excessive loss of blood, Bennett will go to the Cathedral to seek treatment from Deaconess Barbara.<br>\"Sorry, it's me again...\" Bennett will say, scratching the back of his head.<br>Barbara, however, will just shake her head, and with a \"let's deal with those scratches as well,\" she will toss him some adhesive bandages.<br>Such displays of concern may be inadvertent, but they have a special place in Bennett's heart. He sticks those bandages on his wounds with the care of one pinning a medal to their chest, before thanking her wholeheartedly.<br>Bennett keeps many such bandages in his utility pouch when he goes on adventures. Ones he gets from his dads, from Barbara, from Katheryne... and from adventurers he sometimes meets by chance after getting injured.<br>These tiny tokens of goodwill form a tangible collection of fair fortune unique to Bennett.<br>\"Well, since everyone's by my side, I guess I'm not that unlucky after all.\"",
+                "Title": "테이프 붕대",
+                "Content": "골절 혹은 과다출혈의 중상을 입었을 때 베넷은 성당의 바바라 부제를 찾아가 치료를 부탁한다.<br>베넷은 뒤통수를 긁적이며 말했다. 「이번에도 또 저네요…. 죄송합니다」<br>바바라는 그저 고개를 저으며, 「찰과상도 같이 치료하세요」라며 붕대를 건넨다.<br>베넷은 무심코 건넨 관심을 보물처럼 여겼다. 그는 훈장을 착용한 것처럼 붕대로 상처를 감싸고 고마워했다.<br>베넷은 모험을 떠날 때 주머니에 붕대를 많이 넣고 다닌다. 아버지들이 준 것, 바바라가 준 것, 캐서린이 준 것… 그리고 부상을 입었을 때 우연히 만난 모험가가 준 것까지.<br>작디작은 선의가 모여 베넷만 볼 수 있고 만질 수 있는 행운이 되었다.<br>「나에겐 최소한 그분들이 있으니까, 난 운이 나쁜 게 아닐 수도 있어」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Bennett's passion for adventure is unstoppable.<br>He wants to constantly explore, challenge, sweat it out, and eventually grow old on the adventurer's path.<br>But there was once when he met with a true crisis.<br>Just as that old adventurer had so long ago, Bennett was in a predicament that would cause any other person to despair.<br>\"Losing this much blood... Not good.\"<br>But Bennett did not stop. \"There's no reason to turn back,\" he thought.<br>Somehow, he just knew that all the agonizing misfortune he had suffered up till this point was for the sake of overcoming this precarious position.<br>But at the end of his hellish journey, what he found at the end was — nothing at all.<br>\"Ha, returning empty-handed is... part of an adventure. I... don't mind...\"<br>At last, his tightly-wound emotions came loose, allowing his many injuries to rob him of his consciousness, and he collapsed.<br>When he reawakened, he found that his wounds had been cauterized by a mysterious flame, stopping both the bleeding and the pain.<br>A jewel pulsed warmly in the palm of his hand, its rhythm in time with the heartbeat in his chest — the beating heart of an adventurer.<br>This was not the mercy of the world, or that fate took pity on him. Rather, this was his \"final reward,\" one befitting a person with Bennett's burning passion.",
+                "Title": "신의 눈",
+                "Content": "그 어떤 것도 베넷의 모험에 대한 열정을 막을 수 없다.<br>그는 「아버지」들처럼 끊임없이 탐험하고 도전하며 열정을 쏟으면서 모험을 하며 천천히 늙어가길 바랐다.<br>하지만 이번에 베넷은 그 해 노인이 맞이했던 것처럼 매우 절망스럽고 진정한 위험을 맞이하게 된다.<br>「이 정도 출혈량이면… 큰일인데」<br>하지만 베넷은 걸음을 멈추지 않았다. 「돌아가야 할 이유는 없어」 그는 이렇게 생각했다.<br>왜인지 모르지만 그는 과거에 겪었던 불행의 고통은 모두 이 위기의 순간을 돌파하기 위함일 것이라고 생각했다.<br>하지만 지옥 같은 여행의 끝에는 아무것도 없었다.<br>「아무것도 없는 것도 모험의… 일부니까, 괜… 괜찮아…」<br>다잡았던 정신이 살짝 흐트러지자 베넷은 쌓이고 쌓인 상처로 인해 정신을 잃고 땅에 쓰러졌다.<br>다시 깨어났을 때 그는 상처들이 어떤 신비한 불꽃에 타들어가 출혈이 멈추고 더 이상 아픔이 느껴지지 않는 걸 발견하게 된다.<br>따뜻한 보주 하나가 그의 손안에서 모험가의 심장과 함께 뛰기 시작했다.<br>이건 세계의 자비도 아니고, 운명의 동정심도 아닌 그의 불같은 의지와 어울리는 「그 끝의 보물」이었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "This is your team? Cool... I like the vibe. I'm Bennett, leader of Benny's Adventure Team. Any chance we can team up? Please?",
+                "Title": "첫 만남…",
+                "Content": "이게 네 모험단이야? 우와… 엄청 활기차고 정이 넘치잖아? 아, 난 「베니 모험단」의 단장, 베넷이라고 해! 날 동료로 받아줘! 부탁할게!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Treasures",
-                "Content": "Let's go find some treasure!",
+                "Title": "잡담 · 보물",
+                "Content": "주위를 찾아보자. 보물이 있을지도 몰라!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Adventures",
-                "Content": "No one's joined me on an adventure in ages. C'mon, let's go!",
+                "Title": "잡담 · 모험",
+                "Content": "누군가와 함께 모험하는 건 정말 오랜만이야! 가자!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Self-Deprecation",
-                "Content": "\"Good things come to those who don't wait around!\" That's what they say, anyway. Knowing my luck, the opposite is probably true for me...",
+                "Title": "잡담 · 조롱",
+                "Content": "「가만히 있으면 좋은 일이 생기지 않는다」고 하잖아. 물론 나처럼 재수가 없다면 어딜 가도 똑같겠지만…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "It always rains when I go on an adventure.",
+                "Title": "비가 올 때…",
+                "Content": "모험할 때 대부분 이런 날씨였어",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Don't stand too close to me, or you might get hit by lightning too.",
+                "Title": "번개가 칠 때…",
+                "Content": "나랑 너무 가깝게 서 있지 마. 그래야 벼락 안 맞아!",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Weather's not bad today... Oh crud, I jinxed it! Now it's bound to rain.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "우와, 오늘 날씨 정말 좋다…. 아! 이런 말만 하면 항상 비가 왔었지",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Careful! In this kind of wind, it's easy to get hit in the head by flying rocks.",
+                "Title": "강풍이 불 때…",
+                "Content": "바람에 날아온 돌멩이에 안 맞게 조심해!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! Where's the adventure at today?",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침! 오늘은 어디로 모험하러 갈까?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I brought a sandwich. You want some? I'll give you hal- *choking* *spluttering* ...Phew. Sorry, nearly choked to death there!",
+                "Title": "점심 인사…",
+                "Content": "샌드위치 챙겨 왔는데, 먹을래? 반 나눠줄게… 으윽! 케, 켁… 미안, 목에 걸렸어",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Hey, wanna go talk to my dads for a bit? They tell the best adventure stories!",
+                "Title": "저녁 인사…",
+                "Content": "아버지들과 이야기하러 가지 않을래? 베테랑 모험가들의 이야기는 정말 재밌어!",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "You're headed off? Cool. It was awesome adventuring with you. We should totally do it again!",
+                "Title": "굿나잇…",
+                "Content": "가려고? 너와 함께 모험할 수 있어서 정말 기뻤어! 다음에도 꼭 불러줘!",
                 "Tips": []
             },
             {
-                "Title": "About Bennett: Adventure Team",
-                "Content": "I'm the leader of Benny's Adventure Team — a rising star in the Mondstadt Adventurers' Guild! ...Where are the others? Ah, haha, they're all on leave right now.",
+                "Title": "베넷 자신에 대해 · 모험단",
+                "Content": "내가 바로 「베니 모험단」의 단장, 몬드의 모험가 길드를 일으킬 샛별이지…. 다른 단원들은 한 번도 못 봤다고? 그게… 다들 휴가 가서, 하하",
                 "Tips": []
             },
             {
-                "Title": "About Bennett: Bad Luck",
-                "Content": "Eh, it's not as bad as you've heard! Everyone falls into a trapper's pit or gets hit on the head by a falling tree now and then, right?",
+                "Title": "베넷 자신에 대해 · 나쁜 운",
+                "Content": "소문만큼 운이 나쁘진 않아. 길을 가다가 사냥꾼들이 설치한 함정에 빠진다든가, 갑자기 쓰러진 나무에 머리가 깨지는 정도랄까. 뭐 이런 일은 흔히 있는 거잖아, 안 그래?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Teammates",
-                "Content": "Hahaha, you wish! Benny's Adventure Team has had no vacancies in ages... I mean, you must be spoiled for choice, right? Why'd you wanna join the unluckiest adventurer alive, anyway?",
+                "Title": "우리에 대해 · 파트너",
+                "Content": "하하하, 안 돼. 「베니 모험단」은 이미 인원이 다 찼어…. 적합한 사람이 그렇게 많은데, 굳이 나같이 운이 나쁜 놈을 찾을 필요는 없잖아?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Division of Labor",
-                "Content": "From now on, I'll distract the monsters and set off the traps while you grab the treasure. Sound good? ...You don't like it? Oh — don't worry about me getting injured! It's what I'm best at... And for you, it would be my pleasure!",
+                "Title": "우리에 대해 · 분업",
+                "Content": "앞으로 몬스터 유인과 함정 활성화는 내가 맡을 테니, 보물은 너한테 맡길게. 아, 안 된다고? 괜찮아. 내가 다칠까 봐 걱정하지 않아도 돼. 이건 내 전문이거든! 게다가 널 위해서라면, 얼마든지 할 수 있어!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Dangerous Places",
-                "Content": "I think I get why you teamed up with me now. It's 'cause we're the same, you and I — we both like that adrenaline rush you get from being in dangerous situations. That's what makes adventuring so addictive!",
+                "Title": "우리에 대해 · 위험 지대",
+                "Content": "네가 왜 나랑 파트너하자고 했는지 알 것 같아. 너랑 난 닮았거든. 너도 위험한 상황을 즐기는 거야! 모험은 위험해서 더 짜릿한 법이지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Getting recognized by the gods was the last thing I expected, seeing as how I'm so unlucky all the time. But if the gods haven't given up on me, I guess that means I shouldn't give up on me either.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "나처럼 운이 나쁜 사람도 신의 인정을 받을 수 있다니. 신도 날 포기하지 않았는데, 내가 어떻게 포기할 수 있겠어?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Do you wanna come and see the view of Mondstadt from above some time? It's real pretty at night, when the city's all lit up and you can see the moon reflected on Cider Lake... Huh? From where? Haha, well, there was this one time when I got picked up by a tornado and ended up on this cliff way up high— Not interested? Oh, okay then, never mind.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "기회 되면 나중에 나랑 몬드의 야경을 감상하러 가지 않을래? 몬드성의 불이 밝혀지고, 시드르 호수에 달빛이 비치면 정말 아름답거든…. 어디서 봤냐고? 하하, 예전에 회오리에 휩쓸려 엄청 높은 곳까지 갔거든…. 뭐? 가고 싶지 않다고? 음, 알겠어…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I actually quite like cabbage. It's not much to look at, but you can't imagine a world without it. You can grow it anywhere, it goes with everything, and the flavor never gets in the way. I dunno, there's something... nice about being ordinary.",
+                "Title": "흥미있는 일…",
+                "Content": "사실 난 양배추를 엄청 좋아해. 평범해 보이지만 빼놓을 수 없는 음식이잖아. 양배추는 여러 곳에서 자라는데, 다양한 식자재와 잘 어울리면서도 다른 재료의 맛을 해치지 않아. 사실 평범한 것도, 괜찮잖아",
                 "Tips": []
             },
             {
-                "Title": "About Barbara",
-                "Content": "She's the best singer and dancer out there! I always go to watch her in concert after an adventure goes south — it really lifts my mood, chanting along with all the other fans, cheering her on. It's really kinda magical! It's no wonder she's so popular... Boy, if I had even half her popularity as leader of my adventure team...",
+                "Title": "바바라에 대해…",
+                "Content": "바바라는 노래도 잘하고 춤도 잘 춰! 모험이 순조롭지 않을 때면 바바라의 공연을 보러 가는데, 관객들과 함께 구호를 외치고 응원을 하면 기분이 좋아진다니까, 정말 신기해! 그래서 그렇게 인기가 많은 거겠지…. 나도 그렇게 인기 많은 단장이면 좋겠다",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "She's a cute kid... but I have to keep my distance. Whenever she plays with me, her bombs always end up going off... It's not so much me I'm worried about, it would just be awful if something happened to Klee. The Knights of Favonius would never forgive me, that's for sure.",
+                "Title": "클레에 대해…",
+                "Content": "그 아이는… 정말 귀엽긴 한데, 난 그 애와 반드시 거리를 유지해야 돼. 나랑만 있으면 그 애의 폭탄이 갑자기 터지거든…. 나야 원래 운이 나쁘니 괜찮지만, 클레가 다치기라도 하면 큰일이야. 그럼 기사단 사람들이 날 가만두지 않을 거라고",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Fischl",
-                "Content": "Oh yeah, the Prinzessin der Verurteilung from the world beyond! She's amazing. I keep asking her if we can go adventuring in her home world together, but each time I bring it up she sort of avoids the topic... She's probably just worried about my safety. Her home world sounds like a dangerous place, for sure.",
+                "Title": "피슬에 대해…",
+                "Content": "그녀는 이세계에서 온 「단죄의 황녀」인데, 정말 대단해! 그녀의 고향으로 모험을 가고 싶다고 여러 번 말했는데, 그럴 때마다 우물쭈물 거리더라고…. 음, 분명 내가 위험할까 봐 걱정해주는 거겠지. 그녀의 고향은 정말 무서운 곳인가 봐",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "I keep meaning to ask Master Jean for some help with the Mondstadt Adventurers' Guild, but I don't know how to go about it. The Guild doesn't have as many rules and regulations as the Knights of Favonius, the dads and I are pretty laid back about everything. Pretty sure that attitude wouldn't fly with Jean though... I guess I should read up on the Knights' etiquette or something?",
+                "Title": "진에 대해…",
+                "Content": "진 단장에게 몬드의 모험가 길드에 대한 지원을 요청할 생각이었는데, 어떻게 말을 꺼내야 할지 모르겠어…. 우리 모험가 길드는 기사단처럼 규율이 많지 않거든. 항상 아버지들과는 자유롭게 웃고 떠드는데, 이런 태도로 진 단장과 말하면 안 되겠지…. 기사단의 경례하는 방식이라도 배워야 하나?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "He's my role model! Talk about team leaders — he's the Grand Master! Leads the whole darn Knights of Favonius! How incredible do you have to be to do that!? Recently, though, I've been thinking that having a smaller Adventure Team isn't such a bad thing after all. I mean, if things got too busy in the team, I'd have no time to look after all my dads in the guild, would I? Yeah... Yeah, things are fine the way they are.",
+                "Title": "바르카에 대해…",
+                "Content": "난 그를 무척 존경해. 그 유명한 대 단장님이잖아! 페보니우스 기사단을 이끌다니 정말 대단하셔. 그런데 생각해보니까, 모험단은 규모가 너무 크면 안 될 것 같아. 너무 바빠지면 아버지들을 돌볼 수가 없잖아. 하하, 역시 지금 이대로가 좋겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Razor",
-                "Content": "Wolvendom guy! Looks a little on the feral side... doesn't talk much... but he's alright! We both love eating meat, so we got that in common. I sometimes cook some meat for him, and he teaches me how wolves communicate in return. Haha! You should join us next time!",
+                "Title": "레이저에 대해…",
+                "Content": "울프 영지의 그 소년? 험악해 보이고 말도 잘 안 하지만… 사실 되게 재밌는 사람이야! 우리 둘 다 고기를 엄청 좋아하는데, 내가 그에게 고기 요리를 해주면 그는 내게 늑대와 대화하는 법을 가르쳐 주지. 하하, 다음에 같이 갈래?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Amber",
-                "Content": "Oh, I know who you mean. The girl who's always charging around all over the place. She's always off adventuring in the wild, just like me... But if you ever see her near a cooking pot, you'll soon find a cloud of thick black smoke blowing in your direction, followed by the smell of burnt steak... Huh, maybe she was born unlucky too?",
+                "Title": "엠버에 대해…",
+                "Content": "아아, 생각났어. 그 좌충우돌하는 여자애…. 그녀도 나처럼 자주 야외로 모험을 떠나! 단지… 길가에 솥만 있으면 항상 검은 연기와 함께 뭔가 탄 냄새가 나…. 아, 혹시 그녀도 운이 나쁜가?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle",
-                "Content": "Noelle's someone I've been watching for a while. She's really talented, and extremely hardworking. But somehow she's still a maid — the Knights of Favonius still haven't made her a knight. It's a shame, don't you think? Boy, if she switched to the Adventurers' Guild, she'd easily be one of the best there is.",
+                "Title": "노엘에 대해…",
+                "Content": "사실 꽤 오랫동안 그녀를 지켜봤는데 재능도 있고 엄청난 노력파지만 기사단에선 정식 기사가 아닌 메이드인 모양이야. 너~무 아깝지 않아? 에휴, 모험가 길드로 왔다면 벌써 엄청난 모험가가 됐을 텐데",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Bennett: I",
-                "Content": "Oh... you wanna know about me? Haha, I'm just your average adventurer. 'Cept I'm more unlucky than average. Anyway, I'm nothing compared to you — you're the star of all those legendary tales. What do I got to show for myself?",
+                "Title": "베넷에 대해 알기 · 첫 번째",
+                "Content": "나에 대해 알고 싶다고? 하하, 난 그냥 운이 나쁜 평범한 모험가일 뿐이야. 너의 전설적인 경험에 비하면 언급조차 부끄럽지",
                 "Tips": []
             },
             {
-                "Title": "More About Bennett: II",
-                "Content": "\"The dads...\" That's how I refer to all the older adventurers in Mondstadt. Apparently, I was an orphan kid that they rescued from the most perilous situation ever. How cool is that? I have such terrible luck all the time, and yet I was rescued against the odds and survived all this time. It's a miracle if you ask me.",
+                "Title": "베넷에 대해 알기 · 두 번째",
+                "Content": "「아버지들」…. 난 몬드의 연로한 모험가들을 이렇게 불러. 난 그분들이 아주 위험한 곳에서 주워온 고아래. 신기하지? 운이 이렇게 나쁜데도 누군가에게 구해져 지금까지 살아 있다니. 그야말로 기적이지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Bennett: III",
-                "Content": "You've, uh, noticed then... Heh. Yeah, Benny's Adventure Team has been me on my own for a long time now. Reason is, I have such bad luck that even the most benign of adventures end up turning into the adventure from hell, and no one wants to come with me... Do you feel the same way?",
+                "Title": "베넷에 대해 알기 · 세 번째",
+                "Content": "눈치챘구나…. 하하, 맞아, 「베니 모험단」은 오래전부터 나 혼자였어. 난 운이 안 좋은 편이라, 아무리 쉽고 안전한 모험도 위험해져버려. 누가 나 같은 단장을 따르겠어…. 너도 그렇게 생각해？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Bennett: IV",
-                "Content": "I was born unlucky. That's just the way it is, and I've lived with it so long now that I'm just used to it. But you know what? Maybe it's a good thing. It means I know that whatever luck I do have left is gonna run out sooner rather than later... so I'd better make the most of my life while it lasts. You know, go on plenty of adventures, meet loads of people... I mean, if I didn't live like that, I may never have even met you! Can you imagine? Haha!",
+                "Title": "베넷에 대해 알기 · 네 번째",
+                "Content": "난 태어날 때부터 운이 나빴어. 하지만 이젠 익숙해. 사실 다르게 생각해보면 「운이 나쁜」게 좋은 일일 수도 있어. 운이 나빠서 죽을 수도 있다는 생각에, 살아있을 때 더 많은 곳을 모험하고 더 많은 사람을 만나야겠다고 생각했거든——그렇지 않았으면 너와 만날 기회도 없었을 거야, 하하!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Bennett: V",
-                "Content": "Time flies! We've been a team for a while now, haven't we? Anyway, I have a dream I wanna tell you about. Once the Mondstadt Adventurers' Guild becomes the biggest branch in Teyvat, I wanna go adventuring all over the whole world! Benny's Adventure Team will be the greatest adventure team there ever was, because you and me are the greatest adventurers! ...\"Since when?\" Uh... I don't remember exactly when you signed onto Benny's Adventure Team. But whatever, it's just details, right?",
+                "Title": "베넷에 대해 알기 · 다섯 번째",
+                "Content": "그러고 보니, 우리가 파트너가 된 지도 한참 됐네. 내겐 꿈이 있어. 몬드성의 모험가 길드가 7개국에서 가장 큰 길드가 된다면, 티바트 대륙을 일주할 거야! 「베니 모험단」은 가장 위대한 모험단이 될 거고 우리 둘은 가장 위대한 모험가가 되는 거지! 아… 넌 언제 가입된 거냐고? 에헤헤, 그런 사소한 건 신경 쓰지 마~",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Bennett's Hobbies",
-                "Content": "I like all kinds of things, but most of all, I like adventures! One day, I'm gonna find the most valuable treasure in the whole world, and then my dads can have a better life... and the Mondstadt Adventurers' Guild will be back in business!",
+                "Title": "베넷의 취미…",
+                "Content": "난 뭐든 다 좋지만, 역시 모험하는 게 제일 좋아! 언젠가 이 세상에서 제일 진귀한 보물을 찾아낼 거야. 그럼 아버지들도 호강시켜드릴 수 있고, 몬드의 모험가 길드도 떠들썩해질 거야!",
                 "Tips": []
             },
             {
-                "Title": "Bennett's Troubles",
-                "Content": "Hmm... Well, if you really wanna know... When I have a bad day, I feel a bit glum. Like, it sucks when I come back empty-handed from an adventure, or when one of my dads' old injuries starts acting up. But... they're just small things, really. After a good night's sleep, I forget all about them. New day, new start! Haha!",
+                "Title": "베넷의 고민…",
+                "Content": "굳이 말하자면… 운이 정말 나쁜 날은 기분이 별로야. 예를 들면 모험을 하면서 아무것도 못 찾거나, 아버지의 고질병이 도진다거나 하면 말이야. 그렇다고 이런 게 고민거리가 되진 않아. 자고 일어나면 다 잊어버리거든. 새로운 하루는 새롭게 시작해야지!",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Meat! Meat is the best sustenance there is. Chicken-Mushroom Skewers, Steaks, and Sweet Madames are all my specialties. You won't go hungry if you come adventuring with me, that's for sure!",
+                "Title": "좋아하는 음식…",
+                "Content": "고기! 고기는 에너지를 가장 많이 채워주는 음식이지! 버섯 닭꼬치, 스테이크, 그리고 달콤달콤 닭고기 스튜! 모두 내가 자신 있는 요리야. 나와 함께 모험하면 절대 굶을 일은 없을 거야",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "You can't really afford to be picky as an adventurer. That said, I can't really handle spicy food. I find it hard to breathe after eating Jueyun Chilis, like the spice went right into my lungs. And there's no avoiding the diarrhea afterward... It's the devil's fruit, I say. Who knows where it came from?",
+                "Title": "싫어하는 음식…",
+                "Content": "모험가가 편식하면 안 되지만 난 절운고추 같은 매운 음식은 잘 못 먹어…. 먹기만 하면 숨이 막혀서 숨을 쉬기만 해도 매워지는 것 같다니까? 게다가 먹으면 꼭 배탈이 나거든…. 이렇게 악마 같은 열매는 대체 어떻게 생겨난 걸까?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Whoa, lucky me! Haha... Oh wait! Does that mean I just used all of my good luck for today...?",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "너무 행복해! 헤헤… 으아! 설마 최근의 행운을 다 써버린 거 아니야…?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Literally everything you cook ends up tasting amazing. Hehe, you're awesome!",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "역시 네가 만든 건 뭐든 맛있구나!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Oh no... my stomach hurts...",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "큰일이야… 배가 아프기 시작했어…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Best of luck in the year ahead. Don't worry, bad luck isn't contagious! As long as I'm around, it'll be drawn to me and not you, so you're safe.",
+                "Title": "생일…",
+                "Content": "생일 축하해! 올해엔 가장 좋은 운이 따르길! 헤헤, 걱정 마, 나쁜 운은 전염되지 않으니까. 내가 있는 한 그게 너한테 갈 일은 없어",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "I feel stronger in every sense! Just as unlucky as ever, though. Hehe.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "운 빼고 모든 힘이 다 증가됐어! 하하",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I'm catching up with you, Traveler! One step at a time.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "이렇게 너와 한 걸음 더 가까워졌어. 계속해서 노력할 거야!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Wow, check out all this power! How can I repay you, though? Hmm... Oh yeah! I know this Domain where there's a priceless treasure hidden somewhere inside! Let's go hit it up!",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "이렇게 강한 힘을 얻었으니, 너한테 보답해야겠지? 아 맞다! 엄청난 보물이 숨어있는 비경을 아는데, 같이 모험하러 갈래?",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thanks to your help, I should finally be able to keep everyone safe now. Hopefully, people's opinions of me will start to change. Once the unluckiest guy alive, with a million cuts and bruises to show it. Now, a dependable adventurer at long last! ...Heh, well, I—I can hope.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "네 덕분에 나도 다른 사람을 지킬 수 있는 힘을 갖게 됐어. 이제 사람들이 날 다르게 보겠지——그 운이 나쁘고 항상 만신창이였던 베넷이, 드디어 듬직한 모험가가 됐다고! …에헤헤, 그러면 좋겠지만",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Hah!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "핫——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Let's light it up!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "불타올라라!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Get outta here!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "하늘로 날려주마!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Haah!",
+                "Title": "원소전투 스킬 · 네 번째",
+                "Content": "흐아!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Take cover!",
+                "Title": "원소전투 스킬 · 다섯 번째",
+                "Content": "모두 터트려주지!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Outta the way!",
+                "Title": "원소전투 스킬 · 여섯 번째",
+                "Content": "모두 비켜",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Everybody stand back!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "내가 모두를 지켜줄게!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "I'm going in!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "총공격을 시작하지!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Teamwork is dreamwork!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "이깟 상처 따위 아프지 않아!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Adventure time!",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "모험, 모험!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Off we go!",
+                "Title": "대시 시작 · 두 번째",
+                "Content": "좋아, 출발!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Now that's what I call treasure!",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "우와, 진짜 보물이야!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Even better than I imagined! It's my lucky day!",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "나도 운이 좋을 때가 있다니!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "*chuckle* It's a miracle!",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "이건 기적이야!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Shoot, I can't afford any more bandages...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "이런… 요새 붕대 가격이 비싸다고!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Don't worry. I got this.",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "걱정 마…. 난 버틸 수 있어",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I always bounce back, just watch me...",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "절체절명의 반격? 그건 내 전문이지, 내게 맡겨",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "You're in over your head! Lemme try!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "무리하지 말고 나한테 맡겨!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hey, pick on someone your own size!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "내가 상대해주지!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Benny's Adventure Team... I have failed you...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "난 정말 자격 없는 단장이야…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "This is just my luck...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "예상했던 대로… 운이 나빴어…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Couldn't break... the curse...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "악운의 저주를… 돌파하지 못했군…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Didn't see that coming.",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "우연일 뿐이야",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "That's gonna hurt in the morning...",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "아파 죽겠네",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Why do they never miss?",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "또 못 피했어…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Y—You want me on your team?",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "나, 날 불러준 거야?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I won't hold you back! ...Much.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "절대 발목 잡지 않을게! 아… 최대한",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Gonna be epic!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "좋았어!",
                 "Tips": []
             }
         ]
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Fortune's Favor",
-                "Desc": "Bennett's outfit. An old adventurer's uniform that has been patched and sewn up in various places.",
+                "Name": "악운은 멀리",
+                "Desc": "베넷의 코스튬. 덧댄 자국이 가득한 낡은 모험가의 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -480,16 +480,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108116,
             "JD": 108006,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Bennett's specialty. For some reason, every single fried egg is a little burnt around the edges. That said, the burnt crisp does lend a whole new flavor to the dish.",
+            "Name": "<b>티바트 바삭 프라이</b>",
+            "Eff": "선택한 캐릭터를 부활시키며 HP 최대치의 10%를 회복하고 추가로 HP를 150pt 회복한다",
+            "Desc": "베넷의 특제 요리. 왜 달걀 프라이의 가장자리가 전부 타버렸는지 모르겠지만 바삭한 식감이 색다른 풍미를 더해준다",
             "Recipe": {
                 "100062": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>A sign of recognition from Benny's Adventure Team.",
+            "Name": "<b>베넷·인정</b>",
+            "Desc": "명함 스킨.<br>베니 모험단의 인정",
             "Pic": "UI_NameCardPic_Bennett_P"
         }
     }

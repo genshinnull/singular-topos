@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "会心ダメージ+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。攻撃が命中した時、 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color> の確率で狭範囲内の敵に攻撃力の125%の物理ダメージを与える。 <color style='color:#99FFFFFF'>4</color> / <color style='color:#99FFFFFF'>3.5</color> / <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>2.5</color> / <color style='color:#99FFFFFF'>2</color> 秒毎に1回のみ発動可能。"
                 ]
             }
         }

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "治療効果を受ける、または治療効果を与える時、団結マークが1枚付与される。継続時間30秒、最大3枚まで。元素スキル、または元素爆発を発動する時、すべての団結マークを消費し、継続時間10秒の「抗争」効果を獲得する。消費した団結マーク1枚につき、攻撃力+ <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> 、全元素ダメージ+ <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8.5%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>11.5%</color> / <color style='color:#99FFFFFF'>13%</color> 。「抗争」効果は15秒に1回のみ発動可能。キャラクターが待機中でも団結マークを獲得できる。"
                 ]
             }
         }

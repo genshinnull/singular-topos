@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "일반 공격 또는 강공격 명중 시 화음을 1개 획득한다. 5개의 화음을 모은 후 음률의 힘으로 주변의 적에게 공격력 <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>125%</color> / <color style='color:#99FFFFFF'>150%</color> / <color style='color:#99FFFFFF'>175%</color> / <color style='color:#99FFFFFF'>200%</color> 의 피해를 준다. 화음 최대 유지 시간: 30초. 0.5초마다 최대 1개의 화음을 획득한다"
                 ]
             }
         }

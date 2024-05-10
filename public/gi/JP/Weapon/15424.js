@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "重撃が敵に命中した後、命中した敵に陽炎の矢を降らせ、攻撃力 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> 分のダメージを与える。陽炎の矢によるダメージを受けた敵に10秒継続する灼心状態を与える。灼心状態にある敵に対して、装備者の重撃が与えるダメージ+ <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color> 。陽炎の矢は10秒毎に1回のみ発動可能。"
                 ]
             }
         }

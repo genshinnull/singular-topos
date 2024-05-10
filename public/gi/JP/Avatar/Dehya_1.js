@@ -541,14 +541,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Sandstorm Assault",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes using her Claymore and her martial arts.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 剣闘術 · 金砂塵",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>両手剣と体術の組み合わせによる最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、素早い連続斬撃を発動する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "62.118%",
                                     "67.174%",
@@ -568,7 +568,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "61.71%",
                                     "66.733%",
@@ -588,7 +588,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "76.631%",
                                     "82.869%",
@@ -608,7 +608,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "95.291%",
                                     "103.048%",
@@ -628,7 +628,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "連続重撃ダメージ",
                                 "ParamLevelList": [
                                     "56.33%",
                                     "60.915%",
@@ -648,7 +648,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "重撃終了ダメージ",
                                 "ParamLevelList": [
                                     "101.824%",
                                     "110.112%",
@@ -668,47 +668,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -728,7 +728,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -750,14 +750,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Molten Inferno",
-                        "Desc": "This art of Dehya's own invention changes its method of use depending on the combat situation.<br><br><color style='color:#FFD780;'>Indomitable Flame</color><br>This skill will be unleashed should there be no Fiery Sanctum field created by Dehya herself present at the time.<br>Deals <color style='color:#FF9999;'>AoE Pyro DMG</color>, and creates a field known as Fiery Sanctum.<br><br><color style='color:#FFD780;'>Ranging Flame</color><br>This skill will be unleashed should a Fiery Sanctum field created by Dehya herself already exist.<br>Dehya will perform a leaping attack, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> before recreating a Fiery Sanctum field at her new position.<br>A Fiery Sanctum field created this way will inherit the remaining duration of the previous field.<br><br>Ranging Flame can be used only once throughout a single Fiery Sanctum field's duration.<br><br><color style='color:#FFD780;'>Fiery Sanctum</color><br>When an opponent within a Fiery Sanctum field takes DMG, the field will unleash a coordinated attack, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> to them based on Dehya's ATK and Max HP. This effect can be triggered once every 2.5s.<br>Active characters within this field have their resistance to interruption increased, and when such characters take DMG, a portion of that damage will be mitigated and flow into Redmane's Blood. Dehya will then take this DMG over 10s. When the mitigated DMG stored by Redmane's Blood reaches or goes over a certain percentage of Dehya's Max HP, she will stop mitigating DMG in this way.<br><br>Only 1 Fiery Sanctum created by Dehya herself can exist at the same time.<br><br><i>Walk this fiery ordeal with me and purge all impurity, just as a beast of flames that must descend from the blaze.</i>",
+                        "Name": "熔鉄流獄",
+                        "Desc": "戦況に応じて、ディシアが独自に編み出したさまざまな戦闘技を繰り出す。<br><br><color style='color:#FFD780;'>浄焔怒涛</color><br>フィールド上にディシア自身の「浄焔剣獄」が存在しない時に繰り出される。<br><color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与え、「浄焔剣獄」領域を生成する。<br><br><color style='color:#FFD780;'>剣域熾焔</color><br>フィールド上にディシア自身の「浄焔剣獄」が存在する時に繰り出される。<br>跳躍攻撃を行い、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与え、新たな位置に「浄焔剣獄」領域を再生成する。<br>この方法で再生成された「浄焔剣獄」領域は元の領域の継続時間を引き継ぐ。<br><br>1回の「浄焔剣獄」継続時間中に剣域熾焔は1回のみ発動可能。<br><br><color style='color:#FFD780;'>浄焔剣獄</color><br>領域内にいる敵がダメージを受けた時、「浄焔剣獄」はディシアの攻撃力とHP上限を基に連携攻撃を行って、その敵に<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。この効果は2.5秒毎に1回のみ発動可能。<br>領域内フィールド上キャラクターの中断耐性をアップさせ、それらのキャラクターがダメージを受けた際に、その一部のダメージをカットして「赤鬣の血」に蓄積させ、ディシアが10秒間肩代わりする。「赤鬣の血」に蓄積されたダメージ量が、ディシアのHP上限の一定割合に到達または超過した時、ダメージカットが行われなくなる。<br><br>ディシア自身が生成した「浄焔剣獄」は、同時に最大1つまで存在可能。<br><br><i>この赤焔の試練を共に乗り越え、不浄を焼却しよう。燃え盛りし光の獣は、必ずや焚灼より降臨せん。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Dehya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Indomitable Flame DMG",
+                                "Desc": "浄焔怒涛のダメージ",
                                 "ParamLevelList": [
                                     "112.88%",
                                     "121.346%",
@@ -777,7 +777,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Ranging Flame DMG",
+                                "Desc": "剣域熾焔のダメージ",
                                 "ParamLevelList": [
                                     "132.8%",
                                     "142.76%",
@@ -797,27 +797,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Field DMG",
+                                "Desc": "領域のダメージ",
                                 "ParamLevelList": [
-                                    "60.2% ATK+1.032% Max HP",
-                                    "64.715% ATK+1.109% Max HP",
-                                    "69.23% ATK+1.187% Max HP",
-                                    "75.25% ATK+1.29% Max HP",
-                                    "79.765% ATK+1.367% Max HP",
-                                    "84.28% ATK+1.445% Max HP",
-                                    "90.3% ATK+1.548% Max HP",
-                                    "96.32% ATK+1.651% Max HP",
-                                    "102.34% ATK+1.754% Max HP",
-                                    "108.36% ATK+1.858% Max HP",
-                                    "114.38% ATK+1.961% Max HP",
-                                    "120.4% ATK+2.064% Max HP",
-                                    "127.925% ATK+2.193% Max HP",
-                                    "135.45% ATK+2.322% Max HP",
-                                    "142.975% ATK+2.451% Max HP"
+                                    "60.2%攻撃力+1.032%HP上限",
+                                    "64.715%攻撃力+1.109%HP上限",
+                                    "69.23%攻撃力+1.187%HP上限",
+                                    "75.25%攻撃力+1.29%HP上限",
+                                    "79.765%攻撃力+1.367%HP上限",
+                                    "84.28%攻撃力+1.445%HP上限",
+                                    "90.3%攻撃力+1.548%HP上限",
+                                    "96.32%攻撃力+1.651%HP上限",
+                                    "102.34%攻撃力+1.754%HP上限",
+                                    "108.36%攻撃力+1.858%HP上限",
+                                    "114.38%攻撃力+1.961%HP上限",
+                                    "120.4%攻撃力+2.064%HP上限",
+                                    "127.925%攻撃力+2.193%HP上限",
+                                    "135.45%攻撃力+2.322%HP上限",
+                                    "142.975%攻撃力+2.451%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Mitigation",
+                                "Desc": "ダメージカット",
                                 "ParamLevelList": [
                                     "32.0%",
                                     "34.0%",
@@ -837,156 +837,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Redmane's Blood Maximum",
+                                "Desc": "赤鬣の血の上限",
                                 "ParamLevelList": [
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP"
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限",
+                                    "200.0%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Field Duration",
+                                "Desc": "領域の継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Leonine Bite",
-                        "Desc": "Unleashing her burning anger and casting her inconvenient blade aside, Dehya enters the Blazing Lioness state and increases her resistance to interruption.<br>In this state, Dehya will automatically and continuously unleash the Flame-Mane's Fists, dealing <color style='color:#FF9999;'>Pyro DMG</color> based on her ATK and Max HP, and when its duration ends, she will unleash an Incineration Drive, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> based on her ATK and Max HP.<br>If a Fiery Sanctum field created by Dehya's own Elemental Skill \"Molten Inferno\" exists when this ability is unleashed, Dehya will retrieve it, and then create another field once Blazing Lioness's duration expires. This field will take on the retrieved field's duration at the moment of its retrieval.<br>In this state, Dehya will be unable to cast her Elemental Skill, or perform Normal, Charged, and Plunging Attacks. \"Normal Attack: Sandstorm Assault\" and Elemental Skill \"Molten Inferno\" will be replaced by \"Roaring Barrage.\"<br><br><color style='color:#FFD780;'>Roaring Barrage</color><br>Unleashing Roaring Barrage within 0.4s after each Flame-Mane's Fist strike will increase the speed at which the next Flame-Mane's Fist strike will be triggered.<br><br><i>Even the flowing flames must obey her rage and at her command become her fangs and claws.</i>",
+                        "Name": "炎哮獅子咬",
+                        "Desc": "灼熱の怒りを解き放ち、身のこなしに制限を与える大剣を手放して「熾炎獅子」状態に入り、中断耐性をアップする。<br>この状態の時、ディシアは自動的に熾鬣拳を放ち続け、攻撃力とHP上限を基に<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。また、継続時間終了時に残火蹴を繰り出し、攻撃力とHP上限を基に<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br>発動時、フィールド上にディシア自身の元素スキル「熔鉄流獄」による「浄焔剣獄」領域が存在する場合、ディシアはそれを回収し、「熾炎獅子」状態の終了時に新たな位置に領域を再生成する。再生成された領域の継続時間は、領域が回収された時の継続時間を引き継ぐ。<br>この状態の時、ディシアは元素スキルを発動できず、通常攻撃、重撃、落下攻撃を行うことができない。「通常攻撃 · 剣闘術 · 金砂塵」と元素スキル「熔鉄流獄」は「炎咆連打」に切り替わる。<br><br><color style='color:#FFD780;'>炎咆連打</color><br>熾鬣拳を発動した後、0.4秒以内に炎咆連打を発動すると、次の熾鬣拳の発動速度が上昇する。<br><br><i>変遷の炎も彼女の怒りに従い、鋭い牙や爪の形へと化する。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Dehya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Flame-Mane's Fist DMG",
+                                "Desc": "熾鬣拳のダメージ",
                                 "ParamLevelList": [
-                                    "98.7% ATK+1.692% Max HP",
-                                    "106.103% ATK+1.819% Max HP",
-                                    "113.505% ATK+1.946% Max HP",
-                                    "123.375% ATK+2.115% Max HP",
-                                    "130.778% ATK+2.242% Max HP",
-                                    "138.18% ATK+2.369% Max HP",
-                                    "148.05% ATK+2.538% Max HP",
-                                    "157.92% ATK+2.707% Max HP",
-                                    "167.79% ATK+2.876% Max HP",
-                                    "177.66% ATK+3.046% Max HP",
-                                    "187.53% ATK+3.215% Max HP",
-                                    "197.4% ATK+3.384% Max HP",
-                                    "209.737% ATK+3.596% Max HP",
-                                    "222.075% ATK+3.807% Max HP",
-                                    "234.413% ATK+4.018% Max HP"
+                                    "98.7%攻撃力+1.692%HP上限",
+                                    "106.103%攻撃力+1.819%HP上限",
+                                    "113.505%攻撃力+1.946%HP上限",
+                                    "123.375%攻撃力+2.115%HP上限",
+                                    "130.778%攻撃力+2.242%HP上限",
+                                    "138.18%攻撃力+2.369%HP上限",
+                                    "148.05%攻撃力+2.538%HP上限",
+                                    "157.92%攻撃力+2.707%HP上限",
+                                    "167.79%攻撃力+2.876%HP上限",
+                                    "177.66%攻撃力+3.046%HP上限",
+                                    "187.53%攻撃力+3.215%HP上限",
+                                    "197.4%攻撃力+3.384%HP上限",
+                                    "209.737%攻撃力+3.596%HP上限",
+                                    "222.075%攻撃力+3.807%HP上限",
+                                    "234.413%攻撃力+4.018%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Incineration Drive DMG",
+                                "Desc": "残火蹴のダメージ",
                                 "ParamLevelList": [
-                                    "139.3% ATK+2.388% Max HP",
-                                    "149.748% ATK+2.567% Max HP",
-                                    "160.195% ATK+2.746% Max HP",
-                                    "174.125% ATK+2.985% Max HP",
-                                    "184.573% ATK+3.164% Max HP",
-                                    "195.02% ATK+3.343% Max HP",
-                                    "208.95% ATK+3.582% Max HP",
-                                    "222.88% ATK+3.821% Max HP",
-                                    "236.81% ATK+4.06% Max HP",
-                                    "250.74% ATK+4.298% Max HP",
-                                    "264.67% ATK+4.537% Max HP",
-                                    "278.6% ATK+4.776% Max HP",
-                                    "296.012% ATK+5.074% Max HP",
-                                    "313.425% ATK+5.373% Max HP",
-                                    "330.837% ATK+5.672% Max HP"
+                                    "139.3%攻撃力+2.388%HP上限",
+                                    "149.748%攻撃力+2.567%HP上限",
+                                    "160.195%攻撃力+2.746%HP上限",
+                                    "174.125%攻撃力+2.985%HP上限",
+                                    "184.573%攻撃力+3.164%HP上限",
+                                    "195.02%攻撃力+3.343%HP上限",
+                                    "208.95%攻撃力+3.582%HP上限",
+                                    "222.88%攻撃力+3.821%HP上限",
+                                    "236.81%攻撃力+4.06%HP上限",
+                                    "250.74%攻撃力+4.298%HP上限",
+                                    "264.67%攻撃力+4.537%HP上限",
+                                    "278.6%攻撃力+4.776%HP上限",
+                                    "296.012%攻撃力+5.074%HP上限",
+                                    "313.425%攻撃力+5.373%HP上限",
+                                    "330.837%攻撃力+5.672%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -1010,56 +1010,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Unstinting Succor",
-                        "Desc": "Within 6 seconds after Dehya retrieves the Fiery Sanctum field through <color style='color:#FFD780;'>Molten Inferno: Ranging Flame</color> or <color style='color:#FFD780;'>Leonine Bite</color>, she will take 60% less DMG when receiving DMG from Redmane's Blood. This effect can be triggered once every 2s.<br>Additionally, within 9s after Dehya unleashes <color style='color:#FFD780;'>Molten Inferno: Indomitable Flame</color>, she will grant all party members the Gold-Forged Form state. This state will further increase a character's resistance to interruption when they are within the Fiery Sanctum field. Gold-Forged Form can be activated once every 18s.",
+                        "Name": "惜しみなき扶翼",
+                        "Desc": "<color style='color:#FFD780;'>熔鉄流獄 · 剣域熾焔</color>、または<color style='color:#FFD780;'>炎哮獅子咬</color>を通して浄焔剣獄を回収してから6秒間、ディシアが赤鬣の血によるダメージを受ける際、そのダメージ-60%。この効果は2秒毎に1回のみ発動可能。<br>また、ディシアが<color style='color:#FFD780;'>熔鉄流獄 · 浄焔怒涛</color>を発動してから9秒間、チーム全員に「熔金の躰」状態を付与する。熔金の躰状態にあるキャラクターが浄焔剣獄領域内にいる時、追加の中断耐性を獲得する。なお、熔金の躰状態の発生は18秒毎に1回のみ可能。",
                         "Icon": "UI_Talent_S_Dehya_05"
                     },
                     {
-                        "Name": "Stalwart and True",
-                        "Desc": "When her HP is less than 40%, Dehya will recover 20% of her Max HP and will restore 6% of her Max HP every 2s for the next 10s. This effect can be triggered once every 20s.",
+                        "Name": "至誠の尊崇",
+                        "Desc": "HPが40%未満の時、ディシアはHP上限の20%を基にHPを回復する。さらにそれから10秒間、HP上限の6%を基に2秒ごとにディシアのHPを回復する。この効果は20秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Dehya_06"
                     },
                     {
-                        "Name": "The Sunlit Way",
-                        "Desc": "During the day (06:00 – 18:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "陽の射す正道",
+                        "Desc": "日中（6時から18時まで）になると、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%。<br>この効果は秘境、征討領域、深境螺旋では発動されない。また、疾走効果は重ね掛け不可。",
                         "Icon": "UI_Talent_S_Dehya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "The Flame Incandescent",
-                        "Desc": "Dehya's Max HP is increased by 20%, and she deals bonus DMG based on her Max HP when using the following attacks:<br> · <color style='color:#FFD780;'>Molten Inferno</color>'s DMG will be increased by 3.6% of her Max HP.<br> · <color style='color:#FFD780;'>Leonine Bite</color>'s DMG will be increased by 6% of her Max HP.",
+                        "Name": "煌めく皎潔の炎",
+                        "Desc": "ディシアのHP上限+20%。またHP上限を基準に、ディシアの下記攻撃のダメージが増加する。<br> · <color style='color:#FFD780;'>熔鉄流獄</color>のダメージ増加量：HP上限の3.6%。<br> · <color style='color:#FFD780;'>炎哮獅子咬</color>のダメージ増加量：HP上限の6%。",
                         "Icon": "UI_Talent_S_Dehya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "The Sand-Blades Glittering",
-                        "Desc": "When Dehya uses <color style='color:#FFD780;'>Molten Inferno: Ranging Flame</color>, the duration of the recreated Fiery Sanctum field will be increased by 6s.<br>Additionally, when a Fiery Sanctum exists on the field, DMG dealt by its next coordinated attack will be increased by 50% when active character(s) within the Fiery Sanctum field are attacked.",
+                        "Name": "燿く清砂の利刃",
+                        "Desc": "<color style='color:#FFD780;'>熔鉄流獄 · 剣域熾焔</color>発動時、再生成された「浄焔剣獄」領域の継続時間+6秒。<br>また、フィールド上に「浄焔剣獄」領域が存在する場合、領域内フィールド上キャラクターが攻撃を受けると、「浄焔剣獄」による次の連携攻撃のダメージ+50%。",
                         "Icon": "UI_Talent_S_Dehya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "A Rage Swift as Fire",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Leonine Bite</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "掠める熾炎の怒り",
+                        "Desc": "<color style='color:#FFD780;'>炎哮獅子咬</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Dehya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "An Oath Abiding",
-                        "Desc": "When Flame-Mane's Fist and Incineration Drive attacks unleashed during <color style='color:#FFD780;'>Leonine Bite</color> hit opponents, they will restore 1.5 Energy for Dehya and 2.5% of her Max HP. This effect can be triggered once every 0.2s.",
+                        "Name": "誓いし永遠の銘心",
+                        "Desc": "<color style='color:#FFD780;'>炎哮獅子咬</color>の熾鬣拳、または残火蹴が敵に命中した時、ディシアの元素エネルギーを1.5回復し、またHP上限の2.5%を基にディシアのHPを回復する。この効果は0.2秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Dehya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "The Alpha Unleashed",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Molten Inferno</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "不縛なる至高の獅子",
+                        "Desc": "<color style='color:#FFD780;'>熔鉄流獄</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Dehya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "The Burning Claws Cleaving",
-                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Leonine Bite</color> is increased by 10%.<br>Additionally, after a Flame-Mane's Fist attack hits an opponent and deals CRIT Hits during a single Blazing Lioness state, it will cause the CRIT DMG of Leonine Bite to increase by 15% for the rest of Blazing Lioness's duration and extend that duration by 0.5s. This effect can be triggered every 0.2s. The duration can be extended for a maximum of 2s and CRIT DMG can be increased by a maximum of 60% this way.",
+                        "Name": "黄金を裂く焔爪",
+                        "Desc": "<color style='color:#FFD780;'>炎哮獅子咬</color>の会心率+10%。<br>また、1回の熾炎獅子の継続時間中、熾鬣拳が敵に命中し会心を起こすと、継続時間内の炎哮獅子咬の会心ダメージ+15%、熾炎獅子の継続時間+0.5秒。この効果は0.2秒毎に1回のみ発動可能。この方法で延長できる継続時間は2秒まで、アップできる会心ダメージは60%までとなる。",
                         "Icon": "UI_Talent_S_Dehya_04"
                     }
                 ]

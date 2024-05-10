@@ -4,469 +4,469 @@ var _AvatarFetterConfig_ = {
     "3": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The Knights of Favonius are the protectors of Mondstadt, the swords and shields of the city.<br>In addition to keeping the city and the surrounding travel routes safe from the threat of wild monsters, the Knights' most important responsibility is maintaining order among Mondstadt's inhabitants.<br>Mondstadt is the City of Freedom, but unchecked freedom without any kind of rules only invites chaos and anxiety.<br>Jean's understanding of this is the reason she remains diligent at all times, holding herself to impeccable standards.<br>However, she often finds that she exhausts her monthly quota of coffee within the first few days of the month as a result.",
+                "Title": "キャラクター詳細",
+                "Content": "西風騎士団はモンドを守る剣と盾である。<br>荒野の魔物を退治し、町や道路の安全を守ることだけでなく、騎士団にはモンドの秩序を守るという大事な使命がある。<br>モンドは自由の都ではあるが、自由を守るルールがなければ、混沌と不安が溢れることになる。<br>ジンはそれをわかっているからこそ、謹厳であるべきと自分を一番厳しく律してきた。<br>——そして彼女はいつも自分でも気付かないうちに、月初めにその月に割り当てられたコーヒーを全部飲んでしまう。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The Gunnhildr Clan is the oldest family of knights in Mondstadt, dating back to even before the very first epic was written.<br>However, this long and proud lineage can also be a burden. Jean was raised by her mother to be the successor to the Gunnhildr Clan.<br>She was trained in all the things a knight must know and all the qualities they must exhibit, from discipline, etiquette and conduct, to knowledge of history and ballads, as well as maintaining peak swordsmanship and physical fitness. Only by upholding this standard can Jean carry the mantle of the Gunnhildr Clan, whose motto is: \"For Mondstadt, as always.\"<br>Some time ago, there was a joke commonly told in Mondstadt's taverns: A Gunnhildr learns to say \"For Mondstadt, as always\" before learning to say \"Mommy.\"<br>As a child, Jean once lifted her head up from the book she was reading, \"Breeze Amidst the Forest - Ballad Selection,\" and saw the other children her age happily playing with pinwheels outside the window. The young Jean knew in that moment what her family motto meant to her.<br>Now, when she lifts her head up from her piles of paperwork and sees the next generation of children doing the same thing, Acting Grand Master Jean has no regrets about her years of service to that motto.<br>\"You have to give your all to do the right thing. Always.\"",
+                "Title": "キャラクターストーリー1",
+                "Content": "グンヒルド家は古い騎士の一族である。伝承によると、最初の史詩が生まれた日から既に彼らはモンドを守ってきたそうだ。<br>しかし、歴史の長い血脈には必然的に重い責任が伴う。ジンは幼い頃から母親に騎士の継承者として育てられた。<br>騎士に相応しい身だしなみ、礼儀から、騎士の歴史、詩、騎士に必須な剣術、身体能力まで、ジンは全てマスターした。そうしなければ、グンヒルド家の家訓「モンドを守る」ことを実行できないからだ。<br>昔、酒場ではある冗談が広まっていた。グンヒルド家の長男長女は「ママ」よりも「モンドを守る」という言葉を先に覚えると。<br>『森の風 · ベストコレクション』から顔を上げ、自分と同じくらいの年の子が風車を手に、笑いながら走っている姿を見て、幼いながらもジンはその言葉の意味を理解した。<br>そして今、たくさんの書類から顔を上げ、風車を手に笑いながら走っていくモンドの子供たちを眺める代理団長は、あの時間に対して少しの後悔も感じていない。<br>「これは正しいことだ。どんなにつらくても、正しいことは全力で行うべきだ」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "\"Master Jean is so reliable.\"<br>\"If you ever run into trouble, seek Jean. She'll know what to do.\"<br>The denizens of Mondstadt, civilians and knights alike, all rely on Jean.<br>If someone needs help for the right reasons, Jean does not hesitate to render assistance.<br>Be it a quarrel down at the market, a relationship issue...<br>No matter how unrelated it may be to a knight's job... Jean gladly lends a hand whenever she can.<br>\"The chance to help someone in need is reason enough for a knight.\"<br>To her, her knightly duty takes priority over her role as Acting Grand Master. She believes helping others herself is the best way to assist.<br>She holds her fellow knights to the same standard.<br>Lisa the Librarian once suggested that Jean take a break and \"enjoy some afternoon tea, as is befitting of a lady.\"<br>However, to Jean, doing that which is befitting of a knight takes priority over doing that which is befitting of a lady.<br>\"Jean is so reliable.\"<br>Such is the reputation Jean enjoys in Mondstadt.<br>Her only gripe is that there are not enough hours in the day. She could never help all of those in need, even by forgoing sleep.<br>The dedication and commitment required to become someone so reliable is unimaginable.",
+                "Title": "キャラクターストーリー2",
+                "Content": "「ジン団長はとても頼もしい」<br>「なにかあったら、彼女に頼めば間違いない」<br>モンドでは、騎士も民衆も、ジンのことを頼りにしている。<br>助けが必要な時、理由が合理的であれば、彼女は必ず助けてくれる。<br>たとえ市場の口喧嘩でも、恋に関する些細な悩みでも…<br>たとえそれが騎士の仕事と全く関係がなくても、ジンに頼めば、彼女は必ず助けの手を差し伸べる。<br>「なぜ助けるのか？——困っている人を助けることが、騎士の仕事ではないか？」<br>彼女にとって、「代理団長」の仕事よりも騎士としての責任の方が大切なのだ。そして彼女は、困っている人を助けるには自ら動くのが一番確実だと思っている。これは彼女が配下の騎士たちに対して求めているものでもある。<br>図書館司書のリサはかつてジンに「たまには、レディのアフタヌーンティータイムを楽しむべきよ」と諭したことがある。<br>しかしジンにとっては、騎士の責任はレディであることよりも大事である。<br>「ジン団長はとても頼もしい」<br>人々は常にそう言って彼女のことを褒める。<br>しかし彼女にも悩みはある。それは一日の時間に限りがあるということ。たとえ睡眠を犠牲にしたとしても、全ての人を助けることはできない。<br>頼もしい人間であり続けるための努力は、他人には想像もできないものである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Given everything Jean has brought to her role as Acting Grand Master, people sometimes forget that there is, in fact, a Grand Master who is her superior.<br>This does not bother her in any way, though. Her role and title within the Knights of Favonius do not affect her work ethic in the slightest.<br>Her passion, honesty, and meticulousness come from two things.<br>One is her education and training, which instilled in her a chivalrous spirit from a young age.<br>The other is the devoted teachings of Varka, the free-spirited Knight of Boreas and Grand Master of the Knights of Favonius, currently dispatched on a crusade.<br>The effect the relaxed and unruly Knight of Boreas Varka has had on Jean's growth has been great.<br>\"Grand Master, please take your job seriously. All of Mondstadt looks up to you.\"<br>\"Well, you are my second-in-command, so helping me out is part of your job description. This way, I can focus on the really important things, wouldn't you agree?\"<br>\"...\"<br>He is the knight of new frontiers and legendary conquests, while she is the knight of maintaining peace and freedom.<br>Jean does not resent Varka; perhaps there is wisdom in his conduct. However, what Varka leaves undone falls on her shoulders, and it is then down to her to do the right thing.<br>Half a year ago, Varka led the elite knights of Favonius on yet another expedition away from Mondstadt.<br>An expedition — how typical of Varka's character.<br>\"I'll leave things here to you. I mean, you've basically been doing my job for years now, anyway.\"<br>\"Leave it to me, Grand Master.\"<br>After seeing the Grand Master off, Jean sat by the window and thought to herself:<br>Upon your return, I will show you a kinder, more prosperous, and more peaceful Mondstadt.",
+                "Title": "キャラクターストーリー3",
+                "Content": "ジンが代理団長になった今、彼女の上に「大団長」がいることを忘れた人は少なくない。<br>もちろん、彼女はそんな事を気にしたことはない。騎士団内の地位と称号は、彼女の行動になんの影響も与えないからである。<br>ジンの熱意、正直さ、そして真摯な姿勢は二つの要因から来ている。<br>一つ目は、彼女が幼い頃に受けた教育と訓練。それらは騎士道精神を彼女の魂の奥深くに刻んだ。<br>二つ目は、現在席を離れている西風騎士団団長ファルカによる教育だ。あの自由で締まりのない飄々とした騎士は、ジンの成長に大きな影響を与えた。<br>「大団長、真面目に仕事をしてください。モンドのあなたに対する期待と向き合ってください」<br>「お嬢さん、君は俺の助手。俺の仕事を分担するのは当然だよ。そうすれば、この大団長ももっと大事なことをする余裕ができるだろ？」<br>「……」<br>彼は征服と伝説を創った騎士。そして彼女は平和と自由を守る騎士である。<br>ジンはファルカを嫌っているわけではない。ファルカのやり方にも一理あるのかもしれない。だが、ジンは大団長ができなかった正しいことをしなければならない。<br>半年前、ファルカは西風騎士の精鋭たちを連れて、再びモンドを離れ遠征に出た…<br>遠征——大団長らしい冒険である。<br>「騎士団は任せたぞ。ここ数年はあんたが団長の仕事をしてきたしな。」<br>「安心して任せてください、大団長。」<br>あなたが帰ってくる日、モンドは今よりも暖かく、平和で、栄えた場所になっているはずだから。<br>窓から団長を見送った彼女は、そう思ったのである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The great tree at Windrise is where the first Dandelion Knight came to the end of her journey.<br>She was Vennessa, the founder of the Knights of Favonius and the restorer of Mondstadt.<br>She bade farewell to the city she had vowed to protect, leaving behind her legend and a single sapling.<br>After centuries of basking in the bliss of the thousand winds, this sapling grew into a towering tree.<br>Jean was conferred the title of \"Dandelion Knight\" at the age of fifteen.<br>The Dandelion Knight is also known as Lionfang Knight. Passed down through generations of knights, the title is bestowed upon only the most distinguished.<br>On the day she received the title, Jean excused herself from the celebrations that followed the conferment ceremony. As if following in the footsteps of her childhood hero, she went and stood before the great tree.<br>The title of Dandelion Knight symbolizes Vennessa's legacy of resistance and benevolence. So how, Jean thought, could one such as herself be worthy of this honorable title?<br>More than a millennium had passed since Mondstadt's restoration. Did she really have what it would take to continue to protect this ancient and proud land of freedom?<br>Beneath her outwardly mature visage lay the heart of a young girl, who had only just received the title and remained wholly unprepared for the task that lay before her.<br>The wind blew from far away, and she felt it flow within her as it gently whisked away her doubts and worries, leaving her with an unwavering determination:<br>For Mondstadt, as always.<br>To become a warrior as kind and as determined as Vennessa, and to fight for her people and for freedom... Yes, this was the true meaning of her simple family motto.<br>To this day, whenever Jean feels weary or feels herself beginning to waver, she comes and stands before this tree and lets the wind console her once more. It carries away her fatigue, so that she may once more have the strength to carry on.<br>The great tree at Windrise marked the end of the first Lionfang Knight's journey.<br>So too does it symbolize the beginning of Jean's.",
+                "Title": "キャラクターストーリー4",
+                "Content": "風立ちの地にある神木は、初代「蒲公英騎士」の終点である。<br>記載によると、ここは西風騎士団を作り、モンドを再建した初代蒲公英騎士 · ヴァネッサが人生の最後に訪れた地だ。<br>彼女は風立ちの地で自分自身が守ってきた城と別れを告げ、自身の物語と一株の苗だけ残した。<br>この苗は千風の加護の下、太陽と月に照らされ、天に届く巨木となった。<br>ジンが「蒲公英騎士」の名を授かったのは彼女が15歳の時。<br>「蒲公英騎士」、またの名を「獅牙騎士」。それは歴代で最も優れた騎士のみが得られる栄誉である。<br>称号を授かる儀式が終わった後、ジンは祝いのパーティーをこっそり抜け、憧れの英雄が歩んだ道を追いかけるように、その木の前に来た。<br>「蒲公英騎士」の名は、ヴァネッサの戦いと慈愛を象徴するもの。自分にそんな偉大な称号を受け継ぐ資格はあるのだろうか？<br>モンドの再建から1000年以上が経った今、自分にはこの古くから自由と誇りに満ちた土地を守る力はあるのだろうか？<br>いくら外見が大人びているとは言え、彼女は騎士の成人式を済ませたばかりで、まだ心の準備ができていない少女である。<br>その時、遠くから一陣の風が吹き、彼女を柔らかく包み込む。そして、その胸にある不安を吹き飛ばし、乱れた心を風の中で整え、揺らぎない決心だけを胸に残していった。<br>「モンドを守る。」<br>——ヴァネッサのような、優しくも決して揺らぐことのない戦士になって、同胞のために戦い、自由のために抗う。きっとあの単純で厳しい家訓が伝えたかったのはこれなのだろう。<br>今でも、疲れや不安を感じた時、ジンはこの木の下に来る。風は彼女の戸惑いを消し、前進する力を与えてくれるから。<br>風立ちの地にある神木は、初代「獅牙騎士」の道の終点であり、<br>そして「蒲公英騎士」ジンの始まりでもある。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Master Jean has a secret.<br>The Gunnhildr Clan is a venerable knightly house. This prideful blood comes from Jean's mother, Frederica.<br>Jean's father on the other hand is Seamus Pegg, an adventurer famed throughout the continent. When he came to Mondstadt, he dusted off his past self and started anew with the Church of Favonius, and ascended to high office within it, becoming known as the Cardinal of Daybreak.<br>The two lovers eventually parted ways. Young Jean, holding her mother's hand, would watch the silhouettes of her father and her sister, Barbara, grow ever more distant.<br>Later, Barbara would follow in her father's footsteps and join the Church of Favonius, becoming a deaconess much beloved by the people.<br>Jean has always wanted to get closer to her younger sister by blood, but cannot bring herself to say anything when faced with Barbara's evasive eyes.<br>Perhaps this all-too-similar awkwardness is a sign that the sentiment is shared.<br>Master Jean has yet another secret.<br>No matter how many times she has read the historical classics, despite her title of Dandelion Knight, and though she has become the Acting Grand Master whom everyone relies on...<br>Jean still loves romance novels.<br>This is not for the years as a young girl that she missed amid her training and duties, or due to the rift that formed in her parents' marriage.<br>Jean simply yearns for the mutual attraction spoken of in such stories, for those emotions as subtle and fragile as spider-silk.<br>As a knight, she must put Mondstadt and the Knights of Favonius first.<br>But...<br>\"If I too could...\"<br>In her office, deep at night, Jean once again finishes reading \"Vera's Melancholy.\"<br>\"If I have the time, it should be fine to go to Cape Oath, just before daybreak... right?\"<br>Lowering her head, Jean peeks out her window at the glittering stars above.",
+                "Title": "キャラクターストーリー5",
+                "Content": "ジン団長には秘密がある。<br>グンヒルド家は古い騎士の一族だ。ジンはこの誇り高き血筋を、自分の母であるフレデリカから引いている。<br>ジンの父は有名な冒険者——サイモン · ペッチ。モンドに定住してから、彼は冒険から身を引き、西風教会に参加した。やがて、彼は西風教会の総監に昇進した。通称「払暁の枢機卿」だ。<br>かつて愛し合った二人はそれぞれ別の道を選ぶ。幼いジンは母の手を握って、父と妹のバーバラの離れていく背中をただ見ている事しかできなかった。<br>やがて、バーバラも父のように西風教会の一員となり、モンドの人々に愛される牧師となった。<br>今までジンは、血の繋がった妹のバーバラに接近しようとしたが、バーバラはどうすればいいのか分からず、ずっと避けている。<br>この似通う不器用さは、正に姉妹の心が繋がっている証拠であろう。<br>ジン団長には、もう1つの秘密がある。<br>歴史の書籍を読み尽くし、「蒲公英騎士」の名を背負い、皆に信頼される代理団長ではあるが…<br>ジンは、恋愛小説が大好きなのである。<br>少女時代を訓練と激務に費やした事や、親の離婚の影響ではない。<br>恋愛小説の中で語られる両思いや脆そうで絶妙な関係が好きなのだ。<br>騎士として、モンドと西風騎士団を最優先しなければならない。<br>だが…<br>「もし、私にも…」<br>深夜の執務室で『少女ヴィーラの憂鬱』を再度読み終えたジン。<br>「時間があれば、夜明け前の誓いの岬を見に行っても大丈夫。大丈夫なはずだ…」<br>ジンは俯き、星の光が照らす窓にもたれ掛り密かに考えた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Jean's Daily Schedule - Ver. XVII",
-                "Content": "This schedule is accurate down to the minute.<br>From a morning run with Amber followed a breakfast trip with Lisa on the way, to doing her own laundry by hand and settling her own change of clothes at night — all things great and small pack Jean's schedule rather tightly.<br>Every completed item is ticked off, while ones delayed due to external factors list the detailed whys and wherefores.<br>Next to the item \"Mondstadt Public Facilities Review\" — delayed due to a bout of illness — is written the following \"completed at 3 am, end-of-month book purchase award is canceled.\"<br>Jean sometimes thinks that inspiration for this schedule may have been the training program her mother drew up for her ten years ago.",
+                "Title": "ジン団長のスケジュール · Ver.17",
+                "Content": "ここに分刻みのスケジュール表がある。<br>「朝、アンバーと一緒にランニングし、ついでにリサの朝食を買う。夜は服を手洗いし整理する」細かいことまでちゃんと記載されており、予定がぎっしりと詰まっている。<br>完成した項目にはマークが付けられている。外部的要因で遅れた項目は、備考欄に原因が記載されている。<br>体調不良で完成が遅くなった「モンド公共施設評議報告」の項目の備考欄に「夜中3時に完成、今月末の褒美である書籍購入は取り消し」と書かれていた。<br>このスケジュール表の書き方は、十年前の母が作ってくれた訓練表の影響を受けているのではないかと、ジンはたまに思う。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "If one were to go by skill alone, Jean has long become one of the best swordsmen in Mondstadt.<br>But in Jean's heart, she would rather be a shield that defends freedom and song than a sword that cuts through corruption and darkness.<br>\"Protecting\" has always been a tougher task than \"destroying.\"<br>Around the time when she was promoted from Captain of her squad to Master of the Knights, a huge challenge stood before her. From without, the Fatui exerted diplomatic pressure, and from within, there were traitors — comrades of the former Inspector. Regrouping and finding a way to break through was no easy task.<br>But Jean was able to fend off the external pressure with one hand, and lead the Knights to smash the many plots of the Abyss Order with the other, re-establishing the authority of the Knights of Favonius.<br>Jean will never forget the moment she received her Vision. At that moment, all seemed to grow quiet as she felt the breeze flow through her hand. The world seemed to fade away, save for the time-honored motto of the house of Gunnhildr:<br>\"For Mondstadt, as always.\"",
+                "Title": "神の目",
+                "Content": "単に強さだけで言えば、ジンはすでにモンドで一二を争うレベルの剣士である。だが腐朽と暗闇を突き通す剣より、歌声と自由を護る盾になりたいとジンは心から思っている。<br>「守護」は「破壊」より難しい。<br>小隊隊長から副団長に昇進した時、ジンの目の前にこの壁が立ちはだかった。外部はファデュイからの外交圧力で、内部には裏切り者——元督察長の仲間。こんな状況を立て直すのは簡単なことではない<br>だが、ジンは一人で外部の圧力に屈する事なく騎士団を率い、アビス教団の数々の陰謀を砕き、西風騎士団のかつての栄光を取り戻した。<br>「神の目」を手に入れた瞬間の事を、ジンは一生忘れはしない。手のひらに吹き上がるそよ風を感じた刹那、その場は静寂に包まれ、空間からは色が消えた。ただ、グンヒルド家の古く厳しい家訓だけが、ジンの頭の中に浮かんでいた。<br>「モンドを守る」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Jean, the Dandelion Knight, requesting approval to join your party. From this day onwards, my honor and loyalty lie with you.",
+                "Title": "初めまして…",
+                "Content": "「蒲公英騎士」 · ジン、入隊させていただきたい。これから先、私の栄誉と忠誠は貴方と共にある！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Operation",
-                "Content": "It's time to move on, we shouldn't stay here.",
+                "Title": "世間話 · 行動",
+                "Content": "行動するのだ。ここに留まっているわけにはいかない。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Knights of Favonius",
-                "Content": "I do hope the Knights of Favonius are all working hard...",
+                "Title": "世間話 · 騎士団",
+                "Content": "騎士団の皆は…真面目にやっているのだろうか？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Target",
-                "Content": "Onwards! We have work to do.",
+                "Title": "世間話 · 目標",
+                "Content": "行こう、次の目的地へ！",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "The rain won't slow me down.",
+                "Title": "雨の日…",
+                "Content": "雨が降ろうと、私の行く手を遮ることはできぬ。",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "This weather is perfect, we should move out.",
+                "Title": "雨上がり…",
+                "Content": "こういう天気こそ行動に適しているのだ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Huh, snow. Remember — tend to your boots when we return.",
+                "Title": "雪の日…",
+                "Content": "雪だ。ブーツの手入れを念入りにな。",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Such fine weather.",
+                "Title": "風の日…",
+                "Content": "気持ちのいい天気だ。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Legend has it the wind was unusually strong on that day, too...",
+                "Title": "暴風の日…",
+                "Content": "聞くところでは、あの日も珍しく強い風が吹いていたらしい…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "A successful day starts from the morning. Let's give it our all today.",
+                "Title": "おはよう…",
+                "Content": "「一日の計は早朝にあり」。今日も頑張ろう。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "We've still got work to do. Let's keep going.",
+                "Title": "こんにちは…",
+                "Content": "よし、今から任務を始めよう。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Huh, it seems I'm immune to coffee now. Perhaps I need to ask Lisa for something... a little stronger...",
+                "Title": "こんばんは…",
+                "Content": "どうやら、コーヒーに耐性がついたようだな。他の代替品があればいいのだが……リサに聞いてみよう。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Training is finished for today. Great work, you've earned a good rest.",
+                "Title": "おやすみ…",
+                "Content": "今日の訓練はここまでにしよう。よくやった。ご苦労様。",
                 "Tips": []
             },
             {
-                "Title": "About Jean",
-                "Content": "Today I had no choice but to cut down five Ruin Guards to protect the people of our city... Ugh, I must continue to work harder. Though hostile, destroying such precious artifacts is still a loss to us all. I must find a less destructive way to bring them down next time...",
+                "Title": "ジン自身について…",
+                "Content": "今日は人々を守るためとは言え、五つの遺跡守衛を叩き切って、八つ裂きにしてしまった。あ…私はまだ自分を磨き続けなければいけない。あれは貴重な文化遺産なので、今度は素手で倒してみるべきだ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Creed",
-                "Content": "You have my complete and full support. Of course, if your path ever deviates from justice, I will not hesitate to point it out.",
+                "Title": "信念について…",
+                "Content": "全力で君を助けよう。もちろん、君の進む道が正義からかけ離れた時、私は迷わず指摘させてもらう。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Oath",
-                "Content": "I swear by this sword, victory shall be yours.",
+                "Title": "誓いについて…",
+                "Content": "この剣に誓おう。必ず勝利を君に捧げると。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Quest",
-                "Content": "Our work will not handle itself... But, I suppose the occasional short break is warranted. Let us rest for a couple of minutes.",
+                "Title": "任務について…",
+                "Content": "任務は勝手に終わるものではない。だが、適度な息抜きも悪くはない。今日は特別に数分の昼休みをとろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "For Mondstadt, as always is the Gunnhildr family motto. Every time I use my Vision, I am reminded of my mother and the hopes of the people of Mondstadt. For Mondstadt, for freedom — that is what I fight for.",
+                "Title": "「神の目」について…",
+                "Content": "「モンドを守る」、それはグンヒルド家の家訓だ。「神の目」を使う度に、私は母上様、そしてモンドの人々の期待を思い出す。モンドのため、自由のために戦うことに、私は躊躇ったりしない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "On behalf of the Knights of Favonius, I would like to extend my gratitude to you for all you have done for Mondstadt. Please remember to rest from time to ti... Did I miss something? What are you laughing at? Did I say something odd?",
+                "Title": "シェアしたいこと…",
+                "Content": "西風騎士団を代表して、君がモンドのためにしてくれた全てのことに感謝する。どうか無理をせず、適度に…急に笑い出してどうしたのだ？私が何かおかしなことを言ったか？",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "\"Dandelion, Dandelion, ride the wind to a faraway land.\" Who knows, the wind might take it all the way to Celestia.",
+                "Title": "興味のあること…",
+                "Content": "「蒲公英、蒲公英、風と共に遠くへ行くがいい。」蒲公英は、風に乗って天空の島まで行けるのかもしれないな。",
                 "Tips": []
             },
             {
-                "Title": "About Barbara",
-                "Content": "Barbara is a hard worker, but I feel she's too hard on herself sometimes... What? You ask me how I know all of this? It's because the order also manages the Church.",
+                "Title": "バーバラについて…",
+                "Content": "バーバラはとても頑張っている。ただ、時々無理しすぎだ…ん？どうしてそんなによく知っているかって？西風教会も騎士団の管轄だからだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "When Lisa is around, I always have peace of mind.",
+                "Title": "リサについて…",
+                "Content": "リサ、彼女がいれば何かと安心だ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Amber",
-                "Content": "I must say that Amber's development has impressed me recently. I hope that one day, her deeds will become the words of a bard's tale.",
+                "Title": "アンバーについて…",
+                "Content": "アンバーはこのところ着実に成長している。いつの日か、彼女の功績も吟遊詩人によって歌われるといいのだが。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya",
-                "Content": "Is that right...? Kaeya also gave you some suggestions. He is an excellent knight after all — this is a fact no one can deny.",
+                "Title": "ガイアについて…",
+                "Content": "そうか…ガイアも君にアドバイスをしたのか。彼は優れた西風騎士。それは間違いない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Though it may be said that it is in a child's nature to play, the things Klee plays with are far from toys. I can never take my eye off her.",
+                "Title": "クレーについて…",
+                "Content": "遊ぶことが子供の仕事と言うが、クレーが気に入るおもちゃは危険な物ばかりだ。なかなかに安心できない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "Sometimes I feel that terms like \"genius\" were originally created for Albedo.",
+                "Title": "アルベドについて…",
+                "Content": "「天才」という言葉は、アルベドのような人のためにあるのかもしれない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "Grand Master Varka is the legend of his generation. On the day of his triumphant return, I shall be sure to personally introduce you to him. I'm sure you too will be in awe of his greatness.",
+                "Title": "ファルカについて…",
+                "Content": "ファルカ大団長、彼は西風騎士団の生きた伝説だ。彼が帰ってきたら、話を聞いてみるといい。きっと勉強になると思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle",
-                "Content": "Noelle... She puts enormous effort into trying to become a Knight of Favonius. However, I fear she is not quite ready for the dangers that lie beyond Mondstadt's walls.",
+                "Title": "ノエルについて…",
+                "Content": "ノエル、ああ…あの西風騎士になりたがっている少女のことか。彼女の心にはまだ迷いがある。今の彼女が外の危険に触れるのは、まだ早いかもしれないな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Rosaria",
-                "Content": "Some may see Sister Rosaria as one who complains about how bothersome her work is, but she does her job well. Last time I saw her I told her she could come find me should she ever need help, to which she simply replied that doing so would be even more bothersome. I need to work harder to become of more assistance to the people of Mondstadt.",
+                "Title": "ロサリアについて…",
+                "Content": "ロサリアさんはいつも「面倒」と口にするが、実はかなり頼りになる存在だ。この前彼女に「面倒なら私も手伝うが」と言ったら、「そっちのがもっと面倒よ」って言われた。うん…やはり私もまだまだだな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc: Disillusion",
-                "Content": "Master Diluc has his reasons for being so critical of the Knights of Favonius. I am not proud of the way things went, but I cannot change the past. All I can do is keep working hard, in the hope he may one day see us in a better light... This is my duty.",
+                "Title": "ディルックについて · 申し訳なさ",
+                "Content": "ディルック先輩の騎士団への態度には理由がある。申し訳ないと感じつつも結果は変えられない…私の努力で、少しでも騎士団を見直してくれたらいいのだが…ああ、これは私が成すべき責務だ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc: Respect",
-                "Content": "Master Diluc is my senior, and I have the utmost respect for him. Though we have gone separate ways, I can sense we share the same strong commitment to protecting Mondstadt at all costs.",
+                "Title": "ディルックについて · 尊敬",
+                "Content": "ディルックは…尊敬に値する先輩だ。選んだ道は違うが、モンドを守りたいという気持ちはちゃんと伝わってくる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sucrose",
-                "Content": "Sucrose is also a rare talent in the field of alchemy. Under Albedo's mentorship, she is sure to flourish. I am sure her future will be bright. The only thing is... Ahem, I was momentarily lost in thought. It is nothing. Nothing bad, anyway.",
+                "Title": "スクロースについて…",
+                "Content": "錬金術師として、彼女も優れた才能の持ち主だ。それにアルベドがついているから、心配はないと思う。ただ…いや、なんでもない、自分の世界に入り込むのは悪いことではないはずだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula? Um... Please, do not hold her unfortunate background against her. The Knights of Favonius evaluate each person impartially. Eula has a clear sense of right and wrong and is more talented than most. The controversial statements that she makes from time to time are just a product of her personality. For instance, she always mentions wanting to challenge me, but I don't mind.",
+                "Title": "エウルアについて…",
+                "Content": "エウルア？コホン…彼女の生まれについては気にしないであげてくれ。西風騎士団は一人一人を平等に評価する。エウルアは物事の善悪をはっきりと理解していて、才能にも恵まれている。時に危険な発言をするのは彼女の性格からくるものだ。だから、どれほど私に挑戦的な態度を取ろうと、私は気にしない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Mika",
-                "Content": "The Grand Master placed Mika on the front line of the expedition team not simply because he met the requirements of the mission — more importantly, he was impressed by Mika's hardworking and grounded nature. From my own perspective, I feel very honored to work with someone like him.",
+                "Title": "ミカについて…",
+                "Content": "大団長がミカを遠征隊の斥候の要として選んだのは、任務の必要性だけでなく、彼の地道で勤勉な態度を見込んでのことだ。私の個人的な意見だが、このような仲間と共に仕事ができることをとても光栄に思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Jean: I",
-                "Content": "I shoulder the knights' trust and the people's hope. It is for this reason, I must stay vigilant.",
+                "Title": "ジンを知る · 1",
+                "Content": "私の肩には西風騎士団の信頼、そしてモンドの民の期待がかかっている。だから、気を緩めるわけにはいかないのだ。",
                 "Tips": []
             },
             {
-                "Title": "More About Jean: II",
-                "Content": "Vennessa's title — \"Dandelion Knight\" — has been passed down from generation to generation. Countless great knights were awarded with this honor and I will not bring shame to this name. Thus, I must keep going. I must become the sword and aegis of the people.",
+                "Title": "ジンを知る · 2",
+                "Content": "ヴァネッサの「蒲公英騎士」の名は現在にまで受け継がれている。かつて、数々の偉大な騎士たちがこの栄誉を授けられてきた。私がこの名を汚すわけにはいかぬのだ。だから、決して気を緩めてはいけない。人々を守るための盾と剣にならなくては。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Jean: III",
-                "Content": "Only glorious victories are recorded in legends and history books. Surely even the great knights of old must have had their struggles?<br>Wind, please show me the path.",
+                "Title": "ジンを知る · 3",
+                "Content": "伝説の物語にしろ、歴史書にしろ、偉大な騎士はその功績しか記されていない。彼らは一度も道を見失わなかったというのか……？<br>風よ、我が進むべき道を示してくれ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Jean: IV",
-                "Content": "When I'm wholeheartedly devoted to my work, all of my troubles and even my sense of time seem to just slip away. Hmm, Grand Master Varka did say to me: \"Jean, there is no better candidate for this task\"...",
+                "Title": "ジンを知る · 4",
+                "Content": "仕事に全力を尽くす時、悩みも時間も忘れてしまう。そんな時、ファルカ大団長はこう言った「君はこういうことに最もふさわしい人だ。」と。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Jean: V",
-                "Content": "As I walk with you, the path ahead becomes clearer. It's almost as if I have finally found someone I can trust. I wonder if...<br>No, this must mean that I am still lacking in strength... I must not give up, I will not — I cannot fail the Knights and the people of Mondstadt. Still... thank you.",
+                "Title": "ジンを知る · 5",
+                "Content": "君と行動を共にして、進むべき道がこれ以上なくはっきりした。まるで、ついに頼れる人が見つかったようだ。これは一体……<br>いや、きっとまだ私の努力が足りないのだ。絶対に気を緩めてはならない。西風騎士団とモンドの期待に背くわけにはいかないのだから。……だが、ありがとう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Jean's Hobbies",
-                "Content": "Maybe we can discuss the tales of legendary heroes. Have you heard the story of the heroic king of Khaenri'ah?",
+                "Title": "ジンの趣味…",
+                "Content": "君とは書物に記されている英雄たちの伝記について語り合えるかもしれないな。カーンルイア英雄王の物語を聞いたことは？",
                 "Tips": []
             },
             {
-                "Title": "Jean's Troubles",
-                "Content": "If only there was some kind of mysterious potion that could keep me awake forever... I need to have a talk with Lisa tomorrow.",
+                "Title": "ジンの悩み…",
+                "Content": "もし何か不思議な薬があって、それを飲んだら寝なくても済むとしたら…うん、明日リサに聞いてみるか？",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "It's been ages since I had pizza at Cat's Tail. If only they delivered...",
+                "Title": "好きな食べ物…",
+                "Content": "キャッツテールのピザ……長いこと食べてないな。団長室まで出前をしてくれればいいのに。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "A true knight can't afford to be a picky eater.",
+                "Title": "嫌いな食べ物…",
+                "Content": "優れた騎士は好き嫌いなどしないのだ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Not only is the taste magnificent, but you've also made sure it was healthy. You have my gratitude.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "味だけでなく、健康にまで気を配ってあるのだな。気遣いありがとう。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Hmm yes, I feel a lot more energetic now, thanks to you.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "うん、実に晴れやかな気分だ。感謝する。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ahem... all in all, I appreciate the effort.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "ふぅ…とりあえず、ご苦労だった。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Today is a day worth celebrating. If you must ask why, well, let me remind you that today is when you, the one who is blessed by the wind, came into the world. Since this is your birthday, I'll allow you to take it easy.<br>Ahem... ♪Happy birthday to you...♪<br>Uh... Please forgive my presumptuousness. I hope this gift is to your liking.",
+                "Title": "誕生日…",
+                "Content": "今日はめでたい日だ。なぜなら、風の加護を受けた君の誕生日だからだ。誕生日なんだから、ゆっくり休むといい。<br>オホン…♪ハッピーバースデー、トゥーユー♪…<br>あっ、失礼を許してくれ。このプレゼント、気に入ってくれたかな？",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Good. On to our next objective.",
+                "Title": "突破した感想 · 起",
+                "Content": "よしっ、次の目標まで一気に行くぞ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "As the wind continues to blow, so too shall I continue to fight.",
+                "Title": "突破した感想 · 承",
+                "Content": "風が止まない限り、私は足を止めたりしない。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Although we have peace, we must not become complacent. As the Acting Grand Master, I must remain vigilant.",
+                "Title": "突破した感想 · 転",
+                "Content": "一時的に平静を取り戻したとしても、油断は禁物だ。代理団長として、万が一に備えて万全に準備しておくべきだ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I am still not good enough. Ever since I met you, I have been indebted to you for your assistance. My gratitude...<br>Wind, please forgive my selfishness. Not as the Acting Grand Master, but as Jean — I hereby swear that my sword shall always go with you.",
+                "Title": "突破した感想 · 結",
+                "Content": "私はまだまだだ。君と出会ってからずっと君に助けられてきた。この感謝は…<br>風よ、どうか私情を許してくれ。代理団長ではなく、ただの「ジン」として、私の剣は君と共にあることを、ここに誓おう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Go as one!",
+                "Title": "元素スキル · 1",
+                "Content": "いざ…勝負！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Hah!",
+                "Title": "元素スキル · 2",
+                "Content": "…ハァ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Huh!",
+                "Title": "元素スキル · 3",
+                "Content": "…セァ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Wind, hear me!",
+                "Title": "元素爆発 · 1",
+                "Content": "風よ、私に応えるのだ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "I swear by my sword!",
+                "Title": "元素爆発 · 2",
+                "Content": "剣に誓う！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Barbatos, guide us.",
+                "Title": "元素爆発 · 3",
+                "Content": "風の神よ、我らを導きたまえ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "What a pleasant surprise.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "思ってもない収穫だ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Hmm, things are going a little too smoothly today...",
+                "Title": "宝箱を開ける · 2",
+                "Content": "うん、実に幸運な一日だ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I hope the others find some.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "皆も宝が手に入るといいな。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I'm... I'm fine...",
+                "Title": "HP低下 · 1",
+                "Content": "私は、大丈夫だ…！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "My companions... need me...",
+                "Title": "HP低下 · 2",
+                "Content": "仲間を…守らなくては…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I can not give up...",
+                "Title": "HP低下 · 3",
+                "Content": "まだ諦めるわけには…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "You're injured... get to safety!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "怪我をしているではないか…一時退却を！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I'll take over.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "私に任せろ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Mondstadt...",
+                "Title": "戦闘不能 · 1",
+                "Content": "モンド…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Everyone has their limits...",
+                "Title": "戦闘不能 · 2",
+                "Content": "個人の力には限界がある…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I have failed...",
+                "Title": "戦闘不能 · 3",
+                "Content": "私には…まだ荷が重い…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh! Barely a scratch!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "この程度の傷！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "We may leave at any time.",
+                "Title": "チーム加入 · 1",
+                "Content": "いつでも出発できる。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Ready for anything.",
+                "Title": "チーム加入 · 2",
+                "Content": "準備は万端だ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let the wind lead.",
+                "Title": "チーム加入 · 3",
+                "Content": "風の導きのままに。",
                 "Tips": []
             }
         ]
@@ -478,22 +478,22 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340001,
-                "Name": "Sea Breeze Dandelion",
-                "Desc": "Jean's summer wear. Light and cool, but no less elegant for it. The perfect choice for a trip to the seaside.",
+                "Name": "海風の夢",
+                "Desc": "夏をモチーフにしたジンの衣装。涼しげな作りだが、同時に優雅さも感じられる。海辺の旅にぴったり。",
                 "Icon": "UI_AvatarIcon_QinCostumeSea",
                 "Quality": 4
             },
             {
                 "ID": 340006,
-                "Name": "Gunnhildr's Legacy",
-                "Desc": "Jean's outfit. This classic knight's ceremonial outfit is suited to all manner of occasions.",
+                "Name": "グンヒルドの伝承",
+                "Desc": "ジンの衣装。あらゆる場面に適応する、優雅で洗練された礼服。",
                 "Icon": "UI_AvatarIcon_QinCostumeWic",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Favonian Devotion",
-                "Desc": "Jean's outfit. Neat and smart clothing that emphasizes her chivalry.",
+                "Name": "風の加護",
+                "Desc": "ジンの衣装。騎士道精神を表したシャープな服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108044,
             "JD": 108043,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Jean's specialty. This pizza almost seems more art than food. Just one slice is enough to have you raring to go. Is this what keeps Jean working so hard?",
+            "Name": "<b>眠気覚ましピザ</b>",
+            "Eff": "選択したキャラのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。",
+            "Desc": "ジンのオリジナル料理。工芸品のように整えられたピザ。一切れ食べるだけで元気がみなぎる。彼女が何時間も仕事を続けられる秘密は、これだろうか？",
             "Recipe": {
                 "100011": 4,
                 "110001": 3,
@@ -512,8 +512,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The dandelion, also called \"lion's fang\" by some, is the flower most sensitive to the direction of the wind.",
+            "Name": "<b>ジン·風向き</b>",
+            "Desc": "名刺の飾り紋。<br>蒲公英の別称は「獅牙」、風向きに最も敏感な花である。",
             "Pic": "UI_NameCardPic_Qin_P"
         }
     }

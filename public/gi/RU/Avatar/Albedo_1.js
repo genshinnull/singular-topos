@@ -34,14 +34,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Favonius Bladework - Weiss",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Фехтовальный стиль Фавония: Мел",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "36.739%",
                                     "39.73%",
@@ -61,7 +61,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "36.739%",
                                     "39.73%",
@@ -81,7 +81,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "47.455%",
                                     "51.317%",
@@ -101,7 +101,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "49.751%",
                                     "53.8%",
@@ -121,7 +121,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "62.074%",
                                     "67.127%",
@@ -141,7 +141,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "47.3%+60.2%",
                                     "51.15%+65.1%",
@@ -161,27 +161,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -201,7 +201,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -223,14 +223,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Abiogenesis: Solar Isotoma",
-                        "Desc": "Albedo creates a Solar Isotoma using alchemy, which deals <color style='color:#FFE699;'>AoE Geo DMG</color> on appearance.<br><br><color style='color:#FFD780;'>Solar Isotoma</color><br>has the following properties:<br> · When opponents within the Solar Isotoma field take DMG, the Solar Isotoma will generate Transient Blossoms which deal <color style='color:#FFE699;'>AoE Geo DMG</color>. DMG dealt scales off Albedo's DEF. <br> · Transient Blossoms can only be generated once every 2s.<br> · When a character is located at the locus of the Solar Isotoma, the Solar Isotoma will accumulate Geo power to form a crystallized platform that lifts the character up to a certain height. Only one crystallized platform can exist at a time.<br> · Solar Isotoma is considered a <color style='color:#FFE699;'>Geo construct</color>. Only one Solar Isotoma created by Albedo himself can exist at a time. <br><br><color style='color:#FFD780;'>Hold</color> to designate the location of the skill.<br><br><i>This Geo bloom has an unusual property mirrored in the aim of alchemy. To rise from the earth, soar into the sky, and become the sun.</i>",
+                        "Name": "Абиогенез: Цветок солнца",
+                        "Desc": "С помощью алхимии Альбедо создаёт Цветок солнца, который наносит <color style='color:#FFE699;'>Гео урон по площади</color>.<br><br><color style='color:#FFD780;'>Цветок солнца</color> имеет следующие свойства:<br> ·  Когда противники в зоне с центром на Цветке солнца получают урон, Цветок солнца генерирует Цветки мимолётности, наносящие <color style='color:#FFE699;'>Гео урон по площади</color>. Наносимый урон зависит от защиты Альбедо.<br> ·  Цветки мимолётности могут генерироваться не чаще чем раз в 2 сек.<br> ·  Когда персонаж встаёт на Цветок солнца, он испускает энергию Гео, чтобы создать кристаллическую платформу, которая поднимает персонажа на определённую высоту. Одновременно может существовать только одна кристаллическая платформа.<br> ·  Одновременно может существовать только один созданный самим Альбедо Цветок солнца, и он считается <color style='color:#FFE699;'>Гео конструкцией</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие</color> позволяет выбрать место эффекта навыка.<br><br><i>Необычные свойства этого Гео цветка хорошо отражают цели алхимии. Родиться в земле, стремиться ввысь к небесам и стать солнцем.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Albedo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -250,76 +250,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Transient Blossom DMG",
+                                "Desc": "Урон Цветка мимолётности",
                                 "ParamLevelList": [
-                                    "133.6% DEF",
-                                    "143.62% DEF",
-                                    "153.64% DEF",
-                                    "167.0% DEF",
-                                    "177.02% DEF",
-                                    "187.04% DEF",
-                                    "200.4% DEF",
-                                    "213.76% DEF",
-                                    "227.12% DEF",
-                                    "240.48% DEF",
-                                    "253.84% DEF",
-                                    "267.2% DEF",
-                                    "283.9% DEF",
-                                    "300.6% DEF",
-                                    "317.3% DEF"
+                                    "133.6% защиты",
+                                    "143.62% защиты",
+                                    "153.64% защиты",
+                                    "167.0% защиты",
+                                    "177.02% защиты",
+                                    "187.04% защиты",
+                                    "200.4% защиты",
+                                    "213.76% защиты",
+                                    "227.12% защиты",
+                                    "240.48% защиты",
+                                    "253.84% защиты",
+                                    "267.2% защиты",
+                                    "283.9% защиты",
+                                    "300.6% защиты",
+                                    "317.3% защиты"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Skill CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Rite of Progeniture: Tectonic Tide",
-                        "Desc": "Under Albedo's command, Geo crystals surge and burst forth, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> in front of him.<br>If a Solar Isotoma created by Albedo himself is on the field, 7 Fatal Blossoms will be generated in the Solar Isotoma field, bursting violently into bloom and dealing <color style='color:#FFE699;'>AoE Geo DMG</color>.<br><br>Tectonic Tide DMG and Fatal Blossom DMG will not generate Transient Blossoms.<br><br><i>Under the Kreideprinz's command, the tectonic tide of creation seethes into life.</i>",
+                        "Name": "Ритуал рождения: Тектоническая волна",
+                        "Desc": "Альбедо выпускает перед собой Гео кристаллы, которые взрываются и наносят <color style='color:#FFE699;'>Гео урон по площади</color>.<br>Если на поле боя существует созданный самим Альбедо Цветок солнца, то в его зоне генерируются 7 Цветков неизбежности, которые мгновенно расцветают и наносят <color style='color:#FFE699;'>Гео урон по площади</color>.<br>Урон от Тектонической волны и Цветков неизбежности не генерирует Цветки мимолётности.<br><br><i>По команде Принца мела тектоническая волна созидания переливается в жизнь.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Albedo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Burst DMG",
+                                "Desc": "Урон от взрыва",
                                 "ParamLevelList": [
                                     "367.2%",
                                     "394.74%",
@@ -339,47 +339,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fatal Blossom DMG",
+                                "Desc": "Урон Цветка неизбежности",
                                 "ParamLevelList": [
-                                    "72.0% each",
-                                    "77.4% each",
-                                    "82.8% each",
-                                    "90.0% each",
-                                    "95.4% each",
-                                    "100.8% each",
-                                    "108.0% each",
-                                    "115.2% each",
-                                    "122.4% each",
-                                    "129.6% each",
-                                    "136.8% each",
-                                    "144.0% each",
-                                    "153.0% each",
-                                    "162.0% each",
-                                    "171.0% each"
+                                    "72.0% каждый",
+                                    "77.4% каждый",
+                                    "82.8% каждый",
+                                    "90.0% каждый",
+                                    "95.4% каждый",
+                                    "100.8% каждый",
+                                    "108.0% каждый",
+                                    "115.2% каждый",
+                                    "122.4% каждый",
+                                    "129.6% каждый",
+                                    "136.8% каждый",
+                                    "144.0% каждый",
+                                    "153.0% каждый",
+                                    "162.0% каждый",
+                                    "171.0% каждый"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -403,56 +403,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Calcite Might",
-                        "Desc": "Transient Blossoms generated by <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> deal 25% more DMG to opponents whose HP is below 50%.",
+                        "Name": "Превосходство кальцита",
+                        "Desc": "Увеличивает урон Цветков мимолётности навыка <color style='color:#FFD780;'>Абиогенез: Цветок солнца</color> по противникам с HP ниже 50% на 25%.",
                         "Icon": "UI_Talent_S_Albedo_05"
                     },
                     {
-                        "Name": "Homuncular Nature",
-                        "Desc": "Using <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> increases the Elemental Mastery of nearby party members by 125 for 10s.",
+                        "Name": "Гомункулярная природа",
+                        "Desc": "Активация навыка <color style='color:#FFD780;'>Ритуал рождения: Тектоническая волна</color> увеличивает мастерство стихий ближайших членов отряда на 125 ед. в течение 10 сек.",
                         "Icon": "UI_Talent_S_Albedo_06"
                     },
                     {
-                        "Name": "Flash of Genius",
-                        "Desc": "When Albedo crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
+                        "Name": "Вспышка гениальности",
+                        "Desc": "При создании материалов возвышения оружия имеет 10% шанс создать дополнительный предмет.",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Flower of Eden",
-                        "Desc": "Transient Blossoms generated by Albedo's <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> regenerate 1.2 Energy for Albedo.",
+                        "Name": "Цветок Эдема",
+                        "Desc": "Цветки мимолётности, сгенерированные навыком Альбедо <color style='color:#FFD780;'>Абиогенез: Цветок солнца</color>, восстанавливают 1,2 ед. энергии Альбедо.",
                         "Icon": "UI_Talent_S_Albedo_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Opening of Phanerozoic",
-                        "Desc": "Transient Blossoms generated by <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> grant Albedo Fatal Reckoning for 30s:<br> · Unleashing <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> consumes all stacks of Fatal Reckoning. Each stack of Fatal Reckoning consumed increases the DMG dealt by Fatal Blossoms and Rite of Progeniture: Tectonic Tide's burst DMG by 30% of Albedo's DEF.<br> · This effect stacks up to 4 times.",
+                        "Name": "Открытие фанерозоя",
+                        "Desc": "Цветки мимолётности, сгенерированные навыком <color style='color:#FFD780;'>Абиогенез: Цветок солнца</color>, на 30 сек. наделяют Альбедо Роковым расчётом:<br> ·  Активация навыка <color style='color:#FFD780;'>Ритуал рождения: Тектоническая волна</color> снимает эффект Рокового расчёта и, в зависимости от снятых уровней эффекта, увеличивает урон от взрыва навыка Ритуал рождения: Тектоническая волна и урон Цветков неизбежности.<br> ·  Каждый уровень Рокового расчёта увеличивает урон на 30% от защиты Альбедо.<br> ·  Этот эффект может складываться до 4 раз.",
                         "Icon": "UI_Talent_S_Albedo_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Grace of Helios",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Abiogenesis: Solar Isotoma</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Милость Гелиоса",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Абиогенез: Цветок солнца</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Albedo_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Descent of Divinity",
-                        "Desc": "Active party members within the Solar Isotoma field have their Plunging Attack DMG increased by 30%.",
+                        "Name": "Сошествие духовности",
+                        "Desc": "Увеличивает урон атаки в падении активных членов отряда в области Цветка солнца на 30%.",
                         "Icon": "UI_Talent_S_Albedo_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Tide of Hadean",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rite of Progeniture: Tectonic Tide</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Прилив катархея",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Ритуал рождения: Тектоническая волна</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Albedo_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Dust of Purification",
-                        "Desc": "Active party members within the Solar Isotoma field who are protected by a shield created by Crystallize have their DMG increased by 17%.",
+                        "Name": "Пыль очищения",
+                        "Desc": "Увеличивает урон активных членов отряда в области Цветка солнца, находящихся под эффектом щита реакции Кристалл, на 17%.",
                         "Icon": "UI_Talent_S_Albedo_04"
                     }
                 ]

@@ -4,444 +4,444 @@ var _AvatarFetterConfig_ = {
     "54": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The inhabitants of Watatsumi Island once lived in Enkanomiya, at the bottom of the sea.<br>It was only by the grace of the god Orobaxi bringing them up to the surface that the civilization of Watatsumi Island exists today.<br>When Orobaxi was slain by the Electro Archon, its body was left as a skeleton and its resentment permeated the land, giving rise to Tatarigami.<br>Yet its desire to protect Watatsumi Island never faded. This will lives on in the bloodline of the Sangonomiya Clan, and follows them from generation to generation.<br>The current heir to this bloodline is known as the Divine Priestess.<br>The meaning behind this is as such: to inherit the will of a god in a mortal's body, and to defend this land and its people in that god's stead.",
+                "Title": "キャラクター詳細",
+                "Content": "海祇島の住民は、かつて海の底にある淵下宮に住んでいた。<br>魔神オロバシが彼らを地上に連れて行き、そのおかげで今の海祇島の文明がある。<br>オロバシが雷神に斬り殺された後、遺体は骨となって残り、その怨念が祟り神を生むこととなった。<br>しかし、海祇島を守ろうとする意志は決して消えていない。<br>その意志は珊瑚宮家の血筋へと溶け込み、代々受け継がれることになる。<br>その血筋を受け継いだ者が、海祇島の「現人神の巫女」だ。<br>それは神々の意志を俗世の人間へと宿し、彼らに代わって土地を守る者を意味する。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The day Kokomi ascended to the role of Divine Priestess, countless inhabitants of Watatsumi Island came to Sangonomiya Shrine of their own accord to see her.<br>Surprise, suspicion, confusion, chuckles... Their expressions were strange, all on account of her overly-young appearance in their eyes.<br>Plots were hatched and questions were endless. The ambitious planned to make their move. The storm was approaching, and all was not at peace on Watatsumi Island.<br>Yet all went back to business as usual not long after Kokomi ascended to her position.<br>She was fair in distributing rewards and punishments alike, appreciated the contributions of the people, and was militarily skilled. Her many abilities quickly won the hearts of most of the people.<br>\"Things will be alright as long as Her Excellency is here\" soon became the most widespread saying on the island.",
+                "Title": "キャラクターストーリー1",
+                "Content": "心海が「現人神の巫女」になった日、海祇島に住む無数の人々が彼女に会うため珊瑚宮へと足を運び、彼女を遠巻きに眺めた。<br>驚き、疑い、戸惑い、喜び…彼らの表情がそれぞれ違うのは、彼女があまりにも若すぎるように見えたため。<br>陰謀が渦巻き、疑問の声は絶えず、野心家たちが裏で動き始める。嵐の到来が近づき、海祇島は平穏ではなくなった。<br>しかし、心海が即位して間もなく、一切が平常に戻った。<br>彼女は賞罰を公平に与え、民を愛し、軍事に長けていた。その優れた才が、多くの人の心を鷲掴みにしたのだ。<br>「珊瑚宮様がいれば、きっと大丈夫」という言葉が、そうして島中に知れ渡った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "There are many factors involved in deciding victory or defeat.<br>Terrain, weather, differences in military strength and equipment quality... All of these require careful consideration.<br>Those who study the details too closely tend to miss changes on the field, and most who speak of strategy speak of it in a vacuum.<br>Only those who can grasp both the big picture and the small details can create miracles on the battlefield.<br>And behind all this lies countless hours of hard work delving into the reasons behind one's failures.<br>Few if any ever persevere to the end, but Kokomi was not only good at this but also possessed a unique tactical style.<br>\"Manipulate the larger strategic situation to force the other side to give up, and to win wars with the least amount of cost possible.\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "様々な要因が勝敗を左右する。<br>地形、天候、兵力や装備の差…いずれも慎重に検討する必要があるものだ。<br>細かなことに気を取られすぎては、戦局の変化を見逃してしまう。戦略だけを語る者は、机上の空論で判断している可能性が高い。<br>大局と細部の両方を把握できる者だけが、戦場で奇跡を起こすことができる。<br>その裏には、数え切れないほどの努力と、数多の失敗から得られた教訓がある。<br>最後まで研鑽を続けられる者はごく少数だが、心海はそれが得意であった上に、独自の戦術をも編み出した<br>「より大きな戦局を操り、相手を降伏させます。そして、最小の犠牲で戦に勝利しましょう。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Whether on the battlefield or off it, Kokomi tries to \"know thy enemy\" as much as possible.<br>She tends to predict all possible scenarios beforehand and devise strategies to address them, which are then delivered as directives to those who enforce her will.<br>This has given rise to the issue of some of these directives being rather thick and heavy, but this method has guaranteed the stable development of Watatsumi Island.<br>Today, Watatsumi Island moves each day towards greater prosperity, and as more talented people have been appointed to office, the directives that Kokomi has to deliver have decreased.<br>As far as she is concerned, that is something worth celebrating.",
+                "Title": "キャラクターストーリー3",
+                "Content": "戦場でも、戦場の外でも、心海は「敵を知る」ことを心掛けている。<br>彼女は事前にすべての可能性を想定し、戦略を考え、そのすべてを虎の巻に書き留めて実行者に委ねる。<br>その結果、虎の巻があまりにも分厚く、重くなるという問題が生じたが、この方法によって海祇島は安定した発展に繋がった。<br>現在、海祇島はさらなる繁栄に向けて、日々動いている。優秀な人材が多く登用されたことで、心海が手配する虎の巻も減っていった。<br>心海にとって、それは実に喜ばしいことである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "When Kokomi has the time to spare, she will go on walks on Watatsumi Island alone.<br>She often tries to avoid crowds, pacing slowly through the violet forests, sometimes sitting by the seaside and looking out into the distance.<br>The sun and the moon rise over the sea, the stars shine in their skies, and the sound of the waves is pleasing to the ear, relaxing the soul.<br>Sometimes she will even place a seashell on her head, only to put it back where she found it when she leaves.<br>In her mind, perhaps some wandering crab will burrow its way inside and call this shell home.<br>Sometimes, Kokomi will also go diving, enjoying the calm atmosphere by herself, her worries sinking into the ocean depths as schools of fish swim all around her.<br>Kokomi treasures every sight there is to be seen on Watatsumi Island, and she remembers the name of every person.<br>Sadly, while scenery remains, people's hearts are complex and changeable.<br>Victory is simple enough to attain compared to the mammoth task of making sure that everyone lives happily.<br>This dilemma has always troubled her.",
+                "Title": "キャラクターストーリー4",
+                "Content": "時間に余裕がある時、心海は一人で海祇島を散歩することがある。<br>人混みを避け、紫色の森の中をあてもなく歩いたり、海辺に座って遠くを眺めたりするのだ。<br>太陽と月が海面から昇り、空には星々が輝く。波の音は耳に心地よく、心海に癒やしを与えた。<br>時折、貝殻を拾ってはそれを頭の上に乗せ、帰るときに元の場所に戻した。<br>その貝殻に迷い込んだカニが、そのまま住みつくかもしれない、そんな物語を想像しながら。<br>時に、心海は水の中に潜り、ひとり穏やかな雰囲気を楽しむ。群れを成して泳ぐ魚が、心の憂いをすべて海底へと沈めてくれるのだ。<br>心海は海祇島のあらゆる景色を大切にし、すべての人の名前を覚えている。<br>ただ残念なことに、美しい景色が変わることはなくとも、人の心は複雑で移ろいやすいもの。<br>戦に勝利することは容易なことだ。しかし、すべての人に幸せで楽しい人生を送ってもらうのは極めて難しいこと。<br>これもまた、彼女の憂いの一つだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Kokomi has been well-read since she was young, and has a particular love for military treatises.<br>As such, Kokomi has a broad store of knowledge to be used in every field.<br>But another result of her constantly being buried in such treatises of war and illustrated military texts is that Kokomi lacks skill in social interaction. She does not know when it started, but interacting with people eventually became tiresome to her.<br>Having ascended to the role of Divine Priestess, Kokomi had no choice but to learn many things that she wasn't any good at before, whether it was dealing with people or performing duties that she had little interest in.<br>However, forcing herself to do things she holds little love for is a serious drain on her energy reserves, leaving her feeling quite exhausted.<br>As such, Kokomi set up an \"energy\" system of measurement for herself. When she does things she enjoys, her energy levels will increase, and the reverse is true when she trudges through unenjoyable slogs.<br>When she runs out of this energy, Kokomi will temporarily put her duties as the Divine Priestess aside and resume being an ordinary homebody.<br>Engrossing herself in the close reading of a book on military strategy, walling herself off from the rest of the world — thus does Kokomi reclaim a temporary respite from her busy existence.<br>These moments are of utmost value to her.",
+                "Title": "キャラクターストーリー5",
+                "Content": "心海は幼い頃から読書家だった、特に兵法に関する書物を好んで読んだ。<br>そのため、心海は豊富な知識を有し、あらゆる分野に精通している。<br>しかし、そのような兵法書や軍事図鑑に長年浸かってきた結果、心海は人付き合いが苦手になっていた。いつの頃からか、知らない人と接するのは彼女にとって大きな負担になっていたのだ。<br>現人神になったことで、心海は人付き合いや興味のないこと、苦手なことに向き合わなければならなくなった。<br>しかし、好きでもないことを無理して行ったことで、彼女の精神力は著しく消耗し、ひどい疲労感に苛まれた。<br>そこで心海は、自分の中に「エネルギー」という指標を設けた。自分が楽しいと思うことをすればエネルギーが回復し、逆に楽しくないことをすればエネルギーが減少する。<br>エネルギーがなくなると、心海は現人神の巫女としての仕事を一時中断し、自室に引きこもって、ただの少女に戻るのだ。<br>兵法の本を読みふけり、忙しない世間から身を引くことで、心海は煩雑な日常から一時的に解放される。<br>その束の間のひと時こそが、彼女にとって最も大切な休息なのである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Secret Notes",
-                "Content": "\"As the ruler is, so shall the people be.\"<br>This precept was something Kokomi heard from her mother a long time ago.<br>The Divine Priestess' role is one of utmost importance to Watatsumi Island, and its people's eyes are always upon her every move.<br>The things she loves will be in fashion, and the things she dislikes, the people will also distance themselves from.<br>Kokomi, in truth, has no wish to affect the people's lives, and as such has rarely ever revealed much of her personal likes or dislikes.<br>She treats all things with an egalitarian manner, and holds \"fairness of judgment\" and \"justice in dispensing rewards and punishment\" to be her guiding principles.<br>However, these are not necessarily her true feelings, and so she prepared a book of secret notes for herself.<br>Here, she records the fluctuations in both her energy levels and mood.<br>When the night deepens and the world falls silent, Kokomi will open this book and write the day's experiences, whether they be joyous, sad, or frustrating.<br>...Of course, this object is for her eyes only — and so it must remain.",
+                "Title": "秘密のノート",
+                "Content": "「支配者の思いの通りに、民は動く。」<br>この戒めは昔、心海が母から聞いたものだ。<br>現人神の巫女は海祇島にとって最も重要な意味を持ち、その存在の一挙手一投足は常に人々に見られている。<br>彼女が好きなものは民間で流行り、嫌いなものは距離を置かれる。<br>心海は人々の生活に影響を与える事を望んではいない。それゆえ、普段は自分の好き嫌いを公にさらさないようにしている。<br>彼女はすべての物事に対して平等に接し、「公平公正」と「信賞必罰」を信条としている。<br>しかし、それは必ずしも彼女の本当の気持ちではない。そのため、彼女は自分だけの秘密の手記を用意した。<br>その中には彼女の「エネルギー」の変化だけでなく、気分の浮き沈みも記録されている。<br>夜が深まり、世界が静寂に包まれた後、心海は手記を開き、その日の楽しかったこと、悲しかったこと、残念だったことを書き留めるのだ。<br>…もちろん、絶対に他人には見られてはいけないものである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Warriors' Dreams Like Spring Grass Renewing\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「春草や、戦の後の夢の迹」をクリア"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "A leader with a strong will can lead those around them in a clear direction.<br>However, Kokomi lacks such strong ideals. Instead, she respects the will of the people and wishes that they can each find their own way.<br>Just as the vast ocean can accommodate countless souls and their individual desires, so does Kokomi wish her rule could be.<br>When the Vision Hunt Decree came about, the resentment of the people turned into cries of revolt, and so Kokomi led them in raising the banner of resistance.<br>And once the war was over, the hearts of the people turned towards peace and stability, and so did Kokomi direct her energies towards governance and economics.<br>But what was the source of this toil? Was this the role of the Divine Priestess speaking? Or was this a product of her own sense of duty? Or perhaps... it was a bit of both?<br>As the Divine Priestess, Kokomi naturally has her own Vision. And ever since the day she looked out at the sea outside Sangonomiya Shrine, her wish has never once changed—<br>\"I wish to protect all of Watatsumi Island and allow its people to lead happy lives.\"",
+                "Title": "神の目",
+                "Content": "強い意志を持った指導者は、周囲の人間を明確な方向に導くことができる。<br>しかし、心海はそのような考えを持ってはいない。彼女は人々の意思を尊重し、それぞれの道を歩んでほしいと願っているのだ。<br>広大な海が数多の生きとし生ける者とその欲望を受け入れることができるように、心海は自分の定めた規則もそのようにあってほしいと願っている。<br>目狩り令が下された時、民衆の憤りが反逆の叫びとなり、心海は彼らを率いて反旗を翻した。<br>そして戦争が終わり、人々の心が平和と安寧を望み始めた今、心海は政治と経済に力を注いでいる。<br>しかし、この労苦の源となったのは何だったのか。現人神としての意志、または彼女自身の使命感から来たものかもしれない…それとも、その両方か。<br>現人神の巫女として、当然ながら心海は自分の神の目を所持している。珊瑚宮から海祇島の海を眺めたあの日、その頃から彼女の願いは一度も変わっていない。<br>「海祇島のすべてを守り、人々が幸せな生活を送れるようにして見せます。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Sangonomiya Kokomi, the Divine Priestess of Watatsumi Island. My journey with you will be an opportunity to unwind... Ahem, I mean... to survey beyond our borders. Don't worry, I've left behind ample directives in my absence, and have also completed the island's projected development plans. Departing for a brief period will be of little consequence.",
+                "Title": "初めまして…",
+                "Content": "私は珊瑚宮心海、海祇島の「現人神の巫女」です。此度の同行は、息抜き…いえ、視察のためとしましょう。ご安心を、海祇島の発展計画に関する虎の巻は十分残しておきました。少々場を離れても、問題はないでしょう。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Reading",
-                "Content": "Yae Publishing House has released numerous works that lay out military strategy in a simple and pragmatic way. Those are my favorite.",
+                "Title": "世間話 · 読書",
+                "Content": "八重堂は兵学の仕組みについて深く解説した本を多く出版しているので、とても気に入っています。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Fish",
-                "Content": "Respect must be given to the will of every creature. Each fish in the ocean swims in its own direction.",
+                "Title": "世間話 · 遊魚",
+                "Content": "海を泳ぐ魚でさえ進む先を決められるように、生きとし生ける者の意志はすべて尊重されるべきです。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Preparation",
-                "Content": "To survive hardship, you must prepare for hardship.",
+                "Title": "世間話 · 準備",
+                "Content": "転ばぬ先の杖、と言うように事前に準備しておけば混乱を招くことはありません。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Marching in the rain conceals the sound of our arrival, but is also a test of stamina...",
+                "Title": "雨の日…",
+                "Content": "雨の中の行軍は、気配を隠すのに一役買いますが、体には負担がかかりますね…",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "The snow... have you ever seen such beauty?",
+                "Title": "雪の日…",
+                "Content": "雪…とても綺麗ですね。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Such fortunate weather... Care for a walk?",
+                "Title": "晴れの日…",
+                "Content": "いい天気ですね、少し歩きませんか？",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Mm... High winds. An incendiary attack would be particularly effective.",
+                "Title": "暴風の日…",
+                "Content": "ん…とても強い風ですね…火計にぴったりかと。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. I've just read a fascinating stratagem, would you like to study it together?",
+                "Title": "おはよう…",
+                "Content": "おはようございます。先ほど興味深い兵学を読みました、一緒に研究しませんか？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Mmmm... to improve efficiency, we must make some adjustments to our battle plan for the afternoon.",
+                "Title": "こんにちは…",
+                "Content": "午後の作戦計画を少し修正しましょう…これでより効率的になります。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Mm? Night already? Time seems to slip away when I'm with you.",
+                "Title": "こんばんは…",
+                "Content": "おや？もう夜なのですか？あなたと一緒にいると、時間がとても早く過ぎてしまいますね。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night. Garner your strength for the battles ahead.",
+                "Title": "おやすみ…",
+                "Content": "おやすみなさい。しっかり休んで、疲れを癒してくださいね。",
                 "Tips": []
             },
             {
-                "Title": "About Sangonomiya Kokomi: Directives",
-                "Content": "The battlefield is unpredictable — one false move could mark utter defeat. Before the onset of battle, I bring every possible scenario into consideration, and turn my thoughts into written directives. These are then issued to the troops. ...It does seem at present like they're somewhat over-reliant on the directives, which worries me... If they read up on military strategy themselves, they could begin to rely on their own ability to read the battlefield. I need them to be able to identify and seize opportunities in the heat of the moment.",
+                "Title": "珊瑚宮心海自身について · 虎の巻",
+                "Content": "戦況は常に移ろいゆくもの、一瞬の迷いがすべてを台無しにしてしまうこともあります。ですので戦いが始まる前に、すべての状況を書き留めた虎の巻を兵士たちに渡しているんです。しかし現状を見ると、兵士たちがその虎の巻に頼りすぎているような気がしなくもありません…やはり彼らにはもっと兵学を学んでもらい、自ら戦況を判断できる力を身に着けてほしいものですね。",
                 "Tips": []
             },
             {
-                "Title": "About Sangonomiya Kokomi: Relaxing",
-                "Content": "Mm... I hope we can put an end to this battle quickly. The Yae Publishing House has just released a new volume of \"A Legend of Sword.\" Ah, I'd like nothing more than to curl up with a copy in my room and read it front to back.",
+                "Title": "珊瑚宮心海自身について · 休息",
+                "Content": "今回の作戦が早く終わることを祈っています。八重堂から新たに『沈秋拾剣録』の新版が発売されるので、部屋に戻って一気に読みたいのです…",
                 "Tips": []
             },
             {
-                "Title": "About Us: Experience",
-                "Content": "My mother once taught me that it takes a broad outlook to become a qualified leader. However, my younger years were mostly spent traveling between Sangonomiya and the army. I never had time to embark on my own adventure. So... there are many aspects of adventuring that I've yet to fully understand. Mm, you'll have to excuse my lack of experience in this area.",
+                "Title": "見聞について…",
+                "Content": "視野を広げなければ立派な指導者にはなれない、そう母から教わりました。ですが以前までの私は、珊瑚宮と軍の間を行き来していただけ、自ら外に出向いたことなどありませんでした。ですので、知らないことも多々あります。えっと…そこは大目に見てくださいね。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Confusion",
-                "Content": "It's said that the depths of a person's heart run deep indeed. Yet, as the Divine Priestess of Watatsumi Island, it is my duty to strive to understand each person's thoughts. Let's start with you, Traveler. What are you thinking about now? Let me take a guess...",
+                "Title": "困惑について…",
+                "Content": "人の心は予測しがたいものと言いますが、現人神の巫女である私は、一人一人の考えを理解する必要があります。そうですね、あなたから始めましょう。旅人さん、あなたが今なにを考えているのか…私が当ててみますね？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "In my book, Visions are symbols of aspiration, and aspiration is a precious thing indeed. This is exactly why the resistance was formed — to oppose the Vision Hunt Decree. Aspiration should never be abandoned or forcibly taken away.",
+                "Title": "「神の目」について…",
+                "Content": "私からすれば、「神の目」は願いの象徴です。あなたも知っての通り、私たちは抵抗軍を設立し、目狩り令に歯向かいました。なぜなら、願いとは容易く諦めることができないほど大切なもので、強制的に奪われるべきではないと考えたからです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Periodicals",
-                "Content": "Among Yae Publishing House's various publications, my personal favorite is the \"Teyvat Art of War.\" See, it has articles on classic military campaigns, as well as detailed analysis and commentary from famous strategists. There are a few that I particularly enjoy... Here, let me read them to you.",
+                "Title": "シェアしたいこと · 出版物",
+                "Content": "八重堂が出版している作品の中で、私が特に気に入っているのはこの『テイワット戦争芸術』です。ほら、数々の名勝負が記録されていますし、有名な兵学家の分析もあります。その中のお気に入りをあなたにも読んであげましょう…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Diving",
-                "Content": "The world below water is not bright and sunny like that of dry land. Still, whenever I lend myself to the deep, my heart gradually fills with a permeating sense of peace. Fish move in faraway shoals, jellyfish dance around me, and my troubles start to simply wash away. Mmm... I could take you to see it sometime, what do you think?",
+                "Title": "シェアしたいこと · 水中の世界",
+                "Content": "水中の世界は陸の上ほど明るくはありませんが、あそこに留まる度、心がゆっくりと落ち着いていくような気がします。遠くには魚の群れが泳ぎ、そばにはクラゲが舞い、自分でも気づかないうちに、すべての心配事を置き去りにできるのです。機会があれば、あなたもそこに連れていってあげましょうか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I simply love Watatsumi Sango Pearls... They're not just a source of income for Watatsumi Island, but a gift from the sea itself.",
+                "Title": "興味のあること…",
+                "Content": "私は海祇珊瑚真珠がとても好きです。海祇島に多くの富をもたらしてきた、海からの贈り物なんですよ。",
                 "Tips": []
             },
             {
-                "Title": "About Gorou",
-                "Content": "Gorou is an exceptional general... sincere, determined, and courageous. He has a strong camaraderie with the troops and is able to come up with creative battle plans. He does, however, have one shortcoming... He often lets the excitement of battle get to his head. If you are ever deployed to the battlefield together, be sure to have a good rein on him when things get underway.",
+                "Title": "ゴローについて…",
+                "Content": "ゴローは稀代の名将です。誠実で、毅然としていて、大胆で…配下の者と寝食を共にでき、奇策を何度も思いついてきました。ただそんな彼にも、戦いの中で熱くなってしまうという欠点があります。もし彼と行動を共にすることがありましたら、肝心な時に彼を引き止めることをお忘れなく。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Mmm... I must admit, Kujou Sara is an opponent that cannot be taken lightly. She seldom employs cunning strategy, but her performance in open warfare is always admirable. The Shogun's Army places great trust in her abilities — they are united and ready to fight valiantly under her command, even to the death. Her forces have been a serious threat to the resistance on multiple occasions.",
+                "Title": "九条裟羅について…",
+                "Content": "九条裟羅が手強い相手であることは認めざるを得ません。彼女は策略や戦略をほとんど使いませんが、真っ向勝負にはめっぽう強い方です。幕府軍は彼女のことを非常に信頼していたため、彼女の指揮のもと団結し、勇敢な軍を築き上げました。そのため何度も抵抗軍に対し、多大な猛威を振るってきた相手なんです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "I have also heard of Guuji Yae's great deeds. In all fairness, I hold her to be an outstanding shrine maiden, and she has performed her duties marvelously. I even heard that she holds responsibility where Yae Publishing House's light novels are concerned. An enigmatic individual to say the least...",
+                "Title": "八重神子について…",
+                "Content": "八重宮司については、色々なことをお聞きしています。正直に言って、彼女はとても優秀な巫女です。少なくとも「巫女」としての仕事は、非の打ち所がないと言えるでしょう。彼女は八重堂の娯楽小説の出版も担当されているそうで、本当に…つかみどころのない方ですね…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Now that the Vision Hunt Decree is over, Watatsumi Island has once again returned to normal life. It has never been my intent to scrutinize the rights and wrongs of the Shogun's actions, even to this day. What I do care about is the future of our island. It is my hope that the Shogun will fulfill her promise and that we can live with the Shogunate in peace. However, if there comes a day when she once again casts aside the aspirations of the people, I can assure you that we won't sit by and watch.",
+                "Title": "雷電将軍について…",
+                "Content": "目狩り令が終わった後、海祇島にも平和な日常が戻ってきました。今さら将軍の善し悪しを判ずるつもりはありません。それよりも、海祇島の未来の方が私にとって大切なことなのです。将軍が約束を守り、幕府との間にこれ以上いさかいが起きないといいのですが…もし再び、将軍が人々の願いを無視するようなことがあった場合、私たちは決して黙ってはいません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Ah... back when Beidou and I were carrying out ambushes against the Shogun's Army together, I raised my concerns that the enemy might detect our approach. But Beidou assured me of her fleet's unwavering discipline, and that raids could be carried out without detection. In the end, she was right, and that's exactly what happened. Now, every time the Watatsumi fleet encounters some sort of bottleneck, I consider inviting her to come and give them her instruction. There's no doubt, she runs a tight ship...",
+                "Title": "北斗について…",
+                "Content": "北斗さんと共に幕府軍を待ち伏せしていた時、「幕府軍に気づかれるのではないか」という懸念を抱いていました。しかし北斗さんは、自分の船隊なら音もなく奇襲をかけられると、そう私に話したのです。実際、彼女の言った通りの結果になりました。海祇島にある船隊の訓練が思うように進んでいない今、ぜひ彼女から指導をお願いしたいところですね…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "Kazuha once came and bunked with the resistance for a time. If I'm not mistaken, he got along very well with Gorou — they would often fight side-by-side in battle. Kazuha has a carefree personality and doesn't like constraints, but he would follow every command to the letter when he was among our ranks. In my opinion, not only is he an outstanding swordsman, but a very refined character.",
+                "Title": "楓原万葉について…",
+                "Content": "万葉さんは抵抗軍に在籍していたことがあります。ゴローととても仲が良く、2人並んで戦うことも多かった印象がありますね。浮世離れした性格で、束縛されるのが苦手な彼ですが、軍にいた頃はすべての規律を厳重に守っていました。私から見て、彼は素晴らしい剣士であるだけでなく、非常にしっかりとした性格の持ち主だと思います。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Initially, I was astonished to see anyone coming to Watatsumi Island wearing a Tenryou Commission uniform. A Tenryou Commission samurai would never be that brazen, and a Tenryou Commission spy would never be that conspicuous. Shortly after, I discovered that he was a self-proclaimed \"detective\" by the name of Shikanoin, and that he took no interest in military, government, or commercial affairs. Instead, he seemed to have arrived for a bit of sightseeing. As such, I set a few eyes on him, but refrained from taking any action to remove him from the island. Be sure to talk to him if the chance ever presents itself.",
+                "Title": "鹿野院平蔵について…",
+                "Content": "最初は、天領奉行の制服を着て堂々と海祇島に来る人がいることに驚きました。彼がもし天領奉行の武士であれば不適切ですし、工作員であればそんな派手なことはしないはず。ですがしばらく接した後、この「探偵」を名乗る鹿野院さんが、海祇島の軍事配備や政治商売にまったく興味を示していないことに気づきました。彼はただここへ旅行に来ているように見えます。ですので私も、彼への見張りを少々増やしただけで、追い払ってはいません。彼を見かけましたら、何か話をしてみてはいかがでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: I",
-                "Content": "No matter how pressing the situation may become, I must remain composed. If I let the stress get to me, then what can I expect from others around me?",
+                "Title": "珊瑚宮心海を知る · 1",
+                "Content": "緊迫した状況であればあるほど、心を落ち着かせる必要があります。私まで不安に駆られてしまったら、他の人はどうすればいいというのでしょう？",
                 "Tips": []
             },
             {
-                "Title": "More About Sangonomiya Kokomi: II",
-                "Content": "Legend has it that our ancestors lived in a palace in the depths of the ocean, and that the god, Orobashi, brought us to the surface. I've often wondered, wouldn't a palace like that be too dark? Every time I think about it, I start to really appreciate the light...",
+                "Title": "珊瑚宮心海を知る · 2",
+                "Content": "かつて私たちの先祖は、淵下宮に住んでいたと言われており、それを地上へと連れ出したのが魔神オロバシだという話があります。いつも思うのですが、海底の宮殿はとても暗かったのではないでしょうか？それを考えるたび、目の前にある光をより大切にしようという気持ちがこみ上げてくるのです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: III",
-                "Content": "After you left, the soldiers of Swordfish II nominated a temporary captain, but everyone was hoping that you'd return. I could only tell them that you'd been tasked with an important solo mission. If you get the chance, you should go visit them, I'm sure they'd love to see you.",
+                "Title": "珊瑚宮心海を知る · 3",
+                "Content": "あなたがメカジキ二番隊を去った後、臨時の隊長を兵士たちが選出しましたが、それでも皆さん、あなたに戻ってきてほしいと思っていました。あなたには一人で遂行しなければならない重要な任務があり、当分の間は帰れないとしか彼らに伝えられませんでした。もし機会があれば、彼らを訪ねてみてください、きっと歓迎してくれますよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: IV",
-                "Content": "A long time ago, I had no intention of becoming the Divine Priestess. My only goal was to study military strategy and become an adviser. That way, I could remain behind the scenes and lessen my overall burden. *sigh* Fate had other ideas in store... You can't defy that which flows in your veins.",
+                "Title": "珊瑚宮心海を知る · 4",
+                "Content": "実は昔、私には現人神の巫女になりたいという気持ちはなく、ただ毎日兵学を読んで幕僚になりたいと思っていました。そうすれば裏方に身を置くことができ、体にかかる負担もきっと軽くなっていたでしょう。ですが結局、その願いは叶いませんでした…血筋というのは、逆らうことのできないものなのです…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: V",
-                "Content": "After becoming the Divine Priestess, I gradually grew accustomed to this life. At the very least, I have the power to change something when it doesn't sit well with me. More importantly, this title allowed me to meet you, did it not?",
+                "Title": "珊瑚宮心海を知る · 5",
+                "Content": "現人神の巫女になった後、少しずつこの生活に慣れていきました。少なくとも不条理な物事を見かけた時には、それを変える力があります。それに何より、この立場であったからこそ、あなたと出会うことができたのです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Sangonomiya Kokomi's Hobbies",
-                "Content": "Huh? What do I enjoy? Simple. I like to find a quiet place by myself and read books on strategy... Ahh, the whole day, without interruption. I'd be even happier if we looked over some of it together. One thing though... You'd have to sleep on the floor.",
+                "Title": "珊瑚宮心海の趣味…",
+                "Content": "好きなことですか？一日中、誰にも邪魔されないような静かな場所で兵学の本を読みたいですね。私と一緒に兵学を研究したければ、ぜひ歓迎しますよ。ただ…あなたの布団はありませんが…",
                 "Tips": []
             },
             {
-                "Title": "Sangonomiya Kokomi's Troubles",
-                "Content": "To be quite honest, I'm not particularly skilled at communicating with others. Putting on my \"Divine Priestess airs\" certainly makes things easier, but once I run out of energy, I start to get a bit negative. I prevent others from seeing that side of me at all costs. The people of Watatsumi Island need a perfect leader, not some girl who likes to wile away her time at home.",
+                "Title": "珊瑚宮心海の悩み…",
+                "Content": "実は私、人との会話はあまり得意ではありません。「現人神の巫女」の立場を利用して対応できるとはいえ、私にとってとてもエネルギーを消費することなのです…エネルギーが尽きれば、私は自分の消極的な一面が露わになります。そのような姿は他人に見られたくありません。人々が必要としているのは、家にこもるのが好きな小娘などではなく、海祇島の完璧な指導者ですので。",
                 "Tips": [
                     "Complete \"Warriors' Dreams Like Spring Grass Renewing\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I just love eating Bird Egg Sushi. The ingredients are easy to find, and it's simple to prepare... Ah... perfect for military life. Sitting down to eat Bird Egg Sushi in the midst of war might seem a bit extravagant, but in most cases, simple food like this brings great satisfaction to the soldiers.",
+                "Title": "好きな食べ物…",
+                "Content": "鳥の玉子寿司、私の一番好きな料理です。鳥の卵を材料としているので珍しいものではなく、作り方も非常に簡単。軍で配給するのにも適していますね。戦争が激しかった頃、鳥の玉子寿司を食べられるのはとても贅沢なことでした。日常において、こうした素朴な料理が兵士たちに十分な満足を与えてくれるのです。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Mm... If I had to say, I'm not fond of any sort of seafood. But please, keep this strictly confidential. The fishing industry is essential to Watatsumi Island, and if word were to get out that seafood wasn't my thing, I'm afraid morale would be gravely affected.",
+                "Title": "嫌いな食べ物…",
+                "Content": "はい、強いて言えば、魚を使った料理はあまり好みではありません。ただこのことは秘密にしておいてください。海祇島は漁業が盛んですので、人々に魚料理が嫌いな事を知られると、変な心配をかけてしまうかもしれません。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Yummy, this is delicious! And it seems my energy is also... Ahem, I mean... Never mind...",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "とても美味しいです！エネルギーも…い、いえ、なんでもありません…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I like to take my time and eat slowly, that way I can enjoy it for longer.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "ゆっくりと味わえば、きっと幸福感も長く続くでしょう…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Oh, it seems we're at an impasse.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "これはまた…あなたに難題を出されてしまったようですね。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! So, what are your plans for the day? Oh, why don't we celebrate on Watatsumi Island? First, I'll take you out at daybreak to see the sunrise, then we can go diving during the heat of the day. In the evening, we can go for a stroll around Sangonomiya Shrine. If it rains, we'll find somewhere cozy to hide out with a few strategy books, and try to bake a cake together! In any case, no need to plan anything, the grand strategist has everything thought out for you!",
+                "Title": "誕生日…",
+                "Content": "お誕生日おめでとうございます！何か予定はありますか？もしないのでしたら、一緒に海祇島でお祝いをしましょう。朝は日の出を見に行き、昼は海に潜って景色を楽しみ、夜は珊瑚宮で散歩。雨が降っていたら、兵学を読む場所を探して、一緒にケーキを作りましょう。とにかく、今日は何も考えず、この「軍師」である私にお任せください！",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Brute force is not my modus operandi. But becoming stronger isn't a bad thing.",
+                "Title": "突破した感想 · 起",
+                "Content": "武力を主張することはしませんが、強くなれるのは良いことです。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I'm just bubbling with energy... We'll make a formidable force in our next fight.",
+                "Title": "突破した感想 · 承",
+                "Content": "力がどんどん湧いてきます…次の作戦は、より上手くいくことでしょう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The moon shines bright over the depths of the seas as the tides come and go. It seems that as I go from strength to strength, so does my state of mind flow.",
+                "Title": "突破した感想 · 転",
+                "Content": "月明かりに照らされる海、潮の満ち引きと共に流れん。力がさらに強まり、心境も一変しました。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I often used to succumb to self-doubt. I would think to myself, \"Can a person like me really hold the title of Divine Priestess?\" Now, the thought hardly crosses my mind. When I'm with you, I seem to be able to cut straight through most problems.",
+                "Title": "突破した感想 · 結",
+                "Content": "私はかつて、しばし自己不信に陥ることがありました。私のような者が、果たして本当に現人神の巫女の地位にふさわしいのだろうか、と。しかし今では、そのようなことはほとんど考えなくなりました。あなたと一緒にいれば、どんな困難にも立ち向かえるからです。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Allow me!",
+                "Title": "元素スキル · 1",
+                "Content": "ご助力を！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Hold the line.",
+                "Title": "元素スキル · 2",
+                "Content": "ご安心を。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Rest and rebuild.",
+                "Title": "元素スキル · 3",
+                "Content": "騒乱の憩い。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Covenant of the Deep.",
+                "Title": "元素爆発 · 1",
+                "Content": "海の契りよ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Billowing surge!",
+                "Title": "元素爆発 · 2",
+                "Content": "荒れ狂いなさい！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Torrents, bring refuge!",
+                "Title": "元素爆発 · 3",
+                "Content": "深海の加護！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Let's move out.",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "行きましょう。",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "Breathtaking.",
+                "Title": "風の翼を広げる · 1",
+                "Content": "いい景色ですね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Provisions are vital.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "補給はとても大切なことです。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "We should make the most of these supplies.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "どう使うかきちんと計画してくださいね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Mm... So this is the thrill of adventure...",
+                "Title": "宝箱を開ける · 3",
+                "Content": "これが冒険の楽しいところですね。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Fatigue is setting in...",
+                "Title": "HP低下 · 1",
+                "Content": "疲れました…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Time to switch tactics.",
+                "Title": "HP低下 · 2",
+                "Content": "戦術を変えなければ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Foresight brings victory.",
+                "Title": "HP低下 · 3",
+                "Content": "慎重に。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Reinforcements have arrived!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "援軍の到着です！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Fall back.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "後方へお下がりください。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "New strategy needed...",
+                "Title": "戦闘不能 · 1",
+                "Content": "策に…問題が…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "A lapse in judgment...",
+                "Title": "戦闘不能 · 2",
+                "Content": "策を見誤りました…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Must learn from my mistakes...",
+                "Title": "戦闘不能 · 3",
+                "Content": "二度とこのような過ちは…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "A brash maneuver!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "失策です。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Uphill battle...",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "手強いですね…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "We'll need a strategy...",
+                "Title": "チーム加入 · 1",
+                "Content": "そうですね、今回の作戦は…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Take heart, victory will be ours.",
+                "Title": "チーム加入 · 2",
+                "Content": "ご安心を。私たちなら勝てます。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "All is accounted for, let's move out.",
+                "Title": "チーム加入 · 3",
+                "Content": "準備万端、出発しましょう。",
                 "Tips": []
             }
         ]
@@ -453,8 +453,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sparkling Coralbone",
-                "Desc": "Sangonomiya Kokomi's outfit. A noble's dress decorated with little precious objects produced in Watatsumi Island.",
+                "Name": "珊骨の白波",
+                "Desc": "珊瑚宮心海の衣装。海祇島産の霊宝を飾った尊き服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -462,17 +462,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108340,
             "JD": 108326,
-            "Name": "<b></b>",
-            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
-            "Desc": "Sangonomiya Kokomi's specialty. The egg is wrapped up almost like a package, and the fish tail at the end is both small and very cute. It really makes you wonder what's inside the package, but at the same time, you can't bear to eat such a beautiful-looking thing... You glance at the crystal-clear smile in Kokomi's eyes. Ah, darn it, you've fallen for her trick, haven't you?",
+            "Name": "<b>「奇策」</b>",
+            "Eff": "選択したキャラのHP上限の16%を回復し、さらにHPを1350回復する。",
+            "Desc": "珊瑚宮心海のオリジナル料理。卵で作った皮が袂落としのような形で全体を包んでいる。端にある魚の尾は小さくてとてもかわいい。「袂落とし」の中身は気になるが、食べるのがもったいないと思ってしまう…心海は笑みを浮かべた。くっ…もう策にはまったのか？",
             "Recipe": {
                 "100062": 1,
                 "100092": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>All Watatsumi islanders know this tale: that deep beneath the waves lies their former home.",
+            "Name": "<b>珊瑚宮心海·淵</b>",
+            "Desc": "名刺の飾り紋。<br>これは海祇の民なら誰もが知っている伝説——淵の下にはかつての故郷がある。",
             "Pic": "UI_NameCardPic_Kokomi_P"
         }
     }

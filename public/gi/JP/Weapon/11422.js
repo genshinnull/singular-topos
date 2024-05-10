@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "攻撃が敵に命中した後、命中した敵1体に「紙傘の邪気」状態を付与する、継続時間10秒。この効果は15秒毎に1回のみ発動可能。状態継続時間中、該当の敵が倒された場合、この効果のクールタイムはリセットされる。装備したキャラクターは該当状態の敵に与えるダメージ+ <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> 。"
                 ]
             }
         }

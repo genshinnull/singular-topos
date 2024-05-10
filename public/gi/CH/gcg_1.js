@@ -101,6 +101,7 @@ var _card = [
             "Story": "因为啃噬伟大的生命体，而扭曲异变的毒蝎，操纵着险恶的轰雷。",
             "K": [
                 104,
+                56,
                 100
             ]
         },
@@ -2406,7 +2407,7 @@ var _card = [
                 27023,
                 27024
             ],
-            "HP": 20,
+            "HP": 15,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
             "K": [
@@ -2453,7 +2454,7 @@ var _card = [
                 22043,
                 22044
             ],
-            "HP": 12,
+            "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
             "K": [
@@ -4916,7 +4917,7 @@ var _card = [
         {
             "_id": 323008,
             "Name": "苦舍桓",
-            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>最多2张原本元素骰费用最高的手牌，每<color style='color:#FFFFFFFF'>舍弃</color>1张，此牌就累积1点<color style='color:#FFFFFFFF'>「记忆和梦」</color>。（最多2点）<br><color style='color:#FFFFFFFF'>我方角色使用技能时：</color>如果我方本回合未打出过行动牌，则消耗1点<color style='color:#FFFFFFFF'>「记忆和梦」</color>，以使此技能少花费1个元素骰。",
+            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>最多2张元素骰费用最高的手牌，每<color style='color:#FFFFFFFF'>舍弃</color>1张，此牌就累积1点<color style='color:#FFFFFFFF'>「记忆和梦」</color>。（最多2点）<br><color style='color:#FFFFFFFF'>我方角色使用技能时：</color>如果我方本回合未打出过行动牌，则消耗1点<color style='color:#FFFFFFFF'>「记忆和梦」</color>，以使此技能少花费1个元素骰。",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -5018,7 +5019,7 @@ var _card = [
         {
             "_id": 422056,
             "Name": "地脉异常 · 巧取猛将",
-            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>敌方原本元素骰费用最高的2张手牌。如果敌方手牌数量不足2张，则改为使敌方失去2个元素骰。",
+            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>敌方原本元素骰费用最高的2张手牌。",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5030,7 +5031,7 @@ var _card = [
         {
             "_id": 422055,
             "Name": "地脉异常 · 巧取领队",
-            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>敌方元素骰费用最高的1张手牌。如果敌方没有手牌，则改为使敌方失去1个元素骰。",
+            "Desc": "<color style='color:#FFFFFFFF'>行动阶段开始时：</color><color style='color:#FFFFFFFF'>舍弃</color>敌方原本元素骰费用最高的1张手牌。",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5110,7 +5111,7 @@ var _card = [
         {
             "_id": 323007,
             "Name": "流明石触媒",
-            "Desc": "<color style='color:#FFFFFFFF'>我方打出行动牌后：</color>如果此牌在场期间本回合中我方已打出3张行动牌，则抓1张牌并生成1个万能元素骰。（每回合1次）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>我方打出行动牌后：</color>如果此牌在场期间本回合中我方已打出3张行动牌，则抓1张牌并生成1个<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>。（每回合1次）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color>",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -5120,6 +5121,7 @@ var _card = [
             },
             "C": [],
             "K": [
+                411,
                 3
             ]
         },
@@ -5305,7 +5307,7 @@ var _card = [
         {
             "_id": 322019,
             "Name": "塞塔蕾",
-            "Desc": "<color style='color:#FFFFFFFF'>我方执行任意行动后，手牌数量为0时：</color>抓1张牌。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>双方执行任意行动后，我方手牌数量为0时：</color>抓1张牌。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color>",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -7247,13 +7249,13 @@ var _card = [
         {
             "_id": 312024,
             "Name": "逐影猎人",
-            "Desc": "<color style='color:#FFFFFFFF'>角色受到伤害或治疗后：</color>根据本回合触发此效果的次数，执行不同的效果。<br><color style='color:#FFFFFFFF'>第一次触发：</color>生成1个此角色类型的元素骰。<br><color style='color:#FFFFFFFF'>第二次触发：</color>抓1张牌。<br><color style='color:#FFFFFFFF'>第三次触发：</color>生成1个此角色类型的元素骰。<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
+            "Desc": "<color style='color:#FFFFFFFF'>角色受到伤害或治疗后：</color>根据本回合触发此效果的次数，执行不同的效果。<br><color style='color:#FFFFFFFF'>第1次触发：</color>生成1个此角色类型的元素骰。<br><color style='color:#FFFFFFFF'>第2次触发：</color>抓1张牌。<br><color style='color:#FFFFFFFF'>第4次触发：</color>生成1个此角色类型的元素骰。<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Artifact_ZhuYingDa",
             "Cost": {
-                "GCG_COST_DICE_VOID": 3
+                "GCG_COST_DICE_SAME": 3
             },
             "C": [],
             "K": []
@@ -7261,7 +7263,7 @@ var _card = [
         {
             "_id": 311508,
             "Name": "静水流涌之辉",
-            "Desc": "<color style='color:#FFFFFFFF'>我方角色受到伤害或治疗后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「湖光」</color>。<br><color style='color:#FFFFFFFF'>角色进行普通攻击时：</color>如果已有10点<color style='color:#FFFFFFFF'>「湖光」</color>，则消耗10点，使此技能少花费2个<color style='color:#FFFFFFFF'>[b]1109[a]无色元素</color>且造成的伤害+1，并且治疗所附属角色1点。<br>（<color style='color:#FFFFFFFF'>「[b]3205[a]单手剑」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Desc": "<color style='color:#FFFFFFFF'>我方角色受到伤害或治疗后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「湖光」</color>。<br><color style='color:#FFFFFFFF'>角色进行普通攻击时：</color>如果已有12点<color style='color:#FFFFFFFF'>「湖光」</color>，则消耗12点，使此技能少花费2个<color style='color:#FFFFFFFF'>[b]1109[a]无色元素</color>且造成的伤害+1，并且治疗所附属角色1点（每回合1次）。<br>（<color style='color:#FFFFFFFF'>「[b]3205[a]单手剑」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_SWORD"
@@ -7278,7 +7280,7 @@ var _card = [
         {
             "_id": 311307,
             "Name": "森林王器",
-            "Desc": "<color style='color:#FFFFFFFF'>角色造成的伤害+1</color>。<br><color style='color:#FFFFFFFF'>进场后：</color>所附属角色在本回合中，下次使用「普通攻击」后：生成2个此角色类型的元素骰。<br>（<color style='color:#FFFFFFFF'>「[b]3203[a]双手剑」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Desc": "<color style='color:#FFFFFFFF'>角色造成的伤害+1</color>。<br><color style='color:#FFFFFFFF'>入场时：</color>所附属角色在本回合中，下次使用「普通攻击」后：生成2个此角色类型的元素骰。<br>（<color style='color:#FFFFFFFF'>「[b]3203[a]双手剑」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_CLAYMORE"
@@ -7293,7 +7295,7 @@ var _card = [
         {
             "_id": 311207,
             "Name": "竭泽",
-            "Desc": "<color style='color:#FFFFFFFF'>我方打出名称不存在于初始牌组中的行动牌后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「渔猎」</color>。（最多累积2点）<br><color style='color:#FFFFFFFF'>角色使用技能时：</color>如果此牌已有<color style='color:#FFFFFFFF'>「渔猎」</color>，则消耗所有<color style='color:#FFFFFFFF'>「渔猎」</color>，使此技能伤害+1，并且每消耗1点<color style='color:#FFFFFFFF'>「渔猎」</color>就抓1张牌。<br>（<color style='color:#FFFFFFFF'>「[b]3202[a]弓」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
+            "Desc": "<color style='color:#FFFFFFFF'>我方打出名称不存在于初始牌组中的行动牌后：</color>此牌累积1点<color style='color:#FFFFFFFF'>「渔猎」</color>。（最多累积2点，每回合最多累积2点）<br><color style='color:#FFFFFFFF'>角色使用技能时：</color>如果此牌已有<color style='color:#FFFFFFFF'>「渔猎」</color>，则消耗所有<color style='color:#FFFFFFFF'>「渔猎」</color>，使此技能伤害+1，并且每消耗1点<color style='color:#FFFFFFFF'>「渔猎」</color>就抓1张牌。<br>（<color style='color:#FFFFFFFF'>「[b]3202[a]弓」角色</color>才能装备。角色最多装备1件「[b]3003[a]武器」）",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_BOW"
@@ -7325,7 +7327,7 @@ var _card = [
         {
             "_id": 227021,
             "Name": "万千子嗣",
-            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成4张<color style='color:#FFFFFFFF'>唤醒眷属</color>，随机置入我方牌库。<br>装备有此牌的阿佩普的绿洲守望者在场时:我方增殖生命体造成的伤害+1。",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成4张<color style='color:#FFFFFFFF'>唤醒眷属</color>，随机置入我方牌库。<br>装备有此牌的<color style='color:#FFFFFFFF'>阿佩普的绿洲守望者</color>在场时:我方<color style='color:#FFFFFFFF'>增殖生命体</color>造成的伤害+1。<br>（牌组中包含阿佩普的绿洲守望者，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7342,7 +7344,7 @@ var _card = [
         {
             "_id": 225031,
             "Name": "亡风啸卷",
-            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，置入我方手牌。<br>装备有此牌的圣骸飞蛇在场，我方打出噬骸能量块后：本回合中，我方下次切换角色后生成1个出战角色类型的元素骰。",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，置入我方手牌。<br>装备有此牌的<color style='color:#FFFFFFFF'>圣骸飞蛇</color>在场，我方打出<color style='color:#FFFFFFFF'>噬骸能量块</color>后：本回合中，我方下次切换角色后生成1个出战角色类型的元素骰。<br>（牌组中包含圣骸飞蛇，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7358,7 +7360,7 @@ var _card = [
         {
             "_id": 224051,
             "Name": "亡雷凝蓄",
-            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，置入我方手牌。<br>装备有此牌的圣骸毒蝎在场，我方打出噬骸能量块后：抓1张牌，然后生成1张噬骸能量块，随机置入我方牌库中。",
+            "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，置入我方手牌。<br>装备有此牌的<color style='color:#FFFFFFFF'>圣骸毒蝎</color>在场，我方打出<color style='color:#FFFFFFFF'>噬骸能量块</color>后：抓1张牌，然后生成1张<color style='color:#FFFFFFFF'>噬骸能量块</color>，随机置入我方牌库中。<br>（牌组中包含圣骸毒蝎，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7392,7 +7394,7 @@ var _card = [
         {
             "_id": 217081,
             "Name": "预算师的技艺",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>卡维</color>时，装备此牌。<br>卡维装备此牌后，立刻使用一次<color style='color:#FFD780FF'>画则巧施</color>。<br>装备有此牌的<color style='color:#FFFFFFFF'>卡维</color>为出战角色，我方触发<color style='color:#FFFFFFFF'>迸发扫描</color>的效果后：将1张所<color style='color:#FFFFFFFF'>舍弃</color>卡牌的复制加入你的手牌。如果该牌为「[b]3104[a]场地」牌，则使本回合中我方下次打出「[b]3104[a]场地」时少花费2个元素骰。（每回合1次）<br>（牌组中包含卡维，才能加入牌组）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>卡维</color>时，装备此牌。<br>卡维装备此牌后，立刻使用一次<color style='color:#FFD780FF'>画则巧施</color>。<br>装备有此牌的<color style='color:#FFFFFFFF'>卡维</color>在场，我方触发<color style='color:#FFFFFFFF'>迸发扫描</color>的效果后：将1张所<color style='color:#FFFFFFFF'>舍弃</color>卡牌的复制加入你的手牌。如果该牌为「[b]3104[a]场地」牌，则使本回合中我方下次打出「[b]3104[a]场地」时少花费2个元素骰。（每回合1次）<br>（牌组中包含卡维，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7710,7 +7712,7 @@ var _card = [
         {
             "_id": 312023,
             "Name": "老兵的容颜",
-            "Desc": "<color style='color:#FFFFFFFF'>角色受到伤害或治疗后：</color>根据本回合触发此效果的次数，执行不同的效果。<br><color style='color:#FFFFFFFF'>第一次触发：</color>生成1个此角色类型的元素骰。<br><color style='color:#FFFFFFFF'>第二次触发：</color>抓1张牌。<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
+            "Desc": "<color style='color:#FFFFFFFF'>角色受到伤害或治疗后：</color>根据本回合触发此效果的次数，执行不同的效果。<br><color style='color:#FFFFFFFF'>第1次触发：</color>生成1个此角色类型的元素骰。<br><color style='color:#FFFFFFFF'>第2次触发：</color>抓1张牌。<br>（角色最多装备1件「[b]3004[a]圣遗物」）",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
@@ -9647,22 +9649,22 @@ var _card = [
         {
             "_id": 213051,
             "Name": "长野原龙势流星群",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>宵宫</color>时，装备此牌。<br>宵宫装备此牌后，立刻使用一次<color style='color:#FFD780FF'>焰硝庭火舞</color>。<br>装备有此牌的宵宫所生成的<color style='color:#FFFFFFFF'>庭火焰硝</color>初始<color style='color:#FFFFFFFF'>可用次数</color>+1，并且触发后额外造成1点[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>。<br>（牌组中包含宵宫，才能加入牌组）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>宵宫</color>时，装备此牌。<br>宵宫装备此牌后，立刻使用一次<color style='color:#FFD780FF'>焰硝庭火舞</color>。<br>装备有此牌的宵宫所生成的<color style='color:#FFFFFFFF'>庭火焰硝</color>触发后额外造成1点[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>。<br>（牌组中包含宵宫，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Yoyimiya",
             "Cost": {
-                "GCG_COST_DICE_PYRO": 2
+                "GCG_COST_DICE_PYRO": 1
             },
             "C": [
                 113051
             ],
             "K": [
                 1,
-                3,
-                103
+                103,
+                3
             ]
         },
         {
@@ -9726,7 +9728,7 @@ var _card = [
         {
             "_id": 213011,
             "Name": "流火焦灼",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>迪卢克</color>时，装备此牌。<br>迪卢克装备此牌后，立刻使用一次<color style='color:#FFD780FF'>逆焰之刃</color>。<br>装备有此牌的迪卢克每回合第2次使用<color style='color:#FFFFFFFF'>逆焰之刃</color>时：少花费1个[b]1103[a]<color style='color:#FF9999FF'>火元素</color>。<br>（牌组中包含迪卢克，才能加入牌组）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>迪卢克</color>时，装备此牌。<br>迪卢克装备此牌后，立刻使用一次<color style='color:#FFD780FF'>逆焰之刃</color>。<br>装备有此牌的迪卢克每回合第2次与第3次使用<color style='color:#FFFFFFFF'>逆焰之刃</color>时：少花费1个[b]1103[a]<color style='color:#FF9999FF'>火元素</color>。<br>（牌组中包含迪卢克，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -9820,7 +9822,7 @@ var _card = [
         {
             "_id": 212061,
             "Name": "镜华风姿",
-            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>神里绫人</color>时，装备此牌。<br>神里绫人装备此牌后，立刻使用一次<color style='color:#FFD780FF'>神里流 · 镜花</color>。<br>装备有此牌的神里绫人触发<color style='color:#FFFFFFFF'>泷廻鉴花</color>的效果时：对于生命值不多于6的敌人伤害额外+1。<br>（牌组中包含神里绫人，才能加入牌组）",
+            "Desc": "<color style='color:#FFFFFFFF'>战斗行动</color>：我方出战角色为<color style='color:#FFFFFFFF'>神里绫人</color>时，装备此牌。<br>神里绫人装备此牌后，立刻使用一次<color style='color:#FFD780FF'>神里流 · 镜花</color>。<br>装备有此牌的神里绫人触发<color style='color:#FFFFFFFF'>泷廻鉴花</color>的效果时：对于生命值不多于6的敌人伤害额外+2。<br>（牌组中包含神里绫人，才能加入牌组）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -9984,7 +9986,7 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Qiqi",
             "Cost": {
-                "GCG_COST_DICE_CRYO": 5,
+                "GCG_COST_DICE_CRYO": 4,
                 "GCG_COST_ENERGY": 3
             },
             "C": [],
@@ -10250,7 +10252,7 @@ var _card = [
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_WaterJustice",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_VOID": 2
             },
             "C": [],
             "K": []
@@ -10582,7 +10584,7 @@ var _card = [
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_SAME": 2
             },
             "C": [],
             "K": [
@@ -11214,7 +11216,7 @@ var _card = [
         {
             "_id": 330005,
             "Name": "万家灶火",
-            "Desc": "我方抓<color style='color:#FFFFFFFF'>当前的回合数-1</color>数量的牌。（最多抓4张）<br>（整局游戏只能打出一张「[b]3007[a]秘传」卡牌；这张牌一定在你的起始手牌中）",
+            "Desc": "<color style='color:#FFFFFFFF'>第1回合打出此牌时：</color>如果我方牌组中初始包含至少2张不同的「[b]3006[a]天赋」牌，则抓1张「[b]3006[a]天赋」牌。<br><color style='color:#FFFFFFFF'>第2回合及以后打出此牌时：</color>我方抓<color style='color:#FFFFFFFF'>当前的回合数-1</color>数量的牌。（最多抓4张）<br>（整局游戏只能打出一张「[b]3007[a]秘传」卡牌；这张牌一定在你的起始手牌中）",
             "Tag": [
                 "GCG_TAG_LEGEND"
             ],

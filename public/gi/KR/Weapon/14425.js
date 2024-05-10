@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "원소전투 스킬 발동 시, 모든 원소 피해 보너스가 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  증가한다. 지속 시간: 15초. 또한 HP 최대치의 24%에 해당하는 생명의 계약을 부여한다. 해당 효과는 10초마다 최대 1회 발동된다. 생명의 계약이 사라질 때, 1000pt당 모든 원소 피해 보너스가 <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.5%</color> / <color style='color:#99FFFFFF'>4%</color> 씩 증가한다. 해당 방식으로 최대 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color>  증가한다. 지속 시간: 15초"
                 ]
             }
         }

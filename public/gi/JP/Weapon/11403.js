@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "元素スキルが敵にダメージを与えた時、 <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> の確率で該当スキルのクールタイムをリセットする。 <color style='color:#99FFFFFF'>30</color> / <color style='color:#99FFFFFF'>26</color> / <color style='color:#99FFFFFF'>22</color> / <color style='color:#99FFFFFF'>19</color> / <color style='color:#99FFFFFF'>16</color> 秒毎に1回のみ発動可能。"
                 ]
             }
         }

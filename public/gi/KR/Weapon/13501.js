@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "HP가 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  증가하고, 이 무기를 장착한 캐릭터 HP 최대치의 <color style='color:#99FFFFFF'>0.8%</color> / <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.4%</color> / <color style='color:#99FFFFFF'>1.6%</color> 에 해당하는 공격력 보너스를 획득한다. 이 무기를 장착한 캐릭터의 HP가 50% 미만일 경우, 공격력이 추가로 HP 최대치의 <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.4%</color> / <color style='color:#99FFFFFF'>1.6%</color> / <color style='color:#99FFFFFF'>1.8%</color> 만큼 증가한다"
                 ]
             }
         }

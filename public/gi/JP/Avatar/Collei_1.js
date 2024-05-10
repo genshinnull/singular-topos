@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Supplicant's Bowmanship",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, Dendro energy will accumulate on the arrowhead. A fully charged arrow will deal <color style='color:#99FF88;'>Dendro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 祈りの射技",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、草元素が矢先に付着する。草元素に満ちた矢は敵に<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "43.602%",
                                     "47.151%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "42.656%",
                                     "46.128%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "54.094%",
                                     "58.497%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "68.026%",
                                     "73.563%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Floral Brush",
-                        "Desc": "Throws out a Floral Ring that deals 1 instance of <color style='color:#99FF88;'>Dendro DMG</color> to targets it comes into contact with.<br>The Floral Ring will return after a set time, dealing <color style='color:#99FF88;'>Dendro DMG</color> once again.<br><br><i>This is Collei's go-to gadget for dealing with unruly wild beasts. A few good thwacks from this tool will generally improve their behavior. This same principle works just as well on evildoers.</i>",
+                        "Name": "花触葉讃",
+                        "Desc": "リーフブーメランを投げ、命中したターゲットに1回ずつ<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br>投げられたリーフブーメランは一定時間後に戻り、再び<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br><br><i>興奮した野獣を相手にする時に使える信頼の置けるアイテム。これが当たると、大抵は大人しい状態に戻る。また、悪巧みする悪党相手にも効果は抜群。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Collei_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "151.2%",
                                     "162.54%",
@@ -211,36 +211,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Trump-Card Kitty",
-                        "Desc": "Trusty Cuilein-Anbar comes to save the day!<br>Throws the doll named Cuilein-Anbar, causing an explosion that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>, creating a Cuilein-Anbar Zone. Cuilein-Anbar will bounce around within this zone, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br><br><i>\"Pretty impressive, huh? ... Eh? You want to know how I came up with the name Cuilein-Anbar? Uh, well, I...\"</i>",
+                        "Name": "ニャンコトレジャー",
+                        "Desc": "頼もしいコレアンバーの助けを呼ぶ。<br>コレアンバー人形を投げ、爆発時に<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与え、コレアンバー領域を生成する。コレアンバーは領域内でジャンプし続け、<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。<br><br><i>「どう、すごいだろ？…えっ？コレアンバーの名前の由来が知りたい？うーん、そ、それは…」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Collei_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Explosion DMG",
+                                "Desc": "爆発ダメージ",
                                 "ParamLevelList": [
                                     "201.824%",
                                     "216.961%",
@@ -260,7 +260,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Leap DMG",
+                                "Desc": "ジャンプダメージ",
                                 "ParamLevelList": [
                                     "43.248%",
                                     "46.492%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Floral Sidewinder",
-                        "Desc": "If one of your party members has triggered Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions before the <color style='color:#FFD780;'>Floral Ring</color> returns, it will grant the character the Sprout effect upon return, which will continuously deal <color style='color:#99FF88;'>Dendro DMG</color> equivalent to 40% of Collei's ATK to nearby opponents for 3s.<br>If another Sprout effect is triggered during its initial duration, the initial effect will be removed. DMG dealt by Sprout is considered Elemental Skill DMG.",
+                        "Name": "フライリーフワインダー",
+                        "Desc": "<color style='color:#FFD780;'>リーフブーメラン</color>が戻ってくる前に、チーム内の自身キャラクターが燃焼、原激化、超激化、草激化、開花、超開花、または烈開花反応を起こすと、戻ってきた時に「芽生え」状態をキャラクターに付与し、持続的に周囲の敵にコレイの攻撃力40%分の<color style='color:#99FF88;'>草元素ダメージ</color>を与える、継続時間3秒。<br>芽生え状態中に再度獲得すると、既存の芽生え状態が先にクリアされる。このダメージは元素スキルダメージと見なされる。",
                         "Icon": "UI_Talent_S_Collei_05"
                     },
                     {
-                        "Name": "The Languid Wood",
-                        "Desc": "When a character within the <color style='color:#FFD780;'>Cuilein-Anbar Zone</color> triggers Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions, the Zone's duration will be increased by 1s.<br>A single <color style='color:#FFD780;'>Trump-Card Kitty</color> can be extended this way by up to 3s.",
+                        "Name": "徐かなること森の如く",
+                        "Desc": "<color style='color:#FFD780;'>コレアンバー領域</color>内のキャラクターが燃焼、原激化、超激化、草激化、開花、超開花、または烈開花反応を起こすと、領域の継続時間+1秒。<br>この方法では<color style='color:#FFD780;'>ニャンコトレジャー</color>1回につき、継続時間を最大3回まで延長できる。",
                         "Icon": "UI_Talent_S_Collei_06"
                     },
                     {
-                        "Name": "Gliding Champion of Sumeru",
-                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "「スメールの飛行チャンピオン」",
+                        "Desc": "チーム内の自身のキャラクター全員が滑翔に消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Deepwood Patrol",
-                        "Desc": "When in the party and not on the field, Collei's Energy Recharge is increased by 20%.",
+                        "Name": "ディープウッドパトロール",
+                        "Desc": "コレイが待機状態の時、元素チャージ効率+20%。",
                         "Icon": "UI_Talent_S_Collei_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Through Hill and Copse",
-                        "Desc": "The Passive Talent Floral Sidewinder is changed to this:<br>The <color style='color:#FFD780;'>Floral Ring</color> will grant the character the Sprout effect from Floral Sidewinder upon return, dealing 40% of Collei's ATK as <color style='color:#99FF88;'>Dendro DMG</color> to nearby opponents for 3s.<br>From the moment of using <color style='color:#FFD780;'>Floral Brush</color> to the moment when this instance of Sprout effect ends, if any of your party members triggers Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon reactions, the Sprout effect will be extended by 3s.<br>The Sprout effect can only be extended this way once. If another Sprout effect is triggered during its initial duration, the initial effect will be removed. DMG dealt by Sprout is considered Elemental Skill DMG.<br>Requires you to have unlocked the Floral Sidewinder Passive Talent.",
+                        "Name": "フォレストハイカー",
+                        "Desc": "固有天賦「フライリーフワインダー」が下記のように変化する。<br><color style='color:#FFD780;'>リーフブーメラン</color>が戻ってきた時、キャラクターに固有天賦「フライリーフワインダー」の「芽生え」状態を付与し、持続的に周囲の敵にコレイの攻撃力40%分の<color style='color:#99FF88;'>草元素ダメージ</color>を与える、継続時間3秒。<br><color style='color:#FFD780;'>花触葉讃</color>発動から今回の芽生え状態が消失するまでの間に、チーム内の自身キャラクターが燃焼、原激化、超激化、草激化、開花、超開花、または烈開花反応を起こすと、今回の芽生え状態の継続時間+3秒。<br>この方法により芽生え状態を延長できるのは最大1回まで。芽生え状態中に再度獲得すると、既存の芽生え状態が先にクリアされる。芽生え状態によるダメージは元素スキルダメージと見なされる。<br>固有天賦「フライリーフワインダー」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Collei_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Scent of Summer",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Floral Brush</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "セントオブサマー",
+                        "Desc": "<color style='color:#FFD780;'>花触葉讃</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Collei_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Gift of the Woods",
-                        "Desc": "Using <color style='color:#FFD780;'>Trump-Card Kitty</color> will increase all nearby characters' Elemental Mastery by 60 for 12s (not including Collei herself).",
+                        "Name": "ギフトオブフォレスト",
+                        "Desc": "<color style='color:#FFD780;'>ニャンコトレジャー</color>を発動すると、周囲のチーム全員（コレイ自身を除く）の元素熟知+60、継続時間12秒。",
                         "Icon": "UI_Talent_S_Collei_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "All Embers",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Trump-Card Kitty</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "オールエンバーズ",
+                        "Desc": "<color style='color:#FFD780;'>ニャンコトレジャー</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Collei_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Forest of Falling Arrows",
-                        "Desc": "When the <color style='color:#FFD780;'>Floral Ring</color> hits, it will create a miniature Cuilein-Anbar that will deal 200% of Collei's ATK as <color style='color:#99FF88;'>Dendro DMG</color>.<br>Each <color style='color:#FFD780;'>Floral Brush</color> can only create one such miniature Cuilein-Anbar.",
+                        "Name": "フォーリングアロー",
+                        "Desc": "<color style='color:#FFD780;'>リーフブーメラン</color>が命中すると、ミニコレアンバーを1体生成し、コレイの攻撃力200%分の<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br><color style='color:#FFD780;'>花触葉讃</color>1回につき、生成できるミニコレアンバーは1体まで。",
                         "Icon": "UI_Talent_S_Collei_04"
                     }
                 ]

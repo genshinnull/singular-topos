@@ -53,14 +53,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Kamisato Art - Kabuki",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a flurry of sword ki.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging enemies along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 神里流 · 傾き",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、居合で連続した剣風を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に広範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "45.725%",
                                     "49.447%",
@@ -80,7 +80,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "48.685%",
                                     "52.647%",
@@ -100,7 +100,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "62.622%",
                                     "67.719%",
@@ -120,7 +120,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "22.646%×3",
                                     "24.49%×3",
@@ -140,7 +140,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "78.182%",
                                     "84.545%",
@@ -160,7 +160,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "55.126%×3",
                                     "59.613%×3",
@@ -180,7 +180,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -200,7 +200,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -220,7 +220,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -242,14 +242,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Hyouka",
-                        "Desc": "Summons blooming ice to launch nearby opponents, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"Clouds shroud the moonlit night. Longing descends like a fog, filling the one detained with wanderlust.\"</i>",
+                        "Name": "神里流 · 氷華",
+                        "Desc": "氷の華を咲かせ、周囲の敵をノックバックし<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><i>「晴雲と朧月の夜、霧のような執念を抱え、心は遠くへと旅立った。」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Ayaka_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "239.2%",
                                     "257.14%",
@@ -269,36 +269,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Soumetsu",
-                        "Desc": "Summons forth a snowstorm with flawless poise, unleashing a Frostflake Seki no To that moves forward continuously.<br><br><color style='color:#FFD780;'>Frostflake Seki no To</color><br> · A storm of whirling icy winds that slashes repeatedly at every enemy it touches, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · The snowstorm explodes after its duration ends, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"The blizzard veils the heron's thoughts, pity heavy in its heart.\"</i>",
+                        "Name": "神里流 · 霜滅",
+                        "Desc": "艶やかな立ち姿で氷霜を集め、持続的に前進する霜見雪関扉を発動する。<br><br><color style='color:#FFD780;'>霜見雪関扉</color><br> · 鋭い刃のような霜風で敵に斬撃を与え続け、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br> · 継続時間終了時に咲き、<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br><br><i>「雪が吹き鷺を濡らすと、溜まり積もった思いが霜のようになり、重くなった胸の底が悼みに駆られます。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ayaka",
                         "ParamDesc": [
                             {
-                                "Desc": "Cutting DMG",
+                                "Desc": "斬撃ダメージ",
                                 "ParamLevelList": [
                                     "112.3%",
                                     "120.722%",
@@ -318,7 +318,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bloom DMG",
+                                "Desc": "咲きダメージ",
                                 "ParamLevelList": [
                                     "168.45%",
                                     "181.084%",
@@ -338,47 +338,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -400,28 +400,28 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Senho",
-                        "Desc": "<color style='color:#FFD780;'>Alternate Sprint</color><br>Ayaka consumes Stamina and cloaks herself in a frozen fog that moves with her.<br><br>In Senho form, she moves swiftly upon water.<br>When she reappears, the following effects occur:<br> · Ayaka unleashes frigid energy to apply <color style='color:#99FFFF;'>Cryo</color> on nearby opponents.<br> · Coldness condenses around Ayaka's blade, infusing her attacks with <color style='color:#99FFFF;'>Cryo</color> for a brief period.<br><br><i>\"Feathers fleeting wet / the white heron treads water / a sight without flaw\"</i>",
+                        "Name": "神里流 · 霰歩",
+                        "Desc": "<color style='color:#FFD780;'>ダッシュの代わりに発動する</color><br>氷流に隠れて激流となり、スタミナを消費して素早く移動する。<br><br>霰歩状態の神里綾華は水面上を高速移動できる。<br>霰歩が終了し、姿を現した時に、下記の効果が発動される。<br> · 氷霜の力を放ち、周囲の敵に<color style='color:#99FFFF;'>氷元素付着</color>を与える。<br> · 氷の力を剣に集中させ、一定時間<color style='color:#99FFFF;'>氷元素付与</color>を獲得する。<br><br><i>「雫が羽を湿らせて一瞬で消えてしまうのに、白鷺は水に踏み入れただけでなぜ怨言を吐くのでしょう？」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Ayaka_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Activation Stamina Consumption",
+                                "Desc": "発動スタミナ消費",
                                 "ParamLevelList": [
                                     "10.0"
                                 ]
                             },
                             {
-                                "Desc": "Stamina Drain",
+                                "Desc": "継続スタミナ消費",
                                 "ParamLevelList": [
-                                    "15.0/s"
+                                    "毎秒15.0"
                                 ]
                             },
                             {
-                                "Desc": "Infusion Duration",
+                                "Desc": "元素付与継続時間",
                                 "ParamLevelList": [
-                                    "5.0s"
+                                    "5.0秒"
                                 ]
                             }
                         ]
@@ -429,56 +429,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Amatsumi Kunitsumi Sanctification",
-                        "Desc": "After using <color style='color:#FFD780;'>Kamisato Art: Hyouka</color>, Kamisato Ayaka's Normal and Charged Attacks deal 30% increased DMG for 6s.",
+                        "Name": "天つ罪 · 国つ罪の鎮詞",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 氷華</color>を発動した後の6秒間、神里綾華の通常攻撃と重撃のダメージ+30%。",
                         "Icon": "UI_Talent_S_Ayaka_05"
                     },
                     {
-                        "Name": "Kanten Senmyou Blessing",
-                        "Desc": "When the Cryo application at the end of <color style='color:#FFD780;'>Kamisato Art: Senho</color> hits an opponent, Kamisato Ayaka gains the following effects:<br> · Restores 10 Stamina<br> · Gains 18% <color style='color:#99FFFF;'>Cryo DMG Bonus</color> for 10s.",
+                        "Name": "寒空の宣命祝詞",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 霰歩</color>終了後に発生する氷が敵に命中すると、神里綾華は下記効果を獲得する。<br> · スタミナを10ポイント回復する。<br> · <color style='color:#99FFFF;'>氷元素ダメージ</color>+18%、継続時間10秒。",
                         "Icon": "UI_Talent_S_Ayaka_06"
                     },
                     {
-                        "Name": "Fruits of Shinsa",
-                        "Desc": "When Ayaka crafts Weapon Ascension Materials, she has a 10% chance to receive double the product.",
+                        "Name": "鑑査の心得",
+                        "Desc": "武器突破素材を合成する時、10%の確率でアイテムを2倍獲得する。",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Snowswept Sakura",
-                        "Desc": "When Kamisato Ayaka's Normal or Charged Attacks deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents, it has a 50% chance of decreasing the CD of <color style='color:#FFD780;'>Kamisato Art: Hyouka</color> by 0.3s. This effect can occur once every 0.1s.",
+                        "Name": "霜枯れの墨染櫻",
+                        "Desc": "神里綾華の通常攻撃または重撃が敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与えた時、50%の確率で<color style='color:#FFD780;'>神里流 · 氷華</color>のクールタイム-0.3秒。この効果は0.1秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Ayaka_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Blizzard Blade Seki no To",
-                        "Desc": "When casting <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color>, unleashes 2 smaller additional Frostflake Seki no To, each dealing 20% of the original storm's DMG.",
+                        "Name": "三重雪関扉",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 霜滅</color>発動時、追加で2つの小さい霜見雪関扉を放ち、それぞれ本来の20%分のダメージを与える。",
                         "Icon": "UI_Talent_S_Ayaka_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Frostbloom Kamifubuki",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "花白錦画紙吹雪",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 霜滅</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Ayaka_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Ebb and Flow",
-                        "Desc": "Opponents damaged by <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color>'s Frostflake Seki no To will have their DEF decreased by 30% for 6s.",
+                        "Name": "栄枯盛衰",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 霜滅</color>の霜見雪関扉のダメージを受けた敵の防御力-30%、継続時間6秒。",
                         "Icon": "UI_Talent_S_Ayaka_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Blossom Cloud Irutsuki",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Hyouka</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "花雲鐘入月",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 氷華</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Ayaka_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Dance of Suigetsu",
-                        "Desc": "Kamisato Ayaka gains Usurahi Butou every 10s, increasing her Charged Attack DMG by 298%. This buff will be cleared 0.5s after Ayaka's Charged ATK hits an opponent, after which the timer for this ability will restart.",
+                        "Name": "間水月",
+                        "Desc": "10秒毎に、神里綾華は「薄氷の舞」状態を獲得し、重撃ダメージが298%アップする。重撃が敵に命中してから0.5秒後、「薄氷の舞」の効果はクリアされ、クールタイムのカウントが開始される。",
                         "Icon": "UI_Talent_S_Ayaka_04"
                     }
                 ]

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Wind Spirit Creation",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks using Wind Spirits, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the power of her Wind Spirits, Sucrose plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 簡式風霊作成",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行い、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、敵に<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から風霊の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "33.464%",
                                     "35.974%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "30.616%",
                                     "32.912%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "38.448%",
                                     "41.332%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "47.918%",
                                     "51.511%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "120.16%",
                                     "129.172%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Astable Anemohypostasis Creation - 6308",
-                        "Desc": "Creates a small Wind Spirit that pulls opponents and objects towards its location, launches opponents within its AoE, and deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><i>This is a little embarrassing, but though the elemental lifeforms birthed through this procedure dissipate very rapidly, they are incredibly useful when adventuring. Even failed experiments can have practical applications.</i>",
+                        "Name": "風霊作成 · 六三〇八",
+                        "Desc": "小型風霊を召喚し、敵と物体を風霊の位置に吸い寄せ、範囲内の敵をノックバックし、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><i>術によって誕生した元素生命はすぐに消えていくけど、冒険に凄く役立つの。自分で言うのもちょっと恥ずかしいけど、失敗した実験からも新しい技術が生まれることもあるんだ。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sucrose_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "211.2%",
                                     "227.04%",
@@ -211,36 +211,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Forbidden Creation - Isomer 75 / Type II",
-                        "Desc": "Sucrose hurls an unstable concoction that creates a Large Wind Spirit.<br>While it persists, the Large Wind Spirit will continuously pull in surrounding opponents and objects, launch nearby opponents, and deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If the Wind Spirit comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> energy, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>Sucrose used to give names to her volatile Anemo Hypostases, but their line of heirs quickly grew to surpass Baron Bunny the 893rd.</i>",
+                        "Name": "禁 · 風霊作成 · 七五同構弐型",
+                        "Desc": "不安定なフラスコを投げ出し、大型風霊を生成する。<br>風霊が存在している間、持続的に付近の敵と物体を吸い寄せてノックバックし、<color style='color:#80FFD7;'>風元素ダメージ</color>を持続的に与える。<br><br><br><color style='color:#FFD780;'>元素変化</color><br>風霊がスキル継続中に<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>に接触すると、接触した元素の属性を獲得し、該当元素の付加ダメージを追加で与える。<br>元素変化はスキル継続中に1回のみ発生する。<br><br><i>スクロースは全ての不安定な無相の風に名前をつけようと思っていたが、その数は893もあるウサギ伯爵を軽く超えていたため、その考えを諦めた。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sucrose_01",
                         "ParamDesc": [
                             {
-                                "Desc": "DoT",
+                                "Desc": "継続ダメージ",
                                 "ParamLevelList": [
                                     "148.0%",
                                     "159.1%",
@@ -260,7 +260,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Additional Elemental DMG",
+                                "Desc": "付加元素ダメージ",
                                 "ParamLevelList": [
                                     "44.0%",
                                     "47.3%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Catalyst Conversion",
-                        "Desc": "When Sucrose triggers a Swirl reaction, all characters in the party with the matching element (excluding Sucrose) have their Elemental Mastery increased by 50 for 8s.",
+                        "Name": "触媒置換術",
+                        "Desc": "スクロースが拡散反応を起こした時、該当元素のチームメンバー全員（スクロース自身を除く）の元素熟知+50、継続時間8秒。",
                         "Icon": "UI_Talent_S_Sucrose_05"
                     },
                     {
-                        "Name": "Mollis Favonius",
-                        "Desc": "When <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> or <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> hits an opponent, increases all party members' (excluding Sucrose) Elemental Mastery by an amount equal to 20% of Sucrose's Elemental Mastery for 8s.",
+                        "Name": "小さな恵風",
+                        "Desc": "<color style='color:#FFD780;'>風霊作成 · 六三〇八</color>又は<color style='color:#FFD780;'>禁 · 風霊作成 · 七五同構弐型</color>が敵に命中した時、スクロースの元素熟知の20%を基準に、チーム全員（スクロース自身を除く）の元素熟知を強化する、継続時間8秒。",
                         "Icon": "UI_Talent_S_Sucrose_06"
                     },
                     {
-                        "Name": "Astable Invention",
-                        "Desc": "When Sucrose crafts Character and Weapon Enhancement Materials, she has a 10% chance to obtain double the product.",
+                        "Name": "不安定な発見",
+                        "Desc": "キャラクターと武器の育成素材を合成する時、10%の確率でアイテムを2倍獲得する。",
                         "Icon": "UI_Talent_Combine_Material"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Clustered Vacuum Field",
-                        "Desc": "<color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> gains 1 additional charge.",
+                        "Name": "積み上げ真空域",
+                        "Desc": "<color style='color:#FFD780;'>風霊作成 · 六三〇八</color>の使用可能回数+1。",
                         "Icon": "UI_Talent_S_Sucrose_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Beth: Unbound Form",
-                        "Desc": "The duration of <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> is increased by 2s.",
+                        "Name": "不羈型ベト",
+                        "Desc": "<color style='color:#FFD780;'>禁 · 風霊作成 · 七五同構弐型</color>のスキル継続時間+2秒。",
                         "Icon": "UI_Talent_S_Sucrose_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Flawless Alchemistress",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "ゼロミス少女",
+                        "Desc": "<color style='color:#FFD780;'>風霊作成 · 六三〇八</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sucrose_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Alchemania",
-                        "Desc": "Sucrose will reduce the CD of <color style='color:#FFD780;'>Astable Anemohypostasis Creation - 6308</color> by 1-7s for every 7 Normal or Charged Attack hits she scores against opponents.<br>One hit may be counted every 0.1s.",
+                        "Name": "錬金の偏執",
+                        "Desc": "スクロースの通常攻撃または重撃が敵に累計7回命中すると、<color style='color:#FFD780;'>風霊作成 · 六三〇八</color>のクールタイムがランダムに1~7秒減少する。<br>0.1秒毎に1回のみカウント可能。",
                         "Icon": "UI_Talent_S_Sucrose_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Caution: Standard Flask",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "真面目な普通瓶",
+                        "Desc": "<color style='color:#FFD780;'>禁 · 風霊作成 · 七五同構弐型</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sucrose_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Chaotic Entropy",
-                        "Desc": "If <color style='color:#FFD780;'>Forbidden Creation - Isomer 75 / Type II</color> triggers an Elemental Absorption, all party members gain a 20% Elemental DMG Bonus for the corresponding absorbed element during its duration.",
+                        "Name": "混元熵増論",
+                        "Desc": "<color style='color:#FFD780;'>禁 · 風霊作成 · 七五同構弐型</color>に元素変化が起きた時、スキル継続中チーム全員の該当元素ダメージ+20%。",
                         "Icon": "UI_Talent_S_Sucrose_04"
                     }
                 ]

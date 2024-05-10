@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "夕暮、流霞、朝日の3種類の強化効果が武器にはあり、それぞれ与えるダメージ+ <color style='color:#99FFFFFF'>6%/10%/14%</color> / <color style='color:#99FFFFFF'>7.5%/12.5%/17.5%</color> / <color style='color:#99FFFFFF'>9%/15%/21%</color> / <color style='color:#99FFFFFF'>10.5%/17.5%/24.5%</color> / <color style='color:#99FFFFFF'>12%/20%/28%</color> 。攻撃が敵に命中すると、強化効果が次のものに切り替わる。この切り替わりは7秒に1回のみ発動でき、装備キャラクターが待機状態でも発動する。"
                 ]
             }
         }

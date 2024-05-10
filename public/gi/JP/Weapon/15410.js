@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "この武器を装備したキャラクターが待機している時、1秒ごとに自身の与えるダメージ+ <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2.5%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.5%</color> / <color style='color:#99FFFFFF'>4%</color> 。この方法で獲得できるダメージアップ効果は <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> まで。4秒以上フィールド上にいると、上記ダメージアップ効果は0%になるまで、1秒毎に <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> ダウンする。"
                 ]
             }
         }

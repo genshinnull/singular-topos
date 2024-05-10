@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "通常攻撃が敵に命中すると、ダッシュまたはダッシュを代替する能力のスタミナ消費- <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>22%</color> 、持続時間5秒。また、ダッシュまたはダッシュを代替する能力を使用すると、攻撃力+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 、持続時間5秒。"
                 ]
             }
         }

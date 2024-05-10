@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Tempered Sword",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 단련의 검",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 빠른 속도로 연속 베기를 한다.<br>강공격 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "89.698%",
                                     "97.0%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "87.634%",
                                     "94.767%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "98.814%",
                                     "106.857%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "133.988%",
                                     "144.894%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "강공격 순환 피해",
                                 "ParamLevelList": [
                                     "68.8%",
                                     "74.4%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "강공격 종결 피해",
                                 "ParamLevelList": [
                                     "124.7%",
                                     "134.85%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "최대 지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "89.505%",
                                     "96.791%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "178.973%/223.547%",
                                     "193.54%/241.742%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Searing Onslaught",
-                        "Desc": "Performs a forward slash that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br><br>This skill can be consecutively used 3 times.<br>Enters CD if not cast again within a short period.<br><br><i>The slashes represent the values that Diluc holds dear: one for justice, one for courage, and one for duty.</i>",
+                        "Name": "역날의 화염",
+                        "Desc": "대검을 휘둘러 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br>연속으로 3회까지 사용할 수 있다.<br>만약 일정 시간 내에 계속 사용하지 않으면 재사용 대기시간에 진입한다.<br><br><i>각각 다이루크가 주관하고 있는 정의, 용기, 그리고 책임감을 상징한다</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Diluc_01_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "94.4%",
                                     "101.48%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "97.6%",
                                     "104.92%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "128.8%",
                                     "138.46%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Dawn",
-                        "Desc": "Releases intense flames to knock back nearby opponents, dealing <color style='color:#FF9999;'>Pyro DMG</color>. The flames then converge into the weapon, summoning a Phoenix that flies forward and deals massive <color style='color:#FF9999;'>Pyro DMG</color> to all opponents in its path. The Phoenix explodes upon reaching its destination, causing a large amount of <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>The searing flames that run down his blade cause it to be infused with <color style='color:#FF9999;'>Pyro</color>.<br><br><i>The only reason to walk in the darkness is to light it up. Behold, that fleeing light in the dead of night is the herald of the coming dawn.</i>",
+                        "Name": "여명",
+                        "Desc": "뜨거운 화염의 힘을 폭발하여 주변의 적을 넉백 시키고 <color style='color:#FF9999;'>불 원소 피해</color>를 준다. 그리고 대검에 뜨거운 화염을 응집시킨 후 검을 휘둘러 전방을 향해 날아가는 불새를 소환해 경로상의 적에게 대량의 <color style='color:#FF9999;'>불 원소 피해</color>를 주고, 불새가 사라지기 전에 폭발해 대량의 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>무기에 응집된 뜨거운 화염은 다이루크에게 <color style='color:#FF9999;'>불 원소 효과를 부여</color>한다.<br><br><i> 어둠 속을 걷는 건 빛을 가져오기 위함이다. 저 멀리 고요한 밤에 타오르는 불빛은 동틀 무렵의 전조다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Diluc_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Slashing DMG",
+                                "Desc": "참격 피해",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DoT",
+                                "Desc": "지속 피해",
                                 "ParamLevelList": [
                                     "60.0%",
                                     "64.5%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Explosion DMG",
+                                "Desc": "폭렬 피해",
                                 "ParamLevelList": [
                                     "204.0%",
                                     "219.3%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Infusion Duration",
+                                "Desc": "원소 부여 지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Relentless",
-                        "Desc": "Diluc's Charged Attack Stamina Cost is decreased by 50%, and its duration is increased by 3s.",
+                        "Name": "끊임없는 정진",
+                        "Desc": "다이루크의 강공격 스태미나 소모량이 50% 감소하고 최대 지속 시간이 3초 늘어난다",
                         "Icon": "UI_Talent_S_Diluc_05"
                     },
                     {
-                        "Name": "Blessing of Phoenix",
-                        "Desc": "The <color style='color:#FF9999;'>Pyro Infusion</color> provided by <color style='color:#FFD780;'>Dawn</color> lasts for 4s longer. Additionally, Diluc gains 20% <color style='color:#FF9999;'>Pyro DMG Bonus</color> during the duration of this effect.",
+                        "Name": "융해의 날개",
+                        "Desc": "<color style='color:#FFD780;'>여명</color>이 제공하는 <color style='color:#FF9999;'>불 원소 부여</color>의 지속 시간이 4초 연장된다. 또한 효과가 지속하는 동안 다이루크는 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 20% 획득한다",
                         "Icon": "UI_Talent_S_Diluc_06"
                     },
                     {
-                        "Name": "Tradition of the Dawn Knight",
-                        "Desc": "Refunds 15% of the ore used when crafting Claymore-type weapons.",
+                        "Name": "새벽의 전통",
+                        "Desc": "양손검 무기 단조 시 소모한 광석을 15% 반환한다",
                         "Icon": "UI_Talent_Forge_Claymore"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Conviction",
-                        "Desc": "Diluc deals 15% more DMG to opponents whose HP is above 50%.",
+                        "Name": "죄악 징벌",
+                        "Desc": "HP가 50%를 초과하는 적에게 다이루크가 주는 피해가 15% 증가한다",
                         "Icon": "UI_Talent_S_Diluc_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Searing Ember",
-                        "Desc": "When Diluc takes DMG, his ATK increases by 10% and his ATK SPD increases by 5%. Lasts for 10s.<br>This effect can stack up to 3 times and can only occur once every 1.5s.",
+                        "Name": "뜨거운 잿더미",
+                        "Desc": "다이루크가 피격 시 공격력이 10%, 공격 속도가 5% 증가한다. 지속 시간: 10초.<br>해당 효과는 최대 3회 중첩되며 1.5초마다 1회만 발동한다",
                         "Icon": "UI_Talent_S_Diluc_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Fire and Steel",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Searing Onslaught</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "강철의 불꽃",
+                        "Desc": "<color style='color:#FFD780;'>역날의 화염</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Diluc_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Flowing Flame",
-                        "Desc": "Casting <color style='color:#FFD780;'>Searing Onslaught</color> in rhythm greatly increases damage dealt.<br>2s after casting <color style='color:#FFD780;'>Searing Onslaught</color>, casting the next Searing Onslaught in the combo deals 40% additional DMG. This effect lasts for 2s.",
+                        "Name": "유화의 화상",
+                        "Desc": "<color style='color:#FFD780;'>역날의 화염</color>을 차례대로 방출하면 주는 피해가 대폭 증가한다.<br><color style='color:#FFD780;'>역날의 화염</color> 발동 후 2초가 지나면 다음 역날의 화염 피해가 40% 증가한다. 지속 시간: 2초",
                         "Icon": "UI_Talent_S_Diluc_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Phoenix, Harbinger of Dawn",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dawn</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "여명을 알리는 불새",
+                        "Desc": "<color style='color:#FFD780;'>여명</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Diluc_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Flaming Sword, Nemesis of the Dark",
-                        "Desc": "After casting <color style='color:#FFD780;'>Searing Onslaught</color>, the next 2 Normal Attacks within the next 6s will have their DMG and ATK SPD increased by 30%.<br>Additionally, Searing Onslaught will not interrupt the Normal Attack combo.",
+                        "Name": "어둠을 가르는 화염의 검",
+                        "Desc": "<color style='color:#FFD780;'>역날의 화염</color> 발동 후 6초 동안 일반 공격 2회의 공격 속도가 30% 증가하고 주는 피해가 30% 증가한다.<br>또한 역날의 화염은 일반 공격의 연격을 끊지 않는다",
                         "Icon": "UI_Talent_S_Diluc_04"
                     }
                 ]

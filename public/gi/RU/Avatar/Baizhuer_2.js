@@ -4,465 +4,465 @@ var _AvatarFetterConfig_ = {
     "82": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Baizhu, the owner of \"Bubu Pharmacy,\" is a master of the medicinal arts. He is benevolent and kind, yet also shrouded in mystery and other contradictions.<br>Despite having countless admiring physicians begging for his attention, he has insisted on choosing a zombie who can barely sort medicinal ingredients to be his apprentice.<br>And though only a mortal, a talking snake with powerful spiritual energy is always wrapped around his shoulders.<br>Maladies major and minor may all be mitigated with his medicine, but the physician seems unable to cure himself.<br>Such a person does not go unnoticed in Liyue, for the greater a person's capabilities, the greater the calamity they could cause should their heart harbor any evil intent.<br>Yet both public observation and private investigation have not only found no trace of any hidden wickedness, but have seemed to confirm time and time again that his unimpeachable reputation as a benevolent doctor was, in fact, the unvarnished truth.<br>As for all those inscrutable secrets, Baizhu simply smiles and laughs:<br>\"Good medicine is so bitter, so it shouldn't be a problem to let a good doctor keep a few secrets, no?\"",
+                "Title": "О персонаже",
+                "Content": "Бай Чжу, хозяин хижины «Бубу», - аптекарь, постигший искусство врачевания, добродетельный человек, полный тайн и загадок. Столько разных людей хотели поступить к нему в ученики, но вместо них Бай Чжу взял в ученицы девочку-зомби, которой даже сортировка лекарственных трав даётся с трудом. Бай Чжу - простой смертный, но на его плечах всегда возлежит говорящая змея, обладающая огромной духовной энергией. Бай Чжу умеет лечить любые болезни, но сам почему-то отличается слабым здоровьем. Конечно, все эти противоречия не могли укрыться от глаз жителей Ли Юэ: ведь чем способнее человек, тем страшнее зло, на которое он может соблазниться, и тем серьёзнее будут его последствия. Но как ни пытались расследователи вывести Бай Чжу на чистую воду, всё было безрезультатно. Наоборот, их попытки только укрепили славу о добродетелях Бай Чжу. А на вопрос о тайнах, которые он скрывает, Бай Чжу улыбается: «Доброе лекарство всегда горько на вкус. Стало быть, нет ничего страшного, если доктор хранит в своём сердце какой-то горький секрет».",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Though he was widely known by the moniker \"Mr. Bai,\" Baizhu's last name isn't \"Bai.\" The origins of this misnomer can be traced back to his apprentice at Bubu Pharmacy, Qiqi, and her sieve-like memory. <br>When she first arrived at Bubu, her memory was even worse than it is now, and she would even forget to return to the Pharmacy at night after going out to gather herbs and ingredients during the day.<br>Fortunately, Baizhu is always patient when dealing with patients, and doubly so when dealing with Qiqi. At first, he attempted to have her stay at the Pharmacy and rest, but Qiqi was always resolute and could not be dissuaded from harvesting materials, saying: \"My responsibility.\" Helpless to stop her, Baizhu would personally go out to find her each and every time, and remind her of the fact she lived with him at Bubu Pharmacy over and over and over and...<br>With a memory like what Qiqi sported then, remembering anyone's full name was beyond the realm of possibility. So for a long time, the names \"Baizhu\" and \"Changsheng\" were simply replaced with \"that person\" and \"that snake.\"<br>Ever one to prescribe just the right medicine for the disease, Baizhu prepared a notebook for Qiqi to write in and review whenever she had time. Finally, there came a morning when Qiqi saw Baizhu and did not cock her head and ask who he was, but said:<br>\"Good, morning. Bai... Bai...\" <br>Changsheng was ecstatic, and immediately extended her body outward, even more excited than Baizhu: \"Yes, yes, Bai-what now? And how about me? Don't forget about me—\"<br>\"Mr. Bai.\" Qiqi answered earnestly. \"And, long... long, snake.\"<br>\"—Outrageous! My name isn't 'long snake'—\"<br>\"Remembering things is like curing an illness. One cannot be too greedy for progress, but be satisfied with gradual improvement.\" Baizhu smiled slightly and nodded, as though having accepted the name \"Mr. Bai.\"<br>In the days that followed, the phrases \"Mr. Bai said\" and \"Mr. Bai won't allow it\" were never far from her lips, and the endless stream of customers asking after medicine soon brought the name \"Mr. Bai\" out of Bubu Pharmacy to every corner of Liyue Harbor.<br>Qiqi's notebook has been filled to bursting and then some, and today she no longer needs to consult it before recalling Baizhu and Changsheng's names. <br>But \"Mr. Bai\" had already found its home in the hearts of some, and it was too late to change it.",
+                "Title": "История персонажа 1",
+                "Content": "Вообще-то фамилия Бай Чжу вовсе не «Бай», но все больные называют его «господин Бай», и начало этому положила Ци Ци, его помощница. Когда Ци Ци только поступила на работу в хижину «Бубу», память у неё была даже хуже, чем сейчас. Днём она выходила собирать лекарственные травы, а вечером забывала вернуться домой. К счастью, Бай Чжу за годы врачебной практики выработал в себе терпение, и с Ци Ци он был ещё более терпелив, чем с обычными пациентами. Сначала Бай Чжу просил Ци Ци никуда не уходить из хижины «Бубу», но она упорствовала, твердила: «Моя работа». Бай Чжу ничего не мог поделать, и ему приходилось искать Ци Ци по окрестностям. Так повторялось день за днём, снова и снова. Плохая память не давала Ци Ци даже запомнить, как зовут её наставника. Поэтому долгое время она называла Бай Чжу и Чан Шэн не по именам, а просто «человек» и «змея». В качестве «лекарства» от плохой памяти Бай Чжу предложил ей записывать всё блокнот и на досуге просматривать свои записи. И вот однажды утром Ци Ци, увидев Бай Чжу, сказала: «Доброе. Утро. Бай... Бай...» Чан Шэн даже вытянулась от радости и нетерпеливо выпалила: «Забудь ты об этом Бае, есть ведь ещё и я! А как же я?» - «Доброе. Утро. Господин Бай, - серьёзно проговорила Ци Ци. - И доброе. Утро. Длинная змея». «Что-о? Просто длинная змея?» - «Укрепление памяти подобно укреплению здоровья. Тут нельзя гнаться за скоростью. Главное - постепенно, шаг за шагом двигаться вперёд», - с улыбкой сказал Бай Чжу, словно соглашаясь, чтобы отныне его звали «господин Бай». После Ци Ци постоянно твердила: «Господин Бай сказал...», «Господин Бай не разрешает», а посетители, которые приходили в хижину «Бубу» за лекарствами, быстро переняли у неё эту манеру и распространили по всему Ли Юэ. Ци Ци заполнила записями один блокнот, потом следующий... Теперь она может и без записей вспомнить имена Бай Чжу и Чан Шэн. Но обращение «господин Бай» прижилось среди пациентов, и едва ли теперь их можно переучить.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Baizhu is not only a brilliant physician, but possesses considerable business acumen.<br>This should not come as a surprise — it would be impossible to operate a such a large pharmacy on the strength of one's medical skills alone.<br>The prices at Bubu Pharmacy are generally fair, and the pricing strategy for most products is one of high sales with low margins on each transaction. But there is some merchandise priced at a curious premium — such as the \"Everlasting Incense,\" which was 2,990,000 Mora even after a discount.<br>Usually, the customers for goods like these aren't picky about price, and only care about the quality and effectiveness.<br>So why head to the market to haggle and search, when you can get everything you need at Bubu Pharmacy? Even if it's a bit more expensive, the peace of mind provided by Mr. Bai's reputation is worth it.<br>Naturally, price is not Bubu Pharmacy's only competitive advantage. Many of the customers are businesspeople who have become \"partners,\" bringing Baizhu rare herbs from across the land and exporting the medicines he develops to every corner of the world. As the pockets of Bubu's business partners began to bulge, so too did the Pharmacy's ledgers.<br>But the objectives of Baizhu's plans do not seem to revolve solely around Mora itself. If they did, why would Bubu Pharmacy take care of someone with no positive impact on income flow like Qiqi? It makes no sense from a business perspective.<br>When encountering unusual or novel diseases, Baizhu often accepts only a token fee, saying \"It is difficult to assess a fee for such a rare ailment.\"<br>As this practice has persisted, clients from far beyond Liyue have come to seek treatment at Bubu Pharmacy. Baizhu never refuses a patient, and is very willing to treat people from all walks of life, regardless of the disease that afflicts them. Thus has the good doctor cultivated a reputation as a selfless and benevolent healer who makes money elsewhere, presumably so that he can continue to perform acts of kindness far into the future.<br>But only Baizhu himself understands the truth: Bubu Pharmacy never engages in unprofitable transactions.<br>Some goals are impossible to even think about without massive financial backing and a reliable network supplying resources from across the world. Even with sufficient wealth, those goals would have little chance of success without the right opportunities and a bit of luck.<br>As for the chance to research the secret arts of the adepti and strange diseases... these are opportunities no amount of Mora could ever buy.",
+                "Title": "История персонажа 2",
+                "Content": "Бай Чжу прекрасно разбирается не только в медицине, но и в секретах торговли. Тут нечему удивляться - чтобы заведовать такой большой аптекарской лавкой, одного искусства врачевания недостаточно. Цены на товары в хижине «Бубу» вполне справедливые, Бай Чжу получает свою прибыль не наценками, а объёмом сбыта. Так, Вечный ладан со скидкой в хижине «Бубу» стоит всего два миллиона девятьсот девяносто тысяч моры. Как правило, люди, которые нуждаются в таком товаре, смотрят на его качество, а не на цену. И чем тратить время на рынке, торгуясь и прицениваясь, лучше пойти в хижину «Бубу» и купить там всё и сразу. Бай Чжу отвечает за качество товара своей репутацией, потому и цены в хижине «Бубу» чуть выше. Конечно, нельзя пользоваться всеми выгодами своего положения в одиночку. Среди посетителей хижины «Бубу» было немало странствующих торговцев, которые впоследствии стали партнёрами Бай Чжу: они привозят ему ценное лекарственное сырьё из разных уголков Тейвата и продают по всему свету его чудодейственные порошки и пилюли. Кошельки «торговых партнёров» постепенно набивались морой, но и числа в статье прихода хижины «Бубу» тоже становились всё внушительней. Правда, похоже, что Бай Чжу столь расчётливо ведёт дела отнюдь не потому, что у него на уме одна мора. Например, он принял в хижину «Бубу» Ци Ци, которая не приносит предприятию ни малейшей выгоды, и этот поступок никак нельзя назвать проявлением корыстолюбия. Сталкиваясь с редчайшими заболеваниями, Бай Чжу часто берёт за лекарства символическую плату, отговариваясь тем, что болезнь слишком редкая, и оценить стоимость лекарств крайне трудно. Поэтому теперь за помощью в хижину «Бубу» обращаются многие больные, живущие далеко за пределами Ли Юэ. У Бай Чжу доброе сердце, он никогда не отказывает больным и с радостью принимает на лечение пациентов, страдающих от самых странных недугов. Люди говорят, что Бай Чжу - милосердный и благородный врач, который старается побольше заработать только для того, чтобы потом пустить мору на добрые дела.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Baizhu habitually has a pot of water before boiling a pot of tea after waking up early in the morning. There is never a shortage of pastries at the Pharmacy, both sweet and salty, delivered from nearby shops and from around the neighborhood. This routine has never ceased, and is unchanged through all four seasons.<br>The snacks are divided into three portions, two large and one small. The large plates are for Baizhu and Herbalist Gui, and the small plate is for Qiqi and Changsheng. Whichever of them so desires can take a bite, and this counts as having had breakfast with everyone.<br>In addition, the doors of the Pharmacy are always lined with fresh supplies when it opens in the morning: vegetables, rice, fresh fish, melons and fruits... there is always an abundance of food at Bubu Pharmacy.<br>Baizhu has repeatedly attempted to persuade the community not to give him such gifts, as he does not like to take things from others for free. But the public knows that Dr. Baizhu doesn't always charge for his consultations, and offers steep discounts upon already reduced prices to the people. The child of this family, the grandfather of that household... The number of people who have benefited from his care is beyond count. Of course, since cheaper healthcare means more Mora in the pocket, using the savings to give gifts by way of thanks is a perfectly sensible thing to do. Baizhu's attempts to dissuade his well-wishers were defeated by this logic, and his only remaining response was to ask Herbalist Gui to bring all the gifts from the door into the shop.<br>After breakfast, the clinic opens for consultations. Baizhu remains in the shop to see patients, and Herbalist Gui delivers medicines wrapped and prepared the previous night to elderly patients who have difficulty walking. Each package comes with a detailed note explaining clearly both the frequency and quantity of medicine to be taken for the convenience of the patient.<br>When patients begin arriving at the clinic, Changsheng takes leave of her perch on Baizhu's body and wanders about the clinic. If she catches Qiqi performing her calisthenics in the courtyard, she will wind about Qiqi's shoulders and help her keep time with a \"one two three one two three,\" and so on. If she runs into Herbalist Gui delivering medicine in the corridor, she will rest on his arm and ask after the latest neighborhood gossip.<br>After the talking is done, the medicine weighted and packaged, and the tea has cooled, it is time for lunch. At this time, Baizhu is at leisure to personally prepare a nutritious meal and sweet soup that are both healthy and tasty for all who come to call.<br>Afternoons in Liyue Harbor are a leisurely affair, with studying children, tottering old grandparents, Millelith carrying spears... An endless patter of footfalls. Changsheng and Qiqi lie by the pharmacy door, basking in the sun and watching the flow of people. They idly observe that the one on the left has let their hair grow too long and needs a haircut, while that one on the right has a rash on their face, and might be suffering from an internal imbalance. The sound of their chatter reaches Herbalist Gui's ears, and fearing disturbing others, he brings over a bench and moves Changsheng and Qiqi back inside the pharmacy.<br>The commotion reaches Baizhu's clinic, and he listens to their exchange as he writes a prescription. Time is like boiling water in a copper kettle: at once both a turbulent tumult but also sitting quietly beside you.<br>As night falls, Bubu Pharmacy closes for the day. Herbalist Gui sometimes stays for dinner, and sometimes goes home to eat with his family. Then only Baizhu, Qiqi, and Changsheng remain, and the two people and one snake may eat and drink to their hearts' content, returning to their rooms to rest by the light of the moon.<br>One cannot call such a day anything out of the ordinary. It is simply a day at Bubu Pharmacy. Though, if Herbalist Gui suddenly had the thought to come back and take a peek before going to bed, more likely than not he would happen upon Baizhu teaching Qiqi new exercises in the courtyard to keep her limber.<br>One-two-three, one-two-three... Morning, noon, and night, spring, summer, and fall — oh, and also winter... Calisthenics and life both have their rhythm.",
+                "Title": "История персонажа 3",
+                "Content": "С утра Бай Чжу любит выпить воды, а потом заварить себе зеленого чая. Конечно, никакой завтрак не обходится без пирожных. Есть сладкие и солёные - на любой вкус, чаще всего их присылают из лавочек по соседству, и поток съедобных гостинцев не иссякает ни зимой, ни летом. Пирожные выложены на три блюдца - два больших и одно маленькое. Большие блюдца для Бай Чжу и травника Гуя, маленькое - для Чан Шэн или Ци Ци, если у кого-нибудь из них будет настроение откусить кусочек, чтобы разделить завтрак с друзьями. Кроме того, каждый день после открытия хижины «Бубу» Бай Чжу обнаруживает у порога разные продукты, которые прислали ему благодарные пациенты: овощи, рис, рыбу, фрукты... Так что в хижине «Бубу» всегда найдётся что-нибудь съестное. Бай Чжу не любит быть у людей в долгу, он много раз просил пациентов не приносить к хижине продукты. Но жители Ли Юэ знают, что Бай Чжу не всегда берёт плату за лечение, а если и берёт, простым людям делает большую скидку. У тех бесплатно вылечил старика, у этих - ребёнка... Бай Чжу помог стольким людям, что и не сосчитать. И пациенты рады отблагодарить его, если не морой, то подарками. Все попытки Бай Чжу отказаться от подарков обычно заканчиваются ничем, и ему приходится позвать на помощь травника Гуя, чтобы занести продукты внутрь. После завтрака начинаются приёмные часы, Бай Чжу лично стоит у прилавка и следит, чтобы травник Гуй аккуратно упаковал все выписанные накануне лекарства и отнёс пожилым больным, которые не могут сами наведаться в хижину «Бубу». К лекарству всегда приложен рецепт, в котором подробно расписано, как часто и в какой дозировке его следует принимать. Когда к Бай Чжу приходят больные, Чан Шэн незаметно ускользает и отправляется смотреть, что происходит вокруг. Увидев, как Ци Ци на заднем дворе занимается гимнастикой, Чан Шэн обвивает её плечи и помогает ей считать: «Раз-два-три-четыре! Раз-два-три-четыре!» А встретив в коридоре вернувшегося травника Гуя, Чан Шэн обвивает его руку, чтобы посплетничать и расспросить о последних новостях. Когда все новости рассказаны, лекарства разнесены, а чай остужен, наступает время обедать. Если Бай Чжу не сильно занят, он сам берётся за дело и готовит на всех вкусную и полезную еду с целебными травами, а на десерт варит сладкий суп. Послеполуденные часы в Ли Юэ легки и беззаботны - вот какой-то мальчуган сидит над книгой, вот ковыляет по улице старик, вот Милеллит стоит на страже... По улице туда и сюда бегут торопливые шаги. Ци Ци и Чан Шэн греются на солнышке у калитки хижины «Бубу» и украдкой смотрят, чем занимаются люди. Чан Шэн перемывает им косточки: этот совсем зарос, пора ему подстричься, а посмотри какая у того малого сыпь на лице. Верней всего, она от избытка внутреннего жара! Беспокоясь, как бы их не услышали люди, травник Гуй торопливо уводит Чан Шэн с Ци Ци в хижину. Голоса долетают до кабинета Бай Чжу. Он выписывает рецепт, слушая их разговоры. Такие минуты похожи на кипящую воду в чайнике - бурлят и шумят, создавая уют. Наступают сумерки, и хижина «Бубу» закрывает свои двери. Иногда травник Гуй остаётся со всеми на ужин, иногда уходит провести время в кругу семьи. Оставшись втроём, Бай Чжу, Ци Ци и Чан Шэн ужинают и при свете луны расходятся отдыхать по своим комнатам. И так повторяется изо дня в день, обычная размеренная жизнь. Но если травнику Гую вздумается заглянуть в хижину «Бубу» перед сном, скорее всего, он увидит, как Бай Чжу на заднем дворе показывает Ци Ци новые движения из гимнастики: «Раз-два-три-четыре! Раз-два-три-четыре!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The storyteller rapped the wooden table, opened his mouth, and began to tell a tale of ghosts and demons. Though the public loves to hear these stories, they get old after too many tellings, and so people asked, \"is there anything else? You've told the one about the jewel-seller and the one about the thief, what else is there?\"<br>At that moment, Baizhu came down the stairs, and the audience saw him and thought to themselves: Dr. Baizhu has many stories, surely, but putting them into a book might be far too difficult. Other than discussing his exemplary behavior and medical ethics, if one wishes to say a few words about him over tea or after dinner, the most that can be talked about is the Doctor's private pursuit of the adeptal arts and the like, a matter that Baizhu has never intended to conceal.<br>There are a multitude of visitors to Bubu Pharmacy, and those with sharp eyes cannot avoid noticing the books Baizhu reads in his spare time. In addition to medical treatises are ancient tomes which record the ways in which the adepti may be sought out. In addition, the medicine chests at Bubu Pharmacy contain a multitude of rare herbs and ingredients which are of no use in treating common illnesses, but are constantly used and replenished in an endless cycle. Though the average patient may not understand the arcane implications, those from families which practice alchemy or thaumaturgical arts can instantly recognize that all of these are ingredients used to refine various \"Elixirs of Immortality\" spoken of in legend.<br>For most ordinary people, \"immortality\" is simply too strange a concept. But there are people whose curiosity will be aroused, and who will seek to know just how Baizhu wishes to attain immortality and how far along the road he has come... But this has proved akin to walking on a tightrope at night — it is difficult to take even a single step.<br>Eventually, news of Baizhu's quest spread. Once the news was leaked, people formed an opinion. Some coveted his knowledge, some opposed this pursuit, and others didn't particularly care about his goal of immortality, but were concerned about the trouble his methods might cause.<br>Baizhu himself was in his clinic, but his fingers were on the pulse of the street, and he had anticipated this would happen. In the vast land of Liyue, the concerns of the third group of people would be the most difficult to assuage. He had initially planned to quietly dispel any doubts, but the name \"Baizhu\" had already appeared on the Ministry of Civil Affairs' persons of special interest list. Fortunately, Baizhu always conducted himself impeccably in his daily life, and is amiable and willing to chat with his patients during their consultations. From these visits, he learned that the Ministry of Civil Affairs was keeping a close eye on him. He saw through their methods, and turned the ears and mouths of the people to his own ends, letting them spread the word on his behalf that his research and approach had no ill intent and would cause no trouble.<br>Rumors spread more quickly than the most infectious pathogen, and soon the fact his quest was benign had spread to every corner. This push and pull between Baizhu and Ministry continued for some time, but eventually he was able to avoid unwanted attention and his name avoided appearing in the top secret intelligence reports of the owner of Yanshang Teahouse, Yelan.<br>As for the aforementioned second group of people, their beliefs are already a known quantity, and set in stone. Many are the descendants of a clan that believes firmly in the principle that some things are divinely ordained, and that the impermanence of life and permanence of death are among those immutable truths. It must be pure coincidence that the representative of this second group lives but a street away at Wangsheng Funeral Parlor.<br>As the saying goes, neighbors are like relatives and friends, and Bubu Pharmacy and Wangsheng Funeral Parlor have had many interactions over the years, and both parties greet each other with a smile when their paths cross in the street. As for those questions of life and death, death and life, the opinion of the 77th Director of the Wangsheng Funeral Parlor Hu Tao is as follows: If the matter cannot be explained or settled in a couple words, it's better to have Baizhu over for dinner! And as for a sensible person like Baizhu? Of course one should attend the banquet! Season after season, year after year, without going into too much detail, the two households with very different views have spent many a day together, and could be considered close friends, albeit with each keeping their secrets.<br>When two parties do not align closely, they merely speak of etiquette. But when they align, one may speak of duty. For Bubu Pharmacy is in the business of healing the sick, and in the course of business it is inevitable that there will be those beyond saving or at the end of their lives. Those with good fortune are cared for by their family, but those less lucky will breathe their last in Bubu Pharmacy. When this happens, Bubu Pharmacy and Wangsheng Funeral Parlor will jointly ensure their final rest is peaceful.<br>The last rites and journey of the deceased is of great importance, and Director Hu Tao entrusts this to her most dependable consultant, Zhongli. For Bubu Pharmacy, Baizhu cares greatly for those patients who pass away under his care, and personally sees to their arrangements. The two parties hold a ceremony in a secluded thatched cottage in the dead of night. Baizhu sends the deceased there, and the Wangsheng Funeral Parlor consultant holds the ceremony and performs the final rites, carrying out each step in an orderly manner. Even if it is simply going through the motions, the departed may rest in peace.<br>It is a pity that though the soul has passed on, no living soul will ever thank Bubu Pharmacy or Wangsheng Funeral Parlor on the deceased's behalf. But the heavens wheel ever onward, and so too does the cycle of life and death continue unceasingly. Doctor and Funeral Director and consultant are neighbors by coincidence, friends over the dinner table, but only truly meet heart-to-heart when conducting the solemn duty of seeing off the souls of the deceased. Once they walk out of that thatched cottage, they return to their former selves.<br>As for the aforementioned first type of people, those who covet the secret of immortality, though they are many in number, their methods are crude, and they are easy to deal with.<br>Bandits are common in the wilderness and in the mountains, and a few particularly stupid and shortsighted ones once ran into Baizhu alone on a mountain road. Baizhu was refining medicine, and the bandits, having heard rumors of Baizhu's quest, came to the conclusion that he had made something of value here in this remote location. They struck, expecting to plunder the secret medicine Baizhu had created. A few hours later, the Millelith arrived at the scene of the crime, having received a report. It was difficult to tell who was the real victim, with the ruffians laid out upon the ground and Baizhu standing beside them with a smile.<br>\"The facts of the case come first, so forgive me for asking,\" the Millelith soldier began hesitantly, \"but did you really come to place this remote just to make cold medicine?\"<br>\"If I was refining some special medicine...\" Baizhu laughed and shook his head. \"Would they ever have found me?\"<br>These stories traveled round and round, eventually returning to the ears of the storyteller. He thought for a moment, then shook his head and sighed: \"Forget it. At the end of the day, Dr. Baizhu is just a doctor. What fascinating tales could there be?\"",
+                "Title": "История персонажа 4",
+                "Content": "Рассказчик взмахивает молоточком и открывает рот, чтобы затянуть очередную историю о демонах и чудесах. Публика любит такие истории, но после многочисленных повторений даже любимые сюжеты могут наскучить. Люди спрашивают: «А нет ли чего-нибудь поновее? Про торговца драгоценностями и вора ты уже рассказывал. Давай другую!» В этот самый момент по лестнице спускается Бай Чжу, и публика думает: «Вот господину Баю наверняка есть что рассказать, да только едва ли из его историй получится сложить настоящую книгу». Обсуждая Бай Чжу на досуге, жители Ли Юэ всегда отдают должное его доброте и профессионализму, но ещё поговаривают, будто доктор втайне стремится достичь бессмертия. Правда, на самом деле Бай Чжу вовсе не скрывает своего стремления. В хижине «Бубу» всегда много посетителей, и самые наблюдательные не могли не заметить, какие книги почитывает Бай Чжу в свободное время: кроме трактатов по медицине, на его столе лежат старинные тома, посвящённые поискам бессмертия. Мало того, в аптекарском комоде хижины «Бубу» хранятся редкие травы и ингредиенты, которые явно бесполезны при лечении обычных недугов, однако их запас постоянно пополняется. Обычный человек не придаст этому обстоятельству особого значения, но любой выходец из рода экзорцистов сразу поймёт, что все эти ингредиенты используются для приготовления легендарного «эликсира бессмертия». «Бессмертие» для простого обывателя - нечто загадочное и далёкое, однако если в человеке пробудилось любопытство, он непременно захочет узнать, какими средствами Бай Чжу пытается достичь бессмертия и как далеко он продвинулся в своих поисках... Но подобные поиски напоминают хождение по канату тёмной ночью - даже первый шаг даётся с трудом. Со временем весь Ли Юэ узнал о целях Бай Чжу, и у людей по этому поводу сложились разные мнения. Одни хотели выведать у доктора его секреты, другие выступали против поисков бессмертия, третьи не возражали против поисков бессмертия, но беспокоились насчёт опасностей, к которым могли привести методы Бай Чжу. Бай Чжу почти всё своё время проводил в хижине «Бубу», но прекрасно понимал, какие разговоры ходят на улицах. В огромном Ли Юэ успокоить людей из третьей категории было сложнее всего, сначала Бай Чжу хотел тихо развеять их сомнения, но к тому времени его имя уже появилось в списке лиц, представляющих особый интерес для Департамента по делам граждан. К счастью, Бай Чжу всегда держался с людьми обходительно и был рад поговорить с пациентами, заглянувшими в его хижину. Из этих-то разговоров он и узнал о том, что Департамент по делам граждан внимательно за ним следит. Бай Чжу решил использовать схожие методы и стал рассказывать пациентам о том, что его исследования не представляют ни малейшей опасности. Иной раз слухи расходятся быстрее любой эпидемии, и вскоре все жители Ли Юэ твердили, что поиски Бай Чжу совершенно безопасны. Эта игра продолжалась ещё какое-то время, но в конце концов Бай Чжу удалось избежать попадания в списки Е Лань из чайного дома «Яньшан». А что до второй категории людей, их переубедить очень непросто. Как правило, они являются потомками кланов, которые твёрдо верят в принцип непреложности естественных законов жизни и смерти. Чистое совпадение, что представительница этой самой второй категории живёт всего через улицу от хижины «Бубу». Как говорится, соседи - всё равно что родственники, и Бай Чжу приходится часто видеться с хозяйкой ритуального бюро «Ваншэн». Встречаясь на улице, они всегда приветствуют друг друга с улыбкой. А что до вопросов жизни и смерти, Ху Тао, хозяйка ритуального бюро «Ваншэн» в семьдесят седьмом поколении, говорит так: «Если не получается объясниться в двух словах и понять друг друга, надо пригласить Бай Чжу на ужин! Он ведь человек здравомыслящий! Значит, от ужина не откажется». С течением лет хозяева соседних заведений, обладая противоположными взглядами на жизнь и смерть, провели вместе столько времени, что могли считаться если не друзьями, то хотя бы приятелями. Приятели общаются, соблюдая определённый этикет, а друзьям позволено обсуждать призвания друг друга. Хижина «Бубу» занимается врачеванием недугов, и неизбежно встречаются больные, которым уже не помочь, чья жизнь подошла к своему концу. Если у человека счастливая судьба, он уходит в другой мир дома, в окружении родных. Люди менее счастливые проводят свои последние часы в хижине «Бубу». В этом случае, чтобы облегчить усопшему переход в другой мир, работники хижины «Бубу» обращаются в ритуальное бюро «Ваншэн». Провести похоронный обряд и проводы усопшего по всем правилам крайне важно, и Ху Тао доверяет это только Чжун Ли, самому надёжному консультанту ритуального бюро «Ваншэн». Бай Чжу близко к сердцу принимает каждую смерть и лично провожает в последний путь больных, скончавшихся в его хижине. Обычно церемония проводится глубокой ночью в уединённой хижине, Бай Чжу доставляет туда усопшего, а консультант ритуального бюро «Ваншэн» отправляет все необходимые обряды траурной церемонии. После этого тело можно предать земле. К сожалению, некому поблагодарить Бай Чжу или работников ритуального бюро «Ваншэн» за проведённую церемонию. Но небеса движутся дальше, жизнь и смерть продолжают сменять друг друга. Доктор, директор ритуального бюро и консультант часто встречаются на улице или за обеденным столом, но по-настоящему близки они становятся только при проведении траурной церемонии в уединённой хижине. А как только они выходят за порог, всё возвращается на круги своя. А что до первой категории - людей, которые мечтают выведать у Бай Чжу тайну бессмертия, пусть их довольно много, но методы их слишком грубы и примитивны, поэтому справиться с ними несложно. В глухих горах велика опасность столкнуться с разбойниками. Однажды глупые разбойники увидели, как Бай Чжу в одиночестве пришёл в горы и стал варить какое-то снадобье. Зная о его занятиях, разбойники решили, что Бай Чжу пришёл сюда готовить эликсир бессмертия, решили напасть на него и отнять драгоценный эликсир. Через несколько часов Миллелит, которому поступило заявление о нападении, прибыл на место и не сразу понял, кто здесь настоящая жертва, потому что разбойники лежали на земле, а Бай Чжу стоял рядом и улыбался. «Прежде всего я должен выяснить обстоятельства дела... - нерешительно начал Миллелит. - Осмелюсь спросить, правда ли, что господин Бай пришёл в столь отдалённое место, чтобы изготовить обычное снадобье от простуды?» Бай Чжу рассмеялся и покачал головой: «Если бы я готовил какое-то особое снадобье... разве бы они меня нашли?» Все эти рассказы кружили по толпе и возвращались к рассказчику. Он на мгновение задумался, затем покачал головой и вздохнул: «Нет, нет. В конце концов, господин Бай простой врач, едва ли у него за душой есть хоть одна история о чудесах».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Every time the weather turns cold, the threshold of Bubu Pharmacy is crowded with patients seeking a consultation. But today, Baizhu's silhouette was nowhere to be seen. Only his assistant Herbalist Gui was at the counter, prescribing medicine and dispensing medicine. Those with recurring illnesses who visited frequently knew what this meant. It was \"one of those days\" again, and so they took the medicine carefully wrapped by Herbalist Gui. They offered their best wishes, such as \"Please tell Dr. Baizhu to care of himself,\" and shuffled out the door.<br>At that moment, Qiqi came in from the doorway and bumped into an old man's calf. Holding her hat tight, she nodded and hurried to the back room with her stiff steps as quickly as she could.<br>\"It's one of those days\" isn't a particular time or place, but rather is shorthand for an oft-used statement: The Doctor is ill, and cannot see patients today, so we are sorry you came all the way here for nothing, please come back some other time.<br>It is hard for physicians to cure themselves, and this is true for Baizhu as well. Baizhu claims that it is simply a chill, but he knows that he has a weak constitution, and all of his internal organs are diseased. Though his life is not in imminent danger, nine out of ten doctors would be dumbstruck, only able to gape in wonder at the nature of this rare and incurable disease. Therefore, whenever his symptoms flare up, all Herbalist Gui and Qiqi can do is bring him hot water, cloth towels, and plates of fruit to show their concern. Baizhu does not wish others to worry on his behalf, and insists on being alone in his room with only Changsheng for company.<br>With the curtains pulled over the tightly closed windows, the room was dark and gloomy. Baizhu lay down, tormented by the chills and following hot flashes, occasional breathing problems, and intermittent yet intense full-body pains that often came whenever his symptoms flared up. After a bout of agony, he joked to Changsheng, \"If I don't make it one of these days, it'll be a giant hassle, won't it?\"<br>Changsheng slithered up the head of the bed and looked down at Baizhu's sweat-soaked visage with human-like pupils. \"Oh you, oh you, you may lie, but you may not die. Who is it that wishes to live forever? You are not yet old, and haven't yet experienced a full life.\"<br>A man and a snake, the snake with human eyes and the man with snake eyes. A strange phenomenon indeed. Few know the truth behind such an enigmatic anomaly. In fact, the pupils in their eyes are proof of their greatest secret — the contract between them. The result of this contract is the Baizhu of today — practicing medicine to save lives and alleviate the pains and aches of humanity, but also embedding illness deep into his own bones, where they reside forever with no hope of relief.<br>And in the land of Rex Lapis, God of Contracts, the law is supreme and contracts must be abided by. Liyue is an ancient country with a multitude of spiritual beings and magic, and the contents and types of contracts are equally varied. But Baizhu and Changsheng never discuss the contents of their own contract, and always share the same response: Contract? It's just an agreement, you could say it's just a secret technique with a couple of restrictions on how it can be passed down. Those too old or young, those who are insincere of heart, the inhuman, all of these cannot inherit this technique... What else is there? Oh, yes. \"Those not fated to cannot inherit it!\"<br>Qiqi put down the tea tray and hot water, closing the door behind her as she left. Baizhu watched her leave before let out a long sigh, as though he had a thousand worries caught in his throat, but was unable to give voice to a single one. All he could do was shift the conversation to a distant rumor—<br>In ancient times, there was once a Mt. Yaojun, and the master of the mountain and their tea-loving friend once made a pact to wait until the tea trees on the mountain had grown, then hold a tea banquet, inviting all the adepti to partake of their tea. What a beautiful thing that might have been! But alas, of the two Adepti who made the agreement, one sank into the water like the residual remnants of tea leaves, and the other lost all ten of their fingers for picking tea, and even their memories of the past faded and were forgotten.<br>Changsheng hissed an impatient reply: \"What's so strange about that? The adepti are gone, but don't their tea trees remain? The tree and tea leaves will remember their ancient agreement in their stead. You should worry more about yourself, for if you and I leave, only Herbalist Gui, Qiqi, and the wood of the house and bricks on the floor will remember the two of us.\"<br>The name of the contract with Changsheng is known as \"Way of the Dragon-Dragging Jade Snake.\" Only the name of contract is known, and not even Changsheng can explain the details, only that she learned it long ago. If you ask who she learned it from, she cannot recall even a bit of tangential information. Talking about the distant past with Changsheng is often like this. Baizhu is used to listening to her advice, though, and understands she has good intentions. Thus did he vomit up the blood stuck in his throat before sitting up straight against the head of the bed.<br>Changsheng glanced over: \"What're you looking at me for? I don't have hands to support you with.\"<br>Cradling the soup made for him by Herbalist Gui and Qiqi, Baizhu slowly drank it. He got through it one spoonful at a time, his eyes never leaving the soup for a moment, as though there was an entrancing scene of spring flowers and autumn leaves at the bottom of the bowl.<br>The small things, one at a time. The basic essentials of daily life. Life is like soup, boiling and cooking.",
+                "Title": "История персонажа 5",
+                "Content": "С наступлением холодов в хижине «Бубу» нет отбоя от посетителей. Но сегодня доктора Бай Чжу в хижине не видно, только его помощник травник Гуй выписывает и выдаёт лекарства. Постоянный пациент, приходящий в хижину «Бубу» за снадобьем от хронической болезни, сразу понимает что к чему. Он берёт лекарства, которые приготовил ему травник Гуй, говорит: «Передайте господину Баю, чтобы берёг здоровье» и, пошатываясь, уходит.<br>На пороге он сталкивается с Ци Ци. Придерживая шляпу, она кивает и торопливыми неуклюжими шагами уходит во внутреннюю комнату.<br>«Один из тех дней» не означает конкретного времени или места. Это фраза, которая повторялась в хижине «Бубу» уже много раз и значит следующее: «Доктор болен и сегодня не может принимать пациентов. Нам очень жаль, приходите в другой раз».<br>Любому врачу трудно лечить самого себя, и Бай Чжу не исключение. Он говорит, что это обычная простуда, но на самом деле его здоровье серьёзно подорвано, и все внутренние органы подточены болезнью. Состояние пока не смертельное, однако большинство врачей были бы ошеломлены, обнаружив у больного столь редкий и тяжёлый недуг. Всякий раз, когда болезнь снова даёт о себе знать, травник Гуй и Ци Ци только и могут, что принести доктору горячую воду, полотенце для компрессов и тарелку с фруктами, чтобы выразить свою заботу. Бай Чжу не любит никого тревожить, он закрывается в своей комнате один, и только Чан Шэн позволено составить ему компанию.<br>Занавески на окнах плотно задёрнуты, в комнате темно, как ночью. Во время приступа Бай Чжу сначала бросает в холод, потом - в жар. Ему то становится тяжело дышать, то резкая боль поражает всё тело. Когда приступ заканчивается, Бай Чжу лежит на кровати, подтрунивая над Чан Шэн: «Будет неприятно, если однажды я не смогу выкарабкаться».<br>Белая змея с шипением подползает к изголовью кровати, оглядывая человеческими глазами покрытое испариной лицо Бай Чжу. «Нет, так дело не пойдёт. Можешь поваляться в постели пару дней, но даже не думай умирать. Кто у нас тут мечтал о бессмертии? Ты ещё совсем молод, тебе жить да жить!»<br>Так беседуют человек со змеиными глазами и змея с глазами человека. Мало кто замечал эту странность и ещё меньше тех, кто знает, что за ней стоит. На самом деле глаза скрепляют договор между Бай Чжу и Чан Шэн, их самую большую тайну. А результат договора - нынешняя болезнь Бай Чжу. Он спасает жизни, избавляет людей от недугов, но сам впустил болезнь настолько глубоко в своё тело, что никто не может ему помочь.<br>Ли Юэ - край Властелина Камня, здесь всем правят законы, и каждый договор должен быть соблюдён. В Ли Юэ живёт множество Адептов, действует древняя магия, и договоры бывают самые разные. Бай Чжу и Чан Шэн не рассказывают о содержании своего договора, а на вопросы любопытных отвечают одинаково: «Договор? Обычное соглашение... секретная техника, не передаётся по наследству. Какие ограничения? Ну, их довольно много: человек должен быть не стар и не молод, честен, милосерден... что ещё? Да, он должен быть избран судьбой!»<br>Ци Ци ставит на стол поднос с чаем и горячей водой и закрывает за собой дверь. Глядя ей вслед, Бай Чжу тяжело вздыхает, как будто у него на сердце лежит множество забот, ни одной из которых нельзя поделиться. Остаётся сменить тему и рассказать старинную легенду:<br>в древности была на свете гора Яоцзюнь, и однажды хозяин горы заключил договор со своим другом, который любил захаживать к нему на чай. Они договорились дождаться, когда чайные деревья на горе вырастут, а потом устроить чайную церемонию и пригласить на неё всех Адептов. Какая прекрасная картина! Жаль, она так и не воплотилась в жизнь. Один из Адептов, заключивших договор, утонул в воде, словно разваренная чаинка, а другой лишился всех пальцев, чтобы собирать чай, и со временем последние его воспоминания о договоре развеялись по ветру.<br>Чан Шэн раздражённо прошипела в ответ: «Что в этом странного? Адепты ушли, но чайные деревья никуда не делись! Их ветви и листья помнят о древнем договоре. Лучше позаботься о себе, ведь если мы с тобой уйдём, о нас будут помнить только травник Гуй, Ци Ци да деревянные стены и кирпичный пол хижины».<br>Договор с Чан Шэн носит название «Путь нефритовой змеи, влекущей за собой дракона». Чан Шэн помнит название договора, но не может пересказать его содержание, ведь он был заключён так давно. И если спросить, кто научил её тайному искусству, она едва ли сможет вспомнить.<br>Беседы с Чан Шэн о древности всегда были такими. Бай Чжу привык слушать её наставления, он знает, что она поучает его из добрых побуждений. Откашлявшись кровью, он приподнялся в постели, ухватившись за изголовье.<br>Поймав его взгляд, Чан Шэн проворчала: «Чего ты на меня так смотришь? У меня нет рук, чтобы тебе помочь».<br>Бай Чжу медленно пьёт приготовленный травником Гуем отвар, который принесла ему Ци Ци. Ложка за ложкой, не отрывая глаз от чашки, словно на её дне можно увидеть, как распускаются цветы и опадают осенние листья.<br>Жизнь складывается из мелочей. Словно этот травяной отвар, она варится и настаивается день за днём.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Bubu",
-                "Content": "In Liyue, a form of divination is often used to predict fortune and peril or ask the gods for guidance. The people of Liyue call their particular art \"Zhanbu.\"<br>It is said that in ancient times, medicine and \"Zhanbu\" were tightly linked and often confused. With no scientific understanding of birth, old age, sickness, or death, the ancestors could do naught but pray to the gods for wellness and take medicinal herbs for comfort.<br>Over time, countless generations experiencing sickness and recovering upon taking different herbs were able to distill their knowledge into a set of rules, making breakthroughs in their understanding of medicine. Thus was medicine born, with trained physicians curing the sick.<br>After becoming an heir to this medical tradition, Baizhu brought Changsheng to Liyue Harbor to open a pharmacy and practice medicine in the bustling port city. At that time, the following story took place:<br>According to the traditions of Liyue, new businesses must divine an auspicious time for their grand opening using the art of \"Zhanbu.\" By sticking to the preordained opening day, the business will prosper and enjoy fame and fortune.<br>But Baizhu did not wait until the day of good fortune. One night, a mother brought her fever-stricken daughter to the door of the pharmacy, frantically pounding on the door.<br>...<br>Early the next morning, the neighbors were shocked to discover that the pharmacy had opened several days early, with no fanfare or celebration.<br>\"Aren't you afraid of going bankrupt and losing everything?\" Changsheng's voice was full of regret. \"All you did was treat an emergency case last night, why would you need to open up shop early?\"<br>Baizhu replied as he wrote a prescription: \"Every day delayed is another day the patients must wait for their consultation. Besides, what pharmacy wants business to boom? We aren't hoping for more people to get sick, are we?\"<br>\"That doesn't mean you should just throw open the doors without even thinking of a name for our shop! And what about a celebratory message for the grand opening?\"<br>\"A name and a message... Then let us send the message that no matter the fortunes of this shop, or the diseases afflicting our patients...\" Baizhu picked up the prescription note and faced the rising sun framed through the door. \"...Or our fates, we don't need to ask the gods or use divination any longer.\"<br>In the language of Liyue, \"Zhanbu\" is divination, but \"bu\" can also be the word for a refusal or negation. Thus, he chose a name that enshrined his beliefs.<br>The rays of sunlight were shining through the door and the thin paper in his hand, with the words written by his hand clear and confident—<br>\"Bubu Pharmacy, Baizhu.\"",
+                "Title": "«Бубу»",
+                "Content": "Жители Ли Юэ часто обращаются к гаданию, чтобы узнать своё будущее и разрешить сомнения. На местном языке гадание называется «чжаньбу». Говорят, в глубокой древности врачевание было тесно переплетено с чжаньбу. Тогда люди ещё не знали, что противопоставить недугам и страданиям, и молили богов о здоровье, а лекарственные травы принимали для утешения. Нынешнее искусство врачевания появилось много позже, когда люди увидели влияние разных трав на течение болезней, стали передавать свои знания потомкам, и с каждым поколением знания совершенствовались и дополнялись. Выучившись врачеванию, Бай Чжу с Чан Шэн на плечах отправился в процветающую гавань Ли Юэ, чтобы открыть здесь свою практику и помогать больным. И тогда с ним случилась одна любопытная история: согласно традициям Ли Юэ, начиная новое дело, хозяин должен обратиться к гадателю, чтобы с помощью чжаньбу узнать благоприятный день для встречи первых гостей. Если открыть лавку в счастливый день, дело будет прибыльным и принесёт хозяину процветание. Но Бай Чжу открыл свою лавку, не дожидаясь наступления благоприятного дня: как-то вечером он выписал первый рецепт женщине, чья дочь металась в лихорадке. На другое утро соседи с удивлением обнаружили, что аптекарская лавка без всяких торжеств и церемоний открылась на несколько дней раньше, чем было объявлено. «Ты не боишься, что прогоришь? Запятнаешь имя наставника, - обеспокоенно спросила Чан Шэн. – Вчера ты помог при неотложном случае, но это же не значит, что надо открывать лавку раньше положенного срока». - «Каждый день задержки означает, что кому-то из больных придётся дольше ждать помощи, - ответил Бай Чжу, выписывая рецепт. - И потом, желать процветания аптекарской хижине - всё равно как желать людям чаще болеть...» - «Но нельзя же открывать лавку, даже не придумав ей название! А как же счастливые пожелания?» - «Пожелания... Желаю, чтобы судьба моей лавки, и здоровье пациентов... - проговорил Бай Чжу, глядя на утреннее солнце за окном, - больше не зависели от гаданий». Солнце легло на бумагу, высветив уверенную надпись на оборотной стороне рецепта: «Бай Чжу. Хижина \"Бубу\"». Если перевести название хижины с языка Ли Юэ, оно будет означать «Не гадаем», воплощая решимость Бай Чжу взять судьбу в свои руки и больше не надеяться на предсказания гадателей.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "When Baizhu was young, his hometown was struck by a horrific plague.<br>Fortunately, his master was practicing medicine there, and was able to contain the spread.<br>But no miracle could bring back the lives that had already been lost. Having lost both his parents, Baizhu began to follow in the footsteps of his master, learning the physician's art.<br>The world is full of strange and complicated diseases, but Baizhu's master was always able to provide treatment. Studying with his master, Baizhu learned a simple truth: Disease is dangerous, but it can ultimately be overcome with human intellect.<br>...Until the day finally came that Baizhu's master was completely exhausted by the maladies brought on by a contract, and could hold on no longer.<br>Though Baizhu had learned much in those years, he was still unable to do anything in the face of such a complicated and serious affliction.<br>That most intractable disease in the world, the one with no cure or answer — death — had finally come for his master.<br>Was there really no escape from sickness and death for mortals?<br>The memories of his parents coughing blood from his youth had grown hazier over the years, but the scene of the cold tombstone of his master was crystal clear before his eyes.<br>Standing before his master's grave, Changsheng's normally playful words were tinged with an imperceptible sense of melancholy.<br>\"Who knows how many more people will take on this contract...\"<br>Baizhu did not want to see yet another precious life slip away before his eyes.<br>\"No. This contract will end with me.\"<br>When he next opened his eyes, they shone with a golden light, as though they were unquenchable candles.<br>The first thing reflected in his now vertical pupils was a Vision, appearing briefly like a firefly on his master's tombstone.<br>The Vision was like the gaze of a god who had witness to everything, but it was also like those of his master, gentle and full of expectation.",
+                "Title": "Глаз Бога",
+                "Content": "Когда Бай Чжу был ещё мал, по его родным местам гуляла страшная эпидемия. К счастью, его будущий наставник пришёл и остановил мор. Но погибших никаким чудом было уже не спасти. Эпидемия унесла жизни родителей Бай Чжу, и он попросил наставника научить его искусству врачевания. Казалось, наставник может найти средство даже от самой опасной и безнадёжной болезни. В пору учения Бай Чжу усвоил одну истину: болезнь может быть сколь угодно опасна, но мудрость всегда подскажет лекарю, как её одолеть. Однако в конце концов пришёл тот день, когда наставник уже не мог справиться со всеми недугами, которые перенёс себе в результате договора. Бай Чжу делал большие успехи в учении, но на этот раз оказался бессилен. Смерть - самый жестокий и беспощадный недуг – решила забрать его наставника. Неужели все люди обречены судьбой болеть и умирать? Бай Чжу сидел у холодного надгробия, и перед глазами проплывали смутные воспоминания из детства, как болели родители, как исступлённо кашляли кровью. И даже в ехидных интонациях Чан Шэн зазвучала едва уловимая горечь. «Неизвестно, сколько ещё людей станут жертвами нашего договора». Бай Чжу не мог допустить, чтобы ещё один близкий ушёл из мира на его глазах. «Нисколько. Я буду последним». Снова открыв глаза, он увидел перед собой золотой свет, похожий на негасимое пламя свечи. В лучах света он разглядел Глаз Бога, безмолвно освещавший надгробие. Глаз Бога засвидетельствовал его клятву, он смотрел на Бай Чжу с такой же мягкостью и надеждой, как смотрел когда-то его наставник.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hello. I am Baizhu, a practitioner of medicine at Bubu Pharmacy. So, are you experiencing any discomfort? If so, where? And how many days have the symptoms persisted? Hmm? You don't require medical attention? Oh, so you came to see me... Ah, then I'm sorry, I'm afraid I must ask you to wait. I'd like to see the other patients first before discussing things any further.",
+                "Title": "Привет...",
+                "Content": "Привет. Я доктор Бай Чжу из хижины «Бубу». Расскажи, что тебя беспокоит, как давно проявились первые симптомы? Мм? Тебе не нужен врач, ты просто хочешь со мной поговорить? Извини, тогда придётся подождать. Я приму пациентов и вернусь к тебе чуть позже.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Let's Slow Down",
-                "Content": "<color=#37FFFF>Baizhu:</color> *huffing* When on the road, one should take ample time to pause and appreciate the wondrous scenery along the way.<br><color=#37FFFF>Changsheng:</color> You're about to collapse, aren't you?",
+                "Title": "Поболтаем: Давай сбавим темп",
+                "Content": "<color=#37FFFF>Бай Чжу:</color> До чего красиво вокруг, такими видами надо любоваться не спеша.<br><color=#37FFFF>Чан Шэн:</color> Так и скажи, что устал и не можешь больше идти.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Natural Laws",
-                "Content": "Life, death... and the world around us all follow a set of laws... Hehe, but if you never test the limits, how can anyone know where the boundaries of these laws are?",
+                "Title": "Поболтаем: Естественные законы",
+                "Content": "Жизнь и смерть... природа и весь мир подчиняются естественным законам. Но откуда мы знаем, где проходят границы этих законов, если никогда не пробовали их на прочность?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Physical Condition",
-                "Content": "*coughing violently* Ah, it's just some chronic problem I have flaring up again, nothing to worry about.",
+                "Title": "Поболтаем: Здоровье",
+                "Content": "Кхе-кхе-кхе... Старая болячка, ничего страшного. Не беспокойся.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "The weather is damp and chilly. I suggest getting indoors to avoid these conditions, if possible.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Дождь, сырость... Лучше куда-нибудь спрятаться.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Don't worry. As long as we watch the road ahead, and avoid walking under the trees, then the lightning should not pose any problems for us.",
+                "Title": "Когда гремит гром...",
+                "Content": "Не переживай. Надо смотреть под ноги и стараться не подходить близко к деревьям, тогда гроза не опасна.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "<color=#37FFFF>Changsheng:</color> S—So c—cold, s—so s—sleepy...<br><color=#37FFFF>Baizhu:</color> Changsheng? Changsheng? Heh, out like a light...",
+                "Title": "Когда идёт снег...",
+                "Content": "<color=#37FFFF>Чан Шэн:</color> Как же холодно... и с-с-спать... хочется...<br><color=#37FFFF> Бай Чжу:</color> Чан Шэн? Ну вот, заснула...",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "<color=#37FFFF>Baizhu:</color> What lovely weather. Which reminds me, we just received a batch of herbs...<br><color=#37FFFF>Changsheng:</color> Don't worry, even if Qiqi forgot to dry out the herbs, Herbalist Gui will certainly remember to put them out in the sun.<br><color=#37FFFF>Baizhu:</color> Hehe. Yes, you're right.",
+                "Title": "Когда светит солнце...",
+                "Content": "<color=#37FFFF>Бай Чжу:</color> Прекрасная погода. Кстати, мы ведь недавно получили партию целебных трав...<br><color=#37FFFF>Чан Шэн:</color> Не переживай. Если даже Ци Ци забудет их просушить, травник Гуй точно вспомнит.<br><color=#37FFFF>Бай Чжу:</color> Да, ты права.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "I would advise you to stay out of such windy conditions... *sigh* Don't forget to always consider your health first.",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "От такого ветра лучше куда-нибудь спрятаться. Да... Помни, здоровье превыше всего.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. I'm in the habit of enjoying a cup of tea before breakfast. Shall I pour some for you?",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро. Я привык пить чай перед завтраком. Налить тебе чашечку?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "You mustn't sit for extended periods of time after eating lunch. Instead, I recommend going for a walk, it's good for digestion.",
+                "Title": "Добрый день...",
+                "Content": "Пообедав, не стоит долго засиживаться за столом. Лучше пойти прогуляться, это полезно для пищеварения.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. If you're here for treatment, then I'm afraid that Bubu Pharmacy's clinic has already closed for the day. However, if you are experiencing a medical emergency, then I'll see what I can do for you, of course. If you happen to be here just to see me, then you're right on time! I'm off duty now.",
+                "Title": "Добрый вечер...",
+                "Content": "Добрый вечер. Если ты {F#пришла}{M#пришёл} на осмотр, прошу прощения, сегодня мои часы приёма уже закончились. Правда, неотложным больным я помогаю в любое время. А если тебе просто захотелось со мной увидеться, ты как раз вовремя, я сейчас свободен.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Ah, you're still awake. Haha, is that a yawn I see?",
+                "Title": "Спокойной ночи...",
+                "Content": "Тебе до сих пор не спится? А по-моему, ты уже зеваешь.",
                 "Tips": []
             },
             {
-                "Title": "About Baizhu: Modern vs. Ancient Medicine",
-                "Content": "Yes, my master did entrust to me many medical formulas from the ancient era. However, although the ancient prescriptions were compiled by our ancestors and have stood the test of time, we mustn't also forget to look forward. Times have changed, and so have our surroundings and customs. Treatments that were effective in the bygone times may not prove to be as effective now. Clinging to the classic prescriptions of the past may not ultimately serve the best interest of the patients nowadays.",
+                "Title": "О Бай Чжу: Современная и традиционная медицина",
+                "Content": "Да, наставник оставил мне множество превосходных древних рецептов. И хотя эти рецепты были составлены нашими предками и прошли испытание временем, мы не должны застревать в прошлом. Времена меняются, меняется среда, меняются обычаи. И снадобья, помогавшие больным в старину, сегодня могут оказаться бесполезными. Излишняя приверженность старинным способам лечения может навредить пациентам.",
                 "Tips": []
             },
             {
-                "Title": "About Baizhu: Bolstering Hope",
-                "Content": "People who suffer from chronic illnesses are often mentally exhausted, and if their condition becomes critical, they may find themselves clinging to life with only a final, thin thread of hope. At such a moment, healing their body is not the priority; the doctor should focus on bolstering their faith in themselves. After all, if the patient believes they aren't going to make it and gives up on themselves, then no medical treatment will be able to help them, no matter how sophisticated the treatment may be.",
+                "Title": "О Бай Чжу: Укрепить надежду",
+                "Content": "Люди, давно страдающие от болезни, часто бывают подавлены, а серьёзная болезнь отнимает у них последние силы, чтобы цепляться за жизнь. В таком случае первым делом нужно врачевать не тело больного, а его дух. Ведь если человек поверил, что его не спасти, если он не хочет жить, никакой врач не сможет ему помочь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Doctor-Patient Relationship",
-                "Content": "I tend to anyone who comes to Bubu Pharmacy seeking medical attention, regardless of their wealth or status. I treat everyone fairly, and I do my best to heal them. You are no exception, either.",
+                "Title": "О нас: Врач и пациент",
+                "Content": "Всем больным, которые обращаются за лечением в хижину «Бубу», я стараюсь помогать одинаково, мне всё равно, сколько у них моры. И ты не исключение.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Medicine Testing",
-                "Content": "A poison to one may be a boon to another. What may be considered to be a universally harmful substance to one group of people may prove to be the perfect medicine needed to save another room of patients. The mechanism behind this is easily understood by those well-versed in pharmacology. It's just that I can't ever tell my patients these kinds of details. If they were to find out that I gave them a poisonous substance as a prescription, it might scare them away for good.<br>Hehe, you're the first person who's never flinched at hearing this. You are the wise Traveler after all — I'm sure you've seen a lot on your adventures. So, ahem, I suppose you'll be fine with more... potent prescriptions in the future, then? I've been worried about finding people to test my medicine on, hehe.",
+                "Title": "О нас: Испытание снадобий",
+                "Content": "Иногда яд превращается в снадобье. Вещество, которое будет крайне ядовито для одних людей, для других может оказаться спасительным лекарством. Это известный принцип фармакологии. Только не стоит посвящать пациентов в такие подробности. Узнав, что доктор Бай Чжу выписал им яд, они едва ли придут сюда снова. Ты первый человек, который выслушал это без страха. Хотя чему я удивляюсь, ведь ты {F#многомудрая путешественница}{M#многомудрый путешественник} с широкими познаниями. Значит, я могу выписывать тебе разные... сильнодействующие средства? Я как раз хотел найти подопытного, чтобы испытывать новые лекарства.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Hehe, the gods have somehow allowed a delusional person such as myself to explore the nature of life and death. This Vision was just the thing I need, and I'm most thankful.",
+                "Title": "Глаз Бога...",
+                "Content": "Ха-ха, даже Архонты позволили такому безумцу, как я, исследовать природу жизни и смерти. Глаз Бога появился как раз вовремя, и я очень за него благодарен.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Candied Fruit",
-                "Content": "It might sound ironic, but even I don't like taking bitter medicine. You're aware of my weak physical condition... I've been routinely taking medicine for some years now. All I can really do is eat some candied fruit afterward to get rid of the bitter aftertaste.",
+                "Title": "Давай поделимся: Засахаренные фрукты",
+                "Content": "Наверное, ты будешь смеяться, но сам я тоже не люблю горькие снадобья. Ты знаешь, по состоянию здоровья мне постоянно приходится принимать лекарства. Я придумал такой выход: выпив горький отвар, я заедаю его засахаренными фруктами, чтобы перебить неприятный вкус во рту.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Secret Medication",
-                "Content": "I've met some people who jump to conclusions and believe they've contracted some deadly disease the moment they experience even the slightest discomfort. Reasoning with them is useless. Eventually, I came up with some tasteless pills made of Sweet Flower and Qingxin, and prescribed them to these patients. After they calmed down and their \"symptoms\" subsided, they praised the effectiveness of my secret medication. But I suppose I can't fault them for prioritizing their health.",
+                "Title": "Давай поделимся: Секретное снадобье",
+                "Content": "Иногда встречаются люди, которые малейшее недомогание принимают за смертельную болезнь. Переубеждать таких «больных» бесполезно, и я стал готовить для них белые безвкусные пилюли из смеси цветка-сахарка и цветка цинсинь. Стоит им успокоиться, как «болезнь» проходит, и они начинают на все лады расхваливать моё секретное снадобье. Но я думаю, не стоит винить людей за столь пристальное внимание к собственному здоровью.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "It's said that there are a wide variety of mushroom species native to Sumeru's rainforests, and that some species can even cause hallucinatory effects, which may have medicinal value. However, I've never had the opportunity to study these mushrooms in detail. I'm thinking to go and have a look for myself the next time I'm on vacation.",
+                "Title": "Интересные вещи...",
+                "Content": "Говорят, в тропических лесах Сумеру встречается большое разнообразие грибов, и некоторые виды могут даже вызывать галлюцинации. Скорее всего, такие грибы обладают немалой лекарственной ценностью. Пока у меня не было возможности как следует их изучить, но однажды я устрою себе отпуск и отправлюсь в Сумеру, чтобы наверстать упущенное.",
                 "Tips": []
             },
             {
-                "Title": "About Qiqi",
-                "Content": "Yes, you've guessed correctly. The preservation of a thread of Qiqi's consciousness was in fact the work of the adepti. It's also thanks to Qiqi that I managed to come up with a way to save someone on the brink of death. Since the adepti took pity on this child and even used their arts to keep her on this side of existence, I thought I'd take the opportunity to keep her around the pharmacy. There's no harm in that, is there?",
+                "Title": "О Ци Ци...",
+                "Content": "Да, ты прав{F#а}: именно искусство Адептов сохранило последние проблески сознания Ци Ци. И благодаря Ци Ци я придумал, как спасать людей, оказавшихся на границе между жизнью и смертью. Поскольку Адепты сжалились над этой девочкой и явили своё искусство, чтобы удержать её в мире людей, я решил воспользоваться такой возможностью и оставить её в аптеке. Что в этом плохого?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao: Different Approach",
-                "Content": "We have some differences in ideology, that's all. I don't harbor any ill-will toward Director Hu. If anything, I think she's more wary of me.",
+                "Title": "О Ху Тао: Разногласия",
+                "Content": "У нас есть некоторые теоретические разногласия, но я ничего не имею против госпожи Ху. Разве что она относится ко мне с излишней насторожённостью.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao: Exhausting Encounters",
-                "Content": "<color=#37FFFF>Baizhu:</color> If possible, I sincerely wish that Director Hu would be more sensible about her business practices.<br><color=#37FFFF>Changsheng:</color> Oh, so you haven't forgotten about the time when she was disseminating flyers right outside of Bubu Pharmacy.<br><color=#37FFFF>Baizhu:</color> *sigh* I just wish that she wouldn't be so concerned about Qiqi whenever she has nothing better to do.<br><color=#37FFFF>Changsheng:</color> Sounds like you have something against her...<br><color=#37FFFF>Baizhu:</color> It's not that I take issue with Director Hu... It's just that every time she kidnaps Qiqi, I have to go all the way to the Ministry of Civil Affairs to get someone to sort it all out. It's... quite exhausting.",
+                "Title": "О Ху Тао: Усталость",
+                "Content": "<color=#37FFFF>Бай Чжу:</color> Мне бы хотелось, чтобы госпожа Ху была чуть более щепетильна в деловых вопросах.<br><color=#37FFFF>Чан Шэн:</color> А, значит, ты до сих пор не забыл, как она пришла к хижине «Бубу» рекламировать свои услуги?<br><color=#37FFFF>Бай Чжу:</color> Эх... И когда ей нечем заняться, она сразу вспоминает о Ци Ци.<br><color=#37FFFF>Чан Шэн:</color> Похоже, у тебя накопилось к ней много вопросов.<br><color=#37FFFF>Бай Чжу:</color> Не в этом дело, просто каждый раз, когда она похищает Ци Ци, мне приходится обращаться в Департамент по делам граждан, чтобы они уладили дело. Это так утомительно.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Those with the blood of the adepti have strong constitutions. Even when she is ill or injured, she does not require any medicine to recover. She isn't like your average mortal, who would be left with long-term residual issues if they did not receive medical treatment after a serious injury.",
+                "Title": "О Гань Юй...",
+                "Content": "Люди, в чьих жилах течёт божественная кровь, отличаются крепким здоровьем. Все болезни Гань Юй проходят сами, без снадобий и лекарств. Простым смертным не стоит на неё равняться: если мы не получим медицинской помощи после травмы или перелома, последствия могут быть очень печальны.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "If I were to hazard a guess about her health from a face reading, I would presume the Yuheng's frequent looks of exhaustion are due to her long-time habits of burning the midnight oil and never giving her mind a rest. If she wishes to maintain her health, she should stop working and relax from time to time. Unfortunately, she is overly ambitious, and seems to be completely willing to trade her health for her career. Even if I were to tell her this myself, I'm afraid she would not listen to me.",
+                "Title": "О Кэ Цин...",
+                "Content": "Лицо многое может рассказать о здоровье человека, и постоянное утомление на лице Нефритового Равновесия говорит о давней привычке работать по ночам и всё своё время отдавать размышлениям. Чтобы сохранить здоровье, ей следует больше отдыхать. К сожалению, она слишком амбициозна, готова пожертвовать хорошим самочувствием ради карьеры. Даже если я дам ей совет, она едва ли станет меня слушать.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yaoyao",
-                "Content": "Every time she comes to play with Qiqi, she complains about the taste of medicine and asks me if I have anything that isn't bitter. If the medicine will save someone's life, who cares how bitter it tastes, hmm?",
+                "Title": "О Яо Яо...",
+                "Content": "Приходя поиграть с Ци Ци, она всякий раз жалуется, что целебные отвары слишком горчат. Спрашивает, нет ли у меня каких-нибудь сладких лекарств. Но если лекарство спасает жизнь человека, какая разница, что у него за вкус?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Ah, Zhongli... Yes, I can tell he is very knowledgeable. He can carry a conversation even when discussing niche topics like ancient medicine. He must also have some habits and practices for himself when it comes to healthy living. The common headache or fever should pose no problem for him, so he doesn't need a prescription from me.",
+                "Title": "О Чжун Ли...",
+                "Content": "Чжун Ли... Образованнейший человек, он может поддержать разговор на любую тему, даже о древней медицине. Наверняка разбирается в методах укрепления здоровья и гармонизации энергии. С обычной головной болью или лихорадкой он прекрасно справится сам, без моих рецептов.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "<color=#37FFFF>Baizhu:</color> Only the most magnanimous soul could labor to preserve life by slaying evil spirits. I was once fortunate enough to see the Conqueror of Demons with my own eyes. We even brought him back to the pharmacy to take care of him for a day. Unfortunately, I did not know his true identity at the time, and didn't even have a chance to speak with him before he left on his own.<br><color=#37FFFF>Changsheng:</color> But you've seen him since then, haven't you? There's no reason to be upset.<br><color=#37FFFF>Baizhu:</color> Yes, you're right.",
+                "Title": "О Сяо...",
+                "Content": "<color=#37FFFF>Бай Чжу:</color> Только милосерднейший из милосердных способен постоянно сражаться с демонами, оберегая жизнь. Однажды мне довелось с ним встретиться. Он был в забытьи, я привёл его в хижину «Бубу» и целый день выхаживал. Жаль, тогда я не знал, кто передо мной, успел обменяться с ним всего парой слов, а после он ушёл.<br><color=#37FFFF>Чан Шэн:</color> Но потом вы увиделись снова. О чём тут жалеть?<br><color=#37FFFF>Бай Чжу:</color> Да, ты права.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "About Tighnari",
-                "Content": "Ah, so you have an acquaintance from the Sumeru Akademiya? In that case, could I trouble you to introduce me to this Tighnari? I have many questions about herbal medicine that I would like to ask him.",
+                "Title": "О Тигнари...",
+                "Content": "Значит, у тебя есть знакомые даже в Академии Сумеру? Ты не мог{F#ла} бы познакомить меня с Тигнари? Я хочу проконсультироваться с ним по поводу свойств некоторых целебных трав.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gaming",
-                "Content": "Gaming has quite a lot of scars and old injuries compared to other people his age. And every time he comes to see me, he always seems to have a new bruise here, and a new sprain there... *sigh* No matter how many times I insist that he needs to be more careful, it always goes in one ear and out the other. All I can do is teach him some useful techniques for dressing and treating his wounds. I hope he finds them useful.",
+                "Title": "О Ка Мине...",
+                "Content": "По сравнению со своими сверстниками, у Ка Мина много шрамов и старых травм. Каждый раз, когда он ко мне приходит, у него всегда найдётся новый синяк или растяжение... Эх, сколько бы я ни говорил, что надо быть осторожнее - всё бесполезно. Так что я научил его некоторым полезным приёмам перевязки и обработки ран. Надеюсь, они окажутся ему полезны.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Baizhu: I",
-                "Content": "I am merely a mortal doctor, so I'm afraid I don't have many interesting stories to share. If you're looking for legends, then you should go to the Heyu Tea House and listen to the storytellers there.",
+                "Title": "Узнать больше о Бай Чжу I",
+                "Content": "Я всего лишь обычный врач, едва ли ты услышишь от меня что-нибудь интересное. Если хочешь послушать истории об удивительном, лучше обратиться к рассказчику из чайного дома «Хэюй».",
                 "Tips": []
             },
             {
-                "Title": "More About Baizhu: II",
-                "Content": "If you're looking for some kind of thrilling story, I'm afraid I don't have one. Even when I was studying medicine under my late Master, I didn't experience any particularly dire situations. My master saw that I had a good head on my shoulders, had me swear a simple oath, and took me in... That's all there was to it.",
+                "Title": "Узнать больше о Бай Чжу II",
+                "Content": "У меня правда нет для тебя никаких захватывающих историй. И когда наставник принимал меня в ученики, я не проходил суровых испытаний. Наставник увидел, что я не слишком глуп, дал прочесть простую клятву, и с того я стал учиться врачеванию.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "More About Baizhu: III",
-                "Content": "The oath wasn't complicated. I still remember some of it:<br>\"...When a person comes seeking medical attention, I will not consider his status, nor will I be suspicious of or worry about any subsequent consequences. I shall strive to witness the patient's distress and feel it as if were my own, for this is the hallmark of a great physician.\"",
+                "Title": "Узнать больше о Бай Чжу III",
+                "Content": "Клятва не была особенно сложной. Какие-то слова я помню до сих пор: «Если больной обращается за помощью, я не буду спрашивать, беден он или богат, не буду раздумывать и колебаться. К страждущему больному я буду относиться так, как если бы сам был на его месте. Так надлежит поступать настоящему врачу».",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "More About Baizhu: IV",
-                "Content": "I understand my master's intentions. He hoped that I would be able to put myself more in the patients' shoes, and not ever be swayed by external factors. *sigh* He really did have a compassionate heart, and was always ready to sacrifice himself for others. It's unfortunate that he passed so early and never had the chance to live his years to their fullest.",
+                "Title": "Узнать больше о Бай Чжу IV",
+                "Content": "Я понимаю наставника. Он хотел, чтобы я думал только о больных, не отвлекаясь на внешние обстоятельства. Да... У него было доброе сердце, наставник всегда готов был пожертвовать собой ради других. Жаль, что он ушёл из жизни раньше положенного ему срока.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "More About Baizhu: V",
-                "Content": "While it is a doctor's duty to save others, the doctor is also themselves a person who deserves to be saved. If we wish to preserve lives, we should strive for an outcome where everyone will live to see another day. Those who willingly give themselves up for others are worthy of our respect, but we should not accept their sacrifice as predestined or an inevitable part of life.",
+                "Title": "Узнать больше о Бай Чжу V",
+                "Content": "Врач обязан спасать больных, но и сам он - человек, заслуживающий спасения. Спасая других людей, я не должен пренебрегать своим здоровьем. Самопожертвование достойно уважения, но мы пришли в этот мир не для того, чтобы жертвовать собой, вот что стоит помнить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Heart of Healing\""
                 ]
             },
             {
-                "Title": "Baizhu's Hobbies",
-                "Content": "I enjoy sorting medicinal ingredients and using each ingredient's unique properties to produce pills or ointments. I know this process like the back of my hand. People think that the process of making medicine is difficult and complicated, but to me, it brings endless enjoyment. Amazing, isn't it? That we can condense the bounties of heaven and earth into a tiny, unremarkable pill, and use it to bring people back from the verge of death.",
+                "Title": "Хобби Бай Чжу...",
+                "Content": "Мне нравится сортировать лекарственные средства, составлять из них пилюли или целебные мази, учитывая уникальные свойства каждого ингредиента. Изготовление снадобий принято считать непростым занятием, но я его просто обожаю. Вообрази, что всю щедрость неба и земли можно уместить в маленькой таблетке, которая будет спасать жизни! Невероятно, правда?",
                 "Tips": []
             },
             {
-                "Title": "Baizhu's Troubles",
-                "Content": "The most difficult part of seeing patients isn't prescribing medication, but identifying the cause of the disease. *sigh* There could be a million reasons why someone may feel unwell. Maybe they were having a friendly Jueyun Chili-eating contest with someone, and ended up damaging their stomach without realizing it. Or maybe, circumstances led them to drink too much water, which caused them to start feeling nauseous. I just wish people would take better care of themselves, and find something better to do than repeatedly put their bodies through so much distress.",
+                "Title": "Беспокойство Бай Чжу...",
+                "Content": "В деле врача самое трудное - не назначить лечение, а выяснить причину болезни. Эх... Причин для недомогания может быть огромное множество: кто-то ненароком повредил себе желудок, соревнуясь в поедании заоблачных перчиков, кто-то выпил слишком много воды, и теперь его тошнит и мутит... Надеюсь, люди научатся дорожить своим здоровьем и не будут подвергать его неоправданному риску.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "You shouldn't be a picky eater. Meat, eggs, milk, vegetables, fruit... they all have nutritional value and should be a regular part of your diet, but you should also avoid eating too much. Eating or drinking excessively can also be detrimental to your health. Take it from me. As a doctor, I know all too well that many health crises find their way into the body from the mouth.",
+                "Title": "Любимая еда...",
+                "Content": "За столом не стоит быть слишком разборчивым. Мясо, яйца, молоко, овощи, фрукты... любые питательные продукты стоит включать в рацион, при этом избегая переедания. Обжорство опасно для здоровья. Прости, что повторяю избитую истину, но я врач, а потому должен напомнить: ты - это то, что ты ешь.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Why would you ever purchase so much candy? *sigh* Just be sure not to eat it too quickly, and remember that too much candy can give you cavities. Me? I seldom indulge in sweets, and I don't often eat spicy food, either. After all, if I don't watch what I eat, then how can I expect that of my patients?",
+                "Title": "Нелюбимая еда...",
+                "Content": "Зачем тебе столько сладостей? Не стоит есть все сразу, не то в зубах появятся дырки. Я? Я знаю меру. И острое ем тоже нечасто. Ты прав{F#а}, я в самом деле строго слежу за питанием. Всё-таки я врач, как я могу ждать от пациентов, что они будут соблюдать диету, если сам не делаю того же?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "<color=#37FFFF>Changsheng:</color> Superb! More please!<br><color=#37FFFF>Baizhu:</color> It is good, isn't it?",
+                "Title": "Подарок I",
+                "Content": "<color=#37FFFF>Чан Шэн:</color>: А есть ещё? Положи мне побольше!<br><color=#37FFFF>Бай Чжу:</color> И правда вкусно.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Well done. Your culinary skills have improved.",
+                "Title": "Подарок II",
+                "Content": "Поздравляю! Ты делаешь успехи в кулинарии.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Well, at least it still tastes better than medicine.",
+                "Title": "Подарок III",
+                "Content": "Не беспокойся, это всё равно вкуснее, чем лекарства.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "<color=#37FFFF>Changsheng:</color> Sss. Refresh my memory, Baizhu. How do we say that again...?<br><color=#37FFFF>Baizhu:</color> Hehe. You mean how to wish someone a happy birthday?<br><color=#37FFFF>Changsheng:</color> Yes, precisely!<br><color=#37FFFF>Baizhu:</color> I hope that this day will be one filled with joy every year, and that you would always keep these times near. Happy Birthday, Traveler!<br><color=#37FFFF>Changsheng:</color> Hey, so what should I say now? Let me think... Um, uh... *sigh* I can't think of anything. I sincerely wish you a happy birthday, too.<br><color=#37FFFF>Changsheng:</color> What are you laughing at? People are so bothersome, with more traditions and twists than even a snake.",
+                "Title": "День рождения...",
+                "Content": "<color=#37FFFF>Чан Шэн:</color> Как там говорят... Бай Чжу, напомни!<br><color=#37FFFF>Бай Чжу:</color> Поздравление с днём рождения?<br><color=#37FFFF>Чан Шэн:</color> Ну да.<br><color=#37FFFF>Бай Чжу:</color> Пусть каждый твой день будет наполнен счастьем, как сегодня. С днём рождения, путешественни{F#ца}{M#к}!<br><color=#37FFFF>Чан Шэн:</color> Так, а мне тогда что сказать? Гм... Желаю тебе... Ничего не могу придумать. С днём рождения, вот.<br><color=#37FFFF>Чан Шэн:</color> Над чем вы смеётесь? Намаялась я с вами. Люди ещё более скользкие существа, чем змеи.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Everything must take its due course. No need to be impatient.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Всему своё время. Не стоит торопиться.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Thanks to your hard work, I think I'm feeling stronger than ever.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Спасибо тебе за помощь. Я ещё никогда не чувствовал себя таким здоровым!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "My energy is on the rise... I suppose it is due to the recent improvements in my condition. I don't feel so weary, even after a full day of seeing patients. This is all thanks to your efforts.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Возможно, дело в том, что у меня наладилось здоровье, но я чувствую себя удивительно бодрым. Не устаю даже после целого дня на приёме. И всё благодаря тебе.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "You've been working hard day after day. Even though I'm the doctor, I've still had to trouble you with my health. *cough* How shameful... But don't worry. From this day on, I will take care of you.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "В последние дни я добавил тебе столько хлопот. Я сам врач, но тебе приходилось заботиться о моём здоровье. Кхе-кхе... Мне очень неловко. Но ничего, теперь всё изменится, отныне я буду заботиться о тебе.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "<color=#37FFFF>Changsheng:</color> The doctor will see you now~",
+                "Title": "Элементальный навык I",
+                "Content": "<color=#37FFFF>Чан Шэн:</color> Тебе нужно подлечиться.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "A bitter pill to swallow.",
+                "Title": "Элементальный навык II",
+                "Content": "Доброе лекарство горько на вкус.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Mind the side effects.",
+                "Title": "Элементальный навык III",
+                "Content": "Не забывайте про побочные эффекты.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Seems like an emergency.",
+                "Title": "Взрыв стихии I",
+                "Content": "Неотложный случай.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Remember, health comes first.",
+                "Title": "Взрыв стихии II",
+                "Content": "Здоровье превыше всего.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Taking a turn for the better.",
+                "Title": "Взрыв стихии III",
+                "Content": "Кризис позади.",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "*coughing*",
+                "Title": "Начало спринта I",
+                "Content": "Кхе... Кхе...",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "<color=#37FFFF>Changsheng:</color> What? So all that running around was for this?<br><color=#37FFFF>Baizhu:</color> Changsheng, behave...",
+                "Title": "Открытие сундука I",
+                "Content": "<color=#37FFFF>Чан Шэн:</color> Что? И вся возня только ради этого?<br><color=#37FFFF>Бай Чжу:</color> Чан Шэн...",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "The life of an adventurer certainly isn't easy.",
+                "Title": "Открытие сундука II",
+                "Content": "У искателей приключений жизнь не сахар.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Don't forget to wash your hands. Goodness knows where these things have been.",
+                "Title": "Открытие сундука III",
+                "Content": "Надо будет вымыть руки. Кто знает, сколько рук трогало этот сундук.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "...I can still keep going.",
+                "Title": "Низкий уровень HP I",
+                "Content": "...Я держусь.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "<color=#37FFFF>Changsheng:</color> A slippery situation!",
+                "Title": "Низкий уровень HP II",
+                "Content": "<color=#37FFFF>Чан Шэн:</color> Плохо дело!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I can't... fall here.",
+                "Title": "Низкий уровень HP III",
+                "Content": "Слишком рано... сдаваться.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Exercise caution.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Будь осторожнее.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Be mindful of your injuries.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Нужно позаботиться о твоих ранах...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "I shed... this mortal coil...",
+                "Title": "Без сознания I",
+                "Content": "Жизнь догорает... как свеча.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'm sorry... Changsheng...",
+                "Title": "Без сознания II",
+                "Content": "Прости, Чан Шэн...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Some doctor... I am...",
+                "Title": "Без сознания III",
+                "Content": "Какой я после этого врач...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Not my glasses...",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Только не очки...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Hmph, this is nothing.",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Хм, просто царапина.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I'll treat your wounds.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Я буду лечить ваши раны.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Time for a house call.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Пора отправиться на вызов.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Hopefully, this won't take long.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Надеюсь, это не займёт много времени.",
                 "Tips": []
             }
         ]
@@ -474,8 +474,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "The Applications of Medicine",
-                "Desc": "Baizhu's outfit. The cloak on his shoulder is dyed using Changsheng's favorite plants. Its fragrance lingers and soothes the senses.",
+                "Name": "Сонмы лекарств",
+                "Desc": "Наряд Бай Чжу. Накидка на его плечах окрашена любимыми растениями Чан Шэн. Их стойкий аромат успокаивает и расслабляет.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -483,9 +483,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108510,
             "JD": 108508,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Baizhu's specialty. \"This isn't actually medicine, merely something that can alleviate dryness.\" As Baizhu's concerned voice echoes in your ears, a bowl of lustrous fruit soup greets your gaze. \"This dish didn't use to have sugar, but he was worried that you wouldn't be used to the bitter taste, so he added some to it,\" added Changsheng.",
+            "Name": "<b>Жаропонижающий суп</b>",
+            "Eff": "Увеличивает бонус лечения всех членов отряда на 25% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Бай Чжу. «Это не совсем лекарство, а просто блюдо с эффектом жаропонижения». Когда рядом раздался заботливый голос Бай Чжу, вы заметили кристальный фруктовый бульон. «Раньше он в блюдо сахар не добавлял, но побоялся, что вы не привыкли к горькому, поэтому специально добавил немного сахара», - отметила Чан Шэн.",
             "Recipe": {
                 "100002": 3,
                 "110006": 1,
@@ -494,8 +494,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Sincerity begets longevity.",
+            "Name": "<b>Облегчение</b>",
+            "Desc": "Именная карта.<br>Искренность рождает долголетие.",
             "Pic": "UI_NameCardPic_Baizhuer_P"
         }
     }

@@ -4,443 +4,443 @@ var _AvatarFetterConfig_ = {
     "86": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "To the great relief of the Maison Ordalie, most Fontainians are law-abiding citizens. As such, the Fortress of Meropide is not a place that they will ever visit in their lives.<br>At the same time, there is an easily understood yet rather tragic truth, which is that those who have served time often find it difficult to reintegrate back into the \"overworld,\" and few will actively speak of their experiences in the \"underworld.\"<br>Rather than a specific place, the Fortress is more like an idea, a warning, a symbol of misfortune and castigation — a byword amongst Fontainians. As for who controls this idea, that is unimportant.<br>Thanks to this state of affairs, Wriothesley has been able to lead a secluded and private existence, living and traveling in Fontaine in a manner quite unbefitting of his status as the \"Duke.\"<br>Indeed, even as pedestrians are saying things like \"fool around any further, and I'll punch you straight into the Fortress of Meropide,\" or \"this job is garbage, I'd rather be tightening screws at the bottom of the sea,\" this administrator of said underwater fortress might be walking the same stone-paved road to the café, on his way to grab some takeout for his afternoon tea.",
+                "Title": "О персонаже",
+                "Content": "К большому облегчению Палаты Ордали, большинство жителей Кур-де-Фонтейна очень законопослушны, а потому крепость Меропид никогда не встречается на их жизненном пути. Вместе с этим верен и другой грустный, хотя и закономерный факт: отбывшие наказание под водой редко возвращаются к полноценной жизни в наземном мире и не любят рассказывать о пережитом внизу. Так что крепость Меропид для многих фонтейнцев не столько конкретное место, сколько общая идея, предупреждение, символ кары и несчастья, а то и просто ругательство. Благодаря этому Ризли ведёт скромную жизнь никому не известной особы, совсем не подобающую обладателю герцогского титула. И ровно в тот самый момент, когда кто-то говорит «Устроишь подобное ещё раз - и отправишься в крепость Меропид» или «Проклятая работа, лучше бы я под водой болты крутил», управляющий той самой подводной крепостью вполне может идти рядом по мощёной дороге к кафе, чтобы взять себе угощенье к послеобеденному чаю.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Wriothesley does not, in fact, leave the Fortress often. Using the network of information and connections that he has personally built up over the years, he can gain any intelligence or resources he needs from the comfort of his office.<br>However, he is also aware of one principle, which is that he cannot be imprisoned in that office by the host of duties that assails him, or he will either never get a good night’s sleep, or soon find himself sleeping forever beneath the waves.<br>Only two things are necessary for him to run this place comfortably: Mora and manpower.<br>Fortunately, the Fortress itself is a giant factory, and he has quite the knack for making money — why, even the Palais Mermonia is one of his valued customers. Very importantly, giving the Palais some extra care is not considered to be hankering after power, and the Court of Fontaine for its part has little power of oversight over the Fortress, and thus simply represents valued customers and Mora — the more of both, the better. As such, Wriothesley is happy to comply with the Maison Gestion’s exhaustively strict demands for proper documentation.<br>(The Fontaine Research Institute of Kinetic Energy Engineering's incredible demand for Arkhium might have once made it a match for the Palais, but ever since the Institute became a mid-air tourist attraction, it has been forced to withdraw from the partnership. Till we meet again for another big contract, valued customer.)<br>One of the most common pitfalls for the immensely wealthy is over-valuing money and undervaluing people. This is, again, where Wriothesley is a fortunate man, for he was not born rich, and thus knows how important it is to get along with others.<br>He treats all who live at the Fortress equally. Be they criminals, guards, or ordinary staff, so long as they do what they should as they should, he will not nitpick.<br>But as for those who overstep their station — well then, words must be had. The underwater space they dwell in is quite enclosed, and for most, there is nowhere else to go. If possible, of course, Wriothesley would prefer everyone to be reasonable, but where reasoned words fail, he will use even more persuasive means.<br>Occasionally overlooking the trivial, meaningless, but inevitable clashes between people is fair enough. Most people know better than to raise a real stink, while as for those who don’t... there are places where they can go. Just as flowing water can cleanse itself, so can a functioning society get rid of its rot.<br>As such, not only has Wriothesley not been worked into oblivion, he has even found himself significant amounts of free time.<br>Once, the famous Champion Duelist Clorinde paid him a visit, and said this in passing: \"Why does it feel like you have even more free time than me? Your title wasn’t bought, was it?\"<br>\"One moment, please.\"<br>So saying, Wriothesley rifled through three drawers before producing several thick documents with a flourish. \"Now, let me see... 'excellent management'... 'leading tax contributor'... 'specially granted this title...' Well, what do you know? Good guess, that's pretty much what happened after all.\"",
+                "Title": "История персонажа 1",
+                "Content": "На самом деле Ризли редко покидает крепость. Используя сеть информации и связей, созданную им лично, он может получить любые необходимые ему сведения или материалы, не выходя из своего кабинета. Но ему отлично известно: если запереть себя в кабинете со множеством постоянно обрушивающихся на него хлопот, он либо перестанет нормально спать по ночам, либо наоборот уснёт на дне вечным сном. Чтобы управлять крепостью с комфортом, нужны две вещи - мора и рабочая сила. К счастью, крепость Меропид - это огромная фабрика, а Ризли отлично умеет вести дела - даже Дворец Мермония входит в число его довольных клиентов. Важно, что забота об интересах Дворца не расценивается как заигрывание с властью, а Кур-де-Фонтейн не имеет права слишком допытываться о делах крепости Меропид, так что в конечном счёте всё сводится к море - чем больше, тем лучше. И пусть требования Палаты Жестьон к документам очень строгие, Ризли с радостью их заполняет. (Научно-исследовательский институт кинетической энергии Фонтейна мог бы составить Дворцу конкуренцию благодаря огромной потребности в архиуме для исследований, но после того, как институт в буквальном смысле взлетел на воздух, пришлось временно отказаться от этого плана сотрудничества. Может, всё ещё сложится позже.) Богачи часто ошибаются, ставя мору превыше людей. В этом Ризли повезло: он не родился богачом и потому знает, как важно уметь ладить с другими. Он одинаково относится ко всем обитателям крепости, будь то заключённые, охранники или другие сотрудники, и никогда не придирается зря, лишь бы человек хорошо исполнял свои обязанности. Зато если кто-то выходит за рамки предписанного, тут уж он всегда найдётся, что сказать. Всё-таки они обитают в замкнутом подводном пространстве, большинству обитателей которого ход наружу закрыт. Конечно, Ризли хотелось бы, чтобы все в крепости сохраняли благоразумие, но если слов недостаточно, у него есть и другие методы убеждения. При этом он полагает, что порой вполне можно оставить неизбежные мелкие бессмысленные стычки без внимания. Здравомыслящие люди в курсе, что не стоит делать из мухи слона, остальные же могут проваливать туда, где им самое место. Не только вода обладает способностью к самоочищению, люди с этим справляются ничуть не хуже. Благодаря этому принципу Ризли не валится с ног от переработок, а наслаждается весьма значительным количеством свободного времени. Однажды навестившая его знаменитая судебная дуэлянтка Клоринда сказала между делом: «Такое ощущение, что у тебя больше свободного времени, чем у меня. Ты случайно не купил себе этот титул?» - «Погоди-ка, - Ризли порылся в ящиках и с шумом вытащил из третьего по счёту несколько увесистых документов. - Давай посмотрим... \"за отличное управление\"... \"активный приток налогов\"... \"в особом порядке присваивается титул\"... А знаешь, в общем и целом можно сказать, что ты попала прямо в точку!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "No titles may be bought in Fontaine, which prides itself upon impartial justice — certainly not with Mora. That idle exchange between Wriothesley and Clorinde was pure nonsense, just a bit of verbal horsing around to liven up an otherwise bone-dry business interaction.<br>However, while the title of \"Duke\" itself was not bought, Wriothesley's accession to administrator of the Fortress of Meropide cannot be separated from \"money.\"<br>Credit Coupons serve the role of currency within the Fortress. Here, Coupons are the medium of exchange, and this has been the case for a very long time, with only the details differing. When Wriothesley was incarcerated here as an inmate, trade in Coupons was much freer, and the range of items that could be bought more comprehensive. So long as you had enough of them in your pocket, you could obtain harmful drugs, know the winner of fixed matches, buy the hearts of people sitting on the fence, and even take away the right of others to continue breathing.<br>Many of these were extralegal trades, but even the official channels had their various special tricks, too. If you lacked private connections, you could only buy food and water at exorbitant prices, and your fortune slip would not be some adage of unknown providence, but real, practical, extra work you had to finish by the end of the workday. Coupons in those days resembled nothing so much as the previous administrator's tool for controlling inmates.<br>Hurling lawbreakers into a lawless chaos to fend for themselves was indeed one way of doing things, but Wriothesley could not approve of it. He was perfectly willing to adapt to his environment, but if the environment was not suited for survival in the first place, then he certainly wasn't going to take this lying down.<br>He spent a great deal of time accumulating capital in the underground arena and used that money to make still more. He was always the observant type, and was quite persuasive, too, not to mention humble and reasonable — so before anyone knew it, he had already accumulated more Coupons than everyone else in the Fortress combined.<br>This accumulated wealth made him a man of high repute amongst his fellow inmates. And just as Wriothesley expected, the hammer of punishment soon came swinging down. In a single night, his Coupon account was emptied in one cruel stroke by the Fortress's administrator.<br>But as noted before, Wriothesley had a knack for convincing others. Words have the power to incite, and so long as all residents of the Fortress, rich and poor, understood that they could suffer a similar fate under such management, they would speak up for him. And if he acted in a sufficiently upright manner in a sufficiently impressive setting, others would join with him to fill the void in their hearts.<br>As such, he challenged the Fortress' previous administrator to a duel, in the name of fairness, justice, and order. Of course, their respective standings made poor grounds for this fight even at the best of times, but on that day, not a soul, inmate or guard, said a word in protest.<br>Very fortunately, said administrator's last-minute flight saved Wriothesley from having to get another person’s blood on his hands. But unfortunately, that day was also the day he would have finished serving his sentence, but with the administrator missing, there was no one to sign his exit papers.<br>And so, he walked into the office in the middle of the Fortress, and took over all relevant duties.",
+                "Title": "История персонажа 2",
+                "Content": "В Фонтейне, где так гордятся своей беспристрастностью, титул нельзя купить - уж во всяком случае не за мору. Та давняя беседа между Ризли и Клориндой была лишь шутливой перепалкой, призванной скрасить сухое деловое общение. Однако, хотя титул герцога никогда не был предметом сделки, передача крепости Меропид под управление Ризли неразрывно связана с «деньгами». Валютой крепости Меропид являются премиальные купоны, и они были средством обмена издавна, изменились лишь некоторые детали. Задолго до того, как Ризли попал сюда в качестве заключенного, торговля за купоны была гораздо более свободной, а ассортимент доступных для покупки товаров - более обширным. Если на кону было достаточное количество купонов, товаром могли стать опасные для здоровья зелья, беспроигрышные ставки, поддержка сторонников из числа сомневающихся и даже право человека дышать. Подобные сделки, конечно, выходили за рамки закона, но и с официальными каналами всё было далеко не просто: если у вас не было связей, то вам оставалось покупать еду и воду в столовой по заоблачным ценам, а значит судьбу вашу решал не какой-то мифический жребий, а ежедневная внеурочная работа. Премиальные купоны в те времена были для сотрудников крепости скорее средством контроля над заключёнными. Конечно, бросить нарушителей закона в хаос беззакония на произвол судьбы может показаться весьма обоснованным, но Ризли не собирался с этим мириться. Он был не против приспосабливаться к окружающей среде, но только не к такой, которая изначально плохо годится для выживания. Он потратил немало времени, чтобы собрать начальный капитал в нелегальных кулачных боях, а потом потратил его, чтобы заработать ещё больше. Он был наблюдателен, красноречив и скромен в обхождении, в итоге никто и не заметил, как вскоре в его руках собралось больше премиальных купонов, чем у всех остальных вместе взятых. Накопленное богатство прославило его среди заключённых. И вот случилось то, чего следовало ожидать: за одну ночь управляющий крепостью опустошил его счёт. Но, как уже говорилось, Ризли умел убеждать других. Его слова оказывали своё действие, поскольку все понимали, что при таком подходе подобная участь может ждать любого. Люди готовы были выступить на его стороне. Поскольку он действовал честно, а ситуация была чрезвычайной, другие присоединялись к нему, чтобы заполнить пустоту в своих сердцах. В итоге он вызвал управляющего крепостью на дуэль во имя чести, справедливости и порядка. Конечно, их разница в положении делала затею с поединком сомнительной, но ни один заключённый или охранник в тюрьме не высказался против. К счастью, Ризли не пришлось пачкать руки кровью - управляющий просто сбежал в последний момент. Вот только в тот день Ризли как раз должен был выйти из крепости, а из-за отсутствия управляющего некому было подписать его документы об освобождении. А потому он просто вошёл в кабинет в центральной части крепости и взял дела в свои руки.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3",
-                    "Complete \"Reborn in the Land of Grievances\""
+                    "Уровень дружбы 3",
+                    "Завершите главу «Возрождение в землях ропота»"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "After he obtained access to old court documents, Wriothesley pulled out his own case file. There wasn't much in it, but even that was already all that the Fontaine authorities had been able to uncover at the time. According to the accounting ledger of his host family, he had been taken in as an abandoned infant — beyond that, there was no more relevant information.<br>While browsing through his file, Wriothesley encountered some names that he had vague impressions of, and some other foggy faces briefly floated into view before fading to the sound of turning pages. Had he been willing, he could have used his connections to discover how these old companions were faring, but he dismissed those thoughts even as they entered his mind.<br>To them, he must represent a past they no longer wished to recall, and to him, these names no longer constituted any part of his life. He had a new identity, a new home, and new friends.<br>This was a strange experience for him. He'd met and known many people, and of all of them, very few could be considered friends — and he even knew quite a few who weren't human at all, something he puts down to Melusines really enjoying hanging out with humans. Their appearance belies their age, but the goodwill they show humans truly does have an innocence that only one's elders may have, a belief that these young human souls are good-hearted to begin with, and thus worthy of all care and faith in the infinite possibilities their futures hold.<br>Wriothesley himself has benefitted from this many times. When he was out on the streets with only the clothes on his back, it was a passing Melusine who gave him some hot soup. When he did not return completely unharmed from his bouts in the ring, Sigewinne would be waiting to greet him cheerily in the infirmary — not to mention how the officers of the Marechaussee Phantom have always been, within legal limits, his greatest help in investigating certain secret affairs.<br>As such, he tacitly permits their visits to the Fortress, even if this can sometimes mean unneeded trouble. As for anything they might need to know, the Head Nurse warns them, and there's no need to go into details. In any case, anyone so capable of pasting stickers everywhere while he's not looking is hardly someone whose well-being he needs to worry too much about.",
+                "Title": "История персонажа 3",
+                "Content": "Получив доступ к документам, Ризли мог изучить записи по собственному делу. Материалов там было немного, и это было всё, что властям Фонтейна удалось выяснить на этот момент. В соответствии с записями купли-продажи принимающей семьи он был взятым на воспитание подкидышем, никаких других достоверных данных не обнаружилось. Во время просмотра документов он видел несколько знакомых имён, при упоминании которых перед его глазами промелькнули туманные образы, быстро исчезнув под шелест переворачиваемых страниц. При желании он мог бы использовать свои связи, чтобы узнать, как поживают его старые товарищи, но он сразу отбросил эти мысли. Он для них прошлое, о котором они не хотят вспоминать. А они для него уже давно не часть жизнь. У него появился новый статус, новый дом и новые друзья. Это было довольно необычно. У него теперь с лихвой хватало знакомых, хотя друзьями он мог назвать лишь немногих, причём некоторые из них даже не были людьми - он полагал, дело в том, что мелюзины действительно полны желания общаться с человечеством. Внешность мелюзин не даёт достоверного представления об их возрасте, но в доброжелательности, с которой они общаются с людьми, есть присущая старшим наивная вера в то, что юные человеческие существа изначально добры, а значит достойны заботы и веры в их будущие безграничные возможности. Ризли и сам не раз становился объектом этой заботы. Когда он оказался на улице и у него не было другого имущества, кроме того, что было на нём надето, проходящая мимо мелюзина угостила его горячим супом. Когда ему не удавалось уйти с ринга целым и невредимым, Сиджвин тепло приветствовала его в лазарете. Уж не говоря о том, что служительницы Сумеречного двора всегда с радостью помогали ему в расследовании тайных дел. Поэтому он всегда разрешает мелюзинам наведываться в крепость Меропид, даже когда это чревато ненужными хлопотами. Старшая медсестра непременно предупредит их о том, с чем они должны быть осторожны. Да и, пожалуй, можно не слишком беспокоиться о благополучии существ, способных незаметно наклеить на него наклейки.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Reborn in the Land of Grievances\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Возрождение в землях ропота»"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Watching the crimson stain spread across the floorboards, a wildly inappropriate thought entered Wriothesley's mind. How many Melusine officers would it take to investigate all the traces of blood in this place?<br>His thoughts then immediately leapt elsewhere. To think that his blood was so like that of those who had deceived him that they could run together, melding effortlessly. How revolting.<br>But he had lost all capacity to vomit. Indeed, he could not move a muscle if he tried. Thought and warmth had both faded, and his mind had begun to fill with a seeping, murky fog — there was nothing in his life till now worth remembering.<br>But he did not die. Fate, it seemed, wanted him to live with the burden of sin, and so when he woke up in his hospital bed, both of his hands had been cuffed to the metal rails. A well-dressed woman was looking at him nervously from her distant chair. No doubt, she considered him to be some manner of young psychopath.<br>Producing pen and paper, she asked for his name, and he paused for a good long time. His thoughts drifted to an obituary he once saw in the papers, in which there was a person who had lived to a ripe old age bearing a long and complicated name. He didn't particularly like it, but he no longer wished to use the one his foster parents had given him.<br>Thus did the woman write \"Wriothesley\" down, and inform him of his trial date (which was, would you know it, the day the doctors expected him to be able to get out of bed), before hurriedly taking her leave.<br>The trial itself went very smoothly, which he was grateful for. The blood he had spilled had stained his hands and taken root in his heart, driving him to yearn for a just conviction. He told all present of the full circumstances around the killing, and even added some details, such that there was no real room for argument in this case. Argue they still did, though, first on the matter of past cases related to orphans in an inconclusive search for any precedent patterns, and then somehow for clemency, believing that the people he'd taken vengeance on were villains themselves in the first place, and that he should thus not have to bear the burden of guilt.<br>This background noise did not change the ultimate result of the trial, and no sooner was it over than he was sent beneath the sea to serve time. Before he was to depart, the Gestionnaire in charge of recording his sentence asked him once again for his personal particulars.<br>\"You're... Wriothesley, then? Your birthday, please.\"<br>\"...Today.\"",
+                "Title": "История персонажа 4",
+                "Content": "При виде расползающегося по полу багрового пятна, Ризли вдруг пришла в голову неуместная мысль: сколько офицеров-мелюзин потребуется для расследования? После этого он переключился на другие раздумья: надо же, его кровь так похожа на кровь людей, которые его обманули, что они могут слиться воедино. Просто тошнотворно. Но тошноты не было, казалось, у него было для этого недостаточно сил. Он и пальцем шевельнуть не мог. Мысли покинули его вместе с теплом, и в голове остался один лишь туман - в его жизни не было ничего, о чём стоило бы помнить. Но он не умер. Видимо, судьбе угодно было, чтобы он продолжал жить с грузом вины, а потому он очнулся на больничной койке, руки его были прикованы наручниками к железной перекладине. Прилично одетая женщина напряжённо смотрела на него, отставив стул подальше. Наверное, она считала его малолетним психопатом, от природы склонным к преступлениям. Она вытащила бумагу и ручку и спросила его имя. Ризли долго молчал. Он вспомнил виденный когда-то в газете некролог и необычное имя спокойно почившего на склоне лет. Это имя не слишком ему нравилось, но называть то, которое дали ему приёмные родители не хотелось и подавно. Женщина записала «Ризли» и сообщила ему дату суда - это был день, в который по прогнозам врачей он сможет подняться с постели, - после чего поспешно удалилась. Суд прошёл гладко, за что он был благодарен. Преступление запятнало его руки и душу, и он жаждал справедливой кары. Он рассказал об убийстве во всех подробностях и даже добавил пару деталей, не оставляя повода для публичных споров. Но дискуссия всё равно развернулась: сначала зрители обсуждали прошлые дела, связанные с сиротами, в попытке обнаружить закономерности, затем вдруг стали за него заступаться, утверждая, что погибшие сами были злодеями, а значит, он заслуживает помилования. Но на итоговый приговор суда этот шум никак не повлиял, и преступник отправился отбывать свой срок под водой. Перед отбытием сотрудник Палаты Жестьон, отвечающий за ведение протокола, снова спросил его личные данные. «Так вас зовут... Ризли, значит? А ваш день рождения?» - «Сегодня».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Reborn in the Land of Grievances\""
+                    "Уровень дружбы 5",
+                    "Завершите главу «Возрождение в землях ропота»"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Wriothesley’s mechanical gauntlets have gone through a great many iterations.<br>Their origin can be traced back to his escape from his foster home. Given his age and constitution then, it was impossible for him to deal with a single adult, let alone more. As such, he was forced to try his luck on the streets, picking up odd jobs and doing apprenticeships, learning the art of lockpicking and the creation of small gadgets. He wanted to make sure that he would be well-equipped when he finally returned to destroy that accursed place.<br>He fashioned a wrist-mounted device that could launch iron nails at high speed, penetrating any sufficiently soft surface. Unfortunately, it had limited uses, and lost all ability to function after a battle, just like him — and unlike him, it could not be saved.<br>In the past, the underground pankration fights of the Fortress of Meropide had neither a fixed venue nor set rules. To win and keep earning, he had to constantly modify his gauntlets, because a trick you used once could be used against you the next time. Furthermore, even if he didn’t render them scrap on the field, they could still be stolen or wrecked in some other way by others. He certainly had to start over countless times.<br>Once he had the ability to garner better materials, his progress began to accelerate. He no longer needed to rely on chemicals to power the mechanism, and he would gain the support of professionals hailing from the Fontaine Research Institute. Those researchers enjoyed explaining the principles of mechanics to him even as they bellyached about all sorts of outrageous matters that occurred at the Institute. This, Wriothesley found fascinating — technological development increased the number of crimes that were committed, but they could also aid in solving them. Was that development then good or bad? That was hard to say.<br>At that point, he no longer participated in matches all that often, with the gauntlets being saved for dealing with the trickiest of problems. They no longer took life, and instead brought him great praise and respect.<br>But the people of the Fortress also know little of the crime he once committed. The only one who still remembers it like yesterday is Wriothesley himself. And no matter how much glory or repute he has earned, he still considers himself to be the same old Wriothesley he's always known.<br>Neither a good person, nor a complete villain. He's just another soul, still living on in this world.",
+                "Title": "История персонажа 5",
+                "Content": "Механические перчатки Ризли много раз менялись. Впервые они появились у него на руках после побега из приёмной семьи. С его возрастом и телосложением мальчику было не под силу справиться даже с одним взрослым, что говорить о нескольких. Ему оставалось бродяжничать, браться за любые подработки и осваивать искусство вскрытия замков и изготовления мелких механизмов. Он хотел как следует подготовиться к тому, чтобы вернуться и уничтожить проклятое место. Он создал устройство, крепящееся к запястью и способное выстреливать гвоздями на высокой скорости, пробивая любой достаточно мягкий материал. Увы, количество использований было ограничено, так что после боя прибор, как и он сам, полностью утратил работоспособность. И в отличие от юноши, механизм восстановлению не подлежал. В прошлом у подпольного ринга для панкратиона в крепости Меропид не было установленного места проведения и правил. Чтобы продолжать побеждать и зарабатывать купоны, ему приходилось постоянно изменять свои перчатки, ведь использованный на глазах публики трюк в следующий раз мог быть использован против него. К тому же перчатки, даже если не приходили в негодность на ринге, всегда могли быть украдены или испорчены. Так что ему приходилось начинать всё сначала снова и снова. Когда ему стали доступны более качественные материалы, его прогресс ускорился. Ему больше не нужно было использовать химические зелья для приведения механизма в действие, и у него появились помощники из Исследовательского института Фонтейна. Учёные объясняли ему принципы действия механизмов, а заодно сокрушались на тему различных возмутительных событий в Институте. Ризли находил это крайне любопытным: развитие технологий умножало число совершаемых преступлений и в то же самое время помогало в их раскрытии. Так делает прогресс мир хуже или лучше? Трудно сказать. К тому времени он уже не так часто участвовал в поединках на ринге, а перчатки приберегал для решения самых сложных проблем. Они больше не отнимали жизни, а напротив, приносили ему всеобщее восхищение и уважение. Но ведь жителям крепости мало известно о преступлении, которое он когда-то совершил. Единственный, кто помнит о нём во всех деталях, - сам Ризли. И как бы ни крепли его слава и доброе имя, для себя он остаётся всё тем же Ризли, что и прежде, - не добрым и не злым, обычным человеком, который продолжает жить в этом мире.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Reborn in the Land of Grievances\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Возрождение в землях ропота»"
                 ]
             },
             {
-                "Title": "The Wingalet",
-                "Content": "\"But thusly do the ancient writers concur — 'Oceans will rise, empires will fall, and the only constant is change.'\"<br>After dealing with the spies that the Fatui planted, Wriothesley took a bit of a swim in the seas around the Fortress. He spent very little time in there, finding afterward that his skin had flushed a slight red tint, though it returned to normal shortly afterward. He did not go to the infirmary for a checkup, nor did he intend to reveal this to anyone. All manner of recent signs had indicated that the prophecy was gradually coming to pass, and all people, regardless of whether they believed in it or not, had their own views on the matter, and did not really need this extra information.<br>He had encountered some inmates with academic research backgrounds, though their numbers were relatively few, and they were prone to mad babbling even when clear-headed. They called this a malady common to all historians, and begged his forbearance in the matter. Wriothesley, of course, did not mind, and indeed, he was very interested in their arguments. And according to some schools of thought, if rising and falling were common in this world, then that great sea that once swallowed Remuria may perhaps return someday. In that sense, the prophecy was not really a prophecy, then, but was instead the expression of a rational pattern.<br>As with many other things, he was somewhat on the fence about this reasoning. The Fortress was no stranger to issues that needed \"mediation,\" with eyewitnesses often giving different testimonies. As such, he would reserve judgment on all records, and especially historical chronicles, for was poetic exaggeration not common practice in such writing? \"Even the great dragon beneath the abyssal depths submitted to his power...\" And how was anyone to know if this so-called great dragon was not just some very large vishap?<br>Once all embellishments were removed, what still remained were the actual things he needed to take note of.<br>Throughout his as-yet unfinished life, Wriothesley has always seemed to be preparing for something. No matter what, he does not wish for people to be ruled by terror. And once the personal element of fear has been removed, what remains is something more akin to a sense of danger. He would like to make some preparations in response to the crisis, even if it might prove futile in the end.<br>History is, after all, vast and terrible, and humanity is no more than seashells to be smashed upon the seashore by its great waves. Thus, he began to prepare for the creation of the Wingalet, expending vast resources and employing much manpower, though he did not put more stock into its success. It was a ship designed for fleeing disaster — an insurmountable chasm lay between it and golden Fortuna, bringer of civilization and glory.<br>Nonetheless, if it could indeed serve its purpose, Jurieu and Lourvine's many quarrels would not have been for naught.<br>\"Thusly do the ancient writers concur — 'Oceans will rise, empires will fall, and the only constant is change.'\"",
+                "Title": "«Вингалет»",
+                "Content": "«Однако все древние мыслители сходились в одном: \"Взлёты и падения есть неотъемлемая часть жизни, ведь ничто в этом мире не вечно\"». Разобравшись с подосланными Фатуи шпионами, Ризли лично искупался в море у крепости Меропид. Он пробыл в воде недолго и после возвращения обнаружил, что его кожа немного покраснела, но вскоре вернулась в нормальное состояние. В лазарет он не пошёл и вообще решил никому об этом не рассказывать. Знамения последних лет явно указывали на то, что пророчество исполняется, у всех - как у скептиков, так и у доверяющих пророчеству - было насчёт его своё мнение, и лишние сведения были им ни к чему. Он встречал среди заключённых в крепости Меропид историков, но их было немного, и они были склонны вести бредовые речи, даже находясь в ясном уме. Они называли это болезнью всех историков и просили Ризли быть к ним снисходительным. Ризли не смущали их формулировки, а вот теории казались любопытными. Если, как они утверждали, всё сущее обречено после возвышения переживать спад, а потом новый подъём, то и поглотившие когда-то Ремурию волны однажды должны вернуться. Тогда пророчество звучало уже не как прорицание, а как разумное умозаключение, выведенное из общего правила. Верить в эту теорию или нет? Ризли, как и в отношении многого другого, занял позицию наблюдателя. В крепости хватало проблем, требующих разбирательства, поскольку очевидцы давали насчёт случившегося совершенно разные показания. Это приучило Ризли не торопиться с суждениями при изучении источников. Что уж говорить об исторических хрониках, ведь для подобных сочинений поэтическое преувеличение - обычная практика. «Даже великий дракон неизведанных глубин склонил пред ним свою главу...» - может, речь тут всего лишь о крупном вишапе? Если же убрать из текстов все наносные красивости, то остаётся главное, на что следует обратить внимание. Всю свою пока ещё не завершённую жизнь Ризли словно бы к чему-то готовился. Меньше всего ему нравилось, когда людьми управлял страх. Если же исключить страх, то останется осознание опасности. Он предпочитал сделать некоторые приготовления на случай беды, даже если они в конечном итоге окажутся бесполезными. Всё-таки история неизмерима и полна ужасов, а человечество не более чем ракушки, которые море разбивает о берег своими огромными волнами. Поэтому он приступил к созданию «Вингалета», затратив на это огромные средства и наняв множество людей, хотя и не питал в отношении корабля больших надежд. Это судно было предназначено для бегства от катастрофы - огромная пропасть лежала между ним и золотой «Фортуной», что несла на своих бортах цивилизацию и славу. Но если «Вингалет» окажется способен выполнить свою задачу, значит, споры Жюрьё и Лурвин не пропали даром. «Как говорили древние мыслители: \"Взлёты и падения есть неотъемлемая часть жизни, ведь ничто в этом мире не вечно\"».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Cataclysm's Quickening\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Приближение катастрофы»"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Standing before the registration counter at the Fortress, Wriothesley reached into his pocket to produce the sheet of paper that had his name and the length of his sentence on it.<br>But out with that sheet also came a glass ball about the size of his palm.<br>No, wait, this wasn’t just some random glass ball. Wriothesley blinked. When had he come into possession of this?<br>The person at the desk — a stern-looking lady with a wrinkled face — gasped, before steadying her shocked expression, gripping her pen tighter. Her lips moved, and moved again, but at last closed.<br>\"She must have a lot of experience about living here,\" he immediately thought, and so he did his best to hold the Vision in his palm, before asking in a small voice, \"Miss, may I ask...\"<br>The senior registrar did not reply. She took the slip of paper from him and looked coldly behind him, as if sizing up the next criminal who'd come to register. However, when she had finished filling the necessary information in, she had written something unnecessary in the margins of the documents she passed back to him. \"Hide it well.\"<br>Wriothesley realized immediately that life at the Fortress would be even harder than roaming the streets.<br>He felt fortunate that he had blocked everyone behind him from seeing what had happened, and more fortunate still that this kind-hearted registrar had been willing to give him a reminder. Sadly, he would not see her again, though this was no surprise, since staff turnover at the Fortress was quite high in those days.<br>The first thing he did upon officially entering the Fortress was to quietly unravel a few threads of his clothing before using fine wire to sew his Vision into the space between the layers of fabric.<br>He knew a thing or two about being homeless — certainly, that the biggest problem was never getting a hold of resources, but keeping them. People could not avoid sleeping, and occasionally being defenseless. The things you owned could be taken away with ease once you were asleep, and no one would call it a robbery.<br>And a Vision was no ordinary treasure. There were sure to be those who would be interested in it for various reasons, and Vision wielders were often magnets for ill-intentioned gazes.<br>In the days that followed, his suspicions would be verified, for in gossip alone he heard of two to three Vision thefts. As for what happened afterward and the fate of the victims, various inconsistent rumors existed that Wriothesley pretended to pay little mind to.<br>He still felt quite fortunate, of course, but it was hard to feel genuine happiness at staying safe off the backs of other peoples' tragic fates.<br>For a long time afterward, he would pretend that he had not been favored by the gods, and in truth, it was not hard — merely a return to his scrappy past. He could handle that much.<br>This persisted until a time when his age had nearly doubled, and he received an official invitation from the Palais Mermonia.<br>Common practice dictated that citizens who were to receive an honorary title must attend an investiture ceremony, and said ceremony was said to be far more involved for the granting of a title such as \"Duke.\"<br>Wriothesley tactfully declined attending the ceremony on the grounds of his unique duties, expressing the desire to simply sign and take the relevant certificates. Quite un-Fontainian of him, really, to dislike the spotlight and prefer to just muddle along.<br>Many workdays and much correspondence later, the Palais finally agreed.<br>Before leaving the underwater stronghold, Wriothesley took his Vision up once more, for the first time in many years. Weighing it in his palm, he found it lighter than before, and smaller to boot. Finding a good spot on his clothes, he hung it there.<br>The first to comment on it was the Iudex, who was to bestow the title upon him. Neuvillette’s smile was suitably polite, but he somehow seemed more pleased than Wriothesley himself. \"Congratulations,\" said the Iudex. \"You have found something you wish to do at last, I see.\"<br>Wriothesley smiled back by way of reply, but made no further comment.",
+                "Title": "Глаз Бога",
+                "Content": "Стоя перед стойкой регистрации в крепости, Ризли сунул руку в карман, чтобы достать листок с именем и сроком заключения. Но вместе с бумагой он вытащил стеклянный шарик, легко помещающийся на ладони. Или... Нет, это был не просто шарик. Ризли моргнул: когда он успел обзавестись этой вещицей? Работница за стойкой тихо втянула воздух. Эта строгая женщина с испещрённым морщинами лицом быстро подавила удивление, только крепче сжала ручку. Её губы шевельнулись, но сразу же сомкнулись вновь. Ризли подумалось: «У неё, должно быть, большой опыт здешней жизни». Он предпочёл за лучшее спрятать Глаз Бога в ладони и тихо обратился: «Уважаемая госпожа, можно спросить...» Пожилая женщина не ответила. Она взяла у него листок и бросила холодный взгляд ему за спину, словно прикидывая, какого преступника должна будет зарегистрировать следующим. Однако, закончив заполнять его дело, она сделала на полях документа, казалось бы, ненужную приписку: «Спрячь как следует». Ризли сразу понял, что жизнь здесь ещё тяжелее, чем на улице. Ему повезло, что никто из стоящих за ним ничего не увидел и что добросердечная женщина за стойкой напомнила ему об осторожности. К сожалению, больше он никогда её не увидел - впрочем, это и неудивительно, ведь работники в крепости Меропид в те времена постоянно менялись. Официально став заключённым крепости, он первым делом тихо выдернул несколько нитей и с помощью тонкой проволоки зашил свой Глаз Бога в одежду. Он кое-что смыслил в бездомной жизни - как минимум, что сберечь что-то гораздо сложнее, чем его раздобыть. Люди не могут обходиться без сна, а значит, каждый порой бывает беззащитен. Стоит уснуть - и твои вещи легко могут сменить хозяина, никто даже не назовёт это кражей. Глаз Бога - гораздо больше, чем обычное сокровище. Им непременно заинтересуются по самым разным причинам, обладателя же его неизбежно ждут чужие косые взгляды. В последующие дни его подозрения подтвердились - он услышал о нескольких кражах Глаз Бога. Чем они закончились и что произошло с жертвами - слухи об этом были противоречивы, и Ризли делал вид, что они ему нисколько не интересны. Конечно, он продолжал считать себя счастливчиком, но ему трудно было от души порадоваться, что он остался в безопасности, когда судьба других обернулась столь трагично. Долгое время он делал вид, что боги отнюдь не благоволят ему, и это было легко - он просто жил так же, как в обездоленном прошлом. Так продолжалось до тех пор, пока он не стал в два раза старше и не получил официальное приглашение из Дворца Мермония. Согласно общепринятой практике, при получении почётного титула гражданин должен пройти специальную церемонию, для присвоения титула герцога церемония является особенно пышной. Не желающий участвовать в этом Ризли сослался на свои особые обязанности и выразил желание просто поставить подпись и получить свидетельство. В очередной раз Ризли поступил «не по-фонтейнски» - он предпочитал заниматься своими делами вместо того, чтобы блистать на публике. Немало времени и писем спустя Дворец наконец дал согласие. Перед выходом из крепости Ризли впервые за много лет снова взял в руки Глаз Бога. Взвесив его на ладони, он обнаружил, что тот стал легче, чем раньше, и уменьшился в размерах. Найдя подходящее место на одежде, Ризли подвесил туда Глаз Бога. Первым, кто это прокомментировал, стал юдекс, который присваивал ему титул. Улыбка Нёвиллета была чопорной и ровно такой, какая приличествовала обстоятельствам, но он всё равно выглядел более довольным, чем сам Ризли: «Мои поздравления. Похоже, вы наконец-то нашли занятие себе по душе». Ризли улыбнулся и ничего не сказал в ответ.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Reborn in the Land of Grievances\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Возрождение в землях ропота»"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hello, please try to quickly summarize your intents and goals for this meeting. Oh? You're not here for business? Well, that just makes me even more nervous.<br>Alright, then perhaps we should sit down and discuss things in a little more detail... Oh, and you can call me \"Your Grace.\" That's what they all call me down in the Fortress, and... well, I kinda got used to it.",
+                "Title": "Привет...",
+                "Content": "Здравствуй, постарайся как можно более кратко изложить цель своего визита. А? Ты не по делу? Ох, от этого меня ещё больше тянет нервничать. Ладно, давай сядем и всё обсудим в подробностях... Да, можешь обращаться ко мне «ваша светлость». Так меня все называют в крепости, и... в общем, я к этому привык.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Stickers",
-                "Content": "If you ever see any stickers on my back, do me a favor and take them off... Melusines like to play pranks sometimes.",
+                "Title": "Поболтаем: Наклейки",
+                "Content": "Если как-нибудь увидишь у меня на спине наклейки, сделай одолжение и сними их... Мелюзины любят иногда пошутить.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Pets",
-                "Content": "I once considered keeping some pets in my office, but soon gave up on the idea. It's just not right to keep small animals where they won't be able to see the sun.",
+                "Title": "Поболтаем: Домашние животные",
+                "Content": "Когда-то я подумывал о том, чтобы завести питомца на рабочем месте, но вскоре отказался от этой идеи. Неправильно держать животных там, где они не увидят солнца.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Words of Advice",
-                "Content": "Word of advice: Don't break the law. Hmm, is there anything else? Oh, yeah... Seriously, don't break the law.",
+                "Title": "Поболтаем: Предостережение",
+                "Content": "Вот тебе моё предостережение: не нарушай закон. Нужны ещё советы? Да пожалуйста: не вздумай нарушать закон.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Oh, it's raining? That's alright. A real problem would be if we could feel water dripping on our heads in the Fortress of Meropide.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Идёт дождь? Ну это обычное дело. Вот когда в крепости Меропид над головой начинает капать - это серьёзная проблема.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "You know, they say if you're scared of the thunder, it's really because you've got something else to hide.",
+                "Title": "Когда гремит гром...",
+                "Content": "Говорят, что грома боятся те, кому есть что скрывать.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Hmm... This is a different kind of cold than what I'm used to.",
+                "Title": "Когда идёт снег...",
+                "Content": "Это не тот холод, к которому я привык.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "They say there's nothing new under the sun, but somehow a picnic in the warm sunshine never gets old.",
+                "Title": "Когда светит солнце...",
+                "Content": "Говорят, что нет ничего нового под солнцем, но пикник на солнышке никогда не устареет.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. What do the papers have to say about today's weather forecast?",
+                "Title": "Доброе утро...",
+                "Content": "Утро. Какой в газетах прогноз погоды на сегодня?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "The Coupon Cafeteria is probably crowded right now. I'll have someone deliver the food straight to my office.",
+                "Title": "Добрый день...",
+                "Content": "В купонной столовой сейчас, наверное, не протолкнуться. Попрошу кого-нибудь принести еду в кабинет.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Huh, is it evening already? Could have sworn I'd just had my afternoon tea.",
+                "Title": "Добрый вечер...",
+                "Content": "Уже вечер? Могу поклясться, что я только что выпил свой послеобеденный чай.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night. I'll be staying up for a little while yet — want to run some numbers while everything's nice and quiet.",
+                "Title": "Спокойной ночи...",
+                "Content": "Доброй ночи. Я еще немного посижу - хочу перепроверить кое-какие цифры, пока всё тихо и спокойно.",
                 "Tips": []
             },
             {
-                "Title": "About Wriothesley: Misunderstanding",
-                "Content": "People have this tendency to see me as an all-knowing figure with mystical powers. In reality, I'm just one man with two eyes and two ears. How can I possibly know everything that's happening in the Fortress of Meropide?",
+                "Title": "О Ризли: Недоразумения",
+                "Content": "Люди склонны видеть во мне наделенного чудесными способностями всезнайку. На самом же деле я всего лишь человек с двумя глазами и ушами. Как я могу знать обо всём, что происходит в крепости Меропид?",
                 "Tips": []
             },
             {
-                "Title": "About Wriothesley: Small Breaks",
-                "Content": "I finished serving my sentence long ago, so there's nothing stopping me from taking an occasional breather in the overworld as a free citizen.<br>Ah, there's no need to worry... The Fortress of Meropide doesn't currently have any problem so big as to require my round-the-clock presence to operate effectively.",
+                "Title": "О Ризли: Небольшие перерывы",
+                "Content": "Я уже давно отбыл свой срок, так что ничто не мешает мне время от времени выходить в наземный мир как свободному гражданину для отдыха.<br>О, не стоит беспокоиться... В крепости Меропид в настоящее время нет таких проблем, которые требовали бы моего круглосуточного присутствия.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Reborn in the Land of Grievances\""
                 ]
             },
             {
-                "Title": "About Us: Committing to Jail",
-                "Content": "I form my first impressions of many people based on the contents of their inmate registration papers. Seems like you're no exception to the rule.",
+                "Title": "О нас: Заключение под стражу",
+                "Content": "О многих людях я составляю первое впечатление по содержанию их сопроводительных документов. И ты, кажется, в этом не исключение.",
                 "Tips": [
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "About Us: Finishing the Jail Term",
-                "Content": "They say it's best to begin a friendship when there's no conflict of interest. Seems like the appropriate time has come.",
+                "Title": "О нас: Выход из тюрьмы",
+                "Content": "Говорят, что дружбу лучше начинать, когда нет конфликта интересов. Похоже, что для нас настал подходящий момент.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Some inmates once taught me a way to wield the elements by throwing around chemical potions. I guess whoever's in charge of handing out Visions doesn't care too much about a little rule-bending.",
+                "Title": "Глаз Бога...",
+                "Content": "Когда-то другие заключённые научили меня управлять элементами с помощью химических зелий. Думаю, ответственные за раздачу Глаз Бога не станут слишком переживать из-за такого отступления от правил.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Want a tip on how to escape from the Gardes? Just give yourself a name that's really long and difficult to pronounce. They'll be stumbling over your name as soon as they try to announce that you are under arrest.",
+                "Title": "Давай поделимся...",
+                "Content": "Хочешь узнать, как улизнуть от жандармов? Возьми себе длинное имя, которое сложно запомнить. Каждый раз, когда они будут кричать «Руки вверх, этот... как тебя там?», их заминка даст тебе фору.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "\"If a man will not work, he shall not eat.\" This phrase has been on the walls of the Fortress of Meropide for as long as anyone can remember. I don't know who first came up with it, but it's been pretty useful in the underworld.",
+                "Title": "Интересные вещи...",
+                "Content": "«Кто не работает, тот не ест» - так с давних пор написано на стенах крепости Меропид. Не знаю, кто придумал это первым, но здесь, под водой, это очень удобный принцип.",
                 "Tips": []
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "I was once summoned by Neuvillette to discuss some matters with him in his office. When I approached the Palais Mermonia, I saw him standing by the road, completely drenched in the rain. I held out an umbrella for him, and while he thanked me politely, his expression was a little... distressed, I guess. I can only assume that I had disturbed him in the middle of something.",
+                "Title": "О Нёвиллете...",
+                "Content": "Однажды Нёвиллет вызвал меня, чтобы обсудить кое-какие вопросы у него в кабинете. Когда я подъехал к дворцу Мермония, то увидел его у дороги, до нитки мокрого от дождя. Я протянул ему зонтик, и хотя он вежливо поблагодарил меня, выражение его лица было несколько... расстроенным, я бы сказал. Наверное, я ему чем-то помешал.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "Miss Furina displayed a severe lack of interest in my trial and excused herself early, probably because I pleaded guilty to all charges as soon as they were announced. Disappointing the Hydro Archon is a big deal, so... suppose I've got no choice but to keep gifting her copious amounts of the highest quality tea.",
+                "Title": "О Фурине...",
+                "Content": "Госпожа Фурина не проявила особого интереса к моему процессу и ушла ещё до его окончания. Вероятно, потому, что я признал себя виновным по всем пунктам обвинения, как только они были оглашены. Разочаровать Гидро Архонта - дело серьёзное, так что... полагаю, у меня нет иного выбора, кроме как продолжать одаривать её огромным количеством чая высочайшего качества.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Reborn in the Land of Grievances\""
                 ]
             },
             {
-                "Title": "About Sigewinne",
-                "Content": "Sigewinne the head nurse possesses all the virtues associated with the medical profession and genuinely cares for the well-being of everyone around her.<br>She seems to have picked up some bad habits from me, though, like frequently betting with her Melusine friends over who'd be able to put more stickers on my belongings. Hm? No, I'm not actually bothered by it.",
+                "Title": "О Сиджвин...",
+                "Content": "Старшая медсестра Сиджвин обладает всеми приличествующеми её профессии добродетелями и искренне заботится о благополучии окружающих. Похоже, правда, что она переняла от меня некоторые дурные привычки, например, часто устраивает пари со своими подругами-мелюзинами на тему того, кто прилепит больше наклеек на мои вещи. Нет, на самом деле мне это нисколько не мешает.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "Clorinde is the best Champion Duelist you can find. Her combat prowess is already the stuff of legend. I've never fought her myself, but that's because there's never been a need for it.",
+                "Title": "О Клоринде...",
+                "Content": "Клоринда - лучший судебный дуэлянт, которого только можно найти. О её боевом мастерстве ходят легенды. Я сам никогда не сражался с ней, но это просто потому, что не было необходимости.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney",
-                "Content": "I'll admit that when I removed the House of the Hearth's spies in the underworld, that was kind of an intentional provocation to the Fatui. But their only response was to send down a bunch of children... Was it because they truly saw those kids as disposable? Or because they knew I wouldn't have it in me to let them come to serious harm? *sigh*",
+                "Title": "О Лини",
+                "Content": "Признаю, когда я убрал из-под воды шпионов Дома очага, это была своего рода провокация для Фатуи. Но в ответ они отправили к нам кучку детей... Эти дети были им не нужны? Или Фатуи понимали, что я не допущу, чтобы им причинили серьёзный вред? Ох...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "About Navia",
-                "Content": "The Fortress of Meropide works with Spina di Rosula on some matters regarding supplies and logistics, but we don't have any other dealings. This isn't because I don't trust Navia or her abilities, in fact, I hold her in quite high regard. The only reason we continue to stay out of each other's way is because I wanna honor the agreement I made with the late Mr. Callas.",
+                "Title": "О Навии...",
+                "Content": "Крепость Меропид сотрудничает со Спина-ди-Росула по некоторым вопросам, связанным с поставками и логистикой, но других общих дел у нас нет. Это не потому, что я не доверяю Навии или её способностям - на самом деле я очень высоко её ценю. Единственная причина, по которой мы продолжаем держаться подальше друг от друга, заключается в соглашении, которое я заключил с покойным господином Калласом.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Emilie",
-                "Content": "The Fortress of Meropide doesn't need her services. Yet some things are best preserved the way they are, warts and all, so people don't make the same mistakes twice... I say warts, but yeah. I mean the smell.",
+                "Title": "Об Эмилии",
+                "Content": "Её услуги крепости Меропид вроде как не требуются. Порой уроки прошлого оставляют свои следы. А запах - это тоже след, не так ли?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chevreuse",
-                "Content": "Most inmates seem to gain a new level of respect for the rules after receiving attention from the Special Security and Surveillance Patrol. As the captain, Chevreuse is an instrumental part of that team.",
+                "Title": "О Шеврёз...",
+                "Content": "Заключённые, за которыми присматривает Особый патруль, по большей части ведут себя прилично, и в этом немалая заслуга капитана.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Wriothesley: I",
-                "Content": "As a general rule, the less a person sees of me, the happier their life is.",
+                "Title": "Узнать больше о Ризли I",
+                "Content": "Теоретически, люди, которые со мной не знакомы, могут считать себя счастливчиками.",
                 "Tips": []
             },
             {
-                "Title": "More About Wriothesley: II",
-                "Content": "Hmm? Oh the scar on my body? It's from a gash I got while battling a gigantic undersea monster that tried to take over the Fortress of Meropide. ...Hah, just kidding.",
+                "Title": "Узнать больше о Ризли II",
+                "Content": "Откуда у меня шрамы? О, однажды чудовище из глубин ворвалось в крепость Меропид, и во время нашей схватки я был серьёзно ранен... Ну, конечно, это враньё, не вздумай поверить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Wriothesley: III",
-                "Content": "Did you know, many similar models of handcuffs can all be unlocked using the same master key? Except mine, of course. They're different.",
+                "Title": "Узнать больше о Ризли III",
+                "Content": "Знаешь, большинство наручников можно открыть универсальным ключом, если модель совпадает. Но только не мои.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Wriothesley: IV",
-                "Content": "Honestly, my personal abilities are pretty limited. I got no talent in medicine, inventions, or ship-making. But what I do know how to do is find those people with those talents, and get 'em to come work for me.",
+                "Title": "Узнать больше о Ризли IV",
+                "Content": "На самом деле мои личные возможности очень ограничены. Видишь ли, я не умею ни лечить болезни, ни изобретать, ни строить корабли. Я просто знаю, где найти людей, которые на всё это способны, и они, случается, готовы поделиться со мной мастерством, если им как следует заплатить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "More About Wriothesley: V",
-                "Content": "I've managed to get myself to a pretty comfortable place in life, but there's still some things I want that are outside my reach, like a peaceful and happy childhood, or the ability to trust other people. Maybe some people would see those feelings as shameful or contradictory, but I don't see a problem with sharing them. After all, why should anybody be afraid to admit what they want?",
+                "Title": "Узнать больше о Ризли V",
+                "Content": "Сейчас мне живется неплохо, но я по-прежнему завидую тому, чего у меня нет и не было, - например, спокойному и счастливому детству или способности легко доверять другим. Кому-то это может показаться противоречивым, кто-то считает, что об этом неудобно говорить, но я не думаю, что есть что-то плохое в том, чтобы это признать - предпочитаю жить в ладу с самим собой.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Reborn in the Land of Grievances\""
                 ]
             },
             {
-                "Title": "Wriothesley's Hobbies",
-                "Content": "Boxing? To me, that's more of a necessity than a hobby. You got some suggestions for actual hobbies?",
+                "Title": "Хобби Ризли...",
+                "Content": "Панкратион? Это не столько хобби, сколько жизненная необходимость. Посоветуешь что-нибудь ещё?",
                 "Tips": []
             },
             {
-                "Title": "Wriothesley's Troubles",
-                "Content": "While I do possess some stereotypical Fontainian looks, when you're an orphan, you can never really be sure where you're from. Who knows, maybe I'll take a dip in the Primordial Sea one of these days just to check...",
+                "Title": "Беспокойство Ризли...",
+                "Content": "Мне кажется, с виду я вылитый уроженец Фонтейна, но полной уверенности у меня нет. Окончательно убедиться можно, только прыгнув в воду Первозданного моря?",
                 "Tips": [
                     "Complete \"Reborn in the Land of Grievances\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I usually take some milk with my coffee and two cubes of sugar with my tea.",
+                "Title": "Любимая еда...",
+                "Content": "В кофе я люблю добавлять молоко, а в чай - два кусочка сахара.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Have you ever had one of Sigewinne's milkshakes? The taste that comes to mind is... what's that flavor... desolation.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Тебе доводилось пробовать молочные коктейли Сиджвин? Вкус просто... опустошающий.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "What a perfect blend of flavors. I could have never made this myself.",
+                "Title": "Подарок I",
+                "Content": "Идеальное сочетание вкусов. Я бы никогда не смог приготовить это сам.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Lovely. I'll be sure to treat you to something next time.",
+                "Title": "Подарок II",
+                "Content": "Вкусно. Я обязательно угощу тебя чем-нибудь в следующий раз.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Please excuse me, I'm... I'm gonna brew a cup of tea.",
+                "Title": "Подарок III",
+                "Content": "Прости, я... заварю себе чай.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Our tradition says that all children of Fontaine are born amid their parents' wishes and blessings, but I'd like to think that all children are born from such wonderful feelings. Anything that I can say to celebrate your birth would feel a little trivial next to that, right?<br>Unfortunately, I won't be able to reduce your prison sentence if you were to commit a crime — the only thing I would be able to pull off would be a special Welfare Meal for your birthday dinner. With all that in mind, why don't you try to respect the law a bit more around your birthday, so we'll be able to celebrate somewhere nice on the surface?",
+                "Title": "День рождения...",
+                "Content": "У нас считается, что дети Фонтейна рождаются, сопровождённые добрыми пожеланиями и благословениями родителей, но мне хотелось бы верить, что это относится и ко всем прочим людям нашего мира. В сравнении с этим любые мои пожелания будут выглядеть немного банальными, правда? Увы, если ты совершишь преступление, я не смогу в подарок на день рождения сократить твой срок наказания, разве что вручу особую порцию бесплатного питания. Так что лучше не нарушай закон, тогда мы сможем отпраздновать его в каком-нибудь более приятном местечке на поверхности.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "It is my honor to win your trust.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Твоё доверие - честь для меня.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Uh oh, looks like I'll owe you a favor now.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Ого, похоже, теперь я должен тебе услугу.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Ha, why do you look even more pleased about this than me?",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Ха, почему тебя это как будто радует даже больше, чем меня?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I like signs of strength and hope. They give me reassurance that tomorrow will be better than today. This isn't to be pessimistic, but it's impossible for the present to be without its doubts and troubles — that's just the truth. But come hell or high water, if nothing else then at least we'll be able to figure it out together, right?",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Мне нравятся знаки силы и надежды. Они дают мне больше уверенности в том, что завтра будет лучше, чем сегодня. Дело не в моём пессимизме, просто факт есть факт: попутный ветер не всегда будет дуть в спину. Но что бы ни случилось, мы по крайней мере сможем разобраться с этим вместе, правда?",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Let's begin.",
+                "Title": "Элементальный навык I",
+                "Content": "Начнём.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Don't run away now.",
+                "Title": "Элементальный навык II",
+                "Content": "Не пытайся сбежать.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "A moment, please.",
+                "Title": "Элементальный навык III",
+                "Content": "Минутку.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Have a safe trip.",
+                "Title": "Взрыв стихии I",
+                "Content": "Доброго пути.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "This could get a little chilly.",
+                "Title": "Взрыв стихии II",
+                "Content": "Может стать немного прохладно.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Stay cool and face your guilt!",
+                "Title": "Взрыв стихии III",
+                "Content": "Сохраняй спокойствие и признай свою вину!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Oh, this wasn't locked? How convenient.",
+                "Title": "Открытие сундука I",
+                "Content": "А, так он не заперт. Как удобно.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "I'd take it if I were you. I'm sure it'll come in handy.",
+                "Title": "Открытие сундука II",
+                "Content": "На твоём месте я бы это взял. Наверняка пригодится.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "All unclaimed articles should be turned in, so... neither of us saw anything here, right?",
+                "Title": "Открытие сундука III",
+                "Content": "Если владелец неизвестен, имущество лучше всего передать в общественную собственность, так что... никто ничего не видел, правда?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "No need to fear.",
+                "Title": "Низкий уровень HP I",
+                "Content": "Не надо бояться.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "No backup, huh? Fine by me.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Подкрепления не будет? Ладно.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Time to improvise.",
+                "Title": "Низкий уровень HP III",
+                "Content": "Пора импровизировать.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Step back.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Отступай.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Get to the infirmary.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Ступай в лазарет.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Sorry... I couldn't protect...",
+                "Title": "Без сознания I",
+                "Content": "Прости... Я не смог защитить...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Instead of going big, guess I'm going home...",
+                "Title": "Без сознания II",
+                "Content": "Я рискнул по полной, и вот результат...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I have... no objections.",
+                "Title": "Без сознания III",
+                "Content": "У меня... нет возражений.",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Going easy on me?",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Щадишь меня?",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "...Not bad.",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "...Неплохо.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Let's get to work.",
+                "Title": "Присоединяется к группе I",
+                "Content": "За работу.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Got a side job for me? Sure thing.",
+                "Title": "Присоединяется к группе II",
+                "Content": "У тебя есть для меня работа на стороне? Без проблем.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "I'll do my best, but I can't guarantee you victory.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Сделаю всё возможное, но никаких гарантий.",
                 "Tips": []
             }
         ]
@@ -452,8 +452,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Night's Chilling Howl",
-                "Desc": "Wriothesley's outfit. It radiates both dignity and strength, with the rugged gray wolf chain serving as the mark of his rulership over the Fortress of Meropide.",
+                "Name": "Ледяной зов ночи",
+                "Desc": "Наряд Ризли. Костюм подчёркивает достоинство и силу, а грубая цепь с головой волка символизирует его командование крепостью Меропид.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -461,9 +461,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108604,
             "JD": 108578,
-            "Name": "<b></b>",
-            "Eff": "Restores 30% of Max HP and an additional 1,750 HP to the selected character.",
-            "Desc": "Wriothesley's specialty. Soon after kicking out his subordinates with the excuse, \"Feel free to leave, but I'm staying! Things are heating up in here, and it could blow!\", a meatastic delicacy greets your eyes. A full-bodied sauce slathered over flaky skin brings an extraordinary double blast of deliciousness, though as you taste it, it does seem to be practically identically to a condiment that has become awfully popular recently...",
+            "Name": "<b>Рёбра на гриле по секретному рецепту</b>",
+            "Eff": "Восстанавливает 30% HP + 1750 HP персонажу.",
+            "Desc": "Особое блюдо Ризли. Этот деликатес появился вскоре после того, как он выгнал своих подчинённых со словами: «Убирайтесь, а то кухня сейчас взорвётся». Насыщенный соус и хрустящая корочка создают необыкновенный двухслойный аромат, хотя по вкусу это блюдо кажется практически идентичным приправе, ставшей очень популярной в последнее время...",
             "Recipe": {
                 "100061": 2,
                 "100077": 2,
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Maintaining order at the Fortress of Meropide is no simple affair. As such, a deft and sometimes firm hand is needed — along with a small pinch of truly regrettable cruelty.",
+            "Name": "<b>Удержание</b>",
+            "Desc": "Именная карта.<br>Поддерживать порядок в крепости Меропид - непростая задача. Для этого нужна ловкая и порой твёрдая рука, а также горстка настоящей жестокости.",
             "Pic": "UI_NameCardPic_Wriothesley_P"
         }
     }

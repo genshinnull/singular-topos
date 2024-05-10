@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "파티 내 모든 캐릭터의 원소 에너지 최대치의 총합을 기반으로, 1pt마다 해당 무기를 장착한 캐릭터의 원소폭발 피해가 <color style='color:#99FFFFFF'>0.12%</color> / <color style='color:#99FFFFFF'>0.15%</color> / <color style='color:#99FFFFFF'>0.18%</color> / <color style='color:#99FFFFFF'>0.21%</color> / <color style='color:#99FFFFFF'>0.24%</color>  증가한다. 해당 방식을 통해 원소폭발로 주는 피해가 최대 <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>50%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> 까지 증가한다"
                 ]
             }
         }

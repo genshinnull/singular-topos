@@ -1991,14 +1991,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Line Bayonet Thrust EX",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 전열 창술 · 개량",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하며 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "53.13%",
                                     "57.455%",
@@ -2018,7 +2018,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "49.311%",
                                     "53.324%",
@@ -2038,7 +2038,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "27.645%+32.453%",
                                     "29.895%+35.094%",
@@ -2058,7 +2058,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "77.262%",
                                     "83.55%",
@@ -2078,7 +2078,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -2098,27 +2098,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -2138,7 +2138,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -2160,14 +2160,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Short-Range Rapid Interdiction Fire",
-                        "Desc": "Chevreuse quickly shoulders her musket and fires at her opponent(s), dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>For a short duration after Chevreuse fires a shot, she will continuously restore HP to your active character on the field. The amount healed is based on her Max HP.<br>Hold to fire in a different fashion.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode, locking a target in her sights to fire a precise interdiction shot. If Chevreuse has an Overcharged Ball, then she will fire the Overcharged Ball instead, dealing greater <color style='color:#FF9999;'>Pyro DMG</color> in a larger area.<br>Chevreuse gains 1 Overcharged Ball every time a nearby character in the party triggers an Overloaded reaction, and can have up to 1 Overcharged Ball at a time.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, after Chevreuse's Short-Range Rapid Interdiction Fire hits, a Surging Blade will be called forth that deals Ousia-aligned <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><i>\"Actually, training regulations only had the phrase \"interdiction fire,\" but the protagonist of this novel believes that even how stylish your terminology is can affect how motivated your troops are, which can put your opponents on the back foot right from the get-go... I think that's a good point, so I changed the regulations!\"</i>",
+                        "Name": "신속 차단 사격술",
+                        "Desc": "슈브르즈가 화승총으로 빠르게 견착 사격을 해 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>슈브르즈가 사격한 후 일정 시간 동안 지속적으로 현재 필드 위 자신의 캐릭터의 HP를 회복시킨다. 회복량은 슈브르즈 HP 최대치의 영향을 받는다.<br>홀드 시 다른 방식으로 발동한다.<br><br><color style='color:#FFD780;'>홀드</color><br>조준 상태에 진입해 조준점 안에 있는 적 1기를 타깃하고 더 정밀한 차단 사격을 한다. 만약 슈브르즈가 「초강력 탄두」를 보유하고 있으면 「초강력 탄두」를 발사하는 것으로 전환되고 범위와 피해가 더 큰 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br>주변에 있는 파티 내 캐릭터가 과부하 반응을 발동 시 슈브르즈는 「초강력 탄두」를 1개 획득한다. 「초강력 탄두」는 동시에 최대 1개만 보유할 수 있다.<br><br><color style='color:#FFD780;'>아르케의 힘: 우시아</color><br>일정 시간마다 슈브르즈의 「신속 차단 사격술」이 명중 시, 솟구치는 칼날을 소환해 우시아 성질의 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br><i>「사실 훈련 수칙에는 『차단 사격』이라는 용어만 있지만 어떤 소설의 주인공은 기술 이름에 전문 용어를 섞으면 더 힘이 나고 기세에서 적을 압도할 수 있다고 했어…. 나도 이 의견에 동의해 수칙을 수정했지!」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Chevreuse_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "짧은 터치 피해",
                                 "ParamLevelList": [
                                     "115.2%",
                                     "123.84%",
@@ -2187,7 +2187,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "홀드 피해",
                                 "ParamLevelList": [
                                     "172.8%",
                                     "185.76%",
@@ -2207,7 +2207,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Overcharged Ball DMG",
+                                "Desc": "「초강력 탄두」 피해",
                                 "ParamLevelList": [
                                     "282.4%",
                                     "303.58%",
@@ -2227,47 +2227,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration Over Time",
+                                "Desc": "지속 치유량",
                                 "ParamLevelList": [
-                                    "2.667% Max HP+256.79184",
-                                    "2.867% Max HP+282.47458",
-                                    "3.067% Max HP+310.29758",
-                                    "3.333% Max HP+340.26077",
-                                    "3.533% Max HP+372.36423",
-                                    "3.733% Max HP+406.60788",
-                                    "4.0% Max HP+442.99179",
-                                    "4.267% Max HP+481.51593",
-                                    "4.533% Max HP+522.1803",
-                                    "4.8% Max HP+564.98486",
-                                    "5.067% Max HP+609.92969",
-                                    "5.333% Max HP+657.01471",
-                                    "5.667% Max HP+706.24",
-                                    "6.0% Max HP+757.60553",
-                                    "6.333% Max HP+811.11127"
+                                    "HP 최대치의 2.667%+256.79184",
+                                    "HP 최대치의 2.867%+282.47458",
+                                    "HP 최대치의 3.067%+310.29758",
+                                    "HP 최대치의 3.333%+340.26077",
+                                    "HP 최대치의 3.533%+372.36423",
+                                    "HP 최대치의 3.733%+406.60788",
+                                    "HP 최대치의 4.0%+442.99179",
+                                    "HP 최대치의 4.267%+481.51593",
+                                    "HP 최대치의 4.533%+522.1803",
+                                    "HP 최대치의 4.8%+564.98486",
+                                    "HP 최대치의 5.067%+609.92969",
+                                    "HP 최대치의 5.333%+657.01471",
+                                    "HP 최대치의 5.667%+706.24",
+                                    "HP 최대치의 6.0%+757.60553",
+                                    "HP 최대치의 6.333%+811.11127"
                                 ]
                             },
                             {
-                                "Desc": "Healing Duration",
+                                "Desc": "치유 지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "솟구치는 칼날 피해",
                                 "ParamLevelList": [
                                     "28.8%",
                                     "30.96%",
@@ -2287,56 +2287,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "솟구치는 칼날 간격",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Ring of Bursting Grenades",
-                        "Desc": "Chevreuse fires an explosive grenade at opponents with her musket, dealing <color style='color:#FF9999;'>AoE Pyro DMG.</color> After the projectile hits, it will split into many secondary explosive shells.<br>The secondary explosive shells will burst after a short interval, dealing <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br><i>\"Theoretically, a rectangular blast would be most efficient at destroying enemy formations. Unfortunately, the cross-section of an explosive shock wave is round, like most cakes. So, the secondary explosive shells can only be arranged like the fruit on a cake, forming a ring around the edge.\"</i>",
+                        "Name": "원형 유탄 사격술",
+                        "Desc": "슈브르즈가 화승총으로 적에게 폭파 유탄을 발사해 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다. 폭파 유탄은 명중 후, 수많은 이중 파열탄으로 분열한다.<br>이중 파열탄은 짧은 시간이 지난 후 폭발하며 주변의 적에게 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br><i>「이론상 사각형 구역을 폭격하면 집결한 적을 효과적으로 타격할 수 있어. 하지만 안타깝게도 폭발의 충격파는 흔히 보이는 케이크처럼 원형이야. 그래서 흩어진 유탄도 케이크 테두리를 둘러싼 과일처럼 원형으로 배치될 수밖에 없지」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chevreuse_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Explosive Grenade DMG",
+                                "Desc": "폭파 유탄 피해",
                                 "ParamLevelList": [
                                     "368.16%",
                                     "395.772%",
@@ -2356,7 +2356,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Secondary Explosive Shell DMG",
+                                "Desc": "이중 파열탄 피해",
                                 "ParamLevelList": [
                                     "49.088%",
                                     "52.77%",
@@ -2376,27 +2376,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2420,56 +2420,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Vanguard's Coordinated Tactics",
-                        "Desc": "When all party members are <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> characters and there is at least one Pyro and one Electro character each in the party:<br>Chevreuse grants \"Coordinated Tactics\" to nearby party members: After a character triggers the Overloaded reaction, the <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> RES of the opponent(s) affected by this Overloaded reaction will be decreased by 40% for 6s.<br>The \"Coordinated Tactics\" effect will be removed when the Elemental Types of the characters in the party do not meet the basic requirements for the Passive Talent.",
+                        "Name": "선봉 협동 전술",
+                        "Desc": "파티 내 모든 캐릭터의 원소 타입이 <color style='color:#FF9999;'>불 원소</color>와 <color style='color:#FFACFF;'>번개 원소</color>이며 불 원소 캐릭터와 번개 원소 캐릭터가 각각 최소 1명씩 있을 경우:<br>슈브르즈가 주변에 있는 파티 내 캐릭터에게 「협동 전술」을 부여한다: 캐릭터가 과부하 반응 발동 후, 해당 반응의 영향을 받은 적의 <color style='color:#FF9999;'>불 원소</color>와 <color style='color:#FFACFF;'>번개 원소</color> 내성이 40% 감소한다. 지속 시간: 6초.<br>파티 내 캐릭터의 원소 타입이 고유 특성의 조건을 만족하지 못할 시, 협동 전술 효과가 사라진다",
                         "Icon": "UI_Talent_S_Chevreuse_05"
                     },
                     {
-                        "Name": "Vertical Force Coordination",
-                        "Desc": "After Chevreuse fires an Overcharged Ball using <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color>, nearby <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> characters in the party gain 1% increased ATK for every 1,000 Max HP Chevreuse has for 30s. ATK can be increased by up to 40% in this way.",
+                        "Name": "종대 통솔자",
+                        "Desc": "슈브르즈가 <color style='color:#FFD780;'>신속 차단 사격술</color>의 「초강력 탄두」를 발사한 후, 슈브르즈의 HP 최대치에 기반해 HP 최대치의 1000pt당 주변에 있는 파티 내 모든 <color style='color:#FF9999;'>불 원소</color>와 <color style='color:#FFACFF;'>번개 원소</color> 캐릭터의 공격력이 1% 증가한다. 해당 방식으로 공격력이 최대 40% 증가한다. 지속 시간: 30초",
                         "Icon": "UI_Talent_S_Chevreuse_06"
                     },
                     {
-                        "Name": "Double Time March",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "신속 행군 전략",
+                        "Desc": "파티 내 자신의 캐릭터의 대시 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Stable Front Line's Resolve",
-                        "Desc": "When the active character with the \"Coordinated Tactics\" status (not including Chevreuse herself) triggers the Overloaded reaction, they will recover 6 Energy. This effect can be triggered once every 10s.<br>You must first unlock the Passive Talent \"Vanguard's Coordinated Tactics.\"",
+                        "Name": "전선을 굳히는 패기",
+                        "Desc": "「협동 전술」 상태의 현재 필드 위 캐릭터(슈브르즈 자신 제외)가 과부하 반응 발동 시 원소 에너지를 6pt 회복한다. 해당 효과는 10초마다 최대 1회 발동된다.<br>고유 특성 「선봉 협동 전술」을 해금해야 한다",
                         "Icon": "UI_Talent_S_Chevreuse_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Sniper Induced Explosion",
-                        "Desc": "After Holding <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> and hitting a target, 2 chain explosions will be triggered near the location where said target is hit. Each explosion deals <color style='color:#FF9999;'>Pyro DMG</color> equal to 120% of Chevreuse's ATK. This effect can be triggered up to once every 10s, and DMG dealt this way is considered Elemental Skill DMG.",
+                        "Name": "유폭을 노리는 저격",
+                        "Desc": "홀드로 <color style='color:#FFD780;'>신속 차단 사격술</color>을 발동해 명중 시, 명중한 위치 주변에 연쇄 유폭을 2회 일으킨다. 유폭 1회당 슈브르즈 공격력의 120%에 해당하는 <color style='color:#FF9999;'>불 원소 피해</color>를 준다. 해당 효과는 10초마다 최대 1회 발동되며 해당 방식으로 주는 피해는 원소전투 스킬 피해로 간주한다",
                         "Icon": "UI_Talent_S_Chevreuse_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Practiced Field Stripping Technique",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "숙련된 재장전 솜씨",
+                        "Desc": "<color style='color:#FFD780;'>신속 차단 사격술</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Chevreuse_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Secret to Rapid-Fire Multishots",
-                        "Desc": "After using <color style='color:#FFD780;'>Ring of Bursting Grenades</color>, the Hold mode of <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> will not go on cooldown when Chevreuse uses it. This effect is removed after Short-Range Rapid Interdiction Fire has been fired twice using Hold or after 6s.",
+                        "Name": "다중 속사의 비결",
+                        "Desc": "<color style='color:#FFD780;'>원형 유탄 사격술</color> 발동 후, 슈브르즈가 홀드로 발동하는 <color style='color:#FFD780;'>신속 차단 사격술</color>이 재사용 대기시간에 진입하지 않는다. 해당 효과는 홀드로 신속 차단 사격술 2회 발동 후 사라진다. 최대 지속 시간: 6초",
                         "Icon": "UI_Talent_S_Chevreuse_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Enhanced Incendiary Firepower",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ring of Bursting Grenades</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "화력을 증강한 파괴",
+                        "Desc": "<color style='color:#FFD780;'>원형 유탄 사격술</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Chevreuse_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "In Pursuit of Ending Evil",
-                        "Desc": "After 12s of the healing effect from <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color>, all nearby party members recover HP equivalent to 10% of Chevreuse's Max HP once.<br>After a party member is healed by Short-Range Rapid Interdiction Fire, they gain a 20% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 8s. Max 3 stacks. Each stack's duration is counted independently.",
+                        "Name": "죄악을 끝내는 추격",
+                        "Desc": "<color style='color:#FFD780;'>신속 차단 사격술</color>의 치유 효과가 12초 동안 지속된 후, 주변에 있는 파티 내 모든 캐릭터의 HP를 슈브르즈 HP 최대치의 10%만큼 1회 회복시킨다.<br>파티 내 캐릭터는 「신속 차단 사격술」의 치유를 받은 후 <color style='color:#FF9999;'>불 원소 피해 보너스</color>와 <color style='color:#FFACFF;'>번개 원소 피해 보너스</color>를 20% 획득한다. 지속 시간: 8초, 최대 중첩수: 3스택. 스택마다 지속 시간은 독립적으로 계산된다",
                         "Icon": "UI_Talent_S_Chevreuse_04"
                     }
                 ]

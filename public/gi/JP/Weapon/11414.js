@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "元素スキルを発動した後、継続時間30秒の継承の印を1つ獲得する。この効果は5秒毎に1回のみ発動可能で、継承の印は同時に最大3つまで存在可能。元素爆発を発動すると、所持している継承の印を全て消費し、消費した継承の印1つにつき、2秒後に該当キャラクターの元素エネルギーを <color style='color:#99FFFFFF'>6</color> / <color style='color:#99FFFFFF'>7.5</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>10.5</color> / <color style='color:#99FFFFFF'>12</color> ポイント回復する。"
                 ]
             }
         }

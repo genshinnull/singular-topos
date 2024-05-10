@@ -4,427 +4,427 @@ var _AvatarFetterConfig_ = {
     "20": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Razor is a boy whose identity is shrouded in mystery. He lives in Wolvendom and is rarely spotted by the citizens of Mondstadt.<br>According to a handful of eyewitness accounts, Razor has keen senses and is highly agile, traversing the forest at breakneck speed. He is often seen in the company of his wolf pack, while generally avoiding contact with humans.<br>Some speculate that he was an orphan raised by the wolves, while others say he is a wolf spirit that has taken on a human form.<br>Such rumors only add to the mystery of the \"Wolf Boy,\" as the denizens of Mondstadt call him.<br>Meanwhile, Razor the Wolf Boy stands all the while on the hilltops with his head held high, basking in the warm sunlight.",
+                "Title": "キャラクター詳細",
+                "Content": "レザーは奔狼領で暮らしている謎の少年だ。彼の姿を目撃したモンドの住人は多くない。<br>数少ない目撃者によると、レザーは五感が鋭く、体つきは逞しく、素早く木々の間を駆け抜け、よく狼の群れと共に行動し、自ら人間に近づくことはないらしい。<br>更に、彼は狼に育てられた捨て子、実は少年の姿に化けた狼の神様、などといった噂まである。<br>これらの噂は「狼少年」のイメージをより謎めいたものにした。<br>そして話題の「狼少年」である本人は、今日も丘の上で日向ぼっこをしている。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Razor lives among the wolves night and day.<br>All of them are as close with Razor as they could possibly be. Which wolf has the loudest howl, which wolf runs the fastest, which wolf is the best at ambushing — there isn't a wolf Razor doesn't know.<br>He can sense the mood of the wind, smell a scent from miles away, and knows many practical applications for plants of all kinds. The one thing he can't bring to mind is the faces of his parents.<br>What kind of people were they? No matter how hard he tries, he cannot remember.<br>His memory starts after his life with the wolves had already begun. The wolves took him in as part of their \"Lupical\" — a word he was taught by someone else, which means family.",
+                "Title": "キャラクターストーリー1",
+                "Content": "レザーはいつも狼の群れの中で暮らしている。<br>どの狼とも仲がよく、例えば、誰の吠え声がよく通るか、誰が奇襲に適しているのかなど、レザーが知らない狼はいない。<br>レザーは風の感情が読め、遠い先のにおいや様々な花草の用途も分かるが、唯一、本当の両親のことだけは分からなかった。<br>一体どんな人だったのか、いくら頑張っても思い出せない。<br>物心がついた頃から、彼は狼と一緒に暮らしていた。狼は彼を「ルピカ」——「家族」のように扱っている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Tiny singing things are flying in the sky.<br>The clouds are long and fluffy, like a wolf's tail.<br>Razor's world is a simple one.<br>On a sunny day, you run around hunting or try and beat your prey to the ripe fruits. On a rainy day, you hide out in a hollow tree and fall asleep hugging a furry lupine friend, with some grass and leaves for a pillow.<br>Eat as much as you can and drink plenty of water. Cool off in the lake when you're hot, and go find some juicy berries when you're thirsty.<br>Razor looks at his body and then at the bodies of his kin.<br>He knows he is different from them.<br>But there's nothing wrong with that, as far as Razor is concerned.",
+                "Title": "キャラクターストーリー2",
+                "Content": "空を、小さな歌う生き物が飛んでいる。<br>雲は長くふわふわで、狼のしっぽみたいだ。<br>レザーの世界はとても単純だった。<br>晴れの日に思い切り狩りをして、熟した果物を取る。雨の日は樹洞に隠れ、狼のしっぽを腕に抱き、葉っぱの上で眠る。<br>肉を頬張って水をごくごく飲む。熱くなったら湖に飛び込んで泳ぎ、喉が乾いたら甘い果物を探す。<br>レザーは自分の体と腕を見て、そして「狼」の体と腕を見る。<br>自分は「狼」とは違うと、彼は知っていた。<br>それでも、今の暮らしをレザーはとても気に入っている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "One day, a tall man came to the mountains and disrupted Razor's peaceful life.<br>Razor did not know who the man was, only that he was a human. Seeing the confused look on Razor's face, the man gave him a friendly smile.<br>\"Hey buddy! Why don't you come back down to Mondstadt with me?\"<br>The man offered his hand to Razor as he spoke.<br>But neither Razor nor the wolves understood the gesture. Feeling protective, the wolves placed themselves between Razor and the man to keep him away.<br>Razor ducked down beneath the wolves' furry tails. He looked at his body, and then peered out through the gaps in the wolf fur to get a look at the man's.<br>Razor knew he wasn't the most intelligent of beings, and was at a loss to answer the question that has been in his mind ever since that day.<br>\"Am I a human, or a wolf?\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "ある日、背の高い男が山に入ってきて、レザーの穏やかな生活に終わりを告げた。<br>レザーは彼のことを知らないが、「人類」の一員だということだけは分かっていた。困惑したレザーに、相手は優しい微笑みを見せた。<br>「坊主、一緒にモンドに戻らないか？」<br>男はそう言って手を伸ばしてきた。<br>レザーも狼たちも、その意味が分からなかった。レザーに近寄らせまいと、狼たちは前に出た。<br>狼のしっぽの間に隠れたレザーは自分の体と腕を見て、そして狼たちの毛の隙間から「人」の体と腕を見る。<br>自分は賢くないと知っていたが、あの時、彼の中に一つの疑問が生まれた。<br>「オレは狼？それとも人間…？」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "It was that man who gave Razor his name.<br>The simple Wolf Boy could not understand the intricacies of human language, but he knew from the look on the man's face when he produced this sound that the man was giving him a name.<br>\"Rae-zer.\"<br>The shadows cast by the trees of Wolvendom grew short, and then grew long again.<br>The man taught Razor how to swing a sword. Unwieldy though this steel claw may be, thought Razor, it was at least sharp enough to cut through tree branches.<br>\"Now you can protect your friends.\"<br>\"Fr-ren-dzz...\"<br>Razor imitated the sounds the man made, without understanding what they meant.<br>Similarly, he did not understand why the names of things were all that important in the first place. After all, he never learned the name of that man before he left.",
+                "Title": "キャラクターストーリー4",
+                "Content": "「レザー」という名前は、あの男につけられたものだ。<br>単純な狼少年は、人間の言葉を理解できなかったが、男の顔を見て、なんとなくそれが自分の名前だと分かった。<br>「レ、ザー」<br>奔狼領の木の影が短くなり、また長くなる。<br>男はレザーに剣を振る方法を教えた。「鉄の爪」は重いが、木を裂けるほど鋭い。<br>「これで友達を守るんだぞ」<br>「とも、だち」<br>レザーは男の言葉を繰り返したが、その意味は分からなかった。そもそも、名前というものが大事かどうかすらも分からなかった。<br>あの男の名前を、レザーは最後まで告げられる事はなかったからだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "\"Master, what is... 'friends'?\"<br>Razor once asked of his new mentor, working at the limits of his vocabulary.<br>His purple-clothed mentor seemed to know it all, from how to make hash browns from potatoes in the ground, to the name of the brightest star in the summer night sky.<br>However, Lisa simply smiled and yawned without answering him.<br>Razor thought about it when the wind blew, when the rain fell — even when Wolfhook berries got stuck in his fur. He just couldn't figure it out.<br>Until one day, Razor met a bright-red, 'burny' girl.<br>They stood in the wind together, got soaked in the rain together — she even rolled around in Wolfhook bushes with him.<br>Her name was Klee. When Razor played with her, it was like being a wolf pup again.<br>\"Friends... is... Lupical.\"<br>Razor may not understand the complexity of human relationships, but he has an honest, primal loyalty to him.<br>\"So... protect friends... Lupical... with life.\"<br>The wolf pack howls in the distance, summoning him home.<br>Razor still does not know if he is a human or a wolf.<br>But he is happy either way.",
+                "Title": "キャラクターストーリー5",
+                "Content": "「師匠、友達とは、なんだ？」<br>レザーは決して豊富とは言えない語彙の中から、なんとか言葉を見つけて、新しく知り合った師匠に質問した。<br>じゃがいもを調理する方法から、夏の夜空で一番輝く星の名前まで、紫色の師匠は何でも知っている。しかしリサはその質問にひとつ欠伸をして、笑顔を見せるだけだった。<br>レザーは考えた。風の日も、雨の日も、ググプラムが髪にくっつくまで考えた。しかし答えは分からなかった。<br>それからしばらくして、レザーは赤い、熱い女の子に出会った。<br>彼らは一緒に風に吹かれ、雨に打たれ、ググプラムだらけの灌木帯の側を転がった。<br>女の子の名前はクレー。彼女と一緒に遊んだ時、レザーは小さい頃、狼たちとじゃれ合った時の楽しさを思い出した。<br>「友達は、ルピカみたいだ」<br>レザーは世の中のことをあまり理解できないが、彼には獣のような原始的で率直な忠誠さがある。<br>「——じゃあ、ルピカのように、命をかけて守るべき人だ」<br>狼の群れが遠いところで吠えている。帰ろうと呼んでいるのだ。<br>レザーは今でも自分は狼なのか、それとも人間なのか分からない。<br>しかし、この暮らしをレザーはとても気に入っている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Razor's Crude Wooden Crate",
-                "Content": "In a box so crudely made that one has to be extra careful when opening it lies Razor's greatest treasures.<br>The broken-off hilt of a greatsword, a children's storybook called The Wolf and the Windwheel Aster, and a dry, withered four-leaf clover.<br>Though he understands neither the intricacies of human relations nor the ways of the world, Razor knows that these are gifts from the ones known as 'friends' — and that is what makes them his most treasured possessions of all.",
+                "Title": "レザーの木箱",
+                "Content": "気をつけて開けなければ、指を傷付けてしまうくらい粗末な木の箱に、レザーの宝物が入っている。<br>割れた大剣の柄と『風車アスターと狼』という童話集と枯れた四葉のクローバー。<br>世の中のことをあまり理解できないレザーにとって、これは「友達」が送ってくれたプレゼント、彼の大切な宝物である。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The story of how Razor got his Vision is one of the few memories that he wishes he could forget.<br>One day, during a lightning storm, an Abyss Mage ambushed Razor from behind and dragged him away. The wolf pack ran to his aid and put up a fearless fight, but every last one of them was defeated by the Abyss Mage.<br>As he looked on helplessly at his dear companions being harmed, Razor let out an almighty roar like that of a cornered animal.<br>\"Lupical!\"<br>Fueled by his almighty fury, a lightning-like power grew inside, and suddenly an overload of elemental energy was flowing within him.<br>He was ready to protect. He was ready to avenge.<br>He threw off his shackles and raised his weapon.<br>The Abyss Mage was overwhelmed and defeated by a wild, unfettered frenzy of Electro energy, but this time it was too late to save Razor's wolven companions.<br>...<br>Though he had obtained a Vision, Razor was still unable to manipulate Electro energy with finesse. One day many moons later, when he met the Witch of Purple Rose, Lisa, he began to study human knowledge.<br>\"Friends, hurt... Never again! I will... protect them.\"<br>With each day, Razor grew more skilled in the use of his Vision. He made a silent promise to himself: \"I will become stronger. I will become the strongest of them all.\"<br>Because the day may come when his Lupical faces another threat, and this time, he will protect them.",
+                "Title": "神の目",
+                "Content": "「神の目」を手に入れた時のことは、レザーが思い出したくないことの一つである。<br>あれは雷雨の日であった。アビスの魔術師が、背後からレザーを襲った。レザーを救おうと、狼の群れは恐れずにアビスの魔術師に攻撃を仕掛けたが、全滅させられたのだ。<br>仲間の惨死をただただ見ることしかできなかったレザーは、野獣のように苦しく咆哮した。<br>——「ルピカ」。<br>憤怒の雷電が彼の体にまとわりつき、限度を超えた元素力が、彼の身体中に流れた。<br>守りたい、復讐する。<br>彼は鎖を断ち切り、武器を持ち上げた。<br>アビスの魔術師は、この乱れた雷電の力に倒された。だが、倒れた仲間は護れなかった。<br>……<br>「神の目」を得たが、その時のレザーはまだこの力の使いこなせなかった。あれから長い月日を経て、ある日、彼は薔薇の魔女であるリサと出会い、彼女から人類の知識を教わった。<br>「もう仲間を傷つけさせない」<br>レザーの「神の目」の扱い方は、日に日に上達している。彼は密かに決意した。もっと強くなる、誰よりも強くなる。<br>危険なことに遭っても、彼は彼の「ルピカ」を守り抜くと。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "You smell... *sniff* nice! Let's hunt.",
+                "Title": "初めまして…",
+                "Content": "お前の匂い…いい匂い。一緒に狩りをしよう！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Scent",
-                "Content": "*sniff* I smell rabbit.",
+                "Title": "世間話 · 匂い",
+                "Content": "う、ウサギの匂い…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Hunger",
-                "Content": "I'm hungry. Let's hunt.",
+                "Title": "世間話 · 空腹",
+                "Content": "行くか、腹減った。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Wind-gazing",
-                "Content": "I keep watch. You leave, you call me.",
+                "Title": "世間話 · 見張り",
+                "Content": "オレは見張りをする。行くならオレを呼べ。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes: Warning",
-                "Content": "If you're scared of lightning, hide now.",
+                "Title": "雷の日 · 注意",
+                "Content": "怖いなら早く隠れろ。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes: Guidance",
-                "Content": "Avoid the trees. Follow me.",
+                "Title": "雷の日 · 道案内",
+                "Content": "木から離れろ、ついて来い！",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Wind... I like the wind.",
+                "Title": "風の日…",
+                "Content": "風…うん、気持ちいい。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "The wind... bites hard.",
+                "Title": "暴風の日…",
+                "Content": "風…うぅ…チクチクして、ちょっと痛い。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "The sun is up. Time to hunt.",
+                "Title": "おはよう…",
+                "Content": "太陽が出た。一緒に狩りに行くか？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I had a big lunch. Lots of meat. Mm, I'm happy.",
+                "Title": "こんにちは…",
+                "Content": "肉の塊食える、嬉しい！",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Go to sleep. I watch the moon.",
+                "Title": "こんばんは…",
+                "Content": "お前は寝ろ。オレは月を見る。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "You sleep now. I keep watch.",
+                "Title": "おやすみ…",
+                "Content": "お前寝る。オレ見張る。明日、一緒に狩りする。",
                 "Tips": []
             },
             {
-                "Title": "About Razor",
-                "Content": "I have no human family. I am a wolf.",
+                "Title": "レザー自身について…",
+                "Content": "オレは狼。人間のパパ、ママ、いない。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Friends",
-                "Content": "You are my friend. We can hunt. Together!",
+                "Title": "友達について…",
+                "Content": "お前、友達。オレとお前、一緒に狩りする。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Weapons",
-                "Content": "I have iron claws and teeth of thunder. I protect you.",
+                "Title": "武器について…",
+                "Content": "オレ、鉄の爪と雷の牙ある。お前を守る。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Vision helps Razor... fight with lightning tooth! Protect Lupical!",
+                "Title": "「神の目」について…",
+                "Content": "「神の目」、師匠のおかげ。雷の牙で戦う、「ルピカ」守る。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I like the stars at night. So many stars. In the sky, in the lake. And in the city.",
+                "Title": "シェアしたいこと…",
+                "Content": "夜、星きれい。空、湖、どこも星いっぱい。<br>夜、街の中も、星いっぱい。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "The wolves are my Lupical. My family.",
+                "Title": "興味のあること…",
+                "Content": "オレの「ルピカ」は狼。彼らは家族。",
                 "Tips": []
             },
             {
-                "Title": "About Lisa",
-                "Content": "Lisa lightning makes the sky black. She is strong. She is scary.",
+                "Title": "リサについて…",
+                "Content": "師匠の雷、空黒くなる。怖い、強い。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Meaning of Lupical\""
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "Shining Barbara is a good child. Very good child.",
+                "Title": "バーバラについて…",
+                "Content": "バーバラ、キラキラの女の子。優しい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc",
-                "Content": "Diluc is red and black. Hot and cold.",
+                "Title": "ディルックについて…",
+                "Content": "ディルック、赤い、黒い。冷たくて、熱い。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Razor doesn't know poems, but... Lupical likes them.",
+                "Title": "ウェンティについて…",
+                "Content": "詩…うっ、よく分からない。よく分からないけど、「ルピカ」は気に入ってる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Bennett",
-                "Content": "Bennett... Much talking. Eat with him, never full.",
+                "Title": "ベネットについて…",
+                "Content": "ベネット、口数が多い、一緒にいると、腹いっぱいにならない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Klee, friend! Friend, but... big hassle.",
+                "Title": "クレーについて…",
+                "Content": "クレー、友達！友達だけど、困る。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Meaning of Lupical\""
                 ]
             },
             {
-                "Title": "About Varka: Stranger",
-                "Content": "Varka? Razor doesn't know...",
+                "Title": "ファルカについて · 知らない",
+                "Content": "ファルカ？知らない…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka: Memory",
-                "Content": "Oh, Varka is... a name. That man big. Big steelclaw, Razor's name — Varka gave him. Oh... want to see him.",
+                "Title": "ファルカについて · 思い出",
+                "Content": "うん…ファルカは、名前だ。あの男、高く大きい。レザーの名前、鉄の爪、彼にもらった。ううっ…会いたい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "More About Razor: I",
-                "Content": "*sniff* Hmm... You smell kind. Do you like meat?",
+                "Title": "レザーを知る · 1",
+                "Content": "お前の匂い、優しい匂い。肉好きか？",
                 "Tips": []
             },
             {
-                "Title": "More About Razor: II",
-                "Content": "You are strong. Like a wolf. I like to hunt with you. We catch a lot.",
+                "Title": "レザーを知る · 2",
+                "Content": "お前強い。狼と同じくらい強い。お前と狩りするの好き。収穫多い。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Razor: III",
-                "Content": "Lupical means wolf home— no, Lupical means wolf family. My Lupical lives in the woods. They say I am their Lupical.",
+                "Title": "レザーを知る · 3",
+                "Content": "「ルピカ」は「狼の家」。違う、「狼の家族」。オレのルピカは森の中。彼ら、オレを守る。オレをルピカだと言った。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Razor: IV",
-                "Content": "My Lupical is my only family. But I don't have four legs, not like them. Because I'm not a real wolf. Sometimes, this makes me sad.",
+                "Title": "レザーを知る · 4",
+                "Content": "オレにはルピカしかない。<br>でもルピカ、オレには4本の足がない。本物の狼じゃない。時々、悲しい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Razor: V",
-                "Content": "When I run with you, when I hunt with you, I am happy. With you, I am not a wolf, I am not a boy, I am just me. I am Razor. Because you are my friend. You are my Lupical. I hope you feel happy, too!",
+                "Title": "レザーを知る · 5",
+                "Content": "お前と一緒に走るの楽しい、お前と一緒に狩りするの楽しい。お前と一緒にいる。オレは狼、オレは人間、関係ない。<br>お前は友達、お前はオレの「ルピカ」。オレ、お前も嬉しくあってほしい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Razor's Hobbies",
-                "Content": "I like Lupical. I like the woods. I like my friend. I like to run!",
+                "Title": "レザーの趣味…",
+                "Content": "ルピカ好き。森好き。友達好き。走るの好き。",
                 "Tips": []
             },
             {
-                "Title": "Razor's Troubles",
-                "Content": "Talking makes me tired. Talking is... hard. But... I have to try.",
+                "Title": "レザーの悩み…",
+                "Content": "話すの疲れる。難しい。でも、話さないはダメ。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I like meat, and... I like potatoes.",
+                "Title": "好きな食べ物…",
+                "Content": "肉好き。イモ好き。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Greens are bad. Animal eats green things. Then I eat animal!",
+                "Title": "嫌いな食べ物…",
+                "Content": "野菜だめ。オレが食ってる肉たちは野菜を食う。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Smells good, also tastes good, I like it.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "匂いがいい、味もいい。好き。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Eating this gives me energy, makes me happy.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "食うと、力が出る、嬉しい。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Eating it, bad. Not eating it, also bad. I'm a bit sad.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "食う、よくない。食わない、よくない。少し悲しい。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Today is your day. You were born on this day, many moons ago. I want to make you happy today. Can we eat meat together?",
+                "Title": "誕生日…",
+                "Content": "今日はお前の……ずっとずっと前の今日に、お前生まれた。お前と一緒に楽しみたい。今日一緒に肉食う。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Arms... bigger!",
+                "Title": "突破した感想 · 起",
+                "Content": "腕、太くなった…？",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Grr! Sharpen claws. Sharpen teeth. Become stronger!",
+                "Title": "突破した感想 · 承",
+                "Content": "ガルルル…爪研ぎ、牙を研ぐ、もっと強く！",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Run... Hunt... No. No! Must... become stronger!",
+                "Title": "突破した感想 · 転",
+                "Content": "走る、狩る。足りない、だめ！もっと…強くなる！",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Teeth. Claws. Legs. All bigger. All stronger! To protect you.",
+                "Title": "突破した感想 · 結",
+                "Content": "牙、爪、足。もっと強く、もっと力を…お前を守る！",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Get back!",
+                "Title": "元素スキル · 1",
+                "Content": "どけ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Ah!",
+                "Title": "元素スキル · 2",
+                "Content": "ア——！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Heyah!",
+                "Title": "元素スキル · 3",
+                "Content": "ガオー！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Keep back!",
+                "Title": "元素スキル · 4",
+                "Content": "来るなッ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Raaaarrr!",
+                "Title": "元素爆発 · 1",
+                "Content": "ガルルルー！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "*howls*",
+                "Title": "元素爆発 · 2",
+                "Content": "貫け…！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "*roars*",
+                "Title": "元素爆発 · 3",
+                "Content": "んあ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: IV",
-                "Content": "Rar!",
+                "Title": "元素爆発 · 4",
+                "Content": "グルルルー！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "These things... useful?",
+                "Title": "宝箱を開ける · 1",
+                "Content": "これ、使えるかも。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Empty chest... good for storage.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "箱、収納できる。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Smell of treasure... strange.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "宝の匂い、不思議だ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Argh!",
+                "Title": "HP低下 · 1",
+                "Content": "痛い。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "*grunt* A-a-awoooo!",
+                "Title": "HP低下 · 2",
+                "Content": "ガウゥ——",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I kill you!",
+                "Title": "HP低下 · 3",
+                "Content": "殺す…！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "No!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "ダメだ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Wake up!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "生きろ！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Can't... breathe...",
+                "Title": "戦闘不能 · 1",
+                "Content": "うっ、呼吸、苦しい…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Take me back...",
+                "Title": "戦闘不能 · 2",
+                "Content": "帰りたい…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Lupical... my Lupical...",
+                "Title": "戦闘不能 · 3",
+                "Content": "オレの…ルピカ…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "I taste blood...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "口の中、しょっぱい…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I'll scout ahead.",
+                "Title": "チーム加入 · 1",
+                "Content": "オレが行く。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "We're going to hunt!",
+                "Title": "チーム加入 · 2",
+                "Content": "どこに行けばいい。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "I'll watch your back.",
+                "Title": "チーム加入 · 3",
+                "Content": "背中、任せろ。",
                 "Tips": []
             }
         ]
@@ -436,8 +436,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Wild Sprint",
-                "Desc": "Razor's outfit. Rough and ready clothes suited for running out in the wilderness.",
+                "Name": "荒野に駆ける",
+                "Desc": "レザーの衣装。野外で走るのに便利な服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -445,9 +445,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108048,
             "JD": 108047,
-            "Name": "<b></b>",
-            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
-            "Desc": "Razor's specialty. Carefully shaped to resemble a wolf's paw. You can really feel the effort he has put into trying human cooking.",
+            "Name": "<b>ツメ型ハッシュドポテト</b>",
+            "Eff": "選択したキャラのHP上限の40%を回復し、さらにHPを2350回復する。",
+            "Desc": "レザーのオリジナル料理。丁寧に狼の爪の形にしたハッシュドポテト。素朴な味の中に甘い香りが広がり、人間の料理に対するレザーの努力を味わえる。",
             "Recipe": {
                 "100020": 2,
                 "100080": 1,
@@ -455,8 +455,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>It's quite a sight to behold Razor and the wolves prepare their dinner, but they won't let Klee or the Traveler see the slightly gruesome affair.",
+            "Name": "<b>レザー·奔狼</b>",
+            "Desc": "名刺の飾り紋。<br>レザーが狼の群れと一緒に晩ごはんを作る姿はとても颯爽だ。ただしこの情景をクレーと旅人に見せてはいけない。",
             "Pic": "UI_NameCardPic_Razor_P"
         }
     }

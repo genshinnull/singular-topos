@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Secret Spear of Wangsheng",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 왕생 비법 창술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 6번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하며 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "46.886%",
                                     "50.083%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "48.254%",
                                     "51.544%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "61.05%",
                                     "65.212%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "65.641%",
                                     "70.117%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "33.274%+35.2%",
                                     "35.542%+37.6%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6단 공격 피해",
                                 "ParamLevelList": [
                                     "85.958%",
                                     "91.819%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "135.96%",
                                     "145.23%",
@@ -162,27 +162,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "65.419%",
                                     "69.88%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "130.811%/163.39%",
                                     "139.73%/174.53%",
@@ -224,54 +224,54 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Guide to Afterlife",
-                        "Desc": "Only an unwavering flame can cleanse the impurities of this world.<br>Hu Tao consumes a set portion of her HP to knock the surrounding enemies back and enter the Paramita Papilio state.<br><br><color style='color:#FFD780;'>Paramita Papilio</color><br> · Increases Hu Tao's ATK based on her Max HP at the time of entering this state. ATK Bonus gained this way cannot exceed 400% of Hu Tao's Base ATK.<br> · Converts attack DMG to <color style='color:#FF9999;'>Pyro DMG</color>, which cannot be overridden by any other elemental infusion.<br> · Charged Attacks apply the Blood Blossom effect to the enemies hit.<br> · Increases Hu Tao's resistance to interruption.<br><br><color style='color:#FFD780;'>Blood Blossom</color><br>Enemies affected by Blood Blossom will take <color style='color:#FF9999;'>Pyro DMG</color> every 4s. This DMG is considered Elemental Skill DMG.<br>Each enemy can be affected by only one Blood Blossom effect at a time, and its duration may only be refreshed by Hu Tao herself.<br><br><color style='color:#FFD780;'>Paramita Papilio</color> ends when its duration is over, or Hu Tao has left the battlefield or fallen.<br><br><i>Hu Tao's Secret Spear technique is based on several rules, the first of which is: \"The spear opens the path to the afterlife, and the butterflies bridge this world and the next.\"</i>",
+                        "Name": "나비의 서",
+                        "Desc": "소멸하지 않는 화염만이 세상의 불결한 것을 정화할 수 있다.<br>호두는 일정량의 HP를 소모해 주변의 적을 넉백시키고 피안접무 상태로 들어간다.<br><br><color style='color:#FFD780;'>피안접무</color><br> · 상태 진입 시 호두의 HP 최대치에 기반하여 공격력이 증가한다. 이러한 공격력 증가는 호두 기초 공격력의 400%를 넘을 수 없다.<br> · 공격이 <color style='color:#FF9999;'>불 원소 피해</color>로 전환되며, 해당 원소 전환은 다른 원소 부여 효과로 대체될 수 없다.<br> · 강공격은 명중한 적에게 혈매향 효과를 부여한다.<br> · 호두의 경직 저항력이 증가한다.<br><br><color style='color:#FFD780;'>혈매향</color><br>혈매향 상태의 적은 4초마다 한 번씩 <color style='color:#FF9999;'>불 원소 피해</color>를 받는다. 해당 피해는 원소전투 스킬 피해로 간주한다.<br>타깃 하나당 혈매향 효과는 1개만 존재할 수 있고, 효과의 지속 시간은 호두에 의해서만 리셋된다.<br><br><color style='color:#FFD780;'>피안접무</color>의 효과는 지속 시간이 끝나거나, 호두가 퇴장 혹은 전투 불능 상태가 되었을 때 사라진다.<br><br><i>호두가 배운 비법 창술, 그 가르침의 첫 구절은 이러하다: 「창으로 저승길 문을 열고, 나비를 따라 삼도천을 건너네」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Hutao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Activation Cost",
+                                "Desc": "스킬 소모",
                                 "ParamLevelList": [
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP"
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%"
                                 ]
                             },
                             {
-                                "Desc": "ATK Increase",
+                                "Desc": "공격력 증가",
                                 "ParamLevelList": [
-                                    "3.841% Max HP",
-                                    "4.071% Max HP",
-                                    "4.301% Max HP",
-                                    "4.6% Max HP",
-                                    "4.83% Max HP",
-                                    "5.06% Max HP",
-                                    "5.359% Max HP",
-                                    "5.658% Max HP",
-                                    "5.957% Max HP",
-                                    "6.256% Max HP",
-                                    "6.555% Max HP",
-                                    "6.854% Max HP",
-                                    "7.153% Max HP",
-                                    "7.452% Max HP",
-                                    "7.751% Max HP"
+                                    "HP 최대치의 3.841%",
+                                    "HP 최대치의 4.071%",
+                                    "HP 최대치의 4.301%",
+                                    "HP 최대치의 4.6%",
+                                    "HP 최대치의 4.83%",
+                                    "HP 최대치의 5.06%",
+                                    "HP 최대치의 5.359%",
+                                    "HP 최대치의 5.658%",
+                                    "HP 최대치의 5.957%",
+                                    "HP 최대치의 6.256%",
+                                    "HP 최대치의 6.555%",
+                                    "HP 최대치의 6.854%",
+                                    "HP 최대치의 7.153%",
+                                    "HP 최대치의 7.452%",
+                                    "HP 최대치의 7.751%"
                                 ]
                             },
                             {
-                                "Desc": "Blood Blossom DMG",
+                                "Desc": "혈매향 피해",
                                 "ParamLevelList": [
                                     "64.0%",
                                     "68.8%",
@@ -291,76 +291,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Blood Blossom Duration",
+                                "Desc": "혈매향 지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s"
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Spirit Soother",
-                        "Desc": "Commands a blazing spirit to attack, dealing <color style='color:#FF9999;'>Pyro DMG</color> in a large AoE.<br>Upon striking the enemy, regenerates a percentage of Hu Tao's Max HP. This effect can be triggered up to 5 times, based on the number of enemies hit.<br>If Hu Tao's HP is below or equal to 50% when the enemy is hit, both the DMG and HP Regeneration are increased.<br><br><i>Supernatural activity by those who have already left this world is a source of great anxiety for the Wangsheng Funeral Parlor. In such cases, cremation always lets Hu Tao find peace of mind. The more anxious she feels, the stronger the flame.</i>",
+                        "Name": "평안의 서",
+                        "Desc": "타오르는 유령을 휘둘러 넓은 범위의 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br>적에게 명중 시 호두의 HP 최대치에 기반하여 호두의 HP를 회복한다. 해당 효과는 최대 5명의 명중된 적에게서 효과를 볼 수 있다.<br>스킬 명중 시 호두의 HP가 50% 이하라면, 주는 피해와 치유량이 더 높아진다.<br><br><i>이미 세상을 떠난 존재가 이 세상에 버젓이 남아있다면, 왕생당은 애가 탄다. 화장(火葬)은 호두를 안심시킬 수 있는 가장 좋은 방법이다. 그녀가 초조해할수록 화력은 더욱 거세질 것이다</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Hutao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "303.272%",
                                     "321.432%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low HP Skill DMG",
+                                "Desc": "낮은 HP일 때 스킬 피해량",
                                 "ParamLevelList": [
                                     "379.09%",
                                     "401.79%",
@@ -400,67 +400,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Skill HP Regeneration",
+                                "Desc": "스킬 치유량",
                                 "ParamLevelList": [
-                                    "6.262% Max HP",
-                                    "6.638% Max HP",
-                                    "7.012% Max HP",
-                                    "7.5% Max HP",
-                                    "7.875% Max HP",
-                                    "8.25% Max HP",
-                                    "8.737% Max HP",
-                                    "9.225% Max HP",
-                                    "9.713% Max HP",
-                                    "10.2% Max HP",
-                                    "10.688% Max HP",
-                                    "11.175% Max HP",
-                                    "11.663% Max HP",
-                                    "12.15% Max HP",
-                                    "12.638% Max HP"
+                                    "HP 최대치의 6.262%",
+                                    "HP 최대치의 6.638%",
+                                    "HP 최대치의 7.012%",
+                                    "HP 최대치의 7.5%",
+                                    "HP 최대치의 7.875%",
+                                    "HP 최대치의 8.25%",
+                                    "HP 최대치의 8.737%",
+                                    "HP 최대치의 9.225%",
+                                    "HP 최대치의 9.713%",
+                                    "HP 최대치의 10.2%",
+                                    "HP 최대치의 10.688%",
+                                    "HP 최대치의 11.175%",
+                                    "HP 최대치의 11.663%",
+                                    "HP 최대치의 12.15%",
+                                    "HP 최대치의 12.638%"
                                 ]
                             },
                             {
-                                "Desc": "Low HP Skill Regeneration",
+                                "Desc": "낮은 HP일 때 스킬 치유량",
                                 "ParamLevelList": [
-                                    "8.35% Max HP",
-                                    "8.85% Max HP",
-                                    "9.35% Max HP",
-                                    "10.0% Max HP",
-                                    "10.5% Max HP",
-                                    "11.0% Max HP",
-                                    "11.65% Max HP",
-                                    "12.3% Max HP",
-                                    "12.95% Max HP",
-                                    "13.6% Max HP",
-                                    "14.25% Max HP",
-                                    "14.9% Max HP",
-                                    "15.55% Max HP",
-                                    "16.2% Max HP",
-                                    "16.85% Max HP"
+                                    "HP 최대치의 8.35%",
+                                    "HP 최대치의 8.85%",
+                                    "HP 최대치의 9.35%",
+                                    "HP 최대치의 10.0%",
+                                    "HP 최대치의 10.5%",
+                                    "HP 최대치의 11.0%",
+                                    "HP 최대치의 11.65%",
+                                    "HP 최대치의 12.3%",
+                                    "HP 최대치의 12.95%",
+                                    "HP 최대치의 13.6%",
+                                    "HP 최대치의 14.25%",
+                                    "HP 최대치의 14.9%",
+                                    "HP 최대치의 15.55%",
+                                    "HP 최대치의 16.2%",
+                                    "HP 최대치의 16.85%"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Flutter By",
-                        "Desc": "When a <color style='color:#FFD780;'>Paramita Papilio</color> state activated by <color style='color:#FFD780;'>Guide to Afterlife</color> ends, all allies in the party (excluding Hu Tao herself) will have their CRIT Rate increased by 12% for 8s.",
+                        "Name": "모습을 감춘 나비",
+                        "Desc": "<color style='color:#FFD780;'>나비의 서</color>가 부여하는 <color style='color:#FFD780;'>피안접무</color> 상태가 끝난 후, 파티 내 모든 캐릭터(호두 자신 제외)의 치명타 확률이 12% 증가한다. 지속 시간: 8초",
                         "Icon": "UI_Talent_S_Hutao_05"
                     },
                     {
-                        "Name": "Sanguine Rouge",
-                        "Desc": "When Hu Tao's HP is equal to or less than 50%, her <color style='color:#FF9999;'>Pyro DMG Bonus</color> is increased by 33%.",
+                        "Name": "핏빛 분장",
+                        "Desc": "호두의 HP가 50% 이하일 때, 33%의 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 획득한다",
                         "Icon": "UI_Talent_S_Hutao_06"
                     },
                     {
-                        "Name": "The More the Merrier",
-                        "Desc": "When Hu Tao cooks a dish perfectly, she has a 18% chance to receive an additional \"Suspicious\" dish of the same type.",
+                        "Name": "다다익선",
+                        "Desc": "요리를 완벽 조리하면 18%의 확률로 같은 종류의 「이상한」 품질의 요리를 추가로 1개 획득한다",
                         "Icon": "UI_Talent_Cook_ExtraFailedItem"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Crimson Bouquet",
-                        "Desc": "While in a <color style='color:#FFD780;'>Paramita Papilio</color> state activated by <color style='color:#FFD780;'>Guide to Afterlife</color>, Hu Tao's Charged Attacks do not consume Stamina.",
+                        "Name": "진홍의 꽃다발",
+                        "Desc": "<color style='color:#FFD780;'>나비의 서</color>가 부여한 <color style='color:#FFD780;'>피안접무</color> 상태일 때, 호두의 강공격은 스태미나를 소모하지 않는다",
                         "Icon": "UI_Talent_S_Hutao_03"
                     },
                     {
                         "Level": 2,
-                        "Name": "Ominous Rainfall",
-                        "Desc": "Increases the <color style='color:#FFD780;'>Blood Blossom</color> DMG by an amount equal to 10% of Hu Tao's Max HP at the time the effect is applied.<br>Additionally, <color style='color:#FFD780;'>Spirit Soother</color> will also apply the <color style='color:#FFD780;'>Blood Blossom</color> effect.",
+                        "Name": "비처럼 내리는 불안",
+                        "Desc": "<color style='color:#FFD780;'>혈매향</color>이 주는 피해가 증가한다. 피해 증가량은 효과 부여 시, 호두 HP 최대치의 10%이다.<br>또한 <color style='color:#FFD780;'>평안의 서</color>는 명중 시 적에게 <color style='color:#FFD780;'>혈매향</color> 효과를 부여한다",
                         "Icon": "UI_Talent_S_Hutao_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Lingering Carmine",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guide to Afterlife</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "적색 피의 의식",
+                        "Desc": "<color style='color:#FFD780;'>나비의 서</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Hutao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Garden of Eternal Rest",
-                        "Desc": "Upon defeating an enemy affected by a <color style='color:#FFD780;'>Blood Blossom</color> that Hu Tao applied herself, all nearby allies in the party (excluding Hu Tao herself) will have their CRIT Rate increased by 12% for 15s.",
+                        "Name": "영원한 안식의 정원",
+                        "Desc": "호두가 부여한 <color style='color:#FFD780;'>혈매향</color> 효과 상태의 적 처치 시, 근처에 있는 파티 내 모든 캐릭터(호두 자신 제외)의 치명타 확률이 12% 증가한다. 지속 시간: 15초",
                         "Icon": "UI_Talent_S_Hutao_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Floral Incense",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Soother</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "꽃잎 향초의 기도",
+                        "Desc": "<color style='color:#FFD780;'>평안의 서</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Hutao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Butterfly's Embrace",
-                        "Desc": "Triggers when Hu Tao's HP drops below 25%, or when she suffers a lethal strike:<br>Hu Tao will not fall as a result of the DMG sustained. Additionally, for the next 10s, her All Elemental and Physical RES is increased by 200%, her CRIT Rate is increased by 100%, and her resistance to interruption is greatly increased.<br>This effect triggers automatically when Hu Tao has 1 HP left.<br>Can only occur once every 60s.",
+                        "Name": "나비 잔향",
+                        "Desc": "호두의 HP가 25% 이하로 떨어지거나 전투 불능이 될 정도의 피해를 입으면 아래 효과가 발동된다:<br>호두는 해당 피해로 전투 불능 상태에 빠지지 않고 다음 10초 동안 호두의 모든 원소 내성과 물리 내성이 200% 증가한다. 동시에 치명타 확률이 100% 증가하고, 경직 저항력이 대폭 증가한다.<br>해당 효과는 호두의 HP가 1일 때 자동으로 발동된다.<br>해당 효과는 60초마다 1회만 발동한다",
                         "Icon": "UI_Talent_S_Hutao_04"
                     }
                 ]

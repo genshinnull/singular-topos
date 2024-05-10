@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Spear of the Church",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 教会槍術",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "52.46%",
                                     "56.73%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "51.6%",
                                     "55.8%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "31.82%×2",
                                     "34.41%×2",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "69.66%",
                                     "75.33%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "41.624%+43.0%",
                                     "45.012%+46.5%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "136.74%",
                                     "147.87%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ravaging Confession",
-                        "Desc": "Rosaria swiftly shifts her position to appear behind her opponent, then stabs and slashes them with her polearm, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>This ability cannot be used to travel behind opponents of a larger build.<br><br><i>Those who confess to Sister Rosaria will be granted no absolution. All sinners shall be met with the piercing cold of punishment proportionate to the weight of their sins.</i>",
+                        "Name": "罪喰いの懺悔",
+                        "Desc": "素早く敵の背後に回り込み、長槍で突きと振り降ろしを繰り出すことで、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>このスキルは、大きな体形を持つ敵の背後に回り込むことはできない。<br><br><i>シスターロサリアへの懺悔で赦罪されることはない。それどころか、罪が深ければ深いほど、下される氷寒の罰はより骨の髄まで染み込むものになるだろう。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Rosaria_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "58.4%+136.0%",
                                     "62.78%+146.2%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Rites of Termination",
-                        "Desc": "Rosaria's unique take on this prayer ritual: First, she swings her weapon to slash surrounding opponents; then, she summons a frigid Ice Lance that strikes the ground. Both actions deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br>While active, the Ice Lance periodically releases a blast of cold air, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to surrounding opponents.<br><br><i>Judgment is such a tedious ordeal — much easier to skip that phase and get straight to the last rites. Rosaria was never very devoted to the Anemo God anyway, which makes performing them all too easy.</i>",
+                        "Name": "臨終の聖礼",
+                        "Desc": "ロサリア専属の祈りの儀式。武器を振り周囲の敵を攻撃した後、極寒を蓄積した氷槍を地面に差し込み、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>氷槍が存在している間、定期的に冷気を発散し、近くの敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>審判は非常に面倒である故、直接臨終の祈りを実行する。ロサリアは端から風神を信仰していないため、これを容易に行うことができる。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Rosaria_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "104.0%+152.0%",
                                     "111.8%+163.4%",
@@ -280,7 +280,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Ice Lance DoT",
+                                "Desc": "氷槍継続ダメージ",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -300,47 +300,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Regina Probationum",
-                        "Desc": "When Rosaria strikes an opponent from behind using <color style='color:#FFD780;'>Ravaging Confession</color>, Rosaria's CRIT Rate increases by 12% for 5s.",
+                        "Name": "懺悔に耳を傾ける幻影",
+                        "Desc": "<color style='color:#FFD780;'>罪喰いの懺悔</color>で敵の背後から攻撃すると、ロサリアの会心率+12%、継続時間5秒。",
                         "Icon": "UI_Talent_S_Rosaria_05"
                     },
                     {
-                        "Name": "Shadow Samaritan",
-                        "Desc": "Casting <color style='color:#FFD780;'>Rites of Termination</color> increases CRIT Rate of all nearby party members (except Rosaria herself) by 15% of Rosaria's CRIT Rate for 10s.<br>CRIT Rate Bonus gained this way cannot exceed 15%.",
+                        "Name": "陰から支える暗色",
+                        "Desc": "<color style='color:#FFD780;'>臨終の聖礼</color>発動時、自身の会心率の15%分、周囲のチーム全員（ロサリア自身を除く）の会心率をアップさせる、継続時間10秒。<br>この方法で獲得できる会心率アップ効果は、最大15%まで。",
                         "Icon": "UI_Talent_S_Rosaria_06"
                     },
                     {
-                        "Name": "Night Walk",
-                        "Desc": "At night (18:00 – 06:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "夜行",
+                        "Desc": "夜間（18時から6時まで）になると、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%。<br>この効果は秘境、征討領域、深境螺旋では発動されない。また、疾走効果は重ね掛け不可。",
                         "Icon": "UI_Talent_Rosaria_NightRunner"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Unholy Revelation",
-                        "Desc": "When Rosaria deals a CRIT Hit, her ATK SPD increases by 10% and her Normal Attack DMG increases by 10% for 4s.",
+                        "Name": "罪の導き",
+                        "Desc": "ロサリアの攻撃で会心が発生すると、攻撃速度+10%、通常攻撃のダメージ+10%、継続時間4秒。",
                         "Icon": "UI_Talent_S_Rosaria_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Land Without Promise",
-                        "Desc": "The duration of the Ice Lance created by <color style='color:#FFD780;'>Rites of Termination</color> is increased by 4s.",
+                        "Name": "無福の地",
+                        "Desc": "<color style='color:#FFD780;'>臨終の聖礼</color>で創られる氷槍の継続時間+4秒。",
                         "Icon": "UI_Talent_S_Rosaria_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The Wages of Sin",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ravaging Confession</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "懺悔の儀",
+                        "Desc": "<color style='color:#FFD780;'>罪喰いの懺悔</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Rosaria_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Painful Grace",
-                        "Desc": "<color style='color:#FFD780;'>Ravaging Confession</color>'s CRIT Hits regenerate 5 Energy for Rosaria.<br>Can only be triggered once each time Ravaging Confession is cast.",
+                        "Name": "苦痛の恩典",
+                        "Desc": "<color style='color:#FFD780;'>罪喰いの懺悔</color>で会心が発生すると、ロサリア自身の元素エネルギーが5回復する。<br>この効果は、1回の罪喰いの懺悔で1度のみ発動可能。",
                         "Icon": "UI_Talent_S_Rosaria_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Last Rites",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rites of Termination</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "臨終の祈り",
+                        "Desc": "<color style='color:#FFD780;'>臨終の聖礼</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Rosaria_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Divine Retribution",
-                        "Desc": "<color style='color:#FFD780;'>Rites of Termination</color>'s attack decreases opponents' Physical RES by 20% for 10s.",
+                        "Name": "代行裁判",
+                        "Desc": "<color style='color:#FFD780;'>臨終の聖礼</color>の攻撃が敵に命中すると、敵の物理耐性-20%、継続時間10秒。",
                         "Icon": "UI_Talent_S_Rosaria_04"
                     }
                 ]

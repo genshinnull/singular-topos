@@ -4,431 +4,431 @@ var _AvatarFetterConfig_ = {
     "65": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "In the Arataki Gang, where swaggering commotion is something of an aesthetic, the ever-masked and low-key Kuki Shinobu, the gang's second-in-command, stands out all the more against the backdrop of the other, more clamorous members.<br>No matter what sort of mess the others have gotten themselves into, this deputy is often able to solve their problems in a manner that is both professional and highly efficient.<br>Making some snacks for children who had theirs snatched away, giving scratched lacquerware a new coat of paint, and serving as an advocate for detained comrades...<br>Such are her skills that onlookers often wonder if there is anything that she cannot do.<br>\"I wouldn't say that I'm certified for everything. There are some industries that just don't have standardized assessments, so there's no way to sit for any such tests.\"<br>Her displeasure finds eloquent expression even behind her mask.<br>\"Also, how can there be lines of work where you can find employment without the right qualifications? It boggles the mind.\"<br>Equally mind-boggling, perhaps, is the fact that her deep puzzlement is just as contagious.",
+                "Title": "キャラクター詳細",
+                "Content": "騒がしさや派手さを美学とする「荒瀧派」の中で、いつも面頬を着け、落ち着き払っている二番手の久岐忍は、他のどんなに騒がしい成員よりも人々の注目を集めている。<br>他の成員たちがいかなるトラブルを起こそうと、噂を聞けばすぐ駆け付けてくるこの「荒瀧派」の二番手は、いつも専門的な手段ですべての問題を効率よく解決してくれるのだ。<br>お菓子を盗られた子供におやつを作ってあげたり、欠けたり傷ついたりした漆器を塗り直したり、逮捕された仲間の弁護をすることもある…<br>それを見た者はみな彼女の手腕に感服する——世の中に彼女がこなせないことはあるのか？と。<br>「全部の資格を持ってるわけじゃないよ。だって、評価基準なんかない業界もあるから、資格証を取れないんだ。」<br>なぜだろう。面頬を着けたままでも、彼女が不機嫌そうな表情をしていることはありありと感じ取れる。<br>「それよりも、どうして資格がなくても働ける職業があるんだろう？本当に理解できない。」<br>同様に、面頬越しでも、その口調からは疑念や不可解な気持ちがはっきり感じ取れる。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "People often say that a namecard is one's door into society.<br>Of course, the act of embroidering such cards in gold and silver confounds comprehension, but it is true that giving another party a small card that contains your name, position, and contact details is a very efficient thing to do.<br>When Kuki Shinobu first entered society, the details of her namecard were a matter of serious concern.<br>Ex-Grand Narukami Shrine Maiden? She strangled that thought in its mental crib the moment it was born.<br>Just \"Kuki Shinobu\"? No, no, that would make her seem like some unemployed bum with neither skill in word or deed.<br>Perhaps she should go get a certification, then. That was common wisdom, after all.<br>Certifications serve as excellent proof of one's efforts, and are convincing ways of scoring points upon introduction — very useful things indeed.<br>After easily getting a couple of such certificates, Shinobu finally reckoned that she could add a little color to her presently-blank namecard.<br>Unfortunately, this process proved to feature pitfalls of its own: out of curiosity and in an effort to test herself, she had gotten a whole load of certifications in one go, causing the prefix section of her namecard to balloon uncontrollably.<br>\"Junior Chef, Tailor, Actuary, Health Manager, Human Resource Manager...\"<br>Having lots of skills is not a bad thing, but there is such a thing of having too many skills, lest one struggle in the snare of figuring out one's titles, like Shinobu did.<br>To this day, Shinobu cannot remember how many namecards she has made.<br>But ever since she joined the Arataki Gang, her very first title has always been \"Deputy.\"",
+                "Title": "キャラクターストーリー1",
+                "Content": "名刺は社会人の顔だと、人々はよく言う。<br>名刺に金や銀メッキの模様を描く人たちの行動はあまり理解できないが、小さな紙一枚で、名前や身分、連絡手段までを残すことができるのは、確かに効率的だ。<br>忍は社会に出たばかりのとき、名刺の肩書について真剣に悩んだことがある。<br>元鳴神大社の巫女？その考えに至った瞬間、彼女は心の中で自身の首を絞めた。<br>それじゃあ、「久岐忍」と、名前だけを書くのは？…まるで長所も何もない、無職の人間みたいだ。<br>だったら資格証を取りに行こう。これも人々がよく言うことだから。<br>資格証はいいものだ。一定の期間、頑張ってきた証明にもなるし、説得力があるから自分紹介のときにも使える。<br>いくつかの資格証をさらっと手に入れた後、これでやっと名刺の空白に何かを書ける、と忍は思った。<br>しかし、同時に問題も生じた——好奇心と、自分を鍛えようという考えのもと、彼女は一気にいくつかの資格証を取った。そのため、名刺にある肩書がどんどん長くなってきてしまったのだ。<br>「初級料理人、縫製工、保険数理士、健康管理士、人事管理士…」<br>身につけたスキルは多ければ多いほどいいと言われるが、あまり多すぎるのも困りものだ。そうなれば忍のように、どの肩書にするのか迷ってしまうことになる。<br>久岐忍は、今までどれほどの名刺を作ってきたか、もはや覚えていない。<br>だが、「荒瀧派」に入ってから、名刺の一番最初に書いてある肩書はずっと「荒瀧派の二番手」だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "After tasting Kuki Shinobu's very own Roasted Lavender Melon, the Arataki Gang all wept and exclaimed that they never knew that Lavender Melons could be so delicious when roasted.<br>And the flavor, too, was most different from that which had been produced by any other method they had ever tried. Could it be that high-class culinary exams also taught people how to cook Lavender Melons a certain way?<br>Faced with such a question, Shinobu put the melon she was grilling down before slowly telling a story.<br>At that time, she had gone to far-off Liyue to study law, and would visit this place known as Wanmin Restaurant in her free time.<br>The food there was incredibly diverse and made in unique ways, with ingenious ideas that surprised her, despite the fact that she had already obtained a high-level culinary license at the time.<br>From slivers of stir-fried meat immersed in sauce to boiled cabbage with the fragrance of chicken soup... Indeed, the world was wide and full of wonders.<br>And though one might be acquainted with every profession and be certified highly in every one, it is never wise to rest on one's laurels. Indeed, it is only by daring to try and make breakthroughs that one can surpass the limits set down by those who came before.<br>The Arataki Gang did not understand this in full, but they cheered all the same, for there was no harm in that — and their cheers certainly did the melons' flavor little harm.<br>Seeing how they greatly enjoyed their meals, Shinobu kept the ending of the story to herself.<br>Back then, the sous chef of Wanmin Restaurant had heard her say these words, and had urged Chef Mao to bring out the Salt and Pepper Slime...<br>Such food, she knew, would never appear in any culinary exam anywhere in the world.<br>Nor would the Arataki Gang want to learn that Shinobu had slathered slime ooze onto Lavender Melons as sauce before grilling them...",
+                "Title": "キャラクターストーリー2",
+                "Content": "久岐忍が焼いたスミレウリを食べた「荒瀧派」のみんなは、涙をこぼしながらこう褒めた——スミレウリって、こんなに美味しく焼けるのか！<br>それにこの味、今まで試してきた焼き方とも全然違う。もしかして、高級料理人の試験には、スミレウリの焼き方を教わる項目でもあるのか？<br>焼いていたスミレウリを置くと、忍はゆっくりと過去の話を始めた。<br>法律を勉強するために璃月に赴いたあの頃、暇さえあれば、いつも「万民堂」という店に通っていた。<br>万民堂の料理は種類が豊富で、料理法も斬新。巧妙なアイデアで作られていた。当時すでに上級料理人の資格を取得していた彼女はとても驚いた。<br>細切り肉の醤油炒めなのに、魚の風味を感じられる。ゆで白菜なのに、鶏肉スープの旨味がある…世界は広く、不思議なことはいくらでもあるのだ。<br>各業界において、たとえ上級の資格証を取ったとしても、新たなものを受け入れないという姿勢でいてはいけない。定められた標準に縛られずに色々試して、勇気を持って突破するのだ。<br>「荒瀧派」のみんなはよく理解できていないようだったが、彼女を喝采し続けた。何と言っても、そのスミレウリが美味しかったからだ。<br>みんなが美味しそうに食べている姿を見て、忍は物語の結末を言わないことにした。<br>あの時、忍の言葉を聞いた「万民堂」の料理人は心得たように、卯師匠に塩コショウスライムを作らせた…<br>そんな料理が料理人試験に出ることはきっと、世界中を探してもあり得ない。<br>そして、忍がスミレウリをスライムの液体につけてから焼いたのだということについては、「荒瀧派」のすべての者にとって、死んでも知りたくない情報だろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The Kuki Clan is a family of shrine maidens, a tradition that spans generations. Members of that family regard service to Narukami as a great honor.<br>This too was the case with her generation. After her sister Miyuki was sent to the Grand Shrine, she was also sent there from a young age as an understudy.<br>Of course, a great store of rules and regulations came with this time-honored tradition: for example, how many days to fast to show one's sincerity and resolve, or how many ablutions were to be performed to avoid profaning the divine...<br>No one ever explained where these rules had come from or how they had been decided. She was simply told that they had existed since way back, and thus were to be followed.<br>When Shinobu first arrived at the shrine, she would sometimes catch a chill from staying on the mountain at night. At this time, her family lived far from the shrine and her sister was out on an errand far afield.<br>A strong-willed child, she did not ask the other shrine maidens for help, but would instead pluck thorned plants one by one, alone, before twining them around her body.<br>According to a traditional saying, this deed would earn you the protection of Narukami and remove the illness from you. So she went on twining that loop of thorns, even as she whispered prayers to Narukami for protection deep into the night, shivering all the while.<br>However, when the night was over, her chill was not cured. All she had earned instead was a tingling red mark around herself.<br>As the days passed, Shinobu would find again and again that the rules were not as foolproof as the ancients might have made them out to be, nor was the role of a shrine maiden quite as indispensable as they had claimed back home.<br>Well then, didn't that mean that the very necessity of the Kuki Clan to become shrine maidens was also up for renegotiation?<br>Some years later, Shinobu had already left the shrine for some time now, and with time to kill, she would flip through a book on herbology.<br>Within its pages, she found that it clearly, indeed vividly, described how the mountainous thorns had paralytic properties that could render birds and beasts unable to move, and that it was this property that led the ancients to include them into medicine to ameliorate topical aches and pains.<br>She was, well... speechless.<br>Shinobu thought to herself that yes, perhaps rules did have rhyme or reason behind them, but to treat the rules as reason in themselves must be treated as an obsolete practice.<br>On further reflection, she could not help but feel that she was happier living her current life.",
+                "Title": "キャラクターストーリー3",
+                "Content": "久岐家は巫女の一族であり、代々鳴神に仕えることを誇りに思っている。<br>彼女の世代になっても当然ながら例外はなく、姉の幸が大社に入った後、まだ子供だった忍も見習いとして鳴神大社に送り込まれた。<br>一族の栄誉と共に受け継がれてきたのは、冗長な規則である——誠意と意志を示すためには何日物忌みしなければならない、だとか、神様を冒涜しないためには何回沐浴しなければならない、なんて言うものまで…<br>これらの規則は一体どこから来て、どのように決められたのかについては、誰も説明してくれなかった。ただ、「ずっとこうやってきたのだから、守るべきだ」と言うことらしい。<br>忍は初めて神社に来た時、山頂で夜を過ごしたために、風邪を引いてしまった。当時、家族は神社から遠く離れたところにいたし、姉も外で仕事があったため、傍にいなかった。<br>ところが、子供の頃から強がりだった忍は他の巫女に助けを求めようとせず、山に生えているとげのある草を摘んできて輪を作ると、体に巻きつけた。<br>そのようにすれば、鳴神の加護を得られ、病を追い払えると言われていたのだ。そんなわけで彼女は、とげのある草の輪に巻きつかれたまま、震えながら「鳴神様のご加護を」と念じた。<br>しかし夜が明けても、風邪は全く治らず、体にはひりひりと痛む赤い跡が残されるばかりであった。<br>それからの数日間で、忍は何度も繰り返し気づかされた——先人から伝わる多くの規則は、必ずしも正しいわけではないことを。そして巫女という仕事は、家族の言っていたほどに「なくてはならない」仕事ではないことを。<br>——それなら、久岐家に生まれたから巫女にならなければいけないという掟も、考え直すべきなんじゃないか？<br>数年後、神社を出てから随分と時が経ったある日。暇をもてあました彼女は薬理学の本を開いた。<br>その本には、山に生えているとげのある草には獣を動けなくする麻痺の効果があると詳しく書かれていた。その特性から、古代の人々はこの草を外傷の痛みを和らげる薬に使ったそうだ。<br>忍は…言葉が出なかった。<br>そして、様々な規則にはそれなりの道理があるかもしれないが、規則そのものを道理と見るのは少々時代遅れだろう、と思った。<br>そう考えると、少し幸せな気持ちになる——やっぱり、今の生活の方が楽しいんだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "To find work through which she might truly have freedom, Kuki Shinobu once declined all manner of respectable job offers, only agreeing to being hired as part-time outsourced staff.<br>One of these commissions came from an old lacquerware professional who had accidentally thrown his hip out of whack. The job itself was no challenge to Shinobu, bearer of an advanced certification in this field, but the address of the client was... well, a little special.<br>When she brought the newly-maintained figurine to the Police Station, she ran into a petty thief who was making their escape from that site who, fleeing at all speed as they were, rammed right into her, sending the doll sailing into the air.<br>Seeing that several days' work was about to go down the gutter, Shinobu struck out like lightning, seizing the figurine with one hand before whirling about and tripping the suspect.<br>All at once the surrounding people surged forward, subduing the crook. Afterward, Kujou Sara — seemingly the person who had placed this order — would come and thank her personally.<br>As for the goods, they were perfectly unharmed, much to Sara's surprise — to think that someone in the lacquerware business could have such martial skill!<br>After learning of Shinobu's circumstances and her desire to \"find a job that gives her real freedom,\" Sara would consider for a moment before inviting Shinobu to join the Tenryou Commission.<br>\"Hmm... No, I think I'll pass. The civil service seems a bit too limiting for me...\" At this point, Shinobu hesitated. \"But if those legal lectures and martial arts training could be done part-time, I will definitely consider the offer.\"<br>From that day on, Shinobu would begin a new slew of part-time work.<br>One thing did surprise her, though — the general of the Tenryou Commission would always attend her lectures and demonstrations.<br>\"It is only right that those who enforce the law should better understand it,\" so Sara said with perfect earnestness.<br>\"The opportunity to test myself against similarly-skilled warriors is also not one I get often,\" Shinobu replied.<br>Sara's straightforward personality and decisive behavior were things Shinobu greatly approved of, and it was through this — and through Sara hiring her often to maintain figurines — that the two would quickly become friends.<br>Sara would also repeat her offer of employment several times, only for Shinobu to decline each time. Yet, this \"job that brings true freedom\" was not something she would find, either.<br>That is, until one day, when Sara wound up arriving late to the izakaya where they had arranged, as they often did, to meet and have figurines change hands, leaving Shinobu to drink till midnight.<br>\"That's unexpected. I didn't think you could be late at all, Sara.\"<br>\"Sorry. I was held up by a really rowdy gang...\"<br>\"A gang? And what gang could have troubled you that much?\"<br>\"Well, I wouldn't call them 'trouble' exactly. They call themselves the Arataki Gang...\"",
+                "Title": "キャラクターストーリー4",
+                "Content": "真に自由な仕事を見つけるために、忍は「役職につかないか」と言う誘いを数え切れないほど断り、短時間労働や外注だけで生活費を稼いできた。<br>その中で、うっかりぎっくり腰になってしまった手練れの漆器職人から、とある依頼を受けたことがある。すでに漆器製作の上級試験に合格した彼女にとって難しい仕事ではなかったが、ただ…依頼人の地位がやや特殊であった。<br>忍が手入れの済んだ人形を持って奉行所に到着したその時。建物の中から泥棒が慌てて飛び出してきて、忍にぶつかった。人形はあえなく彼女の手から弾き飛ばされ、空高く舞い上がる。<br>今までの苦労が水の泡になると思った忍は、電光石火の勢いで人形を掴むと、身を翻して逃亡者をつまずかせた。<br>すぐに集まってきた群衆が泥棒を捕らえ、その後、今回の依頼人でもあった九条裟羅がお礼を言いにやって来た。<br>品が無傷だったと聞き、裟羅は漆器職人がこれほどの腕を持っていることに驚いた。<br>忍の境遇や「真に自由な仕事を見つける」という思いを知った裟羅は、熟考の末、天領奉行への誘いを申し入れた。<br>忍は「いえ…お気持ちだけ頂戴しておきます。公務員は自由ではなさそうですから。」と断った後、少し躊躇った末にこう続けた。「でも、仰っていた法律や武術の指導については、兼業で宜しければ検討させていただきますよ。」<br>その日から、久岐忍は新しい兼職を始めた。<br>忍が驚いたのは、法律講座や武術指南の会を開く度、天領奉行のあの大将が欠かさず来ていたことだ。<br>「法を執行する者として、もっと法を知るべきだ。」と真摯に語る裟羅。<br>「同じような技量を持つ武者と手合わせできる機会になんか、滅多に恵まれませんよ。」と忍も真摯に応える。<br>裟羅の誠実さと迅速果敢な行動力を忍は深く認め、裟羅の方も忍に人形の手入れを依頼するようになり——二人はたちまち仲良くなったのだ。<br>裟羅は何度も忍を天領奉行に勧誘した。忍はなかなか譲らなかったが、かと言って、「真に自由な仕事」はどうにも見つかりそうになかった。<br>ある日、忍は裟羅との約束通り、二人がよく会う居酒屋まで人形を届けにやって来た。しかし、裟羅の姿が見えない。夜中まで一人で呑んでいたところ、裟羅はようやく現れた。<br>「珍しいね、裟羅が遅刻するなんて。」<br>「すまなかった、騒がしい集団を相手にしていたもので…」<br>「へえ？あんたを手こずらせるなんて、どんな集団なんだ？」<br>「手こずると言うほどではないが、やつらは『荒瀧派』と自称していて…」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The news that the Arataki Gang now had a second-in-command raised a decent (though ultimately small) stir in Hanamizaka.<br>It was rumored that this deputy was well-versed in etiquette, law, and was quite the dab hand physically as well, bringing the other members to heel within a few days of arriving.<br>Those who had witnessed this deputy's actions first hand were full of praise for them, saying that at long last, the Arataki Gang had someone polite and reasonable added to their ranks.<br>Some did worry about this development, however: the Arataki Gang was, after all, not a proper organization by any measure.<br>The little hullabaloos they had caused in the past were nothing, really, but with the arrival of someone who could be the \"brains\" of the organization, who might put some discipline into them... Could this not also be the harbinger of worse incidents to come?<br>Not to mention the Gang's daily operations... Other than logistics and transportation, home repair, and performance, they now added tax agency, legal consultation, event management and various other operations that both involved sizable capital investments and a not-insignificant air of danger to them.<br>Surely they weren't intending to do all these things without the right licenses... right?<br>And never mind the licenses, first — if they were to commit fraud in any of these newly-added businesses, they would surely be arrested by the Tenryou Commission!<br>However, these wild guesses and ill-omened rumors would quickly be dispelled. The Arataki Gang's actions afterward were more than enough to show that they were still a gang of their word.<br>Those who have attempted to enlist their new financial services have indeed seen their situations turned right around, and the transparency and uprightness of their processes have been stunning.<br>Of course, it is also a pity that the Gang remains the Gang. The children of Hanamizaka still live in fear of Arataki Itto coming to win their snacks off them come dinner time, and often still return to their homes fuming.<br>In any case, it seems that even this legendary second-in-command will take a long time to reform the Arataki Gang's more... unbound ways.",
+                "Title": "キャラクターストーリー5",
+                "Content": "荒瀧派に二番手が登場したことは、花見坂で少なからず話題になった。<br>噂によると、その二番手は礼儀正しく、よく法を知り、腕っぷしもかなりのものらしい。入ったばかりだというのに、すでに子分たちを大人しくさせている。<br>二番手の「後片付け」を目撃した人たちは、ついに荒瀧派が知識のある、筋の通った礼儀正しい人を仲間に加えたと絶賛した。<br>しかし、心配する声も多々ある——「荒瀧派」はまともな集団じゃないのに、と。<br>過去の小さな騒ぎは痛くも痒くもないが、頭の切れる成員が入ったことで統率がとれた結果、今後大きな問題が起こるのではないかと疑う者もいるのだ。<br>何しろ、荒瀧派の日常業務は貨物の運搬や住宅の修繕、会場の盛り上げに留まらず、最近は税務代理や法律相談、宴会の催しなど多岐に渡っており、どれも巨額の資金を必要とする、危険と隣り合わせの業務ばかりなのである。<br>「業務があまりに幅広すぎないか？まさか無免許営業じゃないよな？」<br>「無免許かどうかはともかく、新たな業務を開拓するために詐欺なんかしてないでしょうね？そんなことしたら天領奉行に捕まるんだから！」<br>——このような疑惑や噂は、すぐに払拭された。荒瀧派の様々な行動は、彼らが正々堂々と約束を守る者たちであることを自ら証明したのだ。<br>ある物好きな人は、新たに追加された「モラ管理業務」を荒瀧派に任せてみた。すると、なんとその人の経済状況は劇的に改善されたのだ。業務過程の透明性や、その快活さと度量の広さは、素晴らしいの一言に尽きた。<br>しかし残念ながら、荒瀧派はあくまでも荒瀧派である。花見坂の子供たちは未だ、夕飯時におやつを勝ち取りに来る荒瀧一斗のせいで、怒りながら家に帰らねばならない日が続いている。<br>伝説の二番手と呼ばれる忍の手にかかっても、荒瀧派の奔放さを変えられる未来はまだまだ遠いようだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Oni Mask",
-                "Content": "Kuki Shinobu had yet to wear her mask when she first joined the Arataki Gang.<br>While pursuing a certain business prospect, Shinobu was busy engaging in some serious talks. The other members of the gang were arrayed behind her in a single row, hands behind their backs and unsmiling.<br>\"Just stay like that and don't say anything,\" Shinobu had instructed them to do so on short notice. \"This is the most effective way of negotiating... For you guys, anyway.\"<br>The talks were going exactly as Shinobu expected, until a passing child suddenly pointed at her, exclaiming:<br>\"Mama, mama, look! That's the shrine maiden who never smiled back at the Grand Shrine! Wow, she looks so cool!\"<br>The child was whisked away by her panicked mother, but the quick departure did not change the mottled embarrassment and resignation on her face, as if she could not wait to flee for the hills and forests right that instant.<br>As for Itto's face, it was as if two onikabuto were wrestling for dominance upon it. Genta and the others, try as they might, ultimately lost their poker faces amidst gales of guffaws.<br>The next martial demonstration would, of course, see their faces beaten so hard that they were redder than Shinobu's was at that moment. If only they had known their fate, perhaps they might not have laughed quite so hard.<br>From that day on, Shinobu would sport that mask. Pitch-black and claws bared, it lent her a positively demonic aspect.<br>By the way, it was also that martial demonstration that served as the origin of her moniker \"the demonic deputy\".",
+                "Title": "鬼の面頬",
+                "Content": "「荒瀧派」に入ったばかりの頃、久岐忍はまだ面頬を着けていなかった。<br>ある事業展開に関する真剣な商談のさなか、「荒瀧派」の他の成員は、忍の後ろに並び、真剣な面持ちをして後ろで手を組んでいた。<br>「あんたら、この姿勢のまま、何も話すなよ。」「これがあんたらにとって…一番効率的な方法だ。」出発前、忍は彼らにこう言いつけた。<br>交渉は忍の思惑通り、順調に進んだが——突然、通りかかった子供が忍を指さして嬉しそうにこう言い放ったのだ。<br>「ママ見て！昔、神社で会ったあの笑うのが好きじゃない巫女のお姉さんだ！ほら、あんなにかっこよくなってるよ！」<br>子供は怯えた表情をする母親に抱き上げられてすぐにその場を去ったが、忍は気まずさと無力感が顔に出てしまい、今すぐこの地を離れ、山に潜って生きていきたい気持ちでいっぱいになった。<br>一方、荒瀧一斗の表情は、まるで二匹のオニカブトムシが口の中でケンカしているかのよう。元太たちも必死に抑えようとしたが、我慢しきれず、やがて大声で笑い出してしまった。<br>——今度の演武で、彼らの顔は今の忍の顔よりも真っ赤に腫れ上がることになる。そのような結末が待っていると知っても、彼らはこのように大笑いできるだろうか。<br>何はともあれ、その日から忍は面頬を着けるようになった。黒い顔で、鬼神の如く牙を剥く。<br>「鬼の副手」という肩書きも、その演武によって定着した。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The day she left the shrine, Kuki Shinobu left all the things that she possessed while serving as a shrine maiden behind at home, starting over from the most basic of belongings.<br>As such, she knew immediately that the bag she lifted was not the right weight. Hadn't she only left towels inside it?<br>Reaching into the bag and fishing about, she pulled out, of all things, a glittering Vision, its loveliness so striking such that her sister, Miyuki, could not help but gasp.<br>An irony it was indeed that the shrine maiden who was fleeing her duties would receive a Vision for doing just that.<br>This, of course, was the very first \"certification\" that Shinobu would receive — from a god, certifying her freedom.<br>Indeed, Miyuki, who had intended to stop her at first, had a change of heart upon witnessing this sign, agreeing to help convince their parents.<br>...It was also due to this that she would willingly surrender her Vision while the Vision Hunt Decree was ongoing.<br>For one thing, she did not intend to make life difficult for her friend in the Tenryou Commission, but for the other, the Vision was but one of her many, many certificates.<br>Most things in life could, in any case, be settled without the use of a Vision, nor could the truly obdurate problems be dismissed simply by the dint of that device.<br>Removing generations worth of prejudice, for example, or searching for true, unbound freedom.<br>...Or, you know, stopping those dolts in the Arataki Gang from chomping at the bit to \"help\" her win her Vision back.",
+                "Title": "神の目",
+                "Content": "神社を去る日、久岐忍は「巫女」を務めていた頃に持っていたすべての物を家に残し、最小限の荷物だけをまとめた。<br>だから、荷物を手に取った瞬間、それが重いことにすぐ気付いた——「あれ、手拭いぐらいしか入れてないのに？」<br>少し探ってみると、なんと荷物からは光り輝く「神の目」が出てきた。その美しい輝きには、彼女の姉である久岐幸も見とれてしまったという。<br>皮肉なことに、神に仕えるはずの巫女は、神社からの脱走を決めたことで初めて神の目に振り向いてもらえたのである。<br>これは忍が手に入れた、最初の「証」であった。神から授かり、自由を証明するもの。<br>彼女を止めようとしていた幸も、この光景を見て考えを改め、両親は自分がどうにかすると請け負った。<br>…「目狩り令」の時、久岐忍は自らの意志で神の目を渡した。<br>一つは、天領奉行にいる知り合いに迷惑をかけたくないという思いがあったからだ。そしてもう一つは、忍にとっての「神の目」が、彼女の持つ数ある資格証明のうち、たった一つのものに過ぎなかったからである。<br>人が生きていく上で遭遇するほとんどのことは、「神の目」がなくても対処できる。本当に厄介な難題については、「神の目」があれば簡単に片付けられると言うような類のものではない。<br>例えば、何世代にもわたって蓄積されてきた先入観をいかに排除するか、とか、真の自由をいかに探すか。<br>あるいは、忍の「神の目」を一緒に取り戻すと駄々をこねて騒ぐ「荒瀧派」の連中を、いかに阻止するかという問題だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Oh... Hey there! I'm Kuki Shinobu, deputy leader of the Arataki Gang. We offer a wide range of services, including but not limited to transport and logistics, security, home repair, and musical performances. Please feel free to contact me if you need anything. Here's my card.",
+                "Title": "初めまして…",
+                "Content": "こんにちは。私は久岐忍、荒瀧派の二番手だ。うちらは貨物の運搬、警備の仕事、住宅の修繕、会場の盛り上げなど、幅広い業務を扱っている。必要があればいつでも連絡を。これが私の名刺だ、受け取ってくれ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: In a Pinch",
-                "Content": "Just let me know if you ever find yourself in a pinch. I can help you out.",
+                "Title": "世間話 · 面倒事",
+                "Content": "面倒事があれば、私に直接言うといい。解決してやろう。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Certificates",
-                "Content": "The criteria for certificate exams are straightforward enough, what it really comes down to is whether you are willing to put in the time. If you study and practice, then it's really not all that difficult.",
+                "Title": "世間話 · 資格",
+                "Content": "資格認定試験には決まった判定基準がある。だから、真面目な姿勢で勉学に励み、習練さえ積めば合格できるんだ。そう難しいことじゃない。",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Arataki Gang",
-                "Content": "If the Arataki Gang stirs up any trouble, I'll drag every last one of them back to apologize.",
+                "Title": "世間話 · 荒瀧派",
+                "Content": "もし荒瀧派が何か問題を起こしたら、あいつらを引っ張ってでも謝りに行くよ。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "We don't need an umbrella, just pick up the pace.",
+                "Title": "雨の日…",
+                "Content": "傘をさす必要はない、急ごう。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Be careful. No one wants to get struck by lightning.",
+                "Title": "雷の日…",
+                "Content": "気を付けたほうがいい。こんな天気の日に、雷に打たれたい人なんていないだろう？",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Let's just finish the job and leave. There's no need to waste time.",
+                "Title": "雪の日…",
+                "Content": "早く仕事を終わらせて帰ろう。時間を無駄にするな。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "It's a nice day, but I can't seem to shake this strange feeling... Huh, let's just hope it's my imagination.",
+                "Title": "晴れの日…",
+                "Content": "いい天気だ。ただ、どうも嫌な予感がする…私の考えすぎだといいけど。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Hmm... what a pleasant breeze.",
+                "Title": "暴風の日…",
+                "Content": "ん～心地の良い風だ。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. Going out to train? Huh, I didn't know you were so diligent.",
+                "Title": "おはよう…",
+                "Content": "おはよう。その様子、体を鍛えに行くのか？あんたって案外努力家なんだな。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Hey, what would you like to eat? I've been saving up lately, so lunch is on me.",
+                "Title": "こんにちは…",
+                "Content": "何が食べたい？最近は貯えに余裕があるんだ、昼ご飯を奢るよ。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Some commissions are better done by night. I can't trust the gang with such tasks though, so I usually do them myself.",
+                "Title": "こんばんは…",
+                "Content": "依頼の中には、夜にしか遂行できないものがある。そういうのは、あいつらに任せるのが心配だから、私が直々にやるんだ。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Go ahead and take a rest if you need. Don't worry about me.",
+                "Title": "おやすみ…",
+                "Content": "休むべき時はきちんと休め。私に構う必要はない。",
                 "Tips": []
             },
             {
-                "Title": "About Kuki Shinobu: Gang's Deputy Leader",
-                "Content": "My primary responsibilities are to bring in business and maintain a stable team... uh, as well as bailing out the gang from the Police Station, returning snacks and toys to kids, and catching anyone secretly slacking off during a job... I guess you could say all this extra work comes with being part of the Arataki Gang. I suppose that leaders of other groups wouldn't have to put up with that kind of stuff. But then again, no one else could do the job like me.",
+                "Title": "久岐忍自身について · 二番手",
+                "Content": "業務開拓や仲間の関係維持が私の責務だ。それ以外にも——奉行所に行って仲間の保釈を求めたり、お菓子とおもちゃを元の持ち主に返したり、仕事を引き受けたのに隠れてサボっている成員を捕まえたりしている…ただ、これらの余計な仕事は荒瀧派でのみ見られるものだ。他の組織の二番手なら、理屈上こんなことをする必要はない。もちろん、やろうとしたって私のようにはできないだろうがな。",
                 "Tips": []
             },
             {
-                "Title": "About Kuki Shinobu: Backup Plan",
-                "Content": "Hmm? What would happen if the gang ever disbanded? First of all, that would never happen. Secondly, even if that did happen, I've got nothing to worry about. I've always got a way to make ends meet.",
+                "Title": "久岐忍自身について · 退路",
+                "Content": "荒瀧派の解散？まず、そのようなことは起こらない。次に、万が一そうなったとしても、私が心配する必要はないんだ。腹を空かせることになるのは私じゃないからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Notes",
-                "Content": "Come find me if you ever suddenly want to become certified in anything. I'll lend you all my notes for the exam. Believe me, my notes are detailed enough to help anybody pass.",
+                "Title": "筆記帳について…",
+                "Content": "もし何かの資格を取りたいと思ったら、私に言うといい。筆記帳を貸してやるよ。要点や注釈が細かく書いてあるから、きっと理解しやすいはずだ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Cleaning Up the Mess",
-                "Content": "Whether you are in the Arataki Gang or not, I'll never treat you as an outsider. Just go ahead and leave the logistics and planning to me. Trust me, I'm an expert. I can handle anything, no matter how complicated it might seem. Huh? You're concerned about my safety? Hehe, don't worry, all these years of experience aren't just for show.",
+                "Title": "裏の仕事について…",
+                "Content": "あんたが荒瀧派の一員であろうとなかろうと、外の人として扱うつもりはない。だから、あんたは迷わず前へ進むといい。裏の仕事は私に任せろ。心配せずとも、こういったことは私の専門分野だ、いくら煩雑なことでも完璧にこなせる。私のことが心配？ふふっ、安心してくれ、ここ数年の苦労と経験は、何も無駄なことじゃないからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Just like a certificate, this Vision is solid proof of my capabilities. The only difference is that I'm still not certain about a Vision's assessment criteria.",
+                "Title": "「神の目」について…",
+                "Content": "資格証と同じように、これは私の能力が認められた証だ。ただ、その評価基準が何なのかは、未だに分からない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Face Mask",
-                "Content": "I wear a mask because I don't want to be recognized by anybody, especially when I'm working with the Arataki Gang. If someone I know manages to recognize me, they're sure to make a big fuss about it... It gives me a headache just thinking about it. I won't ever let it happen again! Ahem, never mind...",
+                "Title": "シェアしたいこと · 面頬",
+                "Content": "面頬をつけているのは、知り合いにバレたくないからだ。特に荒瀧派のやつらと外で任務を行う時、知り合いに遭遇して何か言われでもしたら、あいつら、わいわいやじるに違いない…考えただけで、腹が立ってきた。あんな思いはもう二度と御免だ…！こほん、何でもない、忘れてくれ。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Gang Bylaws",
-                "Content": "I came up with the Gang Bylaws so everyone would have a set of guidelines to follow. Huh? Why are they willing to follow my rules? Because both my words and my fists are very persuasive.",
+                "Title": "シェアしたいこと · 派中法度",
+                "Content": "私が荒瀧派の「派中法度」を定めた以上、あいつらは法度に従って行動すべきだ。うん？なんで私の言うことを聞いてくれるのかって？それは、私のほうがあいつらより説得力があるからだ。私の言葉と拳には、それなりの重みがあるということだな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "There is a saying circulating among the shrines claiming that if you weave Naku Weed into a ring and wrap it around your body, it can dispel disaster and bring good fortune. So, do you believe that? I, however, personally find the plant's paralyzing effect a little more practical.",
+                "Title": "興味のあること…",
+                "Content": "神社にはこんな説法がある——鳴草の冠を作り、それを身にまとえば、災いを払って幸福を祈ることができると。あんたは信じるか？私は、鳴草は麻痺効果のほうが実用的だと思うが。",
                 "Tips": []
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "After the Sakoku Decree was lifted, the Raiden Shogun issued many decrees aimed at supporting the development of various industries. All those certificates I received during the Sakoku Decree are coming in real handy now, and the gang is finally out of the red... Fate really does have its ways. Who would've thought after all that, I'd still have her to thank?",
+                "Title": "雷電将軍について…",
+                "Content": "鎖国令が解除されてから、雷電将軍は各業界の発展を支援する様々な法令を公布した。私が鎖国中に取った資格はいずれも活躍の場面が増え、荒瀧派もそれほどお金に困らなくて済むようになった…禍福倚伏ということわざがあるが、まさか最終的にあの方に感謝することになるとはな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Transient Dreams\""
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Madam Kujou? Yes, she's a friend of mine. Hmm? You're surprised that I know her? Oh, you must've misunderstood, I knew her from before I joined the Arataki Gang. Heh, in fact, it's hard to tell who's the winner whenever we spar.",
+                "Title": "九条裟羅について…",
+                "Content": "九条さんのことか？彼女は私の友人だ。うん？私が彼女のことを知っているのが意外だって？ああ、誤解しているかもしれないが、彼女とは私が荒瀧派に入る前からの付き合いだ。彼女との決着は、未だについていない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "You can't imagine how boring it is to be a shrine maiden. Even Lady Guuji from the Grand Narukami Shrine has her publishing gig to break up the monotony. I will never go back to being a shrine maiden. Never.",
+                "Title": "八重神子について…",
+                "Content": "あの鳴神大社の宮司様でさえ、副業をやることで退屈をしのぐ。巫女がどれほど退屈な仕事なのか、これで分かっただろう。だから私は、また巫女に戻るような真似は絶対にしない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "The boss has a lot of unpleasant memories from his past, but he still manages to stay positive. I'd say that kind of resilience is pretty rare. He treats us well and his character has a good effect on everyone in the gang. Of course, it's never an excuse for him to run amok with no consideration for others. Just let me know if he ever causes you any trouble and I'll be sure to make him regret ever being rude to you.",
+                "Title": "荒瀧一斗について…",
+                "Content": "親分はつらい過去をたくさん持っている。だがそれでも、いつも明るく楽観的でいられるのが親分の凄いところだ。親分は私たちに優しいし、その純粋さも荒瀧派のみんなを感化している。もちろん、それは親分が暴れて他人に迷惑をかけていい理由にはならない。もし親分があんたにちょっかいでも出したら、私に言うといい。しっかりと懲らしめて、あんたに無礼を働いたことを後悔させてやるから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yanfei",
-                "Content": "Back then I had an argument with my family and I only wanted to run away as far as I could. So, I went to study law in Liyue, but thanks to this experience, I got to meet Yanfei. She's like a walking law encyclopedia. Huh? Me? I have a certificate but there are a lot of restrictions for practicing law... It's not really the right field for me.",
+                "Title": "煙緋について…",
+                "Content": "あの頃、私は家族と大喧嘩したんだ。だからとにかく遠いところへ逃げたくて、それで璃月に法律を勉強しに行った。だがそのおかげで、煙緋先輩と知り合えたんだ。法律に関して、彼女はまるで生き字引きさ。私？私も一応、資格を持っているが、この業界には制約が多くて向いていない…私の天職は他にある。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "He's different from the other Doushin of the Tenryou Commission. I have yet to see him on patrol or apprehend anyone, and he occasionally comes to me to buy intelligence. In exchange, I asked him to put in a good word for me whenever I'm bailing people out of the Police Station. He gladly agreed. I'd say that's a pretty good deal... After all, getting the boys to keep their eyes and ears open on the streets is easy enough.",
+                "Title": "鹿野院平蔵について…",
+                "Content": "そこらにいる天領奉行の同心と違って、彼が見回りや捕り物をしている姿を私は見たことがない。だが、たまに私のところに来て、情報を買っていくんだ。その見返りとして、私は奉行所に連行された仲間の保釈を求める際に、上手く口を利いてくれるよう頼んでいる。もちろん、彼もその条件を快諾してくれているよ。実に悪くない取引だ。何せ、仲間たちに市井の情報を集めてもらうのなんて、簡単なことだからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kuki Shinobu: I",
-                "Content": "I've worked many different jobs and I'm certified in a variety of fields. In terms of management, I've led a small team and have been responsible for delegating tasks and allocating resources according to... Uh, sorry, don't mind me... Sometimes I still slip into interview mode.",
+                "Title": "久岐忍を知る · 1",
+                "Content": "私は色々な仕事をしたことがあり、それに関連する資格もたくさん持っています。管理業務に関しては、小さなチームを率いた経験を持ち、人員の総合管理と資源の配分を担当してい…あっ、すまない、面接をたくさん受けてきたから…どうも癖になってしまったようだ。気にするな。",
                 "Tips": []
             },
             {
-                "Title": "More About Kuki Shinobu: II",
-                "Content": "I come from a family of shrine maidens but I'm not cut out for that kind of work at all. When I ran away from home, I immediately thought I should learn as much as possible to support myself. I studied everything from cooking, tailoring, and fighting, to legal consulting, publishing, and editing... It wasn't until I really settled into society that I realized I've learned everything I need.",
+                "Title": "久岐忍を知る · 2",
+                "Content": "私は巫女の一族に生まれたが、巫女の仕事には向いていない。家から逃げ出したばかりの頃、私はこう思った——生きていくために、たくさんの経験を積まなければならないと。だから、料理人や、裁縫師、格闘家、法律家、出版社の編集者など…様々な資格を取った。その後、社会に出てはじめて、私の学んだことがすでに十分すぎるものだったということに気付いたんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Kuki Shinobu: III",
-                "Content": "Hmm? You think I've got good social skills? Well, you could say I've seen a lot of the world by now. I've learned how to read people based on their expressions and body language. Besides, nine times out of ten, it's the gang getting in trouble. I don't mind putting on a face to get us out of a sticky predicament, but I still prefer not to smile.",
+                "Title": "久岐忍を知る · 3",
+                "Content": "人との付き合い方が上手だって？ふっ…長いこと外をさすらっていたから、その間に人の顔色を窺う方法を学んだのさ。それに悪いのは大体こちらだ。ああいう顔を見せるのは別に苦じゃないが、できることなら、愛想笑いなんかせずにやり過ごせたらと思うよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kuki Shinobu: IV",
-                "Content": "When I first joined the Arataki Gang, the boss told me to teach the others how to fight. So the first thing I did was beat them up, one by one. I was a little surprised that even in their bruised and swollen state they still respectfully called me Shinobu and asked me to lead them. Hmph, at that moment, I knew they really were a big bunch of idiots... But that's fine, even a group like this won't slow me down, I'll just take care of everything myself.",
+                "Title": "久岐忍を知る · 4",
+                "Content": "荒瀧派に加入したばかりの頃、子分たちにケンカの仕方を教えるよう親分に言われたんだ。だから、私が荒瀧派に入って最初にしたことは、あいつらを全員ぶん殴ることだった。でも、みんな顔を腫らしながら目を大きく見開き、私を「忍の姉御」って呼んだんだよ。しかも、これからは私についていくともね。ふん、あいつらがバカだということは、あの時に知ったんだ。でも大丈夫、バカでも私の足を引っ張ることはない。何かあったら、私がすべて解決するからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Kuki Shinobu: V",
-                "Content": "It's my own decision to stay in the Arataki Gang. It can be pretty annoying having to clean up their mess all the time, but in return, they treat me with a sincerity that is irreplaceable... They always save the best things for me and never leave me feeling down. When I announced my decision to stay in the gang, they all cheered for me. I know outsiders don't think very highly of the Arataki Gang, and the members themselves don't really care what others think. But, I still want to strive to change the impression we leave. I might complain about them from time to time as my family, but I'll never let anyone badmouth them.",
+                "Title": "久岐忍を知る · 5",
+                "Content": "荒瀧派に残ったのは私自身の選択だ。問題の後始末をさせられるのは確かにイラッとするが、あいつらからは掛けがえのない誠実な気持ちも受け取っている…あいつらは私のために一番いいものを残しておいてくれるんだ。私が何かを決めた時も、水を差したりせずに、いつも大袈裟に拍手したり口笛を吹いたりして盛り上げてくれる…もちろん、荒瀧派の外での評判があまりよくないのは知っている。あいつらはあまり気にしていないが、私は頑張ってみたいんだ——他の人が抱いている荒瀧派の印象を変えたい。だって「家族」って、自分は愚痴を言ってもいいが、他人からは悪口を言われたくない存在だろ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Kuki Shinobu's Hobbies",
-                "Content": "Being in the gang means having lots of free time. I often finish reading a whole book or even pass a certificate exam before I even realize it. Kinda nice, wouldn't you agree? When my family asks about me, at least I can tell them I don't waste my time, and when I go job hunting, I have lots of qualifications to rely on. In this ultra-competitive society, a misfit like myself with all these certificates will never go hungry.",
+                "Title": "久岐忍の趣味…",
+                "Content": "普段、荒瀧派で過ごしている時、暇を持て余して本を一気読みしたり、資格を取ったりすることがよくある。そういうのも別に悪くないだろ？たとえ家の人に何をしているのか聞かれても、人生を無駄に過ごしているわけじゃないと答えられる。それに、仕事の交渉にも使えるからな。実力を重んじるこの社会において、私のように資格を持っている傾奇者は、どこに行こうとも腹を空かせることはない。",
                 "Tips": []
             },
             {
-                "Title": "Kuki Shinobu's Troubles",
-                "Content": "Back then, I wanted to avoid getting dragged back to the shrine at all cost, so I had to find a way to stand on my own two feet. So far, I think I'm doing alright.",
+                "Title": "久岐忍の悩み…",
+                "Content": "昔、巫女の仕事に戻るのが嫌だったから、自立することを決めたんだ。少なくとも、今のところはきちんとやれている。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Even after eating something really filling like ramen or gyoza, I still always want to finish my meal with a small bowl of rice. Rice is just delicious, that's all. Is there a problem with that?",
+                "Title": "好きな食べ物…",
+                "Content": "たとえラーメンや餃子など、満腹感を得られるものを食べた直後だとしても、最後はやはりご飯一杯で締めたい。お米は美味しい、それに限る。何か問題でも？",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "There's a saying I heard in Liyue: \"There is no bad food, only bad cooks.\" After getting my license as a chef, I became even more convinced that this is absolutely true.",
+                "Title": "嫌いな食べ物…",
+                "Content": "料理人の資格を取った後、璃月で聞いたあの言葉をさらに確信するようになったよ——この世に不味い食べ物はない、あるのはダメな料理人だけだって。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This is truly exceptional. Ehem... I'll just have another bite.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "なかなかの腕前だ。こほん…もう一口いただこう。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Did you make this? Hmm... you're more than qualified to be a chef.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "あんたが作ったのか？うん…この腕前なら料理人の資格を取るのに十分だろう。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Honestly, did you use the wrong seasonings?",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "率直に言うけど、あんた、調味料を間違えたんじゃないか？",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Here, take this special dart made from Naku Weed. Be careful, yep, that's the way to hold it... Make sure you predict the trajectory before you throw it... Hehe, I'm happy that you like it. Oh, don't treat it like a toy, it's still quite dangerous. If you want to practice a little more, I can teach you.",
+                "Title": "誕生日…",
+                "Content": "お誕生日おめでとう。ほら、この鳴草特製の手裏剣をあんたにやろう。気をつけて…うん、そう…そうやって持って…投げる前にきちんと角度の計算を忘れずに…ふふっ、気に入ってくれたようで安心した。ああ、それと、決しておもちゃ扱いしないこと。こう見えて危険な代物だ。それから、もっと練習したければ私が教えよう。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "If you haven't mastered the basics, then there's no point in even trying to discuss it. That's the purpose of a basic-level certificate, to show you actually know something.",
+                "Title": "突破した感想 · 起",
+                "Content": "基礎的な技術が不合格であれば、他のことはもっと話にならない。これこそが、初級の資格証の存在意義だ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I have an intermediate certificate, which means that I'm qualified to handle most problems. Is there anything I can help you with?",
+                "Title": "突破した感想 · 承",
+                "Content": "中級の資格証も手に入った。これでほとんどの問題は解決できるようになっただろう。私に解決してほしいことはあるか？",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Earning an advanced certificate is not easy, it requires both talent and actual combat experience.",
+                "Title": "突破した感想 · 転",
+                "Content": "上級の資格証はそう簡単に手に入らないものだ。才能と実務経験、どちらも欠けてはならない。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Certificates are useful for judging professional skills but they fail to measure the amount of effort or emotional investment involved. Our friendship has gone beyond something that can be expressed with a simple \"thank you.\" Let me express my feelings by always giving the very best of my abilities.",
+                "Title": "突破した感想 · 結",
+                "Content": "資格証はあくまで技術の専門性を評価するためのもので、それに注いだ努力や想いを数値化することはできない。それに、あんたとの付き合いも、感謝の言葉一つで表せるようなものじゃない。だから、私の一番得意な「行動」で説明するよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Our bond is strong!",
+                "Title": "元素スキル · 1",
+                "Content": "鳴草の輪！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Dissipate!",
+                "Title": "元素スキル · 2",
+                "Content": "厄祓い！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Stand with me.",
+                "Title": "元素スキル · 3",
+                "Content": "しっかり立ってな。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "I'll settle this!",
+                "Title": "元素爆発 · 1",
+                "Content": "おとなしくしな！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Lightning... purifies!",
+                "Title": "元素爆発 · 2",
+                "Content": "祈雷…祓除！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Out of my way.",
+                "Title": "元素爆発 · 3",
+                "Content": "邪魔をするな。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Every little bit counts.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "うん、塵も積もれば山となる。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Alright, this'll do.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "今回もうまくいきそうだな。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "It's all yours.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "あんたにやるよ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Stop right there.",
+                "Title": "HP低下 · 1",
+                "Content": "待 · ち · な · さ · い…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Now I'm mad...",
+                "Title": "HP低下 · 2",
+                "Content": "私を怒らせたな…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Alright, it's my turn...",
+                "Title": "HP低下 · 3",
+                "Content": "ふん、次は私の番だ…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "I'll clean this up.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "後始末は私がやる。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I'm qualified to handle this.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "無理はせず、私に任せろ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Sorry... for the trouble...",
+                "Title": "戦闘不能 · 1",
+                "Content": "今回は…迷惑をかけてしまったな…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Take care of... the gang...",
+                "Title": "戦闘不能 · 2",
+                "Content": "荒瀧派はあんたに任せるよ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "What a humiliation...",
+                "Title": "戦闘不能 · 3",
+                "Content": "これは…私への侮辱だ…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Again.",
+                "Title": "ダメージを受ける · 1",
+                "Content": "もう一度。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Just you wait!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "待て！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Looking for a fight?",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "殴られたいの？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Wait for my signal.",
+                "Title": "チーム加入 · 1",
+                "Content": "私の合図を見てから行動するんだ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "What'd they do this time?",
+                "Title": "チーム加入 · 2",
+                "Content": "今回はどんな問題だ？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Don't tell me they did it again...",
+                "Title": "チーム加入 · 3",
+                "Content": "収拾のつかない仕事じゃないといいが。",
                 "Tips": []
             }
         ]
@@ -440,8 +440,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Arataki's Demonic Deputy",
-                "Desc": "Kuki Shinobu's outfit. The iconic oni mask she wears symbolizes her role as the Arataki Gang's terrifying \"demonic deputy.\"",
+                "Name": "荒瀧·鬼の副手",
+                "Desc": "久岐忍の衣装。特徴的な鬼の面は、荒瀧派の中でもっとも威厳に満ちた「鬼の副手」であることを象徴している。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -449,9 +449,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108388,
             "JD": 108329,
-            "Name": "<b></b>",
-            "Eff": "Decreases all party members' climbing and sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Kuki Shinobu's specialty. The soft egg skin almost seems to dance upon a stage made from sauce, with fluffy rice wrapped under its swaying skirt. This would even be a match for the work of Uyuu Restaurant's head chef. Truly, Shinobu's chef license was not earned in vain.",
+            "Name": "<b>オムライス·ワルツ</b>",
+            "Eff": "チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "久岐忍のオリジナル料理。柔らかなたまごがソースの作り上げた舞台で踊り出し、はんなりと舞う袂が甘くふわりとしたご飯を包む。烏有亭の料理人にも劣らぬ一品を作れるなんて、さすが忍。料理人の資格を持っているだけある！",
             "Recipe": {
                 "100062": 4,
                 "100092": 3,
@@ -460,8 +460,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"You know those Naku Weed rings they have in Inazuma? You know, the kind that can drive out evil? Shinobu got the idea that since wicked things won't cross their boundaries willingly, we could make them into items that could be actively used. Ah, her talent for being a shrine maiden truly is frightening...\"",
+            "Name": "<b>久岐忍·絡</b>",
+            "Desc": "名刺の飾り紋。<br>「稲妻には、くぐれば邪悪を祓えるという鳴草の輪があるでしょう？そこで忍は、邪悪なものが自ら輪をくぐらないのであれば、草輪を人を取り囲むようなものとして作ればいいと考えました。妹の巫女としての才能は、恐ろしいくらいです。」",
             "Pic": "UI_NameCardPic_Shinobu_P"
         }
     }

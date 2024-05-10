@@ -4,466 +4,466 @@ var _AvatarFetterConfig_ = {
     "2": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "A pair of siblings have inherited the Kamisato Clan, one of the three most respected and prestigious clans in Inazuma City.<br>The elder brother, Ayato, is the head of the clan and is in charge of government affairs. While his younger sister, Ayaka, known by all as the Princess, takes care of the clan's internal and external affairs.<br>Ayaka often appears at social occasions and has more interactions with the common folk. As such, she is better known by the people and has gained a higher reputation than her elder brother. This has earned her the elegant title of Shirasagi Himegimi.<br>As is known to all, Ayaka, the daughter of the Kamisato family, is a figure greatly admired by the people for her beauty, dignified demeanor, and noble character.",
+                "Title": "キャラクター詳細",
+                "Content": "稲妻城で最も崇高なる三大名門の一つ——神里家を受け継いだのは、二人の兄妹である。<br>兄の綾人は「当主」として政務を取り仕切り、妹の綾華は「姫君」として家の事務を担当している。<br>綾華はよく社交場に現れるため、民衆との交流も多い。結果、人々により知られている彼女の方が兄よりも名声が高く、「白鷺の姫君」として親しまれている。<br>周知のように、神里家の令嬢である綾華さまは、容姿端麗で品行方正な人物であり、人々から深く慕われている。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Across Inazuma, all affairs of state that do not go up to the Raiden Shogun are largely handled by the Triarchal Council.<br>The Council's executive powers are, in turn, divided amongst three groups known as the Tri-Commission: the Yashiro Commission, the Tenryou Commission, and the Kanjou Commission.<br>The three clans that hold power over these Commissions are as follows: Kamisato, Kujou, and Hiiragi. These three great clans are known throughout Inazuma.<br>Kamisato Ayaka is the young lady of the Yashiro Commission's Kamisato Clan, known far and wide as the Shirasagi Himegimi.<br>When asked the whys and wherefores of such a nickname, many Inazumans have their own explanations...<br>\"Lady Ayaka is as graceful and pure as an egret. And just look at her elegance, her clever yet proper speech — why should she not be named a Princess?\"<br>\"Lady Ayaka may be of noble birth, but she is gentle and polite to us. She is kind, loyal, and is willing to help others. She even went against the opinions of others and took in that commoner, Thoma.\"<br>There are as many opinions concerning this as there are people, but none can say where the \"Shirasagi Himegimi\" nickname actually originated.<br>Still, Ayaka's popularity amongst the people is quite plain to see.",
+                "Title": "キャラクターストーリー1",
+                "Content": "稲妻では、雷電将軍のところまで届かぬ事務は、そのほとんどが「評定所」によって処理される。<br>「評定所」の議事権利は三家に分かれており、三奉行と呼ばれている。すなわち——「社奉行」、「天領奉行」、「勘定奉行」である。<br>この3つの奉行権利を有する一族の名が、神里、九条、そして、柊。稲妻で知らない人などいないほど有名な御三家である。<br>そして神里綾華は、まさに社奉行神里家の令嬢、かの有名な「白鷺の姫君」だ。<br>なぜ彼女が白鷺の姫君と呼ばれているか、稲妻人はそれぞれ違った解釈を持っている——<br>「綾華さまは白鷺のように優雅で高貴な方です。見てください、あの澄んだ美しいお姿、知的で丁寧な言葉遣い。まさにお姫様ではないでしょうか？」<br>「綾華さまは、身分が高いとはいえ、私たちにも礼儀正しく、親身に接してくれるんです。彼女は優しくて寛大で、人々に手を貸すことを惜しみません。知ってますか？周りの反対を押し切って、庶民であるトーマさんを引き取ったのも彼女なんですよ。」<br>数々の意見があるが、「白鷺の姫君」の名の由来について、正確に言える者は誰もいない。<br>ただ、綾華が人々に慕われていることだけは、一目瞭然だろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "As the daughter of the Yashiro Commission's Kamisato Clan, Ayaka always has to remain alert to the jostling for power between noble families.<br>Being young, yet already famed throughout the land, she has been the inevitable target of provocation on the part of other noble scions who have grown jealous of the Kamisato siblings.<br>The creation and maintenance of a public image may be a formality, but for a house of standing like the Kamisato Clan, even meaningless routine has social significance.<br>Failing to take part in the tangled web of Inazuman political relations risks their position as head of the Yashiro Commission. As such, the two siblings came to an accord.<br>The elder brother, Ayato, preferring not to show his face too often, would busy himself with government affairs, while the act of maintaining the clan's image would be the responsibility of the elegant, socially-adroit younger sister, Ayaka.<br>Through her dignified, demure, and polite posture, Ayaka has very much secured a place for herself in the social arena. Whether she is negotiating with potential partners or dealing with difficult nobles, her actions are all well-founded and beyond reproach.<br>The internal clan affairs are also in her care. Indeed, their estates may have descended into chaos already, if not for her.",
+                "Title": "キャラクターストーリー2",
+                "Content": "社奉行神里家の娘として、綾華は常に公家同士の権力争いに気を配らなければならない。<br>彼女は若くして天下に名を馳せた。そのため、時に、神里家兄妹に嫉妬する名門の子息たちに挑発されることもある。<br>公共へと向けた印象を作ることは、本来は形式主義である。だが神里家の場合は、その地位から、そのように無意味な慣習でも社会的な重要性を持っている。<br>稲妻の関係網に参加しなければ、社奉行の地位が揺らいでしまう。そのため、兄妹はあることに対して合意に達した。<br>兄の綾人は政務で忙しく、顔をあまり出さない。神里家の公共の場での印象は、上品で社交的な妹の綾華に任せている。<br>控えめでおしとやか、礼儀正しく優雅な綾華は、社交的な場での地位を確立している。潜在的な仕事相手との交渉も、気難しい貴族とのやり取りも、彼女は上手にこなし、非の打ち所がない。<br>また、お家の内部の事柄も、ほとんど綾華が管理している。彼女がいなければ、家はとっくに混乱に陥っているだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "One autumn afternoon, Ayaka was on her way home from completing certain minor affairs when she happened to hear an old voice singing from within an old house.<br>Within was an old woman, blind in both eyes, whose stick-thin fingers produced music like flowing water as they plucked at her instrument's strings.<br>Perhaps it was due to her sharp ears, but the old lady heard Ayaka's footsteps and inquired as to who was outside. Not wishing to trouble the old lady, Ayaka replied that she was a nearby resident who had gotten lost and entered this place.<br>As a member of the Yashiro Commission, Ayaka was well-acquainted with the people's lives and quickly recognized this solitary old lady as the very same person who busked in the city streets when the weather was good.<br>The tune was outdated, and so was the song. As one who could not see, this lady had long fallen out of step with the times. Even in the nation that pursues eternity, some still endured such hard lives.<br>Out of the goodness of her heart, Ayaka, thusly incognito, spent a long time chatting with the old lady. Taking Ayaka for an ordinary maiden, the old lady spoke of the method of making and playing the koto, and even gave her some tea leaves that she had kept stored up.<br>Compared to the exquisite leaves that the Kamisato Clan had in stock, these rough leaves may as well have been grass, but Ayaka accepted them while profusely thanking her.<br>That day, she thought of her parents many times. Had they been around, would they not have grown this old someday?<br>Returning home, she spoke of her encounter with her brother, and the two siblings shared the rustic tea gifted to her by the old lady.<br>Afterward, Ayaka would come to see that old lady again every few days, each time posing as a person living nearby, and each time bringing with her some daily necessities that were well-loved by the common folk.<br>\"The sakura trees in the streets have bloomed again,\" Ayaka said to the old lady with a smile, \"and they are as lovely as your music.\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "ある秋の午後。綾華が用事を済ませて家に帰る途中、偶然にも古い屋敷の中から年老いた歌声を聞いた。<br>屋内に住んでいたのは失明した老婦人だった。やせ細った指で弦をつま弾き、木製の琴から出る音はまるで水の流れのようだった。<br>耳が良かったからか、老人は足音に気付くと、門の外の人が誰なのか尋ねた。綾華は彼女に迷惑をかけたくないと思い、自分はただの迷子で、誤ってここに入ってしまった近所の住民だと告げた。<br>社奉行として、綾華は民をよく知っている。一目見てすぐ、この子供のいない老人が、よく晴れた日に路上で弾き語りをして稼いでいる人だと気付いた。<br>古くて時代遅れの曲、歌も然り。目が見えない老人は、すでに他人とは随分遅れている。永遠を追求する国にすら、このような苦労をして生きている人がいるのだ。<br>好意から、綾華は自身の身分を隠して老人と話をした。老人は彼女を普通の少女だと思い、琴の作り方や弾き方を教え、さらには自分が集めていた茶葉を分けた。<br>神里家に常備されている極上の茶葉と比べ、この粗茶は草の葉程度のものだろう。しかし綾華はそれを大事に受け取り、何度も老人に礼を言った。<br>この日、彼女は何度も両親のことを思い出していた。もしまだ両親が生きていたら、このように歳を取っていたのだろう。<br>家に帰った綾華はこのことを兄の綾人に告げ、老人から贈られた粗茶を二人で飲んだ。<br>その後、綾華は一定の期間ごとに老人に会いに行った。依然として付近の住民の名義で、彼女のために平民が愛用する生活必需品を贈っていた。<br>「町の緋櫻が咲きました。」綾華は微笑みながら老人に言う。「貴方の琴の音と同じように、美しく。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "In people's imagination, the nobility's living expenses are orders of magnitude above the common folk. So for someone as noble as Kamisato Ayaka, surely she too must lead a life of wanton luxury.<br>This statement is only half right, however.<br>Ayaka does ostensibly live in a much more particular manner than the ordinary citizen.<br>The costs of studying flower arrangement and tea ceremony, sampling fine teas, and enjoying exotic flowers daily are also by no means small. However, these are all skills that she must master as a young lady of a noble house — such commitments can hardly be called \"wanton.\"<br>The things that can truly make Ayaka smile are, in fact, ordinary things that even the common folk can enjoy.<br>The making of snacks, fishing for goldfish by the ponds, squirreling herself away to read the latest novels from Yae Publishing House... Each one of these is but a tiny matter.<br>At such times, she is not the adored Shirasagi Himegimi, or Lady Ayaka, mistress of the great Kamisato estates. She is just \"Ayaka,\" an ordinary girl like any other.<br>Here, she sets her dignified externalized persona aside and sets her true, casual self free. Only as \"Ayaka\" can she lay down her heavy burdens and do the things that ordinary girls can do.<br>When hungry at night, she sneaks past the servants into the kitchen and makes herself some chazuke while humming a little tune. During tea ceremony classes, she might surreptitiously try to use the tea leaves to indulge in some romance-related astrology... The list of her little escapades goes on.<br>Though she has never told anyone this, Ayaka treasures her time as an ordinary girl above all else, for these moments of freedom are things she rarely ever has.",
+                "Title": "キャラクターストーリー4",
+                "Content": "一般的な想像では、武家の生活は庶民とは桁違いのものだと思われているだろう。ならばきっと、高貴な神里綾華も、極めて贅沢な生活を送っているに違いない。<br>しかし、その考えは半分しか合っていない。<br>形から見れば、綾華の生活は確かに普通の民より凝っている。<br>普段は華道、茶道、名茶の試飲、珍しい花の鑑賞など、多くの費用がかかる。しかし、それは武家の令嬢として備えておくべきスキルであり、「放漫」というわけではない。<br>真に綾華を笑顔にすることができるのは、まさに庶民でも楽しめる普通のことだ。<br>お菓子を作ったり、池で金魚すくいで遊んだり、隠れて八重堂の最新小説を読んだり…どれも些細なことである。<br>そのような時の彼女は、人々に慕われる白鷺の姫君でも、神里家の屋敷を取り仕切る綾華さまでもなく、ただの「少女綾華」なのだ。<br>厳かなイメージを脇に置き、気ままに自身を表すこと。「少女綾華」として居る時だけ、重責を下ろすことができる。<br>深夜にお腹が空けば、使用人を避けながらこっそり厨房へ行き、歌を口ずさみながらお茶漬けを作る。茶道の授業の時、こっそりと茶葉の形で恋愛運を占う…などなど。<br>これまで誰にも言ったことはないが、綾華は自身が普通の少女でいる時間をとても大切にしている。なぜなら、このような自由な時間は滅多にないからである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The tutors who guide Ayaka in her various arts once used to say: whether in tea ceremony, chess, the art of the sword, or all other affairs of elegance, Ayaka is already a master.<br>She is clearly already a noble lady of superb bearing, skilled with both the pen and the sword. To be able to teach such a pupil is a teacher's pride and joy.<br>Still, Ayaka thinks quietly to herself, does she truly have no regrets?<br>The essence of tea is peace and quiet.<br>The heart of the sword is the keenest edge.<br>The soul of chess is the wisdom to grasp the bigger picture.<br>These three she has grasped indeed, and the spirit of true friendship also.<br>And yet, Ayaka is still waiting for a friend to emerge who can walk alongside her on equal footing and stand by her side.<br>That person cannot see her as a member of the Yashiro Commission, or as the Shirasagi Himegimi, nor will their conduct towards her be bound by decorum or status. And if possible, they might also be well-versed in a great many fields of study, and have witnessed all manner of interesting things... and perhaps they might even be able to tell her a story in a pinch.<br>Only such a person might become Ayaka's bosom friend.<br>\"Surely, this is not too much to ask... But where might I find such a person?\"",
+                "Title": "キャラクターストーリー5",
+                "Content": "様々な技能で綾華を指導している先生方は、みな、満足そうに言う——茶道、剣道、棋道、それらのいずれにおいても、綾華は完全に習得していると。<br>彼女は文武両道で、容姿端麗な武家の令嬢なのだ。そんな学生を指導できるのは、指導者としても嬉しいことに違いない。<br>しかし…本当に後悔はないのだろうか？綾華は静かにそのことについて考える。<br>茶の心、和敬清寂な正の心。<br>剣の心、鋭く勢いのある武の心。<br>棋の心、状況を判断する慧の心。<br>茶の心、剣の心、棋の心、すべて彼女の心である。それに加え、友人に対する真心も持っている。<br>綾華は彼女と同等に接し、肩を並べられる友人が現れることをずっと待っている。<br>その者は彼女を「社奉行」や「白鷺の姫君」とは見ず、礼儀や地位に制約されることもない。さらには数々の知識を知っていて、数々の物事を見てきた経験があり…時には、彼女に物語を聞かせるだろう。<br>そのような者こそ、彼女の親友になれるのだ。<br>「難しいことではないと思いますが…このようなお方は、いったいどこにいるのでしょうか？」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Moriwakamaru",
-                "Content": "\"Come, come, come,\"<br>\"Let's play Temari!\"<br>\"1, 2, 1, 2, 3,\"<br>\"The Temari goes up the Sacred Sakura Tree.\"<br>\"4, 5, 4, 5, 6,\"<br>\"Woosh, and over Mt. Yougou it flicks!\"<br>\"7, 8, 7, 8, 9,\"<br>\"The Temari returns into these hands of mine.\"<br>\"Yes, into little~ Ayaka's~ hands~!\"<br>This was Ayaka's favorite nursery rhyme back in the day.<br>Back then, she gave her favorite Temari the name \"Moriwakamaru,\" and she would dribble the multi-colored Moriwakamaru about while humming this very song.<br>Hearing her song, her parents and brother would be unable to stop themselves from smiling. Indeed, they would often join in the fun, tossing the Temari between them as a family.<br>But that was a long time ago, and Ayaka no longer plays games of Temari.<br>She has become an independent, powerful figure in her own right — and Moriwakamaru, the symbol of her childhood and the bearer of her precious memories, has also been stored away within Ayaka's cabinet.",
+                "Title": "杜若丸",
+                "Content": "「あんたがたどこさ」<br>「稲妻さ、稲妻どこさ」<br>「神櫻さ、神櫻どこさ」<br>「影向さ」<br>「影向山には手まりがあってさ」<br>「それをみんなで遊んで取ってさ」<br>「見てさ、持ってさ、投げてさ」<br>「それを綾華ちゃんのもとへ」<br>これが幼少期の綾華が最も好きだった童謡である。<br>当時の彼女は最も気に入っていた手まりに「杜若丸」という名を付けていた。毎日色彩鮮やかな杜若丸を叩いて遊んでは、童謡を歌っていた。<br>綾華の歌声を聞くと、父と兄は思わず微笑む、彼女の遊びに参加する時もある。家族みんなで輪になり、順番に手まりを投げる。<br>しかしそれはすでに遠い昔のことだ。今の綾華はもう手まりで遊ぶことはない。<br>彼女は今や、一人前の大物だ。子供時代を象徴し、貴重な思い出が詰まった杜若丸も、綾華のたんすの中に仕舞われている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Some years ago, the Clan underwent a huge change, and a heavy burden fell upon Ayato's shoulders. At that time, Ayaka was not yet the mature and capable person she is now.<br>She was originally a playful child, one who knew nothing of the clan's duties, and thus lacked the skill and experience needed for dealing with various kinds of people altogether.<br>But seeing her mother on her sickbed and her brother hard at work, Ayaka sensed that she too had to grow up.<br>So she decided to take up her long-disused sword arts and poetry, both staples of nobility. If she could master these two, she could at least pass for a decent lady of the Kamisato Clan, and thus help her brother show up at some festivals, alleviating his burden.<br>Truth be told, Ayaka was not preternaturally gifted and would spend much time being troubled by her inability to memorize poetry, write elegantly, or brandish her sword.<br>Yet she did not waver — a poem she failed to memorize once would be memorized fifty times, a poorly-written word would be written fifty times over, and a sword technique that failed would be swung fifty times more.<br>\"None may deflect a swing that has been practiced a thousand times.\" — This was something her mother told her.<br>When her mother left this world, Ayaka was no longer \"Little Ayaka.\" She was now Kamisato Ayaka, the young lady of the Kamisato Clan, one of the Shogun's three great clans.<br>Sword art training thus became part of her daily life and has remained so to this day without pause.<br>On one particular day, Ayaka, at last, defeated an opponent in a single strike. In that instant, as she stood in the middle of the dojo, icy flowers condensed all about her. And there, upon the tip of her sword, now hung a Vision, icy and bright.<br>\"None may deflect a swing that has been practiced a thousand times\" indeed — and even the gods may thus be moved.",
+                "Title": "神の目",
+                "Content": "何年も前、一族に大きな変化が起こり、兄の綾人に重責がのしかかった。その時、綾華はまだ今のように大人びておらず、能力もなかった。<br>彼女は元々、遊びが好きな子供であり、一族の責任などは知らず、様々な人物とやり取りをする技能も経験も不足していた。<br>しかし、病床の母と疲労した兄を見て、綾華は思ったのだ——一人前に成長しなければ。<br>そして彼女は、長い間やっていなかった剣術や詩と再び接した。これは武家としての基本的な教養であり、この二つを習得できれば、彼女はきちんとした神里家の令嬢として見なされ、兄の代わりに祭典などの場に出席することが可能になる。そうすれば、兄の負担も多少なりとも肩代わりできるだろう。<br>綾華は並外れた才能を持っているわけではない。かつては詩を覚えられず、字が綺麗に書けず、剣術も上手く繰り出せないことで悩んでいたほどだ。<br>しかし彼女が動揺したことは一度たりともない——一回で覚えられなければ五十回覚え、一回で上手く書けない字は五十回書き、一回で上手く繰り出せない剣術は五十回練習する。<br>「何千回も磨かれた素振りを止められる者はいない。」——それが、母が言った言葉であった。<br>母が亡くなってから、彼女は子供の綾華ではなくなった。今の彼女は、神里綾華。将軍の下にある三家の一つ、社奉行神里家の令嬢なのだ。<br>剣術の訓練はすでに日常生活の一環となっていて、始めた日から今まで、途切れたことはない。<br>何日目だろうか、綾華はついに敵を一撃で倒すことができるようになった。その瞬間、氷の花が道場内に咲き乱れ、道場の中心にいた彼女の刀の先には、氷のように明るい「神の目」がぶら下がっていた。<br>何千回も磨かれた素振りを止められる者はいない。それは、神さえ動かすことのできるものかもしれない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Master of Inazuma Kamisato Art Tachi Jutsu — Kamisato Ayaka, present!<br>Delighted to make your acquaintance.",
+                "Title": "初めまして…",
+                "Content": "稲妻神里流太刀術免許皆伝——神里綾華、参ります！<br>よろしくお願いします。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Stability",
-                "Content": "I only wish life could be as leisurely as this a little more often... How greedy of me.",
+                "Title": "世間話 · 長閑",
+                "Content": "この長閑な時間がもっと増えると嬉しいのですが…ふふ、私って欲張りですね。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sword",
-                "Content": "A blade is like a tea-leaf. Only those who sample it many times can appreciate its true qualities.",
+                "Title": "世間話 · 刀",
+                "Content": "刀は茶と同じく、丁寧に味わってこそ、本来の趣が分かるものです。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Zoning Out",
-                "Content": "So this is a day in the life of the Traveler... Hehe, I'm learning more about you all the time.",
+                "Title": "世間話 · ぼんやり",
+                "Content": "これが旅人さんの普段の暮らしですか。ふふ、また貴方に少し近づけた気がします。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Famous Sword",
-                "Content": "A blade embraces its duty as a jeweler cherishes their gems.",
+                "Title": "世間話 · 名刀",
+                "Content": "刀は業を支え、匠は宝を有す。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Come with me, let us find shelter from the rain.",
+                "Title": "雨の日…",
+                "Content": "私と共に雨宿りをしましょう。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Her Excellency... What is she trying to communicate?",
+                "Title": "雷の日…",
+                "Content": "将軍様…何か訴えているのでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "\"Snow that once adorned the world in silver, thaws to reveal the gleam of the fruit upon frost-laden branches.\" *sigh* How picturesque! Only some tea would make this setting more complete.",
+                "Title": "雪の日…",
+                "Content": "「この雪の 消残る時に いざ行かな<br>  山橘の 実の照るも見む」<br>…美しい景色には、やはりお茶がなくてはいけませんね。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "There's a pleasant breeze and glorious sunshine... So, where shall we go for a walk?",
+                "Title": "晴れの日…",
+                "Content": "麗らかな日和です。どこかへ行きませんか？",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Close your eyes and face the wind... It feels wonderful, doesn't it?",
+                "Title": "風の日…",
+                "Content": "目を閉じ、風を感じてみてください…どうですか？気持ちいいでしょう？",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Oh, good morning, Traveler. ...Whenever I see you in the morning, somehow, it makes me feel like... today is going to be a good day.",
+                "Title": "おはよう…",
+                "Content": "おはようございます、旅人さん。こうして朝の時間に貴方とお会いできると…良い一日を送れるような気がします。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Good afternoon. It is normal to feel drowsy after lunch, might I interest you in a game of Go to stimulate the mind?",
+                "Title": "こんにちは…",
+                "Content": "こんにちは。昼食の後はどうしても眠くなってしまいますね。眠気を覚ますために、将棋などいかがでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Greetings. An auspicious breeze blows this evening. Tonight will be peaceful.",
+                "Title": "こんばんは…",
+                "Content": "こんばんは。夜風が気持ちよく、とてもいい夜ですね。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "\"Was it one's thoughts that drew him to my dreams? Had I known it a dream, one would not have awakened.\" Hehe, I love that poem.",
+                "Title": "おやすみ…",
+                "Content": "夢と知っていれば目覚めぬものを、もう少し一緒にいさせてほしいのに。",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayaka: Yashiro Commission",
-                "Content": "\"Inazuma Shogunate, Yashiro Commission, Kamisato Clan.\" Widely known as one of the most distinguished clans in all of Inazuma, it is the branch of the Tri-Commission that manages ceremonial and cultural affairs. Since my parents passed, Brother and I assumed responsibility for all clan matters, big and small.",
+                "Title": "神里綾華自身について · 社奉行",
+                "Content": "「稲妻幕府社奉行神里家」、稲妻の名門にして筆頭。三奉行の一つとして、祭祀活動や人道、芸術などの管理を担っています。両親が亡くなってからは、私とお兄様が一族の業務を受け継ぎました。",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayaka: Position",
-                "Content": "Many look up to me as the Shirasagi Himegimi and as the daughter of the Kamisato Clan. But the object of their respect has everything to do with my position, and nothing at all to do with me, Ayaka. It makes me think that... maybe, there is only one person I know who is truly able to get close to me...",
+                "Title": "神里綾華自身について · 立場",
+                "Content": "多くの方々が私を敬重してくださるのは、私を「白鷺の姫君」や社奉行神里家の令嬢として見ているからです。彼らが敬重しているのは私の立場であって、綾華という一個人とは関係ございません…<br>ですので、私と本当に近しい関係になれるお方は、おそらく…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka: Aspiration",
-                "Content": "Today, as in the past, I aspire to be somebody whom everyone can trust. But what motivates me is no longer the responsibilities I shoulder, or the expectations of other people. Rather, it is the fact that you are this kind of person, too.",
+                "Title": "神里綾華自身について · 願い",
+                "Content": "今の私は、皆さんから信頼される人になりたいと思っています。その気持ちを鼓舞するものは、肩にのしかかる重責でも他人からの期待でもございません。貴方がすでにそのようなお方だからです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Teahouse",
-                "Content": "If you've got time, shall we take a walk to Komore Teahouse? To chat about the art of tea on a pleasant day like this seems like the sophisticated thing to do.",
+                "Title": "茶屋について…",
+                "Content": "時間が空いていらしたら、共に木漏茶屋に行ってみませんか？こんな穏やかな日は、茶道の心得を通じて交流するのもまた一興かもしれませんよ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Festivals",
-                "Content": "If I ever have the chance, I would very much like to experience the festivities of another nation with you one day. Though, I will need some guidance on local customs and etiquette, and advice on what gifts to bring... Could I trouble you to give me some guidance?",
+                "Title": "お祭りについて…",
+                "Content": "機会がございましたら、貴方と共に異国のお祭りを過ごしてみたいです。その地の風習、礼儀作法、お勧めのお土産など…それらすべてをこの私に…ご教授いただけませんでしょうか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Whispers of the Crane and the White Rabbit\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Visions are a seal of approval for those who are most ambitious. As for my own ambitions, they shall remain private for now. It is nothing more than an insignificant dream.",
+                "Title": "「神の目」について…",
+                "Content": "「神の目」、それは大志を抱く者に与えられる証です。私の志ですか…？それは…いえ、やはり秘密にさせてください。些細な夢に過ぎませんので。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "It is said that \"the flavor of Zen is that of tea,\" and it is also said that \"the power of Zen is that of the blade.\" One might then ask: What does that say about the relationship between tea and the blade?",
+                "Title": "シェアしたいこと…",
+                "Content": "よく「茶禅一味」、「剣禅一如」と言いますが、刀とお茶にどのような関係があるのでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Have you ever noticed the withering sakura tree in the city? For me, there is a beauty to the withering, it brings back fond memories of the spring. Most people don't agree — sakura trees that will never bloom again are removed. But when I look at a tree, all I want is to see it blossom again... just one more time...",
+                "Title": "興味のあること…",
+                "Content": "城内で枯れた櫻を見たことはございますか？この「枯れる」という美があるからこそ、春に咲き誇る姿を想像できるのです。しかし、他の方はそう思っていません。枯れた櫻はすぐに取り除かれてしまいます。一度でもいいので、それらがまた咲く姿を見てみたいものですね。",
                 "Tips": []
             },
             {
-                "Title": "About Thoma",
-                "Content": "Thoma is a dear friend. He always lifts my spirits with his sunny disposition. In a sense, I think of him as another brother, and as a full member of the Kamisato Clan.",
+                "Title": "トーマについて…",
+                "Content": "トーマは私の大切な友人です。彼の明るさと陽気さにはいつも感化されてきました。ある意味、彼はもう一人の兄のような存在で、すでに「神里家」の一員だとも思っています。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Kujou Sara of the Tenryou Commission is... not known to smile, and I have had my fair share of disputes with her. She is, however, a loyal servant to Inazuma, there is no question about that.",
+                "Title": "九条裟羅について…",
+                "Content": "「天領奉行」に付き従う九条裟羅…彼女はいつも真剣な顔をしていますね。私も彼女と幾度か口論になったことがございます。しかし、彼女の本質は忠義によるもの、その点だけは否定できません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Mr. Shikanoin belongs to the Tenryou Commission, just like Miss Kujou. He is very... principled, sometimes even more determinedly so than Miss Kujou. The only thing is, when it comes to the question of which matters should be governed by his principles, I believe only Mr. Shikanoin himself knows the answer...",
+                "Title": "鹿野院平蔵について…",
+                "Content": "鹿野院さんですか？彼は九条さんと同じように、「天領奉行」の人間です。彼も…自分の信条を持っているお方です。その「信条」を守る執着心は、九条さんよりも強いかもしれません。ただ、何を以って「信条」というべきかは、鹿野院さんのみが知ることでしょう…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Ah, little Sayu. She hasn't been causing you any trouble lately, has she? Hehe, if you ever notice her slacking off, please let me know.",
+                "Title": "早柚について…",
+                "Content": "この所、早柚ちゃんは貴方に迷惑をかけていないでしょうか？ふふ、彼女がサボっているところを見かけたら、私に言ってくださいね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Guesswork",
-                "Content": "The Almighty Shogun? It would be improper of me to comment, given that I am one of her subjects. All I will say is that... I think that Her Excellency must get lonely on the road to eternity.",
+                "Title": "雷電将軍について · 推察",
+                "Content": "将軍様のお考え？それは私ども配下が議論できることではございません。ただ…「永遠」を追い求める道において、孤独を感じることもあるかもしれませんね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Standpoint",
-                "Content": "To witness the Musou no Hitotachi and live to tell the tale is quite a remarkable feat. Even though I recognize her as our true deity with the power to change Inazuma's fate at will, if there is conflict between the two of you, then... I shall choose to side with you.",
+                "Title": "雷電将軍について · 立場",
+                "Content": "「無想の一太刀」を見ても生き延びられたこと、それだけでも偉業と言えるでしょう。私にとってあのお方は本物の神であり、稲妻の命運を一瞬にして変えることのできる存在です。しかし、もしあのお方と貴方が衝突した場合…私は必ず貴方を選びます。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "I have always greatly enjoyed working with Guuji Yae. Organizing festival affairs generally takes a lot of effort and doesn't generate much income, but Guuji Yae's events always come off both elegant and profitable.",
+                "Title": "八重神子について…",
+                "Content": "私と八重宮司様はかねてより協力関係を続けてきました。お祭りの開催は非常に手間がかかる上、収益もそれほど良いものではございません。しかし八重宮司様が仕切られた事業は、優雅さを保ちながら収益化にも成功されています。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "As the head of the Kamisato Clan, brother always has a full schedule of places he needs to be. I do try my best to share his load, but there is no changing the pressure he is subjected to all year round, and the toll it takes upon him. *sigh* If you see him, remind him to take care of himself, for his sister's sake...",
+                "Title": "神里綾人について…",
+                "Content": "神里家の当主として、お兄様は平素より数々の場所に出向いています。私もお兄様の重荷を負担しようと尽力しているのですが、それでも長年蓄積した疲労を緩和させてあげることはできませんでした。はぁ…妹のためだと思って、体には気を付けてと貴方からもお兄様に言ってください。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "The Yashiro Commission and the shrine maidens are responsible for festival affairs, and Yoimiya, as a fireworks expert, knows how to create an atmosphere. So we have become well acquainted with her over the years.<br>Hmm? Public order and fire prevention? We factor these concerns in well in advance during the planning stage. To deny people the chance to see fireworks simply for these reasons would leave them feeling very disappointed.",
+                "Title": "宵宮について…",
+                "Content": "お祭りの開催は社奉行と巫女の役目ですが、あの花火師の方もお祭りの雰囲気に貢献しています。度重なる協同から、今ではお互いをよく知る関係になりました。<br>…なんでしょう？治安と消防の問題？もちろん事前に対策を立てていますよ。そのような理由で花火が見られなくなってしまっては、皆さん残念がるでしょうから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: I",
-                "Content": "Your request is quite unusual for me. Since I see you as a friend, it would only be fair to be open and honest with you, but if this means sharing secrets of the Kamisato Clan... I would ask that you keep anything I tell you in strict confidence.",
+                "Title": "神里綾華を知る · 1",
+                "Content": "貴方の要求は私にとって特別なものです。貴方を友人と見なした以上、私も真摯に向き合う必要がございます。しかし、神里家の秘密については…どうか他言しないようお願いします。",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: II",
-                "Content": "The Kamisato Clan once suffered a major blow when we failed to protect a swordsmith of national significance. We were harassed by the Fatui, we lost many of our people, and we received a great deal of criticism. It all aged Father greatly, and severely damaged the Kamisato Clan's standing within the Shogunate. Brother has worked tirelessly to reverse the trend since he assumed leadership, but although our clan's position is now restored and the Yashiro Commission is unified once more, we still rely on Brother to make the decisions on all matters of any importance.",
+                "Title": "神里綾華を知る · 2",
+                "Content": "かつて、神里家は国宝級の刀工を守れなかったことで大打撃を受けました。ファデュイの奸計にかかり、多くの臣下を失い、数多の罰を受けたのです。お父様はその重圧のせいで急激に衰え、神里家の幕府においての地位も急落していきました…幸いお兄様が家業を継いでから挽回することができましたが、一族が復興して一致団結を保っている今も、重要な場面は未だにお兄様に頼るしかございません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: III",
-                "Content": "The art of blade forging taught by the Shogun varies based on astrology, application, materials used, the furnace conditions, individual personalities, and elemental changes. These differences between smiths is what gave rise to the Raiden Gokaden. Swordsmiths capable of forging renowned blades are seen as spiritual personnel with sacred abilities, and as such they should be managed by the Yashiro Commission, which oversees all cultural, artistic, and ceremonial affairs. So naturally, the swordsmith's betrayal is the fault of ineffectual management by the Kamisato Clan.",
+                "Title": "神里綾華を知る · 3",
+                "Content": "将軍様が伝授した刀の鍛造技法は、星の有り様、用途、鉱石の質、炉火の環境、人の性格、異なる元素変化、それぞれの違いによって差が生まれます。即ち、刀工の間で語り継がれている「雷電五箇伝」。名刀を鍛造できる刀工は神の領域に触れると言われることから、神事にまつわる人員と見なされます。ですので刀工も、文化や芸術、祭祀などを司る社奉行の管轄下に入っています。刀工から裏切りが出たということは、自ずと神里家の監督不行き届きとなるのです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: IV",
-                "Content": "My mother was the most incredible person. She was always so dignified and elegant, always smiling, no matter what situation she might be facing. She had so much to deal with in the clan on so many levels, but she took it all in stride — it was like nothing could ever faze her. Everything about her was perfect, and I say that without exaggerating. *sigh* But the moment she passed away, I realized... I couldn't hide behind my mother any longer. I wasn't little Ayaka any more.",
+                "Title": "神里綾華を知る · 4",
+                "Content": "私にとって、お母様はとても大きな存在でした。どのような局面に陥ろうと落ち着いた笑顔を見せ、神里家の業務を淡々と取り仕切る端正で優雅な姿。完璧という概念の化身といっても過言ではございません…お母様が去ったあの瞬間から、私は感じたのです——もうお母様の後ろに隠れているだけの子供ではいられないと。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: V",
-                "Content": "What I want to say next is perhaps not befitting of a member of the Inazuma Shogunate, Yashiro Commission, Kamisato Clan, but... unless I am mistaken, I trust that you will not take issue with this slight departure from convention on my part...<br>That is to say... I'm a little tired, may I rest my head on your shoulder? Just for a moment.",
+                "Title": "神里綾華を知る · 5",
+                "Content": "今から言うことは、「稲妻幕府社奉行神里家」の肩書きにふさわしくないものかもしれません。ですが、貴方は私のワガママを受け入れてくださる方だと信じています。<br>…少々疲れてしまいました…貴方の肩に寄りかかってもよろしいでしょうか？少しだけで…いいので。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "Kamisato Ayaka's Hobbies",
-                "Content": "I have great affection for the arts: music, song, poetry, shougi, and dancing. And you?",
+                "Title": "神里綾華の趣味…",
+                "Content": "趣を感じられるものは何でも好きです。雅楽の詩、囲碁将棋や踊り。貴方も興味ございますでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Kamisato Ayaka's Troubles: Concerns",
-                "Content": "Troubles? Well, I mean... that's life, isn't it? There will always be things that don't go one's way. But I do not wish to worry those around me on account of things that are my concern alone... so, it is best if I keep them to myself.",
+                "Title": "神里綾華の悩み · 配慮",
+                "Content": "悩みですか？そうですね、この世に生きる以上、必然的に数々の不満に遭遇するでしょう。しかし、自分のことで周囲の方を心配させるのは…やはり私にはできません…",
                 "Tips": []
             },
             {
-                "Title": "Kamisato Ayaka's Troubles: Desires",
-                "Content": "Openness is something I find very difficult. I constantly have to remind myself that as a lady of the Kamisato Clan, there are countless people watching and countless expectations to live up to. I must be a model of exemplary conduct at all times. But even so, shouldn't I still follow my dreams? Shouldn't I... share my true feelings with you?",
+                "Title": "神里綾華の悩み · 気持ち",
+                "Content": "「素直」になるというのは、非常に難しいことです。私は神里家の長女として、無数の注目と期待を浴びせられています。それに応えるため、常に完璧な姿勢で居続けることを自分に戒めてきました。そんな私が、自分の願いを追求してしまってもいいのでしょうか…私の気持ちを、貴方に理解してもらっても…いいのでしょうか…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I'm fascinated by food from overseas. Though I don't get to try it very often... So, if I had to choose something from Inazuma, then probably... Chazuke. But not when anybody else is watching... So I tell you that in confidence.",
+                "Title": "好きな食べ物…",
+                "Content": "食べられる機会は少ないのですが…私は異国料理に興味がございます。稲妻料理に限定するなら…「お茶漬け」が好きです。しかし、一般のお客さまにお茶漬けをすする姿はお見せできません…貴方に教えたのも内緒ですよ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Though I do not eschew animal fat and organs entirely, they are far from my first choice.",
+                "Title": "嫌いな食べ物…",
+                "Content": "食べられないわけではございませんが、動物の脂肪や内臓はちょっと…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm... Yes, I am truly fortunate...",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "ふふっ…私は本当に幸せ者ですね…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Thank you for the opportunity to try this dish. I will always savor it.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "このような料理を味わわせていただき、ありがとうございます。この味を心に留めておきます。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hmm... It's a bit greasy for my taste.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "おや…少し油が多いようですね。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Come with me! We're not going far away — I promise it won't delay you too much.<br>I managed to find out when your birthday was well in advance, so I could prepare in good time. Hopefully this wasn't assuming too much, but I guessed you might prefer this to an expensive gift.<br>In honor of your birthday, please allow me to perform a fan dance for you.",
+                "Title": "誕生日…",
+                "Content": "私についてきてくれますか。そう遠くありませんので、それほどお時間は取らせません。<br>貴方の誕生日を知ってから、事前に準備をしていたのです。私の勝手な想像ですが、どんなに高貴な贈り物よりも、この方が私たちの関係に合っていると考えました。今回は、私の剣扇舞を貴方へ贈ります。<br>では、参ります。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Thank you very much. It has been richly rewarding to learn from you so far, and I believe my skills with the blade can go even further still.",
+                "Title": "突破した感想 · 起",
+                "Content": "感謝いたします。貴方との手合わせから色々なものが学べました。剣術においてもさらに上達することができると思います。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Thank you for your guidance. With your assistance, I am gaining a more thorough understanding of my capabilities.",
+                "Title": "突破した感想 · 承",
+                "Content": "ご指導ありがとうございます。貴方のおかげで、私は自分の能力への理解をより深めることができました。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I feel more competent now than ever before. I even have the time outside my work for the Yashiro Commission to try some new things. Would you like to try one of my home-made snacks? I just learned how to make them recently.",
+                "Title": "突破した感想 · 転",
+                "Content": "ますます余裕を感じられるようになりました。社奉行の事務を片付ける傍ら、新しいことにも挑戦できるほどです。最近作ってみたお菓子を試食してみていただけませんか？",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "\"Though I cling to that which has given me the strength to hold on, the weight of letting go is ever-foreboding.\"<br>My apologies, it should be a happy occasion, and yet it is such a sad phrase that comes to mind. Our time together has been so pleasant that I am fearful of losing what I have gained. I'm sorry, I must compose myself.",
+                "Title": "突破した感想 · 結",
+                "Content": "「常磐なす かくしもがもと 思へども<br>  世の事なれば 留みかねつも」<br>申し訳ございません、喜ばしいと思うべきこの時に、こんなに悲しい歌を思い出してしまいました。貴方と過ごす時間があまりにも心地よく、失うのが怖いと感じてしまったのです。本当に…失態ですね。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Take flight.",
+                "Title": "元素スキル · 1",
+                "Content": "踊りなさい。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "My apologies.",
+                "Title": "元素スキル · 2",
+                "Content": "失礼。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Whirling snow.",
+                "Title": "元素スキル · 3",
+                "Content": "雪よ、舞え。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Embrace the ice.",
+                "Title": "元素爆発 · 1",
+                "Content": "…取った！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Sakura swirl.",
+                "Title": "元素爆発 · 2",
+                "Content": "櫻吹雪。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Kamisato Art: Soumetsu!",
+                "Title": "元素爆発 · 3",
+                "Content": "神里流…霜滅！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Collecting rare and exquisite treasures... Yes, this seems suitably sophisticated.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "宝探し…これもまた一興です。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Hehe... Today is a lucky day.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "ふふ…本日は運がいいようです。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I shall treasure this good fortune.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "この幸運を大切に。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I will not stand for this.",
+                "Title": "HP低下 · 1",
+                "Content": "油断できませんね。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "A worthy opponent...",
+                "Title": "HP低下 · 2",
+                "Content": "久方ぶりの相手ですね…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "We ought to end this!",
+                "Title": "HP低下 · 3",
+                "Content": "決断しなければ…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Do not overdo it.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "油断してはいけません。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Take care!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "お気を付けください。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Pardon my indiscretion...",
+                "Title": "戦闘不能 · 1",
+                "Content": "失態です…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Much remains... unfinished...",
+                "Title": "戦闘不能 · 2",
+                "Content": "まだ…やり残したことが…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I have dishonored... our clan...",
+                "Title": "戦闘不能 · 3",
+                "Content": "一族の名に…泥を塗ってしまいました…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "So rude!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "無礼者…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Unthinkable...",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "まさか…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Kamisato Ayaka, present.",
+                "Title": "チーム加入 · 1",
+                "Content": "神里綾華、参ります。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I await your instruction.",
+                "Title": "チーム加入 · 2",
+                "Content": "ご指導お願いいたします。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "A pleasure to be working with you.",
+                "Title": "チーム加入 · 3",
+                "Content": "ふふ、よろしくお願いいたします。",
                 "Tips": []
             }
         ]
@@ -475,15 +475,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340010,
-                "Name": "Springbloom Missive",
-                "Desc": "Ayaka's travel outfit. Its design is based on the Fontaine dresses depicted in light novel illustrations and seems to serve as a window into the lifestyle of proper ladies who live in that nation.",
+                "Name": "花時に訪れた手紙",
+                "Desc": "神里綾華のお出かけ衣装。娯楽小説の挿絵に登場するフォンテーヌ女性の衣装をモチーフにした洋服で、フォンテーヌの貴婦人の生活を垣間見ているような気分にさせてくれる。",
                 "Icon": "UI_AvatarIcon_AyakaCostumeFruhling",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Flawless Radiance",
-                "Desc": "Kamisato Ayaka's outfit. This kimono features an armor-coated skirt, displaying the nobility and resilience of the Shirasagi Himegimi.",
+                "Name": "艶やかな華",
+                "Desc": "神里綾華の衣装。袴が鎧に覆われており、「白鷺の姫君」の気高さと強靭な意志を表した貴重な服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -491,9 +491,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108300,
             "JD": 108284,
-            "Name": "<b></b>",
-            "Eff": "Revives the selected character and restores 20% of Max HP, then restores an additional 1,500 HP.",
-            "Desc": "Kamisato Ayaka's specialty. This is almost like a small, lovely, and intricate artwork, with its pale red outer coat covering the feelings that the young maiden began to harbor from that moment on. If one had the honor of enjoying such a treat while having tea with a princess as graceful and noble as a white heron, one would surely yearn to have that moment stretch into eternity.",
+            "Name": "<b>「紅炉一点雪」</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の20%を回復し、さらにHPを1500回復する。",
+            "Desc": "神里綾華のオリジナル料理。まるで小さな可愛らしい工芸品のようだ。ほのかに赤い衣は、乙女心を象徴している。白鷺の如く優雅な姫君とお茶を楽しめるなら、時間を永遠に止めたいという欲張りな考えが生まれるかもしれない。",
             "Recipe": {
                 "100092": 4,
                 "110006": 2,
@@ -501,8 +501,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Ayaka does constantly change out the fans she carries with her, of course. If you're buying her some as gifts, remember not to send summer fans or throwing fans. Dancing fans or tea fans are good choices, though.",
+            "Name": "<b>神里綾華·扇子</b>",
+            "Desc": "名刺の飾り紋。<br>綾華はよく扇子を変える。彼女に贈る場合、夏扇や投扇ではなく、舞扇と茶扇の方がいいかもしれない。",
             "Pic": "UI_NameCardPic_Ayaka_P"
         }
     }

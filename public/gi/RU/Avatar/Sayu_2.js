@@ -4,477 +4,477 @@ var _AvatarFetterConfig_ = {
     "53": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Most Inazumans are unaware of the existence of the Shuumatsuban. In fact, the Shuumatsuban is a secret organization under the Yashiro Commission.<br>There is also a little ninja who goes by the name of Sayu in the Shuumatsuban, and this fact is even less known.<br>Sayu is a special existence in the Shuumatsuban. She has been raised in the Shuumatsuban since she was a child, and is extremely loyal to the organization.<br>That said, her most prominent trait is not \"loyalty,\" but \"laziness.\"<br>Lazing around is what Sayu does best. She has long mastered the various arts of ninjutsu, particularly those that help her to slack off or shirk her duties, such as escape techniques and aura concealment.<br>People who don't know about her habits will have to make a lot of effort to find her.<br>However, if you ask Sayu about her slacking, she will shrug and reply, \"It's not that I'm lazy, I just want to spend my time on more meaningful things.\"",
+                "Title": "О персонаже",
+                "Content": "Большинство жителей Инадзумы даже и не подозревают о существовании Сюмацубан. По своей сути Сюмацубан - это тайная организация, подчиняющаяся комиссии Ясиро.<br>А ещё в Сюмацубан есть одна маленькая ниндзя по имени Саю, и о её существовании известно ещё меньше, чем о самой организации.<br>Саю занимает в Сюмацубан особое положение. Здесь её растили и воспитывали с самого детства, поэтому она крайне предана организации. Но при всём этом главная её черта - вовсе не преданность, а лень.<br>Лениться - вот что выходит у Саю лучше всего. Она давно овладела различными техниками ниндзя, особенно теми, что помогают ей бездельничать и уклоняться от обязанностей, например, техниками побега и маскировки.<br>Тем, кто не знаком с привычками Саю, приходится немало потрудиться, чтобы разыскать её. Но если вы спросите у Саю о её безделье, она лишь пожмёт плечами и ответит:<br>- Не то, чтобы я была ленива. Просто предпочитаю тратить время на более важные вещи.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Sayu is petite and can even be described as delicate.<br>This is also something that bothers her —<br>One by one, her peers are growing taller, but she still has the stature of a child, as her height has not changed at all.<br>Sayu is really anxious about this matter.<br>Day by day, the world seems to be sprouting skyward, and only she remains small as ever.<br>Growing taller has gradually become an obsession in Sayu's mind.<br>\"As long as I sleep long enough, I can definitely grow taller!\"<br>She came to believe this ever so firmly, seizing every opportunity to sleep as much as possible, creating every opportunity and circumstance, even when there were none.<br>People around little Sayu often let her be, as they don't have the heart to disturb her sleep.<br>So now, the situation has progressed such that Sayu is able to fall asleep, even whilst standing.",
+                "Title": "История персонажа 1",
+                "Content": "Саю очень миниатюрная и хрупкая. И это её беспокоит - товарищи один за другим вытягиваются, а она по телосложению до сих пор, как ребёнок, и в росте нисколько не прибавила.<br>Саю по этому поводу и правда очень переживает. День за днём всё в мире становится больше и ближе к небу, и лишь она остаётся такой же маленькой. Вырасти - это стало для Саю навязчивой идеей.<br>- Если я буду высыпаться, я наверняка подрасту!<br>Она уверовала в это так сильно, что при любой возможности и в любых обстоятельствах (даже в самых неподходящих) пытается поспать.<br>Не решаясь разбудить Саю, окружающие ей не препятствуют. И постепенно способность погружаться в сон, даже в положении стоя, прочно вошла в природу Саю.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The ninjutsu that Sayu has learned is not very powerful in combat, but it is quite useful in the matter of slacking off.<br>She is extremely skilled at hiding and covering her tracks, and is an expert in this area. Therefore, if she has the intention to hide, ordinary people absolutely cannot find her.<br>However, even the most ingenious puzzles have answers, and even the most elusive treasures have clues for people to find them. This also holds true for Sayu.<br>After spending enough time with Sayu, one will understand her habits and preferences. Trying to find her doesn't seem so difficult anymore.<br>For example, if you go to Sayu's room early in the morning and lift the covers, the odds are that you will find her in bed.<br>At noon, you can check out the trees near the shrine and who knows, you may find something unexpected.<br>It will be more challenging to find Sayu at night, but it's a good idea to go to her house and wait for her to emerge.<br>However, please remember not to disturb Sayu, who is busy growing taller, unless it is absolutely necessary.<br>Even gentle rabbits bite when provoked, let alone Sayu...",
+                "Title": "История персонажа 2",
+                "Content": "Изученные Саю техники ниндзя не слишком действенны в бою, но довольно полезны в вопросе бездельничанья. Она весьма преуспела в умении прятаться и заметать следы, и в этом ей нет равных. Поэтому, если уж она задумала спрятаться, обычному человеку её нипочём не разыскать.<br>Но даже у самых сложных загадок есть отгадки, и даже к самому тщательно спрятанному сокровищу найдётся ключик. Это относится и к Саю. Проведя с ней какое-то время, можно изучить её привычки и повадки. И тогда найти её больше не составит труда.<br>К примеру, если вы заглянете в комнату к Саю рано утром и приподнимете одеяло, то у вас будет шанс застать её в кровати. В полдень пробегитесь взглядом по деревьям у храма, и, возможно, вы обнаружите что-то неожиданное. Ночью найти Саю труднее всего, но неплохой мыслью будет отправиться к ней домой и дождаться, пока она сама не появится.<br>Но только запомните: без крайней необходимости никогда не беспокойте Саю, когда она пытается подрасти. Даже добродушные кролики кусаются, если их раздразнить. Что уж говорить о Саю...",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "That said, finding Sayu doesn't mean that she can be put to work quietly.<br>Moreover, Sayu's work at the Shuumatsuban is not that of a fixed daily routine, but missions that pop up if and as needed.<br>And so, this happens:<br>When new missions are assigned, you won't see hide or tail of her.<br>By the time she has been found (and with much effort), a more suitable person has been assigned for the mission.<br>And in case there is no other suitable candidate other than Sayu, all the more she will try to slip away, so as not to be overwhelmed by the mission.<br>It's just that... If Sayu used her ninjutsu to work hard, she would have had great accomplishments in the Shuumatsuban.",
+                "Title": "История персонажа 3",
+                "Content": "Но даже если вы найдёте Саю, это вовсе не значит, что сумеете заставить её добросовестно поработать. К тому же ежедневных дел у Саю в Сюмацубан нет. Задания ей дают время от времени, когда возникает необходимость.<br>И вот подходящее задание появилось. Но когда распределяются поручения, её уже и след простыл. А к тому времени, как её удаётся разыскать (хорошенько при этом побегав), задание уже взял кто-то более подходящий. А если других претендентов нет, она будет скрываться с удвоенным рвением, лишь бы не перетрудиться. Таков уж у неё характер...<br>Если бы Саю направляла своё мастерство ниндзя в нужное русло, она бы уже достигла выдающихся высот в Сюмацубан.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Sayu is the last successor to the Ninjutsu Art — Yoohoo Art.<br>In this school of ninjutsu, which is known for teasing its enemies, Sayu has learned only ninjutsu such as escape and clone techniques.<br>These ninjutsu are of little use in actual combat, but have an undeniable aesthetic flair.<br>Amongst falling leaves, a silhouette vanishes in a flash, a gentle breeze blows, and a kite suddenly appears on the ground... The incredible scene is comparable to an artistic performance.<br>Thus, whenever there is a festival, Sayu will be invited by various parties to perform her mysterious ninjutsu.<br>If it's Yoimiya who's searching for her, Sayu can still find ways to hide.<br>But if the person in question is Lady Guuji Yae, resistance is futile for Sayu.<br>Clone techniques do nothing to fool the Lady Guuji's sharp eyes, and aura concealment doesn't help Sayu at all in escaping from the Lady Guuji's grasp.<br>Running for the hills is even less feasible, and might even risk angering the Lady Guuji...<br>Fortunately, there are very few circumstances that require Lady Guuji Yae to make a personal appearance.",
+                "Title": "История персонажа 4",
+                "Content": "Саю последняя, кто владеет одним из искусств ниндзя - искусством Юху.<br>В школе ниндзя, известном благодаря своим техникам подначивания врагов, Саю училась только скрываться и создавать клонов. В реальном бою от этих техник проку мало, но выглядят они эффектно. Посреди падающих листьев силуэт в мгновение ока исчезает, дует лёгкий ветерок, и вот уже негодник появляется на земле...<br>Это потрясающее зрелище сравнимо с театральным представлением. Поэтому где бы ни устраивали праздник, Саю получает сразу несколько приглашений продемонстрировать своё таинственное искусство ниндзя.<br>Если её ищет Ёимия, Саю ещё может придумать, как скрыться. Но если это Гудзи Яэ, то для Саю сопротивление бесполезно. Против острого зрения леди Гудзи бессильны приёмы клонирования, да и маскировка никак не помогает спастись. Если же Саю пускается наутёк, это ещё хуже - ведь так она рискует вызвать на себя гнев леди Гудзи... <br>К счастью, личное присутствие Гудзи Яэ требуется лишь в самых крайних случаях.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "For as long as Sayu can remember, she has been studying ninjutsu with her sensei in the Shuumatsuban.<br>Although the Shuumatsuban is a clandestine organization, the elders are very kind and have taken good care of young Sayu.<br>\"Being overly reliant on others is never a good thing for a ninja.\"<br>After Sayu had reached a bottleneck in learning ninjutsu, her sensei observed her situation and thought thusly.<br>As the years passed, Sayu grew steadily. Once she was capable enough to defend herself, her sensei chose to leave quietly.<br>A young animal that leaves the protection of its parents will grow up rapidly. The same is true of the sensei's expectations for Sayu.<br>The young ninja did not disappoint her sensei. Soon after, Sayu obtained a Vision.<br>And then, she started working diligently in the Shuumatsuban... diligently shirking her duties.<br>Sayu is always busy sleeping and hiding from people, so in that sense, she also has a lot to do.<br>Occasionally, when Sayu is free and alone to enjoy the moonlight, she feels lost deep inside.<br>The people who have always been with you will one day leave...is this how life is meant to be?<br>But perhaps someday in the future, I will also meet the person who will always be with me.<br>Pondering the matter, the little ninja fell asleep again...",
+                "Title": "История персонажа 5",
+                "Content": "Сколько она себя помнит, Саю обучалась искусству ниндзя у своего сэнсэя в Сюмацубан. И хотя Сюмацубан - это организация, которая активно действует в тени, старшие её участники очень добры и хорошо заботятся о юной Саю.<br>«Слишком полагаться на других для ниндзя не совсем хорошо».<br>Когда Саю столкнулась с трудностями в овладении искусством ниндзя, сэнсэй обратил на это внимание и задумался.<br>Годы шли, Саю делала успехи. Ко времени, когда она уже была достаточно сильна, чтобы защитить себя, сэнсэй решил незаметно исчезнуть. Ведь детёныш животного, который выходит из-под опеки родителей, взрослеет быстрее. Того же сэнсэй ожидал и от Саю.<br>И юная ниндзя не разочаровала учителя. Вскоре после этого Саю получила Глаз Бога, а затем начала усердно трудиться в Сюмацубан, точнее, усердно уклоняться от обязанностей. Саю всегда занята: то спит, то прячется, так что, в каком-то смысле, у неё и правда дел невпроворот.<br>Временами, когда Саю совсем одна и может насладиться лунным светом, где-то глубоко внутри она чувствует себя потерянной. Люди, которые всегда были с вами, однажды вас покинут... Разве такой должна быть жизнь? Возможно, когда-то в будущем я встречу человека, который навсегда останется со мной. И за этими раздумьями юная ниндзя снова засыпает...",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Mini Mujina",
-                "Content": "Sayu's outfit is said to be a gift from her sensei.<br>The style references the form of a small animal — the \"mujina,\" and Sayu's favorite colors were also specially chosen for it.<br>It is light and flexible, thus making it suitable for a ninja.<br>Sayu is especially fond of the huge hood, as it brings about a sense of security.<br>The long tail is designed for Sayu to maintain balance on the branches.<br>As for the only drawback... this outfit probably looks too much like a tanuki, and Sayu often gets misunderstood because of it.<br>Initially, she would seriously explain to the other party that:<br>\"I'm not a tanuki, I'm Sayu.\"<br>However, over time, similar incidents have occurred too many times, and Sayu now bears a grudge against tanuki.<br>Nowadays, if such a situation happens again, Sayu will pout in anger.<br>So, in order to get along well with Sayu, please memorize the following:<br>Sayu is not a tanuki, but Sayu.<br>Her outfit is also not that of a tanuki's, but a mini mujina.",
+                "Title": "Минимудзина",
+                "Content": "Говорят, что костюм Саю - это подарок сэнсэя. По форме он напоминает небольшое животное - мудзину - и выполнен в любимых цветах Саю. Он лёгкий и эластичный - как раз то, что нужно ниндзя.<br>Саю особенно по душе огромный капюшон: он даёт ей ощущение безопасности. Длинный хвост сделан для того, чтобы Саю могла удерживать равновесие в ветвях деревьев.<br>Есть лишь один недостаток... Возможно, костюм слишком уж похож на тануки, и у Саю из-за этого часто возникают недоразумения. Поначалу она на полном серьёзе объясняла собеседнику:<br>«Нет, я не тануки, я Саю».<br>Но это происходило слишком часто, и Саю затаила на тануки злобу. И если сейчас возникает такая ситуация, Саю раздражённо хмурится.<br>Итак, если хотите поладить с Саю, запомните следующее:<br>Саю - не тануки, а Саю.<br>Её костюм - это костюм не тануки, а миниатюрной мудзины.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "This is the story of Sayu when she just started being on her own.<br>Fragile beings walking alone in this world inevitably find themselves in scary situations. The only way to understand what it's like is to have experienced it.<br>This is exactly what happened to Sayu. Adept at observation and evasion, she has always understood that she is not suitable for combat.<br>Her overly petite stature gives her no advantage in terms of strength to speak of, and her ninjutsu will not be of much use in actual combat.<br>Yet missions do not wait for ninjas to grow fully before descending upon them. In an era of turmoil, Sayu would also find herself in trouble because of not-so-important work.<br>Surrounded by strong foes, she had to do her best and barely managed to escape. It cost her almost everything to bring the information back safely.<br>Exhausted and wounded, Sayu was about to faint, but only one thing lingered in her mind:<br>\"It's not only strong brute force that can overpower everything, the weak have their own way of surviving. It's because you're weak that you can notice those unseen moments that change your fate... The chances of escaping from here are slim, but that's what my ninjutsu is for.\"<br>The moment the leaves fell, she disappeared. All her pursuers were incredulous. The tiny ninja disappeared as if she were dust in the wind.<br>The next morning, Sayu struggled to get up, and found that the ninja pack strapped to her leg had long since disappeared.<br>However, a surprising object appeared in the same place instead — a Vision gleaming in the sunrise.<br>Now, with the power of the Vision, Sayu can wield a claymore taller than herself. She no longer has to fear the omnipresent strife of a chaotic world.<br>Unfortunately, Sayu's most immediate worries have not yet been resolved.<br>Regarding her growing taller, it seems that even a Vision is unable to do anything about it.",
+                "Title": "Глаз Бога",
+                "Content": "Эта история произошла с Саю, когда она только вступала в самостоятельную жизнь.<br>Хрупкие создания, в одиночку скитающиеся по миру, неизбежно попадают в ужасные передряги. И единственный способ понять, каково это - испытать всё на себе.<br>Именно так и случилось с Саю. Умея прекрасно наблюдать и скрываться, она всегда понимала, что не создана для боя. Миниатюрное и хрупкое телосложение не даёт никаких преимуществ в силе - в реальном бою от её умений ниндзя едва ли будет много толку. А дела не ждут, пока ниндзя вырастет.<br>В неспокойные времена Саю может оказаться в беде даже из-за сущего пустяка. Попав в окружение крепких врагов, она вынуждена выкручиваться, но всё равно едва успевает спастись. Чтобы безопасно доставить полученные сведения, она должна стараться изо всех сил.<br>Изнурённая и израненная, Саю вот-вот готова упасть без чувств, но в голове её проносится мысль:<br>«Превозмочь всё способна не только грубая сила. У слабых тоже есть способ выжить. Именно потому, что ты слаба, ты обращаешь внимание на незаметные события, которые меняют твою судьбу... Мои шансы спастись сейчас мизерные, но как раз для этого и нужно моё мастерство ниндзя».<br>И не успел упасть на землю лист, как она исчезла. Преследователи не верили своим глазам. Маленькая ниндзя пропала, словно её унесло порывом ветра.<br>На следующее утро Саю едва могла подняться и обнаружила, что пакет ниндзя, прикреплённый к её ноге, куда-то исчез. Однако вместо него на том же месте появился удивительный предмет - Глаз Бога, сверкающий в лучах утреннего солнца. И теперь благодаря силе Глаза Бога Саю может носить двуручный меч, превышающий её собственный рост. Ей больше не нужно прятаться от царящих в мире раздоров.<br>Увы, но самая насущная потребность Саю так и не разрешилась. Похоже, даже Глаз Бога не в силах помочь ей подрасти.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Bye!",
+                "Title": "Элементальный навык I",
+                "Content": "Пока!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Gotta dash~!",
+                "Title": "Элементальный навык II",
+                "Content": "Мне пора бежать.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Poof!",
+                "Title": "Элементальный навык III",
+                "Content": "Пуф!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "I'm outta here.",
+                "Title": "Элементальный навык IV",
+                "Content": "Меня здесь уже нет.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Can't catch me~!",
+                "Title": "Элементальный навык V",
+                "Content": "Не поймаешь!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "And away I go.",
+                "Title": "Элементальный навык VI",
+                "Content": "Как ветром сдуло...",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Twinjutsu!",
+                "Title": "Взрыв стихии I",
+                "Content": "Двойная ниндзя!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Come on out!",
+                "Title": "Взрыв стихии II",
+                "Content": "Давай, выходи!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Hah! ...Phew...",
+                "Title": "Взрыв стихии III",
+                "Content": "Хм...",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Make my escape.",
+                "Title": "Начало спринта I",
+                "Content": "Скрыться под покровом бури!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Looks kinda cozy in here... Nap time!",
+                "Title": "Открытие сундука I",
+                "Content": "А здесь довольно уютно... Можно поспать!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Mission accomplished! Can I go back and sleep now?",
+                "Title": "Открытие сундука II",
+                "Content": "Задание выполнено! Можно мне вернуться и поспать?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Ooh, what's in here? Maybe a growth serum?",
+                "Title": "Открытие сундука III",
+                "Content": "Что здесь? Может, эликсир роста?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "What was that escape method again...?",
+                "Title": "Низкий уровень HP I",
+                "Content": "Что это был за способ скрыться?..",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I feel kinda woozy.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Что-то меня мутит...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Whew, so tired.",
+                "Title": "Низкий уровень HP III",
+                "Content": "Фух, как я устала.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "I'll protect you.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Я тебя защищу.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Take 5. Or maybe 10.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Отдохни пять минуток. Или десять.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Almost. Got. Away...",
+                "Title": "Без сознания I",
+                "Content": "Почти... получилось... скрыться...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Uh, sw—sweet dreams...",
+                "Title": "Без сознания II",
+                "Content": "Спо... спо-койной ночи...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "My fault for being so lazy...",
+                "Title": "Без сознания III",
+                "Content": "Не нужно было лениться...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ow.",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Ай!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Almost dodged that.",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Почти удалось увернуться...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "I'm about to pass out over here.",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Я теряю сознание.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "So sleepy.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Спать-то как хочется!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Can I go catch up on my sleep?",
+                "Title": "Присоединяется к группе II",
+                "Content": "Может я пойду отосплюсь?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Drat, you caught me.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Эх! Меня словили.",
                 "Tips": []
             },
             {
-                "Title": "Hello",
-                "Content": "Sayu, Shuumatsuban, at your disposal! Whew, but if you don't need me right now, I'm gonna grab some sleep. Nope, no need to tuck me in — I need the extra room to grow into.",
+                "Title": "Привет...",
+                "Content": "Саю из Сюмацубан к вашим услугам! Фух... Если прямо сейчас я вам не нужна, то я пойду вздремну немного. Кстати, не надо гладить меня по голове, когда я сплю.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Asleep",
-                "Content": "*yawns* *snoring*",
+                "Title": "Поболтаем: Сон",
+                "Content": "*зевает* *храпит*",
                 "Tips": []
             },
             {
-                "Title": "Chat: Work",
-                "Content": "Seems like I should have just stayed in bed today.",
+                "Title": "Поболтаем: Работа",
+                "Content": "Кажется, не стоило сегодня вообще вылезать из кровати.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Height",
-                "Content": "Surely I should be due a growth spurt by now?",
+                "Title": "Поболтаем: Рост",
+                "Content": "Когда же я уже подрасту?",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Eek, let's find shelter, quick! Watering works on plants, but not people...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Ой, давай быстрее найдём укрытие! Полив идёт на пользу растениям, а не людям...",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Phew, this weather is wild! Best thing to do is dive under the covers where it's dark and snug and warm and nyam nyam nyam~ *sleeps*",
+                "Title": "Когда гремит гром...",
+                "Content": "Фух, ну и погодка! Лучшее, что сейчас можно сделать, - это забраться под одеялко, где темно, уютно и тепло...",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "It's really easy to hide in weather like this. There's this ninjutsu technique called Cloak of Snow where you can pretty much make yourself invisible — all other people see when they look at you is the snowflakes dancing in the air. Wait, it's confidential though! Don't tell any of this to the shrine maiden...",
+                "Title": "Когда идёт снег...",
+                "Content": "В такую погоду спрятаться несложно. Есть такая техника под названием «снежный покров». Позволяет стать практически невидимым. Всё, что люди будут видеть, глядя на тебя - танцующие снежинки. Ой! Это же был секрет... Не говори жрицам, что я проговорилась.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Loooove it when the weather's like this, just makes you wanna... *yawn* doze off for a while.",
+                "Title": "Когда светит солнце...",
+                "Content": "Обожаю такую уютную погоду! *зевает* Поспать бы сейчас...",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "A windy day is a good day for a getaway.",
+                "Title": "Когда дует ветер...",
+                "Content": "Ветреный день - лучший день для побега.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "I always know it's time to get some shut-eye when the wind's so strong that I can't open my eyes anyway.",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Если ветер такой сильный, что глаза всё равно не открываются, то я предпочитаю посмотреть какой-нибудь сладкий сон.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "...Morning? Already? Okay, I'm just gonna snooze for, like, 10 more minutes... Please, just 10 minutes... No? Okay, 5 minutes then? *snores*",
+                "Title": "Доброе утро...",
+                "Content": "...Утро? Уже? Ну ладно, я только десять минуточек ещё подремлю... Пожалуйста, всего десять минут... Нет? Ну хорошо, тогда пять? *храпит*",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Is it noon yet? Finally, I'm so ready for my nap.",
+                "Title": "Добрый день...",
+                "Content": "Сейчас полдень? Ну наконец-то можно прикорнуть.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Recon confirms, no sign of the shrine maiden within a 3-mile radius. Moving to the next phase: sleepy time!",
+                "Title": "Добрый вечер...",
+                "Content": "Разведка окончена, признаков жрицы в радиусе 3 миль не обнаружено. Переход к следующей фазе: тихий час!",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "At long last... bed time... G'night...",
+                "Title": "Доброй ночи...",
+                "Content": "Ну неужели... отбой... Сладких снов...",
                 "Tips": []
             },
             {
-                "Title": "About Sayu: Shuumatsuban",
-                "Content": "Yeah, I'm in the Shuumatsuban, but they only ever get me to do stuff like... *yawn* information gathering and stealing. So, y'know... it's not really a big deal if the work doesn't get done.",
+                "Title": "О Саю: Сюмацубан",
+                "Content": "Да, я из Сюмацубан, но мне поручают лишь всякую мелочь вроде сбора информации или мелкого воровства. Поэтому, если вдруг какая-то работа останется невыполненной... ну что ж, ничего страшного.",
                 "Tips": []
             },
             {
-                "Title": "About Sayu: Skiving",
-                "Content": "So I don't do any important work at the Shuumatsuban, and anything that gets put off for long enough ends up getting done by someone who's more suited to it anyway. Sleep, on the other hand — that is of the utmost importance. Because I need to get enough sleep to make sure I get my growth spurt.",
+                "Title": "О Саю: Увиливание",
+                "Content": "В Сюмацубан мне не поручают ничего серьёзного, а если какую-нибудь работу откладывать на потом достаточно долго, то её обязательно сделает кто-нибудь другой. И сделает лучше. А вот сон - это крайне важно. Если я буду недосыпать, то как же я вырасту?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Favor",
-                "Content": "Hey, will you do me a favor and let me know if you see the shrine maiden coming? I'm just gonna, um... rest my eyes for a moment.",
+                "Title": "О нас: Любезность",
+                "Content": "Не окажешь услугу? Предупреди, если вдруг увидишь жрицу. Я лишь... на минутку прикрою глаза.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Headpats",
-                "Content": "I'm not a pet, y'know! Hmm, but since it's you... Okay, you can pat my head and I promise not to bite your hand. Just a little, though! If you pat someone's head too much, it stunts their growth.",
+                "Title": "О нас: Поглаживание по голове",
+                "Content": "Я тебе не домашний питомец, знаешь ли! Гм, раз ты уже... Ладно, можешь погладить меня по голове, я обещаю не кусаться. Но только совсем недолго! Ведь это может привести к задержке роста...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "My sword is crazy heavy, even with my ninjutsu training there's no way I could lift it without the help of my Vision. So yeah, having a Vision is a huge help for me.",
+                "Title": "Глаз Бога...",
+                "Content": "Мой меч безумно тяжёлый. И хотя я владею искусством ниндзя, я всё равно могу поднять его только с помощью Глаза Бога. Так что да, Глаз Бога здорово меня выручает.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Sensei says I'll be the last ninja ever in our line. I guess it can't be helped, because this style of ninjutsu wouldn't be much help in a fight anyway — all I've been taught is how to escape and how to cover your tracks.",
+                "Title": "Давай поделимся...",
+                "Content": "Сэнсэй говорит, что я буду последней ниндзя нашей школы. Что уж тут поделаешь... Тем более, что в бою это направление ниндзюцу не особо-то полезно - я только и умею, что скрываться и заметать следы.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Do you know the mujina? It looks similar to a tanuki, but it's way cuter. I'll take you to see one next time!",
+                "Title": "Интересные вещи...",
+                "Content": "Ты знаешь кто такой мудзина? Это как тануки, но гораздо милее. Я тебе покажу в следующий раз!",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "As the eldest daughter of the Kamisato Clan, she always looks very graceful and elegant. But she got one of the shrine maidens to keep tabs on me and make sure I don't slack off... Why would she do that?",
+                "Title": "О Камисато Аяке...",
+                "Content": "Она старшая дочь клана Камисато и всегда выглядит очень достойно и изящно. Но она попросила одну из жриц присматривать за мной, чтобы я не увиливала от работы. Ну за что?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "Sometimes, when I'm taking a rest up in a tree, I overhear the shrine maidens talking about him. Sounds like he's pretty important and super busy most of the time. I don't get it, though — it's only work, or whatever, so why doesn't he just... not do it?",
+                "Title": "О Камисато Аято...",
+                "Content": "Иногда, когда я отдыхаю на ветке дерева, мне слышно как жрицы ведут о нём разговоры. Кажется, он очень важная персона, ещё и страшно занят большую часть времени. Впрочем, я его совсем не понимаю - в конце концов, это всего лишь работа. Её ведь можно просто... не делать.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Thoma",
-                "Content": "He's got a Vision, and yet for some reason he pesters me about learning ninjutsu every time I run into him. I don't know what his deal is. It's not like I'd have the time to teach him anyway, I barely get enough sleep as it is.",
+                "Title": "О Томе...",
+                "Content": "У него есть Глаз Бога, но каждый раз, когда я его встречаю, он досаждает меня разговорами об изучении искусства ниндзя. Я не знаю в чем его проблема. Не то, чтобы у меня было время его обучать. Я и так жутко не высыпаюсь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Every time she sees me she says, \"Hey, little tanuki! Let's go hang out at the festival.\" Firstly, I'm not a tanuki. Secondly, I don't wanna go to a festival. Thirdly, she says she wants to hang out — but really, she just wants me to do a ninjutsu performance during the fireworks show. That's not even related to my work for the Shuumatsuban!",
+                "Title": "О Ёимии...",
+                "Content": "Каждый раз при встрече она говорит: «Здравствуй, крошка тануки! Идём на праздник, будет весело!» Во-первых, я не тануки. Во-вторых, я не хочу ни на какой праздник. А в-третьих, она говорит, что будет весело, а на самом деле только и мечтает о том, чтобы я продемонстрировала искусство ниндзя во время фейерверков. А это даже с моей работой в Сюмацубан никак не связано!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Her Excellency? Definitely not someone I'd ever get to meet. If you've got questions, maybe Miss Ayaka's the person to ask.",
+                "Title": "О сёгуне Райдэн...",
+                "Content": "Её превосходительство? Вот уж кого я точно никогда не повстречаю. Если хочешь узнать побольше, попробуй спросить у госпожи Аяки.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "She's always patting me on the head... I've never bitten her, though, or even said anything, because I'm frightened of how she'd react if I stood up to her. But what am I gonna do? Because if she keeps on patting my head, I'm gonna get stuck at this height forever!",
+                "Title": "О Яэ Мико...",
+                "Content": "Она постоянно гладит меня по голове... Но я её ещё ни разу не укусила и даже не возмущалась. Я не знаю как она воспримет, если я дам ей отпор. Но что же мне делать?.. Если она продолжит поглаживать меня, я навсегда останусь маленького роста!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Why does he have to make such a racket? And how did he get so tall!?",
+                "Title": "Об Аратаки Итто...",
+                "Content": "Почему вокруг него всегда столько шума? И как он вырос таким высоким?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "Doesn't ring a bell, umm... What? Arataki Itto's little sidekick? Ugh, well she's definitely gotta be a sleep disturbance then. Birds of a feather flock together...",
+                "Title": "О Куки Синобу...",
+                "Content": "Это имя мне ни о чём не говорит, дай-ка подумать... Что? Это маленькая помощница Аратаки Итто? Ну, тогда она тоже наверняка не даст поспать. Яблоко от яблони...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "One time, when I woke up from an afternoon nap, I felt something warm against my back. I turned around and saw a cat curled up fast asleep. You wouldn't believe this — it had not only one, but two fluffy tails! I almost fell from the tree in surprise. I—Is this some form of ninjutsu too?",
+                "Title": "О Кираре...",
+                "Content": "Однажды я проснулась от послеобеденного сна и почувствовала необычное тепло за спиной. Когда я обернулась, то увидела что там, свернувшись калачиком, спит кошка. И что удивительно - у неё было целых два пушистых хвоста вместо одного! Я так удивилась, что чуть с дерева не упала! Это какая-то техника ниндзюцу?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Sayu: I",
-                "Content": "Zzzz...",
+                "Title": "Узнать больше о Саю I",
+                "Content": "Вжуух...",
                 "Tips": []
             },
             {
-                "Title": "More About Sayu: II",
-                "Content": "Huh? You wanna know the name of my style of ninjutsu? Uhh... Y'know what, I can't think straight right now, I'm still half asleep here. Lemme snooze a while longer, maybe my mind'll be clearer when I wake up.",
+                "Title": "Узнать больше о Саю II",
+                "Content": "Да? Ты хочешь знать, как называется моя школа ниндзюцу? Эмм... Знаешь, я сейчас не могу собраться с мыслями, я ещё в полусне. Дай мне ещё немного подремать. Может быть, я вспомню, когда проснусь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Sayu: III",
-                "Content": "Alright, fine... I'll tell you. But you'd better not laugh, or I'm never talking to you again. Uh so, my style of ninjutsu is called... um... Yoohoo Art.<br>The reason is supposedly that our style focuses on making fun of the enemy, but still... I mean... *sigh*",
+                "Title": "Узнать больше о Саю III",
+                "Content": "Ну ладно, ладно... Я расскажу тебе. Но если ты будешь смеяться, то я больше никогда с тобой не заговорю. Моя школа ниндзюцу называется Искусство Юху. Якобы наше направление строится вокруг высмеивания врага, но... да что тут скажешь...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Sayu: IV",
-                "Content": "Do you know how to climb trees? I'm an expert, I can teach you. There's this tree down at the shrine — it's the perfect place, you could just literally sleep there all day if you wanted and no one would ever find you... Uh, I just mean, it's a great place for a power nap. Next time you wanna take a nap, let me know, I'll take you there.",
+                "Title": "Узнать больше о Саю IV",
+                "Content": "Ты умеешь лазить по деревьям? Я в этом спец, могу научить. Возле храма есть одно дерево. Оно просто идеально подходит для того, чтобы спать на нём весь день. Никто в жизни тебя там не найдёт... Эм, точнее, я хотела сказать, что там неплохо можно устроиться, чтобы слегка передохнуть. В следующий раз, когда захочешь вздремнуть, скажи мне - и я отведу тебя к нему.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Sayu: V",
-                "Content": "It was actually Sensei who gave me this outfit. They said it was modeled after the mujina, and it could help with escapes, or something... and then Sensei said that I was all grown up and ready to go it alone, but that I should still be careful to protect myself... then they left me. Am I really ready to go it alone, at my height?<br>Um... Hmm? Y—You'll keep my company? Really? Promise you won't leave me?",
+                "Title": "Узнать больше о Саю V",
+                "Content": "Этот наряд мне подарил сэнсэй. Сказал, что он вдохновлён мудзиной и это поможет мне скрываться или ещё чем-то... А потом сэнсэй сказал, что я уже взрослая и готова справляться со всем в одиночку, но мне всё равно нужно быть осторожной и беречь себя... А потом сэнсэй ушёл. Как я могу быть готова справляться со всем в одиночку, с моим-то ростом?<br>Ага? Ты... ты составишь мне компанию? Обещаешь меня не бросать?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Sayu's Hobbies",
-                "Content": "When I put my hood on, I can snooze away to my heart's content without having to worry about the shrine maiden finding me. *sigh* I think it must be one of the best feelings in the whole world.",
+                "Title": "Хобби Саю",
+                "Content": "Когда я надеваю капюшон, то могу спать сладким сном сколько угодно, ничуть не беспокоясь о том, что жрица меня найдёт. Эх, должно быть, это лучшее в мире чувство.",
                 "Tips": []
             },
             {
-                "Title": "Sayu's Troubles: Misunderstanding",
-                "Content": "For some reason, when people meet me for the first time, they always call me tanuki, or teddy-bear, or kitty-cat... But Sayu is just Sayu — and definitely not a tanuki.",
+                "Title": "Проблемы Саю: Недопонимание",
+                "Content": "Когда люди впервые меня видят, они почему-то всегда называют меня «тануки», «плюшевый мишка» или «котёночек»... Но Саю - это Саю. И уж точно никакой не тануки.",
                 "Tips": []
             },
             {
-                "Title": "Sayu's Troubles: Height",
-                "Content": "When is my growth spurt gonna come? Everyone my age practically twice my height, and I'm still... Ugh, enough, I need sleep, sleep is the answer. Good night!",
+                "Title": "Проблемы Саю: Рост",
+                "Content": "Когда же у меня произойдёт скачок роста? Все мои ровесники уже практически в два раза выше меня, а я всё ещё... Ай, довольно! Мне нужен сон, сон - вот что мне поможет. Спокойной ночи!",
                 "Tips": []
             },
             {
-                "Title": "Sayu's Troubles: Feedback Loop",
-                "Content": "Recently someone told me that if you get annoyed too easily, that'll stunt your growth, too! ...Gah! I dunno what I can do about that...",
+                "Title": "Проблемы Саю: Раздражительность",
+                "Content": "Недавно кто-то мне сказал, что излишняя раздражительность тоже может помешать росту! Ох! Даже не знаю, что теперь с этим делать...",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "High-carb foods that give you instant energy, like rice balls. If you eat one the moment you wake up, it stops you feeling so groggy and bleary-eyed. Then, you can just relax and get straight back to sleep.",
+                "Title": "Любимая еда...",
+                "Content": "Высокоуглеводная пища, как онигири, например, даёт немедленный прилив энергии. Съедаешь что-нибудь такое сразу после пробуждения - и никакого осоловелого взгляда или спутанности мыслей. А после можно снова прилечь.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Can't be picky about food when you've still got growing to do! ...That said, I haven't gained any height recently — maybe I'm not eating enough vegetables? But salad isn't filling enough and sometimes it can be really bitter... *sigh*",
+                "Title": "Нелюбимая еда...",
+                "Content": "Нельзя быть привередливой в еде, если тебе ещё расти и расти! Хотя, по правде сказать, за последнее время в росте я совсем не прибавила. Может, я ем недостаточно овощей? Но салат не насыщает и бывает таким горьким...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "I'm soooo full, time for a nap...",
+                "Title": "Подарок I",
+                "Content": "Ну вот, поели, теперь можно и поспать...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "If you eat enough of this... it makes you really sleepy.",
+                "Title": "Подарок II",
+                "Content": "Поешь этого... и точно захочется спать.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Uh oh... Need an escape plan.",
+                "Title": "Подарок III",
+                "Content": "О нет... Нужен план побега.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Wanna learn some ninja skills? I can teach you! Well, only the skills I know, of course. Hmm? Why aren't I asleep? ...Uhh, because I'm not sleepy... and also because today is a special day! I had to stay awake today so I'd have the chance to say it to you in person: Happy Birthday.",
+                "Title": "День рождения...",
+                "Content": "Хочешь освоить несколько навыков ниндзя? Я могу тебя научить кое-чему! Только тому, что сама умею, разумеется. Хм? Почему я не сплю? Э-э, потому что мне не хочется... И ещё потому что сегодня особенный день! Сегодня я не сплю, чтобы не упустить возможность лично поздравить тебя. С днём рождения!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Is it just me, or did I get a little taller!?",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Мне кажется, или я стала немножечко выше?!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Awesome, now I can slip away faster than ever. Hee-hee, they can't catch me now.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Класс! Теперь я могу ускользать быстрее, чем когда-либо раньше! Хи-хи, теперь меня никто не поймает.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Hey, thanks for going and gathering all those materials for me. I would've gone myself, but... I probably would've got about halfway before falling asleep.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Спасибо за помощь в сборе всех этих материалов. Я бы и сама это сделала, но... наверняка бы уснула, не завершив начатое.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I think I'm finally ready to go it alone now, just like Sensei said I should. And... maybe it's not such a big deal now if I can't grow any taller. Because what really matters... is that I have you to keep me company.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Я думаю, я наконец готова справляться со всем сама, как мне говорил сэнсэй. И... может быть, не так уж и страшно, если я больше не вырасту. В конце концов, важно другое... что у меня есть ты.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
@@ -488,8 +488,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Mini Mujina",
-                "Desc": "Sayu's outfit. Marvelous attire designed after the mysterious animal known as the Mujina.",
+                "Name": "Минимудзина",
+                "Desc": "Костюм Саю. Дизайн этого чудесного наряда вдохновлён таинственным животным, которое называют мудзина.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -497,9 +497,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108303,
             "JD": 108257,
-            "Name": "<b></b>",
-            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
-            "Desc": "Sayu's specialty. The Onigiri has been kneaded by Sayu into a cutesy shape — but remember, it's a mujina, not a tanuki, got it? And now that you mention it, this must be how Sayu can sleep for a whole day after eating, right?",
+            "Name": "<b>Техника избавления от дурноты</b>",
+            "Eff": "Восстанавливает 26% от макс. HP выбранному персонажу, затем каждые 5 сек. восстанавливает 570 HP в течение 30 сек.",
+            "Desc": "Особое блюдо Саю. Онигири, слепленный Саю в милую фигурку. Только запомните, что это мудзина, а не тануки, ладно? Кстати, именно благодаря ему Саю может проспать весь день, поев лишь раз, верно?",
             "Recipe": {
                 "100084": 2,
                 "101210": 2,
@@ -507,8 +507,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>It is even smaller than Sayu, sure, but it can help her do the things she doesn't want to do.",
+            "Name": "<b>Мудзи-Мудзи Дарума</b>",
+            "Desc": "Именная карта.<br>Она ещё меньше Саю, но помогает ей делать то, чего Саю не хочется.",
             "Pic": "UI_NameCardPic_Sayu_P"
         }
     }

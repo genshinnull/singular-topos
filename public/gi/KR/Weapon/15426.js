@@ -15,7 +15,7 @@ var _WeaponAffixPConfig_ = {
             },
             "3": {
                 "Affix": [
-                    " "
+                    "원소 에너지 감소 후, 장착 캐릭터의 원소 마스터리가 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color> pt 증가한다. 해당 효과 지속 시간: 18초, 최대 중첩수: 2스택"
                 ]
             }
         }

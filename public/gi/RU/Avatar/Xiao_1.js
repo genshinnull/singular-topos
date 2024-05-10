@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Whirlwind Thrust",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform an upward thrust.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.<br>Xiao does not take DMG from performing Plunging Attacks.",
+                        "Name": "Вихревой удар",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До шести быстрых ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Проводит воздушную атаку, для которой тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.<br>Сяо не получает урона от проведения атаки в падении.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "27.544%+27.544%",
                                     "29.422%+29.422%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "56.936%",
                                     "60.818%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "68.552%",
                                     "73.226%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "37.664%+37.664%",
                                     "40.232%+40.232%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "71.544%",
                                     "76.422%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "Урон атаки 6",
                                 "ParamLevelList": [
                                     "95.832%",
                                     "102.366%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "121.088%",
                                     "129.344%",
@@ -162,27 +162,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Lemniscatic Wind Cycling",
-                        "Desc": "Xiao lunges forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color> to opponents in his path.<br>Can be used in mid-air.<br>Starts with 2 charges.<br><br><i>According to the legends of another land, the world will someday be crushed by two great wind wheels. Xiao's mastery over polearms is transcendent, ripping his foes apart like those legendary wind wheels.</i>",
+                        "Name": "Лемниската ветра",
+                        "Desc": "Сяо совершает выпад вперёд, нанося <color style='color:#80FFD7;'>Анемо урон</color> врагам на пути.<br>Можно совершить в воздухе.<br>Изначально имеет два заряда.<br><br><i>В легендах из далёких земель говорится, что в конце концов мир будет раздроблен двумя ветряными колёсами. Мастерство владения древковым оружием Сяо позволяет ему дробить врагов, словно те два колеса.</i>",
                         "Num": 2,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Xiao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "252.8%",
                                     "271.76%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Bane of All Evil",
-                        "Desc": "Xiao dons the Yaksha Mask that set gods and demons trembling millennia ago.<br><br><color style='color:#FFD780;'>Yaksha's Mask</color><br> · Greatly increases Xiao's jumping ability.<br> · Increases his attack AoE and attack DMG.<br> · Converts attack DMG into <color style='color:#80FFD7;'>Anemo DMG</color>, which cannot be overridden by any other elemental infusion.<br><br>In this state, Xiao will continuously lose HP.<br>The effects of this skill end when Xiao leaves the field.<br><br><i>Donning the Mask of the Yaksha, Xiao takes the terrifying, demon-conquering form of the Vigilant Yaksha. But this great power has also brought him great suffering. Some call him \"The Bane of All Evil.\"</i>",
+                        "Name": "Истребление всего зла",
+                        "Desc": "Сяо надевает маску Яксы, заставлявшую трепетать от страха богов и демонов тысячи лет назад.<br><br><color style='color:#FFD780;'>Маска Яксы:</color><br> ·  Значительно усиливает прыжки Сяо.<br> ·  Увеличивает область и урон его атак.<br> ·  Конвертирует урон от атак в <color style='color:#80FFD7;'>Анемо урон</color>. Этот эффект не может быть отменён какой-либо элементальной инфузией.<br><br>Находясь в этой форме, Сяо периодически теряет HP.<br>Эффекты этого навыка заканчиваются, когда Сяо покидает поле боя.<br><br><i>Надевая маску Якса, Сяо превращается в ужасающую форму бдительного Яксы, истребляющего демонов. Однако великая сила требует огромных жертв. Люди прозвали его «Истреблением всего зла».</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Xiao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Normal/Charged/Plunging Attack DMG Bonus",
+                                "Desc": "Увеличение урона атак обычной / заряженной / в падении",
                                 "ParamLevelList": [
                                     "58.45%",
                                     "61.95%",
@@ -300,67 +300,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Life Drain",
+                                "Desc": "Потеря HP",
                                 "ParamLevelList": [
-                                    "3.0% Current HP Per Second",
-                                    "3.0% Current HP Per Second",
-                                    "3.0% Current HP Per Second",
-                                    "2.5% Current HP Per Second",
-                                    "2.5% Current HP Per Second",
-                                    "2.5% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second"
+                                    "3.0%/сек.",
+                                    "3.0%/сек.",
+                                    "3.0%/сек.",
+                                    "2.5%/сек.",
+                                    "2.5%/сек.",
+                                    "2.5%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек.",
+                                    "2.0%/сек."
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Conqueror of Evil: Tamer of Demons",
-                        "Desc": "While under the effects of <color style='color:#FFD780;'>Bane of All Evil</color>, all DMG dealt by Xiao increases by 5%. DMG increases by a further 5% for every 3s the ability persists.<br>The maximum DMG Bonus is 25%.",
+                        "Name": "Завоеватель зла: Усмиряющий демонов",
+                        "Desc": "При использовании навыка <color style='color:#FFD780;'>Истребление всего зла</color> урон Сяо увеличивается на 5%. После этого его урон продолжает увеличиваться на 5% каждые 3 сек. до окончания действия навыка.<br>Макс. увеличение урона - 25%.",
                         "Icon": "UI_Talent_S_Xiao_05"
                     },
                     {
-                        "Name": "Dissolution Eon: Heaven Fall",
-                        "Desc": "Using <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color> increases the DMG of subsequent uses of Lemniscatic Wind Cycling by 15%.<br>This effect lasts for 7s, and has a maximum of 3 stacks. Gaining a new stack refreshes the effect's duration.",
+                        "Name": "Эра распада: Падение небес",
+                        "Desc": "В течение 7 сек. после использования навыка <color style='color:#FFD780;'>Лемниската ветра</color> увеличивает урон следующего использования навыка Лемниската ветра на 15%.<br>Эффект длится 7 сек. и может складываться до трёх раз. Длительность обнуляется с каждым новым складыванием.",
                         "Icon": "UI_Talent_S_Xiao_06"
                     },
                     {
-                        "Name": "Transcension: Gravity Defier",
-                        "Desc": "Decreases climbing Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "Трансценденция: Отрицание гравитации",
+                        "Desc": "Уменьшает потребление выносливости активного персонажа во время карабканья на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
                         "Icon": "UI_Talent_Explosion_Climb"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Dissolution Eon: Destroyer of Worlds",
-                        "Desc": "Increases <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color>'s charges by 1.",
+                        "Name": "Эра распада: Сокрушитель миров",
+                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>Лемниската ветра</color> на 1.",
                         "Icon": "UI_Talent_S_Xiao_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Annihilation Eon: Blossom of Kaleidos",
-                        "Desc": "When in the party and not on the field, Xiao's Energy Recharge is increased by 25%.",
+                        "Name": "Эра истребления: Расцвет Калейдоса",
+                        "Desc": "Когда Сяо в отряде, но не является активным персонажем, его энергия восстанавливается на 25% быстрее.",
                         "Icon": "UI_Talent_S_Xiao_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Conqueror of Evil: Wrath Deity",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Завоеватель зла: Бог гнева",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Лемниската ветра</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Xiao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Transcension: Extinction of Suffering",
-                        "Desc": "When Xiao's HP falls below 50%, he gains a 100% DEF Bonus.",
+                        "Name": "Трансценденция: Исчезновение страданий",
+                        "Desc": "Когда HP Сяо опускается ниже 50%, его защита увеличивается на 100%.",
                         "Icon": "UI_Talent_S_Xiao_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Evolution Eon: Origin of Ignorance",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Bane of All Evil</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Эра эволюции: Истоки невежества",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Истребление всего зла</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Xiao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Conqueror of Evil: Guardian Yaksha",
-                        "Desc": "While under the effects of <color style='color:#FFD780;'>Bane of All Evil</color>, hitting at least 2 opponents with Xiao's Plunging Attack will immediately grant him 1 charge of <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color>, and for the next 1s, he may use Lemniscatic Wind Cycling while ignoring its CD.",
+                        "Name": "Завоеватель зла: Защитник Якса",
+                        "Desc": "Попадание атакой в падении по двум и более врагам в форме навыка <color style='color:#FFD780;'>Истребление всего зла</color> добавляет один заряд навыку <color style='color:#FFD780;'>Лемниската ветра</color>, после чего в течение 1 сек. его можно активировать, игнорируя время отката.",
                         "Icon": "UI_Talent_S_Xiao_04"
                     }
                 ]

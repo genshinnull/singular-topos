@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Rain of Stone",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, causing stone spears to fall along his path.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 바위 비",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 6번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 질주한다. 경로 및 종착점에 비 같은 바위창을 내린다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "30.769%",
                                     "33.274%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "31.152%",
                                     "33.687%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "38.576%",
                                     "41.716%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "42.939%",
                                     "46.434%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
-                                    "10.75%×4",
-                                    "11.625%×4",
-                                    "12.5%×4",
-                                    "13.75%×4",
-                                    "14.625%×4",
-                                    "15.625%×4",
-                                    "17.0%×4",
-                                    "18.375%×4",
-                                    "19.75%×4",
-                                    "21.25%×4",
-                                    "22.969%×4",
-                                    "24.99%×4",
-                                    "27.011%×4",
-                                    "29.032%×4",
-                                    "31.238%×4"
+                                    "10.75%*4",
+                                    "11.625%*4",
+                                    "12.5%*4",
+                                    "13.75%*4",
+                                    "14.625%*4",
+                                    "15.625%*4",
+                                    "17.0%*4",
+                                    "18.375%*4",
+                                    "19.75%*4",
+                                    "21.25%*4",
+                                    "22.969%*4",
+                                    "24.99%*4",
+                                    "27.011%*4",
+                                    "29.032%*4",
+                                    "31.238%*4"
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6단 공격 피해",
                                 "ParamLevelList": [
                                     "54.497%",
                                     "58.932%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "111.026%",
                                     "120.063%",
@@ -162,27 +162,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Dominus Lapidis",
-                        "Desc": "Every mountain, rock and inch of land is filled with the power of Geo, but those who can wield such powers freely are few and far between.<br><br><color style='color:#FFD780;'>Press</color><br>Commands the power of earth to create a Stone Stele.<br><br><color style='color:#FFD780;'>Hold</color><br>Causes nearby Geo energy to explode, causing the following effects:<br> · If their maximum number hasn't been reached, creates a Stone Stele.<br> · Creates a shield of jade. The shield's DMG Absorption scales based on Zhongli's Max HP.<br> · Deals <color style='color:#FFE699;'>AoE Geo DMG</color>.<br> · If there are nearby targets with the <color style='color:#FFE699;'>Geo element</color>, it will drain a large amount of <color style='color:#FFE699;'>Geo element</color> from a maximum of 2 such targets. This effect does not cause DMG.<br><br><color style='color:#FFD780;'>Stone Stele</color><br>When created, deals <color style='color:#FFE699;'>AoE Geo DMG</color>.<br>Additionally, it will intermittently resonate with other nearby <color style='color:#FFE699;'>Geo constructs</color>, dealing <color style='color:#FFE699;'>Geo DMG</color> to nearby opponents.<br>The Stone Stele is considered a <color style='color:#FFE699;'>Geo construct</color> that can both be climbed and used to block attacks.<br>Only one Stele created by Zhongli himself may initially exist at any one time.<br><br><color style='color:#FFD780;'>Jade Shield</color><br>Possesses 150% DMG Absorption against all Elemental and Physical DMG.<br>Characters protected by the Jade Shield will decrease the Elemental RES and Physical RES of opponents in a small AoE by 20%. This effect cannot be stacked.<br><br><i>A true master of stone may carve jade and shape gold.</i>",
+                        "Name": "지핵",
+                        "Desc": "대지 위, 산맥, 반석 사이엔 바위의 힘이 널리 퍼져있다. 그러나 이 힘을 자유자재로 사용할 수 있는 이는 거의 없다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>대지에 퍼져있는 바위 원소를 소환해 암주를 생성한다.<br><br><color style='color:#FFD780;'>홀드</color><br>근처의 바위 원소를 폭발시켜 아래 효과를 생성한다:<br> · 암주의 수량이 최대 수량에 미치지 못하면 암주를 생성해 낸다.<br> · 옥홀 방패를 생성한다. 피해 흡수량은 종려 HP 최대치의 영향을 받는다.<br> · <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br> · 근처에 <color style='color:#FFE699;'>바위 원소</color>를 보유한 타깃이 있다면, 최대 2개 타깃의 <color style='color:#FFE699;'>바위 원소</color>를 대량 소모한다. 해당 효과로 피해를 줄 수 없다.<br><br><color style='color:#FFD780;'>암주</color><br>생성 시, <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br>또한 암주는 주변의 다른 <color style='color:#FFE699;'>바위 원소 창조물</color>과 간헐적으로 원암 공명을 일으켜 주변의 적에게 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다.<br>암주는 <color style='color:#FFE699;'>바위 원소 창조물</color>로 간주되며, 공격을 막거나 등반할 수 있다.<br>종려가 만들어낸 암주는 초기에 동시에 1개만 존재할 수 있다.<br><br><color style='color:#FFD780;'>옥홀 방패</color><br>모든 원소 피해와 물리 피해에 대해 150%의 흡수 효과가 있다.<br>옥홀 방패로 보호를 받고 있는 캐릭터는 주변의 작은 범위 내의 적들의 원소 내성과 물리 내성을 20% 감소시킨다. 이 효과는 중첩되지 않는다.<br><br><i>바위는 옥을 갈고 금에 모양을 새길 수도 있을 만큼 단단하다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Zhongli_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Stone Stele/Resonance DMG",
+                                "Desc": "암주 피해/공명 피해",
                                 "ParamLevelList": [
                                     "16.0%/32.0%",
                                     "17.2%/34.4%",
@@ -251,27 +251,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "짧은 터치 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초"
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "홀드 피해",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield Base Absorption",
+                                "Desc": "보호막 기본 흡수량",
                                 "ParamLevelList": [
                                     "1232.41077",
                                     "1355.66907",
@@ -311,76 +311,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Additional Shield Absorption",
+                                "Desc": "보호막 추가 흡수량",
                                 "ParamLevelList": [
-                                    "12.8% Max HP",
-                                    "13.76% Max HP",
-                                    "14.72% Max HP",
-                                    "16.0% Max HP",
-                                    "16.96% Max HP",
-                                    "17.92% Max HP",
-                                    "19.2% Max HP",
-                                    "20.48% Max HP",
-                                    "21.76% Max HP",
-                                    "23.04% Max HP",
-                                    "24.32% Max HP",
-                                    "25.6% Max HP",
-                                    "27.2% Max HP",
-                                    "28.8% Max HP",
-                                    "30.4% Max HP"
+                                    "HP 최대치의 12.8%",
+                                    "HP 최대치의 13.76%",
+                                    "HP 최대치의 14.72%",
+                                    "HP 최대치의 16.0%",
+                                    "HP 최대치의 16.96%",
+                                    "HP 최대치의 17.92%",
+                                    "HP 최대치의 19.2%",
+                                    "HP 최대치의 20.48%",
+                                    "HP 최대치의 21.76%",
+                                    "HP 최대치의 23.04%",
+                                    "HP 최대치의 24.32%",
+                                    "HP 최대치의 25.6%",
+                                    "HP 최대치의 27.2%",
+                                    "HP 최대치의 28.8%",
+                                    "HP 최대치의 30.4%"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "보호막 지속 시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "홀드 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Planet Befall",
-                        "Desc": "Brings a falling meteor down to earth, dealing massive <color style='color:#FFE699;'>Geo DMG</color> to opponents caught in its AoE and applying the <color style='color:#FFE699;'>Petrification</color> status to them.<br><br><color style='color:#FFD780;'>Petrification</color><br>Opponents affected by the <color style='color:#FFE699;'>Petrification</color> status cannot move.<br><br><i>The falling meteor punishes the unjust.</i>",
+                        "Name": "천성",
+                        "Desc": "거대한 운석을 떨어뜨려 추락 범위 내의 적에게 대량의 <color style='color:#FFE699;'>바위 원소 피해</color>를 주고 <color style='color:#FFE699;'>석화</color> 상태로 만든다.<br><br><color style='color:#FFD780;'>석화</color><br><color style='color:#FFE699;'>석화</color> 상태가 된 적은 움직일 수 없다.<br><br><i>하늘의 운석을 떨어뜨려 운명의 어둠을 밝게 비춘다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Zhongli_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "401.08%",
                                     "444.44%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Petrification Duration",
+                                "Desc": "석화 시간",
                                 "ParamLevelList": [
-                                    "3.1s",
-                                    "3.2s",
-                                    "3.3s",
-                                    "3.4s",
-                                    "3.5s",
-                                    "3.6s",
-                                    "3.7s",
-                                    "3.8s",
-                                    "3.9s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "3.1초",
+                                    "3.2초",
+                                    "3.3초",
+                                    "3.4초",
+                                    "3.5초",
+                                    "3.6초",
+                                    "3.7초",
+                                    "3.8초",
+                                    "3.9초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Resonant Waves",
-                        "Desc": "When the Jade Shield takes DMG, it will Fortify:<br> · Fortified characters have 5% increased Shield Strength.<br>Can stack up to 5 times, and lasts until the Jade Shield disappears.",
+                        "Name": "낭떠러지의 재결",
+                        "Desc": "옥홀 방패가 피해를 받으면 철벽 효과가 발동한다.<br> · 옥홀 방패의 보호를 받는 캐릭터의 보호막 강화 효과가 5% 증가한다.<br> · 해당 효과는 최대 5회 중첩되며 옥홀 방패가 사라지기 전까지 지속된다",
                         "Icon": "UI_Talent_S_Zhongli_05"
                     },
                     {
-                        "Name": "Dominance of Earth",
-                        "Desc": "Zhongli deals bonus DMG based on his Max HP:<br> · Normal Attack, Charged Attack, and Plunging Attack DMG is increased by 1.39% of Max HP.<br> · <color style='color:#FFD780;'>Dominus Lapidis'</color> Stone Stele, resonance, and hold DMG is increased by 1.9% of Max HP.<br> · <color style='color:#FFD780;'>Planet Befall's</color> DMG is increased by 33% of Max HP.",
+                        "Name": "호의호식",
+                        "Desc": "HP 최대치에 기반하여 종려가 주는 아래 공격의 피해가 증가한다: <br> · 일반 공격, 강공격, 낙하 공격으로 주는 피해가 HP 최대치의 1.39%만큼 증가<br> · <color style='color:#FFD780;'>지핵</color>의 암주, 공명 피해와 홀드 피해 증가량: HP 최대치의 1.9%<br> · <color style='color:#FFD780;'>천성</color> 피해 증가량: HP 최대치의 33%",
                         "Icon": "UI_Talent_S_Zhongli_06"
                     },
                     {
-                        "Name": "Arcanum of Crystal",
-                        "Desc": "Refunds 15% of the ore used when crafting Polearm-type weapons.",
+                        "Name": "수정석의 이치",
+                        "Desc": "장병기 무기 단조 시 소모한 광석을 15% 반환한다",
                         "Icon": "UI_Talent_Forge_Pole"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Rock, the Backbone of Earth",
-                        "Desc": "Increases the maximum number of Stone Steles created by <color style='color:#FFD780;'>Dominus Lapidis</color> that may exist simultaneously to 2.",
+                        "Name": "암석 · 천지의 기반",
+                        "Desc": "<color style='color:#FFD780;'>지핵</color>으로 만든 암주는 동시에 최대 2개 존재할 수 있다",
                         "Icon": "UI_Talent_S_Zhongli_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Stone, the Cradle of Jade",
-                        "Desc": "<color style='color:#FFD780;'>Planet Befall</color> grants nearby characters on the field a Jade Shield when it descends.",
+                        "Name": "돌 · 옥으로 인해 빛나는 세상",
+                        "Desc": "<color style='color:#FFD780;'>천성</color>이 떨어질 때 근처에 있는 현재 캐릭터에게 옥홀 방패를 부여한다",
                         "Icon": "UI_Talent_S_Zhongli_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Jade, Shimmering through Darkness",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dominus Lapidis</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "옥그릇 · 저물어도 사라지지 않는 광채",
+                        "Desc": "<color style='color:#FFD780;'>지핵</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Zhongli_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Topaz, Unbreakable and Fearless",
-                        "Desc": "Increases <color style='color:#FFD780;'>Planet Befall</color>'s AoE by 20% and increases the duration of Planet Befall's Petrification effect by 2s.",
+                        "Name": "옥홀 · 부서져도 건재한 견고함",
+                        "Desc": "<color style='color:#FFD780;'>천성</color>의 영향 범위가 20% 증가한다.<br>또한, 천성의 석화 효과 지속 시간이 2초 증가한다",
                         "Icon": "UI_Talent_S_Zhongli_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Lazuli, Herald of the Order",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Planet Befall</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "푸른 규벽 · 천지의 이치",
+                        "Desc": "<color style='color:#FFD780;'>천성</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Zhongli_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Chrysos, Bounty of Dominator",
-                        "Desc": "When the Jade Shield takes DMG, 40% of that incoming DMG is converted to HP for the current character.<br>A single instance of regeneration cannot exceed 8% of that character's Max HP.",
+                        "Name": "금옥 · 천하에 주는 선물",
+                        "Desc": "옥홀 방패가 피해를 받을 경우, 받은 피해의 40%만큼 현재 캐릭터의 HP를 회복한다.<br>단일 회복량은 현재 캐릭터 HP 최대치의 8%를 초과할 수 없다",
                         "Icon": "UI_Talent_S_Zhongli_04"
                     }
                 ]

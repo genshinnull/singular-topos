@@ -4,448 +4,448 @@ var _AvatarFetterConfig_ = {
     "34": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Noelle has much greater dreams and ambitions than other maids in the Knights of Favonius.<br>Like anyone else in this city protected by the Knights of Favonius, she too dreams of donning the honored armor.<br>Even if her skills are not enough to pass the rigorous selection trials, she still wishes to observe and learn from them every chance she gets.<br>Aside from her training, she enjoys her current life, helping everyone in need.<br>\"You can leave absolutely anything to me!\"<br>That's her signature line. If there's anything that you need, Noelle is glad to be of aid.",
+                "Title": "キャラクター詳細",
+                "Content": "一般的な騎士団メイドに比べて、ノエルには大きな夢がある。<br>千年も西風騎士団に守られてきたこの都市で、彼女は普通の少年少女と同じように、いつか栄誉を象徴する鎧を身にまとうことを夢見ていた。<br>たとえ自身の能力では、まだ厳しい騎士選抜に合格できないとしても、せめてもっと近い距離で騎士の精神を学びたかった。<br>訓練や勉強以外の時間を全て捧げ、助けを求める人々に寄り添う生活を彼女はとても気に入っている。<br>「お任せください！なんでも私にお任せください！」<br>これは彼女の口癖である。助けが必要な時は、彼女の名前を呼んでみるといい。きっと彼女は喜んで手を差し伸べてくれるはずだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Noelle is \"the maid of all maids\" to many.<br>Such people also tend to say this of her: \"She's everywhere.\"<br>For example, there was a child who once tried to get a plate during a banquet, but found that there was no way to open the cabinet without all the plates falling out...<br>\"Noelle!!!!!!\"<br>All the child needed to do was scream, and Noelle appeared. She put the cabinet down on its back, took a plate out, and handed it to the child, reminding him not to have cold drinks immediately after having barbecue. Then she righted the cabinet, cleaned up other plates, and then put them back in order.<br>Noelle's ability to be everywhere all at once is something miraculous to many.<br>However, the job of a maid is no myth or legend. Noelle only does her job to the letter.<br>\"No more, no less. As it should be, not as it should not be.\"<br>Noelle doesn't think there's anything special about her — she's just a little more conscientious, that's all.",
+                "Title": "キャラクターストーリー1",
+                "Content": "ノエルは人々から万能なメイドだと思われている。<br>彼らがノエルに対するコメントにはある共通点がある。それは「どこにでも現れる」ということだ。<br>たとえば、とあるパーティーで子供が皿を取ろうとした時のこと。だが、皿は無造作に積まれた状態で食器棚に仕舞ってあったため、子供が棚を開けた瞬間、一気に崩れ落ちてきた、そんな危機的状況…<br>「ノーエールー！」<br>子供がそう叫ぶと、ノエルはすぐに現れた。彼女は流れるように食器棚を床に倒し、中から皿を取り出し子供に手渡す。ついでに、炙り焼き肉を食べた後、すぐに冷たいドリンクを飲むと胃腸が痛みますよと言い聞かせ、その後棚を元に戻し、残った皿を綺麗に仕舞った。<br>そんなどこにでも現れるノエルは、人々にとってとても不思議な存在である。<br>だがメイドの仕事は神話でも伝説でもなく、ノエルはただ彼女のポリシーを守っているだけである。<br>「多くもなく、少なくもなく、あるべきものは全てあって、ないものはあってはいけない。」<br>自分が特別だなんてノエルは思わない。人より少し多く考えているだけだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Noelle is always eager to help, sometimes excessively so.<br>If you were to ask her how to build a campfire as she passed by, she would not only stop and build the campfire for you, she would also put up the grill racks, season the food, cook it for you, taste it herself to make sure it's done, and remind you to put out the fire when you've finished so as not to burn the forest down. Then she would get back to whatever she had been doing beforehand.<br>Of course, most people don't mind at all that she regularly goes the extra mile. But it can sometimes produce unexpected results...<br>For example, a merchant from Snezhnaya once came to Mondstadt, ostensibly wishing to get into the winery business. In truth, he had an evil plot to ruin the land, destroy the winery business in Mondstadt altogether and then seize the market with wines from Snezhnaya.<br>He disguised himself as an honest merchant with his family on a business trip to Mondstadt. Naturally, with them being visitors from afar, Noelle gave them a warm reception.<br>Initially, the merchant was delighted with Noelle's hospitality; it was a cut above the crude etiquette he had come to expect from most peasants in Mondstadt. However, after a while he began to feel that something was amiss.<br>Noelle seemed to be able to read his mind: She correctly guessed his schedule, cooked his family's favorite Snezhnayan dishes for them each day, and even knew that his daughter liked to go to bed hugging a ragdoll, presenting her with a hand-made doll she had sewn together herself.<br>This spooked the merchant, and made him hesitant to execute the next phase of his plan. Noelle's warm smile now chilled the merchant to the bone. What else did she know, and what was she really planning?<br>In the end, the merchant fled Mondstadt with his family.<br>Noelle was upset for a few days, thinking she had somehow insulted her guests. Little did she know that all of Mondstadt was indebted to her for taking her job so seriously.",
+                "Title": "キャラクターストーリー2",
+                "Content": "ノエルは頼もしいが、その手伝いはたまに度が過ぎることもある。<br>たとえば、通りかかった彼女にバーベキューの火の起こし方を聞くと、彼女はためらいもせずその場で火を起こし、焼網の設置や食材の処理を済ませ、肉を焼き、試食、きちんと焼いてくださいねと注意をし、最後に火の消し方を教えてからその場を去る。<br>こういう手助けには誰も悪い気はしないが、例外もある。<br>かつて、モンドで酒の商売をしようと、スネージナヤから来た商人がいた。まずはモンドの地に根を下ろしたように見せかけ、徐々に故郷の酒を輸入して市場を占有し、モンドの酒造業に大打撃を与える…というのが彼の計画だった。<br>彼は妻子を連れて、モンドでビジネスを始めようとする普通の商人を装った。そして、彼らは遠くから来た客人として、ノエルのおもてなしを受けることになる。<br>隅々まで行き届いたノエルのおもてなしに、モンドの田舎者とは大違いだと最初は喜んだ商人も、日が経つにつれ違和感を覚えるようになった。<br>ノエルがいつも商人の行動を予測し、一足先に用意を済ませているからだ。毎日食卓に出されるスネージナヤの料理は、いつも家族の好物で、娘の寝る時にぬいぐるみがないと眠れない癖も見抜かれ、手作りのぬいぐるみをプレゼントされた。<br>そこまでプライベートを把握されては、商人も何時どうやって計画を進めればいいのか分からない。ノエルのニコニコした顔を見る度に寒気がして、何もかも見透かされたような気分になった。<br>結局、耐えきれなくなった商人は妻子を連れてモンドを去り、その後二度と顔を見せることは無かった。<br>ノエルはというと、自分のおもてなしが行き届いていなかったせいだと、数日落ち込んだ。彼女はいつだって仕事に真面目なのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Most of the time, Noelle's reliability provides a comforting presence, but there are always exceptions.<br>Once, she learned that an adventurer was trapped on Dragonspine, so she decided to mount a rescue by herself.<br>The snowstorm that day was terribly fierce, wiping out any tracks left by humans as soon as they were made. It was impossible to find a safe route to proceed, to say nothing of saving the adventurer amidst the snow.<br>However, Noelle persisted on searching for the adventurer and eventually found him inside a cave, suffering from severe hypothermia.<br>At the time, her coat was completely soaked, and the water inside her bottle had turned to ice. Thirsty and hungry, Noelle still managed to carry the adventurer down on her back.<br>The adventurer was saved, but Noelle, having over-exerted herself, laid in bed for three days straight, suffering from a high fever. Everyone in the Knights of Favonius barely slept out of concern for her during that period. Fortunately, Noelle recovered.<br>It was not the first or second time that something similar had happened, and everyone was deeply worried for Noelle.<br>In order to prevent Noelle from putting herself in harm's way again, Jean had to invent some safe jobs to keep Noelle busy. If something were to happen, then Kaeya would have to save the day.<br>During the Stormterror threat, Noelle was also eager to resolve the threat at its source. However, Kaeya managed to arrange quite a few \"urgent matters\" for her to attend to inside the city until it was all over.",
+                "Title": "キャラクターストーリー3",
+                "Content": "ノエルは安心できる存在ではあるが、たまに例外もある。<br>たとえばある日、冒険者がドラゴンスパインで遭難したと聞いた彼女は、すぐに荷物を整え、一人で山へ向かった。<br>その日の吹雪は、安全に進める道を見つけるのも困難なほど激しかった。<br>しかしノエルは怯まなかった。彼女は半日かけて、遂に洞窟の中で凍死寸前の冒険者を見つけ出した。<br>その時点で彼女の服は雪のせいで濡れそぼり、水筒の水も氷になっていたが、それでも彼女は飢えと寒さに耐えながら力を絞り出し、冒険者を背負って山を下りた。<br>冒険者は無事に助かったが、ノエルは倒れ三日も高熱にうなされた。幸い、その後すっかり回復し大事には至らなかった。<br>しかし、こういった出来事は一度や二度ではないため、騎士団の先輩たちはとにかくノエルが心配なのだ。<br>熱心なノエルがまた危険に巻き込まれに行かないよう、ジンはできるだけ彼女が安全にこなせる仕事を「作る」しかなかった——万が一危険に巻き込まれた時は、ガイアの出番だ。<br>モンドで龍災が発生した時も、ノエルは災害の源をなんとかしようとうずうずしていたのだが、ガイアの入念な手配の下、危機が解決される日まで彼女はたくさんの「緊急任務」に駆り出され、多忙な日々を送ることとなった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Song of the Dragon and Freedom\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「龍と自由の歌」をクリアする"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Noelle's petite form does a good job of hiding her great strength.<br>This does not just refer to her resoluteness or her indomitable spirit, but also her physical strength.<br>Once, Lisa accidentally dropped her experimental apparatus under her bookshelf and troubled over whether she could remain decent while bending over to retrieve it. Noelle made it over in the nick of time, lifting the full bookshelf with only one hand — and not a single book fell out between her hefting it and putting it down.<br>There was another incident in which several cargo-bearing carts were attacked by Pyro Slimes as they tried to pass through Mondstadt's side gate. As the owners were all in a panic, it was Noelle again who came to the rescue — hurling the carts — cargo and all, into the Cider Lake, before leaping into the water herself and retrieving every last item.<br>Rumor has it that when Noelle was studying the blade, she nearly sent Wagner — who prided himself in his forging skills — into despairing seclusion.<br>In all, he forged over ten different swords with different alloy compositions for Noelle, but all would lose their edge after a few uses.<br>At first, Wagner thought Noelle unskilled, but eventually found that the problem was more foundational: the swords just weren't strong enough.<br>Putting his reputation on the line, Wagner finally made Noelle a sturdy and heavy claymore that was further reinforced by her affinity for Geo. Only then was her weapon issue (barely) solved.<br>But don't worry, Noelle won't use her superhuman strength unless the situation calls for it, as she is a pacifist at heart.<br>They say, however, that the very day Noelle received her custom-made claymore, she was set upon by a pair of drunken Treasure Hoarders in Drunkard Gorge, who thought her a harmless lamb...<br>Let's just hope that no one else will ever be so unlucky.",
+                "Title": "キャラクターストーリー4",
+                "Content": "ノエルの華奢な体には、とても強い力が秘められている。それは、彼女の揺るぎない意志だけを指しているのではない。彼女は本当に力持ちなのである。<br>ある時、実験器具をうっかり本棚の下に落としてしまったリサが、レディとして床に這いつくばって拾うのはいかがなものかと悩んでいたところ、たまたま通ったノエルが颯爽と本棚を持ち上げて、下にあった器具をリサに渡した。その際、中の本は一冊たりとも崩れたり落ちたりしなかったそうだ。<br>またある時、荷物を乗せた馬車がモンド側門で炎スライムの襲撃を受け、積み荷が火に包まれた。偶然そこへ通りかかったノエルは、瞬時に馬車ごと積み荷をシードル湖に放り投げ入れたかと思うと、すぐに湖の中に飛び込み、荷物を無事すべて回収したらしい。<br>そんなノエルは昔、鍛冶屋のワーグナーを、引退を考えさせるほど落ち込ませたことがある。<br>ワーグナーが十数種もの配合を試して作りあげた自慢の長剣を、ノエルは2、3度使っただけで鉄塊へと変えてしまったからだ。<br>始め、ワーグナーはノエルの使い方が間違っているのだと思ったが、彼女の戦いをよく観察した結果、単なる強度不足だと気付いた。ワーグナーは職人の名誉にかけてノエルに重くしっかりした大剣を作り、さらにノエル自身の持つ岩元素の力で補強をかけ、そうしてやっと彼女の武器問題を解決した。<br>強い力を持っているとはいえ、ノエルは必要でない時にその力を披露することはない。彼女自身が暴力的なことを嫌うからだ。<br>ただ噂によると、ノエルがオーダーメイドの大剣を手に入れた日、酔漢峡で酔っぱらった宝盗団メンバーたちにいいカモだと思われ襲われたらしい…<br>それが本当ならば、彼らがノエルの前に現れることは二度とないだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Noelle's greatest enemy, curiously, is not a person, but Ludi Harpastum itself.<br>During Ludi Harpastum, long tables arranged in a circular shape and filled with all kinds of food will be set up in the plaza before the Cathedral for everyone to enjoy.<br>The food is usually prepared by volunteers who can cook. During this time, Noelle, who always holds herself to a high standard, joins the volunteers in continuously cooking and serving food.<br>It's not really any additional work; what's difficult is that she insists on tasting every dish to make sure they are up to standard.<br>The crispy Moon Pies; the sizzling Mondstadt Pork Chops; the towering Pile 'Em Ups — all the fried and barbecued foods, equal parts delicious and fatty, are customary at the festival.<br>The smiles on people's faces make Noelle truly happy. What makes her less so is seeing her bulging belly. She can't help but let out a sigh.<br>For the entire month following the festival, Noelle will volunteer for the Knights of Favonius' city night patrol.<br>The festival may be over, but her battle is only beginning.",
+                "Title": "キャラクターストーリー5",
+                "Content": "ノエルの最大の敵の一つ、それはバドルドー祭である。<br>バドルドー祭開催中、大聖堂広場にはたくさんの長いテーブルが並べられ、その上には様々な料理が所狭しと置かれる。<br>本来、テーブルにある料理は、腕に自信のある市民たちが自発的に提供するものだが、自分に厳しいノエルもその期間中に調理、配膳を担当している。<br>平時と比べ仕事量がそこまで多くなるわけではないが、メイドとしてノエルは並べられる料理の試食をしなければいけない。<br>香ばしく焼きあがった「ムーンパイ」、サクサクの「モンド風トンカツ」、チーズと肉でできた「お肉ツミツミ」、それから揚げ物やバーベキュー…みんな祭りの定番料理。<br>美味しそうに酒を飲み祭りを楽しむ人々を見ているだけでノエルも楽しくなるが、少しふくよかになった自分のお腹に目を落とすと思わずため息が漏れる。<br>だから、バドルドー祭が終わった後の1ヶ月間、運動量を増やすために、ノエルはいつも西風騎士の夜の見回りに参加するようにしている。<br>祭りが終わっても、彼女の戦いは終わらないのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "\"Warning of Roses\"",
-                "Content": "The maids of the Knights have many \"red lines\" that are not to be crossed, and one of these is that \"the personal information of the Knights must be kept in strict confidence.\"<br>This does not only require restricting outsider access to such information — this restriction also applies to other members of the Knights.<br>For example, what Jean keeps in her private quarters, the contents of Amber's Baron Bunny, the number of special eye patches that Kaeya owns, the number of Klee's hidden bomb caches... These things are all top secret.<br>To avoid leaking such information, Noelle used red cloth to make a great many roses — in Mondstadt, this flower means \"my lips are sealed.\"<br>She specially wove one such rose into her gauntlet as an ever-present reminder to herself.<br>Revealing secrets would be a major dereliction of duty for a maid, and those who aspire to be knights cannot afford such errors.<br>So you can forget about probing Noelle for any secrets. She won't tell.",
+                "Title": "「バラの警告」",
+                "Content": "騎士団のメイドには超えてはいけない一線がある。そのうちの一つは「騎士団メンバーの個人情報は、厳密に保管しなければならない」こと。<br>これは外部者に対してのみでなく、騎士団メンバーに対しても同じだ。<br>例えば、ジンの個人部屋に何かあるとか、アンバーのウサギ伯爵には何か仕込まれているのかとか、ガイアの特殊眼帯は一体何本あるかとか、クレーが爆弾を隠した場所は一体何箇所あるかとか……これら全てがトップシークレットだ。<br>うっかり口を滑らさないように、ノエルは赤い布でたくさんのバラの造花を作った——モンドでバラは「口の堅さ」を象徴するものだ。<br>さらに彼女は自分への警告として、一枚を自分の手甲につけている。<br>秘密漏洩はメイドにとって重大なミスで、騎士を目指す人間が犯してはならないことだ。<br>そのため、誰かの秘密を知りたいなら、ノエル以外の人に聞いた方がいい。彼女からは何も聞き出せないからだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Noelle did once wish to fulfill her dream before its time. Some years ago, after failing her seventh selection test, which was really a foregone conclusion, she felt somewhat discouraged.<br>The etiquette, swordsmanship, the lines she had memorized... had they all gone to waste? She remembered all the strong points of every official knight, but who would remember the hard work of a failure like her?<br>She had never stopped aspiring to become a Knight of Favonius, but her exhausted body wouldn't let her get back on her feet like she normally would. She felt like someone who had spent days and nights traveling through an icy tundra.<br>At that moment, the main gate of the Knights Headquarters were flung upon, and out walked Acting Grand Master Jean, who had just been in charge of the selection process.<br>Without a thought, Noelle gave a precise knight's salute.<br>Immediately, she knew that this was too abrupt a thing to do, and wondered what Jean might think of her.<br>But just as she was wishing that there was some hole she might crawl into to flee, Jean stopped in her own tracks and returned the salute.<br>After a moment's surprise, Noelle gave a strained smile, clumsy but pure.<br>This was a lucky day that she would always remember, for she would receive recognition from two all-important sources this day: once from Jean, and the other from the gods.<br>Her hard work had been remembered after all.<br>From that day forward, Vision in hand, Noelle reaffirmed her belief that she would one day be able to don that armor. That she would be gentle and reliable — and yes, everywhere at once too.",
+                "Title": "神の目",
+                "Content": "かつてはノエルも、早く夢を実現したいと思っていた。数年前、事前に落選すると分かっていた七度目の選抜が終わった後、ノエルは意気消沈した。<br>苦労して学んだ礼儀、剣術、言葉遣い…全部水の泡になるのだろうか？彼女は正規騎士一人一人の優れたところを全て覚えているが、失敗者の彼女の努力は誰も覚えていない。<br>彼女は騎士になることへの憧憬を一度も諦めなかったが、ただ、今回は疲れ果て、いつものように立ち上がることができなかった。これはかなり危険なサインだ。極寒の氷原で、昼夜を問わず何日も休むことなく行動した後のような眠気が襲ってきた。<br>ちょうどその時、騎士の選抜を担当する代理団長ジンが出てきた。<br>ノエルがどんな顔をしていいかを考えているうちに、体は反射的に騎士の敬礼をした。<br>次の瞬間、彼女は自分がとんでもない行為をしてしまったことに気づいた。落選した者があんな敬礼をしたら、ジンにどう思われるかを想像するだけで不安になった。<br>ノエルが恥ずかしさのあまりにその場から逃げ出そうとした時、ジンは足を止め、ノエルに同じ敬礼を返した。<br>ノエルはびっくりし、そして笑みを浮かべた。間抜け顔ではあったが、その笑顔は純粋だった。<br>その日はノエルが忘れられない幸運な日だった。彼女は2つのものから認められたのだ。一つはジン。もう1つは神。<br>やはり努力は、必ず誰かに認められるのだ。<br>その日から、「神の目」を持つようになった彼女は、いつか自分にも騎士の兜を身に纏う日が来ると信じている。彼女はより優しく頼れる人になり、「どこにでも現れる」存在となった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "My name is Noelle, maid of the Knights of Favonius, and it's my pleasure to be joining you on your adventure today. Should you encounter any problems at all at any point throughout your journey, please do not hesitate to call me and I will be delighted to provide you with my full assistance. Yes, starting right now — what do you need?",
+                "Title": "初めまして…",
+                "Content": "私はノエル、西風騎士団のメイドです。今日から一緒に冒険させていただきます。何かお困りごとや悩みごとがありましたら、全力で解決しますのでご心配なく。ええ、今からでも大丈夫ですよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: A Favor",
-                "Content": "Leave it to me! All of it, whatever it is! ...What... exactly is \"it\"? I didn't quite catch your request...",
+                "Title": "世間話 · 手伝い",
+                "Content": "任せてください！なんでも私にお任せを！——そういえば、何をすればよろしいのでしょうか？聞いていませんでしたね…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Rest",
-                "Content": "You seem tired. Would you like some tea? I'll brew you some. Do you take sugar? One cube, or two?",
+                "Title": "世間話 · 休み",
+                "Content": "疲れましたか？ここで少し休みましょう。今お茶をご用意しますね。お砂糖はどうしますか？多め？普通？それともなしでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Being Reliable",
-                "Content": "Whenever you need me, I'll be there.",
+                "Title": "世間話 · 頼もしい",
+                "Content": "私を必要とされる限り、いつまでもそばでお仕えいたします。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Oh dear, everyone's laundry is still on the line! May I be excused to fetch it in?",
+                "Title": "雨の日…",
+                "Content": "大変です、皆さまのお洋服を干したままでした！帰って洗濯物を取り込んでもよろしいでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Please stay indoors until the storm passes. I will deal with any urgent outdoor business.",
+                "Title": "雷の日…",
+                "Content": "雷の日は屋内にいたほうがよろしいかと。どうしても外出しなければいけない用事がありましたら、この私に任せてください。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Mmm, such fair weather. Why don't we do a bit of sunny work? Oh, what sort of work is that, you ask? Haha, well, anything that makes you feel bright and sunny too.",
+                "Title": "晴れの日…",
+                "Content": "晴れてますね。何か気持ちが晴れるようなことでもしましょうか。え？具体的にですか…ふふっ、気持ちが晴れやかになるならなんでもいいですよ。",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Ahh... Can you hear the Anemo Archon's voice on the breeze? It calms me down whenever I get flustered.",
+                "Title": "風の日…",
+                "Content": "聞こえましたか？風神さまの声ですよ。気分が沈んでいる時に、風の音を聞くといつも落ち着きます。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning! Breakfast is served. I will be on hand the whole time. Should you find that anything is not to your taste, please, do not hesitate to let me know.",
+                "Title": "おはよう…",
+                "Content": "おはようございます。朝食のご用意ができましたよ。近くにいますので、何かお口に合わないものがありましたら、いつでもお申し付けください。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Ready for your tea break? Please wait here while I get it ready. Oh yes, I also made Lighter-Than-Air Pancakes! You simply must try one, it's my specialty.",
+                "Title": "こんにちは…",
+                "Content": "座ってお茶でもしますか？すぐにご用意しますね。そうだ、ついでにパンケーキもご用意します。得意料理ですので、ぜひ召し上がってください。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Everyone has free time in the evening, and that is when I am busiest. Where have Amber's washed hairbands been placed? How many new eyepatches did Kaeya buy? Keeping track of all these things is a maid's responsibility.",
+                "Title": "こんばんは…",
+                "Content": "夜は皆さまがお休みになる時間で、私が一番忙しくなる時間でもあります…アンバーさまの洗濯済みのリボンがどこに置いてあるのかも、ガイアさまが新たに購入した眼帯の数も、全部覚えています。メイドのお仕事ですから。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Please get some rest, you must be tired from today's adventure. I should head back to the Knights of F— Sorry? You want me to watch over you until you fall asleep? I—I... I mean, of course, it's no problem. But, um... You're not just teasing me, are you?",
+                "Title": "おやすみ…",
+                "Content": "本日の冒険、お疲れ様でした。どうぞお休みください。私は騎士団に…えっ？眠るまでそばにいてほしいのですか？えと…問題ありませんが…私をからかっているんじゃありませんよね？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle: Discipline",
-                "Content": "In my job, I do the exact same things every day — a far cry from being a true knight, that's for sure. But ultimately, this is all part of my training, and when it comes to training, actions speak louder than words.",
+                "Title": "ノエル自身について · 自律",
+                "Content": "毎日同じことを繰り返しているだけです。本物の騎士と比べたらまだまだです…でも、これも騎士になるための修行のひとつです。修行は口先だけでは成せませんから。",
                 "Tips": []
             },
             {
-                "Title": "About Noelle: Disagreement",
-                "Content": "I'm a bit useless in an argument because I can't really explain my reasoning clearly. People find that hard to understand, so instead, I try to just get on with my work in my own way. But then they call me stubborn. All I try to do is convince people with results instead of trying to talk them round... Is that really stubborn of me?",
+                "Title": "ノエル自身について · 分岐",
+                "Content": "他人と言い争うことは少し苦手です。道理を説明できない上に、怒らせてしまうことが多いですので。まずは私の考えに従って行動しますが、結局「頑固」と言われます…結果を示して説得しようと思っただけですが、それも「頑固」なのでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "About Us: Identities",
-                "Content": "I am devoted to what I do, but make no mistake — I devote myself freely. A maid, to me, is the most liberating job there is. I'm a chef, a gardener, a warrior, a guide... I can be anything you need me to be!",
+                "Title": "身分について…",
+                "Content": "私の奉仕は自由への奉仕です。私の中で「メイド」こそが最も自由な身分ですが、シェフ、庭師、戦士、ガイド…必要がありましたら、私はなんでもします！",
                 "Tips": []
             },
             {
-                "Title": "About Us: Reminders",
-                "Content": "Even when you're too busy to eat three square meals, never eat something if you don't know where it came from, and always maintain a balance between meat and vegetables. Oh, and no swimming right after a meal. Haha, I do hope you're not thinking, \"that's too much trouble, I'll just leave it to Noelle,\" are you? ... Oh... but of course, if you are... Well then, just leave it to me.",
+                "Title": "注意について…",
+                "Content": "いくら忙しくても、三食きちんと食べませんと。正体不明のものを食べてはいけません、肉ばかりで野菜を食べないのもいけません。あと胃に優しくないので冷たい水もなるべく控えたほうが…あっ、今「面倒だからノエルに任せよう」って思っていませんか？うーん…本当にそう思っていますなら…わかりました、任せてください！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Welcome Party",
-                "Content": "So I hear you're an Honorary Knight of Favonius? I envy you! I suppose that makes you my senior... Anyway, it's about time someone threw you a welcome party, surely? Leave it to me!",
+                "Title": "歓迎会について…",
+                "Content": "西風騎士団の栄誉騎士になったと聞きました。羨ましいです…では今後、あなたさまは先輩ですね。そうだ、歓迎会の準備をしないといけません！今すぐ準備にとりかかります！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"For a Tomorrow Without Tears\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "To be honest, I'm feeling a little dejected. Sure, this Vision proves that the Archons think I'm worthy, but why is it a Geo Vision? I mean, Geo's the furthest thing from Anemo, and for a Knight of Favonius...",
+                "Title": "「神の目」について…",
+                "Content": "正直に言いますと、少し残念です…「神の目」は神様が私を認めた証ですが、なぜ「風」ではなく、風と一番相性の悪い「岩」なのでしょう？一番西風騎士団に相応しい元素はやはり…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I actually really like the smell of wine, I'm just not of drinking age yet. There've been a few times when I could've had a little taste if I'd wanted, and no one would ever have known... but I resisted the temptation. I feel like the first time you try it is probably really magical, so I want to save it till I'm older.",
+                "Title": "シェアしたいこと…",
+                "Content": "お酒のにおいが好きですが、まだお酒を飲める歳ではありませんので…こっそり飲む機会も何回かありましたが、我慢しました。この楽しみは、やはり成人の日まで取っておきたいのです。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "A maid is required to keep everyone's secrets. That's why my favorite flower is the rose. Here in Mondstadt, the rose represents the saying, \"As wine bottles are corked, so too my lips are sealed.\" It reminds me to— What? ...Roses represent love in your hometown? I—I had no idea the rose held such a... passionate meaning.",
+                "Title": "興味のあること…",
+                "Content": "秘密を守るのがメイドですので、バラが好きです。モンドでバラは「口の堅さ」を象徴するものですから…えっ？あなたの故郷でバラは「愛情」を表すのですか？そ、そんな情熱的な意味があるのですね…",
                 "Tips": []
             },
             {
-                "Title": "About Amber",
-                "Content": "I really look up to Amber. Not only is she an accomplished knight, but she's a kind person too. She taught me how to make a Baron Bunny. I keep it on my person for luck, and it looks quite alright I think. Oh no, please do not be alarmed. There's no risk of explosion whatsoever.",
+                "Title": "アンバーについて…",
+                "Content": "アンバーさまは尊敬する先輩です。実力者で、とても親切なんですよ。「ウサギ伯爵」の作り方も教えてくれました。ほら、いつもお守り代わりに持ち歩いています。よくできてますよね？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "I've always been curious as to how she managed to become a fully-fledged knight at such a young age. I actually went to ask her for tips once, but I'd barely started talking to her when she grabbed me by the hand and took me outside the Knights headquarters to play with bombs. I thought it was some kind of training exercise at first, but Jean found us, and we both ended up in solitary confinement...",
+                "Title": "クレーについて…",
+                "Content": "まだ幼いのに正式な騎士になれた理由をずっと聞きたいと思っていました。以前、彼女に教えてもらおうと思って声をかけたのですが、話の途中で引っ張られて騎士団の外で爆弾を…何かの修行かと思いましたが、結局二人で反省室行きでしたね…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "Master Jean has always been my role model, both in terms of ability and dedication. She holds herself and others to the same high standards, so if there ever comes a day when I meet with her approval, it will be the ultimate acknowledgment of all my efforts so far. Until then, there's no room for complacency!",
+                "Title": "ジンについて…",
+                "Content": "団長さまは私の目標です。実力も真面目さも全然適いませんが、自分自身と他人に厳しいジン団長に認められる日が来ましたら、きっと今までの努力が認められるような気がします。そうなるまで、私は怠けたりしません！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "At first I wanted to join his expedition party and do my part as a maid. But the Grand Master said no — it would give him more peace of mind if I stayed behind to take care of things in Mondstadt. It made me so happy to hear how much he values me! ...Okay, so apparently he said the same thing to a lot of people. But that doesn't change the fact he prizes me too!",
+                "Title": "ファルカについて…",
+                "Content": "一緒に遠征して、メイドの責任を果たそうと思いましたが、大団長さまは私がモンドに残っていたほうが安心だと言ってくれましたので…大団長さまにそんな風に信用されて、とても嬉しかったです！大団長さまがそんなことを言う相手は私だけじゃないって後から知りましたが…信用されていることには変わりありませんから！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya",
-                "Content": "He's a mysterious character! He comes and goes like the wind, and is always occupied with important business. I like the fact that he delegates some of the smaller jobs to me sometimes, it's nice to feel like part of the team, you know... What do you mean, \"errand runner\"? I don't see it like that at all! Okay, well yes, technically I run errands for him. But still, I really appreciate it!",
+                "Title": "ガイアについて…",
+                "Content": "ガイアさまはとてもミステリアスな方で、毎日重要な任務があるようです。彼はよく私に小さな任務をまかせてくれますが、まるで私を彼の隊員のように…ただの使い走りって？いえいえ、確かに使い走りかもしれませんが、大切な任務です！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Bennett",
-                "Content": "He's asked me to join the Adventurers' Guild more than a few times, saying that life there would suit me better than with the Knights of Favonius. While I could help him take care of his \"dads\" like the other adventurers... the Knights hold a special meaning for me, and I'm not ready to give up on becoming one yet. No, I simply cannot accept his offer.",
+                "Title": "ベネットについて…",
+                "Content": "騎士団よりも冒険者協会の方が私に相応しいと、何回もお誘いをいただきました…確かに普通の冒険者のように、彼のオヤジさんたちの世話を手伝いますが…私にとって騎士団には特別な意味がありますし、負けたくありません…うん、やはりお受けできませんね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Fischl: Tea",
-                "Content": "I think she's from another world, but I don't know the details. One thing I do know, however, is that she loves the Knights of Favonius' library. She can always be found there with her nose in a book. I bring her some refreshments whenever I go in there to clean, and she always thanks me profusely. When I say profusely... I mean she goes a bit over the top, to be honest, and... I actually don't understand half of what she's saying.",
+                "Title": "フィッシュルについて · お菓子",
+                "Content": "別の世界から来たようですが、それ以外はよくわかりません…でも騎士団の図書館がお気に入りのようで、よくそこで読書をしています。私が掃除を担当する時はできたてのお菓子を差し上げますが、彼女はいつもよく分からない、誇張した感謝の言葉をくれますね…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Fischl: Background",
-                "Content": "So once when I was cleaning the library, I noticed a book on the shelf called Flowers for Princess Fischl. At the time I assumed it was just a fantasy novel... I was so surprised to find out the main character is a real person. I could hardly believe it! She must be someone incredible to have a whole book dedicated to her.",
+                "Title": "フィッシュルについて · 身の上",
+                "Content": "以前、図書館を掃除した時、『フィッシュル皇女物語』という本を見かけました。ただのファンタジー小説かと思いましたが…その主人公が実在していたとは！本になるくらいですから、きっとすごい人なのでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "We take tea breaks together sometimes. Often she'll start humming a tune, saying inspiration has come to her. I'm not the right person to give useful feedback on anything musical... But I still love spending time with Barbara.",
+                "Title": "バーバラについて…",
+                "Content": "よく一緒にお茶をしますよ。バーバラちゃんはたまに綺麗なメロディーを口ずさんで、インスピレーションが降りてきたと教えてくれます。音楽に関して建設的な意見は出せませんが…バーバラちゃんとそういう時間を一緒に過ごせて、とても嬉しいです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Noelle: I",
-                "Content": "How may I be of assistance? ...Oh, you just want to chat? Okay then! Well, if that's how I can help, then please feel free to chat as long as you'd like.",
+                "Title": "ノエルを知る · 1",
+                "Content": "助けが必要でしょうか？えっ…ただお話したいと？わかりました、それがお手伝いになるのでしたら、最後までお付き合いしますよ。",
                 "Tips": []
             },
             {
-                "Title": "More About Noelle: II",
-                "Content": "Not a problem, I'm here to serve in whatever capacity you require. You needn't be concerned about the way I feel. ...Huh? More tool than maid? I disagree! A tool might help you to complete a million tasks to a satisfactory standard, but it feels nothing. I, on the other hand, feel a strong sense of achievement every time I do something for you.",
+                "Title": "ノエルを知る · 2",
+                "Content": "私の気持ちは考えなくても大丈夫です、なんでもお任せを…えっ？それは「メイド」ではなく「道具」？…うーん、道具はたくさんお仕事しても喜ぶとは限りませんよね。私はお手伝いできてとても満足していますよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Noelle: III",
-                "Content": "Th—These treats are for me? Oh no, I couldn't, really. Well... Then I'll make some for you too! I'll go right now, right this instant! Half an hour... Ah, okay, maybe an hour, tops. You can busy yourself with other things first, and I'll be sure to deliver them right to you, hot and fresh out of the oven!",
+                "Title": "ノエルを知る · 3",
+                "Content": "こ、これらのお菓子を私に？いえいえ、そんな、申し訳ないです。…では、お返しに私もお菓子をたくさん作りますね！今、今作りますから、あと30分…えっと、あと1時間ください。他にご用がありましたら先にどうぞ。すぐにできたてのお菓子を送りますからね！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Noelle: IV",
-                "Content": "I spend all my days handling the most trivial of matters, but so long as it helps you in your adventure, or makes your life easier in some small way, I couldn't be happier. That's because each time I get a thank-you, it makes me feel like my work at least has some meaning, no matter how insignificant it seems.",
+                "Title": "ノエルを知る · 4",
+                "Content": "私が毎日するのは些細なことばかりです。でも、そんなことであなたさまの冒険や暮らしのお手伝いができたのなら、とてもうれしいです。ふふっ、お礼を言われると、そんな些細なことも…ちゃんと意味があると思えてきます。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Noelle: V",
-                "Content": "Even though I mostly work for the Knights of Favonius, I'm always looking out for ways I can help more people. These days, though, I seem to be spending more and more of my time with you... It might be a bit selfish of me... What do you think?",
+                "Title": "ノエルを知る · 5",
+                "Content": "私は騎士団のメイド、皆さまのお手伝いがしたいと思います。でも、いつの間にかあなたに使う時間が多くなってしまいました…はあ、そんな身勝手なやり方は、よろしくないのでしょうか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Noelle's Hobbies",
-                "Content": "My hobby? I really like washing all sorts of things... clothes, floorboards, windows, you name it! Whenever I see something dirty, I just want to give it a good old clean! It gives me such a sense of achievement! ...Oh, you mean the things I do in my free time? Hmm... Same answer!",
+                "Title": "ノエルの趣味…",
+                "Content": "趣味ですか？お掃除することが好きです。洗濯、床掃除、窓掃除、いろんなものが綺麗になっていくのを見ると達成感があります…えっ？「休みの日の趣味」ですか？そうですね…うん、やはりお掃除ですね！",
                 "Tips": []
             },
             {
-                "Title": "Noelle's Troubles",
-                "Content": "How to get more for your Mora? Last time I went all the way to Liyue, I visited every single shop to compare prices, and then carried everything back myself... I won't be doing that again though. I was on the road for so long that Jean was convinced I'd been gobbled up by Stormterror along the way!",
+                "Title": "ノエルの悩み…",
+                "Content": "最も少ない予算で一番いいものを買う方法はないでしょうか…一人で璃月に行って値段を比べて、買ったものを一人で運んだことがありますが…時間がかかりすぎたせいで、風魔龍に食べられたんじゃないかと団長さまにご心配をかけたようで…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "My favorite is easily a Satisfying Salad. The best of Mondstadt's natural produce on one plate — highly nutritious, and a low calorie count. No, I never get sick of eating it — it's delicious! I've been eating it for ten years now.",
+                "Title": "好きな食べ物…",
+                "Content": "「満足サラダ」ですね。一皿でモンドの自然を感じられますし、栄養バランスがよく、カロリーも低いです…飽きないかって？もちろん飽きません、美味しいですから！10年は食べ続けてますよ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I'm not a fussy eater, but I really don't like banquets... The reason being, as the maid, I'm expected to sample every single dish on the table to ensure its quality. Just one bite of each, of course, but it all adds up... Oh, the guilt...",
+                "Title": "嫌いな食べ物…",
+                "Content": "好き嫌いはしません！でも唯一困っている状況があります…メイドとして、会食の食事は全部試食しないといけません。ただこうして一口一口食べ続けますと…はあ、罪悪感が。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "How can you make such a simple dish taste so good? My admiration towards you just keeps growing!",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "よく見るお料理なのに、こんなに美味しく作れるなんて…あなたを尊敬するところが、また増えてしまいましたね！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "This tastes wonderful! Uh, would you mind teaching me how to make this? After all, it is my duty as a maid...",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "なんて美味しいのでしょう。私も見習わなければなりませんね！お料理もメイドの務めですから…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hmm... This is more than I normally eat in a whole day...",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "カロリーが…一日に必要な量を超えているのではないでしょうか…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Since you're always so busy adventuring, there must be so many little things you never get round to, surely? Well, you need not worry about them adding up, because today, I am all yours — your exclusive maid for the entire day! Just leave it all to me! ...Also, I'd like to take this opportunity to wish you a very happy birthday!",
+                "Title": "誕生日…",
+                "Content": "毎日冒険に勤しんで、処理できていないことが溜まっていませんか？今日、私はあなたの専属メイドですから、全部私に任せてください！それと…この素敵な日に祝福を、お誕生日おめでとうございます。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "What is this... new power!? Thank you! Now I can be of assistance to even more people.",
+                "Title": "突破した感想 · 起",
+                "Content": "これが…新しい力ですか？これでより多くの方を助けられますね、ありがとうございます。",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I cannot rest on my laurels. After all, I'm not even formally a knight yet. Until that day, I must work even harder.",
+                "Title": "突破した感想 · 承",
+                "Content": "満足はしません。正式な西風騎士になるまで、人の倍努力しませんと。",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Thank you for the opportunity to accompany you on your adventures, it's taught me a lot and I believe I have improved a lot. As a maid, I should be the one serving you, but it seems you have done more for me than I could ever imagine...",
+                "Title": "突破した感想 · 転",
+                "Content": "あなたさまと共に冒険させていただき、私は成長できました。メイドの仕事はあなたさまの悩みをなくすことなのに、かえってあなたさまに助けられましたね…",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Everyone in Mondstadt is saying that I'm much more reliable now. Some even say that I'm to be made a true knight soon, but I don't think— What? You think so too? Awwww... Thank you! Coming from you, that is the best compliment I could ever hope for!",
+                "Title": "突破した感想 · 結",
+                "Content": "モンドの皆様に以前より頼もしくなった、きっとすぐに本物の西風騎士になれると言われましたが、私は何も…えっ？あなたさまもそう思うんですか？えっと…そう言ってくださってありがとうございます、最高の褒め言葉です！",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Steady as stone.",
+                "Title": "元素スキル · 1",
+                "Content": "岩の重さは安心できます。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "I must leave no stone unturned.",
+                "Title": "元素スキル · 2",
+                "Content": "綺麗にしませんと。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Leave it all to me.",
+                "Title": "元素スキル · 3",
+                "Content": "任せてください。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Time to clean up.",
+                "Title": "元素爆発 · 1",
+                "Content": "戦場のお掃除の時間です。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "As a good knight should.",
+                "Title": "元素爆発 · 2",
+                "Content": "騎士の風格に気を付けます。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "As a dutiful maid would.",
+                "Title": "元素爆発 · 3",
+                "Content": "メイドの礼儀に気を付けます。",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "I'll catch up.",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "これで間に合いますね。",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Someone needs assistance.",
+                "Title": "ダッシュ開始 · 2",
+                "Content": "助けが必要な方がいるはずです。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "All in a day's work.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "とても満足です。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Oh, wonderful...",
+                "Title": "宝箱を開ける · 2",
+                "Content": "心から嬉しく思います…",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "A little dusty... Best give it a spring-cleaning!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "ほこりをきれいにしますね！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I can patch myself up.",
+                "Title": "HP低下 · 1",
+                "Content": "かすり傷ですから、大丈夫です。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Ugh, that's going back in the wash...",
+                "Title": "HP低下 · 2",
+                "Content": "うっ、服が汚れてしまいましたね…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "If at first you don't succeed...",
+                "Title": "HP低下 · 3",
+                "Content": "引きません。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Apply continuous pressure to the wound.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "動かないでください、手当します！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Let me get this. You need medical attention!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "任せてください！私の番です！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "I am a disgrace... to the knights...",
+                "Title": "戦闘不能 · 1",
+                "Content": "騎士団に…恥を…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "But they still need me...",
+                "Title": "戦闘不能 · 2",
+                "Content": "まだ…皆様を守りたいのに…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "It was my honor to serve you...",
+                "Title": "戦闘不能 · 3",
+                "Content": "さようなら…ご主人様…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh... I missed a spot...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "うっ…失礼しました。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Ohhh, how exciting! Ahem.",
+                "Title": "チーム加入 · 1",
+                "Content": "うれしい…あ、いえ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I will protect you.",
+                "Title": "チーム加入 · 2",
+                "Content": "必ずあなたをお守りします。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "As you wish.",
+                "Title": "チーム加入 · 3",
+                "Content": "はい、お望みのままに。",
                 "Tips": []
             }
         ]
@@ -457,8 +457,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Armored Rose",
-                "Desc": "Noelle's outfit. Heavy clothing made of durable velvet and metal plates.",
+                "Name": "甲鉄のバラ",
+                "Desc": "ノエルの衣装。アーマーと厚手のビロードで作られた重々しいドレス。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -466,9 +466,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108118,
             "JD": 108024,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Noelle's specialty. These thick pastries are the special afternoon snacks of the Knights of Favonius. They give people the sense that they have fallen upon a layer of fluffy clouds, and seeing Noelle's smile makes the feeling all the sweeter!",
+            "Name": "<b>ふわふわパンケーキ</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の15%を回復し、さらにHPを550回復する。",
+            "Desc": "ノエルのオリジナル料理。この分厚いパンケーキは騎士団のアフタヌーンティーのお供、雲の中にいるような幸せな気分になれる一品。隣にいるノエルの笑顔を見ると、その甘さがまた少し増えたような気がする！",
             "Recipe": {
                 "100051": 3,
                 "110001": 2,
@@ -476,8 +476,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Noelle is quite special. Noelle won't let any harm come to you.",
+            "Name": "<b>ノエル·守護</b>",
+            "Desc": "名刺の飾り紋。<br>ノエルは少し特別だ。誰にもあなたを傷つけさせない。",
             "Pic": "UI_NameCardPic_Noel_P"
         }
     }

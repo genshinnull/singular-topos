@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Bolts of Downfall",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the dark lightning spirits of Immernachtreich shall heed the call of their Prinzessin and indwell the enchanted arrowhead. When fully indwelt, the Rachsüchtig Blitz shall deal immense <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Стрела возмездия",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается тьмой Нирваны Ночи. Полностью заряженная тьмой стрела наносит огромный <color style='color:#FFACFF;'>Электро урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "44.118%",
                                     "47.709%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "46.784%",
                                     "50.592%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "58.136%",
                                     "62.868%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "57.706%",
                                     "62.403%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "72.068%",
                                     "77.934%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Nightrider",
-                        "Desc": "Summons Oz. The night raven forged of darkness and lightning descends upon the land, dealing <color style='color:#FFACFF;'>Electro DMG</color> in a small AoE.<br>For the ability's duration, Oz will continuously attack nearby opponents with <color style='color:#FFACFF;'>Freikugel</color>.<br><br>Hold to adjust the location Oz will be summoned to.<br>Press again any time during the ability's duration to once again summon him to Fischl's side.<br><br><i>\"My time is most precious, and I shall not waste it on the likes of you... Go, Oz, fall upon them, and bring down upon them your Rachsüchtig Blitz, that which tears open the long night.\"</i><br><i>—Flowers for Princess Fischl (IV): Farewell Frau Welt</i>",
+                        "Name": "Тень расправленных крыльев",
+                        "Desc": "Призывает Оза. Ночной ворон, сотканный из тьмы и молнии, спускается на землю и наносит <color style='color:#FFACFF;'>Электро урон</color> в небольшом радиусе.<br>Пока навык активен, Оз будет атаковать ближайших врагов <color style='color:#FFACFF;'>Электро снарядами</color>.<br><br>Удерживайте, чтобы указать место, куда будет призван Оз.<br>Пока навык активен, нажмите снова, чтобы подозвать его к Фишль.<br><br><i>«- Я не собираюсь тратить своё драгоценное время на таких, как ты... Оз, обрушь же на них карающую молнию! Пусть она осветит вечную ночь!»</i> <i>(Цветы для принцессы Фишль. Глава 4: Прощание с Владычицей Мира)</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Fischl_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Oz's ATK DMG",
+                                "Desc": "Урон атаки Оза",
                                 "ParamLevelList": [
                                     "88.8%",
                                     "95.46%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Summoning DMG",
+                                "Desc": "Урон призыва",
                                 "ParamLevelList": [
                                     "115.44%",
                                     "124.098%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Oz's Duration",
+                                "Desc": "Присутствие Оза",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s"
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек.",
+                                    "25.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Midnight Phantasmagoria",
-                        "Desc": "Summons Oz to spread his twin wings of twilight and defend Fischl.<br>Has the following properties during the ability's duration:<br> · Fischl takes on Oz's form, greatly increasing her Movement Speed.<br> · Strikes nearby opponents with lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents she comes into contact with. Each opponent can only be struck once.<br> · Once this ability's effects end, Oz will remain on the battlefield and attack his Prinzessin's foes. If Oz is already on the field, then this will reset the duration of his presence.<br><br><i>\"...In the hordes of beasts that follow the cursed blood, only Prince Nachtraben, who bore witness to the extinction of a thousand worlds, knows her true greatness. Thus the night wings he spreads are his eternal promise to protect Her Royal Highness.\"</i><br><i>—Flowers for Princess Fischl (I): End Time Zersetzung</i>",
+                        "Name": "Ночная иллюзия",
+                        "Desc": "Приказывает ворону Озу расправить свои сумеречные крылья и встать на защиту Фишль.<br>Пока навык активен:<br> ·  Фишль принимает форму Оза, значительно увеличивающую её скорость передвижения;<br> ·  Обрушивает на ближайших врагов молнию, наносящую <color style='color:#FFACFF;'>Электро урон</color>. Каждый противник может получить только один удар молнией;<br> ·  После окончания навыка Оз остаётся на поле боя, продолжая атаковать врагов принцессы. Если Оз уже был на поле боя, этот навык сбрасывает длительность его присутствия.<br><br><i>«...среди полчищ демонов, что следуют за проклятой кровью, только Ночной принц, бывший свидетелем гибели тысячи миров, знает её истинное величие. Его расправленные крылья ночи - вечная клятва защищать её королевское высочество».</i><br><i>(Цветы для принцессы Фишль. Глава 1: Краткое изложение судного дня)</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Fischl_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Falling Thunder DMG",
+                                "Desc": "Урон молнии",
                                 "ParamLevelList": [
                                     "208.0%",
                                     "223.6%",
@@ -320,27 +320,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Stellar Predator",
-                        "Desc": "When Fischl hits Oz with a fully-charged Aimed Shot, Oz brings down Thundering Retribution, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> equal to 152.7% of the arrow's DMG.",
+                        "Name": "Ворон, клюющий звёзды",
+                        "Desc": "При попадании по Озу полностью заряженной стрелой Фишль, он создаёт грозу, наносящую <color style='color:#FFACFF;'>Электро урон по площади</color>, равный 152,7% от урона стрелы.",
                         "Icon": "UI_Talent_S_Fischl_05"
                     },
                     {
-                        "Name": "Undone Be Thy Sinful Hex",
-                        "Desc": "If your current active character triggers an <color style='color:#FFACFF;'>Electro-related Elemental Reaction</color> when Oz is on the field, the opponent shall be stricken with Thundering Retribution that deals <color style='color:#FFACFF;'>Electro DMG</color> equal to 80% of Fischl's ATK.",
+                        "Name": "Да будет снято проклятье",
+                        "Desc": "Если в присутствии Оза во время атаки ваш персонаж вызывает какую-либо <color style='color:#FFACFF;'>Электро реакцию</color>, на противника нисходит божественная молния, которая наносит <color style='color:#FFACFF;'>Электро урон</color>, равный 80% от силы атаки Фишль.",
                         "Icon": "UI_Talent_S_Fischl_06"
                     },
                     {
-                        "Name": "Mein Hausgarten",
-                        "Desc": "When dispatched on an expedition in Mondstadt, time consumed is reduced by 25%.",
+                        "Name": "Мой тайный сад",
+                        "Desc": "Уменьшает длительность экспедиций в Мондштадте на 25%.",
                         "Icon": "UI_Talent_Expedition_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Gaze of the Deep",
-                        "Desc": "Even when Oz is not present in combat, he can still watch over Fischl through his raven eyes. When Fischl performs a Normal Attack against an opponent, Oz fires a coordinated attack, dealing DMG equal to 22% of Fischl's ATK.",
+                        "Name": "Глаза ворона",
+                        "Desc": "Будучи вне битвы, Оз продолжает присматривать за Фишль. Когда Фишль атакует врага, Оз проводит совместную с ней атаку, нанося 22% урона от силы атаки Фишль.",
                         "Icon": "UI_Talent_S_Fischl_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Devourer of All Sins",
-                        "Desc": "When <color style='color:#FFD780;'>Nightrider</color> is used, it deals an additional 200% ATK as DMG, and its AoE is increased by 50%.",
+                        "Name": "Перо осуждения",
+                        "Desc": "Активация навыка <color style='color:#FFD780;'>Тень расправленных крыльев</color> наносит 200% урона, а его зона поражения увеличивается на 50%.",
                         "Icon": "UI_Talent_S_Fischl_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Wings of Nightmare",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nightrider</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Крылья цвета бездны",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Тень расправленных крыльев</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Fischl_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Her Pilgrimage of Bleak",
-                        "Desc": "When <color style='color:#FFD780;'>Midnight Phantasmagoria</color> is used, it deals 222% of ATK as <color style='color:#FFACFF;'>Electro DMG</color> to surrounding opponents.<br>When the skill duration ends, Fischl regenerates 20% of her HP.",
+                        "Name": "Принцесса иллюзий",
+                        "Desc": "При активации навыка <color style='color:#FFD780;'>Ночная иллюзия</color> наносит 222% атаки в виде <color style='color:#FFACFF;'>Электро урона</color> окружающим врагам.<br>По окончании навыка Фишль восстанавливает 20% HP.",
                         "Icon": "UI_Talent_S_Fischl_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Against the Fleeing Light",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Midnight Phantasmagoria</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Полуночный апокалипсис",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Ночная иллюзия</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Fischl_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Evernight Raven",
-                        "Desc": "Extends the duration of Oz's presence on the field by 2s. Additionally, Oz performs coordinated attacks with your active character when present, dealing 30% of Fischl's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.",
+                        "Name": "Птица вечной ночи",
+                        "Desc": "Увеличивает длительность пребывания Оза на поле боя на 2 сек. Оз атакует вместе с вашим активным персонажем, нанося <color style='color:#FFACFF;'>Электро урон</color>, равный 30% от силы атаки Фишль.",
                         "Icon": "UI_Talent_S_Fischl_04"
                     }
                 ]

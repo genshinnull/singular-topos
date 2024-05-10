@@ -4,544 +4,544 @@ var _AvatarFetterConfig_ = {
     "75": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "He need not introduce himself, for ordinary folk will never get to know him.<br>Nor will he need to immerse himself in the sea of humanity, for he has long forsaken any worthless emotion.<br>Several times now he has risen and fallen, and now he lives only for himself.<br>\"Wanderer\" is how he believes he might be best described — he has no home, no kin, and no destination.<br>Like the breeze, he lives in this world, and he walks its length and breadth.",
+                "Title": "О персонаже",
+                "Content": "Ему нет нужды представляться, потому что простые люди никогда его не узнают. И нет нужды вливаться в море людей, потому что он давно отказался от бесполезных чувств. Несколько раз он взлетал и снова падал. А теперь живёт только для себя. Он называет себя Странником - у него нет ни дома, ни семьи, ни цели. Он блуждает по миру, точно бесприютный ветер.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Many years ago, the Wanderer was not called by that title. Indeed, he has had many, all of which corresponded to a special status he possessed at that time. Today, many of these past affairs have been forgotten.<br>The puppet, the eccentric Kabukimono, the 6th seat of the Fatui Harbingers, The Balladeer...<br>Each of these was a thread of fate tying the puppet's joints down.<br>Any recollection must begin several hundred years ago, when the puppet that shed tears upon being born would not be given a name, but was instead only given a small golden feather as proof of his personage.<br>He would be laid to rest within the Shakkei Pavilion, staring blankly at the beauteous scenery within. The flaming maple leaves, the exquisite window lattices... Within that lovely prison, he lost all perception.<br>It was by accident that a kind-hearted samurai named Katsuragi would enter the pavilion and rescue him. It was Katsuragi who brought him to live in Tatarasuna and meet the people who lived there.<br>Then, the puppet was as naive as a newborn, filled with goodwill and gratitude towards humans. Katsuragi, upon seeing the golden pinion on his person, knew that this puppet must not have been of ordinary stock, yet have his reasons not to mention his place of origin. Thus, he omitted all mention of Shakkei Pavilion, instead claiming falsely that he had found the young man while patroling Nazuchi Beach, and he bade the puppet play along so as to not expose the lie.<br>Busy, bustling Tatarasuna was a place of many happy memories for the puppet. There, he was briefly human. There, he was briefly normal.<br>Katsuragi, Mikoshi Nagamasa, Niwa, Miyazaki, and many other now-forgotten people from Tatarasuna would teach him to read and write, to start fires and make meals, to forge — yes, they accepted him as their friend.<br>They even asked him: \"Don't you want a name? Or are you going to let everyone out there call you the Kabukimono?\"<br>Yet he had no dislike for this name.<br>\"Kabukimono\" referred mostly to those who wore vibrant colors and behaved in a peculiar manner. Yes, they made him different, but such was proof of his humanity — proof that he belonged in Tatarasuna.<br>Pity, then, that though he loved this name so, he would be forced to forsake it. For when he no longer wished to become human, it lost its meaning.<br>He would depart, and after arriving in the distant north, would join the wild banquet of the Harbingers, working to win the sixth seat among them.<br>It was the Tsaritsa who would grant him his new title — \"The Balladeer.\" Strength, power, and the desire for conflict — these he already possessed.<br>The chess pieces raised tides of madness amidst battle, and the slaughterers on the stage upended order.<br>In that moment, he was sure that The Balladeer was his true name.",
+                "Title": "История персонажа 1",
+                "Content": "Много лет назад Странника звали иначе. У него было много имён, и каждое соответствовало одной из его ипостасей. Но сегодня почти никто не помнит о тех событиях. Кукла, Кабукимоно, номер шесть из Предвестников Фатуи, Сказитель... Каждое из его имён - ниточка судьбы, что тянется к одному из сочленений марионетки. Пожалуй, всё началось несколько сотен лет назад, когда кукле, с рождения умевшей плакать, так и не дали имени. Вместо имени он получил золотое перо, заверявшее его личность. Куклу поселили в павильоне «Сяккэи», и целыми днями он безучастно разглядывал красивые пейзажи подземелья. Алые кленовые листья, изящные узоры на окнах... Сидя в этой прекрасной тюрьме, он перестал что-либо чувствовать.<br>Однажды добросердечный самурай по имени Кацураги случайно оказался в павильоне и освободил куклу. Кацураги взял его с собой в Татарасуну и познакомил с местными жителями. Тогда кукла была глупа и наивна, словно младенец, она испытывала к людям одну лишь благодарность. Увидев золотое перо, которое не могло попасть в руки простому смертному, Кацураги понял, что кукла не случайно умалчивает о своём прошлом. Кацураги не стал говорить людям о павильоне «Сяккэи», вместо этого сказал, что нашёл мальчика, патрулируя побережье Надзути, и попросил куклу подыграть, чтобы никто не заподозрил обмана. Шумная и многолюдная Татарасуна стала местом, с которым были связаны самые счастливые воспоминания в жизни куклы. Там он ненадолго стал человеком. Обычным человеком. Кацураги, Микоси Нагамаса, Нива, Миядзаки и многие другие ныне забытые люди из Татарасуны учили его читать и писать, разводить огонь и готовить еду, ковать. Они считали его своим другом. Его спрашивали: «Ты не хочешь выбрать себе новое имя? Люди до сих пор называют тебя Кабукимоно». Но он был не против такого имени. Потому что словом «Кабукимоно» называют людей, которые странно одеваются или необычно себя ведут. Да, пусть он отличается от других, но это имя - доказательство того, что его считают человеком, что его считают частью Татарасуны. К сожалению, как бы сильно ни нравилось ему это имя, от него пришлось отказаться. Он отринул своё желание стать человеком, и прежнее имя потеряло смысл. Он покинул Татарасуну, прибыл в Снежную и присоединился к безумному пиру Предвестников. Прилежная служба помогла ему стать шестым номером среди Предвестников. Царица даровала ему новое имя - «Сказитель». Теперь у него была сила, власть и тяга к раздору. Шахматные фигуры катятся по доске, а убийцы сеют хаос на сцене. В тот момент он верил, что лишь «Сказитель» - его настоящее имя.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2",
-                    "Complete \"Inversion of Genesis\""
+                    "Уровень дружбы 2",
+                    "Завершите главу «Инверсия бытия»"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "In the early days when Tatarasuna was still a prosperous place, the Wanderer walked amongst its people, going by the name \"Kabukimono.\"<br>And the thing that ended his peaceful life was not all that important in the grand scale of Inazuma's history.<br>Change came to the place in the form of the Akame Clan and a mechanic from Fontaine named Escher. The two cooperated very closely to further improve forging quality, and in the process, Akame introduced Escher to Niwa, who was also from the three Isshin traditions.<br>Escher's arrival caused quite the stir for a time, for it was through his revolutionary new techniques that they were able to process Crystal Marrow in such a way that their forging efficacy and production were both increased.<br>But as time passed, anomalies emerged within the great central furnace in Tatarasuna. Black gas gathered within the furnace, and it would gradually affect the bodies of the craftspeople there. Forging and smelting were the foundations of life in Tatarasuna, but now they had become death itself.<br>And as the toll mounted, the great furnace further went out of control. None could get close to its core, and even stopping it became nigh impossible.<br>As the highest authority at Tatarasuna, Niwa was forced to enact an information blackout while sending people to Inazuma City to beg aid from Tenshukaku.<br>For some reason, however, those who took to the sea in ships never returned. Horror began seeping into the hearts of Tatarasuna's people.<br>The Kabukimono knew that Niwa needed the Raiden Shogun's aid, but did not know that this was the very year when she had successfully built the perfect puppet using parts of herself as material, thus handing over management of the nation to the Guardian of Eternity. He thus boarded a small boat and braved storm and rain to arrive at Tenshukaku, seeking an audience with the Shogun.<br>But she now dwelled in the Plane of Euthymia, and he was repeatedly refused. In desperation, he displayed the golden feather on his person and asked to see Yae Miko instead.<br>At this time, Miko was busy assisting the Guardian, and though she rushed down as soon as she heard this news, she could only meet the distressed Kabukimono briefly. Yet he had no ears for her promises to send people to their aid immediately, and returned in despair, convinced that the Shogunate had forsaken Tatarasuna.<br>Still, the dispatch was sent, the people were mobilized, and they crossed by sea. Yet they arrived to no great disaster. Indeed, most people knew nothing of what had happened. It was the mechanic, Escher, who explained that Niwa had fled with his family for fear of punishment for his malfeasance, and that the Kabukimono had gone into the core zone in his place, shutting the furnace down.<br>Receiving word that the Kabukimono had been friends with the fleeing Niwa, Yae guessed at the heaviness in his heart and did not wish to further disturb him, merely sending someone to return the feather to him.<br>Later still, he would disappear without a trace from Tatarasuna. But as people reminisced, they could never forget the celebratory dance he had performed together with them on the day that Mikoshi Nagamasa successfully forged his great blade.<br>His steps fluttered lightly like a feather in the wind then, and they could not have known that he, like a feather, would depart from them and journey to places unknown.",
+                "Title": "История персонажа 2",
+                "Content": "Во времена процветания Татарасуны Странник жил там под именем Кабукимоно. И события, положившие конец его мирной жизни среди людей, почти не оставили следа в истории Инадзумы. Несчастья начались, когда один из членов клана Акамэ познакомился с механиком из Фонтейна по имени Эшер. Чтобы повысить качество ковки, Акамэ стал сотрудничать с Эшером, владевшим новейшими технологиями из Фонтейна, и представил Эшера Ниве, который тоже считался одним из наследников искусства Иссин Сансаку. Поначалу появление Эшера привело Татарасуну к настоящему подъёму. Благодаря новым технологиям мастера смогли повысить эффективность и производительность работы с кристальным костным мозгом. Но со временем в главном горне Татарасуны стало твориться неладное. Внутри собирался чёрный газ, вредивший здоровью мастеров. Ковка и плавка были основой жизни Татарасуны, но теперь они превратились в смертельно опасные занятия. Количество погибших росло, а горн всё дальше выходил из-под контроля. Никто не мог приблизиться к центральной части горна, и даже остановить его работу стало почти невозможно. Будучи главным официальным лицом в Татарасуне, Нива сделал так, чтобы пугающие новости не просочились наружу, и отправил гонцов за помощью в резиденцию Тэнсюкаку. Гонцы спешно отбыли на корабле, но больше от них не было никаких вестей. В сердцах жителей Татарасуны поселился страх. Кабукимоно знал, что Ниве нужна помощь сёгуна, но ему было неизвестно, что в то время сёгун Райдэн уже передала бразды правления Защитнику вечности - идеальной кукле, созданной по её образу и подобию. На утлом судёнышке, борясь с ветрами и штормами, Кабукимоно прибыл в резиденцию Тэнсюкаку просить аудиенции у сёгуна Райдэн. Но настоящая сёгун Райдэн давно пребывала в Царстве эвтюмии. После череды отказов Кабукимоно в порыве отчаяния достал золотое перо, дарованное ему сёгуном, и попросил встречи с Яэ Мико. Госпожа Мико была занята поручениями Защитника вечности, но поспешно вышла к огорчённому Кабукимоно. Она пообещала послать в Татарасуну помощь, однако Кабукимоно не поверил ей и вернулся домой в отчаянии, убеждённый, что сёгунат оставил Татарасуну. Мико сдержала слово, и скоро к берегам Татарасуны причалили корабли с подмогой. Но положение Татарасуны отнюдь не выглядело трагичным - наоборот, большинство жителей даже не знало об аварии. Механик Эшер сказал, что Нива, испугавшись наказания за совершённое им должностное преступление, бежал с острова вместе со своей семьёй. Кабукимоно вместо Нивы отправился в центральную часть горна, чтобы отключить его. Узнав, что Кабукимоно считал бежавшего Ниву своим другом, Мико не осмелилась больше его беспокоить, только послала ему обратно золотое перо. Позже Кабукимоно бесследно исчезнет из Татарасуны. Но люди ещё долго будут вспоминать тот радостный танец, который Кабукимоно исполнял вместе с ними, когда Микоси Нагамаса выковал свой великий клинок. Кабукимоно кружился в танце, лёгкий, будто пёрышко. Тогда никто не знал, что таким же лёгким пёрышком он улетит из Татарасуны в неведомые дали.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3",
-                    "Complete \"Inversion of Genesis\""
+                    "Уровень дружбы 3",
+                    "Завершите главу «Инверсия бытия»"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "After leaving Tatarasuna, the Kabukimono met a young child in a small house by the seaside somewhere in Inazuma.<br>The young boy was weak and sickly, and he lived in a rickety old place into which the rain leaked. Seeing his constantly mud-caked face through the gaps in the decrepit wooden door, the Kabukimono felt something twist in his heart, as if some ancient feeling was being re-awakened. And so, he stayed within that wooden house to care for that sick boy, bringing him melons, fruits, and water to drink, helping him to wipe the filth from his face.<br>Many days passed, and the child's parents did not return. It was only later that the Kabukimono learned that the parents were also workers from Tatarasuna, and they might have lived normal and happy lives, if not for husband and wife contracting some strange illness during their work, often coughing up blood as a result. That they had not returned indicated that they may have passed without any fanfare in some place out there.<br>The child's name was unimportant, for he had another identity: he was the Kabukimono's friend, and family besides. They talked about how they had been born and promised to continue to live together in that ramshackle hut. As proof of their friendship, the Kabukimono took the boy to Shakkei Pavilion to see the place where he had once lived.<br>The flaming maple leaves, the ancient latticed windows... All was as it had once been.<br>At that time, he believed that he would never return here... but he did not realize that the child could die in only one night. One night, barely enough time for the Kabukimono to go out and find some food or swipe some furniture that others no longer had any use for.<br>Though he had already witnessed much change, he never knew that another person's passing was something that could occur in such a brief moment, or that this moment could grant him nothing but pain.<br>After the shock, he felt incomparable fury. He was alone. Again. Was he not once more abandoned?<br>Again! Again! Again!<br>The boy's small body on the ground was curled up like a jumble of flower petals, a corner of it stained red with blood — red like the maple leaves... red like a blazing fire.<br>That night, a great flaming glow lit the seaside. The Kabukimono burned the wooden house, and finding himself an old straw hat from within it, left to begin his long journey.<br>He wandered everywhere, not knowing where to go, and though he would meet many more people along the way, he would never again regard any of them as his companions.",
+                "Title": "История персонажа 3",
+                "Content": "Покинув Татарасуну, Кабукимоно встретил маленького мальчика в хижине у моря где-то на побережье Инадзумы. Мальчик был очень слаб и болен, он один жил в ветхой хижине, где стены продувало ветром, а крыша не могла защитить от дождя. Увидев сквозь щель в рассохшейся двери хижины чумазое лицо мальчика, Кабукимоно ощутил, как в груди его что-то сжалось, словно пробудилось некое давно забытое чувство. И он остался в хижине, чтобы заботиться о больном мальчике, он приносил ему фрукты и питьевую воду, помогал умыться. Прошло много дней, а родители мальчика не возвращались. Только потом Кабукимоно узнал, что они тоже были рабочими из Татарасуны. Семья могла бы вести обычную счастливую жизнь, но мать с отцом заболели в Татарасуне странной болезнью, от которой часто кашляли кровью. Скорее всего, столь долгое отсутствие означало, что они уже тихо умерли где-то вдали от дома. Кабукимоно было всё равно, как зовут мальчика. Главное, что он стал его другом, мало того, он стал членом его семьи. Они рассказали друг другу, как появились на свет, и пообещали дальше жить вместе в этой ветхой хижине. В доказательство своей дружбы Кабукимоно отвёл мальчика в павильон «Сяккэи», чтобы показать место, где он когда-то жил. Алые кленовые листья, ветхие переплёты на окнах... Ничего не изменилось. Он был уверен, что больше никогда сюда не вернётся, но не знал, что смерть может унести ребёнка всего за одну ночь. Однажды ночью Кабукимоно вышел из хижины, чтобы раздобыть еды или что-нибудь из домашней утвари. Он видел на своём веку много горя, но не ожидал, что жизнь человека может оборваться всего за один миг. Что один миг способен причинить столько боли. Оправившись от первого потрясения, Кабукимоно почувствовал ни с чем не сравнимую ярость. Он снова остался один. Его бросили! Опять, опять, опять! Детское тельце лежало, свернувшись на земле, похожее на россыпь лепестков с алой каймой. Свежая кровь цветом напоминает кленовые листья... И пылающий огонь. В ту ночь побережье осветило ярким огнём. Кабукимоно сжёг хижину, надел на голову старую соломенную шляпу, которая осталась от прежних хозяев, и отправился в долгое путешествие. Он странствовал по миру без всякой цели. Дорогой ему встречалось много разных людей, но никого из них он больше не считал своим попутчиком.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Inversion of Genesis\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Инверсия бытия»"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The sixth of Snezhnaya's Fatui Harbingers is known as The Balladeer.<br>And yet this name was not his to own from the start. Indeed, they were yet separated by over a hundred years.<br>After leaving Inazuma, he forsook the name Kabukimono, reverting to his nameless state, and did not even consider taking another until The Jester found him.<br>In the end, such titles as \"puppet\" or \"Kabukimono\" were all given to him by mortals. And since he would no longer have them as companions, there was no point in using the names they gave him.<br>But The Jester proved most persuasive, and the puppet was intrigued by the frenzied banquet he spoke of, and so accompanied the man to Snezhnaya to serve in the Fatui.<br>A stranger named The Doctor would welcome him warmly in this frigid northern land, inviting the Wanderer to be the key reference material in his experiments — his grand research project.<br>Puppet-making techniques had their roots in Khaenri'ah, and his nature as a creation of the Electro Archon made him all the more special. The Doctor was fascinated by this field of study, and, using the Wanderer as a foundational blueprint, would perform research and experiments for several decades before finally attaining the techniques that would go on to form the basis for his Segments.<br>In return, The Doctor would unlock the seal on his body, causing his abilities to greatly increase, to the point where he was a match for the lower-ranked Harbingers.<br>But even so, he did not choose another name. His colleagues called him the \"puppet,\" and so he saw himself also — a puppet, unafraid of death and inexhaustible.<br>On the Tsaritsa's orders, he would lead a company to explore the Abyss, and there he spent much time. More than once he was wounded, then repaired by The Doctor, and thus he grew stronger, surviving to be wounded again by ever mightier foes.<br>Much later, he would bring the results of his exploration back to Snezhnaya, gaining the sixth seat in the process. His orders were also changed. Instead of exploring the Abyss, he was now to constantly be on standby, assisting the clandestine activities of the Fatui across the world.<br>And it was only then that he felt that that new name, \"The Balladeer,\" fit him.",
+                "Title": "История персонажа 4",
+                "Content": "Номер шесть среди Предвестников Фатуи, известный под именем «Сказитель». Но когда-то его звали иначе: больше ста лет Сказитель жил под другим именем. Покинув Инадзуму, он перестал называть себя «Кабукимоно» и снова обрёл безымянность. И до встречи с Шутом не хотел больше принимать никаких новых имён. «Кукла» и «Кабукимоно» - имена, данные ему смертными. Он решил отказаться от общества людей, а значит, отказаться от фальшивых имён, которыми его называли. Но Шуту удалось убедить куклу: привлечённый безумным празднеством в Снежной, он согласился поступить на службу к Фатуи. В Снежной его встретил весьма любезный незнакомец по имени Доктор. Он попросил куклу стать образцом в одном из его экспериментов, принять участие в грандиозном исследовательском проекте. Технология изготовления человекоподобных кукол берёт своё начало в Каэнри'ах, но эта кукла была создана Электро Архонтом, что делает её абсолютно уникальной. Доктор был невероятно увлечён своими исследованиями, и живая кукла стала подопытным образцом в экспериментах, которые он проводил в течение нескольких десятилетий, чтобы получить основные технологии для создания своих «версий». Взамен Доктор снял печать с тела куклы, благодаря чему силой будущий Сказитель стал сравним даже с Предвестниками невысоких рангов. Но и тогда он не выбрал себе другого имени. Фатуи продолжали называть его куклой, и таким он видел себя - неутомимой куклой, лишённой страха смерти. По приказу Царицы он возглавил отряд, который долгое время занимался разведкой Бездны. Он много раз был ранен, и каждый раз Доктор исцелял его. После каждого ранения он становился сильнее, чтобы снова быть раненым ещё более сильным врагом. После он доставил результаты разведки Бездны в Снежную, благодаря чему стал шестым номером среди Предвестников. Теперь ему поручали другие задания: вместо разведки Бездны он участвовал в секретных операциях Фатуи по всему миру. И лишь тогда он счёл возможным принять новое имя - «Сказитель».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Inversion of Genesis\""
+                    "Уровень дружбы 5",
+                    "Завершите главу «Инверсия бытия»"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The many things that happened after that might even be called soul-stirring, but for the fact that few now remember them.<br>Only those who witnessed those events would keep them as legends in their hearts, and so they continue to quietly exist, as ancient songs lost to the world.<br>Within Irminsul, The Balladeer came into contact with the \"truth\" that Lesser Lord Kusanali had placed within the flow of information. This secret had been hidden within one of The Doctor's many hearts, and just as she claimed, this truth in first person contained all his remaining honesty.<br>And thus did The Balladeer come to know of past truths: Niwa, who had taught him how to live like an ordinary human and treated him like one, had not fled Tatarasuna to escape punishment as Escher had claimed. In fact, the true culprit had been Escher — no, The Doctor — all along. And as for the heart that had been placed within The Balladeer, it had been cut, still warm, from Niwa's breast.<br>This death had been nicely packaged within an incident at the forge, and such was Escher's silvered tongue that he all too quickly convinced everyone that this was due to the failings of the local overseer.<br>As the next person in charge, Mikoshi Nagamasa would have faced capital punishment if not for the intervention of his loyal samurai retainer, Katsuragi, who willingly took the burden of wrongdoing upon himself.<br>The tragedy that followed need not be elaborated upon. Nagamasa, unwilling as he was, had to wash the stain from the Mikoshi name, and could not allow himself to die here.<br>And so he brought forth his beloved blade, the Daitatara Nagamasa, and struck Katsuragi down in a single blow, the blade cutting so deep that it nearly split the slain man in twain...<br>...And had they not all believed in their god?<br>Why then, did they have to face such a calamity?<br>If the enigmatic puppet they called the Kabukimono had never existed, would Escher have done the same thing there?<br>Even if the chance were infinitesimal, could the tragedy of Tatarasuna have been salvaged?<br>Anyone anywhere else in this world would be able to do nothing about this, but not The Balladeer. He knew that he alone could attempt this one thing, here and now.<br>He believed himself bold, for he feared not death. Death was but a tiny threat to a puppet, and only humans with hearts knew horror.<br>He also knew himself to be craven, and for that he had remorse. If he had been then more like he was at present... if he had learned to be less trusting... Would those he had viewed as friends have met such a ruinous end?<br>Traitor, hero, god, discarded detritus — all these identities would cease to matter to one who leaped into the flux.<br>The information flow was a place of incomparable silence, and yet his blood roiled in his ears, and his mind roared.<br>Embrace oblivion!<br>The puppet was a discarded milksop, the Kabukimono unaccomplished and sheltered, and Scaramouche was a schemer — one who eventually went against divine decree, seeking to go against the tides of the world.<br>But what of it?<br>Once upon a time, these inhuman hands had shut a great blazing furnace without caring if his ten fingers were burned to a crisp.<br>Now, these hands grasped at the tiniest possibility, twisting the truth to fulfill his wish.<br>Yes, embrace it, embrace it with this form that shall be obliterated!<br>To ruin with this life, as worthless as flowers and feathers and the dawn dew!<br>Farewell, world! The future shall be what it will. Farewell nonetheless!",
+                "Title": "История персонажа 5",
+                "Content": "События, случившиеся после, можно было бы назвать леденящими душу, не окажись они преданы забвению. Только свидетели сохранили эту историю, как сохраняют предания старины, и она продолжает тихо существовать, точно древняя песня затерянного мира.<br>Внутри Ирминсуля Сказитель соприкоснулся с «правдой», которую малая властительница Кусанали поместила в поток информации. Тайна хранилась в сердце одной из версий Доктора, и, как сказала малая властительница Кусанали, это воспоминание вместило в себя всю честность, которая у него осталась. И тогда Сказитель узнал правду о своём прошлом: Нива, который научил его жить обычной жизнью и относился к нему, как к настоящему другу, не бежал из Татарасуны, чтобы уклониться от наказания. На самом деле истинным преступником был Эшер - то есть Доктор. А сердце, которое поместили в грудь Сказителя, ещё тёплым было вырезано из груди Нивы. Красноречивый Эшер быстро убедил всех, что авария в горне произошла по вине Нивы - главного официального лица Татарасуны, что он бежал, пытаясь уйти от ответственности за свой проступок. Микоси Нагамаса был вторым официальным лицом в Татарасуне, и его ждала смертная казнь, но верный самурай Кацураги взял на себя всю вину, чтобы избавить господина от наказания.<br>Нет нужды подробно описывать последовавшую за этим трагедию. Нагамаса должен был смыть пятно с имени Микоси, и эта миссия не позволяла ему самому пойти на смерть. Поэтому он достал из ножен свой любимый клинок под названием Даитатара Нагамаса и сразил Кацураги одним ударом. Лезвие вонзилось так глубоко, что чуть не разрубило убитого надвое...<br>Эти люди верили своему Архонту. Почему же на них обрушилось такое бедствие? Если бы загадочной куклы, которую они называли Кабукимоно, никогда не существовало, сотворил бы Эшер с Татарасуной то же самое? Есть ли хоть один шанс изменить прошлое? Любой другой человек в этом мире смирился бы и опустил руки. Но только не Сказитель. Он знал, что существует способ всё исправить, доступный в этом мире только ему. Он считал себя смелым, ибо не боялся смерти. Смерть была лишь мнимой угрозой для куклы, ведь только людям, наделённым сердцем, известно, что такое ужас. Вместе с тем он считал себя трусом и терзался угрызениями совести. Если бы он тогда был таким, как сейчас... Если бы он был менее доверчивым... Тогда тех, кого он считал друзьями, не ждал бы столь печальный конец... Предатель ты или герой, бог или отверженный, - все эти личности растворятся, как только ты шагнёшь в поток. Поток информации был несравненно тих, и всё же в ушах его шумела кровь, а в голове раздавался неумолчный грохот. Прими забвение! Кукла была брошенным трусом, Кабукимоно - никчёмным слабаком, что нашёл защиту у людей, а Сказитель - интриганом, предавшим своего Архонта, чтобы повернуть реку мира вспять.<br>Но что с того? Когда-то эти кукольные руки пытались отключить огромный пылающий горн, не боясь спалить себе все пальцы. Теперь эти кукольные руки хватались за малейшую возможность изменить правду, чтобы исполнить его волю. Да, прими забвение, впусти его в эту оболочку! Исчезни, сотри себя с лица земли, ибо твоя жизнь бесполезна, как цветок, как пёрышко, как утренняя роса! Прощай, мир! Каким бы ни было будущее, я прощаюсь с тобой.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Inversion of Genesis\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Инверсия бытия»"
                 ]
             },
             {
-                "Title": "Tiny Doll",
-                "Content": "Having decided to stop by Sumeru, the Wanderer took some time off to visit Treasures Street and learn how to make toys from some of the merchants there.<br>In a corner of the bustling street, a kind-hearted old fellow with hair as white as snow invited him to sit by his side, teaching him how to use cloth and thread to sew that which he wanted to make step by step.<br>The Wanderer spent much time practicing, doing this thing that did not agree with his personality. Strange, perhaps, but he did not hate it.<br>He had done such things with great patience in times past, after all, learning things such as holding cutlery, wearing clothes, combing his hair...<br>Yes, he had learned to be a \"human\" from the little things up.<br>A few days later, his great work was complete — a little man with white clothes and black hair, a waistband tied using a butterfly knot, and a clear, round tear at the corner of his eye.<br>Indeed, back then, there was a young fellow who had made this doll in imitation of the Wanderer's past appearance. Shame, then, that he had burned both the doll and his old home to ashes when he left Inazuma.<br>Many years later, he would make one as well, and oh, how familiar that felt!<br>Small and soft as it was, it was akin to a defenseless babe. It took up little space in his sleeves, and if he kept it in his hat, it felt like having a travel companion.<br>\"From today, you shall wander together with me.\"<br>He said softly, placing it in his pocket.",
+                "Title": "Куколка",
+                "Content": "Решив остаться в Сумеру, Странник отправился на улицу Сокровищ, чтобы научиться делать игрушки у местных мастеров. На углу оживлённой улицы седовласый старик усадил его рядом и научил, как из куска ткани и мотка ниток смастерить небольшую куклу. Странник провёл много времени, практикуясь в занятии, столь мало подходящим его характеру. Удивительно, но ему это даже нравилось. Давным-давно он так же терпеливо учился разным занятиям, которые были ему в новинку: как держать столовые приборы, как носить одежду, как расчёсывать волосы... Да, эти мелочи постепенно научили его быть «человеком». Несколько дней спустя его работа была закончена - маленький черноволосый человечек в белой одежде с поясом, завязанным узлом-бабочкой, и смешной круглой слезой на уголке глаза. Когда-то один юный друг смастерил такую куклу, запечатлев в ней прошлую внешность Странника. К сожалению, покидая Инадзуму, Странник сжёг эту куклу вместе со старой хижиной. Много лет спустя он смастерил похожую куклу и будто встретился со старым знакомым. Кукла была такой маленькой и мягкой на ощупь, словно беззащитный младенец. Она легко помещалась в его рукаве, а если он сажал куклу в шляпу, у него будто появился попутчик. «С сегодняшнего дня ты будешь странствовать вместе со мной», - тихо сказал он, положив куклу в карман.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Inversion of Genesis\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Инверсия бытия»"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "In that instant, the Wanderer could hear the wind's voice. He knew not whence it had come, only that it changed direction as if to greet him.<br>On it were scents old and nostalgic — the iron hammer, metals, the furnace, the dust of the earth...<br>Distant dreams, a prosperous past... Incredible though it might seem, even he once led such a simple life.<br>In that instant, he beheld his own reflections, each one vivid, each one real, each one him.<br>Cowering in fear, pathetic in his agony, arrogant yet laughable... And they all coalesced into one body.<br>To accept the past is to acknowledge its failings, to recognize that one is naught but a coward who has achieved nothing — who has nothing.<br>But only by doing so could he break free of his shackles and become, once again, that tragic person.<br>In that moment, he knew this: that the appearances of peace and beauty were but an illusion. The real him had never died, no, it lived on deep within his heart. As long as he still had a choice, he would tread the same course no matter how many times he did this over.<br>As he moved like lightning itself, a blazing light came between him and the Everlasting Lord of Arcane Wisdom, blocking its attack. His will and his choice had gained him the eye of the gods.<br>The Vision descended, and caught between bright light and darkness, the glittering ornament seemed almost like an eye on a smiling face, questioning him from afar: Can you, who have desires of such intensity, still be considered a being without a heart?",
+                "Title": "Глаз Бога",
+                "Content": "В это мгновение Странник услышал шум ветра. Было неизвестно, откуда он доносится, но ясно, что ветер летит ему навстречу. Он уловил знакомые запахи - запах железного молота, запах горна и плавящегося металла, запах земли... Далёкие мечты, ушедшее счастье - в это было невозможно поверить, но даже он когда-то вёл самую обычную жизнь. В это мгновение Странник увидел собственные отражения. Каждое было удивительно отчётливым, и каждое было - им. Дрожащий от страха, несчастный, раздираемый болью, сумасбродный, смешной... И все они объединились в одном теле. Принять прошлое - значит принять поражение и признать, что ты - просто трус, который ничего не добился, у которого ничего нет. Но только так можно освободиться от собственных оков и по-настоящему стать тем прежним, печальным собой. И тогда он понял: спокойствие и красота иллюзорны. Настоящий он никогда не умирал - нет, он жил в каком-то из укромных уголков души. И пока у него остаётся выбор, он будет раз за разом выходить на одну и ту же дорогу. Он действовал быстрее молнии, но яркий свет прорезал воздух, остановив атаку Вечного владыки сокровенной мудрости. Устремлённость Странника привлекла внимание божеств. Глаз Бога спустился и повис между светом и тьмой, с улыбкой вопрошая: «Как существо, обуреваемое столь сильной страстью, может верить, что у него нет сердца?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Inversion of Genesis\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Инверсия бытия»"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "You want me to introduce myself? I've gone by many names and titles during my journey. Although each one is more eminent than any ordinary mortal could imagine, they're all just water under the bridge to me now.<br>Call me whatever you like. Go ahead, let me see what you can come up with. Don't disappoint me.",
+                "Title": "Привет...",
+                "Content": "Хочешь, чтобы я представился? За время своего пути я сменил множество имён и титулов. Хотя простому смертному каждый из них покажется недосягаемым, для меня все они давно в прошлом.<br>Называй меня как хочешь. Заодно проверим твой вкус. Смотри, не разочаруй меня.",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Wind",
-                "Content": "There's no such thing as pure freedom in this world. Even the wind cannot blow on forever.",
+                "Title": "Поболтаем: Ветер",
+                "Content": "В мире нет настоящей свободы. Даже ветер не может дуть вечно.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Manner of Speech",
-                "Content": "You think I've got a sharp tongue? I just tell it like it is. If someone can't handle it, maybe that's their problem.",
+                "Title": "Поболтаем: Манера речи",
+                "Content": "Я бываю резок? Я всего лишь говорю правду, а если кому-то не нравится слушать, это его проблемы.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Exchanging Pleasantries",
-                "Content": "There's no need to exchange pleasantries. It's rather pathetic to force a conversation just to occupy silence.",
+                "Title": "Поболтаем: Обмен любезностями",
+                "Content": "Избавь меня от обмена любезностями. Жалкое зрелище - когда люди пытаются найти тему для разговора, только чтобы не молчать.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "You want to use my hat as an umbrella? Hmph, the audacity to even make that request...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Хочешь взять мою шляпу вместо зонта? Как тебе в голову могло такое прийти...",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "You're so happy just to see the sun again? How childish.",
+                "Title": "После дождя...",
+                "Content": "Ты так радуешься тому, что выглянуло солнце? Знаешь, пора тебе повзрослеть.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Huh. How irritating.",
+                "Title": "Когда гремит гром...",
+                "Content": "Хм... Да сколько можно.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Fundamentally speaking, there's little difference between snow and rain, yet people lavish praise only upon the former... Fate can be truly arbitrary.",
+                "Title": "Когда идёт снег...",
+                "Content": "Снег ничем не отличается от дождя, но нравится людям куда больше. Воистину, у каждого своя судьба.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "A simple breeze like this... Even you can conjure it, right?",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Такой ветерок даже тебе под силу наколдовать, правда?",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "\"Rise and shine, sleepyhead, the sun's already in your eyes!\" ...Haha, don't tell me you actually thought I'd wake you up like that?",
+                "Title": "Доброе утро...",
+                "Content": "«Доброе утречко, вставай, засоня!..» Ха-ха, только не говори, что ждал{F#а} от меня такого приветствия.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I have no need for food. Save me the trouble and take care of yourself and that small thing floating next to you.",
+                "Title": "Добрый день...",
+                "Content": "Мне еда не нужна. Позаботься лучше о себе и о своей летающей подружке.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Finally, another boring day is drawing to a close.",
+                "Title": "Добрый вечер...",
+                "Content": "Наконец этот скучный день подошёл к концу.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "What, can't fall asleep with me around? Hehe.",
+                "Title": "Спокойной ночи...",
+                "Content": "Что, не можешь уснуть, когда я рядом? Хе-хе.",
                 "Tips": []
             },
             {
-                "Title": "About {REALNAME[ID(1)]}: Puppet",
-                "Content": "A puppet consumed by a raging fire will leave behind ashes. As for what will emerge from them...",
+                "Title": "{REALNAME[ID(1)]}: Кукла",
+                "Content": "Сожги куклу, и от неё останется горстка пепла. А что родится из пепла - другой вопрос...",
                 "Tips": []
             },
             {
-                "Title": "About {REALNAME[ID(1)]}: Heart",
-                "Content": "I'll leave that kind of thing to fate. Obsessing over something that's destined to be ever out of one's reach is just a waste of time. I have more important things to attend to at the moment.",
+                "Title": "{REALNAME[ID(1)]}: Сердце",
+                "Content": "Мне нет до него дела. Гнаться за тем, что никогда не будет твоим, - пустая трата времени. У меня сейчас есть дела поважнее.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "About Us: Rivals",
-                "Content": "So, you're still stewing over our run-ins from before? Huh. Well, what are you going to do about it? Take your time. I'm in no hurry.",
+                "Title": "О нас: Соперники",
+                "Content": "Значит, ты всё ещё злишься из-за наших прошлых стычек? Хм. И что ты собираешься делать со своей злостью? Подумай как следует, я не тороплюсь.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Collaborators",
-                "Content": "I'll never be one of the good guys. I'm just here to pay my dues after what you've done for me.<br>But what about you? Shouldn't you come up with some excuse for our meetings? If one of your friends mistakes you for collaborating with the enemy, you're on your own.",
+                "Title": "О нас: Союзники",
+                "Content": "Я никогда не встану на сторону «добра». Я здесь только для того, чтобы оплатить тебе свой долг.<br>А вот тебе лучше что-нибудь придумать. Если кто-то увидит нас вместе и обвинит тебя в союзе с врагом, я не виноват.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Although the idea of \"divine favor\" makes me a little ill, I'm not going to be picky about a new source of power. You think there's some kind of meaning behind the element of Anemo? Hah, why did that thought even occur to you? The gods aren't guided by any kind of rationality or moral compass. Haven't I shown that to you already?",
+                "Title": "Глаз Бога...",
+                "Content": "Хотя при мысли о «внимании божества» меня немного тошнит, но Глаз Бога - источник силы, зачем я буду от него отказываться. Ты думаешь, Глаз Бога Анемо наделён каким-то сокровенным смыслом? Ха, откуда такая мысль? Поступки Архонтов грубы и безрассудны. Мне казалось, я уже помог тебе усвоить этот урок.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I've got nothing. Ask me anything if you want. If a question is interesting enough, I may give you an answer.",
+                "Title": "Давай поделимся...",
+                "Content": "Нет. Если хочешь что-то спросить, пожалуйста. На интересный вопрос я отвечу.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Look. The birds are showing off their plumage, the squirrels are busy hoarding food, and humans are laboring for their livelihoods. Truly, simple animals don't need anything complicated to be fulfilled.",
+                "Title": "Интересные вещи...",
+                "Content": "Смотри, птицы кичатся друг перед другом оперением, белки запасают орехи на зиму, а люди трудятся, чтобы прокормить себя. Бесхитростным созданиям просто живётся на свете.",
                 "Tips": []
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "While I still had value as a pawn, she might have had other reasons to keep me alive. It's certainly possible that it was because she's wise or benevolent, or happened to see a hint of loneliness within me... You think I'm trying to think the worst of her? Hah, did you really expect anything else? In case you've forgotten, I'm no saint.",
+                "Title": "О малой властительнице Кусанали...",
+                "Content": "Возможно, она сохранила мне жизнь не только ради выгоды. Наверное, она мудра, у неё доброе сердце, а может быть, она просто почувствовала моё одиночество... Что, я думаю о ней слишком плохо? Ха, так это естественно. Я ведь злодей.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "She completely neglected her own creation, and to add insult to injury, she said it was because she \"couldn't bring herself to intervene\" in my fate...",
+                "Title": "О сёгуне Райдэн...",
+                "Content": "Бросить своё создание на произвол судьбы, прикрываясь красивыми словами: «Я не хотела вмешиваться...»",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Tsaritsa",
-                "Content": "Everyone praises her for her kindness and benevolence, but they forget that love is also a form of sin. What if she's just trying to compensate for something?",
+                "Title": "О Царице...",
+                "Content": "Все восхваляют её за доброту и мягкосердечие, но забывают, что любовь - тоже форма греха. Возможно, показная доброта помогает ей скрыть чёрствость своего сердца?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Jester",
-                "Content": "The Jester is a survivor of Khaenri'ah. Besides that singular fact, I know very little about him, and never had any kind of close association with him. He seems to want something from me, though. In the past, he assigned to me many important tasks, including a number of trips to the Abyss.",
+                "Title": "О Шуте...",
+                "Content": "Шут выжил во время бедствия в Каэнри'ах. Кроме этого я ничего о нём больше не знаю и никогда не имел с ним близких отношений. Но, похоже, он возлагал на меня определённые надежды, давал мне много важных поручений, в том числе и в Бездне.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Captain",
-                "Content": "\"The ever-righteous Captain,\" \"the brave and fearless Captain,\" \"the nigh-invincible Captain\"... Even my mechanical ears demand maintenance after listening to so many compliments from the members of the Fatui. Don't you think that possessing absolute righteousness is actually a latent danger? And that's without taking his great personal strength into account.",
+                "Title": "О Капитане...",
+                "Content": "«Справедливый Капитано», «честный и бесстрашный Капитано», «непобедимый Капитано»... Даже в кукольных ушах натёрлись мозоли от бесчисленных похвал, которые расточают ему Фатуи. Тебе не кажется, что доведённая до предела честность - очень опасная штука? И не будем забывать, что сила у Капитано немаленькая.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Doctor",
-                "Content": "It's a pity that Lesser Lord Kusanali already forced him to erase so many of his segments. The joy I would have derived from slicing them apart one by one...",
+                "Title": "О Докторе...",
+                "Content": "Как жаль, что малая властительница Кусанали повелела Доктору уничтожить все его «версии». Лишила меня удовольствия рассечь каждую из них на мелкие кусочки.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "About Damselette",
-                "Content": "Let me ask: what should you do if you were to encounter a \"damsel\" who is oblivious and innocent at any given time, and unconcerned and unfeeling in any given situation? If it were me, I could at least challenge her to a fight. But if it were you... with your conscience, I would stay away from her.",
+                "Title": "О Субретке...",
+                "Content": "Позволь спросить, что ты будешь делать, встретившись с девицей, которая при любых обстоятельствах остаётся одинаково глупой, невежественной и чёрствой? Я бы вызвал её на бой. А ты... ты слишком совестлив{F#а}, так что тебе лучше держаться от неё подальше.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Knave",
-                "Content": "A wolf in sheep's clothing. To exert a higher level of control over people, she puts on a graceful and cordial front. Most of those who have seen her true, crazy self... have gone poof.",
+                "Title": "О Слуге...",
+                "Content": "Волк в овечьей шкуре. Она производит впечатление утончённой и милой особы, но единственная её цель - власть. А те, кто видел её истинное, безумное я... как правило, их уже нет с нами.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Rooster",
-                "Content": "Only someone as dense as Childe would think The Rooster is looking after him and his family out of the goodness of his heart. Although the mayor has indeed done a number of things for their benefit, anyone with a brain would be able to tell that the underlying meaning is \"your entire family is in my hands.\"",
+                "Title": "О Цыплёнке...",
+                "Content": "Только такой простак, как Чайльд, может верить, что Цыплёнок заботится о нём и его семье по доброте душевной. Господин градоначальник в самом деле немало постарался ради их блага, но любой здравомыслящий человек видит истинный смысл его поступков: «Теперь твоя семья в моих руках».",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Marionette",
-                "Content": "She has a terrible personality and cares for nothing outside of her own research. But even with that amount of dedication, she still produced a copious amount of garbage, and could only secure a ranking that's still one whole place beneath my own. How pitiful.",
+                "Title": "О Марионетке...",
+                "Content": "Девица с ужасным характером, которую заботят только её исследования. Несмотря на такую самоотверженность, результаты её исследований весьма скромны, если не сказать хуже. И ранг ниже моего. Какая жалость.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Regrator",
-                "Content": "Oh, the ninth-ranked guy. He's obsessed with the idea of \"fair exchange,\" to the point of wanting to overthrow the natural imbalance between gods and humans. But, I guess it's just how ordinary mortals are like — it's easy for them to come up with pointless delusions. Honestly, it's nothing worth writing home about, just like how there's also nothing impressive about his abilities or choice of partner. Hmph. Anyone who chooses to work closely with The Doctor is sure to meet a nasty end.",
+                "Title": "О Дельце...",
+                "Content": "А, девятый из Предвестников. Одержим идеей «справедливого обмена» до такой степени, что пытается нарушить природное неравенство людей и Архонтов. Наверное, все смертные устроены одинаково - любят предаваться бессмысленным фантазиям. У него нет ни впечатляющих способностей, ни обширного кругозора, а дружба с Доктором сулит ему одни неприятности.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Childe",
-                "Content": "He's simple of mind and not that strong of body. Naming him to the lowest-ranked seat lowered the Harbingers' collective prestige. Thankfully, I'm no longer part of that group.",
+                "Title": "О Чайльде...",
+                "Content": "Простак, и силой тоже не блещет. Его назначение последним из Предвестников тянет команду вниз. К счастью, я теперь не с ними.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Fair Lady",
-                "Content": "Nothing remained in her ashes. I have no interest in those who have lost their future.",
+                "Title": "О Даме...",
+                "Content": "От неё остался один прах. Меня не интересуют люди без будущего.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "A smooth-talking youkai. Though she pretends to care about humans to gain the favor of her god, all she seeks are entertaining ways to pass her time.",
+                "Title": "О Яэ Мико...",
+                "Content": "Ёкай с хорошо подвешенным языком. Стараясь втереться в милость своему Архонту, она притворяется, будто заботится о людях. Но на самом деле ищет одних развлечений.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "You speak of the descendant of the Kaedehara clan? Then isn't he... Wait, he also possesses an Anemo Vision? ...And even managed to take on the Raiden Shogun's Musou no Hitotachi? Hehe... Ahahahaha!",
+                "Title": "О Кадзухе...",
+                "Content": "Ты о потомке клана Каэдэхара? Так он... У него тоже есть Глаз Бога Анемо? И ему удалось отразить удар сёгуна Райдэн? Ха-ха... А-ха-ха-ха-ха!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "More About {REALNAME[ID(1)]}: I",
-                "Content": "You want to learn more about me? How ridiculous. Don't you know that's only asking for trouble?",
+                "Title": "{REALNAME[ID(1)]}: Узнать больше I",
+                "Content": "Надо же, ты хочешь узнать меня получше? Берегись, это может плохо кончиться.",
                 "Tips": []
             },
             {
-                "Title": "More About {REALNAME[ID(1)]}: II",
-                "Content": "Oh, I'm well aware that many, many people will want to seek me out and settle the grudges they've built against me in my past life. Fine by me — come one, come all, I say. As a matter of fact, I'm somewhat looking forward to it.",
+                "Title": "{REALNAME[ID(1)]}: Узнать больше II",
+                "Content": "О, я прекрасно понимаю, многие люди спят и видят, как бы свести со мной счёты. Что ж, я готов. Я даже жду их.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About {REALNAME[ID(1)]}: III",
-                "Content": "I once thought that deification would allow me to get rid of all of my pointless emotions, but I've since abandoned that view. Anger, whether it be from others or myself, is too convenient and useful as a tool.<br>How can some people just never become angry? I find that impossible to even imagine. Do they just not have a single mean bone in their bodies?",
+                "Title": "{REALNAME[ID(1)]}: Узнать больше III",
+                "Content": "Когда-то я думал, что превращение в Архонта позволит мне избавиться от бессмысленного груза чувств, но теперь я не считаю все чувства бессмысленными. По крайней мере, гнев бывает очень полезным инструментом - что мой собственный, что гнев окружающих.<br>Неужели есть люди, которые совсем не умеют злиться? Даже представить трудно. В них что, нет ни капли зла?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "More About {REALNAME[ID(1)]}: IV",
-                "Content": "When I entered Irminsul, there was only one thought in my mind: I wish I'd never been born at all.<br>Irminsul responded to my wish, but didn't bring me the outcome I desired. The fate of this world hasn't changed a single bit when it comes to playing cruel tricks on its prisoners.",
+                "Title": "{REALNAME[ID(1)]}: Узнать больше IV",
+                "Content": "Когда я попал в Ирминсуль, у меня было только одно желание: начисто стереть себя из этого мира.<br>Ирминсуль исполнил желание, но результат меня разочаровал. Мир продолжает куражиться над своими узниками, в этом смысле его судьба нисколько не изменилась.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "More About {REALNAME[ID(1)]}: V",
-                "Content": "You and I have crossed paths in the past, but our journeys will eventually diverge. Who knows what will happen next? Let's just wait and see.",
+                "Title": "{REALNAME[ID(1)]}: Узнать больше V",
+                "Content": "Наши пути пересекались в прошлом, но однажды они разойдутся. Кто знает, что будет дальше? Посмотрим.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Inversion of Genesis\""
                 ]
             },
             {
-                "Title": "{REALNAME[ID(1)]}'s Hobbies",
-                "Content": "Hobbies? Those are for idle bodies who have the free time to think about such things. Do I look like I have any interest in distractions?",
+                "Title": "{REALNAME[ID(1)]} и его хобби...",
+                "Content": "Хобби? Хобби бывают только у бездельников. Я что, похож на бездельника?",
                 "Tips": []
             },
             {
-                "Title": "{REALNAME[ID(1)]}'s Troubles",
-                "Content": "I'm trying to figure out a way to get rid of you so I can go commit atrocities. ...Wait, did you think I was being serious?",
+                "Title": "{REALNAME[ID(1)]} и его беспокойство...",
+                "Content": "Думаю, как бы избавиться от тебя и натворить побольше зла. Шучу. А ты поверил{F#а}?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Do you have some tea? The more bitter, the better. It leaves the most fascinating aftertaste.",
+                "Title": "Любимая еда...",
+                "Content": "У тебя есть чай? Чем горче, тем лучше. Горечь с послевкусием горечи.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I'm no fan of Dango, or any other sticky sweets that make me feel like my teeth are fusing together. Keep them to yourself.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Приторные сладости, от которых слипаются зубы. Оставь их себе.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "It's okay. Guess this is one of the few things you're good at.",
+                "Title": "Подарок I",
+                "Content": "Недурно. То немногое, что ты умеешь.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Not bad. You actually made something edible.",
+                "Title": "Подарок II",
+                "Content": "Неплохо. По крайней мере, это съедобно.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "You wanna poison me? Are you so dumb as to have forgotten that I'm not human?",
+                "Title": "Подарок III",
+                "Content": "Хочешь меня отравить? Неужели ты настолько оглупел{F#а}, что забыл{F#а}: я не простой смертный!",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Give me your hand. Heh, there's no need to be nervous. I'm just taking you to a vantage point.<br>How is it? The scenery here should be quite breathtaking. There's no need to thank me — I see little point in it.",
+                "Title": "День рождения...",
+                "Content": "Дай мне руку. Ха, да не бойся. Я просто отведу тебя в одно место с красивым видом.<br>Ну как? Редко такое увидишь, да? Не благодари, я не люблю бессмысленные церемонии.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "...I can see the great deal of effort you put forth.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "...Вижу, это стоило тебе больших усилий.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "The wind is blowing this way... What did you do?",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Дует ветер... Что ты сделал{F#а}?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "You aren't worried about making me more powerful? ...Alright.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Ты не боишься делиться со мной своей силой?.. Ладно.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Although I can be of help to you, seeing me as an ally is still a dangerous endeavor. I hope you understand what you're doing. If you still insist on continuing down this path, then let me lead the way.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Я могу оказаться полезен, но не стоит считать меня своим союзником, это слишком опасно. Надеюсь, ты понимаешь, что делаешь. Если не боишься, вставай позади меня.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "The wind rises!",
+                "Title": "Элементальный навык I",
+                "Content": "Поднимается ветер!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Behold!",
+                "Title": "Элементальный навык II",
+                "Content": "Мирская пыль!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Squall and fury!",
+                "Title": "Элементальный навык III",
+                "Content": "Яростный шквал!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Unsightly insects!",
+                "Title": "Взрыв стихии I",
+                "Content": "Ничтожные насекомые!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Wretched vermin!",
+                "Title": "Взрыв стихии II",
+                "Content": "Жалкий паразит!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Cry louder!",
+                "Title": "Взрыв стихии III",
+                "Content": "Кричи громче!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: IV",
-                "Content": "Bow your head!",
+                "Title": "Взрыв стихии IV",
+                "Content": "Склони голову!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: V",
-                "Content": "Know your place!",
+                "Title": "Взрыв стихии V",
+                "Content": "Знай своё место!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: VI",
-                "Content": "You dare to gaze upon me!?",
+                "Title": "Взрыв стихии VI",
+                "Content": "Как ты смеешь смотреть мне в глаза?",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Surge forth!",
+                "Title": "Начало спринта I",
+                "Content": "Рывок вперёд!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Upon the gale!",
+                "Title": "Начало спринта II",
+                "Content": "На крыльях ветра!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: III",
-                "Content": "...Too slow.",
+                "Title": "Начало спринта III",
+                "Content": "...Как же медленно.",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: IV",
-                "Content": "Quit following me!",
+                "Title": "Начало спринта IV",
+                "Content": "Я тебя не звал.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Unnecessary.",
+                "Title": "Открытие сундука I",
+                "Content": "Хлам.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Hah, you even want this?",
+                "Title": "Открытие сундука II",
+                "Content": "А? Ты и от этого не откажешься?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Take it and have fun.",
+                "Title": "Открытие сундука III",
+                "Content": "Бери себе, если хочешь.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I'm used to this.",
+                "Title": "Низкий уровень HP I",
+                "Content": "Я привык.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Nothing worth mentioning.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Ничего особенного.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Why are you even here?",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Какой от тебя прок?",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Worthless as expected.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Я и не ждал от тебя помощи.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Falling... into the abyss...",
+                "Title": "Без сознания I",
+                "Content": "Я падаю... в бездну...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Everything... was futile...",
+                "Title": "Без сознания II",
+                "Content": "Всё... было напрасно...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "The price... for my sins...",
+                "Title": "Без сознания III",
+                "Content": "Расплата за грехи...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "That's far enough.",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "И это всё?",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "...How amusing.",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "...Смешно.",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: III",
-                "Content": "...You're dead.",
+                "Title": "Получен тяжёлый удар III",
+                "Content": "...Тебе конец.",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: IV",
-                "Content": "I'll have you beg for mercy.",
+                "Title": "Получен тяжёлый удар IV",
+                "Content": "Ты будешь молить о пощаде.",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: V",
-                "Content": "Prepare yourself for punishment.",
+                "Title": "Получен тяжёлый удар V",
+                "Content": "Готовься к расплате.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Huh... What do you want from me?",
+                "Title": "Присоединяется к группе I",
+                "Content": "А?.. Что тебе от меня нужно?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "This had better be important.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Надеюсь, ты не будешь отвлекать меня по пустякам.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Are you sure it has to be me? ...Fine, let's get this over with.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Без меня никак?.. Ладно, так и быть.",
                 "Tips": []
             }
         ]
@@ -553,8 +553,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "A Wrathful Void",
-                "Desc": "{REALNAME[ID(1)]}'s outfit. An ascetic's garb and hat can provide the wanderer some shelter from the rain, but they can do nothing to quell the winds and storms raging within.",
+                "Name": "Безмолвие гневной пустоты",
+                "Desc": "Наряд, который носит {REALNAME[ID(1)]}. Повседневная одежда сюгэндзя. Широкая шляпа защищает от дождя, но бессильна против свирепствующей в сердце бури.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -562,9 +562,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108479,
             "JD": 108357,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Wanderer's specialty. The mildly bitter fragrance of tea and the refreshingly sweet aroma of rice are perfectly blended together, leaving you to wolf it down insatiably. How did he manage to cook something so extraordinary? Ah, your expression must have betrayed this thought to him, for his face suddenly turns grim: \"Have you finished yet? Stop gawking and go wash the dishes now.\"",
+            "Name": "<b>Сими тядзукэ</b>",
+            "Eff": "Увеличивает бонус лечения всех членов отряда на 25% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Странника. Мягкая горечь чая и освежающая сладость риса в сочетании дают такой превосходный вкус, что вы просто не можете остановиться. И как ему удалось приготовить столь изысканное блюдо? Должно быть, Странник прочитал этот вопрос в ваших глазах, и его лицо вдруг помрачнело: «Ну что, всё? Тогда быстро иди мыть посуду».",
             "Recipe": {
                 "100095": 4,
                 "100092": 3,
@@ -573,8 +573,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>In a world most transient does the past hide, and in the whims of flowing flowers does thin snow abide.",
+            "Name": "<b>Баллада скитальца</b>",
+            "Desc": "Именная карта.<br>Былые слова растворяются в бренности мира, белый снег порошит опавшие цветы.",
             "Pic": "UI_NameCardPic_Wanderer_P"
         }
     }

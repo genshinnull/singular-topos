@@ -541,14 +541,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Sandstorm Assault",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes using her Claymore and her martial arts.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Нападение песчаной бури",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Наносит до четырёх ударов, используя двуручный меч и приёмы своего боевого искусства.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Комбо-атака, на которую непрерывно тратится выносливость.<br>После комбо-атаки проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "62.118%",
                                     "67.174%",
@@ -568,7 +568,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "61.71%",
                                     "66.733%",
@@ -588,7 +588,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "76.631%",
                                     "82.869%",
@@ -608,7 +608,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "95.291%",
                                     "103.048%",
@@ -628,7 +628,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "Урон вращающейся атаки",
                                 "ParamLevelList": [
                                     "56.33%",
                                     "60.915%",
@@ -648,7 +648,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "Урон последней заряженной атаки",
                                 "ParamLevelList": [
                                     "101.824%",
                                     "110.112%",
@@ -668,47 +668,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек.",
+                                    "40.0 ед./сек."
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "Макс. длительность",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -728,7 +728,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -750,14 +750,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Molten Inferno",
-                        "Desc": "This art of Dehya's own invention changes its method of use depending on the combat situation.<br><br><color style='color:#FFD780;'>Indomitable Flame</color><br>This skill will be unleashed should there be no Fiery Sanctum field created by Dehya herself present at the time.<br>Deals <color style='color:#FF9999;'>AoE Pyro DMG</color>, and creates a field known as Fiery Sanctum.<br><br><color style='color:#FFD780;'>Ranging Flame</color><br>This skill will be unleashed should a Fiery Sanctum field created by Dehya herself already exist.<br>Dehya will perform a leaping attack, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> before recreating a Fiery Sanctum field at her new position.<br>A Fiery Sanctum field created this way will inherit the remaining duration of the previous field.<br><br>Ranging Flame can be used only once throughout a single Fiery Sanctum field's duration.<br><br><color style='color:#FFD780;'>Fiery Sanctum</color><br>When an opponent within a Fiery Sanctum field takes DMG, the field will unleash a coordinated attack, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> to them based on Dehya's ATK and Max HP. This effect can be triggered once every 2.5s.<br>Active characters within this field have their resistance to interruption increased, and when such characters take DMG, a portion of that damage will be mitigated and flow into Redmane's Blood. Dehya will then take this DMG over 10s. When the mitigated DMG stored by Redmane's Blood reaches or goes over a certain percentage of Dehya's Max HP, she will stop mitigating DMG in this way.<br><br>Only 1 Fiery Sanctum created by Dehya herself can exist at the same time.<br><br><i>Walk this fiery ordeal with me and purge all impurity, just as a beast of flames that must descend from the blaze.</i>",
+                        "Name": "Расплавленное пекло",
+                        "Desc": "Дэхья применяет различные приёмы собственного боевого искусства в зависимости от ситуации на поле боя.<br><br><color style='color:#FFD780;'>Непреклонное пламя</color><br>Активируется Дэхьей, если на поле боя нет созданного ей Огненного узилища.<br>Наносит <color style='color:#FF9999;'>Пиро урон по площади</color> и создаёт область Огненного узилища.<br><br><color style='color:#FFD780;'>Сфера пламени</color><br>Активируется Дэхьей, если на поле боя существует Огненное узилище, созданное ей самой.<br>Дэхья выполняет атаку в прыжке, нанося <color style='color:#FF9999;'>Пиро урон по площади</color>, и создаёт Огненное узилище на новой позиции.<br>Созданное таким образом новое Огненное узилище наследует длительность исходного Огненного узилища.<br><br>Во время существования одного Огненного узилища Сфера пламени может использоваться только 1 раз.<br><br><color style='color:#FFD780;'>Огненное узилище</color><br>Когда враги в его области получают урон, Огненное узилище совершает совместную атаку и наносит им <color style='color:#FF9999;'>Пиро урон по площади</color>, который зависит от силы атаки и макс. HP Дэхьи. Эффект может возникнуть один раз в 2,5 сек.<br>Сопротивление прерыванию активных персонажей в его области повышается. Часть урона, получаемого такими персонажами, отводится и перетекает в Кровь алой гривы. Дэхья принимает этот урон в течение 10 сек. Когда накопленный Кровью алой гривы урон достигнет определённого процента от макс. HP Дэхьи или превысит его, она перестанет отводить урон.<br><br>Одновременно может существовать только 1 Огненное узилище, созданное самой Дэхьей.<br><br><i>Пройди со мной испытание очищающего от скверны огня, подобно нисходящему в пламени зверю.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Dehya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Indomitable Flame DMG",
+                                "Desc": "Урон Непреклонного пламени",
                                 "ParamLevelList": [
                                     "112.88%",
                                     "121.346%",
@@ -777,7 +777,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Ranging Flame DMG",
+                                "Desc": "Урон Сферы пламени",
                                 "ParamLevelList": [
                                     "132.8%",
                                     "142.76%",
@@ -797,27 +797,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Field DMG",
+                                "Desc": "Урон области",
                                 "ParamLevelList": [
-                                    "60.2% ATK+1.032% Max HP",
-                                    "64.715% ATK+1.109% Max HP",
-                                    "69.23% ATK+1.187% Max HP",
-                                    "75.25% ATK+1.29% Max HP",
-                                    "79.765% ATK+1.367% Max HP",
-                                    "84.28% ATK+1.445% Max HP",
-                                    "90.3% ATK+1.548% Max HP",
-                                    "96.32% ATK+1.651% Max HP",
-                                    "102.34% ATK+1.754% Max HP",
-                                    "108.36% ATK+1.858% Max HP",
-                                    "114.38% ATK+1.961% Max HP",
-                                    "120.4% ATK+2.064% Max HP",
-                                    "127.925% ATK+2.193% Max HP",
-                                    "135.45% ATK+2.322% Max HP",
-                                    "142.975% ATK+2.451% Max HP"
+                                    "60.2% от силы атаки + 1.032% от макс. HP",
+                                    "64.715% от силы атаки + 1.109% от макс. HP",
+                                    "69.23% от силы атаки + 1.187% от макс. HP",
+                                    "75.25% от силы атаки + 1.29% от макс. HP",
+                                    "79.765% от силы атаки + 1.367% от макс. HP",
+                                    "84.28% от силы атаки + 1.445% от макс. HP",
+                                    "90.3% от силы атаки + 1.548% от макс. HP",
+                                    "96.32% от силы атаки + 1.651% от макс. HP",
+                                    "102.34% от силы атаки + 1.754% от макс. HP",
+                                    "108.36% от силы атаки + 1.858% от макс. HP",
+                                    "114.38% от силы атаки + 1.961% от макс. HP",
+                                    "120.4% от силы атаки + 2.064% от макс. HP",
+                                    "127.925% от силы атаки + 2.193% от макс. HP",
+                                    "135.45% от силы атаки + 2.322% от макс. HP",
+                                    "142.975% от силы атаки + 2.451% от макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Mitigation",
+                                "Desc": "Отвод урона",
                                 "ParamLevelList": [
                                     "32.0%",
                                     "34.0%",
@@ -837,156 +837,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Redmane's Blood Maximum",
+                                "Desc": "Максимум Крови алой гривы",
                                 "ParamLevelList": [
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP",
-                                    "200.0% Max HP"
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP",
+                                    "200.0% от макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Field Duration",
+                                "Desc": "Длительность области",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Leonine Bite",
-                        "Desc": "Unleashing her burning anger and casting her inconvenient blade aside, Dehya enters the Blazing Lioness state and increases her resistance to interruption.<br>In this state, Dehya will automatically and continuously unleash the Flame-Mane's Fists, dealing <color style='color:#FF9999;'>Pyro DMG</color> based on her ATK and Max HP, and when its duration ends, she will unleash an Incineration Drive, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> based on her ATK and Max HP.<br>If a Fiery Sanctum field created by Dehya's own Elemental Skill \"Molten Inferno\" exists when this ability is unleashed, Dehya will retrieve it, and then create another field once Blazing Lioness's duration expires. This field will take on the retrieved field's duration at the moment of its retrieval.<br>In this state, Dehya will be unable to cast her Elemental Skill, or perform Normal, Charged, and Plunging Attacks. \"Normal Attack: Sandstorm Assault\" and Elemental Skill \"Molten Inferno\" will be replaced by \"Roaring Barrage.\"<br><br><color style='color:#FFD780;'>Roaring Barrage</color><br>Unleashing Roaring Barrage within 0.4s after each Flame-Mane's Fist strike will increase the speed at which the next Flame-Mane's Fist strike will be triggered.<br><br><i>Even the flowing flames must obey her rage and at her command become her fangs and claws.</i>",
+                        "Name": "Клыки львицы",
+                        "Desc": "Дэхья высвобождает испепеляющую ярость, отбрасывает более не нужный меч и входит в состояние Пылающей львицы, в котором её сопротивление прерыванию повышается.<br>В этом состоянии Дэхья автоматически и непрерывно атакует Кулаками Пламенной Гривы, нанося <color style='color:#FF9999;'>Пиро урон</color>, который зависит от её силы атаки и макс. HP. После его окончания Дэхья совершает Сжигающий удар, который наносит <color style='color:#FF9999;'>Пиро урон по площади</color>, пропорциональный её силе атаки и макс. HP.<br>Если во время активации этого навыка существует Огненное узилище, созданное элементальным навыком Расплавленное пекло самой Дэхьи, Дэхья отзовёт его и по завершении состояния Пылающей львицы создаст Огненное узилище на новой позиции. Новое Огненное узилище наследует длительность исходного Огненного узилища на момент его отзыва.<br>В этом состоянии Дэхья не может применять элементальный навык, а также совершать обычные атаки, заряженные атаки и атаки в падении. Обычная атака Дэхьи Нападение песчаной бури и элементальный навык Расплавленное пекло заменяются Ревущим шквалом.<br><br><color style='color:#FFD780;'>Ревущий шквал</color><br>Если в течение 0,4 сек. после удара Кулаками Пламенной гривы использовать Ревущий шквал, то следующий удар Кулаками Пламенной гривы наносится быстрее.<br><br><i>Даже пламя, подчиняясь её воле, по приказу становится её когтями и клыками.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Dehya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Flame-Mane's Fist DMG",
+                                "Desc": "Урон Кулаков Пламенной Гривы",
                                 "ParamLevelList": [
-                                    "98.7% ATK+1.692% Max HP",
-                                    "106.103% ATK+1.819% Max HP",
-                                    "113.505% ATK+1.946% Max HP",
-                                    "123.375% ATK+2.115% Max HP",
-                                    "130.778% ATK+2.242% Max HP",
-                                    "138.18% ATK+2.369% Max HP",
-                                    "148.05% ATK+2.538% Max HP",
-                                    "157.92% ATK+2.707% Max HP",
-                                    "167.79% ATK+2.876% Max HP",
-                                    "177.66% ATK+3.046% Max HP",
-                                    "187.53% ATK+3.215% Max HP",
-                                    "197.4% ATK+3.384% Max HP",
-                                    "209.737% ATK+3.596% Max HP",
-                                    "222.075% ATK+3.807% Max HP",
-                                    "234.413% ATK+4.018% Max HP"
+                                    "98.7% от силы атаки + 1.692% от макс. HP",
+                                    "106.103% от силы атаки + 1.819% от макс. HP",
+                                    "113.505% от силы атаки + 1.946% от макс. HP",
+                                    "123.375% от силы атаки + 2.115% от макс. HP",
+                                    "130.778% от силы атаки + 2.242% от макс. HP",
+                                    "138.18% от силы атаки + 2.369% от макс. HP",
+                                    "148.05% от силы атаки + 2.538% от макс. HP",
+                                    "157.92% от силы атаки + 2.707% от макс. HP",
+                                    "167.79% от силы атаки + 2.876% от макс. HP",
+                                    "177.66% от силы атаки + 3.046% от макс. HP",
+                                    "187.53% от силы атаки + 3.215% от макс. HP",
+                                    "197.4% от силы атаки + 3.384% от макс. HP",
+                                    "209.737% от силы атаки + 3.596% от макс. HP",
+                                    "222.075% от силы атаки + 3.807% от макс. HP",
+                                    "234.413% от силы атаки + 4.018% от макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Incineration Drive DMG",
+                                "Desc": "Урон Сжигающего удара",
                                 "ParamLevelList": [
-                                    "139.3% ATK+2.388% Max HP",
-                                    "149.748% ATK+2.567% Max HP",
-                                    "160.195% ATK+2.746% Max HP",
-                                    "174.125% ATK+2.985% Max HP",
-                                    "184.573% ATK+3.164% Max HP",
-                                    "195.02% ATK+3.343% Max HP",
-                                    "208.95% ATK+3.582% Max HP",
-                                    "222.88% ATK+3.821% Max HP",
-                                    "236.81% ATK+4.06% Max HP",
-                                    "250.74% ATK+4.298% Max HP",
-                                    "264.67% ATK+4.537% Max HP",
-                                    "278.6% ATK+4.776% Max HP",
-                                    "296.012% ATK+5.074% Max HP",
-                                    "313.425% ATK+5.373% Max HP",
-                                    "330.837% ATK+5.672% Max HP"
+                                    "139.3% от силы атаки + 2.388% от макс. HP",
+                                    "149.748% от силы атаки + 2.567% от макс. HP",
+                                    "160.195% от силы атаки + 2.746% от макс. HP",
+                                    "174.125% от силы атаки + 2.985% от макс. HP",
+                                    "184.573% от силы атаки + 3.164% от макс. HP",
+                                    "195.02% от силы атаки + 3.343% от макс. HP",
+                                    "208.95% от силы атаки + 3.582% от макс. HP",
+                                    "222.88% от силы атаки + 3.821% от макс. HP",
+                                    "236.81% от силы атаки + 4.06% от макс. HP",
+                                    "250.74% от силы атаки + 4.298% от макс. HP",
+                                    "264.67% от силы атаки + 4.537% от макс. HP",
+                                    "278.6% от силы атаки + 4.776% от макс. HP",
+                                    "296.012% от силы атаки + 5.074% от макс. HP",
+                                    "313.425% от силы атаки + 5.373% от макс. HP",
+                                    "330.837% от силы атаки + 5.672% от макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -1010,56 +1010,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Unstinting Succor",
-                        "Desc": "Within 6 seconds after Dehya retrieves the Fiery Sanctum field through <color style='color:#FFD780;'>Molten Inferno: Ranging Flame</color> or <color style='color:#FFD780;'>Leonine Bite</color>, she will take 60% less DMG when receiving DMG from Redmane's Blood. This effect can be triggered once every 2s.<br>Additionally, within 9s after Dehya unleashes <color style='color:#FFD780;'>Molten Inferno: Indomitable Flame</color>, she will grant all party members the Gold-Forged Form state. This state will further increase a character's resistance to interruption when they are within the Fiery Sanctum field. Gold-Forged Form can be activated once every 18s.",
+                        "Name": "Безмерная поддержка",
+                        "Desc": "После того как Дэхья посредством <color style='color:#FFD780;'>Сферы пламени Расплавленного пекла</color> или <color style='color:#FFD780;'>Клыков львицы</color> отзывает Огненное узилище, получаемый Дэхьей урон, если она принимает урон Крови алой гривы, на 6 сек. снижается на 60%. Этот эффект может возникнуть один раз в 2 сек.<br>Кроме того, после активации <color style='color:#FFD780;'>Непреклонного пламени Расплавленного пекла</color> Дэхья наделяет всех персонажей отряда статусом Золотая форма на 9 сек. Сопротивление прерыванию персонажей со статусом Золотая форма в области Огненного узилища увеличится. Этот статус может возникнуть один раз в 18 сек.",
                         "Icon": "UI_Talent_S_Dehya_05"
                     },
                     {
-                        "Name": "Stalwart and True",
-                        "Desc": "When her HP is less than 40%, Dehya will recover 20% of her Max HP and will restore 6% of her Max HP every 2s for the next 10s. This effect can be triggered once every 20s.",
+                        "Name": "Непоколебимая искренность",
+                        "Desc": "Когда HP Дэхьи опускается ниже 40%, она восстанавливает 20% от макс. HP и по 6% от макс. HP каждые 2 сек. в течение следующих 10 сек. Этот эффект может возникнуть раз в 20 сек.",
                         "Icon": "UI_Talent_S_Dehya_06"
                     },
                     {
-                        "Name": "The Sunlit Way",
-                        "Desc": "During the day (06:00 – 18:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "Солнечный путь",
+                        "Desc": "В дневное время (06:00 - 18:00) персонажи обретают эффект Стремительного шага, который увеличивает их скорость передвижения на 10%.<br>В подземельях, Витой Бездне и Подземельях наказания он не действует. Стремительный шаг не суммируется.",
                         "Icon": "UI_Talent_S_Dehya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "The Flame Incandescent",
-                        "Desc": "Dehya's Max HP is increased by 20%, and she deals bonus DMG based on her Max HP when using the following attacks:<br> · <color style='color:#FFD780;'>Molten Inferno</color>'s DMG will be increased by 3.6% of her Max HP.<br> · <color style='color:#FFD780;'>Leonine Bite</color>'s DMG will be increased by 6% of her Max HP.",
+                        "Name": "Ослепительное пламя",
+                        "Desc": "Макс. HP Дэхьи увеличивается на 20%. Также она наносит дополнительный урон, который зависит от её макс. HP:<br> ·  Урон <color style='color:#FFD780;'>Расплавленного пекла</color> увеличивается на 3,6% от макс. HP.<br> ·  Урон <color style='color:#FFD780;'>Клыков львицы</color> увеличивается на 6% от макс. HP.",
                         "Icon": "UI_Talent_S_Dehya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "The Sand-Blades Glittering",
-                        "Desc": "When Dehya uses <color style='color:#FFD780;'>Molten Inferno: Ranging Flame</color>, the duration of the recreated Fiery Sanctum field will be increased by 6s.<br>Additionally, when a Fiery Sanctum exists on the field, DMG dealt by its next coordinated attack will be increased by 50% when active character(s) within the Fiery Sanctum field are attacked.",
+                        "Name": "Сверкающие клинки песков",
+                        "Desc": "После активации <color style='color:#FFD780;'>Сферы пламени Расплавленного пекла</color> длительность повторно созданного Огненного узилища повышается на 6 сек.<br>Кроме того, когда на поле боя существует Огненное узилище, если активные персонажи в области его действия атакованы, урон следующей совместной атаки Огненного узилища повышается на 50%.",
                         "Icon": "UI_Talent_S_Dehya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "A Rage Swift as Fire",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Leonine Bite</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Пламенная ярость",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Клыки львицы</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Dehya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "An Oath Abiding",
-                        "Desc": "When Flame-Mane's Fist and Incineration Drive attacks unleashed during <color style='color:#FFD780;'>Leonine Bite</color> hit opponents, they will restore 1.5 Energy for Dehya and 2.5% of her Max HP. This effect can be triggered once every 0.2s.",
+                        "Name": "Непреложная клятва",
+                        "Desc": "Кулаки Пламенной Гривы и Сжигающий удар <color style='color:#FFD780;'>Клыков львицы</color>, поражая противников, восстанавливают 1,5 ед. энергии Дэхьи, а также 2,5% от её макс. HP. Этот эффект может возникнуть раз в 0,2 сек.",
                         "Icon": "UI_Talent_S_Dehya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "The Alpha Unleashed",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Molten Inferno</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Необузданная львица",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Расплавленное пекло</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Dehya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "The Burning Claws Cleaving",
-                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Leonine Bite</color> is increased by 10%.<br>Additionally, after a Flame-Mane's Fist attack hits an opponent and deals CRIT Hits during a single Blazing Lioness state, it will cause the CRIT DMG of Leonine Bite to increase by 15% for the rest of Blazing Lioness's duration and extend that duration by 0.5s. This effect can be triggered every 0.2s. The duration can be extended for a maximum of 2s and CRIT DMG can be increased by a maximum of 60% this way.",
+                        "Name": "Разрывающие огненные когти",
+                        "Desc": "Шанс крит. попадания <color style='color:#FFD780;'>Клыков львицы</color> повышается на 10%.<br>Кроме того, если Кулаки Пламенной Гривы наносят противнику критическое попадание во время действия одного и того же состояния Пылающей львицы, до его окончания крит. урон Клыков львицы повысится на 15%, а длительность состояния Пылающей львицы увеличится на 0,5 сек. Эффект может возникнуть раз в 0,2 сек. Таким способом нельзя увеличить длительность больше чем на 2 сек. Крит. урон увеличивается максимум на 60%.",
                         "Icon": "UI_Talent_S_Dehya_04"
                     }
                 ]

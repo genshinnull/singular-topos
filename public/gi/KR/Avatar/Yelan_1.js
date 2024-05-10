@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Stealthy Bowshot",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flowing water will accumulate on the arrowhead. A fully charged torrential arrow will deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Breakthrough</color><br>Yelan will enter a \"Breakthrough\" state after spending 5s out of combat, which will cause her next Charged Aimed Shot to have 80% decreased charge time, and once charged, she can fire a \"Breakthrough Barb\" that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Yelan's Max HP.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 빛을 감춘 활",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>더 강력하고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 흐르는 물이 화살 촉에 모이고, 격류가 가득 찬 화살은 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>타파</color><br>전투 이탈 후 5초 뒤 야란이 「타파」 상태를 획득해, 다음 풀차지 조준 사격에 필요한 차지 시간이 80% 감소한다. 또한 풀차지로 「타파의 화살」 발사 시, 야란의 HP 최대치에 따라 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "40.678%",
                                     "43.989%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "39.044%",
                                     "42.222%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "51.6%",
                                     "55.8%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "32.508%+32.508%",
                                     "35.154%+35.154%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "조준 사격",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "풀차지 조준 사격",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Breakthrough Barb DMG",
+                                "Desc": "타파의 화살 피해",
                                 "ParamLevelList": [
-                                    "11.576% Max HP",
-                                    "12.444% Max HP",
-                                    "13.312% Max HP",
-                                    "14.47% Max HP",
-                                    "15.338% Max HP",
-                                    "16.206% Max HP",
-                                    "17.364% Max HP",
-                                    "18.522% Max HP",
-                                    "19.679% Max HP",
-                                    "20.837% Max HP",
-                                    "21.994% Max HP",
-                                    "23.152% Max HP",
-                                    "24.599% Max HP",
-                                    "26.046% Max HP",
-                                    "27.493% Max HP"
+                                    "HP 최대치의 11.576%",
+                                    "HP 최대치의 12.444%",
+                                    "HP 최대치의 13.312%",
+                                    "HP 최대치의 14.47%",
+                                    "HP 최대치의 15.338%",
+                                    "HP 최대치의 16.206%",
+                                    "HP 최대치의 17.364%",
+                                    "HP 최대치의 18.522%",
+                                    "HP 최대치의 19.679%",
+                                    "HP 최대치의 20.837%",
+                                    "HP 최대치의 21.994%",
+                                    "HP 최대치의 23.152%",
+                                    "HP 최대치의 24.599%",
+                                    "HP 최대치의 26.046%",
+                                    "HP 최대치의 27.493%"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,163 +204,163 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Lingering Lifeline",
-                        "Desc": "Fires off a Lifeline that allows her to move rapidly, entangling and marking opponents along its path.<br>When this rapid movement ends, the Lifeline will explode, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to the marked opponents based on Yelan's Max HP.<br><br><color style='color:#FFD780;'>Tap</color><br>Moves a certain distance forward swiftly.<br><br><color style='color:#FFD780;'>Hold</color><br>Engages in continuous, swift movement, during which Yelan's resistance to interruption is increased.<br>During this time, Yelan can control this rapid movement and end it by using this Skill again.<br><br>Additionally, each opponent marked by the Lifeline when it explodes grants Yelan a 34% chance to reset her Breakthrough state.<br><br><i>Not until she begins to tug on the strings do evildoers, crooks, and scheming villains alike know that there is no escape.</i>",
+                        "Name": "뒤얽힌 생명줄",
+                        "Desc": "「생명의 실」을 이끌고 질주해 경로에 있는 적을 옭아맨다.<br>질주가 끝나면 「생명의 실」이 폭발하며 야란의 HP 최대치에 따라 표시된 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>빠르게 전방으로 일정 거리를 질주한다.<br><br><color style='color:#FFD780;'>홀드</color><br>계속 질주한다. 해당 상태에서 야란의 경직 저항력이 증가한다.<br>발동하는 동안 야란은 대시 방향을 제어할 수 있으며 다시 스킬을 발동해 질주 상태를 조기 종료할 수 있다.<br><br>또한, 「생명의 실」 폭발 시, 표시된 적의 수량에 따라 야란이 일정 확률로 「타파」 상태를 획득한다: 표시된 적마다 획득 확률이 34% 증가한다.<br><br><i>그녀가 손가락으로 실을 잡아당기는 순간, 악당과 도적들, 음모를 꾸민 자들은 이미 도망갈 수 없음을 깨닫게 될 것이다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yelan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
-                                    "22.614% Max HP",
-                                    "24.31% Max HP",
-                                    "26.006% Max HP",
-                                    "28.267% Max HP",
-                                    "29.963% Max HP",
-                                    "31.659% Max HP",
-                                    "33.92% Max HP",
-                                    "36.182% Max HP",
-                                    "38.443% Max HP",
-                                    "40.705% Max HP",
-                                    "42.966% Max HP",
-                                    "45.227% Max HP",
-                                    "48.054% Max HP",
-                                    "50.881% Max HP",
-                                    "53.707% Max HP"
+                                    "HP 최대치의 22.614%",
+                                    "HP 최대치의 24.31%",
+                                    "HP 최대치의 26.006%",
+                                    "HP 최대치의 28.267%",
+                                    "HP 최대치의 29.963%",
+                                    "HP 최대치의 31.659%",
+                                    "HP 최대치의 33.92%",
+                                    "HP 최대치의 36.182%",
+                                    "HP 최대치의 38.443%",
+                                    "HP 최대치의 40.705%",
+                                    "HP 최대치의 42.966%",
+                                    "HP 최대치의 45.227%",
+                                    "HP 최대치의 48.054%",
+                                    "HP 최대치의 50.881%",
+                                    "HP 최대치의 53.707%"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration (Hold)",
+                                "Desc": "차지 최대 지속 시간",
                                 "ParamLevelList": [
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s"
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Depth-Clarion Dice",
-                        "Desc": "Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> and creates an \"Exquisite Throw,\" which aids her in battle.<br><br><color style='color:#FFD780;'>Exquisite Throw</color><br>Follows the character around and will initiate a coordinated attack under the following circumstances, dealing <color style='color:#80C0FF;'>Hydro DMG</color> based on Yelan's Max HP:<br> · Can occur once every second when your active character uses a Normal Attack.<br> · Will occur each time Yelan's Lifeline explodes and hits opponents.<br><br><i>\"A gambling addiction is going to do you no good. I mean, let me just do the math for you as the dealer. What do you think your odds of beating me are, when I have seven dice and you, only one?\"</i>",
+                        "Name": "심오하고 영롱한 주사위",
+                        "Desc": "<color style='color:#80C0FF;'>물 원소 범위 피해</color>를 주고 「던져진 영롱」을 생성해 함께 전투에 나선다.<br><br><color style='color:#FFD780;'>던져진 영롱</color><br>캐릭터를 따라다니며 다음 상황에서 협동 공격을 펼친다. 야란의 HP 최대치에 따라 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다:<br> · 파티 내 자신의 현재 필드 위 캐릭터가 일반 공격을 가하면 1초마다 최대 1회 발동한다.<br> · 야란 자신의 「생명의 실」이 폭발해 적에게 명중 시 협동 공격을 1회 가한다.<br><br><i>「도박에 빠지면 곤란하지. 선을 잡은 자로서 비유를 하자면, 네 주사위 하나로 내가 가진 주사위 일곱 개를 이길 리가 없잖아?」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Yelan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
-                                    "7.308% Max HP",
-                                    "7.856% Max HP",
-                                    "8.404% Max HP",
-                                    "9.135% Max HP",
-                                    "9.683% Max HP",
-                                    "10.231% Max HP",
-                                    "10.962% Max HP",
-                                    "11.693% Max HP",
-                                    "12.424% Max HP",
-                                    "13.154% Max HP",
-                                    "13.885% Max HP",
-                                    "14.616% Max HP",
-                                    "15.529% Max HP",
-                                    "16.443% Max HP",
-                                    "17.356% Max HP"
+                                    "HP 최대치의 7.308%",
+                                    "HP 최대치의 7.856%",
+                                    "HP 최대치의 8.404%",
+                                    "HP 최대치의 9.135%",
+                                    "HP 최대치의 9.683%",
+                                    "HP 최대치의 10.231%",
+                                    "HP 최대치의 10.962%",
+                                    "HP 최대치의 11.693%",
+                                    "HP 최대치의 12.424%",
+                                    "HP 최대치의 13.154%",
+                                    "HP 최대치의 13.885%",
+                                    "HP 최대치의 14.616%",
+                                    "HP 최대치의 15.529%",
+                                    "HP 최대치의 16.443%",
+                                    "HP 최대치의 17.356%"
                                 ]
                             },
                             {
-                                "Desc": "Exquisite Throw DMG",
+                                "Desc": "던져진 영롱 피해",
                                 "ParamLevelList": [
-                                    "4.872% Max HP ×3",
-                                    "5.237% Max HP ×3",
-                                    "5.603% Max HP ×3",
-                                    "6.09% Max HP ×3",
-                                    "6.455% Max HP ×3",
-                                    "6.821% Max HP ×3",
-                                    "7.308% Max HP ×3",
-                                    "7.795% Max HP ×3",
-                                    "8.282% Max HP ×3",
-                                    "8.77% Max HP ×3",
-                                    "9.257% Max HP ×3",
-                                    "9.744% Max HP ×3",
-                                    "10.353% Max HP ×3",
-                                    "10.962% Max HP ×3",
-                                    "11.571% Max HP ×3"
+                                    "HP 최대치의 4.872%x3",
+                                    "HP 최대치의 5.237%x3",
+                                    "HP 최대치의 5.603%x3",
+                                    "HP 최대치의 6.09%x3",
+                                    "HP 최대치의 6.455%x3",
+                                    "HP 최대치의 6.821%x3",
+                                    "HP 최대치의 7.308%x3",
+                                    "HP 최대치의 7.795%x3",
+                                    "HP 최대치의 8.282%x3",
+                                    "HP 최대치의 8.77%x3",
+                                    "HP 최대치의 9.257%x3",
+                                    "HP 최대치의 9.744%x3",
+                                    "HP 최대치의 10.353%x3",
+                                    "HP 최대치의 10.962%x3",
+                                    "HP 최대치의 11.571%x3"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Turn Control",
-                        "Desc": "When the party has 1/2/3/4 Elemental Types, Yelan's Max HP is increased by 6%/12%/18%/30%.",
+                        "Name": "선공의 묘수",
+                        "Desc": "파티 내 1/2/3/4가지 원소 타입의 캐릭터 존재 시, 야란의 HP 최대치가 각각 6%/12%/18%/30%만큼 증가한다",
                         "Icon": "UI_Talent_S_Yelan_05"
                     },
                     {
-                        "Name": "Adapt With Ease",
-                        "Desc": "So long as an <color style='color:#FFD780;'>Exquisite Throw</color> is in play, your own active character deals 1% more DMG. This increases by a further 3.5% DMG every second. The maximum increase to DMG dealt is 50%.<br>The pre-existing effect will be dispelled if Depth-Clarion Dice is recast during its duration.",
+                        "Name": "마음 가는 대로",
+                        "Desc": "<color style='color:#FFD780;'>「던져진 영롱」</color>이 존재하는 동안 파티 내 필드 위에 있는 자신의 캐릭터가 주는 피해가 1% 증가하고, 1초마다 3.5%만큼 추가로 증가한다. 최대 50%까지 증가할 수 있다.<br>해당 효과가 존재하는 동안 심오하고 영롱한 주사위를 다시 발동 시, 원래 존재하던 효과가 소멸한다",
                         "Icon": "UI_Talent_S_Yelan_06"
                     },
                     {
-                        "Name": "Necessary Calculation",
-                        "Desc": "Gains 25% more rewards when dispatched on a Liyue Expedition for 20 hours.",
+                        "Name": "장고 후의 한 수",
+                        "Desc": "리월에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Enter the Plotters",
-                        "Desc": "<color style='color:#FFD780;'>Lingering Lifeline</color> gains 1 additional charge.",
+                        "Name": "승부에 뛰어든 공모자",
+                        "Desc": "<color style='color:#FFD780;'>뒤얽힌 생명줄</color>의 사용 가능 횟수가 1회 증가한다",
                         "Icon": "UI_Talent_S_Yelan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Taking All Comers",
-                        "Desc": "When <color style='color:#FFD780;'>Exquisite Throw</color> conducts a coordinated attack, it will fire an additional water arrow that will deal 14% of Yelan's Max HP as Hydro DMG.<br>This effect can trigger once every 1.8s.",
+                        "Name": "올가미에 걸린 적",
+                        "Desc": "<color style='color:#FFD780;'>「던져진 영롱」</color> 협동 공격 시 추가로 화살 한 발을 발사해 야란 HP 최대치의 14%에 해당하는 물 원소 피해를 준다.<br>해당 효과는 1.8초마다 최대 1회 발동한다",
                         "Icon": "UI_Talent_S_Yelan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Beware the Trickster's Dice",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Depth-Clarion Dice</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "노름꾼의 주사위",
+                        "Desc": "<color style='color:#FFD780;'>심오하고 영롱한 주사위</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Yelan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Bait-and-Switch",
-                        "Desc": "Increases all party members' Max HP by 10% for 25s for every opponent marked by <color style='color:#FFD780;'>Lifeline</color> when the Lifeline explodes. A maximum increase of 40% Max HP can be attained in this manner.",
+                        "Name": "이화접목의 현혹술",
+                        "Desc": "<color style='color:#FFD780;'>「생명의 실」</color>이 표시한 적의 수량에 따라, 표식이 폭발할 때마다 파티 내 모든 캐릭터의 HP 최대치가 10% 증가한다. 지속 시간: 25초. 해당 방식으로 HP 최대치가 최대 40%까지 증가한다",
                         "Icon": "UI_Talent_S_Yelan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Dealer's Sleight",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lingering Lifeline</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "눈보다 빠른 손",
+                        "Desc": "<color style='color:#FFD780;'>뒤얽힌 생명줄</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Yelan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Winner Takes All",
-                        "Desc": "After using <color style='color:#FFD780;'>Depth-Clarion Dice</color>, Yelan will enter the Mastermind state.<br>In this state, all of Yelan's Normal Attacks will be special Breakthrough Barbs. These Breakthrough Barbs will have similar abilities to normal ones and the DMG dealt will be considered Charged Attack DMG, dealing 156% of a normal Breakthrough Barb's DMG.<br><br>The Mastermind state lasts 20s and will be cleared after Yelan fires 5 arrows.",
+                        "Name": "승자의 독식",
+                        "Desc": "<color style='color:#FFD780;'>심오하고 영롱한 주사위</color>를 발동하면 야란이 「전략 설계」상태에 진입한다:<br>야란의 일반 공격이 특수한 「타파의 화살」 발사로 전환된다. 이 화살은 「타파의 화살」과 비슷한 특성을 지니며 해당 피해는 강공격 피해로 간주되고, 타파의 화살의 156%에 해당하는 피해를 준다.<br><br>「전략 설계」 상태는 최대 20초 동안 지속되며, 야란이 화살 5발을 발사한 후 사라진다",
                         "Icon": "UI_Talent_S_Yelan_04"
                     }
                 ]

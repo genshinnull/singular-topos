@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Seal of Approval",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Shoots fireballs that deal up to three counts of <color style='color:#FF9999;'>Pyro DMG</color>.<br>When Yanfei's Normal Attacks hit enemies, they will grant her a single Scarlet Seal. Yanfei may possess a maximum of 3 Scarlet Seals, and each time this effect is triggered, the duration of currently possessed Scarlet Seals will refresh.<br>Each Scarlet Seal will decrease Yanfei's Stamina consumption and will disappear when she leaves the field.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes Stamina and all Scarlet Seals before dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> to opponents after a short casting time.<br>This Charged Attack's AoE and DMG will increase according to the amount of Scarlet Seals consumed.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the power of Pyro, Yanfei plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FF9999;'>AoE Pyro DMG</color> upon impact with the ground.",
+                        "Name": "Печать одобрения",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Запускает до трёх огненных шаров, которые наносят <color style='color:#FF9999;'>Пиро урон</color>.<br>Когда обычная атака попадает по врагу, Янь Фэй получает одну Багровую печать. Изначально может иметь максимум три печати. При каждой активации длительность уже имеющихся Багровых печатей обновляется.<br>Каждая Багровая печать снижает потребление выносливости Янь Фэй. Печати исчезают при смене персонажа.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>После прочтения краткого заклинания тратит некоторое количество выносливости и все Багровые печати, нанося <color style='color:#FF9999;'>Пиро урон по площади</color> перед собой.<br>Чем больше потрачено Багровых печатей, тем больше урон и радиус заряженной атаки.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию огня, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#FF9999;'>Пиро урон по площади</color>.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "58.342%",
                                     "62.717%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "52.126%",
                                     "56.035%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "76.013%",
                                     "81.714%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "98.229%/115.564%/132.899%/150.233%/167.568%",
                                     "104.111%/122.484%/140.857%/159.229%/177.602%",
@@ -102,67 +102,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости заряженной атакой",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Scarlet Seal Stamina Consumption Decrease",
+                                "Desc": "Снижение потребления выносливости багровой печатью",
                                 "ParamLevelList": [
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal"
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%",
+                                    "15.0%"
                                 ]
                             },
                             {
-                                "Desc": "Scarlet Seal Duration",
+                                "Desc": "Длительность Багровой печати",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Signed Edict",
-                        "Desc": "Summons blistering flames that deal <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>Opponents hit by the flames will grant Yanfei the maximum number of Scarlet Seals.<br><br><i>Apart from their legal uses, Yanfei's seals also come with her customized additional terms and conditions. Well, it's not as if the Ministry of Civil Affairs can change the laws of nature.</i>",
+                        "Name": "Подписанный указ",
+                        "Desc": "Призывает языки пламени, которые наносят <color style='color:#FF9999;'>Пиро урон по площади</color>.<br>При попадании по врагу даёт Янь Фэй максимальное количество Багровых печатей.<br><br><i>Печать, нанесённая огнём, имеет не только юридическую силу, но и накладывает дополнительные условия от самой Янь Фэй. Ведь законы природы не изменить, опираясь лишь на авторитет Департамента по делам граждан.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Feiyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "169.6%",
                                     "182.32%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Done Deal",
-                        "Desc": "Triggers a spray of intense flames that rush at nearby opponents, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>, granting Yanfei the maximum number of Scarlet Seals, and applying Brilliance to her.<br><br><color style='color:#FFD780;'>Brilliance</color><br>Has the following effects:<br> · Grants Yanfei a Scarlet Seal at fixed intervals.<br> · Increases the DMG dealt by her Charged Attacks.<br>The effects of Brilliance will end if Yanfei leaves the field or falls in battle.<br><br><i>\"Here are the full terms for this matter of life and death — by which I mean my life and your death!\"</i>",
+                        "Name": "По рукам",
+                        "Desc": "Вызывает яростный поток огня, который бьёт окружающих врагов, нанося <color style='color:#FF9999;'>Пиро урон по площади</color>. Также даёт Янь Фэй максимальное количество Багровых печатей и эффект Блеска.<br><color style='color:#FFD780;'>Блеск</color><br>Имеет следующие эффекты:<br> ·  Периодически даёт Янь Фэй одну Багровую печать.<br> ·  Увеличивает урон заряженной атаки.<br>Эффект Блеска пропадает, если Янь Фэй покидает поле боя или погибает.<br><br><i>«Условия ясны, договор о жизни и смерти заключён. Ты умрёшь - я буду жить!»</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Feiyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "182.4%",
                                     "196.08%",
@@ -280,27 +280,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Scarlet Seal Grant Interval",
+                                "Desc": "Интервал получения Багровой печати",
                                 "ParamLevelList": [
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s"
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек.",
+                                    "1.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG Bonus",
+                                "Desc": "Увеличение урона заряженной атаки",
                                 "ParamLevelList": [
                                     "33.4%",
                                     "35.4%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Proviso",
-                        "Desc": "When Yanfei consumes Scarlet Seals by using a Charged Attack, each Scarlet Seal will increase Yanfei's <color style='color:#FF9999;'>Pyro DMG Bonus</color> by 5%. This effect lasts for 6s. When a Charged Attack is used again during the effect's duration, it will dispel the previous effect.",
+                        "Name": "Оговорка",
+                        "Desc": "Когда заряженная атака Янь Фэй потребляет Багровые печати, каждая потраченная печать увеличивает <color style='color:#FF9999;'>бонус Пиро урона</color> на 5%, эффект длится 6 сек. Если во время действия эффекта снова используется заряженная атака, то она снимает предыдущий эффект.",
                         "Icon": "UI_Talent_S_Feiyan_05"
                     },
                     {
-                        "Name": "Blazing Eye",
-                        "Desc": "When Yanfei's Charged Attack deals a CRIT Hit to opponents, she will deal an additional instance of <color style='color:#FF9999;'>AoE Pyro DMG</color> equal to 80% of her ATK. This DMG counts as Charged Attack DMG.",
+                        "Name": "Пламенный взгляд",
+                        "Desc": "При критическом попадании заряженной атаки по противнику Янь Фэй дополнительно наносит <color style='color:#FF9999;'>Пиро урон по площади</color>, равный 80% силы атаки. Урон считается уроном заряженной атаки.",
                         "Icon": "UI_Talent_S_Feiyan_06"
                     },
                     {
-                        "Name": "Encyclopedic Expertise",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Liyue</color> on the mini-map.",
+                        "Name": "Энциклопедические знания",
+                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Ли Юэ</color> на мини-карте.",
                         "Icon": "UI_Talent_Collect_Local_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "The Law Knows No Kindness",
-                        "Desc": "When Yanfei uses her Charged Attack, each existing Scarlet Seal additionally reduces the stamina cost of this Charged Attack by 10% and increases resistance against interruption during its release.",
+                        "Name": "Закон суров",
+                        "Desc": "При проведении заряженной атаки каждая Багровая печать увеличивает сопротивление прерыванию во время чтения заклинания и снижает потребление выносливости этой заряженной атаки на 10%.",
                         "Icon": "UI_Talent_S_Feiyan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Right of Final Interpretation",
-                        "Desc": "Increases Yanfei's Charged Attack CRIT Rate by 20% against enemies below 50% HP.",
+                        "Name": "Право толкования",
+                        "Desc": "Увеличивает на 20% шанс критического попадания заряженной атаки Янь Фэй против врагов с HP ниже 50%.",
                         "Icon": "UI_Talent_S_Feiyan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Samadhi Fire-Forged",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Signed Edict</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Печать истины",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Подписанный указ</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Feiyan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Supreme Amnesty",
-                        "Desc": "When <color style='color:#FFD780;'>Done Deal</color> is used:<br>Creates a shield that absorbs up to 45% of Yanfei's Max HP for 15s.<br>This shield absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.",
+                        "Name": "Охранная грамота",
+                        "Desc": "При использовании таланта <color style='color:#FFD780;'>По рукам</color>:<br>Создаёт щит, который в течение 15 сек. поглощает урон, равный 45% от макс. HP Янь Фэй.<br><color style='color:#FF9999;'>Пиро урон</color> поглощается с эффективностью 250%.",
                         "Icon": "UI_Talent_S_Feiyan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Abiding Affidavit",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Done Deal</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Подчинение закону",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>По рукам</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Feiyan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Extra Clause",
-                        "Desc": "Increases the maximum number of Scarlet Seals by 1.",
+                        "Name": "Дополнительный пункт",
+                        "Desc": "Увеличивает максимальное количество Багровых печатей на 1.",
                         "Icon": "UI_Talent_S_Feiyan_04"
                     }
                 ]

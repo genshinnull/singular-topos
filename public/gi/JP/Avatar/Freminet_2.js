@@ -4,474 +4,474 @@ var _AvatarFetterConfig_ = {
     "85": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Whether you're a tourist visiting Fontaine for the first time or an adventurer who's set their heart on finding legendary treasures, you're sure to be captivated by the enchantments of the underwater world. But those who attempt to explore the depths without first undergoing rigorous training or making the necessary preparations are gambling with their lives. Treacherous underwater currents, unexpected bodily reactions, and monsters lurking in the deep... Peril always comes without knocking. Seeking the help of a professional diver is always a wise choice.<br>If you ask people who's the most talented diver around, you're likely to hear the name of Freminet. Even old veterans, bronzed and toughened by long exposure to the elements, never tire of lauding his skills. They speak not only of his familiarity with Fontaine's complex hydrological systems, but also of his prowess in coping with different underwater environments and seasonal conditions, as well as his expert control over his breathing. He seems to swim wherever he pleases — even through caverns deep down on the ocean floor, where no one else dares to venture...<br>When many people hear this, they suddenly think of something or other that Freminet could do for them. But no matter how great the promised rewards, the veterans always respond the same way – with a shake of the head and a regretful sigh.<br>\"The boy wouldn't hear of it... He's a nice lad, just a bit too shy.\"<br>The conversation usually stops here.<br>As Freminet sees it, other people's compliments are as capricious as the weather. He finds it hard to fathom their true intentions, and is constantly worried that he'll put his foot in it by saying something wrong.<br>Perhaps his true friends are the Tidalga and Romaritime Flowers that he spends so much time with. They hold a much dearer place in his heart than do reputation and reward, which float around on the surface. When he dives, he stays silent for long periods of time in the company of his old friends, and lets the silence swallow up his fears and anxieties. In so doing, he lets out all the things weighing on his mind, all the things that he can't say to anyone else.<br>The reason he chose to dive was that simple — to find some peace and quiet, and escape everything happening in the world above.",
+                "Title": "キャラクター詳細",
+                "Content": "初めてフォンテーヌに訪れた観光客であろうと、お宝の伝説に密かに興味を抱く冒険者であろうと、美しく輝く水中世界は常に無限の魅力をもたらしてくれる。だが一般人からすると、厳しい訓練や入念な準備もなしに水中へ潜ることは命を危険にさらすことに他ならない。水中の暗流、身体状況の急激な異変、また水の闇に潜む魔物…危険は前触れもなく突然現れるため、プロの潜水士の助けを借りることは往々にして賢明な選択と言えるだろう。<br>一番優秀な潜水士は誰かと人々に聞けば、ほとんどの人が「フレミネ」の名前を挙げる。太陽の光と波に洗われてすっかり小麦色に焼けたベテランですらも、その少年の腕前については話が尽きない。彼はフォンテーヌの複雑な水の流れを熟知しているだけでなく、様々な水域や季節ごとの潜水技術を身につけており、呼吸の深さを変えて自身の状態を調節することにも長けている。さらには、誰も行きたがらない海底洞窟さえも、自由自在に行き来できるという…<br>それを聞いて、多くの人たちはその流れで依頼したい内容を話し相手に伝える。だが、報酬の金額がどんなに高くとも、それを聞いた相手は首を横に振りながら、残念そうにため息をもらしてこう言うのだ——<br>「あいつはいつも依頼を受けてくれないんだよ…優しいんだけど、内気すぎるんだよな。」<br>話はいつもここで終わる。<br>フレミネにとって、人々の賞賛の言葉は天気のように変わりやすく、一人一人の意図を推測するのはどうにも苦手なことであった。ほんの一瞬のミスで、評価がひっくり返ったらどうしようと恐れているのだ。<br>逆にタイダルガやロマリタイムフラワーのような植物のほうが、彼にとっては昔からの友達であり、海に浮かぶ名声や報酬なんかよりもずっと重要な存在である。彼は水の中に潜るたび「昔からの友達」たちと密かに静かな時を過ごし、その沈黙の中で心の恐怖や不安を捨てて、人には言えない思いをすべて打ち明ける。<br>初めて水中に潜ったきっかけも、至ってシンプルなものであった。「水の中にいれば、雑音を遠ざけ、陸の上で起きるすべてのことから離れられるんだ。」",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Even before he received his Vision, Freminet used to love wearing his diving helmet and exploring the underwater world like a penguin.<br>He was never a very talkative child, and whenever something upset him he would plunge into the ocean, leaving his worries on the dry land far above. Over time, the quiet seabed became like a cradle to him, somewhere where he could curl up and feel safe. As the rings of a tree grow outward with each passing year, so too did his curiosity for the underwater world. He listened to the ocean currents with his body, and with each breath grew closer to the water around him. He committed every aspect of Fontaine's hydrology to memory, as if he were memorizing roads around a new home, albeit with far more relish. Eventually, he discovered a place of extraordinary beauty which captured his heart, and built a little secret underwater base nearby. Here, he could let his sunken emotions shine forth with a radiance akin to that of a Lumitoile.<br>To this day, when faced with a particularly thorny problem, Freminet's first thought is to escape to this deep blue sanctuary — so vast and magnanimous that it could embrace all things.<br>Free, tranquil, safe, and content... If Freminet were to tell others how the underwater world makes him feel, he would most probably be met with more than a few raised eyebrows.<br>But Freminet would never do this. In his mind, this is his ocean, and his alone. These feelings, hidden deep in his heart, are like sunken treasures buried in the depths.",
+                "Title": "キャラクターストーリー1",
+                "Content": "「神の目」をまだ手にしていなかった頃から、すでにフレミネはダイビング用のヘルメットをかぶり、ペンギンのように水域の中を自由自在に泳ぎ回っていた。<br>フレミネは小さい頃から人と話すのが得意ではなく、嫌なことがあるといつも深い海の底に飛び込み、不安や悶々とした気持ちを陸の上に置いてきた。時が経つにつれ、静かな海底は彼が身を落ち着ける「ゆりかご」になっていった。樹木の年輪が外に向かって広がり続けるように、その海底探検も年々と円を描くように広がった。彼は全身で海流を感じ取り、呼吸をするたびに海水と親しくなっていった。そうして、彼は新しい家の周りにある道を覚えていくように、フォンテーヌの水の流れや状態といった特性を頭の中に刻み込んだ——フレミネにとって、それは後者のほうがずっと楽しいことであった。後に彼は一番のお気に入りの場所を発見し、そこに小さな水中の秘密基地を作って、内に沈んだ感情をルエトワールと同じような色の光にして輝かせた。<br>それ以来、解決できない問題に直面すると、フレミネはそのすべてを包み込んでくれる広大で深い紺碧に包まれた、自分だけの避難場所にこもるようになった。<br>自由、静寂、安心感、心地よさ…もしフレミネの水中世界に対する評価を他の人が聞いたら、ほとんどの人が眉をひそめるだろう。<br>しかし、フレミネが他人とその気持ちを共有することはない。なぜなら、そこは彼だけの場所だからだ。その想いは、彼の心の内に秘められたままである——深海に眠る宝物のように。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "In the eyes of an onlooker, Freminet doesn't have much of a presence, and comes across as cold almost to the point of being pessimistic. He's always silent, alone, and doesn't seem to enjoy the company of his peers. Compared to his older brother — the legendary Great Magician Lyney — Freminet seems as dull as a piece of old, soon-to-be-forgotten jewelry. But he doesn't care what they think.<br>A long time ago, Freminet began trying to strip away excess emotions to prevent his being affected by external pressures.<br>As if building an igloo in his heart, he piled up block after block until he had constructed a translucent refuge, and curled up inside. Clutching his knees, the only thing that gave him solace was reading fairytales.<br>If diving underwater was a way to steal a moment of peace, then sealing himself in a sanctuary of solid ice was actually a way to stay warm.<br>Freminet would only ever invite his closest \"kin\" in, and even then, he'd insist on tidying up first, making sure to lock his fairytales away.<br>By the time Freminet left, he'd already turned into a clockwork toy — exquisitely made, yet silent as ever.<br>He once found himself floating on his back upon the waters, unconcerned with his own safety, listening to the unknown songs of Violetgold Angler Gulls circling overhead. In hindsight, it was fortunate that they hadn't mistaken him for a fish...<br>It was in that moment that he discovered how easy it was to just let the currents carry him away.<br>No matter who was asking, and no matter what they wanted, as long as he followed orders unquestionably without a thought for the consequences — like an angler bringing home their catch — he would no longer have to face the endless cycle of castigation and punishment.<br>In the years that children from ordinary families ran about laughing, showing off the latest clockwork toys or picking up phrases from The Steambird, Freminet's heart was gradually becoming numb. Orders filled the void and became like a clockwork spring driving him forward.<br>He used to fantasize about turning into a cold, cruel machine, driven only by the imperative to execute commands. But as he matured, he became increasingly aware of his essential weakness. He wanted to leave emotions behind, but there were too many feelings that he couldn't just cast aside. They would always come back in the dead of night, suddenly gripping him like seaweed wrapping around his limbs. His habit of avoiding problems, his worry that he would not complete his tasks well, his fear of annoying people with his lack of enthusiasm, and his dread of disappointing others — those who meant something to him, most of all...<br>He wasn't an outstanding child, but he simply became hypersensitive to everything in the world he grew up in.<br>He hid himself within a thick shell and yielded to his timidity, until he could only express himself underwater.",
+                "Title": "キャラクターストーリー2",
+                "Content": "傍から見ると、フレミネは存在感が薄く、性格が悲観的と言えるくらい冷淡な少年だ。いつも独りで音もなく行動し、同年代の子たちともまったく打ち解ける様子がない。あの誰もが注目する大魔術師リネの弟であるフレミネの存在は、じきに忘れ去られる古びた首飾りのように「陰り」を帯びていた。だが、彼自身はそんなことをまったく気にしていないようだ。<br>ずっと前から、フレミネは余計な感情を削ぎ落とし、外からの圧力に揺らいだり、自分の心が影響を受けたりしないよう努めてきた。<br>自分の周りに「氷のブロック」をどんどん積み上げ、そのキラキラと透き通る小屋の中にうずくまり、膝を抱えておとぎ話の本にわずかな慰めを求めた。<br>彼にとって、海に潜ることが一時の安らぎを求めるものなら、氷の壁を築き上げることはしばしの温もりを得るための行為だ。<br>フレミネの心に築かれた氷の小屋には、ほんの一握りの「家族」だけが招待される。ただ、それでも事前に部屋はきれいに片付けられ、おとぎ話の本にはしっかりと鍵がかけられた。<br>外出ともなれば、彼は精密で物言わぬクロックワーク人形のようになった。<br>彼は、かつて危険も顧みずに波の上で仰向けになったことがある。紫金オオズグロカモメたちがその上で歌い始めたが、幸いにも彼らがフレミネを魚と勘違いすることはなく、飲み込まれはしなかった。<br>波に身を任せて漂うのは、とても簡単なことだと思った。<br>相手が誰であろうと、どんな要求が出されようと相手の命令を従順に聞き入れ、何の疑いも持たず、結果がどうなろうとも実行に移し——それを漁の成果のように持ち帰る。そうしていれば、叱責や罰を受けることはない。<br>普通の家の子供たちが元気に走り回って最新のクロックワーク玩具を自慢したり、「スチームバード」の話し方を真似したりしている間に、フレミネの心は次第に麻痺していった。「命令」が彼の心の空洞を満たし、彼が背負う「ゼンマイ」となったのだ。<br>いっそのこと、本当に冷たくて残酷な機械になってしまえば、任務のこと以外は何も考えなくていいのに…と考えたことさえあった。しかし成長するにつれ、自分の心が脆いことを自覚していった。本当は感情を削ぎ落としてしまいたいのに、手放せない感情があまりに多すぎる…深夜になると、それらが突然水草のように纏わりつくのだ。彼は今でも難しい問題を避けるクセがあり、任務が失敗するんじゃないか、自信のなさが他人を不快にさせるんじゃないかと常に恐れている。他人——とりわけ大事な人たちを失望させたくないのだ…<br>彼は優秀な子供ではないが、成長の途中であまりに繊細になりすぎてしまった。<br>分厚い殻に閉じこもり、気持ちを伝えることにますます臆病になり、ただただ海の中で砂を吐くだけになっている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Freminet was born in the Fleuve Cendre region of Fontaine. Each night he would fall asleep to the sound of drunkards belting out off-key shanties, and wake up to the shrill cries of neighbors cursing outside his window.<br>Freminet never met his own father, but he heard from his mother that the man was knee-deep in debt. He had little idea what all these numbers meant, and they were as hard for the little boy to conceive as a dinner in the Palais Mermonia. What he did know was that they were the reason his mother worked from dawn till dusk, day in day out.<br>When he was home alone, Freminet would often quietly fiddle about with the few devices there were in the house — a portable lamp that never lit up, a wall clock that never ticked, and so on...<br>These things had been lying around for as long as he could remember, as if they were guests who had stopped by for a quick rest after a long saunter, but had never woken back up. Freminet found some tools and, one by one, carefully took them apart. To him, the inner structures of these mechanisms were like mysterious labyrinths. Turn this part here, and another would move as a result. Tap that bit there, and something else would spring out...<br>When he was with these machines, Freminet felt the same way he did when he read fairytales — like he had taken a magic potion that shrunk him down to the same size as the components. He was moving through a world of cogs and clockwork parts where time seemed to pass without his knowledge. These friends of his, silent yet intriguing, kept him company through many a lonely day.<br>One day, when his mother returned home, she suddenly heard a strange noise that stopped her in her tracks. It was the sound of their clock, which Freminet had unwittingly fixed, ticking away almost as if to celebrate the new lease on life he had given it. She caressed his head and praised him, filling his heart with joy. But when he woke up the following morning, the clock was nowhere to be found. When his mother came home that evening, she brought him two slices of a type of bread he'd never had before. He still remembers the taste to this day.<br>From that day forth, his mother brought back all kinds of different devices for him — everything from clockwork toys to miniature clocks. Freminet liked his new friends a lot, and would spend a long time \"waking\" them from their slumber, even though they always vanished the following day.<br>But one day, when Freminet ran over excitedly to greet his mother at the door, he had something very special with him — an exquisitely-made music box pendant, about the size of a person's thumb. It had been in such a terrible state when she had found it by the roadside that it was to their great surprise to discover that it still worked.<br>A beautiful melody jingled away between them, and seeing Freminet's innocent face light up with pure joy, a rare smile broke out on his mother's, too.<br>This pendant would not leave him, for every evening, his mother would carefully take it off her neck, and together they would listen to its sweet lullaby as night fell.",
+                "Title": "キャラクターストーリー3",
+                "Content": "フレミネは、フォンテーヌ廷の「サーンドル河」地区で生まれた。窓の外から聞こえる隣人の怒鳴り声が彼の目覚ましで、夜に酔っ払いが口ずさむ歌が彼の子守唄だった。<br>フレミネは自分の父親の顔を知らない。母親の口からは、ただ借金をたくさん作ってしまったのだと聞かされていた。その数字が理解できる概念を超えていたため、幼いフレミネにとってそれはパレ · メルモニアの晩餐と同じくらい想像もつかないものだった。ただ、母親が毎朝早くに家を出て、遅くに帰ってくるのはそのせいだということは彼にも理解できた。<br>独りで家にいるとき、フレミネは静かに室内にある壊れたランプや掛け時計などの数少ない機械をいじって遊んだ。<br>これらは彼が物心ついた頃からずっと家にあったという。まるで歩き疲れて休んでいる客人のようにも見えたが、動き出すことはなかった。そこでフレミネは自ら工具を探し出し、それらを一つ一つ慎重に分解していった。精密な機械の内部構造は、彼の目には不思議な迷宮のように映った。ここを回すとそっちが動く…ここを触ると何かが飛び出す…<br>機械の仕掛けをいじっていると、フレミネはまるでおとぎ話に出てくる魔法の薬を飲んだみたいに、体がそれらのパーツと同じ大きさになったような気がした。ギアやクロックワークの世界をさまよっていると、時が経つのも忘れてしまう。彼の孤独な日々は、それらの寡黙で楽しい友達との時間で満たされた。<br>ある日、母親が帰ってくると、何かの音を聞いて突然足を止めた。それは、フレミネが知らないうちに直していた時計の音。フレミネの横で「チクタク」と秒針が鳴り響き、生まれ変わったことを祝っていた。母親がフレミネの頭を撫でて褒めてあげると、彼はにっこりと喜んだ。翌朝、彼が目覚めると掛け時計は消えていた。母親は帰宅すると、普段は買ってこないようなパンを二つフレミネにあげた——その味は今でも覚えている。<br>それからというもの、母親は頻繁に壊れた機械を持って帰ってきた。ある時はクロックワーク玩具、ある時は小型の時計…フレミネはその新しい友達が大好きで、彼らを眠りから目覚めさせるのに多くの時間を費やした…目覚めた翌日には、彼のそばからいなくなってしまったが…<br>あるとき、フレミネは帰ってきた母親に興奮して駆け寄り、持っていたものを手渡した。それは親指くらいの大きさで、精巧な作りをしたオルゴールのペンダント。母親がそれを道端で拾ったときは、ひどくボロボロでとても音楽が流れるようには見えなかった。<br>心地よいメロディーが二人の間に鳴り響く——フレミネの純真な顔を見つめた母は、めったに見せない笑顔を見せた。<br>このペンダントだけはフレミネのもとを去ることはなく、毎晩母親が彼の首元からそっと外し、二人に安眠のための曲を聞かせてくれた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "One day, without uttering a word, Freminet's mother took him by the hand and led him away. As he tried to keep up behind her, little Freminet's palm began to hurt from the strength of her grip.<br>\"Mom, where are we going?\" He asked. She didn't reply.<br>\"Mommy, why are you crying?\" He asked her again. She suddenly stopped and let out a sob, but only a single one.<br>Afterwards, as if resolved to plunge into the freezing depths of the ocean, she took several deep breaths and continued onward. Not another tear fell, but in the oppressive silence Freminet had a vague sense that an ominous current was about to crash against the reef of his future.<br>Finally, they arrived in front of an unfamiliar house. As the thick door opened, it let out a harsh creak. It was the type of door that you intuitively knew that, once closed, could never be opened again.<br>Still, his mother remained silent. It was as if her expression, weighed down by her heavy heart, had sunk into a bottomless ocean.<br>\"Freminet, correct?\" Said a woman as she stepped out. \"Come with me.\"<br>Confused, Freminet looked up at his mother. He could feel the tide surging beneath him.<br>Calling herself the \"director\", the woman took his other wrist and began to pull him in.<br>All of a sudden his mother's grip tightened, becoming even tighter than when she had led him over. Freminet felt like a boat caught between two waves, completely helpless as they each pulled in opposite directions and showed no sign of letting go.<br>At last, his mother slowly bent down, half-kneeling before him. This was what she would do each day when she said goodbye to him before leaving the house.<br>\"Be a good boy,\" she said, kissing Freminet on the forehead in the way she always did.<br>These tender words rose up like a barrier before the jagged reef, instantly turning the raging current into a soft, warm flow.<br>So that's all this is, Freminet thought to himself. Perhaps, like ever and always, this was just to be a brief parting after all.<br>He nodded to set her at ease.<br>The director continued to pull him inside, and this time, his mother didn't try to stop her. Just like that, she let go...<br>For a long time after, Freminet truly believed that as long as he behaved and performed well enough, his mother would come to bring him back home. That her kind face, disappearing behind that thick door, would someday reappear. And parting his fringe, she would kiss him on the forehead once again to tell him how well he'd done.<br>But that day never came.<br>\"Still haven't figured it out? You were sold to settle a debt.\"<br>As he grew up, Freminet started to have doubts about where his mother had gone and his own fate. After he finally plucked up the courage to ask the director, this was the heartless response she gave him.<br>\"You were abandoned, child. This is the only home you have.\" \"If you don't follow orders, your mother's safety can't be guaranteed...\" Such were the words of the previous director, callous as spiked shackles, locking his wildest hopes inside that door forever. These invisible fetters left a mark of utter abjection on Freminet. In those days, the ocean depths were his sole escape.<br>Engulfed by icy-cold seawater, he always felt that little bit closer to her. After all, when those events had transpired all those years ago, had she not sunk to the bottom of the ocean herself? Yet those waters must have been far colder than any he had ever dived in.",
+                "Title": "キャラクターストーリー4",
+                "Content": "ある日、母親がフレミネの手を引いて何も言わずに道を急いだ。母親の後ろを歩く幼いフレミネは、きつく握られた手が痛くなった。<br>「母さん、どこに行くの？」とそう聞いても、母親は何も答えない。<br>「母さん、どうして泣いてるの？」再びそう聞くと、母親は突然足を止めて嗚咽を漏らしたが、それもほんの一瞬だった。<br>その後、まるで冷たくて暗い海の底に飛び込む決意をしたかのように、深呼吸してフレミネの手を引いて歩き出した。母親は一滴の涙も流さなかったが、フレミネはこの静かで重苦しい感情の中に不吉な暗流があり、未来という暗礁に突き当たっているのを漠然と感じた。<br>フレミネは見知らぬ建物の扉の前に連れてこられた。耳障りな「ギィッ」という音と共に開かれる重厚な扉。この扉は、一度閉じたらもう二度と開かれない扉だと悟った。<br>相変わらず母親は何も言わないままで、その表情と心は底の見えない海に沈んでいた。<br>「あんたがフレミネだね？」と、扉の中から一人の女性が出てきて「ついてきて。」と言った。<br>フレミネはよく分からずに母親の顔を見たが、暗流がさらに激しく渦巻いていくのを感じた。<br>「院長」と名乗る女性はフレミネのもう一方の手を引き、扉の中へと引き入れようとした。<br>突然、母親の握る手が、道を急いでいたときよりも強く力んだ。どちらもフレミネの手を放そうとせず、彼は二つの異なる波に引っ張られる小舟のように自由を奪われてグラグラと揺れた。<br>すると母親はゆっくりとしゃがみ込み、フレミネの前で片膝立ちになった。それは、普段母親がフレミネを一人家に残していくときにする動作だ。<br>「いい子にするのよ。」と母親は言って、いつものようにフレミネの額にキスをした。<br>この優しい言葉が鋭い岩礁の前に立ちはだかり、激しくうねる暗流をふいに穏やかな暖流に変えた。<br>なんだ、そうだったのか——フレミネはそのとき思った。もしかしたらいつもと同じで、ほんの短い間のお別れなのかもしれない。<br>彼は安心させるつもりで頷いた。<br>「院長」は再びフレミネを中に入れようとする。今度は母親も引き止めることなく、フレミネの腕をそっと放した…<br>フレミネはずっと、いい子にして言うことを聞いていれば、いつか母親が迎えに来てくれると思っていた。重い扉によって隔てられた母親の優しい顔は、きっといつか再び自分の前に現れる。そしたらぼくの前髪を持ち上げて、ご褒美に額にキスをしてくれるんだ——<br>でも、そんな日は訪れなかった。<br>「まだ事実が分かってないのか？あんたは借金返済のために売られたんだよ。」<br>フレミネは大きくなっていくにつれて、母親の行方と自分の運命について疑問を抱き始めた。勇気を出して院長に問うと、返ってきたのはあまりにも冷ややかな返答だった。<br>「あんたは捨てられた子。あんたが帰るべき唯一の場所はここなのさ。」「命令に従わなければ、母親はどうなっちまうだろうね…」——前院長の言葉はトゲの付いた足かせのようなもので、フレミネの希望を永遠に扉の中に閉じ込めてしまった。この目に見えない束縛は、フレミネの身に劣等感を刻み込んだ。あの日々の中で、彼の救いは深い海の底だけ…<br>冷たい海水が自分の身を圧迫すると、彼は母親をより身近に感じることができた。当時の母親の心も、こんな風に深い海の底に沈んでいたように見えたからだ。それはフレミネが潜ったことのあるどんな場所よりも冷たかった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "好感度Lv.5後に解放",
+                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "After \"Father\" replaced the previous director, Freminet's thoughts began to turn to finding his mother once again.<br>At first, Freminet assumed that she would rile up a still greater storm of brutality, for he knew that her methods were brutal, and he expected new orders to be given just as pitilessly as they had been in the past. But he soon discovered that \"Father's\" way of doing things was utterly different.<br>With \"Father,\" the home was a place of refuge for all the family's children, and as such required a collective effort to maintain. It was up to each of them to complete their tasks in the way that best suited them. Even if they failed, they wouldn't be subjected to the searingly painful punishments they had been previously.<br>This taste of freedom finally gave Freminet the chance to breathe deeply, and he started searching for his mother's whereabouts in his free time.<br>But a long time passed and he still wasn't any closer to finding her.<br>Perhaps I really was abandoned, Freminet thought, trying to convince himself to accept reality as he strained to summon the already vague memory of his mother's face.<br>But just as he was thinking of giving up, \"Father\" threw him a pendant.<br>\"I found this at the base of operations of those scum. Keep it.\" said \"Father.\"<br>Freminet looked back at her, perplexed, which in turn seemed to confuse her.<br>\"What it is? I'm talking about those usurious scoundrels. It belonged to your mother...\" She frowned, seeming to suddenly realize something. \"What were you told about her?\"<br>Freminet told her what the previous director had said to him, about how he had been abandoned. As he did so, she said nothing, but her eyes began to burn with wrath.<br>After Freminet was finished, \"Father\" fell silent for a rare moment. \"Do you want to know what really happened?\" She asked, fixing him with a piercing stare.<br>Freminet nodded almost unconsciously. But once he had heard what she had to say, he wasn't sure which story he'd rather believe.<br>\"Father\" told Freminet that his mother hadn't abandoned him, but on the contrary, had acted to protect him...<br>That year, the debt that his family owed finally reached the point where they would no longer be able to repay it. Those greedy moneylenders had not only forced Freminet's mother to hand over the house that they lived in, but had also demanded that she hand over Freminet as well. But she was his mother — how could she let this happen? In the end, she had no choice but to entrust Freminet to \"that orphanage\" — somewhere they could never get at him — and then face them alone.<br>\"This was all I found. As for your mother...\" As she looked at the young boy in front of her, still gripping the pendant tightly in his hands, \"Father\" trailed off and left the ensuing silence to speak for her.<br>Freminet's head hung low, but knowing his personality, \"Father\" slipped out of the room without another word. The boy was left standing there, shaking as he gazed down at the pendant in his hands. It had long since rusted and could no longer produce sounds, and the clockwork components seemed to have been stained dark brown by dried blood. She must have been holding it at the very end, he thought. In his despair, Freminet continued to stare at the pendant, desperately looking for even a thread of his mother's warmth.<br>That evening, Freminet dived down to the bottom of the ocean and let it all out. He couldn't remember the last time he had cried like this. Other than the Romaritime Flowers that wept alongside him, not a soul heard the sound of his sobbing, for the ocean smothered it utterly.<br>From that day on, his grip on his greatsword tightened. He made an oath to himself that he would never again let another member of his family meet with misfortune.",
+                "Title": "キャラクターストーリー5",
+                "Content": "前院長が「お父様」に代わった後、フレミネは母親の行方を探す考えを再び持ち始めた。<br>当初、彼は「お父様」が過激な手段を持っている以上、そんなことをすれば余計に残酷な嵐を巻き起こし、これまでと同じように無情な言葉で彼らに新たな命令を下すだろうと思っていた。しかし、すぐに「お父様」のやり方は前院長と天地の差があることに気づいた。<br>「家」は子供たちにとって安らげる場所であり、全員が協力して守っていく必要がある。「任務」を達成する方法は自分で選択でき、仮に失敗しても以前ほど痛ましい罰は与えられなかった…<br>自由な空気によって、フレミネは呼吸が楽になり、余った時間を利用して母親の行方を探し始めた。<br>だが長い時間をかけても、母親の消息はつかめなかった。<br>もしかしたら、ぼくは本当に捨てられてしまったのかも…フレミネは記憶の中からもはや曖昧になった母親の顔を思い出し、現実を受け入れるよう自分に言い聞かせた。<br>フレミネが完全に諦めようとしていたとき、「お父様」が突然彼にペンダントを手渡した。<br>「あのクズの拠点で見つけたものだ。とっておくといい。」と父親は言った。<br>フレミネは困惑した表情で彼女を見たが、かえって相手に疑問を持たせてしまった。<br>「どうした？高利貸しのクズのことだぞ。そして、これは君の母親の…」彼女は眉をひそめ、何かに気づいたようだった。「フレミネ、母親のことだが…どう聞かされていた？」<br>フレミネは、自分は捨てられたと前院長に言われたことを伝えた。そのあいだ相手は何も言わなかったが、目には密かな怒りの炎が込み上がっていた。<br>「…真実を知りたいか？」フレミネの言葉を聞き終えると、彼女は珍しくしばらく黙り込んで、鋭い目つきでフレミネを見ながら言った。<br>フレミネは無意識のうちに頷いた。ただ聞き終わった後、自分が信じたいのはどちらの話なのか、よく分からなくなっていた。<br>「お父様」は、フレミネの母親は彼を捨てたのではなく、逆に守ったのだと語ったのだ…<br>あの当時、フレミネの家が背負った借金はついに返済不可能な額にまで達していた。すると貪欲な高利貸しは、フレミネと母親の家を差し押さえただけでなく、フレミネ自身を借金の返済に充てようとしたのだ。母親として、そのような所業を黙って見ていられるはずもない。結局、彼女に残された選択はただひとつ——フレミネを「あの孤児院」に預けて高利貸しを近づけないようにし、その代わり自分がすべてを受け入れるということだった。<br>「私が見つけたのはこれだけだ。君の母親はというと…」——目の前でペンダントを握りしめる少年を見て、「お父様」はそれ以上何も言わず、沈黙でその言葉の続きを補った。<br>フレミネは顔を上げようとしなかったが、「お父様」は彼の性格をよく知っていた。震えながら手にあるペンダントを見つめるフレミネを残し、静かに部屋を出たのであった。ペンダントはあちこち錆びだらけになり、音も出ない。クロックワークでさえも乾いた血痕によって深い褐色に染まっていた。母親は最後の瞬間も、きっとこれを握っていたんだろう。フレミネは、絶望に打ちひしがれながらペンダントからたとえ僅かであっても母親のぬくもりを探そうとした…<br>その夜、フレミネは海の底で泣きじゃくった。こんな風に泣いたのは久しぶりだ。大きな泣き声は海水の流れに埋もれ、彼のために一緒に涙を流すロマリタイムフラワーを除いて、誰もその泣き声を聞かなかっただろう。<br>それから彼は手に持つ巨大な剣をより強く握り締め、自分の「家族」を二度と不幸な目に遭わせないと密かに心に誓った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
                 ]
             },
             {
-                "Title": "Tales of a Snow-Winged Goose",
-                "Content": "Freminet has been captivated by fairytales since he was a child.<br>In contrast with the real world, the little world inside a picture book is always full of color. Castles can be made from candy, rivers from the juice of Bulle Fruits, there can be talking Hydro Crystalflies, and Redcrown Finches and ragdolls can become the best of friends...<br>When he closes his eyes, takes a deep breath, and then opens a storybook, Freminet is able to dive into a magical fairytale world – a world where he can push the boundaries of what exists through a combination of reading and his own imagination.<br>As he goes, he picks up on scattered phrases or illustrations tucked into the corner of the page and turns these over in his mind. He learns something new every time he reads, and loves the variety of dazzling colors and textures that different subject matters seem to evoke for him.<br>...<br>When Freminet starts to feel lonely, \"Pers the Penguin\" waves to him with his black and white wings and slides around on his round little belly as if it were a skateboard. He skids along the surface of the ice until he plops into the sea, challenging Freminet to a fish-catching competition.<br>When he's feeling timid, \"Princess Marcotte\" with the long, pink hair stares out at him through the window. He knows that when the princess was but a seed, she rode across the ocean on the claws of a crab, abandoning her birthplace for the promise of a better life...<br>When he's feeling troubled, the inimitable adventurers \"Mr Fox and the Clockwork Guardsman\" appear there in front of him, standing side-by-side. Mr. Fox's great big bottle-brush of a tail raises a cloud of dust as it sweeps the floor, causing the Clockwork Guardsman's nose to become all itchy, but he keeps standing there, as straight and tall as ever. \"Everyone faces challenges,\" they say to him. \"Don't let them win. You're a brave, brave kid.\"<br>...<br>Even as he matured and grew older, Freminet still stubbornly held on to the fairytale world of his childhood.<br>He truly believes in these beautiful stories and the friends he met in his books.<br>In Freminet's heart, they really do exist in that poetic dreamland of his. There is a place where sadness and worry cease to exist, and all that remains is the unending sound of joyful laughter. It's a place where dreams come true, and justice always triumphs.<br>But of course, he can't actually reach out and touch the things in this imaginary world. Perhaps he'll find a way someday though...",
+                "Title": "「雪羽ガン童話集」",
+                "Content": "フレミネは小さい頃から童話が好きだった。<br>現実とは異なり、絵本の中の小さな世界はいつもカラフルで華やかなもの。キャンディで出来たお城、バブルオレンジの果汁が流れる川、言葉を話せる水晶蝶、赤カンムリガラとぬいぐるみが一番の友達だ…<br>両目を閉じて深呼吸してから本のページをめくると…フレミネはおとぎ話の世界の不思議な洞窟へと潜り、文字と想像力を頼りにその境界を拡げていった。<br>彼は途中に散らばった言葉、もしくは端っこにある小さな挿絵を拾い上げては、腕に抱えてじっくり考えた。数々の素材が色とりどりの光を反射させ、質感の異なる反響をいくつも届け、読むたびに新たな収穫をくれた。<br>……<br>彼が孤独を感じたときは、『ペンギンのペールス』が白黒の羽をばたつかせ、まんまるのお腹をスケートボード代わりにして氷の上をヒュッと滑って海に飛び込み、釣りで競争しようと誘ってくれた。<br>彼に勇気がないときは、ピンクの長い髪をした『マルコット草の姫』が遠く窓越しに彼を見つめてくれた。お姫様がまだ種だった頃、カニのハサミに乗って海を渡り、理想の暮らしを求めて故郷を離れたことも知っていた…<br>彼が苦しんだり悩んだりしているときは、一緒に壮大な冒険に出てくれた『ミスター · フォックスとクロックワーク警備ロボ』が彼の両隣にいてくれた。ミスター · フォックスの大きな尻尾でカーペットのほこりが舞い上がると警備ロボは鼻をムズムズさせたが、彼は顔色ひとつ変えずにまっすぐ立っていた。「試練はすべての人に訪れる。」と彼らは言う。「負けを認めるな、キミは強い子なんだ。」<br>……<br>少年と呼べるくらいの年頃になっても、フレミネはその世界を忘れようとしなかった。<br>彼は素敵なお話や本の中で知り合った友達の存在を信じている。<br>フレミネの心の中では、彼らは本当に夢や詩のような世界で暮らしているのだ。そこでは心配事も悩みも存在せず、一日中笑い声が響いている。そこではどんな願い事も叶い、正義は果たされる…<br>ただ、その世界は実際には触れられない——いや、もしくはしばしの間、触れられないだけなのかもしれない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "That day, Freminet and some other children were out on an underwater mission. At first, everything went perfectly smoothly, just like it had done on countless other occasions.<br>All of a sudden, however, Freminet noticed that something was off.<br>Creatures that know their own weakness always seem able to stay focused in places of great peril, and Freminet is no exception. He has always been skilled at self-reflection, even to the point of picking up on minute changes in his breathing. Without them even being aware of it, his unique powers of perception have helped them evade all kinds of danger.<br>Freminet made an emergency gesture to his friends telling them to surface. He still didn't know what the actual peril was, but his nerves had taken hold and his heart began to beat faster and faster.<br>His friends didn't object and, with Freminet at their center, the group began to ascend.<br>For these children, who had yet to receive the gods' favor, ascending was something that had to be done slowly. But at the same time, the feeling of unease in Freminet's heart was becoming unbearable. His vision grew hazy, and he couldn't tell whether it was the reflection of some monstrous leviathan or a sign that he was on the verge of fainting.<br>No. Wait. The diving equipment was malfunctioning! Was it just him? If not, how many of the others were affected?<br>He tried hard to open his eyes, but he was gradually and uncontrollably slipping out of consciousness.<br>No, I have to lead them back, he said to himself. As long as my arms and legs keep working...<br>He began to feel sleepy.<br>His thoughts were becoming sluggish... If this carries on, he thought, I'm never going to make it to the surface.<br>Even if I make it, what good would it do? That thought suddenly flashed through Freminet's mind. I'd just go back to living day after day after day, eternally devoid of hope.<br>He felt tired. Tired of forcing himself to keep going.<br>He was unsuited to having so many \"family members.\" There was no real warmth or feelings between them. They were simply a motley crew of clockwork meka, each of a slightly different model and outward appearance.<br>Perhaps the seawater was where he belonged after all. To drift off into blissful sleep... Was it really so bad? He gradually let his eyes fall shut.<br>A sound suddenly jerked him back awake. Freminet... Freminet. The voice was slow, solemn, and seemed to be coming from the other end of the earth. It also carried a slight stutter.<br>Pers?<br>Freminet stretched out his arms to a blank landscape in front of him, opening his eyes in puzzlement.<br>There was no Pers the penguin in this underwater realm. The children had all slipped into a dreadful torpor.<br>I must save them all! Freminet screamed without making a sound. So what if we're not all of the same mind? I won't abandon anyone in my family! No matter what hazards lie ahead, only with the courage to put life itself on the line will I live to see the blue sky that comes after the storm.<br>In that moment, his body seemed to be imbued with power, and even his breathing became grew easy once more. He quickly swam over to his companions, who were each of them drowning...<br>In the midst of a tempest, he saved all of his friends — a miracle of heroism worthy of the legendary Pers from the stories he so loved...<br>It was only then that he realized that a Vision as clear as crystal now hung from his divesuit.<br>He never told a soul what really happened that day. After all, true heroes aren't in it for the recognition.",
+                "Title": "神の目",
+                "Content": "その日、フレミネと何人かの子供たちは水中任務を遂行していた。今までに何度も経験してきたものと同じで、当初はすべてが順調であった。<br>だが突然、フレミネはある異変に気づいた。<br>自分の弱さを理解している生物は、往々にして危険が潜む環境においても常に集中することができる。それはフレミネも同じであった。彼は自分自身を見つめて省みる方法を知っており、自分の「呼吸」にさえ敏感になることができる。この独特な感知能力により、暗闇の中で様々な危険を知らず知らずのうちに回避してきた。<br>フレミネは仲間たちに「緊急帰還」の合図を送った。原因はまだ分からないが、極度の緊張感が一歩先を行き、彼の心拍数を上昇させつづける。<br>子供たちはそれに応じて、フレミネの周りについて水面に浮上していく。<br>まだ神の視線を向けられていない普通の子供たちにとって、上昇する速度はゆるやかでなければならない。しかしそれと同時に、フレミネの胸騒ぎは耳をつんざき、巨大なモヤが彼の視界を覆った。それが巨大な魚の影なのか、気を失う兆候なのかは判断がつかない。<br>ダイビング器材の故障だ！フレミネはふいに気づいた。自分だけ？何人が影響を受けた？<br>必死に大きく目を開けようとしたが、為す術もなく意識は徐々に薄れていった。<br>だめだ、全員を連れて戻らないと。手足に力が入る限りは…<br>少し眠気を感じた。<br>感覚が鈍くなっていくのを感じる…このままじゃ海面に浮上できないかもしれない。<br>…いや、戻ったとして何になる？フレミネの脳内に突然、ある考えがよぎった。来る日も来る日も同じことの繰り返し、永遠に希望の見えない生活。<br>もう、疲れた。自分はもう十分長く耐えてきたと思った。<br>こんなにたくさんの「家族」はふさわしくなかったんだ。彼らとの間には温もりや感情のやり取りなどなく、この「家」の中ではただ髪の色や型番の異なるクロックワーク人形に過ぎなかったのだ。<br>はっきりとは分からないが、彼にとって「海の水」こそが帰るべき場所であると感じた。このまま永遠の眠りにつくのも悪くない…彼はゆっくりと目を閉じた。<br>すると突然、ある声に呼び覚まされた。「フレミネ、フレミネ…」——その声はゆっくりと、厳かに遠い世界の向こうから聞こえてきて、ちょっとだけ、どもっている。<br>ペールス？<br>フレミネは真っ白な場所に向かって両手を広げ、怪訝に思いながら両目を開いた。<br>水の底には「ペールス」という名前のペンギンはおらず、子供たちは全員失神している。<br>全員を救出しないと！フレミネは心の中で叫んだ。互いに心が通じ合わないからって何だというんだ？ぼくは家族を誰一人として見捨てない！この先、どんな暗礁にぶつかろうとも、命をかけられる勇気があってはじめて、暴雨が止んだ後の晴れ間を目にするチャンスは巡ってくる。<br>その瞬間、体に力がみなぎったように感じ、呼吸も楽になった。彼は急いで溺れた仲間たちのところへ泳いでいった…<br>暴風雨の中、彼は奇跡的に子供たち全員を救出した。まるでおとぎ話に出てくる「ペールス」と同じ英雄のようであった。<br>そのとき、彼は冷たく光る水晶のように透き通った「神の目」が、自分の潜水服にぶら下がっていることに初めて気づいた。<br>しかし、フレミネはこの出来事を誰にも話していない——英雄がその名を残すために英雄になるわけではないように。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hello, my name's Freminet, I'm a diver... Oh, no need to shake hands. I mean, no need to be so formal. Ahem, if you need help surveying underwater ruins or salvaging materials, I can be of some use to you. But for anything else... You might find me a disappointment.",
+                "Title": "初めまして…",
+                "Content": "こんにちは、ぼくはフレミネ。潜水士をやってる…あっ、握手は別に…えっと、ぼくが言いたいのは、そんなに気を遣わなくてもいいってことで…コホン、水の中の遺跡を調査したり素材を引き揚げたりしたい時、ぼくは役に立てると思う…でも他のことに関する命令だったら、あなたを失望させちゃうかも…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Ocean Depths",
-                "Content": "I want to spend some time at the bottom of the sea... In peace and total silence.",
+                "Title": "世間話 · 海底",
+                "Content": "誰もいない海底へ行きたい、一人で静かに過ごしたい…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Principles",
-                "Content": "It's easy to fix a machine when you know how it's built and how it works. But people... they're much more difficult.",
+                "Title": "世間話 · 原理",
+                "Content": "機械装置の構造と原理さえ分かっていれば、故障は特定できる…けど一人の人間を理解するとなると、これよりも遥かに難しい。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Home",
-                "Content": "Wherever the tide takes me, so long as the light of the hearth still shines, I'll always have a home to return to...",
+                "Title": "世間話 · 家",
+                "Content": "どこを漂流していようと、あの場所の火が灯っている限り、ぼくにはまだ帰る場所があるんだ…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "I always get so gloomy when it rains...",
+                "Title": "雨の日…",
+                "Content": "雨が降るたびに、気分も重く沈むんだ…",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "The rain's stopped? Okay, that's good.",
+                "Title": "雨上がり…",
+                "Content": "雨が止んだ？うん、よかった。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Don't be scared, Pers. I'll keep you safe.",
+                "Title": "雷の日…",
+                "Content": "ペールス、ぼくが守ってあげるから、怖がることはないよ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Maybe I should put on my diving helmet to... keep me warm...",
+                "Title": "雪の日…",
+                "Content": "潜水用ヘルメットをかぶって…寒さ対策したほうがいいかな…",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "I'd rather be diving in the sea.",
+                "Title": "暴風の日…",
+                "Content": "海に潜っていたい。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. Do you have an assignment for me today? If not, I'll head out.",
+                "Title": "おはよう…",
+                "Content": "おはよう。その…ぼくの手が必要な任務はある？もしなければ出かけるね。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "All the components look intact. Maybe it's just a worn-out spring? If so, that's an easy fix... Oh, sorry, I was... Did you say something?",
+                "Title": "こんにちは…",
+                "Content": "機械内部に故障はあるかな…クロックワークが老化してるっぽい？うん、これなら簡単に修理できるはず…あっ、ごめん、ぼく…えっと…さっき何か言った？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Want a bowl of seafood soup? It's made with shrimp and shellfish caught earlier today. I'm no cook, but the ingredients are fresh, so... it shouldn't taste too bad.",
+                "Title": "こんばんは…",
+                "Content": "海鮮スープを一杯どう？捕ったばかりのエビと貝で作ったんだ。ぼく、料理はあまり得意じゃないけど食材が新鮮だから、味も…そこそこのはず。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "You go ahead, I'm gonna stay up and read for a while. Hmm? What am I reading? It's, um... it's about diving. There's a bunch of skills that I still need to... Anyway, night!",
+                "Title": "おやすみ…",
+                "Content": "先に休んでて、ぼくはもう少し本を読んでから寝るよ。えっ？何の本かって？これは…えっと、ダ、ダイビング関連の本だよ。学ばなきゃいけない技術がたくさんあるから…とにかく、おやすみなさい！",
                 "Tips": []
             },
             {
-                "Title": "About Freminet: Diving",
-                "Content": "As you know, diving is one of the few things I'm any good at. I spend more time among the Tidalga than I do talking to people. They don't ask you questions or act disappointed, they just float there quietly with you... The underwater world is much simpler than the world of dry land.",
+                "Title": "フレミネ自身について · ダイビング",
+                "Content": "知っての通り、ぼくの数少ない特技のひとつがダイビングだよ。タイダルガと付き合うほうが、人と会話するよりもずっと経験豊富なんだ。だって、あれらはなじってくることがないし、失望した顔も見せず、静かにただ一緒に漂ってくれるからね…水の中の世界は、陸の上の世界よりもずっとシンプルなんだ。",
                 "Tips": []
             },
             {
-                "Title": "About Freminet: Clockwork Penguin",
-                "Content": "Whenever I feel lonely at night, Pers is the one who's always there for me. I thought that maybe some other kids might want a toy for company too, so I made a bunch of clockwork penguins and took them to Leschots's workshop to put on sale... Apparently, the customer feedback was good, but they didn't sell too many of them. And most of the buyers were adults...",
+                "Title": "フレミネ自身について · クロックワークペンギン",
+                "Content": "孤独を感じる夜に、ペールスはいつもぼくに付き添ってくれる。それってとても大切なことだと思うんだ。だから、他の子供たちにも一緒にいてくれるおもちゃの仲間が必要なんじゃないかって考えた。そこでクロックワークペンギンをたくさん作って、レシュッツのクロックワーク工房に置いて売ってもらったんだ…評判は悪くなかったけど、売れ行きはいまいちだったよ。購入するのも大人のほうが多くて…はぁ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Orders",
-                "Content": "Orders to me are like a clockwork spring driving me forward, and I don't know what to do with myself without them. So if there's anything you need me for, please don't hesitate to ask.",
+                "Title": "命令について…",
+                "Content": "「命令」はぼくの背中にあるゼンマイみたいなもの。それがないと、むしろ慣れないんだ。ぼくへの指示がどんなものであろうと、何も遠慮はしないで。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Companionship",
-                "Content": "Tell me a bit more about yourself. Your hobbies, favorite food, favorite color, what animal you'd like to have as a pet... If you and I are companions, it means we're connected, more closely than gears in a machine.",
+                "Title": "仲間について…",
+                "Content": "あなたのこと、もっと教えて。あなたの趣味、好きな食べ物、好きな色、飼いたい動物…あなたがぼくの「仲間」である以上、ぼくたちの関係はクロックワークとマシナリーの関係よりも強固な繋がりがあるはずだから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "After I got my Vision, I didn't need my helmet to go diving anymore. But... I can't bear to be without it. It cuts me off from the noise of the outside world, and makes me feel safe. My Vision, Pers, and my helmet... I draw my strength from them every time I take a breath.",
+                "Title": "「神の目」について…",
+                "Content": "「神の目」を持つようになってから、ダイビングの時にヘルメットをかぶる必要がなくなったんだ。でも、ヘルメットを捨てるつもりはないよ。これはぼくを外のいざこざから遠ざけて、安心感を与えてくれるものだから。「神の目」、ヘルメット…それにペールス、ぼくの呼吸は、常にこれらから力をもらってるんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "If you look up at the sky from far enough underwater, even the sun is soft on the eyes. That's why I like it down there.",
+                "Title": "シェアしたいこと…",
+                "Content": "海から空を眺めると、太陽の光もそれほど眩しくなくなるんだ。だからこそ、ぼくはずっと水の中にいたい。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Beryl Conches",
-                "Content": "I've seen lots of Beryl Conches down in the depths. The patterns are so intricate, I often lose track of the time just staring at them. These fossils are all that's left of these beautiful creatures... I wonder how long before the rest of the world becomes part of this underwater museum, too?",
+                "Title": "興味のあること · 蒼晶螺",
+                "Content": "水の中で蒼晶螺の化石をたくさん見たことがある。その精巧な模様を見つめてると、つい時間を忘れてしまうんだ。これほど美しい生き物でさえ化石になったのなら、ぼくたちの周りの景色もいずれ海の底に沈んでしまうんじゃないかな？",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Lumitoile",
-                "Content": "Lumitoile attach themselves to many things. Sometimes on the reefs or docks, but most commonly on large underwater buildings. Do you think they're drawn to humans like Cicins are drawn to the light?",
+                "Title": "興味のあること · ルエトワール",
+                "Content": "ルエトワールは常に何かにくっついてる。時には岩礁、また時には波止場…そして、一番よく見かけるのは水中の巨大な建築群の中。ルエトワールって光を追うホタルみたいに、人間に憧れてるんじゃないかって思うんだけど、あなたはどう思う？",
                 "Tips": []
             },
             {
-                "Title": "About \"Father\": Tears",
-                "Content": "\"Father\" doesn't like it when children cry. \"Father\" says tears are the product of emotion and weakness. So when \"Father\" scolds me, I hold it in until I'm underwater, where no one can hear me cry. At least I have the Romaritime Flowers to keep me company.",
+                "Title": "「お父様」について · 涙",
+                "Content": "「お父様」はぼくたちが泣くのを嫌がる、涙は感性と軟弱さを混ぜ合わせた物だって。「お父様」に叱られるたび、ぼくはいつも水の中に入るまで泣くのをガマンした。幸い、ロマリタイムフラワーがいつもぼくに寄り添ってくれてたよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About \"Father\": Teaching",
-                "Content": "When I was little, I was taught that we should be ready to give our lives for our family. But when \"Father\" took control, this philosophy changed. \"Father\" said that every one of us is important, and we have to value our own lives, be our strongest selves, and stand on our own two feet in this world... But actually, all of that's much harder than just following orders.",
+                "Title": "「お父様」について · 教え",
+                "Content": "子供の頃、ぼくはこう教わった——家のためなら、命を捧げるべきだと。けど、「お父様」が権力を握ってからは、この「教え」に変化があった。ぼくたち一人ひとりがかけがえのない存在で、自分の命を大切にすべきだって。そして持てる限りの力を尽くして、この世界で自立できるようになれって、「お父様」は教えてくれた…正直に言うと、これって単純な命令に従うよりもずっと難しいんだけどね…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Lyney: Magic Shows",
-                "Content": "At home, Lyney's always showing me his magic tricks. Whenever I smile, he grins excitedly and says the audience is definitely going to love this one... Do I really smile so rarely?",
+                "Title": "リネについて · パフォーマンス",
+                "Content": "家にいる時、リネはよくぼくにちょっとしたマジックを披露してくれるんだ。ぼくを笑わせられると、リネはすごく喜んで「このマジックなら観客のみんなを満足させられるはずだ」って言う…ぼくって、普段そんなに笑わないのかな？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney: Mask",
-                "Content": "Lyney is our team leader, and acts like everyone's older brother... But I can tell that he puts on a brave face sometimes. I tried to talk to him about it once — told him that he doesn't need to wear a mask all the time. But he denied it, and we ended up having an argument... Since then, I've never brought it up with him again.",
+                "Title": "リネについて · 仮面",
+                "Content": "リネはぼくたちのチームのリーダーで、いつもみんなのお兄さんとして振る舞ってる…でも、リネは無理してるってぼくは気付いたんだ。だから、たまには仮面を外したほうがいいよって言ったんだけど…それを認めないどころか、ケンカにまでなって…その一件があって以来、ぼくはその話題に触れないようにしてるんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Lynette",
-                "Content": "If you assigned Lyney and Lynette with the same mission, they'd both do an outstanding job. But not me. Lynette is always comforting me, saying that everyone has their strengths, and how everyone relies on me to fix things around the house when they break down... If only I was half as good at anything else.",
+                "Title": "リネットについて…",
+                "Content": "同じ任務をリネかリネットにやらせると、いつだって完璧にこなす。でも、ぼくがやると上手くいかないんだ。リネットはよく、急に故障する家の機械は全部ぼくが修理してくれてる、だからみんなそれぞれ長所があるんだって慰めてくれるけど…はぁ、修理みたいに他のことも上手にできたらいいのに。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "One day when I surfaced after a dive, the Chief Justice was just standing there alone on the beach. I don't know whether he had something on his mind, or was just enjoying the view... Obviously, I didn't ask. I only locked eyes with him for a split-second before disappearing back underwater. Thinking back, I must have looked so guilty... *sigh*",
+                "Title": "ヌヴィレットについて…",
+                "Content": "ある日、ぼくが海面に浮かび上がると、ちょうど最高審判官様が一人で海辺に立ってるところに出くわしたことがある。たぶん、何か考えごとをしてたか、風景を見てたんだと思う…もちろん、ぼくは話しかけなかったよ。ちらっと目を合わせただけで、すぐに海の中に戻った…今思うと、何だか失礼なことをしちゃったかも…はぁ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina: Avoiding the Question",
-                "Content": "Uh... I'm in no position to give a well-rounded opinion on the Hydro Archon, so... I'll pass. I mean, I've only seen her a few times... so I'm sure I have a somewhat skewed view of her.",
+                "Title": "フリーナについて · 回避",
+                "Content": "す…水神さまを客観的に評価するなんて、ぼ、ぼくには無理だから。うん…この話題はやめよう。それに、ぼくはあの方とあまり関わったことないし…見方も偏っちゃうと思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina: Verdict",
-                "Content": "...Okay fine. I've seen what the Hydro Archon's like when she's sitting in the audience. In my view, she's a very charismatic speaker, but it's her silences that intrigue me more. Her eyes... they're like the darkness at the bottom of the ocean. Hiding a deep secret, afraid of anyone ever getting close to her... Ah! Sorry, I... I let my imagination get the better of me.",
+                "Title": "フリーナについて · 判断",
+                "Content": "えっと、どうしてもっていうなら、水神様が観客としてそこにいる姿を見たことがあるよ。あの方は話してる時の姿がとても印象的だけど、逆に黙ってる時は何か意味深な表情をしてる気がする…あの目は、まるで光の届かない海底みたいなんだ。何か深い秘密を隠していて、他人に触れられるのを怖がってるような…ご、ごめん…ただの憶測だから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Navia",
-                "Content": "Lyney told me everything. I'm so grateful to you and Navia for your warmth and generosity. Please pass on my thanks when you see her... Huh? Tell her myself? ...Uh, I, uh... Ooh, I've suddenly got stomach cramps — sorry, gotta dash.",
+                "Title": "ナヴィアについて…",
+                "Content": "リネから事件の経緯を聞いたよ。あなたとナヴィアさんが熱心に捜査してくれたおかげだってね、本当にありがとう。ぼくの代わりに、ナヴィアさんにもお礼を伝えてくれないかな…えっ？直接お礼を言うべきだって？ぼ、ぼくは…うぅ、急にお腹が痛くなってきた…ごめん、先に失礼するね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "For some reason, Charlotte never believes me when I say I'm just an ordinary diver. She's convinced that my past is full of news stories waiting for her to dig up... Am I really that bad of a liar?",
+                "Title": "シャルロットについて…",
+                "Content": "どうしてか分からないけど、シャルロットさんはぼくがごく普通の潜水士だってことを信じてくれないんだ。それどころか、ぼくの出自には記事にすべき「特ダネ」が隠されてるって思ってるみたい…ぼくが嘘をついた時、自然に振る舞えなかったからかな？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "I owe Clorinde my life, but she says she doesn't want anything from me in return... It's not a nice feeling, having put someone out so much, and only being able to offer empty thank-yous in return.",
+                "Title": "クロリンデについて…",
+                "Content": "クロリンデさんには命を助けてもらった恩があるんだけど、何の「お返し」もいらないって言われたんだ。人に迷惑をかけたのに、結局言葉でしかお礼を言えないなんて…この感じ、すごくもどかしいな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening\""
                 ]
             },
             {
-                "Title": "About Chevreuse",
-                "Content": "I hear that Chevreuse is a regular customer of Beaumont Workshop. She always purchases the most expensive and advanced components for her musket. If I make enough Mora, maybe one day I can afford to upgrade Pers's components.",
+                "Title": "シュヴルーズについて…",
+                "Content": "シュヴルーズさんはよくボーモント工房に行って、銃に使う高価な精密パーツを買ってるみたい。ぼくがもっとモラを稼げれば、ペールスに今より性能のいいパーツを買ってあげられるのに。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Freminet: I",
-                "Content": "I'm sorry, I can't really think of any good stories to share... the ones I do know will just bring down your mood.",
+                "Title": "フレミネを知る · 1",
+                "Content": "ご、ごめんなさい。ぼくに関する面白い話題が何も思いつかなくって…仮に言ったとしても興ざめしちゃうと思う…",
                 "Tips": []
             },
             {
-                "Title": "More About Freminet: II",
-                "Content": "My past... If you promise not to look at me, or you'll let me wear my diving helmet... Maybe then I could try to tell you a little more. Personality's one part of it, but... the bigger reason is that I've been avoiding my past for so long now, it might be hard to talk about...",
+                "Title": "フレミネを知る · 2",
+                "Content": "ぼくの顔を見ないか、ヘルメットをかぶることを許可してくれたら…お話ししてもいい、かな。その…心の根っこの部分が原因の一つではあるんだけど…それよりも大きな理由があって…たぶん、自分の過去を振り返らないことにぼくが慣れてしまってるせいなんだと思う…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Freminet: III",
-                "Content": "I read in a book that when people die, they turn into stars and watch over us from the sky... I hate my real father. He abandoned my mother and me, so I don't care about him. But... if my mother looks down from the sky and sees that, after all this time in his new home, the child she protected with her life is still so timid that he can't fend for himself... Will she be... disappointed in me?",
+                "Title": "フレミネを知る · 3",
+                "Content": "本によると、人は死んだらお星さまになって、この世界を見守ってくれるんだって…ぼくは本当の父さんが嫌い。ぼくと母さんを捨てた人だから、あの人がどうなろうとぼくは気にしない…でも、もし自分が命を懸けて守ってきた子供がこんなにも臆病で、他人の屋根の下にこれだけ長く隠れてもなお、一人前になれてないことをお星さまになった母さんが知ったら、ぼくに…失望するかな？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "More About Freminet: IV",
-                "Content": "I don't like thinking about my time in the House of the Hearth under the previous director. All I'll say is... My habit of retreating into the sea started back then. \"Father\" changed not only me, but my view of our family, too. Then Lyney and Lynette joined the family... and for the first time ever, I gained some genuine companions.",
+                "Title": "フレミネを知る · 4",
+                "Content": "前任の院長が管理してた頃の「家」のことは、あまり思い出したくない。ただ一つ言えるのは…ぼくが海の中に隠れてしまうクセは、あの頃にできたものだってこと…でも「お父様」はそんなぼくを変え、そして「家」に対する考え方も変えてくれた…それから、リネとリネットがぼくたちの「家族」に加わって…ぼくは初めて、心置きなく話せる仲間と出会えたんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "More About Freminet: V",
-                "Content": "I once swore an oath that I would do whatever it takes to protect this family, and never look back. Now, I stay true to this oath not because it's the previous director's orders, or because it's what \"Father\" expects of me, but because it's my own desire. Please keep our family's secret safe... so that I can keep my promise.",
+                "Title": "フレミネを知る · 5",
+                "Content": "ぼくは誓ったんだ——何があろうと今のこの家を守り抜いて、一歩も退かないことを。これはもう前任の院長の命令とか、「お父様」の期待に応えたいからとかじゃない…ぼく自身の望み。だから、この「家」の秘密を誰にも言わないで…あとぼくの望みも内緒にしておいてほしい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "Freminet's Hobbies",
-                "Content": "Apart from diving, my main hobby is dismantling mechanical things and modifying them. I also collect spare parts, and sometimes I build new clockwork toys out of them. ...Pers? No, Pers is more like family to me. We grew up together... No, I'm serious. I'm always tinkering with it to add more functionality... I truly hope that a day will come when Pers can fly free into the sky.",
+                "Title": "フレミネの趣味…",
+                "Content": "ダイビング以外にも、ぼくは機械の分解と改造が好きなんだ。たまに集めてきた材料を組み合わせて、新しいクロックワーク玩具を作ることもあるよ。ペールス？うん、あの子はどちらかというとぼくの家族かな。ぼくと一緒に成長してきたんだ…ほんとだよ。ぼくはずっとあの子に新しい機能をどんどん追加してる…いつか、あの子が自由に空を飛べるようになったらいいな。",
                 "Tips": []
             },
             {
-                "Title": "Freminet's Troubles",
-                "Content": "...That's a tough question. I don't have any critical issues that need addressing, but at the same time, there's a long laundry list of minor things which all take their toll. If I was a clockwork toy on the shelf, I wouldn't even know where to start trying to fix me up... But at the end of the day, I guess it all comes down to one thing... I'm just too weak.",
+                "Title": "フレミネの悩み…",
+                "Content": "…これについては、どう答えたらいいかな。すぐに解決すべき問題はないって言えるし、逆に山ほどの問題を抱えてるとも言える。もし自分を店のショーウィンドウに並ぶクロックワーク人形に見立てたら、どこから修理したらいいのかぼくにも見当がつかない…ただ結局、どの問題もある一つの原因に帰結するんだ…つまり、ぼくが弱すぎるってことだよ。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Seafood. Mainly fish and shrimp, crab's okay too. I'm really glad that Lyney and Lynette share my tastes, because it means we can eat meals together... I don't mind how the ingredients are cooked, though. I leave that decision up to them.",
+                "Title": "好きな食べ物…",
+                "Content": "魚やエビといった海鮮類が好き…あとカニも。リネやリネットたちと食べ物の好みが似てて、すごく嬉しいんだ。だって、これならみんな一緒の食卓を囲めるでしょ…調理方法については、みんなに合わせるよ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I can't handle coffee. More than half a cup and before long, my heart starts racing and I can't calm my breathing down. Everyone says that coffee can boost your energy levels, but to me, it's torture...",
+                "Title": "嫌いな食べ物…",
+                "Content": "コーヒーはあまり飲めない。コップの半分以上を飲むとすぐに心臓の鼓動が速くなって、呼吸も乱れるんだ。コーヒーは頭をすっきりさせる効果があるってみんなよく言うけど、ぼくからするとただ苦しみを与えるだけのものだよ…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "It's good. So good, I don't want to eat all of it in one go.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "美味しい。ぜんぶ食べるのが惜しいくらい美味しいよ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Is cooking one of your hobbies? It shows. I can taste how much care you put into these delicious meals.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "料理を作るのが趣味なの？だから、こんなにも真心の込もった美味しい料理を作るんだね。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Sorry... For a moment there I had the urge to run for my life. But that wouldn't be fair to you.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "ごめんなさい…一瞬、逃げようかと思った。苦労して作ってくれたものなのに…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Would you be willing to come with me somewhere? There's this place I know where the scenery is spectacular. I think it's even more magical than a fantasy novel. I have a secret hideout there, and I keep some glowing sea creatures as pets... I just want to give you a birthday experience like you've never had before, and then give you my birthday wishes... Will you give me the chance to do that?",
+                "Title": "誕生日…",
+                "Content": "ぼくと一緒にお出かけしない？景色がすごく綺麗で、まるで本に描かれた世界のような幻想的な水域を知ってるんだ。そこにはぼくの秘密基地があって、ピカピカと光る海洋生物を何匹か飼ってる…あなたと一緒に、いつもとは違う誕生日を過ごせたらなって…それで最後に、お祝いの言葉をあなたに贈るんだ…えっと、この機会をぼくにくれる？",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Are... Are you sure?",
+                "Title": "突破した感想 · 起",
+                "Content": "本当に…いいの？",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "You didn't have to do this for me, you know. I'd obey you regardless.",
+                "Title": "突破した感想 · 承",
+                "Content": "ぼくのためにこんなことしなくても、あなたに従うのに。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Your time and energy is a precious resource. Shouldn't you... spend it on someone else?",
+                "Title": "突破した感想 · 転",
+                "Content": "あなたの時間とエネルギーはとても貴重だから、他の人たちに使った方がいい…と思う。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "How can I ever repay you for this? I don't know what to say, I... I don't have much practice at this, and right now I'm terrified of saying something stupid and upsetting you... and making you regret this whole thing... I'm sorry, is it okay if I just... say nothing, and just stay here with you for a while?",
+                "Title": "突破した感想 · 結",
+                "Content": "あなたから受けた恩をどう返したらいいのかな。この気持ちを、どう表現したら十分伝わるんだろう…その…ぼく、他愛もない会話とか不慣れだから、何か間違ったことを言っちゃわないかすごく心配なんだ…あなたを不快にさせたり、後悔させたりしたらどうしようって…ごめん、何も言わず、ただ少しの間あなたの隣にいてもいい？",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Pers!",
+                "Title": "元素スキル · 1",
+                "Content": "ペールス！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Get in gear.",
+                "Title": "元素スキル · 2",
+                "Content": "回って。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Frost is coming.",
+                "Title": "元素スキル · 3",
+                "Content": "寒波到来。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Going under.",
+                "Title": "元素爆発 · 1",
+                "Content": "ダイブ…準備完了。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Commencing cleanup.",
+                "Title": "元素爆発 · 2",
+                "Content": "掃討…開始。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Dead reckoning.",
+                "Title": "元素爆発 · 3",
+                "Content": "お別れの時間。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "If there's any scrap metal or parts you don't want, I'll take them.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "いらない金属の欠片やパーツがあったら、ぼくに譲ってくれてもいいよ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "There's a lot of treasure here.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "お宝がいっぱいだ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Sort the items by type and store them for future use.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "分類して保管しよう。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I've had worse.",
+                "Title": "HP低下 · 1",
+                "Content": "たかが痛み程度。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I can take it...",
+                "Title": "HP低下 · 2",
+                "Content": "まだ耐えられる…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Just keep breathing...",
+                "Title": "HP低下 · 3",
+                "Content": "呼吸を整えて…回復しないと。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "You're wounded...",
+                "Title": "仲間HP低下 · 1",
+                "Content": "その傷口…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Um, maybe... You should...",
+                "Title": "仲間HP低下 · 2",
+                "Content": "えっと…その…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "No home... to return to...",
+                "Title": "戦闘不能 · 1",
+                "Content": "ぼくにはやっぱり…帰る場所がない…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Sinking... feeling...",
+                "Title": "戦闘不能 · 2",
+                "Content": "海の底まで沈んじゃうのかな…？",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "\"Father\"...",
+                "Title": "戦闘不能 · 3",
+                "Content": "「お父様」…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Oh no...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "いけない…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Please, no...",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "やめて…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Yes, take me with you.",
+                "Title": "チーム加入 · 1",
+                "Content": "ぼくを連れてって。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "At your command.",
+                "Title": "チーム加入 · 2",
+                "Content": "ぼくに命令して。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Well, I've got nowhere to go...",
+                "Title": "チーム加入 · 3",
+                "Content": "ぼく、他に行ける場所なんてないから…",
                 "Tips": []
             }
         ]
@@ -483,8 +483,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Icy Skin",
-                "Desc": "Freminet's outfit. This suit wraps around the deep diver like a second skin, his constant companion in countless sallies to the silent seabed.",
+                "Name": "氷の肌",
+                "Desc": "フレミネの衣装。まるで二枚目の肌のようにすっぽりと潜水士を包み込み、静かな海底への旅を何度も供にしてきたダイビングセット。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -492,9 +492,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108563,
             "JD": 108553,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Freminet's specialty. He fled after leaving this pot of soup. The ingredients don't seem to come from shallow seas, which means he must've dived into the deep sea to catch them. You want to express your gratitude, but... where can you find him?",
+            "Name": "<b>「海鳥の一休み」</b>",
+            "Eff": "選択したキャラのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。",
+            "Desc": "フレミネのオリジナル料理。彼はこのスープの鍋をその場に置いてそそくさと走り去った。具材は浅瀬のものではなさそうなので、恐らく海のかなり深くまで潜って採ってきたのだろう。彼と面と向かって「ありがとう」と伝えたいけど…どこに行けば彼を見つけられるだろう？",
             "Recipe": {
                 "100084": 4,
                 "100079": 2,
@@ -503,8 +503,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>As the clockwork devices do naught but round and round in circles turn, the dolls march forward.",
+            "Name": "<b>フレミネ·行進</b>",
+            "Desc": "名刺の飾り紋。<br>ゼンマイバネはただグルグルと回りながら、おもちゃたちは前へ進んでいく。",
             "Pic": "UI_NameCardPic_Freminet_P"
         }
     }

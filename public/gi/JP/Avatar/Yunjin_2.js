@@ -4,443 +4,443 @@ var _AvatarFetterConfig_ = {
     "64": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Heyu Tea House has been a popular leisure spot for the people of Liyue.<br>Its business thrives on two things, one of them being its boss Fan Er'ye's business acumen in inviting a top-notch Tea Master who tells the best stories of all.<br>Besides that, there is also the performance of the acclaimed troupe, Yun-Han Opera Troupe. Its director and soul — a famed opera singer named Yun Jin — takes the stage at the tea house from time to time.<br>While one can always get delicious delicacies or good storytelling as long as one knows where to look, Yun Jin's performance does not just await one there.<br>As a result, you can always find fans of Yun Jin trying their luck at Heyu Tea House. While waiting for Yun Jin's performance, they discuss her past performances and how they feel about them.<br>As such, more people frequent the tea house, with nine out of ten of them being Yun Jin's fans.<br>Fan Er'ye couldn't be more satisfied with this state of affairs.",
+                "Title": "キャラクター詳細",
+                "Content": "「和裕茶館」は、璃月人が仕事終わりによく通う良い店だ。<br>和裕茶館がこれほど繁盛しているのも、オーナーである範二の経営手腕のおかげであろう——彼が招待した茶博士の講談はまさに一流と言える。<br>また璃月の有名な劇団「雲翰社」が、和裕茶館に所属している影響も大きい。雲翰社の現座長兼大黒柱——看板役者の雲菫が、時折この舞台に立って演じることもある。<br>食べ物は美味しく、講談師の物語も秀逸、時期を見計らって行けば楽しめること間違いなしだ。しかし、雲菫の歌を聴ける機会だけは滅多にない。<br>そのため、雲菫のファンはよく和裕茶館に滞在し、雲菫の劇について語ったり、感想を話し合ったりしている。<br>茶館に足を運ぶ常連客も増え、その十人に九人は雲菫のファンだそうだ。<br>これには範二もかなりのご満悦らしい。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Liyue Opera is one of the traditional arts of Liyue that has been passed down for generations.<br>Liyue Opera enjoys a long history, and it has gone through quite some changes from what it was originally created to be.<br>The good thing is, the Liyue Opera we see now retains the sophisticated-sounding vocals and richly varied melodies of old.<br>Liyue Opera performers usually perform in troupes, and the most acclaimed one of them is the Yun-Han Opera Troupe.<br>For generations, the troupe has been run by the historic house of Yun, and its current director is a prominent figure in Liyue Harbor — the opera singer Yun Jin.<br>Yun Jin made her name at a young age when she stunned her audience with a sweet voice and lively costumes in her debut performance.<br>The more she performs, the better-honed her animated and dynamic style becomes.<br>Whether it's a delicate and dignified young lady or a mighty and honorable heroine, she can play any role.<br>What's even rarer is that this young actress is also a playwright. Other than \"The Divine Damsel of Devastation,\" the Yun-Han Opera Troupe has performed many other new plays in recent years, all of which were written by Yun Jin.<br>With her superb skill, it is no wonder why long-time opera fans often visit Heyu Tea House to ask about Yun Jin's performance schedule when their starving ears demand good opera singing.",
+                "Title": "キャラクターストーリー1",
+                "Content": "璃月人には、先祖から代々受け継がれる伝統芸能が数多くある。璃月劇もその一つだ。<br>長い歴史を持つ璃月劇は今日に至るまで受け継がれ、現代の役者たちにも歌われている。しかし、最初とは形が大きく変わってしまっているようだ。<br>それでも、古い璃月劇に見られる複雑な声楽と抑揚に富んだ曲調は、現代の璃月劇にも受け継がれている。<br>今の璃月役者は劇団で公演することが多い。その中でも一番名が知られているのが「雲翰社」だ。<br>「雲翰社」は劇を生業とする一族 · 雲家によって代々受け継がれ、現座長はいま璃月港でもっとも名を馳せている看板役者——雲菫。<br>雲菫は、幼い頃からその頭角を現している。初舞台で雲菫が響かせたその甘美で澄んだ歌声と、婉美な姿に観客は心を奪われた。<br>演じる役が増えていくにつれ、彼女の迫真とした、躍動感ある演技も成熟していったという。<br>艶やかな令嬢、義理堅い女傑、どのような役も彼女は特徴を捉え、見事に演じ分ける。<br>さらに特筆すべきなのは、彼女が劇の脚本も手がける点だ。『神女劈観』以外にも、「雲翰社」がここ数年で上演した新作は、その大半が雲菫の書いたものである。<br>なお、雲菫のファンが彼女の劇を鑑賞したくなった時、まず最初に和裕茶館へ公演時間を聞きに行くそうだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Yun Jin was born in a family of Liyue Opera performers.<br>Her father is a playwright, and her mother used to be a famous opera singer in Liyue Harbor, taking up the mantle from Yun Jin's grandfather.<br>In such an environment, Yun Jin was exposed to Liyue Opera at a very early age, often amusing herself by echoing her mother's singing.<br>A childhood hobby, as many would tend to believe, seems unlikely to be developed into a lifelong career, yet Yun Jin proved to be an exception.<br>She was serious about it and insisted on learning the art.<br>Her parents were delighted to see their daughter's determination and imparted everything they knew about the Liyue Opera to her. As such, Yun Jin started learning the opera early.<br>However, Liyue Opera is a complex art that takes years of perfection to master.<br>So even for a child as gifted as Yun Jin, what awaited her was sweat and tears. While ordinary children might shy away from the pain of hamstring stretches and the tedium of memorizing lyrics, little Yun Jin hung tough and became quite accomplished.<br>By the time she finished all the subjects in Liyue Opera, veterans of Yun-Han Opera Troupe who watched her grow up couldn't help but exclaim,<br>\"Yet another rising opera star is about to shine upon Liyue Harbor!\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "雲菫は璃月劇を演じる一族の出身である。<br>彼女の母は祖父の跡を継ぎ、昔は璃月港で名の馳せた看板役者だった。そして、父は脚本家である。<br>このような家系に生まれた雲菫は、幼い頃から両親の影響を受け、母を真似して璃月劇を口ずさむのが好きだった。<br>普通、子供の頃の趣味を一生の仕事にするのは難しいことだろう。だが、雲菫は例外だ。<br>幼い雲菫が抱いていた璃月劇への熱意は、ただの遊び心から来るものではなく、自ら両親に指導を懇願するほどのものであった。<br>娘の積極的な姿に歓喜した両親は、懇切丁寧に指導したという。そうして、幼い雲菫は芝居を習い始めた。<br>しかし、璃月劇は細部にまでこだわった劇である。本格的に学ぼうとしても、一朝一夕で出来るものではない。<br>たとえ、雲菫のように聡い子供であっても、芝居の苦しい修行から逃れることは不可能だ。普通の子供であれば柔軟の痛みや、韻書を暗記する退屈な作業に耐えられないだろう。しかし、幼い雲菫はそれらに耐え、見事にこなしていった。<br>彼女が一人前になった時、「雲翰社」で雲菫の成長を見守ってきた年配の役者たちは、「これから、璃月港にとんでもない役者が誕生するよ。」と言葉を漏らしたという。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Many veterans of the Yun-Han Opera Troupe first joined the troupe when Yun Jin's grandfather was in charge.<br>They have remained committed since Yun Jin took the troupe over.<br>Their love for the art of Liyue Opera is so deep — perhaps even to an excessive degree — that they frown upon any other forms of music performance, including rock 'n' roll.<br>Yun Jin, however, thinks otherwise. She finds that rock 'n' roll vibrates with vigor and even became friends with the rock 'n' roll musician Xinyan.<br>Elders of the troupe are glad to follow Yun Jin's lead during rehearsals, but when it comes to daily life, they treat her like their little granddaughter.<br>\"Sweetie, listen to us. No spicy food, it hurts your voice. Meat is fine, but refrain from eating too much, or you will put on weight.\"<br>\"If you really can't help yourself, have more shrimp. Stay away from the... roll 'n' roll thing. All they know is yelling.\"<br>These caring elders will nag Yun Jin about attending rock 'n' roll performance for hours on end.<br>Faced with the impossible mission of persuading stubborn granddads and grannies, Yun Jin has to be creative.<br>While it's not an option to go to Xinyan's performance, it's perfectly acceptable to visit Fan Er'ye's adopted daughter Xingyan and discuss Liyue Opera with her.<br>The elders are not fond of the rock star Xinyan, but they have taken a shine to Xingyan the adopted daughter of Fan Er'ye.<br>\"I've heard that Xingyan can cook and do embroidery. She must be a polite and accomplished young lady. Yun Jin may be able to pick up a thing or two from hanging out with her. How capital!\"<br>Yun Jin has long got Fan Er'ye to agree on the details concerning the made-up Xingyan, so don't worry. No one's gonna call her out on this!",
+                "Title": "キャラクターストーリー3",
+                "Content": "「雲翰社」には年配の役者が大勢いる。彼らは雲菫の祖父が座長であった頃から、この劇団の一員だった。<br>雲菫が祖父から「雲翰社」を継いだ後も、彼らは誠意を尽くし、雲菫が劇団を経営するのを手伝っている。<br>彼らは心から芸術を愛している。しかし、その愛が深すぎるゆえか、彼らにとって璃月劇以外の音楽——例えばロックなどは異質なものであった。<br>一方、雲菫はそのように思ってはいない。彼女はロックが持つ絶大な力を気に入っている。さらに、彼女はロックミュージシャンの辛炎とも友人になった。<br>芝居の稽古中、年配の役者たちは雲菫の指示に喜んで従う。だが日常生活では、若い雲菫のことを孫娘のように思っているようだ。<br>「よしよし、ワシの言うことをちゃんと聞くんじゃよ。辛いものは喉に悪いから、食べてはならん。肉を食べるのはいいが、食べ過ぎては太ってしまう。気をつけるんじゃぞ。」<br>「何か食べたい時は、エビをたくさん食べるといい。あの、なんといったか…ロック？なんてものは聞いちゃいかん。大声で叫んだりするようなものが、いいものなわけがない。」<br>雲菫がロックのライブから帰るたび、彼女は小言を聞かされる。<br>頑固なお年寄りを説得するのは難しいことだ。そのため、雲菫は小言を聞かなくても済むように、言い訳を考えることにした。<br>辛炎のライブを聞くのは許されないが、範二の養女「星燕」と一緒に璃月劇の話をするのは問題ないようだ。<br>お年寄りたちはロックを歌う辛炎を好いてはいないが、範二家の星燕にはいい印象を抱いている。<br>「星燕という娘は、刺繡も料理もできるそうだ。きっと礼儀正しく優雅な子なんじゃろう。この子と親睦を深めたら雲菫の勉強にもなる。うむ、いいことじゃ。」<br>雲菫は、これを言い訳の口実に利用している。すでに範二とも相談して口裏を合わせているため、この小さな嘘がバレる心配はない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Yun Jin goes by many names. To some, she is Director Yun, and to others, Sir Yun.<br>They call her Director Yun for her leadership of the Yun-Han Opera Troupe. Though there are managers to help with everyday work, Yun Jin is the one who makes the big decisions. She thus earned the name of Director Yun from people in business circles.<br>As for Sir Yun, that is another story.<br>When Yun Jin's grandfather was in charge of the Yun-Han Opera Troupe, long-time fans respectfully addressed him as Sir Yun. After Yun Jin took charge later, these fans frequented her performances as well.<br>There was once after a show when an impressed fan half-joked with others, \"the Sir Yun we have now sings rather well too.\"<br>A voice from the crowd immediately countered by saying: \"How can you address a young girl as Sir?\"<br>Upon hearing this, Yun Jin curved her lips.<br>\"Those who were born early, learn early. They are naturally better-informed than others. It's every bit right for them to be referred to as Sirs.\"<br>\"But one doesn't have to be old to be knowledgeable. Besides, why can't a girl be knowledgeable?\"<br>\"You are quick in mind and speech, and are thus qualified to be called Sir. I have answered your eminent question — that also makes me a Sir.\"<br>Her remarks impressed the fans present, who shared this story to many. In the end, everyone followed the trend and started to call her Sir Yun whether they had or had not met her in person.",
+                "Title": "キャラクターストーリー4",
+                "Content": "雲菫に様々な呼び名があるのは知っているだろうか。雲座頭と呼ばれたり、雲先生と呼ばれたり、人によって呼び方が変わるのだ。<br>彼女が雲座頭と呼ばれるのは、雲菫が「雲翰社」の座長だからである。細かなことはマネージャーが処理しているが、重要なことを決めるのは雲菫だ。そのため、商業界では雲菫を雲座頭と呼ぶ者が多い。<br>一方、雲先生という呼び名には、ある逸話が隠されている。<br>雲菫の祖父が「雲翰社」を管理していた頃、劇の愛好家たちは彼を尊敬し、雲先生と呼んでいた。そして、雲菫が劇団を受け継いだ後も、その愛好家たちは彼女の劇をよく観に行った。<br>ある愛好家が雲菫の役者としての実力を見て、公演後に「今の『雲先生』の芝居も悪くないね。」と言った。<br>すると、人混みの中から反論の声がすぐに上がった——「若い女性にも、先生と呼ばれる資格があるのか？」と。<br>その話は雲菫の耳にも入った。彼女は微笑みながらこう話したという。<br>「人より先に生まれた者であれば、年の功があり、見聞も広いことでしょう。先生と呼ばれるのも当然なことです。」<br>「しかし見聞の広い者が、必ずしも年配の方というわけではありません。それに、女性では見識を備えることができないのでしょうか？」<br>「あなたは率直に意見を言うお方だ。それに、若い女性がこのような質問に、真摯に答えてくれた。あなたは先生と呼ぶにふさわしい人だと私は思います。」<br>その場にいた者たちは感銘を受け、この話をよく人に語る。そしてついには、雲菫本人に会ったことがない者も、彼女のことを雲先生と呼ぶようになったのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Many traditional Liyue Operas revolve around the theme of the adepti and Rex Lapis himself.<br>A prime example would be \"The Divine Damsel of Devastation.\" People are full of wonderful fantasies about the adepti and would like to see the representation of their joy and anger on stage. Thus, stories portraying them make up the majority of the repertoire of Liyue Opera.<br>When Yun Jin was young, she would find these stories engaging, but having exhausted every adeptal legend in her performing career, her take on theming gradually changed.<br>Why not experiment with other themes? For instance... stories of our own, perhaps?<br>Stories that tell of our earthly joys and sorrows, songs that sing of the hatreds and passions of humanity.<br>Maybe these stories of mere mortals may not make it as classics of Liyue Opera, but there will always be some people who remember them.<br>In love our thoughts linger, in rage our hearts burn, and in obsession, our minds go astray. These emotions, good or bad, lift the veil that covers our feelings and souls.<br>Yun Jin is no adeptus. She can never put herself in the shoes of the adepti, yet she is endowed with the most accurate and sensitive grasp of human emotions.<br>\"So, let me sing of human stories. May my brush be the brush of all hearts and my voice the voice of all souls.\"<br>This is the unspoken wish that Yun Jin has so far only kept to herself.",
+                "Title": "キャラクターストーリー5",
+                "Content": "伝統ある璃月劇でよく題材とされるのが、仙人や岩王帝君に関する物語だ。<br>『神女劈観』などの劇がそれにあたる。人々は仙人に対して、美しい幻想を抱いており、舞台上で仙人たちがどのように表情を変化させるのかを観て楽しんでいる。そのため、璃月劇の大半を占めるのが、こういった物語だ。<br>子供の頃、これらの物語が雲菫の心の琴線に触れた。しかし、仙人の物語をすべて演じきった後、彼女の考えは徐々に変わっていった。<br>他の題材に変えてみたらどうなるのか？例えば…私たちの物語を演じたら…。<br>俗世の哀歓を描き、人が持つ愛憎を讃える。<br>このような凡人の物語は璃月劇の主流ではないが、歌われる価値がないというわけではない。<br>愛執、貪欲、妄念。人間は美しさ、あるいは悲壮な気持ちの中で心を確立し、魂を味わうもの。<br>雲菫は仙人ではないため、仙人の立場に身を置いて彼らを理解することはできない。しかし、人の様々な感情ならよく知っている。<br>「それでは、人自身の物語を歌いましょう。私の筆と喉で、人々の心を歌いたいと思います。」<br>それは、誰にも言ったことのない、雲菫の心に秘めた夢だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Longevity Lock",
-                "Content": "Her ancestors used to work as weaponsmiths instead of opera performers.<br>Later, someone in the family who was tired of weapon forging grew an interest in the performing arts. By the time it came to Yun Jin's generation, few of the Yuns still practiced the art of forging.<br>Many forged things have been passed down, though. The lock-shaped copper pendant that Yun Jin carries with her is one such item.<br>In her childhood, she often practiced dancing for a whole day under the scorching heat of the sun. Sometimes, she would even faint from the exhaustion.<br>Her parents' hearts ached for her, but they knew well that she had to go through such things to lay a solid foundation.<br>So instead of stopping her, they gave Yun Jin the lock in the hopes that it would keep fortune and health within her.<br>Since then, the lock has never left Yun Jin's side. Before every performance, it is a routine for Yun Jin to reminisce about those days of bittersweet training by cleaning the lock with great care.<br>It feels as if she was caressing the devoted heart of the little Yun Jin who was learning the opera.",
+                "Title": "長命錠",
+                "Content": "雲家は元々劇を生業としていたわけではない。かつては武器の鍛造に専念していた一族だ。<br>だが、先祖の一人が槍や棍を造る意欲をなくし、劇に興味を持つようになった。雲菫の代では、もう鉄を打つ人間はこの家にいない。<br>しかし、先祖はいくつかの物を残してくれた。雲菫が身につけている錠の形をした銅の飾りもその一つだ。<br>幼い頃、彼女が身のこなしに関する稽古をしていた時、炎天下で一日中立っていなければならないことがよくあった。だが、その酷な環境と疲労感から、彼女は気を失ってしまった。<br>両親は雲菫を可愛がっているが、基礎的な稽古を疎かにしてはいけないということも理解している。<br>そこで、この錠を雲菫の服につけることにした。これで雲菫の運勢を縛り、健康に過ごせるよう祈ったのだ。<br>大きくなっても、雲菫はこの錠を肌身離さず持っている。公演が始まる前、あのつらくも幸せな日々を思い出そうと、彼女はいつも錠を手に取り丁寧に磨く。<br>その時の雲菫の優しい表情は、まるで芝居を習っていた頃の幼い自分が抱く、真摯な心を撫でているかのように見える。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Shortly after Yun Jin's debut, Yun Jin quickly got the hang of stage performance through dozens of shows and her great intelligence.<br>At the time, her appearance meant a whole night of applause for a performance. However, the more she played, the more she felt at a loss — these were not the operas she wanted to perform.<br>In every opera, the pitch and tempo would invariably go either up or down to indicate drama or doldrum.<br>As time passed by, the visage of the various characters seemed to blend and blur.<br>The music would come on, followed by a neat dance, and then her sweet voice. The girl in \"The Divine Damsel of Devastation\" seemed no different from the fisherman's daughter in \"String of Pearls.\"<br>While the audience did not object, Yun Jin was not satisfied. \"Is skillful singing and dancing all it takes to tell a moving tale?\"<br>What broke her bottleneck was an opera named \"Snow Treading.\"<br>It was a monodrama about a strenuous walk in the snow. It happened to be a snowy day when Yun Jin first performed the opera.<br>Having gone astray in the snow, the character felt lost and lamented her helplessness. Somehow, the snow in the story seemed to fall into reality. Yun Jin, who had also found herself adrift, felt as if she had become her character.<br>That was what she had been looking for, the feeling of leaving herself behind and walking in the shoes of the many characters she played.<br>To breathe, to live, and to smile just like them.<br>That was the opera she had wanted to sing, the story she had wanted to tell — one about true emotions, a world built on tens of thousands of individuals who live lives of their own.<br>Yun Jin could no longer recall how she returned backstage after the epiphany. All she knew was that when she finally had time to take off her costume, she found a Vision in her sleeve.",
+                "Title": "神の目",
+                "Content": "雲菫が舞台に立って間もない頃、大小合わせて数十回の公演を通じて、芝居の要領をその聡い頭ですぐに理解した。<br>雲菫が舞台に上がれば、必ず観客からの喝采を浴びる。しかし、歌えば歌うほど、これは自分が求める劇ではないと彼女は思うようになった。<br>舞台上で演技する時、対立が激しくなれば高い声を張り上げ、形勢が不利になれば声を低くしてゆっくりと吟じる。<br>時が経つにつれ、雲菫には劇の登場人物がすべて似通った顔を持つように見えてきた。<br>旋律を奏で、優雅に舞い、美しい声を響かせれば、『神女劈観』の神女も『連心珠』の漁家の娘も、そこに大きな違いはない。<br>観客はそれで心が満たされるかもしれないが、雲菫はそれに満足していなかった。歌唱力と綺麗な身のこなしだけで、本当に人の心を動かす物語が演じられるのだろうか？<br>その壁を乗り越えるきっかけとなったのが、『歩雪』という劇であった。<br>それは、雪の中のつらい行脚を題材にした一人芝居である。雲菫が初めて『歩雪』を歌った時、劇と同じように空から細雪が降っていた。<br>雪の中で方向を見失い、途方に暮れた劇中の人物が嘆く。するといつの間にか、劇の中にある風雪が現実の風雪と重なり、雲菫も道に迷う旅人に姿を変えていた。<br>そう、まさにその感じである。彼女は自分自身であると同時に、これまで演じてきた何千もの人物でもある。<br>彼女は劇中の人物のように呼吸し、生活する必要があり、彼女の気持ちも劇中の人物の表情によって変わっていく。<br>この何千という人物が織り成す人生が、心ある世界を作り出していくのだ。これこそが、彼女が語りたい物語。<br>雲菫はその日、それを悟った後の自分がどうやって舞台を降りたのか覚えていない。ただ、舞台衣装を脱いだ時、袖の中に神の目があったことだけは覚えている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "As the saying goes, you never truly know someone until you meet them in person, and at long last, I finally have the great honor of meeting you today. My name is Yun Jin, and I am humbled to be the director of the Yun-Han Opera Troupe. We have been performing at Heyu Tea House as of late, and we'd be honored to have you attend a performance sometime.",
+                "Title": "初めまして…",
+                "Content": "ご高名はかねてから伺っております。お会いできて光栄です。私は姓を雲、名を菫と申します。今は雲翰社の座長を務めております。最近、私どもの劇団は和裕茶館に属しておりますので、お時間がありましたら、ぜひ劇を観にいらしてください。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sensitive Topic",
-                "Content": "My waistband has been feeling a little snug these last couple of days... Methinks I perchance have overindulged...",
+                "Title": "世間話 · 敏感な問題",
+                "Content": "最近、なんだか帯がきつくなってきました。まさか…私、太りましたか？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Relaxing",
-                "Content": "Ahhh... Yes, I shall spare myself the hair and makeup routine today, and happily idle my time away!",
+                "Title": "世間話 · のんびり",
+                "Content": "今日は劇用頭飾を被る必要も、舞台化粧をする必要もありません。のんびりとした一日です。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Singing Opera",
-                "Content": "(Translated) How gently do the clouds and flowers sway, as dancing winds meander through the vales.",
+                "Title": "世間話 · 璃月劇",
+                "Content": "（訳）美しき雲に愛しき花、風流は山水にありて。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "*gasp* D—Did you hear that? Whew, it really startled me!",
+                "Title": "雷の日…",
+                "Content": "…ッ！き、聞こえましたか？今の雷の音、びっくりしました。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "(Translated) Fie! This cold shall be mine end!",
+                "Title": "雪の日…",
+                "Content": "（訳）ああ、凍えてしまいます。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "What a sight to behold, the sun so warm and radiant...",
+                "Title": "晴れの日…",
+                "Content": "温かい日差し、いい景色ですね。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning! The dew at dawn is perfect for brewing tea, so I made some for you. Drink up, and then we'll head off!",
+                "Title": "おはよう…",
+                "Content": "おはようございます。朝露はお茶を煎じるのに最適ですね。このお茶を飲んでから旅に出ましょう。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I'd like to indulge in a nap after lunch. Oh? ...You're not tired?",
+                "Title": "こんにちは…",
+                "Content": "昼食をいただいたら、なんだか眠たくなってきました…ふぁ…貴方は眠くないのですか？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Let's go listen to tonight's storytelling performance together. Liu Su's rendition of \"Ring of Raining Blades\" is most sublime!",
+                "Title": "こんばんは…",
+                "Content": "夜に講談を聞きに行きましょう。劉蘇先生の『裁雨の音』は素晴らしいですよ。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "There's a chill in the air tonight, so you mustn't stay out late. Good night!",
+                "Title": "おやすみ…",
+                "Content": "夜は寒くなりますので、早めに就寝されたほうがいいですよ。おやすみなさい。",
                 "Tips": []
             },
             {
-                "Title": "About Yun Jin: Schooling",
-                "Content": "My schooling started very early. In fact, my earliest memories are of my father teaching me to read. Despite my best efforts, my ability is not half of his. Enough to write operas, but compared to his level of erudition, I still have much to strive for.",
+                "Title": "雲菫自身について · 読み書き",
+                "Content": "私は読み書きを覚えたのが早く、物心がついた頃より、父が勉強を教えてくれていました。ただ残念ながら、私は父が持つ知識の三割ほどしか習学することができませんでした。劇の台本を書くには十分なのですが、知識の豊富な方と比べれば、私はまだまだです。",
                 "Tips": []
             },
             {
-                "Title": "About Yun Jin: Opera Training",
-                "Content": "In her youth, my mother was a famous opera singer in Liyue Harbor, and I learned all the operas I know from her. But, you could never imagine how strict she was with me as a teacher. Thinking back on it now, I... *sigh* No, no, no, I'd rather not think about it at all.",
+                "Title": "雲菫自身について · 稽古",
+                "Content": "母は若い頃、璃月港で名の知れた役者でした。私の芝居もすべて母から教わったものです。母はとても厳しい方で…芝居の稽古のことを思い出すと…いえ、やはり思い出すのはやめておきましょう。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Opera Troupe",
-                "Content": "We have some grand performances coming up soon, and it just so happens that we have an opening for someone to play the part of a skilled swordfighter. I think you'd be a perfect match for the part. How about it? Would you like to join our troupe? We can even enjoy some tea together in between acts.",
+                "Title": "共演について…",
+                "Content": "近々大きな公演がいくつがありまして、ちょうど剣を振るうのが得意な役者を探していたのです。貴方はその役にとても適していると思うのですが、どうでしょう。私と共に劇に出てみる気はありませんか？休憩時には、一緒にお茶を飲むこともできますよ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Rock 'n' Roll",
-                "Content": "Huh? You like rock 'n' roll? Oh, that's great! I'll be sure to bring you along the next time I go out to see a show. And when I get back, I can just tell the senior troupe members that I went out to visit you... Hehe, that way, they won't have any reason to get on my case about going out.",
+                "Title": "ロックについて…",
+                "Content": "えっ、貴方もロックを聴くのですか？それはよかったです。今度ライブへ行きたい時には、貴方に付き添ってもらうとしましょう。ふふっ、貴方のところに行っていたと言えば、帰っても劇団のお年寄りたちに小言を言われずに済みます。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Hmm? My Vision? Hehe, I suppose the Lord of Geo must be a fan of the opera. Perhaps the old man was so delighted with my performance that he decided to grant me a Vision.",
+                "Title": "「神の目」について…",
+                "Content": "この神の目は…もしかして、岩王帝君も劇を観るのがお好きなのではないでしょうか？あのお方に喜んでいただけたから、この神の目を授けてくれたのでしょう。うふふ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Drinks",
-                "Content": "One of my absolute favorite pastimes is trying out all kinds of new beverages. I've already tried all the sophisticated-sounding drinks that previous generations came up with — you know, like Pine Nectar Tea and Snow Blossom Tea. I'm beginning to worry that I'll run out of new drinks to try soon. You don't happen to have any recommendations, do you?",
+                "Title": "シェアしたいこと · 飲み物",
+                "Content": "様々な飲み物を試してみるのが好きです。ご年配の方が考案したお茶や、松間露、梅上雪は、すべて試しました。今は何か新しい飲み物はないかと、困っているところなんです。何かおすすめはありませんか？",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Dreams",
-                "Content": "Sometimes, I just feel like casting off my opera costume and going traveling overseas. You know, to explore the outside world. For now, I'll need to keep working hard at what I'm doing, so someday that dream can come true.",
+                "Title": "シェアしたいこと · 願い",
+                "Content": "私もたまには舞台衣装を脱いで、外の国を旅し、より広大な世界を見てみたいと思うことがあります。この想いを叶えるためには、もっと頑張らなければなりませんね。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "The chirping of the songbirds at daybreak always puts me in the best of moods.",
+                "Title": "興味のあること…",
+                "Content": "夜明けに、ウグイスのさえずりが毎日聞こえてきます。気持ちも晴れやかになりますよ。",
                 "Tips": []
             },
             {
-                "Title": "About Xinyan",
-                "Content": "The elders of the troupe are always harping on about rock 'n' roll being a bad influence. Needless to say, they never approve of me going to see Xinyan's shows. \"It's for your own good,\" they say. Hmph, all it's really about is their inability to accept anything new. Whatever, those old fogies can't tell me what to do. I'm going to keep rocking out at Xinyan's gigs, every week, and that's that.",
+                "Title": "辛炎について…",
+                "Content": "劇団にいるお年寄りたちは、ロックを聴き過ぎると悪い影響が出るからと言って、辛炎さんのライブに行くことをいつも止めるんです。口先では私のためと言いますが…はぁ、目新しいものを受け入れられないだけでしょう。もちろん、あの方たちの言うことを聞くつもりはありません。辛炎さんのライブは毎週見に行く、それだけです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "Ah yes, Hu Tao. Very expressive face, and she has a sharp mind too — you can be discussing the most mundane thing in the world, and she'll always bring out a string of witty remarks. I admire her a lot. There's never a dull moment when you have friends like her around.",
+                "Title": "胡桃について…",
+                "Content": "胡桃さんは、表情が豊かで、頭の回転もとても早い方です。日常会話の中で、彼女は「当意即妙」な言葉を次々と繰り出してきます。羨ましい限りです。このような友人と一緒にいると、何をするにしても楽しいのですよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "The customs of the opera are very particular, and are passed down from generation to generation. Sometimes I find that I only know the hows but not the whys behind what we do. But when speaking with Zhongli, it is abundantly evident that he knows the origins behind almost everything. Who wouldn't be delighted to have such a connoisseur in their audience?",
+                "Title": "鍾離について…",
+                "Content": "私どもの業界における規則は、代々受け継がれてきたもので、そこには数多くのこだわりが存在します。私にも「そうであることは知っているものの、なぜそうなのかは知らない」といった規則がままあります。しかし、鍾離先生はそれらを説明する時、矛盾することなく、すらすらと語ることができるのです。こんなに詳しいお客さんがいてくれたら、誰だって嬉しいと思いませんか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "The Tianquan is a big spender and has made several very generous donations to our troupe. I can only return her generosity by delivering my best possible performance.",
+                "Title": "凝光について…",
+                "Content": "天権は気前の良いお方で、よく私どもの劇団に資金援助をしてくださいます。ご支援をいただいたからには、あの方に一番いい芝居を見せなければなりません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "Oh, so you are also acquainted with Xingqiu? Haha, he is quite the clever one, and with a sharp wit as well. The moment you let your guard down, you're at risk of becoming the butt of one of his practical jokes... Don't say I didn't warn you.",
+                "Title": "行秋について…",
+                "Content": "貴方も行秋さんのことを知っているのですね。ふふっ、彼は頭がよく、発想も豊かなため、少しでも油断するとからかわれてしまうかもしれません。お気をつけください。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "I have long since known \"The Divine Damsel of Devastation\" inside out, back to front, but it was only very recently that I learned that the \"divine damsel\" in question is actually a real person. Life is full of strange twists sometimes! My only hope is that she can find true friendship and never be lonely again.",
+                "Title": "申鶴について…",
+                "Content": "『神女劈観』の台本はとうに覚え、淀みなく暗唱できるほどになっております。ただ「神女」が実在の人物を参考にしてたとは、今日まで知りませんでした。縁というものはやはり不思議なものですね。彼女がこれから友に恵まれ、孤独を感じることがないよう願っています。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "I have yet to see the Yuheng ever attend an opera performance. Now that I think about it, whenever I happen to see her out on the street, she always seems to be in a great hurry.",
+                "Title": "刻晴について…",
+                "Content": "玉衡が劇を観にいらしたところを見たことはありません。街の中で偶然お会いしても、いつも急いでどこかへ向かっている印象です。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "Kaedehara Kazuha is among the many outlanders who enjoy Liyue opera. Whether it's an orchestral section or a percussive piece, he always sits there and listens quietly. Talk about great manners!",
+                "Title": "楓原万葉について…",
+                "Content": "劇を観るのがお好きな外国の方もたくさんいて、楓原万葉さんはその中の一人です。文化的な側面を持つ劇であろうと、武道劇であろうと、彼はいつも静かに観ています。規則をきちんと守ってくれる、とても良いお客さんなんですよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yun Jin: I",
-                "Content": "Many of the operas we've been performing recently are new ones that I wrote after assuming the directorship of the troupe. I suppose the fact that I can both write and sing my own material has contributed to my rising popularity in Liyue Harbor.",
+                "Title": "雲菫を知る · 1",
+                "Content": "今、私どもがよく上演しているものの多くは、私が劇団を継いでから書いたものなんです。台本を書くのも、芝居をするのも私で、一人で複数の役割を担っています。だからこそ、私は璃月港で少なからず人気を得ることができたのでしょう。",
                 "Tips": []
             },
             {
-                "Title": "More About Yun Jin: II",
-                "Content": "Per the tradition, actors must wrap their hair, put on full-face makeup and an elaborate costume, and make all sorts of other preparations before they take the stage. There's no doubt that an opera star in full attire looks spectacular, but achieving this look is frightfully exhausting. So I perform without hair and makeup whenever I have the option — and if I must perform in full dress, I try to select a costume that isn't too heavy. Fortunately, the good folks at Heyu Tea House are quite lenient with us. Otherwise, we'd be working ourselves to early graves.",
+                "Title": "雲菫を知る · 2",
+                "Content": "伝統に従い、舞台に立つ時は劇用頭飾を被り、舞台化粧を施して、専用の衣装に着替えます。さらに、その他にも様々な準備が必要です。このように「完璧に着飾る」ことで見栄えは良くなりますが、その反面、とても疲れてしまいます。ですので、歌だけの時は化粧も着替えもしません。どうしても着飾る必要がありましたら、軽い衣装に袖を通すことにしています。<br>私どもの劇団と長いこと協力関係にある和裕茶舘が、伝統に対して寛大で本当によかったです。でなければ、疲れ果てていたことでしょう…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yun Jin: III",
-                "Content": "At the start of my opera career, I have to say I did let the standing ovations from our audiences go to my head a little. It wasn't long before I developed a captious attitude... If I didn't like the script, or if the stage was too small, or if I thought there weren't enough people in the audience, I would refuse to perform. Looking back now, it was all terribly arrogant of me... my goodness. I shall never let myself become so vain again.",
+                "Title": "雲菫を知る · 3",
+                "Content": "舞台に立ったばかりの頃、お客さんから人気があると知り、少々お高くとまっていた時期がありました。台本が気に入らなければ演じず、舞台が小さかった時や、お客さんが少なかった時にも芝居をしませんでした。今思い返すと、あの時の振る舞いは本当に…横柄なものでした…今後はあのようなこと、絶対にいたしません…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yun Jin: IV",
-                "Content": "Now that I think about it, the Yun-Han Opera Troupe has been under my leadership for quite some time now. Before taking it over, I only knew two things: how to write opera and how to perform it on stage. I never gave any thought to how to run a troupe. Becoming the troupe's director gave me a crash course in this unfamiliar area and I've experienced all the highs and lows of working with people along the way... Only now do I understand that life mirrors opera, just as opera reflects life.",
+                "Title": "雲菫を知る · 4",
+                "Content": "振り返ってみると、雲翰社を私が継いでからだいぶ経ちましたね。元々私は台本を書いたり、芝居をしたりすることしかしてこなかったため、人間関係に時間を費やしたことはありませんでした。しかし、座長になってからは、そのようなことにも気を配らなければならなくなりました。そして、人情や世間のことを知ることになったのです…<br>その時に悟りました。人生とは劇の如し、劇とは人生の如しということを。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Yun Jin: V",
-                "Content": "Well you know, many of Liyue's legends are centered around stories of gods and the adepti, so most operas focus on the supernatural, too. A prime example would be \"The Divine Damsel of Devastation,\" which we have been performing recently. Long-time opera fans adore this sort of material, but in this age of humanity, I would rather like to tell stories about ordinary people. Yes, how grand it would be to sing about the hopes and dreams of ordinary people for all to hear. I've never shared these thoughts with anyone before... Thank you for listening so patiently. I'm fortunate to have a close friend like you.",
+                "Title": "雲菫を知る · 5",
+                "Content": "璃月には伝説が数多くあり、そのほとんどが魔神や仙人に関する物語です。ですので璃月劇の中で一番多いのも、神に関する劇となります。最新作の『神女劈観』も、そのうちの一つです。昔から当劇団をご愛顧いただいている方たちも、このような物語をもっとも好んでいます。しかし、今はもう「人」の時代です。私は人の物語をもっと書き、人々の心を皆さんに向けて歌いたいと思っています。<br>これらの考えは、まだ誰にも言ったことがありません。最後まで話を聞いてくださり、ありがとうございます。貴方のようなよき友人がいてくれて、私はとても幸運ですね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Yun Jin's Hobbies",
-                "Content": "My hobbies? Well, opera, of course! It's what I truly love and it's what I will be pursuing for the rest of my life.",
+                "Title": "雲菫の趣味…",
+                "Content": "趣味ですか？もちろんお芝居です。私は一生お芝居をしていくと、そう心に決めています。",
                 "Tips": []
             },
             {
-                "Title": "Yun Jin's Troubles",
-                "Content": "*sigh* Well, as you can probably imagine, I always have to be mindful of what I eat and make sure I stay in shape. It's a shame, because the temptation to indulge in all the tasty delicacies the city has to offer is just as strong to me as to anyone else...",
+                "Title": "雲菫の悩み…",
+                "Content": "悩みですか…はぁ、普段から体型を維持するため、たった一口であろうとも、決められた量より多く食べてはいけないことです。私にとって美食すらも贅沢なこと。本当に残念です。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Tianshu Meat, Black-Back Perch Stew, Cured Pork Dry Hotpot... Oh, I just want them all! Unfortunately, I basically never get to eat such things, but... um, if you don't mind me asking... Can you cook any of those dishes?",
+                "Title": "好きな食べ物…",
+                "Content": "天枢肉、黒背スズキの唐辛子煮込み、干し肉の炒め鍋…ど、どれも食べたいですね。ですが残念ながら、普段はあまり食べられません。あの…これはただ聞いてみるだけなのですが、貴方は…これらの料理を作れるのでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Every day's the same... Stir-Fried Shrimp, day in and day out. No matter how they prepare it, it always tastes the same. Ugh, ghastly! I really can't stand it anymore...",
+                "Title": "嫌いな食べ物…",
+                "Content": "毎日、エビのあっさり炒めを食べています。毎日ですよ…どう作っても、同じ味しかしません、本当に飽きました。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm! There's no better feeling than indulging in your favorite food... It's a shame that I can only afford to have a little bite.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "美味しい料理は、いつも幸せな気分にしてくれます…ただ残念なことに、食事の制限があるためこれ以上は食べられませんが。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Oh, what a magnificent feast! Wait a second, I'll grab us some drinks to accompany the meal.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "豪華な料理ですね！少しお待ちください、私が飲み物を持ってきます。料理と一緒にいただきましょう。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I'm sorry... This meal isn't really agreeing with me.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "すみません…この料理は、あまり食べられそうにありません。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Oh, so today's your birthday? Well, I wouldn't know how to throw you a feast if I tried... so how about I sing you a song? For you alone, an audience of one. So... what song would you like to hear me sing? The choice is yours.",
+                "Title": "誕生日…",
+                "Content": "今日は貴方の誕生日なのですか？宴を開くほどの力は私にはありませんので、貴方には芝居を披露することしかできません。ですが、この曲は貴方のためだけに歌います。何が聴きたいですか？貴方が決めてください。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "As the saying goes: \"Achievement in a field is the result of how hard you are willing to work at it, not how much you enjoy it.\"",
+                "Title": "突破した感想 · 起",
+                "Content": "「業は勤むるに精しく嬉しむに荒む」という言葉があります。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "It looks like all my rigorous training is finally paying off.",
+                "Title": "突破した感想 · 承",
+                "Content": "稽古に励んできた甲斐がありましたね。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I began my training in the art of the spear hoping to enhance my performance in stage combat. I stuck with it hoping to master the techniques of self-defense. Today, it looks like I have finally achieved both of these goals.",
+                "Title": "突破した感想 · 転",
+                "Content": "槍の稽古を始めたのは、舞台で槍を振り回す際の見栄えを良くしたかったからなんです。その後は、武術を身につけるために続けていました。今、この二つの目標がどちらも叶いました。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The art of the spear is a vast and profound discipline... There is an almost infinite number of things one can learn. I am glad to have had you by my side during my training. Haha, I believe I've grasped the basics now. I daresay you'd better be careful when we're sparring together in the future.",
+                "Title": "突破した感想 · 結",
+                "Content": "槍術は千変万化で、奥が深いもの。幸いなことに、槍の稽古にはいつも貴方がそばにいてくれました。ふふっ、既にその深奥にある本質を会得しております。今後、鍛錬に付き合う際はお気をつけください。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "And step!",
+                "Title": "元素スキル · 1",
+                "Content": "着！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "And leap!",
+                "Title": "元素スキル · 2",
+                "Content": "崩！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Flags up!",
+                "Title": "元素スキル · 3",
+                "Content": "旗よ、ここに！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Flags fly!",
+                "Title": "元素スキル · 4",
+                "Content": "飛雲旗！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Observe!",
+                "Title": "元素スキル · 5",
+                "Content": "槍を！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Break a leg!",
+                "Title": "元素爆発 · 1",
+                "Content": "命に応えよ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Strike as one!",
+                "Title": "元素爆発 · 2",
+                "Content": "戮力同心！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Your grand finale!",
+                "Title": "元素爆発 · 3",
+                "Content": "一鼓作気！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "The troupe appreciates any donation.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "見てみますね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Hmm... Anything the troupe could use on our journey?",
+                "Title": "宝箱を開ける · 2",
+                "Content": "旅で使えそうな物資でしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "No need to stand on ceremony. I'll just take this.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "遠慮せず、持って行ってください。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Oof, watch the costume!",
+                "Title": "HP低下 · 1",
+                "Content": "衣装が台無しにならないといいのですが…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Ugh, the curtain's not down yet...",
+                "Title": "HP低下 · 2",
+                "Content": "立て直さなければ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "This script needs a rewrite...",
+                "Title": "HP低下 · 3",
+                "Content": "まだまだこれからです！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Exit stage right!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "貴方は一旦下がっていてください。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I'll save the show!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "私が対応いたします。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Thank you... And goodnight...",
+                "Title": "戦闘不能 · 1",
+                "Content": "これが…曲の…終わり…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "A true tragedy...",
+                "Title": "戦闘不能 · 2",
+                "Content": "どうしようもありません…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "The show... Must go on...",
+                "Title": "戦闘不能 · 3",
+                "Content": "これ以上…歌えません…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Stay in character...",
+                "Title": "ダメージを受ける · 1",
+                "Content": "落ち着かなければ…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "How embarrassing...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "情けないです…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "This isn't stage fighting...",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "強烈な一撃ですね…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "(Translated) Ahem! Oh, Maestro!",
+                "Title": "チーム加入 · 1",
+                "Content": "（訳）さあ——いざ、参らん——",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Hmm, which opera shall we perform today?",
+                "Title": "チーム加入 · 2",
+                "Content": "今日はどんな芝居をするのでしょう？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's get this show on the road!",
+                "Title": "チーム加入 · 3",
+                "Content": "貴方からのお招き、断るはずもありません。",
                 "Tips": []
             }
         ]
@@ -452,8 +452,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Mistcloud Stage",
-                "Desc": "Yun Jin's outfit. It was made by skilled tailors from the Feiyun Commerce Guild. Yun Jin fell in love with it at first sight, and it is now her favorite set of casual wear.",
+                "Name": "氍毹煙雲",
+                "Desc": "雲菫の衣装。飛雲商会の腕利きの裁縫師が設計して作ったドレス。雲菫はそれを一目で気に入り、彼女が愛用する服となった。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -461,9 +461,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108373,
             "JD": 108121,
-            "Name": "<b></b>",
-            "Eff": "Decreases all party members' sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Yun Jin's specialty. This sweet and sticky snack will somehow not affect your throat in any negative way, which is why it's Yun Jin's favorite. The aftertaste is most elegant, not something one would get sick of quickly. Come to think of it... This is quite a decent bit more than she would usually make for herself — but who are you to question her kindness?",
+            "Name": "<b>雲隠し玉</b>",
+            "Eff": "チーム全員がダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "雲菫のオリジナル料理。喉に負担をかけない、甘くてもちもちとしたお菓子。雲菫の大好物である。後味が軽く、たくさん食べても飽きがこない。よく見ると、普段彼女が自分のために作るものより量が多い。これも彼女の優しさなのだろう。",
             "Recipe": {
                 "100026": 1,
                 "100062": 1,
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Ms. Yun has two sorts of teachers. The critics of her onstage performances are one, and the books on rhyme she references while writing are the other.",
+            "Name": "<b>雲菫·対韻</b>",
+            "Desc": "名刺の飾り紋。<br>雲先生にとって、師と呼べるものは二つ存在する。一つは、舞台上において「指摘をくださる方が、師匠と呼べる存在である」という外的なもの。もう一つは内的なもので、台本を創作する時に必要な「韻書を参照する心構え」である。",
             "Pic": "UI_NameCardPic_Yunjin_P"
         }
     }

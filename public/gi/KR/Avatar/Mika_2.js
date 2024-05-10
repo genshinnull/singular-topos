@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "80": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Whenever he shows up at the Knights of Favonius headquarters, Mika always swiftly finishes any discussions to be had with his fellow knights, then quietly slips away to avoid becoming a hindrance to others' work.<br>Mika always gets nervous when someone strikes up a conversation with him, frantically scampering away right after politely putting an end to the idle chatter.<br>The knights know that the young man's name is Mika, and that he is Huffman's younger brother and the second son of the Schmidt family. They also know that he is a member of the Reconnaissance Company, but nothing much beyond that.<br>Few are aware of what Mika's job entails, nor do they know that the widely-promoted, updated version of their military map is the fruit of his labors.<br>The new map consists of detailed statistical data regarding almost every corner of Mondstadt with practical markers indicating road conditions, areas with heightened monster activity, high ground that can serve as temporary strongholds, and the distribution of natural resources... The amount of detail could almost make your head spin.<br>All of this is the result of Mika's own labor throughout the two years he has spent traveling all across Mondstadt and investigating every inch of terrain he set foot on.<br>Knights who have fought alongside Mika know that he finds using both lance and crossbow at the same time the most convenient, and his unique fighting style has left a lasting impression.<br>However, they have also been solemnly \"warned\" by Mika to never speak of him to others unless absolutely necessary.<br>\"Mika's terrified of drawing the attention of others — he'll get nervous if you so much as stare at him, to say nothing of showering him with compliments. He's been a great asset to the Knights and helped us out a lot, so respecting his boundaries is the least we can do as seniors!\"",
+                "Title": "캐릭터 상세정보",
+                "Content": "기사단 본부에 들를 때마다 미카는 빠르게 동료에게 인수인계를 마치고 조용히 자리를 떠난다. 다른 사람의 업무 리듬을 방해하지 않고 싶어서다.<br>누군가 말을 걸면 그는 잔뜩 긴장해서는 예의 바르게, 하지만 신속히 대화를 마치고 당황하며 도망쳐버린다.<br>기사들은 이 소년의 이름이 미카이며, 그가 동료인 호프만의 동생이자 슈미트 가문의 둘째 아들이란 것과 현재 유격대 소속이란 것을 알고 있다.<br>하지만 그들은 미카의 업무에 대해서도, 기사단에 보급되는 새 군용 지도가 미카의 작업물이란 것도 모른다.<br>새로운 지도엔 몬드 인근 대다수 지역의 지형 데이터와 대량의 유용한 표시가 포함되어있는데——<br>모든 길의 상황, 잠재적 마물 집결 구역 및 임시 거점이 될 만한 높은 지대, 자연 자원의 유형과 개발 상황까지… 어지러울 만큼 상세한 내용을 담고 있다.<br>해당 데이터들은 미카가 직접 2년 동안 몬드 곳곳을 돌아다니며 탐지한 성과다.<br>미카와 함께 전투를 치른 소수의 기사들은 그의 전투 스타일을 알고 있다. 미카는 창과 석궁을 주로 쓰는데, 이런 전투 방식은 그들에게 깊은 인상을 남겼다.<br>하지만 이러한 감상과는 별개로 그들은 미카로부터 남들에게 미카 본인에 관한 이야기를 하지 말아 달라는 정중한 부탁을 받았다.<br>「미카는 주목받는 걸 두려워해. 칭찬은커녕 시선만 받아도 잔뜩 긴장하더라니까. 미카에게 도움을 받은 선배들로서 녀석의 그런 기분은 당연히 챙겨줘야지!」",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Mika comes from a loving family. His mother works as an author writing about local conditions, his father is a retired Knight of Favonius, and his older brother Huffman is a current member in the Knights' ranks.<br>When Mika began learning to read, his mother went inspiration-gathering abroad with his father accompanying her. During that time, the responsibility of looking after little Mika landed in Huffman's hands.<br>However, Huffman had already made the Knights of Favonius his second home — he was preoccupied with work during the day and indulged in drinking with his friends night after night. With his own life lacking organization, how was he expected to take care of his little brother?<br>So it was little Mika who learned to take care of both himself and his brother whenever he'd return home drunk at night. When other children his age were enjoying their childhood without a care, Mika had already learned to stick to an organized schedule, sometimes even helping Huffman with his everyday chores.<br>While they were away, Mika's parents always made sure to send a letter back to Mondstadt every week to keep their children from worrying. Mika's mother, being an excellent writer, could somehow describe the scenery she's seen in a mesmerizing way akin to fairytales. Mika loved to read his parents' letters before looking for their exact location and marking out their travel route on a map. Picturing his parents' wonderful adventures was Mika's favorite pastime.<br>Before long, Mika developed a passion for reading maps, and even committed the terrain of many locations to memory.<br>Unfortunately, Huffman had to ruin the mood when he broke the bad news to Mika: \"I'm afraid your efforts have been wasted on the map Mom and Dad left us. It's very outdated, and it wasn't very accurately drawn in the first place.\" But that was to be expected. After all, those who with the ability freely explore the wilderness would likely have all become adventurers with nothing but commissions and Mora on their minds. To them, just about any map would do.<br>On the other hand, most of those who knew how to draw decent maps were not skilled in combat, so it would be much too dangerous for them to survey the wilderness themselves. Not to mention their limited income, which wouldn't allow them to afford bodyguards. Perhaps the time would come when the Knights of Favonius finally had sufficient budget to hire experts to deal with matters like these, but with Mondstadt as peaceful as one could hope for, no one knew for sure when something as trivial as cartography could be put on the schedule. So little Mika thought to himself: If he could reach every corner of the world just like his parents, and record every detail of the terrain beneath his feet... That would be the most fun ever.<br>From then on, Mika set a clear goal for himself.<br>\"I'll become Mondstadt's expert cartographer.\"",
+                "Title": "캐릭터 스토리1",
+                "Content": "미카는 화목한 가정에서 태어났다. 어머니는 몬드의 여행 작가고, 아버지는 퇴역한 페보니우스 기사이며, 형인 호프만은 현직 기사다.<br>미카가 막 글자를 떼었을 어린 시절, 아버지는 어머니의 다음 책 소재를 위해 함께 외지를 여행하고 있었고, 그동안 어린 미카를 돌보는 건 형인 호프만의 몫이 되었다.<br>그러나 형은 기사단 동료들과 몰려다니며 낮에는 열심히 일하고, 밤에는 술을 퍼마시며 불규칙하게 생활했으니, 동생을 돌볼 겨를이 있을 리가 없었다.<br>오히려 일찍 철이 든 어린 미카가 낮에는 자신을, 밤에는 형을 돌보았다. 대부분의 아이가 걱정 없이 뛰어놀 때, 미카는 벌써부터 본인의 삶을 관리했고, 더 나아가 호프만의 의식주까지 챙겼다.<br>부모는 매주 몬드로 사람을 보내 두 아이에게 소식을 전하곤 했는데, 필력이 좋은 모친이 묘사한 여행길의 풍경은 마치 동화처럼 심금을 울렸다. 어린 미카는 편지 내용과 지도를 대조해보며 부모의 위치를 확인하고 그들의 여행 노선을 그리곤 했다. 두 사람이 길에서 겪은 기묘한 경험을 상상하는 것은 미카의 가장 큰 행복이었다.<br>그렇게 점점 미카는 지도 보는 걸 좋아하게 됐고, 수많은 지형을 완벽하게 외울 수 있게 됐다.<br>안타깝게도 호프만이 찬물을 끼얹었지만 말이다. 「부모님이 남기고 간 몬드 지도는 완전 구식이야. 게다가 처음 만들어질 때부터 오류도 많았지. 너 쓸데없는 짓을 한 거라고」<br>어쩔 수 없는 일이었다——자유롭게 야외를 누빌 수 있는 이는 대부분 모험가가 되어 의뢰와 모라만을 좇았으니까. 지도는? 쓸 수만 있으면 아무래도 상관없었다.<br>반대로 지도 제작이 가능한 사람들은 전투에 취약했기에 직접 밖을 떠도는 것은 너무 위험했다. 한정적인 수입으로 경호원을 고용하는 것 역시 불가능했다.<br>기사단 예산이 남아도는 날이 오면 전문가를 통해 이 문제를 해결할 수 있을지도 모른다. 다만 지금의 평화로운 몬드에서 이 일이 언제쯤에나 언급될진 알 수 없었다.<br>어린 미카는 생각했다. 부모처럼 지도 곳곳을 누비며 발닿는 모든 곳의 상황을 기록하는 것… 그것보다 의미 있는 일은 세상에 없으리라.<br>그렇게 미카는 인생의 목표를 세우게 됐다.<br>「그러면 내가 지도를 만드는 전문가가 될래」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "When Mika's parents returned to Mondstadt, they were delighted to hear of Mika's new-found goal and promised to do whatever they could to support him.<br>From that day on, Mika dedicated most of his time to poring over geography books and assiduously honing his drawing skills in the library.<br>Lisa took a liking to this polite, gifted yet hardworking child and often recommended books to him, guiding him towards the most efficient path.<br>After some time, Mika gained Lisa's recognition — \"With your current skills and abilities, you just might qualify for studying at the Akademiya.\"<br>It was then that Mika began looking for opportunities to put his knowledge to the test. As it happens, Ella Musk, whom he had gotten acquainted with while studying at the library, happened to be looking for a guide for a language exchange trip to the secluded wilderness.<br>And that became Mika's first real expedition. Though they did safely arrive at their destination, due to an error in Ella Musk's word choice, the pair ended up getting beaten by the hilichurls.<br>Mika concluded that this setback was due to his lack of combat prowess. \"I need to learn how to protect myself,\" he thought, \"or I won't be able to guarantee the success of my expeditions to unfamiliar areas.\"<br>Thereafter, Mika rode the momentum from his time spent learning in the library and began to learn fighting techniques from his brother. Luckily, Mika had a strong constitution and quickly grasped the basics.<br>It happened that the Knights of Favonius had just drafted their plan for an expedition set to depart three years later. They were still looking to recruit a few more members to fill some positions, and \"Front-Line Surveyor\" was among the open spots.<br>This role had strict prerequisites: those applying for the position should have some level of expertise in cartography, and due to potentially dangerous conditions, they would be leading the team from the front lines, making combat skills a must.<br>This was Mika's chance, but it all felt too much like a dream...<br>Mika initially believed that he would be invited into the team as an external consultant, but the position of Front-Line Surveyor would no doubt make him a full-fledged member of the expedition — and one crucial to the entire team. He was daunted by the thought at first, afraid that he wasn't worthy of such an important role that according to him, \"only the strongest would qualify for.\"<br>His doubts were soon dispelled by his father and brother's encouragement, and he remembers their words to this day:<br>\"You don't have to ask too much of yourself. Doing your best to help will be more than enough.\"<br>\"Most of the knights are just ordinary people like us, but once we put our strengths together as a team, even the strongest of adventurers would struggle to prove our equal.\"<br>Thus, Mika seized the opportunity and signed up for the position.<br>He felt reassured that he would, at least, be dedicating his time to what he loved.",
+                "Title": "캐릭터 스토리2",
+                "Content": "부모가 몬드로 돌아왔을 때 미카는 그들에게 자신의 꿈을 전했고, 그들은 기뻐하며 미카를 지지하겠노라고 약속했다.<br>그날부터 미카는 대부분 시간을 도서관에서 티바트의 지리 지식을 익히고 그림 실력을 연마하며 보냈다.<br>리사는 이 재능 있고 노력하는 예의 바른 아이를 좋게 보고, 미카를 위해 관련 서적을 찾아주거나 시행착오를 겪지 않게 방향을 인도해주곤 했다.<br>오랜 시간 매진한 끝에 미카의 실력은 리사의 인정을 받을 수 있었다. 「지금 네 실력이면 아카데미아 입학 시험을 통과할지도 모르겠는걸」<br>이후 미카는 밖으로 나가 탐사할 기회를 노리기 시작했다. 그때 마침 도서관에서 알게 된 가이드 엘라 · 머스크가 츄츄족과의 교류를 위해 외진 곳으로 데려다 달라고 말했다.<br>그것이 미카의 첫 번째 일이었다. 비록 안전하게 목적지에 도착한 뒤 소통에 문제가 생기는 바람에 결국 츄츄족에게 얻어터졌지만….<br>미카는 그날의 실패가 자신의 힘이 부족한 탓이라고 여겼다. 「스스로를 지키는 법을 모른다면 낯선 지역을 순조롭게 탐사하는 것은 불가능해」<br>미카는 지리를 공부할 때 쓰던 열정을 다시 한번 끌어올려 형과 함께 혹독하게 전투 기술을 익혔다. 체질이 나쁘지 않았던 덕분일까, 미카는 빠르게 그럴듯한 모습을 갖춰갔다.<br>그리고 바로 이때 기사단이 3년 뒤에 떠나는 원정의 초기 계획이 세워졌다. 그들은 부족한 인원을 보충해야 했는데, 그중엔 「전선 측량사」 자리도 포함되어 있었다.<br>「전선 측량사」의 조건은 매우 까다로웠다. 응시자는 일정 수준의 지도 제작 능력뿐만 아니라, 환경이 위험한 만큼 장기간 부대의 돌격대 역할을 해야 했기에 위험한 마물에 맞서 싸울 줄도 알아야 했다.<br>미카가 바라던 기회였다. 상황은 예상보다 훨씬 완벽했다. 무서울 만큼…<br>외부 고문으로서 원정대에 합류하게 될 거라는 미카의 예상과는 달리 기사단이 원한 것은 정식 기사였다. 그것도 선봉에 서는 정예 기사. 그는 한때 본인이 「강자에게만 어울리는」 이 위치에 부족할까 두려워했다.<br>하지만 그의 이런 마음은 아버지와 형의 격려 아래 희미해졌다. 그들이 당시 했던 말을 미카는 기억한다.<br>「스스로에게 너무 무리한 요구를 하지 마. 팀을 위해 최선을 다하면 그걸로 할 일은 다 한 거야」<br>「페보니우스 기사는 대부분 우리 같은 평범한 사람들이야. 평범한 기사들도 훌륭한 팀워크로 홀로 행동하는 강자 못지 않게 임무를 완수해내지」<br>그렇게 그는 기회를 잡기로 마음먹고 페보니우스 기사단에 입단을 신청했다.<br>미래의 업무가 본인이 사랑해 마지않는 일이라는 것을 떠올리니, 미카의 불안감은 언제 그랬냐는 듯 사라졌다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Word of Mika signing up for the expedition spread like wildfire throughout the Knights of Favonius.<br>\"Huffman's little brother will be joining us! The little kid who always takes care of that drunkard will be joining the Knights!\"<br>The anxiety from unexpectedly becoming the center of attention made his breaths quicken as his heart pounded — Mika was afraid of failing the Knights' assessment and disgracing his father, ruining his brother's career, or worse, ruining the reputation of his family name.<br>Considering that many members of the Schmidt family had already joined their ranks, the Knights of Favonius decided to raise the bar for entry and make the whole assessment process public in order to make the selection as fair as possible.<br>Taking real-life scenarios into consideration, lead examiner Kaeya came up with a series of challenges that strictly assessed the participants' abilities:<br>Hiking up Dragonspine while wearing full armor and carrying a heavy load;<br>Mapping out a monster-infested region without the aid of any reference material...<br>Luckily, Mika came well-prepared and gave it his all, eventually passing the most difficult challenge and becoming one of three successful candidates.<br>The other two candidates had both received Mika's aid along the way as well — to him, they were more like future teammates than competitors, in any case.<br>Mika's excellent exhibition of teamwork gained the recognition of Grand Master Varka, who allocated the two other new recruits to the Cavalry Company and Investigation Team, while personally taking Mika in to go with him on his expedition.<br>Every week, Varka would teach Mika combat techniques and give him assorted \"homework\" to complete.<br>Mika would later join the Reconnaissance Company. Communicating with its rather unusual Captain further strengthened his communication skills, which would help him greatly when working with the elite knights of the expedition team.<br>After joining the Knights, Mika honed his cartography skills while investigating dangerous locations as a Front-Line Surveyor while receiving pointers on how he might improve his other skills from Varka.<br>The diligent young recruit quickly became a calm and reliable knight — though it seems as though he has yet to realize that himself.",
+                "Title": "캐릭터 스토리3",
+                "Content": "미카의 선발 참여 소식은 빠르게 페보니우스 기사단 내부에 퍼졌다.<br>「호프만의 동생이 기사단에 들어오려 한대! 술주정뱅이를 챙기는 미카가 온다!」<br>순진한 미카는 그가 주목받게 될 줄은 상상도 못 했다. 긴장한 탓에 호흡이 빨라지고 심장이 요동쳤다. 잘못해서 아버지를 부끄럽게 하고, 형에게 누가 되고, 나아가 슈미트 가문의 이름에 먹칠을 할까 두려웠다.<br>기사단에 슈미트 가문 사람이 많았기 때문에 선발의 공평성을 위해 기사단은 시험 난이도를 높이고 대중에게 선발 과정을 공개하기로 했다.<br>원정에서 겪을 실제 상황에 대비해 시험관인 케이아는 잔인하리만치 엄격한 문제를 준비했다.<br>「완전 무장하고 무거운 짐을 진 채 한정적인 보급만으로 제한 시간 내 드래곤 스파인 산 중턱에 도달하기」<br>「아무런 정보가 없는 상황에서 마물의 공격을 견디며 특정 구역의 지도 새로 제작하기…」<br>다행히 미카는 충분한 준비가 되어있었기에 최선을 다해 고난이도의 선발 시험을 통과하고 세 명의 합격자 중 하나가 될 수 있었다.<br>다른 두 명의 합격자는 시험 과정 중 많든 적든 미카에게 도움을 받았다. 미카에게 있어 그들은 경쟁 상대가 아닌 미래의 동료였으니까.<br>바르카 대단장은 이 단체정신이 강한 신인을 매우 마음에 들어 했다. 그는 다른 두 명을 각각 기병대와 수사대에 배치하고, 미카는 원정에 데려갔다.<br>그와 동시에 바르카는 매주 따로 시간을 내 미카에게 전투 기술을 가르치고 그에게 이런저런 「숙제」를 내줬다.<br>이후 미카는 유격대에 배치되었다. 독특한 성격의 대장과의 교류는 미카에게 있어 단체 소통 능력을 연마하는 시간이었고, 덕분에 엘리트 집단인 원정대에 보다 잘 적응할 수 있었다.<br>그렇게 미카는 기사단에 합류한 뒤로 유격대의 잡일을 도우며 전선 측량사로서 위험 지역에서의 경험을 쌓았다. 또한, 바르카의 가르침을 통해 지도 제작 외의 능력도 착실히 쌓아갔다.<br>성실하고 젊은 새내기 기사 미카는 나날이 성장해 믿음직스러운 존재가 되어갔다. 정작 본인은 그 사실을 모르고 있었지만 말이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "As Mika continuously refined his skills in real-life combat, he became a core member of the Reconnaissance Company in less than two years, completing countless missions alongside his teammates.<br>The scheduled date drew near, and the expedition team was soon about to depart.<br>At the send-off party, Grand Master Varka was pleasantly surprised by the shiny new Vision on Mika's right wrist. But after personally inviting Mika to spar, he concluded that Mika's current abilities were \"remarkable, but far from enough.\"<br>Mika didn't figure out what that meant until the expedition team entered a dangerous restricted area, where he finally saw with his own eyes the monsters Grand Master Varka had used as a reference when judging his powers.<br>Those unnamable, wandering creatures could become a nightmare for any knight unfortunate enough to stray away from the team.<br>The speed of their scouts in the vanguard determined how fast the whole expedition team proceeded, so during the days when the team was the busiest, Mika could only rest for half an hour a day.<br>It was Mika's first time working under such high pressure, and he did so with great difficulty. Not to mention that apart from dangers of the unknown, the expedition team was under the watchful gaze of another party...<br>One day, when Mika was getting ready to call it a night, he received a warning from another scout that the Knights had encountered enemies.<br>When Mika hurried on scene, Varka had already drawn up battle lines with his trusty subordinates.<br>In the depths of the pitch-dark night, Mika could vaguely make out a line of soldiers, silently standing there as if they were lifeless war machines.<br>And right in the middle of the enemy formation was a dark, distinct silhouette. Even though torches lit the area, Mika could see nothing but their eerily dark blue eyes that seemed to glow with an uncanny aura.<br>At his teammate's reminder, Mika learned of their identity — the Fatui Harbinger known as \"The Captain\" and his direct, elite subordinates.<br>As it turned out, their vanguard had bumped into Fatui scouts and an altercation had ensued, resulting in both sides getting jumpy and continuously requesting reinforcements, eventually alerting their respective commanders.<br>The scent of gunpowder was thick in the air, the sense of crisis turned Mika's limbs numb and cold.<br>He couldn't help visualizing the confrontation escalating into an armed conflict, and what he should do if such a thing were to happen...<br>The Harbinger, in particular — Mika knew that he would be utterly helpless to parry a single half-hearted swipe from this person.<br>His jumbled thoughts and exhaustion made it difficult to breathe or focus.<br>Varka, however, seemed completely unfazed. He greeted the Harbinger from afar and walked towards him with his weapon in hand. The Captain, too, signaled his men to stand by as he began slowly stepping forward.<br>As the tension between the two parties reached its peak, Varka and The Captain briefly conversed and seemed to reach an agreement.<br>The dark silhouette raised his arm, and the ghostly shadows of the Fatui soldiers silently turned and departed with him.<br>The Knights all heaved a sigh of relief, and some were even trembling with fear. But when Varka returned to the Knights' formation, he looked as relaxed as ever.<br>\"Well, that was a surprise! If it weren't for our unique circumstances, I would've loved to invite him for a duel!\"<br>\"And it's not like he's a stubborn fellow. He's well aware that engaging in battle in a strange and foreign land would've been disadvantageous for both of us.\"<br>It was only then that Mika realized they had been on the precipice of war, and conflict had been avoided only because the Grand Master had been there to prevent it.<br>The Captain's overpowering presence and the calmness with which Grand Master Varka handled the crisis both left a profound impression in Mika's mind.<br>Mika reflected on this experience for a long time and concluded that although he had been improving in strength, he still had a long way to go when it came to dealing with situations like that.<br>There was more to be done than just doing his best to help the team. He had to work harder to become a reliable Knight who could handle all manner of incidents...",
+                "Title": "캐릭터 스토리4",
+                "Content": "장기간 실전을 통해 단련한 덕분에 미카는 2년도 안 돼 유격대의 핵심 멤버가 되었고, 셀 수 없이 많은 임무를 완수했다.<br>그리고 계획한 날짜가 다가와 원정대는 출발을 앞두고 있었다.<br>원정대를 배웅하는 연회에서 바르카 대단장은 미카 오른팔의 「신의 눈」을 보고는 놀란 기색을 비쳤다. 하지만 미카를 이리저리 살피더니 「좋군. 하지만 아직 한참 멀었다」라는 평가를 내렸다.<br>당시 미카는 대단장의 말을 이해하지 못했지만, 원정이 시작되고 위험 지역의 깊은 곳까지 들어가고서야 대단장의 평가가 어떤 마물과 비교해서 나온 건지 알 수 있었다.<br>이름을 정의하기 어려운, 떠도는 「그것」들은 낙오된 기사들에게 악몽 그 자체였다.<br>돌격대의 탐사 속도가 원정대의 전진 속도로 이어졌기에, 탐사가 잦은 날 미카의 수면 시간은 30분밖에 되지 않았다.<br>전에 없던 압박이 미카를 짓눌렀다. 거기에 알 수 없는 위험과 더불어 호시탐탐 기회를 엿보는 다른 세력까지 있었으니 오죽할까…<br>어느 피로한 밤, 휴식을 취하려던 미카는 다른 돌격대의 경고를 받게 됐다. 「기사단이 적습을 당했다」<br>미카가 급하게 현장에 도착했을 땐 바르카가 이미 유능한 부하들과 함께 적의 포위를 뚫은 상태였다.<br>밤의 장막이 내려앉은 어둠 속으로 거대한 병사들로 이루어진 벽이 어렴풋이 보였다. 그들은 마치 생기 없는 전쟁 기계처럼 아무런 말도 없이 우뚝 서 있었다.<br>적의 전선 중앙에 칠흑같이 검고, 날카로운 그림자가 보였다. 그 얼굴은 불빛에 드러나지 않았지만, 차가운 푸른 눈만은 사람의 혼을 사로잡을 듯한 어두운 빛을 내뿜고 있었다.<br>동료를 통해 미카는 상대방이 우인단 집행관 「카피타노」와 그의 부하들이란 것을 알 수 있었다.<br>페보니우스 기사단 돌격대가 우인단 초병을 맞닥뜨려 마찰이 생겼고, 양측이 잔뜩 긴장한 채로 계속해서 원군을 요청하는 바람에 결국 양측의 최고 사령관까지 나서게 된 것이었다.<br>공기 중에 화약 연기가 짙게 퍼졌고, 위기감이 미카의 머릿속에 번지며 그의 사지를 마비시키고 손발을 차갑게 식혔다.<br>미카는 끊임없이 생각했다. 「충돌이 일어나면 어떻게 해야 할까…」<br>「특히 저 집행관을 어쩌지?」 미카는 자신이 그의 공격을 단 한 차례도 막지 못할 거란 생각이 들었다.<br>뒤죽박죽된 생각과 짙은 피로감은 미카의 호흡을 재촉하며 집중력을 흩트렸다.<br>하지만 바르카는 여유로운 태도로 상대에게 인사를 건넨 뒤 무기를 든 채 「카피타노」를 향해 걸어갔다. 「카피타노」도 부하들에게 대기 명령을 내리곤 천천히 앞으로 나섰다.<br>긴장감이 최고조에 달했을 때 바르카와 「카피타노」가 짧은 교섭을 진행했다.<br>그리고 칠흑의 그림자는 손을 들었고, 우인단의 정예병들은 그와 함께 자리를 떠났다. 마치 유령처럼 조용히, 흔적도 남기지 않은 채로…<br>현장에 있던 페보니우스 기사들은 안도의 한숨을 내쉬었다. 그중 몇몇은 여전히 벌벌 떨고 있었다. 하지만 기사단원들에게 돌아온 바르카는 여전히 여유로운 태도로 말했다.<br>「정말 우연찮은 만남이군! 상황이 특수하지만 않았어도 한 판 겨뤄봤을 텐데 말이야!」<br>「말이 안 통하는 자는 아니야. 낯선 땅에서 싸워봤자 우리 모두에게 좋을 게 없다는 걸 잘 알았던 거지…」<br>그제서야 미카는 방금까지 본인이 전장의 도화선 위에 있었다는 것을 깨달았다. 도화선에 불이 붙지 않아 천만다행이었다.<br>「카피타노」의 엄청난 위압감과 대단장이 위기를 처리할 때의 신중함… 그 장면들이 미카의 뇌리에 깊숙이 박혔다.<br>그는 한참을 반성했다. 「실력이 빠르게 늘고 있다곤 하지만, 정말 아직 한참 멀었어. 이런 상황을 전혀 대비하지 못했으니까」<br>「팀에 공헌하는 것으로는 부족해. 더욱 노력해야만 해. 모든 돌발 상황에 맞설 수 있게 더 믿음직스러워져야 해…」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Fortunately, Mika would not run into anything exceedingly dangerous during the expedition and smoothly made it past that most difficult period.<br>During Mondstadt's Weinlesefest, Mika returned to Mondstadt with Grand Master Varka's letter and resumed his post in the Reconnaissance Company.<br>The members of the Reconnaissance Company were both excited at his return and surprised at the astonishing progress he had made — for he could now easily complete tasks that usually required three forward scouts.<br>And considering that the Grand Master's letter had vaguely mentioned the Fatui, and that Mika had been a key member on the expedition under Varka's direct command... His teammates quickly connected the dots and a strange chain of logic emerged:<br>\"Mika fought against the Fatui! Mika might've fought against Fatui elites! Mika must've fought alongside the Grand Master and won a battle against a Fatui Harbinger!\"<br>\"How else could he have become this strong all of a sudden? Mika's our hero! He can now do anything for us!\"<br>Truth be told, Mika had simply accrued a great deal of experience — the other Knights who had gone had also made progress to varying extents. They simply had yet to return, and thus no valid comparison could be made.<br>Mika didn't know how to deal with all the absurd rumors, and so he consulted Jean and Kaeya for advice.<br>Jean informed the leader of each company to remain rational and refrain from spreading rumors based purely on speculation. Besides, many matters regarding the expedition were considered highly confidential and should be treated with discretion.<br>Kaeya, on the other hand, seemed to enjoy joking about the rumors. Members of the Knights of Favonius all more or less held some sort of dislike for the Fatui, and a rumor that says \"Mika gave the Fatui a good beating\" could very well boost morale.<br>Whatever the case, Mika felt greatly reassured now that the Acting Grand Master had been made aware of the situation and was comforted to know that he hadn't caused any trouble for anyone.<br>He reported to duty as usual and made sure he did all he could to help others.<br>But the exaggerated rumors couldn't be un-spread, and Mika has found that gaining too much trust comes with its own fair share of difficulties...<br>Recently, more Knights have been coming up to him to borrow a new map, ask for help maintaining a weapon, or request a share of the Reconnaissance Company's field rations.<br>All of them seem to hope that some of his powers might rub off on them so that they can become stronger quickly, just like him.",
+                "Title": "캐릭터 스토리5",
+                "Content": "다행히 이후의 원정에는 더 이상 이렇다 할 위험이 없어 미카는 순조롭게 어려운 시기를 견뎌냈다.<br>몬드의 「돌아온 바람의 와인 축제」 기간, 미카는 대단장의 편지를 들고 몬드로 돌아와 다시 유격대에 합류했다.<br>유격대 동료들은 기쁨과 그 이상의 놀라움을 동시에 느꼈다. 미카의 실력이 일취월장한 탓이었다. 원래라면 세 명의 돌격 대원이 해야 할 일을 미카 혼자 할 수 있게 된 것이다.<br>대단장의 편지에 어렴풋이 적힌 우인단 이야기와 미카가 대단장이 아끼는 부하라는 사실이 더해져… 동료들 사이에서 이상한 추측과 결론이 완성됐다.<br>「미카가 우인단과 붙었대! 미카가 우인단의 정예병과 싸웠다나 봐! 미카가 대단장과 함께 우인단의 집행관에 맞섰다던데!」<br>「그게 아니고서야 미카가 갑자기 강해 이유가 없잖아! 이제 미카는 우리의 영웅이야! 무슨 일이든 미카한테 부탁하자!」<br>사실 미카는 원정에서 충분히 단련됐을 뿐이었다. 다른 페보니우스 기사들도 각자의 성과를 얻었지만, 아직 돌아오지 않아 비교할 대상이 없을 뿐이었다.<br>이러한 말도 안 되는 소문에 미카는 어쩔 줄 몰라 하며 진과 케이아에게 도움을 청했다.<br>진은 모든 소대의 책임자들에게 근거 없는 소문을 퍼뜨리지 말고 이성을 유지하라고 이르며, 원정에서의 일들은 군사 기밀이니 신중하게 처리해야 한다는 말을 덧붙였다.<br>하지만 케이아는 그녀와 달리 오히려 즐거워했다. 페보니우스 기사단원들 사이에서 우인단에 대한 불만이 새어 나오던 차에 마침 들린 「미카가 우인단을 혼내줬다」는 소식은 단원들의 사기를 올리는 데 도움이 된다고 여긴 것이다.<br>어찌 됐든 단장 대행도 이 사실을 알게 됐고, 딱히 누구한테 피해가 가지도 않았기에… 미카도 더 이상 당황해하지 않았다.<br>그는 여전히 성실했고 도움을 바라는 동료에게 최선을 다했다.<br>다만 너무 과장된 소문 탓에 지나치게 그를 믿는 자가 생겨 곤란할 뿐이었다…<br>최근 미카에게 새로운 지도를 빌리거나 무기 정비를 요청하고, 더 나아가 유격대 행군 식사를 해달라는 동료가 늘었다.<br>다들 「전선 측량사의 기운」을 받아 미카처럼 빠르게 강해지길 바라는 것 같았다.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Multipurpose Front-Line Surveying Device",
-                "Content": "An intricate book-shaped device Mika carries with him wherever he goes.<br>It was developed by Mika and technicians from the Investigation Team, and its key components were made using Albedo's latest alchemical creations.<br>A notebook is embedded in the device's interior that can be used to record information. Designed to facilitate the quick production and use of maps, each of its pages can be conveniently removed and replaced.<br>An elaborate pattern is carved on to the back panel of the device. Channeling elemental power into the carving will activate the prism-shaped component outside said panel, which will in turn fire a \"wavebeam\" towards a fan-shaped target region.<br>The distance between the device and the target region can then be accurately calculated using the time taken for the beam to bounce back. By increasing both the frequency and amplitude of the beam, the device will generate a sketch of a small area of terrain.<br>This function can greatly improve the accuracy of a map, but regrettably, everything else — including the statistical information and calculations regarding the terrain in question — has to be computed in the user's mind.<br>Only those with excellent spatial reasoning skills and an extensive knowledge of the target terrain are capable of making full use of this function.<br>Thus, Mika became the only Front-Line Surveyor who could use the device without difficulty, and its overall usage rate is not very high.<br>There had been other improved devices originally planned for distribution to other teams, but they have been put into storage, to be used as spare parts for Mika's device.<br>The device is Mika's trustiest helper in his work and a symbol of honor for being the best surveyor, but Mika has never once mentioned its impressive features to others.<br>To Mika, that feels too much like bragging, not to mention that it could potentially give Albedo extra work... Troubling others is the last thing Mika ever wants, after all.",
+                "Title": "「복합 전선 측량 장치」",
+                "Content": "미카가 항상 지니고 다니는 정교한 장치. 두꺼운 책 모양을 하고 있다.<br>이 장치는 미카와 수사대의 기술자가 함께 개발한 것으로 주요 부품은 알베도의 최신 연금술 성과를 사용했다.<br>장치 내부엔 노트가 내장되어 있어 정보 기록이 가능하며, 편리한 지도 제작을 위해 페이지마다 빠른 분리 교체가 가능하다.<br>장치의 후면 패널에는 정교한 문양이 새겨져 있으며, 문양에 원소의 힘을 주입하면 패널 외부의 마름모 형태의 부품이 활성화되며 목표에 탐사용 「빔」을 발사한다.<br>목표물에 부딪힌 후 돌아오는 시간차를 통해 「빔」은 제법 정확한 거리를 측정할 수 있다. 게다가 「빔」의 너비를 키워 빠르게 연속으로 발사하면 작은 범위의 지형을 입체적으로 그려낼 수도 있다.<br>해당 기능은 지도를 더욱 정확하게 제작할 수 있게 했다. 탐색을 통해 얻은 정보를 계산하는 것은 사용자가 직접 해야 한다는 단점이 있지만 말이다.<br>따라서 목표 지형에 익숙하며 평면 지도를 정확하게 기억하고 공간인지 능력이 뛰어난 정예 인원만이 이 기능을 원활하게 사용할 수 있다.<br>그 조건에 부합하는 게 미카뿐이라는 게 문제라면 문제였는지, 장치의 사용 빈도는 그리 높지 않았다.<br>결국 다른 소대에 보급 예정이었던 개량형 장치들도 미카가 쓰는 장치의 부품이 되어버렸다.<br>장치는 미카가 최고의 전선 측량사가 될 수 있게 도운 유능한 조수이자 명예의 상징이었지만, 그는 그 뛰어남을 남들에게 떠들어대고 다니지 않았다.<br>너무 자랑하는 것 같기도 하고, 자칫 알베도에게 끌려가 추가 근무를 하게 될지도 모르니, 곤란한 일은… 미연에 방지하는 게 좋을 테니까",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Mika was once in a life-or-death situation.<br>This was not long after he joined the Reconnaissance Company — the information on a certain area was no longer valid, and Mika had taken up the task to update the details of its terrain on his own.<br>He slowly crept into the ruins, only to accidentally knock off a piece of stone from the broken wall, alerting two Abyss Mages lurking in the dark.<br>As the flames intertwined, a rush of elemental power instantly engulfed him as if it was about to crush him into pieces and turn him into the monsters' next meal.<br>Pain and panic flooded his senses, and only one thought remained in his consciousness — he needed to escape and warn others.<br>\"These monsters... They'd be a threat to even the most experienced members in the company...!\"<br>It was the responsibility of a front-line land surveyor to keep their teammates from dangerous situations like this.<br>The Abyss Mages shrieked in glee and were about to command other monsters to come out of hiding when a spinning spear tore the curtain of flames apart. An icy mist burst across the ruins, clearing the unbearable heat in an instant.<br>When the Abyss Mages finally made sense of the situation, Mika had already fled far away, though still apologizing loudly enough for the monsters to hear:<br>\"I'm sorry! I'll remember to knock before entering next time. That way, my seniors can fight you fair and square!\"<br>\"Next time\" soon came — the Reconnaissance Company's main force were notified of the monsters and swiftly but cautiously eliminated the threat.<br>They were surprised to find that both of the Abyss Mages' shields had already become quite badly battered, and gazing upon the radiant glow from the Vision on Mika's right wrist, they seemed to realize something...<br>That day, the Reconnaissance Company's dinner was especially sumptuous. Everyone raised their glass to celebrate, while Mika himself seemed to be in shock, unable to wrap his head around what was happening.",
+                "Title": "신의 눈",
+                "Content": "미카도 생사의 기로에 섰던 적이 있다.<br>유격대에 합류한 지 얼마 안 됐을 때 미카는 어느 임무를 받았는데, 항상 그래왔던 것처럼 지형을 다시 세세하게 기록하기 위해 홀로 정보의 유효기간이 지나버린 구역으로 향했다.<br>그는 최대한 발소리를 죽인 채 폐허에 들어갔지만, 실수로 벼랑 위의 돌을 건드려 어둠 속에 있던 심연 메이지 둘의 시선을 끌고 말았다.<br>뜨거운 불꽃이 눈앞을 뒤엎으며 원소의 힘이 미카를 집어삼켰다. 그를 완전히 으깨 마물의 간식으로 만들 기세였다.<br>고통과 혼란이 감각에 스며드는 와중에 단 하나의 생각이 미카의 의식에 떠올랐다——적에게서 벗어나 후방에 있는 동료들에게 경고해야만 한다.<br>「유격대 선배님들도… 이런 식으로 습격 당했다간 위험할 거야!」<br>동료들이 이런 위험을 겪지 않게 하는 것이 전선 측량사의 의무이기에.<br>두 심연 메이지가 잔뜩 신이 나 숨어있던 다른 마물들을 부르려던 순간, 긴 창이 회전하며 불의 장막을 찢었고 공기를 가득 메운 얼음 안개가 폐허의 열기를 잠재웠다.<br>심연 메이지들이 다시 정신을 차렸을 때, 미카는 큰 소리로 사과하며 멀리 도망간 뒤였다.<br>「미안합니다! 다음번에는 노크하고 들어올게요. 선배님들이 여러분과 정정당당하게 대결해주실 거예요!」<br>미카가 말한 「다음」은 참으로 빨리 돌아왔다. 소식을 접한 유격대가 현장으로 달려가 신중하게 복병을 제거한 것이다.<br>동료들은 두 심연 메이지의 원소 보호막이 깨져있는 것을 보고 놀랐다. 그러다 미카의 오른손에서 빛나는 「신의 눈」을 발견하고서야 무언가를 깨달은 듯 고개를 끄덕였다….<br>그리고 그날, 유격대의 저녁 식사는 그 어느 때보다 풍성했고 모두가 미카를 위해 축하주를 들었다. 그 와중에 상황 파악을 못 한 미카만이 어리둥절한 반응을 보일 뿐이었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Mika, Front-Line Land Surveyor, Knights of Favonius Reconnaissance Company, reporting in. It's an honor to fight alongside you. If there's anything I can do to support you, just let me know and I'll get to it right away. Anyway, I'll make every effort to navigate us safely and report accurate intel on the enemy!",
+                "Title": "첫 만남…",
+                "Content": "페보니우스 기사단 유격대 소속, 전선 측량사 미카 보고드립니다. 여행자님과 함께 싸우는 것은 제게 큰 영광이니 마음껏 명령을 내려주세요…. 최선을 다해서 길을 찾고 적을 파악하겠습니다!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Staying on Target",
-                "Content": "We'd better stay battle ready... Our next mission could start at any time.",
+                "Title": "잡담 · 목표",
+                "Content": "어서 정비해야지, 다음 임무가 언제 들어올지 모르니까",
                 "Tips": []
             },
             {
-                "Title": "Chat: Situation Report",
-                "Content": "Verifying our current position, measuring distance to target area... Alright, I've recorded the terrain conditions.",
+                "Title": "잡담 · 기록 현황",
+                "Content": "현재 위치 확인, 목표물까지의 거리 측정 중… 좋아, 지리 상황 기록은 완료했어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Establishing a Route",
-                "Content": "No matter what kind of environment you may find yourself in, with thorough reconnaissance, you should be able to establish a safe route.",
+                "Title": "잡담 · 길 탐사",
+                "Content": "어떤 환경에서라도 주변을 자세히 탐색하면 길을 찾을 수 있지",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Ahh, the rain is really coming down... let's just hope the conditions out here won't get too muddy. Otherwise, I'll need to help everyone clean their boots, and there won't be enough time to prepare a meal...",
+                "Title": "비가 올 때…",
+                "Content": "비가 많이 오네요…. 이러다 땅이 질어지면 모두의 신발을 닦느라 식사 준비 시간도 모자라질 텐데 걱정이에요",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Thunder can mask the sound of movement, which is why it's our friend.",
+                "Title": "번개가 칠 때…",
+                "Content": "천둥소리는 기척을 감춰주니, 우리의 좋은 친구라고 할 수 있죠",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Freshly fallen snow may be beautiful, but it masks the more nuanced features of terrain, which can be a pain.",
+                "Title": "눈이 올 때…",
+                "Content": "눈은 예쁘지만, 기존의 지형을 덮어버리곤 해서 그다지 좋아하진 않아요",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The sun is out and visibility is excellent... Perfect conditions for observation. Couldn't ask for anything better!",
+                "Title": "햇살이 좋을 때…",
+                "Content": "햇살도 따사롭고 가시거리는 충분해 완벽한 측량 조건이 갖춰졌습니다. 음, 기분 좋네요!",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Huh... Could this wind be a sign from the Anemo Archon? Or is it just a result of the terrain's effects on the atmosphere...",
+                "Title": "강풍이 불 때…",
+                "Content": "이 바람은… 바람 신의 의지일까요, 아니면 지형이 대기에 미친 영향일까요?",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Oh, good morning! ...I prepared the breakfast we usually eat in the expeditionary force. If you don't mind, maybe you could tell me our plan of action for today while you eat.",
+                "Title": "아침 인사…",
+                "Content": "앗! 좋은 아침입니다. 원정대에서 자주 먹던 식사를 준비해 봤는데, 괜찮으시면 같이 드시면서 오늘의 계획을 말씀해 주실래요?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Oh, please wait a moment, our meal's almost ready! Field ration no.3 — it's the Reconnaissance Company's favorite. I'll check the nearby area again shortly to see if there are any suitable places for a short rest.",
+                "Title": "점심 인사…",
+                "Content": "잠시만요, 유격대원들이 가장 좋아하는 피크닉 런치 세트 3호가 곧 완성될 거예요. 쉴 곳도 금방 찾아드릴게요…",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Dinner's served! Although it's just some basic field rations, it should still have all the nutrients you need. Please, dig in... If you have any equipment that needs maintenance, you can also give them to me.",
+                "Title": "저녁 인사…",
+                "Content": "저녁 식사 준비됐어요. 행군용 식사라 단출하지만… 영양은 풍부하니 사양하지 마세요…. 그리고 정비가 필요한 무기가 있다면 제게 맡겨주세요",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "It's getting late, and I need to get the day's survey records in order. The camp beds are ready, so why don't you have a rest? After you've recovered your energy, our midnight snack should also be ready, and we can trade posts.",
+                "Title": "굿나잇…",
+                "Content": "아직 시간이 이르니 오늘의 탐사 기록을 정리해야겠어요. 행군용 잠자리는 준비해뒀는데, 먼저 주무실래요? 쉬고 계시면 야식을 만들어 놓을게요. 그때 교대해요",
                 "Tips": []
             },
             {
-                "Title": "About Mika: Work",
-                "Content": "Hmm? What's a Front-Line Land Surveyor? Well, my duty is to scout ahead into unknown territory, survey the terrain, and identify key locations. Sometimes, we also have to deal with enemy sentries, so in addition to being able to map out the terrain, I also have to stay combat ready, know first aid, and have strong survival skills...",
+                "Title": "미카 자신에 대해 · 직무",
+                "Content": "전선 측량사요? 이 일은 동료들보다 먼저 미지의 구역에 들어가서 지형을 파악하고 최선의 위치를 찾는 거예요. 가끔은 적의 정찰병과 싸우기도 하고요. 그래서 지형 측량 외에도 전투, 의료 그리고 야외 생존 기술을 익혀야 해요",
                 "Tips": []
             },
             {
-                "Title": "About Mika: Mundane Tasks",
-                "Content": "Making camp, starting a fire, cooking food, and maintaining equipment... these are all essential tasks that must be done. If the others dislike such duties, and if I can uh, manage them to a satisfactory degree, then the least I can do is to help out... That way, everyone can have a breather and relax a little...",
+                "Title": "미카 자신에 대해 · 사소한 일",
+                "Content": "막사를 세우거나 식사를 준비하고 장비를 관리하는 일은 누군가는 해야 하잖아요. 남이 하기 싫어하는 일을 제가 그럭저럭 해낼 수 있다면, 적어도… 부담을 덜어드릴 수 있지 않을까요?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Rumors",
-                "Content": "Ah, sorry... I heard all about you when I first arrived back in Mondstadt. Super powerful people like you and Paimon usually have some kind of strict personal code. Since many super powerful people would also have a bad temper, I was afraid that if I misspoke, you might get upset. But luckily, you two are really nice, and I have nothing to worry about!",
+                "Title": "우리에 대해 · 소문",
+                "Content": "죄송해요. 몬드로 돌아온 지 얼마 안 돼서 여러분의 소문을 들었거든요. 두 분 같은 엄청난 강자들은 자신만의 원칙이 있는 법이잖아요? 성격 나쁜 분들은 작은 말실수에도 기분 나빠하시니까… 근데 두 분은 친절하셔서 얼마나 다행인지 몰라요!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Speaking in Code",
-                "Content": "Some forward scouts will use the word \"Octave\" to indicate that they've run out of arrows and are returning to camp... Or \"Vera\" to mean \"the conditions are good, we should engage the enemy\"... Hey, why don't we also come up with some code words? It'll come in handy, especially if we'll be working together long term. Go ahead, I'm good with any of your ideas!",
+                "Title": "우리에 대해 · 암호",
+                "Content": "일부 돌격대는 「옥타브」를 「화살이 떨어져 야영지로 복귀 중」이란 의미로 사용하고, 「베라」를 「상태 양호, 교전 가능」이라는 의미로 써요. 저희도 암호를 몇 개 정할까요? 그럼 앞으로 편리할 것 같아서… 뭐든 정해주시면 전 다 따를게요!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "To be honest, even I was amazed that I managed to receive a Vision. It's really come in handy, but I shouldn't completely rely on its powers. Instead, I prefer to think of it as a sort of safeguard to use in case something happens. As a member of the Knights of Favonius, I should place more importance on team cooperation, and come up with ways to overcome difficulties together with my teammates.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "사실 「신의 눈」을 얻게 돼서 저도 깜짝 놀랐어요. 많은 도움이 되는 건 사실이지만, 지나치게 기대기보단 안전장치 정도로 보고 있죠. 기사단 단원으로서 협력을 중시하고 동료분들과 함께 어려움을 헤쳐 나가는 게 더 중요하니까요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Here's a simple survey trick that you might find useful... Stretch out your arm, and raise your thumb towards the target area. Align your right eye's line of sight and your thumb to the left side of the target, and your left eye to the right side of the target, and multiply the distance between the two sides by the right multiplier... You can use this trick to estimate the height of a mountain and whether it's climbable, or the width of a river and whether you can swim across.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "아주 쉬운 거리 측정 방법이 있는데, 여행자님께도 도움이 될 거예요. 팔을 뻗고 목표물을 향해 엄지손가락을 세운 뒤, 양쪽 눈을 번갈아 가며 뜬 채 엄지손가락과 목표 사이의 거리를 재요. 그다음 거리에 숫자 하나를 곱하면 산이 얼마나 높은지, 호수가 얼마나 넓은지 미리 파악할 수 있죠",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I heard Klee mention that there's a type of plant that can relay sound... if only we could somehow carry this plant with us in the field. That way, I could instantly report back about the terrain... I could even stay near the front lines and guide our rear forces to attack enemy targets from afar with volleys of arrows.",
+                "Title": "흥미있는 일…",
+                "Content": "클레 선배 말로는 소리를 전달하는 식물이 있다던데, 그런 식물을 들고 다닐 수 있으면 좋겠네요. 그러면 언제든지 지형 상황을 보고할 수 있잖아요. 앞에서 뒤에 있는 동료들에게 적의 위치를 알려 빨리 위협을 배제할 수도 있고요",
                 "Tips": []
             },
             {
-                "Title": "About Kaeya",
-                "Content": "Before joining the Knights, I had to take a number of exams. Captain Kaeya was the main person in charge of all the testing. He was really supportive, and gave me all kinds of tips, but sometimes, I would struggle to understand what he was saying... I would get worried that I was not keeping up with his pace, and that I was letting him down...",
+                "Title": "케이아에 대해…",
+                "Content": "기사단에 들어오기 전에 정말 많은 시험을 치렀는데, 대부분 케이아 대장님이 주관하셨죠. 케이아 대장님은 항상 절 지지해 주시고 조언도 잔뜩 해주셨어요. 다만… 가끔은 대장님의 말씀을 못 알아들어서, 제가 못 따라가서 실망하시면 어쩌나 걱정도 돼요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka: Instruction",
-                "Content": "Grand Master Varka is not only a strong leader who commands respect, but also my personal combat instructor. He taught me to think on my feet and avoid engaging enemies at close combat to make up for my small stature and relative lack of stamina. Following his advice, I learned how to fight with a polearm and crossbow, and I must say, this fighting style is far more suitable to me.",
+                "Title": "바르카에 대해 · 가르침",
+                "Content": "바르카 대단장님은 존경스러운 분이에요. 제 전투 선생님이시기도 하죠. 제가 몸집이 작고 체력이 약하다며 「전투란 개념을 좀 더 넓게 생각해」, 「적과의 정면승부를 피해라」라는 가르침을 주셨어요. 그래서 창과 석궁을 사용하게 됐는데, 확실히 제게 잘 맞더라고요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka: The Captain",
-                "Content": "The Grand Master said that I need to set higher goals for myself, and strive to achieve them. I've always had that kind of attitude, but it wasn't until I was on the expedition that I realized how serious things can become... One day, I met the Fatui Harbinger known as The Captain. I can't even begin to imagine how I can deal with an opponent like him. I just... Such powerful people are really on a level of their own, I'm not even remotely close...",
+                "Title": "바르카에 대해 · 대장",
+                "Content": "대단장님은 이런 말씀도 하셨어요. 더 높은 목표를 정하고 계속해서 자신을 단련하라고. 전 제가 줄곧 그렇게 해왔다고 생각했는데, 원정 때 사태의 심각성을 알게 됐죠. 어느 날 자신을 「대장」이라 부르는 우인단 집행관을 만났는데, 그런 강자는 어떻게 상대해야 할지 조금도 감이 오지 않는 거예요. 강자의 경지는 제게 너무나도 멀었던 거죠",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "The Deputy... I mean, the Acting Grand Master is a strong and considerate leader who always makes me feel at ease. She's always out there looking after all of us. Whether it's organizing work, rendering first aid, or cooking delicious meals, there's so much I can learn from her...",
+                "Title": "진에 대해…",
+                "Content": "부단장… 아니, 단장 대행님은 사람을 편하게 해주시는 분이에요. 모두를 지켜주는 강자죠. 일 분배, 현장 의료 지원, 그리고 요리까지. 정말 배울 게 많은 분이에요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Amber",
-                "Content": "Oh? Amber the Outrider? She's the most reliable vanguard, and has amazing reconnaissance skills! The roles of Front-Line Surveyors and the Outriders are similar given that we both operate ahead of the main force. Amber has a lot of experience, and I've learned a lot of survival skills from her, as well as how to better maintain my crossbow strings and arrows.",
+                "Title": "엠버에 대해…",
+                "Content": "엠버 대장님… 아니, 엠버 선배님은 믿음직한 돌격대원이자, 정찰 분야의 강자세요! 전선 측량사도 정찰 기사처럼 다른 부대보다 먼저 움직여야 하는데, 엠버 선배는 경험이 정말 풍부하셔서 생존 기술이랑 석궁, 화살 관리하는 방법 등 많은 것을 배웠죠",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula: Tasks",
-                "Content": "Captain Eula is a strong fighter with a combat style of her own, and she's always looked out for me. When I first joined the company, she assigned me a variety of tasks, way more than what other members had, and that quickly improved my ability to adapt. Once I grew accustomed to the way she expresses herself, I was able to work together with her just fine!",
+                "Title": "유라에 대해 · 임무",
+                "Content": "유라 대장님은 전투 스타일이 독보적인 분이세요. 항상 절 챙겨주시는데, 제가 막 입대했을 때 남들보다 몇 배는 많은 임무를 주셨고, 그 덕분에 빨리 적응할 수 있었답니다. 대장님의 표현 방식에 익숙해지면 정말 좋은 분이란 걸 알 수 있어요!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula: Daily Conduct",
-                "Content": "Actually, I really admire Captain Eula. She is friendly and free-spirited, and her mental fortitude is out of this world. If other people gave me strange looks all the time and talked behind my back like they do about her, I don't think I'd be able to leave my room...",
+                "Title": "유라에 대해 · 성격",
+                "Content": "사실 전 유라 대장님이 부러워요. 상냥하고 대범하시고, 특히 내면이 정말 강인하시죠. 남들이 저를 이상한 눈으로 보며 뒤에서 수군댄다면, 전 아마 집 밖으로 나오지도 못할 거예요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Our librarian Lisa had always offered her help when I was first teaching myself how to draw maps. She even found a bunch of useful books for me to study. *sigh* If only I could be as well-learned as she is... After all, it never hurts to have more knowledge, and you never know when you might need it...",
+                "Title": "리사에 대해…",
+                "Content": "처음 지도 제작을 독학할 때, 리사 씨가 유용한 책을 많이 찾아주셨죠. 저도 리사 씨처럼 박식하면 좋겠어요. 지식엔 끝이 없고, 배운 건 결국 쓸 데가 생기지 않겠어요?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Oh? Klee? She's super cheerful, and I've heard that... she's as strong as the Grand Master himself. She's invited me to go on adventures with her before, and we always had a great time together! Although she would experiment with dangerous weapons from time to time, which means I've had to revise my maps on several occasions... But I still feel it's worth it!",
+                "Title": "클레에 대해…",
+                "Content": "클레 선배요? 정말 밝은 분이시죠. 게다가… 대단장님만큼 강한 분이시잖아요? 초대해 주셔서 같이 모험을 몇 번 떠났었는데, 정말 재밌었어요! 가끔 엄청난 무기를 테스트하시는 바람에 지도를 몇 번은 다시 그려야 했지만… 그래도 좋았어요!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "I really like that bard... He's a very talented performer, and his melodies always seem to make me feel at home. If I had to pick a tune that best represents Mondstadt, it'd definitely be one of his. It's too bad that I'm not often in the city, otherwise, I could bring him some gifts every day...",
+                "Title": "벤티에 대해…",
+                "Content": "전 그 음유시인님이 좋아요. 악기 연주의 강자시죠. 그분이 연주하는 멜로디를 듣고 있으면 집에 온 것처럼 친근한 느낌이 들어요. 몬드를 대표하는 곡을 뽑아야 한다면 전 그분의 작품에 투표할 거예요. 제가 몬드에 머무는 시간이 적어서 아쉬워요. 아니면 매일 선물을 드렸을 텐데",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "The Chief Alchemist has been very kind to me. He helped me make all the survey equipment I use in the field... I even have some pens he made that will work even when I'm hanging upside down from a tree. But it seems that making artistic sketches is quite different from making maps. I've tried to make some sketches of a target area as supplemental intel before, and word has it that Captain Albedo went silent for a long time when he saw them...",
+                "Title": "알베도에 대해…",
+                "Content": "알베도 대장님은 제 은인이세요. 제 측량 장비는 대장님께서 만들어주신 거거든요. 제 펜도 마찬가진데, 나무에 거꾸로 매달려서 써도 잘 나오죠. 하지만 지도를 그리는 거랑 그림은 크게 관련이 없나 봐요? 보충 자료 차원에서 탐사 구역을 몇 번 그려봤는데, 알베도 대장님께서 보시고 한참 동안 말이 없으셨대요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Mika: I",
-                "Content": "Hmm? You want to know more about me? Well, I'm just an ordinary person, so I don't really have any interesting stories... I guess all I could talk about is my experiences, would you be willing to hear about that?",
+                "Title": "미카에 대해 알기 · 첫 번째",
+                "Content": "제 이야기요? 전 평범한 사람이라 별로 재미없을 텐데… 제 경험담이라도 괜찮으실까요?",
                 "Tips": []
             },
             {
-                "Title": "More About Mika: II",
-                "Content": "Ever since I was a kid, I've wanted to become a cartographer, and map out every corner of Teyvat. It's only later on that I discovered the Knights of Favonius actually have that kind of role. Thanks to my father and brother's support, I was able to make it through the selection process and become a Front-Line Surveyor. This job has let me live out my dreams, and it's already brought me lots of fulfillment.",
+                "Title": "미카에 대해 알기 · 두 번째",
+                "Content": "어릴 때부터 지도 제작자가 되어 티바트의 곳곳을 그리고 싶었어요. 그러다 기사단에 딱 맞는 자리가 있다는 걸 알게 됐고, 형이랑 아버지의 지지를 받아 시험에 참여했죠. 그렇게 전선 측량사로서 이상적인 삶을 살게 되어 전 정말 행복해요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Mika: III",
-                "Content": "Everyone in the Knights of Favonius is really strong, and I feel like there's something I could learn from each member. After gaining new skills from everyone, I should also do my best to return the favor. So if there's anything the others need help with, then I'll do my best to make that happen.",
+                "Title": "미카에 대해 알기 · 세 번째",
+                "Content": "기사단 사람들은 모두 강하고 배울 점이 많아요. 덕분에 저도 새로운 기술을 많이 익혔으니 보답해야죠. 만약 누군가 절 필요로 한다면 전 최선을 다해 도울 겁니다",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Mika: IV",
-                "Content": "It seems like... after I assisted the Grand Master and Captain Eula a few times with their errands, some members of our group have begun to see me as their official messenger. If I ever misspoke, it would cause trouble for our leaders, and the blame would be all mine. So, whenever I am around others I'm unfamiliar with, I often try to only comment on things I'm absolutely confident in, which makes everyone think I'm timid. But would you say this whole situation is just a sort of misunderstanding?",
+                "Title": "미카에 대해 알기 · 네 번째",
+                "Content": "대단장님과 유라 대장님의 심부름을 몇 번 했더니, 저를 두 분의 전령으로 아시는 분들이 있더라고요. 제가 말실수라도 해서 두 분을 곤란하게 하면 안 되니까, 친숙하지 않은 동료분들과 얘기할 때는 조심스러워했더니 다들 절 소심하다고 생각하시던데, 오해겠죠?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Mika: V",
-                "Content": "You know, one good thing after coming back from the expedition is that I don't feel so worried anymore. As long as I'm not causing trouble for anyone else, then I don't really mind what anyone might think of me. The Knights of Favonius is like my second family, and I've got to master my work as a Front-Line Surveyor. My hard work can let everyone finish their tasks more smoothly and end their days with just that much less to worry about...",
+                "Title": "미카에 대해 알기 · 다섯 번째",
+                "Content": "원정을 다녀온 후에 조금은 대담해졌어요. 다른 사람이 곤란해지는 게 아니라면 남들이 저를 뭐라고 생각하든 상관 않게 됐죠. 기사단은 제게 또 다른 집이나 마찬가지예요. 그러니까 전선 측량사 역할을 완벽하게 해내서 다들 편하게 임무를 완수하고, 매일 행복하실 수 있게 해드릴 거예요",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Mika's Hobbies",
-                "Content": "Oh? My hobbies? ...I guess my favorite thing would be camping out in unknown territory. Just taking in the fresh scenery, making a cozy little camp, starting a bonfire and making some food. It really brings me happiness!",
+                "Title": "미카의 취미…",
+                "Content": "취미 말인가요… 일하는 것 외에는… 낯선 곳에서 캠핑하는 거요. 새로운 풍경 속에서 편한 야영지를 만들고 불을 지펴 맛있는 한 끼 식사를 하면, 기분이 정말 좋아지죠!",
                 "Tips": []
             },
             {
-                "Title": "Mika's Troubles",
-                "Content": "To be honest, I'm not too good at dealing with people I'm not familiar with. Maybe it's because I'm not really good at holding a conversation. Can you give me some pointers in that area?",
+                "Title": "미카의 고민…",
+                "Content": "사실 낯선 분들과 대화하는 게 어려워요. 말하는 기술이 모자라서인지… 혹시 관련해서 비결이 있을까요?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "The Grand Master said that a youngster like me needs to eat more meat, which will build more strength and physical stamina. Even though there's little chance I'll ever get really buff. I do like eating meat dishes. The others in the Reconnaissance Company seem to share this taste as well.",
+                "Title": "좋아하는 음식…",
+                "Content": "대단장님께서 제 나이 땐 고기를 많이 먹어서 힘과 체력을 길러야 한다고 하셨어요. 그런다고 근육이 생길 것 같진 않지만 확실히 고기를 좋아하긴 해요. 이런 점에선 유격대 분들과 잘 맞죠",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Unlike my brother, I can't stand the taste of alcohol. All it takes is one sip and I'd be out cold, and the others would have to go out of their way to take care of me. Even just the smell of a strong drink being opened is enough to make me dizzy.",
+                "Title": "싫어하는 음식…",
+                "Content": "형과 달리 전 술맛을 모르겠더라고요. 한 모금만 마셔도 인사불성이 돼서 모두를 귀찮게 하고, 오래된 술은 냄새만 맡아도 다리가 후들거리죠",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Thanks so much... this is such a marvelous dish, I would feel terrible using it just to fill my stomach! Can I put it away for storage?",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "이런 귀한 걸… 정말 감사해요! 먹기엔 너무 아까운데, 소장해도 될까요?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "The taste and portions are both incredible. You really went the extra mile for me.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "맛도 양도 훌륭해요. 신경 써주셔서 감사합니다",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ugh... well, since you went to the trouble of making this for me. I promise I'll finish it.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "으… 어쨌든 절 위해 해주신 거니까… 다 먹어볼게요",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Oh, what should we do for an occasion like this? Hmm... Today is your most special day, so we should really live it up! I've prepared \"A Tour of Mondstadt's Most Stunning Spots.\" It contains information on lots of beautiful locations that are hardly known to anyone else. I wish you happiness every day until this day arrives again next year.",
+                "Title": "생일…",
+                "Content": "이럴 땐 무슨 말을 해야 하는 거지…. 음, 오늘은 특별한 날이니까 화려하고 성대하게 축하해야죠! 「몬드 절경 가이드」를 선물로 준비했어요. 아는 사람만 아는 예쁜 풍경들이 많이 담겨있죠. 부디 오늘부터 내년의 오늘까지, 매일 즐거우시길 바라요!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Even though I'm still miles behind you, I'm feeling a little more confident now. At least, I won't end up dragging you down again.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "아직 여행자님에 비하면 한참 멀었지만, 적어도 짐이 되진 않겠어요",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I hope I'll be able to provide more useful intelligence, and help take some weight off of your shoulders!",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "쓸모 있는 정보를 더 많이 모아올게요. 그래야 여행자님의 부담을 줄일 수 있을 테니까요!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Please allow me to always travel alongside you, and survey the land around us!",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "부디… 여행자님과 함께 이 땅을 측량할 수 있게 해주세요!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thank you so much! With this, I am now so much closer to my goal — allowing everyone to advance safely and navigate through rough terrain without any fear of fatigue or potential danger!",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "정말 감사합니다! 덕분에 모두가 험난한 지형 때문에 고통받지 않고, 숨겨진 위험을 두려워하지 않게 하는 목표에 더 가까워졌어요!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Providing cover fire.",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "적을 제압하겠습니다",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Engaging.",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "위협 사격",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Final warning.",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "뒤로 물러서세요",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Precision strike!",
+                "Title": "원소전투 스킬 · 네 번째",
+                "Content": "정밀 사격!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "You had your chance!",
+                "Title": "원소전투 스킬 · 다섯 번째",
+                "Content": "죄송합니다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Neutralizing threats!",
+                "Title": "원소전투 스킬 · 여섯 번째",
+                "Content": "위험 요소를 제거합니다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Let's keep going, team!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "다들 힘내세요!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Leave the wounded to me!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "부상자는 제게 맡기세요!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Now's our chance!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "돌파구를 열겠습니다!",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "I'll be the eyes above...",
+                "Title": "바람의 날개 사용 · 첫 번째",
+                "Content": "높은 곳에서 관찰합니다…",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Scouting ahead has its benefits!",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "새로운 수확이에요!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "What do we have here?",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "전리품인가요?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Treasure located. Good work, everyone!",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "보물을 찾았네요. 축하합니다!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "This is... a tight spot...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "곤란하게 됐군요…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Should we reconsider our tactics?",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "전술을 바꿔야 할까요?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "The enemy is... quite strong.",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "상대가… 정말 강하군요",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Fall back, I'll cover you!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "물러서세요, 제가 막겠습니다!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "You need medical attention...",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "치료를 서둘러야겠어요…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Should have... tried to flank them...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "이럴 줄 알았으면… 우회하는 건데…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'm sorry... everyone...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "모두, 미안해요…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "No... I blew it...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "제가… 다 망쳐버렸어요…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Hang in there!",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "버틸 수 있어!",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: II",
-                "Content": "I'll be alright!",
+                "Title": "일반 피격 · 두 번째",
+                "Content": "문제없어요!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "I'm fine... really!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "하나도… 안 아파요!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Keep your cool...",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "당황하면 안 돼…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Let me double check our equipment... alright, everything's ready.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "장비 확인… 준비 완료됐습니다",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "My lance and crossbow are prepped and ready.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "네, 준비 끝났습니다",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "I—I'll take point and scout ahead!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "제… 제가 길을 안내할게요!",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Soaring Beacon",
-                "Desc": "Mika's outfit. This knightly outfit, specially designed for field work, is made using a vast multitude of flexible but tough materials, adding plenty of places for the wearer to store his weapons and tools. Dressed and prepared, fortune is certain to stride alongside the wearer of this outfit with each step into the unknown.",
+                "Name": "상공의 이정표",
+                "Desc": "미카의 코스튬. 야외 작업을 위해 특별히 제작된 이 기사복은 유연하지만 튼튼한 소재를 사용했으며, 무기와 도구 수납공간을 추가했다. 착용자의 앞길이 순조롭기를!",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108502,
             "JD": 108169,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' ATK by 274 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Mika's specialty. The luxurious spread before you is a veritable hillock of ingredients, and as you take a small bite, each clearly-demarcated layer of flavor and savory spice spreads throughout your mouth, as if you have climbed some mountain of gourmet. Are these the culinary skills he has honed while with the Knights?",
+            "Name": "<b>측량사 계란빵</b>",
+            "Eff": "파티 내 모든 캐릭터의 공격력이 274pt 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "미카의 특제 요리. 푸짐한 식재료가 쌓여 있다. 가볍게 한 입 베어 물자, 층마다 확연히 다른 단맛과 짠맛이 입안에서 빠르게 퍼진다. 마치 맛의 정상에 오른 듯한 느낌이 든다. 이것이 바로 미카가 행군 중에 단련한 솜씨일까?",
             "Recipe": {
                 "100062": 4,
                 "110001": 3,
@@ -511,8 +511,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Every time he holds the map he illustrated in his hands, the boy feels like he is holding a small piece of rubbing of this world.",
+            "Name": "<b>미카·색인</b>",
+            "Desc": "명함 스킨.<br>그린 지도를 손에 쥘 때마다 소년은 세계의 탁본을 손에 넣은 것 같은 기분을 느낀다",
             "Pic": "UI_NameCardPic_Mika_P"
         }
     }

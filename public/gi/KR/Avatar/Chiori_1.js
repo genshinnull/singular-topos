@@ -1693,14 +1693,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Weaving Blade",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 직조 검술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 쌍검을 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "49.41%",
                                     "53.432%",
@@ -1720,7 +1720,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "46.834%",
                                     "50.646%",
@@ -1740,7 +1740,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "30.417%+30.417%",
                                     "32.892%+32.892%",
@@ -1760,7 +1760,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "75.123%",
                                     "81.237%",
@@ -1780,7 +1780,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "54.309%+54.309%",
                                     "58.729%+58.729%",
@@ -1800,27 +1800,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -1840,7 +1840,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -1862,110 +1862,110 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Fluttering Hasode",
-                        "Desc": "Dashes nimbly forward with silken steps. Once this dash ends, Chiori will summon the automaton doll \"Tamoto\" beside her and sweep her blade upward, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> to nearby opponents based on her ATK and DEF.<br>Holding the Skill will cause it to behave differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode to adjust the dash direction.<br><br><color style='color:#FFD780;'>Tamoto</color><br> ·  Will slash at nearby opponents at intervals, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> based on Chiori's ATK and DEF.<br> ·  While active, if there are nearby <color style='color:#FFE699;'>Geo Construct(s)</color> or <color style='color:#FFE699;'>Geo Construct(s)</color> are created nearby, an additional Tamoto will be summoned next to your active character. Only 1 additional Tamoto can be summoned in this manner, and its duration is independently counted.<br><br><i>\"Sakura red dyes the brocade, the fragrance suffuses the sleeves, the orioles intoxicated.\"</i>",
+                        "Name": "하소데의 손길",
+                        "Desc": "비단 춤 태세로 빠르게 돌진한다. 돌진 종료 시 근처에 자동제어 인형 「타모토」를 소환하고 올려치기 공격으로 치오리의 공격력과 방어력에 기반해 주변에 있는 적에게 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br>홀드 시 각기 다른 방식으로 발동한다.<br><br><color style='color:#FFD780;'>홀드</color><br>조준 상태에 진입해 돌진 방향을 조정한다.<br><br><color style='color:#FFD780;'>타모토</color><br> · 간헐적으로 주변에 있는 적에게 참격을 날려 치오리의 공격력과 방어력에 기반해 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br> · 존재 기간 동안 주변에 <color style='color:#FFE699;'>바위 원소 창조물</color>이 있거나 <color style='color:#FFE699;'>바위 원소 창조물</color>이 창조되면, 현재 필드 위에 있는 자신의 캐릭터 근처에 추가로 타모토를 1개 소환한다. 해당 방식으로 최대 1개의 타모토를 소환할 수 있으며, 지속 시간은 독립적으로 계산된다.<br><br><i>「비단에 물든 벚꽃 향기는 소매에 남아 꾀꼬리를 취하게 하네」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Chiori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tamoto DMG",
+                                "Desc": "타모토 피해",
                                 "ParamLevelList": [
-                                    "82.08% ATK+102.6% DEF",
-                                    "88.236% ATK+110.295% DEF",
-                                    "94.392% ATK+117.99% DEF",
-                                    "102.6% ATK+128.25% DEF",
-                                    "108.756% ATK+135.945% DEF",
-                                    "114.912% ATK+143.64% DEF",
-                                    "123.12% ATK+153.9% DEF",
-                                    "131.328% ATK+164.16% DEF",
-                                    "139.536% ATK+174.42% DEF",
-                                    "147.744% ATK+184.68% DEF",
-                                    "155.952% ATK+194.94% DEF",
-                                    "164.16% ATK+205.2% DEF",
-                                    "174.42% ATK+218.025% DEF",
-                                    "184.68% ATK+230.85% DEF",
-                                    "194.94% ATK+243.675% DEF"
+                                    "공격력의 82.08%+방어력의 102.6%",
+                                    "공격력의 88.236%+방어력의 110.295%",
+                                    "공격력의 94.392%+방어력의 117.99%",
+                                    "공격력의 102.6%+방어력의 128.25%",
+                                    "공격력의 108.756%+방어력의 135.945%",
+                                    "공격력의 114.912%+방어력의 143.64%",
+                                    "공격력의 123.12%+방어력의 153.9%",
+                                    "공격력의 131.328%+방어력의 164.16%",
+                                    "공격력의 139.536%+방어력의 174.42%",
+                                    "공격력의 147.744%+방어력의 184.68%",
+                                    "공격력의 155.952%+방어력의 194.94%",
+                                    "공격력의 164.16%+방어력의 205.2%",
+                                    "공격력의 174.42%+방어력의 218.025%",
+                                    "공격력의 184.68%+방어력의 230.85%",
+                                    "공격력의 194.94%+방어력의 243.675%"
                                 ]
                             },
                             {
-                                "Desc": "Tamoto Duration",
+                                "Desc": "타모토 지속 시간",
                                 "ParamLevelList": [
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s"
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초",
+                                    "17.0초"
                                 ]
                             },
                             {
-                                "Desc": "Tamoto Attack Interval",
+                                "Desc": "타모토 공격 간격",
                                 "ParamLevelList": [
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s"
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초",
+                                    "3.6초"
                                 ]
                             },
                             {
-                                "Desc": "Upward Sweep Attack DMG",
+                                "Desc": "올려치기 공격 피해",
                                 "ParamLevelList": [
-                                    "149.28% ATK+186.6% DEF",
-                                    "160.476% ATK+200.595% DEF",
-                                    "171.672% ATK+214.59% DEF",
-                                    "186.6% ATK+233.25% DEF",
-                                    "197.796% ATK+247.245% DEF",
-                                    "208.992% ATK+261.24% DEF",
-                                    "223.92% ATK+279.9% DEF",
-                                    "238.848% ATK+298.56% DEF",
-                                    "253.776% ATK+317.22% DEF",
-                                    "268.704% ATK+335.88% DEF",
-                                    "283.632% ATK+354.54% DEF",
-                                    "298.56% ATK+373.2% DEF",
-                                    "317.22% ATK+396.525% DEF",
-                                    "335.88% ATK+419.85% DEF",
-                                    "354.54% ATK+443.175% DEF"
+                                    "공격력의 149.28%+방어력의 186.6%",
+                                    "공격력의 160.476%+방어력의 200.595%",
+                                    "공격력의 171.672%+방어력의 214.59%",
+                                    "공격력의 186.6%+방어력의 233.25%",
+                                    "공격력의 197.796%+방어력의 247.245%",
+                                    "공격력의 208.992%+방어력의 261.24%",
+                                    "공격력의 223.92%+방어력의 279.9%",
+                                    "공격력의 238.848%+방어력의 298.56%",
+                                    "공격력의 253.776%+방어력의 317.22%",
+                                    "공격력의 268.704%+방어력의 335.88%",
+                                    "공격력의 283.632%+방어력의 354.54%",
+                                    "공격력의 298.56%+방어력의 373.2%",
+                                    "공격력의 317.22%+방어력의 396.525%",
+                                    "공격력의 335.88%+방어력의 419.85%",
+                                    "공격력의 354.54%+방어력의 443.175%"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s"
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초",
+                                    "16.0초"
                                 ]
                             }
                         ],
@@ -1973,54 +1973,54 @@ var _AvatarSkillPConfig_ = {
                         "Icon3": "Skill_S_Chiori_03"
                     },
                     {
-                        "Name": "Hiyoku: Twin Blades",
-                        "Desc": "Twin blades leave their sheaths as Chiori slices with the clean cuts of a master tailor, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> based on her ATK and DEF.<br><br><i>\"Master one principle, and the path to all others shall open to you.\"</i>",
+                        "Name": "쌍검 · 비익",
+                        "Desc": "쌍검을 뽑아 프로 재단사의 기세로 예리한 일격을 날려, 치오리의 공격력과 방어력에 기반한 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다.<br><br><i>「모든 이치는 서로 통하기 때문에 하나를 알면 모든 것을 알게 된다」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chiori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
-                                    "256.32% ATK+320.4% DEF",
-                                    "275.544% ATK+344.43% DEF",
-                                    "294.768% ATK+368.46% DEF",
-                                    "320.4% ATK+400.5% DEF",
-                                    "339.624% ATK+424.53% DEF",
-                                    "358.848% ATK+448.56% DEF",
-                                    "384.48% ATK+480.6% DEF",
-                                    "410.112% ATK+512.64% DEF",
-                                    "435.744% ATK+544.68% DEF",
-                                    "461.376% ATK+576.72% DEF",
-                                    "487.008% ATK+608.76% DEF",
-                                    "512.64% ATK+640.8% DEF",
-                                    "544.68% ATK+680.85% DEF",
-                                    "576.72% ATK+720.9% DEF",
-                                    "608.76% ATK+760.95% DEF"
+                                    "공격력의 256.32%+방어력의 320.4%",
+                                    "공격력의 275.544%+방어력의 344.43%",
+                                    "공격력의 294.768%+방어력의 368.46%",
+                                    "공격력의 320.4%+방어력의 400.5%",
+                                    "공격력의 339.624%+방어력의 424.53%",
+                                    "공격력의 358.848%+방어력의 448.56%",
+                                    "공격력의 384.48%+방어력의 480.6%",
+                                    "공격력의 410.112%+방어력의 512.64%",
+                                    "공격력의 435.744%+방어력의 544.68%",
+                                    "공격력의 461.376%+방어력의 576.72%",
+                                    "공격력의 487.008%+방어력의 608.76%",
+                                    "공격력의 512.64%+방어력의 640.8%",
+                                    "공격력의 544.68%+방어력의 680.85%",
+                                    "공격력의 576.72%+방어력의 720.9%",
+                                    "공격력의 608.76%+방어력의 760.95%"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s"
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초",
+                                    "13.5초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -2044,56 +2044,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Tailor-Made",
-                        "Desc": "Gain different effects depending on the next action you take within 1s after using <color style='color:#FFD780;'>Fluttering Hasode</color>'s upward sweep, during which Chiori is uninterruptible. If you Press the Elemental Skill, you will trigger the Tapestry effect. If you Press your Normal Attack, the Tailoring effect will be triggered instead.<br><br><color style='color:#FFD780;'>Tapestry</color><br> ·  Switches to the next character in your roster.<br> ·  Grants all your party members \"Seize the Moment\": When your active party member's Normal Attacks, Charged Attacks, and Plunging Attacks hit an opponent, \"Sode\" will execute a coordinated attack, dealing 100% of Fluttering Hasode's upward sweep DMG as <color style='color:#FFE699;'>AoE Geo DMG</color> at the opponent's location. DMG dealt this way is considered Elemental Skill DMG.<br> ·  \"Seize the Moment\" lasts 8s, and 1 of \"Sode\"'s coordinated attack can be unleashed every 2s. 2 such coordinated attacks can occur per \"Seize the Moment\" effect duration.<br><br><color style='color:#FFD780;'>Tailoring</color><br> ·  Chiori gains <color style='color:#FFE699;'>Geo infusion</color> for 5s.<br><br>When on the field, if Chiori does not either Press her Elemental Skill or use a Normal Attack within a short time after using Fluttering Hasode's upward sweep, the Tailoring effect will be triggered by default.",
+                        "Name": "맞춤 제작",
+                        "Desc": "<color style='color:#FFD780;'>하소데의 손길</color>의 올려치기 공격 발동 후 짧은 시간 내의 후속 조작에 따라 각기 다른 효과가 발생한다: 원소전투 스킬을 누르면 「직조」를 발동한다. 일반 공격을 누르면 「재단」을 발동한다.<br><br><color style='color:#FFD780;'>직조</color><br> · 캐릭터를 교체해 파티 내 자신의 다음 캐릭터가 등장한다.<br> · 파티 내 모든 자신의 캐릭터에게 「임기응변」을 부여한다: 파티 내 자신의 현재 필드 위 캐릭터의 일반 공격, 강공격, 낙하 공격이 주변의 적에게 명중 시, 타모토가 협동 공격으로 적의 위치에 하소데의 손길의 올려치기 공격의 100%에 해당하는 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다. 해당 방식으로 주는 피해는 원소전투 스킬 피해로 간주한다.<br> · 「임기응변」은 8초 지속되며, 2초마다 타모토의 협동 공격을 최대 1회 발동할 수 있다. 한 번의 「임기응변」 지속 시간 동안 협동 공격을 최대 2회 발동할 수 있다.<br><br><color style='color:#FFD780;'>재단</color><br> · 치오리가 <color style='color:#FFE699;'>바위 원소 부여</color>를 획득한다. 지속 시간: 5초.<br><br>치오리가 필드 위에 있을 때, 하소데의 손길의 올려치기 공격을 발동한 후 짧은 시간 내에 원소전투 스킬 또는 일반 공격을 다시 누르지 않으면, 후속 효과 「재단」이 발동된다",
                         "Icon": "UI_Talent_S_Chiori_05"
                     },
                     {
-                        "Name": "The Finishing Touch",
-                        "Desc": "When a nearby party member creates a <color style='color:#FFE699;'>Geo Construct</color>, Chiori will gain 20% <color style='color:#FFE699;'>Geo DMG Bonus</color> for 20s.",
+                        "Name": "금상첨화",
+                        "Desc": "주변에 있는 파티 내 캐릭터가 <color style='color:#FFE699;'>바위 원소 창조물</color> 창조 시, 치오리가 <color style='color:#FFE699;'>바위 원소 피해 보너스</color>를 20% 획득한다. 지속 시간: 20초",
                         "Icon": "UI_Talent_S_Chiori_06"
                     },
                     {
-                        "Name": "Brocaded Collar's Beauteous Silhouette",
-                        "Desc": "When any party member is wearing an outfit apart from their default outfit, or is wearing a wind glider other than the Wings of First Flight, your party members will obtain the Swift Stride effect: Movement SPD is increased by 10%.<br>This effect does not take effect in Domains, Trounce Domains, and the Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "옷이 날개",
+                        "Desc": "파티 내 자신의 임의 캐릭터가 기본 코스튬이 아닌 코스튬을 장착하거나 최초의 날개를 제외한 다른 바람의 날개 장착 시, 파티 내 자신의 캐릭터는 이동 속도가 10% 증가하는 속행 효과를 획득한다.<br>속행 효과는 비경, 영역 토벌, 나선 비경에서 적용되지 않는다. 또한 속행 효과는 중첩되지 않는다",
                         "Icon": "UI_Talent_S_Chiori_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Six Paths of Sage Silkcraft",
-                        "Desc": "The AoE of the automaton doll \"Tamoto\" summoned by <color style='color:#FFD780;'>Fluttering Hasode</color> is increased by 50%.<br>Additionally, if there is a <color style='color:#FFE699;'>Geo</color> party member other than Chiori, Fluttering Hasode will trigger the following after the dash is completed:<br> ·  Summon an additional Tamoto. Only one additional Tamoto can exist at the same time, whether summoned by Chiori this way or through the presence of a Geo Construct.<br> ·  Triggers the Passive Talent \"The Finishing Touch.\" This effect requires you to first unlock the Passive Talent \"The Finishing Touch.\"",
+                        "Name": "육할 무늬",
+                        "Desc": "<color style='color:#FFD780;'>하소데의 손길</color>의 자동제어 인형 「타모토」의 공격 범위가 50% 증가한다.<br>또한 파티에 치오리 외의 <color style='color:#FFE699;'>바위 원소</color> 캐릭터가 존재할 경우, 하소데의 손길의 돌진 종료 시 아래 효과를 발동한다:<br> · 추가로 1개의 타모토를 소환한다. 해당 방식으로 치오리 자신이 소환한 타모토와 바위 원소 창조물을 통해 치오리 자신이 추가로 소환한 타모토는 동시에 최대 1개만 존재할 수 있다.<br> · 고유 특성 「금상첨화」를 발동한다. 해당 효과는 고유 특성 「금상첨화」를 해금해야 한다",
                         "Icon": "UI_Talent_S_Chiori_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "In Five Colors Dyed",
-                        "Desc": "For 10s after using <color style='color:#FFD780;'>Hiyoku: Twin Blades</color>, a simplified automaton doll, \"Kinu,\" will be summoned next to your active character every 3s. Kinu will attack nearby opponents, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> equivalent to 170% of Tamoto's DMG. DMG dealt this way is considered Elemental Skill DMG.<br>Kinu will leave the field after 1 attack or after lasting 3s.",
+                        "Name": "오색 염색",
+                        "Desc": "<color style='color:#FFD780;'>쌍검 · 비익</color> 발동 후 10초 동안, 3초마다 현재 필드 위에 있는 자신의 캐릭터 근처에 간단 자동제어 인형 「키누」를 소환한다. 키누는 주변에 있는 적을 공격하며 타모토의 170%에 해당하는 <color style='color:#FFE699;'>바위 원소 범위 피해</color>를 준다. 해당 방식으로 주는 피해는 원소전투 스킬 피해로 간주된다.<br>키누는 한 번 공격 또는 3초 동안 존재 후 퇴장한다",
                         "Icon": "UI_Talent_S_Chiori_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Four Brocade Embellishments",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fluttering Hasode</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "사분 자수",
+                        "Desc": "<color style='color:#FFD780;'>하소데의 손길</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Chiori_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "A Tailor's Three Courtesies",
-                        "Desc": "For 8s after triggering either follow-up effect of the Passive Talent \"Tailor-Made,\" when your current active character's Normal, Charged, or Plunging Attacks hit a nearby opponent, a simplified automaton doll, \"Kinu,\" will be summoned near this opponent. You can summon 1 Kinu every 1s in this way, and up to 3 Kinu may be summoned this way during each instance of \"Tailor-Made\"'s Seize the Moment or Tailoring effect. The above effect can be triggered up to once every 15s.<br>Must unlock the Passive Talent \"Tailor-Made\" first.",
+                        "Name": "삼례 재단",
+                        "Desc": "고유 특성 「맞춤 제작」의 후속 효과 발동 후, 8초 동안 현재 파티 내 자신의 필드 위에 있는 캐릭터의 일반 공격, 강공격 또는 낙하 공격이 주변에 있는 적에게 명중 시, 적 주변에 간단 자동제어 인형 「키누」를 1개 소환한다. 상술한 방식으로 1초마다 최대 1개의 키누를 소환할 수 있으며, 고유 특성 「맞춤 제작」의 임기응변 또는 재단이 한 번 지속되는 동안, 상술한 방식으로 최대 3개의 키누를 소환할 수 있다. 상술한 효과는 15초마다 최대 1회 발동된다.<br>고유 특성 「맞춤 제작」을 해금해야 한다",
                         "Icon": "UI_Talent_S_Chiori_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Two Silken Plumules",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hiyoku: Twin Blades</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "이중 능직",
+                        "Desc": "<color style='color:#FFD780;'>쌍검 · 비익</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Chiori_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Sole Principle Pursuit",
-                        "Desc": "The DMG dealt by Chiori's Normal Attacks is increased by an amount equal to 235% of her DEF.<br>If the Passive \"Tailor-Made\" is unlocked, after triggering any follow-up effect of \"Tailor-Made,\" the CD of <color style='color:#FFD780;'>Fluttering Hasode</color> is decreased by 12s.",
+                        "Name": "만리일공",
+                        "Desc": "고유 특성 「맞춤 제작」의 후속 효과 발동 후, 치오리 자신의 <color style='color:#FFD780;'>하소데의 손길</color>의 재사용 대기시간이 12초 감소한다. 고유 특성 「맞춤 제작」을 해금해야 한다.<br>또한, 치오리 자신의 일반 공격으로 주는 피해가 치오리 자신의 방어력의 235%만큼 증가한다",
                         "Icon": "UI_Talent_S_Chiori_04"
                     }
                 ]

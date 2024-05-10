@@ -4,456 +4,456 @@ var _AvatarFetterConfig_ = {
     "93": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "According to the \"Thrice Annotated Version of the Full Record of Pristine Pavilion,\" a roaming adeptus travels with the \"Spirit of Eight Pure and Mighty Rose-Clouds,\" dancing through the air as though \"riding light and striding lightning.\" Their lives, too, are long beyond mortal reckoning. What humans call a millennium is but time for a short rest for the adeptus in their abode. As the saying goes, \"Night and day belong not in paradise.\"<br>As for where the adepti dwell, the \"Full Record of Pristine Pavilion\" asserts that the sky is their pillow and the earth their mat, and that they may dwell in the mountains, rivers, lakes, and seas — and this indeed seems to explain the countless adeptal encounters recorded in the annals of Liyue's history. This is one school of thought.<br>Another can be found in the classic treatise on metal and stone, \"Void-Pacing Stone Catalog.\" While showering praise upon the weird and wonderful rock formations of Jueyun Karst, \"Stone Catalog\" also proffers a warning: \"The peaks of Jueyun tower up to lofty heights, striving to outdo one another... each belonging to a different master — Qingyun Peak to Moon Carver, Mt. Hulao to Mountain Shaper, Mt. Aocang to Cloud Retainer. The wise climb not a mastered mountain, nor quarry its rocks.\"<br>Out of a similar veneration, descriptions of what the adepti actually look like are few and far between. Based on a handful of allusions to Cloud Retainer's appearance in the historian Zichang's \"Stone Tablet Compilations,\" as well as scattered references in ancient songs, we can know that the adepti are ever-changing in form. To take Cloud Retainer as an example, when in human form, she is said to be \"of elegant countenance, dressed in purpled robes and made up like a flower in full bloom\"; whereas in bestial form, she \"flies with grace, soaring among the clouds and crying out to the moon.\"<br>Interestingly, one particular tale recounted in \"Full Record of Pristine Pavilion\" gives a further idea of the sublime character of the adepti. Once upon a time, a traveler happened upon Cloud Retainer while passing through Jueyun Karst. Taking out a self-made timepiece which he proudly dubbed a \"Jade Bottle Float-Type Water Clock,\" he sought to impress his ingenuity upon the adeptus. But to his surprise, she instead summarily pointed out the flaws of using a float-type water clock to record the passing of time. Hearing this, the traveler begged for her guidance, which he eventually received before being sent back down the mountain.<br>Such tales are apt to make mortals lament — it is only after meeting an adeptus, free and unfettered by the material world, that one can truly realize how insignificant our lives are.",
+                "Title": "О персонаже",
+                "Content": "Согласно третьему дополненному изданию «Полной истории Непорочного павильона», Адепты могут странствовать по миру при помощи «восьми благоприятных энергий», а когда они летят по воздуху, то словно «гонятся за молнией». Их жизнь также не поддаётся земному исчислению. То, что люди называют тысячелетием, для Адептов лишь краткий миг отдыха в их райской обители, где нет ни дня, ни ночи.<br>Что касается того, где живут Адепты, то в «Полной истории Непорочного павильона» утверждается, что небо - их подушка, а земля - их постель, и что они могут обитать в горах, реках, озёрах и морях. Это объясняет бесчисленные встречи с Адептами, зафиксированные в анналах истории Ли Юэ. Это одна из гипотез.<br>Ещё одну гипотезу можно найти в классическом трактате о камнях и металлах «Каталог камней, шагающих в пустоте». Осыпая похвалами удивительные скальные образования Заоблачного предела, «Каталог камней» в то же время предупреждает: «Вершины Заоблачного предела вздымаются ввысь, стремясь превзойти друг друга... У каждой есть свой хозяин. Пик Цинъюнь принадлежит Владыке Лун, гора Хулао - Творцу Гор, гора Аоцан - Хранителю Облаков. Мудрые не поднимаются на эти горы и не добывают их камни».<br>Вследствие уважительного отношения людей к Адептам, существует мало письменных источников, описывающих их облик. Основываясь на нескольких упоминаниях внешности Хранителя Облаков в «Сборнике каменных табличек» историка Цзы Чана, а также на разрозненных упоминаниях в древних песнях, мы можем предположить, что Адепты постоянно меняют свой облик. Так, например, о Хранителе Облаков говорят, что в человеческом облике она «изящна, одета в пурпурные одежды и похожа на распустившийся цветок», а в зверином облике она «грациозно летает, парит средь облаков и взывает к луне».<br>Одна занимательная история, рассказанная в «Полной истории Непорочного павильона», даёт более глубокое понимание возвышенного характера Адептов. Однажды, проезжая через Заоблачный предел, путешественник случайно встретил Хранителя Облаков. Он достал самодельные часы, которые с гордостью назвал «водяными часами с поплавком в нефритовом флаконе», и попытался поразить Адепта своей находчивостью. Но, к его удивлению, Адепт резко указала на недостатки использования водяных часов с поплавком для измерения хода времени. Услышав это, путешественник обратился к ней за советом, который в итоге получил, после чего был направлен к подножию горы.<br>Такие истории заставляют смертных печалиться - только встретив Адепта, свободного и не ограниченного рамками материального мира, можно осознать, насколько ничтожна жизнь смертных.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Every second of every day, Liyue Harbor bustles with throngs of people coming and going. Local businessman weighed down by sacks of gold, outlanders garbed in strange attire, shrewd and canny public servants, warm-hearted guards... People from all walks of life with all sorts of personalities mingle, to the extent that no one looks out of place.<br>When someone new suddenly appears in a city like this, people don't bat an eyelid.<br>This particular newcomer to Liyue Harbor is a woman who goes by the name of Xianyun. Tall and slender, she wears a pair of red-rimmed spectacles and exudes an aura that makes her stand out from the crowd.<br>To the Fontainian merchants who sell their mechanical creations on the streets of Liyue, she's already a familiar figure. When passing by, she invariably stops to discuss mechanical design with them — and once such discussions get started, entire afternoons fly by before anyone notices. She seems well acquainted with Chef Mao and Xiangling from Wanmin Restaurant as well, and is often to be seen sitting at a table opposite Guoba, waiting for a bowl of piping hot Dragon Beard Noodles. And she's also made an impression on the waiters of both Xinyue Kiosk and Liuli Pavilion, where she sometimes dines as the guest of Mr. Zhongli from the Wangsheng Funeral Parlor. Granny Shan, the toy seller, remembers her too. If memory serves, she'd tell you, Xianyun's the one who often brings along a young woman with long, white hair to look at her kites and other trinkets. The young woman, whose name she now recalls is Shenhe, never seems to find anything that takes her fancy — yet Xianyun always brings her back nonetheless.<br>Just like many other residents of Liyue Harbor, it seems that Xianyun not only has hobbies of her own, but also travels widely and has many friends.<br>So when people see her chatting with Madame Ping by the fish pond nearby Yujing Terrace, they think nothing of it.<br>\"I haven't seen much of Mountain Shaper lately. And Moon Carver still hasn't returned that Multi-Purpose Abode Cleaning Talisman I lent him, to this day...\"<br>\"Is that so? What might that be then, some sort of new sigil contraption you've come up with?\"<br>\"Yes, let me tell you all about it...\"<br>Each day, there comes a time when the lights of thousands of homes finally go out, and Liyue Harbor falls silent for a brief while. With nothing more to see before morning, Xianyun takes this opportunity to take a stroll along the narrow path that winds up Mt. Tianheng.<br>Jagged outcrops pose little obstacle for Xianyun. With a quick jump up and a gust of wind below, she's already at the top in the blink of an eye.<br>Gazing down upon the murky streets far below, the human known as Xianyun transforms into a crane, and with a flap of her wings lifts herself up toward the firmament.<br>But of course, there's really nothing strange about any of this. Liyue Harbor is a city that embraces all — so it's only natural that some adepti would end up living here too.",
+                "Title": "История персонажа 1",
+                "Content": "Каждую секунду гавань Ли Юэ наполнена толпами людей. Местные торговцы с кошелями, набитыми морой, чужеземцы в причудливых одеяниях, проницательные и хитрые государственные служащие, приветливые стражники... Здесь смешиваются люди из всех слоёв общества с самыми разными характерами, и никто не выглядит неуместно.<br>Когда в таком городе внезапно появляется новый житель, люди не обращают на него внимания.<br>Именно таким жителем гавани Ли Юэ стала женщина по имени Сянь Юнь. Высокая и стройная, она носит очки в красной оправе и излучает особую энергетику, которая выделяет её на общем фоне.<br>Она хорошо знакома фонтейнским торговцам, которые продают свои механические творения на улицах Ли Юэ. Проходя мимо, она неизменно останавливается, чтобы обсудить с ними механические конструкции, и, если диалог завязывается, то целый день пролетает как один миг. Похоже, она хорошо знакома с шеф-поваром Мао и Сян Лин из ресторана «Народный выбор», и её часто можно увидеть за столиком напротив Гобы в ожидании порции горячей лапши «Борода дракона». Она также произвела впечатление на официантов шатра «Синьюэ» и «Глазурного павильона», где она иногда обедает в компании господина Чжун Ли из ритуального бюро «Ваншэн». Бабуля Шань, продавец игрушек, тоже её хорошо помнит. Если бабуле Шань не изменяет память, то именно Сянь Юнь часто приводит с собой девушку с длинными белыми волосами, чтобы та посмотрела на воздушных змеев и другие безделушки. Девушка, которую, как она теперь знает, зовут Шэнь Хэ, никогда не находит ничего, что бы ей понравилось, но Сянь Юнь приводит её снова и снова.<br>Как и многие другие жители гавани Ли Юэ, Сянь Юнь, похоже, не только имеет увлечения, но и много путешествует и умеет дружить. Когда люди видят, как она болтает с мадам Пин у пруда возле террасы Юйцзин, они не обращают на это никакого внимания.<br>«Я давно не видела Творца Гор, а Владыка Лун до сих пор не вернул талисман очищения обители, который я ему одолжила...»<br>«В самом деле? Что же это такое? Ты придумала какое-то новое сигнальное приспособление?»<br>«Так и есть. Сейчас я тебе всё подробно расскажу...»<br>Каждый вечер наступает момент, когда огни тысяч домов окончательно гаснут, а гавань Ли Юэ ненадолго затихает. Когда всё интересное заканчивается и город замирает в ожидании утра, Сянь Юнь использует эту возможность, чтобы прогуляться по узкой тропинке, ведущей на гору Тяньхэн.<br>Зазубренные выступы не представляют для неё трудности. Стремительный прыжок вверх, порыв ветра - и вот она в мгновение ока оказывается на вершине.<br>Глядя на туманные улицы внизу, человек под именем Сянь Юнь превращается в журавля и, взмахнув крыльями, поднимается к небесам.<br>Впрочем, в этом нет ничего странного. Гавань Ли Юэ - город, который принимает всех. Вполне естественно, что здесь могут жить и Адепты.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Some of Liyue's history has simply been lost to the sands of time. The rest has either left its mark on the land in the form of ancient ruins, or — thanks to the painstaking efforts of those with adeptal affinity — made it into the annals of history. Aside from traveling to all corners of the land, those who would seek to understand Liyue's history must therefore look to the history books. Naturally, book collectors have played an important role in this process. One such individual is the great scholar of Liyue Harbor who refers to himself as \"Scholar Dongming.\"<br>Dongming is closely acquainted with Wangsheng Funeral Parlor's consultant Mr. Zhongli, and indeed often entreats him to help assess the authenticity of ancient texts. On one such occasion, Zhongli had a matter at hand that prevented him from attending in person, so he sent a friend in his stead.<br>This particular friend turned out to be a tall, slender woman who wore red-rimmed spectacles and introduced herself as Xianyun. At first, Dongming assumed that she would be a person of culture and learning just like Mr. Zhongli. But upon entering, she displayed no apparent interest in the ancient texts before her, and the only thing that seemed to catch her eyes was the old mechanical lock on the door. Overcome by nerves, Dongming was for a time at a complete loss for words. As if she could sense the awkward silence hanging on the air, Xianyun took charge and began to speak. To put Dongming's nerves at ease, she reassured him that her eyesight was perfectly adequate for judging the veracity of ancient texts, and then began to talk about her glasses.<br>It turned out that there was nothing wrong with Xianyun's eyesight, and that she didn't even need glasses to see clearly. \"Glasses,\" she explained, \"not only help people see, but can be worn as accessories too, you know! And once you've realized that... Why limit yourself to the boring colors? What's wrong with red rims anyway?\"<br>\"What an interesting person...\" thought Dongming to himself.<br>\"Besides, don't glasses put people at ease? Don't they feel more... human?\" A sudden change of expression passed over Dongming's face when he heard this.<br>\"I mean, more in line with the local fashion. I'm not from Liyue Harbor, after all.\"<br>\"Ah, that explains it then...\" thought Dongming, who himself was not a local either. Hearing her say this made him feel that little bit closer to Xianyun — close enough, in fact, to steer the topic back to those ancient texts that he wanted her to assess.<br>After looking through the texts for a moment, Xianyun frowned and exclaimed: \"'Shaped like a bull, with a winged tail'... Why on earth would Fujin of the North choose to take such a form? And the part about Mountain Shaper... it's all nonsense.\"<br>One way to judge the authenticity of ancient writings is to examine their contents. Given that the expert before him believed the records to be erroneous, it seemed to Dongming that this book — which he had acquired for quite the pretty price — was most probably a forgery. Collecting ancient texts is an exhausting and expensive endeavor, and requires tightening your belt from time to time in order to make ends meet. Dongming couldn't help but smile bitterly as he reflected on the misfortunes he'd faced in life. His parents and wife had already passed away, and now these books were his only escape from the sorrows of living.<br>With a voice overflowing with emotion, he sighed: \"Mortal lives are full of tribulation, while the adepti are unconstrained and carefree. I doubt I'll ever have the fortune to meet an adeptus.\"<br>Gazing down through her spectacles, Xianyun looked upon the haggard-looking book-collector for a moment, before replying: \"It is said that in ancient times, people who sought the path of the adepti had to pass the trials of heaven and earth, and only then might they be granted the opportunity to prove their true intentions. The tortuous path to becoming an adeptus was no less painful than the agonies of mortal life.\"<br>\"You're right... I've let myself get carried away.\"<br>After a brief exchange, Dongming accompanied Xianyun back out of the library. Just before parting, she suddenly looked up as if she had recalled something, and said: \"Despite the fact that your book isn't genuine, if I were you, I'd consider taking that old lock on your door to an antique dealer. You might just find that it's worth at least as much as that book.\"<br>\"And as for adeptal affinity... I wouldn't lose hope quite yet either. You have plenty of time ahead of you, so stay vital and look to the future.\"",
+                "Title": "История персонажа 2",
+                "Content": "Часть истории Ли Юэ сгинула в песках времени. Остальные либо оставили свой след на земле в виде древних руин, либо попали в анналы истории благодаря кропотливым усилиям тех, кому посчастливилось встретиться с Адептами. Чтобы понять историю Ли Юэ, нужно не только путешествовать по всем уголкам этой земли, но и обратиться к историческим книгам. Естественно, важную роль в этом процессе играют коллекционеры книг. Один из таких людей - великий учёный из гавани Ли Юэ, который называет себя «Учёным Дун Мином».<br>Дун Мин близко знаком с консультантом ритуального бюро «Ваншэн» господином Чжун Ли и часто обращается к нему с просьбой помочь оценить подлинность древних текстов. В один из таких дней у Чжун Ли возникли дела, которые не позволили ему лично присутствовать на встрече, поэтому он прислал вместо себя друга.<br>Этим другом оказалась высокая стройная женщина в очках с красной оправой, которая представилась как Сянь Юнь. Поначалу Учёный Дун Мин полагал, что она, как и господин Чжун Ли, окажется человеком высококультурным и образованным. Но когда она вошла, то не проявила никакого интереса к лежащим перед ней древним текстам, а единственное, что привлекло её внимание, был старый механический замок на двери. Дун Мин от волнения потерял дар речи. Словно почувствовав повисшую в воздухе неловкую тишину, Сянь Юнь взяла себя в руки и заговорила. Чтобы успокоить Дун Мина, она заверила его, что обладает достаточной остротой зрения, чтобы судить о достоверности древних текстов, а затем заговорила о своих очках.<br>Оказалось, что со зрением у Сянь Юнь всё в порядке, и ей вовсе не нужны очки. «Очки, - объяснила она, - не только помогают видеть, но и могут быть аксессуаром! Неужели это так сложно понять?.. Зачем ограничивать себя скучными цветами? Что плохого в красной оправе?»<br>«Что за странная особа...» - подумал про себя Дун Мин.<br>«Кроме того, разве очки не успокаивают людей? Разве они не позволяют выглядеть более... по-человечески?» Услышав это, Дун Мин резко изменился в лице.<br>«Я имею в виду, больше соответствовать местной моде. Всё же я не уроженка гавани Ли Юэ».<br>«А, тогда это всё объясняет...» - подумал Дун Мин, который и сам не был местным жителем. Услышав её слова, он почувствовал себя немного ближе к Сянь Юнь - достаточно близко, чтобы вернуть тему к древним текстам, которые он хотел оценить.<br>Просмотрев тексты, Сянь Юнь нахмурилась и воскликнула: «В форме быка, с крылатым хвостом... С чего Фу Цзинь с севера принимать такую форму? А уж про Творца Гор... это вообще полная чушь».<br>Один из способов оценить подлинность древних записей - изучить их содержание. Учитывая, что эксперт до него считал записи ошибочными, Дун Мину показалось, что эта книга, которую он приобрёл по довольно привлекательной цене, скорее всего, подделка. Коллекционирование древних текстов - занятие трудоёмкое и дорогостоящее, и время от времени приходится затягивать пояс, чтобы свести концы с концами. Учёный Дун Мин с грустью улыбнулся, вспоминая, сколько несчастий выпало на его долю. Его родители и жена умерли, а эти книги стали для него единственным спасением от житейских невзгод.<br>Он вздохнул и произнёс голосом, переполненным переживаниями: «Жизнь смертных полна невзгод, в то время как Адепты свободны и беззаботны. Сомневаюсь, что мне когда-нибудь посчастливится встретить Адепта».<br>Сянь Юнь некоторое время смотрела на измождённого коллекционера, прежде чем ответить: «Говорят, что в древние времена люди, стремящиеся стать Адептами, должны были пройти испытания неба и земли, и только тогда им давалась возможность доказать свои истинные намерения. Мучительный путь к становлению Адептом был не менее болезненным, чем муки земной жизни».<br>«Я уверен, что вы правы... Простите, я позволил себе наговорить лишнего».<br>Обменявшись мнениями, Дун Мин проводил Сянь Юнь до выхода из библиотеки. Уже прощаясь, она вдруг подняла голову, словно что-то вспомнив, и сказала: «Несмотря на то что твоя книга подделка, на твоём месте я бы отнесла этот старый замок антиквару. Возможно, ты обнаружишь, что он стоит не меньше, чем эта книга».<br>«Что касается встречи с Адептом... Я бы пока не теряла надежды. У тебя впереди ещё много времени, так что не теряй оптимизма и смотри в будущее с надеждой».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The prevailing school of historical thought holds the following to be true: \"Since the beginning have things existed, the heavens and earth bounded by their limits, as do the myriad rivers of the world — extending off into the four directions — all know a beginning and an end. Through the cosmos, the immortals came into being without waiting for the gods, took form without waiting for light and dark — moistening the woods and grass, soaking into metal and rock, their way of nature, their beginning unknown, their end unknowable.\" In simple terms — the world has its limits, and the adepti were not in fact created by the gods.<br>Before the word \"Liyue\" even existed, the adepti already inhabited the mountains of this land. Among their number, some took it as their duty to protect the world and its people, while others were set on tyranny. Parts of this history have been recorded in \"Full Record of Pristine Pavilion\":<br>\"The drought demon ran amok, setting the naked wilderness ablaze. The people's hearts were fumigated, driving them to the brink of despair. Beset by clouds of pestilence and miasma, they were gripped with worry. Who could they turn to? Who would save them?<br>\"Upon arrival, the adeptus borrowed the wind to retain the clouds. Immediately, the clouds gathered together, and abundant rain burst forth from the heavens. Drought and plague were both driven away, and the people were saved.\"<br>It was this adeptus, respectfully addressed as \"Cloud Retainer\" by later generations, that saved humanity from the demon of drought in their hour of need. Filled with gratitude, the people recorded her deed of great benevolence with these words.<br>Later on, the great war broke out among the gods. The values and compassion of Morax, the God of Contracts, won him the favor of Cloud Retainer and the other adepti, and so they followed him into battle, campaigning widely across the land. Finally they prevailed, restoring peace to the land and prosperity for the people.<br>Tales of that bygone era, with its heroes and adepti beyond number, have never failed to fascinate and impassion posterity. The towering figures of the adepti have imprinted themselves upon the very fabric of history, inspiring countless moving legends that have grown together with the people of Liyue. But when Xianyun hears humans tell their stories about the adepti, especially the parts about herself, she rarely seems to show excitement.<br>Over the years, Jueyun Karst — which once echoed with the sound of joyful music — has become an unbearably lonely place to reside in. Nearly all her dear friends that once laughed by her side have perished in the raging fires of that war. Sometimes, the emptiness inside her is quite overwhelming. And though her companions sacrificed themselves willingly in defense of the world, she cannot help but lament their passing.<br>But despite this, the ironclad pact that was made with Rex Lapis all those years past still holds her to her vows; the contract is a living testament to the united determination and aspirations of all the adeptal hosts. The thought of forswearing her oath and leaving has never once crossed Xianyun's mind. More than anything else, she values the ties of friendship that bind her to her companions — if it was just to uphold the wishes of her deceased adepti friends, she would never abandon Liyue at a time of need.<br>With a mixture of regret and determination swirling through her heart, Xianyun's swelling thoughts gradually began to reside, and she listened in silence as the remainder of the human legend was told. When it was finally over, her response was simply:<br>\"A compelling story indeed.\"",
+                "Title": "История персонажа 3",
+                "Content": "Господствующая школа исторической мысли считает верным следующее утверждение: «С начала всего сущего есть небо и земля, ограниченные своими пределами, как и бесчисленные реки мира, расходящиеся в четыре стороны, - у всего есть начало и конец. Через космос бессмертные появились на свет, не дожидаясь богов, действуя, не дожидаясь света и тьмы - увлажняя лес и траву, впитываясь в металл и камень, - их путь в природе, их начало неизвестно, их конец непознаваем». Проще говоря - мир имеет свои границы, и Адепты не были созданы богами.<br>Ещё до появления самого названия «Ли Юэ» в горах этой земли обитали Адепты. Среди них одни считали своим долгом защищать мир и людей, а другие были одержимы тиранией. Часть этой истории записана в «Полной истории Непорочного павильона»:<br>«Демон засухи разбушевался и превратил землю в обнажённую пустыню. Люди были на грани отчаяния. Кругом клубились ядовитые испарения и миазмы, и люди не ведали, где искать спасения. К кому обратиться? Кто поможет?<br>Прибыв на место, Адепт ветром собрал на небе облака. Облака превратились в тучи, и с неба хлынул дождь. С засухой и мором было покончено, страданиям народа пришёл конец».<br>Именно этот Адепт, которого последующие поколения уважительно называли Хранителем Облаков, спас человечество от демона засухи в трудную минуту. Преисполненные благодарности, люди запечатлели его великий подвиг этими словами.<br>Позже между богами разразилась великая война. Добродетель и сострадание Моракса, бога контрактов, снискали ему благосклонность Хранителя Облаков и других Адептов, и они последовали за ним в бой, развернув широкий фронт по всей земле. В итоге они одержали победу, восстановив мир и обеспечив людям процветание.<br>Рассказы о той ушедшей эпохе с её героями и Адептами, не знающими себе равных, никогда не переставали очаровывать и вызывать восхищение потомков. Величественные фигуры Адептов вплелись в саму ткань истории, породив бесчисленные трогательные легенды, которые разрастались вместе с народом Ли Юэ. Но когда Сянь Юнь слышит рассказы людей об Адептах, особенно те, что касаются её самой, она редко выказывает восторг.<br>За прошедшие годы Заоблачный предел, который когда-то был наполнен весёлой музыкой, превратился в невыносимо одинокое место. Почти все её близкие друзья, которые когда-то смеялись рядом с ней, погибли в бушующем огне той войны. Иногда пустота внутри неё становится невыносимой. И хотя её товарищи добровольно пожертвовали собой, защищая мир, она не может не оплакивать их.<br>Но, несмотря на это, она до сих пор соблюдает договор, заключённый с Властелином Камня много лет назад. Этот контракт - живое свидетельство единой решимости и устремлений всех Адептов. Ей в голову ни разу не приходила мысль нарушить клятву и уйти. Больше всего на свете она ценит узы дружбы, которые связывают её с товарищами, поэтому, даже если бы пришлось исполнять желания погибших собратьев, она бы никогда не бросила Ли Юэ на произвол судьбы.<br>Сожаление и решимость бурлили в её душе, но постепенно мысли Сянь Юнь улеглись, и она молча слушала, пока ей рассказывали оставшуюся часть человеческой легенды. Когда рассказ подошёл к концу, она ответила лишь:<br>«Бесподобная история».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "In the days before their friendships were torn asunder, the adepti would gather from time to time and fill Jueyun Karst with the merry sound of song and music.<br>Streetward Rambler had the best sense of melody and played the zither with great beauty, while Guizhong was a natural composer.<br>The yakshas Bonanus and Indarias would often accompany Cloud Retainer, beating time and singing along to Streetward Rambler's melodies. Sometimes, when she was excited, Cloud Retainer would take on all kinds of different forms as she danced along with the gentle breeze.<br>On such occasions, the creatures of the mountains and rivers would raise their heads and prick up their ears, standing transfixed as they quietly enjoyed the blissful adeptal music. Other adepti too would stop to listen with gladness in their hearts.<br>Nowadays, a quietness has fallen upon Jueyun Karst, broken only by the whistle of the wind and the chirping of the birds.<br>Occasionally, deep in the heart of Mt. Aocang, the sound of Cloud Retainer speaking with her disciples might be heard from the innermost recesses of her abode.<br>Over the years, her compassion has driven her to take in many disciples. Some have tragic stories indeed, yet through years of assiduous training are no longer shrouded in melancholy, like buds that have weathered a frost emerging defiant from the melting snow.<br>Watching them often brings her great joy. They embody the hopes that her friends once cherished, and thus through them their spirit lives on.<br>This is precisely why she's so protective of her young disciples. At times, her overflowing desire to care for them seems to overwhelm and confuse them — but she doesn't mind.<br>After all, the young ones have never known the agony of being separated from their friends, nor beheld the sight of blood-soaked battlefields. How could they possibly know how much they meant to her? As long as they stay safe and sound, that's all that matters.",
+                "Title": "История персонажа 4",
+                "Content": "В те времена, когда крепка была дружба Адептов, они время от времени собирались все вместе, тогда в Заоблачном пределе звучала весёлая музыка и песни. Владыка Песен и Скитаний обладал отличным чувством ритма и прекрасно играл на цитре, а Гуй Чжун была прирождённым композитором. Якса Бонанас и Индариас часто присоединялись к Хранителю Облаков, отбивая такт и подпевая мелодиям Владыки Песен и Скитаний. Иногда, находясь в приподнятом настроении, Облачный Хранитель принимала самые разные формы, танцуя под дуновение ласкового ветерка. В такие моменты обитатели гор и рек поднимали головы и, навострив уши, замирали, наслаждаясь блаженной музыкой Адептов. Другие Адепты тоже останавливались, чтобы послушать её с радостью в сердце. Сейчас в Заоблачном пределе царит тишина, нарушаемая лишь свистом ветра и щебетанием птиц. Время от времени из самых сокровенных уголков её пристанища, глубоко в сердце горы Аоцан, слышатся разговоры Хранителя Облаков со своими учениками. Движимая милосердием, за многие годы она приняла немало учеников. У некоторых было трагическое прошлое, но благодаря годам усердного обучения они избавились от тягостных мыслей, словно ростки, которые пережили мороз и поднимаются из-под тающего снега. Она часто наблюдает за ними, и это доставляет ей огромную радость. Они воплощают в себе надежды, которые когда-то лелеяли её друзья, а значит, в них живёт их дух. Именно поэтому она так заботится о своих юных учениках. Временами её переполняет желание опекать их, и это желание часто сбивает их с толку, но она не придаёт этому значения. Ведь юные ученики не знают, что такое разлука с друзьями, и не видели залитых кровью полей сражений. Разве они могут знать, как много они для неё значат? Главное, чтобы они были целы и невредимы.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Natural laws are mysterious and elusive, and thus do each of the adepti have their own unique methods of training.<br>Cloud Retainer espouses the investigative study of underlying laws. Wisdom must first be sought from external sources before insights are verified internally. One must refine oneself from the outside in, aligning inner thoughts with external realities to achieve a state of unity. The purpose of investigation is to explore the principles of all things, and thereby discover the universal truths that lie within. All that is in the world, sentient or not, embodies a set of principles — and only by researching and studying these principles can one understand the laws that all things obey. This is the way of true cultivation.<br>The fruits borne by millennia of such devotion have been great indeed, and naturally it is this wisdom that sets her apart from mortal folk. That they live such short lives seems a great pity to her, for even if it was her desire to do so, she would not have the time to teach these beings the full extent of her wisdom in its purest form. Besides, those with more limited faculties often found it difficult to comprehend such profundity, even with her guidance.<br>But after an intense bout of thinking, something occurred to her.<br>Though mere mortals might have great difficulty apprehending the laws of nature through experience, she herself could invest truths into ingenious devices, and thus enlighten humankind through the medium of mechanics.<br>Firstly, given that the laws of nature are profound and enigmatic, if she could dismantle them into a myriad of smaller principles and spread this knowledge through the world, perhaps this would help humans grasp them better.<br>Secondly, basing production on the principles of mechanics would save an inestimable amount of manpower and resources.<br>If machines could be used to wash clothes, people would no longer have to lie there in their beds listening to the sound of clothes being laundered in the dead of night.<br>And if people could use machines to walk, there'd no longer be such a thing as a long, arduous journey.<br>In the present day, peace prevailed throughout Liyue, and the land no longer relied on her to deliver it from drought by the blessing of a timely rain — nowadays, the people themselves could save their fields through irrigation. The fires of war were all but extinguished, and the people were content, now longing for prosperous lives.<br>In an age like this, upholding contracts and protecting the world was no longer simply a matter of slaying monsters and exorcizing demons. Creating mechanisms to improve people's lives was another equally valid way to achieve the same end.<br>A mortal's life is limited, and expecting them to fully grasp the laws of nature or devote their whole lives to building an enduring legacy was simply unrealistic. But with her help... perhaps creating an earthly paradise wasn't just a pipe dream after all.<br>Though the songs that rang through Jueyun Karst would never be heard again, the laughter that resounded in all corners of the city could still be preserved... That was something she could do, and something she yearned for from the bottom of her heart.<br>Besides, Cloud Retainer truly is passionate about her mechanisms, to the point that she'll often forget to eat and sleep when she's working on a new one, despite how much she loves her fine cuisine.<br>No one knows when it started, but Cloud Retainer's fascination for the study of mechanisms now grips her almost to the point of obsession — something that every single one of her disciples is all too aware of...",
+                "Title": "История персонажа 5",
+                "Content": "Законы природы таинственны и неуловимы, поэтому у каждого Адепта свои уникальные методы обучения. Хранитель Облаков ведёт исследовательскую работу по изучению фундаментальных законов. Мудрость сперва нужно искать во внешних источниках, а затем проверять её на собственном опыте. Человек должен совершенствовать себя изнутри, согласовывая внутренние мысли с внешними реалиями, чтобы достичь состояния единства. Цель исследования - изучить принципы всех вещей и тем самым открыть универсальные истины, которые лежат внутри. Всё, что есть в мире, разумное или нет, воплощает в себе набор принципов - и только исследуя и изучая эти принципы, можно понять законы, которым подчиняются все вещи. Это и есть путь истинного совершенствования. Плоды, принесённые тысячелетиями такой преданности, поистине велики, и, несомненно, именно эта мудрость отличает её от смертных. Ей очень жаль, что их жизнь так коротка, ведь даже если бы она хотела, у неё не хватило бы времени, чтобы передать им свою мудрость в чистом виде. Кроме того, людям с их ограниченными способностями часто бывает трудно достичь подобной глубины знаний и рассуждений даже под её руководством. Но после длительных раздумий ей пришла в голову одна мысль. Простым смертным трудно постичь законы природы на собственном опыте, однако она может вложить истины в хитроумные устройства и просветить человечество с помощью механики. Во-первых, законы природы глубоки и загадочны. Если бы она могла разложить их на множество простых принципов и распространить эти знания по миру, возможно, это помогло бы людям лучше понять их. Во-вторых, организация производства на основе принципов механики позволила бы сэкономить неоценимое количество рабочей силы и ресурсов. Если бы машины можно было использовать для стирки одежды, людям больше не пришлось бы лежать в своих постелях и слушать звуки стирки в ночи. А если бы люди могли использовать машины для передвижения, то не было бы больше долгих, утомительных путешествий. В наши дни в Ли Юэ воцарился мир, и земля больше не полагается на то, что она избавит её от засухи с помощью благословенного дождя. Теперь люди сами спасают свои поля с помощью ирригации. Огонь войны потух, люди счастливы и мечтают о благополучной жизни. В такую эпоху соблюдение контрактов и защита мира уже не сводятся к уничтожению монстров и изгнанию демонов. Создание механизмов, улучшающих жизнь людей, - это ещё один не менее действенный способ достижения поставленной цели. Жизнь смертных коротка. Ожидать, что они смогут полностью постичь законы природы или посвятить всю жизнь созданию долговечного наследия, попросту нереально. Но с её помощью... возможно, создание рая на земле не такая уж несбыточная мечта. И хотя песни, звучавшие в Заоблачном пределе, никто больше не услышит, смех, разносящийся по всем уголкам города, можно сохранить... Это то, что она может сделать, и то, чего она жаждет всем сердцем. Кроме того, Хранитель Облаков обожает механизмы, до такой степени, что часто забывает поесть и поспать, когда работает над новым проектом. И это несмотря на то, как сильно она любит изысканную кухню. Никто не знает, когда это началось, но увлечение Хранителя Облаков изучением механизмов превратилось в навязчивую идею, о чём прекрасно известно каждому из её учеников...",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Jadevoid",
-                "Content": "Legend has it that the place where an adeptus resides is known as their Jadevoid. The adeptal abodes tucked away among the peaks of Jueyun Karst are just such places.<br>The word \"Jadevoid\" originates from a spot among the clouds high above Qingyun Peak which overlooks the world below. This is a place that has rarely been seen by mortal eyes.<br>\"Jade\" refers to the foundation of this place, which was made from a single piece of Plaustrite — hence why it floats above the clouds.<br>The true way is found in emptiness, and thus can be attained by traversing the void. Once, those who sought the path of the adepti had to pass the trials of heaven and earth. This place served as the trial of \"heaven.\"<br>Originally, however, the Jadevoid was not created by the adepti as a test of the spirit. Instead, it was created by Cloud Retainer as a locale for reflection and meditation. It was only later that Moon Carver and Mountain Shaper persuaded her to lend this place for the benefit of those who might come seeking the adeptal path. Hearing that Rex Lapis had given his assent and that Guizhong and Streetward Rambler both agreed as well, Cloud Retainer readily gave up the Jadevoid and had a small pavilion built upon it.<br>Nowadays, few are able to follow the adeptal path, and the Jadevoid — almost nothing now but a legend among mortals — has returned to the care of Cloud Retainer. But today, returning to this place above the clouds, her state of mind has changed.<br>Though the vast sea of clouds and the sight of the sun as it rises and sets are as magnificent as ever, her thoughts have begun to drift off to the lively bustle of the mortal world.<br>Now, she yearns to live alongside the humans under the name of Xianyun.<br>\"As it just so happens, I'm starting to feel hungry. How about... some of Wanmin Restaurant's delectable Crab Roe Tofu.\"",
+                "Title": "Нефритовая пустота",
+                "Content": "Легенда гласит, что место, где живёт Адепт, называют Нефритовой пустотой. Обители Адептов, приютившиеся среди вершин Заоблачного предела, как раз относятся к таким местам. Само название «Нефритовая пустота» происходит от места, расположенного среди облаков высоко над пиком Цинъюнь, откуда открывается вид на мир внизу. Смертным крайне редко доводилось бывать здесь. «Нефрит» указывает на фундамент этого места, который сделан из цельного куска плаустрита - вот почему он парит над облаками. Истинный путь находится в пустоте, и поэтому его можно достичь, только пройдя через пустоту. Когда-то те, кто стремился пройти путь Адепта, должны были выдержать испытания неба и земли. Здесь проходило испытание неба. Однако изначально Нефритовая пустота была создана Адептами не для испытаний духа. Её создала Хранитель Облаков как место для размышлений и медитаций. Лишь позднее Владыка Лун и Творец Гор убедили её отдать это место на благо тех, кто ищет путь Адепта. Услышав, что Властелин Камня дал своё согласие, и что с ним согласились Гуй Чжун и Владыка Песен и Скитаний, Хранитель Облаков с готовностью уступила Нефритовую пустоту и построила над ней небольшой павильон. В наши дни лишь немногие способны пройти путь Адепта, и Нефритовая пустота сперва превратилась в легенду, которую смертные рассказывают друг другу, а после вернулась под опеку Хранителя Облаков. Но сейчас, вернувшись в это место над облаками, её душевное состояние изменилось. Бескрайнее море облаков и красота восходов и закатов как никогда величественны, но её мысли постепенно уносятся в оживлённую суету земного мира. Она мечтает жить рядом с людьми в облике человека под именем Сянь Юнь.<br>«Я проголодалась. Как насчёт... восхитительного крабового тофу от ресторана \"Народный выбор\"?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The adepti of Liyue were born amongst the elemental energy that courses between heaven and earth. As pure elemental beings, they are closer to the origin of ultimate truth than ordinary mortals.<br>For Xianyun, channeling elemental power is something that can be done almost subconsciously. She requires the aid of no external focus to do so, let alone a Vision.<br>But now that she's walking the mortal realm in human form, following human rules somehow seems oddly appropriate. To her, using a Vision as a medium to harness elemental power couldn't be easier... so why not?<br> Xianyun certainly does not value the Vision that she wears on her arm in the same way that a mortal would. But carrying it with her led to a discovery.<br>One time, as she was passing through Dihua Marsh, she came upon a farmer. Despite the fact that he was tall and carried a hoe, he was trembling and immobilized with fear in the face of a pair of short, feeble-looking bandits who were threatening him with daggers. Intending to help, Xianyun stepped forward — but seeing that she was a woman and slightly-built to boot, he tried to persuade her to stay out of it so she wouldn't get hurt.<br>But when Xianyun turned to speak to him, he saw her Vision and immediately took her for a chivalrous hero instead. His tone and posture changed in the blink of an eye, and after bidding her join him in driving off the bandits, he charged straight at them. In the end, the hoe-brandishing farmer singlehandedly repelled the two thieves, with Xianyun merely knocking a dagger out of one of their hands. Yet looking at the shining Vision on her arm, the farmer kept exclaiming how much he wished he had one.<br>Of course, the farmer didn't need a Vision — all he really needed was a little courage. But she saw the effect that the Vision had on him, and how his expression changed so completely it was almost as if he had become another person. The profound influence that an external object could exert upon a person became apparent in that instant.<br>For a time, this left her feeling puzzled.<br>Though it may be true that everything in this world possesses its own objective characteristics, but changing how you act towards a person because of an external object... surely that was folly in almost all cases. Known for her candor, she has always been easily moved to commend or scorn, but her judgment was always based on essence rather than appearance.<br>When people are friendly to her, she treats them kindly back; but when they're vile, all she has for them is her contempt. This is how she is when she's Cloud Retainer, so it's how she'll be as the chivalrous hero Xianyun too.<br>\"Open your eyes and take a look around — I didn't lift a finger. Since you can rely on your own skill to drive away your enemies, you should show some more confidence.\" Xianyun had said her piece, so with a flick of her sleeve, she was off.<br>With heroism she cleanses the world below, and with wisdom imparts the laws of nature. To this day Xianyun walks the mortal realm still, poised and unaffected.",
+                "Title": "Глаз Бога",
+                "Content": "Адепты Ли Юэ были рождены среди элементальной энергии, которая струится между небом и землёй. Они, как чистые элементальные существа, ближе к истокам высшей истины, чем простые смертные. У Сянь Юн обращение к силе стихий происходит почти на подсознательном уровне. Для этого ей не требуется никакого сосредоточения, не говоря уже о Глазе Бога. Но теперь, когда она живёт среди смертных в человеческом обличье, соблюдение правил людей кажется ей до странности уместным. По её мнению, использовать Глаз Бога как средство применения силы стихии не составляет большого труда... так почему бы не пользоваться им? Сянь Юнь не ценит Глаз Бога, который она носит на руке, так, как это делал бы смертный. Но его ношение привело к неожиданному открытию. Однажды, проходя через Тростниковые острова, она повстречала фермера. Он был высокого роста и держал в руках мотыгу, но дрожал от страха перед парой низкорослых, щуплых бандитов, угрожавших ему кинжалами. Намереваясь помочь, Сянь Юнь шагнула к ним, но, видя, что перед ним женщина и к тому же небольшого роста, крестьянин попытался убедить её не вмешиваться, боясь, что она пострадает. Но когда Сянь Юнь повернулась, чтобы поговорить с ним, он увидел Глаз Бога и принял её за благородную героиню. Его тон и поведение изменились в мгновение ока, он попросил её прогнать разбойников вместе с ним и бросился в атаку. В итоге крестьянин с мотыгой наперевес в одиночку отразил нападение двух бандитов, а Сянь Юнь ограничилась тем, что выбила кинжал из рук одного из них. Однако, глядя на сияющий Глаз Бога на её руке, крестьянин не переставал восклицать, как бы он хотел иметь такой же. Конечно, крестьянину не нужен был Глаз Бога, а только немного смелости. Но она видела, какой эффект Глаз Бога произвёл на него: он словно стал другим человеком. В тот миг стало очевидным, какое глубокое влияние может оказать на человека внешний объект. На какое-то время это наблюдение озадачило её. Может, и правда, что всё в этом мире обладает своими объективными характеристиками, но менять своё отношение к человеку из-за внешнего объекта... безусловно, это было глупо. Известная своей откровенностью, она всегда готова похвалить или посрамить, но её суждения неизменно основывались исключительно на сущности, а не на внешности. Когда люди приветливы к ней, она относится к ним по-доброму, но, когда они ведут себя отвратительно, она испытывает к ним лишь презрение. Такой она была в статусе Хранитель Облаков, такой же она будет и в обличье благородной героини Сянь Юнь. «Открой глаза и осмотрись - я и пальцем не пошевелила. Учитывая, что ты вполне можешь полагаться на свои силы, чтобы прогнать врагов, тебе следует быть увереннее в себе». Сянь Юнь сказала всё, что хотела, и, махнув рукой, удалилась. Своим героизмом она очищает нижний мир, а мудростью передаёт законы природы. И по сей день Сянь Юнь ходит по миру смертных, сдержанная и невозмутимая.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "What? A cursory change in one's appearance, and you barely recognize me? Hah, then let one dispel any doubt — one is in all things unconstrained and unabashed, free to live as one pleases, go where one desires, and journey with whomsoever one wishes. Nevertheless, ahem... In light of one's considerable renown... please call me \"Xianyun\" in public.",
+                "Title": "Привет...",
+                "Content": "Что, небольшие изменения во внешности - и уже не узнаёшь меня? Позволь развеять все сомнения: я во всём свободна и ничем не ограничена, могу жить, как пожелаю, и идти куда хочу и с кем хочу. Тем не менее, кхм... учитывая мою значительную известность... попрошу при посторонних называть меня «Сянь Юнь».",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Study of Mechanisms",
-                "Content": "The secrets of the mechanical arts are too profound to convey in a few simple words... But why must the listener grow weary whenever I begin to divulge them?",
+                "Title": "Поболтаем: Искусство механики",
+                "Content": "Секреты искусства механики непросты, в двух словах не объяснить... Но почему все постоянно засыпают, когда я начинаю рассказывать?",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Mortal World",
-                "Content": "Peace prevails throughout the land, and all things are made new, as buds in the Spring. This is an auspicious era for humanity.",
+                "Title": "Поболтаем: Мир смертных",
+                "Content": "На земле царит мир, и всё обновляется и расцветает, подобно цветам весной. Благоприятная эпоха для человечества.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Interesting Experiences",
-                "Content": "If you are presently unoccupied, perhaps we could stop awhile at one's abode for some repose and conversation?",
+                "Title": "Поболтаем: Интересные истории",
+                "Content": "Если ты не занят{F#а}, почему бы нам не посидеть у меня, обсудим последние новости.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "In this era of fair winds and gentle rains, one needs not marshal the winds to deliver the rainclouds.",
+                "Title": "Когда идёт дождь...",
+                "Content": "В эпоху мягких ветров и благодатных дождей мне нет нужды повелевать погодой.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Ugh, what a dreadful racket...",
+                "Title": "Когда гремит гром...",
+                "Content": "Ох, ну и грохот...",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "On this fine day, the view from the heavens must be magnificent... Oh, don't fret, one has no intent to fly off and leave you on your own.",
+                "Title": "Когда светит солнце...",
+                "Content": "В такой погожий день вид с небес должен быть замечательным... Не волнуйся, я не собираюсь улетать и бросать тебя {M#одного}{F#одну}.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Oh, what a soothing wind. Shall one attach some adepti sigils to your person, so that you may join me for a flight in the firmament?",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Ах, какой приятный ветерок. Не наложить ли на тебя талисманы Адептов, чтобы ты мог{F#ла} полетать по небу вместе со мной?",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "In fact, one awoke quite some time ago, and simply had one's eyes closed in meditation. A most beneficial practice for spiritual cultivation — you might try it for yourself some time.",
+                "Title": "Доброе утро...",
+                "Content": "Вообще я проснулась довольно давно, но закрыла глаза для медитации. Очень полезная практика для духовного развития - обязательно как-нибудь сам{F#а} попробуй.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Hmm? Spare me that look, is it not your turn to prepare luncheon today?",
+                "Title": "Добрый день...",
+                "Content": "Хм? Не надо на меня так смотреть, разве сегодня не твоя очередь готовить обед?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "You wish to attend the night market together? Hah, one shall engage in no such fool's errand. Whatever novelty or knick-knack you desire, one can simply make for you.",
+                "Title": "Добрый вечер...",
+                "Content": "Хочешь вместе сходить на ночной рынок? Ха, не пристало нам заниматься такими глупостями. Я могу создать для тебя любую безделушку, какую пожелаешь.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "One is still wide awake... *yawn* But you look dead on your feet. Go on, off to bed with you.",
+                "Title": "Спокойной ночи...",
+                "Content": "Я всё ещё полна сил... А вот у тебя глаза закрываются уже. Пора и отдохнуть.",
                 "Tips": []
             },
             {
-                "Title": "About Xianyun: Disciples",
-                "Content": "One has always been a staunch defier of convention and expectation, preferring instead the freedom to live life precisely how one pleases. It is only natural for disciples to follow in their master's footsteps. So focused are they on their individual endeavors that they are quite content to go weeks without writing... Lonely? One is most certainly not! Hm... Still, were one to find time to pay them a visit — you don't suppose they would be unduly inconvenienced by one's presence, do you...?",
+                "Title": "О Сянь Юнь: Ученики",
+                "Content": "Я всегда была ярой противницей условностей и навязанных ожиданий. Предпочитаю жить свободно в соответствии со своими желаниями. Это естественно, что ученики идут по стопам своего учителя. Они так заняты собственными делами, что часто не пишут неделями... Нет, мне вовсе не одиноко! Хм... Если я проведаю их, как думаешь, не создам ли я неудобства своим визитом?..",
                 "Tips": []
             },
             {
-                "Title": "About Xianyun: Cooking",
-                "Content": "To be sure, a Supreme Cuisine Machine is no substitute for a human touch if one wishes to prepare a truly magnificent meal. Nevertheless, using it frees up one's time to work on a new, improved model, which in turn saves more time, and so on and so forth... Hah, there will come a day, once this machine has been iterated to impeccability, that the power to cook all the delicacies known to humankind shall be within one's grasp.",
+                "Title": "О Сянь Юнь: Кулинария",
+                "Content": "Конечно, Чудо кулинарной машинерии не заменит человека, если нужно приготовить по-настоящему великолепное блюдо. И всё же, оно даёт мне больше свободного времени, чтобы работать над новой, улучшенной моделью, которая, в свою очередь, экономит ещё больше времени, и так далее, и так далее... Настанет день, когда эта машина будет доведена до совершенства, и все деликатесы, известные человечеству, станут мне доступны.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Companions",
-                "Content": "One took the liberty of surveying the land from the skies above so as to fashion this route-finding compass for your future traveling convenience. Heh, when have you ever met such a considerate companion as oneself, hmm? ... ...Already intimately acquainted with said terrain, you say? Hmph... Well, be that as it may, human memory is notoriously error-prone. One of these days, you'll get yourself hopelessly lost, and then you shall be thanking one profusely for one's foresight.",
+                "Title": "О нас: Компаньоны",
+                "Content": "Я исследовала местность, глядя с небес, и создала этот указывающий путь компас, чтобы тебе было удобнее в путешествиях. Хех, когда ещё у тебя был такой заботливый компаньон, а? ...Уже хорошо знаком{F#а} с этой местностью? Может, оно и так, но человеческая память, как известно, очень ненадёжна. В один прекрасный день ты совсем заблудишься и тогда поблагодаришь меня за предусмотрительность.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Bonds",
-                "Content": "Despite one's lack of interest in worldly attachments, one is quite conscious indeed of the importance of \"bonds.\" Such a simple word for a thing so profound that it all but defies articulation... Take oneself and those old fossils, for example. Ah, sometimes we go years without meeting, and even then we find no shortage of things to quarrel about at our next reunion. Yet so deep runs our bond that no matter the physical distance between us, one will never feel alone and adrift in this world... One holds you in high esteem, child, and is pleased to count you as a friend. Do you also treasure the bond we share?",
+                "Title": "О нас: Узы",
+                "Content": "Хотя меня не интересуют земные привязанности, я хорошо осознаю важность «уз». Такое простое слово для понятия столь глубокого, что оно не поддаётся формулировке... Взять, к примеру, меня и стариков. Мы годами друг друга не видим, но при встрече всегда хватает о чём поспорить. И всё же так глубоки наши узы, что как далеко мы ни были бы физически, я никогда не чувствую себя одинокой или потерянной в этом мире... Я очень дорожу тобой, дитя, и рада считать тебя {M#своим другом}{F#своей подругой}. Ценишь ли ты так же наши узы?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Rex Lapis once said that a Vision is a call to duty — to act as a guardian, watching over humankind, and that whether we choose to withdraw into the mountains or embrace the clamor of the city, we must never shirk that duty. Now, the age of humankind is upon us, but one will continue to cherish this duty long into the future.",
+                "Title": "Глаз Бога...",
+                "Content": "Властелин Камня однажды сказал, что Глаз Бога - это призыв к исполнению долга быть стражем, который присматривает за человечеством. Неважно, уединимся ли мы в горах или сольёмся с шумом города, мы никогда не должны пренебрегать этим долгом. Настала эпоха человечества, но я буду исполнять его ещё долгое время.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "That mechanical bird of mine is only a prototype. One had aspirations for a much larger model, hollow inside so that it could unfurl into a vehicle with which to embark on sight-seeing journeys with one's old friends... The challenges of powering and operating such a device, however, proved somewhat insurmountable. After all, it required pitch control, the ability to change form, not to mention the safety features... *sigh* If only Guizhong were still here. She, no doubt, would offer many baffling but ingenious solutions to this conundrum.",
+                "Title": "Давай поделимся...",
+                "Content": "Эта механическая птица лишь прототип. Я хотела сделать птицу намного больше - полую внутри - чтобы она могла раскладываться в транспортное средство, на котором можно было бы отправиться на прогулку с друзьями... Однако сложности с питанием и управлением таким агрегатом оказались непреодолимыми. Ведь необходимо управлять взлётом и посадкой, процессом трансформации, не говоря уже о средствах безопасности... Эх, если бы Гуй Чжун была здесь. Она бы точно предложила множество странных, но изобретательных решений для этой головоломки.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Mt. Aocang is an ideal place for spiritual cultivation. It possesses natural beauty beyond compare, and the pure, unalloyed essence of nature flows strong all around. Once upon a time, many curious birds and beasts would gather and watch as one meditated, and very soon the peace and tranquility would be replaced by a chaotic chorus of chirping and screeching... and yet, one never found it offended the ear.",
+                "Title": "Интересные вещи...",
+                "Content": "Гора Аоцан - идеальное место для духовных упражнений. Ничто не сравнится с её пейзажами по красоте, и всё здесь дышит природной чистотой. Поначалу множество птиц и зверей собиралось понаблюдать за моей медитацией, и тишину вскоре сменял многоголосый щебет и визг... И всё же меня это никогда не беспокоило.",
                 "Tips": []
             },
             {
-                "Title": "About Ganyu",
-                "Content": "One once asked Ganyu what she typically works on during her overtime hours. Her response was filled with hideous-sounding words, such as \"meeting minutes,\" \"summaries,\" \"annual reports,\" \"financial projections\"... Hmph, were she not of qilin blood, and had one not taught to her the secrets of cultivating health, this avalanche of bureaucratic writ would have surely overwhelmed her... When you see her next, would you check that she's been drinking her Qingxin Infusion of Clear Sight on a daily basis?",
+                "Title": "О Гань Юй...",
+                "Content": "Однажды я спросила Гань Юй, чем она занимается, когда работает сверхурочно. Её ответ был наполнен угрожающе звучащими фразами вроде «протоколы заседаний», «сводки», «годовые отчёты», «финансовые прогнозы»... Если бы в ней не текла кровь Священной Лани и я не научила бы её секретам укрепления здоровья, эта лавина бюрократической писанины наверняка поглотила бы её... Как встретишь её, напомни, пожалуйста, чтобы она не забывала каждый день пить чай цинсинь для улучшения зрения.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "Shenhe told me that once, when she was delivering an order for Wanmin Restaurant, she ran across the rooftops to save time. Her customer was terrified when she jumped down onto their doorstep, and was about to call for the Millelith... Fortunately, Shenhe disappeared as quickly as she arrived, leaving the food delivery behind and making haste before the customer had time to react. It seems she is growing more proficient at handling crises all the time — one could not be more pleased.",
+                "Title": "О Шэнь Хэ...",
+                "Content": "Шэнь Хэ рассказала мне, что однажды доставляла заказ из ресторана «Народный выбор» и, чтобы сэкономить время, побежала по крышам. Заказчик был в ужасе, когда она внезапно спрыгнула ему на порог, и уже собирался звать Миллелитов... К счастью, Шэнь Хэ исчезла так же быстро, как и появилась, оставив еду и убежав прежде, чем клиент успел среагировать. Похоже, она всё лучше справляется с кризисными ситуациями - я очень этому рада.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "When Rex Lapis first heard of one's plan to take up residence in Liyue Harbor, he recited a long and detailed list of considerations for the furnishing and adornment of a home. Natural lighting, ventilation, bespoke woodwork, procuring porcelain, placement of plants and flowers... One's mind felt ready to explode from the deluge of information. Do all facets of life in the human world take so much effort?",
+                "Title": "О Чжун Ли...",
+                "Content": "Когда Властелин Камня впервые услышал о том, что я собираюсь поселиться в гавани Ли Юэ, он зачитал мне длинный и подробный список соображений по обустройству и украшению дома. Естественное освещение, вентиляция, заказ деревянных изделий, закупка фарфора, размещение растений и цветов... Мой разум, казалось, готов был взорваться от обилия информации. Неужели все стороны жизни в мире людей требуют столько усилий?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "The Conqueror of Demons is even more withdrawn than oneself — he has been sighted a mere handful of times at social gatherings over the centuries... One was interested to learn that you are on rather good terms with him — what sort of conversations do the two of you tend to have? Oh, and do let me know when you next plan to see him. Perhaps one could make some tofu pudding for you to pass on to him.",
+                "Title": "О Сяо...",
+                "Content": "Охотник на демонов даже более замкнут, чем я. За века его видели на собраниях всего несколько раз... Но я слышала, что вы с ним в довольно хороших отношениях. Любопытно, о чём вы обычно разговариваете? А, скажи мне, как соберётесь встретиться с ним в следующий раз - я сделаю для него пудинг из тофу.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "That young lady says the most bizarre-sounding things, yet she appears to be rather highly regarded by the staff of the Wangsheng Funeral Parlor — even Rex Lapis himself saw fit to serve under her in some sort of \"consultancy\" capacity... Allegedly, she is similarly peculiar when it comes to her taste in food. One must admit, one finds eccentrics like her rather intriguing.",
+                "Title": "О Ху Тао...",
+                "Content": "Эта девушка говорит самые причудливые вещи, но, похоже, пользуется большим уважением у сотрудников ритуального бюро «Ваншэн» - даже сам Властелин Камня счёл нужным работать под её началом в роли некоего «консультанта»... Говорят, что её пристрастия в еде столь же своеобразны. Надо признать, что подобные чудаки меня довольно интригуют.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "One happened to mention the Supreme Cuisine Machine in conversation with Xiangling once, but one was rather taken aback when she responded by saying that a dish is inauthentic unless it is prepared by hand... Hmph, are one's devices not also the work of one's hands? Inauthentic indeed... A contest is in order! ...Although, her mastery of Liyue cuisine is indeed impressive... Yes — the contest shall have to wait until one has made a few improvements to the device...",
+                "Title": "О Сян Лин...",
+                "Content": "Как-то в разговоре с ней я упомянула о Чуде кулинарной машинерии, но меня крайне удивил её ответ, что настоящее блюдо можно приготовить только своими собственными руками... Хм, разве моё устройство не результат работы моих рук? Что же в этом ненастоящего? Нужно устроить соревнование! ...Но её мастерство в кухне Ли Юэ, конечно, впечатляет... Да, соревнование придётся отложить, пока я не внесу некоторые улучшения в моё изобретение...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "The Tianquan conducts her business with great adroitness, and is meticulous in her speech. Hmph, one must admit that Liyue is thriving under the governance of the Qixing. One has been observing her closely in the hope of discovering her secret... Ahem, that was for your ears only — please do not relay it to her.",
+                "Title": "О Нин Гуан...",
+                "Content": "Воля Небес ведёт свои дела с большой ловкостью, а к речам её не придраться. Не могу не признать - под управлением Цисин Ли Юэ процветает. Я пристально за ней наблюдала, надеясь вызнать её секрет... Кхм, это я только тебе - не надо ей говорить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "Keqing is a thoughtful child. She visits me on behalf of the Qixing every festival without fail, and always brings a gift. With such a capable and considerate colleague by her side, perhaps one needn't worry too much about Ganyu...",
+                "Title": "О Кэ Цин...",
+                "Content": "Кэ Цин - заботливое дитя. Она всегда посещает меня от лица Цисин на каждый фестиваль и приносит подарок. Возможно, мне не стоит так волноваться о Гань Юй, раз у неё есть такая способная и внимательная коллега.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "There are many Liyue operas adapted from stories about the adepti, including some based on one's own life and exploits... One has never watched those, of course — what could be more embarrassing than watching someone else play oneself on the stage? One would, however, be interested to evaluate how well Yun Jin did in her adaptation of Shenhe's story, when one has time to go and see it.",
+                "Title": "О Юнь Цзинь...",
+                "Content": "Много опер в Ли Юэ основаны на историях об Адептах, в том числе и на моей собственной жизни и приключениях... Я никогда их, конечно, не смотрела - видеть, как кто-то другой играет меня на сцене было бы слишком неловко. Но мне было бы интересно оценить, как Юнь Цзинь справилась с адаптацией истории Шэнь Хэ. Схожу посмотрю, как будет время.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "About Yaoyao",
-                "Content": "Yaoyao once pinched my glasses from my face and tried them on for herself — she found it terribly entertaining, and couldn't stop giggling... Ah, children are able to find all sorts of ways to amuse themselves.",
+                "Title": "О Яо Яо...",
+                "Content": "Как-то Яо Яо стянула очки с моего лица и примерила их. Это ей показалось ужасно забавным, так что она долго хихикала... Ах, дети всегда найдут способ развлечь себя.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gaming",
-                "Content": "One is very fond of Gaming. He is good-hearted and entertaining in conversation, but never grandiloquent. We first met when one was resting by a lake, and he very kindly shared some of his provisions with me. Later, he commented that one seemed to be a wise elder, worthier of respect than even the adepti themselves... Hehe, this wise elder will be sure to look out for him after that.",
+                "Title": "О Ка Мине...",
+                "Content": "Я очень ценю Ка Мина: он добр к людям и интересен в общении, но всегда скромен. Мы познакомились, когда я отдыхала у озера, и он любезно поделился со мной едой. Потом он сказал, что я больше похожа на почтенного мудреца, чем сами Адепты... Ха-ха, раз уж я почтенный мудрец, обязательно присмотрю за ним.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Xianyun: I",
-                "Content": "You wish to know more about one's past? ...One doubts there would be much worth sharing — it's all ancient history by now. One is more interested to hear about your travels to the far-flung corners of the world... What forms do the gods and immortals of other nations take? Are there any of them as amenable to conversation as oneself? Let us brew some tea, and then you can tell me all about it.",
+                "Title": "Узнать больше о Сянь Юнь I",
+                "Content": "Хочешь узнать о моём прошлом? Не думаю, что оно того стоит - всё это уже древняя история. Намного интереснее услышать о твоих путешествиях в дальние уголки мира... Какие формы принимают боги и бессмертные в других странах? Есть ли среди них такие, кто, как и я, любит поговорить? Давай заварим чай, и ты мне обо всём расскажешь.",
                 "Tips": []
             },
             {
-                "Title": "More about Xianyun: II",
-                "Content": "There was a time when many mortals longed to seek the guidance of the adepti. One knows not how they discovered the location of one's abode, but every other day or so, one would find people leaving offerings of food at the altar on Mt. Aocang... Hmph, why ever would mortals expect an adeptus to interrupt their meditation for the sake of ingesting a mortal meal? Most bemusing. Nevertheless, since their actions were heartfelt, one saw only fit to indulge in— Ahem, to embrace their offerings once they had departed.",
+                "Title": "Узнать больше о Сянь Юнь II",
+                "Content": "Было время, когда многие смертные стремились получить наставления Адептов. Неизвестно, как они узнали о местонахождении моей обители, но то и дело люди оставляли подношения еды у алтаря на горе Аоцан... Пф, с чего это смертные решили, что Адепт прервёт свою медитацию ради принятия человеческой пищи? Очень забавно. Но поскольку их действия были искренними, я сочла уместным угоститься... Хм, принять их подношения, когда они уйдут.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More about Xianyun: III",
-                "Content": "Then there were those who came right to one's doorstep, requesting to be taken on as disciples. One refused to grant them an audience, but they simply would not leave, and before long, Mt. Aocang had become something of a pilgrims' campsite... One promptly posted a sign outside the abode, decreeing that all would-be disciples must first present ninety-nine dishes over a period of as many days, each dish unique in its recipe and featuring the Qingxin as the main ingredient... Naturally, the crowd soon dispersed. Hmph, to master the adepti arts and the mechanical arts requires supreme talent and the utmost stillness of mind. Training would be a futile endeavor for those who cannot even persevere for a mere three months.",
+                "Title": "Узнать больше о Сянь Юнь III",
+                "Content": "Были и такие, кто приходил прямо к моим дверям и просил взять их в ученики. Я отказывалась разговаривать с ними, но они не желали уходить. Вскоре гора Аоцан превратилась во что-то вроде лагеря паломников... Я быстро вывесила у входа в обитель объявление, предписывающее всем желающим стать учениками, в течение девяноста девяти дней готовить по уникальному блюду в день, каждое с цветком цинсинь в качестве основного ингредиента... Толпа, конечно, вскоре разошлась. Чтобы овладеть искусством Адептов и искусством механики необходим великий талант и предельная стойкость ума. Нет смысла обучать того, кто даже три месяца не может продержаться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Xianyun: IV",
-                "Content": "For all the wondrous feats that can be accomplished by one who has mastered the mechanical arts, one often uses it for purely recreational purposes. There was one year when it snowed heavily in Liyue, and Mt. Aocang was covered in several feet of snow. Seeing everyone cooped up in their abodes with nothing to do, one created a Snowdrift Mechanism for skiing on the mountains. One was having a tremendous time of it along with Guizhong and Streetward Rambler... until, of course, Moon Carver noticed as much and decided to join in. Moments later, he had managed to send the mechanism flying off the rails and plummeted deep into a snow bank. It took us hours to dig him out... Later, one introduced a great many safety features to the mechanism, to the point where it could be safely piloted by even a three-year-old child. Although this did entail a compromise on the top speed of the vehicle.",
+                "Title": "Узнать больше о Сянь Юнь IV",
+                "Content": "Хотя у искусства механики множество чудесных применений, я часто использую его для развлекательных целей. Как-то в Ли Юэ выпало много снега, и он толстым слоем покрыл гору Аоцан. Видя, как все укрылись в своих обителях и страдали от безделья, я создала Скорый снегоход. Мы с Гуй Чжун и Владыкой Песен отлично проводили время, пока Владыка Лун не решил присоединиться. С первой же попытки он умудрился сделать так, что снегоход сошёл с рельсов и рухнул в глубокий снег. Нам несколько часов понадобилось, чтобы откопать его... Позже я добавила в механизм множество функций для безопасности, чтобы им смог управлять даже трёхлетний ребёнок. Хотя это снизило максимальную скорость.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More about Xianyun: V",
-                "Content": "One has read a great many works of popular literature since moving to Liyue Harbor. Those of the chivalric martial arts genre have proven the most entertaining, although the heroes within their pages are all works of the imagination. Would it not be even more compelling to tell the stories of the many such real-life figures with whom one is acquainted? It is a pity that one's disciples are so averse to one sharing the tales of their lives with other people... Perhaps you could relay more of the tales from your travels? One could adapt those into a novel instead.",
+                "Title": "Узнать больше о Сянь Юнь V",
+                "Content": "После переезда в гавань Ли Юэ я прочитала множество произведений популярной литературы. Больше всего мне понравились рыцарские романы, хотя все герои там и выдуманные. Разве не было бы интереснее рассказать о реальных персонажах, с которыми я знакома? Жаль, что ученики так не любят, когда я рассказываю людям истории из их жизни... Может быть, поведаешь побольше о своих приключениях? Я могла бы адаптировать их для своего романа.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "Xianyun's Hobbies",
-                "Content": "When idle and in need of diversion, basking in the winds that travel through the mountains always calms the mind.",
+                "Title": "Хобби Сянь Юнь...",
+                "Content": "Когда мне нечем заняться, я люблю понежиться на ветру, который гуляет среди гор. Это всегда успокаивает разум.",
                 "Tips": []
             },
             {
-                "Title": "Xianyun's Troubles",
-                "Content": "Since moving to Liyue Harbor, one has had an endless procession of old friends and new arriving at one's doorstep, either to visit or to invite one out for meals. If this continues, one may soon be running short on Mora...",
+                "Title": "Беспокойство Сянь Юнь...",
+                "Content": "После переезда в гавань Ли Юэ у моего порога постоянно появляются старые и новые друзья - то в гости придут, то на ужин пригласить хотят. Если так пойдёт дальше, то у меня скоро закончатся деньги...",
                 "Tips": [
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Eating together with friends always leaves a pleasant taste in the mouth, regardless of what food was consumed.",
+                "Title": "Любимая еда...",
+                "Content": "Совместная трапеза с друзьями надолго остаётся в памяти, независимо от того, что было съедено.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "An adeptus devotes themselves to spiritual cultivation, to which end the delicacies of the mortal realm are not necessary. When one eats such things, it is not for nourishment, but to enjoy the flavor... So, if you prepare a dish and it does not taste exquisite even to yourself, you may spare yourself the courtesy of offering to share it with me — in fact, you might find you are better off leaving the cooking to me to begin with...",
+                "Title": "Нелюбимая еда...",
+                "Content": "Адепт посвящает себя духовному развитию и для этого ему не нужны деликатесы бренного мира. Когда я ем подобные блюда это не для питания, а чтобы насладиться вкусом... Так что, если ты приготовишь блюдо, вкус которого не кажется изысканным даже тебе, то не стоит делиться им со мной. А вообще лучше предоставь приготовление еды мне...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "A paragon of both freshness and flavor... Tell me, for how long have you been surreptitiously studying one's culinary secrets?",
+                "Title": "Подарок I",
+                "Content": "Образец свежести и вкуса... Скажи, как долго ты тайком изучаешь мои кулинарные секреты?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "The flavor is secondary — what matters is that you felt the inclination to cook for me at all. I commend your consideration.",
+                "Title": "Подарок II",
+                "Content": "Вкус не так важен - главное, что ты вообще {M#счёл}{F#сочла} нужным приготовить что-то для меня. Я высоко ценю твоё внимание.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "One's supreme cuisine machine has been lying idle as of late. You are welcome to borrow it.",
+                "Title": "Подарок III",
+                "Content": "Моё Чудо кулинарной машинерии лежит без дела последнее время. Могу одолжить тебе.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Here, open this wooden box. It's a miniature mechanical person for your recreational enjoyment. Try playing with it. Observe — if you clap the hands like this, the lotus petals open, the colored lights turn on one set at a time, and then a melody plays. It is that birthday tune that the young and hip of this generation enjoy so much. Certain to add a touch of merriment and levity to your birthday feast... Have a wonderful day.",
+                "Title": "День рождения...",
+                "Content": "Вот, открой этот деревянный ящик. Это миниатюрный механический человечек для твоего развлечения. Попробуй поиграть с ним. Смотри: если хлопнуть в ладоши вот так, лепестки лотоса раскроются, цветные лампочки загорятся по очереди, а затем заиграет мелодия. Это та самая праздничная мелодия, которая так нравится молодому и энергичному поколению. Она обязательно добавит нотку веселья и легкомыслия к твоему праздничному настроению... Весёлого праздника.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Given that one spends so much time indoors, it is rather nice to perform a little exercise once in a while.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Я так долго пробыла дома. Приятно иногда немного размяться.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Some of these adeptal arts one has not employed in many years... Inevitably, one is a little unpracticed.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Давно я не использовала некоторые из искусств Адептов... Естественно, что я немного отвыкла.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Dear me, that expectant look on your face... *sigh* Very well. One shall have to employ one's abilities to a fuller extent from now on.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "У тебя такое предвкушающее выражение лица... Ладно. Отныне буду использовать свои способности в полной мере.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "It is through our journey in this world that we gain experience. Power is not everything — the skills of communication are more important. If you have time, let us find a place with a pleasant view where we can admire the scenery, converse, slow down our pace, and simply enjoy being alive.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Именно путешествуя по миру, мы приобретаем опыт. Сила - это ещё не всё, важнее навыки общения. Если у тебя есть время, давай найдём место с приятным видом, где мы сможем полюбоваться пейзажами, поговорить, отдохнуть, да и просто насладиться жизнью.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Huh!",
+                "Title": "Элементальный навык I",
+                "Content": "Ух!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Skyward!",
+                "Title": "Элементальный навык II",
+                "Content": "Ввысь!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Scatter!",
+                "Title": "Элементальный навык III",
+                "Content": "Разойдись!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Seize the skies.",
+                "Title": "Взрыв стихии I",
+                "Content": "Охватить небеса!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Make way for the adeptus!",
+                "Title": "Взрыв стихии II",
+                "Content": "Адепт пришёл!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Stray clouds, converge.",
+                "Title": "Взрыв стихии III",
+                "Content": "Соберитесь, одинокие облака!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "These could be salvaged for parts.",
+                "Title": "Открытие сундука I",
+                "Content": "Пригодится на детали.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "What trinkets have we here? Present them for one's perusal.",
+                "Title": "Открытие сундука II",
+                "Content": "Что здесь за безделушки? Дай мне посмотреть.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Perhaps one should invent some form of \"Curio Discernment Mechanism.\"",
+                "Title": "Открытие сундука III",
+                "Content": "Возможно, стоит изобрести «Распознаватель диковинок».",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "The audacity!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Какая дерзость!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "This one is no weakling.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Сильный противник!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "One shall not back down!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Я тебя не покину.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Be wise to your limits.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Знай свой предел.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "You should've called on one.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Нужно было меня позвать.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Doesn't count... I hadn't eaten...",
+                "Title": "Без сознания I",
+                "Content": "Не считается... Я голодная была...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Fiddlesticks...",
+                "Title": "Без сознания II",
+                "Content": "Оплошность...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Wait, my mechanical masterwork...",
+                "Title": "Без сознания III",
+                "Content": "Мой механизм ещё не закончен...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Derivative.",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Пустяк.",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Inconsequential.",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Это неважно.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "My contraptions are calibrated. We may now depart.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Механизмы настроены. Вперёд.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I trust you have packed ample foodstuffs?",
+                "Title": "Присоединяется к группе II",
+                "Content": "Провиант ведь подготовлен?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "One is fast on one's feet — try to keep pace.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Я перемещаюсь быстро - не отставай.",
                 "Tips": []
             }
         ]
@@ -465,8 +465,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "A Guest's August Omen",
-                "Desc": "Xianyun's outfit. These garments were not designed by any famous tailor, though at first glance, they appear to be made of the finest silks. Yet closer inspection reveals that the weave is not of silk, cotton, or linen, and a glow runs through it like an adeptus's feather coat. One can only imagine from what provenance she obtained such clothes...",
+                "Name": "Счастливое знамение гостьи",
+                "Desc": "Наряд Сянь Юнь. Этот костюм не был создан знаменитым портным. На первый взгляд кажется, что сшит он из тончайшего шёлка, но если приглядеться, то становится понятно, что материя эта не шёлк, не хлопок и не лён, и через неё струится свет, будто это одеяние Адепта. Остаётся только гадать, где Сянь Юнь достала такой наряд...",
                 "Icon": "",
                 "Quality": 0
             }
@@ -474,9 +474,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108663,
             "JD": 108644,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' ATK by 274 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Xianyun's specialty. Before you can even look shocked to see these fragrant meatballs, she says: \"Ah, and you thought such pedestrian culinary work could confound one? Now then, enjoy it while it remains hot — and may one wish you peace, joy, prosperity, and freedom from distress... *cough* What? A little ritual formality now and then could do no ill.\"",
+            "Name": "<b>Всеобъемлющая радость</b>",
+            "Eff": "Увеличивает силу атаки всех членов отряда на 274 ед. на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Сянь Юнь. Не успели вы удивиться ароматным фрикаделькам, как Сянь Юнь уже говорит: «Ах, неужели ты думаешь, что такая заурядная пища может меня поразить? Тогда наслаждайтесь, пока она горячая - и да пребудет с вами мир, радость, процветание и спокойствие... Хм, что? Немного сухих формальностей никому не навредит».",
             "Recipe": {
                 "100061": 4,
                 "100091": 2,
@@ -485,8 +485,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Those who the truth tell, commuted shall their sentence be. Be honest. When Cloud Retainer asked you, \"Do you perceive one as merely some larger bird?\", did you also append the thoughts, \"Yes, and you talk, and fiddle with funny machines\"?",
+            "Name": "<b>Белые облака</b>",
+            "Desc": "Именная карта.<br>Тем, кто говорит правду, приговор смягчается. Будьте честны. Когда Хранитель Облаков спросил вас: «Неужели ты воспринимаешь меня просто как какую-то большую птицу?», вы подумали: «да, которая ещё умеет говорить и возиться со странными механизмами»?",
             "Pic": "UI_NameCardPic_Liuyun_P"
         }
     }

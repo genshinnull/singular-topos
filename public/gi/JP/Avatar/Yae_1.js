@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Spiritfox Sin-Eater",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Summons forth kitsune spirits, initiating a maximum of 3 attacks that deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#FFACFF;'>AoE Electro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges towards the ground from mid-air, damaging all opponents in her path with thunderous might. Deals <color style='color:#FFACFF;'>AoE Electro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 狐霊罪喰い式",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>狐霊を駆役し、最大3段の連続攻撃を行い、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、敵に<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>雷霆の力を凝集し、空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "39.658%",
                                     "42.633%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "38.519%",
                                     "41.408%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "56.889%",
                                     "61.155%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "142.895%",
                                     "153.612%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Yakan Evocation: Sesshou Sakura",
-                        "Desc": "To Yae, such dull tasks as can be accomplished by driving spirits out need not be done personally.<br>Moves swiftly, leaving a Sesshou Sakura behind.<br><br><color style='color:#FFD780;'>Sesshou Sakura</color><br>Has the following properties:<br> ·  Periodically strikes one nearby opponent with lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color><br> ·  When there are other Sesshou Sakura nearby, their level will increase, boosting the DMG dealt by these lightning strikes.<br><br>This skill has three charges.<br>A maximum of 3 Sesshou Sakura can exist simultaneously. The initial level of each Sesshou Sakura is 1, and the initial highest level each sakura can reach is 3. If a new Sesshou Sakura is created too close to an existing one, the existing one will be destroyed.<br><br><i>\"The kitsune spirits sealed in the branches are all yakan who stooped to preying upon humans. The yakan are two grades lower than us Sky Kitsune, and so, I hardly see the problem with... asking that they do my bidding. Now, this doesn't mean that you humans should go learning from our grading systems, no indeed — and as for which of us, kitsune or human, is higher up in the pecking order... Heh, wouldn't you like to know?\"</i>",
+                        "Name": "野干役呪 · 殺生櫻",
+                        "Desc": "八重にとって、妖怪を駆役して解決できるような問題ならば、自ら手を下す必要などない。<br>素早く移動し、「殺生櫻」を1株残す。<br><br><color style='color:#FFD780;'>殺生櫻</color><br>殺生櫻は以下の特性を持つ。<br> · 一定時間ごとに、周囲の敵1体に雷を落とし、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br> · 近くに他の殺生櫻が存在する場合、その階位をアップさせ、上記の攻撃によるダメージをアップさせる。<br><br>使用可能回数は3回。<br>殺生櫻は同時に最大3株まで存在できる。また初期状態では、創造時の階位は壱で、最大階位は参までアップできる。創造位置が既存の殺生櫻に近すぎる場合、既存の殺生櫻を破壊する。<br><br><i>「枝に封印されている狐霊は、すべて人に害を成す野干へと堕ちたものじゃ。妾のような天狐と比べれば、野干なぞ格下。やつらをこき使おうと、何の問題もない。妾たち狐には位があるが、汝ら人間はこのようなことをしてはならんぞ。ふむ…狐と人間、どちらの位が高いかじゃと？ふふっ…」</i>",
                         "Num": 3,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Yae_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Sesshou Sakura DMG: Level 1",
+                                "Desc": "殺生櫻ダメージ · 階位壱",
                                 "ParamLevelList": [
                                     "60.672%",
                                     "65.222%",
@@ -191,7 +191,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Sesshou Sakura DMG: Level 2",
+                                "Desc": "殺生櫻ダメージ · 階位弐",
                                 "ParamLevelList": [
                                     "75.84%",
                                     "81.528%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Sesshou Sakura DMG: Level 3",
+                                "Desc": "殺生櫻ダメージ · 階位参",
                                 "ParamLevelList": [
                                     "94.8%",
                                     "101.91%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Sesshou Sakura DMG: Level 4",
+                                "Desc": "殺生櫻ダメージ · 階位肆",
                                 "ParamLevelList": [
                                     "118.5%",
                                     "127.387%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s"
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Great Secret Art: Tenko Kenshin",
-                        "Desc": "Legends of \"kitsunetsuki,\" or the manifestation of a kitsune's might, are common in Inazuma's folktales. One that particularly captures the imagination is that of the Sky Kitsune, said to cause lightning to fall down upon the foes of the Grand Narukami Shrine. Summons a lightning strike, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br>When she uses this skill, Yae Miko will unseal nearby Sesshou Sakura, destroying their outer forms and transforming them into Tenko Thunderbolts that descend from the skies, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>. Each Sesshou Sakura destroyed in this way will create one Tenko Thunderbolt.<br><br><i>Only at times like these will Yae reveal her Sky Kitsune form and wield lightning itself. None have seen the Lady Guuji's tails and lived to tell the story... so remember, as far as you are concerned, Lady Yae does not have a tail.</i>",
+                        "Name": "大密法 · 天狐顕現",
+                        "Desc": "稲妻の民話には、「狐憑」なるものが存在する。その中でも特殊な「天狐の憑」は、雷霆の形を成して、鳴神大社に仇なす者へと落とされる。雷を落とし、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br>発動時、八重神子は周囲の殺生櫻を解放し破壊する。その後、天狐雷霆を形成して落とし、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。この方法で破壊された殺生櫻1株につき、天狐雷霆を1つ落とす。<br><br><i>八重はこの瞬間にのみ、天狐の証を見せ、雷霆に命じる。だが、宮司様のしっぽを見た者は、灰すらも残らない。ゆえに、これだけは覚えておく必要がある——八重様にしっぽなどないのだと。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Yae_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "260.0%",
                                     "279.5%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Tenko Thunderbolt DMG",
+                                "Desc": "天狐雷霆ダメージ",
                                 "ParamLevelList": [
                                     "333.816%",
                                     "358.852%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s",
-                                    "22.0s"
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒",
+                                    "22.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "90.0",
                                     "90.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "The Shrine's Sacred Shade",
-                        "Desc": "When casting <color style='color:#FFD780;'>Great Secret Art: Tenko Kenshin</color>, each Sesshou Sakura destroyed resets the cooldown for 1 charge of <color style='color:#FFD780;'>Yakan Evocation: Sesshou Sakura</color>.",
+                        "Name": "神籬之御蔭",
+                        "Desc": "<color style='color:#FFD780;'>大密法 · 天狐顕現</color>発動時、殺生櫻を1株破壊する毎に、<color style='color:#FFD780;'>野干役呪 · 殺生櫻</color>のクールタイムを1回分リセットする。",
                         "Icon": "UI_Talent_S_Yae_05"
                     },
                     {
-                        "Name": "Enlightened Blessing",
-                        "Desc": "Every point of Elemental Mastery Yae Miko possesses will increase <color style='color:#FFD780;'>Sesshou Sakura</color> DMG by 0.15%.",
+                        "Name": "啓蟄之祝詞",
+                        "Desc": "八重神子の元素熟知の数値が1につき、<color style='color:#FFD780;'>殺生櫻</color>によるダメージ+0.15%。",
                         "Icon": "UI_Talent_S_Yae_06"
                     },
                     {
-                        "Name": "Meditations of a Yako",
-                        "Desc": "Has a 25% chance to get 1 regional Character Talent Material (base material excluded) when crafting. The rarity is that of the base material.",
+                        "Name": "野狐説禅",
+                        "Desc": "キャラクター天賦素材を合成する時、25%の確率で同じ地域の異なる天賦素材をランダムで1個獲得できる。追加獲得素材は、消費素材と同ランクになる。",
                         "Icon": "UI_Talent_S_Yae_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Yakan Offering",
-                        "Desc": "Each time <color style='color:#FFD780;'>Great Secret Art: Tenko Kenshin</color> activates a Tenko Thunderbolt, Yae Miko will restore 8 Elemental Energy for herself.",
+                        "Name": "野狐供真編",
+                        "Desc": "<color style='color:#FFD780;'>大密法 · 天狐顕現</color>で天狐雷霆を1回発生させるたびに、八重神子自身の元素エネルギーを8ポイント回復する。",
                         "Icon": "UI_Talent_S_Yae_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Fox's Mooncall",
-                        "Desc": "<color style='color:#FFD780;'>Sesshou Sakura</color> start at Level 2 when created, their max level is increased to 4, and their attack range is increased by 60%.",
+                        "Name": "望月之吼噦",
+                        "Desc": "<color style='color:#FFD780;'>殺生櫻</color>の創造時の初期階位を弐、最大階位を肆にアップ、攻撃範囲+60%。",
                         "Icon": "UI_Talent_S_Yae_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The Seven Glamours",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Yakan Evocation: Sesshou Sakura</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "七化けの段",
+                        "Desc": "<color style='color:#FFD780;'>野干役呪 · 殺生櫻</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Yae_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Sakura Channeling",
-                        "Desc": "When <color style='color:#FFD780;'>Sesshou Sakura</color> lightning hits opponents, the <color style='color:#FFACFF;'>Electro DMG Bonus</color> of all nearby party members is increased by 20% for 5s.",
+                        "Name": "緋櫻誘雷章",
+                        "Desc": "<color style='color:#FFD780;'>殺生櫻</color>の落雷が敵に命中すると、周囲のチーム全員の<color style='color:#FFACFF;'>雷元素ダメージ</color>+20%、継続時間5秒。",
                         "Icon": "UI_Talent_S_Yae_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Mischievous Teasing",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Great Secret Art: Tenko Kenshin</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "暴悪嗤笑面",
+                        "Desc": "<color style='color:#FFD780;'>大密法 · 天狐顕現</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Yae_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Forbidden Art: Daisesshou",
-                        "Desc": "<color style='color:#FFD780;'>The Sesshou Sakura's</color> attacks will ignore 60% of the opponents' DEF.",
+                        "Name": "大殺生呪禁",
+                        "Desc": "<color style='color:#FFD780;'>殺生櫻</color>が攻撃する際、敵の防御力の60%を無視する。",
                         "Icon": "UI_Talent_S_Yae_04"
                     }
                 ]

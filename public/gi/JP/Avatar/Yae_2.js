@@ -4,481 +4,481 @@ var _AvatarFetterConfig_ = {
     "58": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The head shrine maiden of the Grand Narukami Shrine, descendant of Hakushin's lineage, Eternity's servant and friend, and the intimidating editor-in-chief of Yae Publishing House, a publisher of light novels...<br>Come to think of it, Yae Miko's nicknames are as myriad as her changeable moods.<br>The number of people who have tried to \"figure her out\" for various reasons could fill the streets from the Tenryou Commission estate to Yae Publishing House if you were to line them all up, but to this day, very few indeed have succeeded.<br>Not that Miko has ever intended to conceal anything, of course. Any capriciousness is but the result of doing as she wills and pleases. A riddle with no solution is no riddle at all, in any case!<br>You just need to remember that she will always be none other than the wise and beautiful Yae Miko.",
+                "Title": "キャラクター詳細",
+                "Content": "鳴神大社を司る大巫女であり、白辰の血筋を継ぐ者。「永遠」の眷属であり、その友人…そして、娯楽小説出版社「八重堂」の恐るべき編集長でもある…<br>八重神子の肩書きは、彼女の性情と同じように予測しがたいものだ。<br>様々な目的から、神子の「本性」を探ろうとする者がいる。その数は、天領奉行府から「八重堂」の入り口まで並ぶほど。しかし、過去に成功した者はほぼいない。<br>なぜなら、神子は意図的に何かを隠そうとしたことなど、一度もないからだ。千の相と百の変化は、ただの気まぐれに過ぎず、お題のない謎かけなど端から成立しない。<br>だから、これだけ覚えておけばいい——彼女は、永遠に「英知と美貌を兼ね備えた八重神子様」であることを。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Yae Publishing House's editors once submitted a certain manuscript to the editor-in-chief.<br>This work was well-written, clearly thought out, and the themes were romance with a side of comedy — a prime slice of the zeitgeist.<br>Such a gem would surely require but a thin coat of polish and a few beautiful illustrations to sell well!<br>But unexpectedly, Yae Miko did not seem pleased with this, instead heaving a deep sigh before calling for the various head editors.<br>One of them asked hesitantly, \"Lady Yae, I... Well, I did ask him to write on this topic, yes, but isn't this the hot genre of the day?\"<br>Faced with the editor's doubtful gaze, Miko gave her opinion forthrightly: that a book that should have been interesting yet was shackled at every turn by the topic was, simply put, \"not free enough.\"<br>Things like \"top sellers,\" \"genre fiction,\" these were naught but fads that would come and go every decade.<br>Getting with the times was a shortcut, yes, but if a work had the quality that could surmount this tide, why go with the flow nonetheless?<br>\"Pass this message to this new author of ours: tell him that there's no need to bother about genre. He just needs to write his story and write it well.\"<br>Upon hearing this, the author stopped writing for a time, as if suddenly having an epiphany. Several months later, a new manuscript was sent to Miko and her editors.<br>The latter were stunned, and even Yae Miko, who cared little about taboos, furrowed her brows slightly — a rare sight indeed.<br>\"Um... What do we do? This isn't good...\"<br>\"Exactly! I mean, there's 'not being concerned about genre, and then there's something like 'Shogun Almighty: Reborn as Raiden'... This is just too much!\"<br>\"Hmm? Genre? No, no, there's no problem with that — it's his pen name I'm worried about. It's too normal for a book like this.\"<br>\"Huh, so that was what you were concerned about... No, uh, never mind. As long as you're happy, Lady Yae.\"<br>Not long after, the author of this book would take to the literary stage with the Yae Miko-approved (and overly long) pen name \"Kadenokouji Kenzaburou.\"<br>As to how the editor-in-chief got the idea to start a \"Reborn as Guuji Yae\" writing submission event, that would be a tale for another day.",
+                "Title": "キャラクターストーリー1",
+                "Content": "その昔、八重堂の編集たちは、編集長様にとある原稿を推薦したことがある。<br>その作品は秀逸な文章で綴られており、構成も実に巧妙、題材も当時流行りの恋愛喜劇であった。<br>かようなダイヤの原石ならば、ほんの少し磨いてやり、凝ったイラストを添えてやれば…きっと飛ぶように売れるだろう！と考えたのである。<br>だが、その予想とは裏腹に、それを読んだ八重神子は喜ぶどころか、深くため息をつき、各担当編集たちを呼び集めた。<br>担当編集は尻込みしながらこう言った——「八重様…そのような題材を書くよう勧めたのは私です…今もっとも流行っている題材だと思うのですが…」<br>編集の疑いの眼差しを受けつつ、神子は自らの意見を率直に言った——本来、斬新な観点を持っておった小説が、題材により縛られておる。一言で表すなら「自由度が低い」。<br>いわゆる売れ行きの良い題材や型を踏襲した作品は…所詮十年ごとに変わる流行に過ぎぬ。<br>時代の好みに合わせるのは、確かに近道と言えよう。だが、元々時代に飲み込まれぬ素質を持つ作品ならば、その流れに乗る必要もないであろう？<br>「妾の代わりにその新人作家に伝えるのじゃ。題材や型にこだわる必要はない。今ある『物語』と真剣に向き合えばよい、とな。」<br>作品を投稿した作者は、何かを悟ったかのように筆を走らせ、考えをまとめるため引きこもった。その数ヶ月後、神子と担当編集のもとに、「斬新」で「新たな」原稿が届いた。<br>それを読んだ担当編集は唖然とし、これまであらゆるものを受け入れてきた八重神子も眉をひそめた——<br>「ふむ…どうしたものかのう…これは確かにあまりよくない。」<br>「そうですよ！題材にこだわる必要はないと言っても、『雷電将軍に転生』なんてのはあまりにも度が過ぎています！」<br>「題材？それなら問題はないじゃろう。ただ——こやつの筆名があまりにも平凡で、どう考えてもこの小説に釣り合わぬのじゃ。」<br>「筆名の話でしたか…えっと…八重様がいいのでしたら、私も言うことはありません。」<br>程なくして、この小説の作者は「堪解由小路健三郎」という、編集長から提案されたとても長い筆名で小説界に現れることになる。<br>後日、編集長のひらめきで、「八重宮司に転生したら」という題材で原稿の募集が始まったが、それはまた別のお話。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "If there was something inconvenient about being the Guuji, it is that she must attend every shrine ceremony, dressed up to the nines and in her proper place in the sanctuary.<br>The fireworks paint the night skies as they blossom, and the sounds of human merriment fill the shrine, and yet she must sit within, a solemn smile on her face...<br>Such tragedies are even more frightful to Miko than the possible wholesale disappearance of Fried Tofu from Teyvat.<br>With the somewhat longer span of years that the Electro Archon's servants have, a hundred years pass in the blink of an eye. As the years fly by, boredom becomes the greatest foe.<br>And if even she were, archon-forbid, one day to accept sitting quietly still, obstinate as deadwood, would the world now sorely lack for another clever person adept at discovering fun and grasping opportunity?<br>As such, looking for fun things to do in every nook and cranny can only be the most reasonable and necessary course.<br>And if she were to, say, utilize her authority as Guuji in making fun things happen — why, some things are unavoidable, are they not?<br>On the day of the festival, Guuji Yae would nod in satisfaction as she received a delivery of fireworks from the Yashiro Commission — of Naganohara construction and specially-made to boot.<br>That night's ceremony was, of course, performed with perfect respect to all etiquette and rites.<br>The sight of the \"Lady Guuji\" kneeling gracefully the whole night through would be the object of awe for all the other shrine maidens.<br>In the meantime, she would sit beneath the meteor shower of light adorning the skies, watching the festival-goers as they came and went.<br>And the din of the fireworks covered the mumbling that came between teeth chewing on a candy apple.<br>\"You know, when you asked me to become Guuji, you never mentioned that I'd only ever be able to sneak outside to watch the festivities from then on.\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "宮司という身分でもっとも不便に感じる点は、神社の祭りが開催されるたびに正装で参加し、社殿に座さなければならないことだ。<br>煌めく花火が夜空に打ち上がる中、神社は人で溢れかえる。それなのに、自分は厳粛な微笑みを絶やさず、神社にずっと鎮座していなければならない…<br>このような不幸は、油揚げがこの世から完全に消え去ることよりも恐ろしい。<br>雷神の眷属は寿命が長く、瞬く間に百年が過ぎる。長い年月において、退屈こそがもっとも抗いがたい敵なのだ。<br>もし、朽ちた木のように一日中座って過ごすのに慣れてしまえば、世の趣と機会を見つけるのが得意な者が、この世界から一人消えることになるだろう。<br>だから、たまには自分のために楽しむのも、極めて合理的で必要なこと。<br>たとえ宮司の権利を少し利用したとしても、それは致し方なきこと！<br>祭りの夜、社奉行から特別に送られた長野原特製花火を見ながら、八重宮司は満足げに頷いた。<br>その夜の式典はこれまでと同じように、洗練された礼儀作法と厳格な規則のもと執り行われた。<br>夜闇の中、正座を維持する「宮司様」の見目麗しい姿に、多くの巫女たちが羨望の眼差しを向ける。<br>流れ星の如く美しい光の雨の中、静かに正座し、祭りに訪れる人々を眺める。<br>花火の音にかき消されながらも、りんご飴を噛むその口からぽつりと声が漏れた。<br>「妾が宮司の推薦を受けた時は、祭りを遠目に見ることしかできなくなるなど…聞かされておらんかったのじゃが。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Pursuing fun and finding happiness is how Miko lives her everyday life.<br>For someone who enjoys studying humanity like her, \"perspectives\" and \"virtue\" play distant second fiddles to \"fun.\"<br>Even a great shrine maiden of a different faith or an enemy general might pique her interest.<br>...That said, this appreciation can sometimes lead to some innocuous trouble.<br>As opposed to those conscientious underlings or worshipful juniors, Miko's favorite person at the shrine is a shrine maiden named Kano Nana.<br>Yes, that Kano Nana, the novel enthusiast (just like Miko) who constantly frets over Sayu.<br>While laying about indoors, Miko would often see Sayu flash past the window, followed not long after by a hurried and angry Kano Nana.<br>Like lightning and thunder they were, which caught Miko's attention, to the point where she would even sometimes give wrong directions just to let the ruckus go on for a little longer.<br>There was another time when Sayu told Miko that the afternoon sun was the most pleasant after the latter had helped her steal some time for napping.<br>Perhaps encouraged by these words, Miko would transform into an ordinary Inazuman lady on a wonderfully sunny afternoon, descend from the mountain and have a day out.<br>The Aisa Bathhouse in the city, Hanamizaka's Kiminami Restaurant, Ogura Textiles and Kimonos by the streetside... she did not miss a single store, and every one was an enjoyable experience.<br>And in the evening, she was at Bantan Sango Detective Agency to tell them of a missing animals case that she had heard about on the way.<br>\"But you really must help, good detectives. I mean, one can barely stand to watch those owners cry their eyes out as it is...\"<br>Having done all this, the lady could not help but let slip a pleased smile.<br>Taking part in Inazuma's daily life in such an identity really was fun.<br>Well, except that part where Kujou Sara shot her a suspicious glance as they passed each other by.<br>Right, and also, she probably owed the boss of Aisa Bathhouse an apology — the outland-styled hot springs were indeed very good, but she might have accidentally shed some fox fur during the soak.",
+                "Title": "キャラクターストーリー3",
+                "Content": "趣味の追求と娯楽の探求、神子が日々を送る上での原則である。<br>人間を研究するのが好きな彼女にとって、「立場」と「美徳」は、「面白い」の遥か後方にある評価基準に過ぎない。<br>信仰の異なる大巫女であろうと、敵対陣営の大将であろうと、神子の興味を惹く対象となり得る。<br>…しかし、時にこの気持ちが、些細な問題を招くことがある。<br>神社でもっとも神子の興味を惹くのが、真面目な部下や憧憬の念を抱いている後輩などではなく、鹿野奈々という巫女だ。<br>神子と小説の趣味を共にする同志——鹿野奈々は、早柚の世話に日夜頭を抱えている。<br>屋内で横になった神子が時折窓をちらりと見ると、逃げる早柚の姿が見え、続いて怒りに満ちた慌ただしい足音が聞こえてくることがある。<br>その関係はまるで稲妻と雷雨のようで、神子を楽しませてくれるのだ。時には騒ぎをより長引かせるために、わざと間違った方向を伝えたこともあった。<br>ある時、昼寝する時間を確保してくれた神子に早柚は礼を言い、午後の日差しが一番気持ちよく当たるところを教えてくれた。<br>それに触発されてか、とある晴れた日、神子は稲妻の一般的な女性に姿を変え、山を下りて一日を過ごした。<br>町にある「秋沙銭湯」、花見坂の「木南料亭」、通りにある「小倉屋」…どれも欠かさず、すべてを満喫した。<br>夕方になると、旅先で聞いた動物の失踪事件の依頼をするため、「万端珊瑚探偵所」へ向かった。<br>「シクシク、飼い主が大泣きして可哀想な思いをしておる。どうか探偵殿、何とかしてやってはくれぬか。」<br>それを伝えた後、彼女は再び町を歩いた。その顔には、いつしか笑みが浮かんでいた。<br>このような身分で稲妻の日常生活に関われるとは、実に愉快なこと。<br>通りがかった九条裟羅から、疑いの眼差しを向けられなければもっとよかっただろう。<br>ただ「秋沙銭湯」の店主には申し訳ないことをした。異国情緒あふれる温泉は実に良いものであったが、うっかり狐の毛を湯船に少し残してきてしまった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "A long, long time ago, humanity did not need to use the phrase \"a long, long time ago\" to preface tales about youkai.<br>The tengu dominated the skies, the oni swept across the battlefield, the tanuki were seen along small paths, and the kitsune walked amongst humans.<br>Under the banner of Narukami, the incredible powers of the youkai host were used to help humans through an era of strife and poverty.<br>Seeking refuge in the mountains, they built a city by the sea, and so began Inazuma.<br>Amongst the youkai, the lineage of Hakushin Kitsune was the most revered, and it was this great line that left a great many tales amongst humans.<br>Whenever the youkai gathered to feast and sup together, a little braggadocio about how their latest exploits had become legend anew was very much a given.<br>Of course, considering the amount they would drink, most tales told afterward would diverge a little from the truth. But no one minded, asking only that the tale be interesting. As time passed, this became known as \"hyakumonogatari daikai,\" or \"the great meeting of a hundred tales.\"<br>It was no uncommon sight to see Urakusai raise his cup and speak, holding all the other youkai spellbound with his story, drawing even smiles from Kitsune Saiguu, the organizer of the event.<br>Instead it was Miko, who was then in the form of a young kitsune, who would perch on Kitsune Saiguu's shoulder and relentless peck at any loopholes in Urakusai's story.<br>Urakusai, being a cool-headed and brilliant gentleman, would explain as he twirled his beard.<br>But Miko could always find something new to nitpick, and so they would go, back and forth, until Lady Saiguu would smile and call both parties to a halt: the audience wanted to hear the next part, after all.<br>After another three rounds of drink and several more rounds of stories, the company would be hard-pressed to even string a sentence together, let alone a story.<br>And so the gathered youkai would dispense with the word-fencing and use their powers to take to the skies to see who could best cover the sky and moon with their powers.<br>And thus it was said that \"a hundred youkai shall parade upon a moonless night.\"<br>Five hundred years on, that little kitsune has already become a mighty youkai in her own right.<br>As for the youkai who drank with them in those days, they disappeared amidst war and history, and their remaining bloodlines grow thinner by the day.<br>And thus did their great parade, the Hyakkiyakou, become something that happened \"a long, long time ago.\"",
+                "Title": "キャラクターストーリー4",
+                "Content": "遥か昔、人間が妖怪たちの物語を話す時、まだ「昔々」という言葉をつける必要がなかった時代。<br>大空には天狗、荒野には鬼衆、小道には妖狸、俗世には仙狐がいた。<br>鳴神という大きな旗印のもと、妖の衆は想像を絶するような力をもってして焼畑農業に手を貸し、苦境の時代を生きる人間たちを助けた。<br>山に避難し、海辺に城を築いたのが稲妻の始まりである。<br>妖の中でも「白辰狐王一脈」はもっとも尊く、大妖怪を代々輩出することから、俗世でも無数の伝説を残していた。<br>稀に妖たちが集まって酒を酌み交わすことがあるが、その時には自分たちの新たな伝説を自慢げに話すのがお決まりとなっていた。<br>酒を飲みながら話す言葉は、どうしても事実と異なる部分が出てくる。だが、そんなことを気にする者などいない。ただ楽しく話を聞ければいいのだ。時を経て、いつしかそれは「百物語大会」となった。<br>当時、盃を高く掲げながら談笑し、妖たちの目を引き付けたのが有楽斎だ。宴を催した狐斎宮も、笑みを浮かべずにはいられないほどのものであった。<br>まだ幼い狐の姿であった神子は、いつも狐斎宮の肩に乗り、有楽斎が話す物語の矛盾を指摘していた。<br>無論、有楽斎も頭の回る知恵者である、髭を触りながら話の修正をした。<br>だが、それでも神子は新たな矛盾点を見つける。斎宮様が笑いながら、「皆、次のくだりが聞きたい頃よ」と止めるまで、そのやり取りは繰り返された。<br>酒が三度回ってくる頃には物語も数巡し、どの妖もまともに言葉を紡げなくなるほど酔っぱらっていた。<br>そうなると妖たちは語るのをやめて、妖力を用いて空へ駆け上がると、誰が一番上手く空と月を覆い隠せるか競い合うのだ。<br>それは——「無月の夜、百鬼夜行」と呼ばれた。<br>あれから五百年の時が経ち、当時の小狐も今や天地を揺るがすほどの大妖怪となった。<br>かつて共に酒を酌み交わした妖たちは、戦争と歴史の中に消え、生き残った血筋も日に日に薄れてゆく。<br>そうして「百鬼夜行」は、ついに「昔々」の伝説となったのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The swords of Inazuma have always been famous the world over, and the best works of the Raiden Gokaden in particular are national treasures.<br>However, only a short time ago, more than half of the five artisan lineages were cut off.<br>A great number of powerful people were caught up in that conspiracy, and those responsible were all called to account and banished.<br>Even the Yashiro Commission's Kamisato Clan was implicated due to their failure in supervising their subordinates...<br>But before the Shogun could give her final judgment, the Lady Guuji, who usually did not meddle in government affairs, suddenly interceded, rescuing the Kamisato Clan in their hour of peril.<br>Thus, while they suffered a serious blow, they were spared from dismissal.<br>In the years that followed, others would speculate greatly concerning the Guuji's actions.<br>Some observed the close relations between the Yashiro Commission and the Grand Narukami Shrine, and guessed that she had intended to foster advocates loyal to her.<br>And yet the shrine had always been an entity unto itself, and the Lady Guuji did not usually meddle in governance. Thus this action seemed a sacrifice greater than the reward — hardly a wise decision.<br>Some others said that the Guuji suspected something to be wrong with the whole situation, and now that the list of those involved was so extensive, any major shakeup in the Yashiro Commission could destabilize Inazuma itself.<br>This thought, too, seemed reasonable on face, yet did not stand up to scrutiny. After all, was not the rise and fall of great houses merely ordinary in the grand scheme of mortal affairs? And even if the Kamisato were to fall from grace, new leadership for the Yashiro Commission would emerge.<br>Yet another story said that Miko engaged in secret talks with the Kamisato clan head just after the initial shockwaves had died down.<br>But the wounded clan was like a candle in the wind at this point. What power could they have to change the situation?<br>To this day, all these speculations have never amounted to anything, nor have any answers emerged concerning Miko's actions and motivations.<br>But what none know is how Miko's words that day would become as engraved into the Kamisato Clan as their house's crest.<br>\"That the Kamisato Clan has survived this incident is only due to the Shogun's mercy. Do not forget this in the days that follow.\"<br>These words would serve as a seed of destiny, foreshadowing the Yashiro Commission's future position.<br>In some other time, if a storm were to descend upon Inazuma, and even if they were to come into conflict with the other two commissions, the Yashiro Commission's Kamisato Clan would remember the favor they were shown and abide the Shogun's path to Eternity.<br>This was a move that the Guuji played with no regrets whatsoever.",
+                "Title": "キャラクターストーリー5",
+                "Content": "稲妻の刀剣は古来より世に知られており、「雷電五箇伝」は国にとっても重要なものである。<br>だが、わずか数年のうちに五つの伝承はそのほとんどが失われた。<br>無数の有力者がその陰謀に巻き込まれ、関与した一族は皆、責任を負って追放された。<br>この一件により社奉行の神里家でさえ、部下の監督不行き届きで責任を問われることとなった。<br>だが、将軍が最終的な判断を下す前に、長いこと政事に関与してこなかった宮司様が突如将軍に進言した。これにより、嵐の中にいた神里家は救われたのである。<br>神里家は大きな被害を受けたものの、免職だけは避けることができた。<br>それから数年に渡り、巷では宮司のその行動について、様々な憶測が飛び交った——<br>ある説では、社奉行は鳴神大社と親密な関係にあり、此度の行動は自らに忠誠な代弁者を増やすためだと言われた。<br>——しかし、鳴神大社は元より一派を築いており、ましてや日常的に宮司が政事に関与することはない。社奉行を助けても見返りは少なく、賢明な選択とは言えないだろう。<br>また、ある説ではこう言われている。宮司も当然不審に思ったが、巻き込まれた者があまりにも多かったのが原因ではないかと。社奉行にまで影響が及べば、稲妻の情勢が揺らいでしまうと考えたのだろう。<br>——ぱっと見、理にかなった憶測のようにも思えるが、よく考えればそうではないことが分かる。権力を持った一族の栄枯盛衰は世の常。たとえ神里家が力を失ったとしても、新たな主が社奉行に就く、ただそれだけのことだ。<br>その他にも、嵐が収まった後に神子が当時の神里家当主と密談していたという話がある。<br>——しかし、老齢で深い傷を負った神里家当主など、まさに風前の灯火。大局を左右するほどの力が、どこにあると言うのだろうか。<br>そうして、それら憶測が真相を暴くことはなかった。<br>だが、人々は知らない。当時、神子から送られた言伝が、さながら家訓の如く神里家に残されていることを。<br>「神里家が此度の件において生き残れたのは、将軍の寛大さゆえのこと。これから先、決して将軍の恩義を忘れるでない。」<br>この言葉は因縁の種となり、社奉行の未来を位置づけることとなった。<br>この先、稲妻に嵐が訪れたとしても、社奉行神里家は受けた恩義を忘れず、「将軍」の永遠へ至る道を守るだろう。<br>それは盤上において、宮司が打った悔いなき一手であった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Fire-Soothing Festival Committee",
-                "Content": "The Fire-Soothing Festival Committee was once an organization chaired by the Tenryou Commission and managed by the Grand Narukami Shrine, whose remit was to pray for a lack of any fires in the coming year.<br>In those days, Inazuman houses were mostly made of wood, and any carelessness while handling fire could lead to disaster.<br>Thus, the Tenryou Commission was charged by the Shogun with setting up fire brigades to conduct rescues and damage control when fires did break out, and they also requested that the Grand Narukami Shrine set the Fire-Soothing Festival Committee up to comfort the frightened people.<br>In later years, anti-fire precautions would become second nature and serious cases would no longer occur often, but still the annual festival would remain.<br>The shrine maidens would dance elegantly, and the people would give generously... with the proceeds split forty-sixty between the Commission and the Shrine.<br>When Yae Miko was faced with financial issues while attempting to start Yae Publishing House, she considered the various services that the shrine ran at the time before locking onto this ancient traditional committee.<br>\"I mean, the busywork is solely done by the Grand Narukami Shrine, so why do we have to split the proceeds with the Tenryou Commission?\"<br>\"What's more, all that Mora's just going into Kujou Senior's pockets. It's not like the fire brigade has ever gotten a year-end bonus or anything.\"<br>As such, after some preparation, the Fire-Soothing Festival of that year would be changed to no longer feature dancing shrine maidens but a grand, rollicking light novel submission contest.<br>The organizing body for this competition and any subsequent publications, the \"Yae Publishing House,\" would also \"borrow\" the Fire-Soothing Festival Committee's budget.<br>As for the profits? Into the shrine's coffers they went.<br>\"Well, we no longer have many fires, and yet our budget keeps increasing. Thus, this restructuring relieves the financial burden placed upon the people.\"<br>\"Also, the study of lore and the writing of literature and poetry is also a way of pleasing our Archon — surely you do not claim to know more of ritual and ceremony than I?\"<br>That was what Yae Miko said most solemnly to Kujou Takayuki when he came by unannounced.<br>The Tenryou Commissioner was ultimately forced to leave the way he came, stormy-faced, along with his attendants.<br>Little did any of them know that the moment they stepped out of the shrine, the somber Lady Miko would pluck a novel manuscript from the nearby offering box and continue annotating it.",
+                "Title": "「鎮火の儀」",
+                "Content": "「鎮火の儀」はかつて、天領奉行が中心となって鳴神大社で行われていたものである。これから先の一年の加護と火難除けを祈願するための定例行事だ。<br>稲妻の家屋は多くが木造であるため、些細な火の不始末が不幸を招くことになる。<br>天領奉行は将軍の命により消火隊を設立し、鳴神大社に「鎮火の儀」を執り行ってもらって、民衆の憂いを取り除いた。<br>その数百年後、火の用心は次第と人々の心に根付き、大火は起こらなくなった。しかし、それでも年に一度行われる「鎮火の儀」は残り続けた。<br>巫女たちが舞を踊り、民衆がモラを納める…奉納されたモラは、天領奉行が四、神社が六の割合で分配された。<br>八重神子が「八重堂」の設立を考えていた頃のこと、資金不足に悩まされていたことがある。それを解決すべく、神社で行われている行事を見直した結果、古くから伝わる「鎮火の儀」に目を付けた。<br>「せっせと働いておるのは鳴神大社じゃというのに、なにゆえ天領奉行にも分け前をやる必要があるんじゃ？<br>それに、集まった金銭もすべて九条のじじいの懐に入り、消火隊は年末の特別給与すら出ないではないか。」<br>こうして、その年の「鎮火の儀」は巫女の舞ではなく、活気あふれる娯楽小説の募集大会に変更された。<br>その際、大会の運営や作品の出版を担う「八重堂」も、「鎮火の儀」の経費で無事設立されている。<br>出版した本の収入は、当然ながらすべて神社の懐に入った。<br>「火災が頻繁に起こらなくなった今でも、奉納金は年々増えておる。此度の改変は民の財を無駄にするのを防ぎ、生活に支障をきたさないようにするためのものじゃ。<br>それに起源を遡れば、詩文や書画はもとより娯楽の一種——よもや汝ら、妾より祭礼に詳しいと言うつもりではあるまいな？」<br>突如訪ねてきた九条孝行を前に、八重神子はそう言い放った。<br>天領奉行様はやむを得ず部下と共に、暗い面持ちで影向山を下りたという。<br>しかし、彼らは知らない——自分たちが神社から出た次の瞬間、背後で真剣な顔をしていたはずの神子様が、注釈の途中まで入った原稿を奉納箱から取り出したことを。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "\"That was a contest of magic for the ages! The foe split the seas as they strode across the skies, heaven and earth changing hue as they approached!\"<br>\"Gohei in hand, the Lady Guuji was solemn as she strode up Mt. Yougou.\"<br>\"All around her the shrine maidens chanted their mantras as the clouds masked the sun, the thunder waiting within for the moment to strike!\"<br>\"...\"<br>\"The battle was a grinding, protracted affair. In time, even the Guuji began to falter, and the enemy seized that opening, lashing out with great force!\"<br>\"Just then, a bolt of lightning descended like a falling star before the Guuji — a glimmering Vision!\"<br>\"Grasping it in her hand, the revivified Guuji showed forth her power and...\"<br>\"Now wait just a minute! None of what you just said happened, right?\"<br>\"Hmm? Well, how about this then? It all started the day when I had a most vicious \"Ramen Duel\" down in Hanamizaka...<br>\"Oh, come on! Nobody's ever gotten a Vision from eating ramen!\"<br>\"But wouldn't that be interesting? I mean, these are the sorts of stories you like to hear, right?\"<br>Yae Miko gave a thin, enigmatic smile as she was faced with the traveler's curiosity.<br>\"After all, would you believe me if I said that 'my Vision is purely ornamental, just for show,' little one? Hardly — not even if it were the truth.\"",
+                "Title": "神の目",
+                "Content": "「あれは天を揺るがすほどの戦いじゃった。敵は海を切り裂き、空を踏みにじり、天地の色さえも変えてやって来たのじゃ！<br>宮司様は御幣を手にし、厳かな姿で影向山の頂上へと向かった。<br>そばにいた巫女たちが秘呪を唱えると、瞬く間に雲が太陽を覆い隠し、雷鳴が轟いた！」<br>「……」<br>「戦いは長引き、たとえ宮司様であっても疲弊を隠しきれなかった。その隙を突き、敵は怒涛の一撃を繰り出す！<br>その瞬間、天から一筋の雷光が流星の如く降り注ぎ、宮司様の目の前に落ちた。なんとそれは——光り輝く神の目だったのじゃ！<br>宮司様は迷うことなくそれを掴み取り、自らの神威を見せ…」<br>「ストップ、ストップ！それぜったい嘘だろ？」<br>「ん？なら他の話にしよう。あの日、妾は花見坂で何とも豪快な『ラーメンの大食い対決』をしておった…」<br>「ラーメンを食べただけで神の目が手に入るかよ！」<br>「なんじゃ、面白いと思わぬか？汝らが聞きたいのは、こういった『物語』じゃろう？」<br>旅人の好奇心に対し、八重神子は謎めいた笑みを浮かべる。<br>「それに、たとえ『妾の神の目は箔を付けるための飾り』だと言っても——汝は信じぬじゃろう、童？」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am the Guuji of the Grand Narukami Shrine. The purpose of my visit is to monitor your every move, for such is the order of the shrine... Oh, come on, don't be so nervous. It's only officialese, for goodness' sake. I couldn't just go gallivanting around for no reason at all, could I? Now, come on, do something amusing for me.",
+                "Title": "初めまして…",
+                "Content": "妾は鳴神大社の宮司。此度参ったのは、大社の勅令により汝の一挙一動を見定めるためじゃ…ふふ、そう緊張するでない、ただの建前に過ぎぬ。正当な理由で休暇をとるには、これが必要なんじゃ。ほれ、早く妾に面白いことを見せてくれぬか。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Creative Writing",
-                "Content": "Traveling to other worlds is all that anyone seems be writing about these days. Huh, goodness knows what they find so disappointing about their own world.",
+                "Title": "世間話 · 小説の題材",
+                "Content": "最近の八重堂の小説は、異世界転生ものが多すぎる。ふん、自分たちの世界がそんなにも不満なのじゃろうか。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Stories",
-                "Content": "Most humans could have the entirety of their fleeting lives chronicled in but a few short lines... Their stories really make for terribly dull reading.",
+                "Title": "世間話 · 物語",
+                "Content": "大半の者の一生は、紙に書いても数行にしかならず、そのほとんどが退屈な物語なんじゃ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mortal World",
-                "Content": "Personally, I think the idea of things staying the same forever is quite beautiful. *sigh* But alas, that is simply not the way the world works.",
+                "Title": "世間話 · 塵世",
+                "Content": "妾にとって、不変も一種の美。はぁ…じゃが、俗世とはいつまでも変わらぬまま続くものではない…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "If this rain keeps up, my fur will be dripping wet...",
+                "Title": "雨の日…",
+                "Content": "雨が降ると、全身の毛髪がびしょ濡れになってしまう…",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Many people dread the sound of thunder... To me, it sounds fondly familiar.",
+                "Title": "雷の日…",
+                "Content": "みな雷を恐れているようじゃが、妾が雷の音を聞いて覚えるのは親近感のみじゃ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "I always see these non-sentient kitsune pouncing headfirst into the snow, scavenging for food... Hmm? You'd like to see me do that? Hah! I'm sure you would.",
+                "Title": "雪の日…",
+                "Content": "まだ霊智が芽生えておらぬ小狐は、餌を求めて雪の中に飛び込むことがままある…ん？妾がそうしているところを見たい…じゃと？ふっ、たわけ。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. You look awfully drowsy, didn't you sleep well? Tsk-tsk, come on then, what is it? What mischief were you up to last night, hmm?",
+                "Title": "おはよう…",
+                "Content": "おはよう。なんじゃその元気のない姿は、よう眠れんかったのか？ふむ…よもや昨晩、悪事を働きにでも行っておったのではなかろうのう？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Hmm... ugh, what a headache. What should I have for lunch? Not Fried Tofu again, I'm in the mood for something a little lighter today. Ah — I know. I haven't seen the Yashiro Commission girl in a while. Let's get her to make us a little something.",
+                "Title": "こんにちは…",
+                "Content": "ふむ…困ったのう。昼餉は何を食べるとするか…？近頃はずっと油揚げを食してきたゆえ、たまにはさっぱりとしたものが良いのじゃが。そういえば、社奉行家の娘に久しく会っておらぬ。あそこへ行ってあやつの作った菓子でもいただくとしよう。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "The moon is simply magnificent tonight. We mustn't squander it. Come, join me for a moonlight stroll — I won't take no for an answer.",
+                "Title": "こんばんは…",
+                "Content": "今宵の月はなんと明るいことか。このまま何もせぬのは実に惜しい。妾と一緒に月の下を歩かぬか？嫌とは言わせぬぞ。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "I suppose I should get some sleep. Hmm, I must say, I do find it hard to doze off peacefully without the soothing sound of thunder booming in the background.",
+                "Title": "おやすみ…",
+                "Content": "そろそろ床に就く時間じゃな。ふふっ、雷鳴も聞こえぬ夜では、ぐっすりと眠ることもできぬ。",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko: Eternity",
-                "Content": "Eternity means never having to let go of what you already have. But on the other hand, it also means giving up on all other possibilities. That's just the way of the world... No one can have everything.",
+                "Title": "八重神子自身について · 永遠",
+                "Content": "永遠とは、己の持っているものを失わぬこと。じゃが別の視点から言えば、さらなる可能性をあきらめることと同じじゃ。この世とは常にそうであり、すべてを手に入れることなど誰にもかなわぬ。",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko: Interests",
-                "Content": "Humans are just fascinating creatures, that's why I'm so fond of them. They live such short lives, but for the time they're around, they shine as bright as the midday sun. There are some whose light never grows dim, even over great stretches of time... These are the lives that make for real page-turners.",
+                "Title": "八重神子自身について · 趣味",
+                "Content": "人間は実に面白い。じゃからこそ、妾は好きなんじゃ。たとえ須臾に過ぎぬ命であっても、眩い光を放つことができる。中には、長い時を経ようと淀むことなく光を持つ者もおる。そのような人生を読むのは、妾にとって大層楽しみなことなんじゃ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Authorship",
-                "Content": "Boring. Utterly boring... Ugh, what could have possibly persuaded these people to become authors? Say, why don't you write out your story and submit it to Yae Publishing House? I'm sure that would keep me amused— Ahem, I mean, I'm sure it would be a best-seller.",
+                "Title": "作家について…",
+                "Content": "つまらぬ、この本もあの本も、実につまらぬ。はぁ…こやつらは一体どのようにして作家になったのじゃ。そうじゃ、汝の経歴を書き下ろし、八重堂に送ってみてはどうじゃ？きっと妾が楽し…きっとみなに大受けするじゃろう。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Erosion",
-                "Content": "Sealing yourself away from the rest of the world may only serve to accelerate the effects of erosion... Imagine, a world consisting of you and you alone, with no one else to reflect you back at yourself... how awful that would be. Whenever we are together, it is vital that we always shine a light for each other, okay? It's rather difficult to remain enlightened in the dark.",
+                "Title": "摩耗について…",
+                "Content": "己を閉じ込めれば、「摩耗」を早めてしまうやもしれぬ。自分一人しかおらぬ世界で、その目に誰も映さぬのは実に恐ろしいことじゃ…じゃから、汝と妾が一緒にいる時は、互いをその眼に映し合うのを忘れてはならぬぞ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "You're saying... you like how I wear my Vision? You certainly have an eye for a priceless treasure. Well then, I bet you'd like to pet it.",
+                "Title": "「神の目」について…",
+                "Content": "ん？…妾の「神の目」の付け方が好きじゃと？見る目があるではないか。ほれ…触ってみるか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Heat oil on a medium-high flame in a pot. Add the tofu and reduce the heat to a low flame. Cook until golden-brown, take it out, then serve piping hot. There you have it, Fried Tofu. There is nothing more delicious in this world. Well, I've told you how to make it, have I not? Why are you still standing there?",
+                "Title": "シェアしたいこと…",
+                "Content": "油を沸点の八割まで加熱し、豆腐を鍋に沿って入れる。弱火に切り替え、黄金色になるまで揚げてから取り出せば、熱々の油揚げの完成じゃ。この世でこれに勝るものは存在せぬ。ほれ、作り方を教えてやったんじゃ、何を呆けておる？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Though I occasionally get a little weary of the sight of it — I can't exactly avoid seeing it at the Grand Narukami Shrine, after all — my fate is intimately intertwined with the Sacred Sakura.",
+                "Title": "興味のあること…",
+                "Content": "鳴神大社にいると毎日のように視界に入るゆえ、時に目障りに思うこともある。じゃが、あの神櫻はすでに、妾の運命と深く関わっておるのじゃ。",
                 "Tips": []
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Locking herself away in the Plane of Euthymia when she clearly wants to be out — it's just willful self-torture, really... On the other hand, it's also rather stubborn-but-cute, don't you think?",
+                "Title": "雷電将軍について…",
+                "Content": "本当は外に出たいのに、いつまでも己を一心浄土の中に閉じ込めるなど、まるで自虐そのもの…まあ、ある意味それが、あやつのかわいいらしいところでもあるのじゃがな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "The Yashiro rascal... he's always been an unpredictable one, even as a child. Don't be taken in by his warm smile. There's no knowing what devious scheme might be brewing inside his head — it's really quite maddening... What do you mean, \"sly as a fox\"? Hmph, if you're trying to insinuate that he and I are anything alike, you are sorely mistaken.",
+                "Title": "神里綾人について…",
+                "Content": "社奉行家の若造か。幼い頃から我が道を行くような性格じゃった。表向きはいつもニコニコしておったが、内心では何を企んでおるのか分からぬ。癪に障るやつじゃ…ふんっ、妾はやつとは違う、決して同族嫌悪などではないぞ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "I'm very fond indeed of the Yashiro Commission girl. She adroitly handles every matter that comes before her. Unfortunately, it's often thankless work. Pity. Were she not a member of the Kamisato Clan, I would have long since snatched her up for the Yae Publishing House.",
+                "Title": "神里綾華について…",
+                "Content": "社奉行家の小娘のことなら、妾は大好きじゃぞ。何事においても理路整然としておるからのう。じゃが、社奉行はいつも損な役回りを演じておる、かわいそうに。あやつが神里家の者でなかったら、とうに八重堂に引き抜いておったところじゃ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Not the sharpest tengu in the forest — she certainly didn't inherit the brilliant mind of daddy tengu, that's for sure. *sigh* How shall I put this? I suppose being blunt and dispensing with tact has its own advantages... But I do hope that the next time she visits the shrine, she keeps to herself. I've got better things to do than answer her incessant questions about Ei.",
+                "Title": "九条裟羅について…",
+                "Content": "あの頑固頭か…頭の柔軟さでは、あやつの天狗親父と比べて遥かに劣っておる…まあ、なんと言うか、頑固者にも頑固者の良さはあるが…願わくば、神社で妾を呼び止め、影のことをしつこく聞いてくるのはやめてほしいものじゃ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Naganohara fireworks are well worth the wait every year. Word is that she caused quite an uproar among the Tenryou Commission recently by setting off fireworks all over the place. Heh, I'm sure the members of the Kujou Clan must've turned purple with rage... A pity that I couldn't be there to see it for myself.",
+                "Title": "宵宮について…",
+                "Content": "長野原の花火か、妾にとって一年のうちの数少ない楽しみでもある。聞いたところによると、先日、天領奉行で騒ぎを起こし、敷地内で花火を放ったそうじゃ。ふふっ、九条家の者はきっと怒りで顔を引きつらせておったじゃろうな。それをこの目で見ることができなかったのは実に残念じゃ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Hmm, now that you mention it, it's been a while since I last saw Ganyu. Before the Sakoku Decree came into effect, the two of us would often meet to discuss bilateral relations between our two nations. I always found her quite reliable. The next time you go to Liyue, take her some more fresh Sea Ganoderma for me.",
+                "Title": "甘雨について…",
+                "Content": "そういえば、甘雨の姉君には久しく会っておらぬな。稲妻がまだ鎖国をしていなかった頃、璃月と稲妻の間の事務はすべて妾と姉君が受け持っておったんじゃ。姉君は本当に頼りになるお方じゃ。今度璃月へ行く機会があったら、また新鮮なウミレイシを姉君に持っていくとしよう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi",
-                "Content": "These Divine Priestesses seem to be getting cuter every generation. I wonder how she looks performing the Dance of Divine Peace... Perhaps even little schools of fish swish around her while she spins. If she's ever looking for a more experienced head shrine maiden to learn from, I'd be quite happy to share a few tips with her... Hehe, as long as she asked me nicely, of course.",
+                "Title": "珊瑚宮心海について…",
+                "Content": "今の巫女は、みなかわゆい容姿をしておる。この娘が太平神楽を踊ったら一体どうなることか、群魚すら一緒に踊り回るやもしれぬな。もし妾を「神子お姉さま」と呼んでくれたならば、ふふ…妾は喜んで心得を教えてやるつもりじゃぞ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kunikuzushi",
-                "Content": "I thought it was a disaster waiting to happen at the time, but she insisted that she wasn't going to lift a finger against the object of her own creation. Had I known how things would unfold, I would have simply disposed of it without her knowing. Hmm? What about now? Hehe... Well, we're no longer waiting for the disaster to happen, are we?",
+                "Title": "国崩について…",
+                "Content": "妾は当時からあれを厄介なやつだと思っておった。じゃがあやつは、自身の創造したものじゃからと手を出したくないと言いおった。こうなると分かっておれば、あやつに黙って処分しておいたというのに。今はもう…ふんっ、まったく厄介な面倒事じゃ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Ah, the oddball oni. Heh, I hear that he's been quite a pain for the Kujou Clan. The Tenryou Commission wanted to remove his messages on the bulletin board, claiming that they were \"harmful to public order.\" I made quite sure they stayed put, haha. He's an entertaining character... you don't often see oni like him in this day and age.",
+                "Title": "荒瀧一斗について…",
+                "Content": "あやつか、鬼族の妙な若造じゃろ。ふふっ、九条家に迷惑をかけておるらしいな。天領奉行の者は風紀を乱すという理由から、あやつが町に書いた伝言を消そうとしておるが、妾がそれを残すよう頼んだんじゃ。ふふっ、あんなに面白い小鬼、近頃は滅多に見られぬ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gorou",
-                "Content": "He certainly has a beautiful tail. Although... mine's a little softer.",
+                "Title": "ゴローについて…",
+                "Content": "ゴローのしっぽは色艶もとても綺麗じゃが…やはり妾の毛並みのほうが柔らかいな。ふふん…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Ah yes, the little ninja child... If there's one thing she can do, it's stay hidden. Kano Nana constantly complains to me about it. Apparently, she now spends so much of her time searching for Sayu that she barely has any time to read anymore. If you ask me, I'd say that Sayu has a secret ally who is helping her hide all the time...",
+                "Title": "早柚について…",
+                "Content": "あの背の小さな子は、隠れるのが得意なようじゃな。探すのが大変で小説を読む時間が減ったと、鹿野奈々がしょっちゅう愚痴をこぼしておった。もしや誰かが、密かに早柚を手助けしておるのやもしれぬな…？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "I've heard a lot about Miyuki's little sister. Quite the character, I'm told. Although she comes from a family of shrine maidens, she's gone her own way in life — tried her hand at many different trades, studied abroad in Liyue, even ended up joining the Arataki Gang... Fascinating girl. Maybe I should have Miyuki introduce me. Yes, that'll work — Miyuki wouldn't dream of refusing my request.",
+                "Title": "久岐忍について…",
+                "Content": "幸の妹であるこの女子はとても個性的だと聞いた。巫女の家系でありながら、神社から離れ、様々な技術を学んだらしい。それだけに留まらず、璃月にも留学したことがあるそうじゃ。そして最後は、荒瀧派へと加わった…こんなにも面白い女子がおるなら、幸に紹介してもらわねばならぬのう。それに、幸なら妾の頼みを断ることはないじゃろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "More youkai have expressed an interest in the human world lately. I wonder if that's a good thing or not. You want to know what I think? Hehe, I would tell them to live for the moment. Besides, how could I ever dislike a little youkai who would willingly take us out to dinner and pay for the meal?",
+                "Title": "綺良々について…",
+                "Content": "近頃は、人間社会に興味を持つ妖怪がますます多くなってきておる。これは良いことなんじゃろうか…ん？妾の見解とな？ふむ、もちろん、皆が楽しければよいと思っておるぞ。それに、自腹で飯を奢ってくれる愛い後輩を嫌うやつなど、おらんじゃろ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yae Miko: I",
-                "Content": "Oh? You'd like to know more about me? I'm willing to tell, but what will I gain in exchange, hmm? It has to be a fair trade. So you tell me all about you, and I'll tell you all about me. Deal?",
+                "Title": "八重神子を知る · 1",
+                "Content": "妾のことがもっと知りたいと？断りはせぬが、相互利益を重んじるのが世の常というもの。妾を知りたいのなら、汝のことと交換するのはどうじゃ？",
                 "Tips": []
             },
             {
-                "Title": "More About Yae Miko: II",
-                "Content": "Kitsune Saiguu said that she was going off on a long trip, and she's never been back since. *sigh* At the time, I wasn't the least bit inclined to take on the burden of managing the Grand Narukami Shrine. So she told me that as Guuji, I would be able to eat all the Fried Tofu I desired. As if that would be a convincing reason... That woman spoke so much nonsense, honestly, she could be so insufferable...",
+                "Title": "八重神子を知る · 2",
+                "Content": "狐斎宮様は遠出をすると言い、それっきり帰ってこんかった。はぁ…当時の妾は、鳴神大社の面倒事なんぞ引き受けるつもりはなかったのじゃが、宮司になれば好きなだけ油揚げが食べられると言われてのう…なんとも酷い理由じゃ。…うるさくて、面倒な女じゃった…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yae Miko: III",
-                "Content": "I decided to found Yae Publishing House simply because I wished to read more interesting light novels, that's all. But, it turns out that seeing frazzled authors scraping the bottom of their barrel in a desperate attempt to get their novels finished is where the real amusement comes from. You wouldn't believe some of the excuses they come up with when they're trying to get a deadline extension. Oh, so much more creative than the novels themselves.",
+                "Title": "八重神子を知る · 3",
+                "Content": "八重堂を立ち上げた当初の動機は、面白い小説を読むためじゃった。じゃが次第に、小説家の疲弊していく姿を見るのが楽しくなってのう…あやつらが締め切りを先延ばしにしようと言ってくるときの言い訳は、汝では到底思いつかぬものじゃろうな。何よりそれは、あやつらが書く小説よりも遥かに面白いものなんじゃ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Yae Miko: IV",
-                "Content": "Even supernatural beings eventually pass away, including gods. It's a terrible shame when their tales are lost to time along with them, never to be remembered again. The problem is, only those with first-class writing and composition skills are qualified to commit these stories to paper. If there is no qualified writing talent in the world, we must cultivate it... Yes, home-grown writers are what we need, capable of adequately capturing these stories with the written word.",
+                "Title": "八重神子を知る · 4",
+                "Content": "いずれにせよ、魔神もいつかは消滅する時が来る。かの者らの物語が時と共にこの世界から消え、二度と人々の記憶に残らないとしたら、それはとても残念なことじゃ。その者たちの物語を書く資格のある者は、優れた思考と執筆力を兼ね備えている必要がある…この世にそのような者がおらぬのならば、育てれば良い…それら物語を書くことのできる作家をな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Yae Miko: V",
-                "Content": "Though I'm an avid reader of novels written by others, I've yet to pick up the pen myself. Writing a novel is quite an undertaking, after all. But, if there comes a day when you reach the end of your adventure and want somebody to record it — and if I happen to have the time when that day comes... We'll see.",
+                "Title": "八重神子を知る · 5",
+                "Content": "そういえば、妾は数々の小説を読んできたが、自分で書いたことは一度もない。小説を書くのは、やはり手間の掛かることじゃからのう。じゃが、汝の旅が終わり、誰かに物語の記録をしてもらいたいと思った時…もし妾の手が空いておったら…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Yae Miko's Hobbies",
-                "Content": "My favorite pastime is reading other people's stories. My second favorite is watching other people squirm... If I could find a way to combine the two, haha... Oh, that would be entertainment in its purest form.",
+                "Title": "八重神子の趣味…",
+                "Content": "妾がもっとも好きなのは他人の物語を読むこと。次に好きなのは他人の困った顔を見ることじゃ。この二つが合わされば、ふふっ、相まってさらに面白いぞ。",
                 "Tips": []
             },
             {
-                "Title": "Yae Miko's Troubles",
-                "Content": "Peace and tranquility seems to be all the rage nowadays, but it gets dreadfully boring after a while...",
+                "Title": "八重神子の悩み…",
+                "Content": "安定した日々を送るのは実につまらぬ…",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Have you ever heard of a dish called \"Kitsune Udon\"? It's quite simple, really... Just Fried Tofu served on top of Udon noodles. What do you think? Noodles and Fried Tofu, that's all. Doesn't it sound heavenly?",
+                "Title": "好きな食べ物…",
+                "Content": "「きつねうどん」を聞いたことはあるか？実はただ油揚げをのせただけのうどんなのじゃが…油揚げにうどん、どうじゃ、聞いただけで美味しそうじゃろう？",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Anything that has been pickled is firmly off-limits for me... I don't care whether it's Medaka or Kiviak, what sort of person can stand that vile stench? I, for one, am Guuji of the Grand Narukami Shrine, and I refuse to defile myself by ingesting such pungent things.",
+                "Title": "嫌いな食べ物…",
+                "Content": "まったくもって、漬物だけは受け入れられぬ。グッピーにしてもキビヤックにしても、酷い臭いじゃ。妾は鳴神大社の宮司として、そのような不潔で不浄なるものを飲み込むことは決してできぬ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "My, my! You really know what appeals to my tastes, don't you.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "ほう…童よ、妾の好みをよく知っておるようじゃな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Since you've made it yourself, I guess having a little taste is the least I can do, haha...",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "汝の手作りならば、口にしてみるか。ふふっ…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "How should I put this... There's so much room for improvement that the only way is up.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "まったく…童よ、まだまだ努力が必要じゃな。",
                 "Tips": []
             },
             {
-                "Title": "Birth Date",
-                "Content": "Ah, so today is your birthday... \"On your ceremonious reckoning of years, I task my kin with seeing to it that that which you seek, you shall surely find, and that that for which your heart longs, you shall surely receive. Remain pure of heart and true of spirit, and their protection shall be bestowed on you.\" There you go. May all go well in your year ahead, and may all your wishes be fulfilled. Are we done?",
+                "Title": "誕生日…",
+                "Content": "今日は汝の誕生日じゃったか…<br>「御歳の祝礼を今ここに迎えん。徒桜の命において、汝が求めんとするもの、汝が願わんとするもの、明神のもと正心をもって、その加護を汝に与えん」<br>うむ、こんなところか。これからも、望むものを手に入れ、万事が順調にいく良き一年になることを祈っておるぞ。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "When training to become a shrine maiden, the title of \"Chokkai\" is granted once one has completed their requisite studies and can correctly chant for ceremonies. This might be very straightforward for humans, but it's the most difficult step for the kitsune... We are only foxes, after all.",
+                "Title": "突破した感想 · 起",
+                "Content": "巫女修行の階位では、一連の修行を終えた後に祝詞を正確に暗唱できれば、「直階」を得られる。人間にとっては簡単じゃが、狐族にとってはもっとも困難といえる部分じゃ…なにせ、狐じゃからのう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "The training required to become a Guuji's Assistant, or \"Seikai,\" is arduous indeed. You must observe a myriad of harsh restrictions... There is only one way to make it through: snack at night, and make sure you don't get caught.",
+                "Title": "突破した感想 · 承",
+                "Content": "宮司代理になる、つまり「正階」の修行はとても過酷なものじゃ。数々の試練を乗り越え、戒律を守らねばならぬ。この修行において、秘訣はただ一つのみ。夜こっそり盗み食いをする時、バレないようにすることじゃ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Attaining the rank of \"Meikai\" requires one to decipher the workings of the world, transcend its limitations, and fathom all phenomena within. Usually, any who reach this level are granted a Vision and a lifespan far beyond that of the average kitsune.",
+                "Title": "突破した感想 · 転",
+                "Content": "「明階」にまで上がるには、世を見定めることのできる天地明察の境地に達する必要がある。この境地に達すれば、一般的には神の目が授与され、普通の狐族を遥かに超える寿命を得ることとなる。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Throughout history, only the Guuji of the Grand Narukami Shrine has ever held the rank of \"Joukai.\" It is an honorary title, not related to the capabilities of the holder. But of course, if I were to declare myself the most powerful Joukai in history, I don't see why there'd be anything wrong with that.",
+                "Title": "突破した感想 · 結",
+                "Content": "鳴神大社の「浄階」は、昔から鳴神大社の宮司のみが持つものじゃ。「浄階」は栄誉称号に似たようなもので、実力とは関係がない。じゃが、実力においても最強の妾が「浄階」を名乗るのは、そう間違ってはおらぬことじゃろう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Right here.",
+                "Title": "元素スキル · 1",
+                "Content": "律令。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Right now.",
+                "Title": "元素スキル · 2",
+                "Content": "呪禁。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Emerge!",
+                "Title": "元素スキル · 3",
+                "Content": "敕。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Come on out.",
+                "Title": "元素スキル · 4",
+                "Content": "具現化せよ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Show them.",
+                "Title": "元素スキル · 5",
+                "Content": "姿を残さん。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "I'm always watching.",
+                "Title": "元素爆発 · 1",
+                "Content": "真瞳の顕現。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Nothing lasts forever.",
+                "Title": "元素爆発 · 2",
+                "Content": "幽玄なる雷霆。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "A sight to behold.",
+                "Title": "元素爆発 · 3",
+                "Content": "雷光、いと美しきかな。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Well, what do we have here?",
+                "Title": "宝箱を開ける · 1",
+                "Content": "何か面白いものはあったか？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Don't tell me that's everything...",
+                "Title": "宝箱を開ける · 2",
+                "Content": "これだけとは…",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Go on. Open it up, show me what's inside.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "早く、妾にも見せてくれぬか。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "That's quite enough.",
+                "Title": "HP低下 · 1",
+                "Content": "このままではいかんのう…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Ugh, no more games.",
+                "Title": "HP低下 · 2",
+                "Content": "遊んではいられぬ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Now, you've got my attention.",
+                "Title": "HP低下 · 3",
+                "Content": "さて、本気を出すとするかのう。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "My, you're cutting it close.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "無理をするでない。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I shall handle this.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "妾に任せよ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "The fun's over...",
+                "Title": "戦闘不能 · 1",
+                "Content": "ふむ、遊びすぎたようじゃな…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "What a dreadful ending...",
+                "Title": "戦闘不能 · 2",
+                "Content": "惨憺たる結末じゃ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "So much for \"eternity\"...",
+                "Title": "戦闘不能 · 3",
+                "Content": "ここで止まれば、永遠は…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Is that all?",
+                "Title": "ダメージを受ける · 1",
+                "Content": "その程度か？",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "What a nuisance.",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "面倒じゃのう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Whatever would you do without me?",
+                "Title": "チーム加入 · 1",
+                "Content": "やっと妾のことを思い出したか？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Alright, amuse me.",
+                "Title": "チーム加入 · 2",
+                "Content": "面白きことをしにゆくぞ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Well, since you asked so nicely...",
+                "Title": "チーム加入 · 3",
+                "Content": "ふむ、汝からの誘いであれば…よかろう。",
                 "Tips": []
             }
         ]
@@ -490,8 +490,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Miko's Instruction",
-                "Desc": "Yae Miko's outfit. A shrine maiden uniform that declares her lofty position as the Guuji of the Grand Narukami Shrine to all. May the lovely sight of her in that dress remain forever, just as the Sacred Sakura emblazoned upon her pure white skirt, which will never wilt away.",
+                "Name": "御子之説諭",
+                "Desc": "八重神子の衣装。鳴神大社斎宮の高貴なる地位を示す巫女装束。彼女の美貌が、着物の褄を飾る色褪せない神櫻の花のように、いつまでも続かんことを。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -499,9 +499,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108380,
             "JD": 108379,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Yae Miko's specialty. The Fried Tofu in here is specially made by the solemn Lady Kitsune. It is said that if you eat it all at one go with sincerity in your heart, you will have the protection of the Great Kitsune — misfortune shall flee and fortune abound!",
+            "Name": "<b>福は内うどん</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の15%を回復し、さらにHPを550回復する。",
+            "Desc": "八重神子のオリジナル料理。真ん中に載っている油揚げは「狐お姉さん」のれっきとした特注品である。真心を込めて一気に食べると、その日はまる一日「仙狐様」のご加護を受けられ、不運を遠ざけ強運に恵まれると言われている。",
             "Recipe": {
                 "110001": 3,
                 "101210": 1,
@@ -509,8 +509,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Where can Yae Miko's fox form be found? In your dreams, that's where.",
+            "Name": "<b>八重神子·夢狐</b>",
+            "Desc": "名刺の飾り紋。<br>八重神子の狐姿はどこで見られるかって？夢の中かな。",
             "Pic": "UI_NameCardPic_Yae1_P"
         }
     }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Divine Marksmanship",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, favorable winds will accumulate on the arrowhead. A fully charged wind arrow will deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Божественная точность",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До шести выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается божественным ветром. Полностью заряженная ветром стрела наносит <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "20.382%+20.382%",
                                     "22.041%+22.041%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "44.376%",
                                     "47.988%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "52.374%",
                                     "56.637%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "26.058%+26.058%",
                                     "28.179%+28.179%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "50.654%",
                                     "54.777%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "Урон атаки 6",
                                 "ParamLevelList": [
                                     "70.95%",
                                     "76.725%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Skyward Sonnet",
-                        "Desc": "O wind upon which all hymns and songs fly, bear these earth-walkers up into the sky!<br><br><color style='color:#FFD780;'>Press</color><br>Summons a Wind Domain at the opponent's location, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> and launching opponents into the air.<br><br><color style='color:#FFD780;'>Hold</color><br>Summons an even larger Wind Domain with Venti as the epicenter, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> and launching affected opponents into the air.<br>After unleashing the Hold version of this ability, Venti rides the wind into the air.<br><br>Opponents hit by Skyward Sonnet will fall to the ground slowly.<br><br><i>In the days when gods and men walked the earth together, the heavens were filled with countless songs. This melody has long since been forgotten.</i>",
+                        "Name": "Небесная поэзия",
+                        "Desc": "О, ветер, о котором поют гимны и слагают песни, неси этих странников к небесам!<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Создаёт зону ветра, которая наносит <color style='color:#80FFD7;'>Анемо урон по площади</color> и подкидывает врагов в воздух.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Вызывает ещё большую силу ветра с Венти в её центре. Она наносит <color style='color:#80FFD7;'>Анемо урон по площади</color> и подкидывает попавших в её зону действия врагов.<br>Эта версия навыка поднимает Венти в воздух.<br><br>Враги, подкинутые навыком Небесная поэзия, медленно опускаются на землю.<br><br><i>Некогда люди и боги существовали вместе во времени и пространстве, и по небу доносилось бесчисленное количество песен, воспевающих это. Те мелодии были забыты тысячелетия назад.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Venti_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "Урон быстрого нажатия",
                                 "ParamLevelList": [
                                     "276.0%",
                                     "296.7%",
@@ -251,27 +251,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "Откат быстрого нажатия",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "Урон долгого нажатия",
                                 "ParamLevelList": [
                                     "380.0%",
                                     "408.5%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "Откат долгого нажатия",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Wind's Grand Ode",
-                        "Desc": "Fires off an arrow made of countless coalesced winds, creating a huge Stormeye that sucks in opponents and deals continuous <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If the Stormeye comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>Many hymns written in praise of the Anemo Archon have been lost to time. This one sings of his mastery over the wind.</i>",
+                        "Name": "Великая ода ветру",
+                        "Desc": "Выпустив стрелу из тысячи ветров, призывает огромный глаз бури, который притягивает к себе врагов, нанося им постоянный <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Поглощение стихии:</color><br>При контакте с элементами <color style='color:#80C0FF;'>Гидро</color>, <color style='color:#FF9999;'>Пиро</color>, <color style='color:#99FFFF;'>Крио</color> или <color style='color:#FFACFF;'>Электро</color> глаз бури наносит дополнительный урон этим элементом.<br>За каждое использование навык может поглотить только один элемент.<br><br><i>Многие оды Анемо Архонту канули в лету. Эта ода воспевает господство Архонта над ветром.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Venti_01",
                         "ParamDesc": [
                             {
-                                "Desc": "DoT",
+                                "Desc": "Периодический урон",
                                 "ParamLevelList": [
                                     "37.6%",
                                     "40.42%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Additional Elemental DMG",
+                                "Desc": "Доп. элементальный урон",
                                 "ParamLevelList": [
                                     "18.8%",
                                     "20.21%",
@@ -360,47 +360,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Embrace of Winds",
-                        "Desc": "Holding <color style='color:#FFD780;'>Skyward Sonnet</color> creates an upcurrent that lasts for 20s.",
+                        "Name": "Объятья ветра",
+                        "Desc": "Долгое нажатие навыка <color style='color:#FFD780;'>Небесная поэзия</color> создаёт поток ветра, который длится 20 сек.",
                         "Icon": "UI_Talent_S_Venti_05"
                     },
                     {
-                        "Name": "Stormeye",
-                        "Desc": "Regenerates 15 Energy for Venti after the effects of <color style='color:#FFD780;'>Wind's Grand Ode</color> end.<br>If an Elemental Absorption occurred, this also restores 15 Energy to all characters of that corresponding element in the party.",
+                        "Name": "Глаз бури",
+                        "Desc": "После окончания навыка <color style='color:#FFD780;'>Великая ода ветру</color> восстанавливает 15 ед. энергии Венти.<br>Если произошло Поглощение стихии, то также восстанавливает 15 ед. энергии всем членам отряда, чей элемент соответствует поглощённому элементу.",
                         "Icon": "UI_Talent_S_Venti_06"
                     },
                     {
-                        "Name": "Windrider",
-                        "Desc": "Decreases gliding Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "Ветряной наездник",
+                        "Desc": "Уменьшает потребление выносливости активного персонажа во время полёта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
                         "Icon": "UI_Talent_Explosion_Glide"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Splitting Gales",
-                        "Desc": "Fires 2 additional arrows per <color style='color:#FFD780;'>Aimed Shot</color>, each dealing 33% of the original arrow's DMG.",
+                        "Name": "Дробящий шторм",
+                        "Desc": "Каждый <color style='color:#FFD780;'>прицельный выстрел</color> пускает две дополнительные стрелы. Каждая дополнительная стрела наносит 33% от урона первой стрелы.",
                         "Icon": "UI_Talent_S_Venti_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Breeze of Reminiscence",
-                        "Desc": "<color style='color:#FFD780;'>Skyward Sonnet</color> decreases opponents' <color style='color:#80FFD7;'>Anemo RES</color> and Physical RES by 12% for 10s.<br>Opponents launched by <color style='color:#FFD780;'>Skyward Sonnet</color> suffer an additional 12% <color style='color:#80FFD7;'>Anemo RES</color> and Physical RES decrease while airborne.",
+                        "Name": "Бриз воспоминаний",
+                        "Desc": "Использование навыка <color style='color:#FFD780;'>Небесная поэзия</color> уменьшает <color style='color:#80FFD7;'>Анемо</color> и физ. сопротивление противников на 12% в течение 10 сек.<br>Также временно понижает <color style='color:#80FFD7;'>Анемо</color> и физ. сопротивление противников, подкинутых в воздух этим навыком, на 12%.",
                         "Icon": "UI_Talent_S_Venti_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ode to Thousand Winds",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wind's Grand Ode</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Ода тысяче ветров",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Великая ода ветру</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Venti_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Hurricane of Freedom",
-                        "Desc": "When Venti picks up an Elemental Orb or Particle, he receives a 25% <color style='color:#80FFD7;'>Anemo DMG Bonus</color> for 10s.",
+                        "Name": "Ветер свободы",
+                        "Desc": "Подобранные Венти элементальные сферы и частицы дают ему 25% <color style='color:#80FFD7;'>бонус Анемо урона</color> в течение 10 сек.",
                         "Icon": "UI_Talent_S_Venti_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Concerto dal Cielo",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Skyward Sonnet</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Небесная гармония",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Небесная поэзия</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Venti_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Storm of Defiance",
-                        "Desc": "Targets who take DMG from <color style='color:#FFD780;'>Wind's Grand Ode</color> have their <color style='color:#80FFD7;'>Anemo RES</color> decreased by 20%.<br>If an Elemental Absorption occurred, then their RES towards the corresponding Element is also decreased by 20%.",
+                        "Name": "Шторм непокорности",
+                        "Desc": "Понижает <color style='color:#80FFD7;'>Анемо сопротивление</color> противников, получивших урон от навыка <color style='color:#FFD780;'>Великая ода ветру</color>, на 20%.<br>Если произошло Поглощение стихии, то также понижает сопротивление к поглощённому элементу на 20%.",
                         "Icon": "UI_Talent_S_Venti_04"
                     }
                 ]

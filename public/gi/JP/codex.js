@@ -5,53 +5,53 @@ var _codex = [
         "ID": 1,
         "Codex": [
             {
-                "Name": "Abandoned Capital of Howling Winds",
-                "Desc": "The one who once dwelt in that lonely tower is no more. The murmuring winds that shroud the desolate city tell of that most ancient of stories, which no mortal now remembers: they tell of their erstwhile master, the nameless wind sprite, and the chorus that caused the tower to quail...",
+                "Name": "吠える風の古代廃都",
+                "Desc": "高き塔の主はもういない。廃都を渦巻く風は低い唸りで誰も知らぬ最古の物語を囁く。彼の主人は名も無き風の精霊。その歌で塔を震わせる。",
                 "Image": "UI_Codex_Scenery_MDfenglongfeixu"
             },
             {
-                "Name": "Ancient Thousand Winds Temple",
-                "Desc": "The ruins of an ancient amphitheater. A thousand melodious winds gather here, bringing with them countless tales, and carrying those tales far and wide.",
+                "Name": "悠久の千風の神殿",
+                "Desc": "環形の古代遺跡。千風が無数の物語を連れて集まり、また無数の物語を遠くへ運ぶ場所。",
                 "Image": "UI_Codex_Scenery_MDqianfengshendian"
             },
             {
-                "Name": "Manor of Daybreak",
-                "Desc": "Filled with the fragrance of grapes and wine, this is the estate of one of Mondstadt's distinguished houses. It has conquered drinkers the city over with its unmatched wines, and is in some ways the holy land to which all who love the bottle must make pilgrimage.",
+                "Name": "暁にさす荘園",
+                "Desc": "ブドウの濃厚な香りが漂うモンド酒造業憧れの荘園。一度飲んだら忘れられない味でモンドの酒好きを虜にした。ある意味、ここは酒好きの聖地と言えるだろう。",
                 "Image": "UI_Codex_Scenery_MDchenxijiuzhuang"
             },
             {
-                "Name": "Land of Clear Springs",
-                "Desc": "A peaceful and idyllic suburban town. It has a long history of hunting, of sweet spring water, and of passing down the legend of a beneficent spirit dwelling within the waters.",
+                "Name": "清泉が流れる処",
+                "Desc": "郊外にある静かな町。狩人と甘い泉の水、そしてその泉にいる優しい精霊の伝説を持つ町。",
                 "Image": "UI_Codex_Scenery_MDqingquanzhen"
             },
             {
-                "Name": "Forgotten Sword Cemetery",
-                "Desc": "Hundreds of years have passed, and the world is once again at peace. This forest of blades stands as testament to the song of clashing swords, the battle-hymns of warriors, the thundering footfalls of monsters, and the crimson sky, as red as blood.",
+                "Name": "無名の剣塚",
+                "Desc": "数百年の時が経ち、天地は平和を取り戻した。鋼鉄が交わった詩、戦士の残した歌、妖怪と雷が揺らした大地の鼓動、血のように赤い空、その全てをこの剣塚は覚えている。",
                 "Image": "UI_Codex_Scenery_MDdadawupagu"
             },
             {
-                "Name": "Windswept Wilderness",
-                "Desc": "This plain bathes in an everlasting breeze. An ancient, monumental tree left behind by an ancient heroine speaks softly amidst the winds.",
+                "Name": "風が吹く野原",
+                "Desc": "止むことのないそよ風がこの野原を撫でている。かつての英雄が残した巨木が微かにざわめく。",
                 "Image": "UI_Codex_Scenery_MDfengqidi"
             },
             {
-                "Name": "Favonius Cathedral",
-                "Desc": "A holy place managed by the devoted adherents of the Anemo Archon.<br>It was once a palatial estate from which the aristocracy flaunted their authority.",
+                "Name": "西風大聖堂",
+                "Desc": "風神の敬虔な信者が管理している聖堂。<br>かつては貴族が権力を見せびらかすための建物だった。",
                 "Image": "UI_Codex_Scenery_MDxifengdajiaotang"
             },
             {
-                "Name": "Knights of Favonius - Library",
-                "Desc": "The library with the most books in all the northern lands. Other than those collected in the restricted section, all the books here are open for public reading.",
+                "Name": "西風騎士団 · 図書館",
+                "Desc": "北大陸で最も蔵書の多い図書館。「禁書エリア」を除けば、全ての蔵書を自由に閲覧できる。",
                 "Image": "UI_Codex_Scenery_MDtushuguan"
             },
             {
-                "Name": "The City of Wind",
-                "Desc": "The wind will carry Dandelion Seeds, songs, and stories far afield, and it also guides gentle Travelers to its realm. Welcome to Mondstadt.",
+                "Name": "風の城",
+                "Desc": "風は蒲公英の種と詩歌と物語を遠くへ運び、穏やかな旅人を連れてくる。モンドへようこそ。",
                 "Image": "UI_Codex_Scenery_MDmengdecheng"
             },
             {
-                "Name": "The Marsh of Celestial Guardians",
-                "Desc": "A poem says that a star once fell to the earth, forming this lake. But other tales say that even the stars would descend to apprehend this sight, which shines as brightly as the Anemo Archon's eyes.",
+                "Name": "神像を護る湖",
+                "Desc": "ある詩歌によると、星がこの大地に落ち、湖を作ったのだという。また別の詩歌では、星ですらこの澄み渡った美しい景色に魅入られ、湖に落ちてしまったのだという。",
                 "Image": "UI_Codex_Scenery_MDxingluohu"
             }
         ]
@@ -60,203 +60,203 @@ var _codex = [
         "ID": 2,
         "Codex": [
             {
-                "Name": "Bishui's Twilight Luster",
-                "Desc": "The final jade fell from here into the bottomless abyss. Here did the first wish become as but a river of smoke.",
+                "Name": "夕暮れに沈む碧水",
+                "Desc": "最後の玉瓏はここにて千丈の深淵に沈み、最初の願いはここで靄と化した。",
                 "Image": "UI_Codex_Scenery_LYZhuShiJue"
             },
             {
-                "Name": "The Blossoming Warmth of Qiaoying Sunlight",
-                "Desc": "When the gentle spring sun and winds caress the mountains of Chenyu, there will the rich fragrance of tea be accompanied by the dance of the Spiritscent Flower, just as in days past, drifting together through peaceful streets...",
+                "Name": "麗らかな翹英、軽やかに舞う花",
+                "Desc": "春の穏やかな風が再び沈玉の山野を撫でる時、あの濃厚な茶の香りもまた、優しく舞う魂香の花びらを伴い、かつてのように穏やかな街を再び漂ってゆく…",
                 "Image": "UI_Codex_Scenery_LYQiaoYingZhuang"
             },
             {
-                "Name": "Ancient Pact",
-                "Desc": "\"...Once this tree gets a bit larger, I'll pick its leaves and make some tea for all of you...\"",
+                "Name": "古の約束",
+                "Desc": "「…この木が成長したら、ここで葉を摘んで茶を淹れよう…」",
                 "Image": "UI_Codex_Scenery_LYGuShuChaWang"
             },
             {
-                "Name": "Chiwang Peak",
-                "Desc": "In the long-forgotten mists of time, the ancestors of Chenyu Vale named this place the \"Hanging Garden.\" Once-prosperous realms became divided into many tribes, and the tribes would later again unite into a prosperous realm, but the spirit veins of Chenyu Vale are as they ever were, gathering faithfully in this place.",
+                "Name": "赤望の丘",
+                "Desc": "すでに忘れ去られた古い時代において、沈玉の先人たちはこの地を「懸圃」と呼んでいた。かつての輝かしい国は多くの部族に分かれ、部族たちは再び繁栄した国として統一を果たしたが、沈玉の谷の霊脈は当初のように、ただ忠実にここに集まっている。",
                 "Image": "UI_Codex_Scenery_LYLaiXinShanDing"
             },
             {
-                "Name": "Trails of Laixin",
-                "Desc": "\"Though stalwart stone may sink, it shall return rite-rightly.\"",
+                "Name": "来歆の痕跡",
+                "Desc": "「匪石が沈む時、即ち来歆の時。」",
                 "Image": "UI_Codex_Scenery_LYLaiXinShan"
             },
             {
-                "Name": "Desolate Foothill Shrines",
-                "Desc": "In the tales told by older folks, the ancestral peoples of Chenyu Vale migrated here from the far south, and they built a mighty ritual tower to touch the heavens and left many mighty temples. The jade tower is no more, and only silent, ancient ruins stand amidst the thick fog that shrouds the mountains, watching over a secret none now shall know.",
+                "Name": "山麓に伏す祠",
+                "Desc": "老人たちが語る言い伝えによると、沈玉の谷の先人たちは遥か南の地から移住してきたそうだ。そして、ここに高天に通じる祭壇を建て、数え切れないほどの壮大な殿堂を残したという。玉で作られた祭壇はもう見つからない。ただ、沈黙に包まれた古い廃墟だけが、未だに濃霧に覆われた山々に佇み、知られざる秘密を守っている。",
                 "Image": "UI_Codex_Scenery_LYXianMingYiJi"
             },
             {
-                "Name": "Clear Skies Over Xuanlian",
-                "Desc": "\"The weighty winds blow, yon' day is dark, the cascading falls flow clear.\"",
+                "Name": "晴空の懸練",
+                "Desc": "「万斛の嵐が集い、晝も陰し。高嶺の滝が垂れ、絹の如し。」",
                 "Image": "UI_Codex_Scenery_LYXuanLianShan"
             },
             {
-                "Name": "Past Glories of Wangshan",
-                "Desc": "In days gone by, when Guhua was at the height of its strength, various heroes from all walks of life would gather here, mingle, and drink, and the sound of song would never cease. Though the school's reputation has since waned, its magnificent hall still stands, inscribed with the \"chivalry\" of yesteryear.",
+                "Name": "王山の遺烈",
+                "Desc": "かつて、古華派が隆盛していた頃、各地の豪傑がここに集い、酒を飲み交わし、歌声が絶えず聞こえていた。そして現代、門派の名は衰退した。しかし、壮大な殿堂は依然としてここにそびえ立っており、「義侠」と呼ばれていた過去の歴史が刻まれている。",
                 "Image": "UI_Codex_Scenery_LYGuHuaPaiDaMen"
             },
             {
-                "Name": "Clarion Echo",
-                "Desc": "\"...Jade shall rise from sunken mouth... Gain and loss are inextricable, rise and fall, inseparable. Wax and wane is but a dream — the river flows as it ever has...\"",
+                "Name": "澄みわたる余韻",
+                "Desc": "「…宝玦が沈めば、玉瓏が出ずる…俗世の得失は本来皆同じ、世の浮き沈みは解し難い。遥か昔より興亡は夢に過ぎず、川はただ初めと同じように流るるのみ…」",
                 "Image": "UI_Codex_Scenery_LYHuDiMiJing"
             },
             {
-                "Name": "Herb-Housing Hall",
-                "Desc": "The adeptus once revered as the \"Herblord\" has long since departed, and only empty medicinal containers remain. Even at war's very end, that desire to help those in need never once wavered.",
+                "Name": "薬篭の霊枢",
+                "Desc": "かつて「薬君」という名で奉られていた仙人はすでに去り、今この地に残っているのは無数の空っぽの薬籠のみ。戦争の最後の時まで、窮地を救うという悲願が揺らぐことはなかった。",
                 "Image": "UI_Codex_Scenery_LYYaoGuanZiDong"
             },
             {
-                "Name": "Valley of Vibrant Butterflies",
-                "Desc": "An adeptus's abode, far from the din of mortal comings and goings. In the distant past, it is said that the ancestral peoples who had lost their home due to war were taken in by an adeptus named Fujin, and here did they avoid the disaster that raged without. Thus did the flame of civilization endure rather than be snuffed out under titanic floods.",
+                "Name": "蝶の彩る谷",
+                "Desc": "俗世の喧騒から離れた仙人の住処。伝説によると、遥か昔、戦乱のせいで居場所を失った人々は「浮錦」という名の仙人の加護を受け、この場所で外界の災いから身を守っていたそうだ。最終的に、文明の火種は荒れ狂う洪水に飲み込まれることなく、生き残ることができた。",
                 "Image": "UI_Codex_Scenery_LYYaoDieGu"
             },
             {
-                "Name": "The Clouds Cascade Around the Wharf",
-                "Desc": "If one follows the Bishui River upstream, the prosperous merchant port built next to a vast waterfall will come into view. Here, the laughter of countless sailors and merchants and the calls of people buying and selling on every street form a unique scenic tapestry here at Liyue's northern edge.",
+                "Name": "雲海に隠れし遺瓏埠",
+                "Desc": "碧水川に沿って上ると、海に隣接する万丈の滝の間に、栄えた貿易港が鎮座している。多くの人々や物資が集まり、無数の商人や船乗りが談笑する声は、街の売り子らの声とともに、璃月北方の独特な光景を形作っている。",
                 "Image": "UI_Codex_Scenery_LYYiLongBu"
             },
             {
-                "Name": "Jade Elegy of Bishui",
-                "Desc": "\"...The spring's cries ripple through the vales, the shrines depart from northeast shores. The heights and shallows in the southwest hide, sun and earth from each other divide, the eternal whirlpool that never churns, the beautiful jade concealed within...\"",
+                "Name": "碧水の玉玦の歌",
+                "Desc": "「…幽深なる谷に泉が広がり、霊壇はまず北東岸に現れん。幽深なる山の険しき崖は南西に隠れる。乾陽と臨坤は自ずと隔たりて、長き流れの渦は止まり、美玉はそこに潜む…」",
                 "Image": "UI_Codex_Scenery_LYBaoJueKou"
             },
             {
-                "Name": "The Court of Pillars",
-                "Desc": "#\"Despite the Traveler's warnings, I still followed in {M#his}{F#her} footsteps to arrive at this place.\"<br>\"I can barely comprehend the sight of this huge sky-blue crystal pillar before me. It cannot be from this continent — only the heavens, with which it shares its shade, could have been its home.\"<br>\"I have decided to explore deeper within through secret paths to uncover its secrets... I wonder how far I can press on, and what further records I shall leave behind...\"",
+                "Name": "巨柱岩宮",
+                "Desc": "「先輩はあれほど警告したけれど、私は先輩の足跡を辿ってこの地に辿り着いた。」<br>「空のように青い晶石の巨大な柱は、私にとって理解できない光景だ…これは決して大地に属する造物ではなく、これと同じように眩しい空から来たものとしか思えない。」<br>「その謎を解き明かすため、私は秘密の通路を通ってさらに奥まで探索し続けることにした…どこまで行けるか、何か記録を残せるのかは分からないけど…」",
                 "Image": "UI_Codex_Scenery_JYDaSuiPianJieSuo"
             },
             {
-                "Name": "The Great Mushroom's Place",
-                "Desc": "\"An underground cavern where a strange, gigantic mushroom grows. I could've sworn that I heard something strange calling to me. Perhaps it is just an illusion — or a hallucination, in which case this place must be full of poisonous gas, and I must leave as soon as possible.\"",
+                "Name": "巨大なキノコの地",
+                "Desc": "「奇妙で巨大なキノコが生えている、地下の洞窟。呼びかけてくる不気味な声が聞こえるようだ。それは私の幻覚かもしれない。でも、幻覚が見えるということは、ここは毒ガスに満ちているのかも。一刻も早くここから離れないと。」",
                 "Image": "UI_Codex_Scenery_JYDaMoGu"
             },
             {
-                "Name": "The Inverted City",
-                "Desc": "\"As I was traveling alone, I discovered this vast and terrible ruin. Perhaps this is all that remains of an ancient civilization that was punished and destroyed. This ancient city seems to resist the presence of any outsiders... It might even have something to do with those purple-black crystals, or that mud-like substance.\"<br>\"I stayed for a time, but I had to leave its ominous, upended silhouette behind.\"",
+                "Name": "逆さの古代都市",
+                "Desc": "「一人で探索していた時に、この壮大で恐ろしい遺跡を発見した。遠い過去に制裁を受け、消滅した古代文明だろうか。この古き都市は、外から来る者の存在を拒絶しているようだ…得体の知れない紫黒色の結晶や泥状の物とも、何か関係があるかもしれない。」<br>「少し立ち止まった後、私はこの不気味な逆さの都市のシルエットを後にした。」",
                 "Image": "UI_Codex_Scenery_JYDianDaoYiJiJieSuo"
             },
             {
-                "Name": "Crystal Fragment",
-                "Desc": "\"The crystal that was once here was the very same 'culprit' that caused the closure of The Chasm back then. Its strange movements have again caused the Ministry of Civil Affairs much distress.\"<br>\"Fortunately, the Traveler was on hand to return it to a place deeper below, leaving us with nothing but this empty, grim hall of stone.\"",
+                "Name": "晶石破片",
+                "Desc": "「かつてここに存在していた晶石は、当時、層岩巨淵が封鎖された『元凶』だった。そして今、総務司はその異変を恐れている。」<br>「幸いなことに先輩が手伝ってくれたおかげで、それは地下の奥深くに戻り、この冷たい『岩石行宮』だけが残された。」",
                 "Image": "UI_Codex_Scenery_JYXiaoSuiPianJieSuo"
             },
             {
-                "Name": "Underground Waterway",
-                "Desc": "\"As I was exploring by myself, I discovered this waterway. The waters here are clean and cool, perfect for taking a break and wash all the ill-fortune accumulated on the way off.\"<br>\"There are some gentle elemental creatures nearby who move most slowly, rare beings who have no quarrel with the rest of the world... I drew the waterway on the map. I hope the Traveler can follow it and find this place.\"",
+                "Name": "地下湿原",
+                "Desc": "「一人で探検しているときに、私はこの湿原を見つけた。池の水は綺麗で涼しい。ちょうどいいので、ここで息抜きをして、これまでの不運を全部洗い流す。」<br>「近くにはおとなしい元素生物がうろついている。のんびりほのぼのとした、珍しい生き物だ…私はそれをマップに記しておいた。先輩がマップに従って、ここまで来てくれたらいいな。」",
                 "Image": "UI_Codex_Scenery_JYDiXiaShuiZe"
             },
             {
-                "Name": "The Blocked Path",
-                "Desc": "\"The miners sealed the tunnels that led further within when they dispersed, but they did leave one 'Mountainator' here.\"<br>\"Perhaps it was the orders of the higher-ups... It's not as if it would be practical to separate Liyue's mercantile pursuits from Glazed Sand Crystal for too long.\"",
+                "Name": "塞がれた坑道",
+                "Desc": "「当時、層岩巨淵から撤退した労働者たちはより奥へと続く坑道を封鎖したが、『発破砲』を一門だけ残した。」<br>「それは当時の有力者からの特別指令だったのかもしれない…璃月の商業が栄えるためには、琉璃晶砂から長く離れられないから。」",
                 "Image": "UI_Codex_Scenery_JYQianXianZhanDao"
             },
             {
-                "Name": "The Underground Mines",
-                "Desc": "\"I once grew up at the mines of Mingyun Village. The miners' rowdy labor, their joys and sorrows... Those encompassed my entire childhood.\"<br>\"Looking upon these underground tunnels, far more vast yet silent and deserted, these memories of yesteryear resurface in my mind... albeit sadder and more lonesome.\"",
+                "Name": "地下鉱区",
+                "Desc": "「私は明蘊町の鉱区で育った。鉱夫たちの活気に満ちた働きっぷりと、彼らの喜怒哀楽が私の子供時代には満ちていたものだ。」<br>「今、より壮大で静寂に包まれる地下の坑道を前にすると、頭の中に昨日のことが繰り返された。ただ、それはより寂しくて憂鬱な昨日だけど…」",
                 "Image": "UI_Codex_Scenery_JYKaiCaiKuangQuZhu"
             },
             {
-                "Name": "The Ancient Battlefield of Fuao Vale",
-                "Desc": "\"This is the site of the deadly battle between Azhdaha and Rex Lapis. I'm just a young and inexperienced adventurer, and writing is not my forte... But I cannot help but stand in awe of this place.\"<br>\"How small we mortals are before time, which respects neither night nor day, or gods, who can shake heaven and earth...\"",
+                "Name": "伏鰲の谷の古戦場",
+                "Desc": "「この地はかつて若陀龍王と岩王帝君が、死闘を繰り広げた戦場だった。私は経験の浅いただの若手冒険者で、文章を書くのもあまり得意ではないが…このような珍しい眺めを目にすると、思わず感慨に耽ってしまう。」<br>「昼夜を問わない時空や、天地を揺るがす巨神の前に、私たち人間の存在はどれほど小さく取るに足らないものでしょう…」",
                 "Image": "UI_Codex_Scenery_CYGuZhanChang"
             },
             {
-                "Name": "Mouth of the Great Mine",
-                "Desc": "\"The entrance to The Chasm's mines, known to the miners as 'The Chasm's Maw.' Since the latest earthquake, the tunnels, which were already sealed by the Qixing, have been even more treacherous and inscrutable than ever...\"<br>\"But with the Traveler's help, the array sealing the opening has been broken. Let's just hope that the Qixing don't come down too hard on us...\"",
+                "Name": "鉱坑巨口",
+                "Desc": "「層岩巨淵の立て坑への入り口。鉱夫たちからは『巨淵洞口』という敬称で呼ばれている。この間起きた地震の後、七星に封印された坑口はより不気味になったみたい…」<br>「先輩が努力してくれたおかげで、巨淵の封印もいよいよ解かれる。『七星』に咎められないといいけど…」",
                 "Image": "UI_Codex_Scenery_CYJuYuanDongKouJieSuo"
             },
             {
-                "Name": "View from The Chasm's Surface",
-                "Desc": "\"When I first came here, the miraculous, terrifying geography silenced me... I have never forgotten the sense of utter awe and respect that I felt.\"<br>\"But even such wondrous visions became monotonous after too much hustle and bustle on behalf of the Ministry of Civil Affairs...\"<br>\"Speaking of which, I must thank the Traveler for helping me continue with my own adventure...\"",
+                "Name": "地上から眺める層岩巨淵",
+                "Desc": "「初めてこの地を訪れたとき、奇跡のように恐ろしいこの地形を見て、私は息が止まるほど驚いた…あのときの衝撃と畏敬の念は、今でも忘れられない。」<br>「でも、総務司の仕事に毎日振り回されていると、神のなせる業のように珍しい景色にも、飽きてしまった…」<br>「この話については、先輩に感謝しないといけない。先輩が助けてくれたおかげで、私は冒険を続けられるんだ…」",
                 "Image": "UI_Codex_Scenery_CYCengYanJuYuanZhu"
             },
             {
-                "Name": "A Drop in the Ocean",
-                "Desc": "The proud, lonely stone mountains here are said to have been the place where Rex Lapis subdued a great sea monster. They say that those sensitive of heart can sometimes hear a strange, stirring rhythm emanating from deep within the oceanic abyss.",
+                "Name": "海原の孤雲",
+                "Desc": "帝君が海の妖怪を鎮圧した時に残した伝説の石峰。噂によると、感性の鋭いものは夢の中で海底から流れてくる鼓動が聞こえるのだという。",
                 "Image": "UI_Codex_Scenery_LYguyunge"
             },
             {
-                "Name": "Feiyun Slope",
-                "Desc": "Here live those merchants who have made it. Here, the residents are prosperous and carefree. Here, the lights are bright and never go out.",
+                "Name": "緋雲の丘",
+                "Desc": "商店が繁盛し富が民に行き渡る悩みのない栄えた場所。灯火は光り輝き、消える事はない。",
                 "Image": "UI_Codex_Scenery_LYfeiyunpo"
             },
             {
-                "Name": "Chihu Rock",
-                "Desc": "The ever-pulsating heart of Liyue Harbor that pumps lifeblood into its veins. The lively city scene here is the source of Liyue Harbor's limitless vitality.",
+                "Name": "チ虎岩",
+                "Desc": "十分な血液を送り続けてくれる、璃月港の永遠の心臓。ここの賑やかな情景はまさに璃月港の命の証だろう。",
                 "Image": "UI_Codex_Scenery_LYchihuyan"
             },
             {
-                "Name": "Yujing Terrace",
-                "Desc": "Far from the bustling harbor, the Yujing Terrace rises along with Mt. Tianheng. Here, the Qixing and the leaders of many enterprises tirelessly drive Liyue's prosperity and stability.",
+                "Name": "玉京台",
+                "Desc": "賑やかな港口から遠く離れたところに天衡山は高くそびえている。「七星」と諸商会の首脳はここで璃月の平穏と繁栄のために動いている。",
                 "Image": "UI_Codex_Scenery_LYyujingtai"
             },
             {
-                "Name": "Where Merchants Flock And All Ships Dock",
-                "Desc": "A prosperous port city where a thousand ships drop anchor. Under the aegis of countless contracts and regulations, innumerable goods change hands and grace the seven nations with their presence. Welcome to Liyue, wayfaring Traveler.",
+                "Name": "商業繁栄の港",
+                "Desc": "千の船が集う栄えた港。無数の契約と規約のもとで、あらゆる宝が七国へと運ばれていく。世界を行く旅人、璃月へようこそ。",
                 "Image": "UI_Codex_Scenery_LYliyuegang"
             },
             {
-                "Name": "Beyond the Chasm",
-                "Desc": "The junction between Liyue Harbor and the great mines of the Chasm. Work has ceased here as of late due a shift deep within the Chasm.",
+                "Name": "層岩巨淵の外",
+                "Desc": "璃月港と層岩巨淵と呼ばれる巨大な鉱坑を繋ぐ中間地点。層岩巨淵のある原因で運用が停止している。",
                 "Image": "UI_Codex_Scenery_LYkuangchang"
             },
             {
-                "Name": "Dunyu Ruins",
-                "Desc": "The Land of Hidden Jade. But the war of ages past is long over, and the mounds of glittering jade have long been destroyed. Now, only the whisper of flowing water remains.",
+                "Name": "遁玉の古丘",
+                "Desc": "「美玉が隠された地」。昔の戦はとっくに終わりを告げ、玉の輝きも失われた。今は流れる水が低い声で囁いているだけだ。",
                 "Image": "UI_Codex_Scenery_LYdunyuling"
             },
             {
-                "Name": "Qingxu's Forsaken Tower",
-                "Desc": "A ruined tower amid a verdant field. It still stands, defending a bygone age long returned to dust.",
+                "Name": "青墟の孤楼",
+                "Desc": "清潭の間にそびえ立っている廃れた城。いまだに既に失われてしまった誇りを守り続けている。",
                 "Image": "UI_Codex_Scenery_LYqingxupu"
             },
             {
-                "Name": "Nine Pillars of Peace",
-                "Desc": "Nine shackles of stone were said to have been laid down deep in the valleys of Cuijue Slope to drive off evil and cleanse the world.",
+                "Name": "靖世の九柱",
+                "Desc": "翠決坡の奥深くで微睡んでいる俗世の邪を浄化する九本の石鎖。",
                 "Image": "UI_Codex_Scenery_LYjingshijiuzhu"
             },
             {
-                "Name": "Weeping Garden",
-                "Desc": "Legend has it that a deep, pure affection filled this ancient garden, creating the Luhua Pool as it is known today.",
+                "Name": "涙で満たす故地",
+                "Desc": "伝説によると、純粋な愛情が田園を満たし、今日の漉華の池の情景を創り出したのだという。",
                 "Image": "UI_Codex_Scenery_LYluhuachi"
             },
             {
-                "Name": "Ruins of Guili",
-                "Desc": "Once, this was a thriving city where a certain flower bloomed in abundance. But all dreams must turn to waking. This earthly paradise was consumed by war, and those who gathered here were once again scattered.",
+                "Name": "帰離の遺跡",
+                "Desc": "かつてはあらゆる花が咲き乱れる賑やかな城だった。だが、夢はやがて覚める。楽園は戦乱に巻き込まれ、二度と戻らなかった。",
                 "Image": "UI_Codex_Scenery_LYguiliyuan"
             },
             {
-                "Name": "Moonlit Tree",
-                "Desc": "A strange tree whose branches flow with clear, cold moonlight. Perhaps its roots, which reach deep into the heart of the earth, are connected to something that awaits an opportunity to once again emerge and bask in the moon's light.",
+                "Name": "月光を浴びる樹",
+                "Desc": "枝から冷たい月光が流れる奇妙な樹。地中深くまで潜り込んだ根も、再び月の光を浴びることを待っているのだろうか。",
                 "Image": "UI_Codex_Scenery_LYnantianmen"
             },
             {
-                "Name": "Mist-Veiled Stone Forest",
-                "Desc": "These stone spires poke out of the clouds like great pavilions. Though this place is forbidden to mortal steps, such a beauteous sight is bound to attract the eyes of those who yearn for the sky, and for those who dwell in adepti realms.",
+                "Name": "霧海の中の石林",
+                "Desc": "雲の中に亭閣のようにそびえたつ石峰がある。非凡な人々の地であると知っていても、この美しく渦巻く光と霧の海に、思わず仙人への憧憬を抱くだろう。",
                 "Image": "UI_Codex_Scenery_LYhuaguanglin"
             },
             {
-                "Name": "Where Mountains Peak Beyond the Clouds",
-                "Desc": "They say that the adepti dwell somewhere within these countless towering, cloud-ringed peaks. Few mortals may set foot here.",
+                "Name": "千峰絶雲の間",
+                "Desc": "伝説によると仙人の住処が幾千に連なる石と雲の間にあるらしい。凡人では辿り着くのにも難しい場所だ。",
                 "Image": "UI_Codex_Scenery_LYjueyunjian"
             },
             {
-                "Name": "Marsh of Rustling Reeds",
-                "Desc": "This is where the sifting of the wavy silvergrass and the croaking of frogs join in song, and it is also the final resting place of many a martial nomad.",
+                "Name": "荻花の湿原",
+                "Desc": "さざめく荻草と歌うカエルの土地であり、古の侠客たちの最後の安息の地でもある。",
                 "Image": "UI_Codex_Scenery_LYdihuazhou"
             },
             {
-                "Name": "A Home in the Hills",
-                "Desc": "Mighty Mt. Qingce gently cradles this peaceful village, silently protecting the old, the young, and the abundant croplands within its embrace. The legend of the ancient threat subdued beneath the mountain has been consigned to legend along with those who know of it, never again to return.",
+                "Name": "軽策の山村",
+                "Desc": "高大な軽策山は平穏な村を慈悲深く包み込み、老いた者、幼い者、そして豊穣の畑たちを静かに見守っている。そして、山が封印している古い妖怪の伝説も、伝承者と共に老いもう戻ることはない。",
                 "Image": "UI_Codex_Scenery_LYqingcezhuang"
             },
             {
-                "Name": "Vigilant Guardians' Vantage Point",
-                "Desc": "The inn that stands at the southern end of Dihua Marsh seems to serve as something other than a resting place for guests. They say that Wangshu Inn is a haven for lovers' moonlit rendezvous. Folk stories also have it that even ones as august as the adepti sometimes bask in the moonlight here.",
+                "Name": "高車を眺める処",
+                "Desc": "荻花洲の南端にある旅館は、旅館以外にも何か使命があるようだ。噂によると望舒旅館は恋人と一緒に月を眺める最高の場所らしい。そして、高貴な仙人ですら、時折ここで月光を浴びているとのことだ。",
                 "Image": "UI_Codex_Scenery_LYwangshukezhan"
             }
         ]
@@ -265,93 +265,93 @@ var _codex = [
         "ID": 3,
         "Codex": [
             {
-                "Name": "Tsurumi Island",
-                "Desc": "\"Pirka chikappo! Kapatcir kamuy!\"<br>\"We slumber together in a spider-silk nest of fog.\"",
+                "Name": "鶴観",
+                "Desc": "「ピリカ　チカッポ　カパッチリカムイ」<br>「私たちは蜘蛛の巣のような霧の中に眠っている」",
                 "Image": "UI_Codex_Scenery_DQ3heguan"
             },
             {
-                "Name": "Where the Provisional Head Priestess Lives",
-                "Desc": "\"Hibiki will return.\"<br>\"The shrine looks wonderful now, thanks to you. She will return very soon.\"",
+                "Name": "代理宮司寝子様の居所",
+                "Desc": "「『響』は必ず帰ってくるにゃ。」<br>「主らのおかげで、神社もキレイになった。これで響もすぐに帰ってくるにゃ。」",
                 "Image": "UI_Codex_Scenery_DQ2qianlaishenshe"
             },
             {
-                "Name": "The Silent Fishing Village",
-                "Desc": "The laughter of the old days and the cries of cicadas were at last lost to the thunder. The people of today only remember that this place was abandoned due to the furious, unchecked storms.",
+                "Name": "静寂な漁村",
+                "Desc": "かつての笑い声も、セミの声も、雷の轟音に覆われた。今の人々は、それを縛り無き雷電で廃れた村としか覚えていない。",
                 "Image": "UI_Codex_Scenery_DQ2yueshicun"
             },
             {
-                "Name": "The Stranded Flagship",
-                "Desc": "This rundown atakebune warship was mighty once upon a time. In its remains, marked by starlit tears, one can still vaguely see the image of a vessel proudly sailing, blessed by the shrine maidens and villagers of a bygone age.",
+                "Name": "座礁した旗艦",
+                "Desc": "壊れた安宅船もかつて壮大な時代を経験した。星光の涙に濡れた残骸の中、巫女と村人たちに祝福され、帆を張った昔の光景も微かに見えるようだ。",
                 "Image": "UI_Codex_Scenery_DQ2qinglaiwan"
             },
             {
-                "Name": "Where Swirling Storm Clouds Gather",
-                "Desc": "The great battle where the sea and sky changed color have become lost to time, but the vast storms that were called upon at this time still remain.",
+                "Name": "渦巻き雷雲の積む処",
+                "Desc": "空まで色が変わった大戦はもう忘れられた過去になってゆく。だが、召喚されて現れた悠遠なる雷暴はまだここに留まっている。",
                 "Image": "UI_Codex_Scenery_DQ2leibao"
             },
             {
-                "Name": "Village of the People of the Deep",
-                "Desc": "An ancient village on Watatsumi Island. It is said that the ancestors of its people came from deep beneath the waves.<br>It is also an important rallying point for those who are opposed to the Vision Hunt Decree.",
+                "Name": "海淵の民の集落",
+                "Desc": "海祇島の古い村、その住民の先祖たちは海淵から来たようだ。<br>それは「目狩り令」に対し、旗を掲げて反抗する人たちの重要な拠点でもある。",
                 "Image": "UI_Codex_Scenery_DQ2wanglongcun"
             },
             {
-                "Name": "The Moon-Bathed Deep",
-                "Desc": "The entrance to Enkanomiya. The water in this pool shine year in and year out with light akin to that of the moon, hence the name \"Moon-Bathed.\"",
+                "Name": "月浴の淵",
+                "Desc": "「淵下宮」の入り口の在り処。池の水は一年中月華のような光が輝いているため、「月浴」という名になった。",
                 "Image": "UI_Codex_Scenery_DQ2yuanxiagong"
             },
             {
-                "Name": "The Pearlescent Palace",
-                "Desc": "This is the center of government and religion alike on Watatsumi Island. Shells and skerries flank the palace in which lie the relics of the serpent god.",
+                "Name": "光り輝く宮殿",
+                "Desc": "海祇島の住民たちの政治の中心と信仰の集まる場所。岩礁と巨大な貝に囲まれる宮殿に蛇神の残党が隠居している。",
                 "Image": "UI_Codex_Scenery_DQ2shanhugong"
             },
             {
-                "Name": "Rift Valley, Yashiori Island",
-                "Desc": "According to legend, the blow that brought an end to the serpent god was struck right here. Even to this day, the remnant reverberations of lightning continue to ring across this deep canyon in Yashiori Island, as if the spirits of thunder still chatter about the legendary scene that tore through the sky and the earth thousands of years ago...",
+                "Name": "ヤシオリ島 · 裂谷",
+                "Desc": "伝説によると、蛇神にとどめを刺した一撃は、まさにここで斬られたのだという。ヤシオリ島を貫く深い渓谷には、今も雷光の残響が鳴り響いている。まるで雷の精霊たちが、数千年前に天空と大地が斬り裂かれた伝説の光景を語っているかのように…",
                 "Image": "UI_Codex_Scenery_DQwuxiangrenxiajian"
             },
             {
-                "Name": "Tidal Flat Amidst the Flames of War",
-                "Desc": "In the ancient language of the Inazuma ancestors, \"Nazuchi\" means \"to be tenderly caressed by the hands of the gods.\" Ironically, Nazuchi Beach has been ravaged by war since a thousand years ago and has become a place for scavengers and pirates, with few inhabitants.",
+                "Name": "戦火の中の干潟",
+                "Desc": "「名椎」は古代稲妻人の言語で「神の手に優しく撫でられる」という意味である。しかし皮肉なことに、はるか昔から現在に至るまで、名椎の浜は常に戦争で荒廃している。住民も少なく、宝をあさりに来る者や海賊の集まる場所となっている。",
                 "Image": "UI_Codex_Scenery_DQmingzhuitan"
             },
             {
-                "Name": "Overlooking Serpent Head",
-                "Desc": "According to legend, the giant serpent that once ventured into the deep sea was finally slain on Yashiori Island. It is also said that when the sea breeze passes through the eyes and sharp fangs of the giant snake, sounds of a whistle will ring in the wind. That is the requiem it composed for itself. Now, this requiem also provides repose for those who have fallen or were displaced in the war.",
+                "Name": "蛇首を見下ろす",
+                "Desc": "伝説によると、かつて深海にいた巨蛇が最後に死したのがヤシオリ島だという。また、海風が巨蛇の双眼を吹き抜けた時に聞こえる笛の音は、巨蛇自身の鎮魂歌だと言われている。そしてそれは現在、戦場で倒れた人々や遭難した人々への鎮魂歌でもある。",
                 "Image": "UI_Codex_Scenery_DQlongtou"
             },
             {
-                "Name": "Front Line, Kannazuka",
-                "Desc": "Legend has it that during a disaster hundreds of years ago, Kujou Shigeyori, a mortal general whom Her Highness valued greatly, built a battlefront fortress in just one night and fought valiantly against the forces of darkness, flying the banner of the Electro Mitsudomoe high. Hundreds of years later, the descendants of the Kujou family have also inherited outstanding military engineering skills.",
+                "Name": "神無塚 · 陣前",
+                "Desc": "数百年前の災害時、将軍が大いに頼りにしていた名将九条重頼は、たった一晩で戦場に砦を築き上げ、漆黒の勢力と戦い、「雷の三つ巴」を高く掲げた。数百年後、九条家の跡取りはその優れた軍事工学技術を受け継いでいる。",
                 "Image": "UI_Codex_Scenery_DQjiutiaozhenwu"
             },
             {
-                "Name": "Tatara Islands' Vantage Point",
-                "Desc": "This ring of islands surrounded by jagged, rocky terrain.is the perfect topographic barrier to the Shogunate's smelting facilities. The magnificent giant Blast Furnace here is used to produce a steady stream of high-quality Jade Steel for Inazuma. Recently, however, due to the war, the Mikage Furnace that drove the production has been damaged.",
+                "Name": "たたらの島を眺める",
+                "Desc": "幾重にも重なっている環状の島々は、幕府の製錬施設にとって絶好の地形的障壁となっている。ここの巨大な高炉は稲妻の上質な玉鋼を次々と生産している。しかし最近は戦争の影響で、生産に使われる「御影炉心」が破損してしまった。",
                 "Image": "UI_Codex_Scenery_DQgaolu"
             },
             {
-                "Name": "Grand Narukami Shrine, Mt. Yougou",
-                "Desc": "The Grand Narukami Shrine is located at the peak of Mt. Yougou and is the largest shrine in Inazuma, guarding the Sacred Sakura. It provides much-needed comfort and peace to the people of Inazuma in these unsettling times.",
+                "Name": "影向山 · 鳴神大社",
+                "Desc": "鳴神大社は影向山の頂に座し、唯一無二の神櫻を守っている稲妻最大の神社である。穏やかな日々でない今、稲妻の人々に数少ない安寧と安らぎをもたらしている。",
                 "Image": "UI_Codex_Scenery_DQmingshendashe"
             },
             {
-                "Name": "Suburbs, Inazuma City",
-                "Desc": "The outskirts of Inazuma City exude a time-worn and leisurely atmosphere as you make your way up the old paths. It seems that the prosperity of the city has not influenced the scenery here. The power and grace of the Shogun can also be observed here, bringing a quiet and different kind of vitality.",
+                "Name": "稲妻城 · 郊外",
+                "Desc": "古びた坂道を沿って上ると、稲妻城の古風で穏やかな郊外の風景が広がる。城内の賑わった雰囲気はこの風景にまったく影響してないようだ。将軍の威勢と恩恵も感じることができ、静寂で特別な活力をもたらしている。",
                 "Image": "UI_Codex_Scenery_DQdaoqichengyangjiao"
             },
             {
-                "Name": "Tenryou, Inazuma City",
-                "Desc": "The many streets and lanes of Tenryou intersect and cross paths, and finally gather in front of the Tenshukaku - the undisputed center of power in Inazuma. Under the eternal and silent gaze of Her Highness, the Ogosho Shogun, the people living in the hustle and bustle of the city will finally be free from the worries of obsession, and move to a paradise where they no longer need to chase and compete for their aspirations — but what is the view of the eternal paradise that the Shogun sees?",
+                "Name": "稲妻城 · 天領",
+                "Desc": "数々の路地や通路が交差し、最後は天守閣に集う。天守は稲妻の権力の中心地で、大御所将軍の永遠かつ静かな眼差しの下、人々は執念や煩悩から開放され、願望を追い求める必要がない楽土へと向かう——だが、将軍が見たその浄土は、果たしてどのような風景なのだろうか？",
                 "Image": "UI_Codex_Scenery_DQdaoqichengfujiao"
             },
             {
-                "Name": "The Sacred Forest in the Moonlight",
-                "Desc": "Legend has it that in the past, this sacred forest was once home to many demons. To this day, the legend of the \"tanuki-bayashi\" still surrounds this tranquil woodland.",
+                "Name": "月光下の神林",
+                "Desc": "伝説によると遠い昔、この神林は数多の妖怪の住み家になっていた。現在、この静寂の林では、未だに妖狸の「狸囃子」伝説が流れている。",
                 "Image": "UI_Codex_Scenery_DQshouhuzhisen"
             },
             {
-                "Name": "Ritou, Narukami Island",
-                "Desc": "Legend has it that hundreds of years ago, Lord Hiiragi Hiroshi of the Kanjou Commission miraculously built a prosperous trade center from a deserted island, and greatly impressed the Shogun. In the days when the Sakoku Decree was in force, the headquarters of the Kanjou Commission still flourished. However, the merchants from faraway nations languished, and the streets were no longer the bustling appearance of a century ago. Perhaps this is the best reflection of the business of mortals: those who become successful overnight will also lose everything in a day.",
+                "Name": "鳴神 · 離島",
+                "Desc": "伝説によると数百年前、勘定奉行柊弘嗣が荒島の上に貿易中心を建てることに成功し、将軍に一目置かれることになった。「鎖国令」が実行された後、勘定奉行府には依然として光が灯されていたが、遠国の商人たちの姿はなくなり、百年前の賑わいも見られなくなっていた。一夜にしてすべてを手に入れた者は、一夜にしてすべてを失う——これこそ人の生業をよく表しているのかもしれない。",
                 "Image": "UI_Codex_Scenery_DQlidao"
             }
         ]
@@ -360,263 +360,263 @@ var _codex = [
         "ID": 4,
         "Codex": [
             {
-                "Name": "Sourcewater Nation",
-                "Desc": "Justice reveals the truth. Evil shall be punished, good shall be rewarded. You and I are but drops of water within the sourcewater, our original wishes carried into the depths on the rapid currents, buried alongside forgotten notes and codes.",
+                "Name": "源水の国",
+                "Desc": "正義は真理を示し、悪は罰を受け、善は報われる。源水の一滴に過ぎない我々の最初の願いも、いつかは急流と共に沈み、忘れられた音符や暗号と共に葬り去られる。",
                 "Image": "UI_Codex_Scenery_FDFengDanGang"
             },
             {
-                "Name": "Harvisptokhm",
-                "Desc": "\"Praise be the Harvisptokhm, extinguisher of the flaming sign searing the sky, and caller of the timely rains that will cleanse the land of its filth. The days that bask in the Khvarena's resplendence are as dawn rising through the murky fog crowning the mountains.\"",
+                "Name": "数多の種持ち給ふ母樹",
+                "Desc": "「数多の種持ち給ふ母樹を讃えよ。天をも燃やす劫火を滅し、穢れを浄化する慈雨を降らせた母樹を。あの日、霊光は輝きを放っていた。まるで、仄暗い山から昇る朝日のように。」",
                 "Image": "UI_Codex_Scenery_XMWanZhongMuShu"
             },
             {
-                "Name": "Amrita-Nourished Nest",
-                "Desc": "The purest Amrita nourishes the homeland of the Pari, with only unbesmirched warriors allowed entry into these forbidden grounds. The countless scattered kindred of the Khvarena are fated to converge here in eventuality.",
+                "Name": "甘露滋養の巣",
+                "Desc": "純粋な甘露は花霊たちの故郷に滋養を与えた。それは、無垢な勇士のみが足を踏み入れることを許される庭園。散らばった霊光百種も、やがてはここに集うのだ。",
                 "Image": "UI_Codex_Scenery_XMHuaHai"
             },
             {
-                "Name": "Valley of the Unsullied",
-                "Desc": "\"...The filth pouring out from the abyss will eventually recede and the lost descendants of the Dahri will be shocked into uprightness. As a chorus of thousands sing their song, there will come a lull to the rains.\"",
+                "Name": "二度と穢されぬ峡谷",
+                "Desc": "「…淵底から溢れ出る泥沼が、ようやく引いていく。ダーリの跡継ぎも、正法に畏服する。千の歌が斉唱し、霖雨はしばし止む。」",
                 "Image": "UI_Codex_Scenery_XMTuMiHeiYuan"
             },
             {
-                "Name": "Gate of Everlasting Mourning",
-                "Desc": "A grand and majestic gate leading to a world beneath the soil. It is sealed tight as of the present, and the once prosperous kingdom that lay behind the door has also long since turned to rubble.",
+                "Name": "永世嘆きの扉",
+                "Desc": "壮大で崇高な扉は、地下世界に通ずる脇門でしかない。今や、重き扉は閉ざされ、その向こうにかつて栄えていた古国も廃墟となっている。",
                 "Image": "UI_Codex_Scenery_XMKanRuiYaDaMen"
             },
             {
-                "Name": "Forge of the Abandoned Foundry",
-                "Desc": "In the past, there were humans that yearned to use their own might to surpass the gods. This massive furnace stands as some manner of symbol relating to that desire.<br>Although the ancient foundry has long been abandoned, the sparks within the forge yet flicker still.",
+                "Name": "放棄された工房の熔炉",
+                "Desc": "かつて、自らの力で神を超えようとした人間がいた。この巨大な熔炉は、その象徴であったようだ。<br>古くなった工房に手を入れる者がいなくなって随分経つが、熔炉の炎は相変わらず輝き続けている。",
                 "Image": "UI_Codex_Scenery_XMShenKengYiJiDaLuZi"
             },
             {
-                "Name": "Elder Pine Atop the Wastes",
-                "Desc": "The kind spirit residing within the towering Barsom has sheltered a great many warriors returning from their trials. But now none remember the details of that ancient compact...",
+                "Name": "荒原の頂上に立つ古松",
+                "Desc": "聳え立つバルソムに宿る善霊は帰郷する勇士を数多く守ってきたが、古の約束は今や、誰にも知るすべがない…",
                 "Image": "UI_Codex_Scenery_XMJuanShuJuShu"
             },
             {
-                "Name": "The Paradise of Eternal Peace",
-                "Desc": "\"...Its leaves shall not be seized by autumn's arms, and the circles of time shall not avail to subject its newborn spring-joy to the curse of years...\"",
+                "Name": "永遠に安らかな楽園",
+                "Desc": "「…ここの緑葉は秋風の手にさらわれない。ここの春の喜びは、時間による循環の影響を受けず、暮れの風景にならない…」",
                 "Image": "UI_Codex_Scenery_XMyonghenglvzhou"
             },
             {
-                "Name": "Ad-Hoc Headquarters of the Fatui Expeditionary Force",
-                "Desc": "A vanguard troop from the snowy land in the far north has set up camp here amidst the whispers of ancient shrines.",
+                "Name": "ファデュイ遠征隊の臨時本部",
+                "Desc": "ささやく古い祠の間、遠い北の雪国からやってきた先遣隊はここに拠点を構えている。",
                 "Image": "UI_Codex_Scenery_XMyurenzhonglinshidian"
             },
             {
-                "Name": "Remnants of the Ancient Orchard",
-                "Desc": "Before it fell into the dark valley rift, the great gate of Gurabad was once a place where poetry and beauty gathered.<br>Only the cream of the crop had the privilege of standing here and beholding the noble mortal lord...",
+                "Name": "往日の園圃の遺跡",
+                "Desc": "暗闇の峡谷に落ちる前、ジュラバドの門は詩人と麗人が集う場所だった。<br>優れた人物のみが、この園圃を遊覧し、尊き人の王に謁見する資格を持っていた…",
                 "Image": "UI_Codex_Scenery_XMjuerchengdamen"
             },
             {
-                "Name": "Liloupar's Gaol",
-                "Desc": "What sort of dire criminal did this prison that has now become an oasis once hold?<br>And what changes will her awakening bring to the lonesome desert tribes?",
+                "Name": "リルパァールの牢獄",
+                "Desc": "今やオアシスとなっている牢獄だが、過去にどのような重罪人を監禁していたのだろうか？<br>彼女の目覚めは、孤独な砂漠部族にどのような転機をもたらすのだろう？",
                 "Image": "UI_Codex_Scenery_XMdashufang"
             },
             {
-                "Name": "Safhe Shatranj",
-                "Desc": "To the desert tribes, this abandoned, ruined square goes by the name \"Safhe Shatranj.\"<br>Researchers believe that this was once a \"training field\" for ancient war machines.",
+                "Name": "「神の碁盤」",
+                "Desc": "砂漠の部族から「神の碁盤」と呼ばれるここは、現在は朽ち果てた広場となっている。<br>学者たちは、この地がかつて古代機械の実践訓練を行う「演習場」だったと考えている。",
                 "Image": "UI_Codex_Scenery_XMshenzhiqipan"
             },
             {
-                "Name": "Where a Titan's Shins Were Broken",
-                "Desc": "Wounded Shin Valley has been its moniker for a long time, but now that an iron giant has lost its footing in this place, its name surely bears some extra weight now, no?",
+                "Name": "巨人が失脚した処",
+                "Desc": "「失脚の谷」という名は、古くから伝わるものだ。今、鋼の巨人がここで失脚したことは、この名にさらなる重みを与えているのではないだろうか？",
                 "Image": "UI_Codex_Scenery_XMjiqirenshakeng"
             },
             {
-                "Name": "The Court of Withered Life",
-                "Desc": "The ancient people of Gurabad once planted many-hued plants and succulent fungi along these halls and courts, but forgetting caused all life here to become barren...",
+                "Name": "命が枯れた殿堂",
+                "Desc": "ジュラバドのかつての住民は、過去にこれらの回廊と殿堂の中、多彩な植物とふくよかなキノコ類を育てていた。しかし、忘却はすべての命を不毛にした…",
                 "Image": "UI_Codex_Scenery_XMcaoshendong"
             },
             {
-                "Name": "The Court of Dried Springs",
-                "Desc": "The ancient people of Gurabad memorialized the years of the gardens with wine, song, and dance. But forgetting caused all joys to wither and crumble to dust...",
+                "Name": "渇いた甘き泉の殿堂",
+                "Desc": "ジュラバドのかつての住民は、過去にこれらの回廊と殿堂の中、美酒と歌と踊りで花園の美しい日々を記念していた。しかし、忘却はすべての快楽を砂にした…",
                 "Image": "UI_Codex_Scenery_XMhuashendong"
             },
             {
-                "Name": "The Gap of the Hidden Ruins",
-                "Desc": "Mighty Gurabad and the monumental buildings raised in its heyday could not, in the end, escape falling into the dark valley rift.<br>And as if their destruction was not humiliation enough, their mansions and estates would come to be nests for roving bandits...",
+                "Name": "遺跡が隠されている狭間",
+                "Desc": "壮大なジュラバドとそびえ立つ建物は、最終的に真っ黒な峡谷に落ちる運命から逃れられない。<br>滅んだことへの屈辱に加え、過去の建物や村は横暴な砂漠の賊に占拠された…",
                 "Image": "UI_Codex_Scenery_XMjurenxiagu"
             },
             {
-                "Name": "The Forgotten River Valley",
-                "Desc": "This great river valley once irrigated Panjvahe. Here, the nobles of Gurabad once sailed in ornate boats, releasing their sleek hunting falcons...<br>But even those proud hawks would devolve into the wild red vultures of the desert.",
+                "Name": "忘れられた河谷",
+                "Desc": "かつて「五大オアシス」を潤した偉大な河谷。ジュラバドの貴族はここで豪華な船に乗って遊覧し、俊敏な猟鷹を放っていた…<br>しかし、誇り高き猟鷹の子孫は、やがて砂漠の狂暴な赤鷲になり果てた…",
                 "Image": "UI_Codex_Scenery_XMtujiuchaoxue"
             },
             {
-                "Name": "The Lost Hermitage",
-                "Desc": "It is said that a friend of King Deshret once built their court in a great cavern beneath the dunes.<br>Wenut served here as court officials, and flying serpents as companions. But today, both creatures have lost their noble wit and vigor.",
+                "Name": "失われた隠し宮殿",
+                "Desc": "伝説によると、キングデシェレトの友人は、かつて砂丘の下の巨大な空洞に宮殿を建造した…<br>ウェネトを臣下に、トビヘビを友とし…しかし今、それらはすべて尊き知恵と輝きを失った。",
                 "Image": "UI_Codex_Scenery_XMcaolongdong"
             },
             {
-                "Name": "Wenut Tunnels",
-                "Desc": "The mortal palaces have long fallen, and the Wenut rule here now, transforming it into a court and garden more to their liking.",
+                "Name": "ウェネトトンネル",
+                "Desc": "人間の殿堂はとうに陥落した。ウェネトがここを占拠し、自らの宮殿と花園に造り変えた…",
                 "Image": "UI_Codex_Scenery_XMshachongdong"
             },
             {
-                "Name": "The Temple of Buried Dominion",
-                "Desc": "The ancient people of Gurabad used to worship their God King of the desert in these long halls and grand courts. But forgetting caused the gulf between the noble and the base to lose its meaning...",
+                "Name": "権威が失われた殿堂",
+                "Desc": "ジュラバドのかつての住民は、過去にこれらの回廊と殿堂の中で砂漠の神王を祀っていた。しかし、忘却は高貴と卑賎の意味を失わせた…",
                 "Image": "UI_Codex_Scenery_XMchiwangdong"
             },
             {
-                "Name": "The Palace Abandoned by the Gods",
-                "Desc": "The ruins of the temple of Gurabad. The desert songs say that long-lived giants once dwelled here.<br>But they were cast down into a rift in the earth within a single night, never to be seen again... and so did the great temple also become some ruins in a valley rift.",
+                "Name": "神に捨てられた宮殿",
+                "Desc": "ジュラバドの神殿の廃墟。砂漠の人間の歌謡によると、長命な巨人が住んでいたとされている。<br>しかし、一夜にして巨人は大地の狭間に落ち、行方不明になった…広大な神殿も峡谷の中の廃墟となっている。",
                 "Image": "UI_Codex_Scenery_XMliushayiji"
             },
             {
-                "Name": "The Tanit Encampment",
-                "Desc": "Part of an ancient structure's ruins, once home to the ghosts of people of old...<br>Now, it is the home of a desert tribe known as the Tanit.",
+                "Name": "タニット部族の露営地",
+                "Desc": "とある古い建物の廃墟、かつてその中の一部に昔人の幽霊が住んでいた…<br>今ここに住んでいるのは、「タニット」という砂漠の部族である。",
                 "Image": "UI_Codex_Scenery_XMheishi"
             },
             {
-                "Name": "The Moonblue Canals",
-                "Desc": "The ancient tales of the desert people tell of this place being the site where three canals met, nourishing fertile fields and rich gardens.<br>But nothing remains now of those halcyon days, only the dulled shades of a dream...",
+                "Name": "「ムーンブルー運河」",
+                "Desc": "砂漠の人間の古い民謡によると、ここはかつて三つの運河が交差した地であり、肥沃な田んぼと豊かな村を育んでいたという。<br>しかし、かつて栄えた風景も、今では色褪せた夢の中にしか存在しない…",
                 "Image": "UI_Codex_Scenery_XMsanyunhe"
             },
             {
-                "Name": "Mt. Damavand, Where Sandstorms Never Cease",
-                "Desc": "An unending sandstorm swirls at the heart of Mt. Damavand.<br>The desert people say that this sandstorm hides the location of the Eternal Oasis.",
+                "Name": "砂嵐が止まないダマーヴァンド山",
+                "Desc": "ダマーヴァンド山の中心では、永遠に止まない砂嵐が渦巻いている。<br>砂漠の人間の言い伝えによると、あの砂嵐の中にはまさに「永遠のオアシス」が隠されているという。",
                 "Image": "UI_Codex_Scenery_XMshavbaoyuanjing"
             },
             {
-                "Name": "Verdant Fields' Vantage Point",
-                "Desc": "From the barren desert, you can behold the forest realm of hidden wisdom, its verdant silhouette secure behind the mighty wall that blocks out the sandstorms, coldly looking down its nose at the desert realm swept by searing winds...<br>Surely, the vassal lords whose fragmented kingdoms survived King Deshret's fall must also have looked upon that land of plenty with bitter jealousy...",
+                "Name": "遠眺の緑野",
+                "Desc": "不毛の砂漠から知恵を秘めた森の王国を眺めると、遠くにある深緑のシルエットが砂嵐を防ぐ高い壁の向こうより、熱風に揺れる砂の国を冷たい目で睥睨している…<br>キングデシェレトの国が滅び、諸国が崩壊した時代、王たちもここから憎しみの目で、豊かな国を眺めていただろう…",
                 "Image": "UI_Codex_Scenery_XMYuanTiaoXuMiCheng"
             },
             {
-                "Name": "Lifeless Dar al-Shifa",
-                "Desc": "The hospital, named after a prayer for patients, is now missing the busy figures of the doctors and the glad songs of those who have recovered, leaving naught but dilapidated remains.",
+                "Name": "活力なきダールアルシファ",
+                "Desc": "患者への祈りを込めて名付けられた病院。今は医者の姿も完治した人々の歓びの歌声もない。そこにあるのは荒れ果てた廃墟のみだ。",
                 "Image": "UI_Codex_Scenery_XMMoLinBingYiYuan"
             },
             {
-                "Name": "The Giant of the Wind-Eroded Valley",
-                "Desc": "The giant lies silent in the valley, and the demonic swarms from the abyss now seem almost like poetic exaggerations. Only a power great enough to destroy mountains serves as the best proof that what the researchers say is nothing but the truth.",
+                "Name": "風蝕谷地にいる巨人",
+                "Desc": "巨人は谷間で静まるようになり、過去に黒淵から湧き出た魔物の群れはまるで詩歌を誇張したかのような存在だった。山々を崩壊させるほどの大きな力こそ、学者の説を裏付ける何よりの証拠だ。",
                 "Image": "UI_Codex_Scenery_XMDaJiQiRen"
             },
             {
-                "Name": "Aaru's Shut",
-                "Desc": "There are neither coveted treasures nor gem-laden chambers at the pinnacle of the Mausoleum of King Deshret — only the desolation and decay of the desert, and the shreds of a grand dream.",
+                "Name": "アアルの影",
+                "Desc": "キングデシェレトの霊廟の頂には、人を垂涎させるような宝もなければ、宝石の嵌め込まれた御殿もない。ここに残されたのは砂漠と大差ない荒涼と落魄、そして壮大な夢の壊れた痕のみである。",
                 "Image": "UI_Codex_Scenery_XMARuDeDaoYing"
             },
             {
-                "Name": "The Bottomless Hall",
-                "Desc": "Legend has it that in the depths of the desert, an ancient god tried to recreate the underworld and the heavens, so that sinners would fall into the underworld and the ones favored by him would live in paradise.",
+                "Name": "底無き殿堂",
+                "Desc": "伝説によると、古い神は砂漠の奥深くで神話の中の幽冥と天国を再現しようとしたようだ。罪人を幽冥へ落とし、かの者の恩寵を受けし民を楽土に住まわせるために。",
                 "Image": "UI_Codex_Scenery_XMDuETing"
             },
             {
-                "Name": "Khaj-Nisut",
-                "Desc": "\"Yon golden slumber summons thee, wandering sand. Drink not that bitter salt water, for the sorrows of tomorrow have gone away.\"",
+                "Name": "聖顕殿",
+                "Desc": "「黄金の眠りが彷徨う砂を呼んでいる。あの苦い塩水を、ここで飲む必要はない。明日の憂悲も、ここには存在しない。」",
                 "Image": "UI_Codex_Scenery_XMSengXianTing"
             },
             {
-                "Name": "The Thousands of Entombed Chambers",
-                "Desc": "In dark places where the sands do not ravage, countless chambers and statues slumber, waiting for the time when their master shall visit them again...",
+                "Name": "地下深くに埋もれし千の宮室",
+                "Desc": "黄砂に襲われない暗闇の中、無数の宮室と塑像が長い眠りについている。己が主が再びここに巡り帰ってくる日を待ちながら…",
                 "Image": "UI_Codex_Scenery_XMDiXiaDongXue"
             },
             {
-                "Name": "The Mausoleum of King Deshret",
-                "Desc": "The huge cone is like a supporting pillar between the high sky and the yellow sands that has stood in the middle of the desert since time immemorial. Standing in front of it, be you a commoner, a wealthy man, or a well-informed researcher, you shall feel that you are but a few grains of sand all the same.",
+                "Name": "キングデシェレトの霊廟",
+                "Desc": "巨大な錐体はまるで高天と黄砂の支柱のように、遥か昔より砂漠の真ん中に佇んでいる。その前に立てば平民や金持ち、または博識な学者であろうとも、すべて砂塵に過ぎない。",
                 "Image": "UI_Codex_Scenery_XMChiWangLing"
             },
             {
-                "Name": "Thamud Oasis",
-                "Desc": "The golden-eyed Thamudians and the seven walls of their magnificent city-state rose up over the corpses of ancient kingdoms, and would itself be sucked down into the vortex of wars between nations and obliterated...<br>The short-lived kingdom has been lost for a long time, but the oases are still like gems that adorn the sea of sand, accommodating caravans and wanderers with springs and plants alike.",
+                "Name": "サムードオアシス",
+                "Desc": "金瞳のサムード人と七重の城壁を持つ彼らの壮大な都は、古国の死骸の上に建てられ、諸国の闘争の渦に巻き込まれて滅んでいった…<br>その短命の国はとうに滅亡したが、オアシスは今も宝石のように砂海の上を飾り、甘い泉と芳草で往来するキャラバンと流浪者をもてなしている。",
                 "Image": "UI_Codex_Scenery_XMLvZhou"
             },
             {
-                "Name": "Refugee Shelters",
-                "Desc": "The well-versed poets of Tulaytullah, \"the city of sapphire,\" Thamudian gladiators with golden eyes in Saleh, Jinn in Ay-Khanoum... Countless kingdoms that rose and fell after the great kingdom of King Deshret collapsed, together with their heroes and legends, were all immortalized in ancient nursery rhymes in this village, echoing around the children's beds...<br>After all those years, the remnants of King Deshret have long muddled the boundaries between histories and myths, blending them all seamlessly into their memories...",
+                "Name": "遺民が集まる処",
+                "Desc": "「サファイアの都」トゥライトゥーラの練達な詩人、サレハの都の金の目を持つ剣闘士サムード、アイ · ハヌムのジンニー…キングデシェレトの偉大な国が滅亡した後に生まれ、滅んだ無数の国や英雄、そしてその物語はこの村で古い童謡となり、子供の枕元でそっと響いている…<br>長い年月を経て、キングデシェレトの遺民は歴史と伝説の境界を曖昧にし、それを一つの思い出に融合させた…",
                 "Image": "UI_Codex_Scenery_XMARuCun"
             },
             {
-                "Name": "Towers of Betrayal",
-                "Desc": "These huge obelisks have been standing here since the death of King Deshret. The desert dwellers call them the \"Towers of Betrayal\" and regard them as symbols of shame that serve as constant reminders of the fact that the desert kings had broken their oath with King Deshret...<br>The obelisks' true history could date back to a period preceding that of those short-lived desert kingdoms, but it has unfortunately long been forgotten.",
+                "Name": "「裏切りの塔」",
+                "Desc": "キングデシェレトが逝去した後、ここに建てられた巨大なオベリスク。砂漠の諸王がキングデシェレトとの誓約を破ったことを意味しており、砂漠の住民はそれを恥の証として「裏切りの塔」と呼んでいる…<br>その真の歴史は短命だった砂漠の諸国よりも早いものかもしれないが、今はすでに人々に忘れられている。",
                 "Image": "UI_Codex_Scenery_XMJuDaFangJianBei"
             },
             {
-                "Name": "The Barren Land Where Sand Dances",
-                "Desc": "Once, a god resided to the west of the Wall of Samiel. Perhaps the desert was also a paradise for all living beings and a place where wisdom gathered at that time. It is indeed a shame that nothing but endless sandstorms and bleak ruins remain to be seen here today.",
+                "Name": "飛砂が舞う不毛の地",
+                "Desc": "防砂壁の西側は、かつてとある神の住処だった。その頃、砂漠は衆生の楽園で、知恵が集まる処だったのかもしれない。今のように、砂嵐と荒涼とした古い遺跡しか残っていない地ではなかっただろう。",
                 "Image": "UI_Codex_Scenery_XMShaMoQuanJing"
             },
             {
-                "Name": "The Garden's New Sprouts",
-                "Desc": "The forest will remember.",
+                "Name": "苗畑の新芽",
+                "Desc": "森はすべてを記憶する。",
                 "Image": "UI_Codex_Scenery_XMWuLiuTuoBOSSZhanChang"
             },
             {
-                "Name": "The Littlest Dream",
-                "Desc": "They might have done so clumsily, but they made many preparations to welcome their Nara friend nonetheless.",
+                "Name": "小さな夢",
+                "Desc": "不器用ながらも、ナラの友達を迎えるために色々な準備をした。",
                 "Image": "UI_Codex_Scenery_XMShaZhongGuLiMengJing"
             },
             {
-                "Name": "Nursery of Lost Dreams",
-                "Desc": "\"Friends will stroll through the forest again. That which is good will return, and the painful memories will vanish. Just like a stream purifying itself or a withered tree sprouting once more.\"",
+                "Name": "夢を失った苗畑",
+                "Desc": "「親友はまた生い茂る森の中を共に歩く。あらゆる美が舞い戻り、すべての辛い記憶が遠ざかる。小川が自らを浄化するように、枯れ木に新芽が宿るように。」",
                 "Image": "UI_Codex_Scenery_XMWangXiDeHengNaLanNa"
             },
             {
-                "Name": "The World of the Aranara",
-                "Desc": "\"No matter how dark the sky and land may get, as long as your spirit emits warmth like a golden sun, there will always be hope.\"",
+                "Name": "アランナラの世界",
+                "Desc": "「空や大地がどんなに曇っていても、キミの心が暖かな太陽のように黄金色の光を放っている限り、希望はきっとついてくる。」",
                 "Image": "UI_Codex_Scenery_XMHengNaLanNAMengJing"
             },
             {
-                "Name": "Aranaga's Little Garden",
-                "Desc": "Here, the pomegranate sings and the apples clap.",
+                "Name": "アランナガの小さな畑",
+                "Desc": "ここではザクロが歌い、リンゴがパチパチと手を叩く。",
                 "Image": "UI_Codex_Scenery_XMZhengFaJuShuDeMiaoPu"
             },
             {
-                "Name": "The Land of Mawtiyima",
-                "Desc": "This is where the memories and dreams of the forest gather. It seems to have its own consciousness.",
+                "Name": "マウティイェマの地",
+                "Desc": "森の記憶と夢が混ざり合う地。自らの意志を持っているようだ。",
                 "Image": "UI_Codex_Scenery_XMDianDaoJuRenZhiBei"
             },
             {
-                "Name": "The Rain's End",
-                "Desc": "\"There is no rain here, and yet it is the birthplace of rain. The purification of Vana rains begins — and ends — here.\"",
+                "Name": "雨の果て",
+                "Desc": "「ここは雨なき地であり、同時に雨が誕生する地である。ヴァーナを浄化する雨は、ここから始まり、ここで終わる。」",
                 "Image": "UI_Codex_Scenery_XMYuDeJinTou"
             },
             {
-                "Name": "Varunastra",
-                "Desc": "The Varuna Contraption shows forth its power, bringing forth the water of life and turning Valuka into Vana, turning the barren lands into a land full of life.",
+                "Name": "ヴァルナ秘宝",
+                "Desc": "ヴァルナ神器は力の顕現。命の水をもたらし、ワルカをヴァーナに変え、不毛な土地を生命に満ち溢れさせた。",
                 "Image": "UI_Codex_Scenery_XMHuiLiuZhiZhu"
             },
             {
-                "Name": "The Colossus Watching Devantaka",
-                "Desc": "\"Behold. Thousands of years of ancient Khaenri'ah history lie before us!\"",
+                "Name": "降魔を眺める巨人",
+                "Desc": "「諸君、カーンルイア数千年の歴史が我々を見ている！」",
                 "Image": "UI_Codex_Scenery_XMDaJiQiRenYuanJin"
             },
             {
-                "Name": "The Frontier Beneath the High Wall",
-                "Desc": "The mighty wall defends against the searing sandstorms but has also blocked the spread of wisdom's blessing. Is divine wisdom not meant to shine on all people?",
+                "Name": "高壁の下の宿駅",
+                "Desc": "高く堅固な壁は熱砂の嵐を阻んだが、知識の恩恵も拒否してしまった。しかし、神の恩恵はすべての人へと平等に与えるべきものではなかったのか？",
                 "Image": "UI_Codex_Scenery_XMFangShaBi"
             },
             {
-                "Name": "The Garden of Deep Thought",
-                "Desc": "Countless flowers lie within the garden, each more lovely than the most beautiful crystalfly. This is the paradise of people of goodwill.",
+                "Name": "想いふける花園",
+                "Desc": "ガーデンには晶蝶よりも綺麗な花が数えきれないほど植えられている。これは思考を嗜む者に許された楽園である。",
                 "Image": "UI_Codex_Scenery_XMChanNaHuaYuan"
             },
             {
-                "Name": "Memory of Alcazarzaray",
-                "Desc": "A purple garden lies before the palace in the depths of the woods. The flowers dance and the warblers sing — a more fitting scene for a lovely encounter one could not find.",
+                "Name": "アルカサルザライパレスの記憶",
+                "Desc": "森の深いところにある宮殿の前に、紫色の庭園がある。花が咲き、鳥が歌う。素敵な出会いを上演するには最適の場所である。",
                 "Image": "UI_Codex_Scenery_XMDaBieShu"
             },
             {
-                "Name": "The Harbor Betwixt the Two Trees",
-                "Desc": "\"Bah! The lectures of the sages are beyond boring. Why don't we get ourselves some fine wine garnished with floral honey and set out on a journey across the seven seas?\"",
+                "Name": "双樹に挟まれし港",
+                "Desc": "「賢者の説法とはかくも退屈なものか。花を醸した美酒を注ぎ、七つの海を征する旅に出たほうがましだ。」",
                 "Image": "UI_Codex_Scenery_XMAoMoSiGang"
             },
             {
-                "Name": "The Village by the River",
-                "Desc": "There is nothing to Vimara Village apart from a tranquil life. Come, exhausted traveler, rest here awhile.",
+                "Name": "川沿いの村",
+                "Desc": "ヴィマラ村には、穏やかな生活以外に何もない。疲れ果てた旅人よ、ゆっくりと休息を。",
                 "Image": "UI_Codex_Scenery_XMWeiMoZhuang"
             },
             {
-                "Name": "The City Above the Forest",
-                "Desc": "\"The city of wisdom is ours, as is the forest of ignorance. Atop the tree lies the remnants of the kingdom of lost dreams.\"",
+                "Name": "密林のガンダルヴァー",
+                "Desc": "「知恵の花咲く城は我らにあり、無明の密林もまた同じ。その宝樹に鈴生りたるは、夢失いし国土の残滓か。」",
                 "Image": "UI_Codex_Scenery_XMHuaChengGuo"
             },
             {
-                "Name": "The City Where All Wisdom Resides",
-                "Desc": "The root of all wisdom on earth. Under the luxuriant Divine Tree, the sages of the academy city have accumulated all the knowledge there is to be gathered. Welcome to Sumeru, O Traveler seeking answers.",
+                "Name": "すべての知恵が集まるシティ",
+                "Desc": "地上のすべての知恵が集まるところ。繁茂せし聖樹の下、シティの賢者たちは既に遍計していた。スメールへようこそ、答えを探す旅人。",
                 "Image": "UI_Codex_Scenery_XMXuMiChengYuanJing"
             }
         ]
@@ -625,188 +625,188 @@ var _codex = [
         "ID": 5,
         "Codex": [
             {
-                "Name": "The End of An Ancient Dream",
-                "Desc": "\"I had a dream... In that dream, even mortals had free will and their fates were undecided...\"",
+                "Name": "往日の夢が終わる処",
+                "Desc": "「夢を見た。その夢では、凡人でも自由な意志と未定の運命を持っていた…」",
                 "Image": "UI_Codex_Scenery_FDJinSeDaTingYiCeng"
             },
             {
-                "Name": "Harmony's Shadow",
-                "Desc": "\"Fate is often naught but a shadow in which humans may glimpse happiness, all the better to push them upon the path to destruction.\"",
+                "Name": "諧律の影",
+                "Desc": "「運命は往々にして人々に幸せの影を見せた後、彼らを破滅へと導く。」",
                 "Image": "UI_Codex_Scenery_FDBiHuaDongXue"
             },
             {
-                "Name": "Domus Requiem",
-                "Desc": "\"Please grant them eternal rest, and may the light ever shine upon them.\"",
+                "Name": "安息の殿堂",
+                "Desc": "「永遠の安息を彼らに与え、絶えざる光でお照らしください。」",
                 "Image": "UI_Codex_Scenery_FDJinSeDaTingErCeng"
             },
             {
-                "Name": "Gradus ad Capitolium",
-                "Desc": "The dazzling Ichor once ran through the waterways to the great lake in the north, carrying justice and gladness all across the High Sea. That was Pax Remuria — a wondrous time of glory and hope.",
+                "Name": "カピトリヌスへの階段",
+                "Desc": "輝かしいイコルはかつて、水路に沿って北の大湖へと流れ込み、正義と幸福を高海の至るところに届けていた。あれはレムリアに統治された平和であり、栄光と希望に満ちた素晴らしい時代だった。",
                 "Image": "UI_Codex_Scenery_FDJinSeHangDao"
             },
             {
-                "Name": "Where Only the Bell Tolls",
-                "Desc": "This great cavern that sank beneath the waves was once a prosperous royal port. If the ancient bells' tolling could pierce the barrier of ocean, lost souls may yet find their homeward road.",
+                "Name": "鐘の音のみが響く場所",
+                "Desc": "海の底に沈んだ岩窟は、かつて繁栄した王城の大きな港だった。もし往日の鐘の音が海の隔たりを突き破ることができたら、迷える魂は故郷に帰る道を見つけられるだろう。",
                 "Image": "UI_Codex_Scenery_FDDaZhongDongXue"
             },
             {
-                "Name": "Slumbering Eternal City",
-                "Desc": "\"There is a capital under the sea.\"",
+                "Name": "眠る永遠の都",
+                "Desc": "「海底の下にも、王都が佇む。」",
                 "Image": "UI_Codex_Scenery_FDPoSuiDeHaiYuZhuView"
             },
             {
-                "Name": "Secret Locale of the Ancient Order",
-                "Desc": "Many secrets they uncovered here, but no answers.",
+                "Name": "古の教団の謎を秘める場所",
+                "Desc": "彼らは多くの秘密を発見したが、答えを見つけることはできなかった。",
                 "Image": "UI_Codex_Scenery_FDJiaoShiYi"
             },
             {
-                "Name": "Stage of Faded Gold",
-                "Desc": "The conductor bereft of music once lamented a past that could never return here, at the end of all greatness and glory.",
+                "Name": "色褪せた黄金の舞台",
+                "Desc": "あらゆる「偉大」と「栄光」が消え去った後、楽章を失くした楽師はかつて、二度と戻らぬ往日を想って哀歌を奏でた。",
                 "Image": "UI_Codex_Scenery_FDXueYuanBiHua"
             },
             {
-                "Name": "The Lovely Legends of Petrichor",
-                "Desc": "There are many beautiful and moving legends about Petrichor, but none of them have changed life in the little town.<br>Whenever the sea breeze carries the sound of the evening bell away, the townsfolk know that another leisurely day has passed.",
+                "Name": "ペトリコールの美しき伝説",
+                "Desc": "ペトリコールには美しい夢や心を動かす伝説が数多くあったが、いずれも町の平穏な暮らしを変えなかった。<br>海風が夜の鐘の音を散らす時、人々はまた長閑な一日を過ごしていく。",
                 "Image": "UI_Codex_Scenery_FDPeiTeLiKeZhen"
             },
             {
-                "Name": "The World's Amniotic Fluid",
-                "Desc": "This was once to be, again, the cradle for all life.",
+                "Name": "世界の羊水",
+                "Desc": "それはかつて——あらゆる命のゆりかごに再びなろうとした。",
                 "Image": "UI_Codex_Scenery_FDYuanShiTaiHai"
             },
             {
-                "Name": "Tower of Gestalt",
-                "Desc": "This was once many things and many dreams.",
+                "Name": "ゲシュタル塔",
+                "Desc": "それはかつて——数多のものであり、数多の夢であった。",
                 "Image": "UI_Codex_Scenery_FDFengYinTower"
             },
             {
-                "Name": "A Distant Harbor",
-                "Desc": "The main port leading to other nations. They say that there was once a plan to build a fourth aquabus line that would connect Lumidouce Harbor and the Court of Fontaine, but this plan died with the aquabus's most powerful backer.",
+                "Name": "遥かなる港",
+                "Desc": "他国との間を往来する主要な港口。過去にルミドゥースハーバーとフォンテーヌ廷を繋ぐために四本目の巡水船航路を建設する計画が進められていたという。しかし、その計画は最も力を有していた実行者の死により、無期限の保留状態となってしまった。",
                 "Image": "UI_Codex_Scenery_FDRouDengGang"
             },
             {
-                "Name": "The Drunkard's Ship",
-                "Desc": "A white ship that once glittered in the sun has now utterly rusted away. There are as many tales to be found here as currency, but outlanders who would step inside are as few as the moon.",
+                "Name": "酔客を乗せた船",
+                "Desc": "かつて陽の光を浴びて純白の光を放っていた船は、朽ち果ててしまった。ここには、流通していた金貨と同じくらい数多くの物語が眠っている。だが、その中に足を踏み入れる勇気を持った異郷人は、月のように少ない。",
                 "Image": "UI_Codex_Scenery_FDJiuDianChuanDian"
             },
             {
-                "Name": "Erinnyes's Watery Weeping Willow",
-                "Desc": "In ancient times, the weeping willow of the lake was an object of reverence. All the water veins converge upon Erinnyes and the weeping willow flourishes or withers when the waters are sweet or bitter. The land of the lake is the same... Shame, then, that omens only arrive on the same moon as calamity.",
+                "Name": "エリニュスの水色のウィーピングウィロー",
+                "Desc": "昔、湖中のウィーピングウィローは畏敬の対象だった。すべての水脈はエリニュスで合流し、水脈の甘さや苦みによってウィーピングウィローは時に生い茂り、時に萎れた。湖中の国もまた然り。だが、予兆はいつも災いの月よりも早く現れる。",
                 "Image": "UI_Codex_Scenery_FDDaPenQuanShu"
             },
             {
-                "Name": "Scattered References",
-                "Desc": "The aftershocks of that incident could not completely destroy it, and it would continue to exist in a form contrary to its original design. Perhaps this might be considered a form of continuation as well.",
+                "Name": "残余の参酌",
+                "Desc": "それは事故の余波を受けてもなお、完全には破壊されず、設計時の期待とは相反する形で存在し続けた。これも精神の延長と言えるかもしれない。",
                 "Image": "UI_Codex_Scenery_FDShenMiGangTanKe"
             },
             {
-                "Name": "The Copper Keep",
-                "Desc": "\"A fastness of bronze and iron will collapse one day, but a city of law and justice will never fall.\"",
+                "Name": "鋳銅の要塞",
+                "Desc": "「真鍮と鉄の要塞はいつか崩壊する日が来るが、法と正義の強固な城塞は永遠に崩れることがない。」",
                 "Image": "UI_Codex_Scenery_FDDianYuZhangBanGongShi"
             },
             {
-                "Name": "A Sea of Exile",
-                "Desc": "\"No matter what the sin, it shall eventually be lost to the waves like sand.\"",
+                "Name": "流謫の海",
+                "Desc": "「どんな罪であっても、最後にはいつも砂のように、ひっそりと潮水に流されていく。」",
                 "Image": "UI_Codex_Scenery_FDJianYu"
             },
             {
-                "Name": "The Wreck of Shattered Dreams",
-                "Desc": "When an ideal is destroyed, its most important responsibility is to hold its peace.<br>However, some seem to believe that this burning energy serves some other purpose...",
+                "Name": "破れた夢の跡",
+                "Desc": "理想が潰えた今、沈黙を保つことが最も重要な責務となった。<br>だが、まだ信じている人がいるようだ。この激しいエネルギーには別の用途があると…",
                 "Image": "UI_Codex_Scenery_FDYiBianDaTing"
             },
             {
-                "Name": "The Remnants of Brilliant Wisdom",
-                "Desc": "When excess intelligence and passion came together, research brought about results in a manner that surpassed everyone's expectations. Now, however, there remains no one to applaud that achievement.",
+                "Name": "煌めく才知の遺産",
+                "Desc": "過剰な才知と情熱の相互作用の下、誰も予想しなかった方法でその研究目的を実現した。だが今となっては、喝采する者は誰もいない。",
                 "Image": "UI_Codex_Scenery_FDKongZhongShuiTi"
             },
             {
-                "Name": "Graveyard of Ships",
-                "Desc": "Following the white ironclad flagship, like tiny shimmering stars scattered through the velvet night, the battleships of the armada sank into the bowels of the trench in their clash with the great beast. The surface and depths are haunted by ghostly legends, but this makes it the perfect place to hide for those who seek secrecy.",
+                "Name": "「船の墓」",
+                "Desc": "暗い夜に輝く星々のように小さな光を放つ白い甲鉄艦。多くの戦艦は巨獣との戦いで、海溝の奥に深く沈んだ。そのため、ここ一帯の水域には亡霊が潜んでいるという伝説があるが、それがここで身を隠すのに最適な場所へ仕上げた。",
                 "Image": "UI_Codex_Scenery_FDChuanZhongJiHuiTing"
             },
             {
-                "Name": "\"The Seaside Village\"",
-                "Desc": "Salsa once painted the scenery here.<br>A beautiful seaside village whose peace and serenity evoke yearning for such a tranquil life in those who see it.",
+                "Name": "「海辺の村の風景」",
+                "Desc": "サルサがかつてインスピレーションを得た場所。<br>風景が美しい海辺の村。何にも邪魔されない平穏な生活は人々の憧れである。",
                 "Image": "UI_Codex_Scenery_FDXiaoZhen"
             },
             {
-                "Name": "\"Morning in the Beryl Mountains, Clear Weather\"",
-                "Desc": "Salsa once painted the scenery here.<br>A clear morning in the Beryl Mountains, the dew left by the previous night's autumn winds has not yet evaporated...",
+                "Name": "「ベリル山地の爽やかな朝」",
+                "Desc": "サルサがかつてインスピレーションを得た場所。<br>ベリル山地の爽やかな朝に、湿った夜風が葉に残した露はまだ消えていない…",
                 "Image": "UI_Codex_Scenery_FDJuShenHouShan"
             },
             {
-                "Name": "\"Fontaine Hot Springs\"",
-                "Desc": "Salsa once painted the scenery here.<br>Through the mist steaming upwards from the hot springs, towering Mont Automnequi rises into the clouds, with the Clementine Line piercing through its base.",
+                "Name": "「フォンテーヌの熱水泉」",
+                "Desc": "サルサがかつてインスピレーションを得た場所。<br>熱水泉の煙からは、そびえ立つモン · オトンヌキと、その山肌を貫くクレメンタイン線が遠くに見える。",
                 "Image": "UI_Codex_Scenery_FDFeiTengHu"
             },
             {
-                "Name": "\"View From Mont Automnequi\"",
-                "Desc": "Salsa once painted the scenery here.<br>From Mont Automnequi, one can see the ridge of Elynas. Beneath the peaks and lakes, the homeland of the Melusines is hidden.",
+                "Name": "「モン · オトンヌキからの眺め」",
+                "Desc": "サルサがかつてインスピレーションを得た場所。<br>モン · オトンヌキから眺めれば、エリナスの山脊が見える。山々と湖の下には、メリュジーヌの故郷が隠されている。",
                 "Image": "UI_Codex_Scenery_FDXiaoBaoDao"
             },
             {
-                "Name": "\"Memories of Mont Esus\"",
-                "Desc": "Salsa once painted the scenery here.<br>The gentle breeze winds through the flowery meadows in Mont Esus, setting the creaking arms of the windmill turning lazily. The peaceful and relaxed atmosphere here causes people to naturally find themselves dwelling on their most pleasant memories.",
+                "Name": "「エスス山麓の追憶」",
+                "Desc": "サルサがかつてインスピレーションを得た場所。<br>花の咲き誇るエスス山麓の芝生はそよ風に撫でられ、風車もグルグルと回っている。静かで穏やかな雰囲気の中、思わず素敵な思い出に浸ってしまう。",
                 "Image": "UI_Codex_Scenery_FDLieShuiHouShan"
             },
             {
-                "Name": "Erinnyes' Whirling Dance",
-                "Desc": "In this ancient ballad, the knight searching for water most pure encountered the spirit here, and they embarked upon a journey of redemption together. A thousand years pass like a dewy dawn, and whether laughter or tears, joy or sorrow, it all turns into a whirling illusory dance, disappearing into a sea of applause.",
+                "Name": "エリニュスの旋舞",
+                "Desc": "古い歌の中で、純水を訪ねる騎士はここで精霊と出会い、共に救済の旅に出た。千年の歳月は移り変わり、笑顔も涙も、喜びも苦しみも、最終的には夢のような旋舞となり、騒がしい喝采に消えた。",
                 "Image": "UI_Codex_Scenery_FDGeJuYuan"
             },
             {
-                "Name": "\"Narzissenkreuz Kingdom\"",
-                "Desc": "\"A long, long time in the future, in a place far, far away... There was the beautiful Narzissenkreuz Kingdom...\"",
+                "Name": "「水仙十字王国」",
+                "Desc": "「これは遥か未来のお話…遠い遠い地に、美しい『水仙十字王国』がありました…」",
                 "Image": "UI_Codex_Scenery_FDLieShui"
             },
             {
-                "Name": "Seaworn Cavern",
-                "Desc": "A jawbone as massive as a mountain, that could seemingly drink in and spew forth the tides. It is difficult to imagine such a massive creature ever walking this world.",
+                "Name": "海を飲み込む穴",
+                "Desc": "山岳のように巨大な骨。海潮をも呑み込んでしまいそうだ。このような巨大生物が、かつてこの世を渡り歩いたことはとても想像し難い。",
                 "Image": "UI_Codex_Scenery_FDLongTou"
             },
             {
-                "Name": "Land of Corroded Shadows and Tainted Currents",
-                "Desc": "A tainted shadow hidden beneath the clear waters of Fontaine, a place of rest for outcasts.<br>\"Even the ashes and the dregs cast off by the sifting of the law all return to the same river.\"",
+                "Name": "蝕む影と濁流の地",
+                "Desc": "フォンテーヌの澄んだ光の下に隠された濁った影は、追放者が身を置く場所でもある。<br>「たとえ法のふるいによって間引かれた塵であっても、やがては同じ川に戻る」",
                 "Image": "UI_Codex_Scenery_FDXiaShuiDao"
             },
             {
-                "Name": "Court of Dew and Springs",
-                "Desc": "\"This city alone stands above all waters.\"",
+                "Name": "白露と泉の庭",
+                "Desc": "「あらゆる水の頂点に立つのは、この都だけ」",
                 "Image": "UI_Codex_Scenery_FDFengDanCheng"
             },
             {
-                "Name": "Sunken Glory",
-                "Desc": "The once-prosperous avenues and alleys have now vanished into the depths along with all that was worthy of praise. Now, only schools of fish parade through the promenades, along with the lonely sound of the tides.",
+                "Name": "水中の栄光",
+                "Desc": "かつて栄えていた街は、誇りある全てと共に水に深く沈んだ。今、拱廊を駆け巡っているのは魚の群れと、寂しい海潮の音だけだ。",
                 "Image": "UI_Codex_Scenery_FDXinShouGuanKa"
             },
             {
-                "Name": "Where Dark Tides Echo",
-                "Desc": "Where the Spina di Rosula was born. Just as a tiny chick that will one day become a soaring eagle is hatched from an egg, so are grand and radiant ambitions hatched in a dark and cramped place.<br>The people of Poisson are like the residents of the Fleuve Cendre, and from the history of these places they understand that some things are worth being, and indeed must be, fought for and bought by blood.",
+                "Name": "暗潮がこだまする所",
+                "Desc": "棘薔薇の会の発祥の地。いつか逞しい鷹に成長する雛が殻を破るように、輝く大きな野望は暗く狭い場所から生まれた。<br>ポワソン町出身の人々は、サーンドル河の住民と同じように、ある事をその地の歴史から学んだ。血を流してでも争うに値し、争うべきであり、争うしかないことを。",
                 "Image": "UI_Codex_Scenery_FDYuSengZhen"
             },
             {
-                "Name": "Ancient Conch Melody of Yore",
-                "Desc": "\"Of the once-great empire of Remuria, today there remains but a lonely melody. Once heard by multitudes, but long lost to mortal ears...\"",
+                "Name": "往日の海螺の楽章",
+                "Desc": "「かつての偉大なレムリアも、今や虚しく響く楽章にすぎない。かつて万民を導いた旋律も、知る人は誰もいない…」",
                 "Image": "UI_Codex_Scenery_FDHaiLuoWu"
             },
             {
-                "Name": "Foamy Home",
-                "Desc": "Beneath the verdant Beryl Mountains is the welcoming home of the Melusines. Little homes of fantastic and odd design are omnipresent, leaving a deep impression. Though, just who taught them these unique architectural styles?",
+                "Name": "メリュシーの故郷",
+                "Desc": "鬱蒼としたベリル山地の下には、メリュジーヌたちの温かい故郷がある。奇妙な形をした小さな家屋が各地に散らばっていて、印象深い。でも、一体誰が彼女たちに、この独特な建築方法を教えたのだろう？",
                 "Image": "UI_Codex_Scenery_FDRenYuCun"
             },
             {
-                "Name": "\"Oratrice Mecanique d'Analyse Cardinale\"",
-                "Desc": "\"Before there was law, sins already ran rampant above the waters. But without law, how can sins be forgiven in the name of sin?\"",
+                "Name": "「諭示裁定カーディナル」",
+                "Desc": "「法が生まれる前に、罪はすでにあらゆる水の上に存在していた。しかし、もし法がなかったとして、罪が罪という名のもとに赦されることなどあるだろうか？」",
                 "Image": "UI_Codex_Scenery_FDGeJuYuanShiNei"
             },
             {
-                "Name": "Scenery Within Elynas' Deepest Depths",
-                "Desc": "\"Nice to meet you!\"",
+                "Name": "エリナスの最奥の風景",
+                "Desc": "「出会えてうれしい！」",
                 "Image": "UI_Codex_Scenery_FDXinZangNeiBu"
             },
             {
-                "Name": "Scenery Within Elynas' Depths",
-                "Desc": "The heart that was nearly awakened has now gone silent once more.",
+                "Name": "エリナスの奥地の風景",
+                "Desc": "目覚めかけた心は、再び静寂に包まれた。",
                 "Image": "UI_Codex_Scenery_FDXinZang"
             }
         ]

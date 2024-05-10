@@ -806,14 +806,14 @@ var _AvatarSkillPConfig_ = {
             "3": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Royal Reed Archery",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Electro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an arrow carrying the power of lightning that deals <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Charge Level 2: Fires off a <color style='color:#FFD780;'>Shadowpiercing Shot</color> which can pierce enemies, dealing <color style='color:#FFACFF;'>Electro DMG</color> to enemies along its path. After the Shadowpiercing Shot is fully charged, Sethos cannot move around.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 王家の弓術 · 葦ノ矢",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大3段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、雷霆の力が矢先に集まり、攻撃と共に発射される。チャージの時間により、異なる効果を発動する。<br> · 1段チャージ：雷元素が集まった矢を放ち、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br> · 2段チャージ：敵を貫く<color style='color:#FFD780;'>貫影の矢</color>を放ち、経路上の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。貫影の矢のチャージが完了すると、セトスは移動できなくなる。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "52.614%",
                                     "56.897%",
@@ -833,7 +833,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "23.796%+26.608%",
                                     "25.733%+28.774%",
@@ -853,7 +853,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "73.987%",
                                     "80.0%",
@@ -873,7 +873,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -893,7 +893,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot Charge Level 1",
+                                "Desc": "1段チャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -913,27 +913,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shadowpiercing Shot DMG",
+                                "Desc": "貫影の矢ダメージ",
                                 "ParamLevelList": [
-                                    "140.0% ATK+134.56% Elemental Mastery",
-                                    "150.5% ATK+144.652% Elemental Mastery",
-                                    "161.0% ATK+154.744% Elemental Mastery",
-                                    "175.0% ATK+168.2% Elemental Mastery",
-                                    "185.5% ATK+178.292% Elemental Mastery",
-                                    "196.0% ATK+188.384% Elemental Mastery",
-                                    "210.0% ATK+201.84% Elemental Mastery",
-                                    "224.0% ATK+215.296% Elemental Mastery",
-                                    "238.0% ATK+228.752% Elemental Mastery",
-                                    "252.0% ATK+242.208% Elemental Mastery",
-                                    "266.0% ATK+255.664% Elemental Mastery",
-                                    "280.0% ATK+269.12% Elemental Mastery",
-                                    "297.5% ATK+285.94% Elemental Mastery",
-                                    "315.0% ATK+302.76% Elemental Mastery",
-                                    "332.5% ATK+319.58% Elemental Mastery"
+                                    "攻撃力140.0%+元素熟知134.56%",
+                                    "攻撃力150.5%+元素熟知144.652%",
+                                    "攻撃力161.0%+元素熟知154.744%",
+                                    "攻撃力175.0%+元素熟知168.2%",
+                                    "攻撃力185.5%+元素熟知178.292%",
+                                    "攻撃力196.0%+元素熟知188.384%",
+                                    "攻撃力210.0%+元素熟知201.84%",
+                                    "攻撃力224.0%+元素熟知215.296%",
+                                    "攻撃力238.0%+元素熟知228.752%",
+                                    "攻撃力252.0%+元素熟知242.208%",
+                                    "攻撃力266.0%+元素熟知255.664%",
+                                    "攻撃力280.0%+元素熟知269.12%",
+                                    "攻撃力297.5%+元素熟知285.94%",
+                                    "攻撃力315.0%+元素熟知302.76%",
+                                    "攻撃力332.5%+元素熟知319.58%"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -953,7 +953,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -975,14 +975,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ancient Rite: The Thundering Sands",
-                        "Desc": "Gathers the might of thunder, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> and quickly retreating. If this attack triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or Electro Swirl reactions, Sethos recovers a certain amount of Elemental Energy.<br><br><i>\"The God indwelt Priest, the Magi who turned pits to springs, the singers of the sea of sand still spread their stories... But I know those are not legends, for they are our ancestors.\"</i>",
+                        "Name": "古儀 · 鳴砂牽雷",
+                        "Desc": "轟雷を集めて<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与え、素早く後退する。この攻撃で敵に感電、超電導、過負荷、原激化、超激化、超開花または雷元素拡散反応を起こすと、セトスは元素エネルギーを一定値回復する。<br><br><i>「神霊に憑依する司祭、穴を泉に変える術師…砂海の歌い手の間ではそういう人たちの物語が語り継がれてるけど、僕はそれが伝説じゃないって知ってる。だって、彼らは僕たちのご先祖様なんだ。」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Sethos_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "115.6%",
                                     "124.27%",
@@ -1002,116 +1002,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Energy Regeneration",
+                                "Desc": "元素エネルギー回復",
                                 "ParamLevelList": [
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0"
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント",
+                                    "12.0ポイント"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Secret Rite: Twilight Shadowpiercer",
-                        "Desc": "Perform a secret rite, entering the \"Twilight Meditation\" state, during which Sethos's Normal Attacks will be converted into enemy-piercing <color style='color:#FFD780;'>Dusk Bolts</color>: Deal <color style='color:#FFACFF;'>Electro DMG</color> to opponents in its path, with DMG increased based on Sethos's Elemental Mastery.<br>DMG dealt by Dusk Bolts is considered Charged Attack DMG.<br>This effect will be canceled when Sethos leaves the field.<br><br><i>The archives of the Temple of Silence preserve many tomes left behind by Akhtamun, from the era of King Deshret. Many secret rituals of great power are recorded within, but even among the Temple of Silence, very few could master them.</i>",
+                        "Name": "秘儀 · 冥光瞑影",
+                        "Desc": "秘儀を行い、「静思瞑影」状態に入る。その間、セトスの通常攻撃は敵を貫く<color style='color:#FFD780;'>瞑弦の矢</color>に変化する。経路上の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与え、セトスの元素熟知を基に与えるダメージをアップする。<br>瞑弦の矢によるダメージは重撃ダメージとして扱われる。<br>この状態はセトスが退場すると解除される。<br><br><i>沈黙の殿の書庫には、キングデシェレト時代のアフタモンの書籍が数多く所蔵されている。本には強力な秘儀が数多く記されているが、沈黙の殿の中でも、それらの力を掌握できる者はごくわずかだ。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sethos_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Dusk Bolt DMG Increase",
+                                "Desc": "冥弦矢ダメージアップ",
                                 "ParamLevelList": [
-                                    "196.16% Elemental Mastery",
-                                    "210.872% Elemental Mastery",
-                                    "225.584% Elemental Mastery",
-                                    "245.2% Elemental Mastery",
-                                    "259.912% Elemental Mastery",
-                                    "274.624% Elemental Mastery",
-                                    "294.24% Elemental Mastery",
-                                    "313.856% Elemental Mastery",
-                                    "333.472% Elemental Mastery",
-                                    "353.088% Elemental Mastery",
-                                    "372.704% Elemental Mastery",
-                                    "392.32% Elemental Mastery",
-                                    "416.84% Elemental Mastery",
-                                    "441.36% Elemental Mastery",
-                                    "465.88% Elemental Mastery"
+                                    "元素熟知196.16%",
+                                    "元素熟知210.872%",
+                                    "元素熟知225.584%",
+                                    "元素熟知245.2%",
+                                    "元素熟知259.912%",
+                                    "元素熟知274.624%",
+                                    "元素熟知294.24%",
+                                    "元素熟知313.856%",
+                                    "元素熟知333.472%",
+                                    "元素熟知353.088%",
+                                    "元素熟知372.704%",
+                                    "元素熟知392.32%",
+                                    "元素熟知416.84%",
+                                    "元素熟知441.36%",
+                                    "元素熟知465.88%"
                                 ]
                             },
                             {
-                                "Desc": "Twilight Meditation Duration",
+                                "Desc": "静思瞑影の継続時間",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -1135,56 +1135,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Black Kite's Enigma",
-                        "Desc": "When Aiming, the charging time is decreased by 0.285s based on each point of Sethos's current Elemental Energy. Charging time can be reduced to a minimum of 0.3s through this method and a maximum of 20 Energy can be tallied. If a <color style='color:#FFD780;'>Shadowpiercing Shot</color> is fired, consume the tallied amount of Elemental Energy; if it is a Charge Level 1 shot, then consume 50% of the tallied amount of Elemental Energy.",
+                        "Name": "黒鳶の謎掛",
+                        "Desc": "狙い撃ち射撃をするとき、セトスの現在の元素エネルギーが1ポイントにつき、チャージ時間-0.285秒。この方法で、チャージ時間は0.3秒になるまで短縮でき、最大20ポイントの元素エネルギーをカウントする。発射時、発射した矢が<color style='color:#FFD780;'>貫影の矢</color>であった場合、カウントした元素エネルギーを消費する。また、発射した矢が1段チャージの矢であった場合、カウントした元素エネルギーの50%を消費する。JP0B",
                         "Icon": "UI_Talent_S_Sethos_05"
                     },
                     {
-                        "Name": "The Sand King's Boon",
-                        "Desc": "Sethos gains the \"Scorching Sandshade\" effect, increasing the DMG dealt by <color style='color:#FFD780;'>Shadowpiercing Shots</color> by 600% of Sethos's Elemental Mastery.<br>The Scorching Sandshade effect will be canceled when any of the following conditions are met:<br> ·  5s after a Shadowpiercing Shot first hits an opponent.<br> ·  After 4 Shadowpiercing Shots strike opponents.<br><br> When a Shadowpiercing Shot affected by Scorching Sandshade first hits an opponent, Sethos will regain Scorching Sandshade after 15s.",
+                        "Name": "砂王からの賜物",
+                        "Desc": "セトスは「熱砂の眩影」効果を獲得し、<color style='color:#FFD780;'>貫影の矢</color>の与えるダメージをセトスの元素熟知の600%分アップする。<br>熱砂の眩影効果の間、後述のどちらかの条件を満たした場合、効果は解除される。<br> · 貫影の矢が最初に敵に命中した5秒後。<br> · 4本の貫影の矢が敵に命中した後。<br><br>熱砂の眩影効果にある貫影の矢が最初に敵に命中した15秒後、再び熱砂の眩影効果を獲得する。JP0B",
                         "Icon": "UI_Talent_S_Sethos_06"
                     },
                     {
-                        "Name": "Thoth's Revelation",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Sumeru</color> on the mini-map.",
+                        "Name": "捉月の顕現",
+                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>スメール地域の特産</color>の位置を表示する。",
                         "Icon": "UI_Talent_S_Tighnari_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Sealed Shrine's Spiritsong",
-                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Shadowpiercing Shot</color> is increased by 15%.",
+                        "Name": "封龕謁霊歌",
+                        "Desc": "<color style='color:#FFD780;'>貫影の矢</color>の会心率+15%。",
                         "Icon": "UI_Talent_S_Sethos_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Papyrus Scripture of Silent Secrets",
-                        "Desc": "When Sethos uses <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> or meets any of the following conditions, he gains a 15% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 10s:<br> ·  Consuming Elemental Energy through the Passive Talent \"Black Kite's Enigma.\" You must first unlock \"Black Kite's Enigma.\"<br> ·  Regaining Elemental Energy via <color style='color:#FFD780;'>Ancient Rite: The Thundering Sands</color>.<br>When triggered multiple times, this <color style='color:#FFACFF;'>Electro DMG Bonus</color> effect can stack twice. Each stack duration is counted independently.",
+                        "Name": "寂秘草紙経",
+                        "Desc": "セトスが<color style='color:#FFD780;'>秘儀 · 冥光瞑影</color>を発動した場合、あるいは後述のどちらかの条件を満たした場合、<color style='color:#FFACFF;'>雷元素ダメージ</color>+15%、継続時間10秒。<br> · 固有天賦「黒鳶の謎掛」の効果でエネルギーを消費する。（固有天賦「黒鳶の謎掛」を解放する必要がある）<br> · <color style='color:#FFD780;'>古儀 · 鳴砂牽雷</color>でエネルギーを回復する。<br>この<color style='color:#FFACFF;'>雷元素ダメージ</color>アップ効果が重複して発動する時、最大2層まで重ね掛け可能。継続時間は層ごとに独立してカウントされる。",
                         "Icon": "UI_Talent_S_Sethos_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ode to the Moonrise Sage",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Royal Reed Archery</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "昇月賢哲頌",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃 · 王家の弓術 · 葦ノ矢</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sethos_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Beneficent Plumage",
-                        "Desc": "When <color style='color:#FFD780;'>Shadowpiercing Shot</color> or <color style='color:#FFD780;'>Dusk Bolt</color> strike 2 or more opponents, all nearby party members gain 80 Elemental Mastery for 10s.",
+                        "Name": "真念駝羽集",
+                        "Desc": "<color style='color:#FFD780;'>貫影の矢</color>または<color style='color:#FFD780;'>瞑弦の矢</color>が2体以上の敵に命中した時、周囲のチーム全員の元素熟知+80、継続時間10秒。",
                         "Icon": "UI_Talent_S_Sethos_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Record of the Desolate God's Burning Sands",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "荒神烈砂録",
+                        "Desc": "<color style='color:#FFD780;'>秘儀 · 冥光瞑影</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sethos_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Pylon of the Sojourning Sun Temple",
-                        "Desc": "After <color style='color:#FFD780;'>Shadowpiercing Shot</color> strikes an opponent, the Elemental Energy consumed by the Passive Talent \"Black Kite's Enigma\" will be returned. This effect can be triggered up to once every 15s. You must first unlock the Passive Talent \"Black Kite's Enigma.\"",
+                        "Name": "巡日塔門書",
+                        "Desc": "<color style='color:#FFD780;'>貫影の矢</color>が敵に命中した後、固有天賦「黒鳶の謎掛」によって消費された元素エネルギーが返還される。この効果は15秒毎に1回のみ発動可能。固有天賦「黒鳶の謎掛」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Sethos_04"
                     }
                 ]

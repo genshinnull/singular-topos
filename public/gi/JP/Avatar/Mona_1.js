@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Ripple of Fate",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 water splash attacks that deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Mona plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 因果点破",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行い、<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、敵に<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から水元素の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "37.6%",
                                     "40.42%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "44.8%",
                                     "48.16%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "56.16%",
                                     "60.372%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "149.72%",
                                     "160.949%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Mirror Reflection of Doom",
-                        "Desc": "Creates an illusory Phantom of Fate from coalesced waterspouts.<br><br><color style='color:#FFD780;'>Phantom</color><br>Has the following special properties:<br> · Continuously taunts nearby opponents, attracting their fire.<br> · Continuously deals <color style='color:#80C0FF;'>Hydro DMG</color> to nearby opponents.<br> · When its duration expires, the Phantom explodes, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Utilizes water currents to move backwards swiftly before conjuring a Phantom.<br><br>Only one Phantom created by Mirror Reflection of Doom can exist at any time.<br><br><i>Skilled astrologers have always dreamed of using a phantom facsimile of themselves to ward off imminent ill fate, but Mona must be the first to make such a mockery of it in all of Teyvat.</i>",
+                        "Name": "水中幻願",
+                        "Desc": "水しぶきを集め、運命の虚影を形成する。<br><br><color style='color:#FFD780;'>虚影</color><br>虚影は以下の特性を持つ。<br> · 持続的に周囲の敵を挑発し、攻撃を引き付ける。<br> · 持続的に付近の敵に<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br> · 継続時間終了時、虚影が破裂し、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>長押し</color><br>水流の勢いを利用し、素早く後退する。<br><br>水中幻願によって作られた虚影は、同時に最大1つまで存在可能。<br><br><i>造詣が深い占星術師は自身が創造した虚影で厄運から免れる。だがここまで厄運を挑発する者は、テイワットでもモナだけであろう。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Mona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "DoT",
+                                "Desc": "継続ダメージ",
                                 "ParamLevelList": [
                                     "32.0%",
                                     "34.4%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Explosion DMG",
+                                "Desc": "爆裂ダメージ",
                                 "ParamLevelList": [
                                     "132.8%",
                                     "142.76%",
@@ -231,56 +231,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Stellaris Phantasm",
-                        "Desc": "Mona summons the sparkling waves and creates a reflection of the starry sky, applying the Illusory Bubble status to opponents in a large AoE.<br><br><color style='color:#FFD780;'>Illusory Bubble</color><br>Traps opponents inside a pocket of destiny and also makes them <color style='color:#80C0FF;'>Wet</color>. Renders weaker opponents immobile.<br>When an opponent affected by Illusory Bubble sustains DMG, it has the following effects:<br> · Applies an Omen to the opponent, which gives a DMG Bonus, also increasing the DMG of the attack that causes it.<br> · Removes the Illusory Bubble, dealing <color style='color:#80C0FF;'>Hydro</color> DMG in the process.<br><br><color style='color:#FFD780;'>Omen</color><br>During its duration, increases DMG taken by opponents.<br><br><i>It was from the time that gods first traced the lights in the heavens with their eyes that the notion of \"fate\" was born.</i>",
+                        "Name": "星命定軌",
+                        "Desc": "清らかなさざなみを集め、虚幻の星空を映し、広範囲の敵に泡影状態を与える。<br><br><color style='color:#FFD780;'>泡影</color><br>星の泡で敵を拘束し、<color style='color:#80C0FF;'>湿潤</color>状態を付与する。比較的に弱い敵は泡影に拘束され、行動不能になる。<br>泡影状態の敵がダメージを受けると、以下の効果を受ける。<br> · 星異状態を与えられ、次に受けるダメージがアップする。<br> · 泡影の効果が解除する。解除時、<color style='color:#80C0FF;'>水元素ダメージ</color>を受ける。<br><br><color style='color:#FFD780;'>星異</color><br>星異状態継続中、受けるダメージがアップする。<br><br><i>神の眼差しが天空の光を導き、運命は運命と呼ばれるようになった。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Mona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Illusory Bubble Duration",
+                                "Desc": "泡影の継続時間",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Illusory Bubble Explosion DMG",
+                                "Desc": "泡影破裂ダメージ",
                                 "ParamLevelList": [
                                     "442.4%",
                                     "475.58%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DMG Bonus",
+                                "Desc": "ダメージアップ",
                                 "ParamLevelList": [
                                     "42.0%",
                                     "44.0%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Omen Duration",
+                                "Desc": "星異継続時間",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.5s",
-                                    "4.5s",
-                                    "4.5s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.5秒",
+                                    "4.5秒",
+                                    "4.5秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -382,22 +382,22 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Illusory Torrent",
-                        "Desc": "<color style='color:#FFD780;'>Alternate Sprint</color><br>Mona cloaks herself within the water's flow, consuming Stamina to move rapidly.<br><br>When under the effect of Illusory Torrent, Mona can move at high speed on water.<br>Applies the <color style='color:#80C0FF;'>Wet</color> status to nearby opponents when she reappears.<br><br><i>This is something that Mona can do, but her teacher cannot. Well, but it's not as if her teacher would pursue any matter concerning Hydro Visions anyway...</i>",
+                        "Name": "虚実流動",
+                        "Desc": "<color style='color:#FFD780;'>ダッシュの代わりに発動する</color><br>水流に隠れて激流となり、スタミナを消費して素早く移動する。<br><br>虚実流動状態のモナは水面上を高速移動できる。<br>虚実流動状態が終了し、姿を現した時に、周囲の敵に<color style='color:#80C0FF;'>湿潤</color>状態を与える。<br><br><i>これは彼女の先生にすらできない、モナだけの技だ。水元素の神の目のおかげではない。しつこく叱ってくる先生から逃げた結果である。</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Mona_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Activation Stamina Consumption",
+                                "Desc": "発動スタミナ消費",
                                 "ParamLevelList": [
                                     "10.0"
                                 ]
                             },
                             {
-                                "Desc": "Stamina Drain",
+                                "Desc": "継続スタミナ消費",
                                 "ParamLevelList": [
-                                    "15.0/s"
+                                    "毎秒15.0"
                                 ]
                             }
                         ]
@@ -405,56 +405,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "\"Come 'n' Get Me, Hag!\"",
-                        "Desc": "After she has used <color style='color:#FFD780;'>Illusory Torrent</color> for 2s, if there are any opponents nearby, Mona will automatically create a Phantom.<br>A Phantom created in this manner lasts for 2s, and its explosion DMG is equal to 50% of <color style='color:#FFD780;'>Mirror Reflection of Doom</color>.",
+                        "Name": "「おばば、私を捕まえられますか～」",
+                        "Desc": "<color style='color:#FFD780;'>虚実流動</color>状態に入った2秒後、周囲に敵がいる場合、自動的に虚影を1つ生成する。<br>虚影は2秒間存在した後に破裂する。破裂ダメージは<color style='color:#FFD780;'>水中幻願</color>のダメージの50%に相当する。",
                         "Icon": "UI_Talent_S_Mona_05"
                     },
                     {
-                        "Name": "Waterborne Destiny",
-                        "Desc": "Increases Mona's <color style='color:#80C0FF;'>Hydro DMG Bonus</color> by a degree equivalent to 20% of her Energy Recharge rate.",
+                        "Name": "「運命の流れに任せましょう！」",
+                        "Desc": "モナの与える<color style='color:#80C0FF;'>水元素ダメージ</color>が増加する。増加量はモナの元素チャージ効率の20%に相当する。",
                         "Icon": "UI_Talent_S_Mona_06"
                     },
                     {
-                        "Name": "Principium of Astrology",
-                        "Desc": "When Mona crafts Weapon Ascension Materials, she has a 25% chance to refund a portion of the crafting materials used.",
+                        "Name": "運行原理",
+                        "Desc": "武器突破素材を合成する時、25%の確率で一部の材料が返還される。",
                         "Icon": "UI_Talent_Combine_Weapon"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Prophecy of Submersion",
-                        "Desc": "When any of your own party members hits an opponent affected by an Omen, the effects of <color style='color:#80C0FF;'>Hydro-related Elemental Reactions</color> are enhanced for 8s:<br> · Electro-Charged DMG increases by 15%.<br> · Vaporize DMG increases by 15%.<br> · Hydro Swirl DMG increases by 15%.<br> · Frozen duration is extended by 15%.",
+                        "Name": "沈没の預言",
+                        "Desc": "チーム内の自身のキャラクターの攻撃が星異状態の敵に命中した後の8秒間、<color style='color:#80C0FF;'>水元素の関連反応</color>の効果が強化される。<br> · 感電反応ダメージ+15%、蒸発反応ダメージ+15%、水元素の拡散反応によるダメージ+15%。<br> · 凍結反応の継続時間+15%。",
                         "Icon": "UI_Talent_S_Mona_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Lunar Chain",
-                        "Desc": "When a Normal Attack hits, there is a 20% chance that it will be automatically followed by a Charged Attack.<br>This effect can only occur once every 5s.",
+                        "Name": "星月の連珠",
+                        "Desc": "通常攻撃が命中した時、20%の確率で自動的に重撃を発動する。<br>5秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Mona_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Restless Revolution",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stellaris Phantasm</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "果てしない天象",
+                        "Desc": "<color style='color:#FFD780;'>星命定軌</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Mona_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Prophecy of Oblivion",
-                        "Desc": "When any party member attacks an opponent affected by an Omen, their CRIT Rate is increased by 15%.",
+                        "Name": "絶滅の預言",
+                        "Desc": "チーム内の自身のキャラクターが星異状態の敵を攻撃する時、会心率+15%。",
                         "Icon": "UI_Talent_S_Mona_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Mockery of Fortuna",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Mirror Reflection of Doom</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "運命の愚弄",
+                        "Desc": "<color style='color:#FFD780;'>水中幻願</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Mona_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Rhetorics of Calamitas",
-                        "Desc": "Upon entering <color style='color:#FFD780;'>Illusory Torrent</color>, Mona gains a 60% increase to the DMG of her next Charged Attack per second of movement.<br>A maximum DMG Bonus of 180% can be achieved in this manner. The effect lasts for no more than 8s.",
+                        "Name": "災厄の修辞",
+                        "Desc": "モナが<color style='color:#FFD780;'>虚実流動</color>状態に入った後、1秒移動する毎に、次の重撃ダメージ+60%。<br>最大180%まで、継続時間8秒。",
                         "Icon": "UI_Talent_S_Mona_04"
                     }
                 ]

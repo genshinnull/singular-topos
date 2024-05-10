@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "적을 처치한 후 15초 동안 이동 속도와 공격력이 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>20%</color>  증가한다"
                 ]
             }
         }

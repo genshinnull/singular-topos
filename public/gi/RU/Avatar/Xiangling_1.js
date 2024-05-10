@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Dough-Fu",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to five consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Кунг-Тесто",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "42.054%",
                                     "45.477%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "42.14%",
                                     "45.57%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "26.058%+26.058%",
                                     "28.179%+28.179%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "14.104%*4",
                                     "15.252%*4",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "71.036%",
                                     "76.818%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Guoba Attack",
-                        "Desc": "Summons Guoba, who will continuously breathe fire at opponents, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>Guoba loves to eat spicy food. Problem is, his stomach can't handle something this spicy.</i>",
+                        "Name": "Атака Гобы",
+                        "Desc": "Призывает панду по имени Гоба, который длительное время дышит огнём, нанося <color style='color:#FF9999;'>Пиро урон по площади</color>.<br><br><i>Гоба любит острую еду, но есть одна проблема... Его желудок с ней не очень хорошо справляется.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Xiangling_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Flame DMG",
+                                "Desc": "Урон от огня",
                                 "ParamLevelList": [
                                     "111.28%",
                                     "119.626%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Pyronado",
-                        "Desc": "Displaying her mastery over both fire and polearms, Xiangling sends a Pyronado whirling around her.<br>The Pyronado will move with your character for the ability's duration, dealing <color style='color:#FF9999;'>Pyro DMG</color> to all opponents in its path.<br><br><i>There will never be enough heat. Never.</i>",
+                        "Name": "Огневихрь",
+                        "Desc": "Используя свои умения Пиро и древкового оружия, Сян Лин закручивает вокруг себя огненный вихрь.<br>Он следует за активным персонажем и наносит <color style='color:#FF9999;'>Пиро урон</color> врагам, которых касается.<br><br><i>Огня много не бывает.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Xiangling_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit Swing DMG",
+                                "Desc": "Урон взмаха 1",
                                 "ParamLevelList": [
                                     "72.0%",
                                     "77.4%",
@@ -280,7 +280,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit Swing DMG",
+                                "Desc": "Урон взмаха 2",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit Swing DMG",
+                                "Desc": "Урон взмаха 3",
                                 "ParamLevelList": [
                                     "109.6%",
                                     "117.82%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Pyronado DMG",
+                                "Desc": "Урон огненного вихря",
                                 "ParamLevelList": [
                                     "112.0%",
                                     "120.4%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Crossfire",
-                        "Desc": "Increases the flame range of Guoba by 20%.",
+                        "Name": "Перекрёстный огонь",
+                        "Desc": "Дистанция огненного дыхания Гобы увеличивается на 20%.",
                         "Icon": "UI_Talent_S_Xiangling_05"
                     },
                     {
-                        "Name": "Beware, It's Super Hot!",
-                        "Desc": "When <color style='color:#FFD780;'>Guoba Attack</color>'s effect ends, Guoba leaves a chili pepper on the spot where it disappeared. Picking up a chili pepper increases ATK by 10% for 10s.",
+                        "Name": "Острота!!!",
+                        "Desc": "После окончания навыка <color style='color:#FFD780;'>Атака Гобы</color> на месте его исчезновения остаётся перец. Этот перец увеличивает силу атаки на 10% в течение 10 сек.",
                         "Icon": "UI_Talent_S_Xiangling_06"
                     },
                     {
-                        "Name": "Chef de Cuisine",
-                        "Desc": "When Xiangling cooks an ATK-boosting dish perfectly, she has a 12% chance to receive double the product.",
+                        "Name": "Народный выбор",
+                        "Desc": "При приготовлении идеального блюда, повышающего силу атаки, имеет 12% шанс получить дополнительное блюдо.",
                         "Icon": "UI_Talent_Cook_Attack"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Crispy Outside, Tender Inside",
-                        "Desc": "Opponents hit by Guoba's attacks have their <color style='color:#FF9999;'>Pyro RES</color> reduced by 15% for 6s.",
+                        "Name": "Внешность обманчива",
+                        "Desc": "Попадания атакой Гобы понижают <color style='color:#FF9999;'>Пиро сопротивление</color> врагов на 15% в течение 6 сек.",
                         "Icon": "UI_Talent_S_Xiangling_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Oil Meets Fire",
-                        "Desc": "The last attack in a Normal Attack sequence applies the Implode status onto the opponent for 2s. An explosion will occur once this duration ends, dealing 75% of Xiangling's ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>.",
+                        "Name": "Масло в огонь",
+                        "Desc": "Последний удар обычной атаки накладывает на врага статус Возгорание на 2 сек. По истечении этого времени происходит взрыв, который наносит <color style='color:#FF9999;'>Пиро урон по площади</color>, равный 75% от силы атаки Сян Лин.",
                         "Icon": "UI_Talent_S_Xiangling_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Deepfry",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Pyronado</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Жарка в масле",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Огневихрь</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Xiangling_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Slowbake",
-                        "Desc": "<color style='color:#FFD780;'>Pyronado</color>'s duration is increased by 40%.",
+                        "Name": "На маленьком огне",
+                        "Desc": "Увеличивает длительность навыка <color style='color:#FFD780;'>Огневихрь</color> на 40%.",
                         "Icon": "UI_Talent_S_Xiangling_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Guoba Mad",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guoba Attack</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Гоба зол",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Атака Гобы</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Xiangling_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Condensed Pyronado",
-                        "Desc": "For the duration of <color style='color:#FFD780;'>Pyronado</color>, all party members receive a 15% <color style='color:#FF9999;'>Pyro DMG Bonus</color>.",
+                        "Name": "Усиленный огневихрь",
+                        "Desc": "При активном <color style='color:#FFD780;'>Огневихре</color> все члены отряда получают 15% <color style='color:#FF9999;'>бонус Пиро урона</color>.",
                         "Icon": "UI_Talent_S_Xiangling_04"
                     }
                 ]

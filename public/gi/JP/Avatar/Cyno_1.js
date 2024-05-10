@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Invoker's Spear",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 七聖槍術",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して前方に突進し、経路上の敵にダメージを与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "49.257%",
                                     "53.267%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "47.921%",
                                     "51.821%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "29.306%+29.306%",
                                     "31.692%+31.692%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "75.891%",
                                     "82.068%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "122.378%",
                                     "132.339%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Secret Rite: Chasmic Soulfarer",
-                        "Desc": "Performs a swift thrust, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents along the path.<br><br>When Cyno is under the Pactsworn Pathclearer state triggered by Sacred Rite: Wolf's Swiftness, he will instead unleash a <color style='color:#FFD780;'>Mortuary Rite</color> that deals thunderous <color style='color:#FFACFF;'>AoE Electro DMG</color> and extends the duration of Pactsworn Pathclearer.<br><br><i>\"This judgment brooks no choice. There is no rejection or acceptance here... We have both long been bound up in this conviction.\"</i>",
+                        "Name": "秘儀 · 律淵渡魂",
+                        "Desc": "疾駆して突進し、経路上の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br>元素爆発「聖儀 · 狼駆憑走」の啓途誓使状態にある時、セノは<color style='color:#FFD780;'>冥祭</color>を発動して驚雷の力を放ち、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。また啓途誓使状態の継続時間を延長する。<br><br><i>「この審判、お前には受け入れる権利も拒否する権利もない。お前も俺も…すでに審判の渦中にあるからだ。」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Cyno_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Mortuary Rite DMG",
+                                "Desc": "冥祭ダメージ",
                                 "ParamLevelList": [
                                     "156.8%",
                                     "168.56%",
@@ -231,76 +231,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Pactsworn Pathclearer Duration Bonus",
+                                "Desc": "啓途誓使継続時間の延長",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s"
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒",
+                                    "7.5秒"
                                 ]
                             },
                             {
-                                "Desc": "Mortuary Rite CD",
+                                "Desc": "冥祭クールタイム",
                                 "ParamLevelList": [
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s"
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Sacred Rite: Wolf's Swiftness",
-                        "Desc": "Calls upon a divine spirit to indwell him, morphing into the Pactsworn Pathclearer.<br><br><color style='color:#FFD780;'>Pactsworn Pathclearer</color><br>Cyno's Normal, Charged, and Plunging Attacks will be converted to <color style='color:#FFACFF;'>Electro DMG</color> that cannot be overridden.<br> · Cyno's Elemental Mastery and resistance to interruption will increase, and he gains immunity to Electro-Charged DMG.<br><br>This effect will be canceled when Cyno leaves the field and lasts a maximum of 18s.<br><br><i>The secret rituals passed down within the ancient nation are as a final judgment to the General Mahamatra.</i><br><i>Whether now or in the past, whether great storm or serpent, none shall shake the majesty of the law.</i>",
+                        "Name": "聖儀 · 狼駆憑走",
+                        "Desc": "神霊を憑依召喚して、「啓途誓使」と化す。<br><br><color style='color:#FFD780;'>啓途誓使</color><br>セノの通常攻撃、重撃、落下攻撃ダメージは、元素付与によって他の元素に変化しない<color style='color:#FFACFF;'>雷元素ダメージ</color>へと変わる。<br> · セノの元素熟知と中断耐性がアップし、感電反応によるダメージを無効化する。<br><br>この効果はセノが退場する時に解除され、最大18秒継続できる。<br><br><i>古国から受け継がれてきた秘儀は、大マハマトラにとって最後の審判を意味している。</i><br><i>過去も現在も、嵐もうわばみも、律令の威厳を揺るがすことはできない。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Cyno_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "78.283%",
                                     "84.655%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "82.469%",
                                     "89.181%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "104.634%",
                                     "113.15%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "51.694%+51.694%",
                                     "55.902%+55.902%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "130.845%",
                                     "141.495%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "101.05%",
                                     "109.275%",
@@ -420,7 +420,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -460,7 +460,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -480,7 +480,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Elemental Mastery Bonus",
+                                "Desc": "元素熟知アップ",
                                 "ParamLevelList": [
                                     "100.0",
                                     "100.0",
@@ -500,47 +500,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Basic Duration",
+                                "Desc": "基礎継続時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -564,56 +564,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Featherfall Judgment",
-                        "Desc": "When Cyno is in the Pactsworn Pathclearer state activated by <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, Cyno will enter the Endseer stance at intervals. If he activates <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color> while affected by this stance, he will activate the Judication effect, increasing the DMG of this Secret Rite: Chasmic Soulfarer by 35%, and firing off 3 Duststalker Bolts that deal 100% of Cyno's ATK as <color style='color:#FFACFF;'>Electro DMG.</color><br>Duststalker Bolt DMG is considered Elemental Skill DMG.",
+                        "Name": "落羽の裁決",
+                        "Desc": "<color style='color:#FFD780;'>聖儀 · 狼駆憑走</color>の啓途誓使状態にある時、セノは一定間隔で「末路真眼」状態に入る。この状態で<color style='color:#FFD780;'>秘儀 · 律淵渡魂</color>を発動すると「裁定」効果が起こり、その時の秘儀 · 律淵渡魂の与えるダメージ+35%。同時に前方に向けて渡荒の雷を3本放ち、セノの攻撃力100%分の<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>渡荒の雷によるダメージは元素スキルダメージと見なされる。",
                         "Icon": "UI_Talent_S_Cyno_05"
                     },
                     {
-                        "Name": "Authority Over the Nine Bows",
-                        "Desc": "Cyno's DMG values will be increased based on his Elemental Mastery as follows:<br> · Pactsworn Pathclearer's Normal Attack DMG is increased by 150% of his Elemental Mastery.<br> · Duststalker Bolt DMG from his Passive Talent Featherfall Judgment is increased by 250% of his Elemental Mastery.",
+                        "Name": "九弓の権能",
+                        "Desc": "セノの元素熟知を基準に、自身の下記攻撃のダメージが増加する。<br> · 啓途誓使状態での通常攻撃のダメージが元素熟知の150%分アップする。<br> · 固有天賦「落羽の裁決」の「渡荒の雷」のダメージが元素熟知の250%分アップする。",
                         "Icon": "UI_Talent_S_Cyno_06"
                     },
                     {
-                        "Name": "The Gift of Silence",
-                        "Desc": "Gains 25% more rewards when dispatched on a Sumeru Expedition for 20 hours.",
+                        "Name": "沈黙の恵賜",
+                        "Desc": "スメールで20時間かかる探索任務を完了した時、獲得する報酬+25%。",
                         "Icon": "UI_Talent_S_Cyno_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Ordinance: Unceasing Vigil",
-                        "Desc": "After using <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, Cyno's Normal Attack SPD will be increased by 20% for 10s. If the Judication effect of his Passive Talent Featherfall Judgment is triggered during <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color>, the duration of this increase will be refreshed.<br>You need to unlock the Passive Talent \"Featherfall Judgment.\"",
+                        "Name": "立儀 · 俯瞰晦冥",
+                        "Desc": "<color style='color:#FFD780;'>聖儀 · 狼駆憑走</color>を発動した後、セノの通常攻撃の攻撃速度+20%、継続時間10秒。<color style='color:#FFD780;'>秘儀 · 律淵渡魂</color>を発動時、固有天賦「落羽の裁決」の「裁定」効果を起こすと、該当効果の継続時間を更新する。<br>固有天賦「落羽の裁決」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Cyno_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Ceremony: Homecoming of Spirits",
-                        "Desc": "When Cyno's Normal Attacks hit opponents, his <color style='color:#FFACFF;'>Electro DMG Bonus</color> will increase by 10% for 4s. This effect can be triggered once every 0.1s. Max 5 stacks.",
+                        "Name": "令儀 · 拝謁返霊",
+                        "Desc": "セノの通常攻撃が敵に命中すると、<color style='color:#FFACFF;'>雷元素ダメージ</color>+10%、継続時間4秒。この効果は0.1秒ごとに1回のみ発動でき、最大5層まで重ね掛け可能。",
                         "Icon": "UI_Talent_S_Cyno_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Precept: Lawful Enforcer",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "律儀 · 行度誓戒",
+                        "Desc": "<color style='color:#FFD780;'>聖儀 · 狼駆憑走</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Cyno_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Austerity: Forbidding Guard",
-                        "Desc": "When Cyno is in the Pactsworn Pathclearer state triggered by <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>, after he triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or an Electro Swirl reaction, he will restore 3 Elemental Energy for all nearby party members (except himself.)<br>This effect can occur 5 times within one use of <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color>.",
+                        "Name": "巡儀 · 貫徹禁網",
+                        "Desc": "<color style='color:#FFD780;'>聖儀 · 狼駆憑走</color>の啓途誓使状態の時、感電、超電導、過負荷、原激化、超激化、超開花または雷元素拡散反応を起こすと、周囲のチーム全員（セノ自身を除く）の元素エネルギーを3回復する。<br>この効果は一回の<color style='color:#FFD780;'>聖儀 · 狼駆憑走</color>で、最大5回まで発動できる。",
                         "Icon": "UI_Talent_S_Cyno_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Funerary Rite: The Passing of Starlight",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Chasmic Soulfarer</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "幽儀 · 往昔星芒",
+                        "Desc": "<color style='color:#FFD780;'>秘儀 · 律淵渡魂</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Cyno_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Raiment: Just Scales",
-                        "Desc": "After using <color style='color:#FFD780;'>Sacred Rite: Wolf's Swiftness</color> or triggering the Judication effect of the Passive Talent \"Featherfall Judgment,\" Cyno will gain 4 stacks of the \"Day of the Jackal\" effect. When he hits opponents with Normal Attacks, he will consume 1 stack of \"Day of the Jackal\" to fire off one Duststalker Bolt.<br>\"Day of the Jackal\" lasts for 8s. Max 8 stacks. It will be canceled once Pactsworn Pathclearer ends.<br>A maximum of 1 Duststalker Bolt can be unleashed this way every 0.4s.<br>You must first unlock the Passive Talent \"Featherfall Judgment.\"",
+                        "Name": "羽儀 · 裁落鈞衡",
+                        "Desc": "<color style='color:#FFD780;'>聖儀 · 狼駆憑走</color>を発動、または固有天賦「落羽の裁決」の「裁定」効果を起こした後、セノは4層の「豺祭」効果を獲得する。通常攻撃が敵に命中すると、「豺祭」効果を1層消費し、渡荒の雷を1本放つ。<br>「豺祭」効果の継続時間は8秒、最大8層まで重ね掛け可能。聖儀 · 狼駆憑走の啓途誓使状態の解除後、すべての層数がクリアされる。<br>この方法で0.4秒毎に最大1本の渡荒の雷を放てる。<br>固有天賦「落羽の裁決」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Cyno_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "장착 캐릭터와 파티 내 기타 캐릭터의 원소 타입 동일 여부에 따라, 장착한 캐릭터에게 제공되는 효과가 달라진다. 같은 경우: 원소 마스터리가 <color style='color:#99FFFFFF'>32</color> / <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>56</color> / <color style='color:#99FFFFFF'>64</color> pt 증가한다. 다른 경우: 장착 캐릭터의 원소 타입의 원소 피해 보너스가 <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>22%</color> / <color style='color:#99FFFFFF'>26%</color>  증가한다. 해당 증가 효과는 각각 최대 3회까지 중첩된다. 추가로, 파티 내 장착 캐릭터를 제외한 주변 캐릭터의 원소 마스터리가 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>42</color> / <color style='color:#99FFFFFF'>44</color> / <color style='color:#99FFFFFF'>46</color> / <color style='color:#99FFFFFF'>48</color> pt 증가한다. 동명의 무기를 여러 개 장착 시, 해당 효과는 중첩 가능하다"
                 ]
             }
         }

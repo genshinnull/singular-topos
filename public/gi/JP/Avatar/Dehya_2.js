@@ -4,453 +4,453 @@ var _AvatarFetterConfig_ = {
     "79": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The term \"Eremites\" does not reference a specific group or organization, but all those who are born of the desert and ply a trade using their martial prowess, operating as mercenaries.<br>Frail is humanity in such a desolate profession. To survive, those who walk the path of a mercenary will naturally come together, forming loose bands of mercenaries.<br>Though the Eremites are many, few among them will be remembered as legends, with most bound to be as evanescent as sand in the wind. Yet there are exceptions who, like Dehya, may linger in the annals of history.<br>The \"Flame-Mane\" Dehya is fierce and brave, the lion her moniker invokes an analogy for her might. The nickname itself, meanwhile, denotes her passionate nature.<br>Should you be planning to hire a mercenary to serve as a bodyguard, Dehya stands as a prime choice. Procuring her service runs an expensive premium, but her abilities make that a worthy expenditure indeed.<br>Compared to those overconfident fools hawking their talents as hired blades on the street and novices capable of little more than brute force, Dehya is a conscientious professional.<br>With all this said, those who wish to procure her services should make haste, for there is a long line of other potential clients that have need of the Flame-Mane, and the opportunity, just as grains in the desert, will slip away before long.",
+                "Title": "キャラクター詳細",
+                "Content": "「エルマイト旅団」という言葉は特定の集団を指すものではなく、砂漠に生まれ、成人後は武力で生計を立てるすべての傭兵を指している。<br>この荒れ果てた世界において、人類はみな等しく、ちっぽけな存在だ。生きていくために人々は自ずとゆるく寄り集まって、まとまりがないながらも傭兵組織を形作る。<br>「エルマイト旅団」に属する者は数多くいるが、そのほとんどは黄砂に忘れ去られてしまう。人々の記憶に爪痕を残せるのは、ディシアのようなごく一部の逸材たちだけだ。<br>勇猛でたけだけしい「熾鬣の獅子」、ディシア——獅子は彼女の力を象徴し、熾鬣は彼女の熱き性格を代弁する。<br>もし護衛として傭兵を雇いたいのであれば、ディシアを検討してみるといいだろう。けっして値段は安くないが、彼女の能力はその価値に見合うものだ。<br>キャラバン宿駅の路上で自画自賛に溺れるズル賢い傭兵や、力ばかりが取り柄の新人と比べれば、ディシアは遥かに思慮深く、頼りにできる存在だ。<br>さて、話はここまでにしよう。彼女の雇い主になりたければ、できるだけ早く決断することだ。ディシアを雇いたい者の数と言えば、長蛇の列ができるほどなのだ。出遅れれば、機会はないと思ったほうがいいだろう。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "All desertfolk, including Dehya, learn to master and comprehend the sands.<br>Here, where the blue of the sky is boundless, where the gold-paved waves of the sands bleed into the cleft of the horizon, it is easy to feel how small one truly is.<br>Even those familiar with the sights and scenes of the desert can be intermittently shaken by the forces wielded by nature, and find themselves yearning to profess their supplication upon the sands where they were born.<br>The feeble and meek fear this land, and only those strong of spirit can find themselves drifting free upon this golden ocean.<br>Amongst the desertfolk, the bravest, most inured to the cruelties of their existence amidst the flowing sands are the mercenaries — The Eremites.<br>Such a life is one with little comfort or ease, so what a mercenary truly desires are those who can support them, with such covenant-kin being the equal of blood relatives.<br>In her youth, Dehya's family consisted of her father and his mercenaries.<br>As she grew to independence, her new family was the \"Blazing Beasts,\" fellow mercenaries she could trust and count on.<br>After battling together for a time, a tacit understanding forms between individuals, with entire thoughts conveyed with but a movement, a gaze.<br>Later, as she temporarily bid the desert farewell to commit to a commission in the rainforest, she often found herself reminiscing about the moments she spent with her companions, singing by the fireside.<br>She can rise as high as the sky or stray as far as the sea, but Dehya was and will always be a daughter of the sands.",
+                "Title": "キャラクターストーリー1",
+                "Content": "ディシアを含むすべての砂漠の民は、生まれた時から砂漠を理解することを学ぶ。<br>空の青は果てしなく続き、どこまでも終わらない。金色の砂丘は天と地の境まで、止め処なく延び広がる——そのような環境の中を生きる人間は常に、己がいかに小さいか、実感せざるを得ないだろう。<br>砂原の風景を見慣れている者でさえ、折につけ自然の雄大さに震慄し、足元の砂に口づけしたくなってしまうのだ。<br>軟弱な心はこの地に恐れをなす。ゆえに、この広大な砂海を思うがままに駆け巡ることができるのは、屈強な魂のみである。<br>そして砂漠の民の中で最も勇敢であり、過酷な環境をも厭わず風砂の中を疾駆し続ける者たちこそ、「エルマイト旅団」の傭兵だ。<br>だが、そのような暮らしは決して楽なものではない。そのため傭兵たちにとって、互いに助け合いができる関係というのはとても貴重であり、その重みは血縁に勝るとも劣らないのだ。<br>ディシアが幼かった頃、彼女の「家族」は父親と、彼の傭兵団の成員たちであった。<br>ディシアが一人前に成長した頃、彼女の家は自らが所属する「熾光の猟獣」になり、傭兵団の成員たちが彼女の新たな「家族」になった。<br>共に長く戦えば、互いに絆が生まれる。すると、視線を交わしたり頷いたりするだけで、互いの考えを即座に理解できるようになる。<br>だからこそ、雇い主からの依頼をこなすために、砂漠を離れて雨林へと遠出した一時、皆と夜に営火を囲んで歌った歌をディシアは懐かしんだ。<br>どこにいようと、彼女は砂漠の娘なのである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Before one makes any individual comparisons, broadly speaking, females are slightly edged out by males in raw physicality.<br>Dehya, likewise, was not born with immense might. Even so, the other mercenaries have a great many reasons to hold her in high regard.<br>Firstly, though she is not the strongest in her profession, she has force enough all the same.<br>Should one doubt this, they merely need to test the weight of her blade. To make such a greatsword dance and flow without sufficient strength would be impossible otherwise.<br>Secondly, she has tremendous combat instincts. It is known that the greatsword, Dehya's weapon of choice, demands a trade-off between force and speed. Should such a weapon fail to achieve a decisive first strike against a sufficiently mobile foe, it will prove more burden than a boon for the wielder. In moments like these, Dehya uses her superior insight and technique to overcome the opposition.<br>Sometimes, she will cast her weapon aside, eschewing the edge of a sword for the weight behind her fists. She will even hurl her weapon at foes without warning to buy a fleeting opportunity. How any such moment plays out all depends on the actual conditions presented by each battle.<br>Aside being good in a fight, she also knows plenty about surviving in the desert.<br>The commissions that the Eremites most often take will have them serving as bodyguards against raiders without outside support, herding away dangerous creatures, and assisting their clients in avoiding dreaded weather conditions.<br>Sometimes, they even find assignments that have them acting as guides, helping caravans, adventurers, and researchers reach their desired destinations.<br>Dehya knows how to deal with startled scorpion swarms, how to circle around vultures to avoid getting entangled with those nimble annoyances, and how to negotiate and minimize danger when faced with robbers.<br>Clients like it when matters are handled thoroughly and practically. To earn true praise from their employers, mercenaries must offer more than just brute capacity for violence.<br>Indeed, the ability to overcome one hundred or even a thousand foes has its limits, for when sandstorms scour the earth and sky, even the mightiest warrior will be buried beneath its shroud.<br>A wise mercenary knows when to retreat, and how to preserve themselves even while meeting their objectives, for doing so exemplifies the true heights of strategy.",
+                "Title": "キャラクターストーリー2",
+                "Content": "個体差を考慮しないという前提で言えば、一般的に女性の身体的能力は男性にやや劣ると言われている。<br>ディシアは、生まれつき力がとても強いというわけではない。それでも傭兵たちが彼女を深く認めているのには、当然ながら理由があるのだ。<br>まず、彼女の力は傭兵集団の中で一番とはいかないものの、充分に強い。<br>この点に疑問を抱くのであれば、彼女の大剣を持ち上げてみるといい。あれほど重い武器を振り回すには、ある程度の膂力が不可欠だ。<br>次に、彼女は豊富な戦闘ノウハウの持ち主だということである。大剣のように鈍重な武器を扱うとき、必然的に敏捷性の一部が犠牲になってしまうのは万人の知る所だろう。機動性に優れた相手と戦闘する際、一撃で仕留められなければ、重い武器は戦士の不利な要素になってしまう。そんなとき、彼女は並外れた観察力と戦闘テクニックを用いて相手に対処しなければならない。<br>時には武器を置いて拳で戦い、時には武器を投げつけて今にも消えそうなチャンスを掴み取る。具体的にどう対処するかは、すべて戦況次第だ。<br>そんな彼女は戦闘以外についても、砂漠におけるサバイバル術を数多く心得ている。<br>砂漠の傭兵たちが受ける主な依頼には、略奪を防ぐための護衛や、砂漠の危険生物の駆逐、気象災害から逃れる雇い主のサポートなどがある。<br>時にはガイドとなって、キャラバンや冒険者、学者たちのために道を探すこともある。<br>驚いたサソリの群れに対する処置も、敏捷な鷲たちに付きまとわれないよう避けるコツも、盗賊に遭遇した際に衝突を最小限に抑える交渉法も——ディシアはすべて知っている。<br>実際の需要に応じて問題を速やかに解決することこそ、雇い主にとっては最も重要なこと。雇い主の間でよい評判を得たいのであれば、戦闘以外にも色々とスキルを身につける必要があるのだ。<br>たとえ何百人、何千人という敵を倒すことができたとしても、黄砂においては、その意味に限界がある。ひとたび天地を覆う大砂嵐が吹き荒れれば、戦士たちはみな砂礫の下に埋もれてしまうからだ。<br>真に聡明な傭兵は、戦うべき時と退くべき時を把握している。戦闘の中で目的を達成すると同時に、己も守る——これぞ、上策と言えよう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "As Dehya's reputation gradually grew amongst the Eremites, those of her band grew proud of the fame she was earning and, during a day when everyone happened to be present, the rowdiest of her companions stated their desire to grant her a nickname worth remembering.<br>Everyone agreed that they would announce Dehya with the new nickname whenever she won future battles, so it needed to be something spectacular — capable of spreading goosebumps through people like a skin-raising plague.<br>The youngest members gave their all trying to come up with something. They chittered and clamored, trying to give Dehya a vicious moniker capable of instilling debilitating terror in potential clients, usually beginning with \"bloody\" or \"terror.\"<br>Dehya was not such an amateur as to think that a title alone might encapsulate the entirety of what others felt about her. But still, as if everyone wanted to kill some time on this matter, she didn't mind.<br>As she listened to bad suggestion after terrible suggestion, she couldn't help but guffaw with laughter. The atmosphere reminded her of moments from her childhood when her father gathered his compatriots to put on plays for her, detailing chivalrous heroes defending the helpless or messy brawls between siblings to amuse everyone. There was no specific point to it, except to bring some cheer while surviving in the vast emptiness under the desert's midnight sky.<br>And just as the chatting was starting to put her in a good mood, that old ne'er-do-well's shadow slid back into her mind. Though admittedly disgruntled, Dehya did her best to keep the curl of her lips imperceptible.<br>That night, Dehya rejected several laughable names, such as the \"Sovereign of the Sands\" and \"The Crimson Edge.\" She thought it was time to let the farce come to a close. It was just a name after all, and true mercenaries did not let such things affect their business much.<br>Just then, an aged mercenary interrupted the discussion. At first, he snorted disdainfully at the stupidity of those around him. Then, he asked a question: \"The Legend of the Lion. This story ring a bell for anyone?\"<br>This tale was, naturally, one Dehya was familiar with. During her childhood, her father had told her lots of old stories — far too many, really. She had wanted to forget everything that had to do with him, but memories are not so easily consigned to oblivion.<br>While she was lost in the twists and turns of her past, her companions decided upon a title for her that actually sounded quite alright: \"Flame-Mane.\"<br>And though she loathed the man The Legend of the Lion reminded her of, she found herself halted just before she could reject the name. Was it not all too petty to refuse such goodwill on that account?<br>Must she avoid all the things related to her father, just because she wanted to forget him? Of course not. Besides, the story had brought a genuine feeling of warmth and comfort to Dehya, allowing her to face the world with open eyes, experience all it had to offer — and those experiences had not been falsehoods.<br>So why not take up the title of \"Flame-Mane?\" She could have done far worse.",
+                "Title": "キャラクターストーリー3",
+                "Content": "ディシアが自らの実力で「エルマイト旅団」における評判を高めていった頃、旅団の成員たちも皆、それを誇らしく思っていた。そんなある日のこと。偶然にも全員が揃った場で、普段から騒がしくヤジを飛ばすのが好きだった何人かの仲間たちが、「世に響き渡るようなあだ名」をディシアに付けたいと言い出した。<br>今後、ディシアが相手を打ち負かす度に、そのあだ名を掲げよう。だから、カッコいいだけじゃなく、口にするだけで鳥肌が立つようなものにしないといけない。<br>通りすがりの商人が聞いただけで逃げ出すような、凶暴で恐ろしい、血腥さに満ちた名前にするべきだ。一番年若いメンバーたちが、乗りに乗った様子でそうはしゃぐ。<br>その頃ディシアはすでに、右も左も分からぬ新人傭兵ではなかったので、他人が自分に抱く恐れや尊敬が、一つの名前に収まることはないことも知っていた。ただ、皆が楽しそうにその事で暇をつぶしていたから、ディシアも意見しなかったのだ。<br>皆が出していく、くだらない、おかしなアイデアの数々に、ディシアも思わず大笑いしてしまう。その雰囲気はまるで、幼い頃に父親から物語を聞いていたときのようだった。当時、父はいつもメンバーたちを集めて、英雄譚や乱闘の芝居で皆を楽しませていた。これといった目的もなく、ただ、寂しい砂漠の夜を盛り上げるために。<br>せっかく楽しい雰囲気だったのに、あのだらしないクソオヤジのことを思い出しちまうなんて…ディシアは興ざめに思って、誰にも気づかれないようにそっと口をゆがめた。<br>その夜、ディシアは「砂漠第一」や「血腥大剣」といった、面白いだけで何の迫力もない名前を立て続けに断った。——そろそろお開きにしよう…所詮、あだ名なんてある意味、別称に過ぎないんだ。砂漠のやり手っていうのは、何も虚名なんかで生計を立ててるわけじゃない——ディシアはそう思った。<br>その時、とある年配の傭兵が話に加わった。彼はまず皆の趣味の悪さを鼻で笑ってから、こう問いかけた——「獅子の伝説を、聞いたことはあるか？」<br>もちろんディシアはそれを耳にしたことがあった。古臭い物語ならば、幼い頃、父から耳にたこができるほど聞かされてきたのだ。一度は父に関するすべてを忘れようともしたが、脳裏に深く刻まれた記憶をかき消すことは困難だった。<br>そうしてディシアが少しばかり気を散らしていた間に、なんと仲間たちは、すでに「世に響き渡るようなあだ名」を思いついていた——「熾鬣の獅子」。<br>ディシアは獅子の伝説から連想してしまうあの人物のことが嫌いだった。そのため、その称号を受け入れるつもりもなく、断りの返事が今にも喉まで出かかった。しかし同時に、そんな些細なことで善意を無下にするのは、些か度量に欠けるとも思った。<br>もう自分とは関係のない人間を思い出したくないというだけで、その人物と関わりのあるすべてを避けなければならないものだろうか？いや、そんな必要はない。まして、あれらの物語がディシアにもたらした温もりは、紛れもなく本物だ。そのおかげでディシアは、世界へ向けて足を踏み出し、自らの目で見て、感じることができているのだから。彼女の体感したすべてに、偽りはない。<br>ならば、こうしよう——「熾鬣の獅子」か。なかなか悪くない名じゃないか。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Dehya is an individual of immense beauty, a fact undeniable to all who know her.<br>She is blessed with eyes of frosted sapphire capable of shivering souls, honeyed skin that bears a nigh-resplendent gleam when greeted by sunlight, and a length of wavy, black-and-gold hair that drifts behind her with every light-footed step she takes.<br>The desertfolk hold maidens imbued with attractiveness and vigor in great esteem, seeing them as embodiments of vitality.<br>Dehya, likewise, pays a great deal of attention to her looks. When she finds the opportunity, should her environment allow it, she always seizes the chance to take a shower and part her person from the stench of sweat. During her leisure time, she hits up the market for personal care products, procuring powder for her eyes and face alongside other cosmetics for times when she might need them. With how she uses these consumables daily, she often finds her supply depleting rapidly.<br>Mercenaries are typically a crude bunch, accustomed to violence with little focus placed on how they present themselves, making Dehya something of an oddity in that regard. Unable to understand why she is so concerned about her appearance, some of her companions have asked her as much.<br>Well, what else could it be? The men of the desert smell so foul — a stench only made worse when they kick off their boots — that the nausea that follows is near-debilitating.<br>Coated with sweat, having not washed their feet for the better part of a month, and reeking of alcohol, they infuse the air in a room with unfathomable rankness.<br>Imagine, an entire room filled with such unsanitary individuals. Mighty though Dehya might be, she has little desire to spend her time choking for breath.<br>As such, she sticks to a number of ironclad personal habits that separate her from the many slobs who plague their trade, leave her employers with a good impression, and keep her looking good at all times.<br>A portion of her hard-earned Mora, likewise, is always placed into getting jewelry and cosmetics. She treats such purchases as rightful rewards derived from fruitful labor.<br>When one is constantly surrounded by such fatiguing things as weapons, enemies, and business, a little care and gentleness go a long way toward lowering her defenses, allowing her to face the coming future with a softened heart.<br>Though it is true that Dehya is a ferocious mercenary, she is, always first and foremost, a lovely and carefree woman.",
+                "Title": "キャラクターストーリー4",
+                "Content": "ディシアは美しい。彼女を知る者ならば、誰もがそれを認めるだろう。<br>息を呑むようなアイスブルーの瞳、日の光を反射して煌めく飴色の肌、そして彼女の軽快な歩調に合わせて颯爽と揺れる、黒と金色の髪——すべて、彼女が持つものだ。<br>砂漠の民にとって、綺麗でたくましい女性は生命力の象徴であり、賞賛されるべき存在だ。<br>ディシアも、自らの美しさをとても大切にしている。周囲の環境が許す限り、機を見つけては風呂に入り、汗の匂いがしないよう心掛けている。そして、暇さえあれば市場まで身の回りのものを買いに行くのだが、そんなときには必ず、パウダーアイライナーやフェイスパウダーをはじめとした化粧品を買って備えておく。彼女は毎日化粧をする習慣があるため、そういった消耗品はすぐになくなってしまうのだ。<br>傭兵は比較的荒っぽい集団だ。暴力に慣れ切っており、自らを着飾ることに気を遣うことはあまりない。そんな集団の中で、ディシアのそういった習慣は些か目立ってしまう。中には仲間から理解を得られず、なぜそれらにこだわるのかと聞かれることもあった。<br>なぜかって…他に何がある？砂漠の男どもは往々にしてひどい臭いなのだ。靴を脱いだときの匂いなど、意識が飛んでしまうほどだ。<br>十日から半月も洗っていない足、むせ返るような酒臭さを漂わせる口、それらを併せ持つ汗まみれの男。部屋の空気を濁すには十分だ。<br>そんな者たちが山ほどいる光景を想像できるだろうか…ディシアのような強者でさえも、彼らに近づこうとは思わないだろう。<br>見た目に気を遣わない仲間たちと自分を区別するため、雇い主に良い印象を与えるため、そして自らが常に美しくあるために、ディシアは多くの習慣を頑なに続けているのだ。<br>精一杯たくさん稼いだモラの一部を使って、自分へのご褒美に装飾品や化粧品を購うのは、至極当然のことである。<br>武器、敵、ビジネスといった、疲弊するものに囲まれた毎日の中で、それらのちょっとした繊細さとやさしさのみが、張り詰めた弦を緩めさせてくれるからこそ、彼女は柔らかな気持ちで未来の生活に期待できる。<br>ディシアは確かにとても強い傭兵だ。だが傭兵である前に、彼女はとても美しく、何ものにも縛られない一人の女性でもあるのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Unlike many who leave the desert and never look back, Dehya has always been proud of her heritage. However, her identity has indeed also introduced a great many obstacles into her life.<br>She lacked a systematized education and was in turn also bereft of any complex technical knowledge besides that which had to do with martial prowess and desert survival. Such was the case for many an Eremite mercenary.<br>It is clear to Dehya that this lack of knowledge has constrained her people and their potential, their energies and curiosity long subsumed by the sandstorms and the sweltering heat. If she hadn't encountered the miraculous creations of the Akademiya, tasted the fine wines of Mondstadt, beheld the elaborately crafted utensils from Liyue, or the mechanical brilliance possessed by the people of Fontaine, she too would have been unable to see past the borders of her environment.<br>Measured on merits of courage alone, the folk of the rainforest pale before the tenacious desertfolk. Avatars of determination, even after being lashed by the winnowing tongue of the withering winds for years uncounted, the people of the desert continue to live on, generation to generation, their bodies and minds as enduring as the rock of mountains, perhaps even more so.<br>But if they lack foresight to see beyond the present and visible, they will always only be crawling about in the sand.<br>The Mora they earn devoted solely to food and drink, their wealth flowing out as fast as it comes in, passing through them like the sand within an hourglass. The few among them who possessed foresight and intellect knew that to find a better life, changes were needed. But those individuals often cast the desert behind them upon embracing said better life, shifting to lives lived only for themselves.<br>\"Why can't we be more? Why must we be bound to spending our strength — even our lives — to live just a little better?\"<br>They were made by the desert, but also shackled to it. Dehya desires to transcend such limitations. At present, she is still contemplating what kind of future she desires to seek.<br>How far someone can progress in life is not all determined by something as subjective as personal will — Dehya understands that all too well. But she also knows that, so long as there is a chance, she will try to deliver hope back to the desert, to do something for those still living there.<br>Though her future paths may lead elsewhere, the sands will always be her home.",
+                "Title": "キャラクターストーリー5",
+                "Content": "一度砂漠を離れれば二度と帰らない者たちとは違い、ディシアは常に自分が砂漠の出身であることを誇りに思っている。しかし、この生まれが彼女に多くの不便をもたらしたことも事実だ。<br>彼女は多くの「エルマイト旅団」の傭兵と同じように、系統立てられた教育を受けたことがなく、武力と砂漠で生き残るための知識を除けば、複雑な技術を何一つ持たない。<br>それが砂漠の民の限界であることを、ディシアはよく理解している。彼らの精神力と求知心は、とっくの昔に強風と熱砂に蝕まれてしまったのだ。もしもディシアが、知恵によって作られた教令院の創造物を見ていなかったら、モンド産の美酒を味わったことがなかったら、璃月で造られた精巧な器やフォンテーヌ人の機械技術に出会ったことがなかったら…おそらく彼女もこのような生活における限界というものを、深く認識することはできなかっただろう。<br>こと勇敢さにおいて、荒々しく勇ましい砂漠の民に、雨林の民は敵わない。忍耐においても、風蝕地をボロボロに傷つけるほどの強風が吹き荒れる中で、一代また一代と生活を営んできた砂漠の民の頑強さは、山や石にも勝ると言えよう。<br>しかし、視界の先にあるものを見据えることができなければ、砂漠の民は永遠に砂の中を手探りで歩むしかない。<br>稼いだモラを美酒や美食に使えば、僅かな財も簡単に食いつぶされて、乾いた砂に落ちるように消えてゆく。変化を追い求めることの重要さを知る、ごく一部の聡明な者でさえ、より良い生活を手に入れた途端、古く老いた砂漠のことは忘れて、己のことしか考えなくなる。<br>「どうしてもっと優れた、賢い人間になろうとしない？どうしてあたしたちは、命懸けで力を尽くすことでしか、マシな生活を手に入れられないんだ？」——<br>砂原は彼らを育むと同時に、彼らを制限してきた。砂漠の民がこの制限から解放されることこそ、ディシアの願いなのである。今も彼女は、この先どうすべきかについて考え続けている。<br>どこまでやれるかは、個人の意志だけでどうにかできるものではなく、ディシアもそれをよく理解している。だがそれでも、彼女は機会を見つけては砂の中へと希望を送り、そこに生きる人々のために尽くそうとする。<br>彼女は、己の帰るべき場所が黄砂であることをけっして忘れない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "The Legend of the Lion",
-                "Content": "According to Kusayla, when a lion roars, even the blazing sun must shiver.<br>Little Dehya had never seen an actual lion before, so whatever Kusayla claimed, she heeded without question.<br>Kusayla would vividly describe how the sun would cleave the land with its heat, warping mud to powder and distorting the very air in the atmosphere. Despite this, the lion constantly thundered onward, striding across this burning plain. Try as the sun might, the lion's approach was constant and unrelenting, pursuing the star tirelessly with its roaring until the light finally fled past the horizon.<br>Such was the might of the lion.<br>Enraptured by the story, little Dehya's eyes gleamed bright, brighter even than the campfire burning beneath a blanket of night.<br>\"The lion can...\" Kusayla's eyes scythed about for a moment before he snatched one of his slimmer compatriots to use as a volunteer to complete his analogy. \"The lion can take out ten guys his size. Easy.\"<br>\"What about you? Can you beat the lion?\" Little Dehya asked Kusayla.<br>\"Hard to say, but I know quite a few tricks, so I think should be able to give that beast the business.\" Caution lit Kusayla's expression, betraying no hint of boasting.<br>\"If the lion charges me, I'll... dip down beneath it, angle myself under its body, and then... Open its stomach with my blade. That should be enough to do it in.\"<br>Unsatisfied with mere words, Kusayla called upon another of their band to pretend to be a lion, planning to give a personal performance for a triumph most hypothetical. Unfortunately, their acting left much to be desired, with the \"lion's\" roars crippled by a lack of presence, sounding more dog-like than anything.<br>Dehya was unsurprised. She knew what kind of character her father was. It was folly to take all he said seriously, and only disappointment awaited if one did so. All she really had to do was laugh along with him.<br>The Legend of the Lion, however, did linger in her recollections.<br>Many years later, just as Dehya and her companions were deciding what title would sound best for her, the Lion was mentioned, pulling her back to this childhood fable, and her father, who had put everything into the form of a play for her.<br>Though she had been estranged from Kusayla by then, she couldn't help but indulge in the nostalgia of her youth.<br>Now, she finally understood what her father felt in his heart all those years ago, though he was now gone, adrift in the Eternal Dreamland.<br>This would prove one regret she would not be able to reverse. But still, one must veer toward optimism, for bitterness did not suit the lifestyle of one working in the desert. Besides, the memories of her preadolescence were now things she could openly look back upon with a sense of satisfaction.<br>Recalling her girlhood, Dehya's eyes couldn't help but light up just as they had beside the campfire beneath the night sky all those years ago.<br>She would become a lion, akin to the one told of in Kusayla's story, so that the legend might yet live on through her.",
+                "Title": "獅子の物語",
+                "Content": "クセラによれば、ひとたび獅子が吠えれば、烈日さえも震えるらしい。<br>幼いディシアは本物の獅子を見たことがなく、彼の話にはすべて耳を傾けた。<br>烈日が如何にして大地を焼き、泥を粉末と化したか、クセラは生き生きと幼いディシアに話して聞かせた。地表の空気は灼熱の太陽によって歪み、獅子は燃えるように熱い地を駆ける。雄叫びをあげながら追いかけて来る獅子に、太陽ですら為す術はなく、やがて姿を消してしまう。<br>獅子とは、それほどまでに強大な動物なのだ。<br>幼いディシアはそれを聞いて、夜のキャンプに灯された焚き火よりも明るく瞳を輝かせた。<br>「そうだな…」、クセラは辺りを見渡し、やせ細ったメンバーを捕まえて例をあげる。「こいつみたいな体格のやつなら、獅子一頭だけで、十人は相手にできるだろう。」<br>「じゃあクセラは？クセラは獅子に勝てる？」<br>「どうだろうな…だがおれにはテクニックがある。たぶん勝てるかもな。」そう言った彼はとても真面目ぶった表情で、ホラを吹いている気配はまったくなかった。<br>「獅子が突っ込んできたら、こうして…一瞬でしゃがみ込んで、そいつの体の下に潜り込むんだ。そして…ナイフで腹を掻っ捌く、それでおしまいさ。」<br>話だけでは飽き足らず、クセラは成員の一人に獅子を演じさせ、獅子を仕留めるところをディシアに見せた。しかし、皆演技が下手すぎて、獅子の咆哮にも勢いがないどころか、まるで犬の鳴き声のようだった。<br>しかし幼いディシアは驚かなかった。クセラとはそういう人なのだから、彼の話をすべて真に受ける必要はない。もしそんなことをすれば、損をするのはこちらなのだから。こんな時は、彼と一緒に笑えばいい。<br>ただ、獅子の物語は確かに、彼女の心に爪跡を残したのであった。<br>そして、長い年月が過ぎた。仲間たちと「世に響き渡るあだ名」を決めていたとき、ディシアは獅子と聞いて、その古い物語とそれを演じたクセラのことを思い出した。<br>しかし当時のディシアは既に父と縁を切っており、和やかな気持ちでその記憶を振り返ることはできなかった。<br>今になって、ようやくクセラの思いを理解したディシアであったが、故人はすでに、永遠の夢の世界へと逝ってしまった。<br>これは、彼女の人生における取り返しのつかない後悔だ。だが、良いほうに考えよう…砂漠で暮らしていくには、何事も良いほうに考えなくてはならないのだから。——今、彼女は父から聞いた物語を素直に、そして満足げに話すことができるようになった。<br>幼い頃の記憶を思い返すたび、ディシアはふいに目を輝かせる…まるで夜のキャンプに燃えていた、あの焚き火のように。<br>彼女は真の獅子となり、クセラの語った物語は、彼女の中で生き続けるのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Lionsblood\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「獅子の血」をクリアする"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Dehya isn't all that sure when her Vision manifested precisely, but she guesses that it might have appeared when she had just started walking her own path.<br>During that time, she was consumed with thoughts of growing stronger.<br>As a mercenary, being weak meant not being able to take on enough commissions, which in turn meant no Mora for food.<br>It was during this critical juncture that the Vision appeared by her side. With how stretched for Mora she was, she even considered trading it in for actual currency.<br>People all say that to be granted a Vision is a sign of divine favor, but Dehya felt that if she was truly chosen, the gods would have sent her Mora instead of some trinket that lacked instant monetary value.<br>Additionally, though the Vision can help her direct the elements, victory in a true battle is still decided by skill, judgment, strategy, and physical conditioning.<br>There are many legendary mercenaries who achieved such renown even without a Vision, relying only on training and grit.<br>Dehya likewise understood that, should one become overcome by pride at having the gods' favor, stop thinking things through, and fail to appreciate that which is before them, no enemy would be required to punish such hubris. The desert itself would exact vengeance upon such folly on its own.<br>The things she would experience thereafter would serve as further proof that even divine power has limitations. For all their might and wisdom, even a god might be constrained.<br>Dehya likes her Vision, but she will not bend to become an apostle after a mere brush with divine attention.<br>She is a mercenary. Someone who lives and dies by the blade. Such a person trusts only in the sweat shed to feed countless gardens of battle and bloodshed.",
+                "Title": "神の目",
+                "Content": "実は、ディシアはこの「神の目」をいつ手に入れたのか、よく覚えていない。おそらくは、独立して間もない頃のことだろう。<br>当時、彼女が毎日考えていたことはただ一つ——強くなることだ。<br>彼女は傭兵である。実力が足りなければ、十分な数の依頼を受けることはできない。そうなればモラは稼げず、食事にもありつけないのだ。<br>そんな節目の時期に、「神の目」は降臨した。当時のディシアは金に困っており、それを売り飛ばすことさえ考えた。<br>この光り輝く装飾品は、神の恩恵を受けている証明なのだと人々は言う。しかしディシアはこう思った——どうせくれるなら、目先の報酬を得るのにも役立たないこんなガラクタよりも、毎日モラをくれたほうがマシだった、と。<br>確かに神の目は元素力を操るのに役立つが、真に戦闘の勝敗を決めるのは、戦闘テクニック、判断力、策略、そして身体能力といったことなのである。<br>傭兵の歴史には、神の目を持たずして、努力のみで強者になった有名な戦士が山ほどいる。<br>ディシアには分かっているのだ。もし神の目を持っているというだけで、己が神の眼差しをも受けられる存在なのだと勘違いし、思考を止めて目の前のものを大切にしなくなれば…敵にやられるよりも先に、過酷な砂漠がその代価を支払わせるのだ、と。<br>後に彼女が経験した出来事は、神の力にも限界があるということをさらに証明するものであった。偉大な力と偉大な知恵を持っていたとしても、神は束縛を受けることがあるのだ。<br>ディシアは自身の神の目を気に入っているが、その眼差しだけで神の狂信的な信徒になることはあり得ない。<br>彼女は武器を振るって生き残る傭兵であり、そういう者が最も信頼するのは、今までにくぐり抜けてきた無数の戦いで流した、汗水のみなのである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Lionsblood\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「獅子の血」をクリアする"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "My name's Dehya. I'm the merc you hired. So what you got for me? A commission? A fight? Armed escort? Whatever it is — you know where to find me.",
+                "Title": "初めまして…",
+                "Content": "あたしはディシア、あんたの雇いたがってた傭兵だ。さて、どんな依頼があるんだ？ケンカか？それとも護送か？言ってくれればどんなことでもやるぜ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mercenaries",
-                "Content": "We mercs have one simple rule: Whoever pays the most is your new boss.",
+                "Title": "世間話 · 傭兵",
+                "Content": "傭兵としてのモットー？ハハッ、簡単な話さ…より多く金を出したやつのために仕事をするんだ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Desert",
-                "Content": "The desert's a tough adversary, but at least it doesn't hide anything. What you see is what you get, and whether you take on the challenge is entirely up to you.",
+                "Title": "世間話 · 砂漠",
+                "Content": "砂漠ってのは付き合いにくい相手だが、少なくとも公明正大だ。危険や挑戦はすべて目に見えるようにしてくれてる。",
                 "Tips": []
             },
             {
-                "Title": "Chat: My People",
-                "Content": "My people are used to the desert life... But still, I hope that one day, they'll be able to find an oasis of their own, and leave the sandstorms behind for a better life.",
+                "Title": "世間話 · あたしら",
+                "Content": "あたしらは砂漠に慣れちゃいるが…それでもいつかは風砂とおさらばして、どこかのオアシスで楽しく暮らせる日が来ることを願ってるよ。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "According to some of the older Eremites, it does actually rain in the desert on occasion. And when it does, it's always a lot heavier than this.",
+                "Title": "雨の日…",
+                "Content": "傭兵団のご老人から聞いたんだが…砂漠にもたまには雨が降るんだってな。しかも、ここより遥かに激しいらしいぜ。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Man, this thunder is loud. They won't hear us coming... or vice versa.",
+                "Title": "雷の日…",
+                "Content": "雷の音、結構大きいな…色んな音をかき消してくれそうだ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "*grimace* ...Are you kidding me? This is even colder than the nights in the desert...",
+                "Title": "雪の日…",
+                "Content": "うぅ…ここは夜の砂漠よりも寒いぜ…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, sun's out, guns out, hehe... Just sucks that I got so much work to do.",
+                "Title": "晴れの日…",
+                "Content": "いい天気だ。今ある仕事がもう少し楽だったらもっとよかったんだが。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Wind's picking up... Let's play it safe and pitch camp downwind of our target.",
+                "Title": "暴風の日…",
+                "Content": "風が出てきたな…野営地は風下に作った方が安全だろう。",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Stay close, no going off on your own. The desert doesn't take prisoners.",
+                "Title": "砂漠にいる時…",
+                "Content": "しっかりあたしについて来いよ。砂漠は誰が相手でも手加減してくれないからな。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Ready to roll? Good. Then let's pack up and move out.",
+                "Title": "おはよう…",
+                "Content": "元気そうじゃないか。だったら、さっさと拠点を発とうぜ。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Where did the morning go... Alright, soon as I see a good spot, I'll set up the stove and cook us some lunch.",
+                "Title": "こんにちは…",
+                "Content": "もう昼か…いい場所があったら、すぐにかまどを設けて料理をするとしようか。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "You're still working at this hour? Ugh, and I thought we mercs had it tough.",
+                "Title": "こんばんは…",
+                "Content": "こんな遅くまで仕事か？あたしら傭兵よりも大変そうだな。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "It's late. Go get some rest, I'll take the night watch.",
+                "Title": "おやすみ…",
+                "Content": "もう夜も遅い。今晩の見回りはあたしに任せて、あんたは早く休みな。",
                 "Tips": []
             },
             {
-                "Title": "About Dehya: The Eremites",
-                "Content": "\"The Eremites\" is just a title — any mercenary in Sumeru can call themselves a member. Sadly, you get some mercs throwing the term around to take advantage of outlanders who don't know any better... Hmph. We've got those jerks to thank for the increasingly abysmal reputation we have these days.",
+                "Title": "ディシア自身について · エルマイト旅団",
+                "Content": "エルマイト旅団なんてのはただの「肩書き」さ。スメールの傭兵なら誰だって「エルマイト旅団」の一員を自称できる。中にはそれを利用して外から来たやつを騙す傭兵だっているんだ…ふん、おかげで、今や「エルマイト旅団」の名はますます嫌われちまってる。",
                 "Tips": []
             },
             {
-                "Title": "About Dehya: Dad",
-                "Content": "...Kusayla was his name. As a merc, he had a slapdash way of working and a whole lot of bravado. But he also saved me from the desert, and did whatever he could to pass on to me everything he had.<br>Without him, I wouldn't be who I am today.",
+                "Title": "ディシア自身について · オヤジ",
+                "Content": "…クセラか…だらしなくて、そのくせ気取るのが好きな傭兵だったよ。砂漠の中から救ってくれて、持てる全てをあたしにくれたんだ。<br>…あいつのおかげで、あたしは今のあたしにまで成長できた。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "About Us: Great Deeds",
-                "Content": "Your recent feats have been doing the rounds, you know. In my brigade alone, a lot of people have been talking about the things you've achieved. I've even had several people ask me if I can introduce them to you.",
+                "Title": "偉大なる実績について…",
+                "Content": "最近、存分に腕を振るってるみたいじゃないか。うちの傭兵団でも、あんたの実績について話してるやつが結構いるんだぜ。中には、あんたを紹介してくれないかって聞いてくるやつらまでいるほどさ。",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "About Us: Comrades-in-Arms",
-                "Content": "\"Friends\"? Hmm... I dunno, after everything we've been through, all the battles we've faced together? Somehow, \"friends\" just doesn't quite do it justice.<br>I think... yeah, \"comrades-in-arms\" sums it up best for me. The bond we share can only be forged in the heat of battle. It's one of the most unbreakable bonds there is.",
+                "Title": "戦友について…",
+                "Content": "友達？うーん…あたしたちは色んなことを一緒に経験して、色んな戦いを一緒に駆け抜けてきた。この関係を「友達」なんて言葉で表すのは、なんだか軽い気がしないか。<br>そうだな…「戦友」ってのはどうだ？こういうのは、共に肩を並べて戦った中でしか生まれない、最も揺るがない関係なんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "How's my life changed since getting my Vision? Huh... Well, obviously it gives me an extra edge in battle, but honestly, the biggest thing for me is that it's helped me bring a few more mercs into the Blazing Beasts...",
+                "Title": "「神の目」について…",
+                "Content": "「神の目」があたしに何をもたらしたか…って？あー…正直、戦闘が便利になるっていうのよりも、より多くの傭兵が評判を聞いて「熾光の猟獣」に加入しに来てくれるって点で役立ってるかな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "You know Ajilenakh Nuts, right? I used to go crazy for them as a kid... but my dad was the worst at shelling them. He'd just hack 'em to pieces with his knife, leaving a bunch of inedible mush behind. In the end, he'd salvage what he could by scraping pieces of the flesh off the shell, then mixing it with some milk and calling it porridge.<br>...I do miss the taste of that porridge sometimes... and I miss that old nut-cracker, too.",
+                "Title": "シェアしたいこと…",
+                "Content": "デーツって知ってるか？小さい頃、あれが大好きだったんだ。ただ、オヤジはデーツの剥き方をまったく知らなくてさ、ナイフで適当に刺しまくったりしてたよ。おかげで中の果肉はめちゃくちゃになって、とても食えたもんじゃなかった。最後には果肉をはぎ取って牛乳に入れて、やっとのことでお粥にして食ってたんだ。<br>でも、たまに——そのお粥の味と…デーツ一つ剥くのにすらあたふたしてたオヤジのことが、恋しくなるよ…",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "A lot of people see the Red Vulture as an omen of death and disaster, because it feeds on the carcasses of the dead. But the way it soars high above the desert... I've always seen it as a symbol of the tenacity of life.<br>I wonder what the Great Red Sand looks like from all the way up there.",
+                "Title": "興味のあること…",
+                "Content": "一部の人の目には、残骸を食らう赤鷲が死と災厄をもたらす生き物のように映るらしい。でもあたしからすれば、こういう砂海の上を飛ぶ鷲たちは、限りなく凄まじい生命力を持ってる存在だ。<br>…鷲たちが空から見下ろすとき、大赤砂海は一体どんな風に見えてるんだろうな。",
                 "Tips": []
             },
             {
-                "Title": "About Tighnari",
-                "Content": "Hahaha, the one that got away... I came thiiis close to doing a job for that guy. A contact put us in touch — I was supposed to be his guide through the desert for some kind of investigation. But then it got canceled out of the blue, no idea why. Wait, actually... I think there was something about him not being good with the heat? I'm not sure, but it could have been that...",
+                "Title": "ティナリについて…",
+                "Content": "ハハハッ、実は昔、もうちょっとでそのレンジャー長と一緒に仕事をするところだったんだぜ。他のやつからの紹介だったんだが、砂漠に入るためのガイドをすることになってな。でもその後、なぜかその仕事は取り止めになったんだ。確か…そのレンジャー長がどうしても暑さに耐えられなかったとかで…ん？それとも他の原因だったか…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "Hmph... You know, I always thought the Akademiya's worst were just a bunch of greedy dogs, each fighting for their slice of the pie... Nope. Turns out they were a vicious pack of wolves who betrayed the whole nation. If you want my opinion... Lesser Lord Kusanali was too good to them. Those animals didn't deserve her mercy — she should've broken every single bone in their bodies! Instead, they got a nice little vacation in the rainforest... To say they got off lightly is just putting it mildly.",
+                "Title": "クラクサナリデビについて…",
+                "Content": "ふん、あたしはこないだまで、教令院ではせいぜい私利私欲にまみれたハイエナ共がこそこそ動いてる程度だと思ってた。だがまさかそれ以外にも…恩を仇で返す欲にまみれたクズどもまでいたとはな。あたしからすりゃ、クラクサナリデビは…慈悲深すぎる。あんな獣以下の存在、骨まで粉々にしてやったってまだ足りないくらいだ！それをあのまま森で生かしておくなんて、いくら何でもやつらにとって都合が良すぎる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Candace",
-                "Content": "Ah, Candace... I love her to bits, but she can be as stubborn as a Sumpter Beast sometimes. I keep telling her she oughtta cut herself some slack, take some time off, maybe go take a walk around Sumeru City, buy herself some nice new clothes or jewelry... but she always says the same old thing: She can't bear to leave the village unprotected. I dunno how many times she's turned me down now. Ugh, if I really can't persuade her, I guess I'll just have to watch the village for her sometime, and get one of my Eremite girls to take her shopping...",
+                "Title": "キャンディスについて…",
+                "Content": "キャンディスか？あいつは他に欠点なんかないが、唯一…性格が駄獣と同じくらい強情なんだ。何回も言ったんだぜ？そんなに張り詰めてないで、たまには休みをとってスメールシティを回ってみたり、綺麗な服や装飾品でも買ったりしたほうがいいんじゃないかってな…でも、その度に村が心配だからって断られるんだ。はぁ、これ以上言ってもダメなら、今度あたしが代わりに村を守って、旅団の娘たちにキャンディスをシティへ連れ出してもらうか…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Alhaitham",
-                "Content": "He offered me a position in the Akademiya once. I declined — working in a place like that would bore me to death. He, on the other hand, is exactly the kind of person I can imagine working there... always talking in long, convoluted sentences, and in that snooty tone... Tsk.",
+                "Title": "アルハイゼンについて…",
+                "Content": "昔、教令院に勤めないかってあいつに誘われたことがある。けどあたしは断ったんだ…あんな淀んだたまり水みたいな生活、ごめんだからな。だがまあ、あの書記官の遠回しで皮肉っぽい喋り方は…あたしの教令院の学者に対する印象にドンピシャだったよ…コホンッ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "The General Mahamatra? Doesn't suffer fools gladly, and certainly doesn't beat around the bush. Having seen the way he works, he gets a thumbs up from me.",
+                "Title": "セノについて…",
+                "Content": "あの「大マハマトラ」のことか？いつも厳格で素早い、腕の立つやつさ。一部の物事に対する処理の仕方は、あたしの好みにもかなり合ってる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "Now that the whole saga with the Akademiya's over, I guess she can finally dance as much as she wants. She offered me some of her face powder last time I saw her, but I didn't have the time to go fetch it. So I told her to give it to Candace instead. Hmm... I wonder how she's liking it? I need to go check sometime...",
+                "Title": "ニィロウについて…",
+                "Content": "あの件が解決してから、ニィロウはより自由に踊れるようになったはずだ。そういやこの間ニィロウが、使ってるフェイスパウダーをあたしにも一つくれるって言ってくれたんだが、あたしはしょっちゅう外出してるから、とりあえずキャンディスのところに届けてもらったんだ。うん…そろそろ時間を見つけて取りに行かないとだな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "Ah, the famous merchant. I've heard that her prices aren't cheap, but is it true that she can get a hold of anything you want? Hahaha, then I should start talking to her, 'cause uh... some of the supplies we mercs need are impossible to get anywhere else on the market, no matter what you're willing to pay.",
+                "Title": "ドリーについて…",
+                "Content": "あの商人か…何でも売ってるって聞くぜ。ただ、値段はちょっと高いみたいだけどな？ハハハッ、あたしも会ってみたいよ。何しろ…傭兵稼業に必要なものの中には、市場で金をはたいても買えないものがあるからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Layla",
-                "Content": "Ahh, the sleepy girl, yeah, I think I remember her. I ran into her once at an oasis on the outskirts of the desert. She was out with some group from the Akademiya doing astronomical observations, or something. I wasn't really paying attention. ...Huh? Candace... what now? Emissary from the stars? The heck is that all about? Almost sounds like she didn't wake up before getting out of bed.",
+                "Title": "レイラについて…",
+                "Content": "あのいつもウトウトしてる女の子だろ、印象あるぜ。前に、砂漠の辺境にあるオアシスで会ったことがある。たしか教令院の何かの隊と一緒に天体観測に来てたみたいだったけど、あたしもあの時はあまり気に留めてなくてな…ん、何？キャンディス…星空の使者…？なんだそのデタラメな話は？そいつ、寝ぼけてたんじゃないのか…？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Dehya: I",
-                "Content": "I've lived around Eremites my whole life. As a little girl, I had a wooden sword for a toy. Everyone I knew growing up was either a merc or on their way to becoming one, and even the bowls we ate our meals from were carved by mercenary blades... After an upbringing like that, it'd be more surprising if I didn't become a merc when I grew up, right?",
+                "Title": "ディシアを知る · 1",
+                "Content": "あたしは小さい頃から傭兵団で暮らしてた。おもちゃは木でできたナイフや剣、知り合いは傭兵か傭兵を目指すやつばかり。食事をするのに使う木製のお椀でさえ、団員がナイフで削って作った代物だった…そんな環境で育って、傭兵にならないほうがおかしいだろ。そう思わないか？",
                 "Tips": []
             },
             {
-                "Title": "More About Dehya: II",
-                "Content": "Where do I feel like I belong? No idea. I've never thought about that sort of thing before. If I had to pick... I've lived most of my life in the desert, so I guess that makes me a desert-dweller.",
+                "Title": "ディシアを知る · 2",
+                "Content": "あたしがどこの人間かだって？さあ、あたしも知らないな。そんなこと、考えたこともなかったよ。強いて言うなら…ずっと砂漠で生活してるから、「砂漠側」の人間って言えるかもな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Dehya: III",
-                "Content": "Being a merc is tough. The work itself is one thing, but the worst part is trying to get your client to pay you after you finish the job. The Akademiya's top of my list — they're pretty straightforward. The Adventurers' Guild isn't too bad either. But trading merchants can be a total nightmare. They're always telling me that their funds are tied up, so cash is tight, yadda yadda. \"Just a few more days,\" they say.<br>If cash is so tight, how'd you pay for that big pile of goods on your cart, hmm? Tsk.",
+                "Title": "ディシアを知る · 3",
+                "Content": "傭兵の仕事は決して簡単じゃない。依頼の難易度は言うまでもないが、それ以上に難しいことがある——依頼を完了した後、如何にして迅速に雇い主に金を払ってもらうかってことだ。その点で言えば、一番速いのは教令院で、次に来るのは冒険者協会だな。一番遅いのは、貨物貿易をやる商人だ。あいつらはいつも、資金がまだ回ってるから今はあまり現金が出せない、なんて言ってあたしを待たせるんだ。<br>チッ、金が出せないって…じゃあ、荷車にある貨物はどこから来たんだっつの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Dehya: IV",
-                "Content": "The Akademiya have taken a kinder view of us since everything that went down. I heard that they even released a ton of new regulations to support the desert folk. Hmph, it'd take me till the end of time to read and understand all that documentation... I just hope from now on, the Wall of Samiel will only mark the place where sandstorms end, rather than my folks' hopes and dreams.",
+                "Title": "ディシアを知る · 4",
+                "Content": "あの件の後、教令院のあたしたちに対する態度にも変化があったんだ。聞くところによると、砂漠の民を支援するって条項がたくさん導入されたらしい。コホンッ、あの書類の山はあたしには理解できないが…ただ、「防砂壁」がこれからは風砂だけを遮り、希望を阻まない存在になることを祈るよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "More About Dehya: V",
-                "Content": "Most mercs are looking to make their fortune and leave their mark. They take on the hardest jobs they can find, hoping to earn as much Mora and prestige as possible. Some are lucky enough to survive and become legends, while others disappear into the desert before anyone's learned their name.<br>I don't have any grand aspirations though. I just want to keep the people I care about safe, so they can live their lives in peace. Of course, I won't complain if I can make some extra Mora along the way, haha.",
+                "Title": "ディシアを知る · 5",
+                "Content": "傭兵の多くは、名を上げることを目標にしてる。そういうやつらはいつも難しい依頼を引き受けて、富と名声を得ようとしてるんだ。運良く生き残って伝説となるやつもいれば、無名のまま砂漠に消えてくやつもいる。<br>でも、あたしはそんな「大それた」野望は持ってない。周りの人たちが安心して暮らせるよう守ることができたら、それだけで十分なんだ。その上で金も稼げたらもっといいってだけの話さ。ハハハッ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Dehya's Hobbies",
-                "Content": "I looove my make-up box. Sometimes I take it out and re-organize it when I have the time. I keep all my powders and brushes in here — paid top Mora for all of it. Just look at this texture! Isn't it just perfectly smooth? And even if you sweat or get caught in the rain, it doesn't run. Hehehe, you get what you pay for.",
+                "Title": "ディシアの趣味…",
+                "Content": "時間があるときは、「メイクボックス」の手入れをするのが一番好きなんだ。フェイスパウダーもメイクブラシも、あたしが高値で買ったやつばっかりなんだぜ。見てくれよ、この粉の質感、すっごく繊細だろ！汗をかいても、雨に濡れても、全然化粧が崩れないんだ…ふふん、やっぱ高いだけあって質も良いってもんだぜ。",
                 "Tips": []
             },
             {
-                "Title": "Dehya's Troubles",
-                "Content": "Some clients are behind on their payments again, and a few of the guys got themselves into trouble during their last job... *sigh* I'm not the boss, but somehow everything ends up being my problem...",
+                "Title": "ディシアの悩み…",
+                "Content": "まだいくつか決済の終わってない依頼があることと…それから、何人かの仲間が任務の時にヘマをやっちまったこと…はぁ、あたしは旅団のボスってわけじゃないのに、なんでこんなことに心を煩わせなきゃいけねぇんだ…",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Candied Ajilenakh Nuts, no contest. Easy to take on the road, and of course delicious.",
+                "Title": "好きな食べ物…",
+                "Content": "もちろん「ナツメヤシキャンディ」だ。持ち歩きに便利だし、味もいい。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Anything bitter. Nope. Keep it away from me. Can't stand it.",
+                "Title": "嫌いな食べ物…",
+                "Content": "苦いものは絶対に食わせないでくれ。あたしには耐えられない…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This tastes amazing! I'd better not have any more, or I'll never be able to go back to my usual rations.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "本当にいい味だぜ！これ以上食ったら、もう携行食なんか食えなくなっちまうかもしれないな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Mmm, not bad... compared to rations, anyway.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "うーん…携行食だと思って食えば…悪くない味だ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "You know, if nothing else, it's uh... filling, and if it fills you up — it's good grub! Hahaha...",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "少なくとも…腹は満たせる。安全に腹を満たせるなら、それだけでいい食べ物ってもんさ！ハハハ…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy Birthday! Reach into your pocket, your present's already in there. How'd I do it? Hehe, just a little trick of the trade. Anyway, more importantly, I've booked us a real feast at Lambad's Tavern, so let's get ourselves over there! ...Huh? Oh, don't worry, I didn't invite any of the other mercs. Nah, that rowdy bunch is always getting into arguments — not the kind of people you'd want at a birthday celebration. It'll just be me and you, like it should be... Ahem, c'mon, c'mon, let's go.",
+                "Title": "誕生日…",
+                "Content": "誕生日おめでとう！ポケットを探ってみろよ、プレゼントが入ってるからさ。どうやったのかって？傭兵のちょっとした持ち芸さ。そんなことより、ランバド酒場にいい席を予約したんだ、早く行こうぜ…ん？安心しろ、旅団の他のやつらは呼んでないから。あいつらが来たって、騒がしく野次を飛ばしてくるだけだろうしな。せっかくの誕生日なんだ、付き合うのはあたしだけでいいだろ？…コホンッ、ほら、さっさと行くぞ。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Huh? How about that... I really did get stronger.",
+                "Title": "突破した感想 · 起",
+                "Content": "へえ？本当に力が成長してる…",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Hey, this feels good. I think I'll be able to hit quite a bit harder with my sword now.",
+                "Title": "突破した感想 · 承",
+                "Content": "悪くない感じだ。前よりも力強く剣を振れるぜ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "So much power... I have to go test this out. You down to spar with me or what?",
+                "Title": "突破した感想 · 転",
+                "Content": "この力…今すぐにでも試してみたい。いっそ、あたしたちで勝負してみないか？",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I never once imagined I could get to this level... All credit goes to you. What next? Do you have a job for me? Whatever it is, just say the word and I'll be there.",
+                "Title": "突破した感想 · 結",
+                "Content": "あたしもまだこんな成長を遂げられるなんてな…あんたのおかげだ。何か依頼はないか？どんな依頼でも、あんたの口から言ってくれれば、付き合うぜ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Let's get it on!",
+                "Title": "元素スキル · 1",
+                "Content": "やるか！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Buckle up!",
+                "Title": "元素スキル · 2",
+                "Content": "手加減ナシだぜ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Look alive!",
+                "Title": "元素スキル · 3",
+                "Content": "行くぞ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Gloves off!",
+                "Title": "元素爆発 · 1",
+                "Content": "耐えられるかな？",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "You're dead meat!",
+                "Title": "元素爆発 · 2",
+                "Content": "ここであんたを潰す！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "You asked for it!",
+                "Title": "元素爆発 · 3",
+                "Content": "歯ぁ食いしばれよ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Well, how about that...",
+                "Title": "宝箱を開ける · 1",
+                "Content": "おぉ～予想外の収穫だな…",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "I call dibs! Hahaha.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "ハハッ、悪くない。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I could make a tidy sum selling some of this...",
+                "Title": "宝箱を開ける · 3",
+                "Content": "いい値段で売れそうだ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Urgh... We've got ourselves a tough cookie!",
+                "Title": "HP低下 · 1",
+                "Content": "ふん…やるじゃねぇか。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Alright, playtime's over!",
+                "Title": "HP低下 · 2",
+                "Content": "そろそろ本気を出すか。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Just great... Ugh!",
+                "Title": "HP低下 · 3",
+                "Content": "上等だ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Pull yourself together!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "落ち着け。慌てるな！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Get out before I drag you out!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "下がれ、あたしが行く！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "They got me good...",
+                "Title": "戦闘不能 · 1",
+                "Content": "こいつは…まずいな…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I done messed up...",
+                "Title": "戦闘不能 · 2",
+                "Content": "油断…しちまった…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Merc down...",
+                "Title": "戦闘不能 · 3",
+                "Content": "傭兵の…宿命か…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Your mommy teach you that?",
+                "Title": "ダメージを受ける · 1",
+                "Content": "ちょこまかと…！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "You ain't messing around...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "なかなかだな…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I gotcha, Boss.",
+                "Title": "チーム加入 · 1",
+                "Content": "あんたに従おう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Got a job for me?",
+                "Title": "チーム加入 · 2",
+                "Content": "何か依頼があるのか？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Time to get down to business.",
+                "Title": "チーム加入 · 3",
+                "Content": "さて、仕事を始めるか。",
                 "Tips": []
             }
         ]
@@ -462,8 +462,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "The Lioness and the Blazing Sun",
-                "Desc": "Dehya's outfit. It is said when the lion roars, even the scorching sun will quiver. Though Dehya is long past the age of believing in such stories, it doesn't stop her from gazing upon the sun sinking below the sands, reminiscing about the tales and storytellers of her childhood.",
+                "Name": "獅子と赤陽",
+                "Desc": "ディシアの衣装。獅子が吼えれば、烈日でさえ震えるという。ディシアはもうそのような話を信じる歳を過ぎたが、それでも彼女は砂原に沈んでいく夕日を見つめ、幼い頃の物語とそれを語ってくれた人を思い出すのだ。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -471,9 +471,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108501,
             "JD": 108494,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Max HP by 30% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Dehya's specialty. As you open the unassuming lid, you are greeted with supple meat that turns out to be so tender that one could get drunk on the sensation of it slipping between your lips... It seems that Dehya's dab kitchen hand is as steady as her sword-arm.",
+            "Name": "<b>熾金の鍋</b>",
+            "Eff": "チーム全員のHP上限+30%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "ディシアのオリジナル料理。見たところ代わり映えしない鍋の蓋を開ければ、中にはふわとろな肉塊が入っている。そして、そんな肉を口に入れると、酔いしれてしまいそうな香りに満たされる…どうやらディシアの料理の腕は、彼女の戦いの腕と同じで、百パーセント信頼できるものらしい。",
             "Recipe": {
                 "100061": 2,
                 "101214": 2,
@@ -482,8 +482,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Those that should be burned will be reduced to fly ash, so that all the precious things that should be preserved can be revealed.",
+            "Name": "<b>ディシア·浄焔</b>",
+            "Desc": "名刺の飾り紋。<br>燃やされるべきものは灰燼に帰し、残されるべき大切なものがやがて姿を見せる。",
             "Pic": "UI_NameCardPic_Dehya_P"
         }
     }

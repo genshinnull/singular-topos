@@ -12,49 +12,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
@@ -423,8 +423,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Golden Sandstrider",
-                "Desc": "Sethos's outfit. The lapel is the shade of golden sand, embodying the vast desert that raised him, as well as his faith.",
+                "Name": "금빛 모래 행자",
+                "Desc": "세토스의 코스튬. 황금빛 모래와도 같은 색의 옷섶은 그를 키워낸 광활한 사막과 그의 믿음을 상징한다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -432,9 +432,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108679,
             "JD": 108396,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' ATK by 114 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Sethos's specialty. A subtle coarseness gives the pastry a satisfying, chewy texture. The grilled meat is seasoned in a way that makes it stand out from the usual recipes you'd find in a market, its delicious novelty taking your taste buds by storm. Sensing your desire for more, the unaffected youth sitting to one side gives you a wink and says: \"Secret recipe — you won't find it anywhere else.\"",
+            "Name": "<b>향기 뿜뿜 바비큐 롤</b>",
+            "Eff": "파티 내 모든 캐릭터의 공격력이 114pt 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "약간 거친 표면은 바삭바삭해서 씹는 맛이 좋다. 시중에서 보기 힘든 향신료를 뿌린 고기는 전에 느껴본 적 없는 신선한 풍미를 선사한다. 당신이 아직 부족하다는 것을 알아차린 것 같은 소년이 눈을 깜빡이며 말한다. 「이건 비법 레시피야, 다른 곳에서는 맛볼 수 없지」",
             "Recipe": {
                 "100061": 2,
                 "110001": 2,

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    " <color style='color:#99FFFFFF'>다음 플랫폼에서만 적용:</color> <br> <color style='color:#99FFFFFF'>\"PlayStation Network\"</color> <br>적에게 얼음 원소 피해를 준 후, 일반 공격과 강공격으로 주는 피해가 10% 증가한다. 지속 시간: 6초, 최대 중첩수: 2회. 또한, 에일로이가 포식자를 장착할 때 공격력이 66pt 증가한다"
                 ]
             }
         }

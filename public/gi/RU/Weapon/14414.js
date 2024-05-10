@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Когда персонаж, экипированный этим оружием, вызывает реакцию, связанную с элементом Электро, все находящиеся рядом члены отряда, чей элемент соответствует этой реакции, получают <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12,5%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>17,5%</color> / <color style='color:#99FFFFFF'>20%</color>  бонус урона к своему элементу на 6 сек. Элементальные бонусы урона, полученные таким образом, не суммируются."
                 ]
             }
         }

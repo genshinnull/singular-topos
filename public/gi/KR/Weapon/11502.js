@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "치명타 확률이 <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color>  증가한다. 원소폭발 발동 시 파공의 기세를 획득한다: 이동 속도+ <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> , 공격속도+ <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>10%</color> . 일반 공격과 강공격이 명중 시 추가로 공격력 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 의 피해를 준다. 지속 시간: 12초"
                 ]
             }
         }

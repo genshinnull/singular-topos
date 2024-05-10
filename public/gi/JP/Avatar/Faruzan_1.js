@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Parthian Shot",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, mighty winds will accumulate on the arrowhead. A fully charged wind arrow will deal <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, hitting opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 転回弓術",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、強風を矢先に凝集させ、強風の力に満ちた矢で敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "44.73%",
                                     "48.37%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "42.186%",
                                     "45.62%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "53.163%",
                                     "57.491%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "70.621%",
                                     "76.369%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Wind Realm of Nasamjnin",
-                        "Desc": "Faruzan deploys a polyhedron that deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> to nearby opponents. She will also enter the Manifest Gale state.<br>While in the Manifest Gale state, Faruzan's next fully charged shot will consume this state and will become a Hurricane Arrow that contains high-pressure currents. This arrow deals <color style='color:#80FFD7;'>Anemo DMG</color> based on the DMG of a fully charged Aimed Shot from \"Normal Attack: Parthian Shot.\"<br><br><color style='color:#FFD780;'>Pressurized Collapse</color><br>The Hurricane Arrow will apply a Pressurized Collapse effect to the opponent or character hit. This effect will be removed after a short delay, creating a vortex that deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> and pulls nearby objects and opponents in. If the Hurricane Arrow does not hit any opponent or character, it will create a Pressurized Collapse effect at its point of impact.<br>The vortex DMG is considered Elemental Skill DMG.<br><br><i>The winds of truth buffet the spirits of those who seek truth, dispersing the miasma of preconception.</i>",
+                        "Name": "非想風天",
+                        "Desc": "ファルザンが多面体を配置し、周囲の敵に<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与え、「疾風示現」効果を獲得する。<br>「疾風示現」状態時、ファルザンの次のフルチャージ狙い撃ちでその「疾風示現」効果を消費し、高圧の渦を纏った「風烈の矢」を放ち、「通常攻撃 · 転回弓術」のフルチャージ狙い撃ちのダメージを基に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>風圧崩潰</color><br>風烈の矢は命中した敵およびキャラクターに「風圧崩潰」効果を付与する。この効果は短い間隔を経たあと解除され、サイクロンを生成して<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与え、近くの物体と敵を引き寄せる。敵およびキャラクターに命中しなかった場合、命中した位置に「風圧崩潰」効果を付与する。<br>サイクロンによるダメージは元素スキルダメージと見なされる。<br><br><i>俗見の壁を打ち砕き、真理の風はやがて求知者の霊囿にそよぐ。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Faruzan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "148.8%",
                                     "159.96%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Pressurized Collapse Vortex DMG",
+                                "Desc": "風圧崩潰のサイクロンダメージ",
                                 "ParamLevelList": [
                                     "108.0%",
                                     "116.1%",
@@ -231,56 +231,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Manifest Gale Duration",
+                                "Desc": "疾風示現の継続時間",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "The Wind's Secret Ways",
-                        "Desc": "Faruzan deploys a Dazzling Polyhedron that unleashes a Whirlwind Pulse and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>While the Dazzling Polyhedron persists, it will continuously move along a triangular path. Once it reaches each corner of that triangular path, it will unleash 1 more Whirlwind Pulse.<br><br><color style='color:#FFD780;'>Whirlwind Pulse</color><br> · When the Whirlwind Pulse is unleashed, it will apply Perfidious Wind's Bale to nearby opponents, decreasing their <color style='color:#80FFD7;'>Anemo RES</color>.<br> · The Whirlwind Pulse will also apply Prayerful Wind's Benefit to all nearby party members when it is unleashed, granting them an <color style='color:#80FFD7;'>Anemo DMG Bonus</color>.<br><br><i>One must have respect for the unknown wisdom that one might find hidden in ancient ruins.</i>",
+                        "Name": "搏風秘道",
+                        "Desc": "ファルザンが「赫耀多面体」を即座に配置して「烈風波」を1回放ち、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。<br>継続期間中、赫耀多面体は三角形の軌跡に沿って移動し続け、三角形の軌跡の頂点に達するたびに烈風波を1回放つ。<br><br><color style='color:#FFD780;'>烈風波</color><br> · 烈風波を放つ時、周囲の敵に「詭風の禍つ」効果を付与し、敵の<color style='color:#80FFD7;'>風元素耐性</color>をダウンさせる。<br> · 烈風波を放つ時、周囲のチーム全員に「祈風の恵み」効果を付与し、<color style='color:#80FFD7;'>風元素ダメージ</color>をアップする。<br><br><i>古代遺跡に隠された未知なる智慧は、十分な敬意の念を払うべきである。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Faruzan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "377.6%",
                                     "405.92%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Anemo DMG Bonus",
+                                "Desc": "風元素ダメージアップ",
                                 "ParamLevelList": [
                                     "18.0%",
                                     "19.35%",
@@ -320,27 +320,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Prayerful Wind's Benefit Duration",
+                                "Desc": "祈風の恵みの継続時間",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Anemo RES Decrease",
+                                "Desc": "風元素耐性ダウン",
                                 "ParamLevelList": [
                                     "30.0%",
                                     "30.0%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Perfidious Wind's Bale Duration",
+                                "Desc": "詭風の禍つの継続時間",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Impetuous Flow",
-                        "Desc": "When Faruzan is in the Manifest Gale state created by <color style='color:#FFD780;'>Wind Realm of Nasamjnin</color>, the amount of time taken to charge a shot is decreased by 60%, and she can apply <color style='color:#FFD780;'>The Wind's Secret Ways</color>' Perfidious Wind's Bale to opponents who are hit by the vortex created by Pressurized Collapse.",
+                        "Name": "迅速流風",
+                        "Desc": "ファルザンが<color style='color:#FFD780;'>非想風天</color>の「疾風示現」状態時、狙い撃ちのチャージ時間-60%。同時に、「風圧崩潰」効果によるサイクロンが命中した敵に<color style='color:#FFD780;'>搏風秘道</color>の「詭風の禍つ」効果を付与する。",
                         "Icon": "UI_Talent_S_Faruzan_05"
                     },
                     {
-                        "Name": "Lost Wisdom of the Seven Caverns",
-                        "Desc": "When characters affected by <color style='color:#FFD780;'>The Wind's Secret Ways</color>' Prayerful Wind's Benefit deal <color style='color:#80FFD7;'>Anemo DMG</color> using Normal, Charged, Plunging Attacks, Elemental Skills, or Elemental Bursts to opponents, they will gain the Hurricane Guard effect: This DMG will be increased based on 32% of Faruzan's Base ATK. 1 instance of Hurricane Guard can occur once every 0.8s. This DMG Bonus will be cleared after Prayerful Wind's Benefit expires or after the effect is triggered once.",
+                        "Name": "七窟遺智",
+                        "Desc": "<color style='color:#FFD780;'>搏風秘道</color>の「祈風の恵み」効果を持つキャラクターの通常攻撃、重撃、落下攻撃、元素スキル、または元素爆発が敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える時、烈風護持効果を発動し、ファルザンの基礎攻撃力の32%分を基準に与えるダメージを上げる。烈風護持効果の発生は0.8秒毎に1回のみ可能。この効果は「祈風の恵み」効果の継続時間終了、または1回発動した後に消失する。",
                         "Icon": "UI_Talent_S_Faruzan_06"
                     },
                     {
-                        "Name": "Tomes Light the Path",
-                        "Desc": "Gains 25% more rewards when dispatched on a Sumeru Expedition for 20 hours.",
+                        "Name": "千書曜跡",
+                        "Desc": "スメールで20時間かかる探索任務を完了した時、獲得する報酬+25%。",
                         "Icon": "UI_Talent_S_Cyno_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Truth by Any Means",
-                        "Desc": "Faruzan can fire off a maximum of 2 Hurricane Arrows using fully charged Aimed Shots while under the effect of a single Manifest Gale created by <color style='color:#FFD780;'>Wind Realm of Nasamjnin</color>.",
+                        "Name": "破離求真",
+                        "Desc": "1回の<color style='color:#FFD780;'>非想風天</color>の「疾風示現」効果継続時間中、ファルザンはフルチャージ狙い撃ちで「風烈の矢」を最大2回まで放てる。",
                         "Icon": "UI_Talent_S_Faruzan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Overzealous Intellect",
-                        "Desc": "The duration of the Dazzling Polyhedron created by <color style='color:#FFD780;'>The Wind's Secret Ways</color> is increased by 6s.",
+                        "Name": "忘形煉智",
+                        "Desc": "<color style='color:#FFD780;'>搏風秘道</color>の「赫耀多面体」の存在時間+6秒。",
                         "Icon": "UI_Talent_S_Faruzan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Spirit-Orchard Stroll",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wind Realm of Nasamjnin</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "霊囿漫遊",
+                        "Desc": "<color style='color:#FFD780;'>非想風天</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Faruzan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Divine Comprehension",
-                        "Desc": "The vortex created by <color style='color:#FFD780;'>Pressurized Collapses</color> will restore Energy to Faruzan based on the number of opponents hit: If it hits 1 opponent, it will restore 2 Energy for Faruzan. Each additional opponent hit will restore 0.5 more Energy for Faruzan.<br>A maximum of 4 Energy can be restored to her per vortex.",
+                        "Name": "神機明悟",
+                        "Desc": "命中した敵の数に基づき、<color style='color:#FFD780;'>風圧崩潰</color>のサイクロンはファルザンの元素エネルギーを回復する。1体の敵に命中した場合、ファルザンの元素エネルギーを2ポイント回復する。また、追加で1体の敵に命中するたびに、ファルザンの元素エネルギーが0.5ポイント回復する。<br>この方法により1回のサイクロンで回復できる元素エネルギーは最大4ポイントまで。",
                         "Icon": "UI_Talent_S_Faruzan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Wonderland of Rumination",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>The Wind's Secret Ways</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "思慮奇境",
+                        "Desc": "<color style='color:#FFD780;'>搏風秘道</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Faruzan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "The Wondrous Path of Truth",
-                        "Desc": "Characters affected by <color style='color:#FFD780;'>The Wind's Secret Ways</color>' Prayerful Wind's Benefit have 40% increased CRIT DMG when they deal <color style='color:#80FFD7;'>Anemo DMG</color>. When the active character deals DMG while affected by Prayerful Wind's Benefit, they will apply Pressurized Collapse to the opponent damaged. This effect can be triggered once every 3s. This CD is shared between all party members.",
+                        "Name": "妙道合一",
+                        "Desc": "<color style='color:#FFD780;'>搏風秘道</color>の「祈風の恵み」状態のキャラクターが<color style='color:#80FFD7;'>風元素ダメージ</color>を与える時、会心ダメージ+40%。「祈風の恵み」状態のフィールド上キャラクターがダメージを与えると、追加で敵に「風圧崩潰」効果を付与する。「風圧崩潰」効果の付与は3秒毎に1回のみ発動可能で、チーム全員がクールタイムを共有する。",
                         "Icon": "UI_Talent_S_Faruzan_04"
                     }
                 ]

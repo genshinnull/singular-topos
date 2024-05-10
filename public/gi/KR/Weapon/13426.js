@@ -25,7 +25,7 @@ var _WeaponAffixPConfig_ = {
             },
             "L": {
                 "Affix": [
-                    " "
+                    "치유 진행 시, 에너지를 <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>14</color> / <color style='color:#99FFFFFF'>16</color> pt 회복한다. 해당 효과는 10초마다 최대 1회 발동하고, 캐릭터가 대기 상태 시에도 발동한다"
                 ]
             }
         }

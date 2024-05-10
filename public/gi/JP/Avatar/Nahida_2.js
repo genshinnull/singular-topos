@@ -4,529 +4,529 @@ var _AvatarFetterConfig_ = {
     "73": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Greater Lord Rukkhadevata created Sumeru's rainforest and bestowed wisdom upon the people of Sumeru through the Akademiya. Despite her departure long ago, her name is still praised in the stories told in every household in Sumeru.<br>On the other hand, Lesser Lord Kusanali, who was whisked back by the sages to the Sanctuary of Surasthana following the former's fall, has been more of a symbol — one that signifies that the protection of divinity never ceased to exist on this land.<br>But the answers to who she is, how she descended, and what powers she has, are rarely known.<br>From the highest sage's vague response and evasive attitude toward people's inquiry about Lesser Lord Kusanali, the people in Sumeru deduced that they should no longer expect merciful wisdom to descend from on high as before.<br>The Akasha, the sublime legacy left by Greater Lord Rukkhadevata, is just as handy and helpful as it has always been. What people are not aware of is that the Akasha today has become the ears and eyes of the newborn deity.<br>Through the Akasha, she has observed every bit of human emotions and attitudes. She is aware of their devotion to the old goddess, their disillusionment with their new deity, and the many comments that \"The God of Wisdom will never come back.\"<br>She knows in her heart that she must keep learning and grow up as quickly as she can to stand up and face the threats from the most abysmal corners of the world. This is her inevitable duty.<br>Thus, whether she is misunderstood or underappreciated, Nahida makes no argument against it.",
+                "Title": "キャラクター詳細",
+                "Content": "「マハールッカデヴァータ」はスメールの雨林を創造しただけではなく、教令院を通じてその英知も民に授けた。この世から去った今も、その英名は世に流布される物語によって語り継がれている。<br>それに対して、その神が逝去してから賢者たちにスラサタンナ聖処へ迎え入れられた「クラクサナリデビ」は、ある種のシンボルとして存在している——そう、神の庇護がこの地から去っていないことを証明する者としてだ。<br>しかし、彼女がいったい何者で、どのようにして生まれ、そしていかなる権能を持っているのか、その答えを知る者はごく僅かである。<br>シティの賢者が「クラクサナリデビ」についてはぐらかしていることから、民衆は次第に真実を察し、神の英知が降りかかるという過分な望みを抱かなくなった。<br>「アーカーシャ」は今も昔も効率的で便利なもの、これも「マハールッカデヴァータ」が残した神の御業である。しかし、民衆は知らない——「アーカーシャ」が新たに誕生した神の耳や目になっていることを。<br>彼女は「アーカーシャ」を通じて人々の喜怒哀楽を渡り歩き、古い神への崇拝と新たな神への失望、そして「知恵の神はもう存在しない」という民衆の認識を当然知っている。<br>絶え間なく学び続け、誰よりも早く成長することのみが、世界のもっとも深き処から訪れる脅威と相対する方法であることを、彼女はしかと理解していた。これは彼女にとって避けられない運命である。<br>理解されずとも、重要視されずとも、ナヒーダはこれらに対して異論を唱えはしない。",
                 "Tips": []
             },
             {
-                "Title": "Character Details",
-                "Content": "Long ago, the Dendro Archon created Sumeru's rainforest and bestowed wisdom upon the people of Sumeru through the Akademiya. Her name is praised in thousands of stories that are written to admire her deeds and virtues.<br>In the eyes of people in Sumeru, the existence of the Dendro Archon is more of a symbol — by which they ascertain that the protection of divinity upon this land has persisted since antiquity.<br>The Dendro Archon is revered by the highest sages in Sumeru City and venerated by the citizens unswervingly.<br>And the powerful Akasha System is Lesser Lord Kusanali's eyes and ears.<br>The Akasha enables her to observe and learn about people's emotions and gives her omnipresent sight and hearing so that she can understand voices that are not praise.<br>The more she sees, the more she knows that she must learn constantly. Only through that can she enrich her experience, honing her skills to become powerful enough to face the threats from the most abysmal corners of the world.<br>There is no escape from this, her inexorable duty.<br>Even though very few feel unsatisfied with the status quo, Nahida still remains steadfast. Her tenacity comes from conviction. She knows it better than anyone else — that, here, she is the one that all people rely on and trust in.",
+                "Title": "キャラクター詳細",
+                "Content": "遥か昔、草神はスメールの雨林を創造しただけではなく、教令院を通じてその英知も民に授けた。幾千万もの物語が、彼女の功績と美徳を賛美するために紡がれた。<br>民衆にとって草神の存在は、ある種のシンボルとなっている——ゆえに、人々は神の庇護がずっとこの地にあることを信じている。<br>シティの賢者たちは草神を賞賛し崇めると、民衆も揺らぐことなくそれに追従した。<br>そして、数多の影響をもたらしている「アーカーシャ」システムは、「クラクサナリデビ」の耳と目になっている。<br>それは彼女に人々の喜怒哀楽を渡り歩く力を与え、ありとあらゆるものを見られるようにし、そして賛美以外の声も届けた。<br>見聞が広がるほど、彼女は絶えず学び続けなければならないことを認識していった。誰よりも早く成長することのみが、世界のもっとも深き処から訪れる脅威と相対する方法なのである。<br>これは彼女にとって避けられない運命。<br>現状に不満を抱く人がほぼ皆無だとしても、ナヒーダのその考えは揺らがない。その粘り強さは信念から来るものであり、彼女は誰よりも理解している——ここでは、彼女はすべての人の頼りであり、精神的な支えであることを。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The process of learning and growth is joyful, and knowledge concerning this world always satisfies Nahida's exuberant curiosity.<br>Gradually, Nahida came to grasp the principles of nature and the elements, understanding the ecology of the sky and the sea. She could even compose what she learned into fascinating dreams that are logical, yet beyond imagination.<br>Such dreams are, in essence, the same as Nahida's marvelous metaphors — they all lead to a dawning understanding of the similarities between two otherwise unrelated things.<br>But there are times when she meditates on things yet struggles to figure them out, and such incidents usually concern events related to people or society.<br>For example, when honesty and truth could exempt a person from punishment, some people might turn silent and deceitful; and when with their beloved ones, some people would hurt others with brutal words.<br>It feels as if the contradictions of the entire world are focused through and manifested by human beings, whose fickle emotions are perplexing to Nahida.<br>In such moments, her metaphors would not work. Nor could she find any system in this world as a reference for such chaos.<br>She could only explain it by the fact that the difference between every person's uniqueness creates diverse reactions when they undergo similar emotions.<br>But this was not a satisfactory answer to Nahida. To better know human beings, plain knowledge and dogma alone would never suffice.<br>Perhaps it was from that moment on that Nahida came to understand why \"she\" had to stand firmly by human beings' side and even made tremendous sacrifices for their sake.<br>For each and every one of \"them\" is a unique existence in this world.",
+                "Title": "キャラクターストーリー1",
+                "Content": "学びと成長の過程は楽しいものだ。この世界にまつわる知識は、いつもナヒーダの旺盛な好奇心を満たしてくれる。<br>少しずつ自然や元素の法則を掌握し、空と海の生態を理解していった彼女は、それらすべてを知り尽くした上で、理から外れることなく想像を超える美しい夢を創り上げる。<br>この夢の本質は彼女が得意とする不思議な比喩と同じものであり、まったく関係のない二つの物事にある共通点を人々に理解させ、悟らせることができるものだ。<br>しかし、そんな彼女が知恵を絞っても答えを見つけられないことがある。その多くが、人間や世間にまつわることと向き合う時だ。<br>例えば、真実を告白すれば罰を免除されるというのに、沈黙を貫いたり嘘をついたりする人がいる。また、心から愛している人と過ごしているのに、いつも鋭利な言葉を吐く人もいる。<br>まるで、世界中の矛盾が人間という生き物に集まって表現されているかのように、その感情の変化はナヒーダを困惑させた。<br>不思議な比喩もこの時ばかりは力を発現できない。なぜなら、世界中を見渡してもそのような混迷とした仕組みは見つけられず、参考にできないからだ。<br>彼女は人それぞれに特殊な点があって、その特殊さゆえに似たような感情に対してもかけ離れた反応を見せると解釈することしかできなかった。<br>ただし、そのような解釈だけではもちろん彼女を満足させるには不十分である。人間を理解するには、冷たい知識とルールだけでは足りないのだ。<br>もしかしたら、それらを知った時になってようやく、莫大な犠牲を払い、揺らぐことなく人間の味方であり続けた「彼女」の考えをナヒーダは理解できるのだろう。<br>なぜなら「その者たち」はすべて、この世で唯一無二の存在だからだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The process of learning and growing is joyful, and knowledge concerning this world always satisfies Nahida's exuberant curiosity.<br>Gradually, Nahida came to grasp the principles of nature and the elements, understanding the ecology of the sky and the sea. She could even compose what she learned into fascinating dreams that are logical, yet beyond imagination.<br>Such dreams are, in essence, the same as Nahida's marvelous metaphors — they all lead to a dawning understanding of the similarities between two otherwise unrelated things.<br>But there are times when she meditates on things yet struggles to figure them out, and such incidents usually concern events related to people or society.<br>For example, when honesty and truth could exempt a person from punishment, some people might turn silent and deceitful; and when with their beloved ones, some people would hurt others with brutal words.<br>It feels as if the contradictions of the entire world are focused through and manifested by human beings, whose fickle emotions are perplexing to Nahida.<br>In such moments, her metaphors would not work. Nor could she find any system in this world as a reference for such chaos.<br>She could only explain it by the fact that the difference between every person's uniqueness creates diverse reactions when they undergo similar emotions.<br>But this was not a satisfactory answer to Nahida. To better know human beings, plain knowledge and dogma alone would never suffice.<br>Perhaps it was from that moment on that Nahida came to understand why ████ had to stand firmly by human beings' side and even made tremendous sacrifices for their sake.<br>For each and every one of \"them\" is a unique existence in this world.",
+                "Title": "キャラクターストーリー1",
+                "Content": "学びと成長の過程は楽しいものだ。この世界にまつわる知識は、いつもナヒーダの旺盛な好奇心を満たしてくれる。<br>少しずつ自然や元素の法則を掌握し、空と海の生態を理解していった彼女は、それらすべてを知り尽くした上で、理から外れることなく想像を超える美しい夢を創り上げる。<br>この夢の本質は彼女が得意とする不思議な比喩と同じものであり、まったく関係のない二つの物事にある共通点を人々に理解させ、悟らせることができるものだ。<br>しかし、そんな彼女が知恵を絞っても答えを見つけられないことがある。その多くが、人間や世間にまつわることと向き合う時だ。<br>例えば、真実を告白すれば罰を免除されるというのに、沈黙を貫いたり嘘をついたりする人がいる。また、心から愛している人と過ごしているのに、いつも鋭利な言葉を吐く人もいる。<br>まるで、世界中の矛盾が人間という生き物に集まって表現されているかのように、その感情の変化はナヒーダを困惑させた。<br>不思議な比喩もこの時ばかりは力を発現できない。なぜなら、世界中を見渡してもそのような混迷とした仕組みは見つけられず、参考にできないからだ。<br>彼女は人それぞれに特殊な点があって、その特殊さゆえに似たような感情に対してもかけ離れた反応を見せると解釈することしかできなかった。<br>ただし、そのような解釈だけではもちろん彼女を満足させるには不十分である。人間を理解するには、冷たい知識とルールだけでは足りないのだ。<br>もしかしたら、それらを知った時になってようやく、莫大な犠牲を払い、揺らぐことなく人間の味方であり続けた「███████████」の考えをナヒーダは理解できるのだろう。<br>なぜなら「その者たち」はすべて、この世で唯一無二の存在だからだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Nahida's life might be uniform, but she owns the most fantastic and lively dream in all of Sumeru.<br>The knowledge she learns through the Akasha during the day is presented vividly in her dreams at night. As she learns more knowledge, her dreams become even more intricate and full of life.<br>The dreams not only relax her mind, but also give her chances to examine her new knowledge to see if it goes against common sense or if she is missing any details.<br>When Dusk Birds first appeared in Nahida's dream, those birds soared through the sky in a standing posture with their wings folded.<br>It looked abnormal and caught Nahida's attention immediately. Nahida thus learned how wings worked, after which the Dusk Birds could fly freely in her dreams.<br>Next, she adopted similar methods to fix Shroomboars that slept underwater, Radishes that grew on apple trees, and crystalflies with mismatched wing colors.<br>Knowledge shall not be a mere approach to justify things in this world, it could also be used to satisfy her need for pure innocent fun.<br>Technically, Shroomboars can only walk on the ground. Now that she understood how wings work, wouldn't Shroomboars with wings fly all the same?<br>And where there are flying Shroomboars, it is only natural to have crocodiles that walk on their hind legs and Harra Fruits who speak human languages...<br>The way Nahida develops her knowledge system has subsequently created a little amusement park for her, free of disturbance. In her dreams, she is in the embrace of boundless happiness.",
+                "Title": "キャラクターストーリー2",
+                "Content": "ナヒーダの生活は単調なものではあるが、彼女はスメールでもっとも幻想的で生命力に溢れた夢を持っている。<br>「アーカーシャ」を通じて昼に掌握した知識は、夜に夢となって弾むように再現されていく。彼女の掌握する知識量が増えるにつれ、夢も次第に精巧で賑やかなものとなっていった。<br>これは彼女の精神を安らげるだけでなく、学んだばかりの知識が常識に沿ったものか検証し、漏れがないかを確認する機会でもある。<br>初めて暝彩鳥を夢で見た時、それは切り株に立った姿勢のまま空を旋回し、さらに翼も広げていなかった。<br>その光景はどう見ても奇妙なものであり、すぐにナヒーダの目を引き付けた。彼女はこのことから翼の用途を理解し、やがて暝彩鳥は夢の中で自然に翼を使って飛び回るようになった。<br>これを皮切りに、彼女は似たような方法で川の底で眠っていたキノシシ、リンゴの木に実っていたダイコン、羽の色が異なる晶蝶を修復していった。<br>知識は世の万物を合理化することに使われるだけでなく、子供心に満ちた「遊び」のためにも使われる。<br>理論上、キノシシは地面しか歩けないはずだが、翼の用途を知れば、翼の生えたキノシシも空を飛ぶことができるのではないだろうか？<br>キノシシが飛べるなら、ワニは二足歩行ができるし、ハッラの実だって人とコミュニケーションを取ることができる…<br>このナヒーダの知識体系を構築する方法は、間接的に誰の邪魔も入らない小さな楽園を築いた。夢の中で、彼女はこの上ない幸せを手に入れたのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Children have yet to be well-informed and are easily swayed by emotions, but it does not mean that they can be disrespected or mocked.<br>Frustration and disappointments do indeed grant them a taste of reality — but at the cost of robbing them of innocent thoughts and exuberant emotions.<br>The children who unluckily run across such negativity would always hear a gentle, warm voice on some ordinary night.<br>She listens attentively to the children, uses her wonderful metaphors to clarify principles to them, plays with them, and talks about their favorite games and snacks... until dawn.<br>Though the night is short, such company would let the children believe that there is still someone in this world who understands them.<br>Hatred and frustration are thus melted away by the warmth in their hearts, and the children would gain an opportunity to make a change in their lives such that they can grow in confidence and gladness.<br>However, none of them could recognize to whom the gentle, warm voice belonged. Everyone knows, after all, that Greater Lord Rukkhadevata had departed a long time ago.<br>A group of children gathered in secret and discussed this mystical phenomenon. Suddenly, a child who seemed to know a lot more than their peers mentioned a somewhat unusual name, \"Lesser Lord Kusanali.\"<br>They soon accepted that theory. And, of course, none of their parents believed them.<br>But what did that matter? Lesser Lord Kusanali was already their friend.",
+                "Title": "キャラクターストーリー3",
+                "Content": "子供たちの見聞は狭く、しかも感情に左右されやすい。しかし、これは子供の尊厳を踏みにじり、好き放題に嘲笑し、愚弄していい理由にはならない。<br>挫折や落胆は子供に現実を教えるが、純粋な想いや熱い感情も失わせてしまう。<br>不幸にもこのような問題に遭遇した子供は、いつもと変わらぬ夜に、ある優しい声をよく聞く。<br>彼女は真剣に子供の話に耳を傾け、時に不思議な比喩で子供に道理を説明してあげる。遊びに付き合ったり、好きなゲームやお菓子について話し合ったり…夜が明けるまでそれを続けるのだ。<br>一夜の付き添いは短いものであるが、それはこの世にまだ自分を理解してくれる人が存在することを子供たちに信じさせてくれる。<br>憎しみや対抗心は温かな感情の中で溶けてゆき、自信や元気を取り戻した子供たちは、人生の転機を迎えるチャンスをまた手にできるのだ。<br>しかし、夢で聞いた声の主を見つけられた子供は一人もいない。何しろ、比類なき「マハールッカデヴァータ」の英名を知っていても、その偉大な彼女はもうこの世から去っているからだ。<br>子供たちは何人かこっそりと集まり、この不思議な現象について話し合った。突然、とある物知りな子供が「クラクサナリデビ」というあまり耳馴染みのない名前を口にした。<br>子供たちは、すぐにそれが夢の声の主であることを受け入れたという。もちろん、それを信じてくれる親は一人もいなかったが…<br>だが、それに何の関係があると言うのだろうか？「クラクサナリデビ」はもう既に子供たちの友達なのだから。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Children have yet to be well-informed and are easily swayed by emotions, but it does not mean that they can be disrespected or mocked.<br>Frustration and disappointments do indeed grant them a taste of reality — but at the cost of robbing them of innocent thoughts and exuberant emotions.<br>The children who unluckily run across such negativity would always hear a gentle, warm voice on some ordinary night.<br>She listens attentively to the children, uses her wonderful metaphors to clarify principles to them, plays with them, and talks about their favorite games and snacks... until dawn.<br>Though the night is short, such company would let the children believe that there is still someone in this world who understands them.<br>Hatred and frustration are thus melted away by the warmth in their hearts, and the children would gain an opportunity to make a change in their lives such that they can grow in confidence and gladness.<br>However, none of them could recognize to whom the voice in their dreams belonged. The Dendro Archon is powerful, but she must have many more important matters to attend to. Would she really come to personally tend to a few children?<br>And so the children gathered in secret and discussed this mystical phenomenon. Numerous were the possibilities they came up with, and they discussed at length about each imaginative explanation.<br>But in the end, the conclusion was, unsurprisingly, that only Lesser Lord Kusanali could be capable of a deed so kind and so caring. Or, to put it otherwise, that was the only conclusion that these children were willing to believe in.<br>And, of course, none of their parents believed them. But what did that matter? Lesser Lord Kusanali was already their friend.",
+                "Title": "キャラクターストーリー3",
+                "Content": "子供たちの見聞は狭く、しかも感情に左右されやすい。しかし、これは子供の尊厳を踏みにじり、好き放題に嘲笑し、愚弄していい理由にはならない。<br>挫折や落胆は子供に現実を教えるが、純粋な想いや熱い感情も失わせてしまう。<br>不幸にもこのような問題に遭遇した子供は、いつもと変わらぬ夜に、ある優しい声をよく聞く。<br>彼女は真剣に子供の話に耳を傾け、時に不思議な比喩で子供に道理を説明してあげる。遊びに付き合ったり、好きなゲームやお菓子について話し合ったり…夜が明けるまでそれを続けるのだ。<br>一夜の付き添いは短いものであるが、それはこの世にまだ自分を理解してくれる人が存在することを子供たちに信じさせてくれる。<br>憎しみや対抗心は温かな感情の中で溶けてゆき、自信や元気を取り戻した子供たちは、人生の転機を迎えるチャンスをまた手にできるのだ。<br>しかし、夢で聞いた声の主を見つけられた子供は一人もいない——比類なき偉大な草神は多忙であり、子供たちの心を気に掛ける余裕などないはずだからだ。<br>子供たちは何人かこっそりと集まり、この不思議な現象について話し合った。無数の可能性を挙げて、あらゆる奇抜な考えを話す子供たち。<br>しかし、いくら話し合おうとも同じ答えに辿り着く。このようなことをしてくれるのは「クラクサナリデビ」しかいないのだ。あるいは、彼らはそうであると信じたかったのだろう。<br>もちろん、それを信じてくれる親は一人もいない…<br>だが、それに何の関係があると言うのだろうか？「クラクサナリデビ」はもう既に子供たちの友達なのだから。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The greenery-planning personnel in Sumeru City once received a mysterious letter. The sender was, apparently, \"An Enthusiastic and Perfectly Leisurely Citizen of Sumeru City.\"<br>The letter contained detailed suggestions and thoughtful planning that took both the weather and practicality into consideration.<br>Judging by the professionalism of the letter's contents, it was natural to assume that the letter was from a well-known Amurta researcher who would prefer to stay anonymous.<br>Despite the writer's anonymity, the greenery-planning personnel carried out their work in the city exactly as stated in the letter, as if they were implementing orders from their superior.<br>The outcome reaped high praise. Later one day, Nahida borrowed Katheryne's body and took a walk on the streets in the city. To her great joy, she found out that the arrangement of plants was exactly the same as she had expected.<br>The letter was from Nahida, of course. She had written it because she thought that though knowledge is important, practice is also essential.<br>But with the exceedingly strict control the sages exercised, Nahida had to persuade them with great effort before they agreed to let her send this seemingly useless letter anonymously.<br>But so encouraged was Nahida by the great success of her first attempt at putting knowledge into practice that in the following days, even when she walked, she was ever so full of elated confidence.<br>But then she rounded a corner and noticed unexpectedly that several flowers of completely mismatched colors had been planted together.<br>After careful examination, she found out that it was because she had not considered the possibility that one of the flower species might change colors, nor had she specified the cultivation environment for the flowers very strictly in her plans.<br>Then it occurred to her that this bunch of flowers could have been here for dozens of days, during which everyone might have witnessed her \"complete lack of aesthetic sense\"...<br>That day, many claimed that they saw Ms. Katheryne, who usually stood behind the reception desk with a confident smile, crouching next to a pot of flowers, her hands covering her blushing face.",
+                "Title": "キャラクターストーリー4",
+                "Content": "スメールの緑化を担当する責任者のところに、謎の手紙が届いたことがある。その手紙には「熱心で暇なスメールの一般市民」という署名がされていた。<br>手紙にはアドバイスが事細かに書かれており、その計画も大変周到なものであった。それは風や雨、日差しなどの影響がすべて考慮されており、実用化のための需要も満たしている。<br>手紙に書かれている専門知識から、差出人は名前を表に出したくない生論派の学者だと判断された。<br>匿名である理由は分からなかったが、上層部からの命令でも受けたかのように、関係者は手紙に書かれた計画通りにスメールシティでそれを実現させた。<br>結果、その計画はかなり高く評価されることとなる。ある日、ナヒーダがキャサリンの体を借りて街を歩いていると、植物の配置が彼女の考えたものと全く同じになっていた。それを見た彼女はとても喜んだという。<br>そう、その手紙はナヒーダが書いたものであった。知識は無論重要であるが、実践が欠けていてはならないというのが彼女の考えなのだ。<br>しかし、賢者たちによる管理はとても厳重なもの。ナヒーダはようやくこの役に立つか分からない手紙の送付を賢者たちに認めさせた。<br>ナヒーダにとってこの初めての試みは大成功を収め、勇気づけられた彼女は次の瞬間、空を飛ぶかのように自信に満ち溢れた姿で歩いていた。<br>しかし、次の曲がり角まで歩いたナヒーダは、予想外の光景を目にする。色がまったく合わない花が何本か一緒に植えられていたのだ。<br>よく確認したところ、そのうちの一種類は色が変わる可能性のある花であることを考慮しておらず、さらに栽培環境を厳密に定めていなかったのが原因だと分かった。<br>この植物がここ数十日放置されていたかもしれないことを考えると、この「美しさの欠片も感じない」配置が大勢の人に見られたことになる…<br>——その日、普段はいつも微笑みながらカウンターの後ろに立っているキャサリンであるが、両手で顔を隠しながら植木鉢の傍でうずくまり、恥ずかしそうに顔を真っ赤にしている姿を多くの人が目撃したという。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The greenery planning personnel in Sumeru City once received a mysterious letter. The sender was, apparently, \"An Enthusiastic and Perfectly Leisurely Citizen of Sumeru City.\"<br>The letter contained detailed suggestions and thoughtful planning that took both the weather and practicality into consideration.<br>Judging by the professionalism of the letter's contents, it was natural to assume that the letter was from a well-known Amurta researcher who would prefer to stay anonymous.<br>Despite the writer's anonymity, the greenery planning personnel carried out their work in the city exactly as stated in the letter, as if they were implementing orders from their superior.<br>The outcome reaped high praise. Later one day, when Nahida was finally able to take a break, she took a walk on the streets of Sumeru City. To her great joy, she found out that the arrangement of plants was exactly the same as she had expected.<br>The letter was from Nahida, of course. She had written it because she thought that though knowledge is important, practice is also essential.<br>As a goddess, Nahida has higher priorities than planning the positions of some plants. But after careful consideration, she made up her mind and sent this seemingly useless letter anonymously all the same.<br>So encouraged was she by the great success of her first attempt at putting knowledge into practice that in the following days, even when she walked, she was ever so full of elated confidence.<br>But then she rounded a corner and noticed unexpectedly that several flowers of completely mismatched colors had been planted together.<br>After careful examination, she found out that it was because she had not considered the possibility that one of the flower species might change colors, nor had she specified the cultivation environment for the flowers very strictly in her plans.<br>Then it occurred to her that this bunch of flowers could have been here for dozens of days, during which everyone might have witnessed her \"complete lack of aesthetic sense\"...<br>That day, many claimed that they saw Lesser Lord Kusanali crouching next to a pot of flowers, her hands covering her blushing face.",
+                "Title": "キャラクターストーリー4",
+                "Content": "スメールの緑化を担当する責任者のところに、謎の手紙が届いたことがある。その手紙には「熱心で暇なスメールの一般市民」という署名がされていた。<br>手紙にはアドバイスが事細かに書かれており、その計画も大変周到なものであった。それは風や雨、日差しなどの影響がすべて考慮されており、実用化のための需要も満たしている。<br>手紙に書かれている専門知識から、差出人は名前を表に出したくない生論派の学者だと判断された。<br>匿名である理由は分からなかったが、上層部からの命令でも受けたかのように、関係者は手紙に書かれた計画通りにスメールシティでそれを実現させた。<br>結果、その計画はかなり高く評価されることとなる。ある日、ナヒーダが街を歩いていると、植物の配置が彼女の考えたものと全く同じになっていた。それを見た彼女はとても喜んだという。<br>そう、その手紙はナヒーダが書いたものであった。知識は無論重要であるが、実践が欠けていてはならないというのが彼女の考えなのだ。<br>しかし、神は威厳を持つべき身分であり、このような些事に干渉すべきではない。何度も悩んだ結果、彼女はようやくこの役に立つか分からない手紙を匿名で送った。<br>そして、この初めての試みは大成功を収め、勇気づけられた彼女は次の瞬間、空を飛ぶかのように自信に満ち溢れた姿で歩いていた。<br>しかし、次の曲がり角まで歩いたナヒーダは、予想外の光景を目にする。色がまったく合わない花が何本か一緒に植えられていたのだ。<br>よく確認したところ、そのうちの一種類は色が変わる可能性のある花であることを考慮しておらず、さらに栽培環境を厳密に定めていなかったのが原因だと分かった。<br>この植物がここ数十日放置されていたかもしれないことを考えると、この「美しさの欠片も感じない」配置が大勢の人に見られたことになる…<br>——その日、「クラクサナリデビ」が両手で顔を隠しながら植木鉢の傍でうずくまり、恥ずかしそうに顔を真っ赤にしている姿を多くの人が目撃したと証言したが、誰もそれを信じなかったという。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "How might one eradicate the threat that forbidden knowledge poses to Irminsul?<br>Nahida used to believe that she was the one who had the answer, but never did she realize that she was also the answer herself.<br>One who takes action will certainly leave one's traces behind. When one wishes to eradicate oneself, a paradox would thus occur.<br>That is why it is inevitable that one must depend on others to accomplish this goal.<br>By the time Nahida had figured this out, time was running out, leaving her no room for further consideration. The knowledge accumulated through the years could not even help her find a solution to the pressing dilemma before her.<br>But just as ████ said, as one with wisdom, one should feel joy upon the discovery of the answer.<br>She was not born just to accomplish such cruel deeds. Only after eradicating forbidden knowledge could she focus on Sumeru's future and plan for the prosperity and happiness that her nation could call its own.<br>Will a nation walking into the future still remember a name that no longer exists? It does not matter.<br>\"Does it really not matter?\"<br>Nahida would have definitely proposed otherwise. Shame, then, that their time was too short. In that blink of an eye, ████ did not even leave her a chance to retort.",
+                "Title": "キャラクターストーリー5",
+                "Content": "どうすれば世界樹に対する「禁忌の知識」の脅威を完全に排除できるのだろうか？<br>ナヒーダは、かつて自分がこの問題の解答者であると考えていたが、まさか彼女自身が同時に「答え」そのものであるとは思っていなかった。<br>誰かが何かを成せば、必ずその人の痕跡が残る。そして、その人が自分自身を排除しようとすると、そのすべてがパラドックスに繋がる。<br>ゆえに、その目的を成すには、必ず他人の助けが必要だ。<br>ナヒーダがこれらすべてを理解したとき、時間はもうほとんど残されていなかった。考える猶予もなく、長年培ってきた学識さえも目の前にある窮地を打破する役には立たない。<br>しかし、「███████████」が言っていたように、智者として答えを見つけられたこの喜びを噛みしめるべきであろう。<br>彼女はただ残酷な決定を下すために生まれたわけではない。「禁忌の知識」が根本から解決されてようやく、彼女はスメールの未来に目を向けることができ、この国だけにある美しい景色を見ることが許される。<br>未来へ歩み出そうとする国は、存在の消える名前を覚えていられないのか？それはもう重要なことではない。<br>「本当にもう重要なことではないのかしら？」<br>ナヒーダならきっと違う見解を述べるのだろう。ただ残念ながら、時間があまりにも足りなすぎる。二人がすれ違ったその刹那、「███████████」は反論する機会さえも彼女に与えなかった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「虚空の鼓動、熾盛の劫火」をクリアする"
                 ]
             },
             {
-                "Title": "Nahida's \"Toy Box\"",
-                "Content": "Though it looks no different from a regular box, this container has a variety of experimental replicas within it.<br>Nahida has a strong interest in popular games of all sorts. Their rules are simple, but they are also fun and profound. Be it puzzles or battle games, the fascination they inspire can be long-lasting.<br>Games are simple but not simplistic, exemplifying the wisdom of their designers. Deconstructing and reshaping things also make for valuable opportunities to learn.<br>However, the Akademiya researchers never supported her novel ideas, nor would they satisfy her wish for more toys. So, she compromised and asked for only wood and some tools.<br>Following the instructions offered by the Akasha and applying her imagination, she managed to create various toys, such as chessboards, cards, puzzle pieces, and three-dimensional locks...<br>The sense of achievement from finishing making toys brought Nahida brief satisfaction, but she soon found this out:<br>She could not find an opponent for any battle-type games, and as the maker, she knew the solutions to all her puzzle games.<br>\"If only there were someone else around to try these out.\"<br>So she has always hoped. But before that suitable person shows up, these toys shall stay in their box for now.",
+                "Title": "ナヒーダの「おもちゃ箱」",
+                "Content": "見た目はよくあるおもちゃ箱と大差ないが、中に入っているのは実験的な複製品が多い。<br>ナヒーダは現在流行している各種ゲームに非常に興味を持っている。そのルールはシンプルながら、面白さと深みを兼ね備えたものだ。謎解きをするにしても、対決するにしても、それらは人を長時間夢中にさせる。<br>分かりやすいが簡単ではない、これこそがデザインした者の「知恵」を体現するものだろう。バラして組み立て直すことも、もちろん滅多にない勉強のいい機会である。<br>しかし、教令院の学者たちは彼女の奇妙な考えに見向きもせず、彼女が持つおもちゃへの欲求も満たそうとしない。だから彼女は一歩譲って、木材や道具だけを要求した。<br>「アーカーシャ」からの情報を参考に想像を巡らせ、彼女は様々なおもちゃを作り出す。棋やカード、ジグソーパズル、立体パズルなど…<br>その出来栄えに、ナヒーダは一時的な満足感を味わうことができた。しかし、すぐに彼女はもう一つの問題に気づく。<br>対戦形式のゲームの場合、ちょうどいい相手が見つからないし、謎解き形式のゲームなら、製作者であるためその解き方が分かってしまう。<br>「誰か一緒に遊んでくれる人がいてくれればよかったのに。」<br>彼女はいつもそう考えていた。だから、それに見合う人が現れるまで、これらおもちゃはしばらく箱の中にしまっておくことにしよう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Nahida's \"Toy Box\"",
-                "Content": "Though it looks no different from a regular box, this container has a variety of experimental replicas within it.<br>Nahida has a strong interest in popular games of all sorts. Their rules are simple, but they are also fun and profound. Be it puzzles or battle games, the fascination they inspire can be long-lasting.<br>Games are simple but not simplistic, exemplifying the wisdom of their designers. Deconstructing and reshaping things also make for valuable opportunities to learn.<br>Instead of purchasing toys from the bazaar, Nahida believes that making a toy from scratch brings a deeper understanding of the knowledge that lies behind it. To this end, she soon collected some wood and tools.<br>Following the instructions offered by the Akasha and applying her imagination, she managed to create various toys, such as chessboards, cards, puzzle pieces, and three-dimensional locks...<br>The sense of achievement from finishing making toys brought Nahida brief satisfaction, but she soon found this out:<br>She could not find an opponent for any battle-type games, and as the maker, she knew the solutions to all her puzzle games.<br>\"If only there were someone else around to try these out.\"<br>So she has always hoped. But before that suitable person shows up, these toys shall stay in their box for now.",
+                "Title": "ナヒーダの「おもちゃ箱」",
+                "Content": "見た目はよくあるおもちゃ箱と大差ないが、中に入っているのは実験的な複製品が多い。<br>ナヒーダは現在流行している各種ゲームに非常に興味を持っている。そのルールはシンプルながら、面白さと深みを兼ね備えたものだ。謎解きをするにしても、対決するにしても、それらは人を長時間夢中にさせる。<br>分かりやすいが簡単ではない、これこそがデザインした者の「知恵」を体現するものだろう。バラして組み立て直すことも、もちろん滅多にない勉強のいい機会である。<br>しかし、市場でおもちゃを買うよりも、彼女は一から作るほうがより深く理解できるのではないかと考えた。そして、すぐに木材と道具を用意した。<br>「アーカーシャ」からの情報を参考に想像を巡らせ、彼女は様々なおもちゃを作り出す。棋やカード、ジグソーパズル、立体パズルなど…<br>その出来栄えに、ナヒーダは一時的な満足感を味わうことができた。しかし、すぐに彼女はもう一つの問題に気づく。<br>対戦形式のゲームの場合、ちょうどいい相手が見つからないし、謎解き形式のゲームなら、製作者であるためその解き方が分かってしまう。<br>「誰か一緒に遊んでくれる人がいてくれればよかったのに。」<br>彼女はいつもそう考えていた。だから、それに見合う人が現れるまで、これらおもちゃはしばらく箱の中にしまっておくことにしよう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Gnosis",
-                "Content": "The existence of the Akasha is the means, not an end in itself. The moment when the forbidden knowledge was eradicated was the moment when the Akasha had accomplished its mission.<br>The one who had coveted the power of the Gnosis had written the entire drama from the start, and would show themselves as the curtains fell.<br>Nahida, using the Gnosis of a foreign land as leverage, deprived the cunning foe of his \"segments\" as insurance.<br>But the enemy immediately requested for a bargain as well, offering up critical knowledge of the world's \"truth.\"<br>His knowledge of the values rooted in this land was without peer, and thus had he intended to take advantage of Nahida's curiosity and sense of responsibility from the very beginning. Indeed, the way he saw it, there could be no bargaining chip more suitable than knowledge.<br>With one Gnosis still in her hands, Nahida could not help but hesitate. She barely knew more about the Gnoses than she knew the \"truth\" of the world.<br>The Gnosis, to her, was but a core that gathers a mass of elemental power at her discretion. But if there is nothing more to a Gnosis, why was a god so eager to gather all of them together?<br>Shaking hands in bargain means an equal compromise for both sides, a far cry from any victory. On the other hand, turning down the bargain indicates a certain type of \"ignorance,\" which, obviously, would more easily invite a loss of control.<br>Thus did the \"God of Wisdom\" instantly find her answer...",
+                "Title": "神の心",
+                "Content": "「アーカーシャ」の存在は、手段であり目的ではない。「禁忌の知識」が完全に排除された瞬間、「アーカーシャ」はついにその使命を果たした。<br>神の心の力を狙う者がすべてを企て、そして最後にその牙を剥く。<br>ナヒーダが異国の神の心を盾にしたことで、卑怯で狡猾な敵は保険である「断片」をやむなく失うこととなった。<br>しかし、そのすぐ後に相手もある取引を提示する——それは世界の「真実」に関わる重要な知識であった。<br>彼はこの大地に根ざす価値観をよく理解している。それに、最初からナヒーダの好奇心と責任感を利用しようと企んでいた。「知識」を切り札に使うのは、彼にとってもっとも相応しい使い方だ。<br>まだ神の心を一つ持っているナヒーダは迷わずにはいられなかった。彼女の神の心への理解は、いわゆる世界の「真実」ほど多くはない。<br>神の心——それは所詮、膨大な元素力が凝集した、彼女が自在に扱えるコアに過ぎないのだ。しかし、もしただそれだけなら、なぜ躍起になってこれらすべてを集めようとする神がいるのだろうか？<br>交渉を成立させることは双方が平等に譲歩したということである。どちらが上回ることもなく、どちらが勝者とも言えない。だが、交渉を拒絶することはある種の「無知」を意味する。そのような不利益は、いとも簡単に局面を制御不能なものへと変えてしまう可能性が高い。<br>「知恵の神」は瞬きの間に答えを導き出した…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「虚空の鼓動、熾盛の劫火」をクリアする"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Nice to meet you! Hehe, I've actually been watching you for a long time already. My name's Nahida. I might look like a child, but don't be fooled: I understand this world much better than any grown-up. So... can we trade knowledge? I want to hear all about your travel stories. So, what would you like to know in return?",
+                "Title": "初めまして…",
+                "Content": "初めまして、かしら？ふふっ、あなたのことはもうずっと見ていたわ。私はナヒーダ。子供に見えるかもしれないけど、どの大人よりもこの世界を理解しているはずよ。ねえ、私の知識とあなたの見識を交換しない？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Invitation",
-                "Content": "If you're not sure what to do next, how about I take you on a walk?",
+                "Title": "世間話 · 誘い",
+                "Content": "することがないなら、私が遊びに連れていってあげましょうか？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Concerns",
-                "Content": "Something on your mind again? Let's work through it together. Two heads are better than one.",
+                "Title": "世間話 · 悩み事",
+                "Content": "何か悩み事？一緒に考えてあげるわ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Feelings",
-                "Content": "What they say is true: You have to see the world for yourself to appreciate how beautiful it is.",
+                "Title": "世間話 · 体感",
+                "Content": "やっぱり自分の目で見てこそ、世界の美しさを感じられる。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Quick, let's find shelter, or mushrooms will start growing on our heads.",
+                "Title": "雨の日…",
+                "Content": "早く雨宿りしましょう。じゃないと、頭にキノコが生えるわよ。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Did you know that the sound of thunder is the prelude to new life? *sigh* Soon, this land will be brimming with vitality.",
+                "Title": "雷の日…",
+                "Content": "知ってる？雷鳴はね、生命の前奏なの。この大地も、きっとすぐ活気に満ち溢れるわ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Can you hear that? The heavens are whispering to all living things, \"It's time for bed now.\"",
+                "Title": "雪の日…",
+                "Content": "聞こえた？空が万物に「お休みの時間」だって言っているわ。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, the weather is lovely and warm. Things are about to start getting lively again.",
+                "Title": "晴れの日…",
+                "Content": "いい天気ね、暖かいわ。じきに辺りも賑やかになるわね。",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "The wind never blows in the Sanctuary of Surasthana... Oh, sorry. That's probably obvious to you.",
+                "Title": "風の日…",
+                "Content": "宮殿に風は吹かない…あらっ、ごめんなさい。あなたにとっては当たり前の知識だったわね。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. We should get going right away. There are too many things in this world that you'll miss if you don't get there on time.",
+                "Title": "おはよう…",
+                "Content": "おはよう、はやく出発しましょう。この世界にあるほとんどのものは、「待ってはくれない」わ。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Ah, time for a break. I'd really like a Berry & Mint Burst... If you get one for me, I'll tell you a couple of stories about the sun. Okay?",
+                "Title": "こんにちは…",
+                "Content": "お昼休憩の時間ね。ミントベリージュースが飲みたいわ。太陽に関する物語二つと交換してくれないかしら？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "The sun's setting. It's time to wave goodbye and let the creatures of the night take center stage.",
+                "Title": "こんばんは…",
+                "Content": "日も暮れたし、そろそろ夜行性の大家族に舞台を譲ってあげないとね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Good Night",
-                "Content": "You should go to sleep now. Don't worry, I've made sure there's a sweet dream waiting for you.",
+                "Title": "おやすみ…",
+                "Content": "はやく寝なさい。安心して、甘い夢をあなたに用意したから。",
                 "Tips": []
             },
             {
-                "Title": "About Nahida: Knowledge",
-                "Content": "Oh, the Mare Jivari? A place without anything at all, completely empty — just like a Shroomboar's brain. Of course I know it. ...Hmm? I, uh... It's true, I've never seen it with my own eyes. It's one of the many places beyond my reach.",
+                "Title": "ナヒーダ自身について · 見識",
+                "Content": "燼寂海？あそこには何もないわ。キノシシの脳みそみたいに空っぽ。もちろん知っているわよ。えっ？た…確かに直接見たことがあるわけじゃない…だってあそこも、私には手の届かない場所だもの。",
                 "Tips": []
             },
             {
-                "Title": "About Nahida: Obsession",
-                "Content": "The gods gave humans barely enough knowledge for them to fill their stomachs. Yet, they used it to craft tools, write books, and build cities, and now they've set their sights on the stars and the abyss... With every moment that goes by, they're creating brand-new knowledge, so I never want to take my eyes off them.",
+                "Title": "ナヒーダ自身について · 知識欲",
+                "Content": "神は人間に腹を満たせるだけの知識しか与えなかったのに、人間はそれを使って道具を作り、文字を書き、都市を育んだ。そして今や、星々と深淵にまで目を向けている…彼らは常にまったく新しい「知識」を生み出すから、本当に目が離せないわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Story Time",
-                "Content": "The things you've experienced on your journey are so much more exciting than anything I've ever learned. And now, I get to ask you about all of it any time I want, so I can understand each and every little detail... I couldn't ask for more. Alright, let's not waste any more time. Now where were we...?",
+                "Title": "物語について…",
+                "Content": "あなたが旅先で見てきたものは、私が学んだ知識よりもずっと素晴らしいものよ。しかも、いつでもそれについて質問ができて、その詳細を知られるなんて…本当に満足だわ。そうね、時間を無駄にしてはいけないわ。さ、話の続きを。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Journey",
-                "Content": "Being a listener has never been enough for me. I've always dreamed of going out and seeing things for myself. You're such an experienced adventurer... Can you be my guide? I want to experience all your future tales first-hand.",
+                "Title": "旅について…",
+                "Content": "もう聞くだけじゃ満足できない。ずっと自分の足で行ってみたかったの。あなたは冒険の経験も豊富だし、私のガイドになってくれないかしら？あなたのこれからの物語…そのすべてを、私も感じていたいの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "The heavens grew eyes to behold the true beauty of the world below, but humans already have eyes to begin with. So, what is it they see when they look at the world not with their eyes, but their vision? You're very smart. Can you figure out what the answer is?",
+                "Title": "「神の目」について…",
+                "Content": "空に目が出来たのは、大地の美しさを見届けるため。なら、元から目を二つ持っている人間は、一体どんな状況で「神の目」を通して世界を見る必要があるのかしら？この質問の答え、頭の良いあなたならたどり着けるわよね？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Very often, only once we get hurt badly are we finally forced to face our own laziness, ignorance, recklessness, or arrogance. There's nothing to regret, though. We have no way of seeing all the possibilities that lie ahead in the future, so we have to rely on clumsy trial-and-error to gain knowledge. Just think of pain as the tuition you have to pay.",
+                "Title": "シェアしたいこと…",
+                "Content": "多くの場合、身を切られるような痛みを味わって、初めて自身の怠惰や愚昧さ、無謀さ、傲慢さを直視できるようになる。でも、それを後悔する必要なんてまったくないわ。未来に起こりうるすべての可能性をすべて見通すことなんて、私たちにはできない。だから、こんな不器用な方法でしか知識を得られないの。いわば授業料と同じね、至って普通のことよ。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: A Flower Yet to Blossom",
-                "Content": "Sumeru's desert looks more desolate than the rainforest, but it's also home to an ancient civilization, and supports its own stable ecosystem. One day, when it finally stops arguing with the rainforest, I'm sure that flowers will blossom there, the likes of which I've never seen before.",
+                "Title": "興味のあること · 見たこともない花",
+                "Content": "スメールの砂漠は雨林より活気に欠けるように見えるでしょうけど、あそこは古くからの文明を背負い、安定した生態系を育んできたの。いつか雨林とのいざこざが終わったら、きっと見たこともないような花を咲かせてくれるはずよ。",
                 "Tips": []
             },
             {
-                "Title": "About Cyno: Jokes",
-                "Content": "His jokes are like buried treasure: gems hidden beneath the surface. They're a lot of fun. Hmm? Well, which part didn't you get? Okay, I can explain it for you.",
+                "Title": "セノについて · ジョーク",
+                "Content": "彼の話すジョークは奥が深くて、なかなか面白いわ。え？意味の分からなかったものがある？なら、私が解説してあげるわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Cyno: Duty",
-                "Content": "Not every General Mahamatra would take such a clear-cut and decisive stance when faced with a conflict between order and justice. He must know only too well that compromise is a path that leads to a dead end, so it's extremely fortunate for all of Sumeru that he's now been able to return to his rightful post.",
+                "Title": "セノについて · 責務",
+                "Content": "秩序と正義の衝突に直面した時、絶対に揺るがない答えをいつも「大マハマトラ」が出せるとは限らない——妥協すれば後戻りできなくなることは、彼自身が一番よく知っているはずよ。だからこそ、彼がいま本来の居場所に戻れたことは、スメール全体にとっても幸運なことなの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Tighnari",
-                "Content": "The Forest Watchers played an essential role in helping the rainforest to withstand the Withering and continue to flourish, and Tighnari is the best of them all. Still... I do hope he learns to be a little gentler with people. Otherwise, it's gonna be difficult for the Forest Rangers to attract new top talent.",
+                "Title": "ティナリについて…",
+                "Content": "雨林が「死域」の侵蝕に対抗し、今でも活気に満ち溢れていられるのは、レンジャー長たちの働きがあってこそ。ティナリはその中でもずば抜けた存在よ。ただ…もう少しだけ優しい接し方をしてくれたら、新しいレンジャーの募集も捗るんだけど。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "When I heard her story for the first time, her tenacity shone through like a dazzling gemstone. She's been through so much... I hope that just as the rainforest supports all kinds of life, Sumeru will always provide a safe and nurturing environment for her, so that she can grow up healthy and strong.",
+                "Title": "コレイについて…",
+                "Content": "彼女のことは聞いたことがあるわ。そのタフな精神は宝石のように輝いていて、目を奪うものだった。あまりにも多くのことを経験してきたのね…彼女がスメールの豊かな緑に守られ、普通の女の子と同じように健康に成長できることを祈っているわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham",
-                "Content": "He holds a body of knowledge more advanced than most could imagine, and his mind is constantly thinking, so maybe nothing in this world could ever fool him. But is the wise man truly wise to view the mediocre majority as defective? Because without them, there is no us.",
+                "Title": "アルハイゼンについて…",
+                "Content": "彼は遥か先を行く知識体系を持っていて、常に思考を巡らせている。もしかしたら、この世で彼に隠し通せるものなんてないのかもしれないわね。智者からすれば、平凡な人々の凡庸さは生まれ持っての過ちと言うけれど…本当にそう？私は…それら凡庸さも含めて「私たち」にとって不可欠な一部なのだと思っているわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "I once borrowed someone else's body to ask her if she'd mind allowing Lesser Lord Kusanali to watch her dance... Actually, I had already watched her lots of times before in secret, but I wanted to attend her dance at the Sabzeruz Festival properly, in person, as a sign of respect. Anyway, it turned out that she gently declined the offer... I was a little sad about that.",
+                "Title": "ニィロウについて…",
+                "Content": "昔、他の人の体を借りて、クラクサナリデビに踊りを見てほしいかどうか、彼女に聞いたことがあるの…実はもう何度もこっそり見たのだけれど…彼女の「花神誕祭」におけるパフォーマンスに敬意を示すためにも、理屈上は私が現場に居合わせる必要があるでしょう？でも結局、遠回しに断られてしまったの…うぅ、少し悲しいわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "The first thing she said when she saw me was \"Nice palace. How much?\" Of course, I couldn't possibly sell her the Sanctuary of Surasthana. But still, her question had me stumped. I thought about it long and hard, but I still can't figure out how much Mora it's worth...",
+                "Title": "ドリーについて…",
+                "Content": "彼女が私に初めて会った時、開口一番に「あなたの宮殿を気に入りましたわ、いくらなら売ってくださりますの？」と言われたわ。スラサタンナ聖処を売るなんてできないけど、その質問には確かに悩まされたわ。とても長い間考えたのだけれど、結局どれだけの値をつけるべきか分からなかったの…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Kaveh",
-                "Content": "He has an almost-perfect grasp of what it truly means for Sumeru to be a Nation of Wisdom. Sadly, the truth as he understands it will never be accepted as the mainstream. Hmm? He's roommates with Alhaitham? Wow... the world really is full of surprises...",
+                "Title": "カーヴェについて…",
+                "Content": "スメールの知恵を実践することにおいて、すでに彼の理解は本質にとても近いところまで辿り着いている。ただ惜しいことに、彼の把握している真実は、この国の主流にはなれないわ。え？彼って、アルハイゼンと同居しているの？この世にこんな可能性があったなんて…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Faruzan",
-                "Content": "She is suffering from exposure to remnants of King Deshret's power. It's as if the great tortoise of time accidentally threw her off its back and left her suspended in the past. If you're interested, you should be able to catch a glimpse of Sumeru from a bygone age through her.",
+                "Title": "ファルザンについて…",
+                "Content": "彼女の体は、キングデシェレト遺跡に残留していた力に影響されてしまったの…まるで時間という大きな亀の背から落ちて、永遠に置き去りにされてしまったかのように。興味があるなら、あるいは…彼女を通して、過去のスメールの片隅を覗けるかもしれないわね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About The Seven: Introduction",
-                "Content": "I'm led to believe that long, long ago, the Seven Archons used to stay in regular contact with each other. I'm a bit of a special case though, so I don't have any memory of that time... Now that things have settled down in Sumeru, I think it's about time I made contact with them again. You're on familiar terms with some of them, right? Would you mind introducing me?",
+                "Title": "俗世の七執政について · 紹介",
+                "Content": "ずっとずっと昔、俗世の七執政は定期的に連絡を取り合っていたらしいわ。ただ、私だけは状況が特別だったから、そのことを覚えていない…スメールの混乱も一段落ついたし、そろそろ彼らともう一度会うべきよね。あなたのよく知っている神を、私に紹介してくれるかしら？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About The Seven: Games",
-                "Content": "I hear that playing games is a good way to quickly bring people closer together. I'm sure it must work for gods, too. How about once everyone meets up, I suggest we play hopscotch together? ...Hmm, on second thought, maybe not. If I draw the squares, it would look like I made them really small on purpose just so I could win. That wouldn't be fair on the others.",
+                "Title": "俗世の七執政について · ゲーム",
+                "Content": "一緒にゲームをすると、人と人との距離は一気に縮まるのだと聞いたわ。それは神も同じよ。いっそ、今度またみんなで集まった時には、「ケンケンパ」で遊ぶことを提案しようかしら？…やっぱりやめておくわ。小さなマスを書いて、自分の優勢を利用してみんなをいじめてるって思われたらいけないもの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About The Balladeer",
-                "Content": "When he finally achieved the ambition he thought he'd been pursuing all along, was he content at last, or only emptier still? We only yearn for the skies because we cannot fly... Hmm, perhaps he should reflect on this once he has held the sheer emptiness of the skies in his grasp.",
+                "Title": "散兵について…",
+                "Content": "長きにわたって追い求めていた願いがようやく叶ったと思った時、彼の瞳に映るものは満足？それとも虚しさかしら？私たちは飛べないからこそ、空に焦がれる…彼にはきちんと考えてほしいものね、からっぽの空を抱いたその後に。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "People often say that wisdom isn't about what you know, but knowing what you can change. It is beyond question that the \"prophecy\" was carved into Irminsul long ago... and while it may look like nothing has changed, it also seems like everything has. I think we both know her to be smart enough to turn the fate of the world around.",
+                "Title": "フリーナについて…",
+                "Content": "知恵にとって重要なのは、何を知っているかではなく、何を変えられるか——人々はそう言うわ。間違いなく、あの「予言」はとうに世界樹に刻まれていた…まるで何も変わっていないように見えて、すべてが変わってしまった感じね。あなたも私も知っているように、彼女は世界の運命を変えるほど賢い人よ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "More About Nahida: I",
-                "Content": "My past is quite monotonous. I could tell you about it, but it wouldn't be long before you let out a great, big yawn, like a Pufferfish taking in a big gulp of water. But curiosity is worth its weight in gold, and I wouldn't want yours to go to waste... I know — let me tell you about all the dreams I've had.",
+                "Title": "ナヒーダを知る · 1",
+                "Content": "私の過去なんてとても単調なものよ。聴いているうちに、きっと鉄砲フグが水を吸うみたいにあくびが抑えきれなくなるわ。でも、好奇心はとても貴重なものだから、私も無駄にはしたくない…そうね、私が今までに見た夢でも紹介しましょうか。",
                 "Tips": []
             },
             {
-                "Title": "More About Nahida: II",
-                "Content": "In my dreams, there's often a flower pot. Every time I water it and add fresh fertilizer, the same flower grows. Can you still enjoy the process of growing flowers when you already know the exact outcome in advance? Hehe, well, for me, I'm glad that at least after the flower has blossomed, it attracts different colored butterflies each time, and sometimes even bees.",
+                "Title": "ナヒーダを知る · 2",
+                "Content": "私の夢にはよく、植木鉢が現れるの。それに水や肥料をやると、いつも同じ花が咲く。収穫が完全に約束されたものだったら、花を育てる過程すら楽しめないでしょ？ふふっ、でも私の場合は少なくとも、花が咲くたびに飛んでくる蝶々の色が違うし、たまに蜂がいたりもするの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Nahida: III",
-                "Content": "In my dreams, there's often an hourglass. I like to add a few drops of water. Then, I shake it up, and time how long it takes to settle, and see if there's any difference from the last time. There's no reasoning behind it and nothing to gain out of it, but somehow it seems to relieve the exhaustion in my brain. I think that the fact that it's for nothing is what makes it fun for me.",
+                "Title": "ナヒーダを知る · 3",
+                "Content": "私の夢にはよく、砂時計が現れるの。その中に少しだけ水を入れてかき混ぜて、落ちきるまでにどれくらいの時間を費やすか、それが前回と比べてどのくらい違うのかを眺めるのが好きよ。規則性も意味もないけれど、私の脳に蓄積された疲れを取り除いてくれる。もしかしたら、「何もない」ことこそが、この遊びの面白さなのかもしれないわね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Nahida: IV",
-                "Content": "In my dreams, there's often an empty space. No matter how the scenery changes around it, the emptiness always occupies the most important place. Strange, isn't it? I think there used to be something there, but for all the power I have over dreams, I still can't find the answer as to what it was. Ugh, seems like even in my dreams, there are things that I can't control...",
+                "Title": "ナヒーダを知る · 4",
+                "Content": "私の夢にはよく、空き地が現れるの。どんなに周りの風景が変わっても、いつもその場所だけは一番重要な位置にある。変でしょ？かつてそこに何かがあったような気がするのだけど、夢境の権能を使ってさえも、答えは得られなかった。はぁ…まさか夢の中にも、私に制御できないものがあるなんて…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "More About Nahida: V",
-                "Content": "In my dreams, there can be anything — anything except people coming and going. But since meeting you, it's gradually started to get more lively here... Maybe you're a guide, adding a human touch to my dreams and leading me out from my cage. Hehe, c'mon, let's go. The journey's only just beginning, and I'd like you to carry on leading the way.",
+                "Title": "ナヒーダを知る · 5",
+                "Content": "私の夢にはなんでもある。けれど唯一、人はいない。でもあなたと出会ってからは、段々と賑やかになってきたのよ。もしかしたらあなたは、私の夢における「ガイド」役で、夢に人情味をもたらすと同時に、私を籠から連れ出してくれたのかもしれないわね。ふふっ、行きましょう。これからの旅路は、あなたが導いてちょうだい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "Nahida's Hobbies",
-                "Content": "Umm... does watching you count as a hobby? Because everything you do fascinates me. You're traveling the whole world... Where did you come from, and where will you go next? Who will you meet, and what challenges will you have to overcome? I want to know the answers to all these questions and more. So please don't mind me, I just wanna keep on watching you, all the time.",
+                "Title": "ナヒーダの趣味…",
+                "Content": "こうしてあなたを見ること…これって趣味と言うべきなのかしら？あなたの一挙一動、そのすべてに興味をそそられるの。世界を旅する者として、あなたがどこから来て、どこへ向かい、どんな人に会い、どんな困難を乗り越えるか。そのすべてが私の追い求めている答えだわ。私のことは気にしないで…こうして、あなたをずっと観察させて。",
                 "Tips": []
             },
             {
-                "Title": "Nahida's Troubles",
-                "Content": "I think I'm good at asking the right questions and giving good answers, but I've come to realize that a lot of people just convince themselves they don't understand. The answers to their problems don't help them. It seems to me that as people grow older, they lose the courage to question things and accept the truth...",
+                "Title": "ナヒーダの悩み…",
+                "Content": "私、自分では質問したり答えたりするのが得意だと思っていたけれど、次第に分かってきたことがあるの。分かっているのに分かっていないふりをする人がたくさんいて、彼らにとっては答えなんて何の役にも立たないってこと。人は年を重ねていくにつれて、疑問や答えに向き合う勇気を失っていくものなのかしら…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Definitely Candied Ajilenakh Nuts. I just need one little bite and my brain starts chugging away at top speed, and suddenly there's no problem too difficult for me to solve. The only thing you need to watch out for is: Don't put the jar somewhere that's too easy to reach.",
+                "Title": "好きな食べ物…",
+                "Content": "もちろんナツメヤシキャンディよ。一つ食べるだけで物凄い速さで頭が回り出すから、なんだって解決できるわ。ただ唯一注意すべきなのは、キャンディの入っている瓶をあまり手の届きやすい場所に置かないことね。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Sea creatures are born into infinite darkness and live their lives in the depths of the ocean. It's a complete unknown to me. Eating them is like swallowing an icky storm cloud.",
+                "Title": "嫌いな食べ物…",
+                "Content": "海鮮というものは、果てのない暗闇の中に生まれ、私の知らない深海で育った…それを食べろだなんて、汚れた雲を飲み込めって言うようなものよ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mm, may the world never forget this beautiful flavor. Thank you.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "ありがとう。これほどにおいしい味は、永久にこの世界に残されるべきね。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Hehe, I really appreciate this. It tastes lovely.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "ふふっ。その気持ち、ちゃんと受け取ったわ。味も申し分なかった。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "...How should I put this? I guess... you wouldn't feed Shroomboars to a Sumpter Beast, would you?",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "そうね、例えて言えば…あなたもワンちゃんには野菜ジュースをあげないでしょ？",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "I was thinking, your birthday celebration needs to be at least as grand as the Sabzeruz Festival, so... Hmm? Too much? But everyone's already done preparing for it. C'mon, c'mon, let's go! Just this once — I'll make sure you love it!",
+                "Title": "誕生日…",
+                "Content": "よく考えたのだけど、あなたの誕生日を祝うには、少なくとも「花神誕祭」くらいは盛大にやらないと…えっ？大げさですって？でも、もう準備の手配も済んだし…行きましょう、一度きりでもいいから、きっと満足させてあげるわ！",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "I'm getting smarter!",
+                "Title": "突破した感想 · 起",
+                "Content": "頭が良くなったわ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "My mind is growing even bigger. It feels like you could fit the entire sky and ocean inside it.",
+                "Title": "突破した感想 · 承",
+                "Content": "考えが広がったわ。空と海さえ入ってしまうほどよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I feel like a Nilotpala Lotus that's been reunited with its leaves, or a Sango Pearl that's found its shell.",
+                "Title": "突破した感想 · 転",
+                "Content": "この感覚…まるでサウマラタ蓮が蓮の葉を見つけ、珊瑚真珠が貝を見つけたみたい。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thank you for allowing me to be your companion, and for teaching me so many new things. As the God of Wisdom, I grant to you my blessing: From here onward, may your journey be free from confusion that clouds your mind and obstacles that block your path.",
+                "Title": "突破した感想 · 結",
+                "Content": "私を仲間にしてくれてありがとう。それだけでなく、こんなに多くの新しい知識を与えてくれた。これから先のあなたの旅路が、混乱に遮られないことを、知恵の神の名において祈るわ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Committed to memory.",
+                "Title": "元素スキル · 1",
+                "Content": "覚えたわよ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Grow, grow, grow.",
+                "Title": "元素スキル · 2",
+                "Content": "蔓延りなさい。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "This might hurt a little.",
+                "Title": "元素スキル · 3",
+                "Content": "痛くしちゃうかも。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Hey!",
+                "Title": "元素スキル · 4",
+                "Content": "ふふっ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Everyone hold hands~",
+                "Title": "元素スキル · 5",
+                "Content": "手をつなぎましょう～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "I see everything.",
+                "Title": "元素スキル · 6",
+                "Content": "ぜんぶ丸見えね。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Make yourselves at home~",
+                "Title": "元素爆発 · 1",
+                "Content": "私のおうちにいらっしゃい。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Share in my knowledge.",
+                "Title": "元素爆発 · 2",
+                "Content": "知識を、あなたにも。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "The Temple of Wisdom.",
+                "Title": "元素爆発 · 3",
+                "Content": "これこそが知恵の殿堂——",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Curiosity deserves a reward.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "賞賛すべき好奇心ね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "I wonder who this gift could be from.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "誰からの贈り物かしら？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Find anything you like?",
+                "Title": "宝箱を開ける · 3",
+                "Content": "欲しいものはあった？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Let's change tactics.",
+                "Title": "HP低下 · 1",
+                "Content": "方策を変えましょう。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Stop fighting!",
+                "Title": "HP低下 · 2",
+                "Content": "もうやめてちょうだい！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "This was unwise...",
+                "Title": "HP低下 · 3",
+                "Content": "賢明とはいいがたいわ…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Let me put my mind to it.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "私が何とかするわ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Don't bite off more than you can chew.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "やせ我慢しないで。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "No life... lasts forever...",
+                "Title": "戦闘不能 · 1",
+                "Content": "命は…いつか尽きるもの…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'm... withering...",
+                "Title": "戦闘不能 · 2",
+                "Content": "枯れしぼむ刻…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I don't... understand...",
+                "Title": "戦闘不能 · 3",
+                "Content": "私には…分からない…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "That really hurt...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "痛いっ…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "I'm seeing stars...",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "めまいが…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I've been waiting for you for ages.",
+                "Title": "チーム加入 · 1",
+                "Content": "ずいぶん待ってたのよ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "There are still so many places for us to explore.",
+                "Title": "チーム加入 · 2",
+                "Content": "まだ行ったことのない場所がたくさんあるの。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Time to broaden our horizons again.",
+                "Title": "チーム加入 · 3",
+                "Content": "また見識を広められそうね。",
                 "Tips": []
             }
         ]
@@ -538,8 +538,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "For All Knowledge, a Verse",
-                "Desc": "Nahida's outfit. Only the oracles that interpret knowledge may robe the God of Wisdom, and so even the smallest ornament is viewed by believers as holy writ.",
+                "Name": "万識一偈",
+                "Desc": "ナヒーダの衣装。真知を解釈する讖語妙言こそ、知恵の神の飾りに相応しい。故に彼女の衣装はすべて、信者から聖言として見なされている。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -547,9 +547,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108474,
             "JD": 108456,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' DEF by 282 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Nahida's specialty. It is said that \"mazd\" means \"wisdom\" in Sumeru, and such delicate \"wisdom\" is simply irresistible. There is a gentle smile in Nahida's eyes: \"The sea anemone has helped the little fish and witnessed its growth, so it's only natural for the little fish to give something back.\"",
+            "Name": "<b>ハルヴァマズダ</b>",
+            "Eff": "チーム全員の防御力+282、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "ナヒーダのオリジナル料理。マズダはスメールで「知恵」の意味を持つ言葉らしい。これほど美しく精巧な「知恵」を断るのは至難のわざだろう。ナヒーダは優しい微笑みを目に宿して言う——「イソギンチャクは魚の成長を助けて、見届けるの。魚から小さな贈り物があるのは当然のことよ。」",
             "Recipe": {
                 "101221": 4,
                 "100089": 2,
@@ -558,8 +558,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The rising moon admires the sun, because her light can shine all over the earth. On the other hand, the setting sun is envious of the moon, for she can be accompanied by the sweetest of dreams.",
+            "Name": "<b>ナヒーダ·月を仰ぐ</b>",
+            "Desc": "名刺の飾り紋。<br>初めて上る月は日を羨む。なぜならその光は、世をあまねく照らすから。沈み行く夕日は月に憧れる。なぜなら彼女には、幾千もの夢が伴となるから。",
             "Pic": "UI_NameCardPic_Nahida_P"
         }
     }

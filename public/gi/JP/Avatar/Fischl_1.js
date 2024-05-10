@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Bolts of Downfall",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the dark lightning spirits of Immernachtreich shall heed the call of their Prinzessin and indwell the enchanted arrowhead. When fully indwelt, the Rachsüchtig Blitz shall deal immense <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 罪滅ぼしの矢",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大5段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、皇女の命令に従い、幽夜浄土の雷精霊が矢に憑依する。断罪の雷に満ちた矢は敵に高い<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "44.118%",
                                     "47.709%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "46.784%",
                                     "50.592%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "58.136%",
                                     "62.868%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "57.706%",
                                     "62.403%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "72.068%",
                                     "77.934%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Nightrider",
-                        "Desc": "Summons Oz. The night raven forged of darkness and lightning descends upon the land, dealing <color style='color:#FFACFF;'>Electro DMG</color> in a small AoE.<br>For the ability's duration, Oz will continuously attack nearby opponents with <color style='color:#FFACFF;'>Freikugel</color>.<br><br>Hold to adjust the location Oz will be summoned to.<br>Press again any time during the ability's duration to once again summon him to Fischl's side.<br><br><i>\"My time is most precious, and I shall not waste it on the likes of you... Go, Oz, fall upon them, and bring down upon them your Rachsüchtig Blitz, that which tears open the long night.\"</i><br><i>—Flowers for Princess Fischl (IV): Farewell Frau Welt</i>",
+                        "Name": "夜巡りの翼",
+                        "Desc": "オズを召喚する。暗影と雷電によって構成された鴉が降臨する時、狭範囲に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>オズが存在する時、<color style='color:#FFACFF;'>雷の魔弾</color>を発射し、付近の敵を自動で攻撃する。<br><br>長押しでスキルの発動位置を調整可能。<br>オズが存在する間に再び一回押すとオズを自身の傍に呼び寄せる。<br><br><i>「皇女であるわたくしの時間は高いわよ。あなたたちのような者に使うなんて…オズ、わたくしの代わりに永夜を切り裂く断罪の雷を見せてあげなさい。</i><br><i>——『フィッシュル皇女物語 · 4巻 · 「さようなら、マダムワールド」』</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Fischl_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Oz's ATK DMG",
+                                "Desc": "オズの攻撃ダメージ",
                                 "ParamLevelList": [
                                     "88.8%",
                                     "95.46%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Summoning DMG",
+                                "Desc": "召喚ダメージ",
                                 "ParamLevelList": [
                                     "115.44%",
                                     "124.098%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Oz's Duration",
+                                "Desc": "オズの存在時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s"
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Midnight Phantasmagoria",
-                        "Desc": "Summons Oz to spread his twin wings of twilight and defend Fischl.<br>Has the following properties during the ability's duration:<br> · Fischl takes on Oz's form, greatly increasing her Movement Speed.<br> · Strikes nearby opponents with lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents she comes into contact with. Each opponent can only be struck once.<br> · Once this ability's effects end, Oz will remain on the battlefield and attack his Prinzessin's foes. If Oz is already on the field, then this will reset the duration of his presence.<br><br><i>\"...In the hordes of beasts that follow the cursed blood, only Prince Nachtraben, who bore witness to the extinction of a thousand worlds, knows her true greatness. Thus the night wings he spreads are his eternal promise to protect Her Royal Highness.\"</i><br><i>—Flowers for Princess Fischl (I): End Time Zersetzung</i>",
+                        "Name": "夜の幻現",
+                        "Desc": "オズを召喚し、純粋なる夜色の翼を広げてフィッシュルを守る。<br>継続期間中、下記の効果が発動する。<br> · フィッシュルはオズ形態で高速移動する。<br> · 付近の敵に落雷で攻撃し、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。落雷によるダメージは同じ敵に1回のみ有効。<br> · 効果終了時、オズは戦場に留まり、皇女の敵を攻撃する。発動前にオズがすでに戦場に存在してる場合は、オズの継続時間がリセットされる。<br><br><i>…呪いがかかった断罪の血を追ってきた獣の中で、千の世界の滅びを目にした鴉の王だけが、彼女の崇高さを理解した。そして彼は夜を織り成す翼を広げ、高貴なる皇女を永遠に守ると誓った。</i><br><i>——『フィッシュル皇女物語 · 1巻 · 「末日解体概要」』</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Fischl_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Falling Thunder DMG",
+                                "Desc": "落雷ダメージ",
                                 "ParamLevelList": [
                                     "208.0%",
                                     "223.6%",
@@ -320,27 +320,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Stellar Predator",
-                        "Desc": "When Fischl hits Oz with a fully-charged Aimed Shot, Oz brings down Thundering Retribution, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> equal to 152.7% of the arrow's DMG.",
+                        "Name": "星喰いの鴉",
+                        "Desc": "フィッシュルのチャージした狙い撃ち射撃がオズに命中すると、オズは周囲の敵に聖裁の雷を放ち、射撃ダメージ152.7%分の<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。",
                         "Icon": "UI_Talent_S_Fischl_05"
                     },
                     {
-                        "Name": "Undone Be Thy Sinful Hex",
-                        "Desc": "If your current active character triggers an <color style='color:#FFACFF;'>Electro-related Elemental Reaction</color> when Oz is on the field, the opponent shall be stricken with Thundering Retribution that deals <color style='color:#FFACFF;'>Electro DMG</color> equal to 80% of Fischl's ATK.",
+                        "Name": "断罪の雷影",
+                        "Desc": "オズがフィールドにいる時、出場している自身のキャラクターの敵への攻撃が<color style='color:#FFACFF;'>雷元素の関連反応</color>を起こすと、敵に聖裁の雷を下し、フィッシュルの攻撃力80%分の<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。",
                         "Icon": "UI_Talent_S_Fischl_06"
                     },
                     {
-                        "Name": "Mein Hausgarten",
-                        "Desc": "When dispatched on an expedition in Mondstadt, time consumed is reduced by 25%.",
+                        "Name": "吾の裏庭",
+                        "Desc": "モンドの探索任務の所要時間-25%。",
                         "Icon": "UI_Talent_Expedition_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Gaze of the Deep",
-                        "Desc": "Even when Oz is not present in combat, he can still watch over Fischl through his raven eyes. When Fischl performs a Normal Attack against an opponent, Oz fires a coordinated attack, dealing DMG equal to 22% of Fischl's ATK.",
+                        "Name": "幽邃な鴉の目",
+                        "Desc": "オズが戦場にいない時も、鴉の目を通してフィッシュルを守る。フィッシュルが敵に通常攻撃する時、オズは鴉の目を通して攻撃し、攻撃力22%分のダメージを与える。",
                         "Icon": "UI_Talent_S_Fischl_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Devourer of All Sins",
-                        "Desc": "When <color style='color:#FFD780;'>Nightrider</color> is used, it deals an additional 200% ATK as DMG, and its AoE is increased by 50%.",
+                        "Name": "聖裁の羽根",
+                        "Desc": "<color style='color:#FFD780;'>夜巡りの翼</color>発動時、攻撃力200%分の追加ダメージを与える、さらに影響範囲+50%。",
                         "Icon": "UI_Talent_S_Fischl_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Wings of Nightmare",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nightrider</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "黒き翼",
+                        "Desc": "<color style='color:#FFD780;'>夜巡りの翼</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Fischl_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Her Pilgrimage of Bleak",
-                        "Desc": "When <color style='color:#FFD780;'>Midnight Phantasmagoria</color> is used, it deals 222% of ATK as <color style='color:#FFACFF;'>Electro DMG</color> to surrounding opponents.<br>When the skill duration ends, Fischl regenerates 20% of her HP.",
+                        "Name": "皇女綺譚集",
+                        "Desc": "<color style='color:#FFD780;'>夜の幻現</color>発動時、周囲の敵に攻撃力222%分の<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>スキル終了時、フィッシュルのHPを20%回復する。",
                         "Icon": "UI_Talent_S_Fischl_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Against the Fleeing Light",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Midnight Phantasmagoria</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "夜の黙示録",
+                        "Desc": "<color style='color:#FFD780;'>夜の幻現</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Fischl_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Evernight Raven",
-                        "Desc": "Extends the duration of Oz's presence on the field by 2s. Additionally, Oz performs coordinated attacks with your active character when present, dealing 30% of Fischl's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.",
+                        "Name": "永夜の禽",
+                        "Desc": "オズの存在時間+2秒。オズは出場している自身のキャラクターと共に攻撃し、攻撃力30%分の<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。",
                         "Icon": "UI_Talent_S_Fischl_04"
                     }
                 ]

@@ -6,9 +6,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 2029,
-                "Name": "Alchemical Ascension",
-                "Desc": "The Knights of Favonius are currently coming up with long-term plans to promote the achievements of alchemy. The person in charge, Lisa, seems to have a good idea and has invited you and Paimon to assist her.",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>The Knights of Favonius are currently coming up with long-term plans to promote the achievements of alchemy. The person in charge, Lisa, seems to have a good idea and has invited you and Paimon to assist her.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the following prerequisite quest(s): Song of the Dragon and Freedom. (Complete the Archon Quest \"Masquerade of the Guilty\" and the Story Quest \"Aphros Delos Chapter Act I\" for a better experience.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>During \"Alchemical Ascension,\" you must cultivate ingredients, concoct potions, sell potions, and gain revenue from your business to fund the expansion of your operations:<br><br>Cultivating Ingredients<br>Ingredients that have been specially processed can be used to greater effect during the process of concocting potions.<br><br>Concocting Potions<br>Place your ingredients into the Alchemy Cauldron in a certain order in order to concoct potions with different effects and special characteristics.<br><br>Selling Potions<br>Make your plans according to market news and sell the potions that are in demand to seize business opportunities and garner greater profits.<br><br>Continue bringing in earnings to keep the shop on the right track, which will allow you to obtain various rewards.",
+                "Name": "巧みなる錬金経営",
+                "Desc": "西風騎士団は錬金術の成果に関する長期的な計画を立てている。その責任者であるリサはいい案を思いついたようで、あなたとパイモンに声をかけた…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>西風騎士団は錬金術の成果に関する長期的な計画を立てている。その責任者であるリサはいい案を思いついたようで、あなたとパイモンに声をかけた…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク20以上、かつ魔神任務「龍と自由の歌」をクリア。（魔神任務「罪人の円舞曲」、伝説任務「波沫の章 第一幕」をクリア後にプレイしていただくことで、より良いイベント体験をお楽しみいただけます。）<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>イベント「巧みなる錬金経営」で、薬の材料を栽培したり、薬剤を錬成して販売したりして、店舗の売り上げを保ち、経営規模を拡大していきましょう。<br><br>「材料栽培」<br>特殊処理の施された薬の材料を栽培して、錬金時により大きな効果を発揮できるようにしましょう。<br><br>「薬剤錬成」<br>一定の規則に従って、材料を錬金釜に並べ入れると、多種多様な効果や特性を持つ薬剤を作り出せます。<br><br>「薬剤販売」<br>市場情報に基づいて判断し、需要のあるポーションを販売すると、ビジネスチャンスを掴み取ることができ、より大きな利益を得られます。<br><br>ショップの累計収入を伸ばしつづけ、経営を軌道に乗せると、様々な物資の報酬を獲得できます。",
                 "Reward": [
                     201,
                     104319,
@@ -25,9 +25,9 @@ var _eventvers = [
             },
             {
                 "_id": 5182,
-                "Name": "The Great Fayz Reaction Debate",
-                "Desc": "Jami, the Amurta researcher who earlier developed the marvelous Fayz Potion, has once again encountered trouble. As such, he has adopted more efficient enhancement measures and is waiting for the right person to help verify his work...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Jami, the Amurta researcher who earlier developed the marvelous Fayz Potion, has once again encountered trouble. As such, he has adopted more efficient enhancement measures and is waiting for the right person to help verify his work...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>1. After entering the Fayz Discursive Facility and starting the challenge, if you stop moving and using skills, you will automatically enter the Time Dilation state. After conducting any movement or trying to use a Skill, you will cause time to flow normally again.<br><br>2. During the challenge, Fayz Force will accumulate over time. You can also obtain it by defeating opponents. Once Fayz Force reaches a certain level, after you use certain skills, you can take advantage of the Critical Moment to enter a Time Dilation state in which Supersense Particles will appear on the field. Adjust your camera angle such that your character blocks the Particles from view to collect them and use your Supersense Skill, and also obtain a random Fayz Furtherance.",
+                "Name": "雄弁なフェーイズ作用",
+                "Desc": "以前、不思議な「フェーイズポーション」を開発した生論派学者のジャミが、また難しい問題に直面しているらしい。問題を解決すべく、ジャミはとある改善策を講じることにした。あとは、その効果を検証してくれる人を待つだけだ…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>以前、不思議な「フェーイズポーション」を開発した生論派学者のジャミが、また難しい問題に直面しているらしい。問題を解決すべく、ジャミはとある改善策を講じることにした。あとは、その効果を検証してくれる人を待つだけだ…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク20以上、かつ魔神任務「龍と自由の歌」をクリア。<br><br><color style='color:#D3BC8EFF'>【イベント説明】</color><br>1.「フェーイズの雄弁場」に入って戦闘を始めた後、移動やスキルの発動を停止すると、自動的に「タイムストップ」状態に入ります。何らかの形で移動したり、スキルを発動したりすると、再び時間が流れます。<br><br>2.戦闘中、「フェーイズエネルギー」は時間経過と共に増加し続けます。敵を倒すことでも「フェーイズエネルギー」は獲得できます。「フェーイズエネルギー」が一定の値に達した状態で特定のスキルを発動し、しかるべきタイミングで「タイムストップ」状態に入ると、「スーパーセンス·パーティクル」が現れます。キャラクターの身体で「スーパーセンス·パーティクル」を遮るようにカメラを調整すると、それを獲得して「スーパーセンススキル」を発動し、「フェーイズの助力」をランダムに獲得できます。",
                 "Reward": [
                     201,
                     114038,
@@ -44,9 +44,9 @@ var _eventvers = [
             },
             {
                 "_id": 5183,
-                "Name": "Feline Fortress Furrdyssey",
-                "Desc": "Your recent travels have seen you and Paimon encounter all manner of strange creatures, but in light of various factors, Paimon would still like to have some fun with cats.<br>As such, you intend to return to Mondstadt and drop by The Cat's Tail...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Your recent travels have seen you and Paimon encounter all manner of strange creatures, but in light of various factors, Paimon would still like to have some fun with cats.<br>As such, you intend to return to Mondstadt and drop by The Cat's Tail...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"As Light Rain Falls Without Reason\" and the World Quest \"A Teapot to Call Home Part I\" for a better experience.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>A new stage will unlock each day for the first five days after the event starts. After you have furnished each Fluffy Feline Home, you can place food within the cat feeding bowl to call the corresponding cat. Once the Feline Favor value has reached its limit, you can call a special cat, and after completing its relevant quest, you can unlock a corresponding stage.<br>Set up your Fluffy Feline Homes with care to meet certain targets for Comfiness, Durability, and Aesthetics. You are required to select 1 suitable furnishing of each type and cause the overall area to fit the three attribute requirements exactly.<br>When playing with cats at the Throne of Meower, you must touch different parts of the cats to pet them and raise their Friendship level.",
+                "Name": "モフモフの城、にゃん冒険！",
+                "Desc": "ここ最近の旅で、あなたとパイモンは不思議な動物たちにたくさん出会ってきた。いろいろと考えた末に、パイモンはどうしても猫ちゃんたちと遊びたくなったようだ。<br>そこで、あなたたちはモンドに戻り、キャッツテールに行くことにした…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>ここ最近の旅で、あなたとパイモンは不思議な動物たちにたくさん出会ってきた。いろいろと考えた末に、パイモンはどうしても猫ちゃんたちと遊びたくなったようだ。<br>そこで、あなたたちはモンドに戻り、キャッツテールに行くことにした…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク20以上、かつ魔神任務「龍と自由の歌」をクリア。（魔神任務「ゆえなく煙る霧雨のように」、世界任務「翠石の玉壺·其の一」をクリア後にプレイしていただくことで、より良いイベント体験をお楽しみいただけます。）<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>イベント開始後の5日間、毎日新しいステージが開放されます。各ステージの「ふわふわ猫ハウス」を配置した後は、キャットボウルに食べ物を入れることで、そのステージの猫を呼び寄せることができます。猫のわくわく度が上限に達すると、特殊な猫を1匹呼び寄せられます。対応する任務をクリアすると、ステージが開放されます。<br>「ふわふわ猫ハウス」を配置する際には、適切な調度品を組み合わせて目標を達成する必要があります。調度品には快適さ、耐久性、美しさの3つのステータスがあります。各タイプの調度品から適切なものを1つ選択し、エリア全体の3つのステータスが、ちょうどニーズに合う形になるよう配置する必要があります。<br>「ニャオニャ王座」で猫と遊ぶ時に、いろんな部位を触ったり撫でたりしてあげることで、懐き具合を上げることができます。",
                 "Reward": [
                     201,
                     362264,
@@ -61,9 +61,9 @@ var _eventvers = [
             },
             {
                 "_id": 5184,
-                "Name": "Rolling Crossfire",
-                "Desc": "The \"Genius Inventor\" of the Gardes has created a new kind of remote cannon. In order to test its combat effectiveness, they are looking for professionals to participate in firing experiments...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>The \"Genius Inventor\" of the Gardes has created a new kind of remote cannon. In order to test its combat effectiveness, they are looking for professionals to participate in firing experiments...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>A new stage will unlock each day for the first five days after the event starts. Score a certain number of points in the previous stage to open the following one.<br>You must control the turret remotely and defeat as many of the endless hordes of Slimes that show up as possible to earn more points.",
+                "Name": "ポヨコロ·クロスファイア",
+                "Desc": "警察隊の「天才発明家」が新型のリモート砲台を開発した。実戦におけるこの砲台の働きをテストするために、彼らは特別な射撃実験に参加してくれるエキスパートを募集しているようだ…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>警察隊の「天才発明家」が新型のリモート砲台を開発した。実戦におけるこの砲台の働きをテストするために、彼らは特別な射撃実験に参加してくれるエキスパートを募集しているようだ…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク20以上、かつ魔神任務「龍と自由の歌」をクリア。<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>イベント開始後の5日間、毎日新しいステージが開放されます。前提ステージで一定のポイントを獲得すると次のステージを開放できます。<br>リモート装置で砲台を操作し、なるべく多くのスライムを倒して高得点を目指しましょう。",
                 "Reward": [
                     201,
                     104003,
@@ -83,9 +83,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 5188,
-                "Name": "Specially-Shaped Saurian Search",
-                "Desc": "One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>One day, you and Paimon receive a mysterious commission from the Adventurers' Guild: \"Protagonist Wanted.\" You set off on a new journey, searching for wondrous companions...<br><br><color style='color:#D3BC8EFF'>Eligibility Requirements</color><br>Reach Adventure Rank 30, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>After the first day of the event, a new part of the quest will begin every two days. Complete the quest to unlock the associated challenge, until the entire quest has been unlocked on day 7.<br>During challenges, Travelers can select the difficulty and their \"Negotiation Strategies.\"<br>Different evaluations will be given based on the difficulty of the challenge chosen and the Negotiation Strategies employed, and rewards will be awarded based on the evaluation earned.",
+                "Name": "異種サウリアン巡訪戦記",
+                "Desc": "ある日、あなたとパイモンは冒険者協会で「主人公を探す」という謎の依頼を受け、不思議な仲間を探す旅に出た…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>ある日、あなたとパイモンは冒険者協会で「主人公を探す」という謎の依頼を受け、不思議な仲間を探す旅に出た…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク30以上、かつ魔神任務「龍と自由の歌」をクリア。<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>イベント開始後、2日ごとに新たな任務が開放され、完了すると対応する挑戦に挑むことができます。7日目に全ての挑戦が開放されます。<br>挑戦中、旅人は挑戦難易度と「交渉戦略」を調整できます。<br>選択した難易度と戦略によって挑戦クリア時に獲得する評価が変わり、それに応じて報酬を受け取れます。",
                 "Reward": [
                     201,
                     104003,
@@ -98,9 +98,9 @@ var _eventvers = [
             },
             {
                 "_id": 2030,
-                "Name": "Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness",
-                "Desc": "On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>On a certain day, you and Paimon receive an invitation sent by one Arataki Itto, inviting you to take part in an event. Spurred onward by the unbridled passion within, you embark on a journey to Watatsumi Island..<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 30 and complete the following prerequisite quest: \"Ritou Escape Plan.\" Complete the Story Quests \"Taurus Iracundus Chapter: Act I\" and \"Imperatrix Umbrosa Chapter: Act II\" to get the best experience from this event.<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>The \"Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness\" is split into 3 main stages:<br><br>Stage 1: Xtreme Carnival Ensemble<br>Use instruments to play music freely.<br><br>Stage 2: Trillion Trinket Trawl<br>Collect items based on Dvorak's list, and help him make everything the set needs.<br><br>Stage 3: A Meeting of Melodies<br>Converse with music enthusiasts by listening to and restoring melodies by filling in the missing notes. Then, invite them to participate in the music festival.",
+                "Name": "荒瀧·生命のロックイリデッセンスビッグツアー",
+                "Desc": "ある日、「荒瀧一斗」から祭りへの招待状が届いた。情熱的な招待状を読んだあなたたちは、海祇島へと向かうことに…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>ある日、「荒瀧一斗」から祭りへの招待状が届いた。情熱的な招待状を読んだあなたたちは、海祇島へと向かうことに…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク30以上、かつ魔神任務「離島脱出計画」をクリア。（伝説任務「天ノ牛の章 第一幕」、「天下人の章 第二幕」クリア後にプレイしていただくと、より良いプレイ体験の上でイベントをお楽しみいただけます）。<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>「荒瀧·生命のロックイリデッセンスビッグツアー」は3つのテーマに分かれています。<br><br>テーマ1·「極思狂乱の大合奏」<br>楽器を使って自由に曲を演奏しましょう。<br><br>テーマ2·「万千珍品の大収集」<br>ドヴォルザークのリストに従って必要なものを集め、会場の飾りつけに必要なものを作る手伝いをしましょう。<br><br>テーマ3·「音韻律動の大交流」<br>メロディーを聴き、欠けている音符を復元します。音楽の愛好家たちと交流して、より大勢の人を祭りに招待しましょう。",
                 "Reward": [
                     201,
                     104319,
@@ -117,9 +117,9 @@ var _eventvers = [
             },
             {
                 "_id": 5189,
-                "Name": "Vibro-Crystal Applications",
-                "Desc": "Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\"<br>Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced and defeat your enemies with ease.",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Two engineers from Fontaine have arrived at the outskirts of The Chasm to develop economically viable products on the basis of Vibro-Crystal theory, and thus have decided that they require more data on the harmonic resonance between these \"Vibro-Crystals.\" Connect Transmitter and Receiver Crystals to try out the various harmonic responses produced, allowing you to defeat your foes with ease and obtain great rewards.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 28 and complete the Archon Quest \"Rite of Parting.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>For the first 6 days of the Vibro-Crystal Applications event, one new challenge will be unlocked each day. During each challenge, you can use trial characters provided by the event or your own to set up two parties and complete the first and second halves of each combat trial.<br><br>Vibro-Crystal Resonance: Each group in each stage can configure their own Vibro-Crystal setup to obtain different combat buffs. Vibro-Crystals are divided into two types:<br>· Transmitter Crystals govern the triggers for the buff effects.<br>· Receiver Crystals govern the effects once the conditions are met.<br>Activate the Transmitter Crystals to obtain the buffs from the Receiver Crystals.<br>When multiple \"Transmitter Crystals\" are connected to the same \"Receiver Crystal,\" the effect triggered by using different conditions in the challenge will stack, giving a small boost to the stacked effect. For more details, please view the Vibro-Crystal Harmonics page.<br><br>The goal of the challenge is to defeat as many opponents as possible within the time limit to score points. When the challenge ends, you will receive insignias based on this score.<br><br>Food and other items are not available during the Vibro-Crystal Applications challenges.",
+                "Name": "振晶の応用研究",
+                "Desc": "璃月を訪れたフォンテーヌのエンジニア2人が、層岩巨淵の外で「振晶」という名の宝石の間に現れる「映射」反応を研究しているようだ。どうやら、その実験データをたくさん集めて、「振晶」の原理を利用した製品を発明し、経済面を潤そうとしているらしい。<br>「発振晶」と「受振晶」を組み合わせて様々な反応を試し、敵をどんどん倒そう。",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>璃月を訪れたフォンテーヌのエンジニア2人が、層岩巨淵の外で「振晶」という名の宝石の間に現れる「映射」反応を研究しているようだ。どうやら、その実験データをたくさん集めて、「振晶」の原理を利用した製品を発明し、経済面を潤そうとしているらしい。「発振晶」と「受振晶」を組み合わせて各種映射効果を試し、より多くの敵を倒してさまざまな報酬を手に入れよう。<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク28以上、かつ魔神任務「送仙」をクリア。<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>イベント「振晶の応用研究」の開始日から6日間、毎日1つずつ新たな挑戦が開放されます。挑戦では、イベントのお試しキャラクターと所有キャラクターの中から2チームを編成し、前半と後半の戦闘実験に参加します。<br><br>振晶共鳴：それぞれのステージを挑戦するチーム毎に「振晶」セットを配置でき、さまざまな強化効果を獲得できます。「振晶」は以下の2種類に分かれています。<br>·「発振晶」：強化効果を発動するための条件となります。<br>·「受振晶」：条件を満たしたときに強化効果を発動します。<br>「発振晶」を活用して「受振晶」の強化効果を獲得しましょう！<br>一つの「受振晶」が複数の「発振晶」と連結している場合、別の条件で発動された効果は重ね掛けができます。重ね掛けされた効果は僅かに強化されます。詳しくは「振晶映射」画面にてご確認ください。<br><br>制限時間内にできるだけ多くの敵を倒してポイントを獲得するのが本挑戦の目的です。挑戦終了後は、ポイントに応じてメダルを受け取ることができます。<br><br>イベント「振晶の応用研究」挑戦中は、食べ物などのアイテムが使えなくなります。",
                 "Reward": [
                     201,
                     104003,
@@ -133,9 +133,9 @@ var _eventvers = [
             },
             {
                 "_id": 5190,
-                "Name": "Windtrace: Seekers and Strategy",
-                "Desc": "The game that passes down Mondstadt's history, Windtrace, is open once more in a new form!<br>Play as the resisting Rebels and evade capture by the Hunter sent by the aristocracy by competing against one another in the Contested Zones until the hour of the hunt ends and obtain Windtrace Coins during the game to earn various rewards.",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Summary</color><br>Gygax of Mondstadt has been improving Windtrace, adding all sorts of new design elements and renaming it \"Windtrace: Seekers and Strategy.\" Now, he is also calling for volunteer test players. Take part to obtain Windtrace Coins and unlock different levels of rewards.<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 to take part in \"Windtrace: Seekers and Strategy.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>1. On each of the six days of the event after it has begun, the maximum number of Windtrace Coins you can collect is increased by 1,000.<br>2. You can earn Windtrace Coins in Solo Mode and matchmade games alongside up to 2 friends. If you use the latter method, all the members of your party will be Rebels. You will be unable to obtain Windtrace Coins while playing together with 3 friends.",
+                "Name": "風の行方·妙策の陣",
+                "Desc": "モンドの歴史をなぞらえた伝統ある催し、「風の行方」が新たな形で再登場！<br>プレイヤーはそれぞれ、反抗組織の「レンジャー」と旧貴族の「ハンター」に扮して、狩りの時間が終わるまで「廻旋の地」で競い合う。ゲームをプレイして「追跡コイン」を手に入れ、各種報酬をゲットしよう！",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>モンド城のガイガックスは、自分が考案した「風の行方」を改良して新たな内容を取り入れた——その名も「風の行方·妙策の陣」。そして現在、それを試遊してくれるプレイヤーを募集している。参加すると、各段階の報酬開放に使える「追跡コイン」を獲得できる。<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク20以上で、イベント「風の行方·妙策の陣」に参加できます。<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>1.イベント開始から6日間、毎日「追跡コイン」の獲得上限数が1000枚ずつ増えていきます。<br>2.ソロ、または1～2名のフレンドと一緒に「マッチング」に参加でき、プレイすると「追跡コイン」を獲得できます。フレンド1～2名と一緒にマッチングに参加した場合、フレンドは全員レンジャーになります。3名のフレンドと一緒にチームを組んでプレイした場合、「追跡コイン」は獲得できません。",
                 "Reward": [
                     201,
                     104003,
@@ -152,9 +152,9 @@ var _eventvers = [
         "Events": [
             {
                 "_id": 5191,
-                "Name": "Spino Doubleblaster",
-                "Desc": "In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>In an unremarkable part of Belleau Region, you and Paimon hear a loud boom...<br><br><color style='color:#D3BC8EFF'>Eligbility</color><br>Reach Adventure Rank 20, and complete the Archon Quest \"Song of the Dragon and Freedom.\"<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>Activate the water cannon with a most peculiar appearance and hit the floating targets to complete timed shooting challenges. After the event begins, 2 new challenges will be unlocked every day for the first 4 days.",
+                "Name": "スプラッシュ·デュエット",
+                "Desc": "ブロー地区の片隅で轟音が鳴り響き、それがあなたとパイモンの耳に届いた…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>ブロー地区の片隅で轟音が鳴り響き、それがあなたとパイモンの耳に届いた…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color>冒険ランク20以上、かつ魔神任務「龍と自由の歌」をクリア。<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>特別にデザインされたウォーターキャノンを駆使して、空に浮かぶ標的を撃ち抜き、時間制限のシューティングゲームをクリアしましょう。最初の4日間、毎日新しい挑戦が2つずつ開放されていきます。JP0B",
                 "Reward": [
                     201,
                     393185,
@@ -168,8 +168,8 @@ var _eventvers = [
             },
             {
                 "_id": 5192,
-                "Name": "Endless Forms Most Martial",
-                "Desc": "The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!",
+                "Name": "千変万化の豪傑譚",
+                "Desc": "戦場の環境とは常に変わり続けるもの。臨機応変することこそ、勝利の秘訣である。<br>設定された位相特性を活かし、最も適したチームを組んで手早く勝利を勝ち取ろう！JP0E",
                 "Intro": "<color style='color:#D3BC8EFF'>Event Details</color>The battlefield is constantly changing and never static. Only by grasping new opportunities as they arise can victory be guaranteed.<br>Set up a suitable party based on the special characteristics and effects present, using the advantages they grant to secure your triumph!<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20.<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>Travelers need to set up appropriate teams to participate in challenges using their characters and trial characters provided.<br><br>During challenges, Travelers need to defeat opponents using the specified methods. Defeating opponents any other way will not count towards challenge completion. In addition, Food and other items may not be used during the challenges.",
                 "Reward": [
                     201,
@@ -185,9 +185,9 @@ var _eventvers = [
             },
             {
                 "_id": 2031,
-                "Name": "Mutual Security Enhancing Simulation",
-                "Desc": "In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>In order to improve the security situation throughout Teyvat, the Millelith and the armed forces of neighboring nations are working together to hold a cooperative wargame, seeking ways to improve their tactics...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20 and complete the quest \"Song of the Dragon and Freedom.\" (Complete the Archon Quest \"Masquerade of the Guilty\" to get the best experience from this event.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>There are two types of stages in \"Mutual Security Enhancing Simulation\": Assault scenarios and Defense scenarios. Travelers must carefully consider the objectives, analyze enemy formations, and select units to deploy to complete challenges.<br>Gain Analysis Progress from completing challenges, which can be used to unlock various goods and rewards.",
+                "Name": "堅守演習",
+                "Desc": "テイワット各地の治安を改善するため、千岩軍は友好関係にある近隣諸国の軍隊と共に合同演習を行い、よりよい戦法を模索しているらしい…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>テイワット各地の治安を改善するため、千岩軍は友好関係にある近隣諸国の軍隊と共に合同演習を行い、よりよい戦法を模索しているらしい…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color>冒険ランク20以上、かつ魔神任務「龍と自由の歌」をクリア。（魔神任務「罪人の円舞曲」をクリア後にプレイしていただくことで、より良いイベント体験をお楽しみいただけます。）<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>「堅守演習」のステージは「攻撃演習」と「防衛演習」の2種類に分かれています。想定した目標を調べ、敵の編成を分析し、兵棋を選んで編成して挑戦を始めましょう。<br>演習挑戦をクリアすると、「分析進捗」を獲得し、貴重な物資や報酬などと交換できます。JP0B",
                 "Reward": [
                     201,
                     104319,
@@ -205,9 +205,9 @@ var _eventvers = [
             },
             {
                 "_id": 5199,
-                "Name": "Record of Reflective Writing",
-                "Desc": "Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...",
-                "Intro": "<color style='color:#D3BC8EFF'>Event Guidelines</color><br>Upon returning to Mondstadt, you encounter a light novelist. Following her script, you embark on a wondrous journey of reading and reverie...<br><br><color style='color:#D3BC8EFF'>Eligibility</color><br>Reach Adventure Rank 20. (Complete the Archon Quest \"Omnipresence Over Mortals\" first to get the best experience from this event.)<br><br><color style='color:#D3BC8EFF'>Event Rules</color><br>For the first 6 days of the event, a new challenge will unlock every day. During the first five stages, Travelers will need to use the designated characters to complete the challenge. During the sixth stage, Travelers may choose two characters from among the designated characters to complete the challenge.<br><br>The objective of the challenge is to collect as many Labyrinth Coins as possible to earn points within the time limit while avoiding mechanisms firing curtains of bullets. During each stage, Adventure Skills can be used to assist you. In addition, characters cannot use Elemental Bursts, Food, or Gadgets during challenges.",
+                "Name": "ペンと空想の旅",
+                "Desc": "モンドに戻ったあなたたちは、ある娯楽小説の作家に会った。彼女が贈る物語に沿って、あなたたちは不思議な読書体験と空想の旅に出ることになる…",
+                "Intro": "<color style='color:#D3BC8EFF'>【イベント説明】</color><br>モンドに戻ったあなたたちは、ある娯楽小説の作家に会った。彼女が贈る物語に沿って、あなたたちは不思議な読書体験と空想の旅に出ることになる…<br><br><color style='color:#D3BC8EFF'>【参加条件】</color><br>冒険ランク20以上。（魔神任務「千手百目の浮世」をクリア後にプレイしていただくことで、より良いイベント体験をお楽しみいただけます。）<br><br><color style='color:#D3BC8EFF'>【イベントルール】</color><br>イベントの開始日から6日間、1日毎に1つずつ新たな挑戦が開放されます。最初の5つのステージ、指定したキャラクターを使って挑戦をクリアする必要があります。ステージ6では、指定したキャラクターから任意の2名を選択して挑戦をクリアします。<br><br>挑戦目標は制限時間内に、迷宮内の弾幕などの仕掛けを回避しながら、できるだけ多くの迷宮コインを拾ってポイントを獲得することです。各ステージの挑戦では、冒険テクニックを利用して強力な助力を得ることができます。また、挑戦中、キャラクターの元素爆発、食べ物、便利アイテムは使用できません。JP0B",
                 "Reward": [
                     201,
                     104003,
@@ -225,73 +225,73 @@ var _items = {
     "201": {
         "_id": 201,
         "R": 5,
-        "Name": "Primogem",
-        "Desc": "A primordial crystalline gem that's beyond the mundane world. Shines with the condensed hopes and dreams of universes that once were.",
+        "Name": "原石",
+        "Desc": "世界を超越した原初の晶石。暗闇の宇宙の中で、主無き夢と希望が結び合わさってできた光。",
         "Src": [],
         "Icon": "UI_ItemIcon_201"
     },
     "202": {
         "_id": 202,
         "R": 3,
-        "Name": "Mora",
-        "Desc": "Common currency. The one language everybody speaks.",
+        "Name": "モラ",
+        "Desc": "大陸で流通しているお金。世界で通用する共通言語、誰でも理解できる貴金属。",
         "Src": [
-            "Blossom of Wealth Revitalization Reward"
+            "蔵金の花で獲得"
         ],
         "Icon": "UI_ItemIcon_202"
     },
     "1055": {
         "_id": 1055,
         "R": 4,
-        "Name": "Gorou",
-        "Desc": "The great general of Watatsumi Island's forces. He is deeply trusted by his subordinates.",
+        "Name": "ゴロー",
+        "Desc": "海祇島軍隊の大将で、部下から厚く信頼されている。",
         "Src": [
-            "Wish"
+            "祈願"
         ],
         "Icon": "UI_AvatarIcon_Gorou_Card"
     },
     "104003": {
         "_id": 104003,
         "R": 4,
-        "Name": "Hero's Wit",
-        "Desc": "Character EXP material. Gives 20000 EXP.<br>These experiences are extremely precious for a pilgrim traveling through Teyvat in order to be closer to Celestia.",
+        "Name": "大英雄の経験",
+        "Desc": "キャラクターのLvUP用アイテム、使用すると経験値20000を獲得できる。<br>天空の島を目指して、大陸を巡礼するために貴重なもの。",
         "Src": [
-            "Random Event Reward",
-            "Blossom of Revelation Revitalization Reward",
-            "Exchanged from the Realm Depot"
+            "事件解決報酬",
+            "啓示の花で獲得",
+            "洞天百貨で交換"
         ],
         "Icon": "UI_ItemIcon_104003"
     },
     "104012": {
         "_id": 104012,
         "R": 2,
-        "Name": "Fine Enhancement Ore",
-        "Desc": "Weapon EXP material. Gives 2,000 EXP.<br>For reasons unknown, this special and refined ore can be absorbed by weapons to greatly increase their strengths.",
+        "Name": "仕上げ用良鉱",
+        "Desc": "武器のLvUP用アイテム、使用すると経験値2000を獲得できる。<br>特殊な精錬鉱石の塊。これを吸い込むことにより、武器がさらに強くなる。",
         "Src": [
-            "Forged",
-            "Random Event Reward"
+            "鍛造で獲得",
+            "クエストクリア報酬"
         ],
         "Icon": "UI_ItemIcon_104012"
     },
     "104013": {
         "_id": 104013,
         "R": 3,
-        "Name": "Mystic Enhancement Ore",
-        "Desc": "Weapon EXP material. Gives 10,000 EXP.<br>Legend has it that this refined ingot contains the memories of battles that had taken place in the land. The weapons that benefit from these memories naturally become sentient.",
+        "Name": "仕上げ用魔鉱",
+        "Desc": "武器のLvUP用アイテム、使用すると経験値10000を獲得できる。<br>この大地にあった戦いの記憶をもつ精錬鉱石の塊。これを吸い込むことにより、武器も魂を持つようになる。",
         "Src": [
-            "Forged",
-            "Random Event Reward"
+            "鍛造で獲得",
+            "クエストクリア報酬"
         ],
         "Icon": "UI_ItemIcon_104013"
     },
     "104111": {
         "_id": 104111,
         "R": 2,
-        "Name": "Agnidus Agate Sliver",
-        "Desc": "Character Ascension material.",
+        "Name": "炎願のアゲート·砕屑",
+        "Desc": "キャラクターの突破用アイテム。",
         "Src": [
-            "Check the Enemies Tab in the Adventurer Handbook",
-            "Purchase from the Souvenir Shop"
+            "冒険の証·討伐タブ表示",
+            "記念品ショップで交換"
         ],
         "Icon": "UI_ItemIcon_104111",
         "Link": 1
@@ -299,11 +299,11 @@ var _items = {
     "104112": {
         "_id": 104112,
         "R": 3,
-        "Name": "Agnidus Agate Fragment",
-        "Desc": "Character Ascension material.<br>\"A pilgrimage for a wish; a battle to earn a name...\"",
+        "Name": "炎願のアゲート·欠片",
+        "Desc": "キャラクターの突破用アイテム。<br>「願いを叶えるために旅立つ、最強になるために戦う…」",
         "Src": [
-            "Check the Enemies Tab in the Adventurer Handbook",
-            "Crafted"
+            "冒険の証·討伐タブ表示",
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_104112",
         "Link": 1
@@ -311,10 +311,10 @@ var _items = {
     "104302": {
         "_id": 104302,
         "R": 3,
-        "Name": "Guide to Freedom",
-        "Desc": "Talent Level-Up material.<br>Freedom is the spirit of the land of the wind.<br>The freedom of travel is one of such. It is the freedom to traverse the land freely without being obstructed.",
+        "Name": "「自由」の導き",
+        "Desc": "天賦育成素材。<br>風の国の精神は自由である。<br>自由その2、旅する自由、すなわち蒼翠なる土地で自由気ままに通行し、邪魔されない自由。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_104302",
         "Link": 1
@@ -322,10 +322,10 @@ var _items = {
     "104303": {
         "_id": 104303,
         "R": 4,
-        "Name": "Philosophies of Freedom",
-        "Desc": "Talent Level-Up material.<br>Freedom is the spirit of the land of the wind.<br>To sing is one such freedom. To sing on the land created by the Anemo Archon is to send your heart away with the song on the wind.",
+        "Name": "「自由」の哲学",
+        "Desc": "天賦育成素材。<br>風の国の精神は自由である。<br>自由その3、歌う自由、すなわち風神が作った美しい場所で歌い、風のように自分の心を自由にすること。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_104303",
         "Link": 1
@@ -333,10 +333,10 @@ var _items = {
     "104311": {
         "_id": 104311,
         "R": 3,
-        "Name": "Guide to Prosperity",
-        "Desc": "Talent Level-Up material.<br>Prosperity is the people's pursuit in the land of Geo.<br>Prosperity is the promise made by Liyue to its children: To repay the hard-working laborers with enough gold to brighten up this land.",
+        "Name": "「繁栄」の導き",
+        "Desc": "天賦育成素材。<br>岩の国が追い求めるものは繁栄である。<br>繁栄は璃月がその民に対する約束である。働き者には繁栄を、この土地には黄金を。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_104311",
         "Link": 1
@@ -344,10 +344,10 @@ var _items = {
     "104319": {
         "_id": 104319,
         "R": 5,
-        "Name": "Crown of Insight",
-        "Desc": "A precious Talent Level-Up material.<br>Once a medium for the storage and transfer of wisdom in ancient times. Now, wisdom is found in ancient texts and in profound speech. Nevertheless, this Crown of Insight must still be able to impart some transcendent power and wisdom to its bearer.",
+        "Name": "知恵の冠",
+        "Desc": "天賦のLvUpに必要なレア素材。<br>遥か昔に、知恵の伝承に使用していた儀式の器具。現在、知恵はすでに言語や典籍と一体化している。しかし「知恵の冠」に残された力と知識は今の人に偉大なる突破をもたらしてくれる。",
         "Src": [
-            "Limited-Duration Event Reward"
+            "期間限定イベント報酬"
         ],
         "Icon": "UI_ItemIcon_104319",
         "Link": 1
@@ -355,10 +355,10 @@ var _items = {
     "104322": {
         "_id": 104322,
         "R": 4,
-        "Name": "Philosophies of Transience",
-        "Desc": "Talent Level-Up material.<br>Transience is the dream of the nation of thunder.<br>The fleeting nature of this mortal world is the essence of beauty, for are our lives in this world not akin to the levin flash? Yet the might of the divine comes suddenly, and before the roar of eternity, who can stand?",
+        "Name": "「浮世」の哲学",
+        "Desc": "天賦育成素材。<br>雷の国が抱く夢は浮世である。<br>浮世の儚さは人生の美しさの本質。人の一生、この世にとっては稲光の如く。神威は刹那に顕現する。だが、その永遠の威圧に耐えられる者はこの世にいるのだろうか？",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_104322",
         "Link": 1
@@ -366,10 +366,10 @@ var _items = {
     "104339": {
         "_id": 104339,
         "R": 3,
-        "Name": "Guide to Equity",
-        "Desc": "Talent Level-Up Material.<br>The shore of the Nation of Water is equity.<br>Equity is the foundation upon which Fontaine was founded. Equity forms the standard of the law. If law loses the essence of equity, it will become a chessboard played for profit.",
+        "Name": "「公平」の導き",
+        "Desc": "天賦育成素材。<br>水の国の堤は公平である。<br>公平はフォンテーヌが成り立つ礎となる。公平は法律の基準を形作っている。もし法律が公平という本質を失えば、必ず貪欲をむさぼる駒になってしまうだろう。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_104339",
         "Link": 1
@@ -377,18 +377,18 @@ var _items = {
     "105002": {
         "_id": 105002,
         "R": 3,
-        "Name": "Sanctifying Unction",
-        "Desc": "Artifact EXP material. Gives 2,500 EXP.<br>Material that contains the distilled essence of great power. It can contribute to the enhancement of artifacts.",
+        "Name": "祈聖のオイル",
+        "Desc": "聖遺物強化用の素材、使用すると経験値2500を獲得できる。<br>大量のエネルギーが秘められた精髄。聖遺物の強化に使える。",
         "Src": [],
         "Icon": "UI_ItemIcon_105002"
     },
     "114003": {
         "_id": 114003,
         "R": 4,
-        "Name": "Fragment of Decarabian's Epic",
-        "Desc": "Weapon Ascension Material.<br>Andrius once declared war upon Decarabian, but failed to even scratch the capital of the Lord of the Tower. If it were not for the song of freedom that shattered the city in an instant, Decarabian's dream would have gone on forever.",
+        "Name": "高塔の王の断片",
+        "Desc": "武器に突破の力を付与する材料。<br>「アンドリアス」はかつて高塔の王に宣戦布告をしたが、王都にダメージを与えることはできなかった。「自由」がこの都市を崩れさせなかったら、ここの全てはまだ夢を見続けていただろう。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114003",
         "Link": 1
@@ -396,10 +396,10 @@ var _items = {
     "114014": {
         "_id": 114014,
         "R": 3,
-        "Name": "Lustrous Stone from Guyun",
-        "Desc": "Weapon Ascension Material.<br>The learned know that Guyun Stone Forest is far more than simply a miraculous sight on the sea to behold: It is the cemetery of the former gods of Liyue. Hatred and filth have periodically risen up from it, but all have been subdued by a demon-conquering young man.",
+        "Name": "孤雲寒林の輝岩",
+        "Desc": "武器に突破の力を付与する材料。<br>事情を知っている人にとって、孤雲閣は楽しい観光名所ではなく、かつての璃月の神々の墓園である。確かに周期的に不吉な汚れが沸き上がるが、それは全て魔物を退治する少年によって片付けられた。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114014",
         "Link": 1
@@ -407,10 +407,10 @@ var _items = {
     "114038": {
         "_id": 114038,
         "R": 3,
-        "Name": "Iron Talisman of the Forest Dew",
-        "Desc": "Weapon Ascension Material.<br>Later, the Lord of Verdure taught people the mystery of the forging of black iron. The innocent mortals thus grasped the knowledge of using fire to forge blades.<br>The Lord of Verdure took pleasure in their knowledge — Lethal as fire and blades were to her, they made ordinary people powerful.",
+        "Name": "静謐な森のしずくの鉄符",
+        "Desc": "武器に突破の力を付与する材料。<br>その後、草木の主は黒鉄を鍛造する奥義を人々に授けた。そのおかげで、純粋な凡人も火と刃に関する知識を得られた。<br>火と金属は己を傷つけ、凡人の力を増してしまうにも関わらず、草木の主はこのことを喜んだ。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114038",
         "Link": 1
@@ -418,10 +418,10 @@ var _items = {
     "114042": {
         "_id": 114042,
         "R": 3,
-        "Name": "Oasis Garden's Kindness",
-        "Desc": "Weapon Ascension Material.<br>In the literature buried deep beneath the yellow sands, the Lord of Flowers was the Mistress of Dreams.<br>She bestowed dreams upon the exiled, the manic, and the foolish. In those dreams, they were presented with their dearest delights. Burdened by the brutality of reality, they were fascinated by the charm of the Lord of Flowers and captivated by her beauty and care.",
+        "Name": "オアシスガーデンの恩恵",
+        "Desc": "武器に突破の力を付与する材料。<br>黄砂に埋もれた古代の文献によると、花の王者は夢の女主人のようだ。<br>彼女はかつて、追放された者、狂気の者、痴呆の者に夢を示し、夢の中で彼らに甘い喜びを授けた。たとえ人々が手に持つものが、黒鉄でできた空っぽのお碗だけであったとしても、彼らは花の女王の魅力に圧倒され、その美しい姿や溢れんばかりの施しに深く酔いしれているのだ。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114042",
         "Link": 1
@@ -429,10 +429,10 @@ var _items = {
     "114046": {
         "_id": 114046,
         "R": 3,
-        "Name": "Remnant Glow of Scorching Might",
-        "Desc": "Weapon Ascension Material.<br>To weave together myriad thoughts and reign over countless souls — this is the essence of power.<br>However, power is not cold-blooded tyranny. Its true ideal, at its heart, is to create a utopia free of worry, schemes, and slavery.<br>It was just as the silent lord saw in the crystal's secrets, and just as the lost companion had once taught.<br>The dark insect insignia and the steel judgment thus laid the foundations of the kingdom's rules.",
+        "Name": "烈日権威の残光",
+        "Desc": "武器に突破の力を付与する材料。<br>幾千もの思いを紡ぎ、幾千もの魂を統制する。これがいわゆる「権威の道」である。<br>しかし、権威の道とは冷酷な暴政ではない。その目的はまさに、最も深層なるところ——誰も苦しまない、迫害がなく、奴隷を必要としない、真の楽土を作ること。<br>沈黙の王が水晶の秘密を通して目にしたすべてのように、また、すでに消え去った伴侶からの教えのように。<br>玄色の虫の印章と鉄色の裁決は、こうして王国の規則の礎となったのである。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114046",
         "Link": 1
@@ -440,10 +440,10 @@ var _items = {
     "114050": {
         "_id": 114050,
         "R": 3,
-        "Name": "Chapter of an Ancient Chord",
-        "Desc": "Weapon Ascension Material.<br>Legends say that the survivors of that ancient dynasty once cast a harp out of black iron to commemorate and mourn.<br>A harp cast of black iron cannot be played. To mourn that ancient dynasty that was once so proud of its golden music, those remaining forged this heavy instrument and its yet weightier silence.<br>But no matter what, the black iron harp remained as silent as that lost era.",
+        "Name": "悠久の弦の断章",
+        "Desc": "武器に突破の力を付与する材料。<br>伝説によると、古代王朝の遺民は記念と弔うために、黒鉄でハープを作った。<br>黒鉄で作られたハープは音を奏でられない。金色を誇りにしていた古代王朝を弔うために、遺民たちはこれら重くて沈黙する楽器を作った。<br>だがそれでも、あの沈黙した時代のように、黒鉄は音を奏でられなかった。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114050",
         "Link": 1
@@ -451,10 +451,10 @@ var _items = {
     "114054": {
         "_id": 114054,
         "R": 3,
-        "Name": "Sublimation of Pure Sacred Dewdrop",
-        "Desc": "Weapon Ascension Material.<br>\"Life that came from the primordial sea is inevitably fated to return to it.\" Thus spoke the Harmost Boethius. \"But there are infinite possibilities for humans to transcend, and even the waters of the primordial sea cannot completely dissolve them...\"<br>The arrogant usurper once attempted to mix insoluble Ichor with pure water, to contain wisdom and memories, allowing his subjects and servants to discard their physical bodies, and obtain independent, eternal lives.<br>But the pain of severing soul and body cannot be endured by any ordinary life, and the usurper's order tore apart and shattered souls...<br>The Ichor was dyed black by the crying and howling of so many souls, and it lost its harmony and wisdom, leaving only chaos and madness.",
+        "Name": "純聖な雫の昇華",
+        "Desc": "武器に突破の力を付与する材料。<br>「原始の海から生まれた生き物は、必ず同じ運命に帰るでしょう。」調律師のボエティウスはかつてこう語った。「しかし、何かを越えていく人間には無限の可能性が秘められていて、たとえ原始の胎海でも、それを全部溶かすことはできません…」<br>傲慢な僭主はかつて、民に肉体を捨て、独立した永遠の命を手に入れてもらうよう、知恵と記憶を保存する、純水に溶けないイーコールを作ろうとした。<br>だが、精神と肉体の転換による苦しみは、凡人には耐えられるものではなかった。僭主の命令はボロボロの魂を引き裂いた…<br>多くの魂の慟哭により、イーコールは黒く染められ、調和を失った精神には、混乱と狂気だけが残されていた。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114054",
         "Link": 1
@@ -462,10 +462,10 @@ var _items = {
     "114058": {
         "_id": 114058,
         "R": 3,
-        "Name": "Wine Goblet of the Pristine Sea",
-        "Desc": "Weapon Ascension Material.<br>What kind of empire can last for a thousand years? After returning from the kingdom of dragons, the usurper once pondered this question.<br>Combining the immortal stone with the Ichor essence extracted from primordial water, and carved into a race as black as iron — with arcane lithos for skin and Ichor for blood, never again fearing the curse of returning to the primeval past...<br>The silent golem still dreams the dream of the empire — not knowing it has been over a thousand years since the empire's obliteration.",
+        "Name": "無垢な海の酒盃",
+        "Desc": "武器に突破の力を付与する材料。<br>どのような帝国が千年にも続けられるだろう？龍の国から帰ってきた後、僭主はそう考えた。<br>不朽なる石と、原始の水から抽出されたイーコールを組み合わせ、黒い鉄のように固い種族を作り上げた——魔法の石を皮膚に、イーコールを血に。それから、野蛮に戻る呪いを恐れることはもうない…<br>沈黙する魔像は、未だに素晴らしい帝国の夢を見ている——いつの間にか、帝国の滅亡から千年も経ったのだが。",
         "Src": [
-            "Crafted"
+            "合成で獲得"
         ],
         "Icon": "UI_ItemIcon_114058",
         "Link": 1
@@ -473,51 +473,51 @@ var _items = {
     "220097": {
         "_id": 220097,
         "R": 4,
-        "Name": "Nightwind Horn",
-        "Desc": "This exquisite horn is a Fontainian instrument that can be used in performances, and was a gift from Dvorak to you.<br>They say the tones of the horn are both rich and mellow as well as gentle, like a gentle evening breeze blowing among a thicket of trees. So, Fontainian composers often use horns to vividly bring the imagery of hunters and forests to life. Without a doubt, this instrument is eminently suited to a musical gala celebrating \"life.\"",
+        "Name": "ナイトウィンド·ホルン",
+        "Desc": "使用すると演奏ができるフォンテーヌの楽器。ドヴォルザークが直々に旅人に贈ったもの。<br>ホルンの音色は豊かで柔らかく、まるで密林を吹き抜ける穏やかな夕風のようだと言われている。そのため、フォンテーヌの作曲家たちは、よくホルンを使って狩人や森などの束縛されない自由気ままな様と生き生きとしたイメージを表現する。このような楽器は間違いなく、「生命」をテーマにした音楽祭にピッタリだ。",
         "Src": [],
         "Icon": "UI_ItemIcon_220097"
     },
     "390524": {
         "_id": 390524,
         "R": 4,
-        "Name": "\"Site of Artful Ascension\"",
-        "Desc": "A detailed step-by-step blueprint for making a \"Site of Artful Ascension.\"<br>After using this item, you can view it in the Creation Screen.",
+        "Name": "「すばらしい錬金場」",
+        "Desc": "「『すばらしい錬金場』」の詳しい作り方が載っている設計図。<br>使用後、製作画面で確認することができる。",
         "Src": [],
         "Icon": "UI_ItemIcon_Home_Common"
     },
     "393185": {
         "_id": 393185,
         "R": 4,
-        "Name": "Improved Crococannon",
-        "Desc": "A detailed step-by-step blueprint for making an Improved Crococannon.<br>After using this item, you can view it in the Creation Screen.",
+        "Name": "「改良版ワニワニバンバンキャノン」JP0G",
+        "Desc": "「『改良版ワニワニバンバンキャノン』」の詳しい作り方が載っている設計図。<br>使用後、製作画面で確認することができる。JP0G",
         "Src": [],
         "Icon": "UI_ItemIcon_Home_Common"
     },
     "13426": {
         "R": 4,
-        "Name": "Dialogues of the Desert Sages",
-        "Desc": "A caduceus symbolizing the glory of alchemy, made from special alloys to match its special status. It is exceedingly rigid and heavy, and would probably hurt pretty bad if used as a cudgel.",
+        "Name": "砂中の賢者達の問答",
+        "Desc": "錬金術の栄光を象徴するケーリュケイオン。その特殊な位置づけから特別な合金が使われている。非常に剛性が高く重いため、これを使って人を殴ったらかなり痛そうだ。",
         "Icon": "UI_EquipIcon_Pole_Caduceus",
         "Type": 1
     },
     "15426": {
         "R": 4,
-        "Name": "Cloudforged",
-        "Desc": "A prototype for a standard-issue weapon the Yuheng commissioned from Blackcliff Forge after having analyzed the ancient mechanisms that protected the adeptal abode upon Tianheng.",
+        "Name": "築雲",
+        "Desc": "かつて天衡を守っていた仙人の仕掛けを解析した後、玉衡が黒岩場に鍛造を依頼した実験型制式兵器。JP1M",
         "Icon": "UI_EquipIcon_Bow_Ultimatum",
         "Type": 1
     },
     "410020": {
         "R": 4,
-        "Name": "Unexpectedly Adopted Fantastic Feline",
-        "Desc": "You met an unexpected guest during the Furball Fortress trial period and adopted a cat as a result. Analysis indicates that it seems to get along with you...",
+        "Name": "ひょんなことから引き取った不思議な猫",
+        "Desc": "「ネコモコの城」の事前準備期間中、予想外の客に出会い、引き取った猫。見たところ、この猫はあなたたちと気が合うようだ…",
         "Icon": "UI_DisplayItemIcon_410020",
         "Type": 2
     },
     "362264": {
-        "Name": "Throne of Meower",
-        "Desc": "A combination of cat furnishings forming the shape of a throne. It comes equipped with yarn ornaments beloved by cats and soft, comfy raspberry-red pallets. Can be found in the Fluffball Fortress.<br>It is said amongst cats that \"When the fated moment arrives, the bowl shall be filled with delicious food, and the cat called upon shall enjoy that meal, ascend to the throne, and take the crown of undisputed ruler...\" As such, you can always find many cats surrounding the throne, waiting for that moment of destiny to arrive...",
+        "Name": "「ニャオニャ王座」",
+        "Desc": "「ネコモコの城」にある、王座の形をした猫専用のインテリア。猫ちゃんが大好きな毛糸玉の飾りや、ふかふかで快適な赤いクッションが置かれている。<br>猫たちの間で流行っている、このような噂がある——「運命の時が来れば、皿は美食で溢れるだろう。名前を呼ばれた猫は、美食を存分に楽しみ、玉座に登って最高の支配者になる資格がある…」そのせいだろうか、王座の周りに集まるたくさんの猫たちが、静かに運命の時を待っている光景がよく見られる…",
         "Icon": "UI_Homeworld_Interior_Common_Decoration_Prop_Lumaotai_01_Lod0",
         "Type": 3
     }
@@ -525,124 +525,124 @@ var _items = {
 
 var _tuts = {
     "6155": {
-        "T": "Feline Fortress Furrdyssey",
-        "S": "Gameplay Tutorial",
+        "T": "モフモフの城、にゃん冒険！",
+        "S": "チュートリアル",
         "L": [
             {
                 "I": "UI_Activity_Catcafe_01",
-                "D": "You must take various requirements into consideration when setting up your Fluffy Feline Home.<br>There are three attributes in this event: <color style='color:#FFCC33'>Comfiness, Durability, and Aesthetics</color>. You are required to select 1 suitable furnishing of each type in such a way that the overall area fits the three attribute requirements <color style='color:#FFCC33'>exactly, no more and no less</color>."
+                "D": "「ふわふわ猫ハウス」を飾る際は、それぞれの好みに応じて調度品を選ぶ必要があります。<br>調度品には<color style='color:#FFCC33'>快適さ、耐久性、美しさ</color>の3つのステータスがあります。各タイプごとに、適切な調度品を1つ選択し、エリア全体の3つのステータスが好みに<color style='color:#FFCC33'>ぴったり</color>合うように工夫しましょう。"
             },
             {
                 "I": "UI_Activity_Catcafe_02",
-                "D": "The <color style='color:#FFCC33'>icon</color> of the furnishing's primary attribute will be displayed in the upper left corner of the interface. In addition to the main attribute, it will also provide a small amount of other attributes.<br>There is only <color style='color:#FFCC33'>one unique combination</color> of furnishings that furnishes the attributes needed to complete the challenge, and the furnishings that comprise that combination <color style='color:#FFCC33'>have appearances that complement each other the best</color>."
+                "D": "調度品のメインステータスは、調度品画像の左上に表示される<color style='color:#FFCC33'>アイコン</color>から確認できます。調度品はメインステータスだけでなく、他のステータスも少しだけアップさせます。<br>挑戦クリアに必要な調度品の<color style='color:#FFCC33'>組み合わせ方</color>は一通りのみで、組み合わせにある調度品の<color style='color:#FFCC33'>見た目も最も相性がいい</color>ものとなります。"
             },
             {
                 "I": "UI_Activity_Catcafe_03",
-                "D": "After you have completed your Fluffy Feline Home setup, you can <color style='color:#FFCC33'>place food</color> into the cat food bowl to be acknowledged by them. After you have fed a cat, you can call the corresponding cat at the Throne of Meower or invite it to play directly."
+                "D": "「ふわふわ猫ハウス」の飾り付けが終わった後、キャットボウルに<color style='color:#FFCC33'>餌を入れる</color>と、猫に懐いてもらえます。餌やりが終わったら、「ニャオニャ王座」にその猫を呼んだり、直接その猫と遊んだりできます。"
             },
             {
                 "I": "UI_Activity_Catcafe_04",
-                "D": "You can select a cat from the Throne of Meower, or directly invite a cat to come and play.<br>The cat's Friendship levels are as follows: <color style='color:#FFCC33'>Trusted, Cherished, Inseparable</color>."
+                "D": "「ニャオニャ王座」で猫を呼ぶか、直接猫と遊ぶことができます。<br>猫の懐き具合は<color style='color:#FFCC33'>信頼できるにゃ、仲良しだにゃ、ずっと一緒だにゃ</color>の3段階があります。"
             },
             {
                 "I": "UI_Activity_Catcafe_05",
-                "D": "The <color style='color:#FFCC33'>8</color> points where you can pet the cat are the right ear, left ear, face, lower body, upper body, tail, right paw, and left paw. Different cats have their own preferences for where they wish to be petted."
+                "D": "撫でられる猫の部位は、右耳、左耳、顔、上半身、下半身、しっぽ、右足、左足の<color style='color:#FFCC33'>8箇所</color>です。猫によって撫でられると喜ぶ部位が異なります。"
             },
             {
                 "I": "UI_Activity_Catcafe_06",
-                "D": "<color style='color:#FFCC33'>Press</color> in order to pet the cat. If you pet <color style='color:#FFCC33'>right where the cat likes it</color>, its friendliness to you will increase, but this value will remain the same or even decrease should you pet <color style='color:#FFCC33'>a spot that displeases the feline</color>."
+                "D": "<color style='color:#FFCC33'>{LAYOUT_PC#クリックして}{LAYOUT_PS#ボタンを押して}{LAYOUT_MOBILE#タップして}</color>猫を撫でます。<color style='color:#FFCC33'>喜ぶ部位</color>を撫でてあげると、懐き具合が上がります。<color style='color:#FFCC33'>機嫌を悪くする部位</color>を撫でてしまうと、懐き具合はそのまま、もしくは下がることがあります。"
             },
             {
                 "I": "UI_Activity_Catcafe_07",
-                "D": "Repeatedly petting the same part of a cat will cause friendliness <color style='color:#FFCC33'>to increase by less and less</color>, until it no longer increases at all. As such, you must adjust your approach and pet the cat <color style='color:#FFCC33'>in different spots</color>.<br>After you have switched up the places you are petting it a certain number of times, this cat's rate of friendliness increase will <color style='color:#FFCC33'>reset</color> across all the body parts it likes to be petted."
+                "D": "猫の同じ部位を繰り返し撫でると、懐き具合の<color style='color:#FFCC33'>上昇幅が下がり</color>、上がらなくなることがあります。そういったときは、アプローチ方法を調整し、<color style='color:#FFCC33'>部位を変える</color>必要があります。部位を変えながら一定回数撫でた後、喜ばれる部位の懐き具合の上昇幅が<color style='color:#FFCC33'>リセット</color>されます。"
             },
             {
                 "I": "UI_Activity_Catcafe_08",
-                "D": "Once a cat's Friendship level<color style='color:#FFCC33'> has increased to the next stage</color>, <color style='color:#FFCC33'>areas where it did not enjoy being petted may change</color>, and it may now permit you to pet it in new places.<br>Use your keen observation and get along with them, now!"
+                "D": "猫の懐き具合の<color style='color:#FFCC33'>段階が上がる</color>と、<color style='color:#FFCC33'>撫でられると機嫌を悪くする部位に変化が起き</color>、撫でさせてくれる可能性があります。<br>いろいろ試して猫と仲良くなりましょう！"
             }
         ]
     },
     "13270": {
-        "T": "The Great Fayz Reaction Debate",
-        "S": "Gameplay Tutorial",
+        "T": "雄弁なフェーイズ作用",
+        "S": "チュートリアル",
         "L": [
             {
                 "I": "UI_Activity_AutoTimeStop_01",
-                "D": "After entering the Fayz Discursive Facility and starting the challenge, If you <color style='color:#FFCC33'>cease movement or stop using skills</color>, you will automatically enter the <color style='color:#FFCC33'>Time Dilation state</color>. After conducting any movement or trying to use a skill, time will flow normally again."
+                "D": "「フェーイズの雄弁場」に入って戦闘を始めた後、<color style='color:#FFCC33'>移動やスキルの発動を停止</color>すると、自動的に<color style='color:#FFCC33'>「タイムストップ」</color>状態に入ります。何らかの形で移動したり、スキルを発動したりすると、再び時間が流れます。"
             },
             {
                 "I": "UI_Activity_AutoTimeStop_02",
-                "D": "During combat, you will accumulate Fayz Force over time. You will also obtain it from defeating opponents. Once your Fayz Force hits a certain value and you have <color style='color:#FFCC33'>stopped all actions after unleashing certain skills</color>, Supersense Particles will appear on the field."
+                "D": "戦闘中、「フェーイズエネルギー」は時間経過と共に増加し続け、また敵を倒すことでも「フェーイズエネルギー」を獲得できます。「フェーイズエネルギー」が一定の値に達し、かつ<color style='color:#FFCC33'>特定のスキルを発動した後に直ちに行動を止めると</color>、フィールド上に「スーパーセンス·パーティクル」が現れます。"
             },
             {
                 "I": "UI_Activity_AutoTimeStop_05",
-                "D": "Adjust your camera angle such that your character blocks the Particles from view to collect them and consume Fayz Force to use your Supersense Skill, and also obtain a random Fayz Furtherance. The maximum amount of Fayz Force that can be accumulated is sufficient to use the Supersense Skill <color style='color:#FFCC33'>3</color> times. If you do not use a Supersense Skill for 50s, the DMG you deal will decrease precipitously."
+                "D": "キャラクターの身体で「スーパーセンス·パーティクル」を遮るようにカメラを調整すると、それを獲得して「スーパーセンススキル」を発動し、「フェーイズの助力」をランダムに獲得できます。「フェーイズエネルギー」が最大値まで溜まると、計<color style='color:#FFCC33'>3</color>回の「スーパーセンススキル」を発動できます。50秒間「スーパーセンススキル」を発動しなかった場合、キャラクターの与えるダメージが大幅にダウンします。"
             },
             {
                 "I": "UI_Activity_AutoTimeStop_04",
-                "D": "<color style='color:#FFCC33'>Focus Foes</color> will appear at intervals during this challenge. Focus Foes will become normal opponents after some time, but defeating Focus Foes will grant more Fayz Force."
+                "D": "挑戦中、一定時間ごとに<color style='color:#FFCC33'>フォーカスエネミー</color>が現れます。フォーカスエネミーは一定時間後に普通の敵に変わります。フォーカスエネミーを倒すと、より多くの「フェーイズエネルギー」を獲得できます。"
             },
             {
                 "I": "UI_Activity_AutoTimeStop_03",
-                "D": "<color style='color:#FFCC33'>Menacing Projectiles</color> and <color style='color:#FFCC33'>Energizing Projectiles</color> will appear at intervals during the challenge. You will take DMG if hit by Menacing Projectiles, while Energizing Projectiles will grant you Fayz Force and increase your Verification Score."
+                "D": "挑戦中、一定時間ごとに<color style='color:#FFCC33'>脅威弾幕</color>と<color style='color:#FFCC33'>エネルギー弾幕</color>が出現します。脅威弾幕が命中すると、ダメージを受けます。エネルギー弾幕に触れると「フェーイズエネルギー」を獲得でき、検証ポイントが増えます。"
             }
         ]
     },
     "13350": {
-        "T": "Vibro-Crystal Harmonics Methods and Principles",
-        "S": "Gameplay Tutorial",
+        "T": "振晶映射の方法と原理",
+        "S": "チュートリアル",
         "L": [
             {
                 "I": "UI_Activity_CrystalLink_01",
-                "D": "During the \"Vibro-Crystal Application\" event, you must split your characters into <color style='color:#FFE14BFF'>2 parties</color> for the challenge. Before you start combat, you may equip each party with a Vibro-Crystal Harmonics Schema. Combine <color style='color:#FFE14BFF'>Transmitter Crystals and Receiver Crystals to obtain different combat buffs.</color>"
+                "D": "イベント「振晶の応用実験」では、キャラクターを<color style='color:#FFE14BFF'>2つのチーム</color>に編入して挑戦を行います。戦闘開始前、2つのチームに振晶映射をセットし、<color style='color:#FFE14BFF'>発振晶と受振晶を組み合わせて、さまざまな強化効果を獲得しましょう</color>。"
             },
             {
                 "I": "UI_Activity_CrystalLink_02",
-                "D": "<color style='color:#FFE14BFF'>Each Transmitter Crystal can only project its radiation upon one Receiver Crystal, but each Receiver can receive transmissions from 3 Transmitters.</color> Using different Transmitter Crystals to trigger Receivers will increase their effects. Check the Vibro-Crystal Harmonics description to see the extent to which these buffs may extend."
+                "D": "<color style='color:#FFE14BFF'>各発振晶が映射できる受振晶は1つだけで、受振晶は最多で3つの発振晶に反応できます。</color>戦闘中、異なる発振晶で受振晶の効果を引き出すと、その効果が高くなります。詳しくは振晶映射に関する説明をご確認ください。"
             },
             {
                 "I": "UI_Activity_CrystalLink_03",
-                "D": "As the challenge proceeds, <color style='color:#FFE14BFF'>successfully triggering the harmonic response between Transmitter and Receiver Crystals</color> will accrue Harmonic Points. When these points reach a certain amount, the Harmonic Strength will increase, granting characters combat buffs: <color style='color:#FFE14BFF'>all party members' CRIT DMG will be increased</color>. However, if you do not trigger a harmonic response within a certain time period, the Harmonic Strength you have gained will fade..."
+                "D": "挑戦中、<color style='color:#FFE14BFF'>発振晶と受振晶の「映射効果」を発動すると</color>、映射ポイントが溜まります。映射ポイントが一定に到達すると、「映射強度」のレベルがアップし、キャラクターに次の強化効果を与えます。<color style='color:#FFE14BFF'>チーム全員の会心ダメージがアップ</color>。ただし、一定時間内に「映射効果」を発動しないと、獲得済みの「映射強度」も失われます…"
             },
             {
                 "I": "UI_Activity_CrystalLink_04",
-                "D": "During this challenge, you must <color style='color:#FFE14BFF'>defeat opponents that constantly emerge to obtain points within the allotted time</color>. Once the challenge ends, you will gain different insignias based on the number of points you gained."
+                "D": "戦闘中、<color style='color:#FFE14BFF'>制限時間内に次々と現れる敵を倒し、ポイントを獲得しましょう</color>。挑戦終了時には、獲得したポイントに応じて、異なるメダルを獲得できます。"
             }
         ]
     },
     "13353": {
-        "T": "Mutual Security Enhancing Simulation",
-        "S": "Gameplay Tutorial",
+        "T": "堅守演習",
+        "S": "チュートリアル",
         "L": [
             {
                 "I": "UI_Activity_MvM_01",
-                "D": "After selecting a combat unit, it can be deployed within your base's staging area. When you are selecting combat units, you can jump to cancel your selection.<br>After combat units have been deployed, they will automatically engage the enemy."
+                "D": "戦闘ユニットを選択すると、そのユニットを味方陣地内の配置可能エリアに配置できます。戦闘ユニットを選択している間、ジャンプで選択を取り消すことができます。<br>戦闘ユニットは、配置されると自動で敵と戦います。JP0B"
             },
             {
                 "I": "UI_Activity_MvM_02",
-                "D": "Leadership Skills have 3 usages.<br>Tap to use the Skill immediately or hold to aim the Skill. While aiming, Sprint or Jump to cancel using it."
+                "D": "リーダースキルの使用可能回数は3回です。<br>一回押しで直接スキルを発動でき、長押しで照準モードに入ります。照準中にダッシュまたはジャンプをすると、発動をキャンセルできます。"
             },
             {
                 "I": "UI_Activity_MvM_03",
-                "D": "Different combat units have different sets of advantages: Melee units suppress Ranged units, Ranged units suppress Flying units, and Flying units suppress Melee units.<br>At the same time, AoE units have a significant advantage against Squad units."
+                "D": "戦闘ユニットには相性が存在し、近接ユニットは遠距離ユニットに強く、遠距離ユニットは空中ユニットに強く、空中ユニットが近接ユニットに強いとい法則があります。<br>また、範囲ダメージを与えられるユニットは、小隊ユニットに対して大きなアドバンテージを持ちます。"
             },
             {
                 "I": "UI_Activity_MvM_04",
-                "D": "The units in the first rank are more resilient in battle, able to absorb more damage and protect other units to an extent."
+                "D": "前列のユニットの戦闘耐性はより高く、より高いダメージに耐えられます。これにより、他のユニットをある程度守ることができます。"
             }
         ]
     },
     "13360": {
-        "T": "\"Endless Forms Most Martial\"",
-        "S": "Gameplay Tutorial",
+        "T": "「千変万化の豪傑譚」",
+        "S": "チュートリアル",
         "L": [
             {
                 "I": "UI_Activity_AcrobaticsBattle_01",
-                "D": "In \"Endless Forms Most Martial,\" you need to <color style='color:#FFE14BFF'>defeat opponents in the specified manner</color> to accumulate progress towards the challenge goals. Defeating them in other ways will not grant progress toward challenge goals."
+                "D": "「千変万化の豪傑譚」では、<color style='color:#FFE14BFF'>指定の方法で敵を倒し</color>、挑戦目標を進めなければなりません。他の方法で敵を倒しても挑戦目標は進みません。"
             },
             {
                 "I": "UI_Activity_AcrobaticsBattle_02",
-                "D": "Defeat opponents to gain Phase Variance. Once you have enough Phase Variance, you will enter <color style='color:#FFE14BFF'>Phase Shift</color> for a certain duration, gaining <color style='color:#FFE14BFF'>powerful buff(s)</color> that can help you complete the challenge goals quickly. Defeat opponents in the specified manner to gain Phase Variance more quickly."
+                "D": "敵を倒すと秩序変数を蓄積できます。秩序変数が一定値に達すると一定時間継続する<color style='color:#FFE14BFF'>「位相転移」</color>状態に入り、<color style='color:#FFE14BFF'>強力な助力効果</color>を得ることができます。これを利用すると、より速く挑戦目標を達成できます。なお、指定の方法で敵を倒した場合、より早く秩序変数を貯めることができます。"
             }
         ]
     }

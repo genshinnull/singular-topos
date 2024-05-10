@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "공격력이 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color>  증가한다. 현재 HP가 증가 또는 감소 시 일반 공격이 주는 피해가 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> , 강공격이 주는 피해가 <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>17.5%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24.5%</color> / <color style='color:#99FFFFFF'>28%</color>  증가한다. 지속 시간: 4초. 최대 중첩수: 3스택. 0.3초마다 최대 1회 발동된다. 3스택 상태인 경우, 공격 속도가 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  증가한다"
                 ]
             }
         }

@@ -2576,14 +2576,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Soloist's Solicitation",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a solo dance, dealing Physical DMG to nearby opponents and changing her Arkhe alignment. If Salon Members or the Singer of Many Waters summoned by her Elemental Skill \"Salon Solitaire\" is present, their lineup will switch in response.<br><br><color style='color:#FFD780;'>Arkhe: Seats Sacred and Secular</color><br>At intervals, when Furina's Normal Attacks hit, a Spiritbreath Thorn or a Surging Blade will descend based on her current Arkhe alignment, dealing Pneuma- or Ousia-aligned <color style='color:#80C0FF;'>Hydro DMG</color>.<br>When Furina takes the field, her starting Arkhe alignment will be Ousia.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Приглашение на одиночный танец",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>Выполняет до четырёх последовательных ударов.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости и начинает одиночный танец, который наносит физ. урон противникам поблизости и меняет вид архэ. Если на поле боя есть участники салона или Певец Потоков, вызванные её элементальным навыком Салон одиноких сердец, то они сменяются на другой тип гостей.<br><br><color style='color:#FFD780;'>Архэ: Священные и мирские места</color><br>С некоторым интервалом, когда обычная атака Фурины попадает по противнику, на его месте, в зависимости от вида архэ Фурины, появляется Игла дыхания душ или Клинок бурных вод, которые наносят соответственно <color style='color:#80C0FF;'>Гидро урон</color> пневмы или усии.<br>Когда Фурина выходит на поле боя, у неё архэ усии.<br><br><color style='color:#FFD780;'>Атака в падении</color>:<br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "48.386%",
                                     "52.325%",
@@ -2603,7 +2603,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "43.729%",
                                     "47.289%",
@@ -2623,7 +2623,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "55.12%",
                                     "59.606%",
@@ -2643,7 +2643,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "73.298%",
                                     "79.264%",
@@ -2663,7 +2663,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "74.218%",
                                     "80.259%",
@@ -2683,27 +2683,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -2723,7 +2723,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -2743,7 +2743,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn/Surging Blade DMG",
+                                "Desc": "Урон Иглы дыхания душ/Клинка бурных вод",
                                 "ParamLevelList": [
                                     "9.46%",
                                     "10.23%",
@@ -2763,285 +2763,285 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn/Surging Blade DMG Interval",
+                                "Desc": "Интервал урона Иглы дыхания душ/Клинка бурных вод",
                                 "ParamLevelList": [
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s"
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек.",
+                                    "6.0 сек./6.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Salon Solitaire",
-                        "Desc": "Invites the guests of the Salon Solitaire to come forth and aid in Furina's performance. Will summon either the Salon Members or the Singer of Many Waters based on Furina's current <color style='color:#FFD780;'>Arkhe alignment</color>.<br><br><color style='color:#FFD780;'>Ousia</color><br>Foaming bubbles like celebrants shall dance, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Furina's Max HP and summoning 3 Salon Members: the Ball Octopus-shaped Gentilhomme Usher, the Bubbly Seahorse-shaped Surintendante Chevalmarin, and the Armored Crab-shaped Mademoiselle Crabaletta.<br>They will attack nearby opponents at intervals, prioritizing the target of the active character, dealing <color style='color:#80C0FF;'>Hydro</color> DMG based on Max HP.<br>When they attack, if character(s) with more than 50% HP are nearby, the Members will increase their current attack's power based on the number of such characters, and consume said characters' HP. If 1/2/3/4 (or more) characters meet these requirements, the Members' attacks will deal 110%/120%/130%/140% of their original DMG.<br><br><color style='color:#FFD780;'>Pneuma</color><br>Summons the Singer of Many Waters, who will heal nearby active character(s) based on Max HP at intervals.<br><br>The Salon Members and Singer of Many Waters share a duration, and when Furina uses her Charged Attack to change the guest type, the new guests will inherit the remaining duration.<br>While the Salon Members or the Singer of Many Waters is on the field, Furina can move on the water's surface.<br><br><i>A fixed roster of regulars frequent Furina's Salon Solitaire. At other times, Mademoiselle Crabaletta, Surintendante Chevalmarin, and Gentilhomme Usher shall visit, and on gloomy Wednesdays, it is the singer who comes by.</i>",
+                        "Name": "Салон одиноких сердец",
+                        "Desc": "Приглашает гостей «Салона одиноких сердец» поучаствовать в выступлении Фурины. Призывает либо участников салона, либо Певца Потоков в зависимости от текущего <color style='color:#FFD780;'>типа архэ</color> Фурины.<br><br><color style='color:#FFD780;'>Усия</color><br>Кружащиеся в вихре танца пузырьки наносят <color style='color:#80C0FF;'>Гидро урон по площади</color> пропорционально макс. HP Фурины и призывают трёх участников салона: Месье Уше в образе шаровидного осьминога, Управляющую Шевальмарин в образе конька-пузырька и Мадемуазель Крабалетту в образе бронекраба.<br>Они атакуют ближайших противников через определенные промежутки времени с приоритетом на цель активного персонажа, нанося <color style='color:#80C0FF;'>Гидро урон</color> пропорционально макс. HP.<br>Если поблизости есть персонажи с уровнем HP выше 50%, участники салона при атаке используют HP этих персонажей, чтобы увеличить свою силу атаки в зависимости от количества персонажей, «одолживших» HP. Если персонажей - доноров HP 1/2/3/4 (или более), наносимый участниками салона урон составляет 110%/120%/130%/140% от их изначального урона.<br><br><color style='color:#FFD780;'>Пневма</color><br>Вызывает Певца Потоков, который с определенными интервалами исцеляет ближайших активных персонажей пропорционально макс. HP.<br><br>Участники салона и Певец Потоков имеют общую длительность. Когда Фурина использует заряженную атаку, чтобы изменить тип гостей, новые гости наследуют длительность предыдущих.<br>Во время существования участников салона или Певца Потока Фурина может передвигаться по воде.<br><br><i>В «Салоне одиноких сердец» Фурины есть круг постоянных посетителей. Порой там бывают Месье Уше, Управляющая Шевальмарин и Мадемуазель Крабалетта, а по мрачным средам заходит Певец.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Furina_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Ousia Bubble DMG",
+                                "Desc": "Урон пузыря усии",
                                 "ParamLevelList": [
-                                    "7.864% Max HP",
-                                    "8.454% Max HP",
-                                    "9.044% Max HP",
-                                    "9.83% Max HP",
-                                    "10.42% Max HP",
-                                    "11.01% Max HP",
-                                    "11.796% Max HP",
-                                    "12.582% Max HP",
-                                    "13.369% Max HP",
-                                    "14.155% Max HP",
-                                    "14.942% Max HP",
-                                    "15.728% Max HP",
-                                    "16.711% Max HP",
-                                    "17.694% Max HP",
-                                    "18.677% Max HP"
+                                    "7.864% макс. HP",
+                                    "8.454% макс. HP",
+                                    "9.044% макс. HP",
+                                    "9.83% макс. HP",
+                                    "10.42% макс. HP",
+                                    "11.01% макс. HP",
+                                    "11.796% макс. HP",
+                                    "12.582% макс. HP",
+                                    "13.369% макс. HP",
+                                    "14.155% макс. HP",
+                                    "14.942% макс. HP",
+                                    "15.728% макс. HP",
+                                    "16.711% макс. HP",
+                                    "17.694% макс. HP",
+                                    "18.677% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек.",
+                                    "30.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Gentilhomme Usher DMG",
+                                "Desc": "Урон Месье Уше",
                                 "ParamLevelList": [
-                                    "5.96% Max HP",
-                                    "6.407% Max HP",
-                                    "6.854% Max HP",
-                                    "7.45% Max HP",
-                                    "7.897% Max HP",
-                                    "8.344% Max HP",
-                                    "8.94% Max HP",
-                                    "9.536% Max HP",
-                                    "10.132% Max HP",
-                                    "10.728% Max HP",
-                                    "11.324% Max HP",
-                                    "11.92% Max HP",
-                                    "12.665% Max HP",
-                                    "13.41% Max HP",
-                                    "14.155% Max HP"
+                                    "5.96% макс. HP",
+                                    "6.407% макс. HP",
+                                    "6.854% макс. HP",
+                                    "7.45% макс. HP",
+                                    "7.897% макс. HP",
+                                    "8.344% макс. HP",
+                                    "8.94% макс. HP",
+                                    "9.536% макс. HP",
+                                    "10.132% макс. HP",
+                                    "10.728% макс. HP",
+                                    "11.324% макс. HP",
+                                    "11.92% макс. HP",
+                                    "12.665% макс. HP",
+                                    "13.41% макс. HP",
+                                    "14.155% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Surintendante Chevalmarin DMG",
+                                "Desc": "Урон Управляющей Шевальмарин",
                                 "ParamLevelList": [
-                                    "3.232% Max HP",
-                                    "3.474% Max HP",
-                                    "3.717% Max HP",
-                                    "4.04% Max HP",
-                                    "4.282% Max HP",
-                                    "4.525% Max HP",
-                                    "4.848% Max HP",
-                                    "5.171% Max HP",
-                                    "5.494% Max HP",
-                                    "5.818% Max HP",
-                                    "6.141% Max HP",
-                                    "6.464% Max HP",
-                                    "6.868% Max HP",
-                                    "7.272% Max HP",
-                                    "7.676% Max HP"
+                                    "3.232% макс. HP",
+                                    "3.474% макс. HP",
+                                    "3.717% макс. HP",
+                                    "4.04% макс. HP",
+                                    "4.282% макс. HP",
+                                    "4.525% макс. HP",
+                                    "4.848% макс. HP",
+                                    "5.171% макс. HP",
+                                    "5.494% макс. HP",
+                                    "5.818% макс. HP",
+                                    "6.141% макс. HP",
+                                    "6.464% макс. HP",
+                                    "6.868% макс. HP",
+                                    "7.272% макс. HP",
+                                    "7.676% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Mademoiselle Crabaletta DMG",
+                                "Desc": "Урон Мадемуазель Крабалетты",
                                 "ParamLevelList": [
-                                    "8.288% Max HP",
-                                    "8.91% Max HP",
-                                    "9.531% Max HP",
-                                    "10.36% Max HP",
-                                    "10.982% Max HP",
-                                    "11.603% Max HP",
-                                    "12.432% Max HP",
-                                    "13.261% Max HP",
-                                    "14.09% Max HP",
-                                    "14.918% Max HP",
-                                    "15.747% Max HP",
-                                    "16.576% Max HP",
-                                    "17.612% Max HP",
-                                    "18.648% Max HP",
-                                    "19.684% Max HP"
+                                    "8.288% макс. HP",
+                                    "8.91% макс. HP",
+                                    "9.531% макс. HP",
+                                    "10.36% макс. HP",
+                                    "10.982% макс. HP",
+                                    "11.603% макс. HP",
+                                    "12.432% макс. HP",
+                                    "13.261% макс. HP",
+                                    "14.09% макс. HP",
+                                    "14.918% макс. HP",
+                                    "15.747% макс. HP",
+                                    "16.576% макс. HP",
+                                    "17.612% макс. HP",
+                                    "18.648% макс. HP",
+                                    "19.684% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Gentilhomme Usher HP Consumption",
+                                "Desc": "Потребление HP Месье Уше",
                                 "ParamLevelList": [
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP"
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP",
+                                    "2.4% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Surintendante Chevalmarin HP Consumption",
+                                "Desc": "Потребление HP Управляющей Шевальмарин",
                                 "ParamLevelList": [
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP"
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP",
+                                    "1.6% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Mademoiselle Crabaletta HP Consumption",
+                                "Desc": "Потребление HP Мадемуазель Крабалетты",
                                 "ParamLevelList": [
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP"
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP",
+                                    "3.6% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Singer of Many Waters Healing",
+                                "Desc": "Лечение Певца Потоков",
                                 "ParamLevelList": [
-                                    "4.8% Max HP+462.22531",
-                                    "5.16% Max HP+508.45425",
-                                    "5.52% Max HP+558.53564",
-                                    "6.0% Max HP+612.46942",
-                                    "6.36% Max HP+670.25562",
-                                    "6.72% Max HP+731.89423",
-                                    "7.2% Max HP+797.38519",
-                                    "7.68% Max HP+866.72864",
-                                    "8.16% Max HP+939.9245",
-                                    "8.64% Max HP+1016.97278",
-                                    "9.12% Max HP+1097.87341",
-                                    "9.6% Max HP+1182.62646",
-                                    "10.2% Max HP+1271.23206",
-                                    "10.8% Max HP+1363.68994",
-                                    "11.4% Max HP+1460.0"
+                                    "4.8% макс. HP + 462.22531",
+                                    "5.16% макс. HP + 508.45425",
+                                    "5.52% макс. HP + 558.53564",
+                                    "6.0% макс. HP + 612.46942",
+                                    "6.36% макс. HP + 670.25562",
+                                    "6.72% макс. HP + 731.89423",
+                                    "7.2% макс. HP + 797.38519",
+                                    "7.68% макс. HP + 866.72864",
+                                    "8.16% макс. HP + 939.9245",
+                                    "8.64% макс. HP + 1016.97278",
+                                    "9.12% макс. HP + 1097.87341",
+                                    "9.6% макс. HP + 1182.62646",
+                                    "10.2% макс. HP + 1271.23206",
+                                    "10.8% макс. HP + 1363.68994",
+                                    "11.4% макс. HP + 1460.0"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Let the People Rejoice",
-                        "Desc": "Rouses the impulse to revel, creating a stage of foam that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Furina's Max HP and cause nearby party members to enter the Universal Revelry state: During this time, when nearby party members' HP increases or decreases, 1 Fanfare point will be granted to Furina for each percentage point of their Max HP by which their HP changes.<br>At the same time, Furina will increase the DMG dealt by and Incoming Healing Bonus of all nearby party members based on the amount of Fanfare she has.<br>When the duration ends, Furina's Fanfare points will be cleared.<br><br><i>\"Cheer! Give praise! Be awed! Raise your glasses! Every night bereft of banqueting is a sordid squandering of sore, sober daylight... And, uh, those who are not yet of age may have grape juice instead!\"</i>",
+                        "Name": "Да возрадуются люди",
+                        "Desc": "Пробуждается импульс к веселью, который создаёт сцену из пены и наносит <color style='color:#80C0FF;'>Гидро урон по площади</color> пропорционально макс. HP Фурины и переводит членов отряда поблизости в состояние Всемирного веселья: во время действия состояния, когда у персонажей поблизости увеличивается или уменьшается текущее HP, Фурина получает 1 ед. фанфар за каждый 1% изменения HP персонажа в процентах от его макс. HP.<br>В то же время увеличивается наносимый урон и бонус получаемого лечения всех окружающих членов отряда в зависимости от количества фанфар.<br>Когда время действия истекает, фанфары Фурины сбрасываются.<br><br><i>«Ура! Возрадуемся! Поднимем бокалы! Каждая ночь, лишённая застолья, - это гнусная растрата трезвого дня... А тем, кто ещё не достиг совершеннолетия, можно пить виноградный сок!»</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Furina_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
-                                    "11.406% Max HP",
-                                    "12.262% Max HP",
-                                    "13.117% Max HP",
-                                    "14.258% Max HP",
-                                    "15.113% Max HP",
-                                    "15.969% Max HP",
-                                    "17.11% Max HP",
-                                    "18.25% Max HP",
-                                    "19.391% Max HP",
-                                    "20.531% Max HP",
-                                    "21.672% Max HP",
-                                    "22.813% Max HP",
-                                    "24.239% Max HP",
-                                    "25.664% Max HP",
-                                    "27.09% Max HP"
+                                    "11.406% макс. HP",
+                                    "12.262% макс. HP",
+                                    "13.117% макс. HP",
+                                    "14.258% макс. HP",
+                                    "15.113% макс. HP",
+                                    "15.969% макс. HP",
+                                    "17.11% макс. HP",
+                                    "18.25% макс. HP",
+                                    "19.391% макс. HP",
+                                    "20.531% макс. HP",
+                                    "21.672% макс. HP",
+                                    "22.813% макс. HP",
+                                    "24.239% макс. HP",
+                                    "25.664% макс. HP",
+                                    "27.09% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Maximum Fanfare",
+                                "Desc": "Лимит фанфар",
                                 "ParamLevelList": [
                                     "300.0",
                                     "300.0",
@@ -3061,7 +3061,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fanfare to DMG Increase Conversion Ratio",
+                                "Desc": "Отношение фанфар к повышению урона",
                                 "ParamLevelList": [
                                     "0.0%",
                                     "0.0%",
@@ -3081,7 +3081,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fanfare to Incoming Healing Bonus Conversion Ratio",
+                                "Desc": "Отношение фанфар к бонусу лечения",
                                 "ParamLevelList": [
                                     "0.0%",
                                     "0.0%",
@@ -3101,27 +3101,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -3145,56 +3145,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Endless Waltz",
-                        "Desc": "When the active character in your party receives healing, if the source of the healing is not Furina herself and the healing overflows, then Furina will heal nearby party members for 2% of their Max HP once every 2s for the next 4s.",
+                        "Name": "Бесконечный вальс",
+                        "Desc": "Когда активный персонаж в отряде получает лечение с избытком и его источник не сама Фурина, Фурина в течение 4 сек. каждые 2 сек. восстанавливает HP членам отряда поблизости в количестве 2% от макс. HP каждого из них.",
                         "Icon": "UI_Talent_S_Furina_05"
                     },
                     {
-                        "Name": "Unheard Confession",
-                        "Desc": "Every 1,000 points of Furina's Max HP can buff the different Arkhe-aligned <color style='color:#FFD780;'>Salon Solitaire</color> in the following ways:<br>Will increase Salon Members' DMG dealt by 0.7%, up to a maximum of 28%.<br>Will decrease the Singer of Many Waters' healing interval for nearby active characters by 0.4%, up to a maximum of 16%.",
+                        "Name": "Неуслышанное признание",
+                        "Desc": "Каждые 1000 ед. макс. HP усиливают <color style='color:#FFD780;'>Салон одиноких сердец</color> Фурины другого архэ следующим образом:<br>Урон, наносимый участниками салона, увеличивается на 0,7%, макс. 28%.<br>Интервал, с которым Певец Потоков лечит активного персонажа поблизости понижается на 0,4%. Интервал этим способом можно понизить макс. на 16%.",
                         "Icon": "UI_Talent_S_Furina_06"
                     },
                     {
-                        "Name": "The Sea Is My Stage",
-                        "Desc": "Xenochromatic Fontemer Aberrant ability CD decreased by 30%.",
+                        "Name": "Море - моя сцена",
+                        "Desc": "Время отката способностей ксенохромных инородов Фонтмера снижается на 30%.",
                         "Icon": "UI_Talent_S_Furina_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"Love Is a Rebellious Bird That None Can Tame\"",
-                        "Desc": "When using <color style='color:#FFD780;'>Let the People Rejoice</color>, Furina will gain 150 Fanfare.<br>Additionally, Furina's Fanfare limit is increased by 100.",
+                        "Name": "«У любви, как у пташки, крылья, её нельзя никак поймать»",
+                        "Desc": "При использовании <color style='color:#FFD780;'>Да возрадуются люди</color> Фурина получает 150 ед. фанфар.<br>Также лимит фанфар Фурины увеличивается на 100 ед.",
                         "Icon": "UI_Talent_S_Furina_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"A Woman Adapts Like Duckweed in Water\"",
-                        "Desc": "While <color style='color:#FFD780;'>Let the People Rejoice</color> lasts, Furina's Fanfare gain from increases or decreases in nearby characters' HP is increased by 250%. Each point of Fanfare above the limit will increase Furina's Max HP by 0.35%. Her maximum Max HP increase is 140%.",
+                        "Name": "«Сердце красавиц склонно к измене»",
+                        "Desc": "Пока действует навык <color style='color:#FFD780;'>Да возрадуются люди</color>, прирост фанфар Фурины от увеличения или уменьшения HP персонажей поблизости увеличивается на 250%. Каждая ед. фанфар сверх лимита увеличивает макс. HP Фурины на 0,35%. Предельное увеличение макс. HP таким способом составляет 140%.",
                         "Icon": "UI_Talent_S_Furina_04"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"My Secret Is Hidden Within Me, No One Will Know My Name\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Let the People Rejoice</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«Но секрет мой скрыт во мне, никто не узнает моё имя!»",
+                        "Desc": "Повышает уровень навыка <color style='color:#FFD780;'>Да возрадуются люди</color> на 3.<br>Макс. уровень: 15.",
                         "Icon": "UI_Talent_U_Furina_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"They Know Not Life, Who Dwelt in the Netherworld Not!\"",
-                        "Desc": "When the Salon Members from <color style='color:#FFD780;'>Salon Solitaire</color> hit an opponent, or the Singer of Many Waters restores HP to nearby active characters, Furina will restore 4 Energy. This effect can be triggered once every 5s.",
+                        "Name": "«Не знает жизни тот, кто не был в царстве смерти!»",
+                        "Desc": "Когда участники салона из <color style='color:#FFD780;'>Салона одиноких сердец</color> попадают по противнику или Певец Потоков восстанавливает HP активному персонажу, Фурина восстанавливает 4 ед. энергии. Этот эффект может возникнуть один раз в 5 сек.",
                         "Icon": "UI_Talent_S_Furina_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"His Name I Now Know, It Is...!\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Salon Solitaire</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«Я знаю имя чужестранца! Это имя...»",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Салон одиноких сердец</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Furina_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"Hear Me — Let Us Raise the Chalice of Love!\"",
-                        "Desc": "When using <color style='color:#FFD780;'>Salon Solitaire</color>, Furina gains \"Center of Attention\" for 10s.<br>Throughout the duration, Furina's Normal Attacks, Charged Attacks, and Plunging Attacks are converted into <color style='color:#80C0FF;'>Hydro DMG</color> which cannot be overridden by any other elemental infusion. DMG is also increased by an amount equivalent to 18% of Furina's max HP.<br>Throughout the duration, Furina's Normal Attacks (not including Arkhe: Seats Sacred and Secular Attacks), Charged Attacks, and the impact of Plunging Attacks will cause different effects up to every 0.1s after hitting opponents depending on her current Arkhe alignment:<br><br>Arkhe: Ousia<br>Every 1s, all nearby characters in the party will be healed by 4% of Furina's max HP, for a duration of 2.9s. Triggering this effect again will extend its duration.<br>Arkhe: Pneuma<br>This Normal Attack (not including Arkhe: Seats Sacred and Secular Attacks), Charged Attack, or Plunging Attack ground impact DMG will be further increased by an amount equivalent to 25% of Furina's max HP. When any of the attacks mentioned previously hit an opponent, all nearby characters in the party will consume 1% of their current HP.<br><br>During the duration of each instance of \"Center of Attention,\" the above effects can be triggered up to 6 times. \"Center of Attention\" will end when its effects have triggered 6 times or when the duration expires.",
+                        "Name": "«Высоко поднимем все кубок веселья!»",
+                        "Desc": "После использования <color style='color:#FFD780;'>Салона одиноких сердец</color>, Фурина получает Центр внимания на 10 сек.<br>Во время его действия урон обычных атак, заряженных атак и атак в падении Фурины конвертируется в <color style='color:#80C0FF;'>Гидро урон</color>. Этот эффект не может быть отменён какой-либо элементальной инфузией. Кроме того, наносимый урон повышается на значение, равное 18% от макс. HP Фурины.<br>Во время действия обычные атаки (кроме атаки «Архэ: Священные и мирские места»), заряженные атаки и удары о землю атак в падении при попадании по противнику до 1 раза в 0,1 сек. активируют разные эффекты в зависимости от текущего вида архэ Фурины:<br><br>Архэ: Усия<br>Каждую сек. все окружающие члены отряда восстанавливают HP, равное 4% от макс. HP Фурины. Действует 2,9 сек. При повторной активации эффекта время действия продлевается.<br>Архэ: Пневма<br>Урон последующей обычной атаки (кроме атаки Архэ: Священные и мирские места), заряженной атаки или удара о землю атаки в падении дополнительно увеличивается на 25% от макс. HP Фурины. Если вышеперечисленные атаки попадают по противнику, все окружающие члены отряда теряют 1% от своего текущего HP.<br><br>Во время действия каждого Центра внимания эти эффекты могут активироваться до 6 раз. Центр внимания прекращается, когда его эффекты активируются 6 раз или когда заканчивается время действия.",
                         "Icon": "UI_Talent_S_Furina_02"
                     }
                 ]

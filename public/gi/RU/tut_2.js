@@ -3,12 +3,12 @@
 var _tut_2 = [
     {
         "_id": 13332,
-        "N": "Resonant Anemone",
-        "S": "Gameplay Tutorial",
+        "N": "Резонирующий анемон",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_DITutorial_RhythmAnemone01",
-                "D": "This marvelous marine creature can resonate with the tune played by the Washer Octopus. It will enter a @resonant state# when continuously affected by music.<br>Use the power of the \"symphony\" to change the movement state of the Washer Octopus such that it can affect a nearby Resonating Anemone."
+                "D": "Удивительное морское создание, которое способно @резонировать# с мелодиями спирального осьминогаЪЪЪ.<br>Силой «симфонии» вы можете изменять передвижение осьминога, таким образом воздействуя на резонирующие анемоны поблизости."
             }
         ],
         "Y": 2,
@@ -16,16 +16,16 @@ var _tut_2 = [
     },
     {
         "_id": 13327,
-        "N": "A Shining, Talking Cat?",
-        "S": "Gameplay Tutorial",
+        "N": "Сияющая говорящая кошка?",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_DITutorial_RemusCat01",
-                "D": "Follow \"Osse\" and explore the ancient realm that lies beneath the deep waters!"
+                "D": "Вместе с Осси отправляйтесь исследовать древнее королевство, что покоится под глубокими водами!"
             },
             {
                 "I": "UI_DITutorial_RemusCat02",
-                "D": "While adventuring with \"Osse,\" you can @talk# to him at any time to get additional information.<br>Don't forget to @pet# him from time to time, alright?"
+                "D": "Странствуя с Осси, вы всегда можете @поговорить# с ним, чтобы получить больше сведений.<br>Не забывайте время от времени @гладить# его!"
             }
         ],
         "Y": 2,
@@ -33,12 +33,12 @@ var _tut_2 = [
     },
     {
         "_id": 7012,
-        "N": "Nightwind Horn",
-        "S": "Gadgets",
+        "N": "Горн ночного ветра",
+        "S": "Инструменты",
         "T": [
             {
                 "I": "UI_Tutorial_FrenchHorn_01",
-                "D": "During your performance, you can hold the note button to cause the Nightwind Horn to play a long note."
+                "D": "Во время выступления удерживайте кнопку нот, чтобы сыграть на Горне вечернего ветраЪЪЪ длинные ноты."
             }
         ],
         "Y": 2,
@@ -46,20 +46,20 @@ var _tut_2 = [
     },
     {
         "_id": 13280,
-        "N": "Golden Carp's Leap",
-        "S": "Gameplay Tutorial",
+        "N": "Прыжок золотого карпа",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_CarpJumpBall_G_01",
-                "D": "You may glimpse wondrous pearls of water scattered in the wilds of Chenyu Vale that have absorbed errant adeptal energy and now float. Use the adeptal energy granted by Fujin to briefly transform into a Golden Carp Fish and enter them."
+                "D": "В окрестностях долины Чэньюй порой можно увидеть удивительные водяные жемчужины, которые, напитавшись рассеянной силой Адептов, парят в воздухе. С помощью дарованной Фу Цзинь силы Адептов вы сможете ненадолго превращаться в золотого карпа и входить в них."
             },
             {
                 "I": "UI_CarpJumpBall_G_02",
-                "D": "Once you're inside the pearls of water, you can go anywhere you please, and you can hold the jump button to leave vertically."
+                "D": "После попадания внутрь водяной жемчужины вы можете передвигаться в любом направлении. Удерживайте кнопку прыжка, чтобы выйти."
             },
             {
                 "I": "UI_CarpJumpBall_G_03",
-                "D": "This way, you can cross over the mountains and forests with ease — just like the Golden Carp Fish in legends of yore!"
+                "D": "Этот способ позволит вам легко пересекать горы и леса, подобно золотым карпам из старинных легенд!"
             }
         ],
         "Y": 2,
@@ -67,16 +67,16 @@ var _tut_2 = [
     },
     {
         "_id": 13279,
-        "N": "Wrathful Simulacrum",
-        "S": "Gameplay Tutorial",
+        "N": "Сердитые симулякры",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_ShootingStatue_G_01",
-                "D": "Use the adeptal energy granted by Fujin on such peculiar stone statues to launch orbs of water in the shape of Golden Carp in the direction of your choice."
+                "D": "Необычные каменные статуи. Применяйте силу Адептов, дарованную Фу Цзинь, чтобы запускать водяные шары в форме золотых карпов в выбранном направлении."
             },
             {
                 "I": "UI_ShootingStatue_G_02",
-                "D": "It may be a stone carving, but for some reason, it looks rather annoyed. Curious...<br>No need to fret. These huffy-looking stone carvings won't truly get mad at you regardless of your choices."
+                "D": "Хоть это и каменные изваяния, по какой-то причине они выглядят возмущёнными. Интересно, по чьему подобию они вырезаны?..<br>Впрочем, какой бы выбор вы ни сделали, эти каменные статуи не станут сердиться на вас всерьёз."
             }
         ],
         "Y": 2,
@@ -84,16 +84,16 @@ var _tut_2 = [
     },
     {
         "_id": 13278,
-        "N": "Carefree Simulacrum",
-        "S": "Gameplay Tutorial",
+        "N": "Беззаботные симулякры",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_ClicheStatue_G_01",
-                "D": "A peculiar stone carving. Use the adeptal energy granted by Fujin to move these heavy-looking stone carvings with ease.<br>It may be a stone carving, but for some reason, it looks all too carefree. Curious, just what was it modeled after...?"
+                "D": "Необычные каменные статуи. Сила Адептов, дарованная Фу Цзинь, позволяет с лёгкостью передвигать эти тяжёлые на вид каменные изваяния.<br>Хоть эти изваяния выполнены из камня, они по какой-то причине источают чувство неторопливости. Интересно, по чьему подобию они вырезаны?.."
             },
             {
                 "I": "UI_ClicheStatue_G_02",
-                "D": "Listen to their languid words and put them back in the correct places. But remember, not all the stone carvings will return to their original positions willingly."
+                "D": "Прислушайтесь к их неторопливым речам и расставьте по правильным местам. Помните, что не все каменные статуи охотно вернутся на исходные позиции."
             }
         ],
         "Y": 2,
@@ -101,12 +101,12 @@ var _tut_2 = [
     },
     {
         "_id": 13277,
-        "N": "Flighty Simulacrum",
-        "S": "Gameplay Tutorial",
+        "N": "Летучие симулякры",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_RunBirdRun_G_01",
-                "D": "When you approach one of these peculiar stone carvings, you'll become light as a feather — Even a small hop can send you soaring to previously unattainable heights.<br>It may be a stone carving, but for some reason, it gives off a certain ineffable lightness. Curious, just what was it modeled after...?"
+                "D": "Необычные каменные статуи. Если приблизиться к одной из них, ваше тело станет лёгким, как пёрышко, а небольшой прыжок поднимет вас до высоких мест, которые обычно недосягаемы.<br>Хоть эти изваяния выполнены из камня, они по какой-то причине источают чувство воздушной лёгкости. Интересно, по чьему подобию они вырезаны?.."
             }
         ],
         "Y": 2,
@@ -114,20 +114,20 @@ var _tut_2 = [
     },
     {
         "_id": 13276,
-        "N": "Scenes of Flowing Lotuses",
-        "S": "Gameplay Tutorial",
+        "N": "Сцены с лотосами на воде",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_LotusLight_G_01",
-                "D": "Use adeptal energy to light the Lotus Lamps strewn about the rivers.<br>Use the Lotus Lamps' auspicious light to @briefly# light nearby lotus lanterns."
+                "D": "Используйте силу Адептов, чтобы зажигать лотосовые светильники, находящиеся в речных областях.<br>С помощью благодатного света лотосовых светильников можно @ненадолго# зажечь лотосовые фонари поблизости."
             },
             {
                 "I": "UI_LotusLight_G_02",
-                "D": "Adeptal energy can be used to pack up a Lotus Lantern such that it can light all Lotus Lanterns in an area around you, or to place it at a suitable location."
+                "D": "Силой Адептов можно зажигать лотосовые светильники в определённом радиусе или размещать их снова в подходящих местах."
             },
             {
                 "I": "UI_LotusLight_G_03",
-                "D": "If you can light all the lotus lanterns in a single area at once, something marvelous might happen..."
+                "D": "Если вы сможете зажечь все лотосовые фонари в одной области одновременно, произойдёт нечто чудесное..."
             }
         ],
         "Y": 2,
@@ -135,16 +135,16 @@ var _tut_2 = [
     },
     {
         "_id": 13275,
-        "N": "Jade Incense Cauldron",
-        "S": "Gameplay Tutorial",
+        "N": "Нефритовый треножник для благовоний",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_Incense_G_01",
-                "D": "Use adeptal energy to resonate with the Jade Cauldrons scattered throughout the mountains.<br>Use the adeptal energy contained within the Jade Cauldrons to @briefly light the censers on the path of the sacred veins#."
+                "D": "Используйте силу Адептов, чтобы резонировать с нефритовыми треножниками, разбросанными в горах.<br>С помощью силы, заключённой в нефритовых треножниках, можно @ненадолго зажечь курильницы на пути священных артерий#."
             },
             {
                 "I": "UI_Incense_G_02",
-                "D": "If you can light all the censers at once, something marvelous might happen..."
+                "D": "Если вы сможете зажечь все курильницы одновременно, произойдёт нечто чудесное..."
             }
         ],
         "Y": 2,
@@ -152,16 +152,16 @@ var _tut_2 = [
     },
     {
         "_id": 13274,
-        "N": "\"Millennia of History Have Their Eyes on Us!\"",
-        "S": "Gameplay Tutorial",
+        "N": "«Тысячелетия истории смотрят на нас!»",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_Building_G_01",
-                "D": "Use the adeptal energy granted by Fujin to restore the collapsed ancient ruins to some extent."
+                "D": "Используйте дарованную Фу Цзинь силу Адептов, чтобы до некоторой степени восстановить разрушенные древние руины."
             },
             {
                 "I": "UI_Building_G_02",
-                "D": "After taking a close look at the ruins, put each object back in the correct position and orientation."
+                "D": "Внимательно рассмотрев руины, верните все предметы на их места так, чтобы они были повёрнуты в правильном направлении."
             }
         ],
         "Y": 2,
@@ -169,16 +169,16 @@ var _tut_2 = [
     },
     {
         "_id": 13273,
-        "N": "Miasma",
-        "S": "Gameplay Tutorial",
+        "N": "Миазмы",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_YunqiBattle_G_01",
-                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
+                "D": "С незапамятных времён в долине Чэньюй существовало аномальное явление под названием «миазмы». Обычный человек, вдохнувший этот газ, в течение многих дней испытывает головную боль и удушье."
             },
             {
                 "I": "UI_YunqiBattle_G_02",
-                "D": "Miasma may not be fatal to humans, but long-term exposure to it does affect wild animals and monsters, making them more violent than usual. The more powerful the monster, the more severe the effects.<br>Try defeating the @leader of the monsters#, before following the trail to the @source of the miasma# in the area and purifying it with adeptal energy."
+                "D": "Хоть миазмы не губительны для людей, но дикие животные и монстры, пребывавшие под их длительным воздействием, становятся свирепее обычного, и чем сильнее монстр, тем ярче выражен этот эффект.<br>Постарайтесь сначала победить @вожака монстров#, а затем найти @источник миазмов#, чтобы очистить его силой Адептов."
             }
         ],
         "Y": 2,
@@ -187,15 +187,15 @@ var _tut_2 = [
     {
         "_id": 13272,
         "N": "",
-        "S": "Gameplay Tutorial",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_ImmortalHairpin_G_03",
-                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
+                "D": "Если разместить яшмовую заколку правильно, священный источник, вытекающий из заколки, коснётся духовной сферы на каменной статуе карпа и активирует её вновь."
             },
             {
                 "I": "UI_YunqiBattle_G_01",
-                "D": "Since antiquity, an anomaly known as \"miasma\" has been endemic to the mountains and rivers of Chenyu Vale. If an ordinary person inadvertently inhales this gas, they will often suffer from headaches and chest pain for days."
+                "D": "С незапамятных времён в долине Чэньюй существовало аномальное явление под названием «миазмы». Обычный человек, вдохнувший этот газ, в течение многих дней испытывает головную боль и удушье."
             }
         ],
         "Y": 2,
@@ -203,20 +203,20 @@ var _tut_2 = [
     },
     {
         "_id": 13271,
-        "N": "Jade Cascade",
-        "S": "Gameplay Tutorial",
+        "N": "Нефритовый водопад",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_ImmortalHairpin_G_01",
-                "D": "Use the adeptal energy granted by Fujin to freely move the Jade Hairpin she left behind."
+                "D": "Используйте силу Адептов, дарованную Фу Цзинь, чтобы свободно перемещать яшмовую заколку, которую она оставила."
             },
             {
                 "I": "UI_ImmortalHairpin_G_02",
-                "D": "Move the Jade Hairpin to insert it into the right place."
+                "D": "Передвигая яшмовую заколку, вставьте её в нужное место."
             },
             {
                 "I": "UI_ImmortalHairpin_G_03",
-                "D": "If placed correctly, the sacred spring gushing from the Jade Hairpin will touch the Spirit Orb on the stone Carp statue and reactivate it."
+                "D": "Если разместить яшмовую заколку правильно, священный источник, вытекающий из заколки, коснётся духовной сферы на каменной статуе карпа и активирует её вновь."
             }
         ],
         "Y": 2,
@@ -224,20 +224,20 @@ var _tut_2 = [
     },
     {
         "_id": 13256,
-        "N": "The Tower of Ipsissimus's Optical Couplers",
-        "S": "Gameplay Tutorial",
+        "N": "Световое соединение башни Ипсиссимус",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_GearLauncher_01",
-                "D": "This tower contains highly specialized active machines and Eliphas Beam Emitters. The roofs of some floors will contain @beam-emitting assemblies# that you can @turn# using the corresponding mechanical valves."
+                "D": "В этой башне находятся высокоспециализированные управляющие механизмы и лучевые генераторы Элифаса. На крышах некоторых этажей расположены @подвижные блоки#, испускающие лучи. Их можно @поворачивать#, используя соответствующие клапаны."
             },
             {
                 "I": "UI_FontaineTutorial_GearLauncher_02",
-                "D": "The matching item to this is a specially designed beam receptor. As the name suggests, it will only be activated after it @absorbs a beam#."
+                "D": "Ему соответствует специально спроецированный приёмник лучей. Из названия следует, что он активируется только после @приёма луча#."
             },
             {
                 "I": "UI_FontaineTutorial_GearLauncher_03",
-                "D": "The wheeled assembly carrying the custom beam emitter can use mechanical means to adjust its @horizontal position#."
+                "D": "@Горизонтальное положение# блока колёс, несущего специализированный лучевой генератор, регулируется с помощью механизмов."
             }
         ],
         "Y": 2,
@@ -245,12 +245,12 @@ var _tut_2 = [
     },
     {
         "_id": 13249,
-        "N": "A Huge Shell!",
-        "S": "Gameplay Tutorial",
+        "N": "Гигантская ракушка!",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_BigShell_01",
-                "D": "After being @struck#, it may open in a stress reaction. Perhaps there's something amazing inside!"
+                "D": "Может открыться после @удара# в результате стрессовой реакции. Возможно, внутри находится что-то удивительное!"
             }
         ],
         "Y": 2,
@@ -258,12 +258,12 @@ var _tut_2 = [
     },
     {
         "_id": 13248,
-        "N": "Energy Flow (II)",
-        "S": "Gameplay Tutorial",
+        "N": "Поток энергии II",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_RotateCanal_01",
-                "D": "On the \"channels\" required for energy to flow, sometimes corners will have dispatch devices that can adjust energy flow direction. Based on their shape, you may be able to determine the direction energy will flow.<br>And there are often mechanisms to change the direction of these dispatch devices nearby..."
+                "D": "На каналах, необходимых для прохождения энергии, иногда под углами располагаются диспетчерские устройства, которые могут регулировать направление потока энергии. По их форме можно определить, в каком направлении будет течь энергия.<br>И часто рядом находятся механизмы для изменения направления этих диспетчерских устройств..."
             }
         ],
         "Y": 2,
@@ -271,12 +271,12 @@ var _tut_2 = [
     },
     {
         "_id": 13246,
-        "N": "Energy Flow (I)",
-        "S": "Gameplay Tutorial",
+        "N": "Поток энергии I",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SXFYReservoir_01",
-                "D": "Within these ruins, there are strange, water-colored energy flows, that seem to follow established \"channels\" as they flow along.<br>Additionally, there are devices on the tracks that can gather these energy flows. These strange devices can even use @lifts# to transfer these flows to high or lower-level \"channels.\" The final goal seems to be to guide this energy into the @large machine in the middle# of the ruins."
+                "D": "Внутри этих руин наблюдаются странные энергетические потоки водяного цвета, которые, как кажется, следуют по установленным каналам.<br>Кроме того, на путях расположены устройства, способные собирать эти энергетические потоки. Эти странные устройства могут даже использовать @подъёмники# для перемещения этих потоков на более высокие или более низкие уровни каналов. Цель, видимо, заключается в том, чтобы направить эти энергетические потоки к @крупному устройству# в центре руин."
             }
         ],
         "Y": 2,
@@ -284,16 +284,16 @@ var _tut_2 = [
     },
     {
         "_id": 13244,
-        "N": "Operable Mechanism: Vertical Lifting Columns and Eliphas Beams",
-        "S": "Gameplay Tutorial",
+        "N": "Управляющий механизм: Вертикальная подъёмная колонна и луч Элифаса",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_ColumnRay_01",
-                "D": "Sometimes, there will be a beam receptor mirror and an associated @beam projector mirror# on a lifting column. When a beam shines on the receptor mirror, it will be emitted from the @convex# projector mirror."
+                "D": "Иногда на подъёмной колонне располагаются линза, принимающая луч, и @линза, отражающая луч#. Когда луч попадает на принимающую линзу, он излучается @выпуклой# проецирующей линзой."
             },
             {
                 "I": "UI_FontaineTutorial_ColumnRay_02",
-                "D": "Sometimes, lifting columns will have spherical beam relays. When they receive a beam, they will transfer it to the associated beam generator, which will project a beam outward. Receiver nodes can control the direction of the beam generator."
+                "D": "Иногда в подъёмных колоннах устанавливаются сферические реле луча. Получив луч, они передают его на соответствующий лучевой генератор, который проецирует луч наружу. Приёмные узлы могут управлять направлением лучевого генератора."
             }
         ],
         "Y": 2,
@@ -301,12 +301,12 @@ var _tut_2 = [
     },
     {
         "_id": 13243,
-        "N": "Operable Mechanism: Track Assemblages and Eliphas Beams",
-        "S": "Gameplay Tutorial",
+        "N": "Управляющий механизм: Сборка трассы и луч Элифаса",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SliderRefractor_01",
-                "D": "There will sometimes be spherical beam @relays# on the tracks, and their @movement# can be @controlled# by regulating valves.<br>When they receive a beam, the beam relays will fire off another beam in a certain direction."
+                "D": "Иногда на путях располагаются сферические лучевые @реле#, @движение# которых можно @контролировать# с помощью регулирующих клапанов.<br>При приёме луча лучевые реле выпускают другой луч в каком-то определённом направлении."
             }
         ],
         "Y": 2,
@@ -314,16 +314,16 @@ var _tut_2 = [
     },
     {
         "_id": 13242,
-        "N": "Operable Mechanism: Lifting Column",
-        "S": "Gameplay Tutorial",
+        "N": "Управляющий механизм: Подъёмная колонна",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Column_01",
-                "D": "A movable column that can be @raised and lowered# through the crystal @receiver node# on the base. Though it is not the original design or intended use, the energy of the Xenochromatic Ball Octopus can control the receiver nodes, allowing it to be raised and lowered depending on its base.<br>Normally, when the base has @one# receiver node, after the column is raised it will @slowly fall again over time#, but with @two# receiver nodes, @raising# and @lowering# the column can be controlled separately."
+                "D": "Подвижная колонна, которая может @подниматься и опускаться# с помощью кристаллического @приёмного узла# в основании. Хотя это не было предусмотрено изначальной конструкцией, энергией ксенохромного шаровидного осьминога можно управлять приёмными узлами, поднимая и опуская основание колонны.<br>Обычно, когда в основании @один# приёмный узел, после поднятия колонны она со временем @снова медленно опускается#, но с @двумя# приёмными узлами можно управлять как @подъёмом#, так и @опусканием# колонны."
             },
             {
                 "I": "UI_FontaineTutorial_Column_02",
-                "D": "Sometimes, the lifting column can extend to the other side of the ground or the wall."
+                "D": "Иногда подъёмная колонна может пройти сквозь пол или через стену."
             }
         ],
         "Y": 2,
@@ -331,12 +331,12 @@ var _tut_2 = [
     },
     {
         "_id": 13241,
-        "N": "Operable Mechanism: Eliphas Beam",
-        "S": "Gameplay Tutorial",
+        "N": "Управляющий механизм: Луч Элифаса",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyWheel_03",
-                "D": "This device was the result of early forays into optical science by the Institute of Natural Philosophy while they were still a budding academic organization. Its basic components include @\"beam generators\"# and @\"beam receivers.\"#<br>The beam generator must sometimes be installed on a \"beam receiver\" base similar to a regulating valve, and can be controlled and rotated through the use of energy from a Xenochromatic Ball Octopus."
+                "D": "Это устройство появилось в результате первых попыток Института натурфилософии заняться оптикой на заре появления этой академической организации. Основные компоненты - @лучевые генераторы# и приёмники лучей.<br>@Лучевой генератор# иногда устанавливается на основание приёмника лучей, подобное регулирующему клапану. Может управляться и вращаться за счёт энергии ксенохромного шаровидного осьминога."
             }
         ],
         "Y": 2,
@@ -344,16 +344,16 @@ var _tut_2 = [
     },
     {
         "_id": 13240,
-        "N": "Operable Mechanism: Track Assemblage",
-        "S": "Gameplay Tutorial",
+        "N": "Управляющий механизм: Сборка трассы",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Slider_01",
-                "D": "A set of mechanisms. Normally, the constituent components include:<br>Tracks, crystal chunks, crystal pedestals, and a device to operate the crystal chunks (such as regulating valves and feather valves), and sometimes the tracks will also have dispatch switches.<br>Using the @regulating valves# to place all the crystal chunks @on the crystal pedestals# is the goal of the challenge."
+                "D": "Набор механизмов. Обычно в его состав входят:<br>рельсы, кристаллы, подставки для кристаллов и устройства для управления кристаллами (например, регулирующие клапаны и створчатые клапаны), иногда на рельсах также устанавливаются диспетчерские переключатели.<br>Цель испытания - разместить все кристаллы на @подставках# с помощью @регулирующих клапанов#."
             },
             {
                 "I": "UI_FontaineTutorial_SliderStopper_01",
-                "D": "When the @dispatch switch# is activated, it will @block the tracks#, and ensure nothing on the tracks can pass through. Using the dispatch switch, you can coordinate the locations of multiple crystal chunks, and ensure they come to a stop on the crystal pedestals."
+                "D": "При активации @диспетчерского переключателя# он @блокирует рельсы# и исключает возможность проезда по ним. С помощью диспетчерского переключателя можно координировать перемещение нескольких кристаллов и обеспечить их остановку на подставках."
             }
         ],
         "Y": 2,
@@ -361,12 +361,12 @@ var _tut_2 = [
     },
     {
         "_id": 13239,
-        "N": "Operable Mechanism: Feather Valve",
-        "S": "Gameplay Tutorial",
+        "N": "Управляющий механизм: Створчатый клапан",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyWheel_02",
-                "D": "Use @one crystal \"receiver node\"# to create a bidirectional valve. Though it is not the original design or intended use, the energy of the Xenochromatic Ball Octopus can push the receiver nodes, pushing the feather valve to operate in one direction. After the current stops, the feather valve will @automatically revolve back to its original position#. Associated or connected mechanisms will operate along with the valve.<br>Sometimes the missing receiver nodes need to be found."
+                "D": "Используйте @один кристаллический «приёмный узел»#, чтобы создать двунаправленный клапан. Хотя это не было предусмотрено изначальной конструкцией, энергией ксенохромного шаровидного осьминога можно задействовать узлы приёмника, заставляя створчатый клапан двигаться в одном направлении. Когда поток прекращается, створчатый клапан @автоматически повернётся и примет исходное положение#. Связанные с клапаном устройства будут двигаться вместе с ним.<br>Иногда вам нужно будет найти недостающие приёмные узлы."
             }
         ],
         "Y": 2,
@@ -374,12 +374,12 @@ var _tut_2 = [
     },
     {
         "_id": 13238,
-        "N": "Operable Mechanism: Regulating Valve",
-        "S": "Gameplay Tutorial",
+        "N": "Управляющий механизм: Регулирующий клапан",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyWheel_01",
-                "D": "Use @two crystal \"receiver nodes\"# to create a @bidirectional# valve. Though it is not the original design or intended use, the energy of the Xenochromatic Ball Octopus can push the receiver nodes, adjusting the valve direction clockwise or counterclockwise, and operating it and associated mechanisms in this way.<br>Sometimes the missing receiver nodes need to be found."
+                "D": "Используйте @два кристаллических «приёмных узла»#, чтобы создать @двунаправленный# клапан. Хотя это не было предусмотрено изначальной конструкцией, энергией ксенохромного шаровидного осьминога можно задействовать узлы приёмника, регулируя направление клапана по часовой стрелке или против часовой стрелки и так управляя им и связанными с ним механизмами.<br>Порой вам нужно будет найти недостающие приёмные узлы."
             }
         ],
         "Y": 2,
@@ -387,16 +387,16 @@ var _tut_2 = [
     },
     {
         "_id": 13237,
-        "N": "Dangerous Autocannons",
-        "S": "Gameplay Tutorial",
+        "N": "Опасная автопушка",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Shipcannon_01",
-                "D": "A weapon that mostly appears near sunken ships. When a character appears within its line of sight and attack range, it will @lock on and attack#."
+                "D": "Оружие, которое чаще всего появляется возле затонувших кораблей. При появлении персонажа в зоне прямой видимости и в радиусе атаки оно @наводится и атакует#."
             },
             {
                 "I": "UI_FontaineTutorial_Shipcannon_02",
-                "D": "In most circumstances, you can follow the energy flow to find the missing crystal @\"receiver nodes\"# for the autocannons. After @inserting# the nodes into the ship's cannons, and by continually @releasing Xenochromatic Ball Octopus energy# at them, the ship's autocannon @control permissions# can be overridden. It will then cease attacking characters and can be manually controlled."
+                "D": "В большинстве случаев, следуя потоку энергии, можно найти недостающие кристаллические @«приёмные узлы»# для автопушек. Если @вставить# узлы в пушки корабля и постоянно @выпускать# энергию ксенохромного шаровидного осьминога, можно отменить @разрешение на управление# автопушками корабля. После этого она перестанет атаковать персонажей, и ею можно будет управлять вручную."
             }
         ],
         "Y": 2,
@@ -404,12 +404,12 @@ var _tut_2 = [
     },
     {
         "_id": 13236,
-        "N": "Potential Energy Orbs",
-        "S": "Gameplay Tutorial",
+        "N": "Сфера потенциальной энергии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Golf_01",
-                "D": "Can receive energy from Xenochromatic Ball Octopuses and convert it into @stored# energy that can then be fired in the direction a character is facing when the energy flow is interrupted.<br>The Potential Energy Orb challenges usually exist alongside @golden signs# that can detect the presence of characters. Only when a character stands next to the golden sign will the @targeting reticle# for the Potential Energy Orb appear."
+                "D": "Может принимать энергию ксенохромного шаровидного осьминога, преобразовывать её в @накопленную# энергию и выстреливать ею в направлении, куда обращён персонаж при завершении поступления энергии.<br>Испытания сфер потенциальной энергии обычно существуют вместе с @золотыми знаками#, которые реагируют на присутствие персонажей. @Круг-цель# сферы потенциальной энергии появляется только когда рядом с золотым знаком находится персонаж."
             }
         ],
         "Y": 2,
@@ -417,16 +417,16 @@ var _tut_2 = [
     },
     {
         "_id": 13234,
-        "N": "Floating Crystal Flowers and Floating Crystal Platforms",
-        "S": "Gameplay Tutorial",
+        "N": "Парящие цветы-кристаллы и парящие кристаллические платформы",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Rotateflower_01",
-                "D": "A peculiar combination of mineral and plant. When affected by the energy of the Xenochromatic Ball Octopus, it will begin @spinning for a period of time#. After Floating Crystal Flowers start spinning, Floating Crystal Platforms will appear."
+                "D": "Своеобразное сочетание минерала и растения. При воздействии энергии ксенохромного шаровидного осьминога @вращается некоторое время#. После того как начнут вращаться парящие цветы-кристаллы, появятся парящие кристаллические платформы."
             },
             {
                 "I": "UI_FontaineTutorial_Timefloor_01",
-                "D": "The Floating Crystal Platforms will appear as the Floating Crystal Flowers rotate, then become invisible, and finally disappear as the flowers cease spinning."
+                "D": "Парящие кристаллические платформы появляются во время вращения парящих цветов-кристаллов. Они становятся невидимыми и исчезают, когда цветы перестают вращаться."
             }
         ],
         "Y": 2,
@@ -434,12 +434,12 @@ var _tut_2 = [
     },
     {
         "_id": 13233,
-        "N": "Humongous Hat Jellyfish",
-        "S": "Gameplay Tutorial",
+        "N": "Большая шляповидная медуза",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Jellyfish_01",
-                "D": "An extremely elastic Fontainian creature that can suck in and launch characters into the air. It is said to be the final evolutionary form of Hat Jellyfish.<br>The energy of the Xenochromatic Ball Octopus can sometimes be used to @move# them to other locations."
+                "D": "Чрезвычайно эластичное существо Фонтейна, способное всасывать персонажей и запускать их в воздух. Считается, что это последняя эволюционная форма шляповидной медузы.<br>Энергия ксенохромного шаровидного осьминога иногда может использоваться для @перемещения# этих существ в другие места."
             }
         ],
         "Y": 2,
@@ -447,20 +447,20 @@ var _tut_2 = [
     },
     {
         "_id": 13232,
-        "N": "Dew Bubbles",
-        "S": "Gameplay Tutorial",
+        "N": "Пузырёк росы",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_FDBubble_01",
-                "D": "Dew Bubbles will burst when they are @attacked#, @releasing ripples#. They can be @moved# by the abilities of the Xenochromatic Ball Octopus, so this method may be used to change their position. When the Dew Bubbles are being moved, the circle that appears may be used to preview the area of effect of their ripples when they burst. When 2 small Dew Bubbles touch, they will @merge into# a large Dew Bubble, and when that bursts, it will release ripples with an @even larger# area of effect."
+                "D": "Пузырьки росы лопаются, когда их @атакуют#, @образуя Волны#. Пузырьки можно @перемещать# с помощью способностей ксенохромного шаровидного осьминога. По кольцам, отображающимся при перемещении пузырьков, можно определить область воздействия Волн, которые образуются во время их разрыва. Если два маленьких пузырька росы соприкоснутся, они @образуют# большой пузырёк росы, а когда он лопнет, то образует Волны с @ещё большей# площадью воздействия."
             },
             {
                 "I": "UI_FontaineTutorial_CreateBubble_01",
-                "D": "Dew Branches that can sometimes be seen around can produce Dew Bubbles. But like many other things, when a contaminated bacterial mat surrounds them, they will cease their activity."
+                "D": "Росистые ветви, которые иногда можно увидеть в Фонтейне, способны производить пузырьки росы. Но, как и многие другие растения, когда пузырьки росы попадают в загрязнённую бактериальную слизь, они прекращают свою деятельность."
             },
             {
                 "I": "UI_FontaineTutorial_FDBubble_02",
-                "D": "These ripples are necessary to complete Harmonious Reed Pipe challenges, and can also interact with Hydro Elemental Monuments and other mechanisms and objects sensitive to the Hydro Element."
+                "D": "Волны необходимы для выполнения заданий с тростниковой дудочкой, а также могут взаимодействовать с Гидро монументами и другими механизмами и объектами, чувствительными к элементу Гидро."
             }
         ],
         "Y": 2,
@@ -468,12 +468,12 @@ var _tut_2 = [
     },
     {
         "_id": 13231,
-        "N": "Harmonious Reed Pipe",
-        "S": "Gameplay Tutorial",
+        "N": "Тростниковая дудочка",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Pipe_01",
-                "D": "The Harmonious Reed Pipe requires the ripples released by bursting @Dew Bubbles# to be activated. The @number of runes# displayed on top shows which @order is required to activate# the same group of Harmonious Reed Pipes for the challenge. When there are multiple Pipes with the @same number of runes#, then these Pipes must be @activated at the same time#."
+                "D": "Для активации тростниковой дудочки необходимы Волны, возникающие при лопании @пузырьков росы#. @Количество рун#, отображаемых сверху, показывает, @в каком порядке необходимо активировать# дудочки внутри группы для выполнения задания. Если тростниковых дудочек @с одинаковым количеством рун# несколько, их требуется @активировать одновременно#."
             }
         ],
         "Y": 2,
@@ -481,12 +481,12 @@ var _tut_2 = [
     },
     {
         "_id": 13230,
-        "N": "The Abilities of the Xenochromatic Ball Octopus",
-        "S": "Gameplay Tutorial",
+        "N": "Способности ксенохромного шаровидного осьминога",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Octopusability_01",
-                "D": "...which is to spout out a strange water-colored energy. @Hold# to aim and release continuously."
+                "D": "...который извергает странную энергию водяного цвета. @Нажмите и удерживайте#, чтобы прицелиться и непрерывно выпускать снаряды."
             }
         ],
         "Y": 2,
@@ -494,12 +494,12 @@ var _tut_2 = [
     },
     {
         "_id": 13229,
-        "N": "A Machine With Xenochromatic Ball Octopus Abilities?",
-        "S": "Gameplay Tutorial",
+        "N": "Механизм со способностями ксенохромного шаровидного осьминога?",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SpraySeed_01",
-                "D": "Sometimes you may see these strange ecological research devices on land. Perhaps because Transoceanic Sourcewater has identified the power of Fontemer Aberrants, after @interacting# with them, you can use the power of the Xenochromatic Ball Octopus @within a certain range# even when on land."
+                "D": "Иногда на суше можно увидеть эти странные устройства для экологических исследований. Возможно, благодаря тому, что Первозданные воды иноморья распознали силу инородов Фонтмера, при @взаимодействии# с ними можно получить силу шаровидного осьминога @поблизости внутри определённого радиуса#, даже находясь на суше."
             }
         ],
         "Y": 2,
@@ -507,20 +507,20 @@ var _tut_2 = [
     },
     {
         "_id": 13228,
-        "N": "Contaminated Bacterial Mats",
-        "S": "Gameplay Tutorial",
+        "N": "Загрязнённая бактериальная слизь",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Dirt01",
-                "D": "In the wilds of Fontaine, you may occasionally encounter these overly-lively — perhaps due to outside influences — contaminated bacterial mats. The contamination clots and contamination cores within can be @cleansed# by the abilities of the Xenochromatic Ball Octopus and other @Xenochromatic Fontemer Aberrants#."
+                "D": "В дикой природе Фонтейна иногда можно встретить эту слишком живую - возможно, из-за внешнего воздействия - загрязнённую бактериальную слизь. Сгустки загрязнения скапливаются внутри, и ядро загрязнения может быть @очищено# с помощью способностей ксенохромного шаровидного осьминога и других @ксенохромных инородов Фонтмера#."
             },
             {
                 "I": "UI_FontaineTutorial_Dirt02",
-                "D": "Due to evolution, sometimes contamination clots will @link# together with each other. If these connected contamination clots are not all cleansed, previously removed clots will @regenerate#.<br>Some contamination cores will be protected by an @impenetrable shell#, and the surrounding clots must all be cleansed before the shell is removed and the core can be attacked."
+                "D": "В результате эволюции сгустки загрязнения иногда @соединяются# друг с другом. Если не очистить все сгустки загрязнения, то удалённые сгустки @регенерируют#.<br>Некоторые ядра загрязнения защищены @непроницаемой оболочкой#, и нужно очистить окружающие сгустки, прежде чем оболочка будет удалена и ядро можно будет атаковать."
             },
             {
                 "I": "UI_FontaineTutorial_Dirt03",
-                "D": "Some contamination cores have even evolved the ability to attack, and will defend themselves. Others may actively hunt, seeking more nutrients..."
+                "D": "Некоторые ядра загрязнения даже развили в себе способность к нападению и будут защищаться. Другие могут активно охотиться, ища больше питательных веществ..."
             }
         ],
         "Y": 2,
@@ -528,12 +528,12 @@ var _tut_2 = [
     },
     {
         "_id": 13226,
-        "N": "Sword of Narzissenkreuz",
-        "S": "Gameplay Tutorial",
+        "N": "Меч Нарциссенкрейца",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Sword",
-                "D": "Your destiny with Narzissenkreuz has come to a conclusion, but power still remains within the Holy Blade.<br>Immersing the Sword of Narzissenkreuz in the @font# brimming with magical power within the story of Annapausis can @change# the sword's alignment @between pneuma and ousia#."
+                "D": "Ваша судьба с Нарциссенкрейцем подошла к концу, но сила всё ещё остаётся в Чудесном мече.<br>Погружение Меча Нарциссенкрейца в @купель#, наполненную магической силой согласно легендам Аннапаузиса, может @изменить# силу меча @с пневмы на усию# и наоборот."
             }
         ],
         "Y": 2,
@@ -541,12 +541,12 @@ var _tut_2 = [
     },
     {
         "_id": 13183,
-        "N": "You Don't Need That Much Water...",
-        "S": "Gameplay Tutorial",
+        "N": "Зачем столько воды?",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_BubbleFruit_01",
-                "D": "A Jadewater Fruit condensed from an excessive amount of Hydro.<br>Due to its internal pressure, it will sometimes spew bubbles, and when it loses a certain amount of water, it will start spewing bubbles in all directions to attack nearby entities.<br>You may have to use Elemental Reactions to cause the Fruit to completely lose all its water if you want to obtain what it contains..."
+                "D": "Плод водного нефрита, образованный избытком Гидро.<br>Из-за внутреннего давления иногда испускает пузыри, а при потере определённого количества воды извергает пузыри во все стороны, атакуя существ поблизости.<br>Чтобы получить содержимое плода, заставьте его полностью потерять воду с помощью элементальных реакций..."
             }
         ],
         "Y": 2,
@@ -554,12 +554,12 @@ var _tut_2 = [
     },
     {
         "_id": 13182,
-        "N": "Strange Eel?",
-        "S": "Gameplay Tutorial",
+        "N": "Странный угорь?",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_InvisibleEel_01",
-                "D": "A strange underwater lifeform that moves quickly across the seabed.<br>Use the abilities of the Xenochromatic Hunter's Ray, the Xenochromatic Armored Crab, the Xenochromatic Blubberbeast, or the Xenochromatic Jellyfish to temporarily stop these creatures from moving so quickly."
+                "D": "Причудливое подводное существо, быстро перемещающееся по морскому дну.<br>Используйте способности ксенохромного остроската, ксенохромного бронекраба, ксенохромного пухленя и ксенохромной медузы, чтобы временно остановить его быстрое передвижение."
             }
         ],
         "Y": 2,
@@ -567,12 +567,12 @@ var _tut_2 = [
     },
     {
         "_id": 13181,
-        "N": "Forging Press",
-        "S": "Gameplay Tutorial",
+        "N": "Ковочный пресс",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Hammer_01",
-                "D": "When the pressing process is activated, the press will cause the stock to enter an activated state. You need to activate the press when the stock gives off an orange-red light."
+                "D": "При запуске штамповки ковочный пресс переводит заготовку в активное состояние. Когда заготовка светится оранжево-красным светом, приводите молот пресса в действие."
             }
         ],
         "Y": 2,
@@ -580,12 +580,12 @@ var _tut_2 = [
     },
     {
         "_id": 13180,
-        "N": "Flying Energy Thief",
-        "S": "Gameplay Tutorial",
+        "N": "Летающий похититель энергии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_CatchDevice_01",
-                "D": "This is said to be one of the security measures set up inside the Geode Mine Shaft. It will actively pursue entities carrying storage devices and will use small-yield explosions to disable those storage devices.<br>To anything that is not holding on to a storage device, however, they pose no threat at all and appear to be no more than pretty little balls."
+                "D": "Говорят, это одна из мер безопасности, принятых в стволе жеодовой шахты. Активно выслеживает существ с накопителями, а затем выводит накопители из строя небольшими энергетическими взрывами.<br>Для тех, кто накопителей энергии с собой не имеет, это красивый безобидный шарик."
             }
         ],
         "Y": 2,
@@ -593,16 +593,16 @@ var _tut_2 = [
     },
     {
         "_id": 13179,
-        "N": "Multidirectional Connection Control Drive Valve",
-        "S": "Gameplay Tutorial",
+        "N": "Приводной клапан для управления соединениями во всех направлениях",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_RotationDevice_01",
-                "D": "A mechanical device which is exceedingly complex to operate, it can open and close the paths that lead from the abandoned production zone in various directions.<br>When activated, the arrowhead-equipped Core Gear Drivetrain and Gear Drivetrain will turn. @Operate the device when the arrows are pointing in opposing directions to cause the device to stop spinning#, upon which the path indicated by the Core Gear Drivetrain's arrow will open."
+                "D": "Чрезвычайно сложное механическое устройство, открывающее и закрывающее проходы в заброшенный производственный участок.<br>При активации центральный привод и привод со стрелками начнут вращаться. Если @остановить вращение, когда стрелки находятся друг против друга#, откроется проход, на который указывает стрелка центрального привода."
             },
             {
                 "I": "UI_FontaineTutorial_RotationDevice_02",
-                "D": "A mechanical device which is exceedingly complex to operate, it can open and close the paths that lead from the abandoned production zone in various directions.<br>When activated, the arrowhead-equipped Core Gear Drivetrain and Gear Drivetrain will turn. @Operate the device when the arrows are pointing in opposing directions to cause the device to stop spinning#, upon which the path indicated by the Core Gear Drivetrain's arrow will open."
+                "D": "Чрезвычайно сложное механическое устройство, открывающее и закрывающее проходы в заброшенный производственный участок.<br>При активации центральный привод и привод со стрелками начнут вращаться. Если @остановить вращение, когда стрелки находятся друг против друга#, откроется проход, на который указывает стрелка центрального привода."
             }
         ],
         "Y": 2,
@@ -610,12 +610,12 @@ var _tut_2 = [
     },
     {
         "_id": 13178,
-        "N": "Experimental Focusing Mirror",
-        "S": "Gameplay Tutorial",
+        "N": "Экспериментальное фокусировочное зеркало",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_FocusMirror_01",
-                "D": "A convergence prism with experimental crystal light path components installed. If you initiate manual calibration at the point where the image is clearest, you can successfully complete the light convergence."
+                "D": "Конденсационная призма с экспериментальными компонентами кристаллического светового канала. Выполните ручную калибровку, когда изображение наиболее резкое, чтобы сфокусировать свет."
             }
         ],
         "Y": 2,
@@ -623,12 +623,12 @@ var _tut_2 = [
     },
     {
         "_id": 13177,
-        "N": "Transformed \"Allogravity-Condensed Water Body\"",
-        "S": "Gameplay Tutorial",
+        "N": "Изменённый водоём гравитационной аномалии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_PollutedWater_01",
-                "D": "A dangerous liquid that has been modified somehow by the energy flowing from the condensation components.<br>If you remain within such a liquid for too long, you will accumulate Turbulent Energy Flow. If you hit the accumulation limit, all your characters will drown."
+                "D": "Опасная водная масса, преобразованная потоком энергии из конденсирующих частей.<br>При длительном нахождении в таких водных массах накапливается Энергия турбулентного потока. Когда она достигнет предела, все персонажи отряда утонут."
             }
         ],
         "Y": 2,
@@ -636,12 +636,12 @@ var _tut_2 = [
     },
     {
         "_id": 13176,
-        "N": "Red Meanies and Mini Meanies",
-        "S": "Gameplay Tutorial",
+        "N": "Алый проказник и мелкие проказники",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_UnderwaterBac_01",
-                "D": "A dangerous creature that is accustomed to dominating underwater paths, and which will attack any entity that approaches it without discrimination. Defeat all Red Meanies and Mini Meanies in the elimination zone within a short time, or the Meanies Ringleader will keep regenerating."
+                "D": "Опасное существо, привыкшее захватывать подводные пути. Без разбора атакует всё, что к нему приблизится. Если в течение короткого времени не победить всех алых и мелких проказников в области уничтожения, алый проказник будет постоянно возрождаться."
             }
         ],
         "Y": 2,
@@ -649,12 +649,12 @@ var _tut_2 = [
     },
     {
         "_id": 13175,
-        "N": "Xenochromatic Jellyfish's Ability",
-        "S": "Gameplay Tutorial",
+        "N": "Способности ксенохромной медузы",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_JellyAbility_01",
-                "D": "...is to throw hat-shaped bombs that explode at your command.<br>@Hold# to aim and place the Bing-Bang Hat Bomb, which has a stronger explosion and a wider AoE. @Press again# after placing to detonate it."
+                "D": "Бросает бомбы в форме шляпы, которые взрываются.<br>@Долгое нажатие# позволяет прицелиться и установить более мощную шляпобомбу с большим радиусом взрыва. После установки @нажмите ещё раз#, чтобы она мгновенно взорвалась."
             }
         ],
         "Y": 2,
@@ -662,12 +662,12 @@ var _tut_2 = [
     },
     {
         "_id": 13174,
-        "N": "Stabilizer",
-        "S": "Gameplay Tutorial",
+        "N": "Стабилизатор",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Stabilizer_01",
-                "D": "A device that seems stable, but in fact is not. You must hit the device @when the circle is within the blue-lit check zone# to stabilize it."
+                "D": "Устройство, которое кажется стабильным, но на деле таковым не является.<br>Чтобы восстановить его стабильность, ударьте по устройству, @когда кольцо окажется в зоне контроля, освещённой синим светом#."
             }
         ],
         "Y": 2,
@@ -675,12 +675,12 @@ var _tut_2 = [
     },
     {
         "_id": 13173,
-        "N": "Fixed Storage Device and Energy Transfer Device",
-        "S": "Gameplay Tutorial",
+        "N": "Стационарный накопитель и переносной накопитель",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Battery_01",
-                "D": "Storage devices can provide energy to Transfer and Research Terminals.<br>Pick up a portable storage device and put it next to a terminal that has stopped functioning to return it to normal operation."
+                "D": "Накопители питают исследовательский терминал и терминал перемещения энергии.<br>Если поместить переносной накопитель энергии рядом с отключившимся устройством, то оно вернётся к работе."
             }
         ],
         "Y": 2,
@@ -688,12 +688,12 @@ var _tut_2 = [
     },
     {
         "_id": 13172,
-        "N": "Energy Transfer Terminal",
-        "S": "Gameplay Tutorial",
+        "N": "Терминал перемещения энергии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_EnergyCamera_01",
-                "D": "A device that resembles a Research Terminal. You can access the Transfer Terminal's viewfinder to collect and transfer energy from different storage devices.<br>If there is another Transfer Terminal within your viewfinder, you can switch to that other Transfer Terminal's view by @aiming your crosshairs at said terminal and pressing it#. All collected energy will be transferred to said new terminal.<br>Other than transferring energy, a Transfer Terminal can also convert cipher letters within its view into text."
+                "D": "Устройство, похожее на исследовательский терминал. Получив доступ к видоискателю, вы можете собирать и перемещать энергию разных накопителей.<br>Если в области обзора находится другой терминал перемещения, вы можете @прицелиться на него и нажать#, чтобы переключиться на его видоискатель. Вся собранная энергия поступит на новый терминал.<br>Помимо перемещения энергии, терминалы перемещения способны преобразовывать шифрограммы в поле зрения в текст."
             }
         ],
         "Y": 2,
@@ -701,12 +701,12 @@ var _tut_2 = [
     },
     {
         "_id": 13211,
-        "N": "Pankration Ring Challenge",
-        "S": "Gameplay Tutorial",
+        "N": "Испытание по панкратиону",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_MQBoxingGadget_01",
-                "D": "The targets will come up in order. When the targeting light turns blue, you must attack the targets @in the order in which they came up#. Successfully following this order 4 times will complete the challenge. Conversely, attacking in the wrong order a certain number of times will cause you to fail.<br>Manually interrupting the challenge or leaving the challenge area will also cause you to fail."
+                "D": "Мишени поднимаются по порядку. Когда индикатор загорится синим, необходимо атаковать мишени в том порядке, @в котором они поднимаются#. Если вы сможете поразить цели в таком порядке 4 раза, то пройдёте испытание. И наоборот, если вы попадёте по неправильной цели определённое количество раз, испытание будет провалено.<br>Если прервать испытание или покинуть его область, оно также будет провалено."
             }
         ],
         "Y": 2,
@@ -714,24 +714,24 @@ var _tut_2 = [
     },
     {
         "_id": 13210,
-        "N": "Press Operation and Widget Processing",
-        "S": "Gameplay Tutorial",
+        "N": "Обработка деталей ковочным устройством",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_01",
-                "D": "For the modeling process, you must place the unprocessed parts into the machine, and then interact with the machine to start the challenge."
+                "D": "Для ковки требуется положить необработанные детали в устройство, взаимодействовать с устройством, чтобы начать испытание."
             },
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_02",
-                "D": "When some parts get stuck while rotating, you will need to attack the rotating part to restore the machine's function."
+                "D": "Если вращающиеся части застрянут, атаки по ним вернут устройство в рабочее состояние."
             },
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_03",
-                "D": "When the part's base glows, jump to complete the modeling process once."
+                "D": "Когда основание детали светится, подпрыгните, чтобы завершить ковку."
             },
             {
                 "I": "UI_FontaineTutorial_MQIronGadget_04",
-                "D": "When you finish, you must retrieve the successfully processed part(s)."
+                "D": "После завершения работы деталь необходимо извлечь."
             }
         ],
         "Y": 2,
@@ -739,12 +739,12 @@ var _tut_2 = [
     },
     {
         "_id": 13171,
-        "N": "Underwater Pneumousia Energies...",
-        "S": "Gameplay Tutorial",
+        "N": "Подводная энергия пневмусии...",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_AbsorbArkhe_01",
-                "D": "Most characters from Fontaine have an Arkhe, and thus can use their attacks to trigger energies @corresponding to their Arkhe attribute# underwater without the use of Pnuemousia Blocks."
+                "D": "Большинство персонажей Фонтейна наделены архэ. Под водой они способны высвобождать силу @соответствующей характеристики# атаками, не используя блоки пневмусии."
             }
         ],
         "Y": 2,
@@ -752,12 +752,12 @@ var _tut_2 = [
     },
     {
         "_id": 13169,
-        "N": "The Resilience and Vitality of Fontemer Seagrass...",
-        "S": "Gameplay Tutorial",
+        "N": "Несгибаемая живучесть водорослей Фонтмера",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Seaweed_01",
-                "D": "Some weak sections of the Fontemer Seagrass will shine with a special light. These must @all be completely cut# using Fontemer Water Blades, or they will regrow."
+                "D": "Некоторые слабые части водорослей Фонтмера источают особый свет. Их требуется @отрезать полностью в течение короткого промежутка времени# Клинком Фонтмера, иначе они отрастут обратно."
             }
         ],
         "Y": 2,
@@ -765,12 +765,12 @@ var _tut_2 = [
     },
     {
         "_id": 13168,
-        "N": "Recovery Orb",
-        "S": "Gameplay Tutorial",
+        "N": "Сфера восстановления",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_UnderSeaFishSpeedUp_01",
-                "D": "You will sometimes see these energy-emitting blocks underwater. Touching them will cause your character to absorb the energy within them, restoring Aquatic Stamina and HP."
+                "D": "Под водой иногда встречаются испускающие энергию блоки. Прикоснитесь к ним, чтобы поглотить их энергию и восстановить водную выносливость и HP."
             }
         ],
         "Y": 2,
@@ -778,12 +778,12 @@ var _tut_2 = [
     },
     {
         "_id": 13158,
-        "N": "Pneuma, Ousia, and Their Mutual Annihilation",
-        "S": "Gameplay Tutorial",
+        "N": "Пневма, усия и их взаимоуничтожение",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Annihilate",
-                "D": "These are the properties found in the life-forms, earth, air, and watery veins of Fontaine. The collision between energies of different properties causes annihilation and the production of greater energies — it is this principle that powers many clockwork meka. Of course, the power supply of these meka is unstable, resulting in Pneuma or Ousia-aligned energy states. Attacks with the opposite alignment can be used to overload and disable their power supplies."
+                "D": "Неявная природа всех созданий, земли, воздуха и водяных артерий Фонтейна. Когда эти две различные по своей природе энергии вступают друг с другом в контакт, происходит разрушение, генерирующее куда более мощную энергию. Именно она приводит в движение множество меков Фонтейна. Приток энергии к этим механизмам нестабилен, поэтому они могут приобретать энергетическую характеристику усии или пневмы. Атаки с противоположной энергетической характеристикой вызовут у них перегрузку, что приведёт к потере энергии."
             }
         ],
         "Y": 2,
@@ -791,16 +791,16 @@ var _tut_2 = [
     },
     {
         "_id": 13157,
-        "N": "Bond of Life and Recovering HP",
-        "S": "Gameplay Tutorial",
+        "N": "Долг жизни и восстановление HP",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_Avatar_HPDebts_Add",
-                "D": "Bond of Life will absorb healing effects that a character receives. This will prevent them from recovering HP.<br>After this character is healed for an amount equal to the Bond of Life, the Bond can then be cleared."
+                "D": "Долг жизни поглощает получаемое персонажем лечение, не позволяя ему восстанавливаться.<br>Долг жизни исчезнет только после того, как он поглотит равное себе количество HP."
             },
             {
                 "I": "UI_Avatar_HPDebts_Add",
-                "D": "When a character is granted another Bond of Life, the healing required to clear the Bond of Life will also stack. Normally, this effect can stack up to 200% of the character's max HP.<br>The Bond of Life has a very long duration if not actively canceled or removed by a Statue of The Seven."
+                "D": "Когда Долг жизни налагается повторно, количество HP, необходимое для его снятия, суммируется. Обычно этот эффект может складываться до 200% от макс. HP персонажа.<br>Если Долг жизни не прервать или не снять с помощью статуи семи Архонтов, он будет действовать очень долго."
             }
         ],
         "Y": 2,
@@ -808,12 +808,12 @@ var _tut_2 = [
     },
     {
         "_id": 13154,
-        "N": "Bullet Barnacles",
-        "S": "Gameplay Tutorial",
+        "N": "Пулелюски",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HermitCrabAbility_02",
-                "D": "A dangerous underwater life form that can fire energy bolts at nearby characters!<br>Holding down the Armored Shield can allow it to absorb attacks and release them as energy bolts, giving your attackers a taste of their own medicine!"
+                "D": "Коварные подводные твари, которые стреляют в персонажей поблизости энергозарядами!<br>Поглощайте атаки и выпускайте энергозаряды, используя долгое нажатие Тяжёлого щита, чтобы отплатить им тем же!"
             }
         ],
         "Y": 2,
@@ -821,12 +821,12 @@ var _tut_2 = [
     },
     {
         "_id": 13147,
-        "N": "Xenochromatic Armored Crab's Ability",
-        "S": "Gameplay Tutorial",
+        "N": "Способности ксенохромного бронекраба",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HermitCrabAbility_01",
-                "D": "...Creates a heavily armored shield capable of releasing shockwaves that can shatter stones.<br>@Holding it down# will continuously expand the shield, and when you @release# the skill, this will release a shockwave in the direction you are aiming. If you are attacked during this time, it will unleash an even stronger energy bolt."
+                "D": "...Создаёт тяжёлый щит, который защищает от атак и выпускает ударные волны, способные раздробить камни.<br>@Удерживайте кнопку активации навыка#, чтобы активировать щит, и @отпустите# её, чтобы выпустить в направлении цели ударную волну. Если в это время вас атакуют, будет выпущен ещё более мощный энергозаряд."
             }
         ],
         "Y": 2,
@@ -834,12 +834,12 @@ var _tut_2 = [
     },
     {
         "_id": 13146,
-        "N": "Xenochromatic Blubberbeast's Ability",
-        "S": "Gameplay Tutorial",
+        "N": "Способности ксенохромного пухленя",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SealAbility_01",
-                "D": "...A pulsing sonar wave that has detection-based capabilities. @Holding it down# will allow you to aim while continuously releasing sound waves."
+                "D": "Выпускает звуковую волну, помогающую в поиске. @Долгое нажатие# периодически выпускает звуковые волны в режиме прицеливания."
             }
         ],
         "Y": 2,
@@ -847,16 +847,16 @@ var _tut_2 = [
     },
     {
         "_id": 13145,
-        "N": "Xenochromatic Hunter's Ray's Ability",
-        "S": "Gameplay Tutorial",
+        "N": "Способности ксенохромного остроската",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_MantarayAbility_01",
-                "D": "...Released Fontemer Water Blades that are long and sharp. @Hold# to aim and release."
+                "D": "Выпускает длинный и острый Клинок Фонтмера. @Долгое нажатие# позволяет использовать навык прицельно."
             },
             {
                 "I": "UI_FontaineTutorial_MantarayAbility_02",
-                "D": "Use this ability to cut the weak sections of the Fontemer Seagrass and destroy them."
+                "D": "Такой навык позволяет перерезать слабые узлы водорослей Фонтмера."
             }
         ],
         "Y": 2,
@@ -864,16 +864,16 @@ var _tut_2 = [
     },
     {
         "_id": 13144,
-        "N": "Abilities of the Transoceanic Sourcewater and Xenochromatic Creatures",
-        "S": "Gameplay Tutorial",
+        "N": "Способности Первозданных вод иноморья и ксенохромных созданий",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_AbsorbAbility_01",
-                "D": "Sometimes, these strange clusters of \"Transoceanic Sourcewater\" will appear beside you, allowing you to unleash power using your will and deliver attacks."
+                "D": "Иногда эти странные скопления Первозданных вод иноморья будут появляться рядом, позволяя силой воли высвобождать мощь и наносить удары."
             },
             {
                 "I": "UI_FontaineTutorial_AbsorbAbility_02",
-                "D": "When attacking special Xenochromatic Fontemer Aberrants, @their powers can be absorbed for a certain period#..."
+                "D": "При атаке некоторых особых ксенохромных инородов Фонтмера можно @временно присвоить их силу#..."
             }
         ],
         "Y": 2,
@@ -881,16 +881,16 @@ var _tut_2 = [
     },
     {
         "_id": 13143,
-        "N": "Fantastical Floating Ball...",
-        "S": "Gameplay Tutorial",
+        "N": "Чудесный парящий шар...",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_FloatingBall_01",
-                "D": "A mysterious sphere-shaped device that seems to be capable of detecting water pressure at certain depths based on variables of weight. It will activate when affected by @high-pressure water currents# or other similar factors.<br>The ringed device will activate upon contact with the sphere due to mysterious reasons."
+                "D": "Загадочные сферические устройства, определяющие давление по разнице в весе на некоторой глубине. Активируются под воздействием @потоков высокого давления# и других факторов.<br>По неизвестным причинам прикосновение к таким сферам активирует кольцевые механизмы."
             },
             {
                 "I": "UI_FontaineTutorial_FloatingBall_02",
-                "D": "A mysterious sphere-shaped device that seems to be capable of detecting water pressure at certain depths based on variables of weight. It will activate when affected by @high-pressure water currents# or other similar factors.<br>The ringed device will activate upon contact with the sphere due to mysterious reasons."
+                "D": "Загадочные сферические устройства, определяющие давление по разнице в весе на некоторой глубине. Активируются под воздействием @потоков высокого давления# и других факторов.<br>По неизвестным причинам прикосновение к таким сферам активирует кольцевые механизмы."
             }
         ],
         "Y": 2,
@@ -898,12 +898,12 @@ var _tut_2 = [
     },
     {
         "_id": 13142,
-        "N": "High-Pressure Water Vent",
-        "S": "Gameplay Tutorial",
+        "N": "Водяной слив высокого давления",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_UnderseaSpout_01",
-                "D": "As the name suggests, it's a high-pressure water vent that can spray out underwater currents and move characters or certain objects.<br>@When you have the Armored Crab Shield from an Armored Crab#, you can resist the current's propulsion."
+                "D": "Как следует из названия, это устройство выпускает подводные потоки высокого давления, которые приводят в движение персонажа и некоторые предметы.<br>Если у бронекраба есть @тяжёлый щит#, он способен противостоять потокам."
             }
         ],
         "Y": 2,
@@ -911,12 +911,12 @@ var _tut_2 = [
     },
     {
         "_id": 13141,
-        "N": "Bubble Formation, but It's Not Evil This Time!",
-        "S": "Gameplay Tutorial",
+        "N": "Пузырь-форт, но на этот раз не ужасный!",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_TearsCannon_02",
-                "D": "A Bubble Formation that for some strange reason doesn't attack you, but helps you unseal treasures.<br>Control the currents and barriers to guide the Mist Bubble to the ringed device at the end!"
+                "D": "Пузырь-форт, который почему-то не атакует вас, но помогает открыть сундуки с сокровищами.<br>Управляя потоками и препятствиями, проведите пузыри к кольцевому механизму поблизости!"
             }
         ],
         "Y": 2,
@@ -924,12 +924,12 @@ var _tut_2 = [
     },
     {
         "_id": 13140,
-        "N": "Narcissus's Evil Bubble Formations!",
-        "S": "Gameplay Tutorial",
+        "N": "Ужасные Пузырь-форты Нарцисса!",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_TearsCannon_01",
-                "D": "A defensive device that can lock on and fire Mist Bubbles at those brave enough to enter its targeting range!<br>Use condensed water planks or the terrain to approach and extract the Hydrogranum that allows it to operate!"
+                "D": "Защитное устройство, которое обстреливает пузырями всех, кто попадёт в его радиус действия!<br>Подберитесь к нему поближе, используя в качестве укрытия водяные доски или рельеф, и извлеките питающие его гидрогранумы!"
             }
         ],
         "Y": 2,
@@ -937,12 +937,12 @@ var _tut_2 = [
     },
     {
         "_id": 13139,
-        "N": "Sonar Resonance Points",
-        "S": "Gameplay Tutorial",
+        "N": "Точки резонанса сонара",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SealMark_01",
-                "D": "Using the Blubberbeast's sonar capabilities or the Echoing Conches' unique properties, you can discover some locations that resonate with their effects. Sometimes, these discoveries might reveal some unexpected treasures..."
+                "D": "Сонар пухленя и уникальные свойства эхолюсков помогут вам обнаружить места, на которые они реагируют. Иногда так можно найти неожиданные сокровища..."
             }
         ],
         "Y": 2,
@@ -950,12 +950,12 @@ var _tut_2 = [
     },
     {
         "_id": 13138,
-        "N": "Echoing Conch",
-        "S": "Gameplay Tutorial",
+        "N": "Эхолюски",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_SealHorn_01",
-                "D": "This seems to be a special biological device made by some ancient civilization in Fontaine, created for various types of training.<br>When activated, it generates visible sound waves that can detect @invisible objects# nearby..."
+                "D": "Особое биоустройство, созданное древней цивилизацией Фонтейна для различных целей.<br>Если его активировать, он испускает видимые звуковые волны, которые помогают найти @невидимые предметы поблизости#..."
             }
         ],
         "Y": 2,
@@ -963,12 +963,12 @@ var _tut_2 = [
     },
     {
         "_id": 13137,
-        "N": "Water Volume Detection Crystals",
-        "S": "Gameplay Tutorial",
+        "N": "Кристалл разведки уровня воды",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HydroDetector_01",
-                "D": "This mystical crystal construct seems to have originally been designed to test the dampness of its surroundings, but it seems that it can only detect its own dampness and react accordingly.<br>In situations where it is @continually affected by Hydro#, maybe something nice and unexpected might occur?"
+                "D": "Изначально этот странный кристалл создавался для измерения влажности окружающей среды, но оказалось, что он может измерять только собственную влажность и реагировать соответствующим образом.<br>Интересно, что будет, если @применять к нему Гидро без остановки#?"
             }
         ],
         "Y": 2,
@@ -976,16 +976,16 @@ var _tut_2 = [
     },
     {
         "_id": 13136,
-        "N": "Miraculous Hydrograna",
-        "S": "Gameplay Tutorial",
+        "N": "Необычные гидрогранумы",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HydroSeed_01",
-                "D": "Naturally, a Hydro-abundant nation like Fontaine will have such mysterious phenomena as \"Hydrograna.\" After you collect three Hydrograna, they will combine into a Hydro Core that will continuously apply @Hydro# to the surrounding environment."
+                "D": "В Фонтейне, где элемент Гидро в изобилии, существуют магические предметы под названием «гидрогранумы». Три таких гидрогранума сливаются в одно Гидро ядро, которое даёт эффект @Гидро# всему, что находится вокруг него."
             },
             {
                 "I": "UI_FontaineTutorial_HydroSeed_02",
-                "D": "Even if you have not yet collected three of them, characters can cause Hydrograna to grow into a Hydro Core if continuously affected by @Hydro#."
+                "D": "Даже если у вас меньше трёх гидрогранумов, они всё же могут превратиться в Гидро ядро со временем, если персонаж будет находиться под воздействием @Гидро#."
             }
         ],
         "Y": 2,
@@ -993,12 +993,12 @@ var _tut_2 = [
     },
     {
         "_id": 13135,
-        "N": "The Prisms Within Elynas: II",
-        "S": "Gameplay Tutorial",
+        "N": "Призмы внутри Элинаса II",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_ElynasCell_02",
-                "D": "Certain prisms can be picked up and redeployed at certain locations nearby."
+                "D": "Некоторые призмы можно взять и переставить в определённую область рядом с местом их появления."
             }
         ],
         "Y": 2,
@@ -1006,16 +1006,16 @@ var _tut_2 = [
     },
     {
         "_id": 13134,
-        "N": "The Prisms Within Elynas: I",
-        "S": "Gameplay Tutorial",
+        "N": "Призмы внутри Элинаса I",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_ElynasCell_01",
-                "D": "You can sometimes find these mysterious red crystals within Elynas' body. When stimulated with outside force, they will project energy in the @corresponding direction#, which can then resonate with and eliminate such stone-covered red crystals."
+                "D": "Таинственные багровые кристаллы, порой встречающиеся в теле Элинаса. Под внешним воздействием @в соответствующем направлении# возникает энергетический поток, который резонирует с заключёнными в камень кристаллами того же вида и уничтожает их."
             },
             {
                 "I": "UI_FontaineTutorial_ElynasCell_01_02",
-                "D": "Moreover, some crystal prisms will exist in an inactive state, and will only be activated after receiving power unleashed by @other crystal prisms#."
+                "D": "Некоторые кристаллические призмы находятся в неактивном состоянии и активируются только под воздействием энергии @других кристаллических призм#."
             }
         ],
         "Y": 2,
@@ -1023,12 +1023,12 @@ var _tut_2 = [
     },
     {
         "_id": 13133,
-        "N": "Beastly Rift",
-        "S": "Gameplay Tutorial",
+        "N": "Звериный разрыв",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_HoundSummonField_01",
-                "D": "This appears to be some kind of fantastical arcane formation left by someone. It will summon monsters from another world that will try to break the crystals restraining the formation.<br>During the challenge, you must defeat all attacking monsters while ensuring the crystals stay intact."
+                "D": "Некто оставил здесь эту магическую формацию, которая призывает монстров из других миров, жаждущих разрушить кристалл, что эту формацию сдерживает.<br>Во время испытания нужно победить монстров и сохранить кристалл."
             }
         ],
         "Y": 2,
@@ -1036,12 +1036,12 @@ var _tut_2 = [
     },
     {
         "_id": 13132,
-        "N": "Pneumousia Storage Box",
-        "S": "Gameplay Tutorial",
+        "N": "Ящик для хранения пневмусии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OPBox_01",
-                "D": "A super-safe storage box that absolutely cannot be opened in any way! That is, unless someone manages to figure out if the energy it's emitting is Ousia or Pneuma, and uses an attack charged with the @opposite alignment# to strike, overload, and unlock it..."
+                "D": "Абсолютно надёжный ящик для хранения. Вскрыть невозможно! Но если понять, относится ли его энергетическая характеристика к пневме или к усии, и применить @соответствующую атаку#..."
             }
         ],
         "Y": 2,
@@ -1049,16 +1049,16 @@ var _tut_2 = [
     },
     {
         "_id": 13131,
-        "N": "Pneumousia Block",
-        "S": "Gameplay Tutorial",
+        "N": "Блок пневмусии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_BallOP_01",
-                "D": "Energy blocks can be naturally occurring or artificially created, and are separated into Pneuma Blocks and Ousia Blocks. After collecting an energy block, your next @Normal, Charged, or Plunging Attack# will, upon hit, release the energy stored within them. This will come in handy when adventuring in a place like Fontaine."
+                "D": "Энергетические блоки естественного или искусственного происхождения делятся на два основных вида: пневма и усия. Энергия из собранных блоков будет высвобождаться при @атаке в падении, обычной или заряженной атаке#. Они очень пригодятся во время исследования Фонтейна."
             },
             {
                 "I": "UI_FontaineTutorial_BallOP_02",
-                "D": "With the aid of these energy blocks, characters can unleash Pneuma or Ousia energies even while @underwater#.<br>Most characters from Fontaine have an Arkhe, and thus can use their attacks to trigger energies @corresponding to their Arkhe attribute# underwater without the use of Pneumousia Blocks."
+                "D": "С помощью таких энергетических блоков персонажи могут применять силу пневмы или усии даже @под водой#.<br>Большинство персонажей Фонтейна наделены архэ. Они способны высвобождать силу @соответствующей характеристики#, не используя эти блоки."
             }
         ],
         "Y": 2,
@@ -1066,12 +1066,12 @@ var _tut_2 = [
     },
     {
         "_id": 13130,
-        "N": "Enhanced Pneumousia Amplifier",
-        "S": "Gameplay Tutorial",
+        "N": "Улучшенный усилитель пневмусии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OPAmplifier_01",
-                "D": "A mysterious clockwork meka device created by the special energy system produced by Fontaine. This device will grant powerful buffs to the troublesome opponents faced by adventurers or bandits. Of course, as this is a clockwork meka, you can use the pneuma-ousia annihilation reaction to overload its systems and shut it down."
+                "D": "Таинственное устройство на основе особой энергетической системы Фонтейна. Максимально усиливает противника, что доставляет неприятностей разбойникам или искателям приключений. Разумеется, и этот механизм отключится при перегрузке, которую вызывает аннигиляция усии и пневмы."
             }
         ],
         "Y": 2,
@@ -1079,12 +1079,12 @@ var _tut_2 = [
     },
     {
         "_id": 13129,
-        "N": "Pneumousia Relay",
-        "S": "Gameplay Tutorial",
+        "N": "Столбы передачи пневмусии",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OPLamp_01",
-                "D": "A mysterious clockwork meka device created by the special energy system produced by Fontaine. It possesses three energy states: Ousia, Balanced, and Pneuma, and these states can be altered when attacked by their opposite.<br>Among the three, the @Balanced# state should be the proper state objects exist in, but as with many things in the world, what is \"proper\" is rarely what is \"common.\""
+                "D": "Таинственное устройство на основе особой энергетической системы Фонтейна. Оно обладает тремя энергетическими состояниями: усия, пневма и баланс. Под воздействием атаки противоположенного свойства, меняет своё состояние.<br>@Состояние баланса# можно считать обычным, усреднённым состоянием. Но, как нередко случается, «обычное» состояние можно встретить нечасто."
             }
         ],
         "Y": 2,
@@ -1092,12 +1092,12 @@ var _tut_2 = [
     },
     {
         "_id": 13128,
-        "N": "Fontaine's Currents...",
-        "S": "Gameplay Tutorial",
+        "N": "Морские течения Фонтейна...",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_OceanCurrent_01",
-                "D": "Enter these strong and fast water currents and go with the flow to arrive at your destination.<br>Although you cannot change the general direction you're moving in, you can still move around to a certain extent in these currents."
+                "D": "Войдите в быстрый и мощный поток воды и мчитесь по течению, пока не достигните пункта назначения.<br>Вы можете совершать небольшие движения, не меняя при этом общее направление."
             }
         ],
         "Y": 2,
@@ -1105,16 +1105,16 @@ var _tut_2 = [
     },
     {
         "_id": 13125,
-        "N": "Fontaine's Blessing",
-        "S": "Gameplay Tutorial",
+        "N": "Благословение Фонтейна",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Diving_01",
-                "D": "A mysterious power that flows out from a statue to imbue you with the blessing of the Transoceanic Sourcewater.<br>Your progress will remain unhindered so long as you are moving through the lakes of Fontaine."
+                "D": "Необыкновенная сила, исходящая от статуи Архонта, дарует вам благословение Первозданных вод иноморья.<br>С ней вы можете странствовать в водах фонтейнских озёр без всяких препятствий."
             },
             {
                 "I": "UI_FontaineTutorial_Diving_02",
-                "D": "Under the protection of the Transoceanic Sourcewater, what you expend while moving underwater is not Stamina but @\"Aquatic Stamina.\"# As such, when your Aquatic Stamina is expended, you will not drown."
+                "D": "Под покровительством Первозданных вод иноморья передвижение расходует не обычную выносливость, а @«водную выносливость»#. А значит, даже если вы исчерпаете всю водную выносливость, то не утонете."
             }
         ],
         "Y": 2,
@@ -1122,16 +1122,16 @@ var _tut_2 = [
     },
     {
         "_id": 13127,
-        "N": "The Miraculous Antoine Roger Aircraft!",
-        "S": "Gameplay Tutorial",
+        "N": "Удивительный Летательный аппарат Антуана Роже!",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_FontaineTutorial_Airship_01",
-                "D": "This is an experimental Aircraft that is propelled by energy generated from pneuma-ousia annihilation reactions. It will proceed along its set route upon being activated.<br>Though Antoine Roger claims that nothing will happen during your journey... the truth of the matter might not be as he so claims. Resolve any issues you might encounter along your voyage and ensure that you arrive at the destination smoothly!"
+                "D": "Экспериментальное летательное средство, получающее энергию в процессе аннигиляции пневмы и усии. При активации оно движется по заданному маршруту.<br>По словам Антуана Роже, полёт должен пройти без неожиданностей, но ничего исключать нельзя. Будьте готовы преодолевать непредвиденные ситуации и двигаться к точке назначения!"
             },
             {
                 "I": "UI_FontaineTutorial_Airship_02",
-                "D": "If the Aircraft isn't on the platform at its original position, you can use recall to begin a thrilling and absolutely safe aerial voyage."
+                "D": "Летательный аппарат можно вернуть на стартовую платформу и начать увлекательное и совершенно безопасное воздушное путешествие."
             }
         ],
         "Y": 2,
@@ -1139,12 +1139,12 @@ var _tut_2 = [
     },
     {
         "_id": 13094,
-        "N": "Defiled Beacon",
-        "S": "Exploration Knowledge",
+        "N": "Осквернённый маячок",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_AbyssExcitation",
-                "D": "A manifestation created by the Abyssal energies that have constantly accumulated in this place due to the effect of the defilement. This entity will constantly attack nearby life.<br>@Sorush# can @use the power of Khvarena# to purify it..."
+                "D": "Созданное силами Бездны воплощение, которое скопилось под влиянием скверны. Эта сущность постоянно атакует живых существ поблизости.<br>@Соруш# может очистить его @силой Хварны#..."
             }
         ],
         "Y": 2,
@@ -1152,12 +1152,12 @@ var _tut_2 = [
     },
     {
         "_id": 13093,
-        "N": "Mysterious Energy Receiver...",
-        "S": "Exploration Knowledge",
+        "N": "Таинственный приёмник энергии...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_EnergyReceiverSpecial",
-                "D": "These strange devices seem to be able to channel energy into large machines...<br>When the energy is linked up to these devices via circuits, the machines linked to them will also be activated..."
+                "D": "Таинственные устройства, похоже, питающие огромные механизмы...<br>Когда к этим устройствам по цепи подаётся энергия, активируются и подключённые к ним механизмы..."
             }
         ],
         "Y": 2,
@@ -1165,12 +1165,12 @@ var _tut_2 = [
     },
     {
         "_id": 13092,
-        "N": "Mysterious Amrita Seal...",
-        "S": "Exploration Knowledge",
+        "N": "Чудесная печать амриты...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CmmonThornsDoor",
-                "D": "These strange seals seem to have been created through the Amrita's power, and after Sorush gains the @Twin-Horned Chaplet#, she can use its power to temporarily dispel them.<br>@Hold Sorush's Interact skill# to cause her to stop in place, which should make it easier to progress..."
+                "D": "Эти странные печати, видимо, были созданы силой амриты. После того как Соруш получит @Двурогий венец#, она сможет временно рассеивать их своей силой.<br>@Удерживайте навык взаимодействия# Соруш, чтобы она остановилась и продвигаться стало легче..."
             }
         ],
         "Y": 2,
@@ -1178,12 +1178,12 @@ var _tut_2 = [
     },
     {
         "_id": 13091,
-        "N": "Mysterious Floating Stones Within the Defiled Chambers...",
-        "S": "Exploration Knowledge",
+        "N": "Парящая плита в осквернённой палате...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_StealthPlatform_01",
-                "D": "The mysterious floating stones within the Defiled Chambers can only @be seen by a Pari like Sorush#. @Hold her Interact skill# to cause her to stop. She can cause these @floating stones to appear#..."
+                "D": "Только такие пари, как Соруш, @могут видеть# парящие плиты в осквернённой палате. @Удерживайте навык взаимодействия# Соруш, чтобы она остановилась и парящие плиты стали @видимыми#..."
             }
         ],
         "Y": 2,
@@ -1191,16 +1191,16 @@ var _tut_2 = [
     },
     {
         "_id": 13076,
-        "N": "Nirodha Fruit",
-        "S": "Exploration Knowledge",
+        "N": "Фрукт ниродха",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaFruit_01",
-                "D": "The Nirodha Fruits are borne by special plants that have been nourished by the Amrita, and their juices contain that same mysterious power.<br>@Press Sorush's Interact skill# to cause her to harvest Nirodha Fruits and @gain the ability to throw them#, using their power to stand against the impurities."
+                "D": "Фрукты ниродха - плоды особых растений, которые питались амритой, а сок их наполнен той же таинственной силой.<br>@Нажатием навыка взаимодействия Соруш# можно собирать фрукты ниродха и @получать способность бросать их#, чтобы с помощью их силы противостоять скверне."
             },
             {
                 "I": "UI_SumeruTutorial_RebornLakeAmber_01",
-                "D": "As they contain Amrita, the Nirodha Fruits' juices can also melt through special crystals created from solidified Amrita..."
+                "D": "Поскольку в соках фруктов ниродха есть амрита, они также могут плавить особые кристаллы, созданные из затвердевшей амриты..."
             }
         ],
         "Y": 2,
@@ -1208,20 +1208,20 @@ var _tut_2 = [
     },
     {
         "_id": 13075,
-        "N": "The Purple Mist in the Swamp...",
-        "S": "Exploration Knowledge",
+        "N": "Фиолетовый болотный туман",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SwampFogMass_01",
-                "D": "Asipattravana Swamp is the perennial target of corruptive forces, and is blanketed by a dangerous purple mist."
+                "D": "Болото Асипаттравана, окутанное опасной пурпурной дымкой, постоянно подвергается воздействию скверны."
             },
             {
                 "I": "UI_SumeruTutorial_ThornsAura_01",
-                "D": "@Sorush# can use her power to awaken the power of Khvarena that flows within the @thorny branches#.<br>After using this power to disperse the purple mist, the manifestation of defilement within will make itself known..."
+                "D": "С помощью своей силы @Соруш# может @пробуждать мощь Хварны, которая течёт в колючих ветвях#.<br>Если использовать эту мощь для рассеивания фиолетового тумана, проявятся скрывавшиеся в нём сущности скверны..."
             },
             {
                 "I": "UI_SumeruTutorial_Sludge_01",
-                "D": "The defiled entities that lie concealed within the bog are the source of the purple mist. Only by destroying them can the mist be parted.<br>Normal attacks do not work against them, and only the @power of the Nirodha Fruits# can completely purify them."
+                "D": "Сущности скверны, скрывающиеся в болоте, являются источником фиолетового тумана. Только уничтожив их, можно рассеять туман.<br>Обычные атаки против них не действуют, и лишь @фрукты ниродха# могут полностью очистить их."
             }
         ],
         "Y": 2,
@@ -1229,12 +1229,12 @@ var _tut_2 = [
     },
     {
         "_id": 13074,
-        "N": "Udumbara",
-        "S": "Exploration Knowledge",
+        "N": "Удумбара",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SmallStoneFlower_01",
-                "D": "The Udumbara are mysterious flowers that will only grow when Sorush has awakened the power stored within Runestones. @Hold Sorush's Interact skill# to cause the Umdumbara to @stay in bloom.#<br>It is said that in ancient times, the Pari would harvest the pistils formed by the blooming Udumbara to use as offerings unto a dead god..."
+                "D": "Удумбары - загадочные цветы, которые вырастают только когда Соруш пробуждает силу рунных камней. @Удерживайте навык взаимодействия Соруш#, чтобы удумбары @продолжали цвести#.<br>Говорят, что в древние времена пари собирали пестики цветущих удумбар и подносили их мёртвому божеству..."
             }
         ],
         "Y": 2,
@@ -1242,16 +1242,16 @@ var _tut_2 = [
     },
     {
         "_id": 13073,
-        "N": "Plumes of Purifying Light",
-        "S": "Exploration Knowledge",
+        "N": "Оперенье очищающего света",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassEnergyFeather_01",
-                "D": "Plumes of Purifying Light are the fragments left behind by entities of Khvarena who have used up all their strength. Only Pari such as @Sorush# can @retrieve# them.<br>Some Plumes will flee when Sorush approaches. She must successfully give chase to retrieve such Plumes."
+                "D": "Оперенья очищающего света - осколки, оставленные сущностями Хварны, которые исчерпали собственные силы. Только пари, такие как @Соруш#, могут @извлечь# их.<br>Некоторые оперенья при появлении Соруш попытаются скрыться. Нужно быстро догнать их."
             },
             {
                 "I": "UI_SumeruTutorial_GrassEnergyFeather_02",
-                "D": "Some other Plumes will split into many leaves when Sorush draws close. Collect all of these leaves to retrieve the complete Plume."
+                "D": "Некоторые оперенья очищающего света при приближении Соруш распадаются на множество листьев. Соберите все эти листья, чтобы восстановить оперенье."
             }
         ],
         "Y": 2,
@@ -1259,24 +1259,24 @@ var _tut_2 = [
     },
     {
         "_id": 13072,
-        "N": "Sorush, Bloomguard of the Pari",
-        "S": "Exploration Knowledge",
+        "N": "Соруш, Цветочная хранительница пари",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Slusha_01",
-                "D": "Pari are very mysterious creatures. And as the \"Bloomguard\" of her race, Sorush can replace your characters to fly and move.<br>When Sorush is in flight, your character will stay in place to await her return."
+                "D": "Пари - весьма загадочные существа. Будучи Цветочной хранительницей своего народа, Соруш может летать и перемещаться за ваших персонажей.<br>Когда Соруш летит, ваш персонаж будет оставаться на месте и ждать её возвращения."
             },
             {
                 "I": "UI_SumeruTutorial_Slusha_02",
-                "D": "While in flight, Sorush can ascend or descend, and can use the Accelerate skill to increase her flight speed.<br>Sorush cannot be too far from your character, though. A Bloomguard should never abandon others, after all."
+                "D": "Во время полёта Соруш может подниматься и опускаться, а также использовать навык ускорения, чтобы лететь быстрее.<br>Однако Соруш нельзя находиться слишком далеко от вашего персонажа - ведь Цветочная хранительница не бросает своих товарищей."
             },
             {
                 "I": "UI_SumeruTutorial_Slusha_03",
-                "D": "Sorush can call upon the special energies within items around which @mysterious mayflies dance#.<br>@Press Sorush's Interact skill# to allow her to use her power to guide the might of Khvarena.<br>@Hold her Interact skill# to cause her to stop and continuously channel Khvarena's might. During this time, you can control your character freely."
+                "D": "Соруш может взывать к особым энергиям в предметах, у которых кружат @таинственные частицы амриты#.<br>@Нажатие навыка взаимодействия# направит мощь Хварны силой Соруш.<br>@Удерживайте навык взаимодействия#, чтобы Соруш остановилась и непрерывно направляла мощь Хварны. При этом можно свободно управлять персонажем."
             },
             {
                 "I": "UI_SumeruTutorial_Slusha_04",
-                "D": "As a Pari, Sorush can also perceive some things beyond normal human sight..."
+                "D": "Будучи пари, Соруш может видеть то, чего не видят обычные люди..."
             }
         ],
         "Y": 2,
@@ -1284,12 +1284,12 @@ var _tut_2 = [
     },
     {
         "_id": 13080,
-        "N": "The Great Songs of Khvarena",
-        "S": "Exploration Knowledge",
+        "N": "Великие песни Хварны",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrandFarr",
-                "D": "The Great Songs of Khvarena are the physical manifestation of Khvarena's might, collected and fused by the first Pari within the flowery sea used to cleanse the land of impurity.<br>The power of Khvarena creates a barrier in its area. Only a Pari with the @Twin-Horned Chaplet# can touch them. @Sorush#, with the Chaplet, may @use her power# to collect them."
+                "D": "Великие песни Хварны - физическое проявление могущества Хварны, собранное и объединённое первыми пари в море цветов для очищения осквернённой земли.<br>Сила Хварны создаёт барьер вокруг себя. Только пари с @Двурогим венцом# может прикасаться к великим песням. Лишь заполучив венец, @Соруш# способна подбирать их @своей силой#."
             }
         ],
         "Y": 2,
@@ -1297,16 +1297,16 @@ var _tut_2 = [
     },
     {
         "_id": 13079,
-        "N": "Fravashi Tree",
-        "S": "Exploration Knowledge",
+        "N": "Дерево фраваши",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PariTomb_01",
-                "D": "A mysterious plant created by a Pari who has used the last of their strength. A lingering Pari with memories of ancient days is contained within."
+                "D": "Таинственное растение, которое создала пари на исходе сил. Внутри живёт оставшаяся пари, хранящая воспоминания о прошлом."
             },
             {
                 "I": "UI_SumeruTutorial_PariTomb_02",
-                "D": "@Sorush# can use her power to @awaken the Residual Pari inside the Fravashi Trees#. If the languishing obsessions of these spirits are extinguished, perhaps these Pari, thus scattered abroad, may yet meet again in the sea of flowers...<br>Offer the Plumes of Purifying Light you obtain from Fravashi Trees to the Amrita Pool and return all the memories of Khvarena back to the flowery sea!"
+                "D": "@Соруш# может использовать свою силу, чтобы @пробуждать оставшихся пари внутри деревьев фраваши#. Если рассеять мучительную одержимость этих духов, то, возможно, эти разбросанные по свету пари смогут воссоединиться в оазисе Вурукаша...<br>Поднесите оперенье очищающего света с деревьев фраваши в дар Озеру амриты и верните все воспоминания о Хварне обратно в оазис Вурукаша!"
             }
         ],
         "Y": 2,
@@ -1314,20 +1314,20 @@ var _tut_2 = [
     },
     {
         "_id": 13087,
-        "N": "A Mysterious Energy Control System...",
-        "S": "Exploration Knowledge",
+        "N": "Таинственная система энергетического управления...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_EnergyGenerator",
-                "D": "These ancient underground ruins left by the Khaenri'ahns rely on a mysterious energy control system to operate.<br>A series of many energy relays provide energy to it, and some parts have ceased operation due to the effect of the Gray Crystals..."
+                "D": "Покинутые жителями Каэнри'ах древние подземные руины работают на основе таинственной системы управления энергией.<br>Она питается от множества энергетических реле, часть из которых перестала функционировать из-за воздействия «серых кристаллов»..."
             },
             {
                 "I": "UI_SumeruTutorial_EnergyTransformer",
-                "D": "@Rotate the Mixer# to @change# the @flow direction# of the energy on the circuit. Some Mixers that are not bolted down to the energy circuit can also move along it."
+                "D": "@Вращение преобразователя# позволит вам @изменить# @направление потока# энергии в цепи. Некоторые преобразователи не закреплены на энергетических цепях, и они могут перемещаться вдоль этих цепей."
             },
             {
                 "I": "UI_SumeruTutorial_EnergyRecevier",
-                "D": "When energy is routed to the control device, you can activate and use the corresponding facilities."
+                "D": "Когда энергия направлена к пульту управления, вы можете активировать и использовать соответствующие сооружения."
             }
         ],
         "Y": 2,
@@ -1335,12 +1335,12 @@ var _tut_2 = [
     },
     {
         "_id": 13086,
-        "N": "Lightcall Path",
-        "S": "Exploration Knowledge",
+        "N": "Дорога света",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaOpticalBridge",
-                "D": "These floating paths were once built by the Pari for the brave souls who fought alongside them. @Sorush# can @use her power to deploy# Floating Orbs that have been closed to pave the way for her companions."
+                "D": "Эти парящие тропы когда-то построили пари для храбрецов, которые сражались вместе с ними. @Соруш# @посредством своей силы# может развёртывать закрытые парящие сферы, чтобы проложить путь для своих товарищей."
             }
         ],
         "Y": 2,
@@ -1348,12 +1348,12 @@ var _tut_2 = [
     },
     {
         "_id": 13085,
-        "N": "Rune Mechanism",
-        "S": "Exploration Knowledge",
+        "N": "Рунный механизм",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CipherSwitch",
-                "D": "Rotate the device to change the cipher displayed on it. When the cipher is correctly displayed, the device will be unlocked."
+                "D": "Поверните механизм, чтобы изменить отображаемый на нём шифр. Когда шифр отобразится правильно, механизм разблокируется."
             }
         ],
         "Y": 2,
@@ -1361,20 +1361,20 @@ var _tut_2 = [
     },
     {
         "_id": 13084,
-        "N": "Kory Drum",
-        "S": "Exploration Knowledge",
+        "N": "Кори-барабаны",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_ElementalKorybantes_01",
-                "D": "These drums were created by the Order of Skeptics' ancestors. Hit them according to a specific method to cause the elemental power within to resound...<br>There are three ways of hitting these drums. @Normal Attacks# will create a light sound, while @Plunging Attacks# will create a heavy one. @Stay still# to create a pause."
+                "D": "Барабаны, созданные предками ордена скептиков. Бейте по ним определённым образом, чтобы элементальная сила внутри них зазвучала...<br>Есть три вида взаимодействия с барабанами:@обычная атака# даст лёгкий звук, @атака в падении# отзовётся гулким звуком, @а если остановиться и ничего не делать#, получится пауза."
             },
             {
                 "I": "UI_SumeruTutorial_ElementalKorybantes_01",
-                "D": "There are often drum scores near Kory Drums. The scores are comprised of various leaves that are split into three categories: @empty, half, and full#, which correspond to @pause, light, and heavy# beats.<br>Read the scores from left to right and top to bottom."
+                "D": "Часто рядом с кори-барабанами можно найти барабанные партитуры. Партитуры состоят из символов трёх типов: @пустые, наполовину заполненные и полные#, которые соответствуют @паузе, лёгкому звуку и гулкому звуку#.<br>Партитуры можно прочесть сверху вниз, слева направо."
             },
             {
                 "I": "UI_SumeruTutorial_ElementalKorybantes_01",
-                "D": "After your performance begins, each glimmer of a Kory Drum represents one beat. Follow the score and the beat to create the corresponding drumbeat and complete your performance!"
+                "D": "Когда начнётся выступление, каждая вспышка кори-барабана будет считаться одной ритмической единицей. Следуйте барабанной партитуре и отбивайте соответствующий ритм, чтобы завершить выступление!"
             }
         ],
         "Y": 2,
@@ -1382,12 +1382,12 @@ var _tut_2 = [
     },
     {
         "_id": 13083,
-        "N": "Khvarena Barrier",
-        "S": "Exploration Knowledge",
+        "N": "Барьер Хварны",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassEnergyShield_01",
-                "D": "Mysterious orbs of light that contain coalesced Khvarena can be found scattered across this land.<br>When Sorush awakens the power within these orbs, they will expand a barrier that can deflect incoming attacks to some extent.<br>@Hold Sorush's Interact skill# to continuously summon a barrier of Khvarena and maintain it."
+                "D": "На земле можно найти таинственные светящиеся шары, содержащие сгустки Хварны.<br>Когда Соруш пробуждает заключённую в этих шарах силу, они образуют барьер, который может до определённой степени блокировать атаки извне.<br>@Удерживайте навык взаимодействия Соруш#, чтобы непрерывно призывать и поддерживать барьер Хварны."
             }
         ],
         "Y": 2,
@@ -1395,16 +1395,16 @@ var _tut_2 = [
     },
     {
         "_id": 13082,
-        "N": "Bright Flame Altar",
-        "S": "Exploration Knowledge",
+        "N": "Алтарь яркого пламени",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_FireSubmitter_01",
-                "D": "An altar once used for the Skeptics' rituals. You wonder how it ended up here..."
+                "D": "Алтарь, когда-то использовавшийся для ритуалов ордена скептиков. Как он здесь оказался?.."
             },
             {
                 "I": "UI_SumeruTutorial_FireSubmitter_02",
-                "D": "Obtain a seed of fire that can be carried between altars.<br>But the seed of flame is like a candle in the wind, so find your way to the other altar before it goes out..."
+                "D": "Добудьте Семя огня, которое можно переносить между алтарями.<br>Не забывайте, что Семя огня подобно свече на ветру, поэтому найдите путь к другому алтарю до того, как оно погаснет..."
             }
         ],
         "Y": 2,
@@ -1412,20 +1412,20 @@ var _tut_2 = [
     },
     {
         "_id": 13081,
-        "N": "Ruin Cannon",
-        "S": "Exploration Knowledge",
+        "N": "Пушка руин",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_LaserCannon",
-                "D": "A heavy cannon found in the proving grounds of the ruins. It was originally used to test some mechanical functionalities, and when activated, it possesses unimaginable power..."
+                "D": "Тяжёлая пушка с полигона в руинах. Изначально она использовалась для тестирования производительности некоторых механизмов. Когда она активирована, её мощь превосходит всяческие ожидания..."
             },
             {
                 "I": "UI_SumeruTutorial_GiantCore_01",
-                "D": "Aim the Ruin Cannon and attack the Golem's core to deal effective damage to it."
+                "D": "Наведите пушку руин на ядро голема, чтобы нанести ему урон."
             },
             {
                 "I": "UI_SumeruTutorial_GiantCore_02",
-                "D": "When the Golem releases its energy shield, quickly @destroy# the three @points# at each corner of the shield to render it ineffective."
+                "D": "Когда голем выпустит энергетический щит, быстро @уничтожьте# три @точки# в каждом из углов щита, чтобы вывести его из строя."
             }
         ],
         "Y": 2,
@@ -1433,12 +1433,12 @@ var _tut_2 = [
     },
     {
         "_id": 13077,
-        "N": "Soul Bell",
-        "S": "Exploration Knowledge",
+        "N": "Колокол духов",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_AboriginalTrials",
-                "D": "The Soul Bell is an ancient artifact of the Order of Skeptics, which they made together with the Pari for use in the trials meant to choose human heroes.<br>It used Khvarena in its manufacture, and thus can be engraved with past memories..."
+                "D": "Колокол духов - древний артефакт ордена скептиков, который они создали вместе с пари для отбора героев из людей.<br>Он был сделан с помощью силы Хварны, и поэтому на нём могут быть запечатлены воспоминания из прошлого..."
             }
         ],
         "Y": 2,
@@ -1446,12 +1446,12 @@ var _tut_2 = [
     },
     {
         "_id": 13071,
-        "N": "Burgeoning Spirit",
-        "S": "Exploration Knowledge",
+        "N": "Дух лозы",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassGodBranch_01",
-                "D": "These tree vines have ensnared the scattered Khvarena. @Sorush# can @use her power# to extract this energy and channel it into the vines.<br>Some tree vines have been affected by @Gray Crystals#, and require additional Khvarena energy for their snare to be loosened."
+                "D": "Разросшаяся лоза обвивает разбросанную энергию Хварны. @Соруш# с помощью @своей силы# может собирать эту энергию и направлять её в лозу...<br>Переплетения лозы, поражённые @серыми кристаллами#, распутает только дополнительная энергия Хварны."
             }
         ],
         "Y": 2,
@@ -1459,12 +1459,12 @@ var _tut_2 = [
     },
     {
         "_id": 13070,
-        "N": "Special Four-Leaf Sigil",
-        "S": "Exploration Knowledge",
+        "N": "Особый четырёхлистный символ",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaMovingHook_01",
-                "D": "These special Four-Leaf Sigils can be affected by the power of Amrita and be moved by Sorush. @Press Sorush's Interact skill# to @pick them up# and @place them where they are needed.#"
+                "D": "Эти особые четырёхлистные символы, поддающиеся воздействию силы амриты, с помощью @навыка взаимодействия# Соруш можно @подбирать# и @переставлять# так, как это необходимо."
             }
         ],
         "Y": 2,
@@ -1472,12 +1472,12 @@ var _tut_2 = [
     },
     {
         "_id": 13069,
-        "N": "Ruebright Bloom",
-        "S": "Exploration Knowledge",
+        "N": "Светлоцвет",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SlushaHook_01",
-                "D": "These rootless flowers hover in midair. @Sorush# can @use her power# to cause them to transform into floral platforms and reveal the Four-Leaf Sigil within the bud."
+                "D": "Эти бескорневые цветы парят в воздухе. @Силой Соруш# превратите их в @цветочные платформы# и откройте в бутоне четырёхлистный символ."
             }
         ],
         "Y": 2,
@@ -1485,12 +1485,12 @@ var _tut_2 = [
     },
     {
         "_id": 13068,
-        "N": "Amrita Mayflies",
-        "S": "Exploration Knowledge",
+        "N": "Мушка амриты",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PariFlowerFly_01",
-                "D": "Sunyata Flowers that have bloomed will attract Amrita Mayflies at night. Use the @character to control them#. Then, @Sorush# can @use her own powers# to collect them and direct them into the Sunyata Flowers to revitalize the flowers."
+                "D": "Распустившиеся цветы шуньяты привлекают мушек амриты. @Управляйтесь с мушками с помощью персонажа#. После этого @Соруш# может @использовать свои силы# и направить мушек в цветы шуньяты, чтобы оживить их."
             }
         ],
         "Y": 2,
@@ -1498,16 +1498,16 @@ var _tut_2 = [
     },
     {
         "_id": 13067,
-        "N": "Sunyata Flowers",
-        "S": "Exploration Knowledge",
+        "N": "Цветок шуньяты",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PariFlower_01",
-                "D": "Sunyata Flowers grow in the sea of flowers and are tended by the Pari. When they are corrupted by the power of darkness, the Sunyata Flowers will turn back into buds.<br>Use @Sorush to touch Sunyata Flowers# to purify the corroded flowers and allow them to bloom again."
+                "D": "Цветы шуньяты растут в море цветов, а ухаживают за ними пари. Когда на них воздействует зловещая сила, цветы шуньяты превращаются в бутоны.<br>Прикосновения @Соруш очистят цветы шуньяты от скверны#, и они расцветут вновь."
             },
             {
                 "I": "UI_SumeruTutorial_PariFlower_02",
-                "D": "Some Sunyata Flowers with different colors have to be fully purified within a time limit or in a specific order to bloom..."
+                "D": "Некоторые цветы шуньяты другого цвета, чтобы расцвести, должны быть полностью очищены в течение отведённого времени или в определённой последовательности..."
             }
         ],
         "Y": 2,
@@ -1515,16 +1515,16 @@ var _tut_2 = [
     },
     {
         "_id": 13066,
-        "N": "Monster From the Gray Crystals...",
-        "S": "Exploration Knowledge",
+        "N": "Чудовище из серых кристаллов...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CrystalMonster_01",
-                "D": "Some strangely-shaped Gray Crystals may also contain unpurified Rifthounds."
+                "D": "Серые кристаллы причудливых форм, в которых могут быть заключены неочищенные гончие Разрыва."
             },
             {
                 "I": "UI_SumeruTutorial_CrystalMonster_02",
-                "D": "When the Crystals dissipate due to the effects of Khvarena, these monsters from a bygone era may reawaken..."
+                "D": "Когда кристаллы под воздействием Хварны рассеиваются, эти чудовища давно ушедшей эпохи могут пробудиться..."
             }
         ],
         "Y": 2,
@@ -1532,12 +1532,12 @@ var _tut_2 = [
     },
     {
         "_id": 13065,
-        "N": "Farrwick",
-        "S": "Exploration Knowledge",
+        "N": "Ядро духа",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PortableFarr_01",
-                "D": "As a form of Khvarena scattered upon the earth, Farrwicks contain that same power and will stick to @your characters# once @picked up# and affect nearby Gray Crystals.<br>You can also @put# a Farrwick down where you need it to unleash its power."
+                "D": "Будучи формой Хварны, рассеянной по земле, ядра духа содержат ту же силу, они @притягиваются# к вашим @персонажам# и воздействуют на серые кристаллы поблизости.<br>Вы также можете @поместить# ядра духа туда, куда вам нужно, и высвободить их силу..."
             }
         ],
         "Y": 2,
@@ -1545,16 +1545,16 @@ var _tut_2 = [
     },
     {
         "_id": 13064,
-        "N": "Gray Crystals",
-        "S": "Exploration Knowledge",
+        "N": "Серый кристалл",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_FloatFarr_01",
-                "D": "Gray Crystals are crystals left behind by the remnants of corruption. Use the power of @Khvarena# to @clear them out#. But once said power retreats, the Gray Crystals will reemerge..."
+                "D": "Серые кристаллы - это кристаллы остатков скверны. Используйте энергию @Хварны#, чтобы @очистить# их. Как только эта энергия отступит, серые кристаллы появятся вновь..."
             },
             {
                 "I": "UI_SumeruTutorial_FloatFarr_02",
-                "D": "Gray Crystals are crystals left behind by the remnants of corruption. Use the power of @Khvarena# to @clear them out#. But once said power retreats, the Gray Crystals will reemerge..."
+                "D": "Серые кристаллы - это кристаллы остатков скверны. Используйте энергию @Хварны#, чтобы @очистить# их. Как только эта энергия отступит, серые кристаллы появятся вновь..."
             }
         ],
         "Y": 2,
@@ -1562,12 +1562,12 @@ var _tut_2 = [
     },
     {
         "_id": 13036,
-        "N": "Rune Mechanisms and Slide Rails",
-        "S": "Exploration Knowledge",
+        "N": "Рунный механизм и направляющая рельса",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_160d",
-                "D": "Some Rune Mechanisms can move along paths and change positions."
+                "D": "Некоторые рунные механизмы способны передвигаться вдоль пути и изменять позицию."
             }
         ],
         "Y": 2,
@@ -1575,12 +1575,12 @@ var _tut_2 = [
     },
     {
         "_id": 13039,
-        "N": "Jinni in the Magic Bottle — Liloupar, III",
-        "S": "Exploration Knowledge",
+        "N": "Джинн в волшебной бутылке: Лилупар III",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_WeatherElf_05",
-                "D": "In the Jinn Shrines, you can also interact with Jinn Branches to command Liloupar to suppress or summon sandstorms."
+                "D": "В святилищах джиннов вы можете приказать Лилупар подавить или призвать песчаную бурю, взаимодействуя с ветвями джиннов."
             }
         ],
         "Y": 2,
@@ -1588,20 +1588,20 @@ var _tut_2 = [
     },
     {
         "_id": 13038,
-        "N": "Jinni in the Magic Bottle — Liloupar, II",
-        "S": "Exploration Knowledge",
+        "N": "Джинн в волшебной бутылке: Лилупар II",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_WeatherElf_02",
-                "D": "Liloupar has regained a portion of her energy and can use limited amounts of her Jinni's Might to clear certain obstacles that block her master's way."
+                "D": "Лилупар вернула часть своих сил и может распоряжаться ограниченной Силой джиннов, чтобы расчищать путь повелителя от преград во время приключений."
             },
             {
                 "I": "UI_Tutorial_WeatherElf_03",
-                "D": "By using her Jinni's Might, Liloupar can remove small and large Atmospheric Vortexes. However, Liloupar will lose Jinni's Might when she encounters Wenut attacks."
+                "D": "С помощью Силы джиннов Лилупар способна устранять малые и крупные атмосферные вихри. Лилупар лишится этой силы, если на неё нападут унуты."
             },
             {
                 "I": "UI_Tutorial_WeatherElf_04",
-                "D": "Various ancient ruins within the Desert of Hadramaveth have Jinn Shrines in them. Draw near to the Jinn Branches within them to restore Jinni's Might for Liloupar."
+                "D": "В древних руинах пустыни Хадрамавет нередко встречаются святилища джиннов. Подойдите к ветвям джиннов, чтобы восполнить Силу джиннов Лилупар."
             }
         ],
         "Y": 2,
@@ -1609,12 +1609,12 @@ var _tut_2 = [
     },
     {
         "_id": 13037,
-        "N": "Jinni in the Magic Bottle — Liloupar, I",
-        "S": "Exploration Knowledge",
+        "N": "Джинн в волшебной бутылке: Лилупар I",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_WeatherElf_01",
-                "D": "Liloupar can increase visibility within a sandstorm and can predict the coming of such weather."
+                "D": "Лилупар повышает видимость во время песчаной бури и предсказывает её приближение."
             }
         ],
         "Y": 2,
@@ -1622,12 +1622,12 @@ var _tut_2 = [
     },
     {
         "_id": 13034,
-        "N": "Chess Pieces and Activation Devices",
-        "S": "Exploration Knowledge",
+        "N": "Фигуры и активирующие устройства",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_165",
-                "D": "If the chessboard is the realm of golden sand, then the chess pieces atop it may refer to corresponding landmarks. Search for pieces and devices with which to activate them in order to place them on the board."
+                "D": "Если представить, что доска - царство золотых песков, тогда фигуры на ней - соответствующие примечательные места. Найдите фигуры и устройства для их активации, чтобы разместить их на доске."
             }
         ],
         "Y": 2,
@@ -1635,12 +1635,12 @@ var _tut_2 = [
     },
     {
         "_id": 13033,
-        "N": "Jinn Shrine",
-        "S": "Exploration Knowledge",
+        "N": "Святилище джиннов",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_164",
-                "D": "Those who lived in this land in times of distant legend would set up small shrines to ancient, mysterious existences around these glowing branches. Perhaps only the Jinn still understand the purpose of such sites."
+                "D": "В древних легендах жители этой земли возводили вокруг светящихся ветвей маленькие святилища для таинственных существ. Возможно, их нынешнее предназначение понятно лишь джиннам."
             }
         ],
         "Y": 2,
@@ -1648,12 +1648,12 @@ var _tut_2 = [
     },
     {
         "_id": 13032,
-        "N": "Large Atmospheric Vortex",
-        "S": "Exploration Knowledge",
+        "N": "Большой атмосферный вихрь",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_163b",
-                "D": "Such local anomalous atmospheric conditions in the Desert of Hadramaveth will obstruct your progress. These particular ones have larger areas of effect. It is said that the ancient Jinn have the power to quell such weather..."
+                "D": "Аномальные погодные явления пустыни Хадрамавет, которые препятствуют продвижению. По сравнению с малыми, данные вихри обладают большей областью воздействия. В легендах говорится о джиннах, которые обладают силой устранять их..."
             }
         ],
         "Y": 2,
@@ -1661,12 +1661,12 @@ var _tut_2 = [
     },
     {
         "_id": 13031,
-        "N": "Small Atmospheric Vortex",
-        "S": "Exploration Knowledge",
+        "N": "Малый атмосферный вихрь",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_163a",
-                "D": "Such local anomalous atmospheric conditions in the Desert of Hadramaveth will obstruct your progress. It is said that the ancient Jinn have the power to quell such weather..."
+                "D": "Аномальные погодные явления пустыни Хадрамавет, которые препятствуют продвижению. В легендах говорится о джиннах, которые обладают силой устранять их..."
             }
         ],
         "Y": 2,
@@ -1675,11 +1675,11 @@ var _tut_2 = [
     {
         "_id": 13030,
         "N": "",
-        "S": "Exploration Knowledge",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_161",
-                "D": "These triangular panes can sometimes be found within ancient ruins. You can pull the switch to open such panes and allow Rune Mechanism energy to pass through."
+                "D": "Иногда в древних руинах встречаются подобные треугольные окна. Нажимая на рычаги, вы можете открывать и закрывать эти окна, позволяя энергии рунного механизма пройти."
             }
         ],
         "Y": 2,
@@ -1687,12 +1687,12 @@ var _tut_2 = [
     },
     {
         "_id": 13029,
-        "N": "The Unchanging Past...",
-        "S": "Exploration Knowledge",
+        "N": "Прошлое без изменений...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_162",
-                "D": "The memories of the Queen of All Oases have followed those oases into the unchanging past, turning into tightly shut flower buds. There may yet be some small, guiding power within them...<br>When touched by someone who has been chosen by the oases, these buds will guide them to a certain spot. There, one may summon the memories of the past and, through them, change the situation in the present. Gain the guidance of the Goddess of Flowers via this means to find the lost inscriptions that once marked the three thrones."
+                "D": "Воспоминания Королевы оазисов последовали за оазисами в неизменное прошлое, превратившись в плотно закрытые бутоны цветов. Возможно, в них ещё теплится направляющая сила...<br>Если к ним прикоснётся человек, избранный оазисом, эти бутоны приведут его в определённое место. Там можно вызвать воспоминания о прошлом и с их помощью изменить ситуацию в настоящем. Получите указания богини цветов и найдите утерянные письмена трёх тронов."
             }
         ],
         "Y": 2,
@@ -1700,16 +1700,16 @@ var _tut_2 = [
     },
     {
         "_id": 13027,
-        "N": "Large Rune Mechanisms",
-        "S": "Exploration Knowledge",
+        "N": "Большой рунный механизм",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_160b",
-                "D": "Mysterious devices found within the ancient ruins that are larger than the Rune Mechanisms. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
+                "D": "Загадочный механизм в древних руинах, размер которого превосходит рунный механизм. Производит энергию, которая способна рассеивать груды песка, если его открыть. Если его атаковать, направление потока его энергии сменится."
             },
             {
                 "I": "UI_Tutorial_160e",
-                "D": "Mysterious devices found within the ancient ruins that are larger than the Rune Mechanisms. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
+                "D": "Загадочный механизм в древних руинах, размер которого превосходит рунный механизм. Производит энергию, которая способна рассеивать груды песка, если его открыть. Если его атаковать, направление потока его энергии сменится."
             }
         ],
         "Y": 2,
@@ -1717,16 +1717,16 @@ var _tut_2 = [
     },
     {
         "_id": 13026,
-        "N": "Rune Mechanisms and Sand Piles",
-        "S": "Exploration Knowledge",
+        "N": "Рунный механизм и песчаные насыпи",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_160a",
-                "D": "Mysterious devices found within the ancient ruins. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
+                "D": "Загадочный механизм в древних руинах. Производит энергию, которая способна рассеивать груды песка, если его активировать. Если его атаковать, направление потока его энергии сменится."
             },
             {
                 "I": "UI_Tutorial_160c",
-                "D": "Mysterious devices found within the ancient ruins. Can generate energy that can ablate sand piles when unlocked. When attacked, one such device can change the direction in which it projects this energy."
+                "D": "Загадочный механизм в древних руинах. Производит энергию, которая способна рассеивать груды песка, если его активировать. Если его атаковать, направление потока его энергии сменится."
             }
         ],
         "Y": 2,
@@ -1734,12 +1734,12 @@ var _tut_2 = [
     },
     {
         "_id": 13025,
-        "N": "Sandstorm in the Desert of Hadramaveth...",
-        "S": "Exploration Knowledge",
+        "N": "Песчаная буря в пустыне Хадрамавет",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_155",
-                "D": "The Desert of Hadramaveth is plagued by calamitous weather on occasion. When sandstorms are ongoing, your visibility will drop precipitously. The closer you are to the heart of the sandstorm, the more intense it will be."
+                "D": "Погодное бедствие, от которого нередко страдает пустыня Хадрамавет. Во время песчаных бурь видимость резко падает. Чем ближе вы к центру бури, тем она сильнее."
             }
         ],
         "Y": 2,
@@ -1747,12 +1747,12 @@ var _tut_2 = [
     },
     {
         "_id": 13024,
-        "N": "Weathered Rocks",
-        "S": "Exploration Knowledge",
+        "N": "Обветшавшие камни",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_159",
-                "D": "Slightly more fragile rocks. They will be broken when Wenut attack them."
+                "D": "Довольно хрупкие камни. При нападении унутов они легко разбиваются."
             }
         ],
         "Y": 2,
@@ -1760,12 +1760,12 @@ var _tut_2 = [
     },
     {
         "_id": 13023,
-        "N": "Wenut Attack...",
-        "S": "Exploration Knowledge",
+        "N": "Нападение унутов",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_158",
-                "D": "An apex predator hidden beneath the golden sands. Stay especially sharp while moving within the territory of a Wenut..."
+                "D": "Высший хищник, дремлющий под золотыми песками. Заходя на их территорию, будьте предельно осторожны."
             }
         ],
         "Y": 2,
@@ -1773,16 +1773,16 @@ var _tut_2 = [
     },
     {
         "_id": 13022,
-        "N": "Manifestation Mechanism and Signal Spirit",
-        "S": "Exploration Knowledge",
+        "N": "Механизм воплощения и дух предзнаменования ветра",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_157a",
-                "D": "These Manifestation Mechanisms require you to bring a nearby Signal Spirit near to them within a time limit after they are activated, and they will be marked by a pillar of light at this time. There might be some unexpected reward upon reaching the final Manifestation Mechanism."
+                "D": "После активации к механизму воплощения, который отметится столбом света, за отведённое время необходимо поднести духа предзнаменования ветра. Последний механизм воплощения может преподнести неожиданную награду."
             },
             {
                 "I": "UI_Tutorial_157b",
-                "D": "These Manifestation Mechanisms require you to bring a nearby Signal Spirit near to them within a time limit after they are activated, and they will be marked by a pillar of light at this time. There might be some unexpected reward upon reaching the final Manifestation Mechanism."
+                "D": "После активации к механизму воплощения, который отметится столбом света, за отведённое время необходимо поднести духа предзнаменования ветра. Последний механизм воплощения может преподнести неожиданную награду."
             }
         ],
         "Y": 2,
@@ -1790,12 +1790,12 @@ var _tut_2 = [
     },
     {
         "_id": 13021,
-        "N": "Dual-Phase Neverlight Cells and Dual-Phase Everlight Cells",
-        "S": "Exploration Knowledge",
+        "N": "Двухфазная клетка поглощения света и двухфазная клетка вечного света",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_156",
-                "D": "Dual-Phase Neverlight Cells are receivers for Primal Beams. Compared to normal Neverlight Cells, these require two Primal Beams fired from two Everlight Cells to activate.<br>There exist similar Dual-Phase Everlight Cells that can fire two Primal Beams simultaneously."
+                "D": "Двухфазные клетки поглощения света принимают элементальные лучи. По сравнению с обычными, двухфазные клетки активируются двумя элементальными лучами клеток вечного света.<br>Аналогичным образом, существуют двухфазные клетки вечного света, которые одновременно испускают два элементальных луча."
             }
         ],
         "Y": 2,
@@ -1803,12 +1803,12 @@ var _tut_2 = [
     },
     {
         "_id": 13020,
-        "N": "Weathered Obelisk",
-        "S": "Exploration Knowledge",
+        "N": "Обветшавший обелиск",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_154",
-                "D": "The desert contains a mysterious matching sequence of ancient characters. You must find the corresponding location and use attacks to change the displayed characters to make the two groups of characters the exact same."
+                "D": "В пустыне вы можете набрести на древние символы, расположенные в определённой последовательности. Найдите соответствующую этой последовательности локацию и атаками измените порядок символов так, чтобы обе группы символов стали идентичными..."
             }
         ],
         "Y": 2,
@@ -1816,12 +1816,12 @@ var _tut_2 = [
     },
     {
         "_id": 13019,
-        "N": "Pipe Diverter Valve",
-        "S": "Exploration Knowledge",
+        "N": "Трубопроводный распределительный вентиль",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_153",
-                "D": "Interacting with the pipes' steering valves will change the way in which the pipes are connected, thus adjusting the flow of the objects within them."
+                "D": "Взаимодействуя с вентилями труб, вы можете изменять способы их соединения, тем самым регулируя направление потока."
             }
         ],
         "Y": 2,
@@ -1829,16 +1829,16 @@ var _tut_2 = [
     },
     {
         "_id": 13018,
-        "N": "Cascade Pools",
-        "S": "Exploration Knowledge",
+        "N": "Резервуар",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_JamshidSandPool_01",
-                "D": "The ancient ruins of the Desert of Hadramaveth contain such mechanisms that were once used to guide the flow of water. Hit the spouts with attacks to switch between closed and open states. When the spouts are open, sand and grit will flow through them."
+                "D": "В прошлом эти механизмы в руинах пустыни Хадрамавет использовались для отвода воды. Атакуйте изливы резервуаров, чтобы перевести их в открытое и закрытое состояние. Через открытые изливы течёт песок."
             },
             {
                 "I": "UI_JamshidSandPool_02",
-                "D": "Once sand and grit fills the cascade pools, some unexpected reward may be yours."
+                "D": "Когда песок заполнит резервуар, вам может достаться неожиданная награда."
             }
         ],
         "Y": 2,
@@ -1846,12 +1846,12 @@ var _tut_2 = [
     },
     {
         "_id": 12040,
-        "N": "Increase Clearance Level",
-        "S": "Exploration Knowledge",
+        "N": "Усиление власти",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_DeshretGuideManual_Tutorial_Pic_5",
-                "D": "Some of the devices in King Deshret's ruins will allow you to increase the clearance level of the Scarlet Sand Slate. The higher the clearance the slate possesses, the more devices it can control, which will allow you to enter areas you were not able to before."
+                "D": "Некоторые механизмы в руинах царя Дешрета повышают уровень силы каменной таблички красных песков. Табличка с более высоким уровнем позволит вам управлять большим количеством механизмов и исследовать ранее недоступные области."
             }
         ],
         "Y": 2,
@@ -1859,16 +1859,16 @@ var _tut_2 = [
     },
     {
         "_id": 12039,
-        "N": "Scarlet Sand Slate",
-        "S": "Exploration Knowledge",
+        "N": "Плита красных песков",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_DeshretGuideManual_Tutorial_Pic_4",
-                "D": "The activated Scarlet Sand Slate possesses special \"clearance\" that will allow you to control various devices within the ruins King Deshret left behind."
+                "D": "Активированная Плита красных песков, которая обладает особой властью. С ней вы сможете управлять различными механизмами в руинах царя Дешрета."
             },
             {
                 "I": "UI_DeshretGuideManual_Tutorial_Pic_6",
-                "D": "As you adventure further in, the Scarlet Sand Slate will progressively display key locations throughout the ruins. Follow the slate's guidance and use special clearance to unlock these devices — and you may yet reach places that none before you ever have."
+                "D": "По мере продвижения Плита красных песков будет постепенно открывать расположение важных мест в руинах. Следуйте указаниям плиты и особенной властью запускайте механизмы, чтобы попасть в неизведанные части руин."
             }
         ],
         "Y": 2,
@@ -1876,12 +1876,12 @@ var _tut_2 = [
     },
     {
         "_id": 1185,
-        "N": "Suda's Flow",
-        "S": "Exploration Knowledge",
+        "N": "Поток суды",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_VineCore",
-                "D": "Seals made from vines can be attacked and destroyed."
+                "D": "Печати из лиан можно атаковать и разрушать."
             }
         ],
         "Y": 2,
@@ -1889,12 +1889,12 @@ var _tut_2 = [
     },
     {
         "_id": 1184,
-        "N": "Pilot the Ruin Golem!",
-        "S": "Exploration Knowledge",
+        "N": "Управляй големом руин!",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_TitanCannon02",
-                "D": "There is nothing more exciting than piloting a Ruin Golem!<br>Steady yourself, then pull the trigger and fire away!"
+                "D": "Ничто так не захватывает, как управление големом руин!<br>Прицельтесь, жмите на кнопку и стреляйте!"
             }
         ],
         "Y": 2,
@@ -1902,12 +1902,12 @@ var _tut_2 = [
     },
     {
         "_id": 1183,
-        "N": "Dodge the Beams!",
-        "S": "Exploration Knowledge",
+        "N": "Избегай лучей!",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_TitanCannon",
-                "D": "The ancient Ruin Golem has become active as of late, indiscriminately using its beam weaponry to attack nearby life.<br>The immensely powerful beams can @destroy loose rocks#."
+                "D": "Древний голем руин, который недавно активизировался и начал без разбора атаковать лучевым оружием всё живое.<br>@Его мощный лазер способен разрушить даже рыхлые каменные глыбы#."
             }
         ],
         "Y": 2,
@@ -1915,12 +1915,12 @@ var _tut_2 = [
     },
     {
         "_id": 1182,
-        "N": "Prism of Khaj-Nisut",
-        "S": "Exploration Knowledge",
+        "N": "Призма иерофанта",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_RBCrystals",
-                "D": "The Prism of Khaj-Nisut is a control device within King Deshret's ruins that gives off an enigmatic light. If you get close to a Prism of Khaj-Nisut, you can control all nearby objects that give off the same light as it. You can also change the color of the Prism's mysterious glow."
+                "D": "Призма иерофанта - механизм управления в руинах царя Дешрета, излучающий загадочный свет. Приблизившись к ней, вы сможете управлять всеми объектами поблизости, которые излучают такой же свет, а также менять цвет сияния Призмы."
             }
         ],
         "Y": 2,
@@ -1928,12 +1928,12 @@ var _tut_2 = [
     },
     {
         "_id": 1181,
-        "N": "Primal Sandglass",
-        "S": "Exploration Knowledge",
+        "N": "Первозданные песочные часы",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_HourGlass",
-                "D": "A giant hourglass. No one knows why it was built and then left here. When touched, it will flip and start to mark time. Rotate all the nearby Primal Sandglasses before this giant hourglass' sands run out, and you may gain some unexpected boon..."
+                "D": "Гигантские песочные часы, построенные по неведомым причинам и сохранившиеся до наших дней. От прикосновения они перевернутся и начнётся отсчёт времени. Переверните все первозданные песочные часы в области до истечения времени - и получите неожиданную награду..."
             }
         ],
         "Y": 2,
@@ -1941,12 +1941,12 @@ var _tut_2 = [
     },
     {
         "_id": 1180,
-        "N": "Loose Sand Piles",
-        "S": "Exploration Knowledge",
+        "N": "Кучи рыхлого песка",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SandPile",
-                "D": "Who knows what lies beneath these small piles of sand that are easily scattered by the @power of Anemo#..."
+                "D": "Небольшая куча песка, которую легко сдуть @силой Анемо#. Быть может, под ней спрятано что-нибудь ценное..."
             }
         ],
         "Y": 2,
@@ -1954,16 +1954,16 @@ var _tut_2 = [
     },
     {
         "_id": 1179,
-        "N": "Primal Obelisk",
-        "S": "Exploration Knowledge",
+        "N": "Первозданный обелиск",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DeshretObelisk_01",
-                "D": "The Primal Obelisk was one of the hallmarks of the civilization that King Deshret built, but over time, the Sacred Seals upon the Obelisk have become lost to the four winds. Draw near and observe Obelisks to locate the direction in which the lost Seals have been scattered using the Obelisks' remnant power."
+                "D": "Первозданный обелиск - один из символов цивилизации царя Дешрета, но со временем скрижали обелиска оказались разбросаны по округе. Подойдите к обелискам и осмотрите их, чтобы использовать остатки их энергии и определить, где находятся разбросанные скрижали."
             },
             {
                 "I": "UI_SumeruTutorial_DeshretObelisk_02",
-                "D": "Find the lost Sacred Seals and return them near the Primal Obelisks. Perhaps this will allow the Obelisks to operate normally just as they once did, and you may discover now long-lost secrets..."
+                "D": "Найдите потерянные скрижали и верните их к первозданным обелискам. Возможно, обелиски заработают вновь, и вы откроете давно утраченные тайны..."
             }
         ],
         "Y": 2,
@@ -1971,16 +1971,16 @@ var _tut_2 = [
     },
     {
         "_id": 1178,
-        "N": "Primal Embers",
-        "S": "Exploration Knowledge",
+        "N": "Первозданные искры",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_EnergySpark_01",
-                "D": "These energy aggregations known as Primal Embers are commonly scattered throughout King Deshret's ruins. Go near to Primal Sconces that contain these Primal Embers to unleash them.<br>@Follow the Primal Embers to activate the giant Primal Torch#. Once the Primal Torch is lit, King Deshret's ruins will also change..."
+                "D": "Скопления энергии, известные как первозданные искры, в руинах царя Дешрета встречаются повсюду. Подойдите к первозданному подсвечнику, чтобы выпустить такую искру.<br>@Следуйте за первозданными искрами, чтобы активировать гигантский первозданный факел#. Когда первозданный факел зажжётся, руины царя Дешрета также претерпят некоторые изменения..."
             },
             {
                 "I": "UI_SumeruTutorial_EnergySpark_02",
-                "D": "Primal Embers are very fragile, so you will sometimes find Primal Sconces along their travel path that can serve as transit points en route to the Primal Torch.<br>Primal Embers can also be blown away by the strong winds generated by the giant fan blades. If you wish to help the Embers continue their journey, then you must find some way to stop these fans from operating..."
+                "D": "Первозданные искры чрезвычайно хрупкие, поэтому по пути вам будут попадаться незажжённые первозданные подсвечники, которые служат промежуточными пунктами на пути к первозданному факелу.<br>Мощные потоки ветра, создаваемые гигантскими лопастями вентиляторов, могут задуть первозданные искры. Чтобы помочь искрам продолжить путь, необходимо каким-то образом отключить вентиляторы..."
             }
         ],
         "Y": 2,
@@ -1988,12 +1988,12 @@ var _tut_2 = [
     },
     {
         "_id": 1177,
-        "N": "Look Out Below!",
-        "S": "Exploration Knowledge",
+        "N": "Смотрите под ноги...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_PhantomFloor",
-                "D": "While exploring within King Deshret's ruins, you may encounter platforms with unique etchings on them. These platforms are named Illusory Keystones, and when stepped on, they will disappear. Do not hesitate when you step over them — press on!"
+                "D": "Во время исследования руин царя Дешрета вам могут встретиться платформы с уникальными узорами, которые называются призрачными основами. Если наступить на такую призрачную основу, она исчезнет, поэтому задерживаться на них не стоит."
             }
         ],
         "Y": 2,
@@ -2001,20 +2001,20 @@ var _tut_2 = [
     },
     {
         "_id": 1176,
-        "N": "The Mysterious Replicator Keystones",
-        "S": "Exploration Knowledge",
+        "N": "Странные Камни-репликаторы",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_CWArchitects_01",
-                "D": "Forged Primal Lights are mysterious energy aggregates found in King Deshret's ruins. Get close to them to pick them up and take them with you."
+                "D": "Первозданные светила - таинственные скопления энергии, встречающиеся в руинах царя Дешрета. Подойдите к такому светилу в виде перевёрнутой пирамиды, и оно станет следовать за вами."
             },
             {
                 "I": "UI_SumeruTutorial_CWArchitects_02",
-                "D": "Replicator Keystones are a special type of platform. If you get close to them while carrying Forged Primal Light, you can create @ruin devices# to aid you on your adventures. Devices made this way do not require any special clearance."
+                "D": "Камень-репликатор - платформа особенного вида. Если подойти к ней с первозданным светилом, вы сможете @создать руинные механизмы#, которые помогут во время приключений. Для управления созданными таким способом механизмами особенная власть не требуется."
             },
             {
                 "I": "UI_SumeruTutorial_CWArchitects_03",
-                "D": "Replicator Keystones can be used to create the following ruin devices: Everlight Cells, Neverlight Cells, Obscuring Cells, Verity Cells, Primal Sconces, and Primal Sandglasses. Use Forged Primal Light and Replicator Keystones to get further into the ruins..."
+                "D": "С помощью камней-репликаторов можно создавать следующие руинные механизмы: клетки вечного света, клетки поглощения света, клетки сокрытия, клетки истины, первозданные подсвечники и первозданные песочные часы. Используйте первозданные светила и камни-репликаторы, чтобы пробраться вглубь руин..."
             }
         ],
         "Y": 2,
@@ -2022,12 +2022,12 @@ var _tut_2 = [
     },
     {
         "_id": 1175,
-        "N": "Verity Cells",
-        "S": "Exploration Knowledge",
+        "N": "Клетки истины",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_NoiseBrances",
-                "D": "King Deshret's ruins have a great number of objects that have had their original appearances obscured by a mysterious power. You must use the Verity Cell in such cases to help you.<br>When you use the Verity Cell while having special clearance, you can cause invisible objects to reappear."
+                "D": "В руинах царя Дешрета немало предметов, изначальный вид которых скрыла таинственная сила. С ними вам поможет клетка истины.<br>Используйте клетку истины, обладая особенной властью, чтобы невидимые предметы на некоторое время появились вновь."
             }
         ],
         "Y": 2,
@@ -2035,12 +2035,12 @@ var _tut_2 = [
     },
     {
         "_id": 1174,
-        "N": "Obscuring Cells",
-        "S": "Exploration Knowledge",
+        "N": "Клетки сокрытия",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_NoiseGenerator",
-                "D": "A mysterious device within King Deshret's ruins. If you approach it while bearing special clearance, you can cause walls near to it to become transparent illusions, which should help Primal Beams pass through."
+                "D": "Загадочный механизм в руинах царя Дешрета. Если подойти к нему, обладая особенной властью, стены рядом с ним станут прозрачными иллюзиями и позволят элементальным лучам пройти сквозь них."
             }
         ],
         "Y": 2,
@@ -2048,12 +2048,12 @@ var _tut_2 = [
     },
     {
         "_id": 1173,
-        "N": "Large Fan Blades",
-        "S": "Exploration Knowledge",
+        "N": "Огромные лопасти...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DeshretBlower_01",
-                "D": "These huge fan blades will blow out strong winds that can obstruct progress or blow Primal Embers away. If you wish to pass through them, you will need to wait for moments when the fan blades stop moving, or look for a device that can cause them to stop altogether..."
+                "D": "Эти огромные лопасти выдувают мощные потоки ветра, которые преграждают путь и сдувают первозданные искры. Чтобы пройти их, придётся подождать, пока они не остановятся, либо найти механизм, который отключит их..."
             }
         ],
         "Y": 2,
@@ -2061,16 +2061,16 @@ var _tut_2 = [
     },
     {
         "_id": 1172,
-        "N": "Conducting Primal Beams?",
-        "S": "Exploration Knowledge",
+        "N": "Проводящие элементальные лучи?",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_LaserGenerator_01",
-                "D": "The devices known as Everlight Cells within King Deshret's ruins can fire Primal Beams.<br>Those who approach while possessing special clearance can change the position and facing of the Everlight Cells."
+                "D": "Механизмы, известные как клетки вечного света, способны выпускать элементальные лучи.<br>Обладая особенной властью, вы можете подойти к ним и изменить их направление."
             },
             {
                 "I": "UI_SumeruTutorial_LaserGenerator_02",
-                "D": "Neverlight Cells are receivers for Primal Beams. When the beams from the Everlight Cells link with these Neverlight Cells, something special might just happen... Sometimes, these beams can be blocked by walls inside the ruins. You may have to @operate some other devices# to allow that light to pass through the wall..."
+                "D": "Клетки поглощения света служат принимающими механизмами для лучей. Когда элементальный луч соединит клетку поглощения света с клеткой вечного света, может произойти нечто особенное... Иногда лучам в руинах препятствуют стены. Вам может понадобиться @задействовать другие механизмы#, чтобы позволить лучу пройти сквозь стену..."
             }
         ],
         "Y": 2,
@@ -2078,12 +2078,12 @@ var _tut_2 = [
     },
     {
         "_id": 1171,
-        "N": "Roadblocks...",
-        "S": "Exploration Knowledge",
+        "N": "Преграды на дорогах...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_BarrierGenerator_01",
-                "D": "The energy barrier that bars outsiders from entering can be passed easily if you have some kind of special clearance."
+                "D": "Энергетический барьер, который не даёт посторонним пройти внутрь. Через него можно пройти, если обладать особенной властью..."
             }
         ],
         "Y": 2,
@@ -2091,16 +2091,16 @@ var _tut_2 = [
     },
     {
         "_id": 1170,
-        "N": "The Mysterious Control Unit...",
-        "S": "Exploration Knowledge",
+        "N": "Загадочный пульт управления...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DeshretConsole_01",
-                "D": "These structures known as @Plinths of the Secret Rites# may be found within King Deshret's ruins. Use them to control certain mechanisms within the ruins."
+                "D": "В руинах царя Дешрета вам встретятся @постаменты тайных обрядов#. Используйте их, чтобы управлять определёнными механизмами в руинах."
             },
             {
                 "I": "UI_SumeruTutorial_DeshretConsole_02",
-                "D": "However, you must have @special clearance# in order to use these Plinths."
+                "D": "Однако вам понадобится @особенная власть#, чтобы использовать эти постаменты."
             }
         ],
         "Y": 2,
@@ -2108,12 +2108,12 @@ var _tut_2 = [
     },
     {
         "_id": 1169,
-        "N": "A Strange Energy Extraction Device...",
-        "S": "Exploration Knowledge",
+        "N": "Странное устройство-экстрактор...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_FatuiMaranaWell_01",
-                "D": "The energy extractor device within the Eremite camp seems to serve some unspeakable purpose.<br>You must look for a control key somewhere in the surrounding rooms to shut it down.<br>However, even the smallest movement might interrupt the termination sequence, so make sure to keep the area free of obstruction till the machine shuts down."
+                "D": "Устройство для добычи энергии в лагере Пустынников. Похоже, оно служит иной, тайной цели.<br>В помещениях поблизости должны быть контрольные ключи, которые отключают экстрактор.<br>Малейшее движение может помешать завершению работы устройства. Поэтому до отключения вокруг него всё должно быть тише воды и ниже травы."
             }
         ],
         "Y": 2,
@@ -2121,12 +2121,12 @@ var _tut_2 = [
     },
     {
         "_id": 1168,
-        "N": "Powers of Kusava, Converge!",
-        "S": "Exploration Knowledge",
+        "N": "Призываю силу кусавы!",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_04",
-                "D": "You finally get to go on an adventure with Aranaga, Aranakin, and Aragaru.<br>Use the Kusava at the appropriate places to call upon the powers of the 3 Aranara. By @switching# the abilities of the Kusava, you can choose the Aranara whose help you need.<br>Delve deeper into Mawtiyima alongside your Aranara friends!"
+                "D": "Наконец-то вы отправляетесь на приключения вместе с Аранагой, Аранакином и Арагару.<br>Используйте кусаву в соответствующих местах, чтобы призвать силы трёх аранар. @Переключая# навыки кусавы, вы можете выбирать, кого из них призвать на помощь.<br>Пройдите вглубь Мотийимы вместе с друзьями-аранарами!"
             }
         ],
         "Y": 2,
@@ -2134,16 +2134,16 @@ var _tut_2 = [
     },
     {
         "_id": 1167,
-        "N": "Activation and scorching...",
-        "S": "Exploration Knowledge",
+        "N": "Оживление и Обожжение...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_StarShroom_01",
-                "D": "In Sumeru, special creatures exist that can transform due to stimuli from external elemental energy. These are referred to as \"Tri-Lakshana Creatures.\""
+                "D": "В Сумеру есть особые существа, которые благодаря воздействию энергии стихий способны трансформироваться. Их называют «созданиями трилакшаны»."
             },
             {
                 "I": "UI_SumeruTutorial_StarShroom_02",
-                "D": "When they come into contact with @Electro or Pyro#, they will enter either an Activated or a Scorched state.<br>Use these objects and the unique abilities of their various forms to aid in your adventure."
+                "D": "При контакте с @Электро или Пиро# они перейдут в состояние Оживления или Обожжения.<br>Используйте особенности их форм во время своих приключений!"
             }
         ],
         "Y": 2,
@@ -2151,12 +2151,12 @@ var _tut_2 = [
     },
     {
         "_id": 1166,
-        "N": "Nurseries in the wilds...",
-        "S": "Exploration Knowledge",
+        "N": "Питомник в дикой природе...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_GardenTutorial_01",
-                "D": "Some of these seemingly masterless nurseries may be found within the forests of Sumeru. Follow the glowing spirits that float over these nurseries and traverse each \"field\" without interruption or repetition, and perhaps something good will happen.<br>In truth, it isn't good to step on fields, but your footsteps seem to be able to awaken the life of this plot of land."
+                "D": "В лесах Сумеру можно обнаружить, казалось бы, никому не принадлежащие питомники. Следуйте за светящимися духами и обходите каждое «поле», не останавливаясь и не проходя по одним и тем же местам, - и возможно, случится что-то хорошее.<br>Топтать поля нехорошо, но ваши следы пробуждают в них жизнь."
             }
         ],
         "Y": 2,
@@ -2164,12 +2164,12 @@ var _tut_2 = [
     },
     {
         "_id": 1165,
-        "N": "Kusava and Aranaga",
-        "S": "Exploration Knowledge",
+        "N": "Кусава и Аранага...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_03",
-                "D": "When you travel with Aranaga, you can use the Kusava to call upon his power and lift certain special platforms up."
+                "D": "Странствуя с Аранагой, вы можете использовать кусаву, чтобы призвать его на помощь и поднять особые платформы."
             }
         ],
         "Y": 2,
@@ -2177,12 +2177,12 @@ var _tut_2 = [
     },
     {
         "_id": 1164,
-        "N": "Kusava and Aragaru",
-        "S": "Exploration Knowledge",
+        "N": "Кусава и Арагару...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_02",
-                "D": "When you travel with Aragaru, you can use the Kusava to call upon his power and destroy some stones that have become eroded by plants."
+                "D": "Странствуя с Арагару, вы можете использовать кусаву, чтобы призвать его на помощь и разбить камни, которые были разрушены растениями."
             }
         ],
         "Y": 2,
@@ -2190,12 +2190,12 @@ var _tut_2 = [
     },
     {
         "_id": 1163,
-        "N": "Kusava and Aranakin",
-        "S": "Exploration Knowledge",
+        "N": "Кусава и Аранакин...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Command_01",
-                "D": "When you travel with Aranakin, you can use the Kusava to call upon his power and repair certain broken elemental monuments."
+                "D": "Странствуя с Аранакином, вы можете использовать кусаву, чтобы призвать его на помощь и восстановить некоторые элементальные монументы."
             }
         ],
         "Y": 2,
@@ -2203,12 +2203,12 @@ var _tut_2 = [
     },
     {
         "_id": 1162,
-        "N": "Seal on the Stone Pillar",
-        "S": "Exploration Knowledge",
+        "N": "Печать каменных колонн...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrassSealStone_01",
-                "D": "This unique sort of stone pillar seems to be key to sealing certain ruin machines.<br>Use @Pyro# to neutralize the energy within them, which will then release the machines from their seal...<br>But you aren't usually supposed to be unsealing such monsters... are you?"
+                "D": "Эти необычные каменные колонны являются ключом к освобождению некоторых руинных механизмов.<br>С помощью @Пиро# нейтрализуйте энергию внутри них, и тогда механизмы освободятся от печати...<br>Но запечатывали их не просто так, верно?"
             }
         ],
         "Y": 2,
@@ -2216,12 +2216,12 @@ var _tut_2 = [
     },
     {
         "_id": 1161,
-        "N": "Tri-Yana Seeds",
-        "S": "Exploration Knowledge",
+        "N": "Семена трияны...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Visualizationplant_01",
-                "D": "Just as the Tri-Lakshana Creatures have a Normal, Scorched, and Activated form, these Tri-Yana Seeds, which can reveal hidden objects, have similar states. When Scorched, they will stop moving, and when normal, they will move along a fixed path. When activated using Electro, they will release an even larger Truesense Pulse..."
+                "D": "Как у созданий трилакшаны есть обычная, Обожжённая и Оживлённая формы, семена трияны, способные обнаруживать скрытые объекты, обладают схожими состояниями. Будучи Обожжёнными, они останавливаются. В нормальном состоянии продолжают двигаться по пути. А если Оживить их с помощью Электро, они будут выпускать ещё больший импульс истины..."
             }
         ],
         "Y": 2,
@@ -2229,12 +2229,12 @@ var _tut_2 = [
     },
     {
         "_id": 1160,
-        "N": "The seen and unseen...",
-        "S": "Exploration Knowledge",
+        "N": "Видимое и невидимое...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Invisible_01",
-                "D": "When Tri-Lakshana Creatures are activated using Electro, they will unleash a Truesense Pulse that may be able to display the location of certain hidden things."
+                "D": "Создания трилакшаны, оживлённые с помощью Электро, выпускают импульс истины, который раскрывает местонахождение некоторых скрытых предметов."
             }
         ],
         "Y": 2,
@@ -2242,16 +2242,16 @@ var _tut_2 = [
     },
     {
         "_id": 1159,
-        "N": "Bouncy Mushrooms...",
-        "S": "Exploration Knowledge",
+        "N": "Пружинистые грибы...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_JumpMushroom_01",
-                "D": "This species of Bouncy Mushroom is a type of Tri-Lakshana Creature. Under normal circumstances, you can jump on it to be bounced up to higher heights. Its elasticity will be further increased after you have activated it using Electro."
+                "D": "Этот вид прыгучих грибов принадлежит к созданиям трилакшаны. В обычных условиях вы можете прыгать на них, чтобы подпрыгнуть ещё выше. Активируйте их с помощью Электро, и их пружинистость увеличится."
             },
             {
                 "I": "UI_SumeruTutorial_JumpMushroom_02",
-                "D": "This species of Bouncy Mushroom is a type of Tri-Lakshana Creature. Under normal circumstances, you can jump on it to be bounced up to higher heights. Its elasticity will be further increased after you have activated it using Electro."
+                "D": "Этот вид прыгучих грибов принадлежит к созданиям трилакшаны. В обычных условиях вы можете прыгать на них, чтобы подпрыгнуть ещё выше. Активируйте их с помощью Электро, и их пружинистость увеличится."
             }
         ],
         "Y": 2,
@@ -2259,12 +2259,12 @@ var _tut_2 = [
     },
     {
         "_id": 1158,
-        "N": "Clusterleaves of Cultivation and Four-Leaf Sigils...",
-        "S": "Exploration Knowledge",
+        "N": "Бутоны соцветия и четырёхлистные символы...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrapplingHookFlower_01",
-                "D": "You will sometimes come across Clusterleaves of Cultivation in Sumeru, which will scatter Four-Leaf Sigils around when they @come into contact with Dendro#.<br>Use these objects to make your adventures in Sumeru easier!"
+                "D": "В Сумеру вам могут повстречаться @бутоны соцветия#, которые при контакте с Дендро разбрасывают четырёхлистные символы.<br>Используйте эту особенность. Так будет проще путешествовать по Сумеру!"
             }
         ],
         "Y": 2,
@@ -2272,12 +2272,12 @@ var _tut_2 = [
     },
     {
         "_id": 1157,
-        "N": "Four-Leaf Sigil",
-        "S": "Exploration Knowledge",
+        "N": "Четырёхлистный символ",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_GrapplingHook_01",
-                "D": "This crest, which looks like a four-petaled flower, will sometimes appear in Sumeru.<br>When those who can manipulate the elements are facing one such crest, they can use it to travel swiftly.<br>Sometimes, you will find Clusterleaves of Cultivation that can scatter these Four-Leaf Sigils around. Use their ability to make your adventures easier!"
+                "D": "В Сумеру вам могут попасться символы, которые выглядят как четырёхлистный цветок.<br>Направляясь к ним, способные управлять стихиями могут использовать их силу, чтобы перемещаться с большей скоростью.<br>Если вы увидите такие бутоны соцветия, способные разбрасывать четырёхлистные символы, используйте их. Так будет проще путешествовать по Сумеру!"
             }
         ],
         "Y": 2,
@@ -2285,16 +2285,16 @@ var _tut_2 = [
     },
     {
         "_id": 1156,
-        "N": "Energy Block inside the Ruin Golem...",
-        "S": "Exploration Knowledge",
+        "N": "Энергетический куб внутри голема руин...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Titan_01",
-                "D": "According to Jazari, these Energy Blocks seem to be an auxiliary power source for the Ruin Golem. Slot these into the power relays to reactivate the corresponding components."
+                "D": "По мнению Джазари, эти энергетические кубы, похоже, являются дополнительным источником энергии для голема руин. Вставьте их в энергетические реле для того, чтобы восстановить энергию соответствующих компонентов."
             },
             {
                 "I": "UI_SumeruTutorial_Titan_02",
-                "D": "Energy Blocks that have been inserted can be removed and placed in a different spot. Use this method to open a path that constantly leads upwards."
+                "D": "Установленные энергетические кубы можно вытащить и вставить в другое место. Так вы проложите путь наверх."
             }
         ],
         "Y": 2,
@@ -2302,12 +2302,12 @@ var _tut_2 = [
     },
     {
         "_id": 1155,
-        "N": "Lens capable of detecting The Withering",
-        "S": "Exploration Knowledge",
+        "N": "Линза для поиска Увядания...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Observatory_01",
-                "D": "This special sort of Seed Mirror can be used to spot Withering Zones that have yet to take shape. You can use this method to stop the creation and expansion of the Withering ahead of time.<br>These objects can also be activated using Electro..."
+                "D": "Это особое Зеркало семян помогает обнаружить зоны Увядания, которые ещё не сформировались. Вы можете так заранее остановить создание и расширение зон Увядания.<br>Эти объекты также могут быть активированы с помощью Электро..."
             }
         ],
         "Y": 2,
@@ -2315,16 +2315,16 @@ var _tut_2 = [
     },
     {
         "_id": 1154,
-        "N": "Dangers within the Withering Zone...",
-        "S": "Exploration Knowledge",
+        "N": "Опасности в зоне Увядания...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_ManaraDanger_01",
-                "D": "There are other perils within the Withering Zones apart from Decay. Monsters that have been corroded by this environment and Fetid Boughs that grow in the area will attack characters within, @causing Decay to accumulate#..."
+                "D": "Кроме самого Увядания, в зонах Увядания есть и другие опасности. Монстры, разъеденные этой средой, и растущие здесь ветви гниения будут нападать на персонажей, @вызывая быстрое накопление Увядания#..."
             },
             {
                 "I": "UI_SumeruTutorial_ManaraDanger_02",
-                "D": "In addition, the Tumor of the Withering will exhort Disciples of Decay to come forth and attack. These are monsters who have utterly fallen under the influence of the Withering, and have the protection of the Withering against DMG. @Use Dendro or Dendrograna# to effectively destroy the shields guarding these monsters..."
+                "D": "Кроме того, когда опухоль Увядания чувствует угрозу, она призывает учеников Увядания и посылает их в атаку. Эти монстры, полностью попавшие во власть Увядания, защищены им от урона. @Используйте Дендро или дендрогранумы#, чтобы эффективно разрушать щиты, защищающие монстров..."
             }
         ],
         "Y": 2,
@@ -2332,28 +2332,28 @@ var _tut_2 = [
     },
     {
         "_id": 1153,
-        "N": "Dreadful Withering...",
-        "S": "Exploration Knowledge",
+        "N": "Ужасное Увядание...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Manara_01",
-                "D": "The Withering is not a fixed location. Instead, it refers to areas that have been corroded by some sort of mysterious and ominous power. In these areas, characters will accumulate Decay. The speed of this accumulation will differ depending on the Withering Zone you're in."
+                "D": "Зона Увядания не является конкретным местом. Это местность, разъеденная таинственной и зловещей силой. Здесь персонажи накапливают Увядание. Скорость его накопления зависит от того, в каких областях вы находитесь."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_02",
-                "D": "Depending on how much Decay you have accumulated, all your party members will have their @All Elemental RES, Physical RES, and Max HP decreased#. These stats will decrease more in accordance with the amount of Decay accrued."
+                "D": "В зависимости от количества накопленного Увядания у всех членов вашего отряда уменьшаются @сопротивление всем элементам, физ. сопротивление и макс. HP#. Чем больше разложения накопится, тем сильнее снизятся эти показатели."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_03",
-                "D": "If you remain within Withering Zones after you fully accumulate Decay, all your party members will @fall#."
+                "D": "Если вы останетесь в зоне Увядания после того, как накопится максимальное количество Увядания, все члены вашего отряда @лишатся сознания#."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_04",
-                "D": "You @must use the power of the Dendrograna# to clear the Withering away. Only via this method can you destroy the Withering Branches that spread this corrosive power. @Only when all the Withering Branches within a Withering Zone are destroyed can the Tumor of the Withering at the beating heart of the area be destroyed#.<br>Most Withering Zones can be destroyed in this way, but..."
+                "D": "@Используйте силу дендрогранумов#, чтобы нейтрализовать Увядание. Только так вы сможете уничтожить ветви Увядания, которые распространяют эту разъедающую силу. @Когда все ветви Увядания в зоне Увядания будут уничтожены, вы сможете разрушить опухоль Увядания в сердце зоны#.<br>Многие зоны Увядания могут быть уничтожены таким образом, но..."
             },
             {
                 "I": "UI_SumeruTutorial_Manara_05",
-                "D": "Within the Withering Zones, Candles of Life and Flames of Life may appear and help to decrease the accumulation of Decay.<br>Prepare for the worst before entering the Withering Zones."
+                "D": "В зонах Увядания могут появиться свечи жизни и пламя жизни, которые уменьшают накопление Увядания.<br>Подготовьтесь войти в эти зоны."
             }
         ],
         "Y": 2,
@@ -2361,16 +2361,16 @@ var _tut_2 = [
     },
     {
         "_id": 1152,
-        "N": "Dendrogranum...",
-        "S": "Exploration Knowledge",
+        "N": "Дендрогранум...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_DendroSeed_01",
-                "D": "These strange spirits that accompany the appearance of Auspicious Branches are Dendrograna that symbolize the protection of Dendro."
+                "D": "Это чудесные духи, сопровождающие появление Благодатных ветвей. Они являются дендрогранумами, которые символизируют защиту Дендро."
             },
             {
                 "I": "UI_SumeruTutorial_DendroSeed_02",
-                "D": "When Charged Attacks and Aimed Shots hit, Dendrograna will attack alongside them. There are also some objects that will appear throughout your adventures that can only be activated or destroyed using the power of Dendrograna..."
+                "D": "При нанесении заряженных атак и прицельных выстрелов дендрогранумы тоже будут атаковать. Кроме того, во время ваших приключений будут появляться объекты, которые можно активировать или уничтожить только с помощью силы дендрогранумов..."
             }
         ],
         "Y": 2,
@@ -2378,20 +2378,20 @@ var _tut_2 = [
     },
     {
         "_id": 1151,
-        "N": "Strange Arch...",
-        "S": "Exploration Knowledge",
+        "N": "Странная арка...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_Dreamdoor_01",
-                "D": "These strange arches are known as Phantasmal Gates. Complete the challenges within, and perhaps something good will happen.<br>Play Arana's song on the Vintage Lyre in front of a Phantasmal Gate to awaken it. After this, enter the arch to undertake the challenges."
+                "D": "Эти странные купола известны как Врата грёз. Пройдите испытания - и возможно, случится что-то хорошее.<br>Сыграйте песню Араны на старинной лире перед Вратами грёз, чтобы активировать их. После этого войдите в купол, чтобы пройти испытания."
             },
             {
                 "I": "UI_SumeruTutorial_Dreamdoor_02",
-                "D": "During a challenge, you must collect all the Phantasmal Seeds and return to the Phantasmal Gate within the time limit. If you are hit by attacks from opponents during this time, the time allotted to you for the challenge will decrease..."
+                "D": "Во время испытания вы должны собрать все семена грёз и вернуться к Вратам грёз за установленное время. Если в это время вы будете атакованы противниками, время, отведённое вам на испытание, уменьшится..."
             },
             {
                 "I": "UI_SumeruTutorial_Dreamdoor_03",
-                "D": "After you have entered the Phantasmal Gate, certain special Dream Flowers will appear. Standing within the barrier that these flowers project will cause opponents to forget your existence and allow you to exit combat. Additionally, activating these Dream Flowers with @Electro# will allow them to mark the location of the remaining Phantasmal Seeds for you, but this will also undo the effect of the barrier."
+                "D": "После того как вы войдёте во Врата грёз, появятся особые цветы снов. Пока вы внутри барьера, создаваемого ими, противники не будут помнить о вашем существовании и позволят вам выйти из боя. Кроме того, если оживить цветы снов с помощью элемента @Электро#, они отметят местоположение оставшихся семян грёз, но барьер утратит свою силу."
             }
         ],
         "Y": 2,
@@ -2399,12 +2399,12 @@ var _tut_2 = [
     },
     {
         "_id": 1150,
-        "N": "Rhythm of the Great Dream",
-        "S": "Exploration Knowledge",
+        "N": "Песня великого сновидения",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruDreamPiece_01",
-                "D": "Arana's song. It has the power to enter and exit dreamscapes. This is also one of the tunes that can quickly get Aranara to recognize you..."
+                "D": "Песня Араны. Позволяет входить в сновидения и выходить из них. Это также одна из мелодий, по которой аранара легко узнает вас..."
             }
         ],
         "Y": 2,
@@ -2412,12 +2412,12 @@ var _tut_2 = [
     },
     {
         "_id": 1149,
-        "N": "Rhythm of the Source Water",
-        "S": "Exploration Knowledge",
+        "N": "Песня источника",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_VarunaDevice_01",
-                "D": "Arapandu taught you this song. It has the power to control the Varuna Contraption.<br>Play this song on the Vintage Lyre when next to the Varuna Contraption, and you will be able to interact with it and change the weather in the Apam Woods."
+                "D": "Песня, которой научил вас Арапанду. Позволяет управлять машиной Варуны.<br>Сыграйте песню на старинной лире рядом с машиной Варуны, чтобы взаимодействовать с ней и изменить погоду в чаще Апам."
             }
         ],
         "Y": 2,
@@ -2425,12 +2425,12 @@ var _tut_2 = [
     },
     {
         "_id": 1148,
-        "N": "Rhythm of the Sprout",
-        "S": "Exploration Knowledge",
+        "N": "Песня ростка",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruStrongSeed_01",
-                "D": "The song Aramaha left behind. If you play it to Sprouting Branches, you can summon Healthy Dendrograna that can then be used to revive Valaya.<br>Play this song on the Vintage Lyre when next to these branches to obtain Healthy Dendrograna from within."
+                "D": "Песня, которую оставил Арамаха. Если сыграть её молодым ветвям, можно пробудить здоровые дендрогранумы. Они нужны для возрождения Валайи.<br>Сыграйте песню на старинной лире рядом с этими ветвями, чтобы получить здоровые дендрогранумы."
             }
         ],
         "Y": 2,
@@ -2438,12 +2438,12 @@ var _tut_2 = [
     },
     {
         "_id": 1147,
-        "N": "Rhythm of the Beastly Trail",
-        "S": "Exploration Knowledge",
+        "N": "Песня звериной тропы",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruDeleteFlower_01",
-                "D": "The song that Arayama left behind. If you play it to Claustroflora, you can cause certain obstacles to disappear.<br>Play this song on the Vintage Lyre when next to these special flowers to clear the obstacles that correspond to them."
+                "D": "Песня, которую оставил Араяма. Если сыграть её клаустроцвету, то можно избавиться от определённых препятствий.<br>Сыграйте песню на старинной лире рядом с этими особыми цветами, чтобы убрать соответствующие препятствия."
             }
         ],
         "Y": 2,
@@ -2451,12 +2451,12 @@ var _tut_2 = [
     },
     {
         "_id": 1146,
-        "N": "Rhythm of the Gloomy Path",
-        "S": "Exploration Knowledge",
+        "N": "Песня мрачного пути",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruPortal_01",
-                "D": "The song that Araji left behind. It can awaken the Gloomy Path in the woods and open new paths.<br>Play this song on the Vintage Lyre when next to these tree-hollow-like objects to unlock special portals."
+                "D": "Песня, которую оставил Арадзи. Она пробудит тёмные лесные дороги и откроет новые тропы.<br>Сыграйте песню на старинной лире рядом с этими объектами, похожими на дупла деревьев, чтобы открыть специальные порталы."
             }
         ],
         "Y": 2,
@@ -2464,12 +2464,12 @@ var _tut_2 = [
     },
     {
         "_id": 1145,
-        "N": "Rhythm of Vamadha",
-        "S": "Exploration Knowledge",
+        "N": "Песня вамадхи",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruVineBall_01",
-                "D": "Ararycan taught you this song. It has the power to turn Vamadha such that paths will be opened.<br>Play this song on the Vintage Lyre when next to these strange spheres to activate the Vamadha. After this, attack the activated Vamadha to cause it to rotate."
+                "D": "Песня, которой научил вас Арарикан. Она способна повернуть вамадху так, чтобы открылись пути.<br>Сыграйте песню на старинной лире рядом с этими странными шарами, чтобы оживить вамадху. Атакуйте оживлённую вамадху, и она повернётся."
             }
         ],
         "Y": 2,
@@ -2477,12 +2477,12 @@ var _tut_2 = [
     },
     {
         "_id": 1144,
-        "N": "Rhythm of Revival",
-        "S": "Exploration Knowledge",
+        "N": "Песня возрождения",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_SumeruTutorial_SumeruShattered_01",
-                "D": "Aranakin's song. It can be used to borrow the power of plants to repair some broken Elemental Monuments.<br>Play this song on the Vintage Lyre when next to these broken monuments to restore their functions."
+                "D": "Песня Аранакина. Позволяет использовать силу растений, чтобы восстановить некоторые сломанные элементальные монументы.<br>Сыграйте песню на старинной лире рядом с этими разрушенными монументами, чтобы восстановить их."
             }
         ],
         "Y": 2,
@@ -2490,12 +2490,12 @@ var _tut_2 = [
     },
     {
         "_id": 1143,
-        "N": "Mysterious Mailbox in Vanarana...",
-        "S": "Exploration Knowledge",
+        "N": "Таинственный почтовый ящик в Ванаране...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_AranaraMailBox",
-                "D": "Vanarana plays host to a mysterious mailbox that will sometimes show strange scenes.<br>According to your experiences traveling with Paimon, treasure might be found in locations that specifically show up in images you find..."
+                "D": "В Ванаране есть таинственный почтовый ящик, который иногда показывает необычные пейзажи.<br>Опыт странствий с Паймон подсказывает вам, что в показанных ящиком местах могут быть сокровища..."
             }
         ],
         "Y": 2,
@@ -2503,12 +2503,12 @@ var _tut_2 = [
     },
     {
         "_id": 1142,
-        "N": "Blooming Light",
-        "S": "Exploration Knowledge",
+        "N": "Чистое сияние",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_LightBurst",
-                "D": "When the Lumenstone Adjuvant reaches a certain level, you can actively use its power to destroy Oozing Concretions and the dark mud nearby. Some Level 2 Oozing Concretions are significantly tougher and will need a stronger Lumenstone Adjuvant to destroy."
+                "D": "Когда Адъювант светоносного камня достигнет определённого уровня, то вы сможете направлять его энергию, чтобы уничтожать грязевые скважины и чёрную грязь поблизости. Для уничтожения некоторых грязевых скважин второго порядка потребуется Адъювант светоносного камня большей мощности."
             }
         ],
         "Y": 2,
@@ -2516,16 +2516,16 @@ var _tut_2 = [
     },
     {
         "_id": 1141,
-        "N": "Oozing Concretions",
-        "S": "Exploration Knowledge",
+        "N": "Грязевая скважина",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_AbyssCore",
-                "D": "A strange tumorous growth that often appears amidst the dark mud and seems to sustain it."
+                "D": "Странный опухолеобразный нарост, который часто появляется в чёрной грязи и поддерживает её."
             },
             {
                 "I": "UI_TheChasmTutorial_AbyssCore02",
-                "D": "Oozing Concretions have different levels of emission strength. Only Lumenstone Adjuvants of sufficient power can use Blooming Light to destroy Concretions of the appropriate level."
+                "D": "Существуют грязевые скважины разного порядка. Только достаточно мощные адъюванты Светоносных камней способны уничтожать Чистым сиянием скважины соответствующего порядка."
             }
         ],
         "Y": 2,
@@ -2533,12 +2533,12 @@ var _tut_2 = [
     },
     {
         "_id": 1140,
-        "N": "Unique Rocks",
-        "S": "Exploration Knowledge",
+        "N": "Уникальные камни",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_GeoBarrier",
-                "D": "A mysterious, uniquely-shaped rock related to the special rock pillars nearby. It seems to be able to receive a certain resonance from those pillars. Perhaps the number of symbols on that rock have something to do with the number of resonances it receives in a short period of time..."
+                "D": "Таинственный камень, связанный с каменными колоннами уникальной формы поблизости. Похоже, он способен получать от этих колонн резонанс. Возможно, количество символов на камне соответствует тому, сколько раз он получает резонанс за малый период времени..."
             }
         ],
         "Y": 2,
@@ -2546,12 +2546,12 @@ var _tut_2 = [
     },
     {
         "_id": 1139,
-        "N": "Unique Rock Pillars",
-        "S": "Exploration Knowledge",
+        "N": "Уникальные каменные колонны",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_Chalcedony",
-                "D": "Legend has it that these are scars left over from an ancient battle. When hit by explosions or blunt force trauma, they can cause a \"resonant quake\" with other similar rock pillars and @certain Geo Constructs#."
+                "D": "Согласно легенде, это следы, оставшиеся после древней битвы. Под воздействием взрывов и ударов тяжёлыми предметами они резонируют с другими подобными каменными колоннами и @определёнными Гео конструкциями#."
             }
         ],
         "Y": 2,
@@ -2559,16 +2559,16 @@ var _tut_2 = [
     },
     {
         "_id": 1138,
-        "N": "Cage-Shaped Geo Formations?",
-        "S": "Exploration Knowledge",
+        "N": "Гео скопления в форме клетки?",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_GeoSeedLauncher",
-                "D": "These are natural precipitates that occur around the Bedrock Keys used to seal The Chasm. When outside forces powered by a Geogranum hit them, they will fire crystal projectiles."
+                "D": "Естественные осадки, которые образуются вокруг блокирующих Разлом скалистых затворов. Когда по ним попадают удары, усиленные геогранумом, они выпускают кристальные снаряды."
             },
             {
                 "I": "UI_TheChasmTutorial_GeoSeedLauncher02",
-                "D": "The firing direction depends on the direction from which they took a hit. Perhaps they might be able to affect the Bedrock Keys in some way...?"
+                "D": "Направление полёта снарядов зависит от направления, в котором был нанесён удар. Возможно, этим можно воздействовать на скалистые затворы..."
             }
         ],
         "Y": 2,
@@ -2576,16 +2576,16 @@ var _tut_2 = [
     },
     {
         "_id": 1137,
-        "N": "The Ominous Dark Mud",
-        "S": "Exploration Knowledge",
+        "N": "Зловещая чёрная грязь",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TheChasmTutorial_AbyssCarpet",
-                "D": "When within this mysterious dark mud, characters will continuously lose HP and their mobility will be affected. Your Lumenstone Adjuvant's energy will also slowly drain under such circumstances."
+                "D": "Персонажи, попавшие в загадочную чёрную грязь, постоянно теряют HP, а их способность передвигаться страдает. Также при этом из Адъюванта светоносного камня понемногу вытекает энергия."
             },
             {
                 "I": "UI_TheChasmTutorial_AbyssCarpet02",
-                "D": "Due to some unknown reason, some monsters will also grow stronger when within this dark mud."
+                "D": "По неизвестным причинам некоторые монстры в чёрной грязи становятся сильнее..."
             }
         ],
         "Y": 2,
@@ -2593,12 +2593,12 @@ var _tut_2 = [
     },
     {
         "_id": 1135,
-        "N": "Key Sigil",
-        "S": "Exploration Knowledge",
+        "N": "Знак-ключ",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_Orb",
-                "D": "The images known as Key Sigils originate from Enkanomiya, and there are a total of five of them. Just as one key fits one lock, each one of them can release the seal with a matching image. Collect them and use them well!"
+                "D": "Изображения, известные как знаки-ключи, происходят из Энканомии. Всего насчитывается пять ключей. Подобно тому, как правильный ключ открывает нужный замок, каждый из знаков-ключей может открыть печать с соответствующим изображением. Соберите ключи и используйте их по назначению!"
             }
         ],
         "Y": 2,
@@ -2606,12 +2606,12 @@ var _tut_2 = [
     },
     {
         "_id": 1134,
-        "N": "Ghostfish",
-        "S": "Exploration Knowledge",
+        "N": "Глубоководная рыба",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_AirForce",
-                "D": "The schools of Ghostfish will surround you when you are within them, allowing you to continuously glide. But watch your positioning — if you find yourself outside the group, the added lift will be lost."
+                "D": "Вы можете парить с косяком глубоководных рыб, когда они вас окружают. Но следите за своим положением - стоит отдалиться от рыб, и вы сразу же утратите подъёмную силу."
             }
         ],
         "Y": 2,
@@ -2619,20 +2619,20 @@ var _tut_2 = [
     },
     {
         "_id": 1133,
-        "N": "Of Sun and Moon",
-        "S": "Exploration Knowledge",
+        "N": "Смена времени суток",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_Switcher_01",
-                "D": "If you possess the Golden Bridle of Enkanomiya, you will have the authority to activate mechanisms that switch between Evernight and Whitenight. Such mechanisms, which can be found throughout Enkanomiya, are connected to the Dainichi Mikoshi and can be used to modify the day-night cycle.<br>Enkanomiya appears different in the Evernight and Whitenight states. Use this ability to switch between day and night well in order to uncover the land's secrets."
+                "D": "С Золотой уздечкой Энканомии вы можете активировать механизмы для переключения между Вечной ночью и Белой ночью. Такие механизмы можно найти по всей Энканомии, они связаны с Дайнити Микоси и могут быть использованы для смены дня и ночи.<br>Энканомия выглядит по-разному при Вечной ночи и Белой ночи. Используйте возможность переключения между днём и ночью, чтобы раскрыть секреты этой земли."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_Switcher_02",
-                "D": "Shield-Lights of Tokoyo present during Whitenight are dispelled during Evernight and vice versa."
+                "D": "Действующие при Белой ночи световые барьеры Токоё рассеивается в Вечной ночи, и наоборот."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_Switcher_03",
-                "D": "There are certain distortions in the air visible in Enkanomiya, which are known as Sunfire Phantasms. Switching between day and night can cause these illusions to disperse or show themselves."
+                "D": "Воздух Энканомии порой искажается, создавая явления, известные как солнечные фантазмы. Эти иллюзии могут рассеиваться или проявляться при переключении между днём и ночью."
             }
         ],
         "Y": 2,
@@ -2640,16 +2640,16 @@ var _tut_2 = [
     },
     {
         "_id": 1132,
-        "N": "Daises of Day and Night",
-        "S": "Exploration Knowledge",
+        "N": "Платформы дня и ночи",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_AbyssalOperator_01",
-                "D": "Daises of Day and Daises of Night will be filled up during their respective \"day\" and \"night\" times. Get close to them to operate them. However, their states will reset when you switch between Evernight and Whitenight."
+                "D": "Платформы дня и Платформы ночи пополняются в соответствующее время суток. Чтобы ими управлять, необходимо приблизиться. Но их состояние сбрасывается после переключения между режимами Вечная ночь и Белая ночь."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_AbyssalOperator_02",
-                "D": "Daises of Day and Daises of Night will be filled up during their respective \"day\" and \"night\" times. Get close to them to operate them. However, their states will reset when you switch between Evernight and Whitenight."
+                "D": "Платформы дня и Платформы ночи пополняются в соответствующее время суток. Чтобы ими управлять, необходимо приблизиться. Но их состояние сбрасывается после переключения между режимами Вечная ночь и Белая ночь."
             }
         ],
         "Y": 2,
@@ -2657,12 +2657,12 @@ var _tut_2 = [
     },
     {
         "_id": 1131,
-        "N": "Triangular Mechanisms...",
-        "S": "Exploration Knowledge",
+        "N": "Треугольные механизмы",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_Vibrator",
-                "D": "Within a certain distance, attacks can be used to activate mechanisms. These mechanisms will reset after a while. If you find that a mechanism is currently damaged, try switching to Evernight — they will fix themselves right up."
+                "D": "Включить механизмы можно с помощью атак с определённого расстояния. Через определённое время механизм вернётся в прежнее состояние. Если какие-то механизмы сломались, попробуйте переключиться в состояние Вечная ночь - они сразу же починятся."
             }
         ],
         "Y": 2,
@@ -2670,16 +2670,16 @@ var _tut_2 = [
     },
     {
         "_id": 1130,
-        "N": "Places of Essence Worship",
-        "S": "Exploration Knowledge",
+        "N": "Места поклонения",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_AbyssalPalaceTutorial_EnergyOperator_01",
-                "D": "The places of worship are divided into Suncores and Mooncruxes. They each contain the power of Whitenight and Evernight, and are capable of bestowing such powers upon those who come to pay obeisances. Use these energies to activate mechanisms while in the opposite \"day-night\" state."
+                "D": "Места поклонения делятся на Солнечные ореолы и Лунные венцы. Первые накапливают силу Белой ночи, а вторые - Вечной ночи, и они даруют эти силы поклоняющимся. Воспользуйтесь этой энергией, чтобы включить механизмы в противоположном состоянии времени суток."
             },
             {
                 "I": "UI_AbyssalPalaceTutorial_EnergyOperator_02",
-                "D": "The places of worship are divided into Suncores and Mooncruxes. They each contain the power of Whitenight and Evernight, and are capable of bestowing such powers upon those who come to pay obeisances. Use these energies to activate mechanisms while in the opposite \"day-night\" state."
+                "D": "Места поклонения делятся на Солнечные ореолы и Лунные венцы. Первые накапливают силу Белой ночи, а вторые - Вечной ночи, и они даруют эти силы поклоняющимся. Воспользуйтесь этой энергией, чтобы включить механизмы в противоположном состоянии времени суток."
             }
         ],
         "Y": 2,
@@ -2687,16 +2687,16 @@ var _tut_2 = [
     },
     {
         "_id": 1129,
-        "N": "Tsurumi Island's \"Perches\"...",
-        "S": "Exploration Knowledge",
+        "N": "Гнездовья острова Цуруми",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Tree01",
-                "D": "According to the native people of Tsurumi Island, the Thunderbird once perched upon these trees, and thus it is necessary to make offerings to them. Touch the Perch, and the power within it will transform into 3 feathers and fly away. Gather the scattered power to complete the offering process."
+                "D": "Как говорят аборигены острова Цуруми, на этих деревьях некогда гнездилась Громовая птица, поэтому им надо делать подношения. Коснитесь гнездовья, и его внутренняя сила станет тремя перьями, что сразу разлетятся. Соберите рассеянную силу, чтобы завершить подношение."
             },
             {
                 "I": "UI_TsurumiTutorial_Tree",
-                "D": "According to the native people of Tsurumi Island, the Thunderbird once perched upon these trees, and thus it is necessary to make offerings to them. Touch the Perch, and the power within it will transform into 3 feathers and fly away. Gather the scattered power to complete the offering process."
+                "D": "Как говорят аборигены острова Цуруми, на этих деревьях некогда гнездилась Громовая птица, поэтому им надо делать подношения. Коснитесь гнездовья, и его внутренняя сила станет тремя перьями, что сразу разлетятся. Соберите рассеянную силу, чтобы завершить подношение."
             }
         ],
         "Y": 2,
@@ -2704,12 +2704,12 @@ var _tut_2 = [
     },
     {
         "_id": 1128,
-        "N": "Mysterious Carvings",
-        "S": "Exploration Knowledge",
+        "N": "Таинственные изваяния",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Bird",
-                "D": "You can see unique statues of this kind on Tsurumi Island. Something special may happen if you @use your \"feather\"# near a statue that has been lit up."
+                "D": "Эти особые изваяния можно встретить на острове Цуруми. Если @использовать перо# рядом со светящейся статуей, то может произойти что-то чудесное."
             }
         ],
         "Y": 2,
@@ -2717,12 +2717,12 @@ var _tut_2 = [
     },
     {
         "_id": 1127,
-        "N": "Tsurumi Island's Stormstones...",
-        "S": "Exploration Knowledge",
+        "N": "Громовые камни острова Цуруми",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Torch",
-                "D": "These appear to be ritual stone piles set up by the Tsurumi Island civilization. You can activate them using @Electro#.<br>After being activated, they can prevent nearby people from getting lost in the thick fog."
+                "D": "Похоже, что это ритуальные камни, воздвигнутые цивилизацией острова Цуруми. Их можно активировать с помощью @Электро#.<br>После активации они не позволят окружающим людям потеряться в густом тумане."
             }
         ],
         "Y": 2,
@@ -2730,12 +2730,12 @@ var _tut_2 = [
     },
     {
         "_id": 1126,
-        "N": "Ishine Script",
-        "S": "Exploration Knowledge",
+        "N": "Письмена Исинэ",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_TsurumiTutorial_Stone",
-                "D": "Rocks that have been marked with symbols in this manner can be found on Tsurumi Island. According to the illusions, this is known as the Ishine Script. Touch these stones in the @correct order#, and special things may occur. Clues as to the exact order to follow can usually be found near these rocks."
+                "D": "На острове Цуруми есть особые камни, отмеченные рунными знаками. Призраки говорят, что они называются «письмена Исинэ». Коснитесь камней в @правильном порядке# и, возможно, произойдёт что-нибудь удивительное. Подсказки о том, в каком порядке касаться камней, обычно находятся где-то поблизости."
             }
         ],
         "Y": 2,
@@ -2743,16 +2743,16 @@ var _tut_2 = [
     },
     {
         "_id": 1125,
-        "N": "Phase Gate",
-        "S": "Exploration Knowledge",
+        "N": "Фазовые врата",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_TeleportHighway",
-                "D": "In this world, there exists a kind of ruin device known as the Phase Gate. When two phase gates are @in phase#, it seems that an energy route is established between them. Those capable of manipulating the elements can use this to travel far and wide."
+                "D": "В этом мире существует некое разрушительное устройство под названием Фазовые врата. Когда двое Фазовых врат находятся @в фазе#, между ними устанавливается энергетический маршрут. Те, кто способен управлять стихиями, могут использовать этот эффект для дальних путешествий."
             },
             {
                 "I": "UI_InazumaTutorial_TeleportHighway_02",
-                "D": "Use @Elemental Sight# to check the way the opposite door is facing."
+                "D": "Используйте @чувство стихий#, чтобы посмотреть, в какую сторону направлена противоположная дверь."
             }
         ],
         "Y": 2,
@@ -2760,20 +2760,20 @@ var _tut_2 = [
     },
     {
         "_id": 1122,
-        "N": "The Warding Stones of Seirai",
-        "S": "Exploration Knowledge",
+        "N": "Запирающий камень Сэйрай",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_SRIwakura_01",
-                "D": "If you wish to restore the Warding Stones' functionality and suppress the storm once more, you must find and touch the three sets of paper charms hung on poles that correspond to each Warding Stone. You must recall the positions of each set of paper charms, and the number of paper charms on each pole."
+                "D": "Чтобы восстановить работу запирающих камней и остановить грозу, для каждого запирающего камня нужно найти три набора бумажных лент на столбах и коснуться их. Вы должны запомнить расположение каждого набора бумажных лент и количество лент на столбе."
             },
             {
                 "I": "UI_InazumaTutorial_SRIwakura_02",
-                "D": "There are also paper charms hanging off the Warding Stone itself, and the Stones are split into upper and lower sections that may be rotated independently."
+                "D": "На самих запирающих камнях также есть бумажные ленты. Камни разделены на верхнюю и нижнюю секции, которые можно вращать независимо друг от друга."
             },
             {
                 "I": "UI_InazumaTutorial_SRIwakura_03",
-                "D": "Rotate the Warding Stones such that the number of paper charms on the sections of the Stone that correspond to the three poles match the number of charms placed there. Once you rotate the Warding Stone sections such that this correspondence is perfect, the seal upon it shall be reinstated."
+                "D": "Поворачивайте камень. Вам нужно, чтобы количество бумажных лент на обращённой к столбу стороне камня совпадало с количеством лент на этом столбе. Когда число лент совпадёт для всех трёх столбов, печать запирающего камня будет восстановлена."
             }
         ],
         "Y": 2,
@@ -2781,16 +2781,16 @@ var _tut_2 = [
     },
     {
         "_id": 1121,
-        "N": "Electric Lamps",
-        "S": "Exploration Knowledge",
+        "N": "Электро лампа",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_Tourou_01",
-                "D": "Inazuma is home to these ancient stone lampstands. They will light up upon making contact with Electrograna."
+                "D": "В Инадзуме распространены подобные древние каменные светильники. Они зажигаются при контакте с электрогранумом."
             },
             {
                 "I": "UI_InazumaTutorial_Tourou_02",
-                "D": "Inazuma is home to these ancient stone lampstands. They will light up upon making contact with Electrograna."
+                "D": "В Инадзуме распространены подобные древние каменные светильники. Они зажигаются при контакте с электрогранумом."
             }
         ],
         "Y": 2,
@@ -2798,16 +2798,16 @@ var _tut_2 = [
     },
     {
         "_id": 1120,
-        "N": "Mysterious Pillars...",
-        "S": "Exploration Knowledge",
+        "N": "Загадочные столбы...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_WataEffigy_01",
-                "D": "You can sometimes find ancient stone statues on Watatsumi Island."
+                "D": "Иногда на острове Ватацуми вы можете встретить древние каменные статуи."
             },
             {
                 "I": "UI_InazumaTutorial_WataEffigy_02",
-                "D": "If you interact with them piously, they can change the state of surrounding objects and mechanisms..."
+                "D": "Набожное обращение с ними может изменить состояние окружающих объектов и механизмов..."
             }
         ],
         "Y": 2,
@@ -2815,12 +2815,12 @@ var _tut_2 = [
     },
     {
         "_id": 1117,
-        "N": "Lightning-Struck Tree",
-        "S": "Exploration Knowledge",
+        "N": "Громовое дерево",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecEmitTree",
-                "D": "The Thunderwood is a plant that counteracts Balethunder.<br>Stand near this mystical tree to avoid being harmed by Balethunder."
+                "D": "Громовое дерево - это растение, которое противостоит Громовому бедствию.<br>Встаньте рядом с этим мистическим деревом и Громовое бедствие не навредит вам."
             }
         ],
         "Y": 2,
@@ -2828,16 +2828,16 @@ var _tut_2 = [
     },
     {
         "_id": 1116,
-        "N": "Electric Conduction?",
-        "S": "Exploration Knowledge",
+        "N": "Электропроводность?",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecPowerCollector_01",
-                "D": "In some places, you will find this mysterious combo of mechanisms: the Discharge Stone and the Cumulation Stone. The former shoots a harmless electric current at characters and monsters @affected by Electro# while the latter absorbs the electrical energy from the Discharge Stone. Sometimes you will also find Relay Stones, which conduct the current released by Discharge Stones."
+                "D": "В некоторых местах вы найдёте загадочную комбинацию механизмов: Камень разряда и Кумулятивный камень. Первый выстреливает безвредным электрическим током в персонажей и монстров, @находящихся под эффектом Электро#, а второй поглощает электрическую энергию, исходящую от Камня разряда. Иногда встречаются также Релейные камни, которые проводят ток, испускаемый Камнями разряда."
             },
             {
                 "I": "UI_InazumaTutorial_ElecPowerCollector_02",
-                "D": "Subtle differences between Cumulation Stones may affect the quantity of current they require."
+                "D": "Тонкие различия между Кумулятивными камнями могут влиять на количество необходимого им тока."
             }
         ],
         "Y": 2,
@@ -2845,12 +2845,12 @@ var _tut_2 = [
     },
     {
         "_id": 1115,
-        "N": "Lightning Strike Probe",
-        "S": "Exploration Knowledge",
+        "N": "Зонд для поиска молнии",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecMagnetGear",
-                "D": "This ruin device can detect Electro. When it detects characters or monsters @affected by Electro# nearby, the needle will turn to point in their direction.<br>When the needle points in the right direction, as indicated on the base, something good might happen."
+                "D": "Это устройство может обнаружить элемент Электро. Если поблизости есть персонажи или монстры, @находящиеся под эффектом Электро#, стрелка повернётся в их сторону.<br>Когда стрелка указывает в правильном направлении, может произойти что-то хорошее."
             }
         ],
         "Y": 2,
@@ -2858,20 +2858,20 @@ var _tut_2 = [
     },
     {
         "_id": 1114,
-        "N": "Kujirai's Temaria Game",
-        "S": "Exploration Knowledge",
+        "N": "Игра в тэмари с Кудзираем",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_TemariGame_01",
-                "D": "Interact with the Temari next to Kid Kujirai to play a unique Temari-based game.<br>Players will be split between the roles of Keeper and Thief."
+                "D": "Взаимодействуйте с тэмари рядом с малышом Кудзираем, чтобы сыграть в уникальную игру на основе тэмари.<br>Игроки будут разделены на хранителей и воров."
             },
             {
                 "I": "UI_InazumaTutorial_TemariGame_02",
-                "D": "As Keeper, the host will need to find a safe place to put the Temari within the time limit."
+                "D": "Хранитель, как ведущий игры, должен за ограниченное время найти безопасное место для размещения тэмари."
             },
             {
                 "I": "UI_InazumaTutorial_TemariGame_03",
-                "D": "Travelers visiting from other worlds take the role of Thieves, who need to find a way of locating the Temari within the same time limit."
+                "D": "Путешественники, прибывшие из других миров, играют роль воров, которым необходимо найти способ обнаружить тэмари за отведённое время."
             }
         ],
         "Y": 2,
@@ -2879,20 +2879,20 @@ var _tut_2 = [
     },
     {
         "_id": 1113,
-        "N": "Electrograna...",
-        "S": "Exploration Knowledge",
+        "N": "Электрогранум...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ThunderSeed_01",
-                "D": "These miraculous spirits are called Electrograna. They spawn from Thunder Sakura Boughs and grant the protection of Electro."
+                "D": "Эти чудесные духи называются Электрогранумы. Они рождаются из ветвей Громовой сакуры и даруют защиту Электро."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeed_02",
-                "D": "Electrograna have various powers. Carry them with you to @travel rapidly using Thunder Spheres#, traverse @Thunder Barriers#, and even withstand @Balethunder#."
+                "D": "Электрогранумы обладают различными способностями. Носите их с собой, чтобы @быстро перемещаться с помощью Громовых сфер#, преодолевать @Громовые барьеры# и даже выдерживать влияние @Громового бедствия#."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeed_03",
-                "D": "You can offer Electro Sigils to the Sacred Sakura at the Grand Narukami Shrine to enhance Electrogranum strength.<br>Strengthened Electrograna will even aid Travelers they connect with in fighting against their foes."
+                "D": "Священная сакура в Великом храме Наруками может увеличить силу Электрогранумов.<br>Усиленные Электрогранумы будут даже помогать Путешественникам, с которыми они соединяются, в борьбе с врагами."
             }
         ],
         "Y": 2,
@@ -2900,20 +2900,20 @@ var _tut_2 = [
     },
     {
         "_id": 1112,
-        "N": "Inexplicable Barrier...",
-        "S": "Exploration Knowledge",
+        "N": "Необъяснимый барьер...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ThunderSeedBarrier_01",
-                "D": "A kind of impenetrable shield known in Inazuma as a Thunder Barrier.<br>For some mysterious reason, receiving the acknowledgment of @Electrograna# and carrying them with you allows you to pass through some such barriers unimpeded."
+                "D": "Непроницаемый щит, известный в Инадзуме как Громовой барьер.<br>По неизвестным причинам, если вы получите признание Электрогранума и будете носить @Электрогранум# с собой, вы сможете беспрепятственно проходить через барьер."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeedBarrier_02",
-                "D": "However, some strong barriers can only be traversed with much stronger Electrograna. Perhaps offering @Electro Sigils# to the Sacred Sakura at the Grand Narukami Shrine will one day allow you to pass through all areas shut off by Thunder Barriers."
+                "D": "Однако некоторые сильные барьеры можно преодолеть только с помощью гораздо более сильного Электрогранума. Если преподнести @Электрогранум# Священной сакуре в Великом храме Наруками, однажды вы сможете пройти через все области, закрытые Громовыми барьерами."
             },
             {
                 "I": "UI_InazumaTutorial_ThunderSeedBarrier_03",
-                "D": "Some Thunder Barriers seal Thunderstones within them. These fragments of raw, unbridled energy can be temporarily suppressed with Electrograna.<br>While a Thunderstone is suppressed, the Thunder Barrier around it is removed."
+                "D": "В Громовых барьерах заключены Громовые камни. В них заключена необузданная мощь энергии, которую можно временно подавить с помощью Электрогранумов.<br>Когда это будет сделано, барьер исчезнет."
             }
         ],
         "Y": 2,
@@ -2921,20 +2921,20 @@ var _tut_2 = [
     },
     {
         "_id": 1111,
-        "N": "Marvelous Installation...",
-        "S": "Exploration Knowledge",
+        "N": "Великолепная установка...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ActiveRayAmp_01",
-                "D": "On Yashiori Island, there are two kinds of mechanical devices that suppress Tatarigami power. They are the Sacred Stone Mound and the Thunderbearer Mirror."
+                "D": "На острове Ясиори есть два вида механических устройств, которые подавляют силу Татаригами. Это Курган Священного камня и Зеркало громовержца."
             },
             {
                 "I": "UI_InazumaTutorial_ActiveRayAmp_02",
-                "D": "When a Sacred Stone Mound is attacked, it can fire an electrical current in a specified direction. This current can remove the barriers formed by the Tatarigami's will."
+                "D": "При атаке Курган Священного камня испускает электрический ток в определённом направлении, который может разрушить барьеры, созданные волей Татаригами."
             },
             {
                 "I": "UI_InazumaTutorial_ActiveRayAmp_03",
-                "D": "A Thunderbearer Mirror can receive the current fired by a Sacred Stone Mound and fire it back out in a different direction."
+                "D": "Зеркало громовержца может принимать ток, создаваемый Курганом Священного камня, и направлять его в другом направлении."
             }
         ],
         "Y": 2,
@@ -2942,12 +2942,12 @@ var _tut_2 = [
     },
     {
         "_id": 1110,
-        "N": "Kamuijima Cannon (II)",
-        "S": "Exploration Knowledge",
+        "N": "Пушка Камуйдзима (II)",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecCannonManual",
-                "D": "This kind of cannon does not have a point-and-shoot aiming facility. You must adjust the elevation and orientation in order to fire on target."
+                "D": "У этой пушки нет функции прицеливания. Чтобы выстрелить по цели, необходимо отрегулировать высоту и направление."
             }
         ],
         "Y": 2,
@@ -2955,16 +2955,16 @@ var _tut_2 = [
     },
     {
         "_id": 1109,
-        "N": "Kamuijima Cannon (I)",
-        "S": "Exploration Knowledge",
+        "N": "Пушка Камуйдзима (I)",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecCannonCharge_01",
-                "D": "A giant and powerful cannon. Normally, it requires a special kind of ammunition to fire, but you can also charge it using Electro energy..."
+                "D": "Мощная гигантская пушка. Для стрельбы из неё обычно требуются специальные боеприпасы, но её также можно зарядить энергией Электро."
             },
             {
                 "I": "UI_InazumaTutorial_ElecCannonCharge_02",
-                "D": "Characters carrying an @Electrogranum# or @affected by Electro# in proximity to the Kamuijima Cannon can charge it."
+                "D": "Персонажи, @имеющие Электрогранум# или @находящиеся под действием Электро#, находясь рядом с пушкой Камуйдзима, могут заряжать её."
             }
         ],
         "Y": 2,
@@ -2972,12 +2972,12 @@ var _tut_2 = [
     },
     {
         "_id": 1108,
-        "N": "Thunder Sphere",
-        "S": "Exploration Knowledge",
+        "N": "Громовая сфера",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ThunderCore",
-                "D": "This strange entity is known as a Thunder Sphere. It is a common sight in Inazuma. Characters who wield Electro power or who are looked after by Inazuma can use it to move around at lightning speed.<br>Characters carrying an @Electrogranum# or @affected by Electro# in proximity to a Thunder Sphere can move towards it at great speed."
+                "D": "Это странное образование известно как Громовая сфера. Она часто встречается в Инадзуме. Персонажи, обладающие силой Электро или находящиеся под покровительством Инадзумы, могут использовать её для молниеносного перемещения.<br>Персонажи, @имеющие Электрогранум# или @находящиеся под действием Электро#, находясь рядом с Громовой сферой, могут перемещаться к ней с огромной скоростью."
             }
         ],
         "Y": 2,
@@ -2985,12 +2985,12 @@ var _tut_2 = [
     },
     {
         "_id": 1107,
-        "N": "Excessive Electro...",
-        "S": "Exploration Knowledge",
+        "N": "Переизбыток Электро...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_ElecRegionManual",
-                "D": "Some regions in Inazuma are affected by high Electro concentration. While in these regions, you will gradually lose HP. This phenomenon is known as Balethunder.<br>Use @Electrograna# to protect yourself against the harmful effects of Balethunder."
+                "D": "В некоторых регионах Инадзумы наблюдается высокая концентрация энергии Электро. Находясь в этих регионах, вы будете постепенно терять HP. Это явление известно как Громовое бедствие.<br>Используйте @Электрогранум#, чтобы защитить себя от вредного воздействия Громового бедствия."
             }
         ],
         "Y": 2,
@@ -2998,12 +2998,12 @@ var _tut_2 = [
     },
     {
         "_id": 1106,
-        "N": "Mysterious Memento Lens",
-        "S": "Exploration Knowledge",
+        "N": "Таинственная линза воспоминаний...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_InazumaTutorial_FoxMirror",
-                "D": "The unique @gadget# known as the Memento Lens can be used to observe the surrounding world.<br>Observe this @Earth Kitsune Statue# through it and something miraculous might happen."
+                "D": "Уникальный @инструмент#, известный как Линза воспоминаний, с помощью которой можно наблюдать за окружающим миром.<br>Посмотрите через неё на @статую Кицунэ# и, возможно, произойдёт что-то удивительное."
             }
         ],
         "Y": 2,
@@ -3011,20 +3011,20 @@ var _tut_2 = [
     },
     {
         "_id": 6029,
-        "N": "The Mystical Waverider...",
-        "S": "Gameplay Tutorial",
+        "N": "Загадочный волноход...",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_Activity_Summertime_Ship_01",
-                "D": "The Waverider is a very mysterious waterborne vehicle that can be summoned to its skipper's side using a Waverider Waypoint. Get close to the Waverider to board and set sail.<br>You can summon it from a Waverider Waypoint at any time, but one person can only own one Waverider."
+                "D": "Волноход - это загадочное транспортное средство, которое можно призвать на якорной стоянке. Приблизьтесь к волноходу, чтобы подняться на борт и отправиться в плавание.<br>Вы можете призвать волноход на якорной стоянке в любой момент, однако у одного человека может быть только один волноход."
             },
             {
                 "I": "UI_Activity_Summertime_Ship_02",
-                "D": "Waveriders can Accelerate to increase their speed.<br>Waveriders are also armed with two different weapons: the Swiftstrike and Heavy Cannons. The Heavy Cannon has more firepower, but goes on cooldown after being fired."
+                "D": "Ускорение позволит волноходам выполнять быстрые манёвры.<br>У волноходов есть два типа вооружения: скорострельная пушка и тяжёлая пушка. Тяжёлая пушка наносит огромный урон, но из неё не получится стрелять часто."
             },
             {
                 "I": "UI_Activity_Summertime_Ship_03",
-                "D": "Hold the Jump button to stop sailing and leave the Waverider.<br>After leaving your Waverider, you can get close to it again to start sailing or use a Waverider Waypoint to summon it to your side once more."
+                "D": "Зажмите кнопку прыжка, чтобы остановиться и покинуть лодку.<br>Чтобы вернуться на борт, вы можете приблизиться к волноходу или вызвать его на якорной стоянке."
             }
         ],
         "Y": 2,
@@ -3032,16 +3032,16 @@ var _tut_2 = [
     },
     {
         "_id": 1036,
-        "N": "Elemental Infusion",
-        "S": "Combat Knowledge",
+        "N": "Элементальная инфузия",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_74a",
-                "D": "Certain skills and effects can grant characters wielding Swords, Claymores, and Polearms with an @Elemental Infusion#: Normal, Charged, and Plunging Attacks will deal Elemental DMG of the corresponding element. The effects of multiple Infusions do not stack."
+                "D": "Определённые умения и эффекты могут наделить персонажей, экипированных одноручными мечами, двуручными мечами и древковым оружием, @элементальной инфузией#: нормальные атаки, заряженные атаки и атаки в падении будут наносить элементальный урон соответствующего элемента. Эффекты нескольких инфузий не складываются."
             },
             {
                 "I": "UI_Tutorial_74b",
-                "D": "Additionally, some skills can convert characters' attacks, making them deal Elemental DMG. Even though this effect is similar to Infusion, it @cannot be overridden by any Elemental Infusion#."
+                "D": "Кроме того, некоторые навыки могут конвертировать урон атак персонажей в элементальный. Этот эффект схож с инфузией, однако он @не может быть отменён элементальной инфузией#."
             }
         ],
         "Y": 2,
@@ -3049,20 +3049,20 @@ var _tut_2 = [
     },
     {
         "_id": 1104,
-        "N": "Subzero Climate...",
-        "S": "Exploration Knowledge",
+        "N": "Холодный климат...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_ColdClimate_01",
-                "D": "In Subzero Climate, you will continuously accumulate Sheer Cold. When Sheer Cold reaches its limit, your character will @start rapidly losing HP#. Apart from that, due to Dragonspine's unique Ley Line structure and climate, you may be @unable to use# some gadgets."
+                "D": "Находясь в холодном климате, вы будете непрерывно накапливать эффект лютого мороза. Когда лютый мороз достигнет лимита, ваш персонаж @начнёт быстро терять HP#. Кроме того, из-за необычного расположения артерий земли на Драконьем хребте и его климата, вы @не сможете использовать# некоторые вспомогательные инструменты."
             },
             {
                 "I": "UI_DragonspineTutorial_ColdClimate_02",
-                "D": "Bonfires and other sources of heat will @diminish Sheer Cold#. There might be also special items that lessen the effects of Sheer Cold."
+                "D": "Костры и другие источники тепла могут @уменьшить эффект лютого мороза#. Вам также могут попасться некоторые предметы, способные уменьшить этот эффект."
             },
             {
                 "I": "UI_DragonspineTutorial_ColdClimate_03",
-                "D": "Certain conditions like Snowstorms and actions like swimming will accelerate Sheer Cold's accumulation. Carefully plan your route ahead of time to make sure you'll survive a trip through Subzero Climate."
+                "D": "Некоторые факторы, такие как снежные бури или плавание, наоборот, увеличат накопление эффекта лютого мороза. Внимательно планируйте свой путь сквозь снега, чтобы выжить в местном холодном климате."
             }
         ],
         "Y": 2,
@@ -3070,12 +3070,12 @@ var _tut_2 = [
     },
     {
         "_id": 1103,
-        "N": "Snowstorms",
-        "S": "Exploration Knowledge",
+        "N": "Снежная буря",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_IceStorm",
-                "D": "Snowstorms @greatly accelerate Sheer Cold's accumulation#. If you cannot get to safety in time and are unprepared for such weather, you may face an unfortunate fate..."
+                "D": "Снежная буря @ускоряет накопление эффекта лютого мороза#. Если вы не готовы к такой погоде и не способны добраться до безопасного места, то вас может постигнуть ужасная участь..."
             }
         ],
         "Y": 2,
@@ -3083,20 +3083,20 @@ var _tut_2 = [
     },
     {
         "_id": 1102,
-        "N": "Ancient Rime",
-        "S": "Exploration Knowledge",
+        "N": "Доисторический лёд",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_SpecialIce_01",
-                "D": "These special ice blocks covered in peculiar patterns @cannot be melted with Pyro attacks#."
+                "D": "Эти покрытые необычными узорами ледяные глыбы @нельзя растопить Пиро атаками#."
             },
             {
                 "I": "UI_DragonspineTutorial_SpecialIce_02",
-                "D": "These special ice blocks covered in peculiar patterns @cannot be melted with Pyro attacks#."
+                "D": "Эти покрытые необычными узорами ледяные глыбы @нельзя растопить Пиро атаками#."
             },
             {
                 "I": "UI_DragonspineTutorial_SpecialIce_03",
-                "D": "Only with an @attack affected by a Scarlet Quartz# can you neutralize the mysterious energy within this kind of solid ice..."
+                "D": "Таинственной энергии этого нерушимого льда вы можете противопоставить только @атаки, обладающие энергией алого кварца#..."
             }
         ],
         "Y": 2,
@@ -3104,16 +3104,16 @@ var _tut_2 = [
     },
     {
         "_id": 1101,
-        "N": "Scarlet Quartz",
-        "S": "Exploration Knowledge",
+        "N": "Алый кварц",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_BloodCrystal_01",
-                "D": "The odd gems called Scarlet Quartzes contain a certain kind of warming energy. @Break them and collect their fragments# to engulf your character in that energy."
+                "D": "Алый кварц содержит некоторый вид тёплой энергии. @Разбейте и соберите его осколки#, чтобы окутать персонажа теплом."
             },
             {
                 "I": "UI_DragonspineTutorial_BloodCrystal_02",
-                "D": "Under its influence, @you will stop accumulating Sheer Cold#. You can use this effect to keep warm for an extended period. Attack an opponent before its duration ends to release all the accumulated energy at once.<br>For some reason, however, warping from here to a Teleport Waypoint or a Statue of The Seven will cause @the power of these Scarlet Quartzes to dissipate#..."
+                "D": "Под его воздействием @перестанет накапливаться лютый мороз#. Используйте этот эффект, чтобы согреться на относительно долгое время. Атакуйте врага до окончания действия эффекта, чтобы разом выпустить всю накопленную энергию. Однако похоже, что по неизвестным причинам местные точки телепортации и статуи семи Архонтов @рассеивают эффект алого кварца#..."
             }
         ],
         "Y": 2,
@@ -3121,12 +3121,12 @@ var _tut_2 = [
     },
     {
         "_id": 1100,
-        "N": "Warming Seelie",
-        "S": "Exploration Knowledge",
+        "N": "Тёплая фея",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_FireSeelie",
-                "D": "Dragonspine is home to mutated creatures called Warming Seelie. They @continuously emit heat that diminishes Sheer Cold#."
+                "D": "На Драконьем хребте водятся мутировавшие создания, которых называют тёплыми феями. Они @непрерывно источают тепло, которое снижает эффект лютого мороза#."
             }
         ],
         "Y": 2,
@@ -3134,12 +3134,12 @@ var _tut_2 = [
     },
     {
         "_id": 7011,
-        "N": "\"Special Analysis Zoom Lens\"",
-        "S": "Gadget",
+        "N": "Зум-объектив особого анализа",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_CharlotteZoomLens_01",
-                "D": "After activating the Special Analysis Zoom Lens through the Inventory or the Gadget Shortcut bar, you can use your Kamera to use a special photo-taking function.<br>@After Charlotte activates this Gadget, the original effects of Framing: Freezing Point Composition's Hold Mode cannot take effect#, but you can use special methods to take photos..."
+                "D": "Активировав Зум-объектив особого анализа через инвентарь или панель быстрого доступа, вы сможете использовать камеру для специальной фотосъёмки.<br>@Когда устройством воспользуется Шарлотта, элементальный навык «Съёмка: Композиция точки замерзания» при долгом нажатии не будет иметь изначальных эффектов#, зато появится возможность делать снимки особым способом..."
             }
         ],
         "Y": 2,
@@ -3147,12 +3147,12 @@ var _tut_2 = [
     },
     {
         "_id": 7010,
-        "N": "Crystalfly Trap",
-        "S": "Gadget",
+        "N": "Капкан для кристальной бабочки",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_WispCage_01",
-                "D": "After you place the Crystalfly Trap and put specific materials inside, it will begin operation and bait Crystalflies into itself.<br>After a certain period of time, you will be able to retrieve Crystal Cores from within."
+                "D": "Установите капкан для кристальных бабочек и поместите в него определённые материалы, чтобы он начал действовать и приманивать кристальных бабочек.<br>Через некоторое время вы сможете достать из него кристальные ядра."
             }
         ],
         "Y": 2,
@@ -3160,16 +3160,16 @@ var _tut_2 = [
     },
     {
         "_id": 7009,
-        "N": "Fishing Line Stabilizer",
-        "S": "Gadget",
+        "N": "Стабилизатор лески",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_Accelerate_01",
-                "D": "When you obtain the Fishing Line Stabilizer from the various Fishing Associations around the world, you can use it to assist in fishing.<br>The Fishing Line Stabilizer will be activated by default. You can actively choose to activate or deactivate the assistance of the Stabilizer."
+                "D": "Полученный в разных Ассоциациях рыболовов стабилизатор лески поможет вам в ужении рыбы.<br>Стабилизатор лески активирован по умолчанию, но вы можете отключить его."
             },
             {
                 "I": "UI_Tutorial_Fishing_Accelerate_02",
-                "D": "While you are capturing certain fish, you will obtain certain buffs based on the number of fish of this species that you have caught in the past. For example, when you are within the Ideal Tension Zone, your fishing will progress faster.<br>A Stabilizer at full power can even allow fishing to progress when you are not within the Ideal Tension Zone.<br>If you would like to check the fish species that you have caught, you may visit Archive > Living Beings."
+                "D": "Во время рыбалки стабилизатор лески предоставит вам соответствующие усиления в зависимости от того, сколько рыбы и какого вида вы уже поймали. Например, пока вы остаётесь в оптимальной зоне натяжения лески, выуживание рыбы пойдёт быстрее.<br>Стабилизатор в своём наилучшем состоянии будет способствовать выуживанию рыбы даже вне оптимальной зоны натяжения.<br>Вы можете ознакомиться с видами рыб, которые вы уже поймали, в разделе Архива - Существа."
             }
         ],
         "Y": 2,
@@ -3177,20 +3177,20 @@ var _tut_2 = [
     },
     {
         "_id": 7008,
-        "N": "Lumenstone Adjuvant",
-        "S": "Gadget",
+        "N": "Адъювант светоносного камня",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_Lumen_1a",
-                "D": "When you have the Lumenstone Adjuvant equipped, it will provide illumination if it contains energy. Perhaps the stone relies on a unique ley line environment, however, and as such, only works within The Underground Mines of The Chasm."
+                "D": "Экипированный Адъювант светоносного камня, если он полон энергии, осветит вам путь. Видимо, камень этот неким образом зависит от артерий земли, поэтому светится он только в Подземных шахтах Разлома."
             },
             {
                 "I": "UI_Tutorial_Lumen_1b",
-                "D": "Certain special devices and creatures such as Lumenlamps and Lucklight Flies can be used to replenish the Lumenstone Adjuvant's energies."
+                "D": "Некоторые особые приспособления и существа, например светоносные лампы и светлячки удачи, пополняют энергию Адъюванта."
             },
             {
                 "I": "UI_Tutorial_Lumen_1c",
-                "D": "Perhaps someone in the exploration team can strengthen the power of the Lumenstone Adjuvant..."
+                "D": "Возможно, кто-то из отряда георазведки способен усилить Адъювант светоносного камня..."
             }
         ],
         "Y": 2,
@@ -3198,16 +3198,16 @@ var _tut_2 = [
     },
     {
         "_id": 7007,
-        "N": "Launch Tube",
-        "S": "Gadget",
+        "N": "Пусковая труба",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_124a",
-                "D": "After you have placed your Launch Tube, you can select firework parameters, such as type and sequence, through the Ignition Prep menu to fire them off as you see fit.<br>When you have finished setting off the fireworks, enter combat, or go too far from the fireworks, the Launch Tube will be automatically retrieved."
+                "D": "После установки Пусковой трубы вы можете настроить фейерверк по своему вкусу в окне подготовки запуска: выбрать виды фейерверков и последовательность запуска.<br>Пусковая труба будет убрана автоматически, если вы закончите запускать фейерверк, вступите в бой или отойдёте слишком далеко от места запуска."
             },
             {
                 "I": "UI_Tutorial_124b",
-                "D": "You can use the Modification option of your Launch Tube to modify the original style of the fireworks to your liking. Create your own ideal pyrotechnic effects!"
+                "D": "Вы можете использовать функцию Пусковой трубы «Модификация», чтобы изменить изначальный стиль фейерверка. Создайте эффекты фейерверков по своему вкусу!"
             }
         ],
         "Y": 2,
@@ -3215,16 +3215,16 @@ var _tut_2 = [
     },
     {
         "_id": 7006,
-        "N": "Omni-Ubiquity Net",
-        "S": "Gadget",
+        "N": "Сеть всевездесущности",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_120a",
-                "D": "Use the Omni-Ubiquity Net to capture and detain the essence of small animals in the open world. Afterward, you may use the Net as a medium to re-create their forms.<br>Animals so re-created may be placed inside your Serenitea Pot."
+                "D": "С помощью Сети всевездесущности можно в открытом мире поймать сущность маленького животного, а после воссоздать его форму.<br>Воссозданных таким образом животных можно поместить в Чайник безмятежности."
             },
             {
                 "I": "UI_Tutorial_120b",
-                "D": "Unfortunately, Wakamurasaki's modifications to the Omni-Ubiquity Net still have some room for improvement, and there are some little critters who cannot be re-created using the Net.<br>Animals that can be captured using the Net will be marked out with a net symbol in the Archive."
+                "D": "Поскольку трансформация Вакамурасаки в Сети всевездесущности пока несовершенна, не все животные могут быть воссозданы с помощью этой сети.<br>Животные, которых можно поймать, отмечены в Архиве значком сети."
             }
         ],
         "Y": 2,
@@ -3232,12 +3232,12 @@ var _tut_2 = [
     },
     {
         "_id": 1037,
-        "N": "Anemoculi",
-        "S": "Exploration Knowledge",
+        "N": "Потерянный анемокул",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_102",
-                "D": "Anemoculi are scattered throughout Mondstadt. Collect these Oculi and offer them up to the Mondstadt Statues of The Seven to obtain various rewards."
+                "D": "Анемокулы раскиданы по всему Мондштадту. Собирайте и подносите их статуям семи Архонтов в Мондштадте, чтобы получить разнообразные награды."
             }
         ],
         "Y": 2,
@@ -3245,12 +3245,12 @@ var _tut_2 = [
     },
     {
         "_id": 7004,
-        "N": "Parametric Transformer (II)",
-        "S": "Gadget",
+        "N": "Параметрический преобразователь II",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_73c",
-                "D": "During the transmutation process, you need to use @Elemental Attacks# to generate enough energy for the transmutation to take place. Once the process has been completed, you can immediately collect the transformed items."
+                "D": "В процессе трансмутации вам необходимо использовать @элементальные атаки#, чтобы произвести достаточно энергии для проведения трансмутации. Вы сможете получить преобразованные предметы, как только процесс трансмутации будет завершён."
             }
         ],
         "Y": 2,
@@ -3258,16 +3258,16 @@ var _tut_2 = [
     },
     {
         "_id": 7005,
-        "N": "Parametric Transformer (I)",
-        "S": "Gadget",
+        "N": "Параметрический преобразователь I",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_73a",
-                "D": "Parametric Transformer can transmute materials placed within and convert them into some other material. You can utilize its properties to dispose of unwanted inventory. The type of items obtained in the process seems to depend on the materials used..."
+                "D": "Параметрический преобразователь может преобразовывать помещённые в него материалы, и конвертировать их в другие материалы. Вы можете использовать его функции, чтобы избавиться от ненужных вещей в инвентаре. Тип получившихся предметов будет зависеть от используемых для трансмутации материалов..."
             },
             {
                 "I": "UI_Tutorial_73b",
-                "D": "Place the Parametric Transformer and fill it with materials of sufficient quality to begin the transmutation process."
+                "D": "Установите параметрический преобразователь и наполните его материалами подходящего качества, чтобы запустить процесс трансмутации."
             }
         ],
         "Y": 2,
@@ -3275,16 +3275,16 @@ var _tut_2 = [
     },
     {
         "_id": 7003,
-        "N": "Wind Catcher",
-        "S": "Gadgets",
+        "N": "Бутыль ловца ветра",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_61a",
-                "D": "The Wind Catcher is a device that can store Anemograna, and can use their power to create wind currents. Once equipped, you can store the power of Anemo while close to Anemograna and obtain more charges for the Wind Catcher."
+                "D": "Бутыль ловца ветра - это устройство, в котором можно хранить анемогранумы. Когда вы экипируете бутылку ловца ветра, она автоматически начнёт накапливать заряд от ближайших анемогранумов."
             },
             {
                 "I": "UI_Tutorial_61b",
-                "D": "Using the Wind Catcher will consume a charge to generate a wind current. This is very convenient for adventuring purposes..."
+                "D": "Использование бутыли ловца ветра поглотит её заряд и создаст поток ветра. Очень полезная вещь для путешественников..."
             }
         ],
         "Y": 2,
@@ -3292,16 +3292,16 @@ var _tut_2 = [
     },
     {
         "_id": 7002,
-        "N": "Portable Waypoint",
-        "S": "Gadgets",
+        "N": "Карманный телепорт",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_60a",
-                "D": "A Portable Waypoint is a man-made replica of a Teleport Waypoint. It can link to the world's ley lines to some degree, through which it can perform teleportation. When used, it sets a Teleport Waypoint at your current location. You can use this Pocket Waypoint through the map in the same manner as a normal Teleport Waypoint."
+                "D": "Карманный телепорт - это искусственная копия настоящей точки телепортации. Он способен вступать в контакт с артериями земли на достаточном для телепортации уровне. При использовании инструмент создаёт точку телепортации в том месте, где вы находитесь. Вы можете использовать эту точку телепортации через игровую карту так же, как и обычные точки телепортации."
             },
             {
                 "I": "UI_Tutorial_60b",
-                "D": "The Portable Waypoint does have some limitations, however: it will vanish from its position after seven days, and only one can be placed at any one time. Placing a Portable Waypoint in a world that already has one will destroy the pre-existing Portable Waypoint."
+                "D": "У карманного телепорта есть свои ограничения. Одновременно может существовать только одна точка карманного телепорта, и она исчезнет через семь дней после установки. Если вы установите точку телепортации в мире, где уже есть точка карманного телепорта, то первая установленная точка телепортации будет уничтожена."
             }
         ],
         "Y": 2,
@@ -3309,16 +3309,16 @@ var _tut_2 = [
     },
     {
         "_id": 7001,
-        "N": "NRE (Menu 30)",
-        "S": "Gadgets",
+        "N": "Сухпаёк (Меню № 30)",
+        "S": "Инструмент",
         "T": [
             {
                 "I": "UI_Tutorial_59a",
-                "D": "The NRE (Menu 30), or \"Nutrition, Ready-to-Eat\" to use the full term, is a special item created by a certain alchemist. Completed dishes can be put inside this meal-in-a-pouch, to be ingested quickly under various circumstances. {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Click}{LAYOUT_PS#Press} to begin placing food inside."
+                "D": "Сухпаёк (Меню № 30) - это специальная разработка некоего алхимика. В эту сумку можно упаковать готовые блюда, а потом быстро их съесть в любой непонятной ситуации. Запакуйте еду через меню инвентаря."
             },
             {
                 "I": "UI_Tutorial_59b",
-                "D": "You may store one type of Restorative and Revival Dish each within the pouch. Once equipped, you may swiftly ingest these foods. Use of the Revival Dish will take priority should there be a party member who is currently down."
+                "D": "В этой сумке вы можете хранить одно блюдо для восстановления и одно блюдо для воскрешения. После экипировки сумки, вы сможете быстро съесть эти два блюда. Использование блюда для воскрешения будет в приоритете, если кто-то из вашего отряда будет без сознания."
             }
         ],
         "Y": 2,
@@ -3326,12 +3326,12 @@ var _tut_2 = [
     },
     {
         "_id": 1033,
-        "N": "Mysterious Seelie",
-        "S": "Exploration Knowledge",
+        "N": "Таинственная фея",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_40",
-                "D": "Mysterious beings called Seelie can be found scattered all across Teyvat. If you @follow them and help them get to their final destination#, perhaps something special may happen..."
+                "D": "Волшебные создания, которые называются феями, встречаются по всему Тейвату. Если вы @проведёте их туда, куда им нужно#, то случится кое-что особенное."
             }
         ],
         "Y": 2,
@@ -3339,12 +3339,12 @@ var _tut_2 = [
     },
     {
         "_id": 1032,
-        "N": "Miraculous Anemograna (II)",
-        "S": "Exploration Knowledge",
+        "N": "Необычные анемогранумы II",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_39c",
-                "D": "When several Anemograna are put together, their power is released. Even those without Anemo abilities can combine three Anemograna to @produce a Wind Current#."
+                "D": "Когда анемогранумы собираются вместе, их сила оживает. Собрав три анемогранума, вы сможете создать @ветряной поток# даже без Анемо навыков."
             }
         ],
         "Y": 2,
@@ -3352,12 +3352,12 @@ var _tut_2 = [
     },
     {
         "_id": 1031,
-        "N": "Miraculous Anemograna (I)",
-        "S": "Exploration Knowledge",
+        "N": "Необычные анемогранумы I",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_39b",
-                "D": "Keep an eye out for Anemograna when out and about on adventures. With skill, you can use them to reach high-up places that are impossible to access by other means."
+                "D": "Во время странствий внимательно следите, нет ли поблизости анемогранумов. С их помощью вы попадёте в такие места, куда обычным способом добраться невозможно."
             }
         ],
         "Y": 2,
@@ -3365,12 +3365,12 @@ var _tut_2 = [
     },
     {
         "_id": 1030,
-        "N": "Anemogranum...",
-        "S": "Exploration Knowledge",
+        "N": "Анемогранум...",
+        "S": "Исследование",
         "T": [
             {
                 "I": "UI_Tutorial_39",
-                "D": "Anemograna are curious spirits bursting with wind magic that follow you around. They @reduce Stamina consumption#. Use @Anemo skills# on them to create a @wind current#."
+                "D": "Следующий за персонажем дух называется анемогранум, он наполнен магией ветра. Анемогранум @снижает потребление выносливости#, и если в этот момент активировать какой-либо @Анемо навык#, можно создать @ветряной поток#..."
             }
         ],
         "Y": 2,
@@ -3378,12 +3378,12 @@ var _tut_2 = [
     },
     {
         "_id": 1035,
-        "N": "Plunging Attacks",
-        "S": "Combat Knowledge",
+        "N": "Атака в падении",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_56",
-                "D": "Unleashing a @Normal Attack# from a certain distance off the ground will unleash a @Plunging Attack# instead. Fall damage is decreased when using this form of attack."
+                "D": "Использование @Обычной атаки# на определённом расстоянии от земли вызовет @Атаку в падении#. Атака в падении также уменьшает урон от падения, который получит активный персонаж."
             }
         ],
         "Y": 2,
@@ -3391,12 +3391,12 @@ var _tut_2 = [
     },
     {
         "_id": 4004,
-        "N": "Slowing Water",
-        "S": "Combat Knowledge",
+        "N": "Медленный поток",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_44",
-                "D": "\"Slowing Water\" will increase @your character's skill CD durations#. If you can remove the Hydro attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
+                "D": "Медленный поток увеличивает @откат навыков# персонажа. Если с помощью @Элементальной реакции# получится снять Гидро, этот статус развеется."
             }
         ],
         "Y": 2,
@@ -3404,12 +3404,12 @@ var _tut_2 = [
     },
     {
         "_id": 4003,
-        "N": "Engulfing Storm",
-        "S": "Combat Knowledge",
+        "N": "Объятия грозы",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_43",
-                "D": "\"Engulfing Storm\" will continuously drain @your character's Energy#. If you can remove the Electro attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
+                "D": "Объятия грозы непрерывно @выкачивают Энергию элементов из персонажа#. Если с помощью @Элементальной реакции# получится снять Электро, этот статус развеется."
             }
         ],
         "Y": 2,
@@ -3417,12 +3417,12 @@ var _tut_2 = [
     },
     {
         "_id": 4002,
-        "N": "Condensed Ice",
-        "S": "Combat Knowledge",
+        "N": "Застывший лёд",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_37",
-                "D": "When afflicted with \"Condensed Ice,\" your character's @Stamina consumption will be increased#. If you can remove the Cryo attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
+                "D": "@Потребление выносливости# персонажа под воздействием Застывшего льда увеличится. Если с помощью @Элементальной реакции# получится снять Крио, этот статус развеется."
             }
         ],
         "Y": 2,
@@ -3430,12 +3430,12 @@ var _tut_2 = [
     },
     {
         "_id": 4001,
-        "N": "Smoldering Flames",
-        "S": "Combat Knowledge",
+        "N": "Тлеющее пламя",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_38",
-                "D": "When afflicted with \"Smoldering Flames,\" your character will take @Pyro DoT#. If you can remove the Pyro attribute from the character through an @Elemental Reaction#, then this debuff will no longer apply."
+                "D": "Персонаж под воздействием Тлеющего пламени терпит @периодический Пиро урон#. Если с помощью @Элементальной реакции# получится снять Пиро, этот статус развеется."
             }
         ],
         "Y": 2,
@@ -3443,12 +3443,12 @@ var _tut_2 = [
     },
     {
         "_id": 1027,
-        "N": "HP Too Low",
-        "S": "Combat Knowledge",
+        "N": "Низкий уровень здоровья",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_20",
-                "D": "HP is really quite important! Chowing down on some lovingly made Dishes and visiting Statues of The Seven are surefire ways of restoring characters' HP."
+                "D": "Нет ничего важнее здоровья! Восстановить HP вам помогут приготовленные с любовью блюда и статуи семи Архонтов."
             }
         ],
         "Y": 2,
@@ -3456,12 +3456,12 @@ var _tut_2 = [
     },
     {
         "_id": 1026,
-        "N": "Wind Currents",
-        "S": "Combat Knowledge",
+        "N": "Ветряные потоки",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_33",
-                "D": "Upcurrents can send you soaring up high in an instant! Just jump in, open your wind glider, and enjoy the ride..."
+                "D": "Ветряные потоки помогут вам взлететь в воздух во мгновение ока! Смело прыгайте в поток, раскрывайте планер, и привет, небо!"
             }
         ],
         "Y": 2,
@@ -3469,12 +3469,12 @@ var _tut_2 = [
     },
     {
         "_id": 1025,
-        "N": "Placing Elemental Skills",
-        "S": "Combat Knowledge",
+        "N": "Элементальные навыки можно использовать и так?",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_32",
-                "D": "Some Elemental Skills produce different effects depending on whether you @{LAYOUT_MOBILE#tap}{LAYOUT_PC#press}{LAYOUT_PS#press}# or @hold# them."
+                "D": "Некоторые элементальные навыки при @быстром# и @долгом нажатии# срабатывают по-разному."
             }
         ],
         "Y": 2,
@@ -3482,12 +3482,12 @@ var _tut_2 = [
     },
     {
         "_id": 1023,
-        "N": "Attacking Weak Spots (II)",
-        "S": "Combat Knowledge",
+        "N": "Уязвимые места II",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_30",
-                "D": "Hitting an opponent's weak spot can temporarily paralyze or destabilize them. Try to learn the weak spots of each opponent and use them to your advantage!"
+                "D": "Попадание по уязвимому месту временно парализует или выводит противника из равновесия. Знание слабых мест приближает вас к победе!"
             }
         ],
         "Y": 2,
@@ -3495,12 +3495,12 @@ var _tut_2 = [
     },
     {
         "_id": 1022,
-        "N": "Attacking Weak Spots (I)",
-        "S": "Combat Knowledge",
+        "N": "Уязвимые места I",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_29",
-                "D": "Aimed Shots are great for making precision attacks on opponents' weak spots. Tip: For most humanoids, aim for the head..."
+                "D": "Прицельный выстрел прекрасно подходит для атаки по уязвимым местам противника. Человекоподобным врагам лучше стрелять в голову."
             }
         ],
         "Y": 2,
@@ -3508,12 +3508,12 @@ var _tut_2 = [
     },
     {
         "_id": 1021,
-        "N": "Shields",
-        "S": "Combat Knowledge",
+        "N": "Элементальный щит",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_28",
-                "D": "Elemental shields absorb damage for a character. But sustain too much damage and the shield will fail."
+                "D": "Элементальные щиты оберегают персонажа от урона. Но и они, приняв определённое количество урона, ломаются..."
             }
         ],
         "Y": 2,
@@ -3521,12 +3521,12 @@ var _tut_2 = [
     },
     {
         "_id": 1020,
-        "N": "An Unstoppable Force!",
-        "S": "Combat Knowledge",
+        "N": "Неудержимая сила!",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_27",
-                "D": "Some attacks are better than others at breaking sturdy objects. Claymores and Overloaded explosions are both good examples."
+                "D": "Если вы имеете дело с чем-то или кем-то крепким, некоторые атаки будут эффективнее других. Взять, например, удары двуручным оружием. Или бомбу бросить..."
             }
         ],
         "Y": 2,
@@ -3534,12 +3534,12 @@ var _tut_2 = [
     },
     {
         "_id": 1019,
-        "N": "Obtaining Energy",
-        "S": "Combat Knowledge",
+        "N": "Восстановление энергии...",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_26",
-                "D": "Absorb @Elemental Orbs# and @Elemental Particles# to replenish energy. @Dealing Elemental DMG, defeating opponents, #or performing other actions might also generate Elemental Orbs."
+                "D": "@Элементальные сферы# и @частицы# помогут вам пополнить элементальную энергию. Появляются эти частицы и сферы тогда, когда вы наносите @элементальный урон или побеждаете противников#."
             }
         ],
         "Y": 2,
@@ -3547,16 +3547,16 @@ var _tut_2 = [
     },
     {
         "_id": 1018,
-        "N": "Elemental Burst",
-        "S": "Combat Knowledge",
+        "N": "Взрыв стихии",
+        "S": "Навыки боя",
         "T": [
             {
                 "I": "UI_Tutorial_25a",
-                "D": "Use an Elemental Burst! Note: Using an Elemental Burst consumes all of that character's Energy."
+                "D": "Используйте взрыв стихии! Но не забудьте, что он потребляет всю элементальную энергию выбранного персонажа."
             },
             {
                 "I": "UI_Tutorial_25b",
-                "D": "Use an Elemental Burst! Note: Using an Elemental Burst consumes all of that character's Energy."
+                "D": "Используйте взрыв стихии! Но не забудьте, что он потребляет всю элементальную энергию выбранного персонажа."
             }
         ],
         "Y": 2,
@@ -3564,28 +3564,28 @@ var _tut_2 = [
     },
     {
         "_id": 12084,
-        "N": "Genius Invokation TCG: System Tutorial",
-        "S": "Gameplay Tutorial",
+        "N": "Священный призыв семерых: Инструктаж",
+        "S": "Игровое обучение",
         "T": [
             {
                 "I": "UI_Gcg_OutSide_08",
-                "D": "Find @challengers in the open world# or enter the tavern after reaching Player Level 2 to play matches against @weekly visiting# challengers and earn Player EXP, which will increase your Player Level. As your Player Level increases, you will unlock new functions and matches. Upon reaching a certain Player Level, you can also challenge Prince in Ascension Challenges to further elevate your maximum level capacity."
+                "D": "Чтобы получить опыт и повысить уровень игрока, ищите @соперников в открытом мире# или по достижении уровня игрока 2 играйте с @еженедельными гостями таверны#. По мере роста уровня игрока будут открываться новые функции и дуэли. На определённом уровне игрока вам станут доступны испытания возвышения с Принцем, которые позволят повысить лимит уровня."
             },
             {
                 "I": "UI_Gcg_OutSide_12",
-                "D": "Genius Invokation is a popular card game with @players coming from all corners of the world#. Face them in matches and overcome them to get @Player EXP and Lucky Coins#. Should you be fortunate, some rivals might even gift you certain cards as a parting gift after the culmination of your duel. As your Player Level increases, the number of challengers you can face and the matches you can partake in will also increase..."
+                "D": "«Священный призыв семерых» - популярная карточная игра, @в которую играют игроки со всех уголков Тейвата#. Сразитесь с ними и победите, чтобы получить @карточный опыт и счастливые монеты#. Если повезёт, после дуэли некоторые соперники подарят вам карты. По мере повышения вашего уровня игрока количество доступных соперников и дуэлей также увеличится..."
             },
             {
                 "I": "UI_Gcg_OutSide_10",
-                "D": "You can use the @invitation board# to send invitations to registered challengers and partake in matches. Should you prevail in these matches, you can also earn corresponding @Character and Talent Cards#."
+                "D": "С помощью @доски приглашений# вы можете отправлять зарегистрированным участникам приглашения на дуэль-встречу. Одержав в таких дуэлях победу, вы получите соответствующие @карты персонажей и талантов#."
             },
             {
                 "I": "UI_Gcg_OutSide_11",
-                "D": "You can use the invitation board and connect with your friends via Co-Op to engage in matchmaking. As your Player Level grows, you can also challenge faraway strangers to duels of skill."
+                "D": "Воспользуйтесь доской приглашений, чтобы в совместном режиме сыграть партию с друзьями. С ростом уровня игрока вы сможете помериться силами с незнакомыми Путешественниками издалека."
             },
             {
                 "I": "UI_Gcg_OutSide_09",
-                "D": "Spend the Lucky Coins you earn from Genius Invokation TCG matches to purchase @cards and dynamic skins#, amongst other items from the Card Shop at The Cat's Tail."
+                "D": "За счастливые монеты, заработанные в дуэлях «Священного призыва семерых», в Карточном магазине таверны «Кошкин хвост» приобретайте @карты, голографические дизайны# и многое другое."
             }
         ],
         "Y": 4,
@@ -3593,28 +3593,28 @@ var _tut_2 = [
     },
     {
         "_id": 13151,
-        "N": "About the Multi-Layered Map",
-        "S": "Important Message",
+        "N": "О многоуровневой карте",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_MultiLayerMap_01",
-                "D": "You will sometimes encounter Teleport Waypoint and Domain Entrance Map Pins bearing such sub-icons.<br>These symbols indicate that the destination is located in a multi-layered area. After you unlock the corresponding map layer, you can interact with said pins to open the corresponding sub-map."
+                "D": "На карте иногда встречаются точки телепортации и входы в подземелья с подобными значками в углу.<br>Этот символ означает, что объект относится к другому уровню карты. Когда вы откроете соответствующий уровень карты, вы можете переключиться на него, выбрав такую метку."
             },
             {
                 "I": "UI_MultiLayerMap_02",
-                "D": "Use the layer markers on the right of the Map interface to switch between layers within the same group or select the big icon to return to the top-level map."
+                "D": "Значки уровней в правой части окна карты позволяют переключаться между уровнями в пределах одной группы, при этом большой значок в верхней части группы всегда возвращает на верхний уровень."
             },
             {
                 "I": "UI_MultiLayerMap_03",
-                "D": "When browsing map layers, the sub-icon of the Map Pin(s) for the current layer will appear in bright blue."
+                "D": "При просмотре многоуровневой карты угловые пометки точек, относящихся к текущему уровню, будут гореть голубым."
             },
             {
                 "I": "UI_MultiLayerMap_04",
-                "D": "Dotted lines will be used for indicators (Quest targets, Event targets, etc.) that are not located in the current map layer."
+                "D": "Если нужная область (например, область цели задания, область события) находится на другом уровне карты, она будет обведена пунктирной линией."
             },
             {
                 "I": "UI_MultiLayerMap_05",
-                "D": "Additionally, when an area in the center of the map contains different layers that you have previously entered, you can use the layer-switching marker to swap over to the corresponding map."
+                "D": "Кроме того, если в центре карты расположена область с несколькими уровнями, на которых вы уже побывали, в правой части окна карты вы увидите значки уровней, с помощью которых можно переключиться на соответствующий уровень."
             }
         ],
         "Y": 4,
@@ -3622,16 +3622,16 @@ var _tut_2 = [
     },
     {
         "_id": 3105,
-        "N": "Capacities of the Catch",
-        "S": "Important Message",
+        "N": "Возможности улова",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_Exchange_01",
-                "D": "You can exchange caught fish at Fishing Associations in various regions for various materials."
+                "D": "Вы можете обменивать пойманную рыбу в Ассоциации рыболовов разных регионов на различные материалы."
             },
             {
                 "I": "UI_Tutorial_Fishing_Exchange_02",
-                "D": "You can also use them as meat in cooking."
+                "D": "Вы также можете использовать её для приготовления еды."
             }
         ],
         "Y": 4,
@@ -3639,16 +3639,16 @@ var _tut_2 = [
     },
     {
         "_id": 3104,
-        "N": "Ornamental Fish",
-        "S": "Important Message",
+        "N": "Декоративная рыба",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_Homeworld_01",
-                "D": "There are certain lively and more valuable specimens of each fish species known as Ornamental Fish, and Fishing Points with such fish at them will have more obvious ripples effects."
+                "D": "У каждого вида рыб есть более сильные и ценные образцы, которые называют «декоративной рыбой». Места рыбалки, в которых водится такая рыба, имеют более явный эффект ряби."
             },
             {
                 "I": "UI_Tutorial_Fishing_Homeworld_02",
-                "D": "Ornamental Fish can be raised in a Pool of Sapphire Grace within your Serenitea Pot. You can obtain the blueprint for building the Pool at the Fishing Association in Liyue."
+                "D": "Декоративную рыбу можно разводить в Озере сапфирной милости в вашем Чайнике безмятежности. Вы можете получить чертёж «Озера сапфирной милости» в Ассоциации рыболовов Ли Юэ."
             }
         ],
         "Y": 4,
@@ -3656,32 +3656,32 @@ var _tut_2 = [
     },
     {
         "_id": 3103,
-        "N": "Fishing",
-        "S": "Important Message",
+        "N": "Рыбалка",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_Fishing_01",
-                "D": "If you should see ripples in a nearby water body, this means that it is a Fishing Point. Get close to this Fishing Point and interact with it to start fishing.<br>Fish are quite sensitive to their surroundings. If you stand too close or perform combat actions, the fish will be frightened and will scatter, and they will take a while to calm down and come closer to the water body again."
+                "D": "Места рыбалки отмечаются рябью на воде. Взаимодействуйте с местом рыбалки, чтобы начать ловить рыбу.<br>Рыбы - очень чуткие существа. Если вы подойдёте слишком близко или используете боевые приёмы, рыба испугается и уплывёт. Через какое-то время она успокоится и вернётся к своему прежнему месту."
             },
             {
                 "I": "UI_Tutorial_Fishing_02",
-                "D": "Different water bodies contain different species of fish. While preparing to fish, you can view the species that can be found here and select the appropriate rod and bait.<br>You can obtain blueprints for making bait from various Fishing Associations. Learning them will allow you to make bait at any Crafting Bench.<br>Note that different fish are attracted to different kinds of bait~"
+                "D": "В разных водоёмах обитают разные виды рыб. Перед началом рыбалки вы можете ознакомиться с обитающими в водоёме видами рыб и выбрать подходящую удочку и наживку.<br>Вы можете получить чертежи наживки в Ассоциациях рыболовов каждого из регионов. Выучив их, вы сможете делать наживку у любого верстака.<br>Помните, что разная рыба клюёт на разные виды наживки!"
             },
             {
                 "I": "UI_Tutorial_Fishing_03",
-                "D": "Hold the Cast Rod button to enter aiming mode: let go of said button to flick your bait and hook out.<br>If your hook lands too far from the fish, its ability to attract them will greatly decrease.<br>If it lands too close by, the fish will be startled and will flee the scene."
+                "D": "Удерживайте кнопку «Закинуть», чтобы войти в режим прицеливания. Отпустите кнопку, чтобы закинуть наживку в воду.<br>Если ваша наживка приземлится далеко от рыбы, её привлекательность для рыбы резко снизится.<br>Если она приземлится слишком близко, рыба испугается и попытается уплыть."
             },
             {
                 "I": "UI_Tutorial_Fishing_04",
-                "D": "When the fish are on the hook, {LAYOUT_MOBILE#tap}{LAYOUT_PC#click}{LAYOUT_PS#press} the Raise Hook button, or the fish might finish eating the bait and flee.<br>Once you've successfully raised your hook, the fish will start to struggle."
+                "D": "Когда рыба оказывается на крючке, нажмите кнопку «Подсечь», иначе она закончит есть наживку и уплывёт.<br>Если вы успешно подсечёте рыбу, она начнёт сопротивляться."
             },
             {
                 "I": "UI_Tutorial_Fishing_05",
-                "D": "When the fish enters a struggling state, you can hold and release the Fish button to adjust your fishing line tension and keep it in the yellow Ideal Tension Zone. Fishing progress will only increase if you stay in the Ideal Tension Zone. Otherwise, progress will drop.<br>Once progress is full, you will have successfully caught this fish."
+                "D": "Когда рыба начинает сопротивляться, удерживайте и отпускайте кнопку «Ловить», чтобы регулировать натяжение лески и держать её в жёлтой идеальной зоне натяжения. Прогресс ловли рыбы будет заполняться, только если вы остаётесь в идеальной зоне натяжения. В противном случае прогресс будет теряться.<br>Когда прогресс заполнится, вы успешно поймаете рыбу."
             },
             {
                 "I": "UI_Tutorial_Fishing_06",
-                "D": "Fish on the hook will sometimes enter periods of intense struggle. At this time, the speed at which line tension may change will be affected, and the Ideal Tension Zone will turn orange and start to fluctuate slightly.<br>If your fishing progress hits rock bottom, the fish will try to escape. The Tension Zone will then turn red and start to fluctuate."
+                "D": "Иногда рыба на крючке может начать сопротивляться особенно отчаянно. Эти периоды влияют на скорость изменения натяжения лески, а зона натяжения становится оранжевой и начинает слегка колебаться.<br>Если ваш прогресс ловли опустится до минимума, рыба попытается уплыть. Зона натяжения окрасится в красный цвет и начнёт колебаться."
             }
         ],
         "Y": 4,
@@ -3689,92 +3689,92 @@ var _tut_2 = [
     },
     {
         "_id": 3102,
-        "N": "Collecting Wood",
-        "S": "Important Message",
+        "N": "Добыча древесины",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_Homeworld_T03",
-                "D": "@Birch#<br>A tall tree that originates in the far north but which has since spread all over Teyvat. It produces a great many branches and is a key wood resource throughout the various nations.<br>Birches are a common sight in the @Windwail Highland# and other places.<br>Cut a Birch down to obtain @Birch Wood#."
+                "D": "@Берёза#<br>Высокое дерево родом с далёкого севера, распространившееся по всему Тейвату. Берёза обладает большим количеством веток и является основным источником древесины во всех странах.<br>Произрастает в районе нагорья @Ревущих ветров#. Срубив берёзу, вы получите @берёзовую древесину#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T04",
-                "D": "@Cuihua Tree#<br>A tree from which fruit hangs heavy. They say that some lush trees had fruits and cores which both had the color of sunset, hence earning them the moniker of \"Cuihua Tree.\"<br>Cuihua Trees are oft found around the @Starfell Valley# and @Bishui Plain#.<br>Cut a Cuihua Tree down to obtain @Cuihua Wood#."
+                "D": "@Цуйхуа#<br>Дерево, на котором растут наливные плоды. Говорят, сердцевина и плоды некоторых таких деревьев окрашены в цвета заката.<br>Произрастает в @долине Звездопадов# и @долине Бишуй#. Срубив это дерево, вы получите @древесину цуйхуа#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T07",
-                "D": "@Pine#<br>A majestic tree with needle-like leaves which can live for up to a thousand years. Their sturdy forms can be found all over the continent, their winter-withstanding bones still standing strong in warmer lands. This has earned them the nickname of \"winter pines.\"<br>These trees are endemic to the @Dragonspine# region and other areas.<br>Cut a Pine down to obtain @Pine Wood#."
+                "D": "@Сосна#<br>Величественное хвойное дерево, способное прожить не одну тысячу лет. Крепкие стволы сосен можно увидеть в любом уголке континента. Даже в тёплых краях они сохраняют способность противостоять лютым морозам, поэтому их часто называют «несгибаемыми».<br>Произрастает на @Драконьем хребте#. Срубив сосну, вы получите @сосновую древесину#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T06",
-                "D": "@Sandbearer Tree#<br>A tree with especially thick branches. This tree is exceedingly hardy, for its roots reach deep and it fears neither dry seasons nor evil weather. It is said that such trees can survive in the desert and even beat back the effects of salinization and drought, which is why it is honored as the Sandbearer Tree.<br>Such trees are commonly found in the area around @Minlin#, @Lisha#, and other locations.<br>Cut a Sandbearer Tree down to obtain @Sandbearer Wood#."
+                "D": "@Песчаное дерево#<br>Дерево с особенно крепким стволом. Корни таких деревьев проникают глубоко в землю, поэтому они не боятся ни засух, ни сурового климата. Эти деревья крайне упрямы и жизнеспособны. Говорят, они могут расти даже в пустынях и тем самым препятствовать распространению засушливых или солёных почв, поэтому иногда за стойкость песчаник уважительно называют «сосной».<br>Произрастает в @Яшмовом лесу# и @предместье Лиша#. Срубив песчаное дерево, вы получите @древесину песчаного дерева#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T05",
-                "D": "@Qingce Bamboo#<br>An emerald bamboo from Mt. Qingce that stands proudly, straight as any sword. It is often used as a symbol for a pure, righteous, all-enduring gentleman.<br>One may find many a Qingce Bamboo in the vicinity of @Bishui Plain# and other places.<br>Cut Qingce Bamboo down to obtain @Bamboo Segments#."
+                "D": "@Бамбук из Цинцэ#<br>Изумрудный бамбук с горы Цинцэ, крепкий и прямой, словно меч. Он часто является символом возвышенного, чистого и непреклонного благородного мужа.<br>Произрастает в @долине Бишуй#. Срубив бамбук из Цинцэ, вы получите @коленца бамбука#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T02",
-                "D": "@Cedar#<br>A tall, lush and dignified tree that is evergreen throughout the seasons. Even the chilling wind and snow cannot mar its emerald greenery.<br>Cedars are common in the area around @Starfell Valley# and elsewhere.<br>Cut a Cedar down to obtain @Fragrant Cedar Wood#."
+                "D": "@Кедр#<br>Высокое вечнозелёное дерево с густой кроной и солидным стволом. Ни сильный ветер, ни снежная буря не могут лишить кедр его изумрудного одеяния.<br>Произрастает в @долине Звездопадов#. Срубите дерево, чтобы получить @ароматный кедр#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T01",
-                "D": "@Faber's Fir#<br>A tree that can be commonly found. Once it has adapted to its surroundings, it will grow swiftly into worthy timber.<br>Faber's Firs can often be found in the area around @Galesong Hill#, @Starfell Valley#, and others.<br>Cut a Faber's Fir down to obtain @Fir Wood#."
+                "D": "@Пихта#<br>Очень распространённый вид дерева. Адаптировавшись к климату, пихта может быстро расти и является хорошим источником материалов.<br>Произрастает на @склоне Песни ветра# и в @долине Звездопадов#. Срубив пихту, вы получите @древесину пихты#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T08",
-                "D": "@Sakura Tree#<br>An elegant tree that is pleasing to the eye, sporadically found across the eastern side of the nation. When the tree blossoms, it takes the appearance of a drifting pink cloud, and is often regarded as one of the most beautiful features of Inazuma.<br>Sakura Trees can be found dotting the landscape of @Narukami Island# and other places. Cut a Sakura Tree down to obtain @Yumemiru Wood#."
+                "D": "@Сакура#<br>Элегантное, радующее глаз дерево, которое встречается в восточной части страны. В период цветения оно принимает вид плывущего розового облака, и по праву считается одной из самых красивых диковинок Инадзумы.<br>Сакуру можно найти на @острове Наруками#. Срубите дерево, чтобы получить @юмэмиру#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T09",
-                "D": "@Amur Maple#<br>A slender tree that sways with fan-shaped leaves red as fire. It's vibrant color paints the mountainside in red and is often quoted in poem and song as the symbol of late autumn.<br>Amur Maples can be found dotting the landscape of @Narukami Island# and other places. Cut an Amur Maple down to obtain @Maple Wood#."
+                "D": "@Веерный клён#<br>Стройное дерево с огненно-красными веерообразными листьями. Его яркий цвет окрашивает склон горы в красный цвет и часто упоминается в стихах и песнях как символ поздней осени.<br>Веерный клён можно найти на @острове Наруками#. Срубите дерево, чтобы получить @клён#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T10",
-                "D": "@Inazuman Cedar#<br>A straight and sturdy tree with uniquely-shaped leaves and form that make it easy to identify.<br>Inazuman Cedars can be found across @Narukami Island# and in other places. Cut an Inazuman Cedar down to obtain @Aralia Wood#."
+                "D": "@Инадзумский кедр#<br>Прямое и крепкое дерево с листьями уникальной формы, благодаря которым его легко узнать.<br>Инадзумский кедр можно найти на @острове Наруками#. Срубите дерево, чтобы получить @аралию#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T11",
-                "D": "@Otogi Tree#<br>A plain and ordinary-looking tree found throughout Inazuma. Some nursery rhymes portray the tree as the \"whisper of nature,\" which has coined its name, \"Otogi Tree,\" meaning the tree that keeps one company.<br>Otogi Trees can be found all across @Inazuma#. Cut an Otogi Tree down to obtain @Otogi Wood#."
+                "D": "@Отоги#<br>Обычное ничем не примечательное дерево, которое повсеместно встречается в Инадзуме. В некоторых детских стишках это дерево описывается как «шёпот природы», из-за чего оно получило название «дерево отоги», что означает «дерево, которое составляет компанию».<br>Отоги можно найти @по всей Инадзуме#. Срубите дерево, чтобы получить @отоги#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T12",
-                "D": "@Brightwood Tree#<br>Uniquely-shaped plants that are very long-lived indeed. Its structure is quite unlike that of other arbors, presenting a rather free-spirited and changeable appearance. It is also hardy indeed, which allows it to survive in both the rainforest and the desert.<br>Cut Brightwood Trees down to obtain @Brightwood#."
+                "D": "@Сияющее дерево#<br>Уникальное по форме долгоживущее растение, не похожее ни на одно другое дерево. Выносливое, может выживать как в тропических лесах, так и в пустыне.<br>Срубите это дерево, чтобы получить @сияющую древесину#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T13",
-                "D": "@Karmaphala Tree#<br>A tree with a most unique look that loves high-temperature environments. Its wood is of the highest quality. It is said that its habitat can cause it to produce different-colored canopies.<br>Cut Karmaphala Trees down to obtain @Karmaphala Wood#."
+                "D": "@Дерево кармафалы#<br>Уникальное по внешнему виду дерево, которое любит жаркий климат. Его древесина отличается высочайшим качеством. В зависимости от особенностей воды и почвы места произрастания, его крона приобретает самые разные оттенки.<br>Срубите это дерево, чтобы получить @древесину кармафалы#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T14",
-                "D": "@Adhigama Tree#<br>This tree can be commonly found in Sumeru. Most of them are spread throughout the nation's eastern rainforest, and has spent much time in companionship with its researchers and Forest Rangers. As such, it has witnessed many moments of dawning \"comprehension.\"<br>Cut Adhigama Trees down to obtain @Adhigama Wood#."
+                "D": "@Дерево адхигамы#<br>Это дерево часто встречается в Сумеру. В основном произрастает в восточных тропических лесах страны. Рядом с ним часто бывали исследователи и лесные дозорные, так что это дерево неоднократно становилось свидетелем наступления «понимания» у людей.<br>Срубите это дерево, чтобы получить @древесину адхигамы#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T15",
-                "D": "@Mountain Date Tree#<br>This tree has a vivid, unique look. Its stem is wide and thick, and its bark is exceedingly hardy, allowing it to survive in the searing desert.<br>Cut Mountain Date Trees down to obtain @Mountain Date Wood#."
+                "D": "@Финиковая пальма#<br>Дерево с ярко выраженными уникальными чертами. Толстый ствол пальмы защищён чрезвычайно прочной корой, что позволяет ей выживать в условиях жаркой пустыни.<br>Срубите это дерево, чтобы получить @финиковую пальму#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T16",
-                "D": "@Athel Tree#<br>A tree that can be found in hostile environments. It has vibrant and uniquely-shaped leaves and its root system is quite vast. These trees can, when necessary, enter a state in which they use the minimum amount of energy, which is a survival method unique to it.<br>Cut Athel Trees down to obtain @Athel Wood#."
+                "D": "@Тамариск#.<br>Это дерево с яркими листьями необычной формы и колоссальной корневой системой произрастает в самых суровых условиях. Оно обладает уникальным способом выживания, в случае необходимости переходя в режим строжайшей экономии энергии.<br>Срубите это дерево, чтобы получить @тамариск#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T17",
-                "D": "@Mallow Tree#<br>This towering tree has a unique bark texture that protects it from pests in extremely wet environments. Despite its short lifespan, it's extremely easy to plant and cultivate in large numbers.<br>Cut down Mallow Trees to get @Mallow Wood#."
+                "D": "@Древовидная мальва#<br>Стройное и крепкое дерево с особенной корой, защищающей его от паразитов во влажном климате. Невзирая на недолговечность, хорошо подходит для разведения в больших количествах.<br>Срубите это дерево, чтобы получить @сияющую древесину#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T18",
-                "D": "@Linden Tree#<br>This tree, with its massive amount of leaves and a sprawling crown, is an ideal choice for roadside shade. As some of their leaves are said to be heart-shaped, such trees are also called \"Heartleaf Lindens.\"<br>Cut down Linden Trees to get @Linden Wood#."
+                "D": "@Липа#<br>Пышное дерево, каждый лист которого формой напоминает сердце. Его обильная крона даёт желанную тень, спасая путника от палящего солнца.<br>Срубите, чтобы получить древесину @липы#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T19",
-                "D": "@Ash Tree#<br>Seemingly weak and thin, this tree is actually so resilient as to grow rapidly in humid mountains and highlands. Its leaves sport light colors.<br>Cut down Ash Trees to get @Ash Wood#."
+                "D": "@Ясень#<br>Нежное на вид дерево с блеклыми листьями, таит в себе мощную жизненную силу. Особенно быстро растёт во влажных низинах между вершинами и на возвышенностях.<br>Срубите, чтобы получить древесину @ясеня#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T20",
-                "D": "@Cypress Tree#<br>This tall tree is very easy to recognize. According to legends, long-lived specimens of this species have trunks of extraordinary girth. After heavy rains, these trees give off a refreshing scent...<br>Cut down Cypress Trees to get @Cypress Wood#."
+                "D": "@Кипарис#<br>Считается самым высоким видом дерева. Отдельные экземпляры могут похвастаться не только большим возрастом, но и чрезвычайно прочным стволом. После дождя источают восхитительный аромат...<br>Срубите, чтобы получить древесину @кипариса#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_T21",
-                "D": "@Torch Tree#<br>This plant species has a unique appearance, and is named after its eye-catching red leaves. Due to their relatively small numbers and low economic value, there has not been much in-depth academic research into these trees...<br>Cut down Torch Trees to get @Torch Wood#."
+                "D": "@Факельное дерево#<br>Растение уникальной формы, получившее своё название за поразительные листья красного оттенка. Дерево не слишком распространено и не представляет большой экономической ценности, поэтому изучено слабо.<br>Срубите, чтобы получить @факельную древесину#."
             }
         ],
         "Y": 4,
@@ -3782,44 +3782,44 @@ var _tut_2 = [
     },
     {
         "_id": 3101,
-        "N": "Serenitea Pot",
-        "S": "Important Message",
+        "N": "Чайник безмятежности",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_Homeworld_01",
-                "D": "After using and summoning the Serenitea Pot, Travelers can interact with it and enter the abode within.<br>Travelers can also use and summon the pot while they are within its confines. Interacting with the Serenitea Pot in this state will allow Travelers to leave it.<br>Travelers can also directly open the map interface and fast travel to any of the Teleport Waypoints to immediately leave the Serenitea Pot."
+                "D": "Чтобы войти в Чайник безмятежности, путешественники могут применить и призвать его, а затем взаимодействовать с появившимся чайником.<br>Чтобы выйти из Чайника безмятежности, Путешественники могут применить и призвать его, затем взаимодействовать с чайником.<br>Путешественники также могут открыть меню карты и переместиться на любую точку телепортации, чтобы тут же покинуть Чайник безмятежности."
             },
             {
                 "I": "UI_Tutorial_Homeworld_02",
-                "D": "Talk to the @teapot spirit# inside the @Serenitea Pot# to learn about and manage all manner of teapot-related affairs."
+                "D": "Поговорите с @духом чайника# внутри @Чайника безмятежности#, чтобы узнать больше о доступных занятиях."
             },
             {
                 "I": "UI_Tutorial_Homeworld_03",
-                "D": "You can create all kinds of items from the Creation Screen."
+                "D": "Вы можете создавать различные предметы в меню создания."
             },
             {
                 "I": "UI_Tutorial_Homeworld_04",
-                "D": "Materials used to create items can be gathered all over the world."
+                "D": "Материалы для создания предметов можно собирать по всему миру."
             },
             {
                 "I": "UI_Tutorial_Homeworld_05",
-                "D": "After obtaining a furnishing, use the Place function to put it in position."
+                "D": "Используйте функцию расстановки, чтобы разместить полученную мебель."
             },
             {
                 "I": "UI_Tutorial_Homeworld_06",
-                "D": "Place furnishings to increase the @Adeptal Energy Rank# of your Serenitea Pot. As your Adeptal Energy Rank increases, Realm Currency will accumulate at a faster rate."
+                "D": "Расставьте мебель, чтобы увеличить @силу Адептов# Чайника безмятежности. Скорость накопления сокровищ обители увеличивается вместе с уровнем силы Адептов."
             },
             {
                 "I": "UI_Tutorial_Homeworld_07",
-                "D": "Spend @Realm Currency# in the @Realm Depot# to purchase various items."
+                "D": "Покупайте различные предметы в @Сокровищнице# за @сокровища обители#."
             },
             {
                 "I": "UI_Tutorial_Homeworld_08",
-                "D": "Once in a while, a Teapot Traveling Salesman will visit your abode. There is a chance that he will bring some rare treasures with him."
+                "D": "Время от времени вашу обитель будет посещать бродячий дух. Есть шанс, что он привезёт с собой редкие сокровища."
             },
             {
                 "I": "UI_Tutorial_Homeworld_09",
-                "D": "If you acquire the blueprint for a Furnishing Set, you can place furnishings by batch. You can still make adjustments to individual furnishings when batch-placing them."
+                "D": "Получив чертёж комплекта мебели, вы можете сразу расставить весь комплект, однако вы всё ещё сможете настроить каждую отдельную мебель."
             }
         ],
         "Y": 4,
@@ -3827,12 +3827,12 @@ var _tut_2 = [
     },
     {
         "_id": 3012,
-        "N": "World Level Adjustment",
-        "S": "Important Message",
+        "N": "Настройка уровня мира",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_81",
-                "D": "The Change World Level function is now unlocked. When you view World Level details, you can now @decrease the World Level by 1# or restore your World Level."
+                "D": "Доступна функция смены уровня мира. Вы можете @понизить свой уровень мира на 1 уровень# или, наоборот, восстановить его после понижения в разделе уровня мира."
             }
         ],
         "Y": 4,
@@ -3840,12 +3840,12 @@ var _tut_2 = [
     },
     {
         "_id": 3011,
-        "N": "Adventure Rank",
-        "S": "Important Message",
+        "N": "Ранг приключений",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_80",
-                "D": "Your Adventure Rank has reached the maximum. From now on, all Adventure EXP received will be converted to Mora."
+                "D": "Вы достигли максимального Ранга приключений. Весь последующий опыт приключений будет конвертироваться в мору."
             }
         ],
         "Y": 4,
@@ -3853,12 +3853,12 @@ var _tut_2 = [
     },
     {
         "_id": 5002,
-        "N": "Ley Line Blossom",
-        "S": "Important Message",
+        "N": "Цветок артерий земли",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_46",
-                "D": "Ley Line openings that are generated in response to someone's will. @Touch the opening and defeat all opponents# to reveal a Ley Line Blossom. You may spend Original Resin to receive extravagant treasures."
+                "D": "Истоки земной энергии открываются в ответ на чью-то «волю». Прикоснитесь к истоку и @победите всех врагов#, чтобы раскрыть Цветок артерий земли. Использовав Первородную смолу, вы получите богатые награды."
             }
         ],
         "Y": 4,
@@ -3866,16 +3866,16 @@ var _tut_2 = [
     },
     {
         "_id": 5001,
-        "N": "Original Resin",
-        "S": "Important Message",
+        "N": "Первородная смола",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_45a",
-                "D": "@Original Resin# can be used to vitalize Petrified Trees found deep in Domains, as well as various Ley Line Blossoms found across Teyvat. Doing so will grant you valuable treasure."
+                "D": "@Первородная смола# способна оживлять Окаменевшие деревья подземелий, а также растущие по всему Тейвату Цветки артерий земли. За это вы будете получать сокровища."
             },
             {
                 "I": "UI_Tutorial_45b",
-                "D": "Consumed Original Resin will gradually regenerate back to its limit over time, or can be immediately replenished by spending Primogems."
+                "D": "Первородная смола со временем восстанавливается к своему исходному количеству. Ускорить этот процесс помогут Камни Истока."
             }
         ],
         "Y": 4,
@@ -3883,12 +3883,12 @@ var _tut_2 = [
     },
     {
         "_id": 3003,
-        "N": "Show Cursor",
-        "S": "Important Message",
+        "N": "Показать курсор",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_PC_MouseTutorial01",
-                "D": "Hold Left-Alt to show the cursor and click the on-screen buttons."
+                "D": "Удерживайте левую кнопку Alt, чтобы вызвать курсор и нажимать им на кнопки на экране."
             }
         ],
         "Y": 4,
@@ -3896,16 +3896,16 @@ var _tut_2 = [
     },
     {
         "_id": 3002,
-        "N": "Unlocking Domains",
-        "S": "Important Message",
+        "N": "Подземелье разблокировано",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_DungeonOpen01",
-                "D": "A new domain has been unlocked. Domains hide precious treasures. Be sure to explore the domains scattered all over the world to find the treasures hidden within."
+                "D": "Открылось новое подземелье. Не забывайте исследовать подземелья, ведь они зачастую таят в себе несметные сокровища."
             },
             {
                 "I": "UI_DungeonOpen02",
-                "D": "A new domain has been unlocked. Domains hide precious treasures. Be sure to explore the domains scattered all over the world to find the treasures hidden within."
+                "D": "Открылось новое подземелье. Не забывайте исследовать подземелья, ведь они зачастую таят в себе несметные сокровища."
             }
         ],
         "Y": 4,
@@ -3913,12 +3913,12 @@ var _tut_2 = [
     },
     {
         "_id": 3010,
-        "N": "World Level Increase (II)",
-        "S": "Important Message",
+        "N": "Повышение уровня мира II",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_41",
-                "D": "When your @World Level# increases, you will gain more bountiful treasures. But the opponents roaming the world will also grow stronger..."
+                "D": "С повышением @уровня мира# вы будете находить больше сокровищ, но и охраняющие их монстры станут сильнее."
             }
         ],
         "Y": 4,
@@ -3926,16 +3926,16 @@ var _tut_2 = [
     },
     {
         "_id": 3001,
-        "N": "World Level Increase (I)",
-        "S": "Important Message",
+        "N": "Повышение уровня мира I",
+        "S": "Важное сообщение",
         "T": [
             {
                 "I": "UI_Tutorial_35",
-                "D": "The @World Level will increase# along with your Adventure Rank, giving more bountiful treasures. But naturally, the opponents you encounter will also grow stronger..."
+                "D": "@Уровень мира# повышается вместе с вашим Рангом приключений. Вы будете находить больше сокровищ, но и охраняющие их монстры станут сильнее."
             },
             {
                 "I": "UI_Tutorial_36",
-                "D": "Sometimes you need to complete @Adventure Rank Ascension Quests# to increase the World Level. Learn more at the Adventurers' Guild."
+                "D": "Чтобы повысить уровень мира, периодически выполняйте @задания возвышения Ранга приключений#. Подробности в Гильдии искателей приключений."
             }
         ],
         "Y": 4,
@@ -3943,12 +3943,12 @@ var _tut_2 = [
     },
     {
         "_id": 2138,
-        "N": "Emperor of Fire and Iron",
-        "S": "New Entry",
+        "N": "Император огня и железа",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_197",
-                "D": "An Armored Crablord that has survived for countless eons and surpassed almost all other Fontemer Aberrants. The @twin molten horns# located high up on its body are @Pyro-aligned# organs that can unleash more vicious elemental attacks and grant it even stronger defensive capabilities. When the Armored Crablord unleashes certain attacks, its twin molten horns are @closer to the ground#. This provides for a great opportunity to use @Elemental Reactions# to remove the Pyro element within."
+                "D": "За бесчисленные годы этот Король бронекрабов разросся до невероятных размеров, превзойдя всех инородов Фонтмера. @Двойной рог# на вершине его панциря - орган @Пиро#, позволяющий ему совершать свирепые элементальные атаки и предоставляющий надёжную защиту. Когда Король бронекрабов выполняет некоторые атаки, его Двойной рог оказывается @ближе к земле#. Это отличная возможность, чтобы @элементальными реакциями# лишить его Пиро."
             }
         ],
         "Y": 1,
@@ -3956,12 +3956,12 @@ var _tut_2 = [
     },
     {
         "_id": 2137,
-        "N": "Cherubic Sea Hare",
-        "S": "New Entry",
+        "N": "Премилый морской заяц",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_196",
-                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Cryo#, it can unleash fiercer elemental attacks and possesses stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
+                "D": "Вид водных существ, который развивался в необычной среде Фонтейна. Под воздействием @Крио# совершает ещё более яростные элементальные атаки и применяет ещё более сильную защиту. Если пробить защитный купол с помощью @элементальной реакции#, справиться с ним не составит труда."
             }
         ],
         "Y": 1,
@@ -3969,12 +3969,12 @@ var _tut_2 = [
     },
     {
         "_id": 2136,
-        "N": "Bubbler Seahorse",
-        "S": "New Entry",
+        "N": "Сильный конёк-пузырёк",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_195",
-                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Electro#, it can unleash fiercer elemental attacks and possesses even stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
+                "D": "Вид водных существ, который развивался в необычной среде Фонтейна. Под воздействием @Электро# совершает ещё более яростные элементальные атаки и применяет ещё более сильную защиту. Если пробить защитный купол с помощью @элементальной реакции#, справиться с ним не составит труда."
             }
         ],
         "Y": 1,
@@ -3982,12 +3982,12 @@ var _tut_2 = [
     },
     {
         "_id": 2135,
-        "N": "Sternshield Crab",
-        "S": "New Entry",
+        "N": "Бронекраб-щитовик",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_194",
-                "D": "An aquatic life form that has embarked on a unique evolutionary track due to Fontaine's environmental factors. When under the effects of @Pyro#, it can unleash fiercer elemental attacks and possesses even stronger defensive capabilities. If you use @Elemental Reactions# to remove its Elemental Shield, things should be easier to handle."
+                "D": "Вид водных существ, который развивался в необычной среде Фонтейна. Под воздействием @Пиро# совершает ещё более яростные элементальные атаки и применяет ещё более сильную защиту. Если пробить его защитный купол с помощью @элементальной реакции#, справиться с ним не составит труда"
             }
         ],
         "Y": 1,
@@ -3995,12 +3995,12 @@ var _tut_2 = [
     },
     {
         "_id": 2134,
-        "N": "Construction Specialist Mek",
-        "S": "New Entry",
+        "N": "Спецмек: Строительство",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_192",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка и потеря энергии, вынуждая его перейти на аварийный источник питания и ограничивая боевые действия."
             }
         ],
         "Y": 1,
@@ -4008,12 +4008,12 @@ var _tut_2 = [
     },
     {
         "_id": 2132,
-        "N": "Annihilation Specialist Mek",
-        "S": "New Entry",
+        "N": "Спецмек: Ликвидация",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_190",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка и потеря энергии, вынуждая его перейти на аварийный источник питания и ограничивая боевые действия."
             }
         ],
         "Y": 1,
@@ -4021,12 +4021,12 @@ var _tut_2 = [
     },
     {
         "_id": 2131,
-        "N": "Suppression Specialist Mek",
-        "S": "New Entry",
+        "N": "Спецмек: Подавление",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_189",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка и потеря энергии, вынуждая его перейти на аварийный источник питания и ограничивая боевые действия."
             }
         ],
         "Y": 1,
@@ -4034,12 +4034,12 @@ var _tut_2 = [
     },
     {
         "_id": 2130,
-        "N": "Assault Specialist Mek",
-        "S": "New Entry",
+        "N": "Спецмек: Штурм",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_188",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка и потеря энергии, вынуждая его перейти на аварийный источник питания и ограничивая боевые действия."
             }
         ],
         "Y": 1,
@@ -4047,12 +4047,12 @@ var _tut_2 = [
     },
     {
         "_id": 2133,
-        "N": "Area Alert Mek",
-        "S": "New Entry",
+        "N": "Мек: Сигнализация области",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_191",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка, потеря энергии и способности продолжать бой."
             }
         ],
         "Y": 1,
@@ -4060,12 +4060,12 @@ var _tut_2 = [
     },
     {
         "_id": 2129,
-        "N": "Nimble Harvester Mek",
-        "S": "New Entry",
+        "N": "Мек: Быстрый сбор",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_187",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка и потеря энергии, вынуждая его перейти на аварийный источник питания и ограничивая боевые действия."
             }
         ],
         "Y": 1,
@@ -4073,12 +4073,12 @@ var _tut_2 = [
     },
     {
         "_id": 2128,
-        "N": "Underwater Patrol Mek",
-        "S": "New Entry",
+        "N": "Мек: Подводное патрулирование",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_186",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка, потеря энергии и способности продолжать бой."
             }
         ],
         "Y": 1,
@@ -4086,12 +4086,12 @@ var _tut_2 = [
     },
     {
         "_id": 2127,
-        "N": "Geological Survey Mek",
-        "S": "New Entry",
+        "N": "Мек: Геологоразведка",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_185",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка и потеря энергии, вынуждая его перейти на аварийный источник питания и ограничивая боевые действия."
             }
         ],
         "Y": 1,
@@ -4099,12 +4099,12 @@ var _tut_2 = [
     },
     {
         "_id": 2126,
-        "N": "Underwater Survey Mek",
-        "S": "New Entry",
+        "N": "Мек: Подводное исследование",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_184",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and its combat capabilities."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка, потеря энергии и способности продолжать бой."
             }
         ],
         "Y": 1,
@@ -4112,12 +4112,12 @@ var _tut_2 = [
     },
     {
         "_id": 2125,
-        "N": "Arithmetic Enhancer Mek",
-        "S": "New Entry",
+        "N": "Мек: Улучшение вычислений",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_183",
-                "D": "A machine created to complement the energy defects and increase the operational efficiency of clockwork meka. The @ousia or pneuma# energies have different enhancive effects, and this machine can also periodically generate energy, allowing it to @replenish the power# of nearby disabled clockwork meka that shares a similar energy source. After their energy is annihilated by @an attack charged with the opposite signature#, it will induce an Overloaded state and cause the machine to lose energy, requiring the machine to spend time on Self-Repairs before it can restore its energy generation functions."
+                "D": "Мек, созданный для компенсации энергетических дефектов и повышения эффективности других меков. В зависимости от энергетической характеристики - @усии или пневмы# - предоставляет различные усиления и периодически производит энергию для @обесточенных# меков поблизости с такой же энергетической характеристикой. Если уничтожить его энергию с помощью @атаки с противоположной характеристикой#, из-за перегрузки он лишится энергии, а через некоторое время восстановит себя и собственную способность производить энергию."
             }
         ],
         "Y": 1,
@@ -4125,12 +4125,12 @@ var _tut_2 = [
     },
     {
         "_id": 2124,
-        "N": "Recon Log Mek",
-        "S": "New Entry",
+        "N": "Мек: Протокол разведки",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_182",
-                "D": "A machine created from the union between Fontaine's intricate device and special energy technologies. Based on whether it's imbued with @ousia or pneuma# energy, the machine will operate differently in battle. When either energy is annihilated upon being @attacked by its opposite#, an Overloaded state will be induced, causing the machine to lose energy and necessitating the use of emergency power to sustain low-end combat actions."
+                "D": "Мек, созданный на основе фонтейнских технологий сверхточного конструирования и особых источников энергии. Благодаря особенностям, связанным с энергиями @усии или пневмы#, способен на разные действия в бою. Когда эти энергии аннигилируются атакой с @противоположной характеристикой#, происходит перегрузка и потеря энергии, вынуждая его перейти на аварийный источник питания и ограничивая боевые действия."
             }
         ],
         "Y": 1,
@@ -4138,12 +4138,12 @@ var _tut_2 = [
     },
     {
         "_id": 2123,
-        "N": "Overgrown Breacher Primus",
-        "S": "New Entry",
+        "N": "Прорастающий протоген расщелин",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_181b",
-                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Lushmissile while under the protection of a @Dendro# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
+                "D": "Живое существо, не имеющее ничего общего с другими формами жизни на этой земле. В бою может перейти в особое состояние напряжения, при котором оно закрывает себя @Дендро щитом# и выполняет серию мощных атак снарядами разрастания. Если во время действия этого состояния разрушить щит, существо будет временно парализовано. Помимо обычных @элементальных реакций#, атаки @усией и пневмой# также способны эффективно пробивать защиту протогена расщелин."
             }
         ],
         "Y": 1,
@@ -4151,12 +4151,12 @@ var _tut_2 = [
     },
     {
         "_id": 2122,
-        "N": "Large Overgrown Breacher Primus",
-        "S": "New Entry",
+        "N": "Большой прорастающий протоген расщелин",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_181a",
-                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Lushmissile while under the protection of a @Dendro# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
+                "D": "Живое существо, не имеющее ничего общего с другими формами жизни на этой земле. В бою может перейти в особое состояние напряжения, при котором оно закрывает себя @Дендро щитом# и выполняет серию мощных атак снарядами разрастания. Если во время действия этого состояния разрушить щит, существо будет временно парализовано. Помимо обычных @элементальных реакций#, атаки @усией и пневмой# также способны эффективно пробивать защиту протогена расщелин."
             }
         ],
         "Y": 1,
@@ -4164,12 +4164,12 @@ var _tut_2 = [
     },
     {
         "_id": 2121,
-        "N": "Shatterstone Breacher Primus",
-        "S": "New Entry",
+        "N": "Камнедробящий протоген расщелин",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_180b",
-                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Stonefall attack while under the protection of a @Geo# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
+                "D": "Живое существо, не имеющее ничего общего с другими формами жизни на этой земле. В бою может перейти в особое состояние напряжения, при котором оно закрывает себя @Гео щитом# и выполняет серию мощных подавляющих атак. Если во время действия этого состояния разрушить щит, существо будет временно парализовано. Помимо обычных @элементальных реакций#, атаки @усией и пневмой# также способны эффективно пробивать защиту протогена расщелин."
             }
         ],
         "Y": 1,
@@ -4177,12 +4177,12 @@ var _tut_2 = [
     },
     {
         "_id": 2120,
-        "N": "Large Shatterstone Breacher Primus",
-        "S": "New Entry",
+        "N": "Большой камнедробящий протоген расщелин",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_180a",
-                "D": "A strange life form that shares nothing in common with any other land-dwelling creature. In battle, it will enter a stressed state and unleash a fierce Stonefall attack while under the protection of a @Geo# shield. If the shield is broken during this period, it will cause the life form to fall into a paralyzed state. Aside from the usual methods of using @Elemental Reactions#, attacks imbued with @ousia or pneuma# can also efficiently pierce the defenses of the Breacher Primus."
+                "D": "Живое существо, не имеющее ничего общего с другими формами жизни на этой земле. В бою может перейти в особое состояние напряжения, при котором оно закрывает себя @Гео щитом# и выполняет серию мощных подавляющих атак. Если во время действия этого состояния разрушить щит, существо будет временно парализовано. Помимо обычных @элементальных реакций#, атаки @усией и пневмой# также способны эффективно пробивать защиту протогена расщелин."
             }
         ],
         "Y": 1,
@@ -4190,20 +4190,20 @@ var _tut_2 = [
     },
     {
         "_id": 2119,
-        "N": "Icewind Suite",
-        "S": "New Entry",
+        "N": "Сюита ледяного ветра",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_Nutcracker_Drop",
-                "D": "Next up are fantastical performances to be delivered by clockwork meka Coppelia and Coppelius, brought to you by Maillardet of the Fontaine Research Institute. Before you begin the challenge, you must @speak with Maillardet# and select the play you are challenging. The eventual resources claimed from the @Ley Line Blossom# after completing the challenge will also differ based on your selection."
+                "D": "Великолепный спектакль от Майарде из Исследовательского института Фонтейна, рассказывающий про механических героев Коппелию и Коппелиуса. Перед началом испытания необходимо выбрать репертуар @в разговоре с Майарде#. Набор предметов, которые произведёт @Цветок артерий земли#, будет зависеть от этого выбора."
             },
             {
                 "I": "UI_Tutorial_193a",
-                "D": "Dirge of Coppelia: The protagonist is Coppelia, a lady of the clockwork meka. At the climax of the performance, Coppelia will halt at the center of the dance floor and expose her artificed clockwork component charged with @ousia#, thereby drastically increasing the efficiency of her exertions and summoning countless whirlwinds of dirge."
+                "D": "Погребение Коппелии: Главный герой - механическая девушка Коппелия. В кульминационный момент Коппелия останавливается посреди сцены, обнажает заряженную @усией# деталь, которая повышает эффективность отдачи энергии и вызывает множество вихрей."
             },
             {
                 "I": "UI_Tutorial_193b",
-                "D": "Nemesis of Coppelius: The protagonist is Coppelius, a noble of the clockwork meka. At the climax of the performance, Coppelius will halt at the center of the dance floor and expose his artificed clockwork component charged with @pneuma#, thereby drastically increasing the efficiency of his exertions, granting him a shield, and generating three retributive Frosthearts."
+                "D": "Воздаяние Коппелиуса: Главный герой - механический аристократ Коппелиус. В кульминационный момент Коппелиус останавливается посреди сцены, обнажает заряженную @пневмой# деталь, которая значительно повышает эффективность отдачи энергии и создаёт защитный купол, а так же производит три морозных сердца воздаяния."
             }
         ],
         "Y": 1,
@@ -4211,12 +4211,12 @@ var _tut_2 = [
     },
     {
         "_id": 2118,
-        "N": "Icewind Suite: Nemesis of Coppelius",
-        "S": "New Entry",
+        "N": "Сюита ледяного ветра: Воздаяние Коппелиуса",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_193b",
-                "D": "Next up is a fantastical performance to be delivered by the clockwork meka Coppelius. At the climax of the performance, Coppelius will halt at the center of the dance floor and expose his artificed clockwork component charged with @pneuma#, thereby drastically increasing the efficiency of his exertions, granting him a shield, and generating three retributive Frosthearts. During this phase, using @ousia-imbued attacks# will effectively break his shield and overload him, thus progressing the performance."
+                "D": "Это сцена из удивительного спектакля меков Фонтейна, в которой участвует механический аристократ Коппелиус. В кульминационный момент Коппелиус останавливается посреди сцены, обнажает заряженную @пневмой# деталь, которая значительно повышает эффективность отдачи энергии и создаёт защитный купол, а так же производит три морозных сердца воздаяния. В этот момент с помощью @атаки усией# можно разрушить купол и в конечном счёте привести к перегрузке, чтобы выступление продолжилось."
             }
         ],
         "Y": 1,
@@ -4224,12 +4224,12 @@ var _tut_2 = [
     },
     {
         "_id": 2117,
-        "N": "Icewind Suite: Dirge of Coppelia",
-        "S": "New Entry",
+        "N": "Сюита ледяного ветра: Погребение Коппелии",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_193a",
-                "D": "Next up is a fantastical performance to be delivered by the clockwork meka Coppelia. At the climax of the performance, Coppelia will halt at the center of the dance floor and expose her artificed clockwork component charged with @ousia#, thereby drastically increasing the efficiency of her exertions and summoning countless whirlwinds of dirge. During this phase, using @pneuma-imbued attacks# will reduce her offensive capabilities and overload her, thus progressing the performance."
+                "D": "Это сцена из удивительного спектакля меков Фонтейна, в которой участвует механическая девушка Коппелия. В кульминационный момент Коппелия останавливается посреди сцены, обнажает заряженную @усией# деталь, которая повышает эффективность отдачи энергии и вызывает множество вихрей. В этот момент с помощью @атак пневмой# можно значительно снизить её силу и в конечном счёте привести к перегрузке, чтобы выступление продолжилось."
             }
         ],
         "Y": 1,
@@ -4237,12 +4237,12 @@ var _tut_2 = [
     },
     {
         "_id": 2107,
-        "N": "Setekh Wenut",
-        "S": "New Entry",
+        "N": "Унут Сетеха",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_169",
-                "D": "An apex predator deep in the desert that can use the power of Anemo to a certain extent, which allows it to leave the ground when in combat and enter a floating state. While floating, it can fire Windbite Bullets. If these bullets are not destroyed in time, they will be converted into a high-density curtain of such bullets. @Attacks from elements that may react with Anemo# can destroy Windbite Bullets, which will temporarily decrease the corresponding Elemental RES of the Setekh Wenut. After 2 Windbite Bullets are destroyed in succession, the Setekh Wenut will be brought down from its floating state."
+                "D": "Высший хищник, в некоторой степени владеющий силой Анемо. В бою способен отрываться от земли и парить. Когда он парит, то выпускает шары эрозии. Если их вовремя не уничтожить, они превратятся в плотную завесу шаров. @Атаки элементами, которые вступают в реакцию с Анемо#, могут уничтожить шары эрозии и на некоторое время снизить сопротивление соответствующему элементу Унута Сетеха. Если уничтожить два шара эрозии подряд, Унут Сетеха сбивается на землю."
             }
         ],
         "Y": 1,
@@ -4250,12 +4250,12 @@ var _tut_2 = [
     },
     {
         "_id": 2113,
-        "N": "Consecrated Fanged Beast",
-        "S": "New Entry",
+        "N": "Священный клыкастый зверь",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_176",
-                "D": "A predator that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Fanged Beast, dealing significant DMG and paralyzing the creature temporarily."
+                "D": "Хищник, который мутировал из-за поедания останков могущественных существ. В бою он способен принимать могущественную форму Поглощения. Некоторые его атаки выпускают энергетические блоки Поглощения. @Разрушайте эти блоки соответствующими элементальными атаками#, чтобы вобрать заключённую в них силу и высвободить её в последующих атаках по священному клыкастому зверю, нанести ему значительный урон и временно парализовать."
             }
         ],
         "Y": 1,
@@ -4263,12 +4263,12 @@ var _tut_2 = [
     },
     {
         "_id": 2112,
-        "N": "Consecrated Horned Crocodile",
-        "S": "New Entry",
+        "N": "Священный рогатый крокодил",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_175",
-                "D": "A reptile that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Horned Crocodile, dealing significant DMG and paralyzing the creature temporarily."
+                "D": "Рептилия, которая мутировала из-за поедания останков могущественных существ. В бою это существо способно принимать могущественную форму Поглощения. Некоторые его атаки выпускают энергетические блоки Поглощения. @Разрушайте эти блоки соответствующими элементальными атаками#, чтобы вобрать заключённую в них силу и высвободить её в последующих атаках по священному рогатому крокодилу, нанести ему значительный урон и временно парализовать."
             }
         ],
         "Y": 1,
@@ -4276,12 +4276,12 @@ var _tut_2 = [
     },
     {
         "_id": 2106,
-        "N": "Consecrated Flying Serpent",
-        "S": "New Entry",
+        "N": "Священный летучий змей",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_168",
-                "D": "A reptile that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Flying Serpent, dealing significant DMG and paralyzing the creature temporarily."
+                "D": "Рептилия, которая мутировала из-за поедания останков могущественных существ. В бою этот змей способен принимать могущественную форму Поглощения. Некоторые его атаки выпускают энергетические кубы Поглощения. @Разрушайте эти кубы соответствующими элементальными атаками#, чтобы вобрать заключённую в них силу и высвободить её в последующих атаках по священному летучему змею, нанести ему значительный урон и временно парализовать."
             }
         ],
         "Y": 1,
@@ -4289,12 +4289,12 @@ var _tut_2 = [
     },
     {
         "_id": 2105,
-        "N": "Consecrated Scorpion",
-        "S": "New Entry",
+        "N": "Священный скорпион",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_167",
-                "D": "An arthropod that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Scorpion, dealing significant DMG and paralyzing the creature temporarily."
+                "D": "Членистоногое, которое мутировало из-за поедания останков могущественных существ. В бою этот скорпион способен принимать могущественную форму Поглощения. Некоторые его атаки выпускают энергетические кубы Поглощения. @Разрушайте эти кубы соответствующими элементальными атаками#, чтобы вобрать заключённую в них силу и высвободить её в последующих атаках по священному скорпиону, нанести ему значительный урон и временно парализовать."
             }
         ],
         "Y": 1,
@@ -4302,12 +4302,12 @@ var _tut_2 = [
     },
     {
         "_id": 2104,
-        "N": "Consecrated Red Vulture",
-        "S": "New Entry",
+        "N": "Священный красный стервятник",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_166",
-                "D": "A scavenger bird that was warped and transformed by its consumption of the body of a mighty life-form. During combat, it will enter the powerful Phagocytic form. Some of its attacks will unleash Phagocytic Energy Blocks. @Use the corresponding elemental attacks to destroy these Energy Blocks# to absorb the power within them, which can then be unleashed when attacking the Consecrated Red Vulture, dealing significant DMG and paralyzing the creature temporarily."
+                "D": "Падальщик, который мутировал из-за поедания останков могущественных существ. В бою этот стервятник способен принимать могущественную форму Поглощения. Некоторые его атаки выпускают энергетические кубы Поглощения. @Разрушайте эти кубы соответствующими элементальными атаками#, чтобы вобрать заключённую в них силу и высвободить её в последующих атаках по священному красному стервятнику, нанести ему значительный урон и временно парализовать."
             }
         ],
         "Y": 1,
@@ -4315,12 +4315,12 @@ var _tut_2 = [
     },
     {
         "_id": 2109,
-        "N": "Eremite Floral Ring-Dancer",
-        "S": "New Entry",
+        "N": "Пустынник: Танцовщица лиственного круга",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_170",
-                "D": "This dancer may be found in one of the many scattered mercenary groups that hail from the desert. She will unleash the Spirit of Omen: Dendro Spirit-Serpent contained within her weapon to fight alongside her after taking a certain amount of damage. This will cause her to @enter an Infused Form#. If @the Spirit-Serpent is defeated#, she will enter a weakened state for a fixed amount of time thereafter."
+                "D": "Танцовщица вольной группы наёмников из пустыни. Получив определённое количество урона, она выпускает заключённого в её оружии Духа предзнаменования - Дендро духа змеи, который сражается вместе с ней, - и @принимает заряженную форму#. После @победы над духом змеи# она на определённое время переходит в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4328,12 +4328,12 @@ var _tut_2 = [
     },
     {
         "_id": 2108,
-        "N": "Eremite Scorching Loremaster",
-        "S": "New Entry",
+        "N": "Пустынник: Пылающий повествователь",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_171",
-                "D": "This oracle may be found in one of the many scattered mercenary groups that hail from the desert. She will unleash the Spirit of Omen: Pyro Scorpion contained within her body after taking a certain amount of damage. This will cause her to @enter an Infused Form#. If @the Scorpion is defeated#, she will enter a weakened state for a fixed amount of time thereafter."
+                "D": "Оракул вольной группы наёмников из пустыни. Получив определённое количество урона, она выпускает заключённого в её оружии Духа предзнаменования - Пиро скорпиона, который сражается вместе с ней, - и @принимает заряженную форму#. После @победы над скорпионом# она на определённое время переходит в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4341,12 +4341,12 @@ var _tut_2 = [
     },
     {
         "_id": 2101,
-        "N": "Eremite Stone Enchanter",
-        "S": "New Entry",
+        "N": "Пустынник: Зачарователь камней",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_146",
-                "D": "This warrior may be found in one of the many scattered mercenary groups that hail from the desert. He will unleash the Spirit of Omen: Stone Drake contained within his body to fight alongside him after taking a certain amount of damage. This will cause him to @enter an Infused Form#. If the @drake's spirit is defeated#, he will enter a weakened state for a fixed amount of time thereafter."
+                "D": "Воин вольной группы наёмников из пустыни. Получив определённое количество урона, выпускает злого духа каменного дракона, заключённого в его теле, и @принимает заряженную форму#. После @победы над злым духом каменного дракона# он на определённое время переходит в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4354,12 +4354,12 @@ var _tut_2 = [
     },
     {
         "_id": 2102,
-        "N": "Eremite Galehunter",
-        "S": "New Entry",
+        "N": "Пустынник: Охотница ветров",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_147",
-                "D": "This huntress may be found in one of the many scattered mercenary groups that hail from the desert. She will unleash the Spirit of Omen: Wind Glede contained within her body to fight alongside her after taking a certain amount of damage. This will cause her to @enter an Infused Form#. If @the Glede is defeated#, she will enter a weakened state for a fixed amount of time thereafter."
+                "D": "Охотница вольной группы наёмников из пустыни. Получив определённое количество урона, выпускает злого духа коршуна, заключённого в её теле, и @принимает заряженную форму#. После @победы над злым духом коршуна# она на определённое время переходит в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4367,12 +4367,12 @@ var _tut_2 = [
     },
     {
         "_id": 2096,
-        "N": "Eremite Daythunder",
-        "S": "New Entry",
+        "N": "Пустынник: Полуденный гром",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_141",
-                "D": "These warriors form the backbone of the many scattered mercenary groups that hail from the desert. They will unleash the ominous spirit sealed in their weapons after taking a certain amount of damage to @enter an Infused Form# that greatly boosts their combat capabilities. Once this Infused Form ends, they will enter a weakened state for a time."
+                "D": "Костяк неорганизованной группировки наёмников из пустыни. Получив определённое количество урона, выпускает злого духа, заточённого в оружии, и @принимает заряженную форму#, которая значительно усиливает его боеспособность. По завершении действия заряженной формы он на определённое время переходит в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4380,12 +4380,12 @@ var _tut_2 = [
     },
     {
         "_id": 2095,
-        "N": "Eremite Sunfrost",
-        "S": "New Entry",
+        "N": "Пустынник: Пылающий лёд",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_140",
-                "D": "These agile warriors may be found in the many scattered mercenary groups that hail from the desert. They will unleash the ominous spirit sealed in their weapons after taking a certain amount of damage to @enter an Infused Form# that greatly boosts their combat capabilities. Once this Infused Form ends, they will enter a weakened state for a time."
+                "D": "Проворный воин неорганизованной группировки наёмников из пустыни. Получив определённое количество урона, выпускает злого духа, заточённого в оружии, и @принимает заряженную форму#, которая значительно усиливает его боеспособность. По завершении действия заряженной формы он на определённое время переходит в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4393,12 +4393,12 @@ var _tut_2 = [
     },
     {
         "_id": 2094,
-        "N": "Eremite Desert Clearwater",
-        "S": "New Entry",
+        "N": "Пустынник: Родник в песках",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_139",
-                "D": "These sword-dancers may be found in the many scattered mercenary groups that hail from the desert. They will unleash the ominous spirit sealed in their weapons after taking a certain amount of damage to @enter an Infused Form# that greatly boosts their combat capabilities. Once this Infused Form ends, they will enter a weakened state for a time."
+                "D": "Мечник неорганизованной группировки наёмников из пустыни. Получив определённое количество урона, выпускает злого духа, заточённого в оружии, и @принимает заряженную форму#, которая значительно усиливает его боеспособность. По завершении действия заряженной формы он на определённое время переходит в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4406,12 +4406,12 @@ var _tut_2 = [
     },
     {
         "_id": 2091,
-        "N": "Jadeplume Terrorshroom",
-        "S": "New Entry",
+        "N": "Пернатый плесенник",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Activity_GravenBOSS_03",
-                "D": "An evolved Fungus. When it is hit by @Electro attacks# and Catalyze reactions, it will accumulate Activation. When it is hit by @Pyro attacks#, it will lose Activation progress. When it accumulates sufficient Activation, it will enter an @Activated state#. An activated Jadeplume Terrorshroom will unleash more fearsome attacks until it becomes exhausted. When it is not Activated, the Jadeplume Terrorshroom can be put into a Burning state via the use of @Pyro#, which will cause it to become Scorched. It will then spread spores around to create Fungi in an attempt to escape this status."
+                "D": "Эволюционировавший плесенник. Подвергнувшись @атаке Электро# или реакции Катализ, он накапливает Активацию. @Атаки Пиро# понижают Активацию. Накопив достаточно Активации, он перейдёт в состояние @Оживления#. Оживлённый Пернатый плесенник производит усиленные атаки, пока не утратит силы. Когда Пернатый плесенник не находится в состоянии Оживления, @Пиро# переведёт его в состояние Горения и сделает его Обожжённым. Тогда он начнёт рассеивать споры, создавая плесенников, чтобы выйти из этого состояния."
             }
         ],
         "Y": 1,
@@ -4419,12 +4419,12 @@ var _tut_2 = [
     },
     {
         "_id": 2090,
-        "N": "Fungus",
-        "S": "New Entry",
+        "N": "Плесенник",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_136",
-                "D": "A monster with basic intelligence that evolved from spores. When first hit by @Electro or Pyro attacks#, it will enter either an Activated or a Scorched state based on the elemental attack type used. Defeat this transformed fungus to obtain different types of rewards..."
+                "D": "Эволюционировавшее из спор чудовище с зачатками разума. Впервые получив удар @Электро или Пиро атаки#, в зависимости от элемента атаки оно переходит в состояние Оживления или Обожжения. Победите этого изменившегося грибного монстра, чтобы получить разные награды..."
             }
         ],
         "Y": 1,
@@ -4432,12 +4432,12 @@ var _tut_2 = [
     },
     {
         "_id": 2110,
-        "N": "Black Serpent Knight: Rockbreaker Ax",
-        "S": "New Entry",
+        "N": "Рыцарь Чёрного Змея: Крушащая камни секира",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_172",
-                "D": "This seems to have once been a trusted guard of high standing in some land who wielded the power of Geo. Its attacks become stronger and fiercer when they @hit shielded characters#, at the cost of its own health."
+                "D": "Когда-то это был высокопоставленный гвардеец, способный управлять силой Гео. @Поразив персонажа со щитом#, ценой собственного здоровья он становится сильнее и свирепее."
             }
         ],
         "Y": 1,
@@ -4445,12 +4445,12 @@ var _tut_2 = [
     },
     {
         "_id": 2088,
-        "N": "Black Serpent Knight: Windcutter",
-        "S": "New Entry",
+        "N": "Рыцарь Чёрного Змея: Разрезающий ветер",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_133",
-                "D": "This seems to have once been a trusted guard of high standing in some land who wielded the power of the winds. Its attacks become faster and stronger when they @hit shielded characters#, at the cost of its own health."
+                "D": "Когда-то это был высокопоставленный гвардеец, способный управлять силой ветра. @Поразив персонажа со щитом#, ценой собственной жизни он становится сильнее и быстрее."
             }
         ],
         "Y": 1,
@@ -4458,12 +4458,12 @@ var _tut_2 = [
     },
     {
         "_id": 2086,
-        "N": "Shadowy Husk: Defender",
-        "S": "New Entry",
+        "N": "Чёрный доспех: Гвардеец",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_132",
-                "D": "An enigmatic, pitch-black archer. It will switch weapons for a certain amount of time, deploying a shield that blocks DMG if its attacks @hit characters defended by shields#. It will gain an ATK increase during this period at the cost of its HP. The ATK increase that Shadowy Husk: Defender gains in this way can be stacked multiple times."
+                "D": "Таинственный лучник, чёрный как смоль. @Поразив персонажа со щитом#, он на некоторое время сменяет оружие и поднимает поглощающий урон щит. Также в это время ценой собственного HP он увеличивает силу своих атак. Эффект усиления атак, который таким образом получает Чёрный доспех: Гвардеец, может многократно складываться."
             }
         ],
         "Y": 1,
@@ -4471,12 +4471,12 @@ var _tut_2 = [
     },
     {
         "_id": 2085,
-        "N": "Shadowy Husk: Line Breaker",
-        "S": "New Entry",
+        "N": "Чёрный доспех: Штурмовик",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_131",
-                "D": "An enigmatic, pitch-black lancer. Its attacks will release healing waves that will continuously heal HP for itself, nearby Shadowy Husks, and Black Serpent Knights at the cost of its HP if they @hit characters defended by shields#. This HP recovery effect can be stacked multiple times."
+                "D": "Таинственный копейщик, чёрный как смоль. @Поразив персонажа со щитом#, он ценой собственного HP выпускает исцеляющую волну, которая восстанавливает HP ему, а также Чёрным доспехам и Рыцарям Чёрного Змея поблизости. Эффект восстановления HP может многократно складываться."
             }
         ],
         "Y": 1,
@@ -4484,12 +4484,12 @@ var _tut_2 = [
     },
     {
         "_id": 2084,
-        "N": "Shadowy Husk: Standard Bearer",
-        "S": "New Entry",
+        "N": "Чёрный доспех: Знаменосец",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_130",
-                "D": "An enigmatic, pitch-black standard-bearer. Its attacks will create shields for itself, nearby Shadowy Husks, and Black Serpent Knights at the cost of its HP after they @hit characters defended by shields#."
+                "D": "Таинственный знаменосец, чёрный как смоль. @Поразив персонажа со щитом#, он ценой собственного HP создаёт щиты для себя, Чёрных доспехов и Рыцарей Чёрного Змея поблизости."
             }
         ],
         "Y": 1,
@@ -4497,12 +4497,12 @@ var _tut_2 = [
     },
     {
         "_id": 2082,
-        "N": "Bolteater Bathysmal Vishap",
-        "S": "New Entry",
+        "N": "Вишап глубин: Громоглот",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_122b",
-                "D": "A predator that lies in wait within the pitch-dark watery depths. It appears to have adapted to some unknown power out in the deep seas, such that it can use elements other than Hydro... When it faces strong foes, it will use its powerful Cleansing Shower. Characters hit by this attack will @lose a certain amount of Elemental Energy#. If they do not have sufficient Elemental Energy, they will @lose HP#."
+                "D": "Хищник, таящийся в кромешной тьме. Похоже, что в морских глубинах он приспособился к какой-то неведомой силе и теперь владеет не только энергией Гидро... Столкнувшись с сильными противниками, он использует мощный Очищающий поток. Персонажи, поражённые этой атакой, @теряют определённое количество энергии#. Если у них недостаточно энергии, они @теряют HP#."
             }
         ],
         "Y": 1,
@@ -4510,12 +4510,12 @@ var _tut_2 = [
     },
     {
         "_id": 2081,
-        "N": "Rimebiter Bathysmal Vishap",
-        "S": "New Entry",
+        "N": "Вишап глубин: Ледогрыз",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_122a",
-                "D": "A predator that lies in wait within the pitch-dark watery depths. It appears to have adapted to some unknown power out in the deep seas, such that it can use elements other than Hydro... When it faces strong foes, it will use its powerful Cleansing Shower. Characters hit by this attack will @lose a certain amount of Elemental Energy#. If they do not have sufficient Elemental Energy, they will @lose HP#."
+                "D": "Хищник, таящийся в кромешной тьме. Похоже, что в морских глубинах он приспособился к какой-то неведомой силе и теперь владеет не только энергией Гидро... Столкнувшись с сильными противниками, он использует мощный Очищающий поток. Персонажи, поражённые этой атакой, @теряют определённое количество энергии#. Если у них недостаточно энергии, они @теряют HP#."
             }
         ],
         "Y": 1,
@@ -4523,12 +4523,12 @@ var _tut_2 = [
     },
     {
         "_id": 2080,
-        "N": "Primordial Bathysmal Vishap",
-        "S": "New Entry",
+        "N": "Вишап глубин: Исток",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_122c",
-                "D": "A predator that lies in wait within the pitch-dark watery depths. It appears to have adapted to some unknown power out in the deep seas, such that it can use elements other than Hydro... When it faces strong foes, it will use its powerful Cleansing Shower. Characters hit by this attack will @lose a certain amount of Elemental Energy#. If they do not have sufficient Elemental Energy, they will @lose HP#."
+                "D": "Хищник, таящийся в кромешной тьме. Похоже, что в морских глубинах он приспособился к какой-то неведомой силе и теперь владеет не только энергией Гидро... Столкнувшись с сильными противниками, он использует мощный Очищающий поток. Персонажи, поражённые этой атакой, @теряют определённое количество энергии#. Если у них недостаточно энергии, они @теряют HP#."
             }
         ],
         "Y": 1,
@@ -4536,12 +4536,12 @@ var _tut_2 = [
     },
     {
         "_id": 2060,
-        "N": "Primo Geovishap",
-        "S": "New Monster",
+        "N": "Древний геовишап",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_75b",
-                "D": "A Primo Geovishap awoken from a centuries-long slumber that can absorb different kinds of elemental power to unleash a Primordial Shower infused with Hydro, Pyro, Cryo, or Electro. If this attack hits a character protected by a @shield#, the Primo Geovishap will take some DMG in return. If @the shield's elemental type is Geo# or it @matches that of the Primordial Shower#, the amount of reflected DMG will be increased..."
+                "D": "Древний геовишап очнулся от многовекового сна. Он может поглощать разные типы элементальной энергии и обрушивать атаку Первобытный поток, заряженную элементами Гидро, Пиро, Крио или Электро. Если эта атака попадёт по персонажу, защищённому @щитом#, древний геовишап получит некоторый урон. Нанесённый урон увеличится, если элементальным типом щита окажется элемент @Гео# или если он @соответствует элементу Первобытного потока#..."
             }
         ],
         "Y": 1,
@@ -4549,12 +4549,12 @@ var _tut_2 = [
     },
     {
         "_id": 2059,
-        "N": "Geovishap",
-        "S": "New Monster",
+        "N": "Геовишап",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_75a",
-                "D": "A bulky, adult Geovishap. In one of its modes of attack, if it hits a character with a @shield# and fails to break the shield, it will be stunned for a moment by the recoil..."
+                "D": "Взрослый и сильный геовишап. В одном из режимов атаки, если он ударит по персонажу с @щитом# и не сможет его сломать, то он будет оглушён отдачей..."
             }
         ],
         "Y": 1,
@@ -4562,12 +4562,12 @@ var _tut_2 = [
     },
     {
         "_id": 2055,
-        "N": "Geovishap Hatchling",
-        "S": "New Entry",
+        "N": "Детёныш геовишапа",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_54",
-                "D": "A small and very nimble lizard hatchling. When its attacks are deflected by a character with a @shield#, it seems to be paralyzed for a moment by the recoil..."
+                "D": "Маленькая, но очень проворная ящерица. Отражение её атак с помощью @щита# на короткое время парализует её..."
             }
         ],
         "Y": 1,
@@ -4575,12 +4575,12 @@ var _tut_2 = [
     },
     {
         "_id": 2097,
-        "N": "Electro Regisvine",
-        "S": "New Entry",
+        "N": "Электро папоротник",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_142",
-                "D": "A predatory plant in the same vein as the Cryo and Pyro Regisvines, this creature can create an organ that resembles @Electro Cores# at its roots or corolla. When this type of organ starts to shift, its state will change, condensing into either a Waxing Stamen or a Waning Stamen. When the two types of stamens are present at the same time, they will @attract one another and then unleash a powerful electrical explosion when they make contact#. Destroying these stamens quickly is key to an easier battle experience."
+                "D": "Хищное растение, подобное Крио папоротнику и Пиро орхидее. Способно создавать орган, напоминающий @Электро ядро#, на корнях или венчике. При перемещении состояние этого органа изменится, и он превратится в Тычинку прибывания или Тычинку убывания. Когда тычинки обоих типов существуют одновременно, они @притягиваются друг к другу и при соприкосновении вызывают мощный электрический взрыв#. Разрушьте их, и сражаться станет несколько легче."
             }
         ],
         "Y": 1,
@@ -4588,12 +4588,12 @@ var _tut_2 = [
     },
     {
         "_id": 2053,
-        "N": "Cryo Regisvine",
-        "S": "New Entry",
+        "N": "Крио папоротник",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_52",
-                "D": "Carnivorous plants that use the alluring appearance of their flowers to deceive their prey. Their vine-like stalks are surprisingly tough to cut through. Perhaps the organ shaped like a @Cryo core# growing near their roots could be the key to defeating them..."
+                "D": "Плотоядное растение, которое заманивает жертву своей внешней красотой. Его отростки в форме лозы на удивление трудно режутся. Возможно, ключом к победе над ним является @Крио ядро#, растущее у корней рядом с основанием..."
             }
         ],
         "Y": 1,
@@ -4601,12 +4601,12 @@ var _tut_2 = [
     },
     {
         "_id": 2054,
-        "N": "Pyro Regisvine",
-        "S": "New Entry",
+        "N": "Пиро орхидея",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_53",
-                "D": "Massive elemental plants that grow deep underground. They use their brightly colored flowers to lure in their prey, attacking anyone that treads too closely. Perhaps the fruit that appears like a @Pyro core# growing near their roots could be an effective means of dealing damage..."
+                "D": "Огромное элементальное растение, которое растёт глубоко под землёй. Оно заманивает своих жертв пёстрым цветком, а затем атакует любого, кто подходит слишком близко. Возможно, с ним можно справиться быстрее, если атаковать похожее на фрукт @Пиро ядро#, которое растёт у корней рядом с основанием..."
             }
         ],
         "Y": 1,
@@ -4614,12 +4614,12 @@ var _tut_2 = [
     },
     {
         "_id": 2100,
-        "N": "Algorithm of Semi-Intransient Matrix of Overseer Network",
-        "S": "New Entry",
+        "N": "Алгоритм полуизвечной матрицы оператора наблюдения",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_145",
-                "D": "This ancient aggregation of machinery hails from the desert and has quirks that modern-day civilizations cannot comprehend. In battle, the Algorithm of Semi-Intransient Matrix of Overseer Network will fire its components out while its core enters an \"invisible\" state that hides it and increases its RES. @Use Catalyze reactions to strike this core, or use Electro attacks on it during such times as the fired components have been destroyed and need to recover# to cancel this invisibility and cause the core to be immobilized due to overclocking. If you fail to cancel the core's invisibility for too long, the Algorithm of Semi-Intransient Matrix of Overseer Network will begin to display its power by using a mighty overclocked attack..."
+                "D": "Объединение древних механизмов пустыни, характеристики которого современной цивилизации не постичь. В бою Алгоритм полуизвечной матрицы оператора наблюдения стреляет своими частями, а его ядро переходит в состояние «невидимости», при котором Алгоритм становится невидимым и получает сопротивление урону. @Поражайте ядро реакцией Катализ или наносите Электро атаки в период восстановления после уничтожения частей#, чтобы прервать невидимость Алгоритма полуизвечной матрицы оператора наблюдения и во время перегрузки парализовать его. Если своевременно не вывести его из состояния невидимости, то он совершит мощную перегрузочную атаку..."
             }
         ],
         "Y": 1,
@@ -4627,12 +4627,12 @@ var _tut_2 = [
     },
     {
         "_id": 2099,
-        "N": "Primal Construct",
-        "S": "New Entry",
+        "N": "Первозданная конструкция",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_144",
-                "D": "These ancient machines, which come from the desert, are quite distinct from the Ruin Machines. In combat, these Primal Constructs will fire their components out while their cores enter an \"invisible\" state that hides them and increases their RES. @Use Catalyze reactions to strike these cores or use Electro attacks on them during such times as the fired components have been destroyed and need to recover# to cancel this invisibility and cause the cores to be immobilized due to excessive overclocking."
+                "D": "Древний механизм пустыни, который совсем не похож на своих руинных собратьев. В бою первозданная конструкция стреляет своими частями, а её ядро переходит в состояние «невидимости», в котором она становится невидимой и получает сопротивление урону. @Поражайте ядро реакцией Катализ или наносите Электро атаки в период восстановления после уничтожения частей#, чтобы прервать невидимость первозданной конструкции и во время перегрузки парализовать её."
             }
         ],
         "Y": 1,
@@ -4640,12 +4640,12 @@ var _tut_2 = [
     },
     {
         "_id": 2098,
-        "N": "Aeonblight Drake",
-        "S": "New Entry",
+        "N": "Дракон вечных бедствий",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_143",
-                "D": "A ruin machine that can absorb energy and hurl it back as an attack. This machine has even greater abilities than the Ruin Drake, being able to attack from the air and on the ground. The Aeonblight Drake can periodically release a dangerous torrent of energy and increase its own Elemental RES against the previous main type of Elemental DMG it has suffered. Under various circumstances, the @cores# all over its body will be exposed. Take such opportunities to attack those cores, and you may be able to immobilize this creature and @remove its Elemental RES boost#. Whenever this creature recovers from paralysis, it will switch between aerial and ground-attack forms."
+                "D": "Руинный механизм, способный поглощать энергию и атаковать ею. Он ещё сильнее дракона руин и способен атаковать как в воздухе, так и на земле. Дракон вечных бедствий периодически выпускает поток опасной энергии и повышает своё элементальное сопротивление в зависимости от основного типа элемента полученного им урона. В некоторых состояниях открываются @ядра# по всему его телу. Воспользуйтесь этой возможностью и атакуйте ядра, чтобы парализовать чудовище и @устранить его усиление сопротивления элементам#. Выйдя из парализованного состояния, он начнёт переключаться между воздушной и наземной формами."
             }
         ],
         "Y": 1,
@@ -4653,12 +4653,12 @@ var _tut_2 = [
     },
     {
         "_id": 2093,
-        "N": "Ruin Drake: Skywatch",
-        "S": "New Entry",
+        "N": "Дракон руин: Страж небес",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_138",
-                "D": "A ruin machine that can absorb energy and hurl it back as an attack. The Ruin Drake: Skywatch can periodically release a dangerous torrent of energy and increase its own Elemental RES against the previous main type of Elemental DMG it suffered. Under various circumstances, the @cores# all over its body will be exposed. Take this opportunity to attack those cores, and you may be able to immobilize this creature and undo its Elemental RES boost..."
+                "D": "Руинный механизм, способный поглощать энергию и атаковать ею. Дракон руин: Страж небес периодически выпускает поток опасной энергии и повышает своё элементальное сопротивление в зависимости от основного типа элемента полученного им урона. В некоторых состояниях открываются @ядра# по всему его телу. Воспользуйтесь этой возможностью и атакуйте ядра, чтобы парализовать чудовище и устранить его усиление сопротивления элементам..."
             }
         ],
         "Y": 1,
@@ -4666,12 +4666,12 @@ var _tut_2 = [
     },
     {
         "_id": 2092,
-        "N": "Ruin Drake: Earthguard",
-        "S": "New Entry",
+        "N": "Дракон руин: Страж земли",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_137",
-                "D": "A ruin machine that can absorb energy and hurl it back as an attack. The Ruin Drake: Earthguard can periodically release a dangerous torrent of energy and increase its own Elemental RES against the previous main type of Elemental DMG it suffered. When it is preparing to unleash this energy torrent or when it is preparing for a special sprint attack, the @core# on its head will be exposed... Take this opportunity to attack the core, and you may be able to immobilize this creature and undo its Elemental RES boost..."
+                "D": "Руинный механизм, способный поглощать энергию и атаковать ею. Дракон руин: Страж земли периодически выпускает поток опасной энергии и повышает своё элементальное сопротивление в зависимости от основного типа элемента полученного им урона. Готовясь выпустить поток энергии или выполнить особую атаку в спринте, он обнажает @ядро# на голове. Воспользуйтесь этой возможностью и атакуйте ядро, чтобы парализовать чудовище и устранить его усиление сопротивления элементам..."
             }
         ],
         "Y": 1,
@@ -4679,16 +4679,16 @@ var _tut_2 = [
     },
     {
         "_id": 2087,
-        "N": "Ruin Serpent",
-        "S": "New Entry",
+        "N": "Змей руин",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_134",
-                "D": "A bizarrely-shaped Ruin Machine. It will create Oozing Concretions in battle and will attempt to draw power from them under certain circumstances, which will allow it to unleash devastating attacks."
+                "D": "Руинный механизм причудливой формы. Во время битвы он создаёт грязевые скважины и в определённых состояниях черпает из них энергию, чтобы наносить мощные разрушительные удары."
             },
             {
                 "I": "UI_Tutorial_134",
-                "D": "Use the Blooming Light from your Lumenstone Adjuvant to @destroy the Oozing Concretions feeding power to the Ruin Serpent# to knock it out of this state and cause the energy cores on its body to cease functioning. Once 4 such cores malfunction, the Ruin Serpent will enter a weakened state."
+                "D": "Используйте Чистое сияние Адъюванта светоносного камня, чтобы @уничтожить грязевые скважины, питающие Змея руин энергией#, прервать это состояние и вывести энергетические ядра на его теле из строя. Когда четыре таких ядра станут неисправны, Змей руин перейдёт в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4696,12 +4696,12 @@ var _tut_2 = [
     },
     {
         "_id": 2066,
-        "N": "Perpetual Mechanical Array",
-        "S": "New Entry",
+        "N": "Бесконечный механический массив",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_94",
-                "D": "A mysterious ruin machine that can reconfigure itself into various forms. In battle, the Perpetual Mechanical Array will enter the Absolute Defense state, in which it splits and summons several different kinds of Ruin Sentinels. After @defeating the enhanced Ruin Sentinels#, Absolute Defense state will be removed and it will enter a weakened state."
+                "D": "Таинственный руинный механизм, который может изменять свою конфигурацию и принимать различные формы. В бою бесконечный механический массив входит в состояние Абсолютной защиты, в котором он разделяется и вызывает несколько различных видов Часовых руин. После @победы над усиленными Часовыми руин#, состояние Абсолютной Защиты исчезнет, и он перейдёт в ослабленное состояние."
             }
         ],
         "Y": 1,
@@ -4709,12 +4709,12 @@ var _tut_2 = [
     },
     {
         "_id": 2058,
-        "N": "Ruin Grader",
-        "S": "New Entry",
+        "N": "Руинный молотильщик",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_Monster_02",
-                "D": "While performing certain attacks, the Ruin Grader will expose the @cores# on its head and feet. If you can take advantage of that and promptly attack its cores, defeating it should be much easier."
+                "D": "Выполняя некоторые атаки, руинный молотильщик обнажает свои @ядра# на голове и ногах. Если вы не упустите момент и быстро атакуете его ядра, победа над руинным молотильщиком не составит особого труда."
             }
         ],
         "Y": 1,
@@ -4722,12 +4722,12 @@ var _tut_2 = [
     },
     {
         "_id": 2039,
-        "N": "Ruin Hunter",
-        "S": "New Entry",
+        "N": "Руинный охотник",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Formathr_None_Tutorial01",
-                "D": "A formidable mechanical being found in the ruins. When suspended in mid-air, it is highly dangerous — but also exposes the @core on its head#."
+                "D": "Могучее механическое создание, которое обитает в руинах. Он особо опасен, когда парит в воздухе, но именно тогда и открывается его @головное ядро#."
             }
         ],
         "Y": 1,
@@ -4735,12 +4735,12 @@ var _tut_2 = [
     },
     {
         "_id": 2035,
-        "N": "Ruin Guard",
-        "S": "New Entry",
+        "N": "Страж руин",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Defender_None_01_Tutorial01",
-                "D": "The key weak spots are where the @core# is exposed on the head and the back. Try to hit one of them."
+                "D": "Уязвимые места стража руин - это его голова и незащищённое @ядро# на спине. Если по нему попасть..."
             }
         ],
         "Y": 1,
@@ -4748,12 +4748,12 @@ var _tut_2 = [
     },
     {
         "_id": 2064,
-        "N": "Mirror Maiden",
-        "S": "New Entry",
+        "N": "Зеркальная дева Фатуи",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_92",
-                "D": "A Fatui Maiden who wields a water mirror in combat. Some attacks @apply the Refraction status to character#. When nearby characters are affected by Refraction, she enters the Polarization state, in which she is stronger."
+                "D": "Дева Фатуи, которая в бою использует водное зеркало. Некоторые атаки @накладывают на персонажа метку Преломление#. Когда близлежащие персонажи попадают под действие Преломления, она входит в особое состояние и становится сильнее."
             }
         ],
         "Y": 1,
@@ -4761,12 +4761,12 @@ var _tut_2 = [
     },
     {
         "_id": 2050,
-        "N": "Fatui Skirmisher - Geochanter Bracer",
-        "S": "New Entry",
+        "N": "Застрельщик Фатуи: Гео заклинатель",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_50",
-                "D": "Fatui Skirmishers that wield staffs to manipulate Geo energy and summon crystallized shields. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Geo# could make quick work of their buff..."
+                "D": "Застрельщик Фатуи, вооружённый посохом, позволяющим ему управлять энергией Гео и призывать кристаллический щит. Он может получить усиление своих @элементальных характеристик#. Возможно, использование @элемента, входящего в реакцию с Гео#, поможет быстрее его ослабить..."
             }
         ],
         "Y": 1,
@@ -4774,12 +4774,12 @@ var _tut_2 = [
     },
     {
         "_id": 2047,
-        "N": "Fatui Skirmisher - Cryogunner Legionnaire",
-        "S": "New Entry",
+        "N": "Застрельщик Фатуи: Крио бомбардир",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_47",
-                "D": "Fatui Skirmishers that shoot Cryo projectiles in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Cryo# could make quick work of their buff..."
+                "D": "Застрельщик Фатуи, стреляющий Крио снарядами в бою. Он может получить усиление своих @элементальных характеристик#. Возможно, использование @элемента, входящего в реакцию с Крио#, поможет быстрее его ослабить..."
             }
         ],
         "Y": 1,
@@ -4787,12 +4787,12 @@ var _tut_2 = [
     },
     {
         "_id": 2049,
-        "N": "Fatui Skirmisher - Electrohammer Vanguard",
-        "S": "New Entry",
+        "N": "Застрельщик Фатуи: Электро молотобоец",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_49",
-                "D": "Fatui Skirmishers that wield a hammer flowing with Electro energy in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Electro# could make quick work of their buff..."
+                "D": "Застрельщик Фатуи, вооружённый молотом, заряженным энергией Электро. Он может получить усиление своих @элементальных характеристик#. Возможно, использование @элемента, входящего в реакцию с Электро#, поможет быстрее его ослабить..."
             }
         ],
         "Y": 1,
@@ -4800,12 +4800,12 @@ var _tut_2 = [
     },
     {
         "_id": 2051,
-        "N": "Fatui Skirmisher - Anemoboxer Vanguard",
-        "S": "New Entry",
+        "N": "Застрельщик Фатуи: Анемо борец",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_55",
-                "D": "Fatui Skirmishers that manipulate Anemo energy to support fellow Fatui in battle. They use restorative Anemo powers on weakened allied skirmishers who've lost their @elemental buffs#, allowing them to quickly jump back into the fray."
+                "D": "Застрельщик Фатуи, использующий энергию Анемо для помощи своим товарищам на поле боя. С помощью силы Анемо он может восстановить утраченное усиление @элементальных характеристик# других застрельщиков и быстро поставить их на ноги для продолжения боя."
             }
         ],
         "Y": 1,
@@ -4813,12 +4813,12 @@ var _tut_2 = [
     },
     {
         "_id": 2048,
-        "N": "Fatui Skirmisher - Hydrogunner Legionnaire",
-        "S": "New Entry",
+        "N": "Застрельщик Фатуи: Гидро бомбардир",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_48",
-                "D": "Fatui Skirmishers that shoot Hydro projectiles in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Hydro# could make quick work of their buff..."
+                "D": "Застрельщик Фатуи, стреляющий Гидро снарядами в бою. Он может получить усиление своих @элементальных характеристик#. Возможно, использование @элемента, входящего в реакцию с Гидро#, поможет быстрее его ослабить..."
             }
         ],
         "Y": 1,
@@ -4826,12 +4826,12 @@ var _tut_2 = [
     },
     {
         "_id": 2052,
-        "N": "Fatui Skirmisher - Pyroslinger Bracer",
-        "S": "New Entry",
+        "N": "Застрельщик Фатуи: Пиро мушкетёр",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_51",
-                "D": "Fatui Skirmishers that shoot Pyro projectiles in battle. They receive some kind of @elemental buff#. Perhaps using @an element that reacts with Pyro# could make quick work of their buff..."
+                "D": "Застрельщик Фатуи, стреляющий Пиро пулями в бою. Он может получить усиление своих @элементальных характеристик#. Возможно, использование @элемента, входящего в реакцию с Пиро#, поможет быстрее его ослабить..."
             }
         ],
         "Y": 1,
@@ -4839,12 +4839,12 @@ var _tut_2 = [
     },
     {
         "_id": 2076,
-        "N": "Golden Wolflord",
-        "S": "New Entry",
+        "N": "Золотой волчий вожак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_119",
-                "D": "The king of the Riftwolves. The Golden Wolflord's attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to continuously lose HP. In combat, the Wolflord will summon Rifthound Skulls to provide it with a shield. It can also enter the Elemental Devourer state, which will decrease its Geo RES and increase its offensive capabilities. Attack the Rifthound Skulls with @Geo DMG# to destroy the Golden Wolflord's shields swiftly."
+                "D": "Повелитель волков Разрыва. Атаки Золотого волчьего вожака могут накладывать статус Разложения, от которого все персонажи в отряде постоянно теряют HP. В бою Золотой волчий вожак призывает матёрых псов Разрыва, которые прикрывают его защитным куполом. Золотой волчий вожак также входит в состояние Пожирателя элементов, при этом у него снижается сопротивление элементу Гео и увеличивается сила атаки. Атакуйте матёрых псов Разрыва с помощью @Гео атак#, чтобы уничтожить щиты Золотого волчьего вожака."
             }
         ],
         "Y": 1,
@@ -4852,12 +4852,12 @@ var _tut_2 = [
     },
     {
         "_id": 2075,
-        "N": "Thundercraven Rifthound",
-        "S": "New Entry",
+        "N": "Гончая Разрыва: Громоед",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_110b",
-                "D": "This is the mature form of a Rifthound Whelp... or so it would seem. However, these monsters do not have natural life cycles, and their growth remains a mystery. The Rifthound attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthounds will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
+                "D": "Повзрослевший щенок Разрыва... по крайней мере, так выглядит. Проходят эти монстры через процесс взросления или нет, до сих пор остаётся загадкой. Атаки гончей Разрыва могут накладывать несколько уровней эффекта Разложение, от которого все персонажи в отряде @постоянно теряют HP#. Кроме того, под воздействием атаки соответствующего элемента гончая Разрыва впадает в состояние Пожирателя элементов, в котором она @становится очень свирепой, но при этом её сопротивление к соответствующему элементу понижается.#"
             }
         ],
         "Y": 1,
@@ -4865,12 +4865,12 @@ var _tut_2 = [
     },
     {
         "_id": 2074,
-        "N": "Rockfond Rifthound",
-        "S": "New Entry",
+        "N": "Гончая Разрыва: Камнегрыз",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_109b",
-                "D": "This is the mature form of a Rifthound Whelp... or so it would seem. However, these monsters do not have natural life cycles, and their growth remains a mystery. The Rifthound attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthounds will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
+                "D": "Повзрослевший щенок Разрыва... по крайней мере, так выглядит. Проходят эти монстры через процесс взросления или нет, до сих пор остаётся загадкой. Атаки гончей Разрыва могут накладывать несколько уровней эффекта Разложение, от которого все персонажи в отряде @постоянно теряют HP#. Кроме того, под воздействием атаки соответствующего элемента гончая Разрыва впадает в состояние Пожирателя элементов, в котором она @становится очень свирепой, но при этом её сопротивление к соответствующему элементу понижается.#"
             }
         ],
         "Y": 1,
@@ -4878,12 +4878,12 @@ var _tut_2 = [
     },
     {
         "_id": 2073,
-        "N": "Thundercraven Rifthound Whelp",
-        "S": "New Entry",
+        "N": "Щенок Разрыва: Громоед",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_110a",
-                "D": "A monster from another world that has the power to corrode material. The Rifthound Whelp's attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthound Whelps will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
+                "D": "Монстр из другого мира, который обладает силой разложения. Атаки щенка Разрыва могут накладывать статус Разложение, от которого все персонажи в отряде @постоянно теряют HP#. Кроме того, под воздействием атаки соответствующего элемента щенок Разрыва впадает в состояние Пожирателя элементов, в котором он @становится очень свирепым, но при этом его сопротивление к соответствующему элементу понижается.#"
             }
         ],
         "Y": 1,
@@ -4891,12 +4891,12 @@ var _tut_2 = [
     },
     {
         "_id": 2072,
-        "N": "Rockfond Rifthound Whelp",
-        "S": "New Entry",
+        "N": "Щенок Разрыва: Камнегрыз",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_109a",
-                "D": "A monster from another world that has the power to corrode material. The Rifthound Whelp's attacks can apply stacks of the \"Corrosion\" status, which will cause all characters in the party to @continually lose HP#. Additionally, when they take elemental damage from their respective element, Rifthound Whelps will enter an Elemental Devourer state that will allow them @to fight more fiercely at the cost of lessened RES to that particular element#."
+                "D": "Монстр из другого мира, который обладает силой разложения. Атаки щенка Разрыва могут накладывать статус Разложение, от которого все персонажи в отряде @постоянно теряют HP#. Кроме того, под воздействием атаки соответствующего элемента щенок Разрыва впадает в состояние Пожирателя элементов, в котором он @становится очень свирепым, но при этом его сопротивление к соответствующему элементу понижается.#"
             }
         ],
         "Y": 1,
@@ -4904,12 +4904,12 @@ var _tut_2 = [
     },
     {
         "_id": 2116,
-        "N": "Iniquitous Baptist",
-        "S": "New Entry",
+        "N": "Чудовищный креститель",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_179",
-                "D": "A creature of the Abyss Order that can manipulate multiple elements at once and use shields of the corresponding elements to defend against damage. In battle, it will create Elemental Rings, through which it will channel a powerful attack. Use Reactions to destroy all the Rings to prevent the oncoming catastrophe."
+                "D": "Существо Бездны, которое может управлять несколькими стихиями одновременно и защищается от урона защитным куполом соответствующих элементов. В бою оно создаёт элементальные кольца, через которые направляет мощные атаки. Используйте элементальные реакции, чтобы уничтожить все кольца и предотвратить катастрофу."
             }
         ],
         "Y": 1,
@@ -4917,12 +4917,12 @@ var _tut_2 = [
     },
     {
         "_id": 2111,
-        "N": "Abyss Herald: Frost Fall",
-        "S": "New Entry",
+        "N": "Вестник Бездны: Наступление хлада",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_173",
-                "D": "An Abyss Order monster that uses a dark power to command ice and frost in battle. Some of its attacks @decrease the Stamina of characters# while dealing DMG against them."
+                "D": "Чудовище из ордена Бездны, которое использует тёмную силу, чтобы управлять льдом и морозом в бою. Когда его некоторые атаки наносят урон персонажу, они @снижают его выносливость#."
             }
         ],
         "Y": 1,
@@ -4930,12 +4930,12 @@ var _tut_2 = [
     },
     {
         "_id": 2062,
-        "N": "Abyss Lector: Violet Lightning",
-        "S": "New Entry",
+        "N": "Чтец Бездны: Пурпурная молния",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_85b",
-                "D": "A creature of the Abyss Order that calls upon thunder and lightning in praise of the darkness. It possesses some ability to disrupt elemental powers, and some of its attacks will @drain characters' Elemental Energy# when dealing DMG to them."
+                "D": "Чудовище из ордена Бездны, возносящее хвалу тьме и обуздавшее силы Электро. Он обладает некоторой способностью рассеивать элементальную энергию. Когда его атаки наносят урон персонажу, они @иссушают элементальную энергию персонажа#."
             }
         ],
         "Y": 1,
@@ -4943,12 +4943,12 @@ var _tut_2 = [
     },
     {
         "_id": 2083,
-        "N": "Abyss Lector: Fathomless Flames",
-        "S": "New Entry",
+        "N": "Чтец Бездны: Пламя бездны",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_123a",
-                "D": "A monster of the Abyss Order who sings of the warmth of the dark flames.<br>Some of its attacks will apply the brand of the abyssal flame when they deal DMG to characters. These brands will explode after a short while, causing the whole party to @lose large amounts of HP#. You may be able to use Shields to prevent the brand from being applied. Your active character can succumb to HP loss resulting from the brands' explosions.<br>When the Abyss Lector: Fathomless Flames enters a state where it is defended by a shield of abyssal fire, @destroy its Darkfire Furnace to deplete its shield more easily#."
+                "D": "Монстр ордена Бездны, который тихим голосом возносит хвалу тёмному пламени.<br>Некоторые его атаки при нанесении урона персонажам оставляют клейма пламени Бездны. Эти клейма через некоторое время взрываются, @отнимая большое количество HP# у всех персонажей в отряде. Предотвратить наложение клейма можно с помощью щита. Активный персонаж при взрыве клейма может лишиться всего HP и потерять сознание.<br>Когда Чтец Бездны: Пламя бездны входит в защищённое щитом пламени бездны состояние, @уничтожьте его очаг тёмного пламени, чтобы быстрее сломать щит#."
             }
         ],
         "Y": 1,
@@ -4956,12 +4956,12 @@ var _tut_2 = [
     },
     {
         "_id": 2061,
-        "N": "Abyss Herald: Wicked Torrents",
-        "S": "New Entry",
+        "N": "Вестник Бездны: Злые течения",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_85a",
-                "D": "An Abyss Order monster that uses a dark power to command warped torrents in battle. Some of its attacks @increase the CD of characters' skills if they are currently in cooldown#."
+                "D": "Чудовище из Ордена Бездны, которое использует тёмную силу, чтобы управлять переплетёнными потоками в бою. Когда его атаки наносят урон персонажу, они @продлевают перезарядку навыков#."
             }
         ],
         "Y": 1,
@@ -4969,12 +4969,12 @@ var _tut_2 = [
     },
     {
         "_id": 2033,
-        "N": "Cryo Abyss Mage",
-        "S": "New Entry",
+        "N": "Крио маг Бездны",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Abyss_Ice_01_Tutorial01",
-                "D": "Uses a @Cryo shield# to protect itself. Perhaps you can break down its defenses with Pyro or other @Elemental Attacks that react with Cryo#."
+                "D": "Защищён @Крио щитом#. Возможно, получится пробиться через его защиту с помощью @Пиро атак# и других элементальных реакций..."
             }
         ],
         "Y": 1,
@@ -4982,12 +4982,12 @@ var _tut_2 = [
     },
     {
         "_id": 2034,
-        "N": "Hydro Abyss Mage",
-        "S": "New Entry",
+        "N": "Гидро маг Бездны",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Abyss_Water_01_Tutorial01",
-                "D": "Uses a @Hydro shield# to protect itself. Perhaps you can break down its defenses with Cryo or other @Elemental Attacks that react with Hydro#."
+                "D": "Защищён @Гидро щитом#. Возможно, получится пробиться через его защиту с помощью @Крио атак# и других элементальных реакций..."
             }
         ],
         "Y": 1,
@@ -4995,12 +4995,12 @@ var _tut_2 = [
     },
     {
         "_id": 2032,
-        "N": "Pyro Abyss Mage",
-        "S": "New Entry",
+        "N": "Пиро маг Бездны",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Abyss_Fire_01_Tutorial01",
-                "D": "Uses a @Pyro shield# to protect itself. Perhaps you can break down its defenses with Electro or other @Elemental Attacks that react with Pyro#."
+                "D": "Защищён @Пиро щитом#. Возможно, получится пробиться через его защиту с помощью @Электро атак# и других элементальных реакций..."
             }
         ],
         "Y": 1,
@@ -5008,12 +5008,12 @@ var _tut_2 = [
     },
     {
         "_id": 2115,
-        "N": "Hydro Hilichurl Rogue",
-        "S": "New Entry",
+        "N": "Гидро хиличурл-изгой",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_178",
-                "D": "A mysterious hilichurl warrior that can manipulate Hydro to a certain degree. Such hilichurls will use Hydro Slimes in battle to launch Mist Bubbles. Burst these Hydro Slimes to cause their effects to rebound on the Rogues."
+                "D": "Таинственный воин хиличурлов, в некоторой мере овладевший силой Гидро. В бою такие хиличурлы пускают Туманные пузыри, используя Гидро слаймов. Своевременно взрывайте Гидро слаймов, и их эффект сработает против самих хиличурлов."
             }
         ],
         "Y": 1,
@@ -5021,12 +5021,12 @@ var _tut_2 = [
     },
     {
         "_id": 2114,
-        "N": "Anemo Hilichurl Rogue",
-        "S": "New Entry",
+        "N": "Анемо хиличурл-изгой",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_177",
-                "D": "A mysterious hilichurl warrior that can manipulate Anemo to a certain degree. In battle, such hilichurls will enter a hovering state with the aid of Anemo Slimes. Attack these Anemo Slimes to shoot the Rogues down."
+                "D": "Таинственный воин хиличурлов, в некоторой мере овладевший силой Анемо. В бою он способен парить с помощью Анемо слаймов. Атакуйте надувшихся Анемо слаймов, чтобы сбить его на землю."
             }
         ],
         "Y": 1,
@@ -5034,12 +5034,12 @@ var _tut_2 = [
     },
     {
         "_id": 2046,
-        "N": "Geo Samachurl",
-        "S": "New Entry",
+        "N": "Гео шамачурл",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Shaman_Rock_01_Tutorial01",
-                "D": "Uses Geo attributes to form a solid stone pillar to separate itself from harm. The stone pillar can be destroyed with heavy @Geo attacks#, @Claymore attacks#, or strong @explosions#. If you can defeat it swiftly, its magical power will also vanish."
+                "D": "Чтобы защитить себя от угрозы, с помощью Гео создаёт каменную колонну. Используйте @элемент Гео#, атаки @двуручным оружием# и мощные @взрывы#, чтобы разбить её. Если вы одолеете Гео шамачурла достаточно быстро, его каменная колонна исчезнет вместе с ним."
             }
         ],
         "Y": 1,
@@ -5047,12 +5047,12 @@ var _tut_2 = [
     },
     {
         "_id": 2057,
-        "N": "Ice Shieldwall Mitachurl",
-        "S": "New Entry",
+        "N": "Митачурл с ледяным щитом",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_DragonspineTutorial_Monster_01",
-                "D": "A mitachurl that uses a Cryo shield to protect itself. @Its shield will regenerate in Subzero Climate#. Attack with Pyro or other @elements that can react with Cryo# to crush its defenses."
+                "D": "Митачурлы, использующие для своей защиты ледяные щиты. @В холодном климате их щиты могут восстанавливаться#. Использование Пиро элемента или других атак, вызывающих реакции с Крио, может с лёгкостью разрушить ледяной щит и оставить митачурла без защиты."
             }
         ],
         "Y": 1,
@@ -5060,12 +5060,12 @@ var _tut_2 = [
     },
     {
         "_id": 2043,
-        "N": "Rock Shieldwall Mitachurl",
-        "S": "New Entry",
+        "N": "Митачурл с каменным щитом",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Brute_None_RockShield_Tutorial01",
-                "D": "Protects itself using a shield with Geo attributes (unlike the shields wielded by Wooden Shieldwall Mitachurls). Use heavy attacks such as @Geo Elemental Attacks#, @Claymores#, and @Overloaded# to break the shield."
+                "D": "В отличие от митачурлов с деревянными щитами, этот защищается каменным щитом. Возможно, получится пробиться через его защиту с помощью @Гео элемента# и @атак двуручным оружием#. Ну или просто @подорвать#."
             }
         ],
         "Y": 1,
@@ -5073,12 +5073,12 @@ var _tut_2 = [
     },
     {
         "_id": 2027,
-        "N": "Wooden Shieldwall Mitachurl",
-        "S": "New Entry",
+        "N": "Митачурл с деревянным щитом",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Brute_None_Shield_Tutorial01",
-                "D": "Wards off attacks using a large wooden shield, which is comprised of @Dendro#. Maybe there's a way to @set it on fire#."
+                "D": "Закрывается от атак огромным деревянным щитом. А что, если его @поджечь#?"
             }
         ],
         "Y": 1,
@@ -5086,12 +5086,12 @@ var _tut_2 = [
     },
     {
         "_id": 2042,
-        "N": "Rock Shield Hilichurl Guard",
-        "S": "New Entry",
+        "N": "Хиличурл с каменным щитом",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Hili_None_01_RockShield_Tutorial01",
-                "D": "Protects itself using a shield with Geo attributes (unlike the shields wielded by Wooden Shield Hilichurl Guards). Use heavy attacks such as @Geo Elemental Attacks#, @Claymores#, and @Overloaded# to break the shield."
+                "D": "В отличие от хиличурлов с деревянными щитами, этот защищается каменным щитом. Возможно, получится пробиться через его защиту с помощью @элемента Гео# и атак @двуручным оружием#. Ну или просто @подорвать#."
             }
         ],
         "Y": 1,
@@ -5099,12 +5099,12 @@ var _tut_2 = [
     },
     {
         "_id": 2019,
-        "N": "Wooden Shield Hilichurl Guard",
-        "S": "New Entry",
+        "N": "Хиличурл с деревянным щитом",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Hili_None_01_Shield_Tutorial01",
-                "D": "Wards off attacks using a wooden shield, which is comprised of @Dendro#. Maybe there's a way to @set it on fire#."
+                "D": "Закрывается от атак деревянным щитом. А что, если его @поджечь#?"
             }
         ],
         "Y": 1,
@@ -5112,12 +5112,12 @@ var _tut_2 = [
     },
     {
         "_id": 2070,
-        "N": "Geo Specter",
-        "S": "New Entry",
+        "N": "Гео призрак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_105a",
-                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
+                "D": "Высокая концентрация элементов привела к появлению этого парящего существа. @Когда призрак получает серьёзный однократный урон, он накапливает Ярость#. Если призрак набирает максимум Ярости, он становится больше и сильнее, и взрывается после поражения."
             }
         ],
         "Y": 1,
@@ -5125,12 +5125,12 @@ var _tut_2 = [
     },
     {
         "_id": 2077,
-        "N": "Cryo Specter",
-        "S": "New Entry",
+        "N": "Крио призрак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_121b",
-                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
+                "D": "Высокая концентрация элементов привела к появлению этого парящего существа. @Когда призрак получает серьёзный однократный урон, он накапливает Ярость#. Если призрак набирает максимум Ярости, он становится больше и сильнее и взрывается после поражения."
             }
         ],
         "Y": 1,
@@ -5138,12 +5138,12 @@ var _tut_2 = [
     },
     {
         "_id": 2089,
-        "N": "Dendro Specter",
-        "S": "New Entry",
+        "N": "Дендро призрак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_135",
-                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
+                "D": "Высокая концентрация элементов привела к появлению этого парящего существа. @Когда призрак получает серьёзный однократный урон, он накапливает Ярость#. Если призрак набирает максимум Ярости, он становится больше и сильнее, и взрывается после поражения."
             }
         ],
         "Y": 1,
@@ -5151,12 +5151,12 @@ var _tut_2 = [
     },
     {
         "_id": 2078,
-        "N": "Electro Specter",
-        "S": "New Entry",
+        "N": "Электро призрак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_121a",
-                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
+                "D": "Высокая концентрация элементов привела к появлению этого парящего существа. @Когда призрак получает серьёзный однократный урон, он накапливает Ярость#. Если призрак набирает максимум Ярости, он становится больше и сильнее и взрывается после поражения."
             }
         ],
         "Y": 1,
@@ -5164,12 +5164,12 @@ var _tut_2 = [
     },
     {
         "_id": 2071,
-        "N": "Anemo Specter",
-        "S": "New Entry",
+        "N": "Анемо призрак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_105c",
-                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
+                "D": "Высокая концентрация элементов привела к появлению этого парящего существа. @Когда призрак получает серьёзный однократный урон, он накапливает Ярость#. Если призрак набирает максимум Ярости, он становится больше и сильнее, и взрывается после поражения."
             }
         ],
         "Y": 1,
@@ -5177,12 +5177,12 @@ var _tut_2 = [
     },
     {
         "_id": 2069,
-        "N": "Hydro Specter",
-        "S": "New Entry",
+        "N": "Гидро призрак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_105b",
-                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
+                "D": "Высокая концентрация элементов привела к появлению этого парящего существа. @Когда призрак получает серьёзный однократный урон, он накапливает Ярость#. Если призрак набирает максимум Ярости, он становится больше и сильнее, и взрывается после поражения."
             }
         ],
         "Y": 1,
@@ -5190,12 +5190,12 @@ var _tut_2 = [
     },
     {
         "_id": 2079,
-        "N": "Pyro Specter",
-        "S": "New Entry",
+        "N": "Пиро призрак",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_121c",
-                "D": "High elemental concentrations have resulted in the creation of this floating creature. @When it takes a single grievous hit, it will build Fury#. When a Specter hits maximum Fury, it will expand, becoming larger and stronger, and it will explode violently when defeated."
+                "D": "Высокая концентрация элементов привела к появлению этого парящего существа. @Когда призрак получает серьёзный однократный урон, он накапливает Ярость#. Если призрак набирает максимум Ярости, он становится больше и сильнее и взрывается после поражения."
             }
         ],
         "Y": 1,
@@ -5203,12 +5203,12 @@ var _tut_2 = [
     },
     {
         "_id": 2068,
-        "N": "Thunder Manifestation",
-        "S": "New Entry",
+        "N": "Манифестация грома",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_104",
-                "D": "An elemental life form created as the avatar of thunderous indignation. It uses lightning attacks and its Strike Probes to @lock on to its foes#. If a locked-on target is present, the Thunder Manifestation will enter an enraged state and prioritize the annihilation of that target."
+                "D": "Элементальная форма жизни, созданная как воплощение громовой злобы. Она использует атаки молнией и свои Ударные зонды для @нацеливания на врагов#. После нацеливания манифестация грома входит в бешенство и отдаёт приоритет уничтожению этой цели."
             }
         ],
         "Y": 1,
@@ -5216,12 +5216,12 @@ var _tut_2 = [
     },
     {
         "_id": 2056,
-        "N": "Oceanids",
-        "S": "New Entry",
+        "N": "Океанид",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_58",
-                "D": "A noble elemental lifeform that dwells within bodies of pure water. In combat, it will expend and condense its life force into Hydro Mimics that attack its enemies. Although they are all aligned with Hydro, @different elements that react with Hydro# are effective against different Hydro Mimics. Defeat these Mimics rapidly to overcome the Oceanid with ease."
+                "D": "Благородная элементальная форма жизни, которая обитает в чистых водоёмах. Во время боя океанид будет создавать иллюзорных элементальных мимиков. И хотя эти мимики относятся к элементу Гидро, @разные элементы, которые взаимодействуют с Гидро,# будут эффективны против различных Гидро мимиков. Стремительно уничтожайте мимиков, чтобы с лёгкостью победить океанида."
             }
         ],
         "Y": 1,
@@ -5229,12 +5229,12 @@ var _tut_2 = [
     },
     {
         "_id": 2103,
-        "N": "Dendro Hypostasis",
-        "S": "New Entry",
+        "N": "Дендро гипостазис",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_149",
-                "D": "A hypostasis that uses an inert shell to defend itself. It now displays abnormalities due to having been corrupted by some unknown influence. You must seize moments where its elemental core is exposed to attack effectively. When it is in danger, it will release Restorative Piths that have the properties of Tri-Lakshana Creatures. Use @Dendro# to revive these Piths and induce a Normal State in them to continuously cleanse the Dendro Hypostasis, and use @Electro# to trigger their Activated state and speed up the cleansing process. Using Dendro attacks on the Dendro Hypostasis' core can also help to cleanse the creature. @Complete the cleansing process# to complete the challenge."
+                "D": "Элементальный гипостазис, который защищён крепкой оболочкой. Из-за некоего разлагающего влияния он перешёл в аномальное состояние. Атаки эффективны, только когда открыто его элементальное ядро. В критический момент он выпускает восстанавливающие ядра, которые обладают свойствами созданий трилакшаны. Используйте @Дендро#, чтобы пробудить его ядра и перевести в обычное состояние, а затем с помощью @Электро# вызовите состояние Оживления, что сделает очищение эффективнее. Дендро атаки по ядру гипостазиса также помогут очистить его. @Завершите очищение#, чтобы пройти испытание."
             }
         ],
         "Y": 1,
@@ -5242,12 +5242,12 @@ var _tut_2 = [
     },
     {
         "_id": 2045,
-        "N": "Geo Hypostasis",
-        "S": "New Entry",
+        "N": "Гео гипостазис",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Effigy_Rock_01_Tutorial01",
-                "D": "Elemental creatures who protect themselves from incoming attack with their durable shell. Find an opportune moment to land a blow to their @elemental core#. They are able to create @Geo constructs# in fights and restore their health when they feel threatened. You must be able to efficiently destroy these constructs if you want to defeat these creatures."
+                "D": "Элементальные существа с крепким панцирем. Атакуйте только тогда, когда откроется их @элементальное ядро#. В критический момент они, чтобы восстановиться, создают @Гео-объекты#. Если вы их вовремя не уничтожите, пеняйте на себя."
             }
         ],
         "Y": 1,
@@ -5255,12 +5255,12 @@ var _tut_2 = [
     },
     {
         "_id": 2063,
-        "N": "Cryo Hypostasis",
-        "S": "New Entry",
+        "N": "Крио гипостазис",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_90",
-                "D": "Elemental creatures who protect themselves from incoming attack with their durable shell. Find an opportune moment to land a blow to their @elemental core#. At critical moments, they will enter a shielded @regenerative state#, firing Frostfruits to attack its foes while restoring its own HP. @Use Charged Attacks to redirect the Frostfruits back at the Cryo Hypostasis# to knock it out of its regenerative state swiftly."
+                "D": "Элементальные существа с крепким панцирем. Атакуйте только тогда, когда откроется их @элементальное ядро#. В критический момент они активируют щит и входят в @состояние регенерации#, восстанавливая НР и стреляя по врагам Морозными плодами. Используйте @заряженные атаки, чтобы отбить упавшие с Крио гипостазиса Морозные плоды# и быстрее уничтожить его щит."
             }
         ],
         "Y": 1,
@@ -5268,12 +5268,12 @@ var _tut_2 = [
     },
     {
         "_id": 2036,
-        "N": "Electro Hypostasis",
-        "S": "New Entry",
+        "N": "Электро гипостазис",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Effigy_Electric_01_Tutorial01",
-                "D": "Protects itself with a cubical shell that is elementally inert. Attacks are only effective when its @elemental core# is exposed. When HP is low, it splits into three crystalline prisms that can absorb elemental energy. Make sure to destroy them all."
+                "D": "Он защищён кубическим панцирем, на который элементы не действуют. Атаки станут эффективными лишь тогда, когда откроется @элементальное ядро#. Опустите HP гипостазиса, и его ядро расколется на три поглощающих энергию призмы. Если их не разрушить, будет худо."
             }
         ],
         "Y": 1,
@@ -5281,12 +5281,12 @@ var _tut_2 = [
     },
     {
         "_id": 2044,
-        "N": "Anemo Hypostasis",
-        "S": "New Entry",
+        "N": "Анемо гипостазис",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Effigy_Wind_01_Tutorial01",
-                "D": "Elemental creatures who protect themselves from incoming attack with their durable shell. Find an opportune moment to land a blow to their @elemental core#. They are able to control their @elemental orb# in fights and restore their health when they feel threatened. If you fail to utilize the upcurrents to absorb these orbs, the battle will be significantly harder."
+                "D": "Элементальные существа с крепким панцирем. Атакуйте только тогда, когда откроется их @элементальное ядро#. В критический момент они используют @Элементальные сферы#, чтобы восстановиться. Если вы не взлетите с воздушным потоком и не поглотите эти сферы, сражаться станет куда труднее."
             }
         ],
         "Y": 1,
@@ -5294,12 +5294,12 @@ var _tut_2 = [
     },
     {
         "_id": 2067,
-        "N": "Hydro Hypostasis",
-        "S": "New Entry",
+        "N": "Гидро гипостазис",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_103",
-                "D": "Protects itself with a cubical shell that is elementally inert. Attacks are only effective when its @elemental core# is exposed. When HP is low, it splits into three crystalline \"water droplets\" that will move towards its core.@ Destroy these water droplets# in time to prevent the revival of the Hydro Hypostasis."
+                "D": "Защищён кубическим панцирем, невосприимчивым к элементам. Атаки эффективны, только когда открыто его @элементальное ядро#. При низком HP разделяется на три кристаллические капли воды, которые движутся к его ядру. @Уничтожьте эти капли воды вовремя#, чтобы предотвратить восстановление Гидро гипостазиса."
             }
         ],
         "Y": 1,
@@ -5307,12 +5307,12 @@ var _tut_2 = [
     },
     {
         "_id": 2065,
-        "N": "Pyro Hypostasis",
-        "S": "New Entry",
+        "N": "Пиро гипостазис",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Tutorial_93",
-                "D": "Protects itself with a cubical shell that is elementally inert. Has two states: Ignited and Extinguished. In the Ignited state, the Pyro Hypostasis's core is not exposed and it continuously regenerates HP. Only after @Extinguishing it with the right elemental reactions# will you have an opportunity to strike. In the Extinguished state, the Pyro Hypostasis will generate Fire Seeds in an attempt to re-ignite."
+                "D": "Мощный элементальный монстр, использующий для защиты инертную кубическую оболочку. Имеет два состояния: Горение и Потушен. В состоянии Горение элементальное ядро Пиро гипостазиса не раскрывается, и он постоянно восстанавливает HP. Только после того, как он будет @Потушен с помощью правильных элементальных реакций#, у вас появится возможность нанести удар. В состоянии Потушен Пиро гипостазис будет генерировать Пылающие семена, пытаясь вновь загореться."
             }
         ],
         "Y": 1,
@@ -5320,12 +5320,12 @@ var _tut_2 = [
     },
     {
         "_id": 2016,
-        "N": "Eye of the Storm",
-        "S": "New Entry",
+        "N": "Глаз бури",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Elemental_Wind_01_Tutorial01",
-                "D": "A dangerous opponent that can summon a Hurricane Sphere to deal sustained DMG. Try using the @Wind Current# generated in the center to swiftly leave the ground."
+                "D": "Опасный враг, способный призывать Сферу урагана и наносить продолжительный урон по площади. Может быть, получится взлететь с помощью @ветряных потоков#..."
             }
         ],
         "Y": 1,
@@ -5333,12 +5333,12 @@ var _tut_2 = [
     },
     {
         "_id": 2015,
-        "N": "Large Geo Slime",
-        "S": "New Entry",
+        "N": "Большой Гео слайм",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Slime_Rock_03_Tutorial01",
-                "D": "A slime that uses a sturdy @Geo shield# to protect itself. If you use @heavy Geo attacks#, a @claymore#, or strong @explosions#, you should be able to break through its defenses..."
+                "D": "Слайм, защищённый @Гео панцирем#. Возможно, получится пробиться через его защиту с помощью @тяжёлых Гео атак# и @двуручного оружия#. Ну, или просто @подорвать#."
             }
         ],
         "Y": 1,
@@ -5346,12 +5346,12 @@ var _tut_2 = [
     },
     {
         "_id": 2009,
-        "N": "Large Cryo Slime",
-        "S": "New Entry",
+        "N": "Большой Крио слайм",
+        "S": "Новый противник",
         "T": [
             {
                 "I": "UI_Slime_Ice_03_Tutorial01",
-                "D": "A slime that uses a frozen @Cryo shield# to protect itself. If you use Pyro or other @reactive elemental attacks#, perhaps you can break through its defenses..."
+                "D": "Слайм, защищённый ледяным @Крио панцирем#. Возможно, получится пробиться через его защиту с помощью @Пиро атак и других элементальных реакций#..."
             }
         ],
         "Y": 1,

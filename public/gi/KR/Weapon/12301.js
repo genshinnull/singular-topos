@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "HP가 <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>85%</color> / <color style='color:#99FFFFFF'>90%</color>  미만일 때 강공격 발동 시 경직되지 않고 강공격 피해가 <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>45%</color> / <color style='color:#99FFFFFF'>50%</color>  증가한다"
                 ]
             }
         }

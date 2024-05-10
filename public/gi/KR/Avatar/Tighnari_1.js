@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Khanda Barrier-Buster",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Dendro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an arrow carrying the power of flora that deals <color style='color:#99FF88;'>Dendro DMG</color>.<br> · Charge Level 2: Fires off a Wreath Arrow that deals <color style='color:#99FF88;'>Dendro DMG</color>. Upon hit, the Wreath Arrow will create 4 Clusterbloom Arrows that will track nearby opponents automatically and deal <color style='color:#99FF88;'>Dendro DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 장벽을 깨는 온(蘊)",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>더 강력하고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 초목의 힘이 화살촉에 계속해서 모이며 공격과 동시에 발사된다. 차지 시간에 따라 다른 효과가 발동된다:<br> · 1단 차지: 풀 원소가 부착된 화살을 발사해 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br> · 2단 차지: 화엽의 화살을 발사해 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다. 명중 시 주변의 적을 자동 추적하는 꽃을 품은 화살을 4발 생성하고 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "44.634%",
                                     "48.267%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "41.968%",
                                     "45.384%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
-                                    "26.445%×2",
-                                    "28.598%×2",
-                                    "30.75%×2",
-                                    "33.825%×2",
-                                    "35.978%×2",
-                                    "38.438%×2",
-                                    "41.82%×2",
-                                    "45.202%×2",
-                                    "48.585%×2",
-                                    "52.275%×2",
-                                    "55.965%×2",
-                                    "59.655%×2",
-                                    "63.345%×2",
-                                    "67.035%×2",
-                                    "70.725%×2"
+                                    "26.445%*2",
+                                    "28.598%*2",
+                                    "30.75%*2",
+                                    "33.825%*2",
+                                    "35.978%*2",
+                                    "38.438%*2",
+                                    "41.82%*2",
+                                    "45.202%*2",
+                                    "48.585%*2",
+                                    "52.275%*2",
+                                    "55.965%*2",
+                                    "59.655%*2",
+                                    "63.345%*2",
+                                    "67.035%*2",
+                                    "70.725%*2"
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "68.628%",
                                     "74.214%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "조준 사격",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Level 1 Aimed Shot",
+                                "Desc": "1단 차지 조준 사격",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Wreath Arrow DMG",
+                                "Desc": "화엽의 화살 피해",
                                 "ParamLevelList": [
                                     "87.2%",
                                     "93.74%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Clusterbloom Arrow DMG",
+                                "Desc": "꽃을 품은 화살 피해",
                                 "ParamLevelList": [
                                     "38.6%",
                                     "41.495%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Vijnana-Phala Mine",
-                        "Desc": "Tighnari throws a Vijnana Stormheart ahead that deals <color style='color:#99FF88;'>AoE Dendro DMG</color>, creating a Vijnana-Khanda Field that creates mysterious illusions that taunt opponents and draw their fire.<br>Additionally, Tighnari gains the Vijnana Suffusion effect, which will decrease the Wreath Arrow's charging time by 2.4s. This effect will dissipate once the skill duration ends or after Tighnari has fired 3 Wreath Arrows.<br><br><i>\"If seeds wither apart from the soil, they will remain a single seed. But if returned to the soil, they shall multiply ten-million fold.\"</i>",
+                        "Name": "식의 열매",
+                        "Desc": "타이나리가 식(識)의 씨앗을 던지면 <color style='color:#99FF88;'>풀 원소 범위 피해</color>를 주고, 식온(識蘊)의 영역을 생성하여 신비로운 환상이 영역 내의 적을 계속해서 도발하며, 그들의 화력을 끌어당긴다.<br>또한, 타이나리가 「식(識)의 통찰자」 효과를 획득하면 화엽의 화살의 차지 시간이 2.4초 줄어든다. 해당 효과는 지속 시간이 종료되거나 타이나리가 화엽의 화살을 3회 발사하면 사라진다.<br><br><i>「흙이 아닌 곳에서 말라죽은 씨앗은 그저 하나의 씨앗일 뿐이지만, 흙으로 돌아간 씨앗은 천만 개의 씨앗으로 다시 태어날 수 있어」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Tighnari_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "149.6%",
                                     "160.82%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Vijnana-Khanda Field Duration",
+                                "Desc": "식온의 영역 지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "Vijnana Suffusion Duration",
+                                "Desc": "식의 통찰자",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Fashioner's Tanglevine Shaft",
-                        "Desc": "Combines the power of all seeds to fire 6 Tanglevine Shafts that can track opponents and deal <color style='color:#99FF88;'>Dendro DMG</color>.<br>After they hit, the Tanglevine Shafts will create a secondary wave of Tanglevine Shafts that can also track nearby opponents and deal <color style='color:#99FF88;'>Dendro DMG</color> on hit.<br><br><i>\"Do not seek to escape so easily. The vines grow and regrow ever on. Things might get dicey if you don't clear every last one of them out.\"</i>",
+                        "Name": "뒤엉킨 덩굴 화살",
+                        "Desc": "씨앗의 힘을 모아 적을 추적할 수 있는 덩굴 화살을 6발 발사하여 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br>덩굴 화살이 적에게 명중하면 2차 덩굴 화살을 생성해 주변의 적을 추적하고 명중 시 <color style='color:#99FF88;'>풀 원소 피해</color>를 준다.<br><br><i>「그렇게 쉽게 벗어날 수 있을 거라고 생각하지 마. 덩굴은 계속해서 자라. 깨끗하게 처리하지 않으면 귀찮아진다고」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Tighnari_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tanglevine Shaft DMG",
+                                "Desc": "덩굴 화살 피해",
                                 "ParamLevelList": [
                                     "55.62%",
                                     "59.791%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Secondary Tanglevine Shaft DMG",
+                                "Desc": "2차 덩굴 화살 피해",
                                 "ParamLevelList": [
                                     "67.98%",
                                     "73.079%",
@@ -360,27 +360,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Keen Sight",
-                        "Desc": "After Tighnari fires a <color style='color:#FFD780;'>Wreath Arrow</color>, his Elemental Mastery is increased by 50 for 4s.",
+                        "Name": "예리한 안목",
+                        "Desc": "타이나리가 <color style='color:#FFD780;'>화엽의 화살</color>을 발사하면 원소 마스터리가 50pt 증가한다. 지속 시간: 4초",
                         "Icon": "UI_Talent_S_Tighnari_05"
                     },
                     {
-                        "Name": "Scholarly Blade",
-                        "Desc": "For every point of Elemental Mastery Tighnari possesses, his Charged Attack and <color style='color:#FFD780;'>Fashioner's Tanglevine Shaft</color> DMG are increased by 0.06%.<br>The maximum DMG Bonus obtainable this way is 60%.",
+                        "Name": "초목 마스터",
+                        "Desc": "타이나리의 원소 마스터리 1pt당 강공격과 <color style='color:#FFD780;'>뒤엉킨 덩굴 화살</color>이 주는 피해가 0.06% 증가한다.<br>해당 방식으로 주는 피해는 최대 60%까지 증가한다",
                         "Icon": "UI_Talent_S_Tighnari_06"
                     },
                     {
-                        "Name": "Encyclopedic Knowledge",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Sumeru</color> on the mini-map.",
+                        "Name": "해박한 지식",
+                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>수메르 지역 특산물</color> 위치가 나타난다",
                         "Icon": "UI_Talent_S_Tighnari_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Beginnings Determined at the Roots",
-                        "Desc": "Tighnari's Charged Attack CRIT Rate is increased by 15%.",
+                        "Name": "뿌리에서 결정된 시작",
+                        "Desc": "타이나리 강공격의 치명타 확률+15%",
                         "Icon": "UI_Talent_S_Tighnari_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Origins Known From the Stem",
-                        "Desc": "When there are opponents within the Vijnana-Khanda Field created by <color style='color:#FFD780;'>Vijnana-Phala Mine</color>, Tighnari gains 20% <color style='color:#99FF88;'>Dendro DMG Bonus</color>.<br>The effect will last up to 6s if the field's duration ends or if it no longer has opponents within it.",
+                        "Name": "줄기에서 발견된 기원",
+                        "Desc": "<color style='color:#FFD780;'>식(識)의 열매</color>의 식온(識蘊)의 영역에 적이 존재할 시 타이나리가 20%의 <color style='color:#99FF88;'>풀 원소 피해 보너스</color>를 획득한다.<br>식온의 영역 지속 시간이 종료되거나 영역 안에 적이 없으면 해당 효과는 최대 6초 지속된다",
                         "Icon": "UI_Talent_S_Tighnari_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Fortunes Read Amongst the Branches",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fashioner's Tanglevine Shaft</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "가지에서 이해한 조화",
+                        "Desc": "<color style='color:#FFD780;'>뒤엉킨 덩굴 화살</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Tighnari_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Withering Glimpsed in the Leaves",
-                        "Desc": "When <color style='color:#FFD780;'>Fashioner's Tanglevine Shaft</color> is unleashed, all nearby party members gain 60 Elemental Mastery for 8s. If the Fashioner's Tanglevine Shaft triggers a Burning, Bloom, Quicken, or Spread reaction, their Elemental Mastery will be further increased by 60. This latter case will also refresh the buff state's duration.",
+                        "Name": "잎새에서 엿본 성쇠",
+                        "Desc": "<color style='color:#FFD780;'>뒤엉킨 덩굴 화살</color> 발동 시, 근처에 있는 파티 내 모든 캐릭터의 원소 마스터리가 60pt 증가한다. 지속 시간: 8초. 뒤엉킨 덩굴 화살이 연소, 개화, 활성, 발산 반응 발동 시, 원소 마스터리가 추가로 60pt 증가하고 해당 상태의 지속 시간이 리셋된다",
                         "Icon": "UI_Talent_S_Tighnari_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Comprehension Amidst the Flowers",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Vijnana-Phala Mine</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "꽃잎에서 깨달은 사실",
+                        "Desc": "<color style='color:#FFD780;'>식(識)의 열매</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Tighnari_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Karma Adjudged From the Leaden Fruit",
-                        "Desc": "<color style='color:#FFD780;'>Wreath Arrow</color>'s charging time is decreased by 0.9s, and will produce 1 additional Clusterbloom Arrow upon hit. This arrow deals 150% of Tighnari's ATK as DMG.",
+                        "Name": "열매에서 내린 결론",
+                        "Desc": "<color style='color:#FFD780;'>화엽의 화살</color>의 차지 시간이 0.9초 감소하고, 명중 후 꽃을 품은 화살 1발이 추가로 생성되어 타이나리 공격력의 150%에 해당하는 피해를 준다",
                         "Icon": "UI_Talent_S_Tighnari_04"
                     }
                 ]

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Swiftshatter Spear",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 신속한 창의 기세",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하여 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "44.393%",
                                     "48.007%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "43.628%",
                                     "47.179%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
-                                    "26.789%×2",
-                                    "28.969%×2",
-                                    "31.15%×2",
-                                    "34.265%×2",
-                                    "36.446%×2",
-                                    "38.938%×2",
-                                    "42.364%×2",
-                                    "45.79%×2",
-                                    "49.217%×2",
-                                    "52.955%×2",
-                                    "56.693%×2",
-                                    "60.431%×2",
-                                    "64.169%×2",
-                                    "67.907%×2",
-                                    "71.645%×2"
+                                    "26.789%*2",
+                                    "28.969%*2",
+                                    "31.15%*2",
+                                    "34.265%*2",
+                                    "36.446%*2",
+                                    "38.938%*2",
+                                    "42.364%*2",
+                                    "45.79%*2",
+                                    "49.217%*2",
+                                    "52.955%*2",
+                                    "56.693%*2",
+                                    "60.431%*2",
+                                    "64.169%*2",
+                                    "67.907%*2",
+                                    "71.645%*2"
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "67.355%",
                                     "72.838%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "112.746%",
                                     "121.923%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Blazing Blessing",
-                        "Desc": "Thoma vaults forward with his polearm and delivers a flame-filled flying kick that deals <color style='color:#FF9999;'>AoE Pyro DMG</color>, while also summoning a defensive Blazing Barrier. At the moment of casting, Thoma's Elemental Skill applies <color style='color:#FF9999;'>Pyro</color> to himself.<br>The DMG Absorption of the Blazing Barrier scales off Thoma's Max HP.<br>The Blazing Barrier has the following traits:<br> · Absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.<br> · When a new Blazing Barrier is obtained, the remaining DMG Absorption of an existing Blazing Barrier will stack and its duration will be refreshed.<br><br>The maximum DMG Absorption of the Blazing Barrier will not exceed a certain percentage of Thoma's Max HP.<br><br><i>As a guest from afar, only the most burning passion would allow one to master the pure and precise spear arts of Inazuma. Thoma's mastery, indeed, is not limited to being the \"swiftest-studying student\" or \"a master of the spear,\" but he has imbued his will to protect others and fend off foes into his art as well.</i>",
+                        "Name": "타오르는 우명의 보호",
+                        "Desc": "토마는 창끝으로 화염의 힘을 피워내며 전방을 향해 돌진해 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다. 몸을 보호하는 타오르는 우명의 방패를 소환하고, 발동하는 순간 토마에게 <color style='color:#FF9999;'>불 원소를 부착</color>한다.<br>방패의 피해 흡수량은 토마 HP 최대치의 영향을 받는다.<br>타오르는 우명의 방패는 아래의 특성을 가진다:<br> · <color style='color:#FF9999;'>불 원소 피해</color>에 대해 250%의 흡수 효과가 있다.<br> · 방패의 남은 피해 흡수량은, 타오르는 우명의 방패 갱신 시 중첩되며 지속 시간이 갱신된다.<br><br>방패의 피해 흡수량은 토마의 HP 최대치의 일정 비율을 초과할 수 없다.<br><br><i>타향에서 온 이방인이 이나즈마의 창술을 익히기 위해선 뜨거운 정열로 가득 차있어야 한다. 토마의 목표는 「빠른 습득」과 「창술의 달인」이 되는 것에 그치지 않는다. 「수호」의 신념을 지닌 토마는 적을 방어하는 기교와 갑옷의 특성을 자신의 창술에 녹여냈다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Tohma_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "146.4%",
                                     "157.38%",
@@ -211,96 +211,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield DMG Absorption",
+                                "Desc": "보호막 흡수량",
                                 "ParamLevelList": [
-                                    "7.2% Max HP+693.33484",
-                                    "7.74% Max HP+762.67798",
-                                    "8.28% Max HP+837.79968",
-                                    "9.0% Max HP+918.7",
-                                    "9.54% Max HP+1005.37891",
-                                    "10.08% Max HP+1097.83643",
-                                    "10.8% Max HP+1196.07251",
-                                    "11.52% Max HP+1300.08716",
-                                    "12.24% Max HP+1409.88049",
-                                    "12.96% Max HP+1525.45227",
-                                    "13.68% Max HP+1646.80273",
-                                    "14.4% Max HP+1773.93188",
-                                    "15.3% Max HP+1906.83948",
-                                    "16.2% Max HP+2045.52576",
-                                    "17.1% Max HP+2189.99048"
+                                    "HP 최대치의 7.2%+693.33484",
+                                    "HP 최대치의 7.74%+762.67798",
+                                    "HP 최대치의 8.28%+837.79968",
+                                    "HP 최대치의 9.0%+918.7",
+                                    "HP 최대치의 9.54%+1005.37891",
+                                    "HP 최대치의 10.08%+1097.83643",
+                                    "HP 최대치의 10.8%+1196.07251",
+                                    "HP 최대치의 11.52%+1300.08716",
+                                    "HP 최대치의 12.24%+1409.88049",
+                                    "HP 최대치의 12.96%+1525.45227",
+                                    "HP 최대치의 13.68%+1646.80273",
+                                    "HP 최대치의 14.4%+1773.93188",
+                                    "HP 최대치의 15.3%+1906.83948",
+                                    "HP 최대치의 16.2%+2045.52576",
+                                    "HP 최대치의 17.1%+2189.99048"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "보호막 지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "Max Shield DMG Absorption",
+                                "Desc": "보호막 흡수량 최대치",
                                 "ParamLevelList": [
-                                    "19.6% Max HP+1887.41992",
-                                    "21.07% Max HP+2076.18823",
-                                    "22.54% Max HP+2280.68701",
-                                    "24.5% Max HP+2500.91675",
-                                    "25.97% Max HP+2736.87695",
-                                    "27.44% Max HP+2988.56787",
-                                    "29.4% Max HP+3255.98975",
-                                    "31.36% Max HP+3539.14209",
-                                    "33.32% Max HP+3838.0249",
-                                    "35.28% Max HP+4152.63867",
-                                    "37.24% Max HP+4482.98291",
-                                    "39.2% Max HP+4829.05811",
-                                    "41.65% Max HP+5190.86426",
-                                    "44.1% Max HP+5568.40039",
-                                    "46.55% Max HP+5961.66748"
+                                    "HP 최대치의 19.6%+1887.41992",
+                                    "HP 최대치의 21.07%+2076.18823",
+                                    "HP 최대치의 22.54%+2280.68701",
+                                    "HP 최대치의 24.5%+2500.91675",
+                                    "HP 최대치의 25.97%+2736.87695",
+                                    "HP 최대치의 27.44%+2988.56787",
+                                    "HP 최대치의 29.4%+3255.98975",
+                                    "HP 최대치의 31.36%+3539.14209",
+                                    "HP 최대치의 33.32%+3838.0249",
+                                    "HP 최대치의 35.28%+4152.63867",
+                                    "HP 최대치의 37.24%+4482.98291",
+                                    "HP 최대치의 39.2%+4829.05811",
+                                    "HP 최대치의 41.65%+5190.86426",
+                                    "HP 최대치의 44.1%+5568.40039",
+                                    "HP 최대치의 46.55%+5961.66748"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Crimson Ooyoroi",
-                        "Desc": "Thoma spins his polearm, slicing at his foes with roaring flames that deal <color style='color:#FF9999;'>AoE Pyro DMG</color> and weave themselves into a Scorching Ooyoroi.<br><br><color style='color:#FFD780;'>Scorching Ooyoroi</color><br>While Scorching Ooyoroi is in effect, the active character's Normal Attacks will trigger Fiery Collapse, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> and summoning a Blazing Barrier.<br>Fiery Collapse can be triggered once every 1s.<br><br>Except for the amount of DMG they can absorb, the Blazing Barriers created in this way are identical to those created by Thoma's Elemental Skill, Blazing Blessing:<br> · Absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.<br> · When a new Blazing Barrier is obtained, the remaining DMG Absorption of an existing Blazing Barrier will stack and its duration will be refreshed.<br><br>The maximum DMG Absorption of the Blazing Barrier will not exceed a certain percentage of Thoma's Max HP.<br><br>If Thoma falls, the effects of Scorching Ooyoroi will be cleared.<br><br><i>\"I will not forget my initial promise. Let this burning flame protect those I cherish, and may it never be extinguished.\"</i>",
+                        "Name": "진홍 열화의 오오요로이",
+                        "Desc": "토마는 창을 회전시켜 불타오르는 화염을 휘둘러 주변의 적에게 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 주고 열화의 오오요로이를 생성한다.<br><br><color style='color:#FFD780;'>열화의 오오요로이</color><br>필드 위에서 열화의 오오요로이 효과를 받고 있는 캐릭터가 일반 공격 시, 열화의 붕괴를 발동하고 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 주는 동시에 몸을 지키는 타오르는 우명의 방패를 소환한다.<br>열화의 붕괴는 1초마다 최대 1회 발동된다.<br><br>생성된 방패는 원소전투 스킬 「타오르는 우명의 보호」의 방패와 피해 흡수량을 제외한 특성이 동일하다.<br> · <color style='color:#FF9999;'>불 원소 피해</color>에 대해 250%의 흡수 효과가 있다.<br> · 방패의 남은 피해 흡수량은, 타오르는 우명의 방패 갱신 시 중첩되며 지속 시간이 갱신된다.<br><br>방패의 피해 흡수량은 토마의 HP 최대치의 일정 비율을 초과할 수 없다.<br><br>토마가 전투 불능 시 열화의 오오요로이 효과는 사라진다.<br><br><i>「나는 그날의 약속을 절대 잊지 않아. 이 불꽃은 내가 소중히 여기는 사람을 지키기 위해 영원히 꺼지지 않을 거야」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Tohma_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fiery Collapse DMG",
+                                "Desc": "열화의 붕괴 피해",
                                 "ParamLevelList": [
                                     "58.0%",
                                     "62.35%",
@@ -340,87 +340,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield DMG Absorption",
+                                "Desc": "보호막 흡수량",
                                 "ParamLevelList": [
-                                    "1.144% Max HP+110.03398",
-                                    "1.23% Max HP+121.03891",
-                                    "1.316% Max HP+132.96092",
-                                    "1.43% Max HP+145.8",
-                                    "1.516% Max HP+159.55617",
-                                    "1.602% Max HP+174.2294",
-                                    "1.716% Max HP+189.81972",
-                                    "1.83% Max HP+206.3271",
-                                    "1.945% Max HP+223.75157",
-                                    "2.059% Max HP+242.09312",
-                                    "2.174% Max HP+261.35175",
-                                    "2.288% Max HP+281.52744",
-                                    "2.431% Max HP+302.62021",
-                                    "2.574% Max HP+324.63007",
-                                    "2.717% Max HP+347.55701"
+                                    "HP 최대치의 1.144%+110.03398",
+                                    "HP 최대치의 1.23%+121.03891",
+                                    "HP 최대치의 1.316%+132.96092",
+                                    "HP 최대치의 1.43%+145.8",
+                                    "HP 최대치의 1.516%+159.55617",
+                                    "HP 최대치의 1.602%+174.2294",
+                                    "HP 최대치의 1.716%+189.81972",
+                                    "HP 최대치의 1.83%+206.3271",
+                                    "HP 최대치의 1.945%+223.75157",
+                                    "HP 최대치의 2.059%+242.09312",
+                                    "HP 최대치의 2.174%+261.35175",
+                                    "HP 최대치의 2.288%+281.52744",
+                                    "HP 최대치의 2.431%+302.62021",
+                                    "HP 최대치의 2.574%+324.63007",
+                                    "HP 최대치의 2.717%+347.55701"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "보호막 지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "Scorching Ooyoroi Duration",
+                                "Desc": "열화의 오오요로이 지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Imbricated Armor",
-                        "Desc": "When your current active character obtains or refreshes a <color style='color:#FFD780;'>Blazing Barrier</color>, this character's Shield Strength will increase by 5% for 6s.<br>This effect can be triggered once every 0.3s seconds. Max 5 stacks.",
+                        "Name": "다중 갑옷",
+                        "Desc": "현재 필드 위에 있는 자신의 캐릭터가 <color style='color:#FFD780;'>타오르는 우명의 방패</color>를 획득 또는 갱신하면, 보호막 강화 효과가 5% 증가한다. 지속 시간: 6초.<br>해당 효과는 0.3초마다 최대 1회 발동한다. 최대 중첩수: 5회",
                         "Icon": "UI_Talent_S_Tohma_05"
                     },
                     {
-                        "Name": "Flaming Assault",
-                        "Desc": "DMG dealt by <color style='color:#FFD780;'>Crimson Ooyoroi</color>'s Fiery Collapse is increased by 2.2% of Thoma's Max HP.",
+                        "Name": "집어삼키는 불길",
+                        "Desc": "<color style='color:#FFD780;'>진홍 열화의 오오요로이</color>의 열화의 붕괴가 주는 피해가 토마 HP 최대치의 2.2%만큼 증가한다",
                         "Icon": "UI_Talent_S_Tohma_06"
                     },
                     {
-                        "Name": "Snap and Swing",
-                        "Desc": "When you <color style='color:#FFD780;'>fish</color> successfully in Inazuma, Thoma's help grants a 20% chance of scoring a double catch.",
+                        "Name": "가케타이 낚시",
+                        "Desc": "여행자가 이나즈마에서 <color style='color:#FFD780;'>낚시</color>를 성공하면, 토마의 도움을 받아 20%의 확률로 2배의 어획량을 획득한다",
                         "Icon": "UI_Talent_S_Tohma_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Comrade's Duty",
-                        "Desc": "When a character protected by Thoma's own <color style='color:#FFD780;'>Blazing Barrier</color> (Thoma excluded) is attacked, Thoma's own <color style='color:#FFD780;'>Blazing Blessing</color> CD is decreased by 3s, while his own <color style='color:#FFD780;'>Crimson Ooyoroi</color>'s CD is decreased by 3s.<br>This effect can be triggered once every 20s.",
+                        "Name": "전우의 의리",
+                        "Desc": "토마의 <color style='color:#FFD780;'>타오르는 우명의 방패</color>의 보호를 받는 캐릭터(토마 자신 제외)가 공격을 받으면, 토마의 <color style='color:#FFD780;'>타오르는 우명의 보호</color>와 <color style='color:#FFD780;'>진홍 열화의 오오요로이</color>의 재사용 대기시간이 3초 감소한다.<br>해당 효과는 20초마다 최대 1회 발동된다",
                         "Icon": "UI_Talent_S_Tohma_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "A Subordinate's Skills",
-                        "Desc": "<color style='color:#FFD780;'>Crimson Ooyoroi</color>'s duration is increased by 3s.",
+                        "Name": "보좌관의 재주",
+                        "Desc": "<color style='color:#FFD780;'>진홍 열화의 오오요로이</color>의 지속 시간이 3초 증가한다",
                         "Icon": "UI_Talent_S_Tohma_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Fortified Resolve",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Blazing Blessing</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "항거의 결의",
+                        "Desc": "<color style='color:#FFD780;'>타오르는 우명의 보호</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Tohma_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Long-Term Planning",
-                        "Desc": "After using <color style='color:#FFD780;'>Crimson Ooyoroi</color>, 15 Energy will be restored to Thoma.",
+                        "Name": "가신의 오랜 계획",
+                        "Desc": "<color style='color:#FFD780;'>진홍 열화의 오오요로이</color> 발동 후, 토마의 원소 에너지를 15pt 회복한다",
                         "Icon": "UI_Talent_S_Tohma_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Raging Wildfire",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Crimson Ooyoroi</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "맹렬한 들불",
+                        "Desc": "<color style='color:#FFD780;'>진홍 열화의 오오요로이</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Tohma_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Burning Heart",
-                        "Desc": "When a <color style='color:#FFD780;'>Blazing Barrier</color> is obtained or refreshed, the DMG dealt by all party members' Normal, Charged, and Plunging Attacks is increased by 15% for 6s.",
+                        "Name": "불타오르는 진심",
+                        "Desc": "<color style='color:#FFD780;'>타오르는 우명의 방패</color> 획득 또는 갱신 시, 파티 내 모든 캐릭터의 일반 공격, 강공격, 낙하 공격으로 주는 피해가 15% 증가한다. 지속 시간: 6초",
                         "Icon": "UI_Talent_S_Tohma_04"
                     }
                 ]

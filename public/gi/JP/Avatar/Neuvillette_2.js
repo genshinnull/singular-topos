@@ -4,497 +4,497 @@ var _AvatarFetterConfig_ = {
     "87": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Neuvillette is a solitary person.<br>Fontainians who have tried to get close to him have, without exception, been politely rejected. To this day, no one even knows his first name, since he has always asked that he be referred to by his last name.<br>He believes that close personal ties will lead to suspicions about the justness of one's judgments, while he must remain a symbol of absolute justice.<br>Of course, there will always be people who just won't give up. They will say, \"Come now, Monsieur Neuvillette. Not everyone will stand trial, nor will you always have to remain in the judge's seat.\"<br>But is that really the case? If there is an answer in his heart, Neuvillette will not reveal it.<br>Given enough time, every river will overflow and flood. Every last Fontainian is guilty, with judgment and doom certain to one day fall upon them — this is neither metaphor nor rhetoric.<br>Yet, Neuvillette can share this fact with no one.<br>Truly, he is a lonesome person.",
+                "Title": "キャラクター詳細",
+                "Content": "ヌヴィレットは孤独だ。<br>彼に近づこうとするフォンテーヌ人は、例外なくその礼儀正しい振る舞いにより遠ざけられてきた。今日に至るまで、最高審判官の姓は知られていても、その名を知る者は誰一人としていない。なぜなら、彼自身が姓で呼ぶことを皆に勧めているからだ。<br>他者と親しい間柄になる、あるいは情を交わすことは、判決の公正性に疑いを持たせる要因となると彼は考えていた——自分は公正を象徴する絶対的な存在でなくてはならないのだ、と。<br>世の中には執拗な者がいる。彼らは「ヌヴィレット様、誰もが出廷の機会を得られるわけではありません。あなたにも、審判官席にいない時間というものがおありでしょう」と言う。<br>だが、果たして本当にそうだろうか？ヌヴィレットは本心を口に出さない。<br>想像を絶するほどの巨大な時間尺の下では、川もいずれ氾濫する時が訪れる。比喩でもレトリックでもなく、フォンテーヌの人々は皆、罪人なのだ。そして、終末と審判はすべてのフォンテーヌ人に降りかかるだろう。<br>——しかし、ヌヴィレットはそれを人に説明できない。<br>ヌヴィレットは実に孤独な存在だ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Neuvillette is not known for his personal desires.<br>Curious members of the public and journalists are wont to seek high and low for him all across Fontaine when he is not sitting in the Chief Justice's seat of judgment. He may sit at a seat for specially invited guests during performances, appear by the shore when the skies are just on the cusp of weeping, or be standing within the shadows cast by the afternoon sun.<br>There was once a time when all believed that he was some kind of demon who existed solely to preside over trials and judge, forcing him to clarify that... Well, the gist of it was \"to bear witness and judge is my great honor, but I am not a trial aficionado. Iudex is simply one of the hats I wear, and my time as a judge is but one phase of my life.\"<br>This successful clarification led him out of the frying pan, and into the fire, as they say, with still more troublesome rumors emerging — \"Shocking News! Neuvillette Claims 'Iudex' to be 'Springboard' Post! Unspeakable Plans Next; Where Will His Ambition End?\"<br>As for the new rumors, Neuvillette paid them no heed. Perhaps they were, in fact, right on the Mora, and he simply did not correct them out of principle? No one knows.<br>Neuvillette is also not much of a drinker, nor does he like Fonta — indeed, he has never even been known to have given any sincere praise to the local chefs' most renowned dishes. This has led people to suspect that his lack of consumptive desire might come down to him simply not having a sense of taste.<br>His response was to organize a water-tasting salon party, at which all were gobsmacked by the wide variety of flavors water from different regions could possess and floored by the Iudex's most refined tastes. Of course, the amount of authenticity present in such interactions cannot be known.<br>But whatever the case, Neuvillette really is devoid of selfish want.",
+                "Title": "キャラクターストーリー1",
+                "Content": "ヌヴィレットは私欲を持たない。<br>物好きが新聞記者と手を組み、法廷の外にいるヌヴィレットをフォンテーヌ各地で追いかける——ショーの来賓席や今にも夕立が降りそうな曇り空の渚で、あるいは午後の日差しが落とす日陰の下で。<br>一時期、ヌヴィレットは何もかもを審判に奉げた「超人」だと思われていた。これについて誤解を解かざるを得なくなった当人は、おおよそ次のように釈明した。「見届け、審判を下すことは自分にとって誇らしい責務ではあるが、私は審判の愛好家ではない。最高審判官というのは一側面でしかなく、人生の一つの段階にすぎない。」<br>こうして噂を否定するも、次はもっと厄介な噂が流れ始めた。「驚いた！ヌヴィレットは最高審判官の職を単なるキャリアの踏み台だと豪語したぞ。出世が目的なのか…いや、もしかしたら他言できないような、もっと大きな野望を抱えているんじゃ！？」<br>今度の噂は相手にする気にすらならなかった。あるいは、その噂が事実であり、自身の主義ゆえに否定できなかったのかもしれない。それが果たしてどちらなのかは、誰にも分からずじまいだ。<br>ヌヴィレットは酒をほとんど飲まず、フォンタも好まない。腕のいいシェフが振る舞う馳走でさえ、心から褒めたことは一度もない。すると今度は、食へのこだわりがないのは味が分からないからではないか…と疑う者が現れ始めた。<br>この疑いに対して、ヌヴィレットは飲料水を飲み比べするサロンを開いた。土地が違えば水の味もこんなにも違うのかと人々は驚き、最高審判官の洗練された味覚に脱帽した。しかし、ヌヴィレットと一般人の者たちが、どれほどの本心をそこに込めていたかは分からない。<br>ともあれ、ヌヴィレットは実に私欲を持たない存在だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Neuvillette is a just person.<br>If not for that quality, he probably would not have been qualified to serve as the Iudex in the first place.<br>To the children, the job of the man in the judge's seat is nothing more than wearing a wig, maintaining order in the court, and being the Oratrice's messenger pigeon. In truth, however, there are many administrative affairs that he must handle in private to keep the justice system up and running.<br>Due to certain historical and traditional legacies in Fontaine, the Iudex also has the right to prosecute, as well as the power to enforce the law in person. This was originally intended to make it easier to maintain law and order during chaotic times, but as the system became further refined, this rule, which represented the spirit of the pioneer far more than that of the law, became maintained only symbolically. When the Iudex investigates a case or serves as the prosecutor, they must recuse themselves as judge, and have someone else take the seat. And in the few instances where he has personally investigated cases, Neuvillette has unerringly followed this rule.<br>One thing to note is that he has been the only Iudex in the land for a very long time, so much so that people often speculate that he must have been given an unimaginably long life due to divine favor. As such, it is well that he is nothing if not fair-minded, or such an extensive term would surely lead to problems someday.<br>As to what he is precisely — a familiar of the Hydro Archon, or a mysterious Hydro elemental creature, perhaps — there are a great many opinions, though Neuvillette has never once commented on such talk.<br>Indeed, he is a person most impartial.",
+                "Title": "キャラクターストーリー2",
+                "Content": "ヌヴィレットは公平無私だ。<br>——もし彼にそのような資質がなければ、最高審判官の職は務まらなかったかもしれない。<br>子供の目には、審判官席のおじさんの仕事と言えばただカツラを被り、秩序を維持し諭示機の言葉を伝えることだと映る。しかし実際には、司法システムを運営し続けるべく、様々な管理業務を人知れず行わなければならない。<br>フォンテーヌの歴史的要因、伝統の名残りゆえに、最高審判官自身も法の執行権と公訴権を持つ。世が混乱に陥っても効率よく法を執行できるように、そう取り決められているのだ。今のように制度が整備されても、開拓精神にあふれながら法の精神にそぐわないその決まりは、象徴のように残されている。それゆえ最高審判官が調査と公訴を行う際、不信感を抱かれないよう審判官席に座る者を入れ替えなければならない。ヌヴィレットもわずか数回だが自ら事件を処理したことがあり、この決まりに従った。<br>注目すべきは、フォンテーヌで長期間に渡って最高裁判官を務められたのはヌヴィレットぐらいだということだ。本人も想像だにしなかったほど息の長い審判官となったのは、神様が彼を認めたからかもしれない、と人々は憶測した。ゆえに、上述したような素質が彼になければ、長い在職期間中に何かしら問題が生じるはずなのだ。<br>彼が眷属なのか、それとも不思議な水生生物なのか、その実態について人々の間で様々な意見が飛び交った。だが、彼自身はいかなる反応も示していない。<br>ヌヴィレットは実に公平無私な存在だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Due to a variety of reasons, Fontaine's legal codices retain all manner of odd articles from days past. Neuvillette himself contributed this clause: \"A Melusine shall be addressed as 'she,' rather than 'it,' for they are people too.\"<br>This might look strange on its face, but the more one considers it, the more it makes sense. After all, Melusines have been found all over Fontaine since near-modern times, and fighting for equal rights for them beginning with terms of address sent a powerful signal.<br>Indeed, Fontainians have noticed that Neuvillette displays different amounts of warmth toward Melusines and humans. Most regard this as the understated goodness in his heart having found an outlet, becoming the love of a father.<br>Oddly enough, this one only gets stranger the more one knows about Neuvillette.<br>For he is the Hydro Dragon, and in this capacity, he regards Melusines as dependents and successors, and also as the finest example of a new sort of Hydro Vishap species. Yet he is also the destroyer of the present order, the one who shall judge all gods, and the foe of humanity. So why, then, did he secure human rights for the Melusines?<br>You alone could ask him this question, and this was his reply: \"It wasn't up to me. Melusines simply prefer being around humans, that's all.\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "フォンテーヌでは、様々な理由から法律に奇怪な条文が多く残されてきた。ヌヴィレットもその中の一条に貢献している。「メリュジーヌに対しては物を指す『代名詞』ではなく、人を指す『彼女』を使う」。<br>一見すると確かに奇怪な条文だが、よく考えてみれば道理にかなったものである。メリュジーヌたちは近現代のフォンテーヌの様々な方面に彩りを添えている。その呼称を発端に彼女たちの平等な権利を主張することは、非常に強いメッセージとなって伝わった。<br>フォンテーヌの人々は皆、ヌヴィレットの態度がメリュジーヌと人間とで温度差があることに気づいていた。それについて人々は、彼の抑圧された優しさが父の愛情へ変わり、心の拠り所を見つけたのだとしか考えなかった。<br>これは確かに的を射ているのかもしれない。だが、ヌヴィレットの素性をよく知る人物からすれば少し奇妙に感じるだろう。<br>——ヌヴィレットは水の龍である。彼は確かにメリュジーヌを自身の眷属であり後継者、すなわち最も優れた新世代の水のヴィシャップだと見なしている。しかし、それと同時に彼はこの世界の秩序を壊す者であり、神々の審判者、人類の敵でもある。彼はなぜメリュジーヌのために人間の権利を勝ち取ろうとするのだろうか？<br>旅人を除いて、そのことを彼に質問できる者はいない。そうして彼はこう答えた——「メリュジーヌたちは人間と一緒にいることのほうが好きなのだ。どうしようもできない。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Masquerade of the Guilty\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「罪人の円舞曲」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Neuvillette has always favored rainy days over sunny ones, as the moisture-laden air helps him relax. However, it has been a long time since he last delighted in standing under the rain.<br>It seems that from the time he chose to walk alongside Fontaine, he began to play the role of a strictly law-abiding normal person. Of course, normal people would not walk through the rain without an umbrella, allowing the rain to drench their hair.<br>It is worth mentioning that the role of Chief Justice is as much his true self as the Hydro Dragon is his essence. Only the role of \"normal human\" is one he must play.<br>It was in their solitude and guilt that humans invented a god to judge them, and in their greed and guilt that they created a god to save them. And with that god no longer present, it falls to Neuvillette to fulfill such expectations.<br>He has pardoned humanity, and has regained his original form.<br>Now, he can finally walk in the rain and enjoy it.<br>Indeed, he did do exactly this, and standing in the rain, he gazed into the distance, reminiscing about that day, so long ago, when he had received that letter.<br>Yes, a letter had found its way to him by some unknown means. The name of the recipient had been left blank, with the text only addressing him bluntly as \"you.\"<br>A special you. A unique you. Neuvillette was not opposed to such a manner, but neither did he approve of it. He felt, vaguely, that the powers-that-be of the present world had no real right to judge him so.<br>He knew that this letter had been written by the Archon Focalors, who was inviting him to come and see Fontaine, claiming \"I shall leave you a seat with the best view in the greatest theater.\"<br>Later, he would indeed come to receive that very seat — in the middle of the front row of the Opera Epiclese on the island known as Erinnyes. He would watch all manner of performances there, and the view was indeed excellent, just as Focalors had claimed.<br>What happened later was not made public knowledge. In all likelihood, the people had no way of understanding what it meant that the throne was shattered, or how the power of water was fully restored to its original owner. As to their being pardoned, and why they had to be forgiven in the first place, that was an even broader and more complex tale.<br>And thus did the curtain fall — Fontaine witnessed a happy ending to the greatest drama in history.<br>Or was it? A happy ending, that is. It was then that Neuvillette understood that the \"seat\" mentioned in the letter was not merely a chair in an opera house.<br>Focalors — or Furina, he should say — had given up her seat in the audience, come onstage alone, and become the heroine of the drama.<br>There were only ever a fixed number of seats, and for one to sit down, was for another to depart. That letter had been an invitation, issued several centuries in advance.<br>Well, Hydro Dragon? How do you feel about becoming a member of the human audience?<br>Are you enjoying this human drama?",
+                "Title": "キャラクターストーリー4",
+                "Content": "ヌヴィレットは日頃から晴天よりも雨天を好む。湿った空気が彼を穏やかな気持ちにさせるのだ。しかし、彼はもう久しく思い切り雨に濡れていない。<br>フォンテーヌと共にすることを選んで以来、まるで規律を重んじる正しい人を演じているかのようだ。「正しい人」は傘も差さずに雨の中へ飛び込んだりしないし、雨で髪が濡れるのを放っておいたりはしない。<br>特筆すべきは、最高審判官が彼の素顔であり、水の龍が彼の本質であり、この「正しい人」という部分だけが演技ということだ。<br>人は孤独と罪悪感から神を創造して自らを裁き、また貪欲と罪悪感から神を創造して自らに救いをもたらした。神が不在となった今、ヌヴィレットはその期待に応えた。<br>彼は今、人間の罪を許して、本来の姿を取り戻したのだ。<br>こうして彼はようやく雨の中に飛び込み、思う存分濡れることができるようになった。<br>そして、ヌヴィレットは本当にそれを実行した。雨の中立ち尽くし静かに遠くを眺めながら、ずっと昔に手紙を受け取った日のことを思い出した。<br>一通の手紙。当時のヌヴィレットのもとにこれを送った方法は不明で、宛名は空欄となっており、文中でははっきりと彼のことを「キミ」と呼んでいる。<br>特別なキミ、特殊なキミ。ヌヴィレットはその呼び方を否定することも受け入れることもしなかった。今の世で既得権益を手にする者たちが、自分をそう評する立場にないことを彼は漠然と感じていた。<br>そして、その手紙が魔神フォカロルスの手によって送られたものであることを知っていた。フォカロルスは「最大の劇場で、最高に見晴らしの良い席をキミのために用意しておこう」と書いて、彼をフォンテーヌ廷に招待したのだ。<br>ヌヴィレットは後に本当にその席に座った。エリニュス島、エピクレシス歌劇場の最前列中央。彼はそこで様々な公演を鑑賞した。その見晴らしの良さは、フォカロルスの手紙にあったとおりだった。<br>その後のことについては広く明らかにされていない——おそらく人々は、王座の崩壊とは何か、水の力が完全に戻ることが何を意味するのかを理解するすべがない。恩赦とその必要性に至っては、さらに広大ゆえに要約の難しい複雑な物語である。<br>こうして幕は閉じた。有史以来、最も盛大な演劇がフォンテーヌで円満に終了した。<br>円満？その瞬間、ヌヴィレットはふいに理解した。あの手紙に書かれていた席とは、歌劇場内の一つの椅子だけではなかったのだ。<br>フォカロルス、もしくはフリーナは自分のいた座席を他の者に譲り、一人で舞台に上がって劇中のヒロインとなった。<br>座席の総数は最初から決まっている。一人が座ればもう一人は席を立たなければならない。以前彼に届いた手紙は、数百年に渡って続く招待状である。<br>水の龍よ、人類の観衆の一部となった気分はどうかな？<br>人間の演じる劇は気に入っただろうか？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Masquerade of the Guilty\""
+                    "好感度Lv.5後に解放",
+                    "シナリオ「罪人の円舞曲」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "One as great as he should have no need for a constellation to shine over him. After all, \"fate\" is merely the manner in which the present ruler of this world plays with living beings.<br>Now that he has obtained one part of seven of the authority over the mortal realm, and reforged the throne and title of a \"Fully Fledged Dragon,\" he is one strong enough to equal and rival \"the human realm,\" and logic would dictate that he need not subscribe to this system known as \"fate.\"<br>He can see, in the skies of destiny, how many stars contend with one another, creating a complicated, fragile world. He did not initially care much about such, for the puppet strings glossed as \"divine rules\" would one day be burned away by the fires of judgment. But he too was taken in by certain pleasing rhetoric.<br>\"In that case, why don't you just watch over the Fontainians? They were born from the Primordial Sea, after all. That makes them part of this planet's native life, too, and a form of life that requires your care.\"<br>He would never admit that he himself had become quite fascinated with the joys and sorrows of humanity. Was it not so, he would argue, that humans find their gaze stolen by the ripples from falling raindrops in puddles? And could it not be, he would explain, that King Nibelung had been wrong, and that the black void could only be opposed if all life were to band together as one?<br>Thus did he, in the end, come into his own \"fate.\" The skies had left a special, ennobled place for him, one reserved for the overseers and those who could defy the world itself — that of his own reflection.<br>—Of course, he was born in the form of a human. But why, then, is his constellation the image of the great leviathan? Well, this leads us to a more mundane explanation for the situation, one quite separate from grave matters of the world's fate:<br>As the one named \"Neuvillette,\" he would often be roped by Melusines (especially Sigewinne) into a bit of astrology via The Steambird's constellation columns or astrology guides from Sumeru. Would it really do, at that point, to tell them that he \"didn't have a constellation\" or that his own constellation was just \"Neuvillette\"?",
+                "Title": "キャラクターストーリー5",
+                "Content": "彼ほど偉大であっても、照らしてくれる星屑はもう存在しない。結局「運命」とは、この世界の現在の主が生命を弄んだに過ぎなかったのだ。<br>今の彼はこの世の七分の一の権力を取り戻し、「完全なる龍」の王座と肩書きを再び作り上げた。「人の世界」を外れて対等に歩むことから離れた彼は、世の理から言って「運命」という名の体系に加わる必要などもうない。<br>彼には、運命という星空のもとに多くの星が互いに紡がれ、目の前に複雑で脆い世界を形成しているのが見えた。彼はもともと、この「神聖なルール」で取り繕った操り人形の糸が、いずれ裁きの烈火によって焼き尽くされるであろうことを気にも留めていなかったが、様々な甘言で説得されもした。<br>「それなら、キミはフォンテーヌの人々を見ていればいい。彼らが胎海の水から生まれた以上、この星由来の生命であることを意味していて、キミが見るべき種に属すのだから。」<br>彼は、自分が人間の悲喜に魅了されていることを決して認めなかった。彼は「人も雨の日の水たまりに起こる波紋を見て魅了されることがある」と弁解し、「王たるニーベルンゲンの考え方は間違っており、すべての生命が一致団結した時だけ、漆黒の無に対抗することができる」と説いた。<br>彼は最終的に「運命」の中に加わった。天が彼に残した特殊で高貴な地位——それは執政者と世界に匹敵する者だけが持てる、自らの影である。<br>——もちろん、彼は生まれつき人の姿をしている。では、なぜ彼の星座の名前はリヴァイアサンなのだろうか？これらはすべて、まったく別の世界のことであり、運命とはあまり関係のない版があるのかもしれない。<br>「ヌヴィレット」という名前の時の彼は、たまにメリュジーヌたち（特にシグウィン）につきまとわれる。彼女たちはスチームバード新聞の星座コーナーやスメールの占星術冊子を持ってきて、占ってみたいと言うのだ。だがヌヴィレットは、自分には命ノ星座がない、もしくは自分の命ノ星座は「ヌヴィレット」座であるなどとは到底口にできないだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Masquerade of the Guilty\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「罪人の円舞曲」をクリア"
                 ]
             },
             {
-                "Title": "A Fontainian Nursery Rhyme",
-                "Content": "\"Hydro Dragon, Hydro Dragon, don't cry.\"<br>No one knows who composed this children's song, or when, but it has organically spread throughout Fontaine all the same. Neuvillette has been somewhat perplexed by this. No matter how much time he has spent with Fontainians or how much they've been through together, he still cannot quite put a finger on how people view the real him — or that is to say, the Hydro Dragon.<br>In addition to commanding the power of Hydro, the Hydro Dragon also had mastery over the sea that was the source of life. Before any outside life forms were ever created, all life on this planet traced its origins to the Primordial Sea. Indeed, those placid waters were worthy of the title of \"birthing waters\" or \"amniotic fluid\" given by those who came after. And the Hydro Dragon could, in turn, be regarded as this planet's original \"God of Life.\"<br>Neuvillette knows all this, of course, just like he knows that all rivers meet again in the great ocean. These birthing waters might not be of any special importance to humans, but for Neuvillette, he can differentiate every drop, every minute memory. He still remembers the foreign usurper appointing their own \"God of Life\" to order the living. He still remembers how the usurper had made \"her\" to suppress the original vital force of this planet. And of course, he also knows how \"she\" came to commit the original sin...<br>Having considered all this, Neuvillette decided, then, that whoever had penned that rhyme, as well as the Fontainians who came to believe in it, must not have known the Hydro Dragon all that well, considering that they thought the Hydro Dragon could cry. What did they take said Dragon for, some sort of bleeding heart who grieved for humans and the heavens alike?",
+                "Title": "フォンテーヌの童謡",
+                "Content": "「水龍——水龍——泣かないで——」<br>原作者も書かれた年も不明なこの童謡は、自然とフォンテーヌで広まった。ヌヴィレットもこのことに関して少し疑問を抱いている。彼はすでにフォンテーヌの人々と長い歳月を共に過ごし、多くの出来事を経験してきたが、彼はいまだに人々が真の彼の姿——「水の龍」に対してどう考えているのか、はっきりと分からなかった。<br>水元素を支配する力を持つだけでなく、かつての水の龍は原初の海の支配者でもあった。外来の生命が創造されるよりも前、この星で生まれたすべての生命はみな原初の海より誕生した。後世の人々がこの深く静かな水域に贈った「胎海」の名は、相応なものと言える。そして「水の龍」もまた、この星本来の「生命の神」であると言える。<br>ヌヴィレットも、すべての川が必ず海に流れ込むのと同じように、自然とこのことを理解していた。胎海の水は人類にとっては特に意味のないものだが、その中にある微細な記憶のすべてをヌヴィレットは区別できる。外来の僭主が自ら「生命の神」を任命して生態系を正したこと、僭主が「彼女」を作り出し、この星本来の生命力を抑制したこと、そして「彼女」がどのようにして原罪を犯したのかも…<br>そこまで考えると、ヌヴィレットはこの童謡の作者やフォンテーヌの人々は水龍のことを理解していないのでは？ということに気づいた。水龍が泣くものだと思っていたとは。彼らの頭の中にある水龍は、まさか善良で人々を憐れむやつだとでも言うのだろうか？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Masquerade of the Guilty\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「罪人の円舞曲」をクリア"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Neuvillette does not need a Vision to manipulate the elements. However, there were some things he learned only after regaining his complete form:<br>Severely wounded in the great war of vengeance, the usurper had their functions ruined, and could no longer use their absolute authority to suppress the original order of this world. To continue to subdue and control the resentments and loathing of the world, the usurper and one who came after created the Gnoses together. So it came to be that an order was made to be upheld, and thus did humans come to only possess these seven remembrances, and all fragments of the primordial were driven to devour each other.<br>From that day on, whenever a person's wishes reached the heavens, the seven overseers of the material realm were duty-bound to grant them a gift. Though they might know nothing of who or what wish had stepped into the threshold of the sacred, the Seven Archons still had to impart a shattered shard of their mastery to that person. And when one so gifted completed their duty... the gift the gods would receive in return would be more abundant still.<br>Neuvillette obeys no edict from the heavens, but he does acknowledge human will. So he too set aside parts of himself, as like unto the dragon-treasure hoards of old, awaiting valiant humans to come and claim them.",
+                "Title": "神の目",
+                "Content": "ヌヴィレットは本来、神の目を使って元素の力を発動させる必要がない。ただ、彼が最後に完全体になるまで知らなかったこともある。<br>復讐の大戦において重傷を負い、僭主は機能を損傷し自らの絶対的権威によって、この世界本来の秩序を抑圧する力を失った。憤りや憎しみを良しとしない世界を鎮圧し征服するため、僭主はもう一人の後継者と共に「神の心」を作り出した。この世にはそういった秩序を立てるべきであり、人々もこの七つの考えしか持つことができなかった。原初より生まれた欠片のすべては使役されて互いに併呑しあった。<br>その後、人間の欲望が天まで達したとき、物質世界の七人の執政者は人間のために贈り物を授けた。一体誰が、あるいはどのような願いが神の境地に達したのかは分からないが、それでも七神には自分の支配権の断片を他者に分け与える必要があった。そして贈り物を受け取った人は使命を果たしたあと…神々が受け取った返礼もまたさらに豊富となった。<br>ヌヴィレットは天の命令には応じなかったが、人類の意義を認めている。彼もまた、最も伝統的な龍の宝と同じように自分の一部を差し出し、勇敢な者が受け取りにくることを待っている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Masquerade of the Guilty\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「罪人の円舞曲」をクリア"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Greetings. I am the Chief Justice, or \"Iudex\" of Fontaine, but you may simply address me by using my surname, \"Neuvillette.\" Not because I wish to keep my distance from you... No, I am merely conscious that being overly familiar may bring the impartiality of the judiciary into question in some people's eyes.<br>If you have any requests or concerns, then — to the extent permissible by law, at least — we can sit down and discuss them together as we partake of some imported water from Qiaoying Village.",
+                "Title": "初めまして…",
+                "Content": "ごきげんよう。私はフォンテーヌの最高審判官——私を呼ぶ際は、姓であるヌヴィレットを使ってくれ…これはわざと君を遠ざけているわけではない。あまり関係が近すぎてしまうと、司法制度の不正を疑われかねないのでね。何か要求があれば、翹英荘から運ばれた水を味わいながら、共に話し合おう——もちろん、法の範囲内に限るが。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Trials",
-                "Content": "I see the value in my own work, but I also see the meaning in all the endeavors of the people of Fontaine. I believe I will continue to take pride in fulfilling my duties.",
+                "Title": "世間話 · 審判",
+                "Content": "私は、自身の仕事の価値とフォンテーヌの人々が為すことの意義を認めている。自分の責任を、誇りに思っているのだ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Water Tasting",
-                "Content": "Water comes in many flavors to the discerning palate. Mondstadt's water is crisp and pure, while water from Liyue has an enduring aftertaste. In Inazuma, the water possesses a depth of flavor unlike any other. Sumeru's water, meanwhile, has a rich and complex flavor profile, but it must be savored patiently to fully appreciate it.",
+                "Title": "世間話 · 水の味",
+                "Content": "水の味は、実に幽遠な趣を持つ——モンドの水は清く澄んでいて、璃月の水は後味が長く続く。稲妻の水は深みがあり、スメールの水は複雑で、じっくりと舌で味わう必要があるのだ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Melusines",
-                "Content": "Melusines are beautiful creatures. They are the pride of Fontaine. Be sure to befriend them, and cause them no harm.",
+                "Title": "世間話 · メリュジーヌ",
+                "Content": "メリュジーヌはフォンテーヌが誇る美しき生命体だ。彼女らとは良い関係を築くといい。決して、傷つけたりしないように。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Ah, my apologies. This heavy rain must be quite an inconvenience for you.",
+                "Title": "雨の日…",
+                "Content": "おっと、すまない。これほどの大雨は、君からすると厄介なものだったな…",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "It's over...",
+                "Title": "雨上がり…",
+                "Content": "止んでしまったか…",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "What's that saying again... \"A bolt from the blue\"? Yes, yes, I believe that captures how it feels to me.",
+                "Title": "雷の日…",
+                "Content": "たしか君たちの間には、青天の霹靂という言葉があったか？私からすれば、今がそのような感覚だ。",
                 "Tips": [
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "When It Snows",
-                "Content": "Snow is in fact one of water's natural self-cleansing mechanisms. But human activity tends to reduce snow's purity, so do not consume it.",
+                "Title": "雪の日…",
+                "Content": "雪とは、元より水の自浄手段だ。しかし人間の行いにより、雪はそう清潔なものではなくなった。口にするのはやめたほうがいい。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "I find that the, um... beauty of bright sunlight is best appreciated from the indoors through a window.",
+                "Title": "晴れの日…",
+                "Content": "このような天気の日は、室内の窓辺で過ごすのが最適だ。うむ、日差しを堪能しよう。",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "I cannot help but feel that you bringing me here is some sort of an assassination attempt...",
+                "Title": "砂漠にいる時…",
+                "Content": "これは…私の抹殺計画の一環か？",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. I hope you have a wonderful day.",
+                "Title": "おはよう…",
+                "Content": "おはよう。善き一日になることを祈る。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Ah, it's past noon. You must be looking forward to your afternoon tea or coffee break? I certainly am.",
+                "Title": "こんにちは…",
+                "Content": "ごきげんよう。紅茶やコーヒーの時間を楽しみにしていることだろう。かくいう私もだ。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. I hope you have not encountered any unpleasantness today.",
+                "Title": "こんばんは…",
+                "Content": "こんばんは。今日の君が、胸を痛める出来事に遭遇していないことを祈ろう。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night. I am quite fond of the image of a perfectly still body of water, and it is on this note that I would like to wish you a peaceful, undisturbed sleep. May no waves of emotional distress ripple through your dreams tonight.",
+                "Title": "おやすみ…",
+                "Content": "おやすみ。私にとって、静かな水面は美しさの表れだ。今宵、夢なき眠りに君が落ちることを祈ろう。如何なる夢のさざ波にも、気持ちを乱されず済むように。",
                 "Tips": []
             },
             {
-                "Title": "About Neuvillette: Trials",
-                "Content": "I am no rabid fan of trials. I preside over them only out of duty, for this is the task that has been entrusted to me.",
+                "Title": "ヌヴィレット自身について · 審判",
+                "Content": "私は何も、熱狂的な審判愛好者ではない。「審判」は私の責務であり、委任された目的なのだ。",
                 "Tips": []
             },
             {
-                "Title": "About Neuvillette: The Weeping Hydro Dragon",
-                "Content": "So you have heard of that local legend as well? *sigh* Who told you about that? Or more pertinently, who was responsible for spreading it in the first place... Well, never mind. I don't think that the Hydro Dragon would \"weep,\" per se. I think he just finds himself a little stirred when he gets a taste of the tears that have been shed on this land, on account of all the emotions they contain.",
+                "Title": "ヌヴィレット自身について · 涙を流す水龍",
+                "Content": "君もフォンテーヌのあの民謡を聞いたことがあるのか？はぁ、一体誰から聞き、誰が広めている…いや、何でもない。水龍が泣くことはないと思うがな。彼はただ、大地の心に集う涙とすべての感情に触れ、心を動かされただけだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Neuvillette: The Meaning of Trials",
-                "Content": "This is a topic that has been discussed ad nauseum... I don't mean to condescend to humanity, but it is quite clear to me that society's concepts of justice, fairness, equality, and rule of law are not equivalent, and never can be. Now of course, water always seeks its own level, and it was in this spirit that the previous Hydro Archon, Egeria, hoped to achieve universal equality by connecting all things with love. Her successor chose instead to seek equality by means of the law. Ultimately, due to various external factors, this unfortunately manifested itself in the distorted form of trials for the sake of trials. Nevertheless, there are reasons for everything. I suppose I should refrain from criticizing her.",
+                "Title": "ヌヴィレット自身について · 審判の意味",
+                "Content": "これはすでに議論され尽くしている話題だ。私は自分を人間と無関係な立場に置くつもりはないが…「正義」、「公平」、「平等」、「法律」、これらの概念は互いに等しくあることはできない。水は元より「清きこと水の如し」という本質を持つ。先代水神のエゲリアは、衆生を愛で繋ぎ、平等を実現しようとした。今の神は、平等な「法律」を選んだが、結局は様々な外的要因によって歪められ、すべては「審判」のために——という残念な結果を生んでしまっている。だが、これには他にも理由があるゆえ、非難すべきではないのだが…",
                 "Tips": [
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Us: Witness",
-                "Content": "Since you hail from beyond the stars, I invite you to be my witness as I judge this upended world. \"This realm dismantled was of the Formidable Father himself, but what now reigns here is a cluster of filthy feathers. Though we live in a world of disarray, I shall undertake to restore all that has been broken.\"",
+                "Title": "見届ける者について…",
+                "Content": "君は天地の外の者だ。この倒錯した世界に対する私の審判は、君が見届けるといい。「天父が統べるべきだった国は、今や雉が王座に就いている。すでに錯乱と逸脱に蝕まれし時代——我は天地を正すために生まれた」。",
                 "Tips": [
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Us: The Human World",
-                "Content": "The time that I have spent living among the citizens of Fontaine, and traveling with you, has transformed my views. Even though before this I had pardoned the sins of humanity long ago, I can promise you that my future judgments will not cause any harm to the common folk. That being said, my grievances with the usurpers have yet to be settled... They owe a debt of blood that shall not be forgotten.",
+                "Title": "人間界について…",
+                "Content": "フォンテーヌの民との長き付き合い、そして君との同行…これらにより、私の考えはとうに改まっている。それに、私はもう人の罪を赦した。今ここに君と約束しよう——今後の審判において、決して一般人には危害を加えない。ただ…私と僭主には、未だに清算されていない怨念と、償われていない血の仇がある。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About the Vision: I",
-                "Content": "I was once advised to wear a counterfeit Vision, so that I might more easily intervene during moments of crisis. To be quite frank, I was not enamored by this suggestion, nor the implication that one must only exercise the power that is rightfully theirs under false pretenses. With that said, however, I have developed a newfound appreciation for the value of human yearning and determination having spent considerable time around Vision-bearing humans.",
+                "Title": "「神の目」について · 1",
+                "Content": "かつて、危急の事態に備えるためにも、偽のガラス玉を身に付けるようアドバイスされたことがある。正直、その提案は少々不愉快に感じた。自身の力を行使するのに、偽りの仮面で取り繕うなど…だが、神の目を持つ者との長い付き合いで、彼らの「渇望」と「意志」が貴重なものであると、私も理解した。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "About the Vision: II",
-                "Content": "Excuse me? You're saying even some members of The Seven don a counterfeit Vision before mingling with their people? Ha... My apologies — I was just caught off guard by the absurdity of the situation.",
+                "Title": "「神の目」について · 2",
+                "Content": "何？最古の七神でさえ、偽のガラス玉を付けて俗世を歩んでいる者たちがいると…？くくっ…いや失礼、少々取り乱した。あまりにも滑稽だったものでな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "Something to Share: Laws",
-                "Content": "Fontaine does have some rather intriguing laws on its books. For instance, \"it is forbidden to release any flying objects during the first three days of each month,\" \"during the dry season, all bivalves that wash ashore belong to the Hydro Archon, while other mollusks belong to the people,\" \"no domestic pets shall be named after Furina,\" \"tomato ketchup is to be consumed in restaurants only as a condiment, never on its own,\" and, finally, \"Melusines are to be addressed using she/her pronouns, never the impersonal it/its\"... That last one was my personal contribution.",
+                "Title": "シェアしたいこと · 法律",
+                "Content": "確かにフォンテーヌには、珍しい法律が数多くある。例えば「月始めの三日間は飛行物体を放ってはいけない」、「乾季に座礁した二枚貝はすべて水神のものであり、巻貝は民のものとする」、「ペットの名に『フリーナ』とつけてはいけない」、「食堂やレストランでケチャップのみを食べるのはいけない」、「メリュジーヌに対しては物を指す代名詞ではなく、人を指す『彼女』を使う」…最後の一条は私が推し進めたものだ。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Rainy Days",
-                "Content": "Some days, my mind wanders, and I fantasize about walking into the rain... *sigh* Ah, but don't worry, my flights of fancy don't distract me from my work.",
+                "Title": "シェアしたいこと · 雨の日",
+                "Content": "いつになれば雨を浴びられるのだろうかと——常々そう考えている。おっと、誤解しないでくれ、別にストレスを溜めてはいない。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Vishaps",
-                "Content": "The Vishaps' ancestry can be traced directly back to the Fontemer, which is why they are so adept at evolution. I am reminded of an old custom that the dragons once observed: We would take a sip of our perished young brethren's blood. Whenever the tides are disrupted by the motion of the moon and stars, the water within the bodies of us Hydro organisms surges up towards our heads, reminding us that our deceased kin will soon be revived.",
+                "Title": "興味のあること · ヴィシャップ",
+                "Content": "あれらは原海と同じ直系であるゆえ、進化に長けている。かつて、龍の間にはこのような風習があった——我らは夭逝した族の血をすすった。月と星の運行が潮汐を乱す時、我ら水族の体内にある水は上へと昇り、逝去した族人の復活を知る。",
                 "Tips": [
                     "Complete \"Cataclysm's Quickening.\""
                 ]
             },
             {
-                "Title": "Interesting Things: Humans",
-                "Content": "From my observations, humans have a tendency to view themselves as being in opposition with nature. And whenever this point is raised, someone is always quick to respond by declaring that humans are in fact a part of nature, like any other organism. To someone like me, however, who knows an inkling of the truth, what would be most beneficial is if human civilization and the natural world of this planet could seek ways to co-exist with one another.",
+                "Title": "興味のあること · 人間",
+                "Content": "私の観察からして、人は己と自然を対立させたがる。人も自然の一部だと言う者もいるが、少しばかり真相を知る私からすれば、人間の文明世界とこの星の自然は、共存の道を探す必要があるように思う。",
                 "Tips": []
             },
             {
-                "Title": "About the Geo Archon",
-                "Content": "Nothing will stop me from rendering judgment on each of The Seven. As the Archon who won the Authority of Geo, Deus Auri must be called to trial. If one does not wish to see us on opposite sides of a conflict, they need not worry, for I intend to stay in Fontaine for the foreseeable future, which could well mean another four hundred years. As another point of consolation, even when the trial eventually takes place, it is still not a given that the judgment will lead to a physical confrontation.",
+                "Title": "岩の神について…",
+                "Content": "私は神々を裁く、これは何者にも変えられない。岩の大権を勝ち取った貴金の神も、当然ながら裁かれる側だ。もし、我らの争いを見たくない者がいたとしても、心配する必要はない。私はまだ、フォンテーヌに居続ける必要がある。その訪れが四百年以上先になることだってあり得るだろう。それに最終的な裁決が、必ずしも武力戦争に繋がるとは限らない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About the Anemo Archon",
-                "Content": "I shall fulfill my vow to judge all of The Seven in turn, even if the sky should fall and the ground give way. As the recipient of the Authority of Anemo, the God of Breeze and Hope must also stand trial. ...Hmm? He spends most of his time being a harmless drunkard? Well, even so, I must meet him for myself and proceed from there.",
+                "Title": "風の神について…",
+                "Content": "たとえ天地がひっくり返ろうとも、七神に対する私の裁きを止めることはできない。そよ風と希望の神は風の大権を得たが、彼もまた審判を受ける必要がある…ほとんどただの酔っぱらいで、もう危険性はない、と？ふむ、まずは会ってみなければな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About the Electro Archon",
-                "Content": "As a survivor of the dragon race who has regained my full dragonhood, I must fulfill my oaths and obligations even if it means returning all the water in the oceans back to the heavens. In taking the Authority of Electro, the Narukami placed herself on the list of the usurpers, she will... Oh, you say she has isolated herself in the Plane of Euthymia, and now rarely appears in public? Then I shall pay her a visit in another few centuries.",
+                "Title": "雷の神について…",
+                "Content": "龍の力をすべて取り戻した生き残りとして、たとえ一切の海水が天に逆行させられようとも、私は「誓い」と「責任」を果たさなければならない。鳴神は雷の大権を勝ち取ったゆえ、僭主の列に名を刻むことになる。ふむ…彼女は今、一心浄土に閉じこもっていて、滅多に姿を現さないと？では、数百年後に会いに行ってみるとしよう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About the Dendro Archon",
-                "Content": "Though the day will come when I put her on trial, I must commend the God of Verdure on her sense of responsibility. Few things are without flaws in this world, but the devotion and benevolence she displays are a testament to her commitment to continued progress. I felt enormous regret when I learned of the mistreatment she has endured over the past five hundred years.",
+                "Title": "草の神について…",
+                "Content": "たとえ将来、彼女を審判する日が訪れようとも、草木の神が持つ責任感は認めよう。この世に完璧な人間や事柄はほぼ存在し得ない。だが、あの神の「傾倒」と「寵愛」は、責任を担う者が前へと進み続けてきたことを証明している。彼女は約五百年もの間、冷遇され続けたと聞いた。彼女が置かれてきた環境は実に遺憾に思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Wriothesley",
-                "Content": "Wriothesley is a trustworthy man. I fought hard for the title and reputation he now has. I expect you to think that I've simply been duped by his flattery and appearance of loyalty... But to that, I would quote the Inazuman proverb: \"The words unspoken are the flower.\" Which means, some things are best left unsaid.",
+                "Title": "リオセスリについて…",
+                "Content": "リオセスリ殿は確かに信頼に足る男だ。そして彼の肩書きと名誉は、いずれも私が与えたものになる。彼の話術と出世への策に、私がまんまと嵌ったと思っているのではないか？だが稲妻には…「言わぬが花」ということわざがある。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "Clorinde's peerless skills have made her the most powerful Champion Duelist in our nation. As a successor to the Marechaussee Hunters of old, she plays a vital role in ensuring the fairness and impartiality of the courtroom. Also, she's actually not as stoic as she might appear.",
+                "Title": "クロリンデについて…",
+                "Content": "その卓越した実力によって、クロリンデは現在いる決闘代理人の中で頂点に立つ存在となった。彼女はファントムハンターの後継者であり、彼女がいることで法廷の正義はより確固たるものになる。そして、彼女は見た目よりも些か人情を重んじるタイプだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney and Lynette",
-                "Content": "Their performances are just fascinating, don't you think? They draw you into a magical world where, on one hand, everything that takes place is part of an elaborate deception — but on the other, all manner of miracles are possible if you are only willing to believe.",
+                "Title": "リネとリネットについて…",
+                "Content": "あの公演はとても愉しませてもらった、君もそうだろう？あれがリネ君とリネット君が魅せるマジックの世界だ——驚くほどすべてがまやかしではあるが、信じる心を持てば如何なることも叶ってしまう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sigewinne",
-                "Content": "I don't know how Sigewinne is faring these days. But if I hear so much as the whiff of a rumor that she's being bullied, I shall summon Wriothesley here and demand an explanation. She's so kind and vulnerable... She brought me some Kamera film the last time she visited, and asked to listen to more of my commentary on the water of Natlan... How long is it until her next vacation?",
+                "Title": "シグウィンについて…",
+                "Content": "シグウィンは息災だろうか。もし仮にあの子が虐げられるようなことがあれば、リオセスリ殿を必ず街まで呼び、事の真相を問い詰めよう。あの子はとてもナイーブで、とても優しい。この前帰ってきた時には、写真を手にしながら「ナタの水だけど、またレビューを聞かせて」と言ってくれた…あの子の次の休みまで、あと何日待てばいいのだろうか。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "Now, the curtain has finally fallen on her \"performance\"... The character she portrayed was an imaginary one, yet in playing that role she fulfilled her duties... Though she is meek and full of doubt by nature, she was able to use madness to stiffen her resolve and see her duty through to its conclusion. The work that she has done over the centuries is truly immense. If she were to ever make a return to the stage, I should personally attend the performance and give her my heartfelt applause... Yes, I must do so when the opportunity arises.",
+                "Title": "フリーナについて…",
+                "Content": "今こうして、彼女の「公演」はついに幕を閉じた。「パフォーマンス」とは想像から生み出されるものだが、フリーナはそれをもってして自らの責務を果たしたのだ…臆病な者が狂気を用いて自らを勇敢にする——今まで実にご苦労であった。<br>機会があれば、彼女の舞台に拍手を送りたい…うむ、機会が出来次第、そうするとしよう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Navia",
-                "Content": "I regret to say that after my various interactions with her — such as when I inadvertently angered her, and when I accepted her apology — and even now, in spite of the guilt I continue to feel over what happened to her father, I feel... very distant from her, as if I'm observing the starry sky from the bottom of a deep lake. It is by no means intentional, and I also know it is not something that I can easily make up for. Unlike water, emotion does not settle quickly once agitated, nor is it naturally inclined towards equilibrium.",
+                "Title": "ナヴィアについて…",
+                "Content": "このようなことを言うのは忍びないが…あの時、意図せず彼女の怒りを買ってしまったことや、彼女の謝罪を受け入れたこと、それから私がいま抱いている罪悪感、それらすべてが遠くのものであるように感じるのだ——まるで湖の底に沈み、そこから星空を眺めているかのようにな…私はそのようなつもりは毛頭なかったし、埋め合わせの機会がそう滅多に巡ってこないことも重々承知している。感情は水とは異なり、すぐに修復し、落ち着きを取り戻せるものではないからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "More about Neuvillette: I",
-                "Content": "I usually do my best to avoid forming personal relationships, or even collaborating with others outside of established procedures. But you have shown yourself to be trustworthy, and you have no problematic entanglements with Fontaine's local factions. Therefore, I would be pleased to journey with you.",
+                "Title": "ヌヴィレットを知る · 1",
+                "Content": "他人との個人的な付き合いや、必要なプロセスから外れた協力は極力避けるようにしている。だが、君の人柄は信頼に足るものであり、フォンテーヌの勢力と何の由縁もない。喜んで同行させてもらおう。",
                 "Tips": []
             },
             {
-                "Title": "More about Neuvillette: II",
-                "Content": "This is something that I can only say in private — I could never publicly share my views on this matter: It positively baffles me that Fonta has managed to become such a popular drink. Though, I suppose its appeal to humans is not beyond comprehension. One can both rehydrate and replenish blood sugar in one gulp, and at an exceptionally cheap price.",
+                "Title": "ヌヴィレットを知る · 2",
+                "Content": "これは内々にしか話せず、公にはできない類の考えなのだが…フォンタがこれほどまでに人気を博しているのは、私からすると些か不可解なことなのだ。だが、好きな人がいるのを理解できないわけでもない——水分を補給しながら糖分を摂取できる上に、値段も手頃だからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More about Neuvillette: III",
-                "Content": "I went to see an opera recently. It was about a lady whose personal charm and manipulative schemes allowed her to continue to dominate the affairs of the grand mansion where she lived even after her death, like a ghost that refused to be exorcised. The acting was impeccable, and the story exceptional. It also reminded me of the current state of affairs in the real world.",
+                "Title": "ヌヴィレットを知る · 3",
+                "Content": "最近、ある劇を観た——亡くなった婦人がそのカリスマ性と悪意ある采配を持ってして、まるで振り払うことができない亡霊のように、自分が去った後の豪邸を今なお覆っている——というものだ。役者は申し分なく、ストーリーも非の打ち所がない。そして、この世界の現状について、考えさせられるものであった。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Neuvillette: IV",
-                "Content": "For a number of reasons, I rarely leave Fontaine. As a result, though I enjoy tasting spring water from all over the world, I always have it delivered to me here, rather than collecting it myself. And yes, subtle as the flavor differences between samples of different regions may be, I am perfectly capable of distinguishing between them. Do you still doubt me? I am the Iudex. I do not lie.",
+                "Title": "ヌヴィレットを知る · 4",
+                "Content": "諸事情により、フォンテーヌを離れた回数は指で数えられるほどしかない。それゆえ、私が味わった名水は世界各地のものでありながら、いずれも自ら現地に足を運んで飲んだものではないのだ。だが、それぞれの飲み水が持つ微妙な味の違いは、無論区別できる…ん？ここまで言っても、まだ私を信じないと？私は最高審判官だ、嘘はつかん。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More about Neuvillette: V",
-                "Content": "I have to say, my daily life is not without its inconveniences. For instance, I often find myself stepping on my robes as I sit down, or squashing my coiffure against the chair. And if I lean my head too far back, sometimes my hair even gets caught in the ornamentation. Nevertheless, I must wear these garments to maintain the dignity of a Chief Justice, and endure whatever inconveniences this entails. Incidentally, the world at large appears to operate on this general principle, too. Everyone is faced with an identity that they must accept, endure, understand, and eventually learn to co-exist with. This has been my experience all along.",
+                "Title": "ヌヴィレットを知る · 5",
+                "Content": "座った時に裾を踏んだり、たまに髪が乱れたり、背もたれに寄りかかると椅子の装飾に頭が引っかかったりなど…しばし、困ったことに遭遇する。だが、最高審判官の威厳を保つために、このような身なりをしているのだ。ゆえに、それがもたらす煩わしさにも耐えなければならない。そして、この世の大半がその道理に通じている——身分を受け入れ、それに耐え、理解し、共存していく…私はまさにそうしてきた。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Neuvillette's Hobbies",
-                "Content": "Water tasting is a rather sophisticated discipline. Pyro-heated water has the standard \"au naturel\" flavor found ubiquitously in the natural world, while water boiled using charcoal has distinctly rustic notes. Similarly, while Cryo-chilled water is cold but otherwise unremarkable, the frozen rivers of Snezhnaya, when melted, produce a water with an entirely different flavor profile altogether.",
+                "Title": "ヌヴィレットの趣味…",
+                "Content": "水を味わうことは、一種の学問と言える。炎元素で熱した水の味は自然界において最も標準となる味であり、木炭で煮沸した水は田畑の味がする。同様に、氷元素で処理した水は平淡な清冽さを持つ。これはスネージナヤの積氷が溶けた水とは、全く異なるものだ。",
                 "Tips": []
             },
             {
-                "Title": "Neuvillette's Troubles",
-                "Content": "People seem to respond to the sight of a man in the rain without an umbrella as if it were some sort of strange spectacle.",
+                "Title": "ヌヴィレットの悩み…",
+                "Content": "雨の日に傘を差さないのは、些かおかしく映るだろうか…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Animals can survive for weeks without food, but merely a few days without water. There is no dish that could ever compare to pure, unadulterated water. With that in mind, food items that contain plenty of liquid are the next best thing.",
+                "Title": "好きな食べ物…",
+                "Content": "動物は何も食わずに数日生きられるが、水となると話は違う。どんな美食であろうとも、清く澄んだ水に敵うことはない。ゆえに、二番目に好んでいるものは汁気の多い食べ物だ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "How can people bring themselves to consume deep-fried foods? Or grilled food with no sauce? The worst culprits in my view are those Charcoal-Baked Ajilenakh Cakes. Surely, even eating a dehumidifying agent would be kinder on the stomach?",
+                "Title": "嫌いな食べ物…",
+                "Content": "揚げ物や、タレを付けずに焼いたものをなぜ口にできる？取り分けその中でも、スメールのデーツナンは名指しで批判したいくらいだ。胃に乾燥剤を詰め込むのと同じようなものではないか。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Delicious. An abundance of juices, and the ingredients have been cooked to perfection.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "美味だ。料理において最も重要なのは溢れ出る汁気。それも、良く調理されているようだ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "A fine effort indeed. My only advice would be to increase the liquid content and reduce the amount of fat.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "悪くない試みだ。ただ、もう少し出汁を加え、脂を抜けばより良くなるだろう。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Too dry. A dish devoid of moisture has no way to convey the intentions of the chef.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "少しパサパサしすぎている。汁気に欠ける料理は、料理人の気持ちも味わうことができない。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Ah, so it's your birthday. Happy birthday. I do not know if rain is in the forecast today, but let me see what I can do.",
+                "Title": "誕生日…",
+                "Content": "ふむ、今日は君の誕生日か、おめでとう。雨が降るかどうか分からないが…何とかしよう。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "I'm a little more familiar with you now. I can match your movements.",
+                "Title": "突破した感想 · 起",
+                "Content": "少し慣れてきた。君の動きに合わせよう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Apparently, I'll have to show a little more of my true capabilities. I did not realize that you had such a penchant for getting into dangerous situations.",
+                "Title": "突破した感想 · 承",
+                "Content": "君がこうも簡単に危機に陥るとは…どうやら、真の力を発揮せねばならないようだ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "So this is what you're truly capable of? Then I shall have to get serious if I wish to catch up with you.",
+                "Title": "突破した感想 · 転",
+                "Content": "君の実力がこれほどのものだったとはな。私も本気を出さなければついて行けないようだ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Now that I have reclaimed one of the Seven Authorities from the hands of the usurpers, I have regained my true form. I am now a fully fledged dragon, powerful enough to judge the rest of the gods. My final destiny is to judge the Usurper-King in the heavens above. But until that time comes, I will lend my power to you.",
+                "Title": "突破した感想 · 結",
+                "Content": "七つの大権の一角を、僭主から取り戻した姿が本来の私だ。この身は既に「完全なる龍」であり、他の神々に審判を下すのに十分な存在となった。私の運命は、高天に座す僭位の王を裁くことになる。だがそれまでは、この力を君に貸しておくとしよう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Silence!",
+                "Title": "元素スキル · 1",
+                "Content": "静粛に！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Bow your head.",
+                "Title": "元素スキル · 2",
+                "Content": "頭を垂れろ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Settle down.",
+                "Title": "元素スキル · 3",
+                "Content": "騒ぐな。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "The tides beckon.",
+                "Title": "元素爆発 · 1",
+                "Content": "海よ、私は帰ってきた。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Be sanctified.",
+                "Title": "元素爆発 · 2",
+                "Content": "泡沫となるがいい。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Let the mighty be humbled.",
+                "Title": "元素爆発 · 3",
+                "Content": "高き者を、私は蔑む。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Abandoned property belongs to whoever finds it first. So it's legally yours now.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "主なきそれを初めて見つけたのが君であれば、それは君のものだ。うむ…法律上、問題はない。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Is it what you wished to find? Hopefully, the excitement of opening a treasure chest has at least made it a worthwhile experience.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "悪くない代物か？少なくとも、開けた瞬間の期待感は、心地良いものだったのだろう。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Let the record show that I verbally consent to relinquishing these items into your possession.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "口約束ですまないが、これを君に譲渡しよう。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Be not perturbed. I am unscathed.",
+                "Title": "HP低下 · 1",
+                "Content": "差し支えない、心配無用だ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "The risk is growing, but it poses no threat to me.",
+                "Title": "HP低下 · 2",
+                "Content": "リスクは上がっているが、支障ない。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Hmph... There's a tear in my robe.",
+                "Title": "HP低下 · 3",
+                "Content": "ふんっ、服が傷んだか。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Allow me to intervene.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "ここは私に。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Take a moment to rest.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "君は先に休むといい。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "When the tide comes in, I shall return...",
+                "Title": "戦闘不能 · 1",
+                "Content": "潮が再び満ちる時、私は帰ってくる…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I see the temperate waters of eons past...",
+                "Title": "戦闘不能 · 2",
+                "Content": "見えた…私が誕生する前の、温かな海が…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "A silence fills the air...",
+                "Title": "戦闘不能 · 3",
+                "Content": "全てが…静寂に…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Justice is blindsided...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "そう来るか…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "An oversight on my part.",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "油断した。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Thank you for permitting— No, inviting me to join you.",
+                "Title": "チーム加入 · 1",
+                "Content": "同行の招待に…うむ、感謝しよう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "The pleasure is all mine.",
+                "Title": "チーム加入 · 2",
+                "Content": "喜んで。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Perhaps we could take a walk by a riverbank or somewhere similarly fluvial.",
+                "Title": "チーム加入 · 3",
+                "Content": "共に少し、水辺を歩こう。",
                 "Tips": []
             }
         ]
@@ -506,8 +506,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Clear Adjudication",
-                "Desc": "Neuvillette's outfit. The solemn, elegant garb of the Iudex. The complexity in its design does, in fact, cause some inconveniences in movement, but to its wearer, that it matches his standing is a more important matter.",
+                "Name": "清流の正裁",
+                "Desc": "ヌヴィレットの衣装。重厚で優雅な最高裁判官の装い。複雑なデザインは行動する際にはやや不便だが、身分に相応しいことは持ち主にとってそれよりも重要であるようだ。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -515,9 +515,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108603,
             "JD": 108593,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' CRIT Rate by 20% and CRIT DMG by 20% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Neuvillette's specialty. He claims he specifically selected the purest, chilliest waters from the highest mountains to create this exquisite and matchless treasure. Though it does have a refreshing quality, as for how the overall flavor of the soup is no different from ordinary soups... It's probably best not to mention it.",
+            "Name": "<b>「無欠のピュルテ」</b>",
+            "Eff": "チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "ヌヴィレットのオリジナル料理。高山の清らかに澄んだ水を使った、この上なく精妙で貴重な逸品だとヌヴィレットは言う。味わってみると、確かに口当たりがよく美味しい。とはいえ、ほとんど普通のスープと変わらないという点には、触れないほうがいいかもしれない…",
             "Recipe": {
                 "100064": 3,
                 "100062": 3,
@@ -526,8 +526,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The water's surface may seem placid as a pristine gem, but it may yet be lying in wait for an opportune moment to gush forth.",
+            "Name": "<b>ヌヴィレット·浸透</b>",
+            "Desc": "名刺の飾り紋。<br>水面が宝石のように完璧な静けさを保っているのは、波紋が生じる時を待ちかまえているからなのかもしれない。",
             "Pic": "UI_NameCardPic_Neuvillette_P"
         }
     }

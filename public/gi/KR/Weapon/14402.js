@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "캐릭터가 등장할 때 무작위로 테마송을 획득한다, 지속 시간 10초. 30초마다 1번 발동한다. 서창: 공격력+ <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> . 영탄곡: 모든 원소의 피해+ <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>72%</color> / <color style='color:#99FFFFFF'>84%</color> / <color style='color:#99FFFFFF'>96%</color> . 간주곡: 원소 마스터리+ <color style='color:#99FFFFFF'>240</color> / <color style='color:#99FFFFFF'>300</color> / <color style='color:#99FFFFFF'>360</color> / <color style='color:#99FFFFFF'>420</color> / <color style='color:#99FFFFFF'>480</color> "
                 ]
             }
         }

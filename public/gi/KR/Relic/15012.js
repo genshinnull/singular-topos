@@ -3,7 +3,7 @@
 var relic_story_cache_ = {
     "15012": [
         {
-            "Desc": "A tiara worn by those tasked with offering sacrifices in ancient times. Wind once freely flowed through the various openings in the headdress.",
+            "Desc": "옛날 옛적에 사제를 지낸 사람이 쓰던 예관(禮冠). 과거 바람이 예관의 구멍을 자주 관통했다",
             "Story": [
                 ""
             ],

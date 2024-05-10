@@ -4,481 +4,481 @@ var _AvatarFetterConfig_ = {
     "58": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The head shrine maiden of the Grand Narukami Shrine, descendant of Hakushin's lineage, Eternity's servant and friend, and the intimidating editor-in-chief of Yae Publishing House, a publisher of light novels...<br>Come to think of it, Yae Miko's nicknames are as myriad as her changeable moods.<br>The number of people who have tried to \"figure her out\" for various reasons could fill the streets from the Tenryou Commission estate to Yae Publishing House if you were to line them all up, but to this day, very few indeed have succeeded.<br>Not that Miko has ever intended to conceal anything, of course. Any capriciousness is but the result of doing as she wills and pleases. A riddle with no solution is no riddle at all, in any case!<br>You just need to remember that she will always be none other than the wise and beautiful Yae Miko.",
+                "Title": "О персонаже",
+                "Content": "Верховная жрица Великого храма Наруками, потомок рода Хакусин, слуга и друг Вечности, а также устрашающий главный редактор издательского дома Яэ, где издаются лёгкие романы... Если подумать, титулы Яэ Мико меняются столь же часто, как и её настроение. Очередь из людей, которые пытались «узнать её истинное лицо», могла бы заполнить улицы от штаб-квартиры комиссии Тэнрё до издательского дома Яэ, но преуспели в этом очень немногие. Конечно, Мико ничего не скрывает намеренно. Её изменчивый нрав всего лишь результат того, что она поступает так, как ей хочется и нравится. Без разгадки нет загадки. Просто запомни, что она всегда будет не кем иным, как мудрой и прекрасной Яэ Мико.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Yae Publishing House's editors once submitted a certain manuscript to the editor-in-chief.<br>This work was well-written, clearly thought out, and the themes were romance with a side of comedy — a prime slice of the zeitgeist.<br>Such a gem would surely require but a thin coat of polish and a few beautiful illustrations to sell well!<br>But unexpectedly, Yae Miko did not seem pleased with this, instead heaving a deep sigh before calling for the various head editors.<br>One of them asked hesitantly, \"Lady Yae, I... Well, I did ask him to write on this topic, yes, but isn't this the hot genre of the day?\"<br>Faced with the editor's doubtful gaze, Miko gave her opinion forthrightly: that a book that should have been interesting yet was shackled at every turn by the topic was, simply put, \"not free enough.\"<br>Things like \"top sellers,\" \"genre fiction,\" these were naught but fads that would come and go every decade.<br>Getting with the times was a shortcut, yes, but if a work had the quality that could surmount this tide, why go with the flow nonetheless?<br>\"Pass this message to this new author of ours: tell him that there's no need to bother about genre. He just needs to write his story and write it well.\"<br>Upon hearing this, the author stopped writing for a time, as if suddenly having an epiphany. Several months later, a new manuscript was sent to Miko and her editors.<br>The latter were stunned, and even Yae Miko, who cared little about taboos, furrowed her brows slightly — a rare sight indeed.<br>\"Um... What do we do? This isn't good...\"<br>\"Exactly! I mean, there's 'not being concerned about genre, and then there's something like 'Shogun Almighty: Reborn as Raiden'... This is just too much!\"<br>\"Hmm? Genre? No, no, there's no problem with that — it's his pen name I'm worried about. It's too normal for a book like this.\"<br>\"Huh, so that was what you were concerned about... No, uh, never mind. As long as you're happy, Lady Yae.\"<br>Not long after, the author of this book would take to the literary stage with the Yae Miko-approved (and overly long) pen name \"Kadenokouji Kenzaburou.\"<br>As to how the editor-in-chief got the idea to start a \"Reborn as Guuji Yae\" writing submission event, that would be a tale for another day.",
+                "Title": "История персонажа 1",
+                "Content": "Как-то раз редакторы издательского дома Яэ отправили главному редактору одну рукопись. Произведение было отлично продумано и великолепно написано в популярном жанре романтической комедии. Такой самородок требовалось лишь немного отшлифовать да добавить иллюстраций, и его продажи обязательно стали бы успешными. Чего редакторы не ожидали, так это того, что Яэ Мико никак не обрадуется, а вместо этого вздохнёт и созовёт всех редакторов. Одна из них нерешительно спросила: «Госпожа Яэ, я... Я действительно попросила его написать на эту тему, да, но разве это не самый популярный сейчас жанр?» Столкнувшись с озадаченным взглядом редактора, Мико прямо высказала своё мнение: интересная книга, которая скована рамками популярности, недостаточно свободна. Бестселлеры и популярные жанры меняются каждые десять лет. Да, это кратчайший путь к успеху, но если работа обладает качествами, которые позволят ей быть успешной вне этих рамок, зачем же плыть по течению? «Передайте этому новому писателю, что не нужно думать о жанре, нужно просто написать свою историю и написать её хорошо». Услышав это, писатель на некоторое время отложил работу, как будто на него внезапно снизошло озарение. Несколько месяцев спустя Мико и её редакторам была отправлена новая рукопись. Все были ошеломлены, и даже никогда не придававшая значения условностям Яэ Мико слегка нахмурила брови - вот уж редкое зрелище. «Хм, что же делать? Это и правда не очень хорошо...» - «Вот именно! Даже если не обращать внимание на жанр, \"Реинкарнация в непобедимого сёгуна Райдэн\" - это уже слишком!» - «Хм? Жанр? Нет-нет, с этим всё в порядке. Меня беспокоит его творческий псевдоним - он слишком обыденный для такого произведения». - «Так вот о чём вы беспокоитесь... Неважно, лишь бы вам нравилось, госпожа Яэ». Вскоре после этого автор книги вышел на литературную сцену с одобренным Яэ Мико (и чрезмерно длинным) псевдонимом «Кандзи Юкодзи Кэндзабуро». Что касается того, как главному редактору пришла в голову идея начать писательский конкурс на тему «Реинкарнация в Гудзи Яэ», то это уже совсем другая история.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "If there was something inconvenient about being the Guuji, it is that she must attend every shrine ceremony, dressed up to the nines and in her proper place in the sanctuary.<br>The fireworks paint the night skies as they blossom, and the sounds of human merriment fill the shrine, and yet she must sit within, a solemn smile on her face...<br>Such tragedies are even more frightful to Miko than the possible wholesale disappearance of Fried Tofu from Teyvat.<br>With the somewhat longer span of years that the Electro Archon's servants have, a hundred years pass in the blink of an eye. As the years fly by, boredom becomes the greatest foe.<br>And if even she were, archon-forbid, one day to accept sitting quietly still, obstinate as deadwood, would the world now sorely lack for another clever person adept at discovering fun and grasping opportunity?<br>As such, looking for fun things to do in every nook and cranny can only be the most reasonable and necessary course.<br>And if she were to, say, utilize her authority as Guuji in making fun things happen — why, some things are unavoidable, are they not?<br>On the day of the festival, Guuji Yae would nod in satisfaction as she received a delivery of fireworks from the Yashiro Commission — of Naganohara construction and specially-made to boot.<br>That night's ceremony was, of course, performed with perfect respect to all etiquette and rites.<br>The sight of the \"Lady Guuji\" kneeling gracefully the whole night through would be the object of awe for all the other shrine maidens.<br>In the meantime, she would sit beneath the meteor shower of light adorning the skies, watching the festival-goers as they came and went.<br>And the din of the fireworks covered the mumbling that came between teeth chewing on a candy apple.<br>\"You know, when you asked me to become Guuji, you never mentioned that I'd only ever be able to sneak outside to watch the festivities from then on.\"",
+                "Title": "История персонажа 2",
+                "Content": "Если и есть что-то неудобное в том, чтобы быть Гудзи, так это то, что ей приходится присутствовать на каждой церемонии в святилище, обязательно нарядившись и сидя на своём подобающем месте. Фейерверки окрашивают ночное небо, а звуки человеческого веселья наполняют святилище, и всё же она вынуждена сидеть внутри с торжественной улыбкой на лице... Это ещё страшнее для Мико, чем полное исчезновение жареного тофу с просторов Тейвата. Для слуг Электро Архонта, обладающих долголетием, сотня лет проходит в мгновение ока. С годами скука становится злейшим врагом. И если бы даже однажды, не дай Архонт, Яэ Мико привыкла целыми днями камнем сидеть на месте, разве не стало бы это потерей для мира - лишиться такой ловкой искательницы развлечений и возможностей? А потому время от времени находить себе забавы и занятия по душе - разумно и необходимо. Для этого даже можно воспользоваться авторитетом Гудзи. В день праздника Гудзи Яэ удовлетворённо кивала, наблюдая за фейерверками, специально изготовленными Наганохарой и доставленными комиссией Ясиро. В ту ночь церемония была проведена с полным соблюдением всех правил. «Госпожа Гудзи», всю ночь простоявшая на коленях, вызывала благоговение у остальных жриц. Тем временем настоящая госпожа Гудзи сидела под яркими брызгами света, украшавшими небо, наблюдая, как приходят и уходят посетители праздника. Её тихое бормотание тонуло в грохоте фейерверков. «Когда ты просила меня стать Гудзи, то не упоминала, что мне придётся тайком пробираться на улицу, чтобы понаблюдать за празднествами».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Pursuing fun and finding happiness is how Miko lives her everyday life.<br>For someone who enjoys studying humanity like her, \"perspectives\" and \"virtue\" play distant second fiddles to \"fun.\"<br>Even a great shrine maiden of a different faith or an enemy general might pique her interest.<br>...That said, this appreciation can sometimes lead to some innocuous trouble.<br>As opposed to those conscientious underlings or worshipful juniors, Miko's favorite person at the shrine is a shrine maiden named Kano Nana.<br>Yes, that Kano Nana, the novel enthusiast (just like Miko) who constantly frets over Sayu.<br>While laying about indoors, Miko would often see Sayu flash past the window, followed not long after by a hurried and angry Kano Nana.<br>Like lightning and thunder they were, which caught Miko's attention, to the point where she would even sometimes give wrong directions just to let the ruckus go on for a little longer.<br>There was another time when Sayu told Miko that the afternoon sun was the most pleasant after the latter had helped her steal some time for napping.<br>Perhaps encouraged by these words, Miko would transform into an ordinary Inazuman lady on a wonderfully sunny afternoon, descend from the mountain and have a day out.<br>The Aisa Bathhouse in the city, Hanamizaka's Kiminami Restaurant, Ogura Textiles and Kimonos by the streetside... she did not miss a single store, and every one was an enjoyable experience.<br>And in the evening, she was at Bantan Sango Detective Agency to tell them of a missing animals case that she had heard about on the way.<br>\"But you really must help, good detectives. I mean, one can barely stand to watch those owners cry their eyes out as it is...\"<br>Having done all this, the lady could not help but let slip a pleased smile.<br>Taking part in Inazuma's daily life in such an identity really was fun.<br>Well, except that part where Kujou Sara shot her a suspicious glance as they passed each other by.<br>Right, and also, she probably owed the boss of Aisa Bathhouse an apology — the outland-styled hot springs were indeed very good, but she might have accidentally shed some fox fur during the soak.",
+                "Title": "История персонажа 3",
+                "Content": "Стремление к веселью и обретению счастья - главный жизненный принцип Мико. Для той, кому нравится изучать человечество, «благоразумность» и «добродетель» гораздо менее важны, чем «веселье». Даже верховная жрица другой веры или вражеский генерал могут заинтересовать её. Правда порой это приводит к мелким неприятностям. Больше всего в храме Мико ценит не кого-то из добросовестных и благоговейных подчинённых, а прислужницу Кано Нана. Да, ту самую Кано Нана, любительницу романов (в этом они с Мико похожи), которая постоянно беспокоится о Саю. Мико часто видела, как Саю проносится мимо окна, а вскоре за ней торопливо следует сердитая Кано Нана. Это было так похоже на гром и молнии и так сильно веселило Мико, что она даже иногда давала неправильные подсказки о направлении, просто чтобы шум и гам продолжались ещё немного. Однажды Саю сказала Мико, что под послеполуденным солнцем спать приятнее всего. Возможно, воодушевленная этими словами, Мико одним чудесным солнечным днём превратилась бы в обычную инадзумскую девушку, спустилась с горы и провела день на свежем воздухе. Бани «Аиса» в Инадзуме, ресторан «Киминами» в Ханамидзаке, «Ткани и кимоно Огуры»... Она не пропустила ни одного заведения, и в каждом из них приятно провела время. А вечером она посетила детективное агентство Бантан Санго и рассказала о пропаже животных, о которой услышала по дороге. «Вы обязательно должны помочь, детективы. Ведь едва ли можно спокойно смотреть, как владельцы плачут навзрыд...» Проделав всё это, девушка не смогла удержаться от довольной улыбки. Участвовать в повседневной жизни Инадзумы в такой ипостаси действительно было весело. Ну, кроме того момента, когда Кудзё Сара бросила на неё подозрительный взгляд во время их случайной встречи. А ещё ей, вероятно, стоило бы извиниться перед хозяином бань «Аиса» - горячие источники в иностранном стиле были очень хороши, но она, возможно, случайно оставила немного лисьего меха во время купания.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "A long, long time ago, humanity did not need to use the phrase \"a long, long time ago\" to preface tales about youkai.<br>The tengu dominated the skies, the oni swept across the battlefield, the tanuki were seen along small paths, and the kitsune walked amongst humans.<br>Under the banner of Narukami, the incredible powers of the youkai host were used to help humans through an era of strife and poverty.<br>Seeking refuge in the mountains, they built a city by the sea, and so began Inazuma.<br>Amongst the youkai, the lineage of Hakushin Kitsune was the most revered, and it was this great line that left a great many tales amongst humans.<br>Whenever the youkai gathered to feast and sup together, a little braggadocio about how their latest exploits had become legend anew was very much a given.<br>Of course, considering the amount they would drink, most tales told afterward would diverge a little from the truth. But no one minded, asking only that the tale be interesting. As time passed, this became known as \"hyakumonogatari daikai,\" or \"the great meeting of a hundred tales.\"<br>It was no uncommon sight to see Urakusai raise his cup and speak, holding all the other youkai spellbound with his story, drawing even smiles from Kitsune Saiguu, the organizer of the event.<br>Instead it was Miko, who was then in the form of a young kitsune, who would perch on Kitsune Saiguu's shoulder and relentless peck at any loopholes in Urakusai's story.<br>Urakusai, being a cool-headed and brilliant gentleman, would explain as he twirled his beard.<br>But Miko could always find something new to nitpick, and so they would go, back and forth, until Lady Saiguu would smile and call both parties to a halt: the audience wanted to hear the next part, after all.<br>After another three rounds of drink and several more rounds of stories, the company would be hard-pressed to even string a sentence together, let alone a story.<br>And so the gathered youkai would dispense with the word-fencing and use their powers to take to the skies to see who could best cover the sky and moon with their powers.<br>And thus it was said that \"a hundred youkai shall parade upon a moonless night.\"<br>Five hundred years on, that little kitsune has already become a mighty youkai in her own right.<br>As for the youkai who drank with them in those days, they disappeared amidst war and history, and their remaining bloodlines grow thinner by the day.<br>And thus did their great parade, the Hyakkiyakou, become something that happened \"a long, long time ago.\"",
+                "Title": "История персонажа 4",
+                "Content": "Давным-давно человечеству не нужно было использовать фразу «давным-давно», чтобы начинать рассказы о ёкаях. Тэнгу господствовали в небесах, óни проносились по полю боя, бакэ-дануки прятались на тропинках, а кицунэ ходили среди людей. Под знаменем Наруками невероятные силы воинства ёкаев помогали людям пережить эпоху невзгод и нищеты. Не доверяя горам, они построили город у моря, и так появилась Инадзума. Среди ёкаев родословная Хакусин Кицунэ была наиболее почитаемой, и именно этот великий род оставил множество легенд среди людей. Всякий раз, когда ёкаи собирались, чтобы попировать, само собой, они хвастались о том, как их последние подвиги снова вошли в легенды. Конечно, учитывая количество выпитого алкоголя, большинство рассказанных историй слегка отличались от правды. Но никто и не был против, главное, чтобы рассказ был интересным. Со временем это стало известно как «Хякумоногатари дайкай», или «великая встреча ста историй». Нередко можно было увидеть, как Уракусай поднимает свою чашу и говорит, заставляя всех остальных ёкаев завороженно слушать его историю, вызывая улыбку даже у кицунэ Сайгу. Но Мико, которая тогда была в облике юной кицунэ, садилась на плечо кицунэ Сайгу и безжалостно выискивала любые неточности в истории Уракусая. Уракусай, обладая хладнокровием и блестящими манерами, вежливо отвечал ей, накручивая на палец свою бороду. Но Мико всегда могла найти, к чему придраться, и так они и препирались друг с другом, пока госпожа Сайгу не улыбалась и не призывала обе стороны остановиться: в конце концов, зрители хотели услышать продолжение. После ещё трёх раундов выпивки и ещё нескольких рассказов ёкаям становилось трудно даже сказать связное предложение, не говоря уже об историях. И тогда собравшиеся ёкаи отбрасывали ненужные слова и поднимались в небо, чтобы посмотреть, кто лучше всего сможет закрыть небо и луну своими силами. Это состязание получило название «ночное шествие духов в безлунной тьме» - «Хякки якко». Пятьсот лет спустя маленькая кицунэ уже сама стала могущественным ёкаем. Что касается тех ёкаев, которые разделяли с ней пир, то они уже давно затерялись где-то в войнах и истории, а их роды становятся всё малочисленнее с каждым днем. И таким образом их великое шествие, Хякки якко, стало тем, что произошло «давным-давно».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The swords of Inazuma have always been famous the world over, and the best works of the Raiden Gokaden in particular are national treasures.<br>However, only a short time ago, more than half of the five artisan lineages were cut off.<br>A great number of powerful people were caught up in that conspiracy, and those responsible were all called to account and banished.<br>Even the Yashiro Commission's Kamisato Clan was implicated due to their failure in supervising their subordinates...<br>But before the Shogun could give her final judgment, the Lady Guuji, who usually did not meddle in government affairs, suddenly interceded, rescuing the Kamisato Clan in their hour of peril.<br>Thus, while they suffered a serious blow, they were spared from dismissal.<br>In the years that followed, others would speculate greatly concerning the Guuji's actions.<br>Some observed the close relations between the Yashiro Commission and the Grand Narukami Shrine, and guessed that she had intended to foster advocates loyal to her.<br>And yet the shrine had always been an entity unto itself, and the Lady Guuji did not usually meddle in governance. Thus this action seemed a sacrifice greater than the reward — hardly a wise decision.<br>Some others said that the Guuji suspected something to be wrong with the whole situation, and now that the list of those involved was so extensive, any major shakeup in the Yashiro Commission could destabilize Inazuma itself.<br>This thought, too, seemed reasonable on face, yet did not stand up to scrutiny. After all, was not the rise and fall of great houses merely ordinary in the grand scheme of mortal affairs? And even if the Kamisato were to fall from grace, new leadership for the Yashiro Commission would emerge.<br>Yet another story said that Miko engaged in secret talks with the Kamisato clan head just after the initial shockwaves had died down.<br>But the wounded clan was like a candle in the wind at this point. What power could they have to change the situation?<br>To this day, all these speculations have never amounted to anything, nor have any answers emerged concerning Miko's actions and motivations.<br>But what none know is how Miko's words that day would become as engraved into the Kamisato Clan as their house's crest.<br>\"That the Kamisato Clan has survived this incident is only due to the Shogun's mercy. Do not forget this in the days that follow.\"<br>These words would serve as a seed of destiny, foreshadowing the Yashiro Commission's future position.<br>In some other time, if a storm were to descend upon Inazuma, and even if they were to come into conflict with the other two commissions, the Yashiro Commission's Kamisato Clan would remember the favor they were shown and abide the Shogun's path to Eternity.<br>This was a move that the Guuji played with no regrets whatsoever.",
+                "Title": "История персонажа 5",
+                "Content": "Мечи Инадзумы всегда славились во всем мире, а лучшие работы «Райдэн гокадэн» являются настоящими национальными сокровищами. Однако совсем недавно более половины из пяти ремесленных родов были уничтожены. В этот заговор было вовлечено огромное количество влиятельных людей, и все виновные были привлечены к ответственности и изгнаны. Даже управляющий комиссией Ясиро клан Камисато оказался вовлечён в заговор из-за некомпетентности одного из своих подчинённых. Но прежде чем сёгун вынесла окончательное решение, госпожа Гудзи, которая обычно держалась в стороне от государственных дел, неожиданно вмешалась, спасая клан Камисато. Поэтому, пусть серьёзного наказания избежать и не удалось, всё же они не были изгнаны. В последующие годы многие размышляли о мотивах Гудзи. Некоторые уверяли, что дело в тесных отношениях между комиссией Ясиро и Великим храмом Наруками, и конечной целью Гудзи было получить преданных представителей её воли. Но храм всегда стоял особняком, а госпожа Гудзи обычно не вмешивалась в игры власти. А потому такое вмешательство было бы не слишком мудрым шагом - услуга Гудзи была слишком велика по сравнению с возможной отплатой. Другие утверждали, что Гудзи подозревала в этой истории двойное дно: список вовлечённых лиц был необычайно длинным, если бы к этому добавились серьёзные потрясения в комиссии Ясиро, волнения могли бы захлестнуть всю Инадзуму, нарушая устои. На первый взгляд эта мысль кажется разумной, но всё же и она не выдерживает критики. В конце концов, разве взлёт и падение великих родов не обычное явление среди смертных? Даже если бы клан Камисато впал в немилость, во главе комиссии Ясиро встал бы кто-нибудь другой. Ещё одна версия гласила, что после начала волнений Мико вступила в секретный сговор с главой клана Камисато. Но ослабленный глава тогда был подобен пламени свечи на ветру. Разве он обладал силой, способной изменить ситуацию? Пересуды на улицах по сей день ни к чему не привели. Мотивы Мико остались неизвестными. Но чего не знают люди на улицах, так это того, что сказанные в тот день Гудзи слова заняли в сердцах клана Камисато, как их семейный герб. «Клан Камисато выжил лишь благодаря милосердию сёгуна. Не забывайте о её милости». Эти слова определили будущую судьбу комиссии Ясиро. Какие бы бури не обрушивались на Инадзуму, и как бы не противоборствовали две другие комиссии, клан Камисато из комиссии Ясиро не забывает об оказанной им милости и свято блюдёт заветы сёгуна и путь вечности. Гудзи не пришлось пожалеть о сделанном когда-то ходе.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Fire-Soothing Festival Committee",
-                "Content": "The Fire-Soothing Festival Committee was once an organization chaired by the Tenryou Commission and managed by the Grand Narukami Shrine, whose remit was to pray for a lack of any fires in the coming year.<br>In those days, Inazuman houses were mostly made of wood, and any carelessness while handling fire could lead to disaster.<br>Thus, the Tenryou Commission was charged by the Shogun with setting up fire brigades to conduct rescues and damage control when fires did break out, and they also requested that the Grand Narukami Shrine set the Fire-Soothing Festival Committee up to comfort the frightened people.<br>In later years, anti-fire precautions would become second nature and serious cases would no longer occur often, but still the annual festival would remain.<br>The shrine maidens would dance elegantly, and the people would give generously... with the proceeds split forty-sixty between the Commission and the Shrine.<br>When Yae Miko was faced with financial issues while attempting to start Yae Publishing House, she considered the various services that the shrine ran at the time before locking onto this ancient traditional committee.<br>\"I mean, the busywork is solely done by the Grand Narukami Shrine, so why do we have to split the proceeds with the Tenryou Commission?\"<br>\"What's more, all that Mora's just going into Kujou Senior's pockets. It's not like the fire brigade has ever gotten a year-end bonus or anything.\"<br>As such, after some preparation, the Fire-Soothing Festival of that year would be changed to no longer feature dancing shrine maidens but a grand, rollicking light novel submission contest.<br>The organizing body for this competition and any subsequent publications, the \"Yae Publishing House,\" would also \"borrow\" the Fire-Soothing Festival Committee's budget.<br>As for the profits? Into the shrine's coffers they went.<br>\"Well, we no longer have many fires, and yet our budget keeps increasing. Thus, this restructuring relieves the financial burden placed upon the people.\"<br>\"Also, the study of lore and the writing of literature and poetry is also a way of pleasing our Archon — surely you do not claim to know more of ritual and ceremony than I?\"<br>That was what Yae Miko said most solemnly to Kujou Takayuki when he came by unannounced.<br>The Tenryou Commissioner was ultimately forced to leave the way he came, stormy-faced, along with his attendants.<br>Little did any of them know that the moment they stepped out of the shrine, the somber Lady Miko would pluck a novel manuscript from the nearby offering box and continue annotating it.",
+                "Title": "Праздник усмирения огня",
+                "Content": "Праздник усмирения огня когда-то был рутинной церемонией под патронажем комиссии Тэнрё, во время которой в Великом храме Наруками молились об отсутствии пожаров в наступающем году. Тогда дома инадзумцев были в основном деревянными, и любая неосторожность при обращении с огнём могла привести к катастрофе. Поэтому сёгун поручила комиссии Тэнрё создать пожарные команды для проведения спасательных работ и устранения ущерба в случае возникновения пожаров, а они в свою очередь попросили, чтобы Великий храм Наруками начал проводить праздник усмирения огня, чтобы внушить уверенность испуганным людям. В последующие годы меры противопожарной безопасности начали повсеместно соблюдаться, и крупные пожары происходили совсем редко, но ежегодная церемония всё равно проводилась в срок. Жрицы элегантно танцевали, а люди оставляли щедрые пожертвования... 40% из которых отходили комиссии Тэнрё, а 60% - храму. Когда Яэ Мико задумала основать издательский дом Яэ и столкнулась с нехваткой средств, она рассмотрела все церемонии, которые в то время проводил храм, и наконец дошла до этого древнего традиционного праздника. «Вся работа выполняется исключительно Великим храмом Наруками, так почему мы должны делить выручку с комиссией Тэнрё? К тому же вся мора попросту идёт в карманы Кудзё-старшего. Не похоже, чтобы пожарная команда когда-либо получала премию по итогам года». Таким образом, после некоторой подготовки праздник усмирения огня был изменён, и вместо танцующих жриц на нём появился грандиозный конкурс лёгких романов. Организатор этого конкурса, издательский дом Яэ, также «заимствовал» бюджет комитета праздника успокоения огня. Вся прибыль отправлялась в сундуки храма. «Не следует изнурять простой народ лишними поборами, ведь пожары случаются всё реже, а наши сборы только растут. Кроме того, получение знаний и изучение литературы доставляют великое удовольствие нашему Архонту. Вы же не станете утверждать, что знаете о ритуалах и церемониях больше, чем я?» - самым торжественным образом Яэ Мико сказала это Кудзё Такаюки, когда он без предупреждения явился в храм. В конечном счёте ему пришлось уйти тем же путём, каким пришёл, вместе со всеми сопровождающими. Они и не догадывались, что стоит им покинуть храм, как мрачная госпожа Мико достанет рукопись романа из ближайшего ящика для пожертвований и продолжит её комментировать.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "\"That was a contest of magic for the ages! The foe split the seas as they strode across the skies, heaven and earth changing hue as they approached!\"<br>\"Gohei in hand, the Lady Guuji was solemn as she strode up Mt. Yougou.\"<br>\"All around her the shrine maidens chanted their mantras as the clouds masked the sun, the thunder waiting within for the moment to strike!\"<br>\"...\"<br>\"The battle was a grinding, protracted affair. In time, even the Guuji began to falter, and the enemy seized that opening, lashing out with great force!\"<br>\"Just then, a bolt of lightning descended like a falling star before the Guuji — a glimmering Vision!\"<br>\"Grasping it in her hand, the revivified Guuji showed forth her power and...\"<br>\"Now wait just a minute! None of what you just said happened, right?\"<br>\"Hmm? Well, how about this then? It all started the day when I had a most vicious \"Ramen Duel\" down in Hanamizaka...<br>\"Oh, come on! Nobody's ever gotten a Vision from eating ramen!\"<br>\"But wouldn't that be interesting? I mean, these are the sorts of stories you like to hear, right?\"<br>Yae Miko gave a thin, enigmatic smile as she was faced with the traveler's curiosity.<br>\"After all, would you believe me if I said that 'my Vision is purely ornamental, just for show,' little one? Hardly — not even if it were the truth.\"",
+                "Title": "Глаз Бога",
+                "Content": "«Это был неистовый бой! Море расступилось, и в небе появился враг, и даже небо и земля изменили свой цвет! С гохэем в руке госпожа Гудзи торжественно поднималась на гору Ёго. Все жрицы вокруг неё распевали свои мантры, облака скрывали солнце, а гром ждал своего часа, чтобы нанести сокрушительный удар!.. Битва была невероятно изнурительной. В конце концов, даже Гудзи начала уставать, и враг воспользовался этим, набросившись с новой силой! И тут перед Гудзи сверкнувшей молнией появился мерцающий, словно падающая звезда, Глаз Бога! Схватив его, приободрённая Гудзи продемонстрировала свою силу и...» <br>- «Подожди минутку! Но ведь ничего из того, что ты сейчас рассказала, на самом деле не происходило, верно?»<br>- «Хм? Ну, тогда как насчёт этого? Всё произошло в тот день, когда у меня была назначена самая жестокая \"Рамэнная дуэль\" в Ханамидзаке...»<br>- «Ой, прекрати! Никто никогда не получал Глаз Бога за поедание рамэна!»<br>- «Но ведь так интереснее! Ты же любишь такие истории, верно?» - Яэ Мико слегка загадочно улыбнулась, столкнувшись с любопытством путешественни{F#цы}{M#ка}. «В конце концов, поверишь ли ты мне, если я скажу, что мой Глаз Бога - простая безделушка, которая нужна лишь как украшение? Вряд ли, даже если бы это было правдой».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am the Guuji of the Grand Narukami Shrine. The purpose of my visit is to monitor your every move, for such is the order of the shrine... Oh, come on, don't be so nervous. It's only officialese, for goodness' sake. I couldn't just go gallivanting around for no reason at all, could I? Now, come on, do something amusing for me.",
+                "Title": "Привет...",
+                "Content": "Я Гудзи Великого храма Наруками. Цель моего визита - следить за каждым твоим шагом, ибо таков порядок в храме... Да ладно, не надо так нервничать. Ради всего святого, мне просто положено так говорить. Я же не могу просто так слоняться без дела. А теперь давай, развлеки меня.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Creative Writing",
-                "Content": "Traveling to other worlds is all that anyone seems be writing about these days. Huh, goodness knows what they find so disappointing about their own world.",
+                "Title": "Поболтаем: Литературное творчество",
+                "Content": "Такое чувство, что сейчас все вокруг пишут об одних только путешествиях в другие миры. Ха, одним Архонтам известно, что этих писателей так разочаровывает в собственном мире.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Stories",
-                "Content": "Most humans could have the entirety of their fleeting lives chronicled in but a few short lines... Their stories really make for terribly dull reading.",
+                "Title": "Поболтаем: Истории",
+                "Content": "Большинство людей могли бы описать всю свою мимолётную жизнь всего лишь в нескольких коротких строках... Их истории действительно ужасно скучно читать.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mortal World",
-                "Content": "Personally, I think the idea of things staying the same forever is quite beautiful. *sigh* But alas, that is simply not the way the world works.",
+                "Title": "Поболтаем: Бренный мир",
+                "Content": "Лично я считаю, что идея о том, чтобы всё оставалось неизменным вечно, просто прекрасна. Эх, но, увы, мир устроен совсем не так.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "If this rain keeps up, my fur will be dripping wet...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Если дождь не прекратится, мой мех промокнет насквозь...",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Many people dread the sound of thunder... To me, it sounds fondly familiar.",
+                "Title": "Когда гремит гром...",
+                "Content": "Многие боятся грома, но для меня он словно старый друг.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "I always see these non-sentient kitsune pouncing headfirst into the snow, scavenging for food... Hmm? You'd like to see me do that? Hah! I'm sure you would.",
+                "Title": "Когда идёт снег...",
+                "Content": "Неразумные кицунэ бросаются головой в снег в поисках пищи... Хм? Хочешь посмотреть, как это делаю я? Ха! Ну ещё бы.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. You look awfully drowsy, didn't you sleep well? Tsk-tsk, come on then, what is it? What mischief were you up to last night, hmm?",
+                "Title": "Доброе утро...",
+                "Content": "Утречка. Ты ужасно сонн{F#ая}{M#ый}, ты плохо спал{F#а}? В чём дело? Творил{F#а} пакости прошлой ночью?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Hmm... ugh, what a headache. What should I have for lunch? Not Fried Tofu again, I'm in the mood for something a little lighter today. Ah — I know. I haven't seen the Yashiro Commission girl in a while. Let's get her to make us a little something.",
+                "Title": "Добрый день...",
+                "Content": "Хм... Как же сложно. Что бы съесть на обед? Только не жареный тофу, хочу чего-нибудь полегче. А, знаю. Давненько я не видела ту девочку из комиссии Ясиро. Давай попросим её приготовить для нас что-нибудь.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "The moon is simply magnificent tonight. We mustn't squander it. Come, join me for a moonlight stroll — I won't take no for an answer.",
+                "Title": "Добрый вечер...",
+                "Content": "Луна сегодня просто великолепна. Нельзя упускать такой момент. Давай прогуляемся вместе при лунном свете. Отказ не принимается.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "I suppose I should get some sleep. Hmm, I must say, I do find it hard to doze off peacefully without the soothing sound of thunder booming in the background.",
+                "Title": "Спокойной ночи...",
+                "Content": "Полагаю, мне следует немного поспать. Хм, должна признать, мне трудно заснуть, если я не слышу успокаивающих раскатов грома.",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko: Eternity",
-                "Content": "Eternity means never having to let go of what you already have. But on the other hand, it also means giving up on all other possibilities. That's just the way of the world... No one can have everything.",
+                "Title": "О Яэ Мико: Вечность",
+                "Content": "Вечность означает, что никогда не придётся расставаться с тем, что мы имеем. Но, с другой стороны, это также означает отказ от возможности получить что-то новое. Так уж устроен мир... Нельзя получить всё и сразу.",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko: Interests",
-                "Content": "Humans are just fascinating creatures, that's why I'm so fond of them. They live such short lives, but for the time they're around, they shine as bright as the midday sun. There are some whose light never grows dim, even over great stretches of time... These are the lives that make for real page-turners.",
+                "Title": "О Яэ Мико: Интересы",
+                "Content": "Люди - просто очаровательные существа, поэтому я их так люблю. Их жизни коротки, но пока они рядом, они сияют столь же ярко, как полуденное солнце. Есть такие, чей свет никогда не тускнеет, даже через много лет... Истории их жизни - сплошное удовольствие.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Authorship",
-                "Content": "Boring. Utterly boring... Ugh, what could have possibly persuaded these people to become authors? Say, why don't you write out your story and submit it to Yae Publishing House? I'm sure that would keep me amused— Ahem, I mean, I'm sure it would be a best-seller.",
+                "Title": "О нас: Писательство",
+                "Content": "Скучно. И тут тоже тоска зелёная... С чего эти люди решили стать писателями? Слушай, почему бы тебе не написать рассказ и не отправить его в издательский дом Яэ? Уверена, меня бы это позабавило... Кхм, точнее, я уверена, что это был бы бестселлер.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Erosion",
-                "Content": "Sealing yourself away from the rest of the world may only serve to accelerate the effects of erosion... Imagine, a world consisting of you and you alone, with no one else to reflect you back at yourself... how awful that would be. Whenever we are together, it is vital that we always shine a light for each other, okay? It's rather difficult to remain enlightened in the dark.",
+                "Title": "О нас: Эрозия",
+                "Content": "Изолирование себя от остального мира может только ускорить эрозию... Представь себе мир, где есть только ты, и никто не может послужить тебе «зеркалом», отражающим твои черты... Как это было бы ужасно. Мы вместе, и жизненно важно, чтобы мы служили друг другу путеводным светом. Довольно трудно оставаться просветлёнными в темноте.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "You're saying... you like how I wear my Vision? You certainly have an eye for a priceless treasure. Well then, I bet you'd like to pet it.",
+                "Title": "Глаз Бога...",
+                "Content": "Говоришь... тебе нравится, как я ношу свой Глаз Бога? У тебя намётанный глаз. Держу пари, ты бы хотел{F#а} его погладить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Heat oil on a medium-high flame in a pot. Add the tofu and reduce the heat to a low flame. Cook until golden-brown, take it out, then serve piping hot. There you have it, Fried Tofu. There is nothing more delicious in this world. Well, I've told you how to make it, have I not? Why are you still standing there?",
+                "Title": "Давай поделимся...",
+                "Content": "Нагрей масло в кастрюле на среднем огне. Добавь тофу и уменьши огонь. Обжаривай до золотисто-коричневого цвета, вынь его, затем подавай горячим. Готово, жареный тофу. В этом мире нет ничего вкуснее. Ну, я же рассказала тебе рецепт? Тогда почему ты ещё не начал{F#а} готовить?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Though I occasionally get a little weary of the sight of it — I can't exactly avoid seeing it at the Grand Narukami Shrine, after all — my fate is intimately intertwined with the Sacred Sakura.",
+                "Title": "Интересные вещи...",
+                "Content": "Хоть иногда я немного устаю от её вида, - ведь, в конце концов, я не могу избежать встречи с ней в Великом храме Наруками, - моя судьба тесно связана со Священной сакурой.",
                 "Tips": []
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Locking herself away in the Plane of Euthymia when she clearly wants to be out — it's just willful self-torture, really... On the other hand, it's also rather stubborn-but-cute, don't you think?",
+                "Title": "О сёгуне Райдэн...",
+                "Content": "Запираться в Царстве эвтюмии, когда она явно хочет выйти - это просто умышленное самоистязание, серьёзно... С другой стороны, пусть она и упрямая, но при этом довольно милая, тебе не кажется?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "The Yashiro rascal... he's always been an unpredictable one, even as a child. Don't be taken in by his warm smile. There's no knowing what devious scheme might be brewing inside his head — it's really quite maddening... What do you mean, \"sly as a fox\"? Hmph, if you're trying to insinuate that he and I are anything alike, you are sorely mistaken.",
+                "Title": "О Камисато Аято...",
+                "Content": "Подлец из Ясиро... Он всегда был непредсказуемым, даже в детстве. Не поддавайся его тёплой улыбке. Неизвестно, какой коварный план зреет у него в голове. Это просто сводит с ума... Что ты имеешь в виду, говоря «хитрый, как лиса»? Хм, если ты пытаешься намекнуть, что мы с ним в чём-то похожи, то сильно ошибаешься.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "I'm very fond indeed of the Yashiro Commission girl. She adroitly handles every matter that comes before her. Unfortunately, it's often thankless work. Pity. Were she not a member of the Kamisato Clan, I would have long since snatched her up for the Yae Publishing House.",
+                "Title": "О Камисато Аяке...",
+                "Content": "Мне и правда очень нравится эта девочка из комиссии Ясиро. Она ловко справляется со всеми трудностями, с которыми сталкивается. К сожалению, зачастую это неблагодарная работа. Жаль. Если бы она не была из клана Камисато, я бы уже давно забрала её в издательский дом Яэ.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Not the sharpest tengu in the forest — she certainly didn't inherit the brilliant mind of daddy tengu, that's for sure. *sigh* How shall I put this? I suppose being blunt and dispensing with tact has its own advantages... But I do hope that the next time she visits the shrine, she keeps to herself. I've got better things to do than answer her incessant questions about Ei.",
+                "Title": "О Кудзё Саре...",
+                "Content": "Не самая сообразительная тэнгу в лесу. Она не унаследовала блестящий ум папочки, это точно. Эх, как бы это сказать? Я полагаю, что прямота и отсутствие такта имеют свои преимущества... Но я очень надеюсь, что в следующий раз, когда она посетит храм, то будет держаться подальше. У меня есть дела поважнее, чем отвечать на её непрекращающиеся вопросы об Эи.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Naganohara fireworks are well worth the wait every year. Word is that she caused quite an uproar among the Tenryou Commission recently by setting off fireworks all over the place. Heh, I'm sure the members of the Kujou Clan must've turned purple with rage... A pity that I couldn't be there to see it for myself.",
+                "Title": "О Ёимии...",
+                "Content": "Фейерверки Наганохары стоят того, чтобы ждать их каждый год. Ходят слухи, что недавно она вызвала настоящий переполох в комиссии Тэнрё, устроив большой фейерверк. Хех, уверена, что члены клана Кудзё просто побагровели от ярости... Жаль, что мне не удалось увидеть это своими глазами.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Hmm, now that you mention it, it's been a while since I last saw Ganyu. Before the Sakoku Decree came into effect, the two of us would often meet to discuss bilateral relations between our two nations. I always found her quite reliable. The next time you go to Liyue, take her some more fresh Sea Ganoderma for me.",
+                "Title": "О Гань Юй...",
+                "Content": "Хм, прошло уже много времени с тех пор, как я в последний раз видела Гань Юй. До того, как указ Сакоку вступил в силу, мы часто встречались, чтобы обсудить отношения между нашими странами. Я всегда считала её вполне надёжной. В следующий раз, когда отправишься в Ли Юэ, передай ей немного свежего морского гриба от меня.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi",
-                "Content": "These Divine Priestesses seem to be getting cuter every generation. I wonder how she looks performing the Dance of Divine Peace... Perhaps even little schools of fish swish around her while she spins. If she's ever looking for a more experienced head shrine maiden to learn from, I'd be quite happy to share a few tips with her... Hehe, as long as she asked me nicely, of course.",
+                "Title": "О Сангономии Кокоми...",
+                "Content": "Божественные жрицы, кажется, становятся всё симпатичнее с каждым поколением. Интересно, как она выглядит, исполняя танец Божественного покоя... Возможно, когда она крутится вокруг своей оси, рядом даже появляются маленькие косяки рыб. Если ей когда-нибудь понадобится более опытная жрица, у которой можно было бы поучиться, я с радостью поделюсь с ней знаниями... Хе-хе, если она, конечно, вежливо меня попросит.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kunikuzushi",
-                "Content": "I thought it was a disaster waiting to happen at the time, but she insisted that she wasn't going to lift a finger against the object of her own creation. Had I known how things would unfold, I would have simply disposed of it without her knowing. Hmm? What about now? Hehe... Well, we're no longer waiting for the disaster to happen, are we?",
+                "Title": "О Куникудзуси...",
+                "Content": "Я ещё тогда думала, что из-за него могут возникнуть проблемы. Но она настаивала, что и пальцем не шевельнёт против своего собственного творения. Если бы я знала, как всё обернётся, я бы просто избавилась от него без её ведома. Хм? А что сейчас? Ну, сейчас проблемы уже возникли.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Ah, the oddball oni. Heh, I hear that he's been quite a pain for the Kujou Clan. The Tenryou Commission wanted to remove his messages on the bulletin board, claiming that they were \"harmful to public order.\" I made quite sure they stayed put, haha. He's an entertaining character... you don't often see oni like him in this day and age.",
+                "Title": "Об Аратаки Итто...",
+                "Content": "Ах, чудак-óни. Хех, я слышала, что он доставил много неприятностей клану Кудзё. Комиссия Тэнрё хотела снять его сообщения с доски объявлений, утверждая, что они «наносят ущерб общественному порядку». Я позаботилась о том, чтобы они остались нетронутыми, ха-ха. Он такой забавный... В наши дни нечасто встретишь таких óни, как он.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gorou",
-                "Content": "He certainly has a beautiful tail. Although... mine's a little softer.",
+                "Title": "О Горо...",
+                "Content": "У него красивый хвост. Правда... мой всё же мягче.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Ah yes, the little ninja child... If there's one thing she can do, it's stay hidden. Kano Nana constantly complains to me about it. Apparently, she now spends so much of her time searching for Sayu that she barely has any time to read anymore. If you ask me, I'd say that Sayu has a secret ally who is helping her hide all the time...",
+                "Title": "О Саю...",
+                "Content": "Ах да, маленькая ниндзя... Если что она и умеет, так это прятаться. Кано Нана постоянно жалуется мне на это. Она тратит так много времени на поиски Саю, что у неё почти не остаётся времени на чтение. Как по мне, то у Саю есть тайный союзник, который всё время помогает ей скрыться...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "I've heard a lot about Miyuki's little sister. Quite the character, I'm told. Although she comes from a family of shrine maidens, she's gone her own way in life — tried her hand at many different trades, studied abroad in Liyue, even ended up joining the Arataki Gang... Fascinating girl. Maybe I should have Miyuki introduce me. Yes, that'll work — Miyuki wouldn't dream of refusing my request.",
+                "Title": "О Куки Синобу...",
+                "Content": "Я много слышала о младшей сестре Миюки. Интересная девочка. Хотя она и происходит из семьи жриц, но не пошла по их стопам, а попробовала свои силы во многих различных профессиях, училась в Ли Юэ и даже присоединилась к банде Аратаки... Очаровательно. Возможно, мне стоит попросить Миюки представить меня. Да, Миюки и в голову не придёт отказать мне в просьбе.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "More youkai have expressed an interest in the human world lately. I wonder if that's a good thing or not. You want to know what I think? Hehe, I would tell them to live for the moment. Besides, how could I ever dislike a little youkai who would willingly take us out to dinner and pay for the meal?",
+                "Title": "О Кираре...",
+                "Content": "В последнее время ёкаев всё больше интересует мир людей. Интересно, выйдет ли из этого что-то хорошее? Хочешь знать, что я об этом думаю? Хи-хи, как по мне, нет ничего лучше, чем жить сегодняшним днём. К тому же как я могу не любить малышку-ёкая, которая охотно приглашает меня на ужин, а потом оплачивает счёт?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yae Miko: I",
-                "Content": "Oh? You'd like to know more about me? I'm willing to tell, but what will I gain in exchange, hmm? It has to be a fair trade. So you tell me all about you, and I'll tell you all about me. Deal?",
+                "Title": "Узнать больше о Яэ Мико I",
+                "Content": "О? Ты хочешь узнать обо мне побольше? Я готова рассказать, но что я получу взамен? Это должна быть честная сделка. Ты расскажи мне всё о себе, а я поведаю тебе всё о себе. Договорились?",
                 "Tips": []
             },
             {
-                "Title": "More About Yae Miko: II",
-                "Content": "Kitsune Saiguu said that she was going off on a long trip, and she's never been back since. *sigh* At the time, I wasn't the least bit inclined to take on the burden of managing the Grand Narukami Shrine. So she told me that as Guuji, I would be able to eat all the Fried Tofu I desired. As if that would be a convincing reason... That woman spoke so much nonsense, honestly, she could be so insufferable...",
+                "Title": "Узнать больше о Яэ Мико II",
+                "Content": "Кицунэ Сайгу сказала, что отправляется в долгое путешествие и с тех пор так и не вернулась. Эх, тогда я совсем не хотела брать на себя бремя управления Великим храмом Наруками. Поэтому она сказала мне, что как Гудзи я смогу съесть столько жареного тофу, сколько захочу. Что за нелепый аргумент... Честно говоря, она несла столько чепухи, что порой была просто невыносима...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yae Miko: III",
-                "Content": "I decided to found Yae Publishing House simply because I wished to read more interesting light novels, that's all. But, it turns out that seeing frazzled authors scraping the bottom of their barrel in a desperate attempt to get their novels finished is where the real amusement comes from. You wouldn't believe some of the excuses they come up with when they're trying to get a deadline extension. Oh, so much more creative than the novels themselves.",
+                "Title": "Узнать больше о Яэ Мико III",
+                "Content": "Я решила основать издательский дом Яэ просто потому, что хотела читать больше интересных лёгких романов, вот и всё. Но, оказывается, видеть измотанных авторов, из последних сил отчаянно пытающихся закончить свои романы, - вот настоящее развлечение. Ты даже представить себе не можешь оправдания, которые они придумывают, когда пытаются получить отсрочку. В них они вкладывают гораздо больше фантазии, чем в сами романы.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Yae Miko: IV",
-                "Content": "Even supernatural beings eventually pass away, including gods. It's a terrible shame when their tales are lost to time along with them, never to be remembered again. The problem is, only those with first-class writing and composition skills are qualified to commit these stories to paper. If there is no qualified writing talent in the world, we must cultivate it... Yes, home-grown writers are what we need, capable of adequately capturing these stories with the written word.",
+                "Title": "Узнать больше о Яэ Мико IV",
+                "Content": "Даже сверхъестественные существа в конце концов умирают, включая Архонтов. Ужасно обидно, когда их истории теряются во времени вместе с ними, так что их больше никогда не вспомнят. Но, чтобы перенести эти истории на бумагу, нужны первоклассные сочинители с отточенным стилем. И раз уж в мире не хватает таких писателей, значит нужно их вырастить... вырастить писателей, которые смогут изложить эти истории.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Yae Miko: V",
-                "Content": "Though I'm an avid reader of novels written by others, I've yet to pick up the pen myself. Writing a novel is quite an undertaking, after all. But, if there comes a day when you reach the end of your adventure and want somebody to record it — and if I happen to have the time when that day comes... We'll see.",
+                "Title": "Узнать больше о Яэ Мико V",
+                "Content": "Хотя я заядлая читательница романов, написанных другими, самой мне ещё не довелось взяться за перо. Всё-таки написание романа - довольно сложное дело. Но если настанет день, когда ты достигнешь конца своего приключения и захочешь, чтобы кто-нибудь описал его, и если у меня будет время, когда этот день наступит... Посмотрим.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Yae Miko's Hobbies",
-                "Content": "My favorite pastime is reading other people's stories. My second favorite is watching other people squirm... If I could find a way to combine the two, haha... Oh, that would be entertainment in its purest form.",
+                "Title": "Хобби Яэ Мико...",
+                "Content": "Моё любимое развлечение - читать истории других людей. Моё второе любимое развлечение - наблюдать за чужим беспокойством... Если бы я могла объединить их, ха-ха... О, это было бы истинным развлечением.",
                 "Tips": []
             },
             {
-                "Title": "Yae Miko's Troubles",
-                "Content": "Peace and tranquility seems to be all the rage nowadays, but it gets dreadfully boring after a while...",
+                "Title": "Беспокойство Яэ Мико...",
+                "Content": "Мир и спокойствие, кажется, сейчас в моде, но через некоторое время они ужасно надоедают...",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Have you ever heard of a dish called \"Kitsune Udon\"? It's quite simple, really... Just Fried Tofu served on top of Udon noodles. What do you think? Noodles and Fried Tofu, that's all. Doesn't it sound heavenly?",
+                "Title": "Любимая еда...",
+                "Content": "Ты когда-нибудь слышал{F#а} о блюде под названием «Удон кицунэ»? На самом деле всё довольно просто... Это обычный жареный тофу, подаваемый с удоном. Что думаешь? Лапша и жареный тофу, вот и всё. Разве это не звучит божественно?",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Anything that has been pickled is firmly off-limits for me... I don't care whether it's Medaka or Kiviak, what sort of person can stand that vile stench? I, for one, am Guuji of the Grand Narukami Shrine, and I refuse to defile myself by ingesting such pungent things.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Всё маринованное для меня категорически запрещено... Мне всё равно, оризия это или кивиак, - кто вообще может вынести эту отвратительную вонь? Я Гудзи Великого храма Наруками, и я отказываюсь осквернять себя, прикасаясь к этой мерзости.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "My, my! You really know what appeals to my tastes, don't you.",
+                "Title": "Подарок I",
+                "Content": "Ого! А ты и вправду знаешь, что мне нравится!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Since you've made it yourself, I guess having a little taste is the least I can do, haha...",
+                "Title": "Подарок II",
+                "Content": "Раз уж ты сам{F#а} это приготовил{F#а}, попробовать - меньшее, что я могу сделать, ха-ха...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "How should I put this... There's so much room for improvement that the only way is up.",
+                "Title": "Подарок III",
+                "Content": "Как бы выразиться... На фоне этого любые старания будут прогрессом.",
                 "Tips": []
             },
             {
-                "Title": "Birth Date",
-                "Content": "Ah, so today is your birthday... \"On your ceremonious reckoning of years, I task my kin with seeing to it that that which you seek, you shall surely find, and that that for which your heart longs, you shall surely receive. Remain pure of heart and true of spirit, and their protection shall be bestowed on you.\" There you go. May all go well in your year ahead, and may all your wishes be fulfilled. Are we done?",
+                "Title": "День рождения...",
+                "Content": "Ах, так сегодня твой день рождения... «В этот торжественный день годовщины твоего рождения я поручаю своему роду позаботиться о том, чтобы то, что ты ищешь, обязательно нашлось, а то, что ты жаждешь, обязательно было тобой получено. Пусть сердце твоё остаётся чистым, а дух - стойким, и тогда их защита всегда будет с тобой». Как-то так. Пусть следующий год будет удачным, а все твои желания исполнятся. Ну, мы закончили?",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "When training to become a shrine maiden, the title of \"Chokkai\" is granted once one has completed their requisite studies and can correctly chant for ceremonies. This might be very straightforward for humans, but it's the most difficult step for the kitsune... We are only foxes, after all.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "При обучении жриц титул «тёккай» присваивается после того, как ученица завершила учёбу и может правильно петь во время церемоний. Это может быть очень просто для людей, но это самый трудный шаг для кицунэ... В конце концов, мы всего лишь лисы.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "The training required to become a Guuji's Assistant, or \"Seikai,\" is arduous indeed. You must observe a myriad of harsh restrictions... There is only one way to make it through: snack at night, and make sure you don't get caught.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Обучение, которое необходимо пройти для того, чтобы стать помощницей Гудзи, или «сэйкай», очень трудное. Приходится соблюдать множество жёстких ограничений... Есть только один способ пройти через это: есть ночью, убедившись, что никто тебя не поймает.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Attaining the rank of \"Meikai\" requires one to decipher the workings of the world, transcend its limitations, and fathom all phenomena within. Usually, any who reach this level are granted a Vision and a lifespan far beyond that of the average kitsune.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Достижение ранга «мэйкай» требует понимания устройства мира, преодоления его ограничений и понимания всех явлений внутри него. Обычно любому, кто достигает этого уровня, даруется Глаз Бога и продолжительность жизни куда длиннее, чем у обычной кицунэ.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Throughout history, only the Guuji of the Grand Narukami Shrine has ever held the rank of \"Joukai.\" It is an honorary title, not related to the capabilities of the holder. But of course, if I were to declare myself the most powerful Joukai in history, I don't see why there'd be anything wrong with that.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "На протяжении всей истории только Гудзи Великого храма Наруками носили звание «дзёкай». Это почетное звание, не связанное со способностями обладателя. Но я не вижу ничего дурного в том, чтобы объявить себя самым могущественным дзёкаем в истории.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Right here.",
+                "Title": "Элементальный навык I",
+                "Content": "Здесь!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Right now.",
+                "Title": "Элементальный навык II",
+                "Content": "Сейчас!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Emerge!",
+                "Title": "Элементальный навык III",
+                "Content": "Явись!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Come on out.",
+                "Title": "Элементальный навык IV",
+                "Content": "Предстань!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Show them.",
+                "Title": "Элементальный навык V",
+                "Content": "Покажи им!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "I'm always watching.",
+                "Title": "Взрыв стихии I",
+                "Content": "Я наблюдаю!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Nothing lasts forever.",
+                "Title": "Взрыв стихии II",
+                "Content": "Ничто не длится вечно.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "A sight to behold.",
+                "Title": "Взрыв стихии III",
+                "Content": "Зрелище, достойное созерцания.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Well, what do we have here?",
+                "Title": "Открытие сундука I",
+                "Content": "Так, что тут у нас?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Don't tell me that's everything...",
+                "Title": "Открытие сундука II",
+                "Content": "Только не говори, что это всё...",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Go on. Open it up, show me what's inside.",
+                "Title": "Открытие сундука III",
+                "Content": "Быстрее, открой его, покажи, что внутри.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "That's quite enough.",
+                "Title": "Низкий уровень HP I",
+                "Content": "С меня довольно.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Ugh, no more games.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Больше никаких игр.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Now, you've got my attention.",
+                "Title": "Низкий уровень HP III",
+                "Content": "Вот теперь вы привлекли моё внимание.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "My, you're cutting it close.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Не заставляй себя.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I shall handle this.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Я разберусь с этим.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "The fun's over...",
+                "Title": "Без сознания I",
+                "Content": "Веселье окончено...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "What a dreadful ending...",
+                "Title": "Без сознания II",
+                "Content": "Какая нелепая концовка...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "So much for \"eternity\"...",
+                "Title": "Без сознания III",
+                "Content": "Вот тебе и «вечность»...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Is that all?",
+                "Title": "Получен лёгкий удар I",
+                "Content": "И это всё?",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "What a nuisance.",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Какая досада.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Whatever would you do without me?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Что бы ты делал{F#а} без меня?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Alright, amuse me.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Ладно, позабавь меня.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Well, since you asked so nicely...",
+                "Title": "Присоединяется к группе III",
+                "Content": "Ну, раз ты так вежливо просишь...",
                 "Tips": []
             }
         ]
@@ -490,8 +490,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Miko's Instruction",
-                "Desc": "Yae Miko's outfit. A shrine maiden uniform that declares her lofty position as the Guuji of the Grand Narukami Shrine to all. May the lovely sight of her in that dress remain forever, just as the Sacred Sakura emblazoned upon her pure white skirt, which will never wilt away.",
+                "Name": "Наставление жрицы",
+                "Desc": "Наряд Яэ Мико. Облачение жрицы, которое демонстрирует её высокое звание Гудзи Великого храма Наруками. Пусть её прекрасный образ в этом платье будет вечен, как Священная сакура, изображённая на её наряде.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -499,9 +499,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108380,
             "JD": 108379,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Yae Miko's specialty. The Fried Tofu in here is specially made by the solemn Lady Kitsune. It is said that if you eat it all at one go with sincerity in your heart, you will have the protection of the Great Kitsune — misfortune shall flee and fortune abound!",
+            "Name": "<b>Лапша удон на удачу</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 15% от макс. HP + 550 HP.",
+            "Desc": "Особое блюдо Яэ Мико. Жареный тофу в центре - фирменный ингредиент госпожи Кицунэ. Говорят, что если съесть всё за один раз с искренностью в сердце, то вы получите благословение божественной Кицунэ - несчастья отступят, а удача будет сопутствовать вам во всём!",
             "Recipe": {
                 "110001": 3,
                 "101210": 1,
@@ -509,8 +509,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Where can Yae Miko's fox form be found? In your dreams, that's where.",
+            "Name": "<b>Мечтательная кицунэ</b>",
+            "Desc": "Именная карта.<br>Где можно найти форму кицунэ Яэ Мико? Во снах.",
             "Pic": "UI_NameCardPic_Yae1_P"
         }
     }

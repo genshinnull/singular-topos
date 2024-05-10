@@ -4,458 +4,458 @@ var _AvatarFetterConfig_ = {
     "90": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "In the Court of Fontaine, where the corpus juris is exceedingly well-developed — some might even say convoluted — there are many odd ordinances that can confound and confuse foreign tourists.<br>For example, fruit tarts may not be placed directly on unheated platters, unfinished Fonta may not be intentionally placed in the middle of roads, and one must not forget to trim the claws of pet felines...<br>Violations are thus difficult to avoid. But Fontainians are quite familiar with such matters, quickly ascertaining the gravity of an offense and deciding on a course of action based on the identity of the one sent to deal with the matter.<br>If it is only a member of the establishment's staff, then perhaps a simple debate will be sufficient to resolve the issue; who doesn't enjoy a lively atmosphere? If it is a uniformed Gestionnaire, then all onlookers will have to suffer through an insufferably long-winded admonishment, and it's best to vacate the premises. If it is an officer of the Maison Gardiennage, then the parties involved won't get off scot-free, and may even have to pay fines. In this case, it's best to immediately clarify that you are an innocent bystander, and are in no way involved with the case.<br>However, if the one to come calling is the Captain of the Special Security and Surveillance Patrol with her tall cap and musket slung across her back, along with a squad of Special Patrol officers...<br>Well, that means a particularly vicious case is unfolding, or perhaps a hoodlum is to be violently apprehended, or some fiendish felon has kidnapped a hostage... In any case, the only thing to do in such a situation is to quickly evacuate in accordance with the instructions given by the Special Patrol and give these \"Felon Management Specialists\" room to work their magic. At the same time, keep a tight leash on your curiosity and do not attempt to conceal yourself in a nearby hidey-hole. seeking to observe their law-enforcement activities from a close distance. Even if you wish to interview them, then wait until their work is done.<br>Most importantly, there's no need to feel unsafe, and even less cause for fear.<br>For as all Fontainians know, any hope criminals have to escape the long arm of the law flees whenever Captain Chevreuse is on the scene.",
+                "Title": "キャラクター詳細",
+                "Content": "法律が完備されている——というよりも、いっそ複雑なほどの——フォンテーヌ廷には、よそから来た観光客が訝しがるような法律や条例が数多くある。<br>例を挙げれば、クリームフルーツタルトをまだ温まっていない皿の上に直接置いてはいけない、飲み終わっていないフォンタを道の真ん中にわざと置いてはいけない、ペットの猫の爪を切り忘れてはいけない、といったものである…<br>このような状況では、法律に違反してしまうことは避けられない。一方、フォンテーヌ人はこれらを熟知しており、彼らは法律違反の取り締まりに来た者の身分から事態の深刻さを判断し、次に何をすべきか決めるのだという。<br>やってきたのがただの店員ならば、簡単な議論だけで済むはずなので、野次馬になるのも悪くない。ただし、やってきたのが制服姿の共律官ならば、周囲の人々まで煩わしい小言を浴びせられるハメになるため、急いでその場を離れるのが得策だ。そしてやってきたのが執律庭の警察隊員ならば、その問題に関わった者は苦しむことになり、違反金などの支払い義務が発生する可能性もあるため、ただちに自身が違反行為とは無関係であることをはっきりさせるべきだろう。<br>だが、もしもやってきたのが帽子をかぶり、銃を背負った特巡隊隊長のシュヴルーズと隊員たちであったならば…<br>それは、悪人が暴力行為をもって逮捕に抵抗したか、あるいは凶悪犯が人質を取ったか…とにかく、そのように悪質な事件が発生している事を意味する。そんなときに取るべき唯一の行動は、特巡隊隊員の誘導に従って速やかにその場を離れ、「強行犯処理係」の行動を邪魔しないよう、十分な空間を作ることだ。また、好奇心は心の奥にしまっておくべきである。どこかに隠れて、近くから特巡隊の公務執行を見物しようなどと思ってはいけない。たとえ取材がしたくても、事件の処理が完了するまでは待ったほうがよい。<br>何よりも覚えておいてほしいのは、不安や恐れを感じる必要はないということだ。<br>なぜなら、シュヴルーズ隊長が現れた時点で、凶悪犯が法の網から逃げおおせることなど不可能——これは、フォンテーヌ人ならば誰もが知っていることだからだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "\"If you don't behave, the Special Patrol's going to take you away!\"<br>Such is the start of many a scolding given by Fontainian parents to a troublemaking child.<br>Children who have grown up with such threats from their parents, understand very clearly that the Special Patrol will never take action because a child didn't brush their teeth, slept in, broke a window, or swiped a slice of cake. Still, though they have long since matured into adults, they cannot help but stand up a bit straighter when they see Captain Chevreuse, averting their gaze and instinctually wringing their hands, mortally afraid that they might have committed some offense worthy of arrest without having even been aware of the nature of their crime. Yet despite being crystal clear that these fine officers are fighting crime, and regardless of their reverence for such upstanding upholders of the law, it is truly difficult to suppress the urge to tense up...<br>As for this \"fearsome, infamous reputation,\" the Special Patrol themselves are quite exasperated. A member once suggested to Chevreuse that allowing such an \"infamous reputation\" to circulate is damaging to the Special Patrol's image: \"The Special Patrol is an official law enforcement office under the Maison Gardiennage, after all, and if our methods of enforcing the law are more forceful, and the process thereof more intense, it's only because the criminals we deal with are the most vile and violent of them all. So to use the Special Patrol's good name to frighten children really is a bit...\"<br>\"Why not let Chevreuse give The Steambird an interview? Let our Captain stress that the Special Patrol is a law enforcement organization only focused on dealing with the worst offenders, and everything it does is to safeguard Fontaine's safety and stability, in pursuit of which it would never accost citizens without good cause...\"<br>Yet Chevreuse vetoed this suggestion.<br>\"If such a reputation has really become so deeply embedded in the minds of the people, and it sticks with them for a lifetime, then there's a chance that when someone considers taking things a step too far, fear inspired by our 'infamous reputation' may pull them back from the edge.\"<br>\"...If so, then there'll be no need for us to actually take them away someday.\"",
+                "Title": "キャラクターストーリー1",
+                "Content": "「これ以上いたずらしたら、特巡隊に連れて行かれるぞ！」<br>フォンテーヌの親たちは、悪さをした子供を叱る時、よくこのような文句から始める。<br>そんな風に両親から「脅されて」育った子供たちも、長じると、歯磨きをサボったり、寝坊したり、窓を割ったり、ケーキを盗み食いしたりした子のために特巡隊が出動することはないと気づく。それでも彼らは、現特巡隊隊長のシュヴルーズを見ると、思わず姿勢を正し、視線をそらしてしまう。そして本能的に両手を握りしめながら、自分が捕まるようなことをしたのではないかと恐れるのだ…たとえ、罪を犯した記憶がなかったとしても。優秀な警察隊員たちが犯罪撲滅を担う尊敬すべき善良な者たちであることを知っていてもなお、彼らは身をすくめてしまう…<br>こうした「轟く不吉な名」については、特巡隊内部からも溜め息が漏れる。かつてある者は、こうした「不吉な名」が広まれば、特巡隊のイメージが悪くなると考え、シュヴルーズに次のように進言した——執律庭所属の厳然たる法執行機関である我が隊が過激な行動も辞さず、法的な強硬手段を取るのは、相対する罪人がいずれ劣らぬ極悪人ぞろいだからであり、特巡隊の名前を使って子供を脅すなど、もってのほか…<br>いっそ、『スチームバード新聞』に隊長のインタビュー記事を載せてもらうよう、依頼してみてはどうか…「特巡隊は凶悪犯罪に対処するための単なる法執行機関であり、そのすべての行動はフォンテーヌ廷の平和と安全を維持するためのものであって、正当な理由もなく市民を困らせることなどない」…そう、隊長自ら強調すべきである——<br>しかしシュヴルーズはこの提案を却下した。<br>「その名声が人心に深く刻まれ、一生忘れられないものになれば、人々は道を踏み外しかけた時に特巡隊の『不吉な名』に怯え、尻込みするだろう。」<br>「…そうすれば、彼らを捕まえる日が訪れずに済むだろうからな。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "As one of the departments central to upholding the binding nature of Fontaine's laws and decrees, the \"Court of Fontaine Grand Maison Gardiennage\" is a solemn and dignified institution, and all law enforcement personnel must undergo rigorous examinations and instruction. Their every word and action reflects on the Maison Gardiennage, and represents the laws of the Court of Fontaine, so there is zero room for errors or negligence.<br>However, the way the Special Security and Surveillance Patrol of the Court of Fontaine does things is markedly different from other law enforcement agencies. Members are not required to use standardized weapons, nor must they wear uniforms outside of formal occasions... Additionally, after Chevreuse took command of the Special Patrol, many of its members began using muskets as part of their law enforcement arsenals, and some even began to refuse to go on missions with Gardemeks on the basis that not only can an immobile meka block their line of fire, but there's a distinct danger of criminals taking control of said meka and turning them against the squad. Furthermore, when selecting recruits, the Special Patrol will even accept the descendants of criminals whose households had been stripped of all honor...<br>For the sake of quickly solving the most heinous of cases, the Maison Gardiennage is willing to overlook all those issues, displaying great forbearance towards Chevreuse and the Special Patrol. But what they simply cannot abide is how Chevreuse is willing to invite serious felons to participate in cases she is handling as \"special consultants.\"<br>Though Chevreuse stridently maintains that this is purely to catch vicious criminals as soon as possible, many colleagues still believe that relying on lawbreakers to help arrest lawbreakers is an insult to both the laws of Fontaine and those who enforce them. Should such humiliations continue, what dignity would remain for the Maison Gardiennage and the law itself?<br>Faced with such pointed questions, Chevreuse always gives the same simple response:<br>\"The greatest insult to the law is a criminal roaming free and unpunished.\"<br>\"And as for the 'dignity' of the Maison Gardiennage, it isn't even worthy of comparison with the safety of the Court of Fontaine.\"<br>This, too, is one of her father's teachings.",
+                "Title": "キャラクターストーリー2",
+                "Content": "フォンテーヌにおける法の拘束力を担保する重要部門、「フォンテーヌ廷大執律庭」は厳粛な組織である。この組織に関わる法の執行者たちはみな、厳しい審査と教育を受けることとなる。彼らの発する一言一句が執律庭、ひいてはフォンテーヌ廷の法律を代表することになるからだ。決して間違いは許されない。<br>しかし、「フォンテーヌ廷特巡隊」のやり方は、他の法執行機関とはまったく異なったものだ。特巡隊は隊員に制式武器の使用を強制せず、非公式の場で制服着用を求めることもない…さらに、シュヴルーズが特巡隊を引き継いでからは、隊の全員が銃を法執行の武器の一つとしてみなすようになり、ついには警備ロボとの共同任務を拒否する者まで現れた。微動だにしないロボは銃使用の妨げとなるうえ、凶悪犯に支配権を奪われ、反撃の材料にされてしまうリスクもあるからだ。また、人材選抜においても、特巡隊は誇りを奪われた罪人の子孫を受け入れ始めた…<br>一刻も早い凶悪事件解決のために、執律庭はこの状況を容認し、特巡隊やシュヴルーズに対しても忍耐強く接している。だが、そんな執律庭にもどうしても許せないことがある。それはシュヴルーズが凶悪事件の処理を取り仕切るとき、重罪人を「特別顧問」として捜査に当たらせることだ。<br>シュヴルーズがそのやり方に固執するのは、いち早く犯人を逮捕したいという一念があるからだ。しかし同僚の中には、「犯罪者に犯罪者逮捕への協力を求めるのはフォンテーヌの法律や法の執行者全員を侮辱する行為であり、このままでは執律庭や法の尊厳が失われてしまう」と考える者もいた。<br>そうした疑問に対して、シュヴルーズは平生通り簡潔に答えた。<br>「凶悪犯を野放しにしておくことこそ、法への最大の侮辱。」<br>「執律庭の『尊厳』など、フォンテーヌ廷の安寧に比べれば取るに足らないものだ。」<br>それは彼女の父親の教えでもある。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "\"Monsieur Donatello is an upstanding officer of the law.\"<br>When Chevreuse discusses her father with others, she always offers this simple, curt evaluation. This is also one of the only two impressions she has of her father from her childhood.<br>Donatello was always busy, leaving hurriedly in the mornings and returning exhausted at night before giving Chevreuse and her mother a hug, gently apologizing for making them wait so long. Sometimes he would return exceptionally late, bringing his daughter sweet treats. Alas, having long since already brushed her teeth, it was also too late for her to have any more sugar.<br>Such gifts were a rare treat, and yet their luster would fade by morning, and so Chevreuse's mother would allow little Chevreuse to lick a bit of cream off before sending said dessert to her father's bedroom along with a cup of coffee.<br>At this time, her father would always be facing a wall covered in pictures and thumbtacks, at times staring blankly at it, at others pacing in circles, smoking, tousling his hair, and sometimes raising his fists in sudden triumph, before slowly lowering them and helplessly pounding the table— Chevreuse bore silent witness to all this, peeping in from behind the door.<br>Sometimes, when she ran into her father on the street, she would excitedly wave, but at most he would return a slight smile before throwing himself back into his myriad tasks.<br>\"He's an upright, good man.\"<br>Her mother, neighbors, his colleagues, and even the kids next door all praised her father thusly.<br>But one day, those colleagues who were always praising her father as an upstanding man suddenly came knocking at her door.<br>Her mother was at a complete loss as she watched them come and go from her home. Though Chevreuse stayed in her room, from the commotion outside her door, she had already vaguely guessed that her father had become a \"sinner\" like those he had once pursued, and was at that moment awaiting sentencing, and might even be banished to the Fortress of Meropide.<br>\"Did Papa... do something wrong?\"<br>This was the question she asked the strange adults beside her. After much choking back of tears, the reply finally came:<br>\"...Nonetheless, he is an upstanding officer of the law.\"<br>An upstanding sinner.<br>This became Chevreuse's second impression of her father from her childhood.",
+                "Title": "キャラクターストーリー3",
+                "Content": "「ドナテッロ氏は誠実な法の執行者だ。」<br>——シュヴルーズは自身の父親を、いつもそう端的に評価する。それは、幼少期の彼女が父親に対して抱いた、たった二つの印象のうちの一つでもある。<br>ドナテッロは常に多忙だった。毎日朝早く出かけて、夜に疲れた様子で帰ってくると、母親とシュヴルーズにハグをして、帰宅を待ちわびていた二人に優しく謝った。帰りが特に遅くなったときには、シュヴルーズにちょっとしたスイーツを持って帰ってきてくれたものだ。しかし、残念ながらシュヴルーズはとっくに歯磨きを済ませていて、もう甘いものを食べてはいけないのだった。<br>母親は毎回、貴重なプレゼントが夜の間に悪くなってしまうのを気にして、小さなシュヴルーズにスイーツの生クリームを少しだけ舐めるのを許すと、それをコーヒーと一緒に父親の寝室に運んだ。<br>そんな時、父親は決まって写真と画鋲で埋め尽くされた壁の前で、ぼんやりしたり、歩き回ったり、タバコを吸ったり、髪をかき乱したりしていた。時には拳を振り上げることもあった。しかし、やがてそれをそっと下ろし、力なく机を叩くのだった…シュヴルーズはそれをドアの外からそっと盗み見ていた…<br>街中で父親の姿を見かけることがあれば、シュヴルーズは興奮して手を振った。多くの場合、彼は微笑みを返すと、すぐにまた忙しい仕事に戻っていってしまった。<br>「誠実で良い人。」<br>母や隣人、同僚、さらには近所の子供たちまでもが、父をそう評した。<br>しかし常日頃から父を誠実だと褒めていた同僚たちが、ある日突然シュヴルーズの家を訪ねてきた。<br>母親はなす術もなく、家中を歩き回る彼らを見つめるばかりであった。シュヴルーズは自分の部屋にいたが、外から聞こえてくる口論の内容からおぼろげに事情を察した。どうやら父は、それまで彼自身が捕えてきたはずの「罪人」となり、今まさに審判の時を待っているらしい…メロピデ要塞に送られる可能性も、大いにあるようだ。<br>「パパは…悪いことをしたの？」<br>彼女は近くにいた見知らぬ大人たちに尋ねた。相手は少しの間すすり泣くと、こう答えた——<br>「…それでも彼は誠実な法の執行者だよ。」<br>誠実な罪人。<br>それが幼いシュヴルーズが父に対して抱いた、二つ目の印象だった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Even the most acclaimed authors of Fontaine would struggle to explain to a child why a suspect to whom all the evidence clearly pointed could not be convicted. Why everyone maintained their silence as an innocent officer of the law was falsely accused. Why many who witnessed the crime refused to speak the truth. And why the victim of the miscarriage of justice must pay with their own reputation and future for justice to finally make an appearance.<br>Even harder to explain is why the path to justice must be paved with crime.<br>But for Chevreuse, what was most concrete were the changes in her life wrought by her entire family moving to the Fleuve Cendre.<br>A narrow room, the food less tasty, friends who now never contacted her, and a mother growing more fatigued by the day... Her father's colleagues often came by in plainclothes, bringing all kinds of gifts with them. In addition to their presents, they brought news as well. They told her mother of the appeal they were all working so hard on — not just the Gardes and the members of the Special Patrol, but even several Gestionnaires who oft worked with them — and how despite the fact Donatello had broken the law was indisputable and established fact, and legally speaking his sentence could not be commuted or shortened, they at least could ensure he didn't need to endure further castigation. It was all of scant comfort to her mother, whose worries did not subside.<br>To take care of her mother, Chevreuse didn't hesitate to take up burdens that one as young as she should never have had to shoulder, stepping into the dark currents that swirled through the Fleuve Cendre.<br>Perhaps it was because the residents of the Fleuve Cendre had heard tell of or been on the receiving end of her upright father's care that so many helping hands were extended to her. A well-meaning shop owner gave her a job, and the couple next door often took care of her infirm mother.<br>And when the children of the Fleuve Cendre heard that the child of a Garde had come to live among them, they flocked to her like plaintiffs and defendants, seeking her arbitration on all manner of quarrels and disputes.<br>\"Chevreuse! You gotta uphold justice, y'know!\"<br>So cried the children with one voice, before laughing as one. They did not truly intend to allow Chevreuse to determine who was at fault, but rather saw it all as merely another game.<br>Yet the next day, Chevreuse brought a thick stack of legal materials when she went to see them, along with a notebook newly opened to the first page, and began speaking to the chortling children in a tone most serious.<br>\"Very well. Let both sides present their evidence.\"<br>And from that day forward, the Fleuve Cendre had one more enforcer of the law — the littlest one around. But unlike the law enforcement officers aboveground, all judgments rendered by Chevreuse were executed under her personal supervision.<br>There in the sewers, she learned many ways to ensure that \"justice\" would be upheld.",
+                "Title": "キャラクターストーリー4",
+                "Content": "たとえフォンテーヌ廷きっての小説家に頼んだとしても、子供に説明するのは難しいだろう、ということは存在する。例えば、なぜあらゆる証拠が罪をはっきりと指し示しているにもかかわらず、容疑者になかなか判決が下りないのか。なぜ罪なき法の執行者が濡れ衣を着せられた時、誰もが沈黙を貫いたのか。なぜ犯行を目撃しているはずの人々は、真相を明かそうとしないのか。そして、なぜ無実の罪を着せられた者が正義を実現するために、自身の前途や名誉を犠牲にせねばならなかったのか…ということだ。<br>さらに名状しがたいのが、なぜ正義を貫くために、犯罪をその拠り所にせねばならなかったのかということである。<br>しかし、より切実なものとしてシュヴルーズに迫ったのは、母親と共に「サーンドル河」に転居した後、暮らしが激変したことだった。<br>狭い家、さして美味しくはない食事、二度と連絡の取れない友人たち、日に日に疲労の色を濃くしていく母親…父親の同僚たちは、しょっちゅう私服で色々なものを届けに来てくれた。彼らは母に、皆こぞってドナテッロ氏のために陳情しているのだと話した。ドナテッロ氏が法を犯したのは明らかで、法的な減刑は望めない。それでも、せめて彼を厳しい尋問から守りたい…その一心で、警察隊や特巡隊の隊員だけでなく、彼らと顔見知りの共律官までが幾人か加わって、共に嘆願してくれているようだった。しかし、それでも母の表情が晴れることはなかった。<br>母の面倒を見なければならない。そう思ったシュヴルーズは、幼い子供には不似合いな責任を迷わず背負うことにした。そして「サーンドル河」のほの暗い流れの中に、自ら身を投じたのだ。<br>噂を聞きつけたのか、あるいは過去に誠実だったという彼女の父親の世話になったことがあったのか——「サーンドル河」では多くの住民がシュヴルーズに救いの手を差し伸べた。親切な店主は彼女に仕事を与えてくれ、隣人夫婦は体の弱い母親の面倒を見ると申し出てくれた。<br>子供たちは、警察隊員の子が「サーンドル河」に来たと聞いて、まるで裁判官を見つけた原告や被告のように、未解決のもめ事の処理を彼女に丸投げした。<br>「シュヴルーズ、絶対に正義を貫けよ！」<br>子供たちは声を合わせてそう叫ぶと、一斉に大笑いした。皆、本気でシュヴルーズに善悪の判断をさせたいわけではなく、子供同士の単なる遊びのつもりだった。<br>しかし翌日、シュヴルーズは分厚い法律の資料を抱えて子供たちの前にふたたび現れた。そして、けらけら笑う子供たちを前に、まっさらなノートの一ページ目を開き、まじめな口調でこう告げた。<br>「それではまず、双方の証拠を提出してください。」<br>こうして「サーンドル河」の一員に、小さな法の執行者が加わった。しかし地上の法の執行者と異なっていたのは、シュヴルーズが自身の下した裁決の監督や執行までを、己一人で担当していた点だ。<br>彼女は「サーンドル河」で様々な手段を学びつつ、「正義」を徹底的に貫く術を身につけたのだった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "\"...Then, Ms. Chevreuse, in accordance with the findings of this court, your father did indeed violate the regulations of the Gardes, leaking secret intelligence regarding a serious case, and for this reason, he was exiled to the Fortress of Meropide.\"<br>\"From that moment onward, you followed your mother and moved to the Fleuve Cendre... As for your father's charges, and your experiences while living in the Fleuve Cendre, please provide a supplementary statement for this court.\"<br>\"Regarding my experiences living in the Fleuve Cendre, my statement is as follows...\"<br>Her father, Donatello, exiled for violating the law. Her poverty-stricken family forced to move to the Fleuve Cendre. A child of a sinner, unable to work for the Maison Gardiennage, and thus seeking to fight crime as a member of the Special Security and Surveillance Patrol...<br>As the Captain of the Special Patrol was hearing her case, Chevreuse found herself explaining herself and reading her statement over and over. Having finished serving his sentence, her father Donatello was now serving in the Special Patrol. He had pored over her statement, and it had nary a single mistake or blemish.<br>Though it had been a long time since he was ousted from his former post, Donatello still understood the Maison Gardiennage's thinking. If Chevreuse was to take up the post of Captain of the Special Security and Surveillance Patrol without issue, she would need to provide the good folks at the Maison Gardiennage with a sufficiently \"decent\" statement, such that they might clearly and firmly — yet with a bit of wiggle room — announce her appointment.<br>Chevreuse was no longer a child. She knew full well that her father had leaked classified intelligence regarding a major case to utilize the resulting interest from the press to assist in investigating that criminal. After her family moved to the Fleuve Cendre, the Gardes who visited — ranking officers among them — had surreptitiously provided aid, so their situation could not be considered too dire. Furthermore, the officers and members of the Special Patrol had made preparations ahead of time for Chevreuse to learn from them in the field, learning all about the relevant work in advance...<br>But saying all of that would be of no help to Chevreuse in taking over as Captain.<br>Though Donatello was still uneasy about his daughter following in his footsteps, she had completed all the training he had prepared for her. Chevreuse had given it her all, passing even those trials designed expressly to frustrate and vex her.<br>As Chevreuse plunged forward in the bone-chillingly freezing winter seas, it seemed to take every last ounce of Donatello's willpower to stand still and watch instead of running forth to cradle her in his embrace. As Chevreuse swam back to his side, trembling and shivering, Donatello knew that his daughter was stronger than he was, and even more suited to uphold \"justice.\"<br>But today, let all of that be washed away into eternal silence amid the waters of the Fleuve Cendre.<br>For this father and daughter who long ago had swum together in the icy winter seas, it was now time to take a step forward.<br>\"...My father violated Gardes regulations. The evidence of his guilt is conclusive, and the results of the hearing were correct.\"<br>With her final assertion of the facts of the case, Chevreuse folded up the draft of her speech.<br>Hereafter, justice would make its appearance, all in good time.",
+                "Title": "キャラクターストーリー5",
+                "Content": "「…さて、シュヴルーズさん。本廷の調査によれば、あなたの父親は警察隊の規則を破り、重大事件の情報を漏えいした罪で、メロピデ要塞に送られました。」<br>「その後、あなたは母親と共に『サーンドル河』に転居した…父親の罪名と『サーンドル河』在住時の経歴を、本廷に対して補足説明してください」<br>「『サーンドル河』居住中の経歴について、次の通りご説明します…」<br>法を犯して牢獄行きとなった父親のドナテッロのこと、困窮してやむを得ず「サーンドル河」に転居したこと、「罪人の子」であるが故に執律庭で働けず、特巡隊で犯罪撲滅を続ける選択をしたこと…<br>特巡隊隊長になるための審査で、シュヴルーズは毎回同じ原稿を読み上げた。刑期を終えて特巡隊に職を得たドナテッロ氏も、原稿に誤りや見落としがないか、何度も確かめた。<br>職を追われてからかなりの月日が経っていたが、彼は今でも執律庭の考え方というものをよく理解していた。シュヴルーズがスムーズに特巡隊隊長に就任するためには、執律庭のお偉方に「聞こえのいい」説明を用意し、はっきりとした確信を——かつ「一定の余地」を——与えたうえで、任命について公表させるのが一番だ。<br>シュヴルーズはもはや子供ではないため、当然理解していた。父親が重大事件の情報を漏えいしたのは、記者たちの好奇心を利用して容疑者に関する捜査を進めたかったからだ。「サーンドル河」に移り住んでからも、執律庭の隊員たち、そしてさらには長官までもが密かに援助してくれたお陰で、実のところ、さほど生活に困ることはなかった。しかも特巡隊の長官や同僚たちは下準備をしたうえで、隊にシュヴルーズを招いて実習を受けさせてくれ、早く仕事になじめるようにしてくれた…<br>しかし、それを口にしたところで、シュヴルーズの特巡隊隊長就任には役立たない。<br>ドナテッロ氏は娘が自分の背中を追うことに、依然として不安があるようだったが、シュヴルーズはすでに彼が用意した訓練をすべて終えていた。わざと難しく設定していたテストも、彼女は全力で乗り越えた。<br>シュヴルーズが冬の凍てつく海を必死に泳いでいる間、ドナテッロ氏は一生分ともいえる忍耐力でその場に留まり、幼い娘を抱きしめたい衝動に耐えた。そして、シュヴルーズが震えながら自分の元へと泳ぎ着いた時、ドナテッロ氏はついに気がついた——娘は自分よりも強く、「正義」を貫くのに向いている…と。<br>だが、そんなことはもう、「サーンドル河」の流れに残していくのがいい。<br>彼ら父娘は冬の冷たい海を泳ぎ切り、今まさに前進の時を迎えているのだから。<br>「…父が警察隊の規則に反し、罪を犯したのは確かです。審理に誤りはありません。」<br>最後に罪状を陳述し、シュヴルーズは原稿を閉じた。<br>正義は必ずや、予定通りその座につくことだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "The Special Security and Surveillance Patrol Type-II Standard Musket",
-                "Content": "Compared to the initial configuration, the improved version of the Special Security and Surveillance Patrol's standard musket features a modified butt stock that better fits human shoulders, as well as a longer barrel. Some specialized Type-II muskets feature all-purpose rails attached below the barrel and to the stock. Scopes, grenade launchers, smokescreen launchers, sonic boom launchers, and all kinds of melee weapons are among the various accessories that can be attached to the mounts, allowing them to be adapted for virtually any kind of combat mission.<br>However, while she was modifying muskets to improve the team's combat capabilities, Chevreuse also raised the evaluation standards for firearms proficiency, adding several requirements not related to firearms themselves, such as unarmed combat.<br>\"The raison d'etre for the Special Patrol is capturing criminals, not strutting around showing off your gun!\"<br>\"What are you gonna do, refuse a mission if you can't bring your musket?\"<br>And thus, thanks to the Type-II Standard Musket, the amount of training required vastly increased once more.<br>Naturally, Chevreuse herself completed 100% of every single training program.<br>Seeing their captain standing strong like an ironwoman in the middle of the practice field, the members of the patrol spoke out spontaneously, yet with one heart and one voice:<br>\"Captain, please have mercy on us...!\"",
+                "Title": "特巡隊弐型制式銃",
+                "Content": "初期型と比べて改良された特巡隊の制式銃は、人の肩周りの構造に基づいて銃床のデザインが調整されており、銃身も長くなっている。一部の特殊な弐型制式銃にはさらに、銃本体と銃身の下に多機能ガイドレールが備えられている。このレール上にはスコープ、グレネードランチャー、発煙弾発射器、ソニックブーム発生器、近接武器を含めた各種戦闘装備などが取り付け可能で、あらゆるケースの戦闘任務に対応できるのだ。<br>しかし、銃の改良によって隊員の戦闘力を高めると同時に、シュヴルーズは銃器使用スキルに関する審査基準をさらに厳しくし、素手での格闘といった銃とは無関係の審査項目を多く加えた。<br>「特巡隊の目的は凶悪犯を捕まえることだ！銃を持ち歩き、見せびらかすことではない！」<br>「銃が無かったら、まさかお前たちは任務遂行を拒否するつもりなのか？」<br>そうして、弐型制式銃のおかげで全隊の訓練量は再び大幅に増えた。<br>もちろん、シュヴルーズはすべての訓練プログラムを完璧にクリアしている。<br>鉄人然として訓練場の中央に佇む隊長を見て、隊員たちは口を揃えてこう言った。<br>「隊長、もう勘弁してください——」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The Captain of the Special Security and Surveillance Patrol, Chevreuse, rarely discusses how she obtained her Vision of her own accord. To others, she says the reason is because the authority and prestige of the Special Patrol comes from the law and justice. By focusing too much on \"Visions,\" it would only create misunderstandings. To preserve the law's standing, it is better not to discuss such things.<br>But those close to Chevreuse know that this Vision is much more akin to a heavy burden for her.<br>After Chevreuse joined the Special Patrol, she used her extraordinary talent and perseverance to complete all kinds of internal training programs, memorizing every rule, regulation, and standard for Special Patrol operations along with the related statutes. Without question, she was first in her class, and her pursuit of \"justice\" was widely admired by other members.<br>But the officer in charge of them, Vice Captain Grizzetti, disagreed, and he never selected Chevreuse for field missions. Other members could only guess why: Perhaps it was to protect her? After all, he was once close with her father Donatello, and had taken care of her. They were so close that Chevreuse was said to call him \"Uncle Grizzetti.\" Or maybe he was planning to groom her to take on some particularly important job?<br>Chevreuse didn't think about such complicated matters. After the sixth time she was excluded from a mission, she could bear it no longer and finally asked the usually amiable Uncle Grizzetti why he never chose her for fieldwork.<br>\"You're not ready.\"<br>Came the reply.<br>\"Fix your conception of justice first, Chevreuse. If your understanding of it is limited to an eye for an eye and a tooth for a tooth, then it would be best for you to leave this place. This is not some lynching site. This is where the voice of justice must ring true.\"<br>At the time, Chevreuse had not yet grasped this, nor did she even know just when she would be ready. Perhaps she would spend her entire life trying to understand. Or perhaps she would have to be ready the very next second.<br>Soon, Grizzetti found himself shorthanded during an urgent mission hunting down a gang of notorious criminals. With no choice but to call on Chevreuse, he repeatedly warned her to stay close, follow orders, and not act without permission. And then it was time to move out, and the various members filed out into the howling tempest to close off every possible route the gang of criminals could take.<br>Chevreuse and Grizzetti concealed themselves behind some shrubbery, but the criminals did not appear. Just as the two of them began to think their intelligence was mistaken and were preparing to withdraw quietly, a shot rang out from a hidden position, and Grizzetti was struck. Chevreuse counterattacked nearly instantly, using the muzzle flash in the darkness to sight the criminal's position before hitting them with a single precise bullet. But Uncle Grizzetti had already sunk into eternal silence.<br>Now, only Chevreuse and the killer remained. The howling wind and torrential downpour would conceal the sound of another gunshot, and the Special Patrol... They might not inquire too closely in the case of how this fiend who had murdered one of their colleagues had been shot dead.<br>But more importantly, the killer was right in front of her. If she wished to carry out justice, now was the time. She lifted her musket, aimed right between his eyes... and then lowered the gun.<br>The Special Security and Surveillance Patrol speaks only in the name of justice, and true \"justice\" can only be decided by the courts. Perhaps this was what it meant to be \"ready\" to become a member of the Special Patrol.<br>\"This is the Court of Fontaine Special Security and Surveillance Patrol. You are under arrest.\"<br>No sooner had she finished speaking than the killer began to hobble away, seeking to flee without the slightest hesitation. With the crack of a musket, the man was struck squarely in his right leg. He cried out in agony, cursing as he rolled on the ground, finally coming to a stop before the feet of the other Patrol members who had rushed over.<br>The \"justice\" of the law is meted out by the courts, but as for Chevreuse's own personal justice, that is carried out by her alone.<br>As Chevreuse finally completely lowered her musket, she had yet to notice a Vision was now hanging from the stock.<br>In the lashing wind and rain, its glow was not readily apparent, much like justice yet to be revealed — pale and dark.",
+                "Title": "神の目",
+                "Content": "特巡隊隊長のシュヴルーズが、「神の目」を手に入れた経緯を進んで人々に話すことはあまりない。対外的には、「特巡隊の権限は法律と正義に基づくものであり、神の目の強調は誤解を招くことにもなりかねず…また法律の威厳を保つためにも、あまり多くは語らないほうがいい」というのがその理由だとされている。<br>しかし、シュヴルーズ隊長のことをよく知る隊員たちは、彼女にとって「神の目」とはむしろ重荷に近いものだということを知っている。<br>特巡隊に入ってからというもの、彼女は生まれつきの才能と超人的な根性で一連の訓練をすべてクリアし、特巡隊の行動規範や法執行に関連する条例をすべて暗記した。そうして彼女は、その代の紛うことなき最優秀隊員となった。その「正義」を追求する姿勢も相まって、彼女は多くの隊員たちからますます尊敬された。<br>しかし、当時の指導役であった副隊長グリゼッティはそうではなかった。任務で出動するとき、彼は決してシュヴルーズを抜擢しなかった。隊員たちは、それを「シュヴルーズを守るための決断」であると推測した。彼は以前からシュヴルーズの父ドナテッロ氏と親交が深く、よくシュヴルーズの面倒を見ていたという。それに、シュヴルーズのほうも彼を「おじさん」と呼んでいたというではないか。あるいは、シュヴルーズを育成して、彼女をより重要な仕事に就かせる心算かとも思われた。<br>一方、シュヴルーズはそのようには考えていなかった。任務執行メンバーの選に漏れること六回、ついに我慢の限界が来たシュヴルーズは、グリゼッティおじさんに、なぜ自分を任務に行かせないのかと尋ねた。<br>「君はまだ準備ができていない。」<br>平生はとても話しやすいグリゼッティは、そう答えた。<br>「理念を見つめ直しなさい、シュヴルーズ。君の理解する正義が『目には目を、歯には歯を』に過ぎないならば、ここを出たほうがいい。ここは私刑の場ではなく正義の声を上げる場なのだから。」<br>その時のシュヴルーズには彼の言葉が理解できず、一体いつ自分の準備が整うのかも見当がつかなかった。それを理解するには一生かかるのかもしれない。しかし…次の瞬間にすぐ準備を整えなければならないということもある…<br>ある緊急の追跡作戦において、人員不足のために、グリゼッティはやむを得ずシュヴルーズを隊に参加させた。彼はシュヴルーズに何度も言い聞かせた——自分のそばから絶対に離れないこと、行動するときは必ず指揮に従うこと、その場の衝動で勝手に動かないこと…その後、隊員たちは激しい雨風の中を分かれて行動し、凶悪犯たちの行く手を阻んだ。<br>シュヴルーズとグリゼッティは共に低木の陰に身を潜めていたが、凶悪犯たちはいっこうに現れなかった。だが…二人が情報に誤りがあると判断してその場をそっと離れようとした、その瞬間——奇襲があり、グリゼッティは撃たれてしまった。もちろん、シュヴルーズはすぐさま直前の銃撃で光が見えた位置から相手の居場所を特定し、正確な狙撃によって凶悪犯を制圧した。しかし、「グリゼッティおじさん」は二度と起き上がらなかった。<br>残されたのはシュヴルーズと凶悪犯の二人だけ。風雨は、銃声を覆い隠してくれるだろう。特巡隊は…もしかすると、隊員を殺害した凶悪犯が撃ち殺された理由を、詳しく調査しないかもしれない。<br>さらに重要なのは、彼を殺した犯人が目の前にいるということだ。正義を貫きたいと思うのなら、今しかないのだ。彼女は銃口を上げて凶悪犯の眉間を狙い…それから銃を下ろした。<br>特巡隊は正義のために声を上げる存在に過ぎず、真の「正義」を下すことができるのは法廷だけなのだ。もしかすると、これこそがシュヴルーズが特巡隊の隊員となるために整えるべき「準備」だったのかもしれない。<br>「…私はフォンテーヌ廷の特巡隊だ。お前を逮捕する。」<br>シュヴルーズはそう宣告しただけであったが、凶悪犯はためらうことなく体を跳ね上げ、よろめきながら逃げ去ろうとした。銃声が響いた。凶悪犯の右足に弾が命中する。彼は大声で口汚く喚き散らしながらのたうち回り…駆けつけた他の隊員たちの前に転び出た。<br>法における「正義」は法廷のみが決められることだが、シュヴルーズにとっての「正義」は、彼女自身によって完遂された。<br>シュヴルーズは銃を完全に下ろした。その時の彼女はまだ、銃床に「神の目」が宿ったことに、まだ気づいていなかった。<br>それは風雨の中で青白い輝きを放ち、未だ明かされぬ正義のように、仄暗い光をたたえていた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm Chevreuse, Captain of Fontaine's Special Security and Surveillance Patrol. You'll excuse me if I skip the pleasantries. Is there a case that needs my attention?",
+                "Title": "初めまして…",
+                "Content": "フォンテーヌ特巡隊隊長、シュヴルーズだ。雑談は結構。何か手を焼いている事件はあるか？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Musket",
-                "Content": "The musket is my favorite weapon. It's both powerful and threatening... sometimes the latter trait is far more useful.",
+                "Title": "世間話 · 銃",
+                "Content": "銃は私が最も好む武器だ。強力な殺傷力と抑止力を有している。そして時折、前者よりも後者のほうが有用なことがある。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Patrol",
-                "Content": "The Special Security and Surveillance Patrol isn't involved in regular patrol duties around Fontaine. The people we're after aren't exactly the type who just pop up on the street.",
+                "Title": "世間話 · 巡回",
+                "Content": "我々特巡隊は、フォンテーヌ廷の日常的な巡回には参加していない。我々が追うような人物は、ノコノコと街中を歩くはずないからな。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Food",
-                "Content": "\"Feast-O's\" are just the best snack. They're easy to carry with you, and go with so many sauces... Gonna go buy some. Be right back.",
+                "Title": "世間話 · 食べ物",
+                "Content": "「ポンコロ · ワッカリング」のような軽食は携帯性に優れ、ソースと組み合わせることで様々な味を楽しめる…ここで待っていてくれ、いくつか買ってきてやろう。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Don't worry. My musket can still fire in the rain.",
+                "Title": "雨の日…",
+                "Content": "安心しろ。たとえ雨の中でも、私の銃はいつも通り撃てる。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Some criminals try to use the sound of thunder to conceal gun shots. But, that trick doesn't fool my ears.",
+                "Title": "雷の日…",
+                "Content": "発砲音を雷で紛らわす犯罪者もいるが、私のこの耳を誤魔化せはしない。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "...Hold! I need to service my musket before the mechanism freezes.",
+                "Title": "雪の日…",
+                "Content": "…待て、銃のメンテナンスが必要だ。マシナリーの部分が凍らないようにしなければならない。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "What nice weather! Especially good for keeping an eye on things.",
+                "Title": "晴れの日…",
+                "Content": "悪くない天気だな、視界も良好だ。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "With this wind, I'm afraid even my bullets might get blown off their mark.",
+                "Title": "暴風の日…",
+                "Content": "この風速では…撃った銃弾も逸れてしまうだろう。",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "The sheer vastness of the desert is perfect for keeping certain things buried and out of sight.",
+                "Title": "砂漠にいる時…",
+                "Content": "広大な砂漠は、何かを埋めるのに適している。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning! I was just about to do a few rounds of strength training. Do you want to join?",
+                "Title": "おはよう…",
+                "Content": "おはよう。これから体力トレーニングを何セットかやるところなんだが、お前も一緒にどうだ？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Afternoon! Do you want to grab some food with me at the Special Patrol's mess hall? The food there really fills the stomach.",
+                "Title": "こんにちは…",
+                "Content": "ああ、お前か。一緒に特巡隊の食堂に行かないか？あそこは腹を満たすのにもってこいの食事ばかりだ。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Another day of work over, and without any huge disasters to boot. Let's grab a midnight snack. I'll lead the way.",
+                "Title": "こんばんは…",
+                "Content": "やっと今日の仕事も終わったか。大したトラブルはなかったな。さあ、夜食でも食べに行こう、私が案内する。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night. I'm also going to turn in soon. ...I really hope nothing too serious happens while I'm asleep.",
+                "Title": "おやすみ…",
+                "Content": "ゆっくり寝るといい。私もあとから休もう。夜に…緊急出動を要する事件があまり起こらないことを祈ろう。",
                 "Tips": []
             },
             {
-                "Title": "About Chevreuse: Special Security and Surveillance Patrol",
-                "Content": "The Special Security and Surveillance Patrol deals with a whole host of heinous crimes and dangerous criminals. As such, the methods we employ to enforce the law can be a bit on the... harsher side.",
+                "Title": "シュヴルーズ自身について · 特巡隊",
+                "Content": "特巡隊は、あらゆる危険をはらむ凶悪な事件やタチの悪い犯罪者の対処を専門としてる。ゆえに法を執行する際は…些か強腰の態度をとるんだ。",
                 "Tips": []
             },
             {
-                "Title": "About Chevreuse: Uniform Cap",
-                "Content": "There's an unwritten rule in the Special Security and Surveillance Patrol. Any time a member dies in the line of duty, we hold onto their cap. Should a child of a deceased member ever join the Special Patrol, we then pass the cap down to them... I suppose you could call it a way of passing on a member's legacy.",
+                "Title": "シュヴルーズ自身について · 帽子",
+                "Content": "特巡隊には、とある暗黙のルールがある。もし隊員が犠牲になった場合、その者の帽子を私たちで保管し、その子孫が特巡隊隊員になったらそいつに渡すというものだ…これも一種の「伝承」と言えるだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Interests",
-                "Content": "In my free time, I like to read crime novels. They differ from murder mysteries in that they focus less on describing the complicated details of the crime itself and more on the emotional and human conflicts surrounding the case. I find them very interesting.",
+                "Title": "興味について…",
+                "Content": "空き時間があったら「犯罪小説」を読んでいる。推理小説と違って、この手の小説は複雑な犯罪トリックこそないものの、事件をめぐる様々な葛藤や感情の衝突が重点的に描写されている。なかなか興味深い内容だ。",
                 "Tips": [
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Us: The Law",
-                "Content": "You can come to me at any time if you have questions about the law. Actually... You should come to me the minute you have the slightest inkling that something may not be legal.<br>I can't tell you how many idiots I encounter every year who overstep simply because they fail to check where the line is drawn. I don't want to see you become like them.",
+                "Title": "法律について…",
+                "Content": "法律で不明な点があれば、いつでも私に聞いてくれ。いや、むしろ…「これくらいは違法じゃないだろう」という考えが頭をよぎったら、真っ先に相談しろ。<br>毎年、僅かな幸運に期待して一線を越える愚か者が大勢いる。お前がそういったやつらと同類になるのは見たくないからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "My Vision is certainly an integral part of the way I execute my duties. For instance, my Musket has never had a major malfunction since I received my Vision.<br>I'd say a captain who wields a musket and a Vision is more than enough to scare off a few cowardly criminals.",
+                "Title": "「神の目」について…",
+                "Content": "私の仕事において、「神の目」は戦闘面で実に無視できない補助を担ってる。これを手にしてから、銃が深刻なトラブルを起こしたことは一度もない。「神の目と銃を同時に持つ特巡隊隊長」——この名があれば、臆病な容疑者たちを震え上がらせることだってできるだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Harcourt really did it, he arrested Mylis... even though she was his true love. I have to admire him for that, although... did Mylis really do anything wrong? All she did was find some jewelry and sell it off. I guess it didn't belong to her, but it's hardly the heinous crime that the aristocrats made it out to be... *sigh* It's hard to know what justice should look like sometimes, isn't it?",
+                "Title": "シェアしたいこと…",
+                "Content": "まさか、ハンコットが本当にミリスを逮捕するとはな…たとえ最愛の者であってもその手で捕らえられるのか…感服した。しかし、ミリスの罪には疑問が残る。彼女は拾った装飾品を売ったに過ぎない。それだけで貴族が言うところの罪人になってしまうとは…まったく、正義とは実に捉えがたいものだ。お前はどう思う？",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Gardemek",
-                "Content": "Although our organization belongs to the Maison Gardiennage, the Special Security and Surveillance Patrol makes little use of Gardemeks. As for the reason... Well, let's just say those cumbersome machines would only get in the way of our bullets.",
+                "Title": "興味のあること · 警備ロボ",
+                "Content": "我々は執律庭に所属してはいるが、特巡隊が任務を遂行するときに警備ロボを大量に導入することはない。なぜなら…ふん、あのノロマで重たいマシナリーどもは、我々の撃った弾を遮るだけだからな。",
                 "Tips": []
             },
             {
-                "Title": "About Navia",
-                "Content": "I've heard about the murder case involving Navia's father. It caused quite the stir in the Maison Gardiennage at the time. It was the source of many disagreements, I believe.<br>Fortunately, the truth has come to light and the true culprit has been held accountable... Justice may not always be swift, but it always prevails in the end.",
+                "Title": "ナヴィアについて…",
+                "Content": "ナヴィアさんの父上に関する殺人事件は聞いたことがある。当時、執律庭でも騒がれ、多くの者がその件で議論していた。<br>幸い、今は冤罪であったことが明らかになり、真犯人も裁かれた…「正義」がようやく訪れたというわけだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Lyney",
-                "Content": "Lyney is quite the famous magician. We once had a case where we arrested a magician suspected of deliberate harm, fraudulent behavior, and murder, but we could never figure out his methods. In the end, we brought on Lyney as a consultant. He helped us find a crucial piece of evidence that led to the successful conviction of the suspect. I heard that an author actually used that case as the basis for their mystery novel about a magician who used their craft to commit crimes.<br>Unfortunately... the author ended up going a little overboard on the graphic detail, and since the crime is still fresh in everyone's minds, it'll be a while before they're able to get it published.",
+                "Title": "リネについて…",
+                "Content": "ああ、その大魔術師なら知ってる。以前、傷害 · 誘拐 · 殺人の疑いのあるマジシャンを捕らえたのだが、その犯行方法がまったく不明でな。結局、リネさんを顧問に迎えて初めて、重要な物的証拠が見つかり、その容疑者を有罪にできたのだ。その後、ある小説家がこの事件に興味を持ち、マジックによる犯罪を題材にした推理小説を書いたという。<br>しかし…小説の描写があまりに細かすぎて、今もまだ審査中だそうだ。しばらく出版できそうにないだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Freminet",
-                "Content": "I once saw Freminet in a shop when we both reached for the same gadget. It was the last one available, but just as I was about to tell him he could have it, he withdrew his hand and ran out of the store. It might sound odd, but he fled like the Gardes were after him.",
+                "Title": "フレミネについて…",
+                "Content": "ある日、パーツを買いに出かけた際にその潜水士と会ったことがある——彼も、店に残っていた唯一の汎用パーツが目当てだったようだ。パーツを譲ろうとしたんだが、彼はすぐさま手を引っ込め、うつむいたまま店を飛び出してしまった。悪く言えば、まるで犯罪者のようだったな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "Clorinde has built quite the reputation for herself in Fontaine as a Champion Duelist. Our positions are different, so I'm not at liberty to make any comments about her work. But I trust that she takes on those duels out of her own sense of justice.",
+                "Title": "クロリンデについて…",
+                "Content": "その決闘代理人はフォンテーヌ廷で名の知れた人物だ。私と彼女では職務が違うため、その仕事ぶりを勝手に評価することはしないが…しかし、彼女が決闘を引き受ける理由は、どれも彼女の心の中にある「正義」からだと、私は信じてる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Wriothesley",
-                "Content": "The work Wriothesley does is highly effective. As least all criminals know that the Fortress of Meropide isn't the type of place you want to stay at long enough to grow old. That fact comes in handy during our interrogation work.",
+                "Title": "リオセスリについて…",
+                "Content": "リオセスリさんの手腕は「実に効果的」だ。少なくとも犯罪者どもは、「メロピデ要塞」が老後を過ごせる生ぬるい場所ではないとはっきりと理解してる。これは、我々が尋問をする上で大いに役立ってくれてるんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Emilie",
-                "Content": "Emilie is a good friend. Her expert knowledge of chemistry has been a great help to me many times when analyzing evidence or tracking down a killer. She helps us discover information that no one else can see, like what type of perfume a suspect wore or what type of flowers they sent as a gift. She can even determine the places they've been right down to the very dirt they've stepped in... Plus, she's never been wrong.",
+                "Title": "エミリエについて…",
+                "Content": "彼女とは個人的な付き合いがあって、仲がいいんだ。彼女が持つ化学の知識で物的証拠を分析してもらい、何度か犯人を突き止めるのを手伝ってもらったことがある。たとえば、犯人がどんな香水を使っているのか、どんな花を贈ったのか、さらにはどこに行き、どこの土を踏んだのかなど…こういった目に見えない情報を数多く見つけてくれるんだ。外れたことは、これまでに一度もない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chiori",
-                "Content": "Chiori's method of resolving disputes is bit radical. But, she has quite the network at her disposal and has provided the Special Security and Surveillance Patrol with intelligence on more than one occasion. In return, I turn a blind eye whenever she throws someone out the door or runs a malignant competitor out of business. If you look into it, you'll find that Chiori is always in the right. She's just not the type to waste her breath on explanations.",
+                "Title": "千織について…",
+                "Content": "千織が揉め事を処理する方法は、些か過激だ。だが、彼女は独自の手段とコネで何度も特巡隊に情報を提供してきた。「お返し」として、彼女が誰かを店から追い出したり、悪質なライバル店を懲らしめたりしても、私は目をつぶっている。あとになって調べると分かるのだが、理にかなっているのはいつも千織のほうだ。彼女はただ、無駄口を叩くのを億劫がっているだけなんだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "Charlotte is the type of reporter that really gives you a headache. Whenever there's a major case, she's always one of the first people in the vicinity no matter how hard we try to secure the scene. One time, she was even detained as a suspect for half a month, but she was still able to finish her article while in custody... I really do need to find the time to have a formal conversation with her editor about her behavior.",
+                "Title": "シャルロットについて…",
+                "Content": "なんとも困った記者だ。重大事件が起きるたびに、いくら現場を封鎖しようと真っ先にその近くに現れる…以前、部下が彼女を第一容疑者だと考え、半月も拘留したことがあったが、それでも留置場内で記事を仕上げたという…どうやら時間を見つけて、彼女の編集長としっかり話をしなければならないな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sigewinne",
-                "Content": "The Special Security and Surveillance Patrol has a long-lasting friendship with the Melusines. We often collaborate with the Melusines who work in the Marechaussee Phantom. They're kind, honest, and reliable. When it comes to handling major cases, the role they play is irreplaceable. I, myself, am quite close to several Melusines, Sigewinne included.<br>Melusines have long been one of our most indispensable partners. If there continue to be those who dare to slander and belittle their name, then they'll find themselves looking down the barrels of our muskets.",
+                "Title": "シグウィンについて…",
+                "Content": "特巡隊とメリュジーヌは昔から友好関係にある。我々はよく、マレショーセ · ファントムのメリュジーヌと連携を取っているのだ。あの子たちは善良で、誠実で信頼でき、いくつかの重大事件を処理するときには、貴重な役割を果たす…私も個人的に、何人かのメリュジーヌといい関係を築かせてもらってる。そのうちの一人が、シグウィン看護師長だ。<br>過去から現在に至るまで、メリュジーヌはなくてはならない仲間だ。今後…あの者たちを傷つける不届き者が再び現れたら、特巡隊の銃口は決して情けをかけはしないだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Remains of the Past Day\""
                 ]
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "Everyone knows that the Iudex abstains himself of all personal emotion when presiding over a trial. Some even say he lacks the warmth of human emotion. But the way I see it, justice should remain uncorrupted by personal feelings. Those who break the law bear guilt. It's as simple as that.",
+                "Title": "ヌヴィレットについて…",
+                "Content": "最高審判官様が審判で私情を挟まないことは、誰もが知っていることだ。人情味に欠けてると言う者もいるが、正義は人情に阻まれるべきではないと私は思う。法律に反した者は有罪となる、それだけだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "Lady Furina once ordered us to carry out some sort of... ceremonial musketeer performance. She not only wanted each of us outfitted with special \"ceremonial muskets,\" but she wanted us to practice all sorts of specialized drill formations as well. Luckily, in the end, she couldn't find the right song to pair with the performance and the matter was dropped entirely.",
+                "Title": "フリーナについて…",
+                "Content": "フリーナ様か…ある日突然、あの方が私たちに「ライフルドリル」をするよう指示したことがある。全員に特製の「儀仗銃」を装備させただけでなく、「ライフルドリル」の特殊な訓練も受けさせた…幸い、あの方のお気に召す儀礼曲がなかなか見つからず、お蔵入りとなったがな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Chevreuse: I",
-                "Content": "Sorry, I'm not great at talking to people... Well, talking to people outside of an interrogation room that is. If there's anything you want to know, please just ask.",
+                "Title": "シュヴルーズを知る · 1",
+                "Content": "悪いが人付き合いは…いや、正確に言えば…まともな人との付き合い方は心得ていなくてな。聞きたいことがあったら、雑談を挟まずに直接聞いてくれ。",
                 "Tips": []
             },
             {
-                "Title": "More About Chevreuse: II",
-                "Content": "The Special Security and Surveillance Patrol is just one of the many branches of the Maison Gardiennage. We have a more daring way of doing things, and some in the Maison Gardiennage are under the impression that we don't exactly play by the rules.<br>But，I don't think the way the Special Patrol operates should be influenced by outside forces. The criminals we face aren't your everyday goody-goodies from the Palais Mermonia. When crimes are committed swiftly and without warning, like the sudden downpour of a rainstorm, we have to be able to respond just as fast.",
+                "Title": "シュヴルーズを知る · 2",
+                "Content": "特巡隊は、執律庭に所属する複数の法執行部門のひとつだ。その大胆ともいえる行動様式とメンバー構成から、一部の執律庭の者は「規則を最も守らない」部門と言ってる。<br>だが私は、特巡隊の行動規範は外部の影響を受けるべきではないと考える。我々が対処しなければならない悪党は、パレ · メルモニアに座ってるジェントルマンなんかではないからな。もし法に背き、規律を乱すような悪行が暴雨となって突如降り注いだなら、我々はやつらに半拍も遅れることなく動かなければならない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Chevreuse: III",
-                "Content": "The criminals I encounter aren't all cold-blooded killers and heartless villains.<br>Most of them start off by making a small mistake but are too afraid to own up to it. In their efforts to make up for it in secret, they end up getting sucked into a whirlpool of lies. Before they know it, they're in over their heads, and they're forced down the path of a criminal despite the best of intentions.<br>There's this line by my favorite playwright that goes, \"Lies are the soil in which the seeds of crime are sown.\"<br>But, he was arrested for plagiarism a few years later. Talk about dramatic irony, I suppose...",
+                "Title": "シュヴルーズを知る · 3",
+                "Content": "これまで私が接してきた犯罪者は、誰もが悪逆非道な無法者や凶悪犯だったわけではない。<br>多くの場合、やつらは小さな過ちにつまづき、その責任を取ることを恐れ、密かに解決しようとした結果——知らず知らずのうちに虚偽の渦に呑まれ、やがて…無数の嘘の中で犯罪の道を歩むことを余儀なくされてしまったのだ。<br>私の一番好きな劇作家はかつて、ある劇の中でこう書いていた——「嘘は罪を生み、育む、悪しき土地である」と。<br>だがその人は、数年後に盗作で逮捕された…その劇にとんだ「ドラマ性」を添えたと言わざるを得ない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Chevreuse: IV",
-                "Content": "After my father was imprisoned, I was labeled \"a crook's daughter.\" Growing up in Fleuve Cendre, I saw first-hand how many corners of Fontaine remain shrouded in shadow. Though my upbringing didn't garner me many friends, the knowledge I acquired was far more precious.<br>Those who enforce the law must have their own conception of justice, one that they use to govern their actions. That is what my father taught me.<br>And it has proved itself to be true many times over.",
+                "Title": "シュヴルーズを知る · 4",
+                "Content": "父が投獄されたことで、私はかつて「罪人の娘」と呼ばれていた。サーンドル河で育った私は、太陽の光が届かない一角をこの目でいくつも見てきた。そういった生い立ちから私を嫌う人も少なくないが、それ以上に私は多くを学んできた。<br>法を執行する者は、己の心の中の「正義」を信じ、それを行動に移さなければならない…これは父が私に教えてくれた言葉だ。<br>そして、私はそれを心の底から信じている。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Chevreuse: V",
-                "Content": "To be honest, as the Captain of the Special Security and Surveillance Patrol, I've witnessed evil beyond measure. Too many times, I've seen good, innocent people get hurt or even lose their lives after getting caught up in events beyond their control... I can't help but feel angry and powerless whenever I think about them.<br>I firmly believe that criminals must be punished, but we must not let punishment trap us in an endless cycle of vengeance.<br>If we are blinded by our emotions and let them control our actions, we run the risk of drowning in them.<br>Those who hold more power should be especially cognizant of that fact. We must all search for our own sense of justice, but we must also be wary of losing ourselves in the pursuit of it.",
+                "Title": "シュヴルーズを知る · 5",
+                "Content": "実際のところ…特巡隊隊長である私は、道徳をことごとく捨てた悪人が、好き勝手に法を破る姿を散々見てきた。そして、何の罪もない心優しい人々が事件に巻き込まれ怪我をし、あまつさえ命を奪われる姿もだ…私はよく憤りと己の無力さを感じてしまう。<br>「罪人」は罰せられるべきだと固く信じているが、それは無限に続く復讐の連鎖を意味するわけではない。<br>目を覆ったまま感情に身を任せれば、いずれ冬の海に溺れてしまう。<br>だからこそ、権力を握れば握るほど、警戒を怠ってはならないのだ。己が心にある「正義」を追い求めると同時に、その道中で自我を失わないようにしないとな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Chevreuse's Hobbies",
-                "Content": "Perhaps training? Or target practice? If I really had to say, though, it would be reading crime novels. That reminds me, I should grab the latest copy of \"The Murder Files.\"",
+                "Title": "シュヴルーズの趣味…",
+                "Content": "トレーニング？射撃？いや、強いて言えば…犯罪小説を読むことだ。そうだ、『ミステリー · トレーサー』の最新刊を受け取りに行かなければ。",
                 "Tips": []
             },
             {
-                "Title": "Chevreuse's Troubles",
-                "Content": "I really hate wasting time learning frivolous pieces of etiquette. My time is better spent keeping criminals in check.",
+                "Title": "シュヴルーズの悩み…",
+                "Content": "私に面倒な礼儀作法をこれ以上学ばせないでくれ。そんなことに時間を割くくらいなら、凶悪犯を見張ってたほうがマシだ。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I love anything full of grease and sugar. Food like that provides me with ample energy during the workday... Plus, it's a real mood booster. But, on my days off... those fat-inducing foods become my worst enemy. That being said, absolving the world of their existence also comes with its own pleasures.",
+                "Title": "好きな食べ物…",
+                "Content": "脂質と糖質の多い食べ物は、勤務中のエネルギーを十分まかなうことができ、気分まで良くしてくれる——休みの日の場合？そういった食べ物は私の体重を増やす「罪悪感の塊」となる。そして、それら「罪悪」を消滅させることで、同じく一日中いい気分になれるのだ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I... can't really handle eating raw food. If I'm going to eat it, then it has to be fully cooked.",
+                "Title": "嫌いな食べ物…",
+                "Content": "私は…冷たい生ものは少し苦手なんだ。口に入れるものは、せめて中まで火を通すべきだと思うんだが…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "It's delicious. *sigh* But it seems I've already had a few bites too many... I'll have to work it off with extra training.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "素晴らしい。ただ…いつの間にか食べすぎてしまったようだ。トレーニングメニューを増やさなければな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Hm, much better than what we get in the Special Patrol's mess hall.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "ほう、特巡隊の食堂が出すものよりずっと美味しい。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "It's filling but doesn't leave you wanting more... An excellent dish in my book.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "腹を満たすには十分で、余計な食欲もそそらない…この料理、私にとっては「絶品」だ。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy Birthday! Ahem... At attention! Chin up, shoulders back! Let's take your measurements... I want to commission a smaller, more portable musket and holster for you...<br>Okay, at ease. While the musket is being commissioned, you need to log some hours at the shooting range first. No time like the present! Follow me!",
+                "Title": "誕生日…",
+                "Content": "誕生日、おめでとう。よし…気をつけ！もっと背筋を伸ばせ、膝を曲げるな。お前の体のサイズを測って、携帯式小銃をオーダーメイドしてやろう。クイックドローホルスターもだ…<br>よし、リラックスしていいぞ。銃が完成するまで、訓練銃で標的を狙うトレーニングをしてやる。さあ、今からだ、ついて来い。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Not bad. I feel my aim getting steadier by the minute.",
+                "Title": "突破した感想 · 起",
+                "Content": "悪くない。銃を持つ手がより安定した。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "More accurate at longer range, not bad.",
+                "Title": "突破した感想 · 承",
+                "Content": "これなら、もっと遠くの敵を狙い撃ちできるはずだ…",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Thanks! With this strength, I can't imagine many criminals will be able to get away now!",
+                "Title": "突破した感想 · 転",
+                "Content": "感謝する。これほどの力があれば、より効率的に悪党どもを追い詰められる。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thanks for all your help. I can't promise that the full force of the Special Patrol will be at your beck and call, but as for myself, you need only say the word and I'll be there.",
+                "Title": "突破した感想 · 結",
+                "Content": "お前から受けたすべての助力に礼を言おう…特巡隊を常に自由に動かせる保証はないが…私だけなら、頼まれれば同行するつもりだ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Stop right there!",
+                "Title": "元素スキル · 1",
+                "Content": "動くなッ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Drop your weapons!",
+                "Title": "元素スキル · 2",
+                "Content": "武器を捨てろ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Final warning!",
+                "Title": "元素スキル · 3",
+                "Content": "最後の警告だ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "You asked for it!",
+                "Title": "元素爆発 · 1",
+                "Content": "これは必要な武力だ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Justice will prevail!",
+                "Title": "元素爆発 · 2",
+                "Content": "法の裁きを受けて来い。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Hands where I can see them!",
+                "Title": "元素爆発 · 3",
+                "Content": "投降しろ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Look what we have here.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "悪くない。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "There better not be any contraband in here.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "盗品がないといいが。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "At ease. I don't believe this counts as theft.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "違法所得ではない、安心しろ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "You had a choice...!",
+                "Title": "HP低下 · 1",
+                "Content": "この、悪党め…！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "No respect for the law!",
+                "Title": "HP低下 · 2",
+                "Content": "無法者が。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Your crimes are evident.",
+                "Title": "HP低下 · 3",
+                "Content": "貴様に、弁明する権利はもうない。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Back in formation!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "隊列を乱すな！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hold your positions!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "陣形を維持しろ！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "The arc of justice... is broken...",
+                "Title": "戦闘不能 · 1",
+                "Content": "正義は…どこに…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "They're still... out there...",
+                "Title": "戦闘不能 · 2",
+                "Content": "罪人は…今なお…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "This can't be... the end...",
+                "Title": "戦闘不能 · 3",
+                "Content": "これが…結末か…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Do not attempt to resist...!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "無駄な抵抗を…！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Alright team, let's move it out!",
+                "Title": "チーム加入 · 1",
+                "Content": "出動だ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "A little extra training never hurts!",
+                "Title": "チーム加入 · 2",
+                "Content": "追加のトレーニングといこう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Armed and ready!",
+                "Title": "チーム加入 · 3",
+                "Content": "準備はいつでも整ってる。",
                 "Tips": []
             }
         ]
@@ -467,8 +467,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Guardian's Gun",
-                "Desc": "Chevreuse's outfit. The designers kept the uniform's classic black, white, and red color combination and added a bevy of accessories, but the result proved too heavy, which the captain protested. The final, fit-for-public-consumption version lacked most of those metal decorations.",
+                "Name": "正義を貫く銃",
+                "Desc": "シュヴルーズの衣装。デザイナーは伝統的な黒·白·赤の制服の配色をそのままに、アクセサリーを大量に取り付けた。しかし、あまりに重すぎたため、シュヴルーズ隊長による抗議がなされた。そして、最終的に皆に披露されたのが、金属の装飾を大量に取り除いたこのバージョンである。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -476,9 +476,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108619,
             "JD": 108615,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Chevreuse's specialty. There is something indubitably \"sinful\" about this dish from a health standpoint. As the leader of the Special Security and Surveillance Patrol, she will not lightly hand the task of dealing with sin to others — this is a matter of professionalism and personal ethics, after all. Sometimes, though, sharing such a solemn duty with one she trusts deeply is an... acceptable way of relieving stress.",
+            "Name": "<b>罪·対処不必要型</b>",
+            "Eff": "チーム全員の与える治療効果+25%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "シュヴルーズのオリジナル料理。健康の観点から言えば、これは疑う余地もないほど「罪」である。特巡隊の隊長であるシュヴルーズは、職業倫理と個人的なモラルから、罪を消し去る重責を簡単に人に渡しはしない…が、時には信じている人と重責を分かち合うことも、ストレスを解消する良い方法ではないだろうか。",
             "Recipe": {
                 "100076": 3,
                 "100064": 3,
@@ -487,8 +487,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The standard issue weapon of the Special Security and Surveillance Patrol is known as the \"Special Security and Surveillance Patrol Type II Standard Musket.\" Yet, though there may be countless flowers in this world, the one you treasure is special, even if it should be known to the world as nothing at all special.",
+            "Name": "<b>シュヴルーズ·弐型</b>",
+            "Desc": "名刺の飾り紋。<br>特巡隊が装備する銃の正式名称は「特巡隊弐型制式銃」だが、シュヴルーズは自分の銃を「弐型」と呼んでいる。世の中に存在する無数の花であっても、あなたが最も大切にする花なら、飾り気のない「花」という名でも特別な意味を持つのだ。",
             "Pic": "UI_NameCardPic_Chevreuse_P"
         }
     }

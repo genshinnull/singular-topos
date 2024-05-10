@@ -12,49 +12,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
@@ -443,8 +443,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sweetness of the Sea",
-                "Desc": "Sigewinne's outfit. Its brilliant colors epitomize Nurse Sigewinne herself — a welcome ray of sunshine brightening life down in the gloomy depths.",
+                "Name": "Сладость океана",
+                "Desc": "Наряд Сиджвин. Его яркие цвета олицетворяют саму медсестру Сиджвин - желанный луч солнца, освещающий жизнь в мрачных глубинах.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -452,9 +452,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108673,
             "JD": 108672,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Sigewinne's specialty. \"You'd better finish it quickly, or the souffle will collapse!\" Confronted with such a concerned tone and earnest gaze, you feel compelled to pick up your knife and fork. But then the sight of such familiar-looking chunks of mystery meat, combined with the still-fresh memory of her nutritious shakes... puts you at a loss for what to do next.",
+            "Name": "<b>Сбалансированное питание</b>",
+            "Eff": "Восстанавливает 34% от макс. HP выбранному персонажу, затем в течение 30 сек. каждые 5 сек. восстанавливает 980 HP.",
+            "Desc": "Особое блюдо Сиджвин. «Ешь! Пока суфле не развалилось!». После этих заботлив слов вы инстинктивно берёте нож и вилку. Однако, увидев перед собой кусочки мяса неизвестного происхождения и, вспомнив о её питательных коктейлях... вы задумываетесь о следующем шаге.",
             "Recipe": {
                 "101230": 3,
                 "100062": 2,
@@ -463,7 +463,7 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
+            "Name": "<b>???</b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Sigewinne_P"
         }

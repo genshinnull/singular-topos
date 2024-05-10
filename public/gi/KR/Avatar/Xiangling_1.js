@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Dough-Fu",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to five consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 밀가루 음식 솜씨",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하며 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "42.054%",
                                     "45.477%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "42.14%",
                                     "45.57%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "26.058%+26.058%",
                                     "28.179%+28.179%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "14.104%*4",
                                     "15.252%*4",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "71.036%",
                                     "76.818%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Guoba Attack",
-                        "Desc": "Summons Guoba, who will continuously breathe fire at opponents, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>Guoba loves to eat spicy food. Problem is, his stomach can't handle something this spicy.</i>",
+                        "Name": "누룽지 출격",
+                        "Desc": "불을 뿜는 누룽지를 소환해 전방의 적을 향해 끊임없이 불을 뿜어 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br><br><i>누룽지는 매운 음식을 좋아하지만 이토록 매운 음식은 감당해낼 수 없다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Xiangling_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Flame DMG",
+                                "Desc": "불 뿜기 피해",
                                 "ParamLevelList": [
                                     "111.28%",
                                     "119.626%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Pyronado",
-                        "Desc": "Displaying her mastery over both fire and polearms, Xiangling sends a Pyronado whirling around her.<br>The Pyronado will move with your character for the ability's duration, dealing <color style='color:#FF9999;'>Pyro DMG</color> to all opponents in its path.<br><br><i>There will never be enough heat. Never.</i>",
+                        "Name": "화륜",
+                        "Desc": "불의 세기와 창술을 컨트롤하는 뛰어난 기교로 자신을 둘러싸고 빠른 속도로 회전하는 화륜을 만들어낸다.<br>지속 기간 동안 화륜은 캐릭터를 따라다니며 경로상의 적에게 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br><i>화력은 언제나 부족하다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Xiangling_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit Swing DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "72.0%",
                                     "77.4%",
@@ -280,7 +280,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit Swing DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit Swing DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "109.6%",
                                     "117.82%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Pyronado DMG",
+                                "Desc": "화륜 피해",
                                 "ParamLevelList": [
                                     "112.0%",
                                     "120.4%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Crossfire",
-                        "Desc": "Increases the flame range of Guoba by 20%.",
+                        "Name": "교차 화력",
+                        "Desc": "누룽지가 불을 뿜는 거리가 20% 증가한다",
                         "Icon": "UI_Talent_S_Xiangling_05"
                     },
                     {
-                        "Name": "Beware, It's Super Hot!",
-                        "Desc": "When <color style='color:#FFD780;'>Guoba Attack</color>'s effect ends, Guoba leaves a chili pepper on the spot where it disappeared. Picking up a chili pepper increases ATK by 10% for 10s.",
+                        "Name": "절운차오톈자오",
+                        "Desc": "<color style='color:#FFD780;'>누룽지 출격</color> 효과 종료 후 누룽지가 사라진 위치에 고추를 하나 남긴다. 고추를 주우면 공격력이 10% 증가한다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Xiangling_06"
                     },
                     {
-                        "Name": "Chef de Cuisine",
-                        "Desc": "When Xiangling cooks an ATK-boosting dish perfectly, she has a 12% chance to receive double the product.",
+                        "Name": "만민당 주방장",
+                        "Desc": "공격류 요리를 완벽 조리하면 12% 확률로 요리량의 2배를 획득한다",
                         "Icon": "UI_Talent_Cook_Attack"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Crispy Outside, Tender Inside",
-                        "Desc": "Opponents hit by Guoba's attacks have their <color style='color:#FF9999;'>Pyro RES</color> reduced by 15% for 6s.",
+                        "Name": "겉은 바삭, 속은 촉촉",
+                        "Desc": "누룽지의 공격에 피격된 적은 <color style='color:#FF9999;'>불 원소 내성</color>이 15% 감소한다. 지속 시간: 6초",
                         "Icon": "UI_Talent_S_Xiangling_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Oil Meets Fire",
-                        "Desc": "The last attack in a Normal Attack sequence applies the Implode status onto the opponent for 2s. An explosion will occur once this duration ends, dealing 75% of Xiangling's ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>.",
+                        "Name": "큰불에 기름 붓기",
+                        "Desc": "일반 공격의 최후의 일격은 적에게 2초 동안 지속적인 내폭 효과를 부여한다. 효과 종료 시 폭발하여 주변의 적에게 공격력 75%의 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다",
                         "Icon": "UI_Talent_S_Xiangling_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Deepfry",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Pyronado</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "센 불로 조리하기",
+                        "Desc": "<color style='color:#FFD780;'>화륜</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Xiangling_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Slowbake",
-                        "Desc": "<color style='color:#FFD780;'>Pyronado</color>'s duration is increased by 40%.",
+                        "Name": "약불로 천천히 삶기",
+                        "Desc": "<color style='color:#FFD780;'>화륜</color>의 지속 시간을 40% 연장한다",
                         "Icon": "UI_Talent_S_Xiangling_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Guoba Mad",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guoba Attack</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "흉폭한 누룽지",
+                        "Desc": "<color style='color:#FFD780;'>누룽지 출격</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Xiangling_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Condensed Pyronado",
-                        "Desc": "For the duration of <color style='color:#FFD780;'>Pyronado</color>, all party members receive a 15% <color style='color:#FF9999;'>Pyro DMG Bonus</color>.",
+                        "Name": "토네이도 화륜",
+                        "Desc": "<color style='color:#FFD780;'>화륜</color>이 지속되는 동안 파티 내 모든 캐릭터는 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 15% 획득한다",
                         "Icon": "UI_Talent_S_Xiangling_04"
                     }
                 ]

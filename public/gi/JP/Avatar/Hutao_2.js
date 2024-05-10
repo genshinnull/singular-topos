@@ -4,487 +4,487 @@ var _AvatarFetterConfig_ = {
     "46": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The 77th Director of the Wangsheng Funeral Parlor, a young lady managing the parlor's operations. Despite her position, she's an amiable person who puts on no airs.<br>Her antics are as plentiful as the sand on Yaoguang Shoal. She never ceases to shock people with her countless bizarre ideas.<br>Hu Tao may seem like all play and no work, spending every free moment on leisure and being widely considered a laissez-faire business owner.<br>It is only during funeral ceremonies, when she personally leads her undertakers through lamp-lit alleys, that she shows her dignified and solemn side.",
+                "Title": "キャラクター詳細",
+                "Content": "往生堂七十七代目堂主、堂中の全業務を仕切る少女。堂主という立場に居ながらも、少しも偉ぶることはない。<br>彼女のアイデアは、瑶光の浜の砂粒よりも多いと言われている。頭の中には様々な考えが飛び交っており、そのアイデアは他人を毎度驚かせる。<br>普段はじゃじゃ馬のごとく、あちこち遊びまわっている少女だが、葬儀を執り行い、無数の灯りに照らされた通りを歩く時だけ、彼女は厳かで重々しい一面を表に出す。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Funeral ceremonies allow mortals to leave this world with dignity.<br>And Liyue's Wangsheng Funeral Parlor is said to be painting the last strokes on the scrolls of people's lives in the most respectful way.<br>Traditional funerals include multiple steps such as holding a wake, burial, putting up a memorial plaque... All of which are subject to strict rules.<br>Regardless of their social standing and level of wealth, all who depart deserve a ceremony that would do them honor. This is the Wangsheng Funeral Parlor's client service philosophy.<br>One would think that such a reputable organization ought to be led only by an individual of utmost learning and sagacity.<br>Yet the heavy mantle of the 77th Director has fallen on the shoulders of a young lady like Hu Tao.<br>She has got quite a reputation in Liyue. Whenever someone mentions Hu Tao, their neighbors find it extremely hard to navigate the conversation.<br>Although she is widely praised for her wit and shrewdness, her eccentric notions are not as welcome, as she often lets her imagination run wild.<br>As a three-year-old, she would read through volumes of classic texts while doing handstands. At six, she would cut classes and fall asleep in coffins. When she was eight, she started living in the parlor and learning the etiquette of funeral ceremonies...<br>One would never use the word \"measured\" to describe her behavior.<br>During her teenage years, Hu Tao was tasked with conducting a funeral ceremony for the first time.<br>The parlor's undertakers and consultants were anticipating her debut with their stomachs in knots as if they were suspended over the peaks of Jueyun Karst.",
+                "Title": "キャラクターストーリー1",
+                "Content": "葬儀は、人生最後の舞台。<br>そして璃月の「往生堂」は、その終の演出を仕切る存在だ。<br>伝統的な葬儀には多種多様な仕来りがある——霊の守護、埋葬の方法、位牌に使う素材…すべての事柄に対して、厳しい掟が存在する。<br>亡くなった者の身分と貧富にかかわらず、彼らに見合った葬儀を行う必要がある。それが往生堂の信条だ。<br>これほど重要な組織の上に立つ者は、さぞ博識で頼れる人物なのだろう。<br>しかし、七十七代目堂主という重責を負う者は、胡桃というまだ幼さの残る少女だ。<br>常に奇想天外なアイデアを持つ胡桃は、璃月ではちょっとした有名人である。<br>3歳の時、逆立ちで有名著書を読んだり、6歳で学校をサボって棺桶で居眠りしたり、8歳で堂に篭り葬儀についての研究を行ったり…<br>どう見ても、胡桃は「厳粛」とは程遠い性格だった。<br>そんな胡桃が初めて葬儀の指揮を執ったのは、十代の頃だった。<br>それは葬儀屋と客卿達の心を、絶雲の間の険しい崖の上まで鷲掴みするほど立派な葬儀だったという。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Fortunately, Hu Tao treats the parlor's operations with the utmost importance and is always looking to grow her business.<br>\"At the Wangsheng Funeral Parlor, the living give us Mora to see the dead on their way. We have a responsibility to both parties, so we gotta make sure both sides are happy.\"<br>When it comes to the parlor's rules, Hu Tao knows them all like the back of her hand.<br>Each day when the parlor closes its doors, Hu Tao invites consultants from different walks of life to pass their teachings on to the undertakers.<br>\"The funeral tradition is like science. It cannot be performed based on impressions and personal habits.\"<br>Of all the lecturers, Zhongli is the most revered one. As such, his lessons have proven to be the most effective in cultivating the competence of Wangsheng Funeral Parlor's undertakers.<br>Despite often being teased by Hu Tao due to his old-fashioned style, he is also the person that she trusts the most.<br>Apart from that, Hu Tao always instructs her undertakers to respect their clients' wishes and not insist on any particular form of funeral.<br>\"Some clients want nothing more than a peaceful ceremony, some opt for a more lively style of event. There are also wealthier clients who would request a funeral arrangement of the most pompous kind. The services we provide have to be tailor-made according to the clients' needs.\"<br>Ever since Hu Tao took over, the parlor's operations have been solid and reliable, with ceremonies conducted so tactfully that quite a few superstitious people in Liyue have changed their attitudes towards funerals.<br>Even so, Hu Tao still has a tendency to wander off, disappearing as soon as her undertakers are busy listening to lectures.<br>The hobbies and interests of this young director are just as eccentric as her personality, and yet it is difficult to say with certainty if those activities are of a purely leisurely nature.<br>Hu Tao's shadow can be seen in the moonlit docks or at the highest, most precarious viewpoints in the mountains, where she's likely to take in the scenery and shape her thoughts into beautiful poetry.<br>She loves to roam freely at night, looking for inspiration. When it strikes her, no matter where she is, she cannot help but compose a poem on the spot.<br>If they are particularly lucky, the traveling merchants taking respite around the Huaguang Stone Forest can spot a mysterious girl keeping herself amused in solitude.<br>Hu Tao can play a four-player card game accompanied by no one for hours on end.<br>That said, the joys of engaging in such activities remain a mystery to all but Hu Tao herself.",
+                "Title": "キャラクターストーリー2",
+                "Content": "胡桃は商売を非常に重視しており、儲けを蔑ろにするようなことはしない。<br>「我々往生堂は、生きる者からお金を受け取り、死者を旅へと導く。二重の責任を負い、陰と陽の2つの世界の者を満足させる必要がある。」<br>往生堂の掟について、胡桃より詳しい者はいない。<br>日中、店を閉めている間は、葬儀屋の若い従業員に知識を蓄えさせるため、見識の深い客卿を講師として招いている。<br>「葬儀の伝統は複雑な学問であり、印象や習慣を基に理解すべきではない。」<br>大勢いる講師の中で、鍾離先生は一番敬われている存在だ。<br>胡桃は、たまに鍾離の古臭さをいじったりするが、実は最も信頼を寄せている相手である。<br>また胡桃は特定の葬儀形態にとらわれることなく、変化する顧客の需要に注意を払う必要があると思っている。<br>「客は様々な需要を持つ。例えば、死者を清く送りたい、賑やかに送りたい、裕福な客は見栄え良く送りたい等々。私たちが何をすべきか、どうすべきか、全て客の需要に依存する。」<br>胡桃が指揮を執るようになってから、往生堂の経営は安定し業績も順調だ。葬儀に対して良く思っていなかった住民も、段々と受け入れるようになり始めていた。<br>しかし、葬儀屋の若い従業員たちが講義を受けている間、胡桃はいつもどこかへ行く。<br>ただ彼女の行動には変わった点がまま見られるため、それがサボりなのかは判断しにくい。<br>月下の埠頭、山間の崖、一番高い所で後ろ手に詩をそらんずる者がいたら、それは胡桃のほかいないだろう。<br>胡桃は夜中にぶらぶらと出歩きながら、詩を口ずさむことを好む。思い立てば、どこにいようが即興で詩を詠むのだ。<br>華光の林で休憩する商人がいたら、椅子に座って楽しんでいる謎の少女と出会うかもしれない。<br>四人じゃないと遊べない駒を使う遊戯も、胡桃は自分自身と楽しく対戦出来る。<br>その楽しさは…彼女しか分からないだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The Ministry of Civil Affairs is guarded by two life-like stone lions, a symbol of power and authority.<br>However, Hu Tao, who happened to be passing by the ministry building one day, saw them in a different light. At first, she examined the lions with a thoughtful look, but soon enough, her pensive face gave way to a wide smile, as she slapped them on the fore-paws.<br>From that moment on, Hu Tao often visited and petted the stone statues. Not only would she talk to them, but also give them pet names — Whiskers for the one on the left and Mittens for the one on the right.<br>On occasion, she would even bring a bucket of water and a big brush to bathe them, each move so careful and deliberate that one might think that they were her actual pets.<br>As it happened, another feline, a living and breathing calico cat, could be found enjoying the local delicacies in front of Xinyue Kiosk, not too far from the ministry building. One day, some city folk came to play with the restaurant's favorite, providing an interesting foil for Hu Tao's peculiarities. Met with befuddled gazes of the bystanders, Hu Tao showed unwavering confidence.<br>\"Sure, your kitty's cute, but the same can be said about my Whiskers and Mittens. Their fur might be harder, but they're still just as fluffy! Any animal that brings people joy may become a pet. And when it comes to majestic looks, your little fur-ball simply can't measure up to my lions!\"<br>Suffice to say that this explanation was met with even greater consternation from the onlookers.<br>Yet the group of people shocked the most and most often by Hu Tao's antics were the ministry guards. Soft footsteps could often be heard in front of the building at around midnight. Initially, the guards suspected that it had been a thief preparing to rob officials. To their unceasing surprise, it would turn out to just be a young lady playing with the stone lions.<br>The guards were faced with an even bigger conundrum when, once everyone had reluctantly got used to her presence, Hu Tao discontinued her visits.<br>That meant that the responsibility for cleaning the statues fell on the guards' shoulders once again.<br>Subsequently, they decided to keep guard by the lions for many days, anticipating Hu Tao's return. Once they finally had the opportunity to ask her why she would not visit anymore, they received the most absurd of answers.<br>\"Whiskers and Mittens are adults now and can take care of themselves! Excuse me, I'm running late for my heart-to-heart with a Statue of the Seven regarding the meaning of life!\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "総務司の門には、威厳の象徴である二体の石獅子が鎮座している。<br>しかし、その前を通っても胡桃はその威厳を感じない。石獅子をじっくりと観察し、何かを思い浮かべる。続けて大笑いし、石獅子の前足を強く叩き始めるのだ。<br>それから、胡桃は時々訪れては石獅子の頭を撫でて、ブツブツと話しかけるようになった。石獅子たちと会話するだけでなく、名前も付けていた。左はニャンイチ、右はニャンジ。<br>またある日、左手にぬるま湯のバケツ、右手に大きなブラシを持ち、石獅子の体を洗い始めた。優しく真剣に、石獅子を本当のペットとしてみるかのように。<br>一方、新月軒の前には璃月の家庭料理を食べる三毛猫が一匹いる。この日、ちょうど付近の住民が猫と遊んでいたところ、胡桃が通りがかった。<br>胡桃は大きな声でこう言った。<br>「あなたの猫が可愛いというのなら、私の猫だって可愛いでしょ？ニャンイチとニャンジの毛は硬いけど、それでもふさふさしてるよ！いつでも私を癒してくれるから、もちろん本物のペットだよ。カッコ良さなら、ニャンイチとニャンジは誰にも負けないから！」<br>そう言われた相手は、ぽかんとし何を言われたのか訳がわからなかった。<br>また総務司の警備は、胡桃に何度か驚かされたことがある。真夜中に足音を聞いた警備の者は、それが泥棒かと思い駆けつけると、石獅子と遊んでいる少女だったのだ。このような奇行に皆がやっと慣れ始めた頃、胡桃は石獅子の前に現れることがなくなった。<br>そして、警備は悩み始める——胡桃が来ないとなると、石獅子の掃除は自分でやらなければならないと。<br>彼女と再び会う機会が訪れた時、来なくなった理由を訊ねると予想外の答えが返ってきた。<br>「ニャンイチとニャンジはもう一人前になったから、私の世話はいらなくなったの！私はね、今神像の人生相談で忙しいんだ！」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Not long after her initial meeting with the little zombie, Hu Tao decided that, as her self-proclaimed true friend, she should grant Qiqi eternal peace.<br>Hu Tao would go on to kidnap Qiqi several times following much deliberation in every instance, including calculating the most auspicious time for the ceremony, aiming to follow the standard procedure of cremation, after which she would place Qiqi in a tomb on the outskirts of the city.<br>In fact, she would have succeeded already if not for Baizhu's timely interventions.<br>Each time the Bubu Pharmacy's owner managed to catch up with them, Hu Tao had already had Qiqi packed in a bag, with only her head sticking out, staring in utter confusion as Hu Tao was vigorously digging a hole for the pyre.<br>Afterwards, Hu Tao sent Qiqi an apology letter, in which she expressed deep regret that she had not been able to lay Qiqi to rest fast enough.<br>In Hu Tao's eyes, Qiqi passed away a long time ago, but has been trapped in this world and cannot free herself of her eternal suffering.<br>Baizhu, for his part, had grown ever more relentless in his pursuit of eternal life after meeting Qiqi. This act of defiance against the cycle of life and death was unacceptable to Hu Tao.<br>She wanted to bury Qiqi not only out of consideration for her friend but also to restore the natural order.<br>But Qiqi could not disagree more, as she was afraid of death and disliked Hu Tao for her attempts.<br>Because the struggle between Hu Tao and her had been going on for so long, Qiqi has experienced a breakthrough. She has started to remember places where she might hide to avoid being captured by Hu Tao.<br>Perhaps it was due to those desperate survival efforts that Hu Tao decided to do something unusual and dig deeper into Qiqi's past.<br>The story of her accident and the mystery of the adepti... That series of coincidences filled Hu Tao's heart with hesitation.<br>Since Qiqi's will to live is so strong, she should not be forced to move on. Given the circumstances, she could only be treated as a rare exception that eludes the natural laws.<br>Ever since, Hu Tao's attitude towards Qiqi has changed drastically, to the point that she would pamper her.<br>Unfortunately, the damage has been done and Hu Tao has become Qiqi's bugbear. The little zombie may need several years more to let go of her grievances.",
+                "Title": "キャラクターストーリー4",
+                "Content": "出会ってすぐ、胡桃は一方的に七七を親友とみなし、自分の手で七七を埋葬しようと考えた。<br>胡桃は何度も試みた。頃合いを見計って七七を誘拐し、決められた手順通りに火葬した後、郊外に建てた墓へと埋めることを企んでいた。<br>もし不卜廬の白朮の助けがなかったら、その企みは本当に成功していただろう。<br>白朮が駆けつけた時、七七は既に袋の中に詰められ、小さな頭だけがはみ出た状態で焼却用の穴を掘る胡桃を不思議そうに見つめていた。<br>その一件の後、胡桃は七七に謝罪の手紙を書く。だが、それは自分の手際が悪かったことで、七七を安らかに埋めることができなかったことを真剣に謝る内容だった。<br>胡桃からすると、七七は俗世に囚われ苦難を患ったものであり、あの世へ逝くべき存在なのだ。<br>白朮は七七と知り合った後、不老不死への欲求がより強まった。このような生と死の戒律に逆らう考え方に対し、胡桃は強く異論を唱えている。<br>七七を埋葬することは七七自身のためだけでなく、陰と陽のバランスを保つためでもあるのだ。<br>しかし、七七は断固としてそれを拒絶する。何故なら七七は死を恐れ、胡桃を嫌っているから。<br>このようなやり取りが長いこと続き、七七はついに学習した——胡桃に捕まらないために、いつどこに隠れるべきかを。<br>恐らく、このような生への執着が胡桃の心へと刺さったのだろう、彼女は七七の過去を調べ始めた。<br>予期せぬ事故、仙家のからくり…これらの偶然は胡桃を悩ませた。<br>七七がそんなに生きていたいのならば、強引に埋葬すべきではないと思った。<br>それ以来、胡桃の七七に対する態度は大きく変わった。いつもは見つけ次第さらっていたが、あれこれ尋ねるようになった。<br>ただ残念なことに、七七の心の中での胡桃はすでに疫病神となっている。七七の気持ちを取り戻すのに、あと何年かかることやら。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Hu Tao is not, in fact, best known for her role as Director, but for her other great accomplishment: the creation of poetry.<br>She dubs herself the \"versemonger of the darkest alleys,\" and free verse flows forth untamed from her mouth whenever she has free time to be out on the streets.<br>The \"Hilitune\" is Hu Tao's most famous work, well-loved not only by the people of the harbor, but ever on the lips of children as far as Qingce Village as well.<br>Hobbyists and critics alike were greatly surprised by the simple but profound originality of the \"Hilitune\" and its creation, and went to Wanwen Bookhouse in droves to search for the works of this great poet. Unfortunately, Hu Tao's anthologies, named \"Fiddlesticks\" and \"Of Common Lives\" respectively, have yet to be published.<br>Xingqiu, ever immersed in books, also wanted to meet this strange person, and so chose an auspicious date to visit, bringing a gift with him.<br>The two hit it off immediately, and they exchanged pointers and impromptu poetry in Wangsheng's main hall — and when faced with the poetry of Xingqiu's traditional, artistic bent, Hu Tao could always return in kind with some strange and marvelous verse.<br>And there was meaning in the chaos, indeed, a rhythm to the bizarre that anyone could perceive, and it was catchy, too.<br>Thus did she \"beat the old master with untrained fists,\" leaving Xingqiu at a loss for words.<br>At length, the poetic spar ended amiably, and they have been friends ever since, reading and composing poetry with one another when they have the time to meet.<br>Over time, Chongyun, too, was pulled in to serve as an umpire, their laughter filling the streets.<br>The poems born from these sessions would also be recorded by bystanders.<br>If ever you should hear a pair of matched verses, one strict and the other playful, you are most likely to have heard one created jointly by Hu Tao and Xingqiu.",
+                "Title": "キャラクターストーリー5",
+                "Content": "胡桃の名を知らしめているのは、堂主としての身分ではなく、もう一つの才能——詩の創作によるものの方が大きい。<br>彼女は「路地裏の漆黒詩人」と自称し、歩けばすぐに詩を思いつく才能を持つ。<br>『ヒルチャー夢』は胡桃の最も有名な作品だ。港の住民に愛されるだけでなく、軽策荘の子供も歌っている。<br>愛好家や評論家は、このシンプルで奥深い作品に感銘を受け、この詩人の作品を探すため万文集舎に足を運んだ。しかし、残念ながら胡桃の詩集『璃月雑談』と『薪米油塩』はまだ発刊されていない。<br>いつも本屋に入り浸っている行秋も、どのような人物か興味を持ち、わざわざ手土産を持って彼女を訪ねたことがある。<br>二人は往生堂の中庭で即興で詩をそらんじ、切磋琢磨した。行秋の伝統に則った整然とした句に対し、胡桃は常に奇抜な発想と奇妙な言葉で返す。<br>乱雑に見えるが実は奥が深く、心地の良い音律を持ち、理解しやすく口にもしやすい、平凡な詩よりも実に巧みであった。<br>胡桃の詩は驚きの連続であり、行秋は笑いながら負けを認めた。<br>対決は仲睦まじく終了し、二人は詩を通じた友達となった。<br>詩を矜じ合う内に、重雲までもが審査員として引っ張られてきた。3人の笑い声は秋の日の紅葉のように、町中に広がったという。<br>対決中に創られた詩は、傍聴者によって記録されている。<br>もし町で上の句が真面目で、下の句が洒落の効いた詩が聞こえてきたら、きっとそれは行秋と胡桃が創り出したものに違いない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Harmony Hexagram Hat",
-                "Content": "This hat is somewhat on the hard side, and the insignia of the Wangsheng Funeral Parlor adorns its front.<br>It is said that this hat was passed from the 75th Director to Hu Tao. However, that director was large, musclebound, and had a head at least two sizes larger than hers.<br>Ultimately, Hu Tao had to spend an entire day and night to modify the hat with her own hands such that its dimensions would fit hers. When she meets others, she tells them: this hat is magical, upholding good and repelling evil, and is a bringer of peace!<br>The undertakers laugh and leave it at that, but the 77th Director clearly does treasure that hat.<br>No matter the rain or storm, or if Hu Tao returns late covered in muck, that hat will remain spotless and clean.<br>The plum blossom that adorns the side of the hat is plucked from a plum tree that Hu Tao planted and grew herself.<br>Its creation process is as follows: pluck and air-dry, then paint, lacquer, and outline carefully before sun-drying for three days and voila — a beautiful accessory, soft to the touch and bearing a delicate fragrance.",
+                "Title": "乾坤泰卦帽",
+                "Content": "帽子の材質は硬く、正面には往生堂の紋章があしらわれている。<br>これは第七十五代目堂主から胡桃へと受け継がれた帽子だ。しかし、その堂主はガタイが良く、頭は胡桃より二回り以上大きかった。<br>そのため、胡桃は一日がかりで手直しし、自分に合ったサイズに調整している。「この帽子は法力を持っていて、邪気を払い、平和を守護するものなの！」と、胡桃はよく口にする。<br>葬儀屋の従業員たちはそれを聞く度に一笑に付すのだが、彼女が帽子に対して抱く愛情は誰もが知っていた。<br>雨と風が激しい夜、体が汚れようとも帽子だけは守るのだ。<br>なお、帽子に付いている梅の花は、胡桃が自ら植えた梅の木から摘んだものである。<br>作り方は——花を乾燥させた後、色料と油を筆で丁寧に塗り、3日間日光に当てて干す。精巧な装飾品となった梅の木は、手触りが良く、ほのかな香りがある。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "This tale should begin with the funeral of Hu Tao's grandfather.<br>Ten days before the funeral itself, Old Hu had passed away following a bout of illness. For its 75th Director, Wangsheng Funeral Parlor held a grand funeral, in accordance with the last wishes of the old man himself, to be conducted by Hu Tao.<br>Only thirteen at the time, Hu Tao, who would later go on to become the Director in turn, made all the arrangements herself to the highest standard, greatly impressing the undertakers.<br>After the funeral, the thirteen-year-old Hu Tao grabbed her traveler's bag and crept out alone in the dead of night. In her bag were only a few rations, some water, and a means to create some light. She was headed to a mysterious and seldom-seen frontier.<br>Heading straight from Wuwang Hill, one may arrive at the \"border.\" It is the line that separates life and death, the secrets of which have been managed by Wangsheng Funeral Parlor for generations. According to legend, it is a place where the souls of past relatives and the spirits of those with unfulfilled aspirations linger. For Hu Tao, this journey was a chance to see her grandfather once more before he departed forever.<br>For two days she journeyed unceasingly before finally arriving at her destination, yet was unable to locate her grandfather upon arrival. Between the innumerable spirits she walked, but not one of them resembled the old man.<br>She stayed there the whole day before falling asleep in exhaustion, awakening to a night sky and heavy dew. Around her were gathered a few lone spirits, clapping and laughing:<br>\"Silly girl, why would Old Hu be here of all places? What were you thinking, looking for your relatives here?\"<br>Not one to be swayed so easily, Hu Tao continued to wait, day after day. Her rations gradually disappeared and her water supplies drained away, but her grandfather did not appear. In the end, it was a little old woman who came to her.<br>She laid eyes on the exhausted Hu Tao and smiled as she spoke: \"Look at your stubbornness, you're exactly like Old Hu. It's a shame, but none of the Wangsheng Funeral Parlor Directors would ever linger here. You come from a family of plain speakers, so let me return the favor... Go back. Go back to where you came from.\"<br>The old woman bid farewell to Hu Tao, before passing over the border and into the distance. Hu Tao watched as the figure of the mysterious woman grew smaller and disappeared, as a sense of doubt tinged with relief manifested itself.<br>At last she came to the conclusion: her grandfather's absence was due to him having passed over the border as soon as he'd arrived, to the place where he was bound. He had been open and honest in life, leaving behind no regrets, so was it right for his departure to be framed in regretful terms?<br>With a smile, she set forth on the return journey.<br>The faraway moon had been casting a thin light on the way over but had now been replaced by the bright light of dawn. As she walked, Hu Tao thought of a saying that her grandfather had often quoted: \"Live in life, die in death. Follow your heart, do what you can.\"<br>It was noon when Hu Tao arrived home. She climbed over the wall into the rear courtyard, went straight to her room, and unpacked her travel bag.<br>With her food and water long gone, and the rest of her belongings unpacked, the bag she had taken for empty instead contained a colorful Vision. Just when had it arrived?<br>As one of the few living that had dared to visit the border, perhaps Hu Tao's actions had moved some unknown god.<br>Perhaps this then constituted a heavenly gift... the ultimate recognition of her strength.",
+                "Title": "神の目",
+                "Content": "胡桃の神の目について、それを知るにはまず彼女のお爺さんの葬儀が行われた時の話をしなければならない。<br>葬儀の十日前、胡桃のお爺さんは病により他界した。この第七十五代目堂主のため、往生堂は遺言をもとに盛大な葬儀を準備した。全体の指揮を執ったのは当時13歳の胡桃。まだ堂主になっていない幼い胡桃だったが、一人であらゆる仕事をこなし、葬儀屋の従業員たちを感服させた。<br>葬儀が終わった後、胡桃は荷物を背負い、夜闇に乗じてこっそりと外へ出た。非常食と水、そして照明器具しか持たずに向かった先は、世にも奇妙な場所。<br>無妄の丘のずっと先にある「境界」だった。そこは往生堂の先祖が代々管理してきた秘密の地であり、生と死の境界線である。話によると、そこに行けば亡くなった親族やこの世に未練を残す魂と会えるらしい。胡桃がここに来た理由も、お爺さんが遠くへ行ってしまう前に、もう一度会いたかったからである。<br>丸二日掛けて「境界」に辿り着いた胡桃だったが、お爺さんに会うことは出来なかった。ここには彷徨う魂が数え切れないほどあるが、そのどれもがお爺さんとは似ても似つかない。<br>一日中待ち続けたが、胡桃はとうとう疲れ果てて寝てしまった。胡桃が再び目を覚ました時、既に真夜中となっていた。周囲には数体の魂がうろつき、胡桃を嘲笑う。<br>「バカな娘だな、胡じいがここにいるわけないだろ。こんな所まで探しに来るとは、さては正気を失ったか？」<br>胡桃は無視して待ち続けた。それから何日経ったのか…非常食と水が底を尽きかけても、胡桃のお爺さんは現れなかった。しかし、代わりに老婦人が目の前に現れる。<br>小柄な老婦人は疲れ果てた胡桃を見て笑った。「その頑固な性格は胡じいとそっくりじゃな。残念じゃが、歴代の往生堂堂主は決してこんな所で止まったりはせんよ。彼らは堂々と生き、堂々と悔いなく去るのじゃ。じゃから帰れ、お前がいるべき場所へ。」<br>不思議な老婦人は胡桃に別れを告げると、境界の深部へと去っていった。胡桃は遠くへ離れていく背中を見て、なんとなく理解をした。<br>お爺さんはすでに境界を越え、正しき場所へ向かったのだと。堂々とした悔いのない人生だったんだ、だから私も堂々と受け入れるべきだと、彼女は思った。<br>そう納得した彼女はふいに笑みをこぼし、帰路につくことにした。ここに来た時は月光に照らされていた道も、今は早朝の日差しに輝いている。お爺さんがいつも言ってたことを思い出した。「生を大切に、死を恐れずに。思いに従い、最善を尽くす。」<br>昼頃に家に着くと、胡桃は裏庭を通って寝室に入り、荷物を片付けた。<br>すると空っぽだったはずの袋の中に、眩しく輝く「神の目」が入っていた。<br>「境界」に足を踏み入れた果敢で珍しい人間として、胡桃はどこかの神の心を掴んだのかもしれない。<br>彼女は高天の贈り物を得た…計り知れないほど強大な力の証だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Yoh, now why might you be looking for me, hm? Oh, you didn't know? I'm the 77th Director of the Wangsheng Funeral Parlor, Hu Tao. Though by the looks of you... Radiant glow, healthy posture... Yes, you're definitely here for something other than that which falls within my regular line of work, aren't you?",
+                "Title": "初めまして…",
+                "Content": "堂主の私に何か用かな？あれ、知らなかった？私が往生堂七十七代目堂主、胡桃だよ！でもあなた、ツヤのある髪に健康そうな体してる…そっか！仕事以外で私に用があるってことだね？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Wangsheng Funeral Parlor",
-                "Content": "Wanna come over for tea?",
+                "Title": "世間話 · 往生堂",
+                "Content": "私とお茶しない？えへへ～",
                 "Tips": []
             },
             {
-                "Title": "Chat: Customers",
-                "Content": "One client, two clients, three clients!",
+                "Title": "世間話 · お客さん",
+                "Content": "お客さんが一人、二人、三人…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Taking a Break",
-                "Content": "When the sun's out, bathe in sunlight. But when the moon's out, bathe in moonlight~",
+                "Title": "世間話 · 怠ける",
+                "Content": "お日様が出たら日光浴、お月様が出たら月光浴～",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "*sigh* What a bummer...",
+                "Title": "雨の日…",
+                "Content": "うう…めんどくさいな～",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Lightning! Let's bolt!",
+                "Title": "雷の日…",
+                "Content": "雷だよ！気をつけて！",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Snow!",
+                "Title": "雪の日…",
+                "Content": "わぁ！雪だ！",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Ahhhh~ What a nice breeze~",
+                "Title": "風の日…",
+                "Content": "ふぅ～気持ちいい～",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "My hat's gonna get blown away!",
+                "Title": "暴風の日…",
+                "Content": "帽子が飛んじゃうよ！",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Well are those who rise in the early morn, while those late to bed I shall forewarn~",
+                "Title": "おはよう…",
+                "Content": "早寝早起きは体に良いね～",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Yo! Afternoon! Had lunch?",
+                "Title": "こんにちは…",
+                "Content": "よっ！お昼だね、ご飯食べた？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Hee-hee, moon's out, and so am I!",
+                "Title": "こんばんは…",
+                "Content": "へへへ、お月様が出てきたよ～外で見よう！",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Oh, you sleepy? Get some rest, I'm gonna take a walk by myself...",
+                "Title": "おやすみ…",
+                "Content": "眠いの？じゃあ先に休んで、私はもう少し起きてるから。",
                 "Tips": []
             },
             {
-                "Title": "About Hu Tao: Name",
-                "Content": "Hu as in \"Who put me in this coffin?\" and Tao as in \"I can't geT OUt!\" Hehe... No, not funny?",
+                "Title": "胡桃について · 名前",
+                "Content": "胡桃の「ふ」はおふざけの「ふ」、胡桃の「た」はぐーたらの「た」！<br>…え、面白くない？",
                 "Tips": []
             },
             {
-                "Title": "About Hu Tao: Favorite Tricks",
-                "Content": "Lemme show you some fire tricks. First... Fire! And then... Whoosh! Fire butterfly! Be free!",
+                "Title": "胡桃について · 特技",
+                "Content": "ほら見てて…火の玉！そして～ほい！火の蝶々！やった！飛んでる～",
                 "Tips": []
             },
             {
-                "Title": "About Us: Curiosity",
-                "Content": "You've been all over, so you must've seen a lot. When you've got the time, tell me your story, yea?",
+                "Title": "好奇心について…",
+                "Content": "色んな所を旅してきたんでしょ。時間があったら私に色々聞かせて。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Night",
-                "Content": "Run around all you like during the day, but you should be careful during the night. When I'm not around, best keep your wits about you.",
+                "Title": "夜について…",
+                "Content": "昼間はどこに行っても大丈夫だけど、夜になったら気を付けて。と · く · に、私がいない時。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Helper",
-                "Content": "Need a hand, need a hand? I'm here! If you need some assistance, I'm here to give it my all to the very end!",
+                "Title": "手伝うことについて…",
+                "Content": "手伝ってほしい？私が必要？了解！あなたが困ってるなら、どこにいても全力で駆け付けるよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Battle",
-                "Content": "Fighting's a pain. For me, it's not an objective so much as a means to an end. Using the means to reach the end, to fight for that which I will not compromise on — it's in this way that you and I are the same.",
+                "Title": "戦いについて…",
+                "Content": "私にとって、戦いは目的じゃなくて手段。戦いという手段で大切なものを守るのが目的なの。この点に関しては、あなたと一緒だね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Vision... Vision...? Oh, this thing? Yeah, whatever...",
+                "Title": "「神の目」について…",
+                "Content": "「神の目」？「神の目」…うーん、その辺は縁次第ってところかな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "We are entrusted by the people to loyally see out their wishes. Wangsheng Funeral Parlor is special, in that it carries a dual responsibility, to those both of this realm, and the next.",
+                "Title": "シェアしたいこと…",
+                "Content": "私たち往生堂には、二つの世界の人を満足させる責任がある。だから、依頼を受けたら必ず最後までやり遂げるの。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Some plants only grow in gloomier spots with ample moonlight. You ever seen any? Oh, no? Well, I'll have to show you next time.",
+                "Title": "興味のあること…",
+                "Content": "陰気な場所に月光が差し込むことで生える花があるの。見たことない？じゃあ、今度見せてあげるね。",
                 "Tips": []
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Zhongli looks young, but his personality is a bit dusty. Knows everything, but doesn't fret over anything. Hmm... Couldn't be that he's a...<br>Hehe, forget it, whatever.",
+                "Title": "鍾離について…",
+                "Content": "鍾離さんはあんなに若いのに、性格は老人だね。何でも知ってるけど何に対しても興味がない…<br>もしかして彼…ふふ、何でもない！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Qiqi",
-                "Content": "Have you seen Qiqi? Tell me where she is, quickly. I need to go seal her away, hee-hee!",
+                "Title": "七七について…",
+                "Content": "七七ちゃんを見かけた？どこにいるか教えて！あの子をどこかに隠してそれから……えへへへへ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baizhu",
-                "Content": "Baizhu? Ugh, that guy...",
+                "Title": "白朮について…",
+                "Content": "白朮？…はぁ、面倒くさい奴。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "Tianquan Ningguang... Well-off, a radiant gaze, exquisite face, in the know and capable of anything!",
+                "Title": "凝光について…",
+                "Content": "「天権」凝光、地位と富の頂点にいながら、美しく賢く、万物を見据えている。すっっっごくかっこいいよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Beidou is well-known in Liyue. She doesn't know me, but that's cool, me just knowing about her is enough. Aw man... I really do wanna make friends with her.",
+                "Title": "北斗について…",
+                "Content": "北斗姉は璃月の有名人よ。彼女は私を知らないけど、私は彼女を知ってる。あ～友達になりたいな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "I hear master Xingqiu is writing a book? Standard novella, or a ghost story? I think I should go tell him about all the things I run into — that'd make for a really good read!",
+                "Title": "行秋について…",
+                "Content": "行秋坊ちゃまは本を書いてるらしいよ。どんな内容なんだろう？周りであった事を教えたら、面白い物語を書いてくれるかな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chongyun",
-                "Content": "All yang and no yin? Huh, who knew such people existed in this world?",
+                "Title": "重雲について…",
+                "Content": "純陽の体…まさかこんな体質の人がこの世にいるなんてね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "What would I know of the adepti? Ai-yai-yai, that kind of stuff is top-secret! Don't come asking me about it!",
+                "Title": "魈について…",
+                "Content": "仙人のこと？し、知らないよ？あわわ、お願いだから何も聞かないで！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "The Yuheng, Keqing... she's quite hard to talk to. She's so uptight, hehe... Really makes me wanna mess with her. She wouldn't knock me in the head with her sword though, right? Or would she...?",
+                "Title": "刻晴について…",
+                "Content": "「玉衡」刻晴…だいぶ話しづらい人ね。ほら、あの生真面目な感じ、からかったらどうなるのかな…まさか剣で叩かれないよね…ね！？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Xiangling's a riot! Only a little \"boo\" and she jumps, she's so easy to scare! Being in the industry that I am, I just love these kinds of people the most. Gotta keep it in check though, in case Guoba ends up toasting me instead.",
+                "Title": "香菱について…",
+                "Content": "香菱ったら面白いんだよ！ちょっと触っただけでビックリして飛び跳ねるの！ああいう子大好きよ！でもやりすぎに注意しなきゃね、グゥオパァーに怒られちゃう…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "Yun Jin always appears so graceful on formal occasions, but you'd be surprised how friendly she is in private! I made a bet with her once, and the loser had to sing lyrics of the winner's choice in their own singing style. My my, I wish you could have heard her operatic version of the Hilitune!",
+                "Title": "雲菫について…",
+                "Content": "雲菫は正式な場ではとても優雅だけど、私生活ではすごく親しみやすいよ！この前彼女と賭けをしたの。負けた人が自分の得意とする歌い方で相手の書いた歌詞を歌うんだ。璃月劇版のヒルチャー夢、んもぉ～あなたも絶対聞いた方がいいって！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "She is quite the fascinating individual, completely different from anyone else I've encountered. Do you think if I started eating divine herbs and drinking the dew of the mountains every single day, I'd be able to look as pure and pristine as she does? Oh~!",
+                "Title": "申鶴について…",
+                "Content": "彼女は本当に面白い人だよ。他の誰とも違うの。ねぇ、私もこれから毎日、仙草を食べて山露を飲めば、彼女のように浮世離れした人になれるかな？えへへ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Hu Tao: I",
-                "Content": "♪Silly-churl, billy-churl, silly-billy hilichurl. Frilly-churl, willy-churl, frilly-willy hilichurl♪ <br>Ah, hehe...",
+                "Title": "胡桃を知る · 1",
+                "Content": "ヒルチャールのお兄さんが病気になった♪…ヒルチャールのお姉さんが看病して♪…ヒルチャールのお兄さんが薬を飲んでも治らない♪…",
                 "Tips": []
             },
             {
-                "Title": "More About Hu Tao: II",
-                "Content": "Versemonger of the darkest alleys — that's me!",
+                "Title": "胡桃を知る · 2",
+                "Content": "路地裏に潜む漆黒の詩人とは、私のことよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Hu Tao: III",
-                "Content": "If you ask me, there's nothing hard or scary about working at Wangsheng Funeral Parlor, it's just a pain is all. It's a shame — others see us going out to work at night and just don't understand — and that's what scares them. *sigh* You all just don't understand!",
+                "Title": "胡桃を知る · 3",
+                "Content": "「往生堂」の仕事は別に難しくも怖くもない、少し面倒なだけ。私たちを見かけたら怖がる人がいるから、何だか悲しいな。もう～そんなんじゃないのに！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Hu Tao: IV",
-                "Content": "I'm Wangsheng Funeral Parlor's 77th Funeral Director, my grandfather was the 75th. First thing I took over was funeral affairs. Haha, surprising huh? And just like that, it's already been a few years... Time really does go by so quickly.",
+                "Title": "胡桃を知る · 4",
+                "Content": "私は「往生堂」七十七代目堂主、おじいちゃんが七十五代目よ。私が初めて引き受けた仕事は、おじいちゃんの葬儀だったの。うん？意外だった？知らないうちに何年もやってきた…時間が経つのって早いね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Hu Tao: V",
-                "Content": "Balance must be maintained, and yet destinies remain variable. Death has its own rules, and yet is still hard to predict. Remember — no matter where, no matter when, no matter what the reason — one should never poke fun at death. Only once you know and respect death can you truly understand the value of life.",
+                "Title": "胡桃を知る · 5",
+                "Content": "陰陽は整然、運命は無常。死は予測できないけど、規則はある。覚えておいて、いつどんな時も、死を軽く扱っちゃだめ。死を理解し尊重してこそ、生きる価値を理解できるのよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Hu Tao's Hobbies",
-                "Content": "A bright moon aloft amid the vast, clear skies... Moments like these are just perfect for writing poetry.",
+                "Title": "胡桃の趣味…",
+                "Content": "雲一つない空と、月光に満ちた夜空！こんな絶景、詩を作るにはぴったりね！",
                 "Tips": []
             },
             {
-                "Title": "Hu Tao's Troubles",
-                "Content": "*sigh* I gotta find something fun to do... Sitting around doing nothing is a fate worse than death.",
+                "Title": "胡桃の悩み…",
+                "Content": "はぁ、何か面白いことないかな…何もすることがないのって、死より恐ろしいことだよ。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "♪La~la~la~ Steamed fish with a side of prawn dumplings~",
+                "Title": "好きな食べ物…",
+                "Content": "ららら～♪水煮魚にエビ蒸し餃子～♪",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Qingxin Slime Condensate... Bleugh... Surely this is Xiangling getting payback...",
+                "Title": "嫌いな食べ物…",
+                "Content": "清心とスライムの液体炒め…おぇ…香菱…私に対する復讐…？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Splendid, splendid! Now, allow me to compose a poem in loving memory of this dish.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "よしよし。堂主である私が、この料理に詩を一編書いてあげる——",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Sure you don't want my help? C'mon, it's a great deal: cook twice the amount in the same time!",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "手伝わなくていいの？一皿作ったら、私がもう一皿おまけで作ってあげるよ！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ugh, I declare this dish dead, rest in peace.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "うぇ…これ何？",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Tonight the stars are dazzling and the moon majestic, it must be a special day... But just what day could it be... Haha, I know, I know! It's your birthday! It really is a great day.",
+                "Title": "誕生日…",
+                "Content": "今宵は満天の星に華麗な月、さーぞかしいい日だろうね。うーん？うふふ…うん！知ってるよ、誕生日でしょ！もう、本当にいい日だね。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "O-ya? O-ya-ya-ya?",
+                "Title": "突破した感想 · 起",
+                "Content": "おや？おやおや？",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Yeah, this is good, thanks!",
+                "Title": "突破した感想 · 承",
+                "Content": "うんうん、良い気持ち、ありがと！",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I never imagined that I, Hu Tao, could ever be like this. Energy like a rushing torrent, a heart soaring like a gliding eagle! I feel great!",
+                "Title": "突破した感想 · 転",
+                "Content": "力に満ち溢れてる、こんなの初めて！何でもできる自信があるよ！",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "If I reach my full physical potential, then the next test is of the heart. It's largely thanks to you that I've been able to step foot into this uncharted territory. It is here that heart and soul are as one like clouds. Death is a constant for all among the multitudes that sit beneath the heavens.",
+                "Title": "突破した感想 · 結",
+                "Content": "力が限界に達した後に試されるのは心。あなたのおかげで、こんなにも素晴らしい境地にまでこれた。ここは心と魂が交じり合い…生から死、天地から万物、全ての理が集う場所だね。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Huh!",
+                "Title": "元素スキル · 1",
+                "Content": "喝！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Chi!",
+                "Title": "元素スキル · 2",
+                "Content": "起！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Suh!",
+                "Title": "元素スキル · 3",
+                "Content": "散！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Time to go!",
+                "Title": "元素爆発 · 1",
+                "Content": "いってらっしゃい！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Cross over!",
+                "Title": "元素爆発 · 2",
+                "Content": "さよなら！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Pyre, pyre, pants on fire!",
+                "Title": "元素爆発 · 3",
+                "Content": "燎原の蝶！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Huyoh!",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "ふぅ～っ！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Go~",
+                "Title": "ダッシュ開始 · 2",
+                "Content": "いこう！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: III",
-                "Content": "Hyu~",
+                "Title": "ダッシュ開始 · 3",
+                "Content": "ヤッホー！",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "With the wind~",
+                "Title": "風の翼を広げる · 1",
+                "Content": "気持ちいい～",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Jackpot!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "当たり！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Oh, what a cute treasure coffin!",
+                "Title": "宝箱を開ける · 2",
+                "Content": "どれどれ、何が入ってるかな～",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "If we bury it, maybe it'll spring back to life!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "土に埋めたら宝箱がたくさん生えるかも！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Ayaya!",
+                "Title": "HP低下 · 1",
+                "Content": "おやおや！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Eeeeeee!",
+                "Title": "HP低下 · 2",
+                "Content": "ひぃっ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "This isn't good!",
+                "Title": "HP低下 · 3",
+                "Content": "やばっ！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take it easy!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "落ち着いて！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Lemme have a go!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "私が！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Is it... my time?",
+                "Title": "戦闘不能 · 1",
+                "Content": "私の番…？",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'll remember that...",
+                "Title": "戦闘不能 · 2",
+                "Content": "う…ら…む…わ",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Argh...",
+                "Title": "戦闘不能 · 3",
+                "Content": "うわぁ——",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Quit it!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "なにっ！？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Oh? Is it time for me to join you?",
+                "Title": "チーム加入 · 1",
+                "Content": "あっ！やっと私の出番？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Good eye!",
+                "Title": "チーム加入 · 2",
+                "Content": "見る目ある！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Send one, send 'em all!",
+                "Title": "チーム加入 · 3",
+                "Content": "全員あの世行き～",
                 "Tips": []
             }
         ]
@@ -496,8 +496,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Plum Blossom Bouquet",
-                "Desc": "Hu Tao's outfit. The daily work clothes of the Wangsheng Funeral Parlor's director.",
+                "Name": "梅の残り香",
+                "Desc": "胡桃の衣装。「往生堂」堂主が仕事する時に身に着ける日常的な服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -505,17 +505,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108200,
             "JD": 108190,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Hu Tao's specialty. The round-faced ghouls seem quite cute, squeezed into a pile as they are. But if you were to fall to temptation and try but one of them, you may yet come to regret it for a long while... After all, this plate is full of top-quality, taste-bud-blasting— Actually, what on earth is this stuff, anyway?",
+            "Name": "<b>幽々大行軍</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の15%を回復し、さらにHPを550回復する。",
+            "Desc": "胡桃のオリジナル料理。丸い頭の幽霊が一か所に集まる様子がかわいい。もし好奇心を抑えきれず、その内の「一匹」を食べたら、きっと後悔するだろう…何故なら、口に入れたのは、味覚を完全に失わせるほど衝撃的な——「得体のしれない食材」だからだ。",
             "Recipe": {
                 "100063": 2,
                 "100015": 2
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Director Hu Tao isn't scary at all. Probably.",
+            "Name": "<b>胡桃·安神</b>",
+            "Desc": "名刺の飾り紋。<br>胡桃堂主は全然怖くないよ、たぶん。",
             "Pic": "UI_NameCardPic_Hutao_P"
         }
     }

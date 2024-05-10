@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Liutian Archery",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, an icy aura will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an icy arrow that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · Charge Level 2: Fires off a Frostflake Arrow that deals <color style='color:#99FFFF;'>Cryo DMG</color>. The Frostflake Arrow blooms after hitting its target, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 유천 사격술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 6번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 서리의 힘이 화살 촉에 계속해서 모여 공격과 동시에 발사된다. 차지 시간에 따라 다른 효과가 발동된다:<br> · 1단 차지: 한기가 서린 화살을 발사해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br> · 2단 차지: 서리꽃 화살을 발사해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다. 명중 후 서리꽃이 피어나 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 다시 한번 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "31.734%",
                                     "34.317%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "35.604%",
                                     "38.502%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "45.494%",
                                     "49.197%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "45.494%",
                                     "49.197%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "48.246%",
                                     "52.173%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6단 공격 피해",
                                 "ParamLevelList": [
                                     "57.62%",
                                     "62.31%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "조준 사격",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot Charge Level 1",
+                                "Desc": "1단 차지 조준 사격",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Frostflake Arrow DMG",
+                                "Desc": "서리꽃 화살 명중 피해",
                                 "ParamLevelList": [
                                     "128.0%",
                                     "137.6%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Frostflake Arrow Bloom DMG",
+                                "Desc": "서리꽃 화살 · 피어나는 서리꽃 피해",
                                 "ParamLevelList": [
                                     "217.6%",
                                     "233.92%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -242,7 +242,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -264,14 +264,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Trail of the Qilin",
-                        "Desc": "Leaving a single Ice Lotus behind, Ganyu dashes backward, shunning all impurity and dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Ice Lotus</color><br> · Continuously taunts surrounding opponents, attracting them to attack it.<br> · Endurance scales based on Ganyu's Max HP.<br> · Blooms profusely when destroyed or once its duration ends, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"You saw me, you say? You must be mistaken. I was working overtime then.\"</i>",
+                        "Name": "산과 강의 기린 흔적",
+                        "Desc": "감우가 얼음 연꽃을 남긴 후 빠른 속도로 후퇴하고 모든 이매망량을 멀리하며 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>얼음 연꽃</color><br> · 주변의 적을 계속 도발하며 적의 공격을 유도한다.<br> · 내구도는 감우의 HP 최대치를 일정 비율 계승한다.<br> · 얼음 연꽃은 파괴당하거나 지속 시간이 끝나면 격렬히 피어나 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><i>「절 봤다고요? 잘못 본 거 아닌가요? 전 그때 야근 중이었을 텐데요」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Ganyu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Inherited HP",
+                                "Desc": "HP 계승",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -311,56 +311,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Celestial Shower",
-                        "Desc": "Coalesces atmospheric frost and snow to summon a Sacred Cryo Pearl that exorcises evil.<br>During its ability duration, the Sacred Cryo Pearl will continuously rain down shards of ice, striking opponents within an AoE and dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>Ganyu can bring down sweet rains as a matter of course. But against demons and heretics, they become bitter, freezing snow.</i>",
+                        "Name": "쏟아지는 천화",
+                        "Desc": "대기 중의 서리눈을 모아 퇴마의 빙령주를 소환한다.<br>빙령주가 존재하는 동안 계속해서 고드름을 내려 공격 범위 내의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>감우는 달콤한 비를 내릴 수도 있지만 사마외도엔 고한의 눈보라가 될 뿐이다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ganyu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Ice Shard DMG",
+                                "Desc": "고드름 피해",
                                 "ParamLevelList": [
                                     "70.272%",
                                     "75.542%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Undivided Heart",
-                        "Desc": "After firing a Frostflake Arrow, the CRIT Rate of subsequent Frostflake Arrows and their resulting bloom effects is increased by 20% for 5s.",
+                        "Name": "단 하나의 마음",
+                        "Desc": "서리꽃 화살 발사 후 5초 동안 다음으로 발사되는 서리꽃 화살과 이로 인해 피어나는 서리꽃의 치명타 확률이 20% 증가한다",
                         "Icon": "UI_Talent_S_Ganyu_05"
                     },
                     {
-                        "Name": "Harmony Between Heaven and Earth",
-                        "Desc": "<color style='color:#FFD780;'>Celestial Shower</color> grants a 20% <color style='color:#99FFFF;'>Cryo DMG Bonus</color> to active party members in the AoE.",
+                        "Name": "천지교태",
+                        "Desc": "<color style='color:#FFD780;'>쏟아지는 천화</color> 영역 내에서 현재 필드 위 캐릭터는 <color style='color:#99FFFF;'>얼음 원소 피해 보너스</color>를 20% 획득한다",
                         "Icon": "UI_Talent_S_Ganyu_06"
                     },
                     {
-                        "Name": "Preserved for the Hunt",
-                        "Desc": "Refunds 15% of the ore used when crafting Bow-type weapons.",
+                        "Name": "감춰둔 활",
+                        "Desc": "활 무기 단조 시 소모한 광석을 15% 반환한다",
                         "Icon": "UI_Talent_Forge_Bow"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Dew-Drinker",
-                        "Desc": "Charge Level 2 Frostflake Arrows or Frostflake Arrow Blooms decrease opponents' <color style='color:#99FFFF;'>Cryo RES</color> by 15% for 6s upon hit.<br>A hit also regenerates 2 Energy for Ganyu. This effect can only occur once per Charge Level 2 Frostflake Arrow, regardless if Frostflake Arrow itself or its Bloom hits the target.",
+                        "Name": "이슬 먹는 신수",
+                        "Desc": "2단 차지 강공격의 서리꽃 화살 혹은 피어난 서리꽃에 명중된 적은 <color style='color:#99FFFF;'>얼음 원소 내성</color>이 15% 감소한다. 지속 시간: 6초<br>또한 명중 시 감우의 원소 에너지를 2pt 회복한다. 서리꽃 화살과 피어나는 서리꽃의 명중 여부와 상관없이, 2단 차지 강공격은 매번 원소 에너지 회복 효과를 1회만 발동한다",
                         "Icon": "UI_Talent_S_Ganyu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "The Auspicious",
-                        "Desc": "<color style='color:#FFD780;'>Trail of the Qilin</color> gains 1 additional charge.",
+                        "Name": "획린(獲麟)",
+                        "Desc": "<color style='color:#FFD780;'>산과 강의 기린 흔적</color>의 사용 가능 횟수가 1회 증가한다",
                         "Icon": "UI_Talent_S_Ganyu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Cloud-Strider",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Celestial Shower</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "구름 여행",
+                        "Desc": "<color style='color:#FFD780;'>쏟아지는 천화</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Ganyu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Westward Sojourn",
-                        "Desc": "Opponents standing within the AoE of <color style='color:#FFD780;'>Celestial Shower</color> take increased DMG. This effect strengthens over time.<br>Increased DMG taken begins at 5% and increases by 5% every 3s, up to a maximum of 25%.<br>The effect lingers for 3s after the opponent leaves the AoE.",
+                        "Name": "서수(西狩)",
+                        "Desc": "<color style='color:#FFD780;'>쏟아지는 천화</color> 영역 내 적이 받는 피해가 증가한다. 해당 효과는 시간이 지날수록 점점 강해진다.<br>초기 받는 피해 보너스: 5%, 이후 3초마다 5%씩 증가하며 최대 25%까지 증가한다.<br>영역을 벗어나면 효과는 최대 3초 동안 유지된다",
                         "Icon": "UI_Talent_S_Ganyu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "The Merciful",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Trail of the Qilin</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "잡초 근절",
+                        "Desc": "<color style='color:#FFD780;'>산과 강의 기린 흔적</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Ganyu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "The Clement",
-                        "Desc": "Using <color style='color:#FFD780;'>Trail of the Qilin</color> causes the next Frostflake Arrow shot within 30s to not require charging.",
+                        "Name": "살생의 발걸음",
+                        "Desc": "<color style='color:#FFD780;'>산과 강의 기린 흔적</color> 발동 후 30초 안에 발동되는 첫 번째 서리꽃 화살은 차지 없이 발동할 수 있다",
                         "Icon": "UI_Talent_S_Ganyu_04"
                     }
                 ]

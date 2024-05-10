@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Ripple of Fate",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 water splash attacks that deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Mona plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
+                        "Name": "Круги на воде",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов пузырями, наносящих <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Короткое заклинание, наносящее <color style='color:#80C0FF;'>Гидро урон по площади</color>, на которое тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию воды, стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "37.6%",
                                     "40.42%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "44.8%",
                                     "48.16%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "56.16%",
                                     "60.372%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "149.72%",
                                     "160.949%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед.",
+                                    "50.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Mirror Reflection of Doom",
-                        "Desc": "Creates an illusory Phantom of Fate from coalesced waterspouts.<br><br><color style='color:#FFD780;'>Phantom</color><br>Has the following special properties:<br> · Continuously taunts nearby opponents, attracting their fire.<br> · Continuously deals <color style='color:#80C0FF;'>Hydro DMG</color> to nearby opponents.<br> · When its duration expires, the Phantom explodes, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Utilizes water currents to move backwards swiftly before conjuring a Phantom.<br><br>Only one Phantom created by Mirror Reflection of Doom can exist at any time.<br><br><i>Skilled astrologers have always dreamed of using a phantom facsimile of themselves to ward off imminent ill fate, but Mona must be the first to make such a mockery of it in all of Teyvat.</i>",
+                        "Name": "Отражение фатума",
+                        "Desc": "Создаёт фантома судьбы из водных пузырей.<br><br><color style='color:#FFD780;'>Фантом</color> имеет следующие свойства:<br> ·  Непрерывно привлекает атаки врагов на себя;<br> ·  Непрерывно наносит <color style='color:#80C0FF;'>Гидро урон</color> окружающим врагам.<br> ·  По истечении времени действия фантом взрывается, нанося <color style='color:#80C0FF;'>Гидро урон по площади</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Отпрыгивает назад с помощью водных потоков, при этом создав фантома.<br><br>Одновременно на поле боя может существовать только один фантом навыка Отражение фатума.<br><br><i>Опытные астрологи всегда мечтали создавать собственных фантомов, чтобы отводить злой рок. Мона стала первым человеком в Тейвате, кого смешат такие мысли.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Mona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "DoT",
+                                "Desc": "Периодический урон",
                                 "ParamLevelList": [
                                     "32.0%",
                                     "34.4%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Explosion DMG",
+                                "Desc": "Урон от взрыва",
                                 "ParamLevelList": [
                                     "132.8%",
                                     "142.76%",
@@ -231,56 +231,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Stellaris Phantasm",
-                        "Desc": "Mona summons the sparkling waves and creates a reflection of the starry sky, applying the Illusory Bubble status to opponents in a large AoE.<br><br><color style='color:#FFD780;'>Illusory Bubble</color><br>Traps opponents inside a pocket of destiny and also makes them <color style='color:#80C0FF;'>Wet</color>. Renders weaker opponents immobile.<br>When an opponent affected by Illusory Bubble sustains DMG, it has the following effects:<br> · Applies an Omen to the opponent, which gives a DMG Bonus, also increasing the DMG of the attack that causes it.<br> · Removes the Illusory Bubble, dealing <color style='color:#80C0FF;'>Hydro</color> DMG in the process.<br><br><color style='color:#FFD780;'>Omen</color><br>During its duration, increases DMG taken by opponents.<br><br><i>It was from the time that gods first traced the lights in the heavens with their eyes that the notion of \"fate\" was born.</i>",
+                        "Name": "Звёздный фантазм",
+                        "Desc": "Мона призывает бушующие волны и создаёт отражение звёздного неба, заключая врагов в большом радиусе в Теневые пузыри.<br><br><color style='color:#FFD780;'>Теневой пузырь:</color><br>Заключает в себя врагов, накладывая на них статус <color style='color:#80C0FF;'>Мокрый</color>. Попав в Теневой пузырь, слабые противники также теряют способность двигаться.<br>Нанесённый заключённому в Теневой пузырь противнику урон активирует следующие эффекты:<br> ·  Добавляет бонус урона от Омена, также увеличивая нанесённый урон.<br> ·  Снимает эффект Теневого пузыря, при этом нанося <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><color style='color:#FFD780;'>Омен:</color><br>На время длительности навыка увеличивает получаемый противником урон.<br><br><i>Судьба стала называться судьбой, когда боги впервые обратили взоры к небу, обозначив звёзды и созвездия.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Mona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Illusory Bubble Duration",
+                                "Desc": "Длительность пузыря",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Illusory Bubble Explosion DMG",
+                                "Desc": "Урон взрыва пузыря",
                                 "ParamLevelList": [
                                     "442.4%",
                                     "475.58%",
@@ -300,7 +300,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DMG Bonus",
+                                "Desc": "Бонус урона",
                                 "ParamLevelList": [
                                     "42.0%",
                                     "44.0%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Omen Duration",
+                                "Desc": "Длительность Омена",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.5s",
-                                    "4.5s",
-                                    "4.5s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.5 сек.",
+                                    "4.5 сек.",
+                                    "4.5 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -382,22 +382,22 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Illusory Torrent",
-                        "Desc": "<color style='color:#FFD780;'>Alternate Sprint</color><br>Mona cloaks herself within the water's flow, consuming Stamina to move rapidly.<br><br>When under the effect of Illusory Torrent, Mona can move at high speed on water.<br>Applies the <color style='color:#80C0FF;'>Wet</color> status to nearby opponents when she reappears.<br><br><i>This is something that Mona can do, but her teacher cannot. Well, but it's not as if her teacher would pursue any matter concerning Hydro Visions anyway...</i>",
+                        "Name": "Иллюзорный поток",
+                        "Desc": "<color style='color:#FFD780;'>Заменяет спринт.</color><br>Мона движется вместе с потоками воды, затрачивая определённое количество выносливости.<br><br>Будучи в форме Иллюзорного потока, Мона может двигаться по поверхности воды с высокой скоростью.<br>По окончании навыка накладывает на окружающих врагов статус <color style='color:#80C0FF;'>Мокрый</color>.<br><br><i>Это способность, которой владеет Мона, но не её наставница, которой, впрочем, не очень интересен Гидро Глаз Бога...</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Mona_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Activation Stamina Consumption",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "10.0"
+                                    "10.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Stamina Drain",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "15.0/s"
+                                    "15.0/сек."
                                 ]
                             }
                         ]
@@ -405,56 +405,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "\"Come 'n' Get Me, Hag!\"",
-                        "Desc": "After she has used <color style='color:#FFD780;'>Illusory Torrent</color> for 2s, if there are any opponents nearby, Mona will automatically create a Phantom.<br>A Phantom created in this manner lasts for 2s, and its explosion DMG is equal to 50% of <color style='color:#FFD780;'>Mirror Reflection of Doom</color>.",
+                        "Name": "«Старуха, тебе меня не найти!»",
+                        "Desc": "Если через 2 сек. после активации навыка <color style='color:#FFD780;'>Иллюзорный поток</color> вокруг Моны есть враги, она создаёт одного фантома.<br>Созданный таким способом фантом существует 2 сек., урон от его взрыва равен 50% от навыка <color style='color:#FFD780;'>Отражение фатума</color>.",
                         "Icon": "UI_Talent_S_Mona_05"
                     },
                     {
-                        "Name": "Waterborne Destiny",
-                        "Desc": "Increases Mona's <color style='color:#80C0FF;'>Hydro DMG Bonus</color> by a degree equivalent to 20% of her Energy Recharge rate.",
+                        "Name": "Пусть судьба кинет кости!",
+                        "Desc": "Увеличивает <color style='color:#80C0FF;'>бонус Гидро урона</color> Моны на 20% от её восстановления энергии.",
                         "Icon": "UI_Talent_S_Mona_06"
                     },
                     {
-                        "Name": "Principium of Astrology",
-                        "Desc": "When Mona crafts Weapon Ascension Materials, she has a 25% chance to refund a portion of the crafting materials used.",
+                        "Name": "Принципы астрологии",
+                        "Desc": "При создании материалов возвышения оружия имеет 25% шанс восстановить часть использованных материалов.",
                         "Icon": "UI_Talent_Combine_Weapon"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Prophecy of Submersion",
-                        "Desc": "When any of your own party members hits an opponent affected by an Omen, the effects of <color style='color:#80C0FF;'>Hydro-related Elemental Reactions</color> are enhanced for 8s:<br> · Electro-Charged DMG increases by 15%.<br> · Vaporize DMG increases by 15%.<br> · Hydro Swirl DMG increases by 15%.<br> · Frozen duration is extended by 15%.",
+                        "Name": "Пророчество потопа",
+                        "Desc": "Попадания персонажа из вашего отряда по противнику со статусом Омен на 8 сек. усиливают эффекты <color style='color:#80C0FF;'>Гидро реакций</color>:<br> ·  Увеличивает урон реакций Заряжен, Пар и Гидро рассеивание на 15%;<br> ·  Увеличивает длительность реакции Заморозка на 15%.",
                         "Icon": "UI_Talent_S_Mona_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Lunar Chain",
-                        "Desc": "When a Normal Attack hits, there is a 20% chance that it will be automatically followed by a Charged Attack.<br>This effect can only occur once every 5s.",
+                        "Name": "Лунная цепь",
+                        "Desc": "Попадания обычной атакой имеют 20% шанс автоматически активировать заряженную атаку.<br>Может возникнуть раз в 5 сек.",
                         "Icon": "UI_Talent_S_Mona_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Restless Revolution",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stellaris Phantasm</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Бесконечное вращение планет",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Звёздный фантазм</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Mona_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Prophecy of Oblivion",
-                        "Desc": "When any party member attacks an opponent affected by an Omen, their CRIT Rate is increased by 15%.",
+                        "Name": "Пророчество забвения",
+                        "Desc": "Попадания любого члена вашего отряда по врагу со статусом Омен увеличивают шанс крит. попадания на 15%.",
                         "Icon": "UI_Talent_S_Mona_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Mockery of Fortuna",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Mirror Reflection of Doom</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Насмешка судьбы",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Отражение фатума</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Mona_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Rhetorics of Calamitas",
-                        "Desc": "Upon entering <color style='color:#FFD780;'>Illusory Torrent</color>, Mona gains a 60% increase to the DMG of her next Charged Attack per second of movement.<br>A maximum DMG Bonus of 180% can be achieved in this manner. The effect lasts for no more than 8s.",
+                        "Name": "Риторика катаклизма",
+                        "Desc": "Каждая секунда движения в форме навыка <color style='color:#FFD780;'>Иллюзорный поток</color> увеличивает урон следующей заряженной атаки Моны на 60%.<br>Таким способом можно получить не более 180% бонуса урона заряженной атаки. Длится не более 8 сек.",
                         "Icon": "UI_Talent_S_Mona_04"
                     }
                 ]

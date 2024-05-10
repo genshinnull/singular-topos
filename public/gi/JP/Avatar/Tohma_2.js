@@ -4,471 +4,471 @@ var _AvatarFetterConfig_ = {
     "50": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Thoma's official title in the Kamisato Clan is that of a \"housekeeper,\" and as such, he is responsible for matters such as cleaning and cooking.<br>Whenever he appears at the Yashiro Commission, Thoma is almost always busy with such work. He is able to get everything done well, and even Furuta, the butler of the Kamisato Clan, is full of praise for his housekeeping skills.<br>However, most of the time, Thoma does not stay in the Yashiro Commission, but goes elsewhere to deal with some special matters discreetly.<br>For example: solving the problems encountered by the Yashiro Commission, asking for information for the head of the Kamisato Clan, fulfilling Ayaka's wishes, etc.<br>In those unknown corners, Thoma has always used his own way to develop the influence of the Yashiro Commission.",
+                "Title": "キャラクター詳細",
+                "Content": "神里家におけるトーマの正式な役職は「家司」である。掃除や料理など、様々なことを担当するのが業務だ。<br>社奉行に顔を出すたび、トーマは様々な業務に追われることになる。何事もそつなくこなし、神里家の執事である古田も彼の能力を高く買っているようだ。<br>だが、トーマはほとんど社奉行にはおらず、他のところで内密に事を処理している。<br>たとえば社奉行が遭遇した問題を解決したり、当主に代わって情報収集したり、お嬢の願いを叶えたりなど。<br>そのような見えないところで、トーマは常に独自のやり方を通して、社奉行の影響力を世に広めている。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Thoma seems to have been born with a good temper.<br>Regardless of whether he's dealing with a dignitary or a street vendor, Thoma can easily find an opening to join the conversation and have a good time with them.<br>Thoma, who is good at socializing, has a wide range of contacts in Inazuma. When he first arrived in Inazuma, he relied on his insight and communication skills to make friends with people in various industries. Later, many people would take the initiative to get to know Thoma.<br>The more people you know, the more resources you can get. Thoma would learn a lot of first-hand information from them, or quietly strike \"deals\" that are beneficial to the Yashiro Commission.<br>However, although Thoma has a vast network of contacts, he has never used it for personal gain, nor has he ever forced others to do things in the name of the Yashiro Commission.<br>Sociability, precise judgment, and just the right amount of tact. Perhaps this is the reason why Thoma can thrive as a \"fixer\" in Inazuma.",
+                "Title": "キャラクターストーリー1",
+                "Content": "トーマは生まれながらのお人好しだ。<br>要人であろうと巷の商人であろうと、トーマはいとも容易く会話の糸口を見つけ、陽気におしゃべりすることができる。<br>社交性に長けたトーマは顔も広い。稲妻に来たばかりの頃は、その洞察力とコミュニケーション能力を頼みの綱とし、様々な業界の人と出会ってきた。のちに、多くの人がトーマと懇意になりたいと名乗りを上げたほどである。<br>知り合いが増えれば、人脈が増えるのも至極当然のこと。トーマは彼らから様々な情報を得たり、彼らが気付かぬうちに社奉行へ利益をもたらす「取引」を行ったりした。<br>しかし、トーマはその人脈を私利私欲のために使ったり、社奉行の名義で他人に強要したりはしない。<br>幅広い人脈、正確な判断力、そして適切な手段。これらがあるからこそ、トーマは稲妻で名を馳せることができたのかもしれない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Surprisingly, the handsome and cheerful Thoma has no resistance when it comes to cute animals.<br>When Thoma's out, he always carries some small snacks for animals, and feeds stray cats and dogs when he sees them.<br>It never fails to make him smile seeing animals scarf food down.<br>To Thoma, these animals, like himself, are part of what makes up the world.<br>Even if they don't seem to be eye-catching, they are still trying to live.<br>As long as you live, good things will always happen... This is what Thoma has always believed in.<br>Even if these animals had not encountered good things before, he hoped that at least his presence would be a good thing worth celebrating for.",
+                "Title": "キャラクターストーリー2",
+                "Content": "整った顔立ちに、明るい性格のトーマだが、意外にも可愛い動物相手には無防備になるようだ。<br>トーマは外出する時、動物用のおやつを常に持ち歩き、野良猫や野良犬を見かけると餌をやっている。<br>動物たちが食べ物を頬張る姿を見て、顔をほころばせるトーマ。<br>彼にとって、動物たちは自分と同じ、この世界を構成する一員なのだ。<br>人目のつかないところでも、精一杯生きようとしている。<br>生きている限り、必ずいいことがある…トーマは常にそう信じてきた。<br>たとえ今までに会ったことがなくとも、自分との出会いが彼らの幸せに繋がることを願っているのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "As the housekeeper of the Kamisato Clan, Thoma is an \"all-rounder\" when it comes to housekeeping.<br>Whether it's cleaning, cooking, sewing, gardening, caregiving, or socializing, he can handle it all with ease.<br>For Thoma, housekeeping is not only a job and duty, but also his hobby.<br>He would clean the house like new, making sure that there was not a single grain of dust left on the railings. He would be in a very happy mood when faced with a clean and tidy Yashiro Commission.<br>Perhaps it's the sense of accomplishment that comes with cleaning. Whenever he has the chance, Thoma will pick up a broom or duster and sweep away any unsightly stains.<br>In addition, he also takes special care of the daily lives of his colleagues around him.<br>There was a winter when Inazuma's temperature suddenly dipped, and a guard of the Yashiro Commission accidentally caught a cold while out on patrol. A few days later, he unexpectedly received a sweater hand-knitted by Thoma.<br>The sweater that was just the right size made the guard think back to the clothes he received from his mother every winter. Now that his mother was old, she hadn't sent him clothes for many years.<br>With this in mind, the guard took a long leave of absence to visit his family. The day he came back, he brought Thoma a special souvenir from his hometown, and they became good friends.",
+                "Title": "キャラクターストーリー3",
+                "Content": "神里家の家司として、家政に関して「全能」であるトーマ。<br>掃除、料理、裁縫、他にも園芸、看護、接待などいずれも軽々とこなす。<br>そんなトーマにとって、家政とは仕事や責務であるだけでなく、趣味でもあるようだ。<br>彼は部屋を新居のように磨き上げ、手すりにはホコリが一つも残らないようにする。綺麗に片付いた社奉行を前にすると、彼はとても幸せな気分になるのだ。<br>掃除をすることで達成感を得るためか、機会があれば箒やはたきを手に取り、目に付いた汚れを一掃する。<br>また、トーマは同僚の日頃の生活にも気を配っている。<br>とある冬の日、稲妻の気温が急に下がり、社奉行の護衛が見回り中に風邪を引いてしまったことがあった。数日後、その護衛はトーマの編んだセーターを貰ったのだ。<br>ちょうどいい大きさのセーターを見て、護衛は毎年冬になると母親から送られてきていた服のことを思い出した。だが母はもう高齢で、何年も服を送ってきていない。<br>故郷を懐かしんだ護衛は、長期休暇を取って家族と会うため帰省した。彼が帰ってきた日、トーマは故郷のお土産を渡される。それがきっかけとなり、二人は仲が良くなることとなった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Thoma's father is an Inazuman and his mother is a Mondstadter.<br>Thoma grew up in Mondstadt and has been accustomed to its carefree and happy atmosphere since he was young. Influenced by this, he can easily mingle with anyone.<br>However, he has also been taught by his father since he was a child and places great importance on the word \"loyalty\".<br>After Thoma's father returned to Inazuma, he was worried that his old man would not be able to drink Mondstadt's wine there, so he sailed to Inazuma alone in a boat carrying Dandelion Wine.<br>On the way, a huge wave overturned the boat and Thoma fell into the water. Fortunately, he just drifted unconscious down the water until he got washed ashore on a beach in Inazuma.<br>At that time, Thoma had nothing and no family with him, but still started his life in Inazuma with optimism.<br>However, despite his best efforts, he was unable to find his father, who was supposed to be in Inazuma.<br>But at his most difficult moment, Thoma met someone in Inazuma who was worthy of his \"loyalty\" to the end.",
+                "Title": "キャラクターストーリー4",
+                "Content": "トーマの父は稲妻人で、母はモンド人だ。<br>トーマはモンドで育ち、幼い頃からその自由気ままな雰囲気に慣れ親しんできた。その影響からか、トーマは誰とでもすぐに打ち解けることができる。<br>一方で、幼い頃から父親に教えられてきた「忠誠」という言葉も彼は大切にしていた。<br>父が稲妻に帰った後、モンドのお酒を飲めなくなった彼を心配して、トーマは蒲公英酒を積んだ船に一人乗り、稲妻へ向けて出航した。<br>だがその途中、大波によって船が転覆し、トーマは海に落ちてしまう。幸いなことに、彼は意識を失いながらも海を漂流し、稲妻の浜辺に辿り着くこととなった。<br>稲妻に着いた当時、トーマには何もなく、家族もいない。それでも楽観的に稲妻での生活を始めるトーマ。<br>しかし、どれだけ懸命に探しても、稲妻にいるはずの父を見つけることはできなかった。<br>そのもっとも辛く苦しい時に、トーマは稲妻で生涯「忠誠」を尽くせる人物と出会ったのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Due to his hailing from Mondstadt, Thoma is often regarded as an \"outsider\" by the local residents of Inazuma.<br>Despite the strange looks and gossip directed towards him, Thoma never showed any dissatisfaction, and always smiled at all doubts.<br>Thoma is recognized as the most amiable person in the Yashiro Commission, but to outsiders, it is another story.<br>\"Don't offend Thoma! Otherwise, things will be difficult to handle.\"<br>No one is sure when it started, but this saying has gone around so much that many people are convinced of this when they hear it.<br>As for those who have had unpleasant run-ins with Thoma, the mention of him still instills fear:<br>\"Don't be fooled by that guy! He's always smiling kindly, but all I did was cheat the Yashiro Commission out of a small sum of money, and he...\"<br>That's right, if anyone dares to harm the interests of the Yashiro Commission or disrespect the Kamisato siblings, Thoma will make them pay.<br>He sees this as his duty and does his best, but does not like to boast about his achievements. Even if he is criticized for this, he will not defend himself too much.<br>\"Gee, who cares about such trivialities? And it doesn't matter what kind of person I am, as long as those who should know know it.\"",
+                "Title": "キャラクターストーリー5",
+                "Content": "異国の血が流れているという理由で、トーマは稲妻人から「外の人」扱いされてきた。<br>奇異な目を向けられたり、根も葉もない噂話をされたりもしたが、トーマは何の不満も見せることなく、どんな質問にも笑顔で応じたという。<br>社奉行において、トーマはもっとも温厚な人物として認知されているが、外部の人間から見たら決してそうではない。<br>「トーマを怒らせるな！でないと、収拾がつかなくなる。」<br>いつの頃からか、そのような言葉が町には広まっていた。多くの人が、それを鵜呑みにして信じている。<br>トーマに関わったことで怖い思いをした人は、彼のことを聞くと恐怖がよみがえるらしい。<br>「普段は優しい顔をしているが、あいつには騙されるな！俺は社奉行からはした金を騙し取っただけなのに、あいつは…」<br>そう、社奉行の利益を害したり、神里兄妹を蔑ろにする輩がいたりした時、トーマは必ずその代償を払わせるのだ。<br>彼はこれを自分の責務と考え、誠意を尽くしている。だが、自分の功績を決して人には自慢せず、たとえ批判されても弁解はあまりしない。<br>「そんなの誰も気にしないよ。しかも、オレがどんな人間であろうと、知るべき人が知っていれば問題ない。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Old Duster",
-                "Content": "Thoma's favorite duster has been with him in many \"conquests\".<br>As it has been used for too long, no matter how Thoma cleans and takes care of it now, it still looks old and gray. Despite this, Thoma is still reluctant to discard it.<br>This duster was given to Thoma when he was first assigned cleaning duties at Yashiro Commission. As soon as he sees it, he recalls those hard but happy times.<br>At that time, Thoma had yet to comprehend various cleaning techniques. Due to his lack of experience, he was often busy doing all kinds of cleaning and tidying work until late at night.<br>Accompanying him were the moonlight above his head, the chirping of insects in the summer night, and the sound of a duster tapping on the beams.<br>There are many different kinds of cleaning. From a simple cleaning to an all-out deep cleaning, Thoma has experienced it all.<br>At first, he found the work boring, but after he got used to it, he found that he could think more quietly when cleaning.<br>So to this day, Thoma often uses this duster to perform his work.<br>While brushing away the dust in front of him, he also brushed away the fog in his head in a quiet and steady state of mind.",
+                "Title": "古びたはたき",
+                "Content": "トーマが愛用するはたき。共にたくさんの「戦場」を経験してきた。<br>長く使いすぎたせいか、どんなに手入れしても古臭く、ホコリを被っている感じがする。それでも、トーマは捨てようとは思わない。<br>このはたきは、トーマが社奉行で初めて掃除を任された時にもらったもの。これを見ると、あの頃の大変な思いと、それでも楽しかった思い出がよみがえるのだ。<br>当時のトーマは、まだ掃除に対して特別な心得はなかった。経験不足から、夜遅くまで掃除や片付けに追われることも多々あった。<br>その時、彼の傍にいたのが夜空の月明かりと、夏夜の虫の声、そして梁を叩くはたきの音。<br>掃除といっても、その種類はさまざまである。簡単な掃除から、隅々まで行う大掃除まで、トーマはそのすべてを経験した。<br>最初はつまらない作業だと感じていたが、慣れてくると掃除をしている時のほうが落ち着いて物事を考えられるように感じた。<br>そのため、今でもトーマはこのはたきをよく使って仕事をしている。<br>目の前のホコリをはたきながら、トーマは頭の中にある霧も払った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "In his early years living in Mondstadt, Thoma did not have particularly strong aspirations.<br>Each day, he was awakened by the early morning sun and the fresh fragrance of flowers. After breakfast, he could choose to take a relaxing stroll through the city or explore the wilderness freely.<br>At that time, Thoma thought that people should have the happiness of living a leisurely life. Perhaps it would have been better to live a peaceful life.<br>This calm mood disappeared the moment when he was swept into a strange country by the waves, across the ocean in a small boat.<br>Here, he had to receive a favor to survive, and thus the thought of \"repayment\" arose.<br>Ten years ago, when the Yashiro Commission's Kamisato Clan was losing its power.<br>Kamisato Ayato, who was embroiled in the dispute over the succession rights of the clan due to the death of both parents, told Thoma:<br>\"Now that the situation in Inazuma is unclear, the trouble the Kamisato Clan faces will only increase. You are someone who can see what's at stake, so if you don't want to get involved, leave early.\"<br>Could Thoma, who had received so many favors from the Kamisato Clan, just leave like that? Choosing to leave would mean that he would have to return to his ordinary, stable life with regrets and guilt.<br>The storm was imminent, and Thoma was like a leaf drifting in the sea.<br>But after much deliberation, Thoma's answer was:<br>\"If I leave at this time, I will lose my loyalty and righteousness. Father has always taught me to be a loyal and righteous man... I would like to do my best to do my part for the young master and the young lady. You will certainly need me as a helper in the path you embark on in the future.\"<br>The will to burn for loyalty and righteousness forged a strong desire that drew the attention of the gods.<br>As if to respond to Thoma's choice — on this night of divergent destinies, a Vision, bright red like a blaze, appeared beside him.",
+                "Title": "神の目",
+                "Content": "モンドに住んでいた頃のトーマは、強い願いを特別抱いていたわけではない。<br>毎日、彼は早朝の太陽と花の新鮮な香りで目を覚ます。朝食の後は、ゆったりと街中を散歩したり、大自然の中を自由に散策したりした。<br>当時のトーマは、人は悠々自適に生きる幸せを享受すべきだと考えていた。そのまま、平穏な一生を送るのもよかったのかもしれない。<br>だが、この穏やかな考えは波にさらわれ、小舟で見知らぬ国に辿り着いた瞬間に消えてしまった。<br>ここでは、人の好意を受けなければ生きていけない。こうして、トーマに「恩返し」という思いが生まれた。<br>10年前、社奉行である神里家が勢力を失い始めた頃。<br>両親の死により、当主の継承権をめぐる争いに巻き込まれた神里綾人は、トーマにこう語った。<br>「稲妻の状況がはっきりしない今、神里家が直面する紛争は増える一方です。君は危機を察知できる人、巻き込まれたくないのなら、早めに帰ってください。」<br>神里家から多くの恩恵を受けてきたトーマが、このまま去っていいのだろうか。去ることを選べば、後悔と罪悪感を抱いたまま普通の生活に戻ることになる。<br>迫りくる嵐の中、トーマは海に浮かぶ葉のように迷った。<br>「今、去ってしまうと、忠誠心を捨てることになる。父さんは忠誠の大切さを教えてくれた…オレは若とお嬢のために、自分の役割を果たすべく、微力ながら最善を尽くしたい。今後、お二人が歩まれる道でオレは、必ずや助けとなりましょう。」<br>忠誠と義に燃えた意志は強い願望を生み出し、神の注意を引いた。<br>トーマの選択に呼応するかのように——運命の分かれ道となったこの夜、彼の傍らに炎のような、真っ赤に輝く「神の目」が現れた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "It's good to meet you at last, Traveler. I've been hearing about you for a long time now. I'm your new buddy, Thoma — as long as that's okay with you, of course!",
+                "Title": "初めまして…",
+                "Content": "初めまして、異郷の旅人。君の名は前々から耳にしてたよ。アハハッ、もし君さえ良ければ、今日からオレは君の友達だ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Thoma's Treat",
-                "Content": "Hey... how about we go for a nice meal some time? My treat, of course.",
+                "Title": "世間話 · 奢り",
+                "Content": "ふむ…今度一緒に美味しいものを食べに行かないか。オレの奢りだ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Concern",
-                "Content": "I feel like there's something I forgot to do... hmm, I tidied the courtyard, put the tea on... Eh, it's probably just my mind playing tricks on me.",
+                "Title": "世間話 · 心配",
+                "Content": "何かを忘れているような…庭の手入れはやったし、茶も煎じた…うむ…気のせいかもな。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mora",
-                "Content": "I really did spend a lot recently, only 10 Mora left... Still, 10 Mora's better than no Mora!",
+                "Title": "世間話 · モラ",
+                "Content": "ここ最近使いすぎちゃって、もう10モラしかない…いや、まだ10モラもある！",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Where'd this rain come from? Are you gonna be okay? Here, I'll lend you my coat...",
+                "Title": "雨の日…",
+                "Content": "どうして急に雨が？大丈夫かい？オレの上着でしのごうか…？",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "You don't wanna be out in open country in this kind of weather. You'll get struck by lightning for sure.",
+                "Title": "雷の日…",
+                "Content": "こんな天気の日は野外をうろつかない方がいい、打たれちゃうからね。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Don't run on the ice... 'cause if you fall down, I won't help you up, you gotta learn somehow.",
+                "Title": "雪の日…",
+                "Content": "雪の上を走るなよ、ハハッ、転んでも助けてあげないぞ。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Lovely weather we're having! Will you join me for a walk?",
+                "Title": "晴れの日…",
+                "Content": "いい天気だ、散歩に行かないかい？",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! If you're free, why not come with me to the market? The vegetables are freshest earlier in the day.",
+                "Title": "おはよう…",
+                "Content": "おはよう。時間があれば、オレと一緒に市場に行ってみないか？朝の野菜は一番瑞々しいんだ。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "On the lunch menu today, we have Sakura Tempura and Tricolor Dango! Here, there's some for you, some for Paimon, and I also put some aside for milady and the man of the clan himself. Ah, wait, I forgot someone... There's none for me...",
+                "Title": "こんにちは…",
+                "Content": "今日のお昼は緋櫻天ぷらに三色団子！ほら、君とパイモンの分もあるよ。それとお嬢と若のも…ってあれ、待てよ…自分の分を忘れてた…",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Come quick, we gotta get down to the market — they slash the prices on fish around this time of day. Oh, and if you find something that you just can't do without, I'll help you haggle the price down.",
+                "Title": "こんばんは…",
+                "Content": "早く行こう、この時間は市場の魚が安くなる。何か買いたいなら、オレが代わりに値切ってあげるよ。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Okay, good night. You had a busy day today, you should get some rest, too. Don't stay up too late.",
+                "Title": "おやすみ…",
+                "Content": "うん、おやすみ。今日もお疲れ様。夜更かししないで早く寝ろよ。",
                 "Tips": []
             },
             {
-                "Title": "About Thoma: Housekeeper",
-                "Content": "It was never Ayaka or Ayato's intention to make me the housekeeper, I volunteered. I like this kind of work. Putting everything in order gives me a great sense of achievement, and based on everyone's reactions... Yeah, I think I do a pretty good job.",
+                "Title": "トーマ自身について · 家司",
+                "Content": "お嬢も若も、最初はオレを家司にするつもりなんてなかった。オレは自分から志願したのさ！こういう仕事は凄く好きでね、すべてを整えることにやりがいを感じるんだ！みんなの反応から見るに…うん、きちんとやれているようだ。",
                 "Tips": []
             },
             {
-                "Title": "About Thoma: Meaning",
-                "Content": "For me, housework is about keeping a space clean and tidy, so that everyone who lives there has a smile on their face. And now... it looks like I'm responsible for another smile. I'll do my best to deliver!",
+                "Title": "トーマ自身について · 意味",
+                "Content": "住んでいる場所を綺麗に掃除し、配置を整え、そこに住むすべての人を笑顔にする…それが家司の存在する意味なんだ。まあ今は…君の家の分も一緒に頑張るよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Eating Alone",
-                "Content": "Hey, how come you're eating here all alone? ...Uh, is it okay if I join you? Or did you just want some space?",
+                "Title": "一人食について…",
+                "Content": "どうしてここで一人静かに食事をしてるんだい？ふむ…オレも一緒にいいかな？それとも、一人で食べたい？",
                 "Tips": []
             },
             {
-                "Title": "About Us: Oath",
-                "Content": "If you hadn't put yourself out there during the Vision Hunt Ceremony and taken on the Raiden Shogun all by yourself, I would've lost my Vision, and with it all my aspirations. I've been thinking about this a lot, and it seems like there's only one way I could ever properly repay you... <br>I, Thoma, give to you my weapon and my loyalty, and I promise to fight for you, no matter what.",
+                "Title": "誓いについて…",
+                "Content": "もし君が「目狩り儀式」の時に将軍に立ち向かっていなかったら、オレはとっくに神の目と願いを失っていただろう。だからずっと考えてたんだ。君が身を挺してまで助けてくれた覚悟に応えるには、こうするしかないってね——<br>トーマは、己の武芸と忠誠を捧げ、全てを顧みず、君のために戦うと誓おう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Those that receive Visions should look after them. I certainly don't plan on losing mine.",
+                "Title": "「神の目」について…",
+                "Content": "神の目を手に入れたからには、きちんと大切にしなきゃ。オレは、こいつを失いたくないんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I've gotten to know all kinds of people over the years, and I'd say that Inazumans are more particular about etiquette than Mondstadters. If you make sure you're always polite to people, it's much easier to get things done.",
+                "Title": "シェアしたいこと…",
+                "Content": "オレの長年にわたる人付き合いの経験によれば、モンド人よりも稲妻人の方が礼儀に対して気を配っている。常に礼儀正しい態度を保てば、物事も一段とうまく運ぶようになる。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Tanuki",
-                "Content": "I've always wanted to see a tanuki shapeshifting. They say it can change into all kinds of things, and that it likes to play pranks on passersby. It's a creature with a sense of humor, that's for sure.",
+                "Title": "興味のあること · 狸",
+                "Content": "昔からずっと狸がどうやって変化するのか見てみたかったんだ。うわさでは、狸は様々な物に姿を変えられ、道行く人をからかうらしい。とてもユーモアのある生き物だね。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Animals",
-                "Content": "Are you an animal person, too? If you are, let me take you to the outskirts some time, it's great. I just need to give a whistle, and all these puppies and kittens will come out of nowhere and start strutting around your ankles, clamoring for your affection. Haha, just imagining it is already brightening my day.",
+                "Title": "興味のあること · 動物",
+                "Content": "小動物は好きかい？もし君も好きなら、今度郊外に連れていってあげるよ。オレが口笛を吹けば、きっと可愛らしい猫や犬が集まってきて、君の足にくっついて甘えるはずだ。アハハッ、考えるだけで楽しくなってきたよ。",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Lady Miko? Wh—What about her? *sigh* Every time Miss Kamisato sends me out to deliver messages, my least-favorite destination is the Grand Narukami Shrine... Oh! N—Not because Lady Miko scares the bejeebers out of me, it's, uh... respect. Yes! She strikes respect deep into my heart, ahahahaha...",
+                "Title": "八重神子について…",
+                "Content": "神子様？ど、どうしていきなり彼女のことを？普段お嬢から伝言を頼まれる時、一番行きたくないのが鳴神大社なんだ。いや、その…決して神子様のオーラが怖いんじゃなくて、えっと…その…畏敬の念！…畏敬の念だから！アハハハ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Comparison",
-                "Content": "In my homeland of Mondstadt, almost everyone has great reverence for the Anemo Archon, Barbatos. But people in Inazuma feel a little differently toward the Shogun. How can I put this... They feel love, respect, gratitude... but also fear.",
+                "Title": "雷電将軍について · 比較",
+                "Content": "オレの故郷モンドでは、ほとんどの人が風神バルバトス様を敬っている。しかし稲妻人の将軍様に対する態度は違う。なんと言うか…敬愛と感謝以外に、恐れもあるように思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: The Unknown",
-                "Content": "Honestly, I don't harbor any resentment toward the Shogun. Yes, she almost took my Vision away, but ultimately that's just because of her unique perspective. Everyone has their own perspective, there's nothing strange about that.<br>The only thing I don't understand is her goal in doing so. What does she imagine eternity really looks like for Inazuma? And why is sacrificing her people's aspirations so necessary to achieve it? I can neither understand nor agree with her approach.",
+                "Title": "雷電将軍について · 未知",
+                "Content": "正直、オレは将軍様に恨みなんてない。あのお方は確かにオレの神の目を奪おうとした。とはいえ、それは将軍様が特殊な立場だったからだ。立場の違いというのは、決して珍しいことじゃない。<br>それよりもオレが納得いかないのは、あのお方の目的だ。将軍様の思い描く永遠の国が一体どういうものなのか、なぜ人々の願いを犠牲にしなければならないのか、オレには理解することも、認めることもできない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "The captain of The Crux — a formidable woman indeed. She once promised to take me out onto the open ocean to get a look at the thunderstorm that seals off Inazuma from the outside world. It's a shame that to this day, I've never had the chance to take her up on the offer...",
+                "Title": "北斗について…",
+                "Content": "「南十字」船隊の姉御は本当に壮快な人なんだ。彼女は昔、オレに約束してくれた。オレを遠い外海まで連れていき、すべてを遮る雷雨がどんなものか見せてくれると。ただ残念なことに、その機会はまだ訪れていない…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "As head of the Kamisato Clan, he's in a tough position. With all the political upheaval, he has to contend with public disquiet on one hand and a bunch of self-serving, degenerate public officials on the other. It's best not to dwell on it. All I can do is make sure to look out for him when he's at home.",
+                "Title": "神里綾人について…",
+                "Content": "若も本当に大変だ。情勢は移ろいやすく、人心は落ち着かず、同業の中には腐敗したろくでなしも多いと来た。考えただけでも頭が痛い。オレにできるのは、生活方面で手助けをしてあげることだけだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "Milady is in all respects a well-rounded person: erudite, compassionate, well-mannered, and elegant... The one thing she could do better is to speak her mind more. In fact, watch out for this the next time you're talking to her — sometimes, she looks like she's about to say something, but then she holds back. If that happens, keep asking her opinion, see if you can encourage her to open up a little.",
+                "Title": "神里綾華について…",
+                "Content": "お嬢は知識が豊富で考えも合理的、それに親切で優しく威厳もある。だが…素直じゃない。そうだ、今度話をする時、もしお嬢が何か話したくて躊躇していたら、もっと積極的に考えを聞き出してみてくれ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Of Naganohara Fireworks fame? She's so easy to get along with. Super straightforward, just says whatever she thinks. Oh, and Naganohara fireworks are just incredible, you should take every chance you get to see them in action. Ah, on that note — here, have a coupon!",
+                "Title": "宵宮について…",
+                "Content": "「長野原花火屋」の店主のことかい？彼女はとても親しみやすくて、ストレートに話をするタイプなんだ。そうだ、彼女の家の花火も凄いよ、機会があったらたくさん見ておいた方がいい。ほら、割引券もあるから君にあげるよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Ah Sayu, stubborn Sayu. I've asked her countless times to teach me ninjutsu, but she always refuses. She even goes out of her way to avoid me now... I'm just a student looking for a teacher, am I really that out of line?",
+                "Title": "早柚について…",
+                "Content": "はぁ、早柚は頑固すぎる。何度頼んでも、忍術をオレに教えてくれない。それどころか最近は、わざとオレを避けてる…ただ弟子入りしたいだけなのに、オレがしつこすぎるのか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "The Tenryou Commission General... Mm... Make sure to be extra careful if you have any dealings with her. She has a lot of power in her hands, and she's not very open to persuasion. Smiling and batting your eyelids certainly won't get you anywhere with her.",
+                "Title": "九条裟羅について…",
+                "Content": "天領奉行配下の将領…ふむ…彼女と交渉する時は十二分に注意を払わなければならない。彼女は実権を握っている上、考えが固執しているところもある。おちゃらけた態度が通用するような相手じゃない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Hmm... Word on the street is that he's quite a character — apparently, he even has youkai heritage. Have you met him? If you two are close, maybe you could introduce me sometime. It's good to make friends from all walks of life... youkai included!",
+                "Title": "荒瀧一斗について…",
+                "Content": "あれは巷でうわさの怪人で、妖怪の血を引いていると聞く。彼に会ったことはあるかい？知り合いなら、ぜひオレに紹介してくれ。友達を作るのはいいことだよ…たとえ妖怪の友達でもね！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Ho, that guy is a detective for the Tenryou Commission. He seems to have his own way of doing things — not the easiest person to get along with. Also... Any situation that involves a detective is probably not one that's going to end well. I think I'll keep on giving him a wide berth.",
+                "Title": "鹿野院平蔵について…",
+                "Content": "うん、彼は天領奉行に属している「探偵」だね。自分の道を歩み、人とあまり関わり合いを持たない。それと、探偵が必要な場面とは、大抵が良くないことだ。アハハッ、やっぱりオレは、嵐の中心から距離を置いた方がよさそうだね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "Oh, so Jean from the Gunnhildr Clan is the Master of the Knights of Favonius now? She definitely deserves it, she's known all over for her impeccable conduct... Oh, just the \"Acting\" Grand Master? Haha, well, someone of her standing won't care about titles.",
+                "Title": "ジンについて…",
+                "Content": "グンヒルド家のジンさんが西風騎士団の団長に？確かに適した人選だ。彼女が優秀なのはみんな知ってるからね…ん？まだ代理団長？アハハッ、肩書きなんてどうでもいいことだよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "You've had a run-in with Eula Lawrence before, huh? All I know is that their whole family are about the worst-tempered people you could ever meet. You're better off steering clear of them if you can help it. Ah, now I'm in a Mondstadt mood again... The memories.",
+                "Title": "エウルアについて…",
+                "Content": "君はエウルア · ローレンスにも会ったことがあるのか？オレが知ってるのは、あの一族の人間が性悪で関わらない方がいいということだけ。ああ、君とこんなことを話していると、またモンドの思い出がよみがえってくる…いいなぁ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Thoma: I",
-                "Content": "Anything I can lend a hand with? If something needs doing around the house or you're having some interpersonal strife, just say the word. Hmm? A conversation... I see, I see. That's a little different from what I'm used to, but I'm all for it.",
+                "Title": "トーマを知る · 1",
+                "Content": "何かオレに手伝えることはあるかな？家の雑務や人付き合い、簡単に解決できるよ。ん？世間話…そうか、それならもう少し、腰を据えて取りかからないとね。",
                 "Tips": []
             },
             {
-                "Title": "More About Thoma: II",
-                "Content": "I'm not from Inazuma originally — I think I've told you that before, right? I took a boat all the way here from Mondstadt, found I liked the place, and was also lucky enough to meet the wonderful Kamisato siblings, so I just ended up staying.",
+                "Title": "トーマを知る · 2",
+                "Content": "君には言ったことがあったよね？オレは稲妻で生まれ育ったわけじゃなく、モンドから船に乗って稲妻に来たんだ。ここの環境と習わしが気に入って、若とお嬢のような親切な人にも会えた。だから残ろうと思ったのさ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Thoma: III",
-                "Content": "I get homesick once in a while, too, so I completely relate to all the international merchants on Ritou. I try to look out for them as much as I can. The difference between us is that they see themselves as just passing by, and have no intention of trying to integrate here. And because that's how they think, it becomes their reality. The majority of Inazumans will never see them as anything more than outsiders.",
+                "Title": "トーマを知る · 3",
+                "Content": "もちろんオレも故郷が恋しくなる時はある。だから、離島にいる外国の商人たちのことは凄く理解できるんだ。オレも、彼らをできるだけ助けてあげようと思ってる。ただ唯一違うのは、彼らに稲妻へ溶け込もうとする気持ちはなく、通りすがりの客でしかないこと。ほとんどの稲妻人は、彼らを身内だとは思わないだろうね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Thoma: IV",
-                "Content": "For some of the more conservatively minded people in Inazuma, the idea of an outlander working as a retainer for one of the Commissions is unthinkable. So there was a time when I was not that welcome here. I'm pretty sure I'd have been deported a long time ago without a couple of Kamisatos fighting my corner. I couldn't let the clan down after they'd been so kind to me, so I put in a lot of honest work, and eventually, everyone was finally able to accept me.",
+                "Title": "トーマを知る · 4",
+                "Content": "保守的な稲妻人にとって、外国人が奉行家の家臣をやるなんて、想像もできないことだろう。だから、オレも昔は歓迎されなかったんだ、ハハッ…あのお二方がオレを守ってくれなかったら、とっくに追い出されていただろうね。だから神里家の恩情に応えるために、オレもあの後、一生懸命努力してようやくみんなに受け入れられたのさ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Thoma: V",
-                "Content": "I'm not sure if I should get into this, but... Ah, hopefully you won't mind. I went through a period where I really just wanted to go home — Mondstadt is my homeland, after all. But I was torn... It wouldn't be easy to leave Inazuma behind, either. I mean, just look how good the people here have been to me. The Kamisato Clan always has a room for me, and there are people I've met here that are like family. So, I went back and forth over it, and ultimately decided I'd stay in Inazuma. When I'm missing Mondstadt... I can just chat with you. You don't mind my rambling, do you?",
+                "Title": "トーマを知る · 5",
+                "Content": "このことは君に言っても…大丈夫だろう。昔、すごく故郷に帰りたいと思った時期があったんだ。なんと言っても、やっぱりモンドこそオレの故郷だからね。だけど稲妻も…捨て去ることはできない。ほら、オレってたくさんの稲妻人から恵みを受けてるだろ——神里家にはオレの部屋がずっとある、それに家族じゃないのに本当の家族より親しいと思える人たちもたくさんいる。苦しい思いをしたこともあったけど、オレを助けてくれた人の方が多い。そうやって色々考えて、結局稲妻に残った方がいいと思ったんだ。もし本当にモンドが恋しくなったら…君と話をすればいいだろ？アハハッ、オレをしつこいと思わないでくれよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Thoma's Hobbies",
-                "Content": "I've been really getting into stories about the unnatural recently. Especially ones about shapeshifting youkai — they're so fascinating. Before that, I was really into ninjutsu for a while, and before that... Hmm? You think I'm not dedicated enough? N—No! It's not like that, you got me all wrong!",
+                "Title": "トーマの趣味…",
+                "Content": "最近は、怪談話を聞くのが好きなんだ。千変万化の妖怪は本当に不思議だよ。その前は、忍術にも興味があった。ん？三日坊主…？い、いや、違う！",
                 "Tips": []
             },
             {
-                "Title": "Thoma's Troubles",
-                "Content": "I'm in a real pickle here. The chief is hosting a banquet for his friends tonight, and he says he wants me to splurge a little by cooking some Butter Crab. The only problem is that for the last two days, I haven't been able to buy crab anywhere! So, what, am I gonna have to dive into the ocean and grab them myself?",
+                "Title": "トーマの悩み…",
+                "Content": "実は今、ほんっとうに困ってるんだ。今晩若が友人を招いて宴を開くから、オレも腕を振るってカニのバター添えを作る約束をしたんだけど…ここ数日、カニが全然買えない！まさか、直接水の中に入ってカニを捕まえるしかないのか？",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Without a doubt, my favorite food is Rice Cake Soup. I like cooking up a big, delicious potful for everyone to share. It's a recipe for a good time.",
+                "Title": "好きな食べ物…",
+                "Content": "一番好きな食べ物はと聞かれたら、市井おでんしかない。大きな鍋いっぱいに煮込んで、みんなで一緒に食べるんだ。賑やかで楽しいよ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "As far as food is concerned, I'm fine with anything. If we're counting beverages, though... I'm not very good with alcohol. Don't laugh, and before you say it — yes, I've wondered what this says about my identity as a Mondstadter. But, y'know... too much alcohol is bad for you, anyway. So not drinking is a good thing.",
+                "Title": "嫌いな食べ物…",
+                "Content": "食べ物だと別にないけど、飲み物ならある…オレはお酒があまり飲めない。ハハ…笑わないでくれ、オレも自分が本当にモンド人か疑ったことがあるよ。でも…お酒は体に良くないからね、飲まないのも良いことだと思うよ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Delicious! Could I get another bowl of rice?",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "うーん、いい匂いだ！ご飯をおかわりしてもいいかな！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Um, are you free right now? Would you mind sharing some of your cooking tips with me?",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "まだ時間はあるかい？料理の真髄を語り合おう！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I don't think I've ever tasted anything like this... Oh, it's not too bad, though.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "あまり…食べたことのない味だね…悪くはないけど…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Quick, come with me! I remembered it's your birthday, obviously, so I thought I'd throw you a proper party. There's food, there's drinks, and I invited a whole bunch of your friends, too. Hey, this is your birthday we're talking about! I wasn't about to let you spend it all alone!",
+                "Title": "誕生日…",
+                "Content": "さあさあ、オレについて来て！君の誕生日はもちろん覚えてるよ。ほら、盛大なパーティーを準備したんだ。食べ物も飲み物もいっぱいあって、君の友達もたくさんいるよ。アハハッ、君が生まれた記念の日だからね、一人にはさせないよ！",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Really? This'll make me stronger? You'd better not be kidding, I have stacks of laundry to do.",
+                "Title": "突破した感想 · 起",
+                "Content": "これで強くなれるのか？冗談だよな？まだ服の洗濯が終わってないんだ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "It feels like... a fire inside of me has just begun to burn.",
+                "Title": "突破した感想 · 承",
+                "Content": "なんだか…オレの心の中で炎が燃え滾ってる。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I have all of this power, but how should I use it? I need to give this one some serious thought.",
+                "Title": "突破した感想 · 転",
+                "Content": "強大な力を持った後は、何に使えばいいんだろうね？しっかり考えないと。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thank you for placing your trust in me. Your kindness warms my heart more than the brightest flame ever could. But not to worry, I've figured out what I want to do now. My strength is your shield, and I will always be here to protect you.",
+                "Title": "突破した感想 · 結",
+                "Content": "オレを信頼してくれてありがとう。君が与えてくれた恩恵は、炎よりも温かいよ。アハハッ、安心してくれ、オレも自分のやりたいことを見つけたんだ。この力は堅牢な盾となり、君をずっと守る。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Fire it up!",
+                "Title": "元素スキル · 1",
+                "Content": "炎の盾！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Check this out~",
+                "Title": "元素スキル · 2",
+                "Content": "そ～れ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Don't get too close!",
+                "Title": "元素スキル · 3",
+                "Content": "火に気をつけろ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Here's backup.",
+                "Title": "元素爆発 · 1",
+                "Content": "助太刀、参上。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Supporting fire!",
+                "Title": "元素爆発 · 2",
+                "Content": "護持の炎！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "I got you covered.",
+                "Title": "元素爆発 · 3",
+                "Content": "オレが守るよ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Ooh, what's in here?",
+                "Title": "宝箱を開ける · 1",
+                "Content": "中に何が入ってるかな？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Mm! The fortune slip was right...",
+                "Title": "宝箱を開ける · 2",
+                "Content": "おっ、やっぱり今日は大吉だ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hehe, finders keepers.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "ハハッ、みんなの分もあるよ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Hey! What was that for?",
+                "Title": "HP低下 · 1",
+                "Content": "おい！そこまでやるか？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I'm done for...",
+                "Title": "HP低下 · 2",
+                "Content": "これはひどい…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "*grimace* Right where it hurts...",
+                "Title": "HP低下 · 3",
+                "Content": "くぅっ、少し痛いな…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Don't despair, I'm here to help.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "大丈夫、オレが守るから。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "What a mess... go on, take a rest.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "無茶しすぎだ、早く休め。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Time to go home...",
+                "Title": "戦闘不能 · 1",
+                "Content": "故郷に帰る時か…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Take care, everyone...",
+                "Title": "戦闘不能 · 2",
+                "Content": "みんな…元気で…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I couldn't save everybody...",
+                "Title": "戦闘不能 · 3",
+                "Content": "守る責務を…果たせなかった…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ow ow ow...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "あいたたた。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Stop it!",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "やめろって！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I guess the housework can wait.",
+                "Title": "チーム加入 · 1",
+                "Content": "よし、家のことは後にしよう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Let's get out there and make some friends.",
+                "Title": "チーム加入 · 2",
+                "Content": "新しい友達を見つけに行こう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Where are we headed this time?",
+                "Title": "チーム加入 · 3",
+                "Content": "今回はどこに行くんだい？",
                 "Tips": []
             }
         ]
@@ -480,8 +480,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Warrior of Flame",
-                "Desc": "Thoma's outfit. He cropped the pieces of this light suit of armor till only the thigh and arm guards were left, allowing him to comfortably attend to all matters in and out of combat.",
+                "Name": "焔の赤武",
+                "Desc": "トーマの衣装。トーマが自ら裁断し軽量化した具足。佩楯と籠手しか残っていないが、戦闘でもそれ以外のことでも、あらゆる面で扱いやすい。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -489,17 +489,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108354,
             "JD": 108278,
-            "Name": "<b></b>",
-            "Eff": "Restores 14% of Max HP to the selected character and regenerates 350 HP every 5s for 30s.",
-            "Desc": "Thoma's specialty. The intricate appearance of this dish belies the simple ingredients used. But take a sip, and Thoma's sunshine smile comes straight to mind. Perhaps this is his special ability: warming the hearts of others using the simplest of ingredients.",
+            "Name": "<b>「温もり」</b>",
+            "Eff": "選択したキャラのHP上限の14%を回復し、その後30秒間、5秒毎にHPを350回復する。",
+            "Desc": "トーマのオリジナル料理。精巧な見た目のわりに、使われている材料はごく普通。一口飲むと、太陽のように温かいトーマの笑顔が思い浮かぶ。素朴な食材を使って人の心を暖める料理を作られるのは、彼の腕前によるものだろう。",
             "Recipe": {
                 "100088": 1,
                 "101210": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Blazing armor, flaming guards.",
+            "Name": "<b>トーマ·炎袖</b>",
+            "Desc": "名刺の飾り紋。<br>真紅熾炎の鎧、炎彩の大袖。",
             "Pic": "UI_NameCardPic_Tohma_P"
         }
     }

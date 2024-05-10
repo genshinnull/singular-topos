@@ -4,474 +4,474 @@ var _AvatarFetterConfig_ = {
     "57": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "While walking through Hanamizaka, it is hard not to notice a young man of the oni race named Arataki Itto.<br>Never mind his horns or piercing voice sticking out like sore thumbs — the sight of him enthusiastically joining in to play childrens' games is enough to set him apart from the crowd.<br>In any case, his obvious lack of things to do stands in stark contrast to Hanamizaka itself, where craftspeople gather in droves and busy themselves all day long.<br>Itto claims to be the \"first and greatest head of the Arataki Gang,\" the responsibilities and duties of which he tried to explain to some Tenryou Commission officials when they came to him to investigate a rather harmless street brawl. Unfortunately, they interrupted him not two minutes into the explanation before marking him down as \"unemployed.\"<br>That designation is not exactly accurate, of course: other than the Gang's activities, which the Shogunate does not acknowledge, Itto does also do some odd jobs to stay solvent, usually working one day before taking three days off.<br>As such, a more accurate designation should have been \"three-quarters unemployed.\"",
+                "Title": "캐릭터 상세정보",
+                "Content": "하나미자카의 거리를 걸으며 「아라타키 이토」라는 오니족 청년을 그냥 지나치기란 쉽지 않다.<br>오니 뿔과 시원시원한 목소리는 둘째 치고라도, 아이들 사이에서 즐겁게 놀고 있는 모습만으로도 아라타키 이토는 수많은 사람들 중 단연 눈에 띈다.<br>게다가 장인들이 한데 모여 온종일 바쁜 하나미자카에서 그는 너무 한가하다.<br>이토는 자칭 「아라타키파 초대 두목」이지만, 큰 피해 없이 끝난 길거리 싸움의 조사를 나온 텐료 봉행 관료에게 이 직업을 설명했을 때, 관료는 2분 만에 말을 끊고는「무직」이라고 적었다.<br>「무직」은 적확하지 않은 설명이다. 막부가 인정해 주지 않는 일 외에도, 이토는 잡다한 일로 생계를 유지하며 하루를 출근하면 사흘은 쉬는 패턴을 매우 안정적으로 유지하고 있다.<br>굳이 그의 직업을 적어야 한다면 「4분의 3은 무직」이 정확한 표현이다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Objectively speaking, Itto's reputation leaves much to be desired within Inazuma City.<br>Even though he is not considered a villain, he is certainly no law-abiding citizen either. If one really had to assign some sort of hazard level to him, then perhaps the level of being used by parents to keep naughty children in line (\"If you don't behave, Arataki Itto will come and snatch your snacks away!\" for example) might suffice.<br>That said, unlike threats of \"the Great Mujina Youkai grabbing you and taking you deep into the mountains,\" or \"being inlaid upon the Shogun's statue,\" the scenario threatened here can actually occur.<br>Still, \"snatching\" is, again, not accurate, for the fate of these snacks is decided fair and square by ritual combat!<br>In the eyes of many, winning snacks off kids in competitions is exceedingly shameless, but Itto believes that every battle must be taken seriously, whether one's foe is a 5-year old child or the Almighty Shogun herself.<br>It is also due to this conviction that Itto can lose to a child without any reservations at all.<br>And while the adults have much to say about his behavior, the children find Itto the big oni to be a rather good playmate.<br>He is knowledgeable about all manner of street games and plays them all with great gusto. He also stands up for any who are being bullied.<br>Lately, the children have been very into Onikabuto battles against Itto.<br>The rules of this game are simple and the fighting is both fierce and very watchable. Most importantly of all, they actually have a pretty decent chance of winning this one, unlike with other games.",
+                "Title": "캐릭터 스토리1",
+                "Content": "객관적으로 이나즈마성에서 이토의 평판은 줄곧 별로였다.<br>나쁜 사람으로 분류되진 않지만, 본분을 지키는 주민은 절대 아니다.<br>이토의 위험성을 굳이 따지자면, 아마 젊은 부부들이 「말 안 들으면 아라타키 이토가 네 과자를 다 뺏어간다!」라는 말로 아이를 겁줄 정도의 위험성이다.<br>「너구리 요괴에 물려 간다」거나 「쇼군님에게 신상에 박제된다」란 말보다 더 강력한 이유는 진짜로 과자를 뺏기는 비극이 발생할 수 있어서다.<br>다만 「약탈」은 오해로, 과자의 소유권은 정정당당한 승부로 결정된다!<br>대다수 사람이 보기엔 아이와 대결해서 과자를 뺏는 행위가 염치없어 보이겠지만, 이토는 모든 승부에 진심으로 임해야 한다고 생각한다. 그 상대가 5살짜리 아이든 높은 분인 라이덴 쇼군이든 말이다.<br>이렇게 꾸밈없는 신념 덕에, 그는 아이에게 패해도 시원하게 인정한다.<br>이토에 대한 어른의 평판은 갈리지만, 아이들에게 오니족 형님은 좋은 놀이 친구다.<br>이토는 각종 길거리 놀이를 파악하고 있으며, 무슨 놀이든 재밌게 즐긴다. 만약 누가 아이를 괴롭힌다면 직접 나서기도 한다.<br>최근 아이들은 이토와의 「귀신풍뎅이 대결」에 빠져있다.<br>오래된 곤충 싸움 놀이의 규칙은 간단하지만, 격렬한 전투 덕분에 아주 흥미진진하다. 더욱 중요한 다른 놀이에 비해 곤충 싸움의 승률이 더 높다는 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "For the longest time, the Tenryou Commission has regarded the Arataki Gang as a group of only occasional troublemakers who do not require that much attention.<br>This group only has less than 10 regular members and there are many internal disagreements concerning the date of its founding.<br>Akira believes that it all began when Itto saved him from a few two-bit ruffians. That day, Itto persisted even after having been knocked to the ground 7 times, ultimately causing the punks to back off in annoyance. Helping Akira up from the ground, Itto declared: \"Well, guess you're with the Arataki Gang now!\"<br>Genta and Mamoru believe that the Gang was truly founded at the end of a certain year when they all squatted on the outskirts of Inazuma City and roasted Lavender Melons.<br>That day, not one of them had a single Mora to their name, and they were all very hungry indeed. While gorging himself on a melon, Itto said with a sigh, \"We should roast Lavender Melons like this every year!\"<br>That said, neither Genta nor Mamoru thinks that these experiences need much memorializing.<br>For Kuki Shinobu, the Gang was officially formed the first time she had to drag Itto's sorry behind out of Shogunate gaol, for this was the first time any official records had ever made mention of the Arataki Gang.<br>As for Itto, he believes that the Arataki Gang existed from the first moment those words entered his mind.<br>Unfortunately, he no longer remembers when that was.<br>And as for Granny Oni, who has taken care of Itto since he was young, she believes that the Gang was never formed.<br>To her, these children are just \"Itto and his friends.\"",
+                "Title": "캐릭터 스토리2",
+                "Content": "오랜 시간 동안 텐료 봉행에게 「아라타키파」는 사고를 치긴 하지만, 유심히 관찰해야 하는 조직은 아니었다.<br>해당 조직의 상주 인원은 10명 미만이고, 설립 시기는 내부에서도 의견이 분분하다.<br>아키라는 이토가 건달에게서 자신을 구해줬을 때 아라타키파가 설립됐다고 생각한다. 이토가 7번이나 지고도 항복하지 않아서, 건달들은 결국 자리를 뜰 수밖에 없었다. 이토는 아키라를 일으켜 세우고, 얼굴의 흙을 무덤덤하게 닦아내며, 「이제부터 넌 아라타키파 사람이다!」라고 말했다.<br>겐타와 마모루는 아라타키파가 어느 연말, 다 같이 이나즈마성 교외에서 제비꽃 열매를 구워 먹었을 때 설립되었다고 생각한다.<br>그날 그들은 빈털터리 신세에 배가 고파 제비꽃 열매를 먹게 됐는데, 이토가 감격하며 「아라타키파인 우리들은 매년 제비꽃 열매를 구워 먹자고!」라고 말했다<br>하지만 겐타와 마모루에게 이건 별로 기억하고 싶은 경험은 아니다.<br>쿠키 시노부는 자신이 처음으로 이토를 감옥에서 빼 왔을 때 아라타키파가 정식으로 설립되었다고 한다. 그 이유는 처음으로 공식 문서에 「아라타키파」는 명칭을 기록했기 때문이다.<br>반면 이토는 머리에 처음으로 「아라타키파」라는 단어가 떠올랐을 때부터 아라타키파가 존재했다고 생각한다.<br>하지만 안타깝게도 그 단어가 언제 떠오른 건지는 기억나지 않는다.<br>하지만 이토를 키운 오니 할멈 입장에서는 아라타키파는 설립된 적이 없다.<br>이 아이들은 이토와 그의 친구들일 뿐이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The land of Inazuma has been home to the oni race since antiquity.<br>They existed here alongside the lordly Hakushin kitsune bloodline and the tengu.<br>Such youkai often have supernatural abilities that humans could only look upon in envy, but the oni lack many special traits in that regard.<br>Other than the horns on their heads, they are mostly remembered for their explosive tempers and penchant for making trouble.<br>As for their legendary fear of beans, it has a scientific basis.<br>As it turns out, oni are allergic to beans. However, because the oni bloodline has thinned out greatly over time, most people display only very minor allergic reactions.<br>Unfortunately for Itto, his allergies are still pretty severe. Forget eating beans, so long as he makes skin contact with them, Itto will get itchy all over and even find it hard to breathe.<br>This thus makes beans the only thing that the usually carefree Itto is particularly wary of in his daily life.<br>For their part, the Arataki Gang members do not order any dishes made with beans, not even in private, as a mark of respect for him.<br>Of all products made with beans, Itto fears Fried Tofu the most — indeed, he even says that the very sight of it leaves him feeling queasy for three days straight.",
+                "Title": "캐릭터 스토리3",
+                "Content": "이나즈마에는 고대부터 요괴 일족이 존재했다.<br>「하쿠신 호왕(狐王) 일족」과 「텐구파」, 「오니」도 이곳에서 활동했다.<br>요괴는 보통 인간이 부러워하는 신기한 힘을 지니고 있지만, 오니족은 별다른 특기가 없다.<br>그들은 머리에 난 오니 뿔을 제외하면, 불같은 성질머리와 사건 사고가 끊이지 않는 천성뿐이다.<br>그리고 오니족이 콩을 무서워한다는 전설은 이미 과학적으로 입증됐다.<br>오니족이 보통 콩 알레르기를 가지고 있기 때문이다. 하지만 현재는 오니 혈통이 매우 약해져 대다수의 오니는 경증의 알레르기만을 가지고 있다.<br>불행하게도 이토의 알레르기는 심각하다. 콩이 피부에 닿기만 해도 이토는 온몸이 간지럽고 호흡곤란이 오기 때문에, 섭취는 말할 것도 없다.<br>일상생활에서 털털한 이토가 유일하게 특히 신경 쓰는 일이다.<br>그래서 아라타키파의 구성원은 두목을 존중해서 사석에서도 콩 안주는 시키지 않는다.<br>각종 콩 제품 중에서 이토가 가장 무서워하는 건 「유부」다. 본인 말에 따르면 보기만 해도 사흘은 불편하다고 한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "And when one mentions Fried Tofu, a certain pyrrhic victory immediately comes to mind.<br>The battle that caused that incident began as a rather pedestrian conflict: a fox-eared lady had happened to sit in the chair that Itto would customarily sit on while eating at his favorite food stand... and on his payday, no less.<br>The two began a contest of words over whom the chair belonged to, culminating in a straight-up (unnecessary) battle.<br>Itto, hungry from a hard day's work, chose an eating contest, while the fox-eared lady chose a theme of \"kitsune ramen.\"<br>Itto was momentarily at a loss when he realized that said ramen contained Fried Tofu, but with the oni race's pride on the line, he soldiered on gamely en route to victory nonetheless.<br>And as for that innocent chair, it was ultimately given to Itto as a trophy by the rather mortified owner of the food stand.<br>Regarding the various contests he has been in, there are two that still weigh on Itto's mind quite heavily.<br>One of them is the rematch that he demanded of Kujou Sara, who defeated him and took his Vision as part of her duties in the Tenryou Commission.<br>To this day, the Kujou has not agreed to the street corner sumo match, something that frustrates Itto to no end.<br>The other incident happened many years ago when Itto was young. Then, he had gotten into an argument with a young tengu, the result of which was a sumo match in the Byakko Plain. Unexpectedly, the ensuing furor sent them both rolling down a mountain.<br>In the end, it was the tengu who carried Itto, who could not walk after spraining his ankle, all the way home. Of course, the match went unsettled.<br>Just his luck, Itto often thinks, that both such incidents had to do with tengu!<br>Also, how on earth were these tengu all so strong despite looking so skinny?",
+                "Title": "캐릭터 스토리4",
+                "Content": "「유부」 얘기가 나오면, 비장했던 승부를 말하지 않을 수 없다.<br>이 승부는 일상 속 작은 갈등에서 비롯되었는데, 여우 귀가 달린 여자가, 이토의 월급날 그의 마음에 들었던 노점의 유일한 자리를 선점해 버렸다.<br>의자의 소유권을 건 다툼은 정정당당한(하지만 쓸모없는) 대결로 번졌다.<br> 둘은 대결 형식은 이토가, 대결의 구체적인 내용은 여우 귀 여인이 정하기로 했다.<br>하루 종일 일한 탓에 배가 고프고 힘이 없던 이토는 많이 먹기 대결을 제안했고, 여우 귀의 여인은 메뉴로 「여우 라멘」을 선택했다.<br>라멘에 유부가 있다는 걸 예상하지 못한 이토의 실책이었지만, 그는 완강한 의지로 승리를 거두고, 오니족의 자존심을 지켰다.<br>그리고 여전히 두려움에 떠는 노점 사장님이 이토에게 아무 죄 없는 의자를 전리품으로 선물했다.<br>승부에 대해서 얘기하자면, 그의 마음에 걸리는 일이 두 가지 있다.<br> 하나는 텐료 봉행이 자신의 신의 눈을 가져갈 때, 자신을 제압한 쿠죠 사라와 약속한 재대결이다.<br>지금까지 쿠죠가 자신과 길거리에서 스모 대결을 하지 않는 것이 그의 고민이다.<br>또 하나는 어린 시절, 텐구 아이와 다투다가 백여우 들판에서 스모 대결을 했는데, 둘 다 언덕에서 굴러떨어진 일이다.<br>텐구가 발목을 다쳐 걸을 수 없는 이토를 업고 집에 갔고, 승부도 흐지부지되어버렸다.<br>둘다 텐구와 관련된 일이라니, 정말 재수도 없다!<br>게다가 텐구는 그렇게 말랐는데, 어떻게 힘이 센 건지 모르겠다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Every oni child has probably heard the story of the Crimson Oni and the Blue Oni:<br>The gentle, helpful Crimson Oni defeated the wicked Blue Oni, thus winning the respect of the humans.<br>This was Itto's favorite story when he was young, and he was proud of his red oni horns and his Crimson Oni lineage.<br>However, this simple pride was shaken by a certain incident.<br>When incidents of robbery occurred in the village in which Itto lived, the Arataki family fell under suspicion on account of their oni heritage.<br>Itto no longer remembers the details of that incident, but he remembers the wary, disgusted stares the villagers gave him and his parents as they left, and the parting words they said, which Itto has heard countless times since:<br>\"Once an oni, always an oni.\"<br>No matter the time period, all oni are the same as far as humans are concerned. In that case, would it not be better to become the Blue Oni, whom people feared? Surely that was preferable to being like his parents, who were driven out despite having done nothing wrong.<br>After his parents died of illness, the young Itto was turned out onto the streets, where he would lay into anyone who spoke ill of the oni race.<br>Well, Itto was mostly the one getting laid into. But he proved quite the pain in the neck, never giving up no matter how many times they knocked him down.<br>Still, he was only a child and eventually collapsed on the street due to exhaustion and hunger after a terrible round of beatings at the hands of some ruffians who had banded together against him.<br>At this moment of crisis, Itto was saved by an old human woman.<br>\"Why did you save me? Can't you see that I'm an oni?\" \"You must be hungry. Come, I've made some porridge.\"<br>\"I told you, I'm an oni! Can't you see them horns?\" \"Oh, I can see them. Do you want some of that porridge, by the way?\"<br>\"Agh, you know what, you're not listening to me at all. Oh, alright... One bowl of porridge, please.\" \"Coming right up.\"",
+                "Title": "캐릭터 스토리5",
+                "Content": "오니 아이라면 어린 시절 붉은 오니와 푸른 오니의 이야기를 들어봤을 것이다.<br>온화하고 선행을 즐기는 붉은 오니가 악행을 일삼는 푸른 오니를 이기고, 오니가 인간에게 존중받았다는 이야기.<br>이건 어린 이토가 가장 좋아했던 이야기다. 붉은 오니 뿔을 가진 이토는 자신이 붉은 오니의 후예라는 걸 자랑스러워했다.<br>하지만 어린아이의 이 순수한 자부심은 한 가지 사건으로 흔들리게 된다.<br>이토가 사는 마을에 악성 약탈 사건이 발생하고, 아라타키 일족은 오니라는 이유로 근거 없는 의심을 받았다.<br>당시 벌어진 일들은 기억하지 못하지만, 부모님이 그를 데리고 마을을 떠날 때, 경계심과 혐오로 가득했던 마을 주민들의 시선과 시간이 흐른 뒤 이토가 셀 수도 없이 들어온 말 역시 잊혀지지 않았다.<br>「역시 오니는 오니야.」<br>어떤 시대라도 인간의 눈에 오니는 오니다. 아무런 죄도 없이 고향을 떠난 부모님보다, 사람들이 무서워하는 푸른 오니가 나을지도 모른다.<br>부모님이 병으로 돌아가시고, 길거리를 떠돌던 어린 이토는 면전에서 오니 얘기를 하면 무조건 싸웠다.<br>대부분은 이토가 맞았지만, 아무리 쓰러져도 절대 항복하지 않아 매우 끈질겼다.<br>하지만 그런 이토라도 어린아이일 뿐이었고, 여러 명의 건달에게 집단으로 구타 당한 이토는 힘들고 배가 고파 거리에 쓰러졌다.<br>위험에 빠졌을 때, 한 인간 할머니가 이토를 구했다.<br>「이봐, 이 몸은 오니라고! 왜 날 구한 거야?!」 「쌀죽을 끓였다. 배고프지?」<br>「오니라고 했잖아! 머리에 달린 뿔 안 보여?」 「보이지, 보여… 냄비에 죽이 있는데, 먹을 거냐?」<br>「아아아, 왜 사람 말을 안 들어… 크흠… 할머니, 쌀죽 한 그릇만 줘…」 「그래」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Rise Up, Golden Soul\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「적금색의 영혼」 스토리 클리어"
                 ]
             },
             {
-                "Title": "The Great Singalong",
-                "Content": "As the year was drawing to a close, the Arataki Gang met to discuss how they might celebrate the turnover of the year.<br>As opposed to more reputable organizations, the Arataki Gang did not have any fixed venues to hold their activities, which posed some... logistical issues.<br>The Lavender Melon suggestion was quickly eliminated. While roasting melons itself was certainly not an issue, eating only that to celebrate the new year certainly was.<br>An Onikabuto festival was considered, but the year's end was not mating season, and so the contestants would not be half as motivated as they usually were.<br>Ultimately, lots were drawn, and the \"Great Singalong\" was selected.<br>This activity was suggested by Itto himself, and it entailed everyone standing on a cliff and singing against the ocean wind to express their innermost feelings and well-wishes for the future.<br>The various gang members actually rejected this in their hearts when they found out about it. After all, screaming into the wind was nowhere near as fun as eating melons. Kuki Shinobu even indicated that she would like to take leave to return home on that day.<br>However, the event went through nonetheless. The yelling and hollering were indeed quite soothing for the soul — and as things unexpectedly turned out, Itto was quite the good singer as well.",
+                "Title": "「노래 대회」",
+                "Content": "연말이 다가올 때쯤, 아라타키파는 다가올 연말 행사를 어떻게 주최할지 상의했다.<br>시스템이 갖추어진 조직과 달리, 아라타키파는 정해진 활동 장소가 없고, 돈도 없어서 제대로 된 행사는 주최하기 어렵다.<br>「제비꽃 열매 먹기 대회」 안건은 이미 부결되었다. 제비꽃 열매를 구워 먹는 건 문제가 아니지만, 먹을 게 제비꽃 열매밖에 없는 게 문제다.<br>「곤충 싸움 대회」도 괜찮지만, 연말은 귀신풍뎅이의 짝짓기 철이 아니라 선수들의 사기가 떨어져 있다.<br>결국 아라타키파는 추첨을 통해 「노래 대회」를 하기로 한다.<br>노래 대회는 이토가 제안한 행사로, 다 같이 절벽에 서서 바닷바람을 맞으며 노래를 부르고, 열정과 미래에 대한 동경을 표현하는 행사다.<br>아라타키파의 구성원들은 솔직히 별로라고 생각했다. 바닷바람을 맞으며 소리 지르는 것보다 열매 먹기가 나았다. 쿠키 시노부는 듣자마자 휴가를 내고 집에 간다고 했다.<br>하지만 노래 대회는 예정대로 개최되었고, 모두가 놀란 사실은 이토가 노래를 잘 부른다는 것이었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Itto's Vision was something he found under his hip after waking up one morning. By that point, he had already been in Hanamizaka for many a year, and his livelihood was at least somewhat stable.<br>\"Well I never! Dad, Mom, Gramps, Granny, and Granny Oni, this... Now isn't this something?\"<br>These were Itto's real thoughts as he first looked upon his Vision.<br>That day, he would excitedly show his Vision to every person he met, even showing people where it had made an indentation on his back until everyone was thoroughly sick of hearing the story.<br>A few days later, however, the story would change a little:<br>\"Now as you know, I wasn't surprised at all when I first saw that Vision. I mean, you'd expect as much out of the first and greatest head of the Arataki Gang, after all!\"<br>\"More importantly, a person's worth isn't something that can be determined by a mere Vision, oh no, sir!\"<br>The keen-eyed, however, would notice that Itto had bought a very soft spectacle cloth.<br>Also, a certain question showed up in the advice column of the \"That's Life\" magazine that went like this:<br>\"Ms. Hina, how should I best take care of my Vision and make it shinier? And when I say 'shinier,' I mean shinier than everyone else's, of course!\"<br>When gang members read this and excitedly showed the magazine to Itto, they were surprised to see the long-time fan of Ms. Hina just look at the mag casually before laying it aside.",
+                "Title": "신의 눈",
+                "Content": "어느 날 아침, 잠에서 깬 이토는 허리 아래서 신의 눈을 꺼냈다. 당시 이토는 하나미자카에서 몇년 동안 안정적인 생활을 꾸리고 있었다.<br>「아빠엄마할아버지할머니오니할멈… 이건 진짜 대박이다!」<br>이토가 신의 눈을 발견한 순간의 솔직한 감상이다.<br>그날 흥분한 이토는 만나는 모든 사람들이 질려 할 때까지 신의 눈을 보여줬는데, 옷을 올려 허리 뒤에 눌린 자국까지 보여줬다.<br>하지만 며칠 후, 이 사건에 대한 묘사는 이렇게 변한다.<br>「신의 눈을 봤을 때, 이 몸은 전혀 동요하지 않았어. 아라타키파 초대 두목으로서 신의 눈을 얻는 건 아주 당연해.<br>더욱 중요한 건 사람의 가치야. 이건 신의 눈으로 가늠할 수 없다고!」<br>하지만 세심한 사람은 이토가 부드러운 재질의 안경닦이를 샀다는 걸 알아챌 수 있다.<br>《가십 월간지》의 문답 코너에 이런 질문이 올라온 적이 있다.<br>「히나 님, 신의 눈은 어떻게 관리해야 더 빛날까요? 다른 사람의 신의 눈보다 더 반짝였으면 좋겠어요…」<br>아라타키파의 구성원은 이 내용을 보고 흥분하며 이토에게 보여줬지만, 히나 님의 팬인 이토는 슬쩍 보기만 하고 잡지를 옆에 두었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm the head honcho of the Arataki Gang, and everyone knows my name...s. Names, I have many. Arataki \"The One and Oni\" Itto, Arataki \"The Oni Sumo King\" Itto, Arataki \"The Pride of Oni\" Itto, Arataki \"Beetle Gladiator\" Itto, Arataki \"The Ultimate TCG Champion\" Itto, Arataki \"He Might Lose but He'll Never Admit Defeatto\"... Anyway, these are some of the ones I usually go by, so go ahead, take your pick. I'll respond to whichever one you choose, I promise. Hehe, you're welcome.",
+                "Title": "첫 만남…",
+                "Content": "아라타키파의 큰 형님으로서 이 몸의 명성은 이미 사방에 퍼졌지. 「아라타키 유아독존의 이토」, 「아라타키 스모의 왕 이토」, 「아라타키 오니족의 자랑 이토」, 「아라타키 귀신풍뎅이 투사 이토」, 「아라타키 카드게임 왕중왕 이토」, 「질 수 있지만 절대 항복은 않는 아라타키의 진짜 사나이 이토」… 모두 내가 자주 쓰는 이름이니, 사양 말고 좋아하는 걸로 골라서 편하게 불러, 하하",
                 "Tips": []
             },
             {
-                "Title": "Chat: Itto's Here",
-                "Content": "Arataki \"Numero Uno\" Itto, here in the flesh! Hahaha... *cough*",
+                "Title": "잡담 · 방문",
+                "Content": "아라타키 천하제일의 이토가 왔다! 하하하하… 컥…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Snacks",
-                "Content": "Best flavor in the world? The sweet, sweet taste of victory. And that's why I've never spent a single Mora on any of my snacks — I've won 'em all fair and square... That's right.",
+                "Title": "잡담 · 간식",
+                "Content": "쉽게 얻는 음식이 무슨 맛이 있겠어? 그래서 난 간식을 모라로 산 적이 없어. 모두 정정당당하게 이겨서 얻은 거지",
                 "Tips": []
             },
             {
-                "Title": "Chat: Beetle Fighting",
-                "Content": "Don't underestimate the beetle — they can be some of the toughest little guys around! Yes you can, yes you can— Wanna know what's on this beetle's diet? Sweat and tears, that's what! That's how it gets stronger... I think we can all learn somethin' from that!",
+                "Title": "잡담 · 곤충 싸움",
+                "Content": "곤충 싸움을 우습게 보지 말라고! 끝까지 싸우면서 땀과 눈물로 더 강한 자신이 되는 게, 바로 인생이지!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Pff, real men don't carry umbrellas... Oh boy, wow, it's really starting to pick up. Uh quick, c'mon, get yours out! C'mon, quick, quick, quick!",
+                "Title": "비가 올 때…",
+                "Content": "사나이는 우산 따위 쓰지 않아…. 아, 근데 비가 좀 많이 내리네. 빠, 빨리 우산 좀 펴봐!",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Hey! Raiden Shogun, is that you? Well guess what — you're not the boss of me. Uh-huh, that's right, you heard me! Go ahead, strike me down!",
+                "Title": "번개가 칠 때…",
+                "Content": "이봐! 라이덴 쇼군 맞지? 잘 들어, 이 몸은 절대 굴복하지 않아! 할 수 있으면 어디 벼락으로 맞혀보라고!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Alright, it's time for a snowball fight! You're never gonna win, though, I... Ha, ah... Ah-choo!!! Whew.",
+                "Title": "눈이 올 때…",
+                "Content": "후후… 눈덩이 굴려볼까! 날 이길 수 없을걸! 에… 에취! …후",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The sky is clear and the sun is shining... Time to get the Onikabuto out for some training! C'mon little guy, let's go!",
+                "Title": "햇살이 좋을 때…",
+                "Content": "날씨 좋구먼! 고이 모셔둔 귀신풍뎅이를 꺼내서 훈련시켜야겠어!",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Bottom line: Never let the wind get to you. Especially when you've got a killer hairstyle like mine. Oh yeah!",
+                "Title": "강풍이 불 때…",
+                "Content": "바람이 아무리 세도 헤어스타일은 사수하는 것, 이게 남자의 자존심이지",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning, sunshine! Hey, uh... So listen, I'm fresh out of Mora... again. But hey, who needs some lousy job when we can just go find somewhere fun to hang out! Haha, whaddya say?",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침! …모라가 다 떨어졌는데도 정말 일하기 싫군. 어디 놀러라도 갈까?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Now that we've had some grub, why don't we go find somewhere to kick it for a while? Hanamizaka? Nah, boring. Tenryou Commission... No, no, no... Ah, forget it, let's go hang around Ritou!",
+                "Title": "점심 인사…",
+                "Content": "배도 부른데 어디로 갈까나? 하나미자카… 거긴 이제 질렸고, 텐료 봉행에 가서 소란 피우기도 좀 그렇고… 그래, 이도나 가자!",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Shh! You hear that? *gasp* Oh no... it's a ghost, RUN!!! ... Haha, psyche! Ah, I got you good there! ... I got you, didn't I?",
+                "Title": "저녁 인사…",
+                "Content": "쉿! 누가 말하고 있는 거지…? 그야 귀신이지! 하하하… 놀랐나?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "If you're tired, go ahead and call it a night. Hmm? Me? Oh, don't worry... I sleep with my eyes open... Haha... Literally.",
+                "Title": "굿나잇…",
+                "Content": "피곤하면 빨리 자라, 무리하지 말고. 나? 난 눈 뜨고도 잘 수 있다고, 하하",
                 "Tips": []
             },
             {
-                "Title": "About Itto: Getting a Real Job",
-                "Content": "Oh, so they're saying I can't hold down a real job, huh? Well! Hahaha! Sorry to break it to ya, but I'm a delinquent. That means it's my job to not have a real job, and if anyone's got a problem with that... Who's got a problem with that, huh? You got a problem with that!? You got a problem with— *coughing* Sorry. Got a little worked up there. Where was I? Ah yeah, so work isn't really my thing, but don't worry — I don't rob or steal or anything like that. When I'm really runnin' low on funds, I just take the odd job here and there to make ends meet. You know, like transporting stuff, delivering documents, helping businesses attract customers... Just enough to keep the wolf from the door. Hehe!",
+                "Title": "아라타키 이토 자신에 대해 · 빈둥거림",
+                "Content": "내가 빈둥거린다고? 하하하하! 그럴 리가! 이 몸은 건달이잖아. 건달의 본업이 빈둥거리는 건데 뭐 문제 있어? 큼, 좀 흥분했네, 미안…. 안심해, 도둑질이나 강도짓은 안 하니까. 정 못 버티겠으면 아르바이트로 모라 좀 벌면 돼. 화물 운송이나 편지 배달은 일도 아니고, 개업 현장에서 분위기 띄우는 일도 자주 하지. 모라를 일당으로만 받을 수 있으면 오케이야, 헤헤!",
                 "Tips": []
             },
             {
-                "Title": "About Itto: Oni",
-                "Content": "The oni have been through a lot to get to where we are today, and look at us now — living peacefully alongside the humans. Unfortunately, there's still plenty of people out there who've got a bone to pick with us. Hmm? Change? Oh yeah, things are gonna change, alright! You can count on that! But I'll tell you what, it won't involve any sucking up to the humans on my part, nuh-uh! I'm gonna let my actions do the talkin'. They'll come to respect me eventually.",
+                "Title": "아라타키 이토 자신에 대해 · 오니족",
+                "Content": "오니족은 수많은 일을 겪으면서 지금처럼 인간과 함께 살 수 있는 좋은 시대를 맞이했어. 아직도 오니족에게 적의를 품고 있는 사람이 많긴 하지만. 응? 어떡하냐고? 당연히 바꿔야지. 그렇다고 그들의 비위를 맞추려는 게 아니야. 내 방식대로 인간의 존중을 얻어내겠어!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Cooperation",
-                "Content": "Hey, so I always see you running around everywhere doing this and that for other people, but you're not in it for the Mora, are you? No, you're just straight-up lookin' out for your fellow man. I know a true homie when I see one, and no one appreciates a homies' homie more than yours truly. Put it here, partner! You and I are gonna make a great team, I just know it!",
+                "Title": "우리에 대해 · 쿵짝",
+                "Content": "이봐, 넌 늘 남들 대신 일 처리하느라 바쁘던데. 그게 단지 모라 때문만은 아니겠지? 너도 분명 호탕하고 의리 있는 사람일 거야! 마침 이 몸이 의리 있는 사람을 좋아하거든. 우린 잘 맞는 파트너가 될 수 있을 것 같은데!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Response",
-                "Content": "You know what, I gotta admit — I respect you, always have. I could really see you as a member of the gang, you know — I mean, you really have what it takes... Whaddya say? I've even come up with a catchy title to tag on after your name, get this: \"The Traveler, 'Second to One'\"! Get it? 'Cause y'know, I'm numero uno, you're my number two, and together we're the most powerful duo in the whole friggin' world, baby! Hahaha! Ah... But, uh, all jokes aside, I know you're on some important journey or whatever. So, go ahead! Get out there and do whatcha wanna do! Just remember, the Arataki Gang will always answer your call.",
+                "Title": "우리에 대해 · 응답",
+                "Content": "사실 난 줄곧 네가 마음에 들었어. 그러니까 당연히 아라타키파에 남아줬으면 해. 너한테 줄 칭호까지 생각해 뒀다고. 네 이름에 「천하제이」를 붙이는 거지. 그럼 우린 「제일 제이」의 조합이 되는 거야! 하하하! 농담은 그만하고, 네게 더 중요한 사명이 있단 걸 알아… 가 봐. 가서 하고 싶은 일을 해. 아라타키파는 무조건 너에게 응답한다는 거 잊지 말고",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Ugh, don't even ask. Just the thought of it makes my blood boil! First, the Shogun's Army goes out and steals everyone's precious Visions — which, already a heinous crime, right? But then... then they go and stick them all over that statue with absolutely no sense of organization whatsoever. I mean, think about it... the more powerful the Vision, the higher up on the statue it should go, that would make sense, right? But nooo, some class-A jerk in the Tenryou Commission thought it'd be funny to put my Vision right at the very bottom! Ugh... Come on!",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "그 얘긴 꺼내지도 마. 열 받아 죽겠으니까! 그 막부군들은 사람들이 소중히 여기는 물건을 빼앗아 갔어. 극악무도한 놈들. 그것도 모자라 신의 눈을 멋대로 늘어놓다니! 강한 사람일수록 신의 눈이 위에 박혀야 하거늘. 대체 어떤 놈이 이 몸의 신의 눈을 맨 밑에 박아둔 거야!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Hina",
-                "Content": "If you ever have something on your mind, you can always try writing in to \"That's Life\" magazine's advice column. Ms. Hina always manages to come up with an encouraging and heartwarming response for all her readers. Just look at me — I used to be a lost soul, but not anymore, and it's all thanks to her. Oh, that reminds me, I managed to sign up for one of her upcoming meet-and-greets! I've been counting down the days — wish it would go faster...",
+                "Title": "하고 싶은 이야기 · 히나 아가씨",
+                "Content": "고민 있으면 《가십 월간지》의 문답 코너에 투고해 봐. 히나 씨가 마음이 따뜻해지는 답을 해줄 거야! 아… 그녀 덕분에 내 영혼은 더 이상 방황하지 않아도 돼… 참, 나 히나 씨 팬 미팅도 신청했어! 어, 시간이 왜 이렇게 느리게 가는지",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Horns",
-                "Content": "Question for ya! Do my horns look boring once you get used to them? 'Cause, uh, I was thinking of switching up the style, going for a total overhaul, you know? I'm thinking paint them in rainbow stripes and then strap a few Fireflies on for good measure! Eh, eh? I bet that would turn some heads on the streets... like \"Dude, you're rockin' those sweet rainbow horns, man!\" ...Ah, man, this is totally genius! I'm gonna round up the gang and get them working on it ASAP.",
+                "Title": "하고 싶은 이야기 · 뿔",
+                "Content": "내 머리에 있는 뿔 말이야, 오래 보면 좀 밋밋한가? 무지개색으로 칠해버리고, 반딧불이 몇 마리 잡아서 위에 묶어 두면 엄청 눈에 띄겠지! 생각만 해도 멋져! 역시 난 천재야! 바로 형제들한테 알려서 실행해야겠어!",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Wanna know the real secret to catching Onikabuto? It's all in the eyeballs. You gotta keep those bad boys squeaky clean at all times, make sure your eyesight's as sharp as a hawk. Trust me, when you're in the middle of a thunderstorm, and the rain's coming down, and the wind's blowing in your face, you gotta watch out, because Lavender Melons and Onikabuto? Well, they can really start to look the same... believe me, I know.",
+                "Title": "흥미있는 일…",
+                "Content": "귀신풍뎅이를 잡는 유일한 비결은——바로 잡기 전에 두 눈 부릅뜨고 똑똑히 보는 거야! 특히 비바람 내리고 천둥번개가 치는 날. 자칫하면 제비꽃 열매를 귀신풍뎅이로 착각할 수 있다고",
                 "Tips": []
             },
             {
-                "Title": "About Thoma",
-                "Content": "Some of the boys have been telling me that he was the star of the show at the Vision Hunt Ceremony. I'm like — are you kidding me??? How come he gets his own special ceremony!? Was the hundredth Vision supposed to be, like, stronger than the other ninety-nine, or something? Pff, nah, it can't have been that, 'cause, uh, hello! They would've chosen me if that's what they were going for.",
+                "Title": "토마에 대해…",
+                "Content": "그가 100번째 신의 눈 수안 의식의 주인공이라고 형제들이 그러던데? 응? 왜 그 사람만 따로 의식을 치른 거지? 100번째 신의 눈이 99번째보다 강하다는 말인가? 아니지! 그럼 당연히 이 몸이 100번째가 돼야지!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "Haha, I only wish I could have met my bro Ayato sooner. He really taught me something. \"You can kindle the warrior spirit in even the weakest of bugs\"... Yep, I really took that one to heart. If it weren't for those words of wisdom, I'm pretty sure I would have given up beetle fighting after losing for the 780th time... Heh, I guess sometimes it takes a warrior to understand a warrior. When we're playing trading card games or battling beetles, we're always totally on the same wavelength.",
+                "Title": "카미사토 아야토에 대해…",
+                "Content": "하하하, 나와 아야토 형님은 늦게 만난 게 한이야! 「온순한 곤충을 투지에 불타게 하는 게」 내 평생 지켜야 할 각오라는 걸 그가 상기시켜주지 않았다면, 난 780번째 패배 때 곤충 싸움을 포기했을지도 몰라…. 하, 역시 남자가 남자를 제일 잘 안다니까. 나와 그 사이엔 많은 말이 필요 없어. 카드 게임이나 곤충 싸움을 할 때면 죽이 착착 맞거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Hmph, she's always showing off her fancy fireworks and toys to the kids. Well, I'm sick of it! Nobody steals my thunder! I'm the one that's supposed to be adored by the kids! Me! That goes for you too, you're siding with me on this, okay... Huh? Whaddya mean, you're not a kid? Eh, details. If you're shorter than me, you're a kid as far as I'm concerned.",
+                "Title": "요이미야에 대해…",
+                "Content": "그 녀석, 폭죽이랑 장난감 좀 만들 줄 안다고 어린애들을 잘 달래더군… 안 돼. 전부 그 녀석이 선수 치게 둘 순 없지. 「골목대장」은 나라고! 너도 내 편에 서야 돼… 뭐? 넌 어린애가 아니라고? 훗, 나보다 작으면 다 어린애지!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "Word on the street is that he blocked the Musou no Hitotachi after you escaped from Tenshukaku. Seriously? 'Cause I mean, that is awesome! Who knows how he pulled it off. Hey, now that I think about it, he's from a fallen clan, and I'm from a fallen clan... That kinda makes us equals, haha! Yeah, so next time someone attacks you, it's my turn to block the blade!",
+                "Title": "카에데하라 카즈하에 대해…",
+                "Content": "네가 천수각에서 도망쳐 나온 후, 그가 「무상의 일태도」를 막았다면서? 멋진데! 어떻게 한 거지? 그는 몰락한 귀족이고, 난 몰락한 오니족이니… 어떤 의미에서 그는 나와 막상막하겠군. 하하하하, 그럼 다음번엔 이 몸이 막아주마!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "During the Vision Hunt Decree, the Shogun had to send her top tengu in person to get my Vision off me. Heh, means she must have found me to be quite the pain in the neck. But, y'know, she's abolished the Vision Hunt Decree now, so no hard feelings, I guess. As long as she's learned her lesson, of course. 'Cause if she pulls something like that again, this old pain in the neck will be back with a vengeance.",
+                "Title": "라이덴 쇼군에 대해…",
+                "Content": "안수령 때 그녀의 자랑스러운 텐구를 파견하면서까지 날 제압했으니, 내가 꽤 골치 아픈 존재란 거겠지? 안수령을 폐지하기로 한 걸 보면, 그렇게 막 되먹진 않았나 보군. 이번에 얻은 교훈을 잘 기억해두는 게 좋을 거야. 또 그러면 더 골치 아프게 해주겠어, 흥",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Lady with Fox Ears",
-                "Content": "I crushed that Kitsune Ramen eating contest we had. Even all that Fried Tofu couldn't stand in my way — she didn't come close to beating me! ... I was, uh, bedridden for more than a month after that, but you know what? I'd rather lie in bed a winner than walk away a loser! So... Anyway, I had the last laugh, 'cause she had to foot the bill for 32 bowls of noodles! Haha!",
+                "Title": "여우 귀 여인에 대해…",
+                "Content": "그 여우 라멘 대회는 내가 이겼다고. 안에 유부가 있었어도 그녀는 날 못 이겼을걸! 그 후로… 한 달 넘게 누워 있었지만, 적어도 난 승자의 영광을 지켰어! 대신 그녀는 라멘 서른두 그릇 값을 지불해야 하는 치욕을 감당해야 했지! 하하하하…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "You know what, yeah, she beat me during the Vision Hunt Decree. I'm not ashamed to admit it. When you lose, you admit defeat, and when you screw up, you take it on the chin, like a man! And anyway, let's not forget which one of us won't agree to a rematch — her, the tengu warrior! It's just a sumo street fight, I mean, what's she so afraid of? If she keeps snubbing me, I'm gonna have to stop calling her Kujou Tengu and start calling her Kujou Chicken! Heh, we'll see what she thinks of that.",
+                "Title": "쿠죠 사라에 대해…",
+                "Content": "안수령 땐 내가 그녀에게 졌었지. 하, 딱히 부끄러울 일은 아니야. 졌으면 당당하게 항복하고, 틀렸으면 제대로 벌을 받는 게 진정한 사나이지! 오히려 텐구인 그녀가 내 복수에 응하지 않다니. 사거리에서 스모를 했을 뿐인데, 겁먹는 게 말이 돼? 계속 내 도전을 받아들이지 않으면 쿠죠 텐구 말고 쿠죠 거북이라 부를 테다!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "About Gorou",
-                "Content": "Oh yeah, the doggy general in the resistance... Hey, I've gotta hand it to him, he may be on the small side, but he's got quite the fighting spirit. Also, he gives off this vibe that makes me feel all warm and fuzzy inside, almost as if he understands my innermost feelings... I mean, I've barely met the guy, so that's kinda weird.",
+                "Title": "고로에 대해…",
+                "Content": "오, 저항군의 강아지 대장? 몸집은 작지만 패기만큼은 최고더군. 아주 좋아! 게다가 어딘가 마음이 따뜻해지는 익숙한 느낌이 들어… 이상하다, 분명 몇 번 안 본 사이인데…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "Nobody questions my leadership in the gang, what I say goes — except when it comes to Shinobu. She's always challenging everything I say. And not only that — all the hard-earned loot I bring back and share with everyone? She goes and returns it! But also, she gets me out of jail, and out of every mess we get ourselves into, so I'll let it slide. Besides, I don't wanna get on her bad side... An angry Shinobu would make my life a nightmare.",
+                "Title": "쿠키 시노부에 대해…",
+                "Content": "아라타키파 형제들은 보통 내 뜻을 따르지만, 유독 시노부는 늘 나와 반대라니까! 이 몸이 힘들게 얻은 전리품을 하나씩 돌려놓다니… 뭐, 매번 날 감방에서 꺼내주고, 우리 대신 난장판도 여러 번 수습해줬으니, 그만 따져야지! 그녀를 화나게 하면 나도 딱히 좋을 게 좋으니까…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "All I did was give her a little pat on the head this one time when she wasn't looking, and now, she pounces to attack every time she lays eyes on me. Haha, what can I say? Tanuki are adorable! What am I supposed to do — not pat one on the head? ...Oh yeah, and that's the other thing — she beats you up for calling her a tanuki, too! What's up with that? I mean, a tanuki's what she's going for, right? Sheesh, talk about getting your fur all ruffled over nothing...",
+                "Title": "사유에 대해…",
+                "Content": "몰래 머리 좀 쓰다듬었을 뿐인데, 그 뒤로 날 볼 때마다 펄쩍 뛰면서 때리려고 하네. 하하하, 어쩔 수 없잖아. 그렇게 귀여운 라쿤을 보면 누구든 쓰담쓰담하고 싶어진다고. 아, 라쿤이라고 불러도 막 때린다니까. 왜지? 라쿤 맞는데…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Itto: I",
-                "Content": "I know what you're thinking: \"I don't see it — how did this guy get to become the boss of the Arataki Gang on the back of beetle fighting and trading card games?\" Well, you're right, those are just child's play. Wanna know the hard skills that really got me where I am? Eating ramen standing upside down, sleeping with my eyes open, playing the harmonica with my nose, and swatting houseflies with my hair. Yeah, I know. Betcha see it now, huh?",
+                "Title": "아라타키 이토에 대해 알기 · 첫 번째",
+                "Content": "내가 곤충 싸움이랑 카드 게임 밖에 할 줄 모르는데 어떻게 아라타키파 큰 형님 자리에 있을 수 있는지 궁금한 눈친데? 훗, 확실히 이런 것만 해선 남들 위에 설 수 없어. 이번 기회에 모두 설명해주지! 난 물구나무서서 라멘 먹기, 눈 뜨고 자기, 코로 하모니카 불기, 머리카락으로 파리 잡기와 같은 특기를 가지고 있어. 어때, 의혹이 좀 풀렸지?",
                 "Tips": []
             },
             {
-                "Title": "More About Itto: II",
-                "Content": "People in Inazuma have this ritual every time there's a holiday, or they move, or get sick, or whatever, where they throw beans around and chant: \"Fortune beans are falling down, send the oni out of town. Fortune in, oni out. Fortune in, oni out!\" ...Ugh, the chant gets worse every time I hear it, but the streets full of beans, with my allergies? Total disaster. I've gotta fix this, for every oni out there! We're innocent, people! Quit trying to ward us off and drive us out every time there's a minor life event!",
+                "Title": "아라타키 이토에 대해 알기 · 두 번째",
+                "Content": "이나즈마 사람들은 명절이나 이사, 그리고 아플 때마다 콩을 뿌려. 그러면서 「행운의 콩이 떨어지면, 귀신이 궤멸하네」, 「복은 안으로, 귀신은 밖으로」라고 중얼거리지…. 귀에 피가 나도록 들었어. 문제는 콩이 길바닥까지 굴러 나와서 내 알레르기가 도진다는 거야…. 젠장! 반드시 오니족의 이름을 바로 잡겠어. 우린 아무것도 안 했는데, 뭐든 요괴니 귀신이니부터 쫓을 생각이나 하고 말이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Itto: III",
-                "Content": "In a... \"attempt\"... to end human prejudice toward the oni, I had the gang use a Kamera to take a picture of me showing my softer side and stick it to the Message Board in Inazuma City. Next thing we know, some jerks have graffitied all over it! Tsk! Then, some ashigaru blockheads from the Tenryou Commission accused me of disrupting the peace, next it was the Yashiro Commission, complaining it ruined the atmosphere in the area, and finally, even the Kanjou Commission got involved — they sent some lackeys over demanding advertising tax! Ugh, they have no idea who the bad guys are here!",
+                "Title": "아라타키 이토에 대해 알기 · 세 번째",
+                "Content": "오니족에 대한 인간의 편견을 없애기 위해 한번은 형제들에게 내 부드럽고 다정한 모습을 사진기에 담아서 이나즈마성 게시판에 붙여달라고 했는데, 어떤 사람이 위에 낙서를 했더라고! 더 괘씸한 건 텐료 봉행의 아시가루 멍청이는 내가 치안에 혼란을 일으킨다고 하고, 야시로 봉행은 내가 사회 풍조를 망친다 그러고, 간조 봉행 놈들까지 와서 광고 영업세를 내라고 하더라니까… 에라이… 사리 분별 못 하는 놈들 같으니라고!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Itto: IV",
-                "Content": "In the Arataki Gang, we're proud to welcome people who've experienced adversity in their lives. Don't listen to the people who call us freaks, or weirdos. Every member of my gang is like family to me, and they all feel the same way. Whatever happens, the gang will face it together — both the highs and the lows.",
+                "Title": "아라타키 이토에 대해 알기 · 네 번째",
+                "Content": "불행한 경험을 한 사람들을 너그럽게 이해하는 거야말로 우리 아라타키파의 「자랑」이지. 남들이 이상한 사람이라고 수근거려도 내 눈엔 그들 모두 소중한 가족이야! 훗, 녀석들도 나랑 같은 생각이지. 무슨 일이 있든 아라타키파와 희로애락을 함께할 테니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Itto: V",
-                "Content": "I gotta respect the Blue Oni for sacrificing themselves so that the Crimson Oni could live on... In principle, though, I'm absolutely against it. No one should have to sacrifice their own kind for the sake of a better tomorrow, period. It's only a better tomorrow if it's a better tomorrow for everyone. We need to work together, not have everyone just focused on themselves, making their own sacrifice, trying to look cool in the process... Eh, I guess there's no changing the past, what's done is done. But from this day forward, no more sacrificing, not on my watch! You go to sacrifice yourself, I'll stand right in your way!",
+                "Title": "아라타키 이토에 대해 알기 · 다섯 번째",
+                "Content": "붉은 오니가 계속 살아갈 수 있도록 자신을 희생한 푸른 오니의 행동이 정말 존경스러워. 하지만 그들의 이념엔 절대 동의하지 않아. 더 잘 살기 위해선… 동족을 희생시키는 게 아니라 「함께」 잘 사는 게 중요하니까! 멋대로 희생해놓고… 혼자 멋진 척이라니…. 하… 과거는 돌이킬 수 없어. 하지만 이제부터 나 아라타키 이토 눈앞에서 자신을 희생하는 사람이 있으면 가만 안 둬! 내가 너희 앞을 막아설 테니까!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Rise Up, Golden Soul\""
                 ]
             },
             {
-                "Title": "Itto's Hobbies",
-                "Content": "Beetle fighting, trading card games, spinning tops, kendama, hide-and-seek, you name it, I can play it! Whaddya say, pick one and we'll have a little contest? Just make sure you're ready to get thrashed! Hahaha!",
+                "Title": "아라타키 이토의 취미…",
+                "Content": "곤충 싸움, 카드 게임, 팽이 돌리기, 죽방울 놀이, 숨바꼭질… 난 네가 아는 것과 모르는 것 모두 할 줄 알아! 어때? 뭘 겨뤄볼래? 전부 질 준비나 하시라고! 하하하하!",
                 "Tips": []
             },
             {
-                "Title": "Itto's Troubles",
-                "Content": "Granny Oni isn't an oni at all... In fact, she's the kindest human that has ever lived. She only got her nickname because she took me in. If people have got a problem with me, fine, I don't care what other people think anyway... *sigh* But I wish people wouldn't go after her because of me.",
+                "Title": "아라타키 이토의 고민…",
+                "Content": "「오니 할멈」은 오니가 아니야, 그분은 나한테 가장 잘해주는 인간이지! 날 입양해서 오니 할멈으로 불리는 것뿐이야. 난 다른 사람이 어떻게 생각하든 신경 안 써서 괜찮아… 휴, 근데 나 때문에 그분이 손가락질받는 건 싫어…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Lollipops are pretty much the best things ever. The candy tastes awesome, but also, it looks really cool just having a stick hanging out of your mouth. It gives me, like... a real punk kind of vibe. Here, you try it!",
+                "Title": "좋아하는 음식…",
+                "Content": "막대 사탕은 버릴 데가 하나도 없어. 사탕이 맛있는 건 말할 것도 없고, 막대를 입에 물면 꽤 폼나거든. 이 몸한테 자유로운 분위기를 더해준달까. 자, 너도 한번 해봐",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Uh, well I am an oni! So there's nothing I hate more than beans. Soybeans, Mung Beans, whatever, I hate 'em all. Just touching one is enough to set off my allergies, let alone eating them. We have to get people to resist this constant urge to throw beans everywhere!",
+                "Title": "싫어하는 음식…",
+                "Content": "난 오니잖아! 제일 싫어하는 건 당연히 콩이지! 황두든 녹두든 다 싫어! 먹기는커녕 몸에 닿기만 해도 알레르기가 생긴다고! 그러니까 콩 뿌리는 악습은 빨리 사라져야 돼",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Hahahahahahahaha! Mm, mm, mm! I haven't eaten somethin' this good in three whole years!",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "하하하하하하——이렇게 맛있는 요리는 3년 만이군!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Fine! I'll let you treat me to a meal today, but know that the Arataki Gang always pays its debts.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "좋아! 네가 오늘 나한테 해준 것들, 전부 기억해두겠어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hey, are you sure you ain't trying to poison me!? Ah!",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "이봐, 너… 설마… 날 독살하려고?! 으…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Today's an important day. I had to send the gang away, otherwise they'd be accusing me of favoritism. Here, take a look at this. I got you the greatest birthday gift combo ever! One top-grade Onikabuto — I'll have you know it took me three whole days and nights to catch this bad boy — one out-of-print collectible trading card that took me 300 rounds to get my hands on, and finally, a birthday song performance performed personally by yours truly! Happy Birthday to you, Happy Birthday to you, Happy Biiiirthday dear Traveler, Happy Birthday to youuuu!",
+                "Title": "생일…",
+                "Content": "오늘은 중요한 날이라 특별히 형제들을 떼어 놓고 왔어. 안 그러면 틀림없이 내가 편애 한다고 할 테니까. 자, 봐봐. 내가 널 위해 초호화 생일 선물을 준비했다고! 3일 동안 겨우 잡은 특급 귀신풍뎅이 한 마리, 300번의 대결로 얻은 절판된 카드 한 장, 그리고 이 몸이 직접 부르는 생일 축하 노래——크흠… 생일 축하합니다… 생일 축하합니다…",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Now that's what I'm talking about, baby! Woo-haha! Better look out, I'm way stronger now!",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "오오… 맞아, 바로 이거야! 힘이 더 세졌어!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Ah yeah, this is gonna do wonders for my win ratio!",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "엄청나게 강한 힘이야…. 분명 승률이 오르겠지!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Feel the power, baby! Wanna see me smash a boulder?",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "이 힘, 한 손으로 바위 깨는 건 문제도 아니겠지?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I think \"Numero Uno\" just went from nickname to reality, boom! Haha! Hey, but just because I made it to the top doesn't mean I'm gonna forget all the things you've done for me, okay? I've still got your back, anytime, anywhere.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "이제 명실상부한 아라타키 천하제일의 이토다! 네 공로는 절대 잊지 않아. 앞으론 이 몸이 널 지켜주지",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Let's roll!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "바위의 기세!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Haha! Bam!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "부숴버려!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Attaboy!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "너로 정했다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Oni, comin' through!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "오니의 왕이 행차하신다, 모두 비켜!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Who wants some of this!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "사람 잡는 오니가 왔다고!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "It's SHOWTIME!!!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "내가 공연할 차례군",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Alriiiight! New toys for the boys!",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "어디 재밌는 물건 좀 없나?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "I'm on a roll, haha!",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "역시 이 몸은 운이 좋군!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hello, free money, goodbye working for a living.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "이 정도면 사흘 동안 일 안 해도 되겠어!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Can't catch me!",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "난 못 잡을걸!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Never underestimate an oni!",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "오니족을 얕보지 마!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I'm not losing! It's all... part of the plan...",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "겨우 이 정도로 항복할 거 같아?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "It's just a scratch, I swear!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "이깟 상처, 신경 쓰지 마!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Lemme at 'em!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "내 뒤에 얌전히 있어!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Tag me in! I got this!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "아직 쓰러지지 말라고!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "See you at the... rematch...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "복수는 아직 끝나지 않았어…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "At least I'm going down... with style...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "쓰러질 때도… 폼나게…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "My boys... I've let you down...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "형제들의 기대를 저버렸군…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "You want some of this!?",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "간땡이가 부었구나!",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: II",
-                "Content": "Hah! Is that all you got!?",
+                "Title": "일반 피격 · 두 번째",
+                "Content": "힘 좀 써봐!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Okay, that one hurt!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "이봐, 힘을 너무 썼잖아!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Hey! I wasn't ready!",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "치사하게 기습이냐!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Step aside! Itto's back in town!",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "다들 길을 비켜라!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I am the MAN!",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "구세주가 왔다!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "And the crowd goes wild!!!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "까짓거, 내가 처리하지!",
                 "Tips": []
             }
         ]
@@ -483,8 +483,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Eccentric Oni",
-                "Desc": "Itto's outfit. It has an uncommon air of awesomeness about it, and the oni mask worn at the hip is quite imposing indeed — certainly enough to reduce even the naughtiest child of Hanamizaka to terrified tears.",
+                "Name": "유별난 광귀",
+                "Desc": "아라타키 이토의 코스튬. 포스 넘치는 겉옷이 눈에 띈다. 허리춤의 오니 가면은 하나미자카 최고의 말썽꾸러기도 보면 울음을 터트릴 정도로 위엄이 넘친다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -492,9 +492,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108364,
             "JD": 108293,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Arataki Itto's specialty. He insists that this is a \"heretofore unmatched dish\" hand-made by \"Arataki 'Number One Gourmet' Itto.\" Whether standing, sitting, or lying down, this'll fill your tummy in one shot and send you well on your way to becoming the second-mightiest being in the world. What a swell guy.",
+            "Name": "<b>강자의 길</b>",
+            "Eff": "선택한 캐릭터를 부활시키며 HP 최대치의 15%를 회복하고 추가로 HP를 550pt 회복한다",
+            "Desc": "아라타키 이토의 특제 요리. 이토는 「아라타키 미식의 대가 이토」가 손수 만든 「전무후무한 요리」라고 강조한다. 서서 먹든, 앉아서 먹든, 누워서 먹든, 먹기만 하면 배가 부르고, 만인을 능가하는 강자가 될 수 있다고 한다… 참으로 눈물 나게 고맙다",
             "Recipe": {
                 "110001": 3,
                 "100018": 2,

@@ -57,14 +57,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: As Water Seeks Equilibrium",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>With light flourishes, Neuvillette commands the tides to unleash a maximum of 3 attacks, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack Empowerment: Legal Evaluation</color><br>While charging up, Neuvillette will gather the power of water, forming it into a Seal of Arbitration. In this state, Neuvillette can move and change facing, and also absorb any Sourcewater Droplets in a certain AoE.<br>Every Droplet he absorbs will increase the formation speed of the Seal, and will heal Neuvillette.<br>When the charging is stopped, if the Symbol has yet to be formed, then a Charged Attack will be unleashed. If it has been formed, then a Charged Attack: Equitable Judgment will be unleashed.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina to attack opponents with a rupturing blast of water, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack: Equitable Judgment</color><br>Unleashes surging torrents, dealing continuous <color style='color:#80C0FF;'>AoE Hydro DMG</color> to all opponents in a straight-line area in front of him.<br>Equitable Judgment will not consume any Stamina and lasts 3s.<br>If Neuvillette's HP is above 50%, he will continuously lose HP while using this attack.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Neuvillette plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 清きこと水の如し",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>杖を軽く振り、波を駆使して最大3段の攻撃を行い、<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>集力 · 心証開示</color><br>重撃では集力を行い、その間ヌヴィレットは水の力を集め、徐々に審理のエンブレムを構成する。この状態の時、ヌヴィレットは移動と向きの調整ができ、一定範囲内の源水の雫を吸収する。<br>源水の雫を1個吸収するたびに、エンブレム構成の速度を早め、ヌヴィレットのHPを回復させる。<br>集力を中断した時、エンブレムが未完成の場合、重撃を行う。エンブレムが完成している場合、代わりに重撃 · 衡平な裁量を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、迸る水環で敵に猛烈な攻撃を仕掛け、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃 · 衡平な裁量</color><br>荒れ狂う洪水を放ち、前方直線範囲内にいる敵に継続的な<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br>重撃 · 衡平な裁量はスタミナを消費しない。継続時間3秒。<br>HPが50%を超えている場合、衡平な裁量を発動中、ヌヴィレットは持続的にHPを消費する。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から水元素の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "54.577%",
                                     "58.67%",
@@ -84,7 +84,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "46.246%",
                                     "49.714%",
@@ -104,7 +104,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "72.338%",
                                     "77.763%",
@@ -124,7 +124,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "136.8%",
                                     "147.06%",
@@ -144,7 +144,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -164,67 +164,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack: Equitable Judgment",
+                                "Desc": "重撃 · 衡平な裁量の継続ダメージ",
                                 "ParamLevelList": [
-                                    "7.319% Max HP",
-                                    "7.914% Max HP",
-                                    "8.51% Max HP",
-                                    "9.361% Max HP",
-                                    "9.957% Max HP",
-                                    "10.638% Max HP",
-                                    "11.574% Max HP",
-                                    "12.51% Max HP",
-                                    "13.446% Max HP",
-                                    "14.467% Max HP",
-                                    "15.488% Max HP",
-                                    "16.509% Max HP",
-                                    "17.531% Max HP",
-                                    "18.552% Max HP",
-                                    "19.573% Max HP"
+                                    "7.319%HP上限",
+                                    "7.914%HP上限",
+                                    "8.51%HP上限",
+                                    "9.361%HP上限",
+                                    "9.957%HP上限",
+                                    "10.638%HP上限",
+                                    "11.574%HP上限",
+                                    "12.51%HP上限",
+                                    "13.446%HP上限",
+                                    "14.467%HP上限",
+                                    "15.488%HP上限",
+                                    "16.509%HP上限",
+                                    "17.531%HP上限",
+                                    "18.552%HP上限",
+                                    "19.573%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "HP Restored",
+                                "Desc": "HP回復",
                                 "ParamLevelList": [
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet"
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個",
+                                    "16.0%HP上限/1個"
                                 ]
                             },
                             {
-                                "Desc": "HP Loss",
+                                "Desc": "HP消費",
                                 "ParamLevelList": [
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s"
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒",
+                                    "8.0%HP上限/0.5秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -244,7 +244,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -266,34 +266,34 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "O Tears, I Shall Repay",
-                        "Desc": "Summons a Raging Waterfall that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> to opponents in front of Neuvillette based on his Max HP. After hitting an opponent, this skill will generate 3 Sourcewater Droplets near that opponent.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, when the Raging Waterfall descends, a Spiritbreath Thorn will descend that will pierce opponents, dealing Pneuma-aligned <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><i>\"The law can restrict all manner of crimes, but it cannot extirpate evil itself.</i>",
+                        "Name": "涙よ、私は必ずや償おう",
+                        "Desc": "立ち騒ぐ瀑を降らせ、ヌヴィレットのHP上限を基に、前方の敵へ<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。敵に命中後、近くに源水の雫を3個生成する。<br><br><color style='color:#FFD780;'>アルケー：プネウマ</color><br>立ち騒ぐ瀑を降らせた後、敵を貫く霊息の棘が生成され、プネウマを帯びた<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。一定時間ごとに発動が可能。<br><br><i>「法律は諸々の悪行を抑えられるが、罪そのものを消すことはできない。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Neuvillette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
-                                    "12.864% Max HP",
-                                    "13.829% Max HP",
-                                    "14.794% Max HP",
-                                    "16.08% Max HP",
-                                    "17.045% Max HP",
-                                    "18.01% Max HP",
-                                    "19.296% Max HP",
-                                    "20.582% Max HP",
-                                    "21.869% Max HP",
-                                    "23.155% Max HP",
-                                    "24.442% Max HP",
-                                    "25.728% Max HP",
-                                    "27.336% Max HP",
-                                    "28.944% Max HP",
-                                    "30.552% Max HP"
+                                    "12.864%HP上限",
+                                    "13.829%HP上限",
+                                    "14.794%HP上限",
+                                    "16.08%HP上限",
+                                    "17.045%HP上限",
+                                    "18.01%HP上限",
+                                    "19.296%HP上限",
+                                    "20.582%HP上限",
+                                    "21.869%HP上限",
+                                    "23.155%HP上限",
+                                    "24.442%HP上限",
+                                    "25.728%HP上限",
+                                    "27.336%HP上限",
+                                    "28.944%HP上限",
+                                    "30.552%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn DMG",
+                                "Desc": "霊息の棘のダメージ",
                                 "ParamLevelList": [
                                     "20.8%",
                                     "22.36%",
@@ -313,136 +313,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn Interval",
+                                "Desc": "霊息の棘の間隔",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Sourcewater Droplet Duration",
+                                "Desc": "源水の雫の継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "O Tides, I Have Returned",
-                        "Desc": "Unleashes waves that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Neuvillette's Max HP. After a short interval, 2 waterfalls will descend and deal <color style='color:#80C0FF;'>Hydro DMG</color> in a somewhat smaller AoE, and will generate 6 Sourcewater Droplets within an area in front.<br><br><i>\"The law is only established after its publication, and above that, the laws of nature have governed all species and eras since ancient times.</i>",
+                        "Name": "海よ、私は帰ってきた",
+                        "Desc": "迸る怒涛を放ち、ヌヴィレットのHP上限を基に、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。その後、近くに瀑を2つ降らせ、小範囲に<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。前方の一定範囲内に源水の雫を6個生成する。<br><br><i>「法律は、公布されてようやく成り立つ。だがその上に、自然の法則は太古からあらゆる種族と世代を律してきたのだ。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Neuvillette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
-                                    "22.258% Max HP",
-                                    "23.927% Max HP",
-                                    "25.596% Max HP",
-                                    "27.822% Max HP",
-                                    "29.492% Max HP",
-                                    "31.161% Max HP",
-                                    "33.387% Max HP",
-                                    "35.612% Max HP",
-                                    "37.838% Max HP",
-                                    "40.064% Max HP",
-                                    "42.29% Max HP",
-                                    "44.516% Max HP",
-                                    "47.298% Max HP",
-                                    "50.08% Max HP",
-                                    "52.862% Max HP"
+                                    "22.258%HP上限",
+                                    "23.927%HP上限",
+                                    "25.596%HP上限",
+                                    "27.822%HP上限",
+                                    "29.492%HP上限",
+                                    "31.161%HP上限",
+                                    "33.387%HP上限",
+                                    "35.612%HP上限",
+                                    "37.838%HP上限",
+                                    "40.064%HP上限",
+                                    "42.29%HP上限",
+                                    "44.516%HP上限",
+                                    "47.298%HP上限",
+                                    "50.08%HP上限",
+                                    "52.862%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Waterfall DMG",
+                                "Desc": "瀑のダメージ",
                                 "ParamLevelList": [
-                                    "9.105% Max HP",
-                                    "9.788% Max HP",
-                                    "10.471% Max HP",
-                                    "11.382% Max HP",
-                                    "12.065% Max HP",
-                                    "12.748% Max HP",
-                                    "13.658% Max HP",
-                                    "14.569% Max HP",
-                                    "15.479% Max HP",
-                                    "16.39% Max HP",
-                                    "17.3% Max HP",
-                                    "18.211% Max HP",
-                                    "19.349% Max HP",
-                                    "20.487% Max HP",
-                                    "21.625% Max HP"
+                                    "9.105%HP上限",
+                                    "9.788%HP上限",
+                                    "10.471%HP上限",
+                                    "11.382%HP上限",
+                                    "12.065%HP上限",
+                                    "12.748%HP上限",
+                                    "13.658%HP上限",
+                                    "14.569%HP上限",
+                                    "15.479%HP上限",
+                                    "16.39%HP上限",
+                                    "17.3%HP上限",
+                                    "18.211%HP上限",
+                                    "19.349%HP上限",
+                                    "20.487%HP上限",
+                                    "21.625%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -466,56 +466,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Heir to the Ancient Sea's Authority",
-                        "Desc": "When a party member triggers a Vaporize, Frozen, Electro-Charged, Bloom, Hydro Swirl, or a Hydro Crystallize reaction on opponents, 1 stack of Past Draconic Glories will be granted to Neuvillette for 30s. Max 3 stacks. Past Draconic Glories causes Charged Attack: Equitable Judgment to deal 110%/125%/160% of its original DMG.<br>The stacks of Past Draconic Glories created by each kind of Elemental Reaction exist independently.",
+                        "Name": "古海継嗣の権威",
+                        "Desc": "チームにいるキャラクターが敵に蒸発、凍結、感電、開花、水元素拡散または水元素結晶反応を起こすと、ヌヴィレットに「遺龍の栄光」効果を付与する。継続時間30秒、最大3層まで重ね掛け可能。層数に応じて、重撃 · 衡平な裁量は通常の110%/125%/160%分のダメージを与えられるようになる。<br>生成された「遺龍の栄光」効果は元素反応毎にカウントされる。",
                         "Icon": "UI_Talent_S_Neuvillette_05"
                     },
                     {
-                        "Name": "Discipline of the Supreme Arbitration",
-                        "Desc": "For each 1% of Neuvillette's current HP greater than 30% of Max HP, he will gain 0.6% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>. A maximum bonus of 30% can be obtained this way.",
+                        "Name": "至高なる審理の紀律",
+                        "Desc": "現在HPが上限の30%を超えている場合、超えた分1%につき、ヌヴィレットの<color style='color:#80C0FF;'>水元素ダメージ</color>+0.6%。この効果によってアップできる水元素ダメージは最大30%までとなる。",
                         "Icon": "UI_Talent_S_Neuvillette_06"
                     },
                     {
-                        "Name": "Gather Like the Tide",
-                        "Desc": "Increases underwater Sprint SPD for your own party members by 15%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "潮波のように集いて",
+                        "Desc": "チーム内の自身のキャラクター全員が水中を素早く泳ぐ時、移動速度+15%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
                         "Icon": "UI_Talent_S_Neuvillette_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Venerable Institution",
-                        "Desc": "When Neuvillette takes the field, he will obtain 1 stack of Past Draconic Glories from the Passive Talent \"Heir to the Ancient Sea's Authority.\" You must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"<br>Additionally, his interruption resistance will be increased while using the Charged Attack Empowerment: Legal Evaluation and the Charged Attack: Equitable Judgment.",
+                        "Name": "尊栄の創定",
+                        "Desc": "ヌヴィレット登場時、固有天賦「古海継嗣の権威」による「遺龍の栄光」を1層獲得する。固有天賦「古海継嗣の権威」を解放する必要がある。<br>さらに、集力 · 心証開示と重撃 · 衡平な裁量を発動時、ヌヴィレットの中断耐性がアップする。",
                         "Icon": "UI_Talent_S_Neuvillette_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Juridical Exhortation",
-                        "Desc": "The Passive Talent \"Heir to the Ancient Sea's Authority\" will be enhanced: Each stack of Past Draconic Glories will increase the CRIT DMG of Charged Attack: Equitable Judgment by 14%. The maximum increase that can be achieved this way is 42%.<br>You must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"",
+                        "Name": "律法の懲罰",
+                        "Desc": "固有天賦「古海継嗣の権威」は以下のように強化される。「遺龍の栄光」1層につき、重撃 · 衡平な裁量の会心ダメージ+14%。この方法でアップできる会心ダメージは最大42%まで。<br>固有天賦「古海継嗣の権威」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Neuvillette_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ancient Postulation",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: As Water Seeks Equilibrium</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "旧時の擬制",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃 · 清きこと水の如し</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Neuvillette_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Crown of Commiseration",
-                        "Desc": "When Neuvillette is on the field and is healed, 1 Sourcewater Droplet will be generated. This effect can occur once every 4s.",
+                        "Name": "憐憫の玉冠",
+                        "Desc": "ヌヴィレットがフィールド上にいる、かつ治療効果を受けた時、源水の雫を1個生成する。この効果は4秒毎に最大1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Neuvillette_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Axiomatic Judgment",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>O Tides, I Have Returned</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "公義の裁定",
+                        "Desc": "<color style='color:#FFD780;'>海よ、私は帰ってきた</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Neuvillette_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Wrathful Recompense",
-                        "Desc": "When using Charged Attack: Equitable Judgment, Neuvillette can absorb nearby Sourcewater Droplets in an AoE. Each absorbed Droplet will increase the duration of Charged Attack: Equitable Judgment by 1s.<br>Additionally, when Equitable Judgment hits opponents, it will fire off 2 additional currents every 2s, each of which will deal 10% of Neuvillette's Max HP as <color style='color:#80C0FF;'>Hydro DMG</color>. DMG dealt this way will count as DMG dealt by Equitable Judgment.",
+                        "Name": "憤怒の報償",
+                        "Desc": "重撃 · 衡平な裁量を発動時、ヌヴィレットは一定範囲内の源水の雫を吸収できる。源水の雫を1個吸収するごとに、重撃 · 衡平な裁量の継続時間+1秒。<br>さらに、重撃 · 衡平な裁量が敵に命中すると、2秒毎に追加で洪水を2つ放つ。洪水は1つにつき、ヌヴィレットのHP上限10%分の<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。この方法によるダメージは、重撃 · 衡平な裁量のダメージと見なされる。",
                         "Icon": "UI_Talent_S_Neuvillette_04"
                     }
                 ]

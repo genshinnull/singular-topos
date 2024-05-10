@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "10秒ごとに、下記の効果が発動する。装備したキャラクターの元素熟知の数値が1につき、該当キャラクターの元素チャージ効率+ <color style='color:#99FFFFFF'>0.036%</color> / <color style='color:#99FFFFFF'>0.045%</color> / <color style='color:#99FFFFFF'>0.054%</color> / <color style='color:#99FFFFFF'>0.063%</color> / <color style='color:#99FFFFFF'>0.072%</color> 、アップする元素チャージ効率の30%を基準に、周囲にいるチーム内の他キャラクターの元素チャージ効率がアップする、継続時間12秒。複数の同じ武器によるこの効果は重ねることができる。キャラクターが待機中でも発動できる。"
                 ]
             }
         }

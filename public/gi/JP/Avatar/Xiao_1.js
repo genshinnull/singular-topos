@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Whirlwind Thrust",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform an upward thrust.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.<br>Xiao does not take DMG from performing Plunging Attacks.",
+                        "Name": "通常攻撃 · 微塵突進",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大6段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、斬り上げ攻撃を発動する。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。<br>魈が落下攻撃を行う時、落下ダメージを受けない。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "27.544%+27.544%",
                                     "29.422%+29.422%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "56.936%",
                                     "60.818%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "68.552%",
                                     "73.226%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "37.664%+37.664%",
                                     "40.232%+40.232%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "71.544%",
                                     "76.422%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6段ダメージ",
                                 "ParamLevelList": [
                                     "95.832%",
                                     "102.366%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "121.088%",
                                     "129.344%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Lemniscatic Wind Cycling",
-                        "Desc": "Xiao lunges forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color> to opponents in his path.<br>Can be used in mid-air.<br>Starts with 2 charges.<br><br><i>According to the legends of another land, the world will someday be crushed by two great wind wheels. Xiao's mastery over polearms is transcendent, ripping his foes apart like those legendary wind wheels.</i>",
+                        "Name": "風輪両立",
+                        "Desc": "疾速突進し、経路上の敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br>空中での発動が可能。<br>初期使用可能回数2回。<br><br><i>異郷の伝説では、世界は二つの大きな風輪によって破壊されるという。魈の槍術はすでに神の域に達し、まるで二つの風輪のように敵を切り裂く。</i>",
                         "Num": 2,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Xiao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "252.8%",
                                     "271.76%",
@@ -251,36 +251,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Bane of All Evil",
-                        "Desc": "Xiao dons the Yaksha Mask that set gods and demons trembling millennia ago.<br><br><color style='color:#FFD780;'>Yaksha's Mask</color><br> · Greatly increases Xiao's jumping ability.<br> · Increases his attack AoE and attack DMG.<br> · Converts attack DMG into <color style='color:#80FFD7;'>Anemo DMG</color>, which cannot be overridden by any other elemental infusion.<br><br>In this state, Xiao will continuously lose HP.<br>The effects of this skill end when Xiao leaves the field.<br><br><i>Donning the Mask of the Yaksha, Xiao takes the terrifying, demon-conquering form of the Vigilant Yaksha. But this great power has also brought him great suffering. Some call him \"The Bane of All Evil.\"</i>",
+                        "Name": "靖妖儺舞",
+                        "Desc": "数千年前に妖魔たちに恐れられた夜叉の儺面を見せる。<br><br><color style='color:#FFD780;'>夜叉の儺面</color><br> · 魈のジャンプ力が大幅にアップする。<br> · 攻撃範囲が広がり、与えるダメージがアップする。<br> · 攻撃ダメージは<color style='color:#80FFD7;'>風元素ダメージ</color>となり、元素付与によって他の元素に変化することはない。<br><br>この状態の魈は、HPが持続的に減少する。<br>この効果は魈が退場する時に解除される。<br><br><i>降魔の儺面を被り、邪悪を脅かせ、妖魔を滅する「護法夜叉」の姿を現す。強大な力を手に入れる分、巨大な痛みを背負う式、その名は「靖妖儺舞」。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Xiao_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Normal/Charged/Plunging Attack DMG Bonus",
+                                "Desc": "通常攻撃/重撃/落下攻撃ダメージアップ",
                                 "ParamLevelList": [
                                     "58.45%",
                                     "61.95%",
@@ -300,67 +300,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Life Drain",
+                                "Desc": "HP減少",
                                 "ParamLevelList": [
-                                    "3.0% Current HP Per Second",
-                                    "3.0% Current HP Per Second",
-                                    "3.0% Current HP Per Second",
-                                    "2.5% Current HP Per Second",
-                                    "2.5% Current HP Per Second",
-                                    "2.5% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second",
-                                    "2.0% Current HP Per Second"
+                                    "毎秒3.0%現在HP",
+                                    "毎秒3.0%現在HP",
+                                    "毎秒3.0%現在HP",
+                                    "毎秒2.5%現在HP",
+                                    "毎秒2.5%現在HP",
+                                    "毎秒2.5%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP",
+                                    "毎秒2.0%現在HP"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Conqueror of Evil: Tamer of Demons",
-                        "Desc": "While under the effects of <color style='color:#FFD780;'>Bane of All Evil</color>, all DMG dealt by Xiao increases by 5%. DMG increases by a further 5% for every 3s the ability persists.<br>The maximum DMG Bonus is 25%.",
+                        "Name": "降魔 · 平妖大聖",
+                        "Desc": "<color style='color:#FFD780;'>靖妖儺舞</color>状態の時、魈の与える全ダメージ+5%。また、スキル継続中、3秒毎に与える全ダメージが更に+5%。<br>最大25%まで。",
                         "Icon": "UI_Talent_S_Xiao_05"
                     },
                     {
-                        "Name": "Dissolution Eon: Heaven Fall",
-                        "Desc": "Using <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color> increases the DMG of subsequent uses of Lemniscatic Wind Cycling by 15%.<br>This effect lasts for 7s, and has a maximum of 3 stacks. Gaining a new stack refreshes the effect's duration.",
+                        "Name": "壊劫 · 国土砕き",
+                        "Desc": "<color style='color:#FFD780;'>風輪両立</color>発動後の7秒間、風輪両立によるダメージ+15%。<br>継続時間7秒、最大3重まで、重複で発動すると継続時間がリセットされる。",
                         "Icon": "UI_Talent_S_Xiao_06"
                     },
                     {
-                        "Name": "Transcension: Gravity Defier",
-                        "Desc": "Decreases climbing Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "神通 · 空中自在法",
+                        "Desc": "チーム内の自身のキャラクター全員が登りに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
                         "Icon": "UI_Talent_Explosion_Climb"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Dissolution Eon: Destroyer of Worlds",
-                        "Desc": "Increases <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color>'s charges by 1.",
+                        "Name": "壊劫 · 三界破壊",
+                        "Desc": "<color style='color:#FFD780;'>風輪両立</color>の使用可能回数+1。",
                         "Icon": "UI_Talent_S_Xiao_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Annihilation Eon: Blossom of Kaleidos",
-                        "Desc": "When in the party and not on the field, Xiao's Energy Recharge is increased by 25%.",
+                        "Name": "空劫 · 虚空開敷の変",
+                        "Desc": "フィールド上にいない時、魈自身の元素チャージ効率+25%。",
                         "Icon": "UI_Talent_S_Xiao_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Conqueror of Evil: Wrath Deity",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "降魔 · 憤怒の相",
+                        "Desc": "<color style='color:#FFD780;'>風輪両立</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Xiao_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Transcension: Extinction of Suffering",
-                        "Desc": "When Xiao's HP falls below 50%, he gains a 100% DEF Bonus.",
+                        "Name": "神通 · 諸苦滅尽",
+                        "Desc": "魈のHPが50%未満の時、防御力+100%。",
                         "Icon": "UI_Talent_S_Xiao_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Evolution Eon: Origin of Ignorance",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Bane of All Evil</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "成劫 · 無明増長",
+                        "Desc": "<color style='color:#FFD780;'>靖妖儺舞</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Xiao_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Conqueror of Evil: Guardian Yaksha",
-                        "Desc": "While under the effects of <color style='color:#FFD780;'>Bane of All Evil</color>, hitting at least 2 opponents with Xiao's Plunging Attack will immediately grant him 1 charge of <color style='color:#FFD780;'>Lemniscatic Wind Cycling</color>, and for the next 1s, he may use Lemniscatic Wind Cycling while ignoring its CD.",
+                        "Name": "降魔 · 護法夜叉",
+                        "Desc": "<color style='color:#FFD780;'>靖妖儺舞</color>状態の時、落下攻撃が2体以上の敵に命中すると、<color style='color:#FFD780;'>風輪両立</color>の使用可能回数+1。その後の1秒間以内は、クールタイム関係なく風輪両立を発動できる。",
                         "Icon": "UI_Talent_S_Xiao_04"
                     }
                 ]

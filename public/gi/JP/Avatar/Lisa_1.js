@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Lightning Touch",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 lightning attacks that deal <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#FFACFF;'>AoE Electro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Electro, Lisa plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FFACFF;'>AoE Electro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 指先の雷",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>雷電による最大4段の連続攻撃を行い、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から雷電の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "39.6%",
                                     "42.57%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "35.92%",
                                     "38.614%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "42.8%",
                                     "46.01%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "54.96%",
                                     "59.082%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "177.12%",
                                     "190.404%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Violet Arc",
-                        "Desc": "Channels the power of lightning to sweep bothersome matters away.<br><br><color style='color:#FFD780;'>Press</color><br>Releases a homing Lightning Orb.<br>On hit, it deals <color style='color:#FFACFF;'>Electro DMG</color> and applies a stack of the Conductive status (max 3 stacks) to opponents in a small AoE.<br><br><color style='color:#FFD780;'>Hold</color><br>After an extended casting time, calls down lightning from the heavens, dealing massive <color style='color:#FFACFF;'>Electro DMG</color> to all nearby opponents.<br>Deals great amounts of extra damage to opponents based on the number of Conductive stacks applied to them, and clears their Conductive status.<br><br><i>Electro Purple is the raiment of the Witch of Purple Rose.</i>",
+                        "Name": "蒼雷",
+                        "Desc": "雷の力で、面倒なものを全て綺麗に片付ける。<br><br><color style='color:#FFD780;'>一回押し</color><br>自動で索敵する球状の稲妻を放つ。<br>命中後、標的に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与え、狭範囲の敵に最大3重までの誘雷効果を付与する。<br><br><color style='color:#FFD780;'>長押し</color><br>短い詠唱をした後、雷を落下させ、周囲にいる全ての敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>敵が誘雷状態の場合、誘雷効果を解除し、重ねた回数をもとに追加ダメージを与える。<br><br><i>雷電の色は薔薇の魔女の色である。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Lisa_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "一回押しダメージ",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -211,27 +211,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "一回押しクールタイム",
                                 "ParamLevelList": [
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s"
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒",
+                                    "1.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Non-Conductive Hold DMG",
+                                "Desc": "誘雷なしの長押しダメージ",
                                 "ParamLevelList": [
                                     "320.0%",
                                     "344.0%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Stack 1 Conductive Hold DMG",
+                                "Desc": "誘雷1重の長押しダメージ",
                                 "ParamLevelList": [
                                     "368.0%",
                                     "395.6%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Stack 2 Conductive Hold DMG",
+                                "Desc": "誘雷2重の長押しダメージ",
                                 "ParamLevelList": [
                                     "424.0%",
                                     "455.8%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Stack 3 Conductive Hold DMG",
+                                "Desc": "誘雷3重の長押しダメージ",
                                 "ParamLevelList": [
                                     "487.2%",
                                     "523.74%",
@@ -311,36 +311,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Holding CD",
+                                "Desc": "長押しクールタイム",
                                 "ParamLevelList": [
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s"
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Lightning Rose",
-                        "Desc": "Summons a Lightning Rose that unleashes powerful lightning bolts, launching surrounding opponents and dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br>The Lightning Rose will continuously emit lightning to knock back opponents and deal <color style='color:#FFACFF;'>Electro DMG</color> throughout the ability's duration.<br><br><i>This rose is beautiful, but beware its mortal thorns.</i>",
+                        "Name": "薔薇の雷光",
+                        "Desc": "薔薇の雷光を召喚し、強い雷の力で周囲の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与え、ノックバックする。<br>継続時間中、薔薇の雷光は周囲の敵を攻撃し、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><br><i>この薔薇は美しいが、致命的な棘がある。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Lisa_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Discharge DMG",
+                                "Desc": "放電ダメージ",
                                 "ParamLevelList": [
                                     "36.56%",
                                     "39.302%",
@@ -360,47 +360,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Induced Aftershock",
-                        "Desc": "Hits by Charged Attacks apply <color style='color:#FFD780;'>Violet Arc</color>'s Conductive status to opponents.",
+                        "Name": "感電余震",
+                        "Desc": "重撃が命中した時、敵に<color style='color:#FFD780;'>蒼雷</color>の誘雷効果を付与する。",
                         "Icon": "UI_Talent_S_Lisa_05"
                     },
                     {
-                        "Name": "Static Electricity Field",
-                        "Desc": "Opponents hit by <color style='color:#FFD780;'>Lightning Rose</color> have their DEF decreased by 15% for 10s.",
+                        "Name": "静電気フィールド",
+                        "Desc": "<color style='color:#FFD780;'>薔薇の雷光</color>攻撃を受けた敵の防御力-15%。継続時間10秒。",
                         "Icon": "UI_Talent_S_Lisa_06"
                     },
                     {
-                        "Name": "General Pharmaceutics",
-                        "Desc": "When Lisa crafts a potion, she has a 20% chance to refund a portion of the crafting materials used.",
+                        "Name": "薬剤の知識",
+                        "Desc": "薬剤を合成する時、20%の確率で一部の材料が返還される。",
                         "Icon": "UI_Talent_Combine_Potion"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Infinite Circuit",
-                        "Desc": "Lisa regenerates 2 Energy for every opponent hit while holding <color style='color:#FFD780;'>Violet Arc</color>.<br>A maximum of 10 Energy can be regenerated in this manner at any one time.",
+                        "Name": "無限の電気回路",
+                        "Desc": "<color style='color:#FFD780;'>蒼雷</color>を長押しで発動した後、敵に命中する度にリサの元素エネルギーが2回復する。<br>一回で最大10まで回復可能。",
                         "Icon": "UI_Talent_S_Lisa_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Electromagnetic Field",
-                        "Desc": "Holding <color style='color:#FFD780;'>Violet Arc</color> has the following effects:<br> · Increases DEF by 25%.<br> · Increases Lisa's resistance to interruption.",
+                        "Name": "空間電位の結界",
+                        "Desc": "<color style='color:#FFD780;'>蒼雷</color>長押し時に下記の効果が付与される。<br> · 防御力+25%。<br> · リサの中断耐性をアップする。",
                         "Icon": "UI_Talent_S_Lisa_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Resonant Thunder",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lightning Rose</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "共振の雷光",
+                        "Desc": "<color style='color:#FFD780;'>薔薇の雷光</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Lisa_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Plasma Eruption",
-                        "Desc": "<color style='color:#FFD780;'>Lightning Rose</color> now unleashes 1-3 lightning bolts when it attacks.",
+                        "Name": "雨の如くプラズマ",
+                        "Desc": "<color style='color:#FFD780;'>薔薇の雷光</color>が攻撃する時、放つ稲妻が1~3本に増加する。",
                         "Icon": "UI_Talent_S_Lisa_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Electrocute",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Violet Arc</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "プラズマ落雷",
+                        "Desc": "<color style='color:#FFD780;'>蒼雷</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Lisa_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Pulsating Witch",
-                        "Desc": "When Lisa takes the field, she applies 3 stacks of <color style='color:#FFD780;'>Violet Arc</color>'s Conductive status onto nearby opponents.<br>This effect can only occur once every 5s.",
+                        "Name": "パルスの魔女",
+                        "Desc": "登場時、周囲の敵に<color style='color:#FFD780;'>蒼雷</color>の誘雷効果を3重付与する。<br>この効果は5秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Lisa_04"
                     }
                 ]

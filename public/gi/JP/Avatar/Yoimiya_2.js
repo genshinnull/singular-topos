@@ -4,480 +4,480 @@ var _AvatarFetterConfig_ = {
     "49": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Yoimiya's name is renowned throughout Hanamizaka.<br>She is the most skilled pyrotechnician in Inazuma and is known as the \"Queen of the Summer Festival.\"<br>Yoimiya, who has inherited the mantle of \"Naganohara,\" is able to give people an unparalleled experience with her ever-changing and spectacular fireworks.<br>In addition to being a craftsperson, she is also the \"heroic sister\" in the eyes of many children. No matter how big the problem is, Yoimiya always has a solution to save the day.<br>Be it the illusions of fear or the shadows of cold reality, they will all dissipate under the starlight magic of Yoimiya's fireworks.<br>The children are not the only ones she helps — as long as one is willing to talk to her about their troubles, she will lend a helping hand, and try her best to help them through the crisis.<br>Splendid fireworks, warm starlight and passionate lights all join in a swirling dance in Yoimiya's hands. Her bright smile is always able to inspire fellow travelers and light up the way for them.",
+                "Title": "キャラクター詳細",
+                "Content": "花見坂で、宵宮の名は知れ渡っている。<br>稲妻で最も腕の立つ花火職人である彼女は、「夏祭りの女王」とも呼ばれている。<br>「長野原」の衣鉢を継ぐ宵宮は花火に幻の姿を与え、人々に無類の体験を与えている。<br>職人の身分を除くと、宵宮は子供たちの「英雄のお姉ちゃん」でもある。子供たちにとって、どんなトラブルが起きようとも、宵宮姉ちゃんはそれを解決することができる。<br>想像による恐怖も、残酷な現実の陰りも、宵宮姉ちゃんが放つ魔法のような光でなくなってしまう。<br>子供だけでなく、彼女に悩み事を相談する人がいれば、彼女は全力を尽くしてその助けになろうとする。<br>絢爛たる花火、暖かな星光、それに情熱の灯火。これらすべては宵宮の手のひらで舞い踊る。そして彼女の明朗快活な笑顔は同行者を励まし、進む道を照らし続けている。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "To Inazumans, fireworks symbolize summer.<br>The various festivals that take place at fixed times feature a rotation of various events, with fireworks being the sole constant.<br>Over a century ago, the Yashiro Commission once organized a dazzling fireworks display with \"commemoration\" as the theme.<br>The fireworks then were made by the greatest pyrotechnicians in the land, and this was the origin of the Naganohara Fireworks Show.<br>In latter days, fireworks would become more common, and the Naganohara Fireworks Show would slowly become an event in which all people would participate.<br>During the Fireworks Show, everyone can light their favorite fireworks, and the owner of the Naganohara Fireworks store will pick an appropriate time to set up a most lavish performance.<br>The year Yoimiya took over, her first fiesta was already jaw-droppingly good.<br>On the night before that Fireworks Show, Kamisato Ayaka enjoined Yoimiya thusly: \"Her Excellency will be watching this fireworks display personally. As such, please add Her Excellency's emblem — the Electro Mitsudomoe — into the fireworks repertoire, if you would.\"<br>\"Haha, just wait for it!\" Yoimiya replied, agreeing with great confidence.<br>Before the show could begin, Yoimiya ran all about the city, placing thousands of launch tubes in every nook and cranny. At the festival's finale, the blazing fireworks formed a gigantic picture scroll that depicted the city of Inazuma in the skies.<br>Yet Ayaka did not find the critical emblem in any one of these fireworks, and wondered if Yoimiya had made an error in her arrangements.<br>It was only after speaking with Yoimiya that Ayaka discovered that the image of Inazuma in the skies had an \"angling\" trick added to it.<br>If viewed from the Tenshukaku, the fireworks would form a huge, clear, and orderly image of the Raiden Shogun's house-crest — with some playfully lacy decorations on the side to boot.<br>Of course, how could Yoimiya miss a beat at a fireworks performance? This way, she won the praise of both the people and the Raiden Shogun, and this feast would become a timeless classic deeply rooted in the memories of countless people.<br>With Yoimiya around, the Inazuman summer shall not lack any glorious fireworks — thus was her nickname, \"Queen of the Summer Festival,\" coined.",
+                "Title": "キャラクターストーリー1",
+                "Content": "稲妻人にとって、花火は夏の印だ。<br>定期的に開催されるそれぞれの祭りではいろんな出し物を見られるが、花火だけは永遠の定番である。<br>その故は百年前。社奉行は「記念」を題に素晴らしい花火大会を開いた。<br>当時の花火大会は名を馳せていた花火の名家に任せていたのだが、これが「長野原花火大会」の起源である。<br>その後、花火がだんだん普及してきて、「長野原花火大会」もすべての民が参加できるようになった。<br>花火大会では、誰もが気に入った花火を自分の手で打ち上げられる。そして「長野原花火大会」で最適な場面で、一番盛大な演目を披露する。<br>宵宮が店主になった年に、初めて用意した花火大会は息を呑むほどの美しさであった。<br>その花火大会が始まる前、神里綾華はこう宵宮に言い聞かせた。「大御所様も今回の花火大会をご覧になります。ですので、どうか大御所様の家紋——「雷の三つ巴」を花火に入れてください。」<br>宵宮は自信満々に答えた。「うちに任せとき！」<br>大会が始まる前に、宵宮は城内の隅々まで走り回り、花火を配置した。そして目玉として、打ち上げられた花火は長大な絵巻物となり、空に掛かる稲妻城を描いた。<br>しかし神里綾華はどの花火にも肝心の家紋を見つけることができず、宵宮の計画にずれが生じたかと考えた。<br>その後、宵宮に聞いた神里綾華は、空に掛けた城に「視角」と言う技巧が用いられていると知った。<br>天守閣から見下ろすと、満開の花火は雷電将軍の家紋となり、さらに、可愛らしく花で飾り付けられていた。<br>宵宮が花火大会でしくじるはずがないだろう？彼女は民と雷電将軍の心を同時に得た上、その祭りを大勢の人の記憶に残るものにした。<br>宵宮がいれば、稲妻の夏に咲き乱れる花火は欠けない。「夏祭りの女王」の二つ名は、これによって生まれた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Naganohara's fireworks are loved by all, and work in the shop is always in full swing. As such, people often feel that coming up to the door without important matters might hinder the work.<br>However, it's just the opposite with Yoimiya, for chatting is her other great hobby. In fact, if there's no one to talk to, she might actually find it hard to focus.<br>If chatting with the guest is her way of \"understanding their mood and way of thinking, such that the best fireworks can be crafted,\" then going with the flow and sitting down for tea and an idle chat with them after delivering the goods is how Yoimiya rewards herself. Sometimes, if that is not enough, she will make some small-talk with her neighbors on the way, give them some small trinkets, and receive a basket of small treats in return...<br>Yoimiya is always able to strike a balance between listening and speaking in such chats.<br>She doesn't repeat herself, doesn't cross boundaries, doesn't come off as indifferent or overly invested. After a talk over tea, everyone leaves in a good mood.<br>Her neighbors are all ordinary folk, and their lives are not exactly full of extraordinary things. Sometimes, the same news will be told by different people over and over, but Yoimiya does not find this upsetting.<br>What she enjoys is the process of talking to others — even if they speak of the same matter, different people will have different viewpoints.<br>After taking over the fireworks shop, Yoimiya's relationships with her neighbors became still more harmonious. Many old folks have taken her for an old acquaintance, and often invite her to their place to sit and recount the festivals of yesteryear. Middle-aged parents will ask Yoimiya to mediate the relationship between themselves and their children and will regale her with the little trivialities of daily family life. The young people treat Yoimiya as a sibling of sorts, volunteering to help her cart heavy fireworks-making materials around, hoping that Yoimiya will get off work faster and take the children out to play.<br>Yoimiya puts it this way: \"I believe in the unique power of language. There's nothing that can't be talked through somehow!\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "「長野原」の花火は人気が高く、お店は常に賑わっている。そのため、目的もなくお店を訪ねると店主に迷惑をかけてしまうと、人々は思っている。<br>しかし宵宮の性格はその真逆で、人と話すことが好きなのだ。もし仕事の際に話し相手がいないと、彼女は集中できなくなる。<br>もし店に訪れた客とじっくり話すことが「お客さんの心を理解し、最高の花火を作るため」ならば、宅配したついでに、お茶を飲みながら雑談することは、自分へのご褒美になる。それでも満足しない時は、帰り道に近所の人たちと熱く話し、お菓子をもらって帰る…<br>宵宮は人と喋る時、いつも「聞く」と「話す」の均衡を、絶妙な匙加減で保つことが出来る。<br>口数、距離感、情熱、どれもが程よいのだ。宵宮とのお茶会の後は、みんないい気分になる。<br>近所の人たちは普通の人であるため、同じ会話を繰り返すことが多いが、宵宮はそれを全く嫌わない。<br>彼女が楽しんでいるのは人と触れ合う過程だ——同じことでも、話し手が変われば、違うように聞こえるから。<br>花火屋を受け継いでから、宵宮と近所の人たちの関係はますます良くなってきた。年寄りの多くは宵宮を友人と思い、宵宮を自宅に招いて昔の祭りの話をしたりする。親の年齢の人たちは、子供との関係を円滑にしようと、宵宮に頼む。若者たちは宵宮と兄弟のように接して、花火運びを手伝ったり、共に子供たちを遊びに連れて行ったりする。<br>宵宮はこう語る。「言葉には特別な力がある、話し合って解決出来んことはない！」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Craftsmen seeking perfection are often rigorous and self-disciplined, but Yoimiya is an exception, acting freely and taking unscheduled breaks.<br>Sometimes, she even has to work late into the night when she misses her daytime work due to chatting for too long. But when the sun begins to rise, she will climb up to the heights to see the sunrise with a sense of accomplishment at having finished her work in her heart. Looking out at the hazy amber-gold clouds, Yoimiya often gains new inspiration, imagining all manners of new fireworks in her mind, even as sleep draws near...<br>Her neighbors have often found her sleeping in places like eaves, tree branches, and stopped waterwheels. Sometimes, she even falls down, before blearily watching her sweet dreams and golden stars fade away into the distance.<br>Fortunately, she has never been seriously injured in such incidents, but she has gotten a number of scrapes and cuts, and it was on that account that she learned how to deal with wounds.<br>At some other times, Yoimiya will sleep until midnight, settling all matters with gusto before heading out for a stroll.<br>Perhaps it may turn out to be an impromptu adventure, or perhaps a test of courage. If a friend is interested, she might call upon them. If she wishes to be alone, she will travel in solitude.<br>Living as she pleases gives Yoimiya a sense of freedom. As for others, they may encounter her at any time at all. She enjoys this freedom, often saying that it has made her life very interesting indeed.<br>Of course, she will restrain herself on the eve of celebrations. Mistakes shall not be made during these all-important performances — her \"official business.\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "卓越した技術を追求する職人は、厳格で自分を律する傾向にあるが、宵宮は例外だ。彼女は自由に行動し、行動に規律が全くない。<br>たまに人との雑談が長引いて、昼の仕事が終わらなかったら、徹夜でこなす。夜が明けると、仕事完了の達成感と共に高い所に登って日の出と金色の流れ雲を見る。その景色は、いつも宵宮に刺激を与えてくれる。眺めていると、様々な花火模様が新たに脳裏に浮かんでくるのだ。ただし、眠気も共にやってくる…<br>宵宮はよく、軒先や木の枝、止まった水車などで寝ているところを近所の人に発見される。たまにうっかり落ちてしまうと、楽しい夢が目の前で飛ぶ星と共に消えていく。<br>幸いなことに、これまで大きな怪我はしていない。かすり傷は結構あるが、その対処法も数を重ねるごとに覚えていった。<br>たまに、夜中まで寝て、用事を済ませた後に出かける。<br>気まぐれの冒険や、肝試しかもしれない。友達に興味があればみんなと行動し、一人でいたければそのまま外出する。<br>自由気ままな生き方の方が、宵宮は楽のようだ。いつでも、どんな時でも、彼女に邂逅する可能性がある。彼女は自由を楽しんでおり、その結果、人生もより面白くなったとよく口にしている。<br>もちろん、重要なお祭りの前は頼もしい自分に戻り、真面目に、演出という「仕事」の準備を行う。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Apart from selling fireworks, Naganohara Fireworks also sells various intricate knickknacks. This can be said to be Yoimiya's second career.<br>All manner of trinkets adorn the shelves, with some of them being exotic imports from Beidou that were modified and made into highly distinctive handicrafts, and others being practice works created during bursts of Yoimiya's explosive inspiration.<br>From the Scatterbloom Marbles that will blossom when they knock against each other, Leaping Tops that chirp like birds as they spin, the Neon Dragonfly that changes hue as it ascends into the air, and the somewhat-failed Onikabuto Chariot... All these toys are inspired by the little games that the common people play.<br>They are not only popular among the children, but are much-loved by adults as well. Even Arataki Itto, the head of the Arataki Gang, comes over to buy her specially-made knickknacks, which he then brings to go challenge the one he has declared his nemesis.<br>Yoimiya's knickknacks are not just toys. With some thought, they can be very useful in one's daily life. The most classic example of this is the Katydid Coil, which is a ring that can contain a variety of flammables and spices. When ignited and hung up in the summer, it can be used to repel mosquitoes.<br>Many people have come to ask Yoimiya for help on account of her excellent craftsmanship. And though she protests, saying, \"Hey now, this is a fireworks shop, not an everything shop. Even I can't possibly do it all,\" she will still try her best to help, even if her earnings for the whole day are only enough to buy a few snacks. She'll enjoy the whole thing, too — everyone in Hanamizaka is her friend, after all.",
+                "Title": "キャラクターストーリー4",
+                "Content": "日頃の「長野原花火屋」は、花火以外にも色々な記念品を販売している。これは宵宮の副業とも言える。<br>棚に並ぶ記念品は様々で、その一部は北斗からの舶来品で、ある程度改造され、独創的な工芸品となっている。もう一部は、宵宮がピンときた時に練習で作った物である。<br>ぶつかると花びらが咲き出す「散華ビー玉」、回ると鳥の鳴き声がする「小躍りこま」、飛ばすと色が変わる「虹とんぼ」、それと、とても成功とは言えない「オニカブトムシ戦車」…<br>これらの記念品は子供にだけではなく、多くの大人たちにも大人気である。「荒瀧派」の頭である荒瀧一斗までわざわざ記念品を買いに来て、彼の言う強敵と雌雄を決めるぐらいだ。<br>宵宮が作った記念品はおもちゃだけではない。少しの創意を加えれば、日常生活に役立てることができる。その中でも典型的なものが、各種の燃焼材と香料を入れた輪、「螽取り輪」だ。夏の夜、それに着火すると、蚊などの虫を退けてくれる。<br>宵宮の腕を見て、隣の人が手伝ってほしいと言い出す。「花火屋は万事屋ちゃうでぇ、うちもなんでも手伝うわけやない」と、宵宮は答えるものの、誠心誠意、相手の力になろうとする。例え一日苦労した報酬でおやつしか買えなかったとしても、彼女は楽しんでいるのだ。何せ、花見坂のみんなは宵宮のいいお友達だから。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "\"The rainbows become fireworks, and they my wishes know, my wishes rise into the skies, and through the night they show.\"<br>This nameless folksong has been around for a long time now. In recent years, it was misconstrued by the children to mean that as long as they brought some shiny trinkets, they could exchange them with Yoimiya for fireworks that belong just to them, and that if they lit those fireworks up, their wish will come true at some point in the future.<br>As such, the children of Hanamizaka set about searching for beautiful little trinkets with this song on their lips, before bringing them to Yoimiya, with expectation eagarly written on their faces.<br>Yoimiya was quite troubled by this at first, but after hearing how the children had interpreted that song, she accepted their requests gladly and even added her own spin to the tale: the \"rainbows\" in the song not only refer to shiny treasures persay. As long as she found them \"sufficiently shiny,\" whether they were colored rocks from the creeks or shell fragments from the beaches, she would take them and make lovely fireworks as per the agreement.<br>Indeed, if they were to bring her expensive things, she might, in turn, say that they are too ordinary, and take the child to look for the owner of those lost goods.<br>But it really did not matter if the treasures were shiny or not. The important part was the conviction the children had that \"rainbows\" could indeed be exchanged for \"fireworks.\"<br>Though some might take it for naivete, Yoimiya will give her all to protect the lovely wishes that only children can have.<br>\"The things we believed in and experienced as children become irreplaceable treasures.\"<br>The legendary picture books of Inazuma are often filled with the following images: the cute and playful Great Mujina Youkai, the majestic Shiba Warrior, the Origami Nue who appears out of nowhere...<br>Perhaps those who drew demons in such cute forms also had a similar intention to Yoimiya.<br>The children gather around Yoimiya, enjoying a gladsome time even amidst Inazuma's lockdown.<br>Yoimiya's own child-like heart and liveliness never dulls, like fireworks and stars that shimmer and shine in the night sky.",
+                "Title": "キャラクターストーリー5",
+                "Content": "「彩霞で花火を取っかえて、花火は願いを知っている。願いは夜空に昇り行き、夜空はそれを映し出す。」<br>これは昔からある名のない歌だ。ここ数年、この歌の意味を勘違いしてしまう子供たちがいる。キラキラと光った物を取ってきたら、宵宮お姉さんのところで自分だけの特製花火を交換できると信じているのだ。その花火に点火すれば、将来、願い事が叶うと言われている。<br>そのため、花見坂の子供たちはこの歌を口ずさみながら、辺りで美しいお宝を探し、宵宮お姉さんのところへ持っていこうとする。<br>宵宮も最初は戸惑ったが、子供たちの歌に対する解釈を聞いた後、その求めを受け入れ、彼女の意見を口にした——歌にある彩霞は、キラキラとしたお宝ではなく、宵宮お姉さんが「輝いている物」と認めるものにしよう。それがたとえ川にある石でも、海辺にある貝殻でも、宵宮はそれと引き換えに美しい花火を作ってくれるという。<br>もし子供たちが見つけた物が貴重な品だった場合、宵宮は逆にそれを普通の物と称し、子供たちと一緒に落とし主を探す。<br>お宝が輝いているかどうかは重要ではない。大切なのは、「彩霞」を「花火」と交換できるという子供たちの信念なのだ。<br>たとえ他人の目には幼稚に見えても、宵宮は子供たちの美しい願いを守るために出来る限り尽くす。<br>「子供の頃に信じたもんや経験したことは、大人になったらかけがえのない宝もんになる。」<br>稲妻の伝説を描いた絵本には、しばしば以下のものが登場する。悪戯好きでかわいい「袋貉」、威風凛々とした「柴犬武将」、神出鬼没な「折り紙鵺」…<br>妖怪をこのように可愛らしく、粋のある形に描いたのも、同じ考えを持っていたからかもしれない。<br>宵宮のそばにいる子供たちは、鎖国の中でも楽しい日々を送っている。<br>宵宮自身の童心と活力が、夜空に舞う花火のように、星のように、常に輝き光を放っているのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Yoimiya's Candy Box: \"Sweet Pearl\"",
-                "Content": "Every festival, Yoimiya not only tries snacks from every store, but she also collects all sorts of candies, wrapping them up with care before storing them away inside a small candy box.<br>Yoimiya's candy box is a small crimson ball that has been decorated with delicate lanyards and ornate accessories, much like the hair accessories she often wears.<br>Each time she encounters a joyous event, she will take one candy out of the box and eat it. If her friends or the children are around, she will share the sweets with them.<br>Yoimiya's neighbors often mistake her hair ornaments for the candy box, hence its erroneous nickname \"Sweet Pearl.\"<br>The speed at which the box lightens is taken as an important measure of happiness.<br>The quicker it empties, the more pleased Yoimiya is.<br>Sometimes, when things get busy, she sometimes absently uses the candy box as a hair accessory, realizing her mistake only after the day is done.<br>Still, even this error would inspire Yoimiya. From then on, she would wear them interchangeably.<br>\"Take a guess: does my hair ornament have candy in it today? Free pick of the sweets to anyone who gets it right!\"",
+                "Title": "宵宮の飴箱-「甘々宝球」",
+                "Content": "お祭りになると、宵宮はすべての屋台のお菓子を食べ、様々な飴を集めて丁寧に包装し、小さな飴箱に入れて保管する。<br>宵宮の飴箱は朱く円形で、精巧な紐と飾り物がついており、彼女が普段使っている髪飾りに似ている。<br>宵宮は嬉しい出来事があると、飴箱から飴を取り出して食べる。友達や子供がいれば、必ず彼らにも飴を分け与える。<br>近所の人はいつも宵宮の髪飾りと飴箱を間違えるため、「甘々宝球」という別名を付けた。<br>飴箱が軽くなるスピードは、宵宮の幸福度の指標となる。<br>空になるのが早ければ早いほど、宵宮は幸せなのだ。<br>たまに、忙しくなると、誤って飴箱を髪飾りとして付けてしまう。一日の仕事が終わるまで、それに気付かない場合もよくある。<br>それがきっかけとなり、それ以来、彼女はその二つを交代制で使うようになった。<br>「宵宮姉ちゃんの髪飾りに飴が入ってるか当ててみぃ。当てた人は、好きな飴を選んでええよ！」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Yoimiya is always up for a chat. It is only when the fireworks are ascending into the skies that she quiets down and just watches the lovely scenery.<br>People often say that fireworks come and go in a fleeting heartbeat, but if they are memorable enough, they will remain in bloom forever in people's hearts.<br>Those who accompanied you and the loveliness of the moment itself, will burrow deep into your mind as a beautiful memory.<br>And as you look upon the same fireworks, many years later, that same memory and the feelings that came with it will surely rise again to the forefront of your heart.<br>Is this not also \"Eternity\"?<br>The special firework formula slips that belong solely to the Naganohara family exist for precisely this purpose.<br>By incorporating goodwill and wishes into the gorgeous fireworks, ephemeral things are etched into eternity. This is the meaning of Yoimiya's line of work.<br>On one summer night following her taking over Naganohara Fireworks, Yoimiya could not sleep, and thus she continued in her research till daylight came.<br>Suddenly, she heard a tinkling sound, and a burning-red object fell into an unused launching tube.<br>At first, Yoimiya used her Vision as a sort of lighter. Fortunately, her father discovered it and explained a Vision's significance to her.<br>So, this tiny gem could grant a person astonishing and mysterious powers. And yet what else could it do other than protect the children or chase some mischievous monsters away?<br>\"Even if it could have other uses,\" Yoimiya thought, \"it may not ever need to do these things in my hands. I'm just someone who pursues happiness, a fireworks-maker who enjoys living life.\"<br>Time has flown since then, and Yoimiya has grown ever more skilled in the manipulation of \"fire,\" with her skill at making fireworks having likewise increased.<br>Sometimes, she stops to ask herself this: \"How did someone as ordinary as me receive the acknowledgment of the gods? Do the gods... enjoy fireworks, by any chance?\"",
+                "Title": "神の目",
+                "Content": "いつもは口数の多い宵宮だが、花火が空に上がる時だけは別だ。彼女にしては珍しく黙り込み、夜空に浮かぶ絶景を見上げる。<br>花火は刹那に過ぎ去り、須臾であると人々は言う。しかしそれが美しいものであれば、人の心に永遠に咲くだろう。<br>花火を共に見た人、その瞬間の美しさ、それらは感動と共に深く脳裏に焼き付き、一生の思い出となる。<br>何年も経ってから再び同じ花火を見上げた時、その感動はきっと潮のように心まで流れ込むだろう。<br>これもまた、「永遠」と呼べるのではないだろうか？<br>「長野原」家に独自の花火の配合があるのも、まさにこのためである。<br>感情と願いを花火に込め、刹那の存在を永遠に変える。宵宮が行っているのは、そういうことなのだ。<br>「長野原花火屋」を受け継いだ後に訪れた初めての夏の夜、宵宮は眠れずにいた。空が朝を象徴する灰色を現すまで、彼女は一生懸命研究をしていた。<br>突如、軽い音がした。赤く燃える物が花火の筒に忽然と落ちていた。<br>当初、宵宮はその「神の目」を着火器具として使っていた。幸いにも宵宮の父親がすぐに気付き、彼女にその物にある重要な意義を教えた。<br>小さな「神の目」は、信じられないほどの力をもたらすことができる。だが、子供たちを守り、騒ぎを起こす魔物を倒す以外に、何に使えるというのだろう？<br>宵宮は考えた。たとえ用途があっても、自分にとってはその程度の物でしかない。なぜなら、自分はただ楽しさを追求し、幸せに日々を過ごしている花火職人に過ぎないからだ。<br>それから時が経ち、宵宮も「火焔」のコントロールが上手くできるようになり、花火作りもますます熟練していった。<br>時折、彼女は自分に問う——自分のような普通の人間でも、神様に認められた。いったいなぜ？もしかして…神様も花火が好きなのだろうか…？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Time for a light show!",
+                "Title": "元素スキル · 1",
+                "Content": "花火見ぃひん？",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "The fuse is lit!",
+                "Title": "元素スキル · 2",
+                "Content": "火ぃつけるで！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Fire hazard~",
+                "Title": "元素スキル · 3",
+                "Content": "火の用心～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "A festive reprise!",
+                "Title": "元素爆発 · 1",
+                "Content": "祭りの開始や！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Goldfish of doom!",
+                "Title": "元素爆発 · 2",
+                "Content": "金魚やで！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Here come the fireworks!",
+                "Title": "元素爆発 · 3",
+                "Content": "た～まや～！",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "Up, up, and away!",
+                "Title": "風の翼を広げる · 1",
+                "Content": "飛ぶでぇ——",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Ooh! Will we find any firework materials in here?",
+                "Title": "宝箱を開ける · 1",
+                "Content": "花火の材料はあらへんかな？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "What do we have here?",
+                "Title": "宝箱を開ける · 2",
+                "Content": "中身はなんやろな～♪",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Ooh, let me open it!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "うちに開けさせてぇ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Uh-oh, uh-oh!",
+                "Title": "HP低下 · 1",
+                "Content": "あかん！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Oh, that hurt...",
+                "Title": "HP低下 · 2",
+                "Content": "みっともない…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Gotta watch it...",
+                "Title": "HP低下 · 3",
+                "Content": "しっかりせぇへんと。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "I've come to help!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "うちが援護したる！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Never fear, Yoimiya's here!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "うちがおれば心配無用や。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Burned... too... brightly...",
+                "Title": "戦闘不能 · 1",
+                "Content": "油断してもうた…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Ohh... fizzled out...",
+                "Title": "戦闘不能 · 2",
+                "Content": "遊び…すぎたかもしれへん。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "The festival... ends.",
+                "Title": "戦闘不能 · 3",
+                "Content": "祭りも…終いや。",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Lighter, please!",
+                "Title": "ダメージを受ける · 1",
+                "Content": "ちょ…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "That didn't count!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "今のなしぃ！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Are you going to hold a festival?",
+                "Title": "チーム加入 · 1",
+                "Content": "祭りでもやるん？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Let's go out and play!",
+                "Title": "チーム加入 · 2",
+                "Content": "遊びに行こかぁ～",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "More companions. Hooray!",
+                "Title": "チーム加入 · 3",
+                "Content": "お友達が増えたでぇ！",
                 "Tips": []
             },
             {
-                "Title": "Hello",
-                "Content": "Welcome to Naganohara! My name is Yoimiya — just let me know if you need anything! We have Kushikatsu, Egg Roll... Wait, no, we're not a restaurant. We make fireworks! Like these, see? Sparkling, crackling, little fireworks~",
+                "Title": "初めまして…",
+                "Content": "「長野原」へよう来てくれたな！うちは宵宮、何でも言うてや～！<br>うん？串カツの盛り合わせと玉子焼き…って、ちゃうちゃう、うちは飲食店ちゃうでぇ、花火屋やからな！そや、キラキラーっとした、パッと咲く花火のことや！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Fireworks",
-                "Content": "Fireworks are for now, but friends are forever.",
+                "Title": "世間話 · 花火",
+                "Content": "花火はパッと消えてまうけど、友情は一生もんや。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Telling Stories",
-                "Content": "If we've got nothing else to do, why don't I tell you a story?",
+                "Title": "世間話 · 暇つぶし",
+                "Content": "暇やったら、何か話したるで！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Goldfish",
-                "Content": "Have you ever kept goldfish as pets? They're very cute.",
+                "Title": "世間話 · 金魚",
+                "Content": "金魚飼ったことある？大人しゅうて、めっちゃ可愛ええんや。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Ahh, the fireworks are going to get soaked! Let's find shelter, quick! Oh, we're not going to make it!",
+                "Title": "雨の日…",
+                "Content": "ひぃ～、花火が濡れてまう！どっかに隠れな！うぅ、間に合わへん！",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Haha, watch me make a snowball... pew!",
+                "Title": "雪の日…",
+                "Content": "ははっ、雪球をギュッと、ほれ——",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, this is great! I feel so relaxed all over, I could almost float away.",
+                "Title": "晴れの日…",
+                "Content": "全身ポカポカで気持ちええわぁ～、浮いとるみたい。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "The wind's so strong—! It's blowing my voice back at me—! Hahaha...",
+                "Title": "暴風の日…",
+                "Content": "すっごい風やなぁ——声が押し戻されそうや——！",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Ah... *yawns* Good morning. The morning air is the freshest. Come on, take a few extra breaths — it'll make you smarter~",
+                "Title": "おはよう…",
+                "Content": "すぅ…はぁ——おはようさん、朝の空気は清々しくて気持ちええなぁ、深呼吸して頭もすっきりや。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Time for lunch! ... Oh my, it's an egg with a double yolk. What wonderful luck!",
+                "Title": "こんにちは…",
+                "Content": "お昼の時間やな。ええっ…今日の卵、黄身が二つやん。えへへ～、今日のうちツイてるんやない？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Now's the best time to test our fireworks out, though I'm sure they'll look good whether they explode in the sky or on the ground... Hehe, just kidding. I'll pay attention to safety.",
+                "Title": "こんばんは…",
+                "Content": "やっと花火を見るのにちょうどええ時間になったな。空でも地上でも綺麗に咲かしたるで…ははっ、冗談や！安全にはちゃーんと気ぃつけるさかい。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Question time! So, what should you do after watching fireworks all day? Hehe, the answer is... to watch them again in your dreams, of course! Good night. See you tomorrow!",
+                "Title": "おやすみ…",
+                "Content": "そもさん——！花火を見終わった後、その一日の最後には何が待っとる？ふふん、正解は——夢の中でも花火が見れる、でした～！ほな、さいなら！",
                 "Tips": []
             },
             {
-                "Title": "About Yoimiya: Family Matters",
-                "Content": "My father's hearing isn't very good. When I was young, he would always smile no matter what I said to him, and so I thought that everything I said was correct. So I kept talking, and he would keep smiling. Later, I found out that he was smiling because he couldn't hear clearly, but... as long as he's truly happy, I'll keep talking to him.",
+                "Title": "宵宮自身について · 家族",
+                "Content": "うちの父ちゃんは耳が遠くてな、昔から何を言うても笑うてばっかやった。だから、小っちゃい頃は自分の言うとることがどれも面白いんやろなと思っとった、ずーっと一人で喋り続けとったわ…実際は、よう聞こえへんから誤魔化すように笑うとっただけやのに…せやけど、父ちゃんが笑うてくれるなら、うち、これからも喋り続けるで。",
                 "Tips": []
             },
             {
-                "Title": "About Yoimiya: Talking",
-                "Content": "I don't worry about \"loose lips sinking ships.\" The emotions contained in the words people say don't lie. Misunderstandings that arise from saying things wrongly can be resolved if you just talk more, but if you say nothing, the other person won't understand what you mean, and they can't get closer to you.",
+                "Title": "宵宮自身について · 言葉",
+                "Content": "「口は災いの元」ゆうけど、心配あらへん。言葉に込もった気持ちは嘘をつかへんもん。間違ったことを言うて誤解されても、それを説明すればええんや。なんも言わんかったら、相手も理解のしようがあらへん。やないと、心も離れてまう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Rock, Paper, Scissors",
-                "Content": "Let's have a game of rock paper scissors! On my count, now — rock, paper, scissors! Woohoo, I won! I won! ... Hmm? I didn't change my choice halfway. Why would I ever do that?",
+                "Title": "いんじゃんについて…",
+                "Content": "いんじゃんほい！あいこでしょ！わーい、うちの勝ちや！やったぁ！…うん？後出しなんてしてへんよ、してへんてば。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Companionship",
-                "Content": "It actually doesn't matter what I do. What matters are the people I work with. When I'm with you, even simple things like watching the scenery or kicking a small jar about make me happy. Talking to you never gets old, after all.",
+                "Title": "一緒にいることについて…",
+                "Content": "自分一人で何かするよりも…誰かと一緒に何かやる方がええ。例えばあんたと一緒なら、風景を見ても、缶蹴りをしても、めっちゃ楽しい。きっと、あんたと話すのが飽きひんからやろな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Let me let you in on a little secret. When I first received my Vision, I used it as a flint to light fireworks and boil water, before returning home, chucking it into a storeroom, and forgetting all about it. In the end, it was my father who found it and told me that it was a precious item that I should keep safe. Haha, at least it didn't get taken back by our dear Archon.",
+                "Title": "「神の目」について…",
+                "Content": "内緒なんやけど、実はなぁ、初めて「神の目」をもろた時、火打ち石やと思うて使っとったんや。花火に火付けたり、お湯を沸かしたりしとった。それから納屋に置きっぱなしにしとったんやけど、それを父ちゃんが見つけてな、えらいもんやから大事にしい言われた。はは、神様が回収せえへんかったのが不思議や。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Lantern Rite",
-                "Content": "Did you know? A lot of the fireworks used during Liyue's Lantern Rite were purchased from our shop. I made them to order before asking Beidou to ship them to Liyue. Exports like these aren't allowed under the Sakoku Decree, but... How can there be festivals without fireworks?",
+                "Title": "シェアしたいこと · 海灯祭",
+                "Content": "知っとる？璃月の海灯祭で打ち上がる花火はな、大体がうちで作ったもんなんや。注文通り作った後、北斗の姉ちゃんが船で届けとる。今は鎖国で輸出も制限されとるけど…祭りに花火があらへんのはあかんやろ。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Cycles",
-                "Content": "\"When the last sparks of the fireworks have disappeared into the sky, they turn into rain and snow, and will fall upon the earth again, nourishing the land and nurturing humanity, so that someday they can be sent up into the sky again and display their magnificence.\" Of the many stories my father told me, this one is my favorite.",
+                "Title": "シェアしたいこと · 物語",
+                "Content": "「花火はな、空に花を咲かせ光を散らしたあと、雨や雪になって大地に帰るんや。そうやって土を潤し、人を育み、もういっぺん綺麗な花を空に咲かすんや。」父ちゃんは、よう物語を聞かせてくれるんやけど、今のがいっちゃんのお気に入りや！",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Spots of Light",
-                "Content": "Did you ever try to step on a spot of light before as a child? You know, those patches on the ground created when the sunlight passes through the leaves. I once thought that it would disappear if I stepped on it, but it would always jump onto my foot instead. I tried and tried and tried, but I never succeeded... Quite the sore loser I was, then — sitting on a rock, sighing to myself and thinking, \"Ah, so there are things in this world that can't be stepped on...\"",
+                "Title": "シェアしたいこと · 木漏れ日",
+                "Content": "あんた、小っちゃい頃に木漏れ日って踏んだことある？晴れた日に、木々の隙間から漏れてくる光で、踏んだら消えると思うたらいつも足の甲に乗っかってくんねん。せやから、なんべんもなんべんも踏むんやけど、成功した試しがあらへん…あんまりにも悔しうて、道端の岩に座って溜め息ついたことあんねん、「はぁ、この世には踏めないもんもあるんやなぁー」って。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "While squatting next to some children and watching them catch goldfish during one summer festival, I suddenly had a thought: could I make fireworks that could go off on the surface of the water? Thus, the \"Goldfish Fireworks\" were born! They can swim here and there, emit multi-colored lights, and they can even spit bubbles! I never thought that it would actually work, but I guess wonders never cease.",
+                "Title": "興味のあること…",
+                "Content": "ある夏祭りで、金魚すくいをしとる子供を横から見とったらふと思いついたんや、水に浮かぶ花火を作れへんかなーって。ほんで誕生したのが「金魚花火」や！水面を泳いだり、七色に光ったり、泡をぶくぶく吐いたりする、不思議やろ！うちもほんまに成功すると思ってへんかったから、世の中ってやっぱ不思議やなぁ～。",
                 "Tips": []
             },
             {
-                "Title": "About Beidou",
-                "Content": "Beidou's been helping me ship my fireworks out ever since Inazuma was locked down. I prepared a huge boat-shaped firework just to surprise her — and when the Crux Fleet was about to leave, this firework went whoosh! Right in front of their eyes, straight into the sky. The sailors got such a huge fright — they thought one of their ships had somehow flown off! But Beidou liked that trick very much, saying that it was exactly what a pleasant surprise should be — very pleasant, and a surprise.",
+                "Title": "北斗について…",
+                "Content": "稲妻が鎖国してからは、北斗姉ちゃんにずっと花火の運搬を頼んできたんや。で、そのお礼に船の形をしたおっきい花火を用意してビックリさせたろ思うて。「南十字武装船隊」が港を離れる時に、船員たちの目の前でその花火を打ち上げたんや。ほならみんな、船隊の船が飛んでったってびっくりしとったよ、あははっ！せやけど、北斗姉ちゃんはめっちゃ喜んどったで、贈りもんはこうでなくちゃって言うとった、へへへ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Fireworks are probably the furthest thing from the \"eternity\" that the Shogun pursues. She probably feels that their transient glory has no practical purpose in Inazuma. *sigh* It's probably something that one who has \"eternity\" in their grasp will find hard to comprehend. It is precisely because we mortals are like fleeting shadows that we need to treasure such flickers of beauty.",
+                "Title": "雷電将軍について…",
+                "Content": "花火は将軍様が求める「永遠」から、いっちゃんかけ離れとるもんや。将軍様は刹那の光なんか稲妻になんの価値もないと思うとるはず。はぁ、「永遠」を握る者には分からへんのやろな。「刹那を生きる人」やからこそ、その刹那の甘美を胸に刻み込もうとしとることに。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka: Seriousness",
-                "Content": "We cooperate a lot due to work. Unlike people in the other two Commissions, she always lets me finish speaking and answers me seriously without showing any impatience. I'd say that the word \"ladylike\" was practically made just for her.",
+                "Title": "神里綾華について · 丁寧さ",
+                "Content": "仕事の関係で、彼女とはよう協力することがあるんや。他の奉行とちごうて、ちゃんとうちの話を最後まで聞いてくれるし、丁寧に答えてくれる、しかも嫌味も言わへん。「おしとやか」っちゅう言葉は、まさに彼女のためにあるんやろな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka: Baths",
-                "Content": "We once discussed matters concerning the summer festival deep into the night. We were both really tired, and I invited her to go take a bath. But when she heard that it involved many people bathing in the same pool, she went red in an instant! That was when I first learned that noble ladies can't use public baths.",
+                "Title": "神里綾華について · 銭湯",
+                "Content": "昔、夏祭りの件で遅くまで相談したことがあったんやけど、くたくたに疲れてもうたから銭湯に誘ったんや…せやけど彼女、「銭湯」が大勢で入る風呂やと知った瞬間、顔を真っ赤にしてもうて。うーん、ええとこのお嬢さんは銭湯に入れへんってことを知るきっかけになったわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Thoma",
-                "Content": "He's quite the talker and has reasons behind every word that he says. Sometimes, it might seem like there's no connection, but as he goes on, everything will eventually dovetail nicely towards a single purpose. It's... quite different from how I do things. I ask him for help whenever I encounter a matter I can't settle.",
+                "Title": "トーマについて…",
+                "Content": "とにかく口達者なヤツや、あの口から出てくる言葉には必ず何らかの考えが込められとる。一見繋がりのなさそうな言葉でも、最後は上手いこと誘導されてまう。うーん…うちとは正反対の性格やさかい、困った時は彼に助けを求めることにするわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Ayaka once asked me during a ritual at the shrine if I could prepare some fireworks for the Lady Guuji's leisure. I thought to myself, \"isn't the Lady Guuji supposed to sit inside the shrine throughout the ritual?\" So I watched her the whole time during the ritual, wondering how she'd like to release fireworks. I waited, and I waited, and then Ayaka came over at length to tell me that the Lady Guuji was most pleased. I mean, what? She'd already released the fireworks? Was the person sitting inside the shrine not her, then?",
+                "Title": "八重神子について…",
+                "Content": "いつやったか神社の祭りで、宮司様のために手持ち花火を用意してくれって綾華ちゃんに頼まれたことがあったんや…せやけど、宮司様って祭りに出席するさかい、神社の境内に座りっきりやろ？宮司様がどうやって花火で遊ぶのか気になって、祭り中ずっと観察しとったんや。ほなら綾華ちゃんがうちのとこにきて、「宮司様、とても満足されておりました」って言うて…えっ？もう花火で遊んだん？ってなって…もしかして、うちが見とったのは宮司様やあらへんかったのかな？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto: Duels",
-                "Content": "Oh, he may look scary, but he is very popular with the children. However, he can be very competitive. Every time we play with the children, it always turns into a showdown between him and me. For example, we'd drink a bowl of ramen soup in one go, or try to eat sour plums without making any faces. The children will cheer us both on and try to guess the winner. And when that happens... well, then I can't let him beat me, right?",
+                "Title": "荒瀧一斗について · 勝負",
+                "Content": "ああ、あの人なぁ。ああ見えて、子供にけっこう人気なんや。せやけど負けず嫌いやさかい、子供の遊びに付きおうてる内にいつの間にか勝負しとるんや。ラーメンのスープの一気飲み勝負とか、表情を変えんとどっちが梅干しを食えるかとか、ほんで他の子供たちは横でどっちが勝つか予想したり、応援したりする。やれやれうちも負けてられへんな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto: Arataki's Gang",
-                "Content": "Arataki's gang? Huh!? So he isn't just someone with too much free time on his hands?",
+                "Title": "荒瀧一斗について · 荒瀧派",
+                "Content": "「荒瀧派」？えぇぇっ！？ただの無職やあらへんの？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "People with no worries like myself speak plainly, while those with many cares often speak of ancient poetry or the scenery. They talk of flowers and birds, wind and moon, but never about the reality that confronts them. He's got quite the tale to tell, I'm sure.",
+                "Title": "楓原万葉について…",
+                "Content": "うちって考えなしやさかい、思うたことをすぐ口に出してしまうんや。逆に思慮深い人は自分の事を語らずに、昔の詩とか、道沿いの景色のことしか言わへん。花鳥風月は語れても、目の前の現実については口をつぐむ。あいつもきっと過去に何かあったんやろなぁ、うんうん、よう分かるでぇ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Due to public safety and fire hazard-related concerns, I often get whisked off to the Tenryou Commission's place for a lecture. Kujou Sara's probably the most reasonable of the bunch. At least she'll hear me out before passing any judgment. If I'm in the right, she'll acknowledge my perspective, and if I'm wrong... Hehe, then I'll get Thoma to come and help me apologize to her!",
+                "Title": "九条裟羅について…",
+                "Content": "治安と消防関連で天領奉行にはよう通うんやけど、あっこの人達の中でも九条裟羅はいっちゃん筋が通っとるっちゅうか、少なくとも何も分からへん状況からうちのことを頭ごなしに否定せえへん。うちが正しかったら、彼女も素直にうちを認めてくれる。ほんでうちが間違っとったら…はは、トーマに頼んで詫びを入れるしかあらへん！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Let me know if you see her, alright? I'd really love to take her to one of the festivals and introduce her to lots of new friends. She always looks a little down, but if she meets some people she can hang out with, maybe she'll slowly pick herself up again!",
+                "Title": "早柚について…",
+                "Content": "あの子におうたら、うちに教えてくれへん？祭りに連れていきたいんや、それにお友達もぎょうさん紹介したろ思うて。いっつも気怠そうにしとるさかい、一緒に遊ぶ友達がおったら元気になるんちゃうかな？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Wait, you said there was a kid in Mondstadt who was good at making bombs?... Now, they aren't much different from fireworks. In other words, she might be a genius... Ohh, I'd love to meet her. *sigh* But isn't it dangerous to let children play with explosives? Don't the people of Mondstadt worry about that?",
+                "Title": "クレーについて…",
+                "Content": "モンドに爆弾作りの得意な子がおるんやて！？爆弾も花火も似たようなもんやし、花火作りも天才かもしれへんな。一度会うてみたいもんやわ。あっ、せやけど…子供に爆弾は危険やあらへん？モンドの人はなんも言わへんの？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "The courier from Komaniya Express? She's super reliable and really quick on her feet! Ingredients used in coloring the fireworks always run out quickly, but she always delivers a new batch right when I need them! I gave her a firework once as a thank-you gift, but she was too scared to light it, saying that she got spooked once by the sound of fireworks. Hehe, so I told her to find a nice viewing spot far away and set it off for her.",
+                "Title": "綺良々について…",
+                "Content": "「狛荷屋」の配達員のことか？あの子はな、ずいぶんと手先が器用なんや。実は花火作りっちゅうんは、色を決める材料が一種類か二種類ぐらいあるんやけど、それの消耗はごっつ激しくってなぁ。そないな時はいつも、あの子がすぐに補充してくれるから、めっちゃ助かっとるねん。前に感謝の気持ちとして花火を一個贈ったんやけど、花火に驚かされた経験があるらしうて、どうしても火をつけたがらんかったんや。ふふ、せやから、あの子には遠くのほうから、うちが上げた花火を見てもらうしかあらへんな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yoimiya: I",
-                "Content": "You wanna hear a story? Alright, alright. Sit here, and I shall tell you the story I'm most proud of — the story of the Naganohara family! You'll rarely ever hear me talk about something this serious, you know?",
+                "Title": "宵宮を知る · 1",
+                "Content": "うちの物語が聞きたいって？ええよ、こっち座りぃ、自慢の「長野原」家の話をしたるで！めったに聞かれへん真面目な話やからなぁ。",
                 "Tips": []
             },
             {
-                "Title": "More About Yoimiya: II",
-                "Content": "Our family has a long tradition in which we will give every client who orders customized fireworks a note. Its contents can only be understood by our family, and it records the specific formula of the fireworks that were ordered. Whether ten years or a hundred years pass, our family can make exactly the same fireworks as they did in the past so long as the client brings us that note.",
+                "Title": "宵宮を知る · 2",
+                "Content": "うちの家では代々、花火を注文したお客さん一人一人に短冊を渡しとるんや。短冊には長野原家の者しか読まれへん花火の作り方が載っとって、十年経っても百年経っても、お客さんが短冊を持ってくれば、当時とおんなじ花火を作れるようになっとる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yoimiya: III",
-                "Content": "The loveliest fireworks go along with the most wondrous moments. Tiny little emotions that can easily slip away are captured within these fireworks and passed down in a different form. The notes we give our clients are like a key that awaits those who wish to open a gate to commemorate the past. We at Naganohara are the keepers of that gate.",
+                "Title": "宵宮を知る · 3",
+                "Content": "最高の花火に最高の瞬間、移ろいやすい一瞬の気持ちが花火へと収まり、違うた形で受け継がれてく。短冊は、過去を振り返りたい人の門を開けるための鍵。せやから「長野原」の花火職人の仕事は、みんなの門を開く手助けをすることなんや。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yoimiya: IV",
-                "Content": "Every moment of the summer festival is a moving tale. Those who meet under the light of fireworks grow up, mature, and grow old. When they set off the same fireworks as they did in the beginning, the skies reflect that same image from years ago... Fireworks are not eternal, but I believe that the wonderful emotions behind them should walk alongside Inazuma into eternity.",
+                "Title": "宵宮を知る · 4",
+                "Content": "夏祭りでは時折り感動的な物語が生まれるんや。花火の下で知りおうた人たちが成長して、ほんで年を取って老いていく。彼らがかつての花火を打ち上げた時、空を照らすんは在りし日の姿…花火は永遠にはなれへんけど、花火に秘められた素晴らしい想いは稲妻と共に永遠を歩むべきなんや。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Yoimiya: V",
-                "Content": "I shan't tell the final tale, I think. Instead, let's watch the fireworks together in silence. You can record the beautiful scenery and all the things you wanna say down. Not that this is the end, of course. On the contrary, I believe that our story is only just beginning.",
+                "Title": "宵宮を知る · 5",
+                "Content": "最後の物語は…いや、やめとくわ、今はあんたと静かに花火を見てたい。今宵の絶景と、あんたが話してくれた言葉を全部書き留めたい。ああ、誤解せえへんで、もう終いっちゅう意味やあらへん。…うちとあんたの「物語」を、ここから書き始めるっちゅう意味や。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Yoimiya's Hobbies: Playing",
-                "Content": "Fireworks! Wait, that doesn't count? Well then, let me think. Um... This one's a toughie. I like to chat with the neighbors, I like going to summer festivals with the children, swimming, picking wild fruits... Oh, I can't decide which I like most... Wait, I've got it! I love playing with everyone!",
+                "Title": "宵宮の趣味 · 遊ぶ",
+                "Content": "花火や！なんや、あかんの？せやなぁ…難しい質問や、お隣さんとお喋りするのも好きやし、子供たちと夏祭りにいくのも好きやし、泳ぐのも、山で果物を採るのも好きや。ああっ、一つに決められへん…あっ、そや！趣味はみんなと遊ぶことや！",
                 "Tips": []
             },
             {
-                "Title": "Yoimiya's Hobbies: Copycat",
-                "Content": "*Blubbering noises* Hah! I'm copying the sound that Paimon makes while disappearing!",
+                "Title": "宵宮の趣味 · モノマネ",
+                "Content": "くるんっ！ん？なんや、今パイモンちゃんが消える時のマネをしとるんや！",
                 "Tips": []
             },
             {
-                "Title": "Yoimiya's Troubles",
-                "Content": "The novel that I've been reading for a while finally reached its end. But the heroine lost her memory, and the planned wedding fell through... That's so... sad...",
+                "Title": "宵宮の悩み…",
+                "Content": "長いこと読んどった連載小説がとうとう完結したんやけど、ヒロインが記憶喪失になって、挙げるはずやった婚礼もなしになってもうた…悲しい、なんちゅうことや…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I prefer snacks to entrees. I always go from stall to stall during festivals, eating as I go. By the way, are you any good at making snacks? I'll trade the dango I made with you. Here, have the big ones!",
+                "Title": "好きな食べ物…",
+                "Content": "うちは主食よりも菓子の方が好きや。祭りの時に屋台を一つずつ回って、お腹いーっぱいになるまで食べるんや。ところで、あんたって菓子を作れたりせえへん？うちが作った団子と交換しいひん？おっきいのを取ってええから。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Ugh... Milk never fails to start some real fireworks in my stomach — crackle, kaboom! Y'know what I mean? But I can handle dishes and snacks made with milk for some reason, hmm. Maybe the little Seelie in my stomach is just pickier than most.",
+                "Title": "嫌いな食べ物…",
+                "Content": "牛乳や。飲んだらお腹が花火大会みたいにドンッドンッ！ってなってまうんや。せやけど、牛乳が入った料理とか菓子はぜんぜん平気でな、何なんやろな…お腹の仙霊さん、好き嫌いが激しいんやろか？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Wow, you've got a real knack for making tasty treats! You should totally set up a stall at a festival some time, oh it'd be a hit for sure!",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "わぁ、あんた甘味を作るんが上手いんやな！祭りの屋台で出したら、絶対いっちゃん人気でると思うで！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Good food really perks you up, and puts you in the mood to share some stories. Ooh, actually I got a good one, you've gotta hear this one...!",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "うまいもん食べたら、元気が出るもんや。そんで元気が出たら、次は物語を語りとうなる。ほな、ええ物語、選んどくな！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Urgh, it feels like there's a Specter swirling around in my stomach... That can't be ideal.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "んん？なんや、お腹でフライムがはしゃいどるみたいやな…さすがに、それはないと思うんやけど…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Birthdays are never occasions for yourself alone. Those who send you cakes, light candles, applaud, and cheer... They are all truly thankful that you were born into this world. That's why it must be a lively occasion, so that everyone can get their chance to thank you! Well then — happy birthday! Are you ready? I'm about to ignite the fireworks!",
+                "Title": "誕生日…",
+                "Content": "誕生日を楽しむんはあんただけやあらへんで、ケーキを贈る人、蠟燭に火つける人、祝ってくれる人、あんたが生まれたことをみんな感謝しとる。せやから、騒がしい方がええ。みんなに祝ってもらうんや！さあ、おめでとうさん！準備はええか？でっかい花火、打ち上げるでぇー！",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "The higher they fly, the louder the explosion!",
+                "Title": "突破した感想 · 起",
+                "Content": "もっと高く、もっと響きぃ！",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Hehehe, let me give this \"shooting fireworks straight into the skies with a bow\" business a shot!",
+                "Title": "突破した感想 · 承",
+                "Content": "ふっふ～ん！弓矢で花火を打ち上げるのもありやな！",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "With all these combat skills I've learned from you, I should just become an adventurer on the side — apart from my day job making fireworks... Or... should I just become a hero instead?",
+                "Title": "突破した感想 · 転",
+                "Content": "せっかくあんたから戦い方を学んだし、いっそのこと花火職人だけやなく、日雇い冒険者でもやろかな…「英雄」もええかもしれへんな？",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "\"Never fear, Yoimiya is here! Evil begone! Justice prevails!\"<br>Think this is a good way to introduce the powers you've taught me to the children? Isn't it cool? Hehe! Hey, tell me if anyone picks on you, too. I'll stick up for you!",
+                "Title": "突破した感想 · 結",
+                "Content": "「『英雄』——宵宮姉さん参上！悪霊退散！正義必勝！」<br>この台詞を言うたあと、あんたから教わった力を子供たちに紹介するのはどうや？かっこええんとちゃう？あははっ、あんたも遠慮せんと、いじめられたらこの宵宮姉さんに言うんやで！",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
@@ -491,8 +491,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Goldfish Firecracker",
-                "Desc": "Yoimiya's outfit. A patchwork of memories from festivals over the years.",
+                "Name": "金魚花火",
+                "Desc": "宵宮の衣装。これまでのお祭りで手に入れた記念品を縫い付けたカジュアルな服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -500,9 +500,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108302,
             "JD": 108254,
-            "Name": "<b></b>",
-            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
-            "Desc": "Yoimiya's specialty. Watching the fireworks, your hands full of the snacks Yoimiya's given you, her carefree, child-like laughter in your ear as the pyrotechnics burst overhead... Amid this unique symphony of sounds, the plump goldfish in your hand almost looks like it might start swimming at any moment...",
+            "Name": "<b>夏祭りの游魚</b>",
+            "Eff": "選択したキャラのHP上限の40%を回復し、さらにHPを2350回復する。",
+            "Desc": "宵宮のオリジナル料理。花火を見ている時に宵宮から貰った菓子。彼女の無邪気な子供のような笑い声と、ドンドンと打ち上がる花火の音が重なる。独特な響きの中で、手の中のふっくらとした金魚が今にも泳ぎ出しそうな雰囲気を醸し出している。",
             "Recipe": {
                 "100078": 2,
                 "100015": 2,
@@ -511,8 +511,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Even momentary sparks can leave beautiful, unquenchable flames in the hearts of those who watch the night sky.",
+            "Name": "<b>宵宮·琉金の花火</b>",
+            "Desc": "名刺の飾り紋。<br>たとえ一瞬の花火であっても、闇夜を見上げる人の心に永遠なる美しい輝きを残すことが出来る。",
             "Pic": "UI_NameCardPic_Yoimiya_P"
         }
     }

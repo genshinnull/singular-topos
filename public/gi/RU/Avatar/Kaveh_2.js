@@ -4,439 +4,439 @@ var _AvatarFetterConfig_ = {
     "81": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "In a land brimming with as much talent as Sumeru, one is practically spoiled for choice when it comes to designers. But when one speaks of architects, few are those who will not subconsciously think of \"Kaveh.\"<br>The Kshahrewar graduate was once named the greatest architect in several decades and is known as the Light of Kshahrewar. Kaveh himself, however, is unfortunately unmoved by this title.<br>Such lovely names and titles are, to him, acknowledgment and shackles both. For example, Kaveh's insolvency remains a matter of shame for him to this day. A person with little to no standing could just admit to such a thing, but a famous architect cannot. In fact, such undue candor might result in a crisis of reputation for him. So, Kaveh cannot but avoid this topic to save face, and be forced to masquerade as a man living in leisure.<br>Thanks to his abilities as a designer and his astounding aesthetic attainments, people believe in his talent, and thus, in his facade also.<br>After all, what could possibly trouble Kaveh, architect extraordinaire?",
+                "Title": "О персонаже",
+                "Content": "Земля Сумеру неистощима талантами, здесь живёт целая плеяда известных дизайнеров. Но когда речь заходит об архитекторах, люди первым делом вспоминают имя Кавеха. Выпускник Кшахревара, он считается лучшим архитектором последних десятилетий. Его называют Светочем Кшахревара. Однако сам Кавех не воспринимает похвалы всерьёз. Безусловно, слава и известность означают признание, но подчас они становятся для человека тяжёлым бременем. Известность вынуждает Кавеха вдвойне стыдиться своего банкротства. Обычному человеку ничего не стоит признаться, что он на мели, другое дело - когда ты знаменитый архитектор: подобные признания могут попросту испортить твою репутацию. Поэтому Кавех избегает разговоров о своём финансовом положении и делает вид, что его жизнь прекрасна и беззаботна. К счастью, люди этому верят, ведь он выдающийся архитектор с уникальным чувством прекрасного. Разве может быть, чтобы великий Кавех страдал от каких-то житейских неурядиц?",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Up till today, one can hear Kshahrewar students discuss and speculate about their alumnus Kaveh at the Palace of Alcazarzaray and various parts of the Akademiya. In the hearts of his Darshan-mates, Kaveh is a genius nigh-unparalleled in the last few decades and an architect of great fame. Kaveh has, by his outstanding works, engraved his name into the history of the Akademiya. If you are to meet Kshahrewar students, it wouldn't hurt to listen to them extol his achievements: Single-handedly designing the Palace of Alcazarzaray, renovating the landmark lighthouse of Port Ormos, modifying the port's elevators and cargo-handling structures, his pioneering role in the spatial optimization of the peripheral areas surrounding forests and valleys... The list goes on.<br>Clad in these achievements, Kaveh has become more than a simple name, but a synonym for achievement in the field of design. Many wish they could have a resume like his: brilliantly talented in school, invited to work in various major construction agencies after graduation, and leaving after several years to do work under his own name.<br>All outsider readings of his life stop here, and almost none know of the hidden truth behind the stories — the truth that Kaveh himself is trying to hide. It is true, of course, that he is an exceptional designer. It is a shame, then, this has not allowed him to live the perfect life that others think he does.<br>He would summarize his past experiences in this way: Misunderstandings are troublesome but inevitable. All people are vulnerable to momentary lapses in judgment and to the influence of rigid labels. For example, their first reaction to \"designer\" is the fantasy of someone who earns Mora with a flick of their fingers, who becomes famous with but a few strokes of a pen. And when people think about \"the arts,\" the first thing that emerges is the bizarre, unfounded image of some lackadaisical, self-centered soul who swings between bouts of gloom and mania, and who is all too fond of bossing others about.<br>Kaveh does not fit any such imaginative fantasies. He cannot complete his designs in a single stroke, instead approaching every job earnestly. He dresses like a successful person, but in truth, he does not judge the merit of a project by the remuneration alone. He is principled beyond most other people in Sumeru, believing that \"art\" is the wellspring of a life in design, and yet does not forsake humanistic purpose or practicality in the process. Indeed, he is willing to make some compromises for these two things. Sometimes, he compromises on rest time, other times it is the ornamentation and trappings of the project... and sometimes it is his own pay.<br>After many years, he finally succeeded. The Palace of Alcazarzaray was completed, and he returned to Sumeru in glory. His colleagues had naught but praise for the fabled palace atop a large tree, stunned as they were by its designer's astounding imagination. They gorged themselves upon the way in which the structure united architectural function and human narrative into its elegant design values, resulting in luxurious craftsmanship that yet exists as a testament to precision and elegance, rewriting the atmosphere of the surrounding mountainous space with its very presence. No one would say that the Palace of Alcazarzaray was any less than an exceedingly successful experiment.<br>Those colleagues, however, were blissfully unaware of how Kaveh went bankrupt over this project due to a mix of personal principle, the vagaries of life, and other problems layered atop one another. After all, the truth — much like the troubled gestation of this success — has remained well-hidden thanks to Kaveh's efforts.",
+                "Title": "История персонажа 1",
+                "Content": "Даже сегодня возле дворца Алькасар-сарай или в стенах Академии можно услышать, как студенты Кшахревара обсуждают Кавеха, своего знаменитого предшественника. Для них он гений, выдающийся архитектор, которому не было равных на протяжении всех последних десятилетий. Невероятное мастерство позволило Кавеху вписать своё имя в анналы Академии. При встрече со студентами из Кшахревара вам наверняка придётся выслушать, как сильно они восхищаются достижениями своего предшественника: чего стоит один дворец Алькасар-сарай, построенный по его проекту. А реставрация культового маяка в Порт-Ормосе, а реконструкция системы транспортных и подъёмных устройств в том же Порт-Ормосе! А ещё он первым предложил метод экологической оптимизации пространства! Все эти достижения сделали имя Кавеха нарицательным при определении успеха на архитектурном поприще. Многие коллеги мечтают о такой карьере: блестящий студент, которого сразу после выпуска пригласили работать в престижное архитектурное бюро, а через несколько лет он основал своё собственное дело. На этом все рассказы непосвящённых обычно заканчиваются: никто не знает правды, которую сам Кавех всеми силами старается скрыть. Он талантлив, этого не отнять, но вот жизнь Кавеха, к сожалению, далека от идеала, который представляют себе непосвящённые. Резюмируя свой прошлый опыт, Кавех сказал бы так: недоразумения досадны, но неизбежны. Люди иногда оказываются в плену стереотипов. Например, они представляют, что архитекторы загребают мору лопатой и становятся знаменитыми, сделав пару росчерков пера на бумаге. В глазах людей любой художник - ленивый, эгоцентричный, вспыльчивый и импульсивный человек, который любит покомандовать другими. Кавех не подходит под это описание. Его проекты отнимают много времени и усилий, и он очень серьёзно относится к работе. Он одевается элегантно и изысканно, но не судит о достоинстве проекта только по размеру вознаграждения. Его профессиональные принципы намного твёрже, чем у большинства жителей Сумеру, он считает архитектуру производным от искусства, но не позволяет себе жертвовать удобством и практичностью в угоду эстетике. Чтобы проект сочетал в себе красоту и функциональность, Кавех готов пойти на некоторые жертвы... Иногда он жертвует лишним декором, иногда - своими выходными, а иногда... даже вознаграждением. Долгие годы упорного труда привели его к успеху. Дворец Алькасар-сарай был завершён, и Кавех вернулся в Сумеру, увенчанный славой. Его коллеги без умолку хвалили легендарный дворец на вершине большого дерева, поражаясь необыкновенной фантазией его создателя. Они восхищались сочетанием функциональности и нарратива, точности в деталях и совершенства линий, благодаря которому дворец буквально преобразил горы, среди которых был построен. Никто не посмел сказать, что Алькасар-сарай был просто успешной авантюрой Кавеха. И никто не знал, что излишняя принципиальность в сочетании с чередой неудач на проекте привела Кавеха к банкротству. Правда скрыта от людей так же надёжно, как усилия, которые помогли Кавеху добиться успеха.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Kaveh was born into a classic scholarly family in Sumeru. His father was from the Rtawahist Darshan and once worked at the Akademiya, while his mother had graduated from Kshahrewar, and much as he would become later in life, she too was a famous architect. Influenced by them, Kaveh was interested in architectural design from a young age. They would sit in the living room as he sat at home playing with the block puzzles they had bought for him.<br>Theirs was a house in which words were not necessary, and Kaveh would gain his understanding of \"home\" from this time.<br>However, their blissful days were not to last. Some time before he joined the Akademiya, his father would, at his encouragement, join the Interdarshan Championship. The competition itself was not a complicated affair, but his father, who became a favorite to win, would miss becoming champion by a hair, and then proceeded to go missing for a time afterward.<br>Soon, the bad news came: His father had perished in an accident in the desert. The suddenness of this misfortune threw mother and son into disarray. His mother was hit particularly hard. Being a sensitive soul by nature, her husband's passing would cause her to break down, spending much time in anxious, gloomy thought. As for Kaveh, he would see his father's laugh and promise to bring something nice back for him as he walked out that door every time he closed his eyes to sleep. Young Kaveh thought that had he not said anything, his father might not have taken part in the contest, and he would not have gone missing afterward, and finally perished as a result. But no matter how he begged, the past could not be changed. His father's death, his mother's agony... all these things that could no longer be taken back were on the account of a single thing he had said. From that day forward, he would live under the shadow of that guilt.<br>His mother would say that her husband was a man with a good heart, and that life at such a person's side made her happy. Indeed, after his passing, she would never again smile. \"Home\" went from a sanctuary of warmth and light to a cold and lonely hall. Kaveh would often find his mother sitting on the sofa staring at her trembling hands in silence. She could neither draw anything at all, nor even conceive of a design in her mind. Each time this happened, Kaveh would feel like a giant hand was crushing him to the ground, and he would question himself: Were it not for me, would the family have ended up like this?<br>At that time, he was still young, and he could do very little. Out of guilt, he would do his best to keep his mother company, and he would never wear a disappointed face around her, trying to support her in any way he could, even if such was but a drop in the bucket.<br>It was amidst this chaos that Kaveh would reach schooling age and, having passed the entrance exams, enroll into Kshahrewar. During this time, he would inevitably spend less time with his mother. She would thus travel to Fontaine to ease her soul a little. There, she would receive a job offer, and upon returning to Sumeru, she informed Kaveh of the good news. Kaveh knew that this would leave him to live alone, but still, he agreed, and even saw his mother off on the day she departed.<br>He would continue to look on even after her ship had long left the harbor. He would deeply miss her, but he knew that it was best that she left the place that had come to represent so much pain for her. For her sake, Kaveh would never admit that he was lonely. He assured her that he was all grown up now and could live independently. And if he should be kept awake at night by loneliness, pain, or memories of their now-broken family, why, it was his just desserts for egging his father on to take part in the competition. One guilty of harming his parents so deeply deserved all that came to them, and so he must live on bearing that brand.<br>Given that such thoughts have been his constant companions since, one could say that \"home\" taught Kaveh how to care, and also utterly purged him of the ability to knowingly harm another person. In the many years afterward, he would remain trapped by his personality and ideals, desiring to help any and all who asked it of him, and unable to truly oppose others even if he wished to try and resist on some matters. Despite the good he often does, his guilt remains. More than this, he cannot accept pure goodwill, for when he makes choices, he believes that he should be punished, and finds some comfort in the pain.<br>If Kaveh were a sculpture, he would be one that appeared all but flawless, but which would suffer utter destruction if the weak point in its core were to be found.",
+                "Title": "История персонажа 2",
+                "Content": "Кавех родился в классической семье учёных. Отец окончил Ртавахист и работал в Академии, мать некогда училась в Кшахреваре и была известным в Сумеру архитектором, как впоследствии и сам Кавех. Под влиянием родителей Кавех с раннего детства интересовался архитектурой и строительством. Они часто сидели втроём в гостиной, Кавех играл в кубики, родители отдыхали. Они могли разговаривать даже без слов и всегда оставались настоящей семьёй. Тогда Кавех и узнал, что такое семья и дом. Счастливые времена скоро кончились. Незадолго до поступления Кавеха в Академию отец, поддавшись на его уговоры, решил принять участие в Турнире даршанов. Задания были не слишком сложными, и отец считался главным претендентом на победу, но всё же занял второе место, пусть и с небольшим отрывом от победителя. А после Турнира отец исчез, и вскоре домой пришла ужасная весть: отец Кавеха погиб в пустыне. Это было как гром среди ясного неба. Особенно сильно страдала мать Кавеха, она всегда была чувствительной натурой, и уход мужа совершенно её сломил, дни и недели она проводила в тревоге и тоске. А Кавех каждую ночь во сне видел, как отец улыбается ему и обещает, что вернётся домой с подарками. Кавех понимал, что отец не стал бы участвовать в Турнире даршанов, если бы не поддался на его уговоры. И не исчез бы после Турнира, и не погиб бы в пустыне. Но все мольбы были напрасны: прошлого не изменить. Смерть отца, горе матери... Всё это случилось из-за слов, которые он уже не мог вернуть назад. С этого дня он всегда будет жить в тени своей вины. Мать говорила, что отец был человеком с добрым сердцем и что жизнь рядом с ним была настоящим счастьем. После смерти отца она никогда больше не улыбалась. Их некогда тёплый и светлый дом превратился в скопление холодных пустынных комнат. Кавех часто видел, как мать сидит на диване, молча разглядывая свои дрожащие руки. Она больше ничего не могла нарисовать, даже мысли её путались. В каждую такую минуту Кавех чувствовал, как гигантская рука придавливает его к земле, он говорил себе: «Если бы не я, дома всё было бы совсем иначе». Он был ещё очень молод и мало что мог изменить. Терзаемый виной, он старался проводить как можно больше времени с матерью, не показывать своего горя, поддерживал её как мог, хотя знал, что его поддержка мало чем поможет. В такой обстановке Кавех достиг возраста поступления в Академию, сдал экзамены и был зачислен в даршан Кшахревар. Естественно, это означало, что отныне он будет проводить меньше времени с матерью. Пытаясь отвлечься, она отправилась в Фонтейн. Там она получила предложение о работе и по возвращении в Сумеру сообщила эту новость Кавеху. Кавех знал, что ему будет очень одиноко без матери, но всё равно согласился и отправился проводить её в день отъезда. Он долго смотрел вслед кораблю, покинувшему гавань. Он не хотел расставаться с матерью, но знал, что ей будет лучше уехать из края, который принёс ей столько боли. Не желая расстраивать мать, Кавех не признавался, как ему одиноко. Он заверил мать, что уже вырос и готов к самостоятельной жизни. Тем хуже было на душе, когда он просыпался посреди ночи от одиночества, боли или воспоминаний о некогда счастливой семье. Это было наказанием за то, что он уговорил отца участвовать в Турнире. Именно он виноват в горе, постигшем его семью, а значит, страдания заслуженны. Подобные мысли преследовали его день за днём. Можно сказать, что семья научила Кавеха заботиться о других, а ещё лишила его способности причинять вред кому-либо. Многие годы спустя он обнаружил, что оказался в ловушке своего характера и идеалов: он хочет помочь всем и каждому, кто просит его о помощи, и просто не умеет отказывать. И никакие добрые дела не избавили его от чувства вины. Он не способен проявить доброту к самому себе, потому что чувствует, что должен быть наказан за любой свой выбор. Если изобразить Кавеха в скульптуре, он будет статуей без единого видимого изъяна, которая полностью разрушится, стоит только обнаружить слабое место в её сердцевине.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "After graduating, Kaveh's first project was helping out with a group project with other students of the same Darshan, though they had different mentors. This being his debut as the person responsible for design, the work weighed heavily on him. But he is (by his own admission) a stubborn person, and he would spend all his energy on his work, and thus would he shoulder the work for others, heedless of the hour, on all manner of projects for two entire years.<br>Once he had gained enough experience, Kaveh left these cooperative projects behind to work in his own name, gaining a clientele who appreciated his style. Some would ask him to design buildings, and this marked the beginning of his career. By dint of his hard work, he was able to save up a good sum of Mora. It did not take long, however, for Kaveh to hit a bottleneck. The demands of the market were very different from academic design. It was more pragmatic, more snobbish, and the clients' requirements were far harder to meet than his mentors' had been. At the same time, academic trends in Sumeru were disrupting his work. He began to realize that his ideals and career goals were, as a certain someone had said, not easily attainable.<br>New iterations of the schools of thought and viewpoints amongst researchers were constantly being created, and there was no lack of those who would engage in self-critique and self-reflexive questioning, with changes and improvements in social factors encouraging such considerations. As such, things that were once recommended might someday become objects of criticism, whether they be actual books or art.<br>But other than those who had given themselves wholly over to art, no one could understand what artists in Sumeru had to endure. As academic accomplishment became ever more prized in Sumeru, researchers would in turn value pure academic accomplishments and practical skills more highly. The Six Sages would grow ever more radical in their ways, and the idea that \"the arts provide no real benefits\" started to become mainstream. Thus, those who worked in the arts would be marginalized, and those subjects that were often related to the arts sought to distance themselves.<br>The engineering projects that Kaveh came into contact with were highly streamlined, bereft of flair or style. He would suggest various beautiful designs, only to have them rejected on the grounds that they were \"meaningless presentation,\" or that \"this project only needs practical buildings.\" His original pursuit was to make good designs for all that incorporated both artistic beauty and practicality, but now that the arts had become a joke, and people rejected their necessity and value, no one would give him freedom to work on his designs. Kaveh, believing that architecture was indeed art, resolutely opposed such viewpoints. But his job required him to have technical support and investments, and so he could not escape these circles, nor could he simply put his views out there in the open for fear that he might drag too many others down with him.<br>With his dreams and career now at odds, Kaveh gave himself a long vacation. But when he returned home, he received an unexpected letter from Fontaine. It was from his mother, and she wrote that she had found someone to whom she could entrust the rest of her life, and as such was going to remarry in Fontaine. It was this news that she would, with great trepidation and expectation, relate to her only relative.<br>Kaveh wrote back and congratulated her, and would even go to Fontaine to take part in the wedding. It was a simple affair, and only a few guests were present. Seeing his mother smile once more, Kaveh felt glad, but felt lost again almost immediately afterwards.<br>His mother would leave all her property in Sumeru to him. Three days later, he would return to Sumeru, and once again felt the terror of the empty home — the mere act of sitting on the sofa tormented him with heretofore unmatched solitude. Here, he felt the old adage of all wise scholars being fulfilled: \"Do the right thing, no matter what it costs you.\"",
+                "Title": "История персонажа 3",
+                "Content": "После выпуска Кавех устроился работать в архитектурное бюро под руководством других выпускников и преподавателей Кшахревара. У него было совсем мало опыта, и он оказался буквально завален сложными проектами. Но Кавех всегда считал себя упорным человеком, и теперь всё своё время и силы он отдавал работе. Целых два года он постоянно мотался между разными проектами, днями и ночами работая на других. Набравшись опыта, Кавех уволился из архитектурного бюро и открыл своё дело, у него появились клиенты, которым нравился его стиль. Многие обращались к нему, чтобы разработать архитектурный проект. Это было самое начало его карьеры, но благодаря упорному труду Кавеху удалось скопить приличную сумму. Но вскоре Кавех столкнулся с затруднениями. Рынок оказался намного прагматичнее, чем их учили в Академии, здесь всем правила мора, и подчас исполнить запросы клиентов было куда труднее, чем удовлетворить требования наставников в Кшахреваре. Кроме того, новые веяния в Академии тоже изрядно мешали Кавеху в работе. Он начал понимать, что его знакомый был прав: совместить карьеру и идеалы совсем не просто. Научные школы и течения в Сумеру постоянно менялись, многие учёные были открыты для критики и рефлексии, а изменения и улучшения в общественном устройстве только способствовали продвижению такого образа мыслей. Поэтому некогда почитаемые объекты в один прекрасный день могли оказаться под градом критики, как это случилось с печатными книгами или произведениями искусства. Но кроме вовлечённых людей, никто не знал, какая участь постигла в Сумеру работников искусства. По мере роста значимости академических достижений учёные стали всё больше внимания уделять чистой науке и прикладным технологиям. Постепенно идеи мудрецов радикализировались, и мысль о бесполезности искусства распространилась по всему обществу. Работники искусства превратились в парий, а дисциплины, которые были хоть как-то связаны с искусством, просто отбрасывались. Многие проекты, в которых принимал участие Кавех, теперь больше напоминали конвейер. Его предложения отклонялись заказчиками на том основании, что они «излишне перегружают объект», а «все элементы архитектуры должны быть исключительно функциональны». Раньше он стремился сочетать в каждом своём проекте эстетику и утилитарность. Но теперь искусство стало объектом насмешек, люди отрицали необходимость и ценность его существования. Поэтому у Кавеха почти не осталось свободы в работе. Он всегда считал архитектуру видом искусства и был категорически не согласен с распространённым мнением о его бессмысленности. Но в работе ему требовалась техническая поддержка и инвестиции, поэтому он не мог порвать связь с теми, кто считал иначе, и тем более не мог свободно выражать своё мнение - это повлекло бы отзыв инвестиций и бросило тень на многих его коллег. Работа вынуждала Кавеха предавать свои идеалы, и он решил взять длинный отпуск. Вернувшись домой, он получил письмо из Фонтейна. Мать писала, что встретила человека, с которым хочет провести остаток жизни, что собирается выйти за него замуж и ждёт свадьбы с трепетом и надеждой. Кавех ответил на письмо искренними пожеланиями счастья и отправился в Фонтейн поздравить мать с новым замужеством. Свадебная церемония прошла просто и скромно, гостей пришло немного. Сначала Кавех обрадовался, вновь увидев на лице матери улыбку, но потом почувствовал странную растерянность. Мать оставила ему всё своё имущество в Сумеру. Вернувшись в Сумеру три дня спустя, он с новой силой почувствовал пустоту в родительском доме. Он лежал на диване, ощущая небывалое прежде одиночество. Теперь он понял, как правы были мудрые учёные прошлого: «Живи по совести, даже если придётся отдать за это всё, что у тебя есть».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The more he continued to work in the construction industry, the stronger Kaveh's displeasure with the current state of society grew. It was at this moment that a turning point came. The wealthy merchant, Lord Sangemah Bay, sought him out to construct a private mansion.<br>Lord Sangemah Bay had become fairly famous, but Kaveh had no idea that this \"Lord\"'s name was in fact Dori until they met, nor did he have any reckoning of her power and riches. She only had two conditions for this mansion, that it be large and extravagant. Kaveh would probe her concerning design style and other details, but she was unconcerned with such. Even amongst his clients, Dori stood out as a bit of an oddity. She did business, but seemed to care little for what researchers thought. She wanted her mansion built in a secluded place — for business needs, or so she claimed — and Kaveh was told not to ask too many questions and simply aim to make a truly awe-inspiring estate. As for aesthetics, Dori neither cared for nor stopped him from doing anything he wished.<br>Kaveh realized almost immediately how rare it was to come by such a commission. A mansion construction project without limitations meant that he could put his all into it. Party A would fork out the resources, while Party B would do the work — was this not how their business should be? And was allowing academic views to restrict development and growth not utterly wrong-headed? So it was with that Kaveh threw himself in planning these designs with a sudden fervor, and, in his role as \"Party B,\" he advised Dori to make some adjustments. A true mogul could not simply live in the mountains. If this estate was to go down in history, it had to be something of truly legendary beauty! A garden was a must, with the flowers carefully selected, of course, with the input of professional botanists. The conceptualization must be bold, the planning conscientious. The buildings themselves would prioritize practicality, but the requested warehouses and facilities would rest upon a luxuriant foundation. And as for location... the cliff-side in the northern mountains looked good. Lord Sangemah Bay would awaken every day with a window onto the loveliest natural views that could be had.<br>Though Dori would constantly insist that the mansion did not have to be close to a cliff, Kaveh's engineering spirit and aesthetic appetites drove him on to convince her otherwise. Thus did the project begin with a flourish, and as the days passed, work proceeded apace under Kaveh's watchful eye.<br>Yet his ideals would not be so easily achieved, for though Kaveh's diligence in selecting a site had been immaculate, and he had made every consideration, he could not have anticipated the speed at which the Withering would expand its reach that year. When the work was 70% complete, on a quiet night, the Withering crept in silently, destroying all that had been built overnight. The sight of his creation's devastated corpse struck Kaveh like a furious thunderbolt. Dori, who had rushed down upon receiving the news, was in incomparable fury, demanding that Kaveh leave the project. Though the Forest Rangers quickly dispersed The Withering, the buildings were beyond saving.<br>Yet he knew that it would be difficult to ever get a chance of this sort again, and so he begged Dori to let him finish the Palace of Alcazarzaray. Dori would point out the crucial problem with stark sharpness: He had been the one to insist on the change of site. Now that the palace had been destroyed, taking the investment put in thus far with it, how could the project continue, even assuming that she did not pursue the matter with him? If they were to rebuild the structure, who would bear the cost for the losses?<br>Kaveh sat atop the ruins as he contemplated this all night long. He had his savings, and the property his parents had left behind. That had once been his \"home,\" but now, it was just an empty building. And what was a \"home,\" anyway? An architect like him knew better than most that a construction bereft of a family or people to dwell in it was no \"home.\" It was simply a building.<br>When the sun rose, Kaveh returned to Sumeru City and sold that house. Adding all the proceeds from that sale, along with his savings, to the funds Dori had provided with him, he was able to come up with 70% of the necessary Mora required, with Dori coming up with the rest.<br>Thus was the Palace of Alcazarzaray built on a beautiful, sunny day. Kaveh had given all he possessed to build a legendary palace that did not belong to him in the slightest. He did not earn a single Mora on this project. On the contrary, some slight overspending on the follow-up work would leave him heavily in debt to Dori. While Kaveh made a token show of resisting, he knew in his heart that he could not deny the fact that he did indeed owe this debt. His heart was once again consumed by that old guilt, and Lord Sangemah Bay, shrewd merchant that she was, could immediately perceive that he was paying not for her sake, but for that of his ideals.<br>And if someone wanted to martyr their entire fortune on the altar of their ideals, who was she to stop them? Construction was ultimately just business, but ideals were priceless. As for how Kaveh would come to be homeless afterward, that is a different story.",
+                "Title": "История персонажа 4",
+                "Content": "По мере того как Кавех продолжал работать в строительстве, его недовольство нынешним состоянием общества становилось всё сильнее. Именно тогда наступил переломный момент. Богатая негоциантка, госпожа Сангема-бай, обратилась к нему с заказом на строительство частного особняка.<br>Госпожа Сангема-бай уже успела прославиться, но до момента их первой встречи Кавех понятия не имел, что «госпожу» зовут Дори, и не осознавал в полной мере ни её могущества, ни размера состояния. У неё было всего два пожелания в отношении особняка: большой и роскошный. Кавех пытался выяснить предпочтения в стиле и другие детали, но её это совершенно не волновало. Даже среди его клиентов Дори выделялась эксцентричной манерой поведения. Она занималась торговлей, но, казалось, её мало заботило мнение исследователей. Она хотела построить особняк в уединённом месте - для деловых нужд, так утверждалось, - и Кавеху было велено не задавать слишком много вопросов и просто постараться возвести поистине внушающее благоговение здание. Что касается эстетики, Дори это нисколько не волновало и она не вмешивалась в работу Кавеха.<br>Кавех сразу осознал уникальность этого заказа. Проект особняка без ограничений означал, что он может дать волю своему творчеству. «Сторона А» выделяет средства, а «Сторона Б» выполняет работу - разве не так ведутся дела? И разве не было бы абсолютным безумием позволять академическим взглядам ограничивать подобное строительство? Поэтому Кавех с неожиданным рвением взялся за проект и посоветовал Дори внести некоторые поправки в его роль как «Стороны Б». Великой негоциантке не пристало просто жить в горах. Если этому поместью суждено войти в историю, оно должно быть поистине легендарной красоты! Сад был обязательным условием, при этом цветы должны быть тщательно подобраны, разумеется, с привлечением профессиональных ботаников. Концепция должна быть смелой, планирование - добросовестным. В самом здании на первое место следует ставить практичность: на роскошном фундаменте будут располагаться складские помещения и комнаты для отдыха. А что касается места... склон северных гор вполне подходит. Просыпаясь, госпожа Сангема-бай будет каждое утро любоваться великолепным пейзажем.<br>Хотя Дори неизменно настаивала на том, что особняк не обязательно должен находиться в непосредственной близости от обрыва, инженерный дух и художественные амбиции Кавеха убеждали его в обратном. В результате проект успешно начался, и под неусыпным оком Кавеха работа шла полным ходом.<br>Однако его замыслам не суждено было так легко осуществиться. Несмотря на то, что на этапе выбора места для строительства Кавех продумал всё до мелочей, он не мог предвидеть, с какой скоростью зона Увядания будет расширять свою сферу влияния в тот год. Одной безмятежной ночью, когда работа была завершена на семьдесят процентов, Увядание тихо уничтожило всё, что было сделано. Вид опустошённого остова его творения поразил Кавеха, как удар грома, а Дори, примчавшаяся, едва узнав об этом, в ярости потребовала, чтобы Кавех прекратил работу над проектом. Хотя лесные дозорные быстро прибыли на место и устранили зону Увядания, разрушенное здание было невозможно восстановить.<br>Кавех понимал, что такой шанс вряд ли представится снова, и умолял позволить ему закончить Алькасар-сарай. Дори с особой резкостью указала на ключевой момент: именно Кавех настоял на выборе места строительства. Как продолжить работу над проектом, если строение уничтожено, а вместе с ним сгинули и все вложенные в него средства? Если потребуется восстановить здание, кто возьмёт на себя возмещение убытков?<br>Кавех сидел на груде руин и размышлял об этом всю ночь напролёт. У него были сбережения и имущество, которое осталось от его родителей. Когда-то это был его дом, но теперь это лишь пустое здание. Что такое дом? Архитектор вроде него лучше других знал, что строение без семьи или людей, живущих в нём, нельзя назвать родным домом. Это просто здание.<br>Когда взошло солнце, Кавех вернулся в город Сумеру и продал свой дом. Сложив все вырученные от продажи деньги и свои сбережения с гонораром за проектирование, который он получил от Дори, Кавех смог собрать семьдесят процентов необходимой суммы, а остальное внесла Дори.<br>Одним прекрасным солнечным днём состоялось торжественное открытие Алькасар-сарая. Кавех отдал всё, что у него было, чтобы построить легендарный дворец, который ему не принадлежал. На этом проекте он не заработал ничего. Даже наоборот, задолжал Дори крупную сумму в счёт будущих работ, чтобы покрыть небольшой перерасход средств на строительство. Хотя внешне он всячески противился этому, в глубине души он знал, что не может отрицать того факта, что действительно должен эту сумму. Его снова снедало старое чувство вины, и госпожа Сангема-бай, проницательная негоциантка, сразу поняла, что он платит не за неё, а за свои идеалы.<br>Если кто-то хочет положить всё состояние на алтарь своих идеалов, кто она такая, чтобы останавливать? Строительство - это в конечном счёте просто торговля, но идеалы бесценны. Что же до того, как Кавех впоследствии оказался бездомным, то это уже совсем другая история.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "After going bankrupt, Kaveh entered into a period of melancholy. The Palace of Alcazarzaray had ever so briefly filled the hole in his heart that had been ripped open by so many things, but it had also proved to him once again that no matter what he gave to attain his ideals, it wasn't enough. He was now directionless, and enmeshed in a world where he could not go anywhere without Mora. And yet he was accustomed since his youth to putting on a brave front, and so Kaveh was unwilling to let his colleagues and friends know that he was nigh penniless even after selling all he owned, and so he went to a tavern, where he would order a few bottles and chat to comfort himself. One bottle later, he would collapse at the table, only to wake up in the exact same position afterward.<br>Lambad, the tavern owner, had reserved a seat and a few free drinks for him out of kindness, and as thanks, Kaveh helped him redesign and refit the booth seating area of the tavern's second floor. He would occasionally meet friends from his Akademiya schooling days, and with them he would pretend that he was just here to drink and gather inspiration. He would spend over a fortnight in this manner, during which he would encounter that friend that he no longer called \"friend.\"<br>When discussing Kaveh's old friends, the current Akademiya Scribe, Alhaitham of Haravatat, will invariably get mentioned. Alhaitham enrolled at a later date than most of those his age, but his grades stood out above the rest. People didn't know who he was or where to find him normally, only that he was some student who had gotten high marks. And when his name was mentioned, even the old researchers from Kshahrewar would shake their heads and say that he was too intelligent by half and hard to get along with.<br>At that time, Kaveh had just parted ways with his mother and was living alone. He would meet this junior student in the library at times, and would speak to him out of curiosity, and thus did he meet the Haravatat genius Alhaitham. But time would go on to prove that wishful thinking alone does not make friends. For Kaveh quickly realized that Alhaitham, though two years his junior and admittedly both extremely talented and incredibly gifted, was also utterly different from him, whether it be in personality, dealing with people, academic direction, and convictions.<br>Kaveh's time in school would leave him with a great many memories, the least pleasant of which is the group project they undertook together. Each recognized the other's ability, and they decided to conduct research regarding ancient structures, ancient runes, and linguistics, with Kaveh suggesting that Alhaitham be the one responsible for selecting the topic. At first, others would take also take part in the cooperative project, but as the work progressed, the other students dropped out gradually as they could not keep up. That was the first time Kaveh realized the brutal and all-too-intuitive difference in talent between individuals. The Akademiya linked talent and resources to an extreme degree, and all here knew that. As Alhaitham liked to put it, certain matters have their upper limit determined by talent and their lower bound determined by hard work. Ordinary people and geniuses would be separated by various practical realities, and they did not have to force themselves to fit into a group they did not belong to. Kaveh, however, was resolute in his belief that this was all the result of obstacles that appeared during the process, and that wisdom should be uncovered by many people. To prevent the other students from backing out, Kaveh spent much time and effort helping them with their work, placing a great burden on his own shoulders. Alhaitham persisted in upholding the opposite view, believing Kaveh to be too idealistic in his ways — academia was not charity work, and temporary salvation would not change the reality of their differences in ability. Thus did discord arise between the two.<br>Finally, the day came when only two people remained working on the topic: Alhaitham and Kaveh. The disputes between them accumulated to a critical mass before exploding spectacularly. Kaveh maintained that Alhaitham was too much of an egoist, that he could be much better welcomed amongst people if he would just care about helping out more often. Alhaitham for his part pointed out that Kaveh's impractical idealism was just a flight from reality, and that it would come to be a burden on his existence someday, and the source of Kaveh's altruism was naught but his inescapable sense of guilt. At that moment, more than anything else, Kaveh felt cut to the quick by someone who was his best friend. Alhaitham had seen through the reality that he had never been able to face, causing him to feel reality's bite for the first time, a feeling that made Kaveh steadfastly declare that he regretted making friends with this all-too-intelligent person.<br>The two parted ways in a single stroke. Alhaitham would remove his name from that thesis, while Kaveh would rip his copy of the thesis apart in a fury — only to put it back together with deep regret. He sensed that he would not be able to change his friend, with the reverse also being true.<br>Afterwards, the two would later clash in academic journals several times, each criticizing the other's perspective. Before this, the \"Decoding the Runes and Architectural Philosophy of the Ruins of King Deshret's Civilization\" had made great progress. Its fruits on the linguistics front had filled various gaps in the grammatical logic of some ancient minor languages, allowing for the successful interpretation of many important texts. Similarly, the results achieved in architectural studies had successfully improved the load-bearing structures for some special terrain features in Sumeru, which greatly improved the lives of those living in remote regions. To encourage the project, the Akademiya had even specially designated a research site for its use. Unfortunately, lacking manpower and a united vision on the part of its primary researchers, it eventually ground to a halt.<br>This failed project became an unavoidable part of Kaveh's past. As the years passed, and he was beaten back by reality time and time again, Kaveh was forced to admit that his persistence born of wishful thinking was not always useful. It was only when he was rendered penniless that he finally understood the deeper meaning behind his friend's past words. A person who wished to ascend to the garden of heaven upon steps made of thin air would inevitably plant their feet on an empty stair and fall to their death. As a genius, Kaveh longed to belong in a crowd, subconsciously fearing separation from it — this was the difference between him and Alhaitham.<br>Returning to the matter of that table in the tavern, Kaveh was deeply shocked to see Alhaitham, who was coincidentally present to purchase some alcohol, in this place. Alhaitham for his part could immediately tell that Kaveh was in a very bad way. Having been oppressed by life for too long, Kaveh completely unloaded all his woes onto his erstwhile friend right there and then. After all, there was nowhere to hide from his problems, so what use was concealing them in front of the one friend with whom he had fallen out so acrimoniously? He would lament about a great many misfortunes that had befallen him, only falling silent when they left the tavern in the dead of night, and his eyes fell upon a place in the distance that he once called home. Alhaitham, on the other hand, listened intently to Kaveh's words, and seeing through him once more, asked him a difficult question: \"How has realizing your ideals gone for you?\"<br>Only reality can force a researcher to admit that they were wrong, but Kaveh did not know what he should consider reality. He yearned for a fantasy so perfect and beautiful that none need flee it, even if the price of this dream was losing himself. He still firmly believed that his ideals were in themselves not mistaken, and that the fault lay only in the methods used to achieve them.<br>People should not give up, for even if they are doing good in an attempt to make up for something, the results will still have meaning for some. Even if he could not enter that promised land of his ideals, that did not mean the radiance and the attraction of such a realm should be denied.<br>As for those phantasm-like realities, like how he found his homeless self living his friend's house by happenstance, or how this house, now under the Scribe's name, had been converted from that same research center the Akademiya had offered them back in the day, or how this excess academic asset would not have been turned into a residence at all after numerous transactions, had Kaveh not resolved to give it up... Or how, knowing full well that Alhaitham never did perform a good deed unconditionally, Kaveh would be plagued by guilty conscience and proactively mention helping with household chores, only to become saddled with all the domestic errands... These might be an annoyance for someone at a low point in life, but they are also proof the most unshakable part of one's past is a friend that will never change. Rationality and sensibility, language and architecture, knowledge and human feelings... Things that can never be integrated are what constitute the two sides of the mirror — indeed, of the entire world.",
+                "Title": "История персонажа 5",
+                "Content": "Обанкротившись, Кавех впал в депрессию. Алькасар-сарай ненадолго заполнил дыру в его сердце, но в то же время он в очередной раз убедился, что, сколько бы он ни делал для достижения своих идеалов, этого всегда было недостаточно. У него не осталось ориентиров, и он увяз в мире, где и шагу ступить нельзя без моры. Кавех с юных лет привык сохранять достоинство и не хотел говорить своим коллегам и друзьям, что остался почти без единой моры в кармане и вынужден был продать всё своё имущество. Он отправился в таверну, где заказал несколько бутылок и предался болтовне, чтобы утешить себя. После первой же бутылки он уснул за столом, а потом очнулся на том же самом месте.<br>Ламбад, владелец таверны, по доброте душевной выделил ему место и бесплатные напитки, а в благодарность Кавех помог ему обустроить зону отдыха на втором этаже таверны. Время от времени он встречал здесь друзей со времён учёбы в Академии, и с ними он делал вид, что пришёл просто выпить и почерпнуть вдохновения. Так он провёл больше двух недель, пока не встретил того, кого больше не называл другом.<br>Когда речь заходит о старых друзьях Кавеха, неизменно всплывает имя аль-Хайтама из Хараватата, действующего секретаря Академии. Аль-Хайтам поступил в Академию позже своих сверстников, но его оценки были лучше, чем у большинства. Никто не знал, кто он такой и где его найти, было известно лишь, что он получал высокие баллы. А когда упоминалось его имя, даже старожилы Кшахревара качали головой и говорили, что он слишком умён и с ним трудно поладить.<br>В тот год Кавех пережил уход матери и жил один. Иногда он встречал этого младшекурсника в библиотеке и из любопытства заговаривал с ним - так он познакомился с гением Хараватата аль-Хайтамом. Но как показало время, одно лишь принятие желаемого за действительное не делает их друзьями. Кавех быстро понял, что аль-Хайтам, который был младше его на два года, безусловно, талантлив и умён, но совершенно не похож на него ни по характеру, ни по отношению к людям, ни по направлению исследований, ни по убеждениям.<br>Время, проведённое Кавехом в Академии, оставит у него множество воспоминаний, наименее приятным из которых станет их общий с аль-Хайтамом проект. Они признавали способности друг друга и решили провести исследования древних сооружений, рун и лингвистики, причём Кавех предложил аль-Хайтаму выбрать тему. Поначалу другие студенты также принимали участие в работе группы, но по мере продвижения проекта они постепенно переставали успевать. Тогда Кавех впервые столкнулся с жестокой и слишком очевидной разницей в талантах. В Академии талант и ресурсы тесно связаны между собой, и все это прекрасно понимали. Как сказал бы аль-Хайтам, в некоторых вопросах верхняя граница определяется талантом, а нижняя - трудолюбием. Обычных людей и гениев отделяют друг от друга различные практические реалии, и им не нужно заставлять себя вписываться в группу, к которой они не принадлежат. Кавех, однако, твёрдо верил, что всё это - результат препятствий, возникающих в процессе, и что мудрость должна быть доступна не только избранным. Кавех тратил много времени и сил на помощь другим студентам, чтобы не дать им отказаться от участия в проекте, тем самым взваливая на свои плечи непосильную ношу. Аль-Хайтам упорно придерживался противоположной точки зрения, считая взгляды Кавеха слишком идеалистичными, ведь научная деятельность - это не благотворительность, и временное спасение не изменит реальности. Так между ними начали возникать разногласия.<br>Наконец, настал день, когда только два человека продолжали работать над этой темой: аль-Хайтам и Кавех. Разногласия между ними достигли своего пика и хрупкий мир рухнул. Кавех утверждал, что аль-Хайтам чересчур эгоистичен, что к нему могли бы лучше относиться, если бы он почаще помогал людям. Аль-Хайтам, в свою очередь, указывал, что непрактичный идеализм Кавеха - это способ бегства от реальности, что когда-нибудь это станет бременем для его существования, а истинной причиной такого альтруизма является не что иное, как неизбывное чувство вины. В тот момент Кавех почувствовал, что тот, кто был его лучшим другом, может ранить его. Аль-Хайтам видел реальность, с которой Кавех не мог смириться и с суровостью которой впервые столкнулся. Кавех решительно заявил, что он сожалеет о том, что подружился с этим слишком умным человеком.<br>Они перестали общаться в одночасье. Аль-Хайтам удалил своё имя из этой работы, а Кавех в ярости разорвал свой экземпляр на части - и только потом с глубоким сожалением собрал его обратно. Он чувствовал, что не сможет изменить своего друга, как и друг его.<br>Впоследствии они неоднократно вступали в перепалку в научных журналах, критикуя точку зрения друг друга. До этого «Расшифровка рунической письменности и архитектурной философии цивилизации царя Дешрета» достигла большого прогресса. Её достижения на лингвистическом фронте заполнили различные пробелы в грамматической логике некоторых древних малых языков, что позволило успешно интерпретировать многие важные тексты. Аналогичным образом, результаты, достигнутые в области архитектурных исследований, позволили усовершенствовать несущие конструкции для ряда особенностей рельефа Сумеру, что значительно улучшило жизнь людей, живущих в отдалённых регионах. В целях поощрения проекта Академия даже специально выделила для него исследовательский участок. К сожалению, из-за нехватки рабочей силы и единого видения со стороны основных исследователей проект в итоге был полностью остановлен.<br>Этот неудачный проект стал неотъемлемой частью прошлого Кавеха. Шли годы, а действительность снова и снова сбивала его с ног, и Кавех был вынужден признать, что его упорство не всегда приносит пользу. Только оказавшись без единой моры в кармане, он наконец понял глубокий смысл слов своего друга. Человек, желающий подняться в небесный сад по лестнице из воздуха, неизбежно поставит свой подвиг на пустую ступеньку и рухнет на землю. Как гений, Кавех жаждал принадлежать группе, подсознательно боясь отделиться от неё, - в этом заключалась разница между ним и аль-Хайтамом.<br>Вернёмся в таверну. Кавех был шокирован, увидев аль-Хайтама, который случайно зашёл купить спиртное. Аль-Хайтам, в свою очередь, сразу понял, что Кавеху очень плохо. Он давно находился в подавленном состоянии, и поэтому хотел выплеснуть все свои горести прямо здесь и сейчас. В конце концов, от проблем не спрячешься, так какой смысл скрывать их от того, кого он когда-то называл другом? Он жаловался на множество вещей, умолкнув, лишь когда они вышли из таверны в темноту ночи, и его взгляд устремился туда, где находится место, которое он когда-то называл своим домом. Аль-Хайтам видел Кавеха насквозь и, выслушав его, задал непростой вопрос: «Тебе удалось воплотить в жизнь свои идеалы?»<br>Только реальность может заставить исследователя признать, что он ошибался, но Кавех не знал, что считать реальностью. Он по-прежнему твёрдо верил, что его идеалы сами по себе не были ошибочными, но виной всему был его способ их воплощения.<br>Нельзя сдаваться. Даже если человек пытается что-то исправить, делая добро, результаты будут иметь значение для других. Даже если он не смог попасть в обетованную землю своих идеалов, это не значит, что сияние и притягательность этого царства следует отрицать.<br>Призрачные реалии, вроде той, как он волею судеб оказался бездомным в доме своего друга, или как этот дом, теперь уже принадлежащий секретарю, когда-то выделила им Академия, или как этот излишний академический актив вообще не превратился бы в жильё в результате многочисленных схем, если бы Кавех не решил от него отказаться... Или как, хорошо зная, что аль-Хайтам никогда не делал добрых дел просто так, Кавех мучился совестью и упреждающе заговорил о помощи по хозяйству, а в результате на него сваливались все дела по дому... Это может быть раздражающим фактором для человека, находящегося на дне, но это также является доказательством того, что друг, которого нельзя изменить, - это и есть незыблемое прошлое, которое может быть у человека в жизни. Рациональность и чувствительность, язык и архитектура, знания и человеческие чувства... Вещи, которые невозможно объединить, составляют две стороны зеркала, отражающего сам мир.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Old Sketchbook",
-                "Content": "A thick old sketchbook with a leather cover. It does not merely contain doodles, but also some clippings. Its owner must have been using it as a sort of scrapbook of memorabilia:<br>Page 1: \"Architectural Drawing Basics,\" Author: Faranak. Postscript: \"Mother's book. Is it just me, or does the cover seem to be a bit washed out?\"<br>Page 15: A simple drawing that shows a person falling into quicksand. It is \"hidden\" because in the pages before and after it have been stuck together using glue.<br>Postcript: \"Father... Forgive me. I don't know what I should write in order to... Please, forgive me.\"<br>Page 26: A topic application form. Postscript: \"A fine beginning. Such an intelligent collaborator is hard to come by.\"<br>Page 31: Some academic notes and architectural drawings. Postscript: \"Our views are aligned, and they are complete.\" This line has been struck out.<br>\"Our views are contradictory, but it is through contradiction that more speculation and philosophy may be born.\" This line has been retained.<br>Page 42: The cover of a thesis that has been torn up, then put together again. No postscript.<br>Page 47: An excerpt from a school publication. The original title is unknown, and the preserved content is as follows:<br>\"The selfish cannot understand wisdom's final destination. Though all of us might claim to have a place in this great hall of learning, we must understand that it is people, and not knowledge, that make our world what it is. Without a vessel, knowledge shall have no home. Universal values must naturally have some merit to be named such, and denying their general meaning does not mean that minority viewpoints will arise accordingly. This is the case with aesthetics. Beauty is something objective that exists in human hearts. It will not lose its value simply because some people cannot understand it.<br>\"To view oneself as some mighty vessel is to fall to the narrowness of the researcher. Know that truth has never existed for the sake of individuals. The logic of the world coexists with nature, and this will not easily change whether it is interpreted as such or not. Excessive belief in the object is self-disclosure just the same, a manifestation of a lack of confidence in the subject. Moreover, one who is sufficiently self-confident will not need to constantly use plural forms of address, such as 'we.' I alone am sufficient to sustain this position — this I can assert.\"<br>Page 56: A hand-drawn sketch of the Akademiya. Postscript: \"I shall probably not return to work here, but I do hope that I can return to this place as a speaker on a pulpit one day.\"<br>The 20 pages that follow are full of work timetables and notes that accompany pictures. The handwriting goes from precise to messy, indicating that time is growing tighter, and the one writing the notes is busy with work.<br>Page 85: A sketch too lovely to be called such. It appears to be some mighty work of construction in miniature. Postscript: \"Workable, but requires far too many resources. Details to be considered.\"<br>Page 91: Messy doodles. All over the place. No postscript.<br>Page 92: A real estate transfer certificate. Postscript: \"This might be impulsive of me, but I cannot refuse this possibility that fills me with so much hope. May everything go smoothly.\"<br>Page 101: Some small doodles. Postscript: \"I'm done for! I can't draw. I won't draw tomorrow.\"<br>Page 107: Interior design images. This appears to be the second floor of Lambad's Tavern. Postscript: \"Could I ever do anything better?\"<br>Page 112: Rent records. Postscript: \"I mean, I wouldn't call this a bad thing... But how did things turn out like this? That guy definitely wouldn't take me in for no reason and without expecting anything... But what could I possibly do for him?\"<br>Page 115: Suitcase design draft. Postscript: \"Mehrak is an ancient word, one I have used as the name for this suitcase. It means 'little light.' More than anything, I hope it really can understand what I'm saying.\"",
+                "Title": "Старый альбом",
+                "Content": "Старый толстый альбом в кожаной обложке. В нём не только рисунки, но и вырезки. Владелец, видимо, использовал его как своего рода книгу памяти.<br>Страница 1: «Основы архитектурного рисунка», автор: Фаранак. Приписка: «Книга мамы. Мне кажется или обложка выцвела?»<br>Страница 15: Простой рисунок, на котором изображён человек, попавший в зыбучие пески. Он был скрыт, потому что страницы до и после него склеены.<br>Приписка: «Отец... Прости меня. Я не знаю, что мне написать, чтобы... Пожалуйста, прости меня».<br>Страница 26: Форма заявки на тему. Приписка: «Прекрасное начало. Трудно найти такого умного соавтора».<br>Страница 31: Академические заметки и архитектурные чертежи. Приписка: «Наши взгляды совпадают, и они целостные». Строчка зачёркнута.<br>«Наши взгляды противоречат друг другу, но именно в противоречии может родиться больше гипотез и рассуждений». Строчка оставлена.<br>Страница 42: Обложка диссертации, которая была разорвана, а затем снова собрана воедино. Без приписки.<br>Страница 47: Отрывок из журнала, выпускаемого учебным заведением. Оригинальное название неизвестно, а сохранившееся содержание выглядит следующим образом:<br>«Эгоист не может понять конечного пункта мудрости. Хотя все мы можем претендовать на место в этом великом зале знаний, мы должны понимать, что именно люди, а не знания, делают наш мир таким, какой он есть. У знания должно быть вместилище. Универсальные ценности, естественно, должны обладать определёнными достоинствами, чтобы называться таковыми, и отрицание их общего значения не означает, что соответственно возникнут точки зрения меньшинства. Так обстоит дело с эстетикой. Красота - это нечто объективное, существующее в человеческих сердцах. Она не потеряет своей ценности только потому, что некоторые люди не могут её понять».<br>«Рассматривать себя как некое могущественное вместилище - значит поддаться узости мышления исследователя. Знайте, что истина никогда не существовала ради отдельных людей. Логика мира сосуществует с природой, и это нелегко изменить, независимо от того, трактуется это как таковое или нет. Чрезмерная вера в объект точно так же является саморазоблачением, проявлением недостатка доверия к субъекту. И тому, кто достаточно уверен в себе, не нужно постоянно использовать множественные формы обращения, такие как \"мы\". Одного человека достаточно для отстаивания позиции - в этом можно быть уверенным».<br>Страница 56: Нарисованный от руки эскиз Академии. Приписка: «Я, вероятно, не вернусь сюда работать, но я надеюсь, что когда-нибудь смогу вернуться сюда в качестве оратора».<br>Последующие 20 страниц испещрены расписанием работы и записями с чертежами. Почерк меняется от аккуратного к неаккуратному, что говорит о том, что времени становится всё меньше, а автор очень занят работой.<br>Страница 85: Набросок слишком прекрасен, чтобы называть его таковым. Это какое-то величественное сооружение в миниатюре. Приписка: «Вполне осуществимо, но требует слишком много ресурсов. Необходимо продумать детали».<br><br>Страница 91: Беспорядочные каракули. Повсюду. Без приписок.<br>Страница 92: Свидетельство о передаче недвижимости. Приписка: «Возможно, это импульсивный поступок с моей стороны, но я не могу отказаться от возможности, которая наполняет меня подобной надеждой. Надеюсь, всё пройдёт гладко».<br>Страница 101: Несколько мелких каракулей. Приписка: «Всё! Я не могу рисовать. Я не буду рисовать завтра».<br>Страница 107: Изображение интерьера. Похоже на второй этаж таверны Ламбада. Приписка: «Смогу ли я когда-нибудь сделать что-нибудь лучше?»<br>Страница 112: Данные об аренде. Приписка: «Я бы не стал называть это чем-то плохим... Но почему всё так обернулось? Этот парень никогда бы не приютил меня просто так... но что я могу для него сделать?»<br>Страница 115: Проект дизайна набора инструментов. Приписка: «\"Мехрак\" - это древнее слово, которое я использовал в качестве названия для этого набора инструментов. Оно означает \"частичка света\". Больше всего я надеюсь, что он сможет правильно меня понять».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "While he was still a student, Kaveh would often be busy with various projects. During this time, he would visit numerous ruins with fellow students. They were all very young at the time, and were as yet unable to descend to the heart of the tombs, but they managed to achieve significant results nonetheless.<br>However, the study of ancient ruins comes with its risks, and they would find themselves imperiled despite their professionalism. During one such search, the student team encountered some danger, and there was a cave-in. If not for Kaveh pushing two fellow Kshahrewar students out of the tomb, they would surely have died there. As for Kaveh himself, though he also escaped with some light injuries, he could not stop his fellow students' change of heart. He believed that he was helping them achieve results, but instead most of his fellow students saw only a perceived difference in ability, and troubled by the situation, they elected to quit the project.<br>Kaveh knew of the objects known as \"Visions.\" He had originally thought that they would appear at moments of crisis, but he had been through one such mortal crisis already, he had not received the favor of the gods, but instead had to use all his strength to drag everyone out of the fire.<br>Years later, Kaveh graduated, left the Akademiya, and threw himself into his work. He had by then ceased to think about Visions for some time, or even consider further as to what kind of people would come into possession of such an item. People said that only those with a wish could receive divine favor this way — perhaps he was just not such a person.<br>Everything that happened after flowed like a stream of water, dull and unchanging. He would busy himself with design work, for a while becoming overwhelmed, with the lack of acknowledgment of the arts causing him to feel fatigued. His mother would set up a new family in Fontaine, leaving the house and her other possessions to him, her son... He could do nothing about these things, and they also felt unremarkable and unworthy of mention.<br>This persisted till the day the first version of the Palace of Alcazarzaray was destroyed by The Withering, and he was sitting upon the wreck of that building, contemplating the whole night through. Suddenly, he would resolve to boldly bet it all on chasing the dream before him, come what may. Thus did he return home and quickly hit up the relevant departments to put things in order. Coincidentally, that day was a smooth one for transactions, and Kaveh spent only half a day transferring ownership of his house, coming to possess a sum of Mora that he would later redirect into that project.<br>After settling a host of trivial matters, Kaveh would return to the old home he had lived in for many years for the final time. He would use flatbread to place a simplified Palace of Alcazarzaray upon his plate, drizzled with sauce and yogurt, making himself a beautiful snack in the process.<br>This dish was not hard, and he had been taught to make it by his father in his youth. He had not made that dish much since his father's passing, and it was merely impulse that guided him to give it a try that day.<br>This was not his favorite dish, exactly, but a sudden bitterness stole its way up his throat when he made to smash the flatbread palace and start eating.<br>Within the shattered bread-palace lay a shimmering Vision.<br>Kaveh stared at it, unable to believe his eyes. It had arrived quite a few years late, but here it still lay before him, as gorgeous as some fantastic sky-realm — and thankfully, it was a lot closer to him than his ideals were.",
+                "Title": "Глаз Бога",
+                "Content": "Ещё в студенческие годы Кавех часто занимался различными проектами и вместе с другими студентами осматривал руины. В то время они были молоды и не могли проникнуть в самое сердце гробниц, но тем не менее им удалось достичь значимых результатов.<br>Изучение древних руин сопряжено с риском, и, несмотря на профессионализм, исследователи могут оказаться в опасности. Во время одной из таких экспедиций произошло обрушение. Если бы Кавех не вытолкнул из гробницы двух своих товарищей из Кшахревара, они бы погибли. Сам Кавех, хотя и отделался лёгкими ранениями, не смог вернуть былой настрой своим товарищам. Он был убеждён, что помогает им достичь результатов, но вместо этого большинство из них испытывали беспокойство из-за ситуации и ощущаемой разницы в способностях и покидали проект.<br>Кавех знал о существовании Глаза Бога. Считалось, что он появляется в моменты опасности, но он уже пережил один такой смертельно опасный момент во время экспедиции, но не только не получил благосклонности богов, но и оказался в ситуации, когда ему пришлось спасать всех.<br>Спустя годы Кавех окончил обучение, покинул Академию и погрузился в работу. К тому времени он перестал думать о Глазе Бога и размышлять о том, кто может стать его обладателем. Ходили слухи, что получить такого рода божественную благосклонность могут только те, у кого есть устремления. Возможно, он просто не был таким человеком.<br>Его последующая жизнь была размеренной, как течение реки. Он занялся работой, периодически бывал перегружен, отсутствие художественного признания вызывало у него чувство усталости. Его мать создала новую семью в Фонтейне, оставив ему дом и другое имущество... Он ничего не мог поделать с этим, всё происходящее казалось ему совершенно бессмысленным.<br>Так продолжалось до того дня, когда Увядание уничтожило первую версию Алькасар-сарая, и он сидел на его обломках, размышляя всю ночь напролёт. Вдруг он смело решил поставить всё на кон в погоне за мечтой. Вернувшись домой, он быстро обошёл все соответствующие инстанции, чтобы привести дела в порядок. По стечению обстоятельств, этот день оказался удачным для сделок, и Кавех потратил всего полдня на передачу прав собственности на свой дом и получил мору, которую впоследствии направил на этот проект.<br>Уладив множество мелочей, Кавех в последний раз вернулся в старый дом, в котором прожил много лет. На своей тарелке он выложил упрощённую версию Алькасар-сарая, полил её соусом и йогуртом, сделав тем самым себе прекрасный перекус.<br>Это несложное блюдо его научил готовить отец. После смерти отца он редко готовил его, и лишь импульсивное желание заставило его попытаться повторить это блюдо.<br>Нельзя сказать, что это было его любимое блюдо, но внезапная горечь подступила к горлу, когда ему пришлось раскрошить лепёшки, чтобы начать есть.<br>Внутри разрушенного хлебного дворца лежал мерцающий Глаз Бога.<br>Кавех смотрел на него, не веря своим глазам. Он появился с опозданием на несколько лет, но лежал перед ним, восхитительный, как фантастическое небесное царство - и, к счастью, он был гораздо ближе, чем его идеалы.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm glad you gave me a chance. I always think it takes people with similar tastes to sustain a pleasant conversation.<br>Nice to meet you — I'm Kaveh, an architect. If you have a project you'd like me to work on, then I'll need a detailed description of what you have in mind.",
+                "Title": "Привет...",
+                "Content": "Очень рад, что мне представился случай с тобой увидеться. Разговор выйдет приятным, если у собеседников схожие взгляды на вещи. Меня зовут Кавех, я архитектор. Если хочешь обратиться ко мне для составления проекта, расскажи подробнее о своих пожеланиях.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Beauty",
-                "Content": "The ability to appreciate beauty is an important virtue.",
+                "Title": "Поболтаем: Эстетика",
+                "Content": "Умение ценить красоту - хорошее качество.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Overcoming Boredom",
-                "Content": "It's good to get out and stretch your legs once in a while. People aren't made to stay cooped up inside all the time.",
+                "Title": "Поболтаем: Развлечения",
+                "Content": "Нельзя всё время сидеть дома, иногда нужно выйти на прогулку, размять ноги.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Final Polish",
-                "Content": "My latest design's getting there, but there's still room for improvement. Better make my finishing touches before the deadline creeps up...",
+                "Title": "Поболтаем: Последние штрихи",
+                "Content": "Мой последний проект почти готов, но его можно улучшить. Пока есть время до сдачи, надо кое-что подправить...",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Huh? When did it start to rain? Oh no, I forgot to bring an umbrella...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Мм? Это что, дождь? А я как назло забыл зонтик...",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Did you see that? That bolt of lightning was such an interesting shape!",
+                "Title": "Когда гремит гром...",
+                "Content": "Ты видел{F#а}? Какая интересная форма была у этой молнии!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Brrr... Feels like the wind's creeping in from the back of my shirt... and also the front...",
+                "Title": "Когда идёт снег...",
+                "Content": "Бр-р... Ветер продувает одежду со всех сторон...",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "I get dizzy and sleepy when I'm under the sun for too long... It's a similar feeling to pulling an all-nighter on a work project.",
+                "Title": "Когда светит солнце...",
+                "Content": "Когда много времени провожу на солнце, меня начинает клонить в сон, и голова кружится. Как если всю ночь проработать над проектом.",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "This isn't my first trek into the desert, but I can never get used to the heat... *sigh* Is there no shade anywhere...?",
+                "Title": "В пустыне...",
+                "Content": "Я бывал в пустыне, но всё равно не могу привыкнуть к этой жаре... Эх, найти бы тенёк...",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Did you sleep well? I hope you have a great day today. And that you don't run into someone who ruins your day first thing in the morning.",
+                "Title": "Доброе утро...",
+                "Content": "Ты {F#выспалась}{M#выспался}? Надеюсь, у тебя будет прекрасный день. И никто не станет портить тебе настроение с самого утра.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "This midday sun is fierce... I should go check on the building materials I left out to dry.",
+                "Title": "Добрый день...",
+                "Content": "Днём солнце так и палит... Посмотрю, как там материалы, которые я разложил сушиться.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "There's supposed to be a great view of the stars tonight. Don't you think that's a good omen?",
+                "Title": "Добрый вечер...",
+                "Content": "Сегодня ночь будет звёздная. Это ведь хорошая примета?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Relax your mind, and let go of all your troubles. Have a good night.",
+                "Title": "Спокойной ночи...",
+                "Content": "Оставь все тревоги и как следует выспись. Спокойной ночи!",
                 "Tips": []
             },
             {
-                "Title": "About Kaveh: Expertise",
-                "Content": "It's fair to say I'm a pretty proud person when it comes to my area of expertise. Most scholars are when talking about their chosen fields. After all, we build our whole lives around it. I mean, if I ever stopped taking pride in my own work, then I would also forfeit the right to have any expectations of myself or anyone else.",
+                "Title": "О Кавехе: Профессия",
+                "Content": "Во всём, что касается профессиональных знаний, я человек гордый. Наверное, такая гордость присуща любому учёному, ведь вся наша жизнь строится вокруг профессии. Без этой гордости я потерял бы право требовать чего-либо от себя и от других.",
                 "Tips": []
             },
             {
-                "Title": "About Kaveh: Artistry",
-                "Content": "Aesthetic isn't the number one priority in my work, and nor should it be: Quality and safety are paramount. But I never neglect the artistic side either. That's what sets my work apart from others'.",
+                "Title": "О Кавехе: Искусство",
+                "Content": "Работая над проектом, я никогда не ставлю эстетику во главу угла, это было бы неправильно. На первом месте всегда качество и безопасность. И всё же я стараюсь не забывать о красоте, именно это отличает меня от других архитекторов.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Appreciation",
-                "Content": "You must've seen the Palace of Alcazarzaray before? That's my magnum opus. I sacrificed so much for that... Everyone else thought I'd lost my mind. Haha, well, if you're not me, and you don't share my trade, I wouldn't expect you to understand. Mmm... It'd be nice to meet someone who did understand, though.",
+                "Title": "О нас: Признание",
+                "Content": "Ты уже видел{F#а} Алькасар-сарай? Это главный проект моей жизни. Я стольким пожертвовал ради него... Многие решили, что я сошёл с ума. Вы - не я, вы не архитекторы... Само собой, вам не понять. Эх... Но иногда так хочется, чтобы кто-то меня понял.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Ideals",
-                "Content": "I've always thought that you can never truly know a person until you understand their deepest wishes. But once you start exploring hopes and dreams, whether they're your own or someone else's... it can be a dangerous journey. You might unlock something that can't be put away again. Not everyone can face the potential consequences of that.",
+                "Title": "О нас: Идеалы",
+                "Content": "Я всегда считал, что настоящее знакомство с человеком - это знакомство с его идеалами и мечтами. Но исследование идеалов и мечтаний, своих или чужих... подчас связано с риском. Ты можешь обнаружить нечто такое, после чего всё необратимо изменится. И не каждый к такому готов.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I almost don't want to say this out loud, but... Sometimes, hopes and dreams bring suffering instead of happiness. Luckily, I don't mind my Vision.",
+                "Title": "Глаз Бога...",
+                "Content": "Не хочется об этом говорить, но... Иногда надежды приносят только боль и страдания. К счастью, я ничего не имею против своего Глаза Бога.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "People who know what drives them to create deserve our respect. Wouldn't you agree?",
+                "Title": "Давай поделимся...",
+                "Content": "Люди, которые знают, ради чего творят, заслуживают уважения. Ты {F#согласна}{M#согласен}?",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "The uninitiated often assume that the expertise of Kshahrewar architects starts with clay and ends with lumber. It's such an ignorant perspective that it's not even worth arguing against... If all it took to build a house was to smush a few random materials together, there'd be no need for this discipline in the first place... As well as being one of the building blocks of human culture and civilization, architecture is also an art form. Art does not exist in a vacuum, so I've always been mindful of the experiential factor for the occupants, and the emotional character conveyed to those looking on from the outside... Oh, and I'm always looking for better ways to integrate artistic expression and practical functionality.",
+                "Title": "Интересные вещи...",
+                "Content": "Профаны считают, что архитекторы из Кшахревара разбираются только в сортах глины и древесины. Это мнение настолько необоснованно, что мне даже спорить с ним не хочется. Если бы строительство домов сводилось только к компоновке разных материалов, архитектура как область знания лишилась бы всякого смысла. Архитектура - часть человеческой культуры и форма искусства. А искусство не существует без людей, поэтому в работе я всегда учитываю, как будут ощущать себя в доме хозяева, как он будет выглядеть со стороны. Да, я пытаюсь добиться художественной выразительности, не забывая о практичности и функциональности.",
                 "Tips": []
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "Lesser Lord Kusanali is a wise and capable god. Not only is she extremely knowledgeable, she also possesses virtue far beyond mortal comprehension. I have only the utmost respect for her tolerance of others — especially in a nation of learning like Sumeru, that takes great equanimity.<br>Sometimes, though, I do stop to wonder... Surely even the gods must have their struggles, too? Oftentimes, confusion is the beginning of wisdom... In which case, how can we ever achieve true happiness?",
+                "Title": "О малой властительнице Кусанали...",
+                "Content": "Малая властительница Кусанали - мудрый Архонт с обширными познаниями, она наделена добродетелью, недоступной обычным смертным. Она умеет понимать и прощать, а спокойствие, которое она привнесла в наш край учёных, вызывает у меня глубочайшее восхищение. Иногда я думаю: наверное, у Архонтов есть свои печали? Зачастую мудрость идёт бок о бок с сомнениями... Но тогда что есть истинное счастье?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham: Temperament",
-                "Content": "I guarantee you'll never meet anyone else who's as infuriating as him! And for the record, yes, I would say that to his face. Sure, he's smart, and sure, geniuses often come with a bad temper, but that's only half the story with him... He knows perfectly well how to appear friendly and likable to others, he just doesn't want to.<br>If he ever gives you the impression that he doesn't really have a temper, or that he's rigidly logical like a machine, then you just don't know him well enough yet. He definitely has a personality, it's just... too big a personality. Most people wouldn't get it.",
+                "Title": "Об аль-Хайтаме: Характер",
+                "Content": "Ты не встретишь больше человека, который умел бы так вывести собеседника из себя! И я готов сказать это ему в лицо. Ты знаешь, он очень умён, говорят, умные люди часто бывают несносными, но даже если это правда, он - особый случай... Он прекрасно знает, как себя вести, чтобы не отталкивать людей, просто не хочет. Если тебе показалось, что у него отличный характер, или если сложилось мнение, что аль-Хайтам - бесстрастный автомат, значит, ты пока недостаточно хорошо его знаешь. Это человек с уникальной личностью, которую мало кто сможет понять.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham: It's Complicated",
-                "Content": "Alhaitham helped me out a fair amount recently. If we were still as close as we were during our student days, then I'd be thanking him every chance I got. Now, though... I can't seem to get a word of appreciation out of my mouth. Even if I could, I wouldn't want to give him the satisfaction.<br>I guess you could say our relationship is something of a mixed bag these days? Honestly, with everything that's happened, it almost feels like the universe has been playing pranks on us... It's hard to make sense of it all... too much to process for one lifetime. I will say that it's not every day that you get to know someone like him — I just wish he could rein in some of the worst excesses of his personality. Okay, yeah, that's never gonna happen.",
+                "Title": "Об аль-Хайтаме: Всё сложно",
+                "Content": "Аль-Хайтам много мне помогал, и будь мы так же дружны, как во времена студенчества, я благодарил бы его без устали каждый день. Но сейчас... Я не могу выдавить из себя ни слова благодарности, не хочу доставлять ему такую радость. Наверное, у нас с ним сложные отношения. Есть в них и хорошее, есть и дурное. Иногда всё это кажется мне злой шуткой судьбы... которую сразу не разглядишь. Но я безусловно признаю, что аль-Хайтам - уникальный человек. Если бы только он мог что-то сделать со своим характером. Ладно, что-то я размечтался.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Tighnari",
-                "Content": "Ah, Tighnari... He's one of the nicest guys you could know. If you've met him, you'll know what I mean. He's kind, and he has enormous expertise in his field, but he never brags about it in front of other people. And he seems to genuinely care about his work.<br>Back when I was building the Palace of Alcazarzaray, I asked him for some tips on how to pick out the right ornamental plants. After he wrote back to me, he also helped me out with some other issues, too. Oh, and I almost forgot — he was the one who first introduced me to Cyno.",
+                "Title": "О Тигнари...",
+                "Content": "Тигнари... При первой же встрече видно, какой он прекрасный малый. Он добрый и очень эрудированный человек, но никогда не кичится своими знаниями. И Тигнари по-настоящему любит свою работу. Помню, я попросил у него совета, какие растения посадить в саду Алькасар-сарая. Он ответил на моё письмо и потом ещё не раз помогал в других вопросах. Да, и он познакомил меня с Сайно.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "Dori is the owner of the Palace of Alcazarzaray... Excuse me? Mine? No, don't be ridiculous. I know full well that it doesn't belong to me... I know, I know, but... argh, please, let's not go there!<br>Dori is a shrewd one. She knows how to coerce others into doing things for her. I, uh... For, ahem, various reasons, I now owe her a large sum of money. It all got quite complicated in the end, but... A—Anyway, I wish she'd show me a little mercy, and stop making my life a misery for the sake of Mora. I swear, she doesn't seem like a bad person at heart, so... I just don't understand, how did she turn out like this?",
+                "Title": "О Дори...",
+                "Content": "Дори, хозяйка Алькасар-сарая... Что ты говоришь? Мой? Перестань, я прекрасно знаю, что Алькасар-сарай мне не принадлежит. Знаю, да... Но... Нет, давай не будем об этом! Дори очень хитрая. Она знает, за какие ниточки подёргать, чтобы ты сделал, как она хочет. По некоторым причинам я крупно ей задолжал... Но... надеюсь, она проявит милосердие и не будет превращать мою жизнь в кошмар из-за моры. Ведь она может измениться, стать хорошей. Почему же она этого не делает?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "Cyno can come across as cold and ruthless, but he's actually a very big-hearted guy. I still remember how shocked I was when Tighnari said he was gonna introduce me to his best friend, and then a couple of seconds later, an incredibly intimidating matra comes walking through the door... I honestly never expected to meet a matra who's so comfortable hanging out with scholars. Gotta say though, I can't stand his sense of humor. It really makes my skin crawl. If he ever invites you to a meal at Tighnari's place, make sure someone's bringing beer, because no one should have to endure Cyno's humor while sober.",
+                "Title": "О Сайно...",
+                "Content": "Сайно может показаться холодным и бесстрастным, но на самом деле он очень отзывчивый человек. Я до сих пор помню, как удивился, когда Тигнари сказал, что хочет познакомить меня со своим лучшим другом, и тут в комнату зашёл грозный матра... Честно говоря, я не ожидал, что матры могут так хорошо общаться с учёными. Правда, должен сказать, я терпеть не могу его чувство юмора. Мороз по коже от его шуток. Если он когда-нибудь пригласит тебя на обед к Тигнари, убедись, что там будет пиво, потому что на трезвую голову шутки Сайно просто невыносимы.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "I've met Collei quite a few times now. As Tighnari's student and assistant, she follows him everywhere. With her diligence and patience, she's much more responsible than most other kids her age. But, umm... I can also tell that she's got a lot going on inside.",
+                "Title": "О Коллеи...",
+                "Content": "Я часто вижусь с Коллеи. Она ученица и помощница Тигнари, сопровождает его повсюду. Коллеи очень старательная, терпеливая и ответственная девочка, особенно по сравнению с её сверстниками. Но... я чувствую какой-то груз у неё на душе.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "Nilou's talent as a dancer is indisputable. Zubayr Theater really lucked out when they recruited her. I've heard that she has a great personality too — she always smiles and says encouraging things to her audience when she's performing. Once I can find some time, I'll have to catch one of her shows.",
+                "Title": "О Нилу...",
+                "Content": "Нилу - настоящая звезда, и Зубаиру очень повезло, что в его труппе оказался такой талант. Говорят, ещё у неё прекрасный характер, Нилу всегда улыбается, когда танцует, и каждому зрителю старается сказать что-нибудь приятное. Надо будет выкроить время и посмотреть на её выступление.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Faruzan",
-                "Content": "Madam Faruzan doesn't mince her words, so I can understand why some students at the Akademiya are afraid of her. She doesn't have any bad intentions, though — all she wants is to devote herself completely to the research that interests her. Some people say that all Haravatat scholars are hard to get along with, and uh... heh, I'll let you be the judge of that.<br>I assume she's already asked you to be her student? She sure is a little intense when she's doing the hard sell, huh... But she can walk the walk too. She really does know her stuff.",
+                "Title": "О Фарузан...",
+                "Content": "Профессор Фарузан - сама прямота, и я понимаю, почему многие студенты Академии её боятся. Но она не желает никому зла, главная страсть профессора Фарузан - исследования. Есть мнение, что с учёными из Хараватата трудно иметь дело. Ну, гм... Ха-ха... Думаю, она уже предлагала тебе стать её {F#ученицей}{M#учеником}? Да, иногда профессор Фарузан напоминает сумасшедшего торгового агента. Но она знает своё дело, этого у неё не отнять.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kaveh: I",
-                "Content": "You heard that I've earned myself a little fame in Sumeru? Hahaha, don't believe everything you hear. They're exaggerating, trust me. It's easy enough to make a name for yourself in Sumeru if you stick around here long enough — honestly, I think managing to keep a low profile would be more of an achievement.<br>I hope you didn't first hear about me because of my bankruptcy scandal, though. Hmph... If you're actually willing to hear me out, I could tell you about some of my more redeeming qualities, heh...",
+                "Title": "Узнать больше о Кавехе I",
+                "Content": "Ты слышал{F#а}, что я приобрёл известность в Сумеру? Ха-ха-ха, не верь всему, что слышишь. Уверяю тебя, это преувеличение. В Сумеру довольно легко сделать себе имя, если живёшь здесь достаточно долго. Наоборот, удержаться в тени - вот настоящий подвиг. Надеюсь, ты впервые услышал{F#а} обо мне не из-за скандала с банкротством... Если хочешь, расскажу тебе и о своих хороших качествах.",
                 "Tips": []
             },
             {
-                "Title": "More About Kaveh: II",
-                "Content": "You're not thinking about enrolling in the Akademiya, are you? ...Well, if you do sign up, from a pragmatic standpoint, I'd have to advise you to steer well clear of design. Don't get me wrong — it's a fascinating subject to study, but the work is... brutal. I spent some time working under one of my seniors after I first graduated, and they worked me to the bone every day... I was constantly being ordered around like a pack animal. I really don't know how I survived for as long as I did...",
+                "Title": "Узнать больше о Кавехе II",
+                "Content": "Вряд ли ты собираешься поступать в Академию, правда? Но даже если у тебя есть такие мысли, не стоит поступать на архитектора, лучше выбрать другую специальность. Архитектура - интереснейшая штука, но работа по специальности очень выматывает. После выпуска я работал под руководством одного из старших товарищей, горбатился целыми днями... Постоянно бегал на побегушках, исполнял чужие приказы. Даже не знаю, как я умудрился так долго там продержаться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Kaveh: III",
-                "Content": "While everyone's aesthetic preferences differ to a point, beauty is, on the whole, a pretty concrete concept. I do think it's possible to establish some basic objective aesthetic standards. It's possible to improve your aesthetic appreciation, too, although it takes a lot of time to get the experience. If you ever need any advice on that front, by the way, you're always welcome to come to me.",
+                "Title": "Узнать больше о Кавехе III",
+                "Content": "Эстетические предпочтения у всех разные, но в целом концепция красоты довольно конкретна. И я думаю, объективные эстетические критерии существуют. Художественный вкус можно совершенствовать, но эта работа требует времени и усилий. Если тебе однажды понадобится помощь в этом вопросе, всегда можешь обратиться ко мне.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kaveh: IV",
-                "Content": "Some people think I like to stir up trouble, but they don't know what they're talking about. Anyone trying to make any sort of progress in life is inevitably gonna come into conflict with other people from time to time. You can't just ignore the situation because you don't wanna deal with it.",
+                "Title": "Узнать больше о Кавехе IV",
+                "Content": "Некоторые люди считают, будто мне нравится создавать проблемы, но я не понимаю, что они имеют в виду. Если человек стремится вперёд, он неизбежно будет время от времени вступать в конфликт с окружающими. Нельзя игнорировать проблемы из страха поссориться с людьми.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Kaveh: V",
-                "Content": "I like to have a drink or two when I've got the time — it's a good way to de-stress. Hm? Oh, yeah, I mean, mostly just to pass the time, heh.<br>Uh... Ahem, what's that look for...? Alright, alright! I admit it! Maybe I do drown my sorrows a little more often that I was letting on. It all gets a bit too much sometimes, what with the unfinished projects, obstacles that I can't overcome, misunderstandings with other people... Don't you struggle with those kinds of things as well?",
+                "Title": "Узнать больше о Кавехе V",
+                "Content": "В свободное время я люблю немного выпить, чтобы снять стресс. Мм? Ну, и чтобы скоротать время. Гм... Эм... Не надо так на меня смотреть! Ладно, ладно... Я часто заливаю проблемы вином, признаю. Незаконченные проекты, неразрешимые вопросы, недопонимания с людьми. Неужели с тобой такого никогда не случалось?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Kaveh's Hobbies",
-                "Content": "Music, architecture, sculpting, painting... All are worth taking the time to appreciate properly.<br>I wouldn't say I'm an expert in all of them, but as long as I stay interested, maybe I can master them all one day. I mean, look — I already know how to play an instrument.",
+                "Title": "Хобби Кавеха...",
+                "Content": "Музыка, архитектура, скульптура, живопись. Любое искусство стоит того, чтобы оценить его красоту. Не могу назвать себя экспертом в каждой из этих областей, но пока сохраняется интерес, есть надежда, что однажды я научусь разбираться в теме. Видишь, я уже умею немного музицировать.",
                 "Tips": []
             },
             {
-                "Title": "Kaveh's Troubles",
-                "Content": "My troubles? ...Hmm, the most obvious one would be my financial situation.<br>It's not that I can't make Mora, it's just that I can't seem to hold on to it. So many things in life require money, and if you're not careful, it just disappears... Don't worry about me, though — I'm a lot better than I used to be. I'll be more careful to live within my means in the future.",
+                "Title": "Беспокойство Кавеха...",
+                "Content": "Беспокойство... Эх, больше всего меня беспокоят финансы. Дело не в том, что я не умею зарабатывать, просто мора утекает у меня сквозь пальцы. Тут немного потратил, там потратил и сам не заметил, как... Но не переживай, я теперь поумнел, буду стараться жить по средствам.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "My favorites are alcohol, warm soup, and anything with cream or cheese in it. Oh, and I'll never say no to fresh fruit.",
+                "Title": "Любимая еда...",
+                "Content": "Вина, супы, разные блюда со сливками и сыром... Обожаю. Да, и ещё свежие фрукты.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I can't deal with anything that's too hot or spicy. If I have to eat them, I leave them to cool first so I at least don't burn my tongue.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Не люблю слишком острые и горячие блюда. Всегда даю им немного остыть, чтобы не обжечься.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This is marvelous! Can you teach me how to make it?",
+                "Title": "Подарок I",
+                "Content": "Класс! Научишь меня так готовить?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I bet this'd go great with a glass of wine!",
+                "Title": "Подарок II",
+                "Content": "Отличная закуска к вину!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "...Huh? Uh... It's hmm... Umm...",
+                "Title": "Подарок III",
+                "Content": "Мм?.. Ох... Это... Ох...",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Is it your birthday today? Well, congratulations! Birthdays are important days, and it's also one of those days in the year that gets you thinking about your family. However you spend today, I hope it makes you happy.",
+                "Title": "День рождения...",
+                "Content": "У тебя сегодня день рождения? Поздравляю! День рождения - важная дата, и в этот день всегда особенно скучаешь по дому. Пусть у тебя сегодня будет прекрасное настроение!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "This'll do nicely... Thank you.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Приятные ощущения. Спасибо.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Hmm? Got any more where that came from?",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Мм? А можно ещё раз?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "My horizons have been broadened... I hope I can hold on to this feeling.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Горизонты кажутся безграничными. Хочется сохранить это чувство.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The more power I wield, the more things I can accomplish. Even if achieving my goals comes at a cost, and even if all my hopes and dreams are built on pain and suffering... I don't want to turn back now.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Чем больше у меня сил, тем выше цели, которых я смогу добиться. Пусть мне придётся заплатить положенную цену, пусть дорога к мечте вымощена болью, я всё равно... не отступлю.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Scanning!",
+                "Title": "Элементальный навык I",
+                "Content": "Сканирую!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Come at me!",
+                "Title": "Элементальный навык II",
+                "Content": "Сюда!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Site clear!",
+                "Title": "Элементальный навык III",
+                "Content": "Площадка очищена!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Watch and learn!",
+                "Title": "Взрыв стихии I",
+                "Content": "Смотри и учись!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Breaking new ground.",
+                "Title": "Взрыв стихии II",
+                "Content": "Начинаем наш проект.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Feast your eyes!",
+                "Title": "Взрыв стихии III",
+                "Content": "Великолепное зрелище!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "A new discovery!",
+                "Title": "Открытие сундука I",
+                "Content": "Новая находка!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "What a lucky find! Bet that's made your day?",
+                "Title": "Открытие сундука II",
+                "Content": "Какая удача! Ты рад{F#а}?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "This is incredible! No, extraordinary!",
+                "Title": "Открытие сундука III",
+                "Content": "Это поразительно! Нет - невероятно!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "How annoying!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Вот же...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "That was your last chance.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Это был твой последний шанс.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Ugh... Shoo!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Ух... Кыш отсюда!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Leave this to me!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Положись на меня!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Get behind me.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Я прикрою.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "So many things... I never accomplished...",
+                "Title": "Без сознания I",
+                "Content": "Осталось... столько несделанных дел...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Why...",
+                "Title": "Без сознания II",
+                "Content": "Почему...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Don't... crush my dreams...",
+                "Title": "Без сознания III",
+                "Content": "Не разбивай... мои мечты...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh, hey! Cut it out...",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Эй, так нельзя!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Huh! I've been through worse.",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Ай! Ничего страшного.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Need a hand?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Нужна помощь?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I'll take care of this.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Я обо всём позабочусь.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Is that the client...? Wait... Oh! It's you.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Ты и есть заказчик? Ой, извини...",
                 "Tips": []
             }
         ]
@@ -448,8 +448,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Gold Pinions in Flames Bathed",
-                "Desc": "Kaveh's outfit. A notable tailor from Treasures Street created these clothes in imitation of the lovely sight of birds extending their wings in flight and would only sell them to those who knew how to appreciate their beauty.",
+                "Name": "Умытые огнём крылья",
+                "Desc": "Наряд Кавеха. Знаменитый портной с улицы Сокровищ создал этот комплект в подражание прелестному виду птиц, расправивших в полёте свои крылья, и отказывался продавать его тем, кто не мог это оценить.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -457,9 +457,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108509,
             "JD": 108505,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Kaveh's specialty. The golden crust of the biscuit is arranged to resemble the Palace of Alcazarzaray, and the meal rises like a tower from a pure-white pond of yogurt sauce. Though the creator of the dish has placed a monumental amount of effort into its creation, he seems to have missed the fact that all the biscuits must be broken during the process of consumption.",
+            "Name": "<b>Амбициозный проект</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 15% от макс. HP + 550 HP.",
+            "Desc": "Особое блюдо Кавеха. Золотистые лепёшки выложены в форме Алькасар-сарая, величественно возвышающегося на белоснежном йогуртовом соусе. Создатель этого блюда потратил много сил, но, кажется, не осознавал, что все лепёшки придётся сломать, чтобы съесть блюдо.",
             "Recipe": {
                 "110001": 3,
                 "100096": 2,
@@ -468,8 +468,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"When conceptualizing architecture, there is nothing wrong with imagining that the structure we build will surmount the firmament and outlast the stars.\"",
+            "Name": "<b>Сводчатый дворец</b>",
+            "Desc": "Именная карта.<br>«При обдумывании концепции строения почему бы не представить, что оно превзойдёт небеса и переживёт звёзды».",
             "Pic": "UI_NameCardPic_Kaveh_P"
         }
     }

@@ -15,7 +15,7 @@ var _WeaponAffixPConfig_ = {
             },
             "3": {
                 "Affix": [
-                    " "
+                    "会心ダメージ+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。命の契約の数値が増加する時、装備者の与えるダメージ+ <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> 。継続時間6秒、最大3層まで重ね掛け可能。"
                 ]
             }
         }

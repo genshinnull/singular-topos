@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Rapid Ritesword",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · ラピッド · レイピア",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "43.082%",
                                     "46.588%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "37.612%",
                                     "40.674%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "27.864%+21.593%",
                                     "30.132%+23.35%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "63.154%",
                                     "68.295%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "44.204%+61.404%",
                                     "47.802%+66.402%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Enigmatic Feint",
-                        "Desc": "Flicks her mantle and executes an Enigma Thrust, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br>When the Enigma Thrust hits an opponent, it will restore Lynette's HP based on her Max HP, and in the 4s afterward, she will lose a certain amount of HP per second.<br>Based on whether you press or hold this ability, she will use Enigma Thrust differently.<br><br><color style='color:#FFD780;'>Press</color><br>She swiftly uses an Enigma Thrust.<br><br><color style='color:#FFD780;'>Hold</color><br>Lynette will enter a high-speed Pilfering Shadow state and apply Shadowsign to a nearby opponent. You can control her movement direction during this state, and you can end it prematurely by using this skill again.<br>When this high-speed state ends, Lynette will unleash her Enigma Thrust. If there is an opponent with Shadowsign applied to them nearby, Lynette will approach them in a flash before using Enigma Thrust.<br><br>A maximum of 1 opponent can have Shadowsign at any one time. When this opponent gets too far from Lynette, the Shadowsign will be canceled.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>At specific intervals, Lynette will unleash a Surging Blade when she uses Enigma Thrust, dealing Ousia-aligned <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><i>\"Now then, turn your eyes to the stage and continue to enjoy the performance. When I next appear, I'll be where you least expect.\"</i>",
+                        "Name": "エニグマティック · フェイント",
+                        "Desc": "マントを翻してエニグマ · スラストを繰り出し、<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br>エニグマ · スラストが敵に命中した時、リネットのHPを回復する。回復量はリネットのHP上限によって決まる。その後の4秒間、1秒毎に一定値のHPを消費する。<br>一回押しと長押しによって、攻撃方法の異なるエニグマ · スラストを繰り出す。<br><br><color style='color:#FFD780;'>一回押し</color><br>エニグマ · スラストを素早く繰り出す。<br><br><color style='color:#FFD780;'>長押し</color><br>リネットは「ピルフィング · シャドウ」の姿で疾走し、近くの敵に「シャドウサイン」を付与する。継続時間中、進行方向を変えることができる。再び発動すると疾走状態を早期に終了できる。<br>疾走終了時、リネットはエニグマ · スラストを繰り出す。近くにシャドウサインを持つ敵がいる場合、エニグマ · スラストを繰り出す前に高速でその敵に接近する。<br><br>リネット自身が付与したシャドウサインを持つ敵は同時に最大1体まで存在可能。シャドウサインを持つ敵と離れすぎていると、そのシャドウサインは解除される。<br><br><color style='color:#FFD780;'>アルケー：ウーシア</color><br>リネットがエニグマ · スラストを繰り出す際、迸発の刃を召喚してウーシアを帯びた<color style='color:#80FFD7;'>風元素ダメージ</color>を与える、一定時間ごとに発動が可能。<br><br><i>「今から舞台に視線を戻し、ショーを見続けてみて。私が再び現れるのは、思いもよらぬ場所。」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Linette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Enigma Thrust DMG",
+                                "Desc": "エニグマ · スラストのダメージ",
                                 "ParamLevelList": [
                                     "268.0%",
                                     "288.1%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "迸発の刃のダメージ",
                                 "ParamLevelList": [
                                     "31.2%",
                                     "33.54%",
@@ -231,116 +231,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "迸発の刃の間隔",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration",
+                                "Desc": "命中回復量",
                                 "ParamLevelList": [
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP"
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限",
+                                    "25.0%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "HP Cost",
+                                "Desc": "HP消費",
                                 "ParamLevelList": [
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s"
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒",
+                                    "6.0%現在HP/秒"
                                 ]
                             },
                             {
-                                "Desc": "Hold Max Duration",
+                                "Desc": "長押し最大継続時間",
                                 "ParamLevelList": [
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s"
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Magic Trick: Astonishing Shift",
-                        "Desc": "Lynette raises her mantle high, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>, using skillful sleight of hand to make a giant Bogglecat Box appear!<br><br><color style='color:#FFD780;'>Bogglecat Box</color><br> · Taunts nearby opponents, attracting their attacks.<br> · Deals <color style='color:#80FFD7;'>Anemo DMG</color> to nearby opponents at intervals.<br> · When the Bogglecat Box comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will gain the corresponding element and additionally fire Vivid Shots that will deal DMG from that element at intervals.<br>Elemental Absorption of this kind will only occur once during this ability's duration.<br><br><i>\"Look this way, and look closely. This is a time for miracles, just for us.\"</i>",
+                        "Name": "魔術 · アストニシングシフト",
+                        "Desc": "リネットがマントを高く掲げて<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与え、驚くべき手法で巨大なビックラキャット · ボックスを作り出す！<br><br><color style='color:#FFD780;'>ビックラキャット · ボックス</color><br> · 持続的に周囲の敵を挑発し、攻撃を引き付ける。<br> · 付近にいる敵に対し、周期的に<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br> · ビックラキャット · ボックスが<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>に接触すると、接触した元素の属性を獲得し、付近にいる敵に対して周期的に追加のリボンバレットを発射して、対応する元素ダメージを与える。<br>元素変化はスキル継続中に1回のみ発生する。<br><br><i>「そう、こっちをよく見て。これは私たちだけの、ミラクルタイム。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Linette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "83.2%",
                                     "89.44%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bogglecat Box DMG",
+                                "Desc": "ビックラキャット · ボックスのダメージ",
                                 "ParamLevelList": [
                                     "51.2%",
                                     "55.04%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Vivid Shot DMG",
+                                "Desc": "リボンバレットのダメージ",
                                 "ParamLevelList": [
                                     "45.6%",
                                     "49.02%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bogglecat Box Duration",
+                                "Desc": "ビックラキャット · ボックスの継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Sophisticated Synergy",
-                        "Desc": "Within 10s after using <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color>, when there are 1/2/3/4 Elemental Types in the party, all party members' ATK will be increased by 8%/12%/16%/20% respectively.",
+                        "Name": "巧妙なコンビネーション",
+                        "Desc": "<color style='color:#FFD780;'>魔術 · アストニシングシフト</color>を発動した後の10秒間、チーム内キャラクターの元素タイプが1/2/3/4種類の時、チーム全員の攻撃力がそれぞれ+8%/12%/16%/20%。",
                         "Icon": "UI_Talent_S_Linette_05"
                     },
                     {
-                        "Name": "Props Positively Prepped",
-                        "Desc": "After the Bogglecat Box summoned by <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> performs Elemental Conversion, Lynette's Elemental Burst will deal 15% more DMG. This effect will persist until the Bogglecat Box's duration ends.",
+                        "Name": "プロップは完備",
+                        "Desc": "<color style='color:#FFD780;'>魔術 · アストニシングシフト</color>が召喚したビックラキャット · ボックスが元素変化を起こした後、リネットの元素爆発ダメージ+15%。効果は該当ビックラキャット · ボックスの継続時間終了まで継続する。",
                         "Icon": "UI_Talent_S_Linette_06"
                     },
                     {
-                        "Name": "Loci-Based Mnemonics",
-                        "Desc": "Shows the location of nearby <color style='color:#FFD780;'>Recovery Orbs</color> on the minimap. The Aquatic Stamina and HP gained from touching Orbs will be increased by 25%.",
+                        "Name": "場所法の記憶術",
+                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>リカバリーオーブ</color>の位置を表示する。触れた時に回復する水中スタミナとHPの回復量+25%。",
                         "Icon": "UI_Talent_S_Linette_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Cold Blade Like a Shadow",
-                        "Desc": "When <color style='color:#FFD780;'>Enigmatic Feint</color>'s Enigma Thrust hits an opponent with Shadowsign, a vortex will be created at that opponent's position that will pull nearby opponents in.",
+                        "Name": "流影幻視の冷刃",
+                        "Desc": "<color style='color:#FFD780;'>エニグマティック · フェイント</color>のエニグマ · スラストがシャドウサインを持つ敵に命中した時、敵の位置にサイクロンを生成し、近くの敵を引き寄せる。",
                         "Icon": "UI_Talent_S_Linette_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Endless Mysteries",
-                        "Desc": "Whenever the Bogglecat Box summoned by <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> fires a Vivid Shot, it will fire an extra Vivid Shot.",
+                        "Name": "千変万化の怪奇",
+                        "Desc": "<color style='color:#FFD780;'>魔術 · アストニシングシフト</color>が召喚したビックラキャット · ボックスがリボンバレットを発射する時、追加でリボンバレットを1発撃つ。",
                         "Icon": "UI_Talent_S_Linette_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Cognition-Inverting Gaze",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "視覚認知の倒錯",
+                        "Desc": "<color style='color:#FFD780;'>魔術 · アストニシングシフト</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Linette_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Tacit Coordination",
-                        "Desc": "Increases <color style='color:#FFD780;'>Enigmatic Feint</color>'s charges by 1.",
+                        "Name": "暗黙霊犀の連携",
+                        "Desc": "<color style='color:#FFD780;'>エニグマティック · フェイント</color>の使用可能回数+1。",
                         "Icon": "UI_Talent_S_Linette_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Obscuring Ambiguity",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Enigmatic Feint</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "闇黒遮眼の遁法",
+                        "Desc": "<color style='color:#FFD780;'>エニグマティック · フェイント</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Linette_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Watchful Eye",
-                        "Desc": "When Lynette uses <color style='color:#FFD780;'>Enigmatic Feint</color>'s Enigma Thrust, she will gain an <color style='color:#80FFD7;'>Anemo Infusion</color> and 20% <color style='color:#80FFD7;'>Anemo DMG Bonus</color> for 6s.",
+                        "Name": "真意看破の双眸",
+                        "Desc": "リネットが<color style='color:#FFD780;'>エニグマティック · フェイント</color>のエニグマ · スラストを繰り出す時、<color style='color:#80FFD7;'>風元素付与</color>を獲得し、<color style='color:#80FFD7;'>風元素ダメージ</color>+20%、継続時間6秒。",
                         "Icon": "UI_Talent_S_Linette_04"
                     }
                 ]

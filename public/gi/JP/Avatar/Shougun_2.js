@@ -4,280 +4,280 @@ var _AvatarFetterConfig_ = {
     "52": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Since the dawn of life, humankind has always borne an intense yearning for and curiosity about the world. This is the anchor point of their cognition and is the foundation of all reason.<br>The world of the people of Inazuma is also thus. There, thunder, lightning, wind, and rain were primordial facts of life, as well as light, and the sea... and the Raiden Shogun.<br>Babes nestling in their mothers' arms hear tales of the Shogun's slaying of many gods and conquering of other races.<br>When young men and women roam the islands, they see the gorge split asunder by a blade of lightning and the pale, still-standing bones of the giant snake.<br>Soldiers take to the battlefield with \"glory to the Shogun and her everlasting reign!\" upon their lips.<br>The people work in contentment and peace, knowing that the Shogun and her loyal Tri-Commission are there.<br>The great name of the Raiden Shogun has long shaken off the shackles of mere life, becoming the eternal traditional belief of Inazuma.<br>People trust in this great name and its might, believing that their descendants shall witness the same sights, that the same faith will form the foundations of their inner worlds, and that this will pass on from generation to generation.<br>This is the eternal paradise that the Almighty Shogun promised her people.",
+                "Title": "キャラクター詳細",
+                "Content": "人類は世界への憧れや好奇心を抱いて生まれてくる。これは世界を認識するための原点であり、知性を築く基盤でもある。<br>稲妻の人々にとっての世界も同様だ。そこには遥か昔から風雨と雷電、天光と大海が存在した…そして「雷電将軍」も。<br>就寝時、母親は幼子に将軍の話を語り聞かせる、魔神を斬り伏せ、異族を鎮めた伝説のことを。<br>少年と少女が列島を歩き回り、目の当たりにしたのは刀で真っ二つにされた峡谷と、地面にそびえ立つ蒼白の蛇骨だけ。<br>戦線に駆け付けた兵士たちは、「常道を恢弘せしは、永遠なる鳴神なり。」と口々に叫ぶ。<br>平和で幸せに暮らす民は、将軍とその配下の三奉行に感謝している。<br>「雷電将軍」の威名は、既に命の枷を超越し、稲妻の永遠なる信仰となっていた。<br>このような威名と権力の下、彼らの子孫も同じ景色を目にし、同じ信仰で心の世界を構築する。そして、この伝承を永遠に引き継いでいくのだと、彼らは心から信じていた。<br>これぞ——将軍様が民に約束した恒常楽土なのだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The true name of the Raiden Shogun is \"Raiden Ei.\"<br>In her long road, she has witnessed the price that Inazuma has had to pay for progress over the hundreds and thousands of years.<br>The happiest years of her life had passed her by, and those she once considered friends became her foes. In the end, she even lost the reason for which she had wielded her sword.<br>\"Where there is progress, there must be loss.\"<br>Ei believed that this was the iron-clad rule of the world, with time as its merciless enforcer.<br>The greatest and most prosperous nation of men collapsed overnight, and even that most ancient Liyue Harbor would say farewell to its Geo Archon. The winds of parting came whistling in from the outer edge of time.<br>However resounding the Raiden Shogun's name, centuries later, millennia later... Someday, Inazuma would lose the protection of its deity.<br>As a warrior, she was wary of all foes. Even if that enemy was a crisis as intangible as time's passage, she had to find a countermeasure, a weapon she could use to defeat it in time.<br>Her answer? \"Eternity.\" Only Eternity could freeze all things under the sky, make Inazuma truly deathless.<br>\"Then, while things are still good, let us have stillness... Let us march towards Eternity.\"",
+                "Title": "キャラクターストーリー1",
+                "Content": "雷電将軍、本名を「雷電影」。<br>彼女は遥か過去より歩み、稲妻が千百年にも渡り払ってきた数々の代償を経験した。<br>最も幸福であった歳月は過ぎ去り、かつての友は敵に。そして最後、刀を握る理由さえも失った。<br>「前へ進めば、必ず何かを失ってしまいます。」<br>これこそが、時間を媒介にして全ての世界に作用する揺るぎない法則であると、影はそう思った。<br>最も繁栄していた人の国が一夜にして崩壊し、最も歴史のある璃月港が岩神に別れを告げた。別れの風は、時間の向こう側から吹いてきている。<br>「雷電将軍」の名声は今も知れ渡っているが、幾星霜の年月が経てば…いつの日か、稲妻は神の庇護を失うことになるだろう。<br>武人として、あらゆる敵を警戒する。たとえ時間のように虚空なる脅威であっても、必ずその日が訪れる前に反撃の糸口となる武器を見つけ出す。<br>彼女の答えは「永遠」。「永遠」のみが全てのものを維持し、稲妻を不滅の国にすることができるのだ。<br>「ならば、全てがまだ美しいうちに止めましょう…このまま…永遠へと。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "好感度Lv.2後に解放",
+                    "シナリオ「千手百目の浮世」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "For beings with a perishable form of flesh to pursue Eternity, they must first solve the unavoidable problem of lifespan.<br>This limited time troubled Ei greatly, until one day when a mysterious technique came before her eyes as if by a stroke of fate.<br>Using such techniques, one could create intricate puppets indistinguishable from true life.<br>In theory, this puppet could perfectly imitate everything about Ei. It could surpass the limits of her lifespan and defend Inazuma forever. Yet, how could creating a copy of an Archon be a simple affair?<br>Ei conducted countless experiments to this effect, discarded a great many failed products, and spent an unimaginable amount of time and resources—<br>But at last, by her dogged pursuit and warrior's spirit, she was able to create a flawless puppet.<br>The newborn Raiden Shogun sat there silently, listening to Ei speak all about her, \"her,\" and even about them. The future of Inazuma was here, inscribed upon a gorgeous blueprint.<br>The automaton had but one question to ask Ei: \"There is no turning back from forsaking your form. Do you regret nothing?\"<br>\"Your existence is my answer.\"<br>Then, Ei transferred her consciousness into her blade, and thus was born the Plane of Euthymia.",
+                "Title": "キャラクターストーリー2",
+                "Content": "肉体に閉じ込められた魂が「永遠」を追求するのであれば、寿命を避けて通ることはできない。<br>限られた時間が影の頭を悩ませた。ある日、不思議な技術が運命に導かれたかのように、彼女のもとへ届く。<br>この技術があれば、まるで本物の生命体であるかのような精巧な人形を作り出せる。<br>理論上、人形は影の全てを完璧に再現することが可能であった。それは寿命の限界を超え、稲妻を永遠に庇護することを可能にする。<br>しかし、神の複製体を作るのは、そう簡単なことなのだろうか？<br>影はこのために数え切れないほどの実験を行った。失敗作を大量に処分し、想像を絶する時間と材料を費やしてきた。<br>その執念と武人の志によって、彼女は完璧な人形を作り上げたのだ。<br>新生の「雷電将軍」は静かに座り、影が話す彼女のこと、そして「彼女」と彼女たちにまつわることに耳を傾ける。稲妻の未来は、輝かしい青図として描かれた。<br>彼女は影に対して一つの疑問を抱いていた。「肉体を捨てるということは、もう後戻りできないということ。あなたは後悔していないのですか？」<br>「あなたの存在が私の答えです。」<br>その後、影は刀に宿る意識となった。「一心浄土」は、こうして誕生したのである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "好感度Lv.3後に解放",
+                    "シナリオ「千手百目の浮世」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Before Raiden Ei became the Shogun, she was a samurai responsible for seeing that the previous Shogun's orders were carried out.<br>The previous Electro Archon, Raiden Makoto, was no great fighter, and the things Ei had charge over were mostly matters of warfare and slaughter. However, Ei also had moments of repose away from battle, sitting with her friends under the sakura trees and playing karuta.<br>Due to her character, Ei was always the most wooden player. She was never the final victor, nor did she ever have a taste of the prizes that the Kitsune Saiguu reserved for the winners.<br>Thus, she poured the effort that she put into swordsmanship into karuta practice, often pestering Makoto or Mikoshi Chiyo for karuta matches, or spending much time by moonlight reading the poetry inscribed on the cards out loud.<br>At last, the day came that under a sakura tree's shade, Ei would defeat opponent after opponent. Even the mighty tengu would be felled after a hard-fought battle, and thus was she crowned the champion.<br>Ei let out a victorious whoop at her victory, only to be greeted by the sounds of her friends' laughter. Only then did she realize that she had lost her usual composure entirely, before snapping both arms back down and reverting to her usual cool facade.<br> Of course, her friends did not intend to make sport of her. Indeed, they understood her character and the manner in which she had worked ever so hard to come out on top.<br>As for the Kitsune Saiguu, oh, how amused she looked as she presented Ei with some pastries.<br>\"I said it was a reward, yes, but it was simply some hand-made cakes of mine. I didn't think that you would be so concerned about it, Ei. Well then, enjoy the spoils of your victory to your heart's content.\"<br>Ei was hardly one to be greedy for snacks. But as a samurai, she firmly believed that what she lost must be reclaimed. These pastries were more akin to a vindication of her desire to win.<br>—But it was not long before that cool demeanor of hers broke into a smile again. The cakes were lovely — just like the taste of victory. As for her clumsy attempts to hide that smile, one could only say that it was an entertaining sight all around for her friends.<br>To this day, Ei still often remembers that sakura tree.<br>...Even though she has not gone to see it in a long time, and even though no one sits under it anymore, she wishes that time might stop forever.",
+                "Title": "キャラクターストーリー3",
+                "Content": "将軍になる前の雷電は一介の武人であり、先代の命令に従っていた。<br>先代の雷神、雷電眞は武力に乏しく、戦いや殺しの仕事を影に任せていたのだ。ただ影には殺戮だけではなく、友人と櫻の木の下で歌やかるたに興じ、のどかに過ごす時間もあった。<br>その性格ゆえか、遊戯中の影は朴訥としていた。彼女が最終的な勝者になることも、狐斎宮様が特別に用意した賞品を獲得することもなかった。<br>そんな彼女は、武道の修行に充てていた心血を、歌とかるたの修行へと注いだ。眞と御輿千代にかるたの勝負を申し込んだり、月明かりの下でひとり詩歌を読んだりした。<br>ある日、櫻の木の下で影は勝ち進み、最後は天狗に勝ち、ついに勝者の座につくことになった。<br>影は勝利に歓喜したが、友人の笑い声を耳にする。とっさに自分が冷静さを欠いていたことに気付き、慌てて両手を下げると、凜とした冷たい顔に戻った。<br>もちろん、友人たちは嘲笑っていたわけではない。彼らは影のことをよく知っており、きっと勝利のために努力してきたのだろうと思ったのだ。<br>狐斎宮様も笑みを浮かべながら、菓子を影に渡す。<br>「褒美といっても、妾が作った菓子に過ぎぬ。まさか影がそこまで喜ぶとは。ならば、この勝者だけが手にできる褒美をじっくりと味わうがよい。」<br>無論、影は菓子を欲していたわけではない。武人として、負けたのならば勝つまで挑む。この菓子は、彼女の勝負に挑む心構えへの褒美だった。<br>影はすぐにまた無意識のうちに微笑んでいた。勝利の味もさることながら、この菓子は影の舌を唸らせたのだ。その笑顔を隠そうとする不器用な彼女の姿に、友人たちはまた笑みをこぼす。<br>今でも影は、その櫻の木をよく思い出す。<br>長いこと見に行っていなくとも…たとえ櫻の木の下に誰も座っていなくとも、彼女は時間が永遠に止まることを願うのであった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「千手百目の浮世」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Ei still remembers the way in which Makoto greatly loved the scenery of Inazuma, its cuisine, and the stories of its people — and how she loved telling Ei all about them.<br>Though they both understood the concept of erosion well, Makoto was unlike Ei, who worried about the future more often. Instead, Makoto's energies were focused on the present.<br>\"It is precisely because we know that this scene is but a fleeting shadow that we should enjoy it all the more.\"<br>Then, Ei could only smile wryly, realizing that she, the kagemusha, was even more old-fashioned than the real Raiden Shogun. She thought to herself that she must learn to be more leisurely, just like Makoto.<br>Yet the times changed all too quickly, all but catching Ei off guard. Before she knew it, her hands already held the blade that the dying Raiden Makoto had passed on to her.<br>This day, the kagemusha was now the true Raiden Shogun.<br>And it was on this day that Ei truly felt the agony of erosion.<br>As time marched forward inexorably, even this blade, this sakura... All life on Inazuma would fade before her eyes.<br>This was the foundation of Inazuma, and it was the thing that the Raiden Shogun must defend.<br>\"If you look at it this way, thinking ahead is not meaningless, nor is it vain arrogance.\"<br>Having resolved herself, her life exceeded its mortal shell, and eternity descended upon the mortal plane.",
+                "Title": "キャラクターストーリー4",
+                "Content": "影は、眞が稲妻の風景や美食、人々の物語をこよなく愛し、それを自分に教えるのが好きだったことを今でも覚えている。<br>二人とも「摩耗」という概念をよく理解していたが、未来を案じる影と違って、眞は現在に目を向けていた。<br>「儚い景色であることを知っているからこそ、一層楽しむべきではないか。」<br>それを聞いた影は、自分がただの影武者であったことに反省し、雷電将軍よりも古い考えであったことに苦笑いを浮かべた。影はもっと余裕ある心を持ちたいと思った——そう、眞のように。<br>しかし、時代は瞬く間に移り変わり、予想だにしないことが影に起こる。気がつくと、彼女の手には死にゆく雷電眞から受け継いだ刀が握られていた。<br>この日、影武者であった影は、まことの「雷電将軍」となったのだ。<br>そして、影が「摩耗」の苦しみを本当の意味で理解した日でもある。<br>時が流れれば、この刀も、あの櫻も…稲妻の全ての生命が目の前で散っていくのではないか。<br>それらは稲妻の根幹であり、雷電将軍が守らなければならないもの。<br>「ならば、先行きを読むことは無意味なことではなく…過ぎたことでもない。」<br>心の内で覚悟が定まり、生命が肉体を超越する、そして永遠は浮世に降り立った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "好感度Lv.5後に解放",
+                    "シナリオ「千手百目の浮世」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "One night, Raiden Ei entered a beautiful dreamscape while meditating.<br>Here, there was nothing left between heaven and earth but her, and a \"her\" that was akin to looking into a mirror.<br>The automaton's voice flowed into her ears like a sigh: \"the eternity you resolved to establish in your heart has been shaken by the countless wishes of the people. Thus, you have become my enemy.\"<br>Back when she was creating the puppet, Ei had considered all the hidden risks involved.<br>She believed that anything was possible — including the worst-case scenario... in which she too would someday become a threat to Eternity.<br>But she had to press on. She had to reach Eternity. This, she would not permit to be stayed by any outside force.<br>The puppet's words were something that she had asked herself long ago:<br>\"You believe your present self has greater certainty than your former self. Thus, you believe your present self is correct. Don't you?\"<br>\"But have you really been enlightened with new ideas? Or have you been degraded by irreversible erosion?\"<br>Their faces were the same, but they spoke of different ideals. The battle with herself, with her past, would come someday.<br>But it was not this day. Ei knew well that she was not yet ready.<br>Her heart had been clear, and she would have remained in that state, but hearing the cries of her people, she had to command her feet to stop.<br>The sky above the mirror was no longer empty, and all about the silent halls, she heard the cry of crows. Dawn was coming. The samurai must take up her sword.<br>This dream was ever so real, and it, too, passed like a shadow.",
+                "Title": "キャラクターストーリー5",
+                "Content": "ある夜、雷電影は瞑想中に夢の世界へ入った。<br>彼女は天と地の間に残された唯一の存在、鏡像のように存在するもう一人の「自分」。<br>ため息をつくかのような声が人形の口から漏れ出ると、彼女の耳へと届いた。「あなたが心に決めた永遠は、人々の無数の願いによって揺らいでしまいました。ならば、あなたは既に私の敵です。」<br>人形を作る際、影はあらゆる危険を考慮した。<br>すべての可能性を考えてきた、最悪の場合…いつの日か自分自身が「永遠」の脅威となることさえも。<br>しかし、彼女は前へ進み、「永遠」に辿り着かねばならない。その意志は、誰であろうとも決して邪魔することのできないもの。<br>人形の言葉は、過去の自分からの責苦のようであった。<br>「過去の自分よりも、今の自分の信念の方がしっかりとしたものだと考えている。だから、今の自分こそが正しい、果たしてそうなのでしょうか？」<br>同じ顔をしていても、その口から語られる意志は異なっていた。過去の自分と戦う日は、いずれ来るだろう。<br>だが、それは今日ではない。まだ彼女の準備が整っていないことを、影は知っていた。<br>澄み渡る心を持ち、無我の境地へと達したが、民衆の叫喚によって足を止めた。<br>明鏡の上では空が濁りはじめ、無我の殿堂で烏が鳴く。夜明けの時が来た。武士は刀を取らねばならない。<br>それは泡影の如く、虚像のようで真実のような夢であった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Reflections of Mortality\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「泡影照らし浮世の風流」をクリア"
                 ]
             },
             {
-                "Title": "Musou Isshin",
-                "Content": "A sword that, once passed on, has accompanied Ei to this day.<br>This sword has had two wielders, and has witnessed both time and eternity.<br>It was born from Raiden Makoto's divine might, but it was never once sharpened. It took after its owner, of course, for Makoto was not one for battle. It was but a symbol, a sign of true peace.<br>The day Makoto passed on, it was given into Ei's hands. The sword was stained with blood, then, and as the blade drew its first taste of crimson, the dripping ichor was blown aside by wild winds and blazing thunder.<br>Makoto gave it the name Musou Isshin, and desired to have it witness an Inazuma as lovely as a dream and the noble hearts that dwell in this world.<br>Ei did not change its name. For she, too, had looked out over that vast scene of beauty, and the sight of it had engendered a stronger, purer dream in her own heart.<br>The aesthetic of lightning is precisely to capture that which is precious amidst fleeting transience.",
+                "Title": "「夢想の一心」",
+                "Content": "影のように、今に至るまで受け継がれてきた刀。<br>二人の主君の手を経て、時と永遠を見守ってきた刀。<br>それは雷電眞の神威によって生まれたものだが、一度も刃を研がれたことはない。物は主人に倣うもので、眞が戦いを苦手とするように、それも戦わず、眞の思う平和を象徴するものであった。<br>眞が亡くなった日、それは影の手に渡った。刀は血に染まり、その先端から初めて真紅色が滴ると、荒風と奔雷によって散った。<br>眞はこれに「夢想の一心」という名をつけていた。それは夢のように美しい稲妻を見届け、この世と共に歩み続ける高貴な心を象徴するかのよう。<br>影はその名を変えなかった。彼女もその光景を目にしたことで、より純粋でより強い「心」が生まれたからだ。<br>稲妻の美学とは、まさに浮世の儚き幻夢、その中の大切な瞬間を捉えることである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「千手百目の浮世」をクリア"
                 ]
             },
             {
-                "Title": "Gnosis",
-                "Content": "Before she came to dwell in the Plane of Euthymia permanently, Ei was troubled for a time concerning where she might store her Gnosis.<br>She no longer had any need of it, but such an important item could not simply be placed anywhere. She had initially intended to have it modified into a energy supply device, but no matter what she did, her techniques had no effect on the Gnosis at all.<br>And that was when she thought of someone: the cunning and clever Yae Miko. She was not precisely someone to be trusted, but she was in many ways also Ei's best choice.<br>Upon hearing this request, Miko could not help but joke: \"Aren't you afraid that I might just sell this off?\"<br>\"You understand the value of a Gnosis. Even if you sold it, I trust that you would have exchanged it for something of equal value, and that is no easy price to pay.\"<br>With someone of Yae Miko's character, it would be no surprise if she ever sold the Gnosis, yes, but she would not allow herself to lose out in any such exchange.<br>Such, then, was the tacit agreement between the two old friends. Yae Miko understood Ei's intent and took the precious Gnosis with a smile.<br>\"Well, this is your idea, not mine. Don't end up regretting this, now.\"",
+                "Title": "神の心",
+                "Content": "「一心浄土」に住みつく前、影は神の心をどう保管するか悩んでいた。<br>影はもう神の心を必要としていないが、これほど大切なものを不用心に置いておくわけにもいかない。最初はエネルギー供給装置へと改造することも考えたが、彼女の技術はなぜか神の心に通用しなかった。<br>そこで彼女の頭に思い浮かんだのが、狡猾で聡明な八重神子。八重神子は頼れる性格ではないが、影にとって最善の選択であったのは間違いない。<br>頼みを聞いた八重神子は思わず、「妾はこれを売ってしまうやもしれぬ、怖くないのか？」と口にした。<br>「あなたは神の心の価値を理解しています。たとえそれを売ったとしても、同じ価値のあるものと交換する必要がある、しかしそれは容易なことではありません。」<br>八重神子のような性格であれば、神の心を売っても不思議なことではない。だが、彼女が決して損を選ばないのも事実だ。<br>それは旧知の仲である影にとって、言葉にせずとも分かること。八重神子は影の意図を理解し、微笑みながら神の心を受け取った。<br>「汝からの申し出じゃ、後悔しても遅いぞ。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「千手百目の浮世」をクリア"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "No salutations needed. My exalted status shall not be disclosed as we travel among the common folk. I acknowledge that you are a person of superior ability. Henceforth, you will be my guard. Worry not. Should any danger arise, I shall dispose of it.",
+                "Title": "初めまして…",
+                "Content": "かしこまらないでください。この身は高貴なものですが、ここへ来たのは身分を隠し世を渡り歩くため。あなたの腕を見込んで頼みがあります。今から私の護衛になっていただけませんか。心配しないでください、危機が訪れれば、私も手を貸しますので。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Idleness",
-                "Content": "Inactivity serves no purpose whatsoever. Hmph.",
+                "Title": "世間話 · 徒然",
+                "Content": "つれづれなるままに、日くらし、硯にむかひて。ふん。",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Mortal World",
-                "Content": "The world remains constant over the centuries. But human life is like the dew at dawn or a bubble rising through water. Transitory.",
+                "Title": "世間話 · 浮世",
+                "Content": "浮世の風景は幾千年も変わらないというのに、人の世とはこうも白露と泡のように…儚い。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Worldly Beauty",
-                "Content": "All the world holds dear is but a backdrop of constant motion. I stand before it alone and unchanging.",
+                "Title": "世間話 · 世俗の風景",
+                "Content": "この美しい風景も、そばに誰もいない以上、私の不変を引き立たせるだけ…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rainfall alone does not constitute a storm. Thunder is required.",
+                "Title": "雨の日…",
+                "Content": "雨なんて大したことありません。まだ雷も鳴っていないのですから。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Dear me, that didn't frighten you, did it? After all, you are in the presence of the most supreme and terrifying incarnation of lightning in the whole of Teyvat.",
+                "Title": "雷の日…",
+                "Content": "あら、雷が怖いのですか？この世で唯一無二の高貴なる者であり、最も恐ろしい雷霆の化身が、あなたのそばにいるというのに。",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "When It Snows",
-                "Content": "The Winter Shogun approaches.",
+                "Title": "雪の日…",
+                "Content": "冬将軍も来たのでしょうか。",
                 "Tips": []
             },
             {
-                "Title": "On a Clear Day",
-                "Content": "Clear skies can do nothing to hide the brilliance of lightning. Divine bolts can strike even in the absence of rain. Do you see that tree? Wait... you understand? So... demonstration is not required? Good.",
+                "Title": "晴れの日…",
+                "Content": "晴天でさえ、雷霆の光を遮ることはできません。雨が降らずとも、神雷を下せます。あの木を見ていてください。ん？わかったからもうやめて？そうですか…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Yawning without covering your mouth? Uncouth. I will pardon your rudeness this time. Good morning to you, too.",
+                "Title": "おはよう…",
+                "Content": "朝のあいさつをしたそばからあくびをするなんて、たるんでいる証拠かと。ですが、今回はその無礼を許しましょう。おはようございます。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Time for dessert. What? Why not? What do you mean, \"Entrées come first\"? ...They were only indulging me because I am the Shogun? Huh, interesting.",
+                "Title": "こんにちは…",
+                "Content": "甘味が食べたいですね。へぇっ、いけませんか？「こんな時間に甘い物なんて」とはいったい…以前は将軍の身分によって甘やかされていた、と。そうだったのですね…",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Good Evening",
-                "Content": "Do you wish to know the truth about the shooting stars at night? Haha, they are but fleeting moments of luminosity. Uh, you used to be one of them? Are you a tengu warrior?",
+                "Title": "こんばんは…",
+                "Content": "夜の流れ星について知りたいのですか？ふふ、瞬く間に流れゆく天の光です。えっ、実はあなたが流れ星？空を翔ける者は「天狗」だという言い伝えがあります、あなたも天狗だったのでしょうか？",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Good Night",
-                "Content": "I command the thunder in all corners of the world to cease. Rest well tonight.",
+                "Title": "おやすみ…",
+                "Content": "私の命により、この世のすべての雷鳴を静めました。今夜はゆっくりと眠れることを願います。",
                 "Tips": []
             },
             {
-                "Title": "About the Raiden Shogun: Transience",
-                "Content": "Thunder's roar and lightning's flash. So ephemeral. This is why reaching Eternity is desirable. ...Actually, no — this is why reaching Eternity is necessary.",
+                "Title": "雷電将軍自身について · 刹那",
+                "Content": "雷霆と稲妻は、刹那に去りゆく。だからこそ、「永遠」を望むのです。いえ、望むだけでは足りません、必ず「永遠」をこの手に。",
                 "Tips": []
             },
             {
-                "Title": "About the Raiden Shogun: Eternity",
-                "Content": "Erosion is a terrible thing. This body's purpose is to withstand wear and tear, that the one within might achieve Eternity.",
+                "Title": "雷電将軍自身について · 永遠",
+                "Content": "「摩耗」とは、とても恐ろしいもの。この身が誕生した意義も、摩耗に耐えるためです。そしていつか、「内なる存在」は「永遠」に触れることができるでしょう。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Okuzumeshuu",
-                "Content": "I declare you my chamberlain. In other words, according to my judgment, you are useful to the Shogunate and loyal to me.",
+                "Title": "奥詰衆について…",
+                "Content": "あなたは今や私の側用人です。言い換えれば、幕府に対して有益で、私に忠誠を誓う者であると判断しています。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Protector",
-                "Content": "Despite serving as my guard during this journey, you need not shield me from danger. The Shogun's constitution is rather robust, and in the event she does break down, we can simply get a replacement. In an emergency, just send her into the fray.",
+                "Title": "用心棒について…",
+                "Content": "護衛とは言いましたが、私が危険に陥った時にかばう必要はありません。将軍の作りは丈夫で、壊れた時は替えも利きます。ですので、身の危険を感じた時には、この将軍を前に突き出してもらって構いません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Us: Legacy",
-                "Content": "The Inazuman arts of polearm and sword combat, as well as the blade-forging process itself, primarily originated with me. Since then, they have branched out and blossomed into a variety of techniques according to each master's individual aptitude. <br>What would you say to another sparring session? If you emerge unscathed again, I'll let you found your own martial arts tradition in Inazuma. Ah, the drive to advance and evolve in the martial arts is truly unstoppable.",
+                "Title": "直伝について…",
+                "Content": "稲妻の薙刀術と剣術、それに刀の鍛造技法は基本的に私が伝授したものです。そこから、人々の個性によって枝分かれしていきました。<br>どうでしょう、私の一太刀をもう一度受けてみませんか？それでもまだ無事であれば、あなたに稲妻で流派を開く許可を与えましょう。はぁ…武道の精進とはどうしてこうも人を惹きつけるのでしょうか。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Really? So in all this time, no new Electro Visions have appeared in the outside world? Well, what I can say on this topic is subject to certain constraints, but... it is not by my will that Visions are granted or denied. The key is people's desire, and... well, there's another side to it too.",
+                "Title": "「神の目」について…",
+                "Content": "外の世界では、そんなにも長い間雷元素の神の目が現れていないのですか？私にはいくつかの制約があるため、細かいことは言えませんが…神の目を授けることは、私の意志とは無関係です。重要なのは、人々の「願望」、そして…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "No, I have nothing to share with you at this time. But you... You use elemental energy without the aid of a Vision. How is this possible? Please enlighten me.",
+                "Title": "シェアしたいこと…",
+                "Content": "共有したいこと？特にありません。それよりも、なぜ神の目を持たないあなたが、元素力を使えるのか気になります。話してくれますか。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Her body may have perished, but she became the Sacred Sakura. This, too, is a form of Eternity.",
+                "Title": "興味のあること…",
+                "Content": "体は消え、夢も失いましたけど、彼女は神櫻となりました。それもまた「永遠」です。",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Ah, that girl... She used to be the kind of person who could easily be swayed with some Fried Tofu. It's a relief to see how shrewd and resourceful she's now become. Still, I have to admit that I was a little upset to become the target of her scheming myself. I know it was for my own good, but I'm afraid she will mock me next time we meet... Perhaps I should take the initiative and strike her first? Hmm, she'll dodge it anyway.",
+                "Title": "八重神子について…",
+                "Content": "あの人ですか。最初は油揚げに誘惑されるような方でしたが、まさかこんなにも策略に秀でるようになるなんて、実に喜ばしいことです。しかし私のためとはいえ、彼女に謀られたのはやはり少し気に入りません。今度会った時、きっと笑われてしまいます…であれば先手必勝、先に彼女に一太刀浴びせるとしましょう。どうせ彼女なら躱せますし。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "Kamisato... One of the most distinguished clans in all of Inazuma. Despite Ayato's trickery in regard to the Tri-Commission's affairs, he is nevertheless a loyal subject. His past misdeeds shall be excused.",
+                "Title": "神里綾人について…",
+                "Content": "神里家の者であり、稲妻名門の筆頭をゆくに相応しい人物です。綾人は以前、三奉行事務中に様々な手段を講じていましたが、その忠誠心に一点の曇りもありません。咎めずともいいでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "Kamisato... One of the most distinguished clans in all of Inazuma. Eh? That's exactly what the Shogun said? Well, A—Ayaka's also well-versed in the art of the sword.",
+                "Title": "神里綾華について…",
+                "Content": "神里家の者であり、稲妻名門の筆頭をゆくに相応しい人物です。えっ、将軍と評価がまったく同じ？で、では、これならどうでしょう…綾華は剣術にも秀でています。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "A loyal and righteous subject, and an accomplished warrior. She is worthy to be called a hero. With an heir of such great promise, the future prosperity of the Kujou Clan is assured.",
+                "Title": "九条裟羅について…",
+                "Content": "忠実な志士であり、優れた武芸を有し、「豪傑」の二文字を背負うに相応しい者です。あの者がいれば、九条家もまだまだ栄えるでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Who? Ah, the firework maker. A manufacturer of fleeting illusions, enamored with the realm of fantasy and imagination, but a subject of mine nonetheless. <br>Hmm? Fireworks were released on Tenryou Commission property? By whom... her?",
+                "Title": "宵宮について…",
+                "Content": "どなたのことでしょうか…ああ、花火職人の。刹那の幻像を創り、夏の幻想に酔いしれる人。彼女も我が民の一人です。<br>ん？天領奉行の領地で花火が上がっている？まさか彼女が？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Thoma",
-                "Content": "I can't deny that I am somewhat culpable in the events that led to him being almost stripped of his Vision, but I rather think the Shogun should be the one to extend a formal apology to him... Okay, fine. I'll give it some more thought.",
+                "Title": "トーマについて…",
+                "Content": "彼の神の目を奪いそうになったことは、私に責任がまったくないというわけではありません。しかし、謝罪でしたら、やはり将軍に行かせたほうがいいでしょう…まあ、私も反省はしますが。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi",
-                "Content": "Indeed. It was I who slew Orobaxi. But I also allowed the people of Sangonomiya to continue worshiping it as the Watatsumi Omikami, so that it might enjoy their offerings. Now, Sangonomiya has destroyed the local Narukami Shrine and rebels against the Shogunate. As the Divine Priestess representing the Watatsumi Omikami, she must be held accountable.",
+                "Title": "珊瑚宮心海について…",
+                "Content": "オロバシはたしかに私が斬り伏せました。しかし私は珊瑚宮の民に、それを海祇大御神として祭り上げることを許可しました。 今の珊瑚宮は鳴神分社を破壊し、幕府を裏切ろうとしています。彼女は海祇大御神の現人神の巫女として、責任を取らなければなりません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kunikuzushi",
-                "Content": "He came about as a byproduct of creating the Shogun. Perhaps it's because I feel like I owe him something, but I do not wish to assert control over him.",
+                "Title": "国崩について…",
+                "Content": "あの子は将軍を作る時にできた副産物です。彼を制御しないのは、私の心の中で彼に対して借りを覚えているからでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Who?",
+                "Title": "荒瀧一斗について…",
+                "Content": "誰でしょうか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Morax",
-                "Content": "I had an opportunity to feast with him once, back when I was just a kagemusha attending a gathering of the gods. So he's made his choice. Be that as it may, I don't believe his story is anywhere near finished yet.",
+                "Title": "モラクスについて…",
+                "Content": "かつて彼と酒席を共にした時、私はただの影武者で、神々の末席に属していました。彼はそのような選択をしたのですね…しかし、これからの時代も、彼は多くの人と縁を結んでいくことでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Hmm. So, the Anemo Archon still goes by that name among mortals these days? Truth be told, from the very first moment I met him, I could somehow sense that we were not going to get along. Also, he sure can drink a lot.",
+                "Title": "ウェンティについて…",
+                "Content": "風神の化身は今もその名前を名乗っているのですか？正直、初めて彼と会った時から相性が合わない感じがしていました。それ以外の印象は…お酒が強いことくらいですね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Buer",
-                "Content": "I admire her humility; it is a sign of true wisdom. With the power she holds, Buer is capable of doing many things beyond our wildest imaginations... and yet, she uses her power only to right wrongs and to protect. She is a truly gentle god.",
+                "Title": "ブエルについて…",
+                "Content": "私は彼女の謙虚さを高く評価しています。謙虚さも確かに、智者の美徳ですから。ブエルの権能をもってすれば、想像を超えたようなこともできるのに、彼女はそれをただ「是正と守護」のためにしか使いません…本当に優しい神です。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "For five centuries I dueled the Raiden Shogun in my personal realm of consciousness, to confirm the steadfastness of my will. Yet this Furina you speak of, though possessing only a frail human body, committed herself to acting out her part every second of every day for five hundred years — a true battle of the spirit. Her willpower has indeed reached the level of a god.",
+                "Title": "フリーナについて…",
+                "Content": "「雷電将軍」はかつて、私の意志に揺らぎがないか確かめるため、私と意識空間で数百年にわたる決闘を行いました。ですがあなたのおっしゃったフリーナさんは、人間の身でありながら、五百年にもわたり演技を貫いた…それは、いついかなる時も精神的な「戦い」を繰り広げることに変わりなかったことでしょう。私は彼女の意志が、すでに神の領域に達していることを認めます。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\"",
@@ -285,247 +285,247 @@ var _AvatarFetterConfig_ = {
                 ]
             },
             {
-                "Title": "More About the Raiden Shogun: I",
-                "Content": "State your query. To the point.",
+                "Title": "雷電将軍を知る · 1",
+                "Content": "何かあるなら、言ってください。",
                 "Tips": []
             },
             {
-                "Title": "More About the Raiden Shogun: II",
-                "Content": "On stormy days, the people of Inazuma chant \"kuwabara, kuwabara,\" believing that this will protect themselves from being struck by lightning. You need not worry about any storm summoned by my own hand — they will bring you no harm. Lightning storms that occur naturally, however, can be more unpredictable.",
+                "Title": "雷電将軍を知る · 2",
+                "Content": "雷の日に「くわばら、くわばら」と言えば大事には至らない、そう人々は信じています。もし私が起こした雷であれば、あなたに害はなしません。ですが、自然現象の雷の場合、そうもいかないでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Ei: III",
-                "Content": "The account given in the book \"Treasured Tales\" is largely an accurate one. At that time, she was preoccupied with various domestic matters within the island, so as her kagemusha, I assumed her identity and joined the troops dispatched to pacify Watatsumi. After this point, however, the story turns into mere wishful thinking. Back then, I was just a martial artist wrapped up in all the fighting, not a social reformer or a moral leader.",
+                "Title": "影を知る · 3",
+                "Content": "『珍説』という本に書いてあるのは事実です。あれは彼女が島のことで忙しくしていた頃のこと。私は影武者として、彼女の名を借り、軍陣に現れました。しかし、そのあとの物語は人々の憶測にすぎません。私は元々剣術に魅了された武人、民を感化させる美徳など持ち合わせていません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Ei: IV",
-                "Content": "Perhaps my pursuit of Eternity is nothing more than a form of escapism. In the end, the path I took was like that of a turtle who hides in its shell. Still, turtles have always been a symbol of longevity. Perhaps in order to reach Eternity, one has to follow their example.",
+                "Title": "影を知る · 4",
+                "Content": "「永遠」の追求は、一種の逃避にすぎません。私が最後に取った方法も、甲羅にうずくまる亀のようなものでした。しかし亀とはもともと長寿の象徴、永遠を追求すれば必然的にそのような形になるのかもしれませんね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Ei: V",
-                "Content": "I'm fearful because of what I witnessed five hundred years ago — her demise and... that thing. But, if... If it were you, everyone would be safe. You would've saved the world. Just like I cherish the memories of everything in Inazuma, if you remember me, I'll live forever.",
+                "Title": "影を知る · 5",
+                "Content": "恐怖の由来、それは私が500年前に彼女の死と「あの出来事」を目撃したから。しかし…あなたでしたら、きっとすべての人を救えるでしょう。あなたでしたら…きっと世界をも救えます。私が稲妻のすべてを覚えているように、あなたが私を覚えている限り、私は永遠に生き続けることができます。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "The Raiden Shogun's Hobbies",
-                "Content": "Foolish question. There are only two kinds of things — those that must be done and those that must not.",
+                "Title": "雷電将軍の趣味…",
+                "Content": "愚問です。この世にはやらなければならないこと、そしてやってはならないことの二種類のみが存在します。",
                 "Tips": []
             },
             {
-                "Title": "Ei's Troubles",
-                "Content": "Don't try and get me to cook. I can take care of anything else, but not that.",
+                "Title": "影の悩み…",
+                "Content": "私に料理を作らせないでください。基本的に私はなんでもできますが、料理だけは本当にだめなんです…",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Oh, don't listen to the Shogun. Desserts! Cavities are no big deal — you can just replace your teeth. Anyway, I just don't see how desserts can pose a serious obstacle to my pursuit of Eternity.",
+                "Title": "好きな食べ物…",
+                "Content": "将軍の言ったことは無視してください。甘いお菓子が好きです！虫歯になったら換えればいいだけのこと。永遠の追求に影響するわけがありません。",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Foolish question. There are only two kinds of foods — those that must be consumed to nourish the body and those that harm it.",
+                "Title": "嫌いな食べ物…",
+                "Content": "愚問です。この世には身体を維持するための栄養素と、そして身体に害をもたらす物の二種類のみが存在します。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "A familiar flavor... Acceptable.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "よく知っている味です。悪くありません。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Leave it here, and I shall sample it.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "後ほど食べますので、そこに置いておいてください。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Consuming this would be physically detrimental. Remove it from my presence.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "体の機能に支障が生じます、下げてください。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: IV",
-                "Content": "Delicious. I feel much better after that. Thank you.",
+                "Title": "贈り物を受け取る · 4",
+                "Content": "美味しいですね。心も穏やかになっていくのを感じます、ありがとうございます。",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Receiving a Gift: V",
-                "Content": "Doesn't look too bad, how did you make it?",
+                "Title": "贈り物を受け取る · 5",
+                "Content": "見栄えは悪くないようですね。どうやって作ったのでしょう？",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Receiving a Gift: VI",
-                "Content": "Allow me to decline.",
+                "Title": "贈り物を受け取る · 6",
+                "Content": "すみませんが、お断りいたします。",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Birth Date",
-                "Content": "Is today the day of your creation? Return to the city with me. I will read out a speech for you in front of all my attendants. \"Embarrassing\"? ...Understood.",
+                "Title": "生誕…",
+                "Content": "今日はあなたの生誕の日でしたか。私と城へ戻り、全旗本の前で祝辞を読みましょう。「恥ずかしいからやめてほしい」と？…そうですか。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Let's celebrate together and make it a moment to remember for the whole year until your next birthday celebration, and so on and so forth. Then, you shall have an eternity of happiness.",
+                "Title": "誕生日…",
+                "Content": "誕生日おめでとうございます。今日は一緒にお祝いをして、一年で最も印象に残る素敵な日にしましょう。そして、来年の今日もまたお祝いを。こうやって続けていけば、「永遠」の幸せを手に入れることができます。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "The initial stage of my journey, or Shoden, involves learning the nine-way sword slash and the foundations of the art of the polearm. There is no great variation from other traditions at this point. Or rather, it is the other traditions that do not differ from mine.",
+                "Title": "突破した感想 · 起",
+                "Content": "我が流派、「初伝」の位では太刀の九向剣路之勢、それと薙刀の基礎が学べます。他の流派と大差はありません。いや、正しくは他の流派が私のと大差がない、ですね。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "At the intermediate stage of my journey, or Chuuden, the art of the sword focuses on the study of various stances and transitions. The art of the polearm — slashes and backslashes.",
+                "Title": "突破した感想 · 承",
+                "Content": "我が流派、「中伝」の位では剣術に必要な「構え」の変化を学び、薙刀術に必要な「斬り」と「返し」の理を理解する必要があります。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The final stage of my journey, or Kaiden, is the study of the most profound techniques. Unavoidably, these draw heavily on elemental power, rendering them beyond the capabilities of most mortals. Most practitioners of other traditions are unable to ever reach this level.",
+                "Title": "突破した感想 · 転",
+                "Content": "我が流派、「皆伝」の位では奥義を学ぶ必要があります。しかし、そのほとんどが元素力を使うため、ただの人間には難しいでしょう。世に出回る大半の流派は、この境地に触れることさえできません。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The profoundest of the profound is the Musou no Hitotachi. A sword art without parallel in all the world. With you as my sparring partner, I can perfect that technique even further.",
+                "Title": "突破した感想 · 結",
+                "Content": "奥義中の奥義、「無想」であり、無双の一太刀。あなたが練習に付き合ってくれるのなら、私はより速くて強い一太刀を繰り出せる気がします。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Shine down!",
+                "Title": "元素スキル · 1",
+                "Content": "裁きの雷。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "There is no escape!",
+                "Title": "元素スキル · 2",
+                "Content": "逃げ道はありません。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Illusion shattered!",
+                "Title": "元素スキル · 3",
+                "Content": "見切りました。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Torn to oblivion!",
+                "Title": "元素爆発 · 1",
+                "Content": "無我の境地へ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Now, you shall perish!",
+                "Title": "元素爆発 · 2",
+                "Content": "ここより、寂滅の時！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Inazuma shines eternal!",
+                "Title": "元素爆発 · 3",
+                "Content": "稲光、すなわち永遠なり。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Take them. I have no need.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "受け取りなさい。私には無用の長物です。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "...But a momentary distraction.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "須臾の夢に過ぎません。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hmm?",
+                "Title": "宝箱を開ける · 3",
+                "Content": "あら？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "...Transcend all constraints.",
+                "Title": "HP低下 · 1",
+                "Content": "鎖を…断ち切る…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "...Erase all threats.",
+                "Title": "HP低下 · 2",
+                "Content": "悪を…斬らねば…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "...Remove all obstacles.",
+                "Title": "HP低下 · 3",
+                "Content": "邪魔者の…粛清を…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Fall back and await my orders.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "私の後ろへ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Step aside.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "下がりなさい。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "The mortal plane... A fleeting dream...",
+                "Title": "戦闘不能 · 1",
+                "Content": "浮世の夢のごとし…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Detached from the world...",
+                "Title": "戦闘不能 · 2",
+                "Content": "無念…無執…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "The thunder falls silent...",
+                "Title": "戦闘不能 · 3",
+                "Content": "雷鳴が…止んでしまいます…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Insolent!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "無礼者…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Absurd!",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "愚かな…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "What is the situation?",
+                "Title": "チーム加入 · 1",
+                "Content": "なにか用ですか？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Stay close and you will live.",
+                "Title": "チーム加入 · 2",
+                "Content": "私についてきてください。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "The campaign begins.",
+                "Title": "チーム加入 · 3",
+                "Content": "今こそ出陣の時。",
                 "Tips": []
             }
         ]
@@ -537,16 +537,16 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Narukami's Law",
-                "Desc": "The Raiden Shogun's outfit. This kimono has been adorned with the Electro Mitsudomoe, granting it the highest honor in the land.",
+                "Name": "御建鳴神主尊の典",
+                "Desc": "雷電将軍の衣装。「雷の三つ巴」の模様を装飾し、無上の地位を得た崇高な着物。",
                 "Icon": "",
                 "Quality": 0
             }
         ],
         "Dish": {},
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Not simply Ei, and not merely the Raiden Shogun. Observe yourself also with one stormy eye, and you will someday reach a breakthrough.",
+            "Name": "<b>雷電将軍·開眼</b>",
+            "Desc": "名刺の飾り紋。<br>影でもなく、将軍でもない。雷曜の眼で自分を映すことで、己を保つことができる。",
             "Pic": "UI_NameCardPic_Shougun_P"
         }
     }

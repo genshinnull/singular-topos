@@ -4,444 +4,444 @@ var _AvatarFetterConfig_ = {
     "54": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The inhabitants of Watatsumi Island once lived in Enkanomiya, at the bottom of the sea.<br>It was only by the grace of the god Orobaxi bringing them up to the surface that the civilization of Watatsumi Island exists today.<br>When Orobaxi was slain by the Electro Archon, its body was left as a skeleton and its resentment permeated the land, giving rise to Tatarigami.<br>Yet its desire to protect Watatsumi Island never faded. This will lives on in the bloodline of the Sangonomiya Clan, and follows them from generation to generation.<br>The current heir to this bloodline is known as the Divine Priestess.<br>The meaning behind this is as such: to inherit the will of a god in a mortal's body, and to defend this land and its people in that god's stead.",
+                "Title": "캐릭터 상세정보",
+                "Content": "와타츠미섬의 주민은 바다 아래 위치한 연하궁에 살고 있었다.<br>오로바스가 그들을 지상으로 데리고 올라오며 현재의 문명이 생겨났다.<br>오로바스가 뇌신에 의해 죽임을 당해 해골로 변했고, 사념이 모여 재앙신으로 변했다.<br>하지만 와타츠미섬을 수호하겠다는 의지는 사라지지 않았다.<br>이 의지는 산고노미야 가문의 혈통에 녹아들어 대대손손 이어져 내려왔다.<br>이 혈통을 물려받은 건 바로 와타츠미섬의 「아라히토가미 무녀」다.<br>이는 범인의 육신으로 신의 의지를 계승하여, 신을 대신해 이 땅을 지키는 자라는 의미를 갖고 있다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The day Kokomi ascended to the role of Divine Priestess, countless inhabitants of Watatsumi Island came to Sangonomiya Shrine of their own accord to see her.<br>Surprise, suspicion, confusion, chuckles... Their expressions were strange, all on account of her overly-young appearance in their eyes.<br>Plots were hatched and questions were endless. The ambitious planned to make their move. The storm was approaching, and all was not at peace on Watatsumi Island.<br>Yet all went back to business as usual not long after Kokomi ascended to her position.<br>She was fair in distributing rewards and punishments alike, appreciated the contributions of the people, and was militarily skilled. Her many abilities quickly won the hearts of most of the people.<br>\"Things will be alright as long as Her Excellency is here\" soon became the most widespread saying on the island.",
+                "Title": "캐릭터 스토리1",
+                "Content": "코코미가 아라히토가미 무녀를 계승하던 날, 수많은 와타츠미의 백성이 산호궁으로 모여, 멀리서 그 모습을 지켜보았다.<br>놀람, 의심, 막연함, 기쁨 등 느끼는 바가 모두 달랐으니, 이는 코코미는 너무 젊었기 때문이었다.<br>음모가 계속됐고, 의심의 소리도 끊기지 않았다. 비바람만 불어도 와타츠미는 불안에 떨었다.<br>코코미가 즉위하고 얼마 지나지 않아 평화가 찾아왔다.<br>상벌이 분명하고 백성들을 아끼며 뛰어난 군사적 재능 덕에 얼마 지나지 않아 많은 사람이 인정해주기 시작했다.<br>그때부터 「산고노미야 님이 계시는 한 와타츠미섬은 무사할 거야」라는 말이 와타츠미섬에서 가장 유행하는 말이 되었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "There are many factors involved in deciding victory or defeat.<br>Terrain, weather, differences in military strength and equipment quality... All of these require careful consideration.<br>Those who study the details too closely tend to miss changes on the field, and most who speak of strategy speak of it in a vacuum.<br>Only those who can grasp both the big picture and the small details can create miracles on the battlefield.<br>And behind all this lies countless hours of hard work delving into the reasons behind one's failures.<br>Few if any ever persevere to the end, but Kokomi was not only good at this but also possessed a unique tactical style.<br>\"Manipulate the larger strategic situation to force the other side to give up, and to win wars with the least amount of cost possible.\"",
+                "Title": "캐릭터 스토리2",
+                "Content": "전쟁의 승패를 결정하는 원인은 허다하다.<br>지형, 날씨, 병력 차이, 장비 차이… 이 중 한 가지도 소홀히 해서는 안 된다.<br>사소한 것에 얽매이는 사람은 전세 변화에 기민하게 반응하지 못하고, 전략만 쏟아내는 사람은 탁상공론에 불과하다.<br>사소한 것과 전체적인 부분을 완벽하게 신경 쓸 수 있는 사람만이 전장에서 기적을 만들고는 한다.<br>그 배후에는 무수한 노력과 연구, 그리고 끊임없는 실패의 경험이 있을 것이다.<br>마지막까지 버티는 사람은 많지 않다. 하지만 코코미는 이러한 사항을 모두 이겨내고 자신만의 독특한 전술 스타일을 완성했다.<br>「전반적인 기세와 형세로 상대방이 전투를 포기하게 만들어야 하고, 최소한의 대가로 전쟁을 끝낸다」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Whether on the battlefield or off it, Kokomi tries to \"know thy enemy\" as much as possible.<br>She tends to predict all possible scenarios beforehand and devise strategies to address them, which are then delivered as directives to those who enforce her will.<br>This has given rise to the issue of some of these directives being rather thick and heavy, but this method has guaranteed the stable development of Watatsumi Island.<br>Today, Watatsumi Island moves each day towards greater prosperity, and as more talented people have been appointed to office, the directives that Kokomi has to deliver have decreased.<br>As far as she is concerned, that is something worth celebrating.",
+                "Title": "캐릭터 스토리3",
+                "Content": "코코미는 출전하든 하지 않든, 언제나 「적군 파악」에 힘을 썼다.<br>사전에 모든 가능성을 열어두고 모든 대책을 적어 만든 묘책 모음집을 집행관에게 넘겨줬다.<br>모든 상황을 다 적어뒀기 때문에 묘책 모음집은 항상 무거웠지만 그 덕에 와타츠미섬이 안전해질 수 있었다.<br>와타츠미섬은 점점 더 번창해졌고 유능한 인재를 발탁해, 코코미의 묘책 모음집은 서서히 얇아졌다.<br>코코미에게는 매우 기쁘고 의미 있는 일이었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "When Kokomi has the time to spare, she will go on walks on Watatsumi Island alone.<br>She often tries to avoid crowds, pacing slowly through the violet forests, sometimes sitting by the seaside and looking out into the distance.<br>The sun and the moon rise over the sea, the stars shine in their skies, and the sound of the waves is pleasing to the ear, relaxing the soul.<br>Sometimes she will even place a seashell on her head, only to put it back where she found it when she leaves.<br>In her mind, perhaps some wandering crab will burrow its way inside and call this shell home.<br>Sometimes, Kokomi will also go diving, enjoying the calm atmosphere by herself, her worries sinking into the ocean depths as schools of fish swim all around her.<br>Kokomi treasures every sight there is to be seen on Watatsumi Island, and she remembers the name of every person.<br>Sadly, while scenery remains, people's hearts are complex and changeable.<br>Victory is simple enough to attain compared to the mammoth task of making sure that everyone lives happily.<br>This dilemma has always troubled her.",
+                "Title": "캐릭터 스토리4",
+                "Content": "여유로울 때는 코코미도 가끔 와타츠미섬을 산책한다.<br>그녀는 사람이 많은 곳을 피해 다니며 때로는 자색 수림에서 산책을 하고, 때로는 바다에서 먼 곳을 바라본다.<br>해와 달이 해수면 끝에서 떠오르고 별빛이 하늘에서 반짝이며 파도 소리가 귀를 즐겁게 한다.<br>가끔 조개를 들어 머리에 얹기도 했고, 떠날 때는 제자리에 돌려두고 떠났다.<br>가끔은 물속으로 들어가 혼자 조용한 분위기를 즐겼고, 물고기 떼가 그녀의 옆을 지나갈 때면 고민거리가 바닷속 깊은 곳으로 사라지는 것 같았다.<br>코코미는 와타츠미섬 바다의 모든 곳을 꿰뚫고 있다. 심지어는 와타츠미 사람들의 이름까지 기억하고 있다.<br>다만, 풍경은 변하지 않지만 사람 마음은 변한다는 것이 안타까울 따름이다.<br>전쟁에서 승리하는 것은 쉽지만 모든 사람을 기쁘게 하는 것은 어렵다.<br>이것이 바로 그녀가 고민하는 이유 중 하나일 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Kokomi has been well-read since she was young, and has a particular love for military treatises.<br>As such, Kokomi has a broad store of knowledge to be used in every field.<br>But another result of her constantly being buried in such treatises of war and illustrated military texts is that Kokomi lacks skill in social interaction. She does not know when it started, but interacting with people eventually became tiresome to her.<br>Having ascended to the role of Divine Priestess, Kokomi had no choice but to learn many things that she wasn't any good at before, whether it was dealing with people or performing duties that she had little interest in.<br>However, forcing herself to do things she holds little love for is a serious drain on her energy reserves, leaving her feeling quite exhausted.<br>As such, Kokomi set up an \"energy\" system of measurement for herself. When she does things she enjoys, her energy levels will increase, and the reverse is true when she trudges through unenjoyable slogs.<br>When she runs out of this energy, Kokomi will temporarily put her duties as the Divine Priestess aside and resume being an ordinary homebody.<br>Engrossing herself in the close reading of a book on military strategy, walling herself off from the rest of the world — thus does Kokomi reclaim a temporary respite from her busy existence.<br>These moments are of utmost value to her.",
+                "Title": "캐릭터 스토리5",
+                "Content": "코코미는 어릴 때부터 독서를 좋아했고 특히 병법 서적을 가장 좋아했다.<br>덕분에 코코미는 아는 것이 많았고 모든 방면에 모르는 것이 없을 정도였다.<br>하지만 장시간 동안 병서와 군사 지도에만 몰두한 탓에, 코코미는 사교 방면의 능력이 많이 부족했다. 심지어 어느 순간부터 사람과 대화를 하는 것에 부담을 느낄 정도였다.<br>아라히토가미 무녀를 계승한 후, 코코미는 사람과 대화하는 일, 흥미가 없는 일을 처리하는 법 등 취약한 부분을 어쩔 수 없이 보완해야만 했다.<br>싫은 일을 강제로 하다 보면 신경 쓸 부분이 많아져 코코미는 항상 피곤했다.<br>그로 인해 코코미는 「에너지」 지표를 만들어, 좋아하는 일을 하면 에너지가 회복되고 싫어하는 일을 하면 에너지가 감소하도록 설정했다.<br>에너지가 모두 소모되면 코코미는 아라히토가미 무녀의 업무를 잠시 멈추고 어린 소녀의 모습으로 돌아갔다.<br>병서를 읽으며 바빴던 시간을 잊어버리고 자신만의 시간을 가졌다.<br>이것이 바로 코코미만의 가장 달콤한 휴식시간이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Secret Notes",
-                "Content": "\"As the ruler is, so shall the people be.\"<br>This precept was something Kokomi heard from her mother a long time ago.<br>The Divine Priestess' role is one of utmost importance to Watatsumi Island, and its people's eyes are always upon her every move.<br>The things she loves will be in fashion, and the things she dislikes, the people will also distance themselves from.<br>Kokomi, in truth, has no wish to affect the people's lives, and as such has rarely ever revealed much of her personal likes or dislikes.<br>She treats all things with an egalitarian manner, and holds \"fairness of judgment\" and \"justice in dispensing rewards and punishment\" to be her guiding principles.<br>However, these are not necessarily her true feelings, and so she prepared a book of secret notes for herself.<br>Here, she records the fluctuations in both her energy levels and mood.<br>When the night deepens and the world falls silent, Kokomi will open this book and write the day's experiences, whether they be joyous, sad, or frustrating.<br>...Of course, this object is for her eyes only — and so it must remain.",
+                "Title": "비밀 노트",
+                "Content": "「윗물이 맑아야 아랫물도 맑다」<br>이것은 코코미의 어머니가 자주 해주던 말이었다.<br>아라히토가미 무녀는 와타츠미섬에 있어 남다른 의미가 있다. 무수히 많은 사람의 그녀의 일거수일투족을 감시하고 있다.<br>그녀가 좋아하는 것은 사람들이 추종하고, 그녀가 싫어하는 것은 배제된다.<br>코코미는 자신 때문에 백성들의 생활이 영향을 받는 것을 원치 않아 자신이 좋아하고 싫어하는 것을 잘 알리지 않았다.<br>그녀는 모든 일에 중립을 유지하고 「공평 공정」, 「신상필벌」을 원칙으로 했다.<br>하지만 이것은 코코미가 원해서 하는 것은 아니기에, 그녀는 자신만의 비밀 노트를 준비했다.<br>노트에는 「에너지」의 변화와 그녀의 심정 변화까지 상세하게 기록되어 있다.<br>매일, 밤이 어두워지면 하루 동안 있었던 감정 변화를 기록한다.<br>…물론 이 비밀은 세상에 알려져서는 안 된다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Warriors' Dreams Like Spring Grass Renewing\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「봄풀처럼 자라나는 병사들의 꿈」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "A leader with a strong will can lead those around them in a clear direction.<br>However, Kokomi lacks such strong ideals. Instead, she respects the will of the people and wishes that they can each find their own way.<br>Just as the vast ocean can accommodate countless souls and their individual desires, so does Kokomi wish her rule could be.<br>When the Vision Hunt Decree came about, the resentment of the people turned into cries of revolt, and so Kokomi led them in raising the banner of resistance.<br>And once the war was over, the hearts of the people turned towards peace and stability, and so did Kokomi direct her energies towards governance and economics.<br>But what was the source of this toil? Was this the role of the Divine Priestess speaking? Or was this a product of her own sense of duty? Or perhaps... it was a bit of both?<br>As the Divine Priestess, Kokomi naturally has her own Vision. And ever since the day she looked out at the sea outside Sangonomiya Shrine, her wish has never once changed—<br>\"I wish to protect all of Watatsumi Island and allow its people to lead happy lives.\"",
+                "Title": "신의 눈",
+                "Content": "강력한 의지를 가진 수장들은 자신이 이끄는 사람들을 뚜렷한 방향으로 인도한다.<br>하지만 코코미 생각은 다르다. 그녀는 백성의 의지를 존중하고 모든 사람이 자신만의 염원을 쫓아갔으면 했다.<br>끝없는 바다가 무수히 많은 생명을 품고 있고, 그 염원을 수용할 수 있듯이.<br>안수령(眼狩令)이 시행되었을 때 백성들의 분노가 반항의 아우성으로 바뀌었고, 코코미도 그들을 위해 반항의 깃발을 흔들었다.<br>전쟁이 끝나고 백성들의 민심이 안정되고 나서야 코코미는 업무에 신경 쓸 수 있었다.<br>이러한 노력은 도대체 아라히토가미 무녀의 의지일까, 아니면 코코미의 의지일까… 아니면 둘 다인 것인가?<br>아라히토가미 무녀로서 코코미도 자신만의 신의 눈을 가지고 있다. 산호궁에서 와타츠미섬을 내려다볼 때부터, 그녀의 염원은 변한 적이 없다——<br>「와타츠미섬의 모든 것을 수호하고, 모든 사람을 행복하게 하고 싶다」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Sangonomiya Kokomi, the Divine Priestess of Watatsumi Island. My journey with you will be an opportunity to unwind... Ahem, I mean... to survey beyond our borders. Don't worry, I've left behind ample directives in my absence, and have also completed the island's projected development plans. Departing for a brief period will be of little consequence.",
+                "Title": "첫 만남…",
+                "Content": "나는 산고노미야 코코미, 와타츠미섬의 「아라히토가미 무녀」야. 이번에 너랑 같이 움직일 땐 긴장을 좀 풀고… 큼, 대외답사 나온 거라고 생각할게. 걱정 마, 떠나기 전에 묘책 모음집도 많이 남겨뒀고, 와타츠미섬의 최근 발전 계획도 다 짜뒀으니까 조금은 자릴 비워도 괜찮아",
                 "Tips": []
             },
             {
-                "Title": "Chat: Reading",
-                "Content": "Yae Publishing House has released numerous works that lay out military strategy in a simple and pragmatic way. Those are my favorite.",
+                "Title": "잡담 · 독서",
+                "Content": "야에 출판사의 여러 작품들은 병법의 원리를 알기 쉽게 풀어놔서 맘에 들어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Fish",
-                "Content": "Respect must be given to the will of every creature. Each fish in the ocean swims in its own direction.",
+                "Title": "잡담 · 헤엄치는 물고기",
+                "Content": "모든 생명의 의지는 존중받아야 마땅해. 바닷속에서 헤엄치는 물고기도 자신만의 방향이 있는 것처럼 말이야",
                 "Tips": []
             },
             {
-                "Title": "Chat: Preparation",
-                "Content": "To survive hardship, you must prepare for hardship.",
+                "Title": "잡담 · 준비",
+                "Content": "미리 준비해둬야 위험이 다가와도 흐트러지지 않아",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Marching in the rain conceals the sound of our arrival, but is also a test of stamina...",
+                "Title": "비가 올 때…",
+                "Content": "빗속에서의 행군은 숨소리를 숨길 수 있지만, 체력적으로는 크나큰 시험이지…",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "The snow... have you ever seen such beauty?",
+                "Title": "눈이 올 때…",
+                "Content": "눈… 정말 아름답다",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Such fortunate weather... Care for a walk?",
+                "Title": "햇살이 좋을 때…",
+                "Content": "날씨가 정말 좋아, 같이 걸을래?",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Mm... High winds. An incendiary attack would be particularly effective.",
+                "Title": "강풍이 불 때…",
+                "Content": "음… 이렇게 센 바람은 불을 이용한 전술에 딱이야",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. I've just read a fascinating stratagem, would you like to study it together?",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침, 방금 재밌는 병법을 읽었는데 같이 연구해볼래?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Mmmm... to improve efficiency, we must make some adjustments to our battle plan for the afternoon.",
+                "Title": "점심 인사…",
+                "Content": "오후 작전을 조금 수정해야겠어… 이게 더 효율적이겠군",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Mm? Night already? Time seems to slip away when I'm with you.",
+                "Title": "저녁 인사…",
+                "Content": "음? 벌써 저녁이야? 너랑 같이 있으면 시간이 유달리 빨리 간다니까",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night. Garner your strength for the battles ahead.",
+                "Title": "굿나잇…",
+                "Content": "푹 쉬면서 재충전해둬. 잘 자",
                 "Tips": []
             },
             {
-                "Title": "About Sangonomiya Kokomi: Directives",
-                "Content": "The battlefield is unpredictable — one false move could mark utter defeat. Before the onset of battle, I bring every possible scenario into consideration, and turn my thoughts into written directives. These are then issued to the troops. ...It does seem at present like they're somewhat over-reliant on the directives, which worries me... If they read up on military strategy themselves, they could begin to rely on their own ability to read the battlefield. I need them to be able to identify and seize opportunities in the heat of the moment.",
+                "Title": "산고노미야 코코미 자신에 대해 · 묘책 모음집",
+                "Content": "전장 상황은 변화무쌍해서, 한 끗 차이로 판을 말아먹을 수가 있지. 그래서 전쟁 전에 모든 상황을 고려해 장병들에게 묘책 모음집을 맡겼는데 지금은 너무 그거에만 의지하고 있는 것 같아. 장병들이 병서를 더 많이 읽고 혼자의 힘으로 정세를 파악했으면 좋겠어. 그래야 우리가 기회를 잡을 수 있을 테니까",
                 "Tips": []
             },
             {
-                "Title": "About Sangonomiya Kokomi: Relaxing",
-                "Content": "Mm... I hope we can put an end to this battle quickly. The Yae Publishing House has just released a new volume of \"A Legend of Sword.\" Ah, I'd like nothing more than to curl up with a copy in my room and read it front to back.",
+                "Title": "산고노미야 코코미 자신에 대해 · 휴식",
+                "Content": "작전이 빨리 끝났으면 좋겠네. 야에 출판사의 신간, 《침추습검록》을 구했거든. 빨리 방에 틀어박혀서 읽어버리고 싶어…",
                 "Tips": []
             },
             {
-                "Title": "About Us: Experience",
-                "Content": "My mother once taught me that it takes a broad outlook to become a qualified leader. However, my younger years were mostly spent traveling between Sangonomiya and the army. I never had time to embark on my own adventure. So... there are many aspects of adventuring that I've yet to fully understand. Mm, you'll have to excuse my lack of experience in this area.",
+                "Title": "우리에 대해 · 소문",
+                "Content": "어머니께선 내게 시야를 넓혀야만 지도자가 될 수 있다고 가르치셨어. 하지만 난 1년 365일 산호궁과 군대만을 오가서 직접 모험을 해본 적이 없고, 모르는 부분도 많아. 음, 그러니까 이런 부분은 네가 맡아줬으면 해",
                 "Tips": []
             },
             {
-                "Title": "About Us: Confusion",
-                "Content": "It's said that the depths of a person's heart run deep indeed. Yet, as the Divine Priestess of Watatsumi Island, it is my duty to strive to understand each person's thoughts. Let's start with you, Traveler. What are you thinking about now? Let me take a guess...",
+                "Title": "우리에 대해 · 곤혹",
+                "Content": "사람의 마음은 헤아리기 어렵다고들 하지만, 난 아라히토가미 무녀로서 모든 사람의 마음을 이해하려고 노력해야만 하지. 우선 너부터 시작해볼까? 여행자, 내가 맞춰볼게… 너 지금 무슨 생각 하고 있지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "In my book, Visions are symbols of aspiration, and aspiration is a precious thing indeed. This is exactly why the resistance was formed — to oppose the Vision Hunt Decree. Aspiration should never be abandoned or forcibly taken away.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "내게 「신의 눈」은 소망의 상징이야. 그래서 저항군을 만들어 안수령에 반대할 수밖에 없는 거고. 소망이란 소중하고 또 쉽게 포기할 수도, 빼앗겨서도 안되는 거잖아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Periodicals",
-                "Content": "Among Yae Publishing House's various publications, my personal favorite is the \"Teyvat Art of War.\" See, it has articles on classic military campaigns, as well as detailed analysis and commentary from famous strategists. There are a few that I particularly enjoy... Here, let me read them to you.",
+                "Title": "하고 싶은 이야기 · 간행물",
+                "Content": "야에 출판사의 간행물 중에서 난 이 《티바트 전쟁 예술》이란 책을 제일 좋아해. 봐, 여기엔 옛 전쟁과 병법 거장의 해석이 엄청 많이 실려있어. 그중 몇 편은 내가 진짜 좋아하는 건데 너한테 직접 읽어줄게…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Diving",
-                "Content": "The world below water is not bright and sunny like that of dry land. Still, whenever I lend myself to the deep, my heart gradually fills with a permeating sense of peace. Fish move in faraway shoals, jellyfish dance around me, and my troubles start to simply wash away. Mmm... I could take you to see it sometime, what do you think?",
+                "Title": "하고 싶은 이야기 · 잠수",
+                "Content": "물 아래 세상은 육지만큼 밝진 않지만, 그곳에 있으면 마음이 점점 편안해져. 물고기 떼는 멀리서 헤엄치고, 해파리는 내 옆에서 춤을 추지. 그럼 나도 몰래 모든 고민을 내려놓게 된다니까? 다음에 너도 같이 가볼래?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I simply love Watatsumi Sango Pearls... They're not just a source of income for Watatsumi Island, but a gift from the sea itself.",
+                "Title": "흥미있는 일…",
+                "Content": "난 와타츠미의 산호 진주를 좋아해. 그건 와타츠미섬에 아주 큰 부를 가져다줬지. 바다가 우리에게 준 선물이야",
                 "Tips": []
             },
             {
-                "Title": "About Gorou",
-                "Content": "Gorou is an exceptional general... sincere, determined, and courageous. He has a strong camaraderie with the troops and is able to come up with creative battle plans. He does, however, have one shortcoming... He often lets the excitement of battle get to his head. If you are ever deployed to the battlefield together, be sure to have a good rein on him when things get underway.",
+                "Title": "고로에 대해…",
+                "Content": "고로는 몇없는 훌륭한 장군이야. 성실하고 굳세며 과감하지…. 그는 부하들과 동고동락하다가 기상천외한 작전을 생각해 내기도 해. 다만 사소한 단점이 있다면, 전투 중에 쉽게 흥분한다는 거지. 고로와 함께 움직인다면, 중요한 순간에는 반드시 그를 붙잡아둬야 할 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Mmm... I must admit, Kujou Sara is an opponent that cannot be taken lightly. She seldom employs cunning strategy, but her performance in open warfare is always admirable. The Shogun's Army places great trust in her abilities — they are united and ready to fight valiantly under her command, even to the death. Her forces have been a serious threat to the resistance on multiple occasions.",
+                "Title": "쿠죠 사라에 대해…",
+                "Content": "쿠죠 사라가 아주 까다로운 상대라는 건 인정할 수밖에 없어. 모략과 책략을 쓰는 일은 드물지만, 정면 돌파에는 아주 능해. 막부군 역시 그녀를 전적으로 신뢰하기에 그녀의 지휘 아래 똘똘 뭉쳐 죽음도 불사하고 저항군한테 몇 차례 큰 위협을 가했었지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "I have also heard of Guuji Yae's great deeds. In all fairness, I hold her to be an outstanding shrine maiden, and she has performed her duties marvelously. I even heard that she holds responsibility where Yae Publishing House's light novels are concerned. An enigmatic individual to say the least...",
+                "Title": "야에 미코에 대해…",
+                "Content": "야에 궁사의 행적에 대해선 나도 들었어. 냉정히 말해서, 난 그녀가 정말 훌륭한 무녀라고 생각해. 적어도 「무녀」라는 직군에선 나무랄 데가 없는 정도지. 야에 출판사 일도 맡아서 한다던데, 정말 알 수 없는 사람이야…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Now that the Vision Hunt Decree is over, Watatsumi Island has once again returned to normal life. It has never been my intent to scrutinize the rights and wrongs of the Shogun's actions, even to this day. What I do care about is the future of our island. It is my hope that the Shogun will fulfill her promise and that we can live with the Shogunate in peace. However, if there comes a day when she once again casts aside the aspirations of the people, I can assure you that we won't sit by and watch.",
+                "Title": "라이덴 쇼군에 대해…",
+                "Content": "안수령이 끝난 후, 와타츠미섬도 다시 일상으로 돌아왔어. 이젠 쇼군의 옳고 그름을 따지고 싶지 않아. 와타츠미섬의 미래에 더 집중해야지. 쇼군이 약속을 지키고 우리와 막부 모두가 평화롭길 바라지만, 어느 날 또다시 쇼군이 사람들의 소원을 무시한다면 우리도 결코 가만히 있지 않을 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Ah... back when Beidou and I were carrying out ambushes against the Shogun's Army together, I raised my concerns that the enemy might detect our approach. But Beidou assured me of her fleet's unwavering discipline, and that raids could be carried out without detection. In the end, she was right, and that's exactly what happened. Now, every time the Watatsumi fleet encounters some sort of bottleneck, I consider inviting her to come and give them her instruction. There's no doubt, she runs a tight ship...",
+                "Title": "북두에 대해…",
+                "Content": "북두와 함께 매복해서 막부군을 공격할 때, 내가 「막부군에게 발각될 위험성」에 대해 걱정한 적이 있었어. 근데 북두가 나한테 그녀의 함대는 상명하복이란 규칙이 있어서 소리소문없이 기습 공격을 해낼 수 있다고 하더라고. 그리고 실제로 그걸 증명해냈지. 우리 와타츠미섬의 함대를 훈련하는데 어려움이 생기면 나도 북두에게 한 수 가르쳐달라 부탁하고 싶어…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "Kazuha once came and bunked with the resistance for a time. If I'm not mistaken, he got along very well with Gorou — they would often fight side-by-side in battle. Kazuha has a carefree personality and doesn't like constraints, but he would follow every command to the letter when he was among our ranks. In my opinion, not only is he an outstanding swordsman, but a very refined character.",
+                "Title": "카에데하라 카즈하에 대해…",
+                "Content": "카즈하는 한동안 저항군에 있었어. 내 기억에 그는 고로와 사이가 좋았고 종종 함께 전투에 나갔었던 것 같아. 카즈하는 소탈한 성격에 구속 받는 걸 싫어했지만, 군대에 있을 땐 내부의 규율을 철저히 지켰었지. 검술도 뛰어났고 꽤 성숙한 사람이었어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Initially, I was astonished to see anyone coming to Watatsumi Island wearing a Tenryou Commission uniform. A Tenryou Commission samurai would never be that brazen, and a Tenryou Commission spy would never be that conspicuous. Shortly after, I discovered that he was a self-proclaimed \"detective\" by the name of Shikanoin, and that he took no interest in military, government, or commercial affairs. Instead, he seemed to have arrived for a bit of sightseeing. As such, I set a few eyes on him, but refrained from taking any action to remove him from the island. Be sure to talk to him if the chance ever presents itself.",
+                "Title": "시카노인 헤이조에 대해…",
+                "Content": "처음엔 와타츠미섬에 누가 대놓고 텐료 봉행 옷을 입고 왔다고 해서 미심쩍었어. 그가 진짜 텐료 봉행의 무사라면 그렇게 경솔하게 행동하지 말아야 하고, 간첩이라면 그렇게 신분을 과시하면 안 되는 거잖아? 근데 자신을 「탐정」이라 밝힌 시카노인 씨와 한동안 지내보니까, 와타츠미섬의 군사, 정치, 경제에 관심이 전혀 없어 보이더라고. 감시할 사람을 좀 붙이긴 했지만, 그냥 여행 온 사람 같아서 쫓아내진 않았어. 그를 만나면 너도 대화를 나눠 봐",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: I",
-                "Content": "No matter how pressing the situation may become, I must remain composed. If I let the stress get to me, then what can I expect from others around me?",
+                "Title": "산고노미야 코코미에 대해 알기 · 첫 번째",
+                "Content": "상황이 긴박할수록 마음을 다잡아야 해. 나까지 불안해하면, 다른 사람들은 어떡하겠어?",
                 "Tips": []
             },
             {
-                "Title": "More About Sangonomiya Kokomi: II",
-                "Content": "Legend has it that our ancestors lived in a palace in the depths of the ocean, and that the god, Orobashi, brought us to the surface. I've often wondered, wouldn't a palace like that be too dark? Every time I think about it, I start to really appreciate the light...",
+                "Title": "산고노미야 코코미에 대해 알기 · 두 번째",
+                "Content": "우리 선조들은 원래 바다 아래 연하궁에 살았는데 마신 오로바스가 그들을 지상으로 데리고 왔다고 해. 내 추측이지만, 바다 아래의 궁전은 아주 어둡지 않을까? 이런 생각이 들 때마다 눈앞의 이 햇빛이 더 소중하게 느껴져",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: III",
-                "Content": "After you left, the soldiers of Swordfish II nominated a temporary captain, but everyone was hoping that you'd return. I could only tell them that you'd been tasked with an important solo mission. If you get the chance, you should go visit them, I'm sure they'd love to see you.",
+                "Title": "산고노미야 코코미에 대해 알기 · 세 번째",
+                "Content": "네가 떠난 후 황새치 2번대 병사들은 임시 대장을 뽑았어. 하지만 다들 네가 돌아와 주길 바라고 있지. 너 혼자 해결해야 할 중요한 임무가 있어서 당분간 돌아오긴 힘들 거라고 말해 놓긴 했는데 기회가 된다면 한번 만나러 가봐. 분명 널 엄청 반겨 줄걸?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: IV",
-                "Content": "A long time ago, I had no intention of becoming the Divine Priestess. My only goal was to study military strategy and become an adviser. That way, I could remain behind the scenes and lessen my overall burden. *sigh* Fate had other ideas in store... You can't defy that which flows in your veins.",
+                "Title": "산고노미야 코코미에 대해 알기 · 네 번째",
+                "Content": "사실 예전부터 아라히토가미 무녀가 되고 싶지 않았어. 그냥 매일 병서나 읽는 막료가 되고 싶었지. 그럼 나 자신을 숨길 필요도 없고, 감당해야 할 짐도 줄어들 테니까. 하지만 내 바람대로 되진 않더라, 혈통이라는 게 거스르기 힘들더라고…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Sangonomiya Kokomi: V",
-                "Content": "After becoming the Divine Priestess, I gradually grew accustomed to this life. At the very least, I have the power to change something when it doesn't sit well with me. More importantly, this title allowed me to meet you, did it not?",
+                "Title": "산고노미야 코코미에 대해 알기 · 다섯 번째",
+                "Content": "아라히토가미 무녀가 되고 나선 이 생활에 익숙해졌어. 적어도 불합리하다고 여겨지는 상황을 목격했을 때, 내 힘으로 상황을 바꿀 정도는 되더라고. 근데 것보다 더 중요한 건, 무녀가 돼서 널 만날 수 있었단 거 아닐까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Sangonomiya Kokomi's Hobbies",
-                "Content": "Huh? What do I enjoy? Simple. I like to find a quiet place by myself and read books on strategy... Ahh, the whole day, without interruption. I'd be even happier if we looked over some of it together. One thing though... You'd have to sleep on the floor.",
+                "Title": "산고노미야 코코미의 취미…",
+                "Content": "좋아하는 일? 조용한 곳에서 병서 읽는 걸 좋아해. 온종일 아무에게도 방해받지 않는 그런 곳. 나랑 같이 병법을 연구하고 싶다면 언제든 환영이야. 근데… 잠은 네가 바닥에서 자야 해",
                 "Tips": []
             },
             {
-                "Title": "Sangonomiya Kokomi's Troubles",
-                "Content": "To be quite honest, I'm not particularly skilled at communicating with others. Putting on my \"Divine Priestess airs\" certainly makes things easier, but once I run out of energy, I start to get a bit negative. I prevent others from seeing that side of me at all costs. The people of Watatsumi Island need a perfect leader, not some girl who likes to wile away her time at home.",
+                "Title": "산고노미야 코코미의 고민…",
+                "Content": "사실 난 사람들이랑 어울리는 게 서툴러. 「아라히토가미 무녀」인 걸 티 내면 대처할 수도 있지만, 그건 체력 소모가 너무 크거든…. 힘을 다 쓰고 나면, 내 소극적인 면모가 드러나겠지. 그런 모습을 절대 외부에 보여선 안 돼. 사람들에게 필요한 건 와타츠미섬의 완벽한 지도자이지 집순이가 아니니까",
                 "Tips": [
                     "Complete \"Warriors' Dreams Like Spring Grass Renewing\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I just love eating Bird Egg Sushi. The ingredients are easy to find, and it's simple to prepare... Ah... perfect for military life. Sitting down to eat Bird Egg Sushi in the midst of war might seem a bit extravagant, but in most cases, simple food like this brings great satisfaction to the soldiers.",
+                "Title": "좋아하는 음식…",
+                "Content": "새알 초밥은 내가 제일 좋아하는 요리야. 흔한 재료로 간단히 만들 수 있어서 군에 보급하기 좋거든. 전투가 치열할 땐 새알 초밥 먹는 것도 사치지만, 대개 이런 소박한 요리는 병사들에게 상당한 만족감을 가져다주지",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Mm... If I had to say, I'm not fond of any sort of seafood. But please, keep this strictly confidential. The fishing industry is essential to Watatsumi Island, and if word were to get out that seafood wasn't my thing, I'm afraid morale would be gravely affected.",
+                "Title": "싫어하는 음식…",
+                "Content": "음… 굳이 말하자면 생선으로 만든 요리는 별로 안 좋아해. 하지만 이건 비밀로 해줘. 와타츠미섬에선 어업이 차지하는 비중이 꽤 큰데 내가 생선 요리를 안 좋아한다는 게 알려지면 사람들이 이상한 걱정을 할지도 몰라",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Yummy, this is delicious! And it seems my energy is also... Ahem, I mean... Never mind...",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "응, 완전 맛있어! 에너지도… 아니, 아무것도 아니야…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I like to take my time and eat slowly, that way I can enjoy it for longer.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "나눠서 천천히 먹으면 행복감도 그만큼 더 오래가겠지?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Oh, it seems we're at an impasse.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "음, 나한테 참 어려운 문제를 내줬네",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! So, what are your plans for the day? Oh, why don't we celebrate on Watatsumi Island? First, I'll take you out at daybreak to see the sunrise, then we can go diving during the heat of the day. In the evening, we can go for a stroll around Sangonomiya Shrine. If it rains, we'll find somewhere cozy to hide out with a few strategy books, and try to bake a cake together! In any case, no need to plan anything, the grand strategist has everything thought out for you!",
+                "Title": "생일…",
+                "Content": "생일 축하해! 오늘 무슨 일정 있어? 없으면 와타츠미섬에서 같이 축하 파티하자. 아침엔 일출 보러 가고, 낮에는 같이 잠수하고, 밤에는 산호궁에서 산책할까 해. 비 오면 적당한 장소를 찾아서 병서도 읽고, 같이 케이크도 만들라고. 어쨌든 넌 오늘 아무 생각 할 필요 없어. 다 「군사(軍師)」인 내게 맡겨",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Brute force is not my modus operandi. But becoming stronger isn't a bad thing.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "내가 무력을 숭배하진 않지만, 강해질 수 있다는 건 좋은 일이지",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I'm just bubbling with energy... We'll make a formidable force in our next fight.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "힘이 솟구치는 게 느껴져…. 우리 다음 작전에선 합이 더 잘 맞을 것 같은데?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The moon shines bright over the depths of the seas as the tides come and go. It seems that as I go from strength to strength, so does my state of mind flow.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "넓은 바다에 달이 밝고, 파도가 일렁이니…. 힘이 세지면 네 마음가짐도 달라질 거야",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I often used to succumb to self-doubt. I would think to myself, \"Can a person like me really hold the title of Divine Priestess?\" Now, the thought hardly crosses my mind. When I'm with you, I seem to be able to cut straight through most problems.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "나도 한때 자주 회의감에 빠졌었어. 나 같은 사람이 아라히토가미 무녀라는 직책을 감당할 수 있을지 두려웠거든. 하지만 지금은 그런 생각 안 해. 너와 함께라면 어떤 어려움도 다 헤쳐나갈 수 있을 것 같아",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Allow me!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "부탁해!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Hold the line.",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "걱정 마",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Rest and rebuild.",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "좀 쉬어",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Covenant of the Deep.",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "창해의 약속",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Billowing surge!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "솟구쳐라!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Torrents, bring refuge!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "심해의 가호!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Let's move out.",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "가자",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "Breathtaking.",
+                "Title": "바람의 날개 사용 · 첫 번째",
+                "Content": "정말 아름다워",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Provisions are vital.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "보급은 가장 중요한 일이야",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "We should make the most of these supplies.",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "어떻게 쓸지 잘 생각해 보자고",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Mm... So this is the thrill of adventure...",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "음, 이게 바로 모험의 재미지…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Fatigue is setting in...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "힘드네…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Time to switch tactics.",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "전술을 바꿔야겠어",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Foresight brings victory.",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "신중해야 해",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Reinforcements have arrived!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "지원군 등장!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Fall back.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "뒤에서 좀 쉬어",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "New strategy needed...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "전술에… 문제가 있던 걸까?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "A lapse in judgment...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "실수했네…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Must learn from my mistakes...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "같은 실수는 반복하지 않겠어",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "A brash maneuver!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "실책이야!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Uphill battle...",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "끈질기긴…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "We'll need a strategy...",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "이번 전투는… 내가 생각해 볼게",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Take heart, victory will be ours.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "긴장 풀어, 무조건 우리가 이길 테니까",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "All is accounted for, let's move out.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "준비는 끝! 출발하자",
                 "Tips": []
             }
         ]
@@ -453,8 +453,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sparkling Coralbone",
-                "Desc": "Sangonomiya Kokomi's outfit. A noble's dress decorated with little precious objects produced in Watatsumi Island.",
+                "Name": "산호뼈의 맑은 물결",
+                "Desc": "산고노미야 코코미의 코스튬. 와타츠미섬에서 나는 보물로 장식한 값비싼 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -462,17 +462,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108340,
             "JD": 108326,
-            "Name": "<b></b>",
-            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
-            "Desc": "Sangonomiya Kokomi's specialty. The egg is wrapped up almost like a package, and the fish tail at the end is both small and very cute. It really makes you wonder what's inside the package, but at the same time, you can't bear to eat such a beautiful-looking thing... You glance at the crystal-clear smile in Kokomi's eyes. Ah, darn it, you've fallen for her trick, haven't you?",
+            "Name": "<b>「기책」</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 16%를 회복하고 추가로 HP를 1350pt 회복한다",
+            "Desc": "산고노미야 코코미의 특제 요리. 비단 주머니 모양으로 감싸진 계란 끝부분의 꼬리가 앙증맞고 귀엽다. 완성도 높은 외관에 저도 모르게 「묘책 모음집」에 감싸진 물건이 궁금해지지만, 정작 아까워 손조차 대지 못한다… 코코미의 생글거리는 얼굴에 괜히 괘씸해진다. 젠장, 벌써 걸려든 건가?",
             "Recipe": {
                 "100062": 1,
                 "100092": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>All Watatsumi islanders know this tale: that deep beneath the waves lies their former home.",
+            "Name": "<b>산고노미야 코코미·해연</b>",
+            "Desc": "명함 스킨.<br>\"과거의 고향은 심연 아래에 존재한다\", 와타츠미섬의 주민이라면 모두 아는 전설이다",
             "Pic": "UI_NameCardPic_Kokomi_P"
         }
     }

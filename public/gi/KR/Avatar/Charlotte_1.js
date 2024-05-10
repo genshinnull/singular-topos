@@ -2473,14 +2473,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Cool-Color Capture",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Taking aim at targets using Monsieur Verite, her custom Kamera, Charlotte performs up to 3 consecutive attacks, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina, and after a moment's preparation, will deploy Monsieur Verite to deal <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the power of Cryo, Charlotte plunges toward the ground, dealing DMG to all opponents in her path and dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> upon landing.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, upon using a Charged Attack, Charlotte will cause a Spiritbreath Thorn to descend and pierce opponents, dealing Pneuma-aligned <color style='color:#99FFFF;'>AoE Cryo DMG</color>.",
+                        "Name": "일반 공격 · 차가운 촬영법",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>특제 사진기 「베리떼 씨」로 목표를 조준하고 최대 3번 공격해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 짧은 준비 후 「베리떼 씨」를 배치하여 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>얼음 원소의 힘을 응축해 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>아르케의 힘: 프뉴마</color><br>일정 시간마다 샤를로트가 강공격 발동 후, 적을 꿰뚫는 영혼의 쐐기를 내려 프뉴마 성질의 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "49.846%",
                                     "53.584%",
@@ -2500,7 +2500,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "43.375%",
                                     "46.628%",
@@ -2520,7 +2520,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "64.601%",
                                     "69.446%",
@@ -2540,7 +2540,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "100.512%",
                                     "108.05%",
@@ -2560,27 +2560,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -2600,7 +2600,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -2620,7 +2620,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn DMG",
+                                "Desc": "영혼의 쐐기 피해",
                                 "ParamLevelList": [
                                     "11.168%",
                                     "12.006%",
@@ -2640,36 +2640,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn DMG Interval",
+                                "Desc": "영혼의 쐐기 피해 간격",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Framing: Freezing Point Composition",
-                        "Desc": "Using the keen instincts of an ace reporter, Charlotte uses her photography skills to produce different effects based on whether the ability is Tapped or Held.<br><br><color style='color:#FFD780;'>Tap</color><br>Takes a snapshot using Monsieur Verite, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> to opponents in front of her and applying Snappy Silhouette to a maximum of 5 opponents. During this effect's duration, it will deal <color style='color:#99FFFF;'>Cryo DMG</color> to affected opponents at intervals.<br><br><color style='color:#FFD780;'>Hold</color><br>Popping Monsieur Verite's viewfinder open, Charlotte enters Composition Mode, and during this time, the viewfinder will expand as you hold until you reach a Finisher Frame state. In this state, Charlotte can move and change direction freely.<br>When the hold state ends, Monsieur Verite will deal <color style='color:#99FFFF;'>Cryo DMG</color> to all opponents locked on within the viewfinder, and apply the same Snappy Silhouette as Tap Mode does to them. If you unleash this ability only after reaching Finisher Frame, you will instead apply Focused Impression, which lasts longer and deals more DMG, although the Skill CD will be longer.<br>Composition Mode lasts a maximum of 15s and allows a maximum of 5 opponents to be selected.<br><br><i>\"Press photography requires simple shots with exceptional theming, but most of all, you need to have a knack for capturing the moment!\"</i>",
+                        "Name": "프레이밍 · 빙점 구도법",
+                        "Desc": "에이스 기자의 예리한 본능으로 촬영 기술을 펼친다. 짧은 터치 또는 홀드에 따라 각기 다른 효과가 발생한다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>「베리떼 씨」가 깔끔한 스냅샷을 발동해 전방의 적에게 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 주고, 최대 5기의 명중한 적에게 「순간 실루엣」을 부여한다. 지속 시간 동안, 「순간 실루엣」은 간헐적으로 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>「베리떼 씨」의 뷰파인더를 열어 구도 상태에 진입한다. 홀드하는 동안 뷰파인더는 최대 화폭까지 점차 확장된다. 해당 상태에서 샤를로트는 이동 및 방향 전환이 가능하다.<br>홀드 종료 시, 「베리떼 씨」는 뷰파인더 내에 타깃이 된 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 주고, 짧은 터치와 동일한 「순간 실루엣」을 부여한다. 만약 뷰파인더가 최대 화폭에 도달한 후 스킬을 발동하면, 지속 시간이 더 길고 피해가 더 강한 「포커스 인상」으로 전환해 부여한다. 이때 이번 스킬의 재사용 대기시간도 더 길어진다.<br>구도 상태 최대 지속 시간: 15초. 최대 5기의 적을 선택할 수 있다.<br><br><i>「기사 촬영은 간결함과 테마 강조가 중요해. 하지만 가장 중요한 건 뭐니 뭐니 해도 사람의 마음을 움직일 수 있는 순간을 캐치하는 재능이지!」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Charlotte_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Photo DMG (Press)",
+                                "Desc": "짧은 터치 촬영 피해",
                                 "ParamLevelList": [
                                     "67.2%",
                                     "72.24%",
@@ -2689,7 +2689,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Photo DMG (Hold)",
+                                "Desc": "홀드 촬영 피해",
                                 "ParamLevelList": [
                                     "139.2%",
                                     "149.64%",
@@ -2709,7 +2709,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "\"Snappy Silhouette\" Mark DMG",
+                                "Desc": "「순간 실루엣」 표식 피해",
                                 "ParamLevelList": [
                                     "39.2%",
                                     "42.14%",
@@ -2729,47 +2729,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "\"Snappy Silhouette\" Mark Trigger Interval",
+                                "Desc": "「순간 실루엣」 표식 발동 간격",
                                 "ParamLevelList": [
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s"
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초"
                                 ]
                             },
                             {
-                                "Desc": "\"Snappy Silhouette\" Mark Duration",
+                                "Desc": "「순간 실루엣」 표식 지속 시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             },
                             {
-                                "Desc": "\"Focused Impression\" Mark DMG",
+                                "Desc": "「포커스 인상」 표식 피해",
                                 "ParamLevelList": [
                                     "40.6%",
                                     "43.645%",
@@ -2789,116 +2789,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "\"Focused Impression\" Mark Trigger Interval",
+                                "Desc": "「포커스 인상」 표식 발동 간격",
                                 "ParamLevelList": [
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s",
-                                    "1.5s"
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초",
+                                    "1.5초"
                                 ]
                             },
                             {
-                                "Desc": "\"Focused Impression\" Mark Duration",
+                                "Desc": "「포커스 인상」 표식 지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Finisher Frame Cast CD",
+                                "Desc": "최대 화폭 발동 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Still Photo: Comprehensive Confirmation",
-                        "Desc": "Condensing ice to create The Steambird's signature, Charlotte creates a Newsflash Field that will deal <color style='color:#99FFFF;'>AoE Cryo DMG</color> and restores HP for all nearby party members based on Charlotte's ATK.<br><color style='color:#FFD780;'>Newsflash Field</color><br> · While the ability is active, Monsieur Verite will deal <color style='color:#99FFFF;'>Cryo DMG</color> at intervals to opponents within its AoE.<br> · Will continuously restore HP to active character(s) within its AoE based on Charlotte's ATK.<br><br><i>\"Hearing stories from multiple perspectives to recreate what really happened is key to a good report... I mean, that's how you can pick the best angle for your article!\"</i>",
+                        "Name": "스틸사진 · 전방위 취재",
+                        "Desc": "얼음 서리로 《스팀버드》 간판을 만들고 「취재 현장」을 생성해 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 주고, 주변에 있는 파티 내 모든 캐릭터의 HP를 회복시킨다. 회복량은 샤를로트 공격력의 영향을 받는다.<br><br><color style='color:#FFD780;'>취재 현장</color><br> · 지속 시간 동안, 「베리떼 씨」는 간헐적으로 안에 있는 적을 공격해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br> · 지속적으로 안에 있는 현재 필드 위 캐릭터의 HP를 회복시킨다. 회복량은 샤를로트 공격력의 영향을 받는다.<br><br><i>「다양한 입장을 파악하고, 실제 사건을 복원한 좋은 기사를 쓰기 위해서는 다양한 각도에서 취재해야 해. 그래야만 가장 올바른 관점으로 보도할 수 있어!」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Charlotte_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Cast Healing",
+                                "Desc": "발동 치유량",
                                 "ParamLevelList": [
-                                    "256.573% ATK+1608.48633",
-                                    "275.816% ATK+1769.3573",
-                                    "295.059% ATK+1943.63416",
-                                    "320.717% ATK+2131.31689",
-                                    "339.96% ATK+2332.40576",
-                                    "359.203% ATK+2546.90039",
-                                    "384.86% ATK+2774.80103",
-                                    "410.518% ATK+3016.10742",
-                                    "436.175% ATK+3270.81982",
-                                    "461.832% ATK+3538.93823",
-                                    "487.49% ATK+3820.4624",
-                                    "513.147% ATK+4115.39258",
-                                    "545.219% ATK+4423.72852",
-                                    "577.29% ATK+4745.4707",
-                                    "609.362% ATK+5080.61865"
+                                    "공격력의 256.573%+1608.48633",
+                                    "공격력의 275.816%+1769.3573",
+                                    "공격력의 295.059%+1943.63416",
+                                    "공격력의 320.717%+2131.31689",
+                                    "공격력의 339.96%+2332.40576",
+                                    "공격력의 359.203%+2546.90039",
+                                    "공격력의 384.86%+2774.80103",
+                                    "공격력의 410.518%+3016.10742",
+                                    "공격력의 436.175%+3270.81982",
+                                    "공격력의 461.832%+3538.93823",
+                                    "공격력의 487.49%+3820.4624",
+                                    "공격력의 513.147%+4115.39258",
+                                    "공격력의 545.219%+4423.72852",
+                                    "공격력의 577.29%+4745.4707",
+                                    "공격력의 609.362%+5080.61865"
                                 ]
                             },
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "77.616%",
                                     "83.437%",
@@ -2918,27 +2918,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Kamera Continuous Regeneration",
+                                "Desc": "사진기 지속 치유량",
                                 "ParamLevelList": [
-                                    "9.216% ATK+57.4471",
-                                    "9.907% ATK+63.19261",
-                                    "10.598% ATK+69.41691",
-                                    "11.52% ATK+76.12",
-                                    "12.211% ATK+83.30189",
-                                    "12.902% ATK+90.96256",
-                                    "13.824% ATK+99.10204",
-                                    "14.746% ATK+107.7203",
-                                    "15.667% ATK+116.81735",
-                                    "16.589% ATK+126.3932",
-                                    "17.51% ATK+136.44783",
-                                    "18.432% ATK+146.98126",
-                                    "19.584% ATK+157.9935",
-                                    "20.736% ATK+169.48451",
-                                    "21.888% ATK+181.45432"
+                                    "공격력의 9.216%+57.4471",
+                                    "공격력의 9.907%+63.19261",
+                                    "공격력의 10.598%+69.41691",
+                                    "공격력의 11.52%+76.12",
+                                    "공격력의 12.211%+83.30189",
+                                    "공격력의 12.902%+90.96256",
+                                    "공격력의 13.824%+99.10204",
+                                    "공격력의 14.746%+107.7203",
+                                    "공격력의 15.667%+116.81735",
+                                    "공격력의 16.589%+126.3932",
+                                    "공격력의 17.51%+136.44783",
+                                    "공격력의 18.432%+146.98126",
+                                    "공격력의 19.584%+157.9935",
+                                    "공격력의 20.736%+169.48451",
+                                    "공격력의 21.888%+181.45432"
                                 ]
                             },
                             {
-                                "Desc": "Kamera DMG",
+                                "Desc": "사진기 피해",
                                 "ParamLevelList": [
                                     "6.468%",
                                     "6.953%",
@@ -2958,47 +2958,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Newsflash Field Duration",
+                                "Desc": "「취재 현장」 지속 시간",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -3022,56 +3022,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Moment of Impact",
-                        "Desc": "When opponents marked by \"Focused Impression\" are defeated, <color style='color:#FFD780;'>Framing: Freezing Point Composition</color>'s CD will be decreased by 2s. This CD decrease can be triggered 4 times every 12s.",
+                        "Name": "충격의 순간",
+                        "Desc": "「포커스 인상」 표식을 보유한 적이 처치될 시, <color style='color:#FFD780;'>프레이밍 · 빙점 구도법</color>의 재사용 대기시간이 2초 감소한다. 해당 방식으로 12초마다 원소전투 스킬의 재사용 대기시간을 최대 4회 줄일 수 있다",
                         "Icon": "UI_Talent_S_Charlotte_05"
                     },
                     {
-                        "Name": "Diversified Investigation",
-                        "Desc": "When the party contains 1/2/3 Fontainians other than herself, Charlotte gains a 5%/10%/15% Healing Bonus. When the party contains 1/2/3 non-Fontainians, Charlotte gains a 5%/10%/15% Cryo DMG Bonus.",
+                        "Name": "다양성 조사",
+                        "Desc": "파티 내에 존재하는 샤를로트 자신을 제외한 폰타인 캐릭터 1/2/3명당, 샤를로트 자신이 치유 보너스를 5%/10%/15% 획득한다. 파티 내에 존재하는 비폰타인 캐릭터 1/2/3명당, 샤를로트 자신이 얼음 원소 피해 보너스를 5%/10%/15% 획득한다",
                         "Icon": "UI_Talent_S_Charlotte_06"
                     },
                     {
-                        "Name": "First-Person Shutter",
-                        "Desc": "After activating the Special Analysis Zoom Lens, Charlotte's \"Framing: Freezing Point Composition\" Hold Mode cannot trigger its original effects, but instead enables her to take photos in a rather unique manner...",
+                        "Name": "1인칭 셔터",
+                        "Desc": "샤를로트가 「특수 분석용 줌 렌즈」를 사용한 후 원소전투 스킬 「프레이밍 · 빙점 구도법」을 홀드하면 기존 효과가 특수한 방식의 촬영으로 대체된다…",
                         "Icon": "UI_Talent_S_Charlotte_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Need to Verify Facts",
-                        "Desc": "After <color style='color:#FFD780;'>Still Photo: Comprehensive Confirmation</color> heals a character, it will mark them with Verification, which will heal them once every 2s for 80% of Charlotte's ATK. This effect lasts 6s.",
+                        "Name": "사실 확인의 약속",
+                        "Desc": "<color style='color:#FFD780;'>스틸사진 · 전방위 취재</color>가 캐릭터를 치유한 후, 캐릭터에게 「사실 확인」 표식을 새겨 2초마다 캐릭터의 HP를 회복시킨다. 회복량은 샤를로트 공격력의 80%에 해당한다. 지속 시간: 6초",
                         "Icon": "UI_Talent_S_Charlotte_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "A Duty to Pursue Truth",
-                        "Desc": "When using <color style='color:#FFD780;'>Framing: Freezing Point Composition</color>, when Monsieur Verite hits 1/2/3 (or more) opponents, Charlotte's own ATK will be increased by 10%/20%/30% for 12s.",
+                        "Name": "진실 추구의 의무",
+                        "Desc": "<color style='color:#FFD780;'>프레이밍 · 빙점 구도법</color> 발동 시, 「베리떼 씨」의 공격이 1/2/3기 또는 그 이상의 적에게 명중 시, 샤를로트 자신의 공격력이 10%/20%/30% 증가한다. 지속 시간: 12초",
                         "Icon": "UI_Talent_S_Charlotte_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "An Imperative to Independence",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Still Photo: Comprehensive Confirmation</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "독립성의 준칙",
+                        "Desc": "<color style='color:#FFD780;'>스틸사진 · 전방위 취재</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Charlotte_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "A Responsibility to Oversee",
-                        "Desc": "When <color style='color:#FFD780;'>Still Photo: Comprehensive Confirmation</color> hits an opponent marked by Snappy Silhouette or Focused Impression, it will deal 10% more DMG and restore 2 Energy to Charlotte. This restoration can be triggered 5 times every 20s.",
+                        "Name": "감시의 책임",
+                        "Desc": "<color style='color:#FFD780;'>스틸사진 · 전방위 취재</color>가 「순간 실루엣」 또는 「포커스 인상」 표식이 부착된 적에게 명중 시, 주는 피해가 10% 증가하고 샤를로트 자신의 원소 에너지를 2pt 회복한다. 해당 방식으로 20초마다 원소 에너지를 최대 5회 회복할 수 있다",
                         "Icon": "UI_Talent_S_Charlotte_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "A Principle of Conscience",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Framing: Freezing Point Composition</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "양심 수호의 원칙",
+                        "Desc": "<color style='color:#FFD780;'>프레이밍 · 빙점 구도법</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Charlotte_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "A Summation of Interest",
-                        "Desc": "When the active character's Normal and Charged Attacks hit an opponent marked by <color style='color:#FFD780;'>Framing: Freezing Point Composition</color>'s Focused Impression, Monsieur Verite will initiate a coordinated attack that deals 180% of Charlotte's ATK as <color style='color:#99FFFF;'>AoE Cryo DMG</color> and heals active character(s) within the AoE for 42% of Charlotte's ATK. This effect can be triggered once every 6s and both DMG and healing dealt in this way will be considered as having been done by Charlotte's Elemental Burst.",
+                        "Name": "흥미 추구의 요지",
+                        "Desc": "현재 필드 위 캐릭터의 일반 공격과 강공격이 <color style='color:#FFD780;'>프레이밍 · 빙점 구도법</color>의 「포커스 인상」이 부착된 적에게 명중 후, 「베리떼 씨」는 협동 공격으로 샤를로트 공격력의 180%에 해당하는 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다. 또한 공격 범위 내에 있는 현재 필드 위 캐릭터의 HP를 회복시킨다. 회복량은 샤를로트 공격력의 42%에 해당한다. 해당 효과는 6초마다 최대 1회 발동된다. 이 방식으로 주는 피해와 치유 효과는 샤를로트의 원소폭발이 주는 피해와 치유 효과로 간주된다",
                         "Icon": "UI_Talent_S_Charlotte_04"
                     }
                 ]

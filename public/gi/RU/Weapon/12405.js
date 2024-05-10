@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Увеличивает на <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> / <color style='color:#99FFFFFF'>36%</color>  урон против врагов, находящихся под действием Гидро или Электро элементов."
                 ]
             }
         }

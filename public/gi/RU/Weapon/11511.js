@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Увеличивает НР на <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> . Попадание элементальным навыком на 20 сек. создаёт Великое сказание, которое повышает мастерство стихий экипированного этим оружием персонажа на <color style='color:#99FFFFFF'>0,12%</color> / <color style='color:#99FFFFFF'>0,15%</color> / <color style='color:#99FFFFFF'>0,18%</color> / <color style='color:#99FFFFFF'>0,21%</color> / <color style='color:#99FFFFFF'>0,24%</color>  от его макс. HP. Эффект может возникнуть не чаще 1 раза в 0,3 сек. и складывается до 3 раз. После получения 3 уровней или обновления длительности 3 уровня мастерство стихий всех персонажей поблизости увеличится на <color style='color:#99FFFFFF'>0,2%</color> / <color style='color:#99FFFFFF'>0,25%</color> / <color style='color:#99FFFFFF'>0,3%</color> / <color style='color:#99FFFFFF'>0,35%</color> / <color style='color:#99FFFFFF'>0,4%</color>  от макс. HP экипированного этим оружием персонажа на 20 сек."
                 ]
             }
         }

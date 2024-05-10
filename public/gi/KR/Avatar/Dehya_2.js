@@ -4,453 +4,453 @@ var _AvatarFetterConfig_ = {
     "79": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The term \"Eremites\" does not reference a specific group or organization, but all those who are born of the desert and ply a trade using their martial prowess, operating as mercenaries.<br>Frail is humanity in such a desolate profession. To survive, those who walk the path of a mercenary will naturally come together, forming loose bands of mercenaries.<br>Though the Eremites are many, few among them will be remembered as legends, with most bound to be as evanescent as sand in the wind. Yet there are exceptions who, like Dehya, may linger in the annals of history.<br>The \"Flame-Mane\" Dehya is fierce and brave, the lion her moniker invokes an analogy for her might. The nickname itself, meanwhile, denotes her passionate nature.<br>Should you be planning to hire a mercenary to serve as a bodyguard, Dehya stands as a prime choice. Procuring her service runs an expensive premium, but her abilities make that a worthy expenditure indeed.<br>Compared to those overconfident fools hawking their talents as hired blades on the street and novices capable of little more than brute force, Dehya is a conscientious professional.<br>With all this said, those who wish to procure her services should make haste, for there is a long line of other potential clients that have need of the Flame-Mane, and the opportunity, just as grains in the desert, will slip away before long.",
+                "Title": "캐릭터 상세정보",
+                "Content": "「도금 여단」이란 어떤 특정 집단을 지칭하는 것이 아닌, 성인이 된 이후 무력으로 생계를 꾸리는 사막 출신 용병을 말한다.<br>그 황량한 세상에서 인간은 모두 작디작은 존재에 불과하다. 때문에 사람들은 생존을 위해 한데 뭉쳐 느슨한 용병 조직을 형성했다.<br>「도금 여단」은 수많은 인원으로 이루어져 있지만, 그들 중 대다수는 사막에서 잊히기 마련이다. 사람들의 기억에 흔적을 남길 수 있는 자는 데히야와 같은 극소수의 우수한 자들뿐이다.<br>「화염 갈기의 사자」 데히야, 용감무쌍한 데히야…. 사자는 그녀의 강력한 힘을, 화염 갈기는 그녀의 불꽃 같은 성격을 상징한다.<br>만약 경호원으로 고용할 용병을 찾고 있다면 데히야를 추천한다. 보수는 결코 싸지 않겠지만, 그녀의 능력은 그만한 돈을 지불할 가치가 있다.<br>카라반 수도원 거리에서 허풍 치는 교활한 용병이나 힘만 내세우는 신입에 비하면 데히야는 훨씬 세심하고 믿음직스럽다.<br>이야기는 여기까지 하고, 만약 그녀를 고용하고 싶다면 서두르는 편이 좋을 것이다. 데히야를 찾는 고객은 긴 줄을 설 정도로 많아서 늦으면 기회가 없을 테니까 말이다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "All desertfolk, including Dehya, learn to master and comprehend the sands.<br>Here, where the blue of the sky is boundless, where the gold-paved waves of the sands bleed into the cleft of the horizon, it is easy to feel how small one truly is.<br>Even those familiar with the sights and scenes of the desert can be intermittently shaken by the forces wielded by nature, and find themselves yearning to profess their supplication upon the sands where they were born.<br>The feeble and meek fear this land, and only those strong of spirit can find themselves drifting free upon this golden ocean.<br>Amongst the desertfolk, the bravest, most inured to the cruelties of their existence amidst the flowing sands are the mercenaries — The Eremites.<br>Such a life is one with little comfort or ease, so what a mercenary truly desires are those who can support them, with such covenant-kin being the equal of blood relatives.<br>In her youth, Dehya's family consisted of her father and his mercenaries.<br>As she grew to independence, her new family was the \"Blazing Beasts,\" fellow mercenaries she could trust and count on.<br>After battling together for a time, a tacit understanding forms between individuals, with entire thoughts conveyed with but a movement, a gaze.<br>Later, as she temporarily bid the desert farewell to commit to a commission in the rainforest, she often found herself reminiscing about the moments she spent with her companions, singing by the fireside.<br>She can rise as high as the sky or stray as far as the sea, but Dehya was and will always be a daughter of the sands.",
+                "Title": "캐릭터 스토리1",
+                "Content": "데히야를 비롯한 모든 사막의 백성들은 태어날 때부터 사막을 이해하는 법을 배운다.<br>푸른 하늘은 끝을 헤아릴 수 없고, 금빛 모래 언덕은 하늘과 땅이 맞닿는 경계까지 이어진다. 이러한 환경에서 사는 인간은 자신이 미약한 존재라는 사실을 매 순간 확인하게 된다.<br>사막의 풍경에 익숙해진 이후에도 가끔은 자연의 웅장함에 압도되어 발밑의 모래에 입맞춤을 하고 싶어진다.<br>연약한 마음을 가진 자는 이 땅을 두려워한다. 오직 강인한 영혼을 지닌 자만이 이 광활한 모래바다를 자유롭게 누빌 수 있다.<br>사막의 백성 중에서 가장 용맹하고, 그 어떤 가혹한 환경도 이겨낼 수 있는 자들이 바로 「도금 여단」의 용병들이다.<br>이들의 삶은 결코 쉽지 않기 때문에 용병들은 서로를 가족처럼 소중하게 대한다.<br>어렸을 적 데히야의 「가족」은 아버지와 아버지의 용병단 단원들이었다.<br>데히야가 성장해서 독립한 이후에는 본인이 소속된 「화염 빛의 포식자」 용병단이 집이 되었고, 그곳의 용병단원들은 새로운 「가족」이 되었다.<br>오랫동안 함께 싸우면서 쌓은 유대감 덕분에 눈짓이나 고개를 까딱거리는 것만으로도 단원들은 서로의 생각을 이해할 수 있었다.<br>훗날 고용주의 의뢰를 수행하기 위해 잠시 먼 우림으로 갔을 때도 데히야는 늘 한밤중에 모두와 함께 모닥불 주위에 둘러앉아 불렀던 노래를 그리워했다.<br>세상 어디에 있든 그녀는 늘 사막의 딸인 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Before one makes any individual comparisons, broadly speaking, females are slightly edged out by males in raw physicality.<br>Dehya, likewise, was not born with immense might. Even so, the other mercenaries have a great many reasons to hold her in high regard.<br>Firstly, though she is not the strongest in her profession, she has force enough all the same.<br>Should one doubt this, they merely need to test the weight of her blade. To make such a greatsword dance and flow without sufficient strength would be impossible otherwise.<br>Secondly, she has tremendous combat instincts. It is known that the greatsword, Dehya's weapon of choice, demands a trade-off between force and speed. Should such a weapon fail to achieve a decisive first strike against a sufficiently mobile foe, it will prove more burden than a boon for the wielder. In moments like these, Dehya uses her superior insight and technique to overcome the opposition.<br>Sometimes, she will cast her weapon aside, eschewing the edge of a sword for the weight behind her fists. She will even hurl her weapon at foes without warning to buy a fleeting opportunity. How any such moment plays out all depends on the actual conditions presented by each battle.<br>Aside being good in a fight, she also knows plenty about surviving in the desert.<br>The commissions that the Eremites most often take will have them serving as bodyguards against raiders without outside support, herding away dangerous creatures, and assisting their clients in avoiding dreaded weather conditions.<br>Sometimes, they even find assignments that have them acting as guides, helping caravans, adventurers, and researchers reach their desired destinations.<br>Dehya knows how to deal with startled scorpion swarms, how to circle around vultures to avoid getting entangled with those nimble annoyances, and how to negotiate and minimize danger when faced with robbers.<br>Clients like it when matters are handled thoroughly and practically. To earn true praise from their employers, mercenaries must offer more than just brute capacity for violence.<br>Indeed, the ability to overcome one hundred or even a thousand foes has its limits, for when sandstorms scour the earth and sky, even the mightiest warrior will be buried beneath its shroud.<br>A wise mercenary knows when to retreat, and how to preserve themselves even while meeting their objectives, for doing so exemplifies the true heights of strategy.",
+                "Title": "캐릭터 스토리2",
+                "Content": "개인차를 제외하면 일반적으로 여성은 남성보다 신체적 역량이 약간 떨어진다.<br>데히야는 날 때부터 천하장사였던 타입은 아니었지만, 용병들 사이에서 인정받는 이유가 있다.<br>우선 그녀는 힘이 용병들 중에서 가장 센 것은 아니었지만, 그래도 충분히 강한 편에 속한다.<br>이 점에 대해 의문이 든다면 그녀의 대검을 직접 들어보면 될 것이다. 무거운 무기를 자유자재로 휘두르려면 어느 정도의 근력은 필수다.<br>또한 그녀는 전투 지혜가 뛰어나다. 모두 알다시피 대검과 같은 둔한 무기를 사용하면 민첩성을 일부 희생할 수밖에 없다. 기동력이 뛰어난 상대와 전투를 벌일 때 일격에 끝내지 못하면 무거운 무기는 사용자를 불리한 상황에 빠뜨린다. 이럴 때 그녀는 남다른 관찰력과 전투 기술을 활용해서 적을 상대한다.<br>데히야는 때때로 무기 대신 주먹으로 전투를 펼치며, 가끔은 순간의 기회를 붙잡기 위해 무기를 집어던지기도 한다. 구체적인 방법은 전장 상황에 따라 결정한다.<br>전투 외에도 그녀는 사막 생존 기술을 많이 알고 있다.<br>사막 용병들이 받는 의뢰는 주로 약탈자들로부터 고용주를 보호하는 호위 임무와 위험한 사막 동물을 쫓아내는 일, 그리고 고용주를 재해에 가까운 사막의 이상 기후에서 벗어나게 하는 일 등이 있다.<br>간혹 캐러밴이나 모험가, 학자들의 길잡이 역할을 맡을 때도 있다.<br>데히야는 난동을 부리는 독전갈 무리를 처리하는 법과 날렵한 독수리와의 싸움을 피하는 법, 그리고 도적 떼와 마주쳤을 때 피해를 최소화하기 위해 협상하는 방법을 안다.<br>고용주가 가장 중요하게 생각하는 것은 상황이 벌어졌을 때 신속하게 문제를 해결하는 것이다. 용병으로서 고용주들 사이에서 입소문을 타고 싶다면 싸울 줄만 알아서는 안 된다.<br>사막에서는 홀로 백 명, 천 명을 상대할 수 있는 전사라 할지라도, 모래폭풍이 불어닥치면 결국 모래더미 아래에 파묻히기 때문이다.<br>진정으로 현명한 용병이란 싸울 때와 물러날 때를 아는 자다. 그리고 최고의 전략이란 전장에서 자기 몸을 보전한 채로 목표를 달성하는 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "As Dehya's reputation gradually grew amongst the Eremites, those of her band grew proud of the fame she was earning and, during a day when everyone happened to be present, the rowdiest of her companions stated their desire to grant her a nickname worth remembering.<br>Everyone agreed that they would announce Dehya with the new nickname whenever she won future battles, so it needed to be something spectacular — capable of spreading goosebumps through people like a skin-raising plague.<br>The youngest members gave their all trying to come up with something. They chittered and clamored, trying to give Dehya a vicious moniker capable of instilling debilitating terror in potential clients, usually beginning with \"bloody\" or \"terror.\"<br>Dehya was not such an amateur as to think that a title alone might encapsulate the entirety of what others felt about her. But still, as if everyone wanted to kill some time on this matter, she didn't mind.<br>As she listened to bad suggestion after terrible suggestion, she couldn't help but guffaw with laughter. The atmosphere reminded her of moments from her childhood when her father gathered his compatriots to put on plays for her, detailing chivalrous heroes defending the helpless or messy brawls between siblings to amuse everyone. There was no specific point to it, except to bring some cheer while surviving in the vast emptiness under the desert's midnight sky.<br>And just as the chatting was starting to put her in a good mood, that old ne'er-do-well's shadow slid back into her mind. Though admittedly disgruntled, Dehya did her best to keep the curl of her lips imperceptible.<br>That night, Dehya rejected several laughable names, such as the \"Sovereign of the Sands\" and \"The Crimson Edge.\" She thought it was time to let the farce come to a close. It was just a name after all, and true mercenaries did not let such things affect their business much.<br>Just then, an aged mercenary interrupted the discussion. At first, he snorted disdainfully at the stupidity of those around him. Then, he asked a question: \"The Legend of the Lion. This story ring a bell for anyone?\"<br>This tale was, naturally, one Dehya was familiar with. During her childhood, her father had told her lots of old stories — far too many, really. She had wanted to forget everything that had to do with him, but memories are not so easily consigned to oblivion.<br>While she was lost in the twists and turns of her past, her companions decided upon a title for her that actually sounded quite alright: \"Flame-Mane.\"<br>And though she loathed the man The Legend of the Lion reminded her of, she found herself halted just before she could reject the name. Was it not all too petty to refuse such goodwill on that account?<br>Must she avoid all the things related to her father, just because she wanted to forget him? Of course not. Besides, the story had brought a genuine feeling of warmth and comfort to Dehya, allowing her to face the world with open eyes, experience all it had to offer — and those experiences had not been falsehoods.<br>So why not take up the title of \"Flame-Mane?\" She could have done far worse.",
+                "Title": "캐릭터 스토리3",
+                "Content": "데히야가 「도금 여단」 사이에서 실력으로 명성을 얻기 시작하자 용병단 단원들은 자부심을 느꼈다. 어느 날 모두가 한자리에 모였을 때, 유독 활발한 성격을 가진 단원 몇몇이 데히야에게 멋진 별명을 지어주자는 제안을 했다.<br>단원들은 앞으로 데히야가 싸움에서 이겼을 때 불러줄 별명을 짓기로 했다. 당연히 그 별명은 엄청나게 멋지고, 듣기만 해도 소름이 돋는 그런 것이어야만 했다.<br>가장 젊은 단원들은 공포의 어쩌구니 피의 저쩌구니 하면서 상인들이 듣기만 해도 겁을 먹고 도망칠 정도로 무시무시한 이름을 붙여주자며 떠들어댔다.<br>데히야는 아무것도 모르는 신입 용병이 아니라서 자신을 향한 타인의 경외감은 단어 한두 개로 표현하기란 불가능하다는 걸 알고 있다. 하지만 그것은 모두가 함께 즐겁게 지내기 위한 소일거리이기도 했기 때문에 개의치 않았다.<br>하지만 단원들이 내놓는 각종 시시한 아이디어를 듣던 그녀는 결국 참지 못하고 웃음을 터뜨렸다. 그때의 분위기는 어릴 적 아버지가 해주는 이야기를 들을 때와 너무나 비슷했다. 당시 아버지는 단원들을 한데 모아놓고 아름다운 여인을 구하는 영웅의 모험담이나 형제 싸움 이야기 속의 한 장면을 연기했다. 특별한 의미는 없었지만, 그 시간은 사막의 적막한 밤에 약간의 활기를 불어넣어 주었다.<br>한창 즐겁게 이야기하던 그녀는 문득 형편없었던 그 늙은이의 모습을 떠올렸다. 데히야는 순간 흥이 깨졌지만, 티가 나지 않도록 온 힘을 다해 입꼬리를 끌어올렸다.<br>그날 밤 데히야는 웃으면서 「사막 제일」이니 「핏빛 대검」이니 하는 우스꽝스러운 이름을 전부 거절했다. 그것은 결국 별명에 불과했고, 사막의 진짜배기들은 그런 것에 기대어 사업을 하지 않았으니까.<br>그때, 한 나이 든 용병이 끼어들었다. 그는 다른 이들이 지은 수준 떨어지는 별명을 듣곤 코웃음을 치더니 이렇게 말했다. 「다들 사자의 전설을 못 들어봤나?」<br>물론 데히야는 그것을 안다. 어린 시절 아버지는 그녀에게 옛이야기를 잔뜩 들려줬기 때문이다. 그 사람에 대한 것은 전부 잊고 싶었지만, 마음속 깊숙이 자리 잡은 기억은 쉽사리 지워지지 않는다.<br>그녀가 잠시 딴생각을 하는 동안 동료들은 제법 멋들어진 별명을 만들어냈다. 바로 「화염 갈기의 사자」였다.<br>데히야는 사자의 전설을 생각하면 그 사람이 떠올라서 칭호를 거절하려 했으나, 사소한 일 때문에 모두의 호의를 거절하는 옹졸한 사람이 되기는 싫었다.<br>더 이상 자신과 아무런 관련도 없는 누군가를 떠올리지 않기 위해 그와 관련된 모든 것을 회피할 이유가 있을까? 그럴 필요는 없다. 게다가 그 이야기가 전달해준 온기는 거짓이 아니었다. 그 이야기는 그녀를 세상으로 이끌었고, 두 눈으로 보고 느끼게 해주었다. 그녀가 깨달은 모든 것은 거짓이 아니었다.<br>그렇게 생각하자 그녀는 「화염 갈기의 사자」라는 이름이 썩 괜찮게 느껴졌다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Dehya is an individual of immense beauty, a fact undeniable to all who know her.<br>She is blessed with eyes of frosted sapphire capable of shivering souls, honeyed skin that bears a nigh-resplendent gleam when greeted by sunlight, and a length of wavy, black-and-gold hair that drifts behind her with every light-footed step she takes.<br>The desertfolk hold maidens imbued with attractiveness and vigor in great esteem, seeing them as embodiments of vitality.<br>Dehya, likewise, pays a great deal of attention to her looks. When she finds the opportunity, should her environment allow it, she always seizes the chance to take a shower and part her person from the stench of sweat. During her leisure time, she hits up the market for personal care products, procuring powder for her eyes and face alongside other cosmetics for times when she might need them. With how she uses these consumables daily, she often finds her supply depleting rapidly.<br>Mercenaries are typically a crude bunch, accustomed to violence with little focus placed on how they present themselves, making Dehya something of an oddity in that regard. Unable to understand why she is so concerned about her appearance, some of her companions have asked her as much.<br>Well, what else could it be? The men of the desert smell so foul — a stench only made worse when they kick off their boots — that the nausea that follows is near-debilitating.<br>Coated with sweat, having not washed their feet for the better part of a month, and reeking of alcohol, they infuse the air in a room with unfathomable rankness.<br>Imagine, an entire room filled with such unsanitary individuals. Mighty though Dehya might be, she has little desire to spend her time choking for breath.<br>As such, she sticks to a number of ironclad personal habits that separate her from the many slobs who plague their trade, leave her employers with a good impression, and keep her looking good at all times.<br>A portion of her hard-earned Mora, likewise, is always placed into getting jewelry and cosmetics. She treats such purchases as rightful rewards derived from fruitful labor.<br>When one is constantly surrounded by such fatiguing things as weapons, enemies, and business, a little care and gentleness go a long way toward lowering her defenses, allowing her to face the coming future with a softened heart.<br>Though it is true that Dehya is a ferocious mercenary, she is, always first and foremost, a lovely and carefree woman.",
+                "Title": "캐릭터 스토리4",
+                "Content": "데히야를 아는 사람이라면 누구나 그녀가 미인이라는 것을 인정한다.<br>그녀의 눈동자는 보는 이의 마음을 사로잡는 푸른색으로 빛났고, 꿀빛 피부는 태양 아래에서 광채를 발하며, 시크한 흑금발 긴 머리는 그녀의 걸음걸이를 따라 찰랑거린다.<br>사막의 백성들은 아름답고 활기찬 여성을 생명력의 상징이자 존중받아야 할 대상으로 여긴다.<br>데히야 역시 자신의 외모에 많은 관심을 기울인다. 그녀는 주변 환경이 허락할 때마다 샤워해서 땀내를 지우고, 여가 시간에는 시장으로 가서 아이라이너와 파우더 같은 화장품을 예비용까지 구매한다. 매일 화장을 하기 때문에 화장품은 꽤 빨리 떨어지는 편이다.<br>일반적으로 용병은 거친 자들이라 싸우고 죽이는 데만 관심이 있을 뿐 외모에는 달리 신경을 쓰지 않는다. 그런 의미에서 데히야는 다소 별난 존재다. 가끔 그녀의 행동을 이해할 수 없었던 동료들이 그녀에게 왜 그런 것에 시간을 낭비하냐며 묻기도 했다.<br>하지만 달리 이유가 필요할까? 사막 남자들은 종종 냄새를 풍긴다. 신발이라도 벗으면 현기증이 날 지경이다.<br>그들이 방에 들어오면 땀 냄새와 보름 동안 씻지 않은 발 냄새, 입에서는 술 냄새가 진동한다.<br>이런 자들이 한자리에 모였다고 생각해보라…. 아무리 데히야처럼 강인한 사람이라도 접근하고 싶지 않을 것이다.<br>외모에 신경 쓰지 않는 게으른 형제들과 차별점을 두기 위해, 고용주에게 좋은 인상을 남기기 위해, 그리고 자신의 아름다움을 유지하기 위해 데히야는 그 개인적인 습관을 고집스럽게 유지한다.<br>그녀가 힘들게 번 수많은 모라 중 일부는 장신구와 화장품을 구매하는 데 사용된다. 그녀는 그것을 자신의 노동에 대한 당연한 보상으로 여긴다.<br>매일 무기와 적에 둘러싸인 채 사업과 같은 고단한 일을 신경 쓰다 보면 잠깐이나마 긴장을 푼 채 그 정교하고 아름다운 물건을 바라보며 아름다운 미래를 그릴 시간이 필요해지기 때문이다.<br>데히야는 강하고 능력 있는 용병이기 전에, 한 명의 아름답고 자유로운 여성이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Unlike many who leave the desert and never look back, Dehya has always been proud of her heritage. However, her identity has indeed also introduced a great many obstacles into her life.<br>She lacked a systematized education and was in turn also bereft of any complex technical knowledge besides that which had to do with martial prowess and desert survival. Such was the case for many an Eremite mercenary.<br>It is clear to Dehya that this lack of knowledge has constrained her people and their potential, their energies and curiosity long subsumed by the sandstorms and the sweltering heat. If she hadn't encountered the miraculous creations of the Akademiya, tasted the fine wines of Mondstadt, beheld the elaborately crafted utensils from Liyue, or the mechanical brilliance possessed by the people of Fontaine, she too would have been unable to see past the borders of her environment.<br>Measured on merits of courage alone, the folk of the rainforest pale before the tenacious desertfolk. Avatars of determination, even after being lashed by the winnowing tongue of the withering winds for years uncounted, the people of the desert continue to live on, generation to generation, their bodies and minds as enduring as the rock of mountains, perhaps even more so.<br>But if they lack foresight to see beyond the present and visible, they will always only be crawling about in the sand.<br>The Mora they earn devoted solely to food and drink, their wealth flowing out as fast as it comes in, passing through them like the sand within an hourglass. The few among them who possessed foresight and intellect knew that to find a better life, changes were needed. But those individuals often cast the desert behind them upon embracing said better life, shifting to lives lived only for themselves.<br>\"Why can't we be more? Why must we be bound to spending our strength — even our lives — to live just a little better?\"<br>They were made by the desert, but also shackled to it. Dehya desires to transcend such limitations. At present, she is still contemplating what kind of future she desires to seek.<br>How far someone can progress in life is not all determined by something as subjective as personal will — Dehya understands that all too well. But she also knows that, so long as there is a chance, she will try to deliver hope back to the desert, to do something for those still living there.<br>Though her future paths may lead elsewhere, the sands will always be her home.",
+                "Title": "캐릭터 스토리5",
+                "Content": "한 번 사막을 떠나고 나면 다시는 뒤를 돌아보지 않는 사람들과는 달리, 데히야는 사막에서 태어난 것을 자랑스럽게 여긴다. 하지만 이러한 정체성은 그녀의 삶에 많은 문제를 야기했다.<br>그녀는 체계적인 교육을 받은 적이 없다. 무력과 사막에서 생존하는 방법을 제외하면 다른 「도금 여단」들처럼 그 어떤 복잡한 기술 지식도 알지 못했다.<br>데히야는 이것이 그들의 한계라는 것을 안다. 사막인들의 활력과 지식을 향한 갈구는 이미 오래전에 모래바람과 찌는 듯한 열기에 집어삼켜진 것이다. 만약 그녀가 아카데미아에서 만들어낸 지혜의 창조물을 보지 못했다면, 몬드에서 빚어낸 훌륭한 와인을 맛보지 못했다면, 리월의 정교한 식기와 폰타인의 기계 공예품을 보지 못했다면… 그녀 또한 이러한 삶의 한계를 인지하지 못했을 것이다.<br>용기로 따진다면 우림인은 사막인에 미치지 못하고 인내심으로 따지자면 바위와 산맥조차도 사막인에 비할 바가 못 된다. 바람에 끝없이 침식당하는 황량한 땅에서도 사막의 백성들은 대를 이어 번성하고 있으니까.<br>그러나 사막인들이 끝내 시야 저편의 것들을 보지 못한다면, 그들은 영원히 모래 위에서만 굴러야 할 것이다.<br>그들이 번 모라는 고급술과 맛 좋은 음식을 사는 데 쓰였고, 재물은 모래처럼 손가락 사이로 흘러내렸다. 사막인들 중 선견지명을 가진 소수의 인물들은 보다 나은 삶을 찾기 위해서는 변화가 필요하다는 것을 알고 있지만 그들은 보다 나은 삶을 얻는 순간 사막과 관련된 것은 내팽개쳐버리고 오로지 자기만을 생각했다.<br>「왜 우리는 더 우수하고 현명한 자들이 될 수 없는 거지? 어째서 우리는 조금 더 나은 삶을 위해 자신의 힘을, 심지어 목숨을 팔아야만 하는 거지?」<br>사막은 그들을 키워주었지만, 또한 그들의 발에 족쇄를 채웠다. 그러한 한계를 뛰어넘고 싶은 데히야는 지금 어떤 미래를 추구해야 할지 고민하고 있다.<br>누군가가 어디까지 다다를 수 있는가는 본인의 의지만으로 어떻게 할 수 있는 것이 아니라는 사실을 데히야는 잘 알고 있지만, 기회가 닿는 한 사막에 희망을 가져다 주기 위해 기여하고 싶었다.<br>사막이 자신의 고향이라는 사실을, 그녀는 잊지 않기 때문이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "The Legend of the Lion",
-                "Content": "According to Kusayla, when a lion roars, even the blazing sun must shiver.<br>Little Dehya had never seen an actual lion before, so whatever Kusayla claimed, she heeded without question.<br>Kusayla would vividly describe how the sun would cleave the land with its heat, warping mud to powder and distorting the very air in the atmosphere. Despite this, the lion constantly thundered onward, striding across this burning plain. Try as the sun might, the lion's approach was constant and unrelenting, pursuing the star tirelessly with its roaring until the light finally fled past the horizon.<br>Such was the might of the lion.<br>Enraptured by the story, little Dehya's eyes gleamed bright, brighter even than the campfire burning beneath a blanket of night.<br>\"The lion can...\" Kusayla's eyes scythed about for a moment before he snatched one of his slimmer compatriots to use as a volunteer to complete his analogy. \"The lion can take out ten guys his size. Easy.\"<br>\"What about you? Can you beat the lion?\" Little Dehya asked Kusayla.<br>\"Hard to say, but I know quite a few tricks, so I think should be able to give that beast the business.\" Caution lit Kusayla's expression, betraying no hint of boasting.<br>\"If the lion charges me, I'll... dip down beneath it, angle myself under its body, and then... Open its stomach with my blade. That should be enough to do it in.\"<br>Unsatisfied with mere words, Kusayla called upon another of their band to pretend to be a lion, planning to give a personal performance for a triumph most hypothetical. Unfortunately, their acting left much to be desired, with the \"lion's\" roars crippled by a lack of presence, sounding more dog-like than anything.<br>Dehya was unsurprised. She knew what kind of character her father was. It was folly to take all he said seriously, and only disappointment awaited if one did so. All she really had to do was laugh along with him.<br>The Legend of the Lion, however, did linger in her recollections.<br>Many years later, just as Dehya and her companions were deciding what title would sound best for her, the Lion was mentioned, pulling her back to this childhood fable, and her father, who had put everything into the form of a play for her.<br>Though she had been estranged from Kusayla by then, she couldn't help but indulge in the nostalgia of her youth.<br>Now, she finally understood what her father felt in his heart all those years ago, though he was now gone, adrift in the Eternal Dreamland.<br>This would prove one regret she would not be able to reverse. But still, one must veer toward optimism, for bitterness did not suit the lifestyle of one working in the desert. Besides, the memories of her preadolescence were now things she could openly look back upon with a sense of satisfaction.<br>Recalling her girlhood, Dehya's eyes couldn't help but light up just as they had beside the campfire beneath the night sky all those years ago.<br>She would become a lion, akin to the one told of in Kusayla's story, so that the legend might yet live on through her.",
+                "Title": "사자의 이야기",
+                "Content": "사자가 포효하면 작열하는 태양조차 벌벌 떤다고, 쿠사일라는 말했다.<br>꼬마 데히야는 진짜 사자를 본 적이 없었기 때문에 쿠사일라가 하는 말을 그대로 받아들였다.<br>쿠사일라는 태양이 어떻게 대지를 불태우고, 흙을 가루로 만들고, 지면의 공기를 데워서 아지랑이를 만드는지 묘사했다. 그리고 이야기 속에서 사자는 그 타오르는 대지 위를 질주했다. 태양은 그 사자를 어쩌지 못했다. 심지어 사자는 태양이 사라질 때까지 포효하며 그 뒤를 쫓았다.<br>사자는 그렇게나 강한 동물이었다.<br>어린 데히야는 어둠이 내린 캠프의 모닥불보다 더 밝게 눈을 빛내며 그 이야기를 들었다.<br>「아마…」 쿠사일라는 주위를 둘러보더니 비쩍 마른 단원 하나를 가리키며 말했다. 「이런 애들이라면 사자 혼자서 열 명은 상대할 수 있을걸」<br>「그럼 아빠는요? 쿠사일라는 사자를 이길 수 있어요?」 꼬마 데히야가 물었다.<br>「글쎄, 잘 모르겠네. 그래도 난 기교가 있어서 아마 사자를 이길 수 있을 거야」 쿠사일라는 허풍기 빼고 신중하게 말했다.<br>「만약 사자가 달려든다면 난 이렇게 하겠지…. 갑자기 몸을 낮춘 다음 녀석의 아래로 파고들어서… 칼로 녀석의 배를 갈라버릴 거야. 그럼 그걸로 끝이지」<br>쿠사일라는 말로만 그치지 않고 단원 한 명에게 사자 역할을 시켜, 어린 데히야에게 사자를 쓰러뜨리는 법을 직접 보여주려 했다. 하지만 그들의 연기는 실망스러웠다. 사자가 포효하는 것이 아니라 그냥 개가 짖는 것 같았다.<br>어린 데히야는 놀라지 않았다. 쿠사일라는 원래 그런 사람이기 때문이다. 그의 말을 전부 진실로 받아들이는 것은 어리석은 일이다. 그렇게 해봐야 남는 것은 실망뿐이었기에, 그냥 함께 웃어넘기는 게 제일이었다.<br>하지만 사자의 이야기는 그녀의 기억 속에 남았다.<br>그 이후로 몇 년이 흘렀다. 데히야와 동료들이 멋진 별명을 짓기 위해 의논하고 있을 때, 갑자기 사자가 언급되었다. 그러자 데히야는 오래된 이야기와 그것을 연기하던 쿠사일라를 떠올렸다.<br>당시 그녀는 이미 아버지와 연을 끊은 상태라서 어린 시절의 기억을 유쾌하게 회상할 수 없었다.<br>그러나 오늘날 데히야는 마침내 쿠사일라의 마음을 이해하게 되었다. 비록 고인은 이미 영원한 꿈으로 가버렸지만 말이다.<br>이는 그녀의 인생에서 돌이킬 수 없는 후횟거리였다. 하지만 그녀는 좋은 쪽으로 생각하기로 했다——사막에서 살아남으려면 안 좋은 생각만 할 수는 없기 때문이다. 이제 그녀는 아버지가 들려줬던 이야기를 담담하고 만족스럽게 회상할 수 있다.<br>어린 시절을 회상하는 데히야의 눈은 그때 봤던 한밤중 캠프의 모닥불처럼 빛났다.<br>그녀는 진짜 사자가 될 것이다. 쿠사일라가 해준 이야기는 영원히 그녀의 마음속에 살아 숨 쉬고 있기에",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Lionsblood\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「사자의 피」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Dehya isn't all that sure when her Vision manifested precisely, but she guesses that it might have appeared when she had just started walking her own path.<br>During that time, she was consumed with thoughts of growing stronger.<br>As a mercenary, being weak meant not being able to take on enough commissions, which in turn meant no Mora for food.<br>It was during this critical juncture that the Vision appeared by her side. With how stretched for Mora she was, she even considered trading it in for actual currency.<br>People all say that to be granted a Vision is a sign of divine favor, but Dehya felt that if she was truly chosen, the gods would have sent her Mora instead of some trinket that lacked instant monetary value.<br>Additionally, though the Vision can help her direct the elements, victory in a true battle is still decided by skill, judgment, strategy, and physical conditioning.<br>There are many legendary mercenaries who achieved such renown even without a Vision, relying only on training and grit.<br>Dehya likewise understood that, should one become overcome by pride at having the gods' favor, stop thinking things through, and fail to appreciate that which is before them, no enemy would be required to punish such hubris. The desert itself would exact vengeance upon such folly on its own.<br>The things she would experience thereafter would serve as further proof that even divine power has limitations. For all their might and wisdom, even a god might be constrained.<br>Dehya likes her Vision, but she will not bend to become an apostle after a mere brush with divine attention.<br>She is a mercenary. Someone who lives and dies by the blade. Such a person trusts only in the sweat shed to feed countless gardens of battle and bloodshed.",
+                "Title": "신의 눈",
+                "Content": "데히야는 「신의 눈」을 언제 얻었는지 확실히 기억하지 못한다. 그저 막 독립했을 즈음일 거라고 막연히 추측할 뿐이다.<br>당시 그녀의 머릿속은 더 강해지고 싶다는 생각만으로 가득했다.<br>그녀는 용병이다. 강하지 않다는 것은 즉 의뢰를 많이 받을 수 없다는 것을 의미했고, 그것은 곧 먹고살 수 없다는 것을 의미했다.<br>바로 그때 「신의 눈」이 강림했다. 당시 수중에 돈이 없었던 데히야는 그것을 모라로 바꾸는 것까지 고민했다.<br>사람들은 그 빛나는 장신구를 신의 은총이라 여겼지만, 데히야의 생각은 달랐다. 정말로 신이 자신을 총애한다면 이런 별 쓸모없는 물건이 아니라, 매일 모라를 내려줬을 거로 생각했다.<br>게다가 아무리 신의 눈이 원소의 힘을 끌어낼 수 있게 해준다 할지라도, 정작 전투에서 결정적인 역할을 하는 것은 전투 기술과 판단력, 전술, 그리고 신체 능력이다.<br>용병의 역사에서 유명한 전사는 수없이 존재했지만, 그들 중에 신의 눈을 가진 자는 없다. 모두 부단한 노력으로 강자의 자리에 오른 것이다.<br>만약 누군가가 신의 눈을 가지게 된 것만으로 신의 축복을 받았다고 생각해서 머리를 쓰지 않고 눈앞의 사물을 주의 깊게 살피지 않는다면, 적은커녕 혹독한 사막의 환경 앞에서 대가를 치르게 될 것이라는 사실을 데히야는 잘 안다.<br>훗날 그녀가 겪은 일을 통해 신의 힘조차도 한계가 있다는 것이 증명되었다. 강력한 힘과 위대한 지혜를 가진 신도 갇힐 수 있기 때문이다.<br>데히야는 신의 눈이 마음에 들지만, 신의 주시를 받았다고 신을 믿는 광신도가 되지는 않는다.<br>그녀는 용병이고, 용병은 무기를 휘둘며 삶을 이어가는 자들이다. 이런 부류의 사람들은 자기 자신과 무수한 전투 중에서 흘린 땀을 가장 신뢰하는 법이니 말이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Lionsblood\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「사자의 피」 스토리 클리어"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "My name's Dehya. I'm the merc you hired. So what you got for me? A commission? A fight? Armed escort? Whatever it is — you know where to find me.",
+                "Title": "첫 만남…",
+                "Content": "내 이름은 데히야, 네가 고용하려는 그 용병이야. 맡길 의뢰라도 있어? 싸움? 호송? 뭐든지 말만 하라고",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mercenaries",
-                "Content": "We mercs have one simple rule: Whoever pays the most is your new boss.",
+                "Title": "잡담 · 용병",
+                "Content": "용병의 업무 원칙? 음… 간단해. 모라를 가장 많이 내는 사람을 위해 일하는 거야",
                 "Tips": []
             },
             {
-                "Title": "Chat: Desert",
-                "Content": "The desert's a tough adversary, but at least it doesn't hide anything. What you see is what you get, and whether you take on the challenge is entirely up to you.",
+                "Title": "잡담 · 사막",
+                "Content": "사막은 까다롭지만 정정당당한 상대야. 맞이하게 될 험난한 도전을 숨김없이 드러내지",
                 "Tips": []
             },
             {
-                "Title": "Chat: My People",
-                "Content": "My people are used to the desert life... But still, I hope that one day, they'll be able to find an oasis of their own, and leave the sandstorms behind for a better life.",
+                "Title": "잡담 · 우리 사람들",
+                "Content": "다들 사막에 익숙해졌지만… 그래도 어딘가에 있을 모래바람 없는 오아시스에서 즐겁게 살았으면 좋겠어",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "According to some of the older Eremites, it does actually rain in the desert on occasion. And when it does, it's always a lot heavier than this.",
+                "Title": "비가 올 때…",
+                "Content": "용병단 노인 말에 따르면 사막에도 가끔 비가 내리고 이보다 훨씬 거세대",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Man, this thunder is loud. They won't hear us coming... or vice versa.",
+                "Title": "번개가 칠 때…",
+                "Content": "천둥소리가 엄청 크네… 다른 소리가 다 묻히겠어",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "*grimace* ...Are you kidding me? This is even colder than the nights in the desert...",
+                "Title": "눈이 올 때…",
+                "Content": "으… 여긴 사막의 밤보다 훨씬 더 춥네…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, sun's out, guns out, hehe... Just sucks that I got so much work to do.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "내 의뢰도 이 날씨처럼 화창하게 풀렸으면 좋겠다~",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Wind's picking up... Let's play it safe and pitch camp downwind of our target.",
+                "Title": "강풍이 불 때…",
+                "Content": "바람이 부네…. 바람 끝자락에서 야영하는 게 안전할 거야",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Stay close, no going off on your own. The desert doesn't take prisoners.",
+                "Title": "사막에 있을 때…",
+                "Content": "사막은 무자비한 곳이야. 함부로 움직이지 말고 잘 따라와",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Ready to roll? Good. Then let's pack up and move out.",
+                "Title": "아침 인사…",
+                "Content": "기운이 넘쳐 보이네. 그럼 이따 야영지를 정리하고 출발하자고",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Where did the morning go... Alright, soon as I see a good spot, I'll set up the stove and cook us some lunch.",
+                "Title": "점심 인사…",
+                "Content": "벌써 점심이네…. 잠깐 기다려, 밥을 지을만한 곳을 찾아볼게",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "You're still working at this hour? Ugh, and I thought we mercs had it tough.",
+                "Title": "저녁 인사…",
+                "Content": "이렇게 늦은 시간까지 일하는 거야? 용병보다 더 수고가 많네",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "It's late. Go get some rest, I'll take the night watch.",
+                "Title": "굿나잇…",
+                "Content": "시간이 늦었네, 오늘 밤은 내가 망볼게. 넌 어서 쉬어",
                 "Tips": []
             },
             {
-                "Title": "About Dehya: The Eremites",
-                "Content": "\"The Eremites\" is just a title — any mercenary in Sumeru can call themselves a member. Sadly, you get some mercs throwing the term around to take advantage of outlanders who don't know any better... Hmph. We've got those jerks to thank for the increasingly abysmal reputation we have these days.",
+                "Title": "데히야 자신에 대해 · 도금 여단",
+                "Content": "도금 여단은 「칭호」에 불과해. 수메르 용병이라면 누구나 「도금 여단」이라고 할 수 있지. 그 칭호로 외지인을 속이는 용병들 때문에… 흥, 「도금 여단」의 평판이 갈수록 나빠지고 있어",
                 "Tips": []
             },
             {
-                "Title": "About Dehya: Dad",
-                "Content": "...Kusayla was his name. As a merc, he had a slapdash way of working and a whole lot of bravado. But he also saved me from the desert, and did whatever he could to pass on to me everything he had.<br>Without him, I wouldn't be who I am today.",
+                "Title": "데히야 자신에 대해 · 아버지",
+                "Content": "쿠사일라는 빈둥대고 폼 잡기 좋아하는 용병이지만, 사막에서 날 구하고 아낌없이 모든 걸 내게 바쳤지.<br>내가 이렇게 큰 것도 아버지 덕분이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "About Us: Great Deeds",
-                "Content": "Your recent feats have been doing the rounds, you know. In my brigade alone, a lot of people have been talking about the things you've achieved. I've even had several people ask me if I can introduce them to you.",
+                "Title": "우리에 대해 · 위대한 업적",
+                "Content": "요즘 활약이 대단하던데, 우리 용병단에서 네 소문이 자자해. 심지어 몇몇 단원들은 널 소개해 줄 수 있냐고 물어보더라",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "About Us: Comrades-in-Arms",
-                "Content": "\"Friends\"? Hmm... I dunno, after everything we've been through, all the battles we've faced together? Somehow, \"friends\" just doesn't quite do it justice.<br>I think... yeah, \"comrades-in-arms\" sums it up best for me. The bond we share can only be forged in the heat of battle. It's one of the most unbreakable bonds there is.",
+                "Title": "우리에 대해 · 전우",
+                "Content": "친구? 음… 그렇게 많은 일을 함께 겪으면서 싸워왔는데 고작 「친구」 사이라니, 좀 가볍게 들리는걸.<br>어디 보자…. 차라리 「전우」 사이라고 하는 게 어때? 함께 싸우면서 싹튼 가장 끈끈한 사이니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "How's my life changed since getting my Vision? Huh... Well, obviously it gives me an extra edge in battle, but honestly, the biggest thing for me is that it's helped me bring a few more mercs into the Blazing Beasts...",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "「신의 눈」을 얻고 뭐가 달라졌냐고? 음… 솔직히 전투에 도움이 됐다기보단, 「신의 눈」의 명성을 듣고 「화염 빛의 포식자」에 가입하러 온 용병이 늘어난 게 더 도움이 됐어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "You know Ajilenakh Nuts, right? I used to go crazy for them as a kid... but my dad was the worst at shelling them. He'd just hack 'em to pieces with his knife, leaving a bunch of inedible mush behind. In the end, he'd salvage what he could by scraping pieces of the flesh off the shell, then mixing it with some milk and calling it porridge.<br>...I do miss the taste of that porridge sometimes... and I miss that old nut-cracker, too.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "대추야자가 뭔지 알아? 내가 어렸을 때 제일 좋아했던 과일이야. 대추야자 까는 법을 몰랐던 아버지가 과일을 엉망으로 깎는 바람에, 나중에는 과육을 긁어내 우유에 섞어서 죽처럼 만들어 먹을 수밖에 없었지.<br>가끔 그 죽의 맛이 그리울 때가 있어. 대추야자 하나 까는데도 허둥지둥하던 아버지도 말이야",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "A lot of people see the Red Vulture as an omen of death and disaster, because it feeds on the carcasses of the dead. But the way it soars high above the desert... I've always seen it as a symbol of the tenacity of life.<br>I wonder what the Great Red Sand looks like from all the way up there.",
+                "Title": "흥미있는 일…",
+                "Content": "사람들은 시체를 먹는 붉은 독수리를 죽음과 재난의 상징으로 여기지만, 난 모래바다를 비행하는 독수리야말로 가장 강렬한 생명력을 상징한다고 생각해.<br>독수리가 내려다보는 적색 모래바다는 과연 어떤 모습일까?",
                 "Tips": []
             },
             {
-                "Title": "About Tighnari",
-                "Content": "Hahaha, the one that got away... I came thiiis close to doing a job for that guy. A contact put us in touch — I was supposed to be his guide through the desert for some kind of investigation. But then it got canceled out of the blue, no idea why. Wait, actually... I think there was something about him not being good with the heat? I'm not sure, but it could have been that...",
+                "Title": "타이나리에 대해…",
+                "Content": "하하하, 실은 그 숲의 순찰관이랑 거래할 뻔한 적이 있어. 그 순찰관이 사막을 조사하려고 가이드로 날 고용하려 했는데, 나중에 취소했지 뭐야. 내 기억엔… 그 순찰관이 더위를 못 참는다고 했던가, 아니면 다른 이유가 있었나…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "Hmph... You know, I always thought the Akademiya's worst were just a bunch of greedy dogs, each fighting for their slice of the pie... Nope. Turns out they were a vicious pack of wolves who betrayed the whole nation. If you want my opinion... Lesser Lord Kusanali was too good to them. Those animals didn't deserve her mercy — she should've broken every single bone in their bodies! Instead, they got a nice little vacation in the rainforest... To say they got off lightly is just putting it mildly.",
+                "Title": "작은 쿠사나리 화신에 대해…",
+                "Content": "흥, 아카데미아에 하이에나가 산다는 건 알았지만, 은혜도 모르는 승냥이까지 날뛰고 있을 줄이야…. 작은 쿠사나리 화신은 너무 자비로운 것 같아. 주인도 몰라뵈는 짐승은 뼈째로 박살 내야지! 숲에서 휴가나 보내게 하다니, 처벌이 너무 가벼워",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Candace",
-                "Content": "Ah, Candace... I love her to bits, but she can be as stubborn as a Sumpter Beast sometimes. I keep telling her she oughtta cut herself some slack, take some time off, maybe go take a walk around Sumeru City, buy herself some nice new clothes or jewelry... but she always says the same old thing: She can't bear to leave the village unprotected. I dunno how many times she's turned me down now. Ugh, if I really can't persuade her, I guess I'll just have to watch the village for her sometime, and get one of my Eremite girls to take her shopping...",
+                "Title": "캔디스에 대해…",
+                "Content": "캔디스? 다 좋은데 고집이 동물 짐꾼처럼 세서 탈이야. 가끔은 긴장 좀 풀고 휴식하면서, 수메르성을 구경하거나 예쁜 옷이나 장신구를 사라고 누누이 충고했지만… 늘 마을이 걱정된다며 거절했지. 후, 정 안 되면 다음에 내가 대신 마을을 지킬 테니까 다른 여단 자매들이랑 같이 성에 놀러 가보라고 말해봐야겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Alhaitham",
-                "Content": "He offered me a position in the Akademiya once. I declined — working in a place like that would bore me to death. He, on the other hand, is exactly the kind of person I can imagine working there... always talking in long, convoluted sentences, and in that snooty tone... Tsk.",
+                "Title": "알하이탐에 대해…",
+                "Content": "알하이탐이 아카데미아 일자리를 제안했지만, 고인 물처럼 정체된 생활은 익숙하지 않아서 거절했지. 근데 그 서기관이 말 돌리면서 비꼬는 게, 딱 내가 생각하는 아카데미아 학자의 이미지더라…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "The General Mahamatra? Doesn't suffer fools gladly, and certainly doesn't beat around the bush. Having seen the way he works, he gets a thumbs up from me.",
+                "Title": "사이노에 대해…",
+                "Content": "그 「대풍기관」? 번개처럼 매섭고 신속한 사람이지. 일 처리가 제법 마음에 들어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "Now that the whole saga with the Akademiya's over, I guess she can finally dance as much as she wants. She offered me some of her face powder last time I saw her, but I didn't have the time to go fetch it. So I told her to give it to Candace instead. Hmm... I wonder how she's liking it? I need to go check sometime...",
+                "Title": "닐루에 대해…",
+                "Content": "그 사건을 해결했으니 닐루도 더 자유롭게 춤출 수 있겠지. 저번에 자기가 쓰는 파우더를 하나 준다고 했는데, 난 일 때문에 바쁘니까 일단 캔디스 쪽으로 보내라고 했어. 나중에 시간 내서 받으러 가야겠네",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "Ah, the famous merchant. I've heard that her prices aren't cheap, but is it true that she can get a hold of anything you want? Hahaha, then I should start talking to her, 'cause uh... some of the supplies we mercs need are impossible to get anywhere else on the market, no matter what you're willing to pay.",
+                "Title": "도리에 대해…",
+                "Content": "그 상인 말이구나. 뭐든지 다 파는데 가격이 조금 비싸다며? 나도 한번 만나보고 싶네…. 용병이 필요한 물건은 시장에서 모라 주고도 못 살 때가 많거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Layla",
-                "Content": "Ahh, the sleepy girl, yeah, I think I remember her. I ran into her once at an oasis on the outskirts of the desert. She was out with some group from the Akademiya doing astronomical observations, or something. I wasn't really paying attention. ...Huh? Candace... what now? Emissary from the stars? The heck is that all about? Almost sounds like she didn't wake up before getting out of bed.",
+                "Title": "레일라에 대해…",
+                "Content": "늘 흐리멍덩한 녀석 말이구나, 기억나. 사막 변두리에 있는 오아시스에서 만난 적 있어. 아카데미아의 무슨 팀을 따라서 별자리를 관찰하러 왔다던데, 별로 신경 쓰지 않았지. 뭐? 캔디스… 별하늘의 사자… 그게 무슨 소리야? 아직 덜 깬 거 아냐?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Dehya: I",
-                "Content": "I've lived around Eremites my whole life. As a little girl, I had a wooden sword for a toy. Everyone I knew growing up was either a merc or on their way to becoming one, and even the bowls we ate our meals from were carved by mercenary blades... After an upbringing like that, it'd be more surprising if I didn't become a merc when I grew up, right?",
+                "Title": "데히야에 대해 알기 · 첫 번째",
+                "Content": "난 용병단에서 컸어. 목검을 가지고 놀았고, 아는 사람은 용병이거나 용병 지망생뿐이었으며, 쓰는 밥그릇조차 용병단 사람이 나무로 깎은 거였지. 그런 환경에서 자랐으니, 용병이 안 되는 게 더 이상하잖아?",
                 "Tips": []
             },
             {
-                "Title": "More About Dehya: II",
-                "Content": "Where do I feel like I belong? No idea. I've never thought about that sort of thing before. If I had to pick... I've lived most of my life in the desert, so I guess that makes me a desert-dweller.",
+                "Title": "데히야에 대해 알기 · 두 번째",
+                "Content": "내가 어디 사람이냐고? 나도 몰라, 생각해본 적 없으니까. 굳이 말하자면 줄곧 사막에서 살았으니까 「사막」 쪽 사람이겠지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Dehya: III",
-                "Content": "Being a merc is tough. The work itself is one thing, but the worst part is trying to get your client to pay you after you finish the job. The Akademiya's top of my list — they're pretty straightforward. The Adventurers' Guild isn't too bad either. But trading merchants can be a total nightmare. They're always telling me that their funds are tied up, so cash is tight, yadda yadda. \"Just a few more days,\" they say.<br>If cash is so tight, how'd you pay for that big pile of goods on your cart, hmm? Tsk.",
+                "Title": "데히야에 대해 알기 · 세 번째",
+                "Content": "용병 일은 어려워. 의뢰의 난이도는 둘째치고, 의뢰를 마친 뒤에 보수를 청산하는 게 골치 아프거든.<br>청산은 아카데미아가 제일 시원하고, 모험가 길드도 나쁘지 않아. 질질 끄는 건 무역 상인들이지. 녀석들은 늘 자금이 묶여있어서 현금이 없다며 기다려 달라고 하거든.<br>쳇, 모라가 없으면 화물차에 실은 물건은 어떻게 구했대?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Dehya: IV",
-                "Content": "The Akademiya have taken a kinder view of us since everything that went down. I heard that they even released a ton of new regulations to support the desert folk. Hmph, it'd take me till the end of time to read and understand all that documentation... I just hope from now on, the Wall of Samiel will only mark the place where sandstorms end, rather than my folks' hopes and dreams.",
+                "Title": "데히야에 대해 알기 · 네 번째",
+                "Content": "그 사건 이후로 아카데미아가 우릴 대하는 태도가 조금 바뀌었어. 사막의 백성을 돕는 조항도 많이 발표했는데, 긴 문서는 못 알아보겠더라. 그저 「방사벽」이 앞으로 희망을 막지 않았면 좋겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "More About Dehya: V",
-                "Content": "Most mercs are looking to make their fortune and leave their mark. They take on the hardest jobs they can find, hoping to earn as much Mora and prestige as possible. Some are lucky enough to survive and become legends, while others disappear into the desert before anyone's learned their name.<br>I don't have any grand aspirations though. I just want to keep the people I care about safe, so they can live their lives in peace. Of course, I won't complain if I can make some extra Mora along the way, haha.",
+                "Title": "데히야에 대해 알기 · 다섯 번째",
+                "Content": "대부분 용병은 유명해지고 싶어 해. 고난도 의뢰를 끊임없이 받아서 부와 명성을 쌓지. 운 좋게 살아남아 전설이 된 사람도 있지만, 소리 없이 사막에서 사라진 사람도 많아.<br>하지만, 난 그렇게 「원대한」 포부는 없어. 주변 사람의 평화로운 일상을 지켜주는 걸로 만족해. 물론 겸사겸사 모라도 벌면 더 좋고, 하하하",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Dehya's Hobbies",
-                "Content": "I looove my make-up box. Sometimes I take it out and re-organize it when I have the time. I keep all my powders and brushes in here — paid top Mora for all of it. Just look at this texture! Isn't it just perfectly smooth? And even if you sweat or get caught in the rain, it doesn't run. Hehehe, you get what you pay for.",
+                "Title": "데히야의 취미…",
+                "Content": "한가할 때 「화장함」을 정리하는 게 내 취미야. 안에는 값진 파우더와 화장 붓이 들어 있지. 이걸 봐, 엄청 정교하지! 덕분에 땀을 흘리거나 비를 맞아도 화장이 번지지 않아. 정말 비싼 값을 한다니까",
                 "Tips": []
             },
             {
-                "Title": "Dehya's Troubles",
-                "Content": "Some clients are behind on their payments again, and a few of the guys got themselves into trouble during their last job... *sigh* I'm not the boss, but somehow everything ends up being my problem...",
+                "Title": "데히야의 고민…",
+                "Content": "아직 청산하지 않은 의뢰가 몇 개 있어. 형제들이 의뢰를 수행할 때 사고 친 것도 있고…. 후, 내가 용병단 책임자도 아닌데 왜 이런 걸 신경 써야 한담?",
                 "Tips": [
                     "Complete \"Lionsblood\""
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Candied Ajilenakh Nuts, no contest. Easy to take on the road, and of course delicious.",
+                "Title": "좋아하는 음식…",
+                "Content": "당연히 「대추야자 사탕」이지. 휴대하기 편하고 맛도 좋아",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Anything bitter. Nope. Keep it away from me. Can't stand it.",
+                "Title": "싫어하는 음식…",
+                "Content": "쓴맛 나는 음식은 사양할게. 그런 건 질색이야",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This tastes amazing! I'd better not have any more, or I'll never be able to go back to my usual rations.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "이 요리 진짜 맛있다! 계속 먹다 보면 휴대 식량은 입도 못 대겠어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Mmm, not bad... compared to rations, anyway.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "음, 휴대 식량이라고 생각하면… 꽤 괜찮은데?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "You know, if nothing else, it's uh... filling, and if it fills you up — it's good grub! Hahaha...",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "그래도… 배는 부르네. 허기만 채울 수 있다면 다 좋은 음식이지 뭐! 하하하…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy Birthday! Reach into your pocket, your present's already in there. How'd I do it? Hehe, just a little trick of the trade. Anyway, more importantly, I've booked us a real feast at Lambad's Tavern, so let's get ourselves over there! ...Huh? Oh, don't worry, I didn't invite any of the other mercs. Nah, that rowdy bunch is always getting into arguments — not the kind of people you'd want at a birthday celebration. It'll just be me and you, like it should be... Ahem, c'mon, c'mon, let's go.",
+                "Title": "생일…",
+                "Content": "생일 축하해! 선물은 넣어뒀으니까 주머니를 만져봐. 어떻게 했냐고? 용병의 잔재주니까 신경 쓰지 마. 람바드 술집에 좋은 자리를 예약했으니까 어서 가자. 음? 걱정하지 마, 시끄럽기만 한 다른 단원들은 안 불렀어. 모처럼의 생일은 나 혼자만으로도 충분할 거야…. 크흠, 어서 가자",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Huh? How about that... I really did get stronger.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "오? 힘이 진짜로 강해졌네",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Hey, this feels good. I think I'll be able to hit quite a bit harder with my sword now.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "느낌이 좋은걸. 검을 더 힘껏 휘두를 수 있게 됐어",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "So much power... I have to go test this out. You down to spar with me or what?",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "이 힘을… 당장 시험해 보고 싶은데, 우리 대련 한판 할까?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I never once imagined I could get to this level... All credit goes to you. What next? Do you have a job for me? Whatever it is, just say the word and I'll be there.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "이렇게 성장할 줄이야…. 다 네 덕분이야. 혹시 의뢰할 거 있어? 뭐든지 말만 해. 어떤 의뢰든 함께해 줄게",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Let's get it on!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "싸워 보자고!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Buckle up!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "봐줄 거 없어",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Look alive!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "총돌격이다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Gloves off!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "버틸 수 있겠어?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "You're dead meat!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "여기서 박살 내주지!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "You asked for it!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "이 악물어!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Well, how about that...",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "뜻밖의 수확인걸…",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "I call dibs! Hahaha.",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "하하하, 이거 좋네",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I could make a tidy sum selling some of this...",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "오, 비싼 값에 팔 수 있겠는데?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Urgh... We've got ourselves a tough cookie!",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "어쭈… 제법인데!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Alright, playtime's over!",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "실력 발휘 좀 해볼까!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Just great... Ugh!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "딱 좋은걸?",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Pull yourself together!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "침착해, 당황하지 마",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Get out before I drag you out!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "물러서, 내게 맡겨!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "They got me good...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "이거… 큰일인데…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I done messed up...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "너무… 방심했나…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Merc down...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "용병의… 숙명인가…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Your mommy teach you that?",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "허튼수작 마!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "You ain't messing around...",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "좀 하는데…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I gotcha, Boss.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "네 말에 따를게",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Got a job for me?",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "새로운 의뢰 없어?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Time to get down to business.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "슬슬 일할 시간이네",
                 "Tips": []
             }
         ]
@@ -462,8 +462,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "The Lioness and the Blazing Sun",
-                "Desc": "Dehya's outfit. It is said when the lion roars, even the scorching sun will quiver. Though Dehya is long past the age of believing in such stories, it doesn't stop her from gazing upon the sun sinking below the sands, reminiscing about the tales and storytellers of her childhood.",
+                "Name": "사자와 붉은 석양",
+                "Desc": "데히야의 코스튬. 사자가 포효하면 작열하는 태양조차 두려움에 떤다는 이야기가 있다. 비록 데히야는 그 이야기를 믿기엔 너무 커 버렸지만, 사막에서 석양을 보며 어린 시절 이야기와 이야기꾼을 추억하는 데는 방해가 되진 않는다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -471,9 +471,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108501,
             "JD": 108494,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Max HP by 30% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Dehya's specialty. As you open the unassuming lid, you are greeted with supple meat that turns out to be so tender that one could get drunk on the sensation of it slipping between your lips... It seems that Dehya's dab kitchen hand is as steady as her sword-arm.",
+            "Name": "<b>화염 도금 타진</b>",
+            "Eff": "파티 내 모든 캐릭터의 HP 최대치가 30% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "데히야의 특제 요리. 소박해 보이는 냄비 뚜껑을 열자 부드러운 식감의 고기가 보인다. 한 입 베어 물자 입안 가득 고기 향이 퍼진다…. 데히야의 요리 실력은 그녀의 전투 실력처럼 100% 믿음직스럽다",
             "Recipe": {
                 "100061": 2,
                 "101214": 2,
@@ -482,8 +482,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Those that should be burned will be reduced to fly ash, so that all the precious things that should be preserved can be revealed.",
+            "Name": "<b>데히야·정화의 불꽃</b>",
+            "Desc": "명함 스킨.<br>태워야 할 것들이 재가 되어 흩어지면, 보존해야 할 소중한 것들이 모습을 드러내리라",
             "Pic": "UI_NameCardPic_Dehya_P"
         }
     }

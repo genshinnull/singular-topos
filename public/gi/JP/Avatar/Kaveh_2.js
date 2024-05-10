@@ -4,439 +4,439 @@ var _AvatarFetterConfig_ = {
     "81": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "In a land brimming with as much talent as Sumeru, one is practically spoiled for choice when it comes to designers. But when one speaks of architects, few are those who will not subconsciously think of \"Kaveh.\"<br>The Kshahrewar graduate was once named the greatest architect in several decades and is known as the Light of Kshahrewar. Kaveh himself, however, is unfortunately unmoved by this title.<br>Such lovely names and titles are, to him, acknowledgment and shackles both. For example, Kaveh's insolvency remains a matter of shame for him to this day. A person with little to no standing could just admit to such a thing, but a famous architect cannot. In fact, such undue candor might result in a crisis of reputation for him. So, Kaveh cannot but avoid this topic to save face, and be forced to masquerade as a man living in leisure.<br>Thanks to his abilities as a designer and his astounding aesthetic attainments, people believe in his talent, and thus, in his facade also.<br>After all, what could possibly trouble Kaveh, architect extraordinaire?",
+                "Title": "キャラクター詳細",
+                "Content": "人材輩出の国スメールで「デザイナー」と言えば、浮かび上がってくる名はいくらでもある。しかし「建築デザイナー」と言えば、多くの人は無意識にこの名前を思い浮かべることだろう——カーヴェ。<br>教令院妙論派出身の彼は、直近の数十年で最も優秀な建築デザイナーとされ、妙論派の星と称される名誉をも得ていたほどだった。しかし残念なことに、カーヴェ本人はこの称号に心動かされはしない。<br>名声と肩書は彼が認められていることの証だが、同時に彼を束縛するものでもあるのだ。例えば今、カーヴェは自身の破産を恥じている。無名の者であれば破産を公言できるが、有名な建築デザイナーがそのようなことはできない。過剰な誠実さは、信頼の危機をもたらすのだから。そのような事情があって、面子の問題からカーヴェはこの話題を避け、必死に楽しく気楽に生きているフリを続けている。<br>幸い、彼の高いデザイン能力と深い美学への造詣といった才能を買っている人々は、この偽りのことも信じている。<br>——大建築家であるカーヴェが、多くの悩みなど抱えているはずがないだろう？",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Up till today, one can hear Kshahrewar students discuss and speculate about their alumnus Kaveh at the Palace of Alcazarzaray and various parts of the Akademiya. In the hearts of his Darshan-mates, Kaveh is a genius nigh-unparalleled in the last few decades and an architect of great fame. Kaveh has, by his outstanding works, engraved his name into the history of the Akademiya. If you are to meet Kshahrewar students, it wouldn't hurt to listen to them extol his achievements: Single-handedly designing the Palace of Alcazarzaray, renovating the landmark lighthouse of Port Ormos, modifying the port's elevators and cargo-handling structures, his pioneering role in the spatial optimization of the peripheral areas surrounding forests and valleys... The list goes on.<br>Clad in these achievements, Kaveh has become more than a simple name, but a synonym for achievement in the field of design. Many wish they could have a resume like his: brilliantly talented in school, invited to work in various major construction agencies after graduation, and leaving after several years to do work under his own name.<br>All outsider readings of his life stop here, and almost none know of the hidden truth behind the stories — the truth that Kaveh himself is trying to hide. It is true, of course, that he is an exceptional designer. It is a shame, then, this has not allowed him to live the perfect life that others think he does.<br>He would summarize his past experiences in this way: Misunderstandings are troublesome but inevitable. All people are vulnerable to momentary lapses in judgment and to the influence of rigid labels. For example, their first reaction to \"designer\" is the fantasy of someone who earns Mora with a flick of their fingers, who becomes famous with but a few strokes of a pen. And when people think about \"the arts,\" the first thing that emerges is the bizarre, unfounded image of some lackadaisical, self-centered soul who swings between bouts of gloom and mania, and who is all too fond of bossing others about.<br>Kaveh does not fit any such imaginative fantasies. He cannot complete his designs in a single stroke, instead approaching every job earnestly. He dresses like a successful person, but in truth, he does not judge the merit of a project by the remuneration alone. He is principled beyond most other people in Sumeru, believing that \"art\" is the wellspring of a life in design, and yet does not forsake humanistic purpose or practicality in the process. Indeed, he is willing to make some compromises for these two things. Sometimes, he compromises on rest time, other times it is the ornamentation and trappings of the project... and sometimes it is his own pay.<br>After many years, he finally succeeded. The Palace of Alcazarzaray was completed, and he returned to Sumeru in glory. His colleagues had naught but praise for the fabled palace atop a large tree, stunned as they were by its designer's astounding imagination. They gorged themselves upon the way in which the structure united architectural function and human narrative into its elegant design values, resulting in luxurious craftsmanship that yet exists as a testament to precision and elegance, rewriting the atmosphere of the surrounding mountainous space with its very presence. No one would say that the Palace of Alcazarzaray was any less than an exceedingly successful experiment.<br>Those colleagues, however, were blissfully unaware of how Kaveh went bankrupt over this project due to a mix of personal principle, the vagaries of life, and other problems layered atop one another. After all, the truth — much like the troubled gestation of this success — has remained well-hidden thanks to Kaveh's efforts.",
+                "Title": "キャラクターストーリー1",
+                "Content": "アルカサルザライパレスや教令院を歩く者は、今でもあらゆる場所で妙論派の学生たちが繰り広げる、卒業した「カーヴェ先輩」に対する想像や議論を耳にすることだろう。同じ学院の生徒たちにとって、カーヴェはここ数十年における妙論派屈指の人材であり、名高いデザイナーなのである。優れた作品で、カーヴェは教令院の歴史に己の名前を刻み込んだ。妙論派の学生たちが道端で彼について議論する場面を目にすることがあれば、カーヴェの業績について聞くことができるはずだ——アルカサルザライパレスを単独でデザインした上に、オルモス港のランドマークとも言える古灯台を修復し、港口のリフトや貨物運搬システムを改造。おまけに森林や圏谷地形の空間最適化方法を最初に発表する…などなど。<br>これほどの成果を収めた「カーヴェ」の名は多くの人にとって、もはや単なる名前ではなく、ある種のデザイナーキャリアの代名詞にもなっている。多くの人が、カーヴェのような経歴を辿ることを望んでいるのだ。学院でずば抜けた才能を見せ、卒業後は大手の各建築関連事業者から内定を得て、数年のちには独立して個人名義で仕事をする…<br>しかし、世間が理解している彼の経歴は、ここまでだ。数々の業績の裏に隠された真実を知る者はほとんどいないが…それこそが、彼のずっと隠していることだ。無論、彼が優秀なデザイナーであることは確かだが、そんな彼も人々が思い描くような完璧な生活は送っていないのである。<br>過去の経験から、彼はこう言うだろう。誤解は避けられないトラブルだ、と。人はたまに、固定観念に自己の判断をゆだねてしまうことがある。例えば「デザイナー」と聞いて、人々が最初に思い浮かべるのは、ほんの少し指を動かして筆を走らせるだけでお金を稼ぎ、名声を手にできるという夢であろう。また、「芸術」と聞けば、浮かんでくるのはチャラチャラとしていて自己中心的で、陰気かあるいは短気な性格で、あごで人を使う…などといった、どこから来たのかも分からない変わった人物像だ。<br>しかし、カーヴェは前述のイメージとはまったく合致しない。筆を走らせるだけでデザインを完成させることなど出来るはずもなく、いつも一つひとつの仕事と真剣に向き合っている。彼は成功者の恰好をしているが、その実、報酬だけでプロジェクトの良し悪しを判断することはない。スメールの大多数を遥かに超えるデザインへのこだわりを持つ彼は、デザインの根本に芸術性を置きながらも、人文的意義や実用性をおざなりにしたりはしない。そのため、プロジェクトを進める中で、何かを犠牲にせねばならない場面が出てくる。それは、時に休憩時間であり、時に芸術の装飾的効果であり、そして時に己の報酬だ。<br>長年の下積み期間を経て、カーヴェはついに成功した。アルカサルザライパレスが落成した後、彼はスメールに名を轟かせたのだ。同業者は巨木の上に聳え立つ伝説的に優れた宮殿に感嘆の声を漏らし、デザイナーの自由奔放な想像力に驚き、様々な価値を融合した美しさに酔いしれた。——建築的機能と文化的佇まいを集大成した、贅沢な工芸美と建築自体の精確さ、精巧さを併せ持つ存在。この作品は山々に包まれた辺り一帯の雰囲気を一新した。アルカサルザライパレスが大いに成功した試みであることを、認めない者はいないだろう。<br>しかし、彼自身のポリシーやキャリアでの境遇などの積み重なった問題から、カーヴェがこのプロジェクトで破産した件について同業者たちは未だ何も知らない。真実は、成功の裏に隠された苦労のように、カーヴェが努力して隠し続けているのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Kaveh was born into a classic scholarly family in Sumeru. His father was from the Rtawahist Darshan and once worked at the Akademiya, while his mother had graduated from Kshahrewar, and much as he would become later in life, she too was a famous architect. Influenced by them, Kaveh was interested in architectural design from a young age. They would sit in the living room as he sat at home playing with the block puzzles they had bought for him.<br>Theirs was a house in which words were not necessary, and Kaveh would gain his understanding of \"home\" from this time.<br>However, their blissful days were not to last. Some time before he joined the Akademiya, his father would, at his encouragement, join the Interdarshan Championship. The competition itself was not a complicated affair, but his father, who became a favorite to win, would miss becoming champion by a hair, and then proceeded to go missing for a time afterward.<br>Soon, the bad news came: His father had perished in an accident in the desert. The suddenness of this misfortune threw mother and son into disarray. His mother was hit particularly hard. Being a sensitive soul by nature, her husband's passing would cause her to break down, spending much time in anxious, gloomy thought. As for Kaveh, he would see his father's laugh and promise to bring something nice back for him as he walked out that door every time he closed his eyes to sleep. Young Kaveh thought that had he not said anything, his father might not have taken part in the contest, and he would not have gone missing afterward, and finally perished as a result. But no matter how he begged, the past could not be changed. His father's death, his mother's agony... all these things that could no longer be taken back were on the account of a single thing he had said. From that day forward, he would live under the shadow of that guilt.<br>His mother would say that her husband was a man with a good heart, and that life at such a person's side made her happy. Indeed, after his passing, she would never again smile. \"Home\" went from a sanctuary of warmth and light to a cold and lonely hall. Kaveh would often find his mother sitting on the sofa staring at her trembling hands in silence. She could neither draw anything at all, nor even conceive of a design in her mind. Each time this happened, Kaveh would feel like a giant hand was crushing him to the ground, and he would question himself: Were it not for me, would the family have ended up like this?<br>At that time, he was still young, and he could do very little. Out of guilt, he would do his best to keep his mother company, and he would never wear a disappointed face around her, trying to support her in any way he could, even if such was but a drop in the bucket.<br>It was amidst this chaos that Kaveh would reach schooling age and, having passed the entrance exams, enroll into Kshahrewar. During this time, he would inevitably spend less time with his mother. She would thus travel to Fontaine to ease her soul a little. There, she would receive a job offer, and upon returning to Sumeru, she informed Kaveh of the good news. Kaveh knew that this would leave him to live alone, but still, he agreed, and even saw his mother off on the day she departed.<br>He would continue to look on even after her ship had long left the harbor. He would deeply miss her, but he knew that it was best that she left the place that had come to represent so much pain for her. For her sake, Kaveh would never admit that he was lonely. He assured her that he was all grown up now and could live independently. And if he should be kept awake at night by loneliness, pain, or memories of their now-broken family, why, it was his just desserts for egging his father on to take part in the competition. One guilty of harming his parents so deeply deserved all that came to them, and so he must live on bearing that brand.<br>Given that such thoughts have been his constant companions since, one could say that \"home\" taught Kaveh how to care, and also utterly purged him of the ability to knowingly harm another person. In the many years afterward, he would remain trapped by his personality and ideals, desiring to help any and all who asked it of him, and unable to truly oppose others even if he wished to try and resist on some matters. Despite the good he often does, his guilt remains. More than this, he cannot accept pure goodwill, for when he makes choices, he believes that he should be punished, and finds some comfort in the pain.<br>If Kaveh were a sculpture, he would be one that appeared all but flawless, but which would suffer utter destruction if the weak point in its core were to be found.",
+                "Title": "キャラクターストーリー2",
+                "Content": "カーヴェはスメールの典型的な学者家庭に生まれた。父は明論派出身で、教令院に勤めていた。母は妙論派の卒業生で、カーヴェと同じく有名な建築デザイナーだ。両親の影響を受け、カーヴェは子供の頃から建築デザインに興味を示していた。両親が買ってくれた積み木で彼が遊んでいたとき、両親はリビングに座っていたものだった。<br>たとえ言葉が交わされなくとも、家とはある種の「雰囲気」として、そこに存在するものである。カーヴェの「家」に対する価値観は、あの頃に形成されたものだ。<br>しかし良い時というのは、いつまでも続くものではない。カーヴェが教令院に入る前のある年、父は息子に背中を押されて、教令院が主催する学院トーナメントに参加した。試合自体は複雑なものではなかったが、有望な優勝候補とされていたカーヴェの父はチャンピオンになれなかった。そればかりか、試合が終了したのち、失踪してしまったのだ。<br>その後、父が砂漠で事故死したという訃報が届くまで、そう時間はかからなかった。あまりに突然の出来事に、残された母子は混乱に陥った。特に、カーヴェの母はかなりショックを受けた。生来敏感な人であったために夫の死からなかなか立ち直れず、長い間不安感を抱え、憂鬱な気分から抜け出せないでいるようだった。そしてカーヴェもまた目を閉じて眠るたびに、出かける直前に冗談を言い、「いい手土産を持って帰る」と約束してくれた父の姿を何度も夢に見た。幼いカーヴェは気づいてしまっていたのだ。もし自分が提案しなければ、父は試合に参加しなかったかもしれない——そうであれば、失踪することも、死ぬこともなかったのかもしれないと。しかし彼がどんなに願おうとも、起きてしまったことは変わらない。父の死も、母の苦しみも…取り返しのつかないすべての出来事の起因は、自分が口にした、たった一言だった。その日から、カーヴェの人生はすっかり罪悪感に囚われてしまった。<br>父は善良な優しい人で、こういう人と一緒に暮らせて幸せだと、母は言っていた。父が亡くなった後、母が再び笑顔を見せることはなかった。こうして、「家」は暖かい日の差し込む聖域から、冷たく淋しいただの部屋に変わり果てた。ソファに座った母が、己の震える両手を呆然と見つめる姿を、カーヴェは何度も見た。母の頭の中は真っ白になってしまったようで、彼女は何も描けなくなった。そんな母を見るたびに、カーヴェは見えない手によって押しつぶされたような心地になり、自分に問いただした——僕があんなことをしなければ、この家はこうならなかったはずなのに。<br>当時のカーヴェはまだ幼く、できることも限られていた。しかし、負い目を感じていた彼はできる限り母に付き添い、落ち込んだ表情を見せずに、ありとあらゆる面で支え続けた…焼け石に水だと分かっていても。<br>落ち着かない日々が過ぎ、教令院に入学する歳となったカーヴェは、妙論派に入った。息子が入学すれば、母子が一緒にいる時間が減ってしまうのは仕方のないことだ。気分転換にと、カーヴェの母はフォンテーヌへ赴き、その期間中に現地で仕事の誘いを受けた。スメールに戻った彼女は、カーヴェにその良い知らせを伝えた。母がフォンテーヌに行けば、寂しい生活を送ることになると分かっていたカーヴェであったが、それでも彼は喜んで賛成した。そして母がスメールを発つ日、見送りに出掛けた。<br>…船が出港してからかなりの時間が経っても、カーヴェはずっとそのまま、遥か遠くを眺めていた。どうしようもなく名残惜しかったが、母にとってはこの哀しすぎる場所を離れるのが最善だったのだとも分かっていた。彼女に幸せになってもらうために、カーヴェは己の孤独な気持ちを認めないと決めた。自分はもう大人で、一人で生活しても絶対に大丈夫だと、母と約束したのだ。もしもある日、孤独に苦しみ、バラバラになった家族のために眠れなくなったとしても、それは自分が父に試合への参加を示唆したことの罰だ。父を死なせ母を苦しませた罪人には、どんな報いがあろうと当然のはずで、自分はこの烙印をずっと背負って生きていかなければならない。<br>こうした考えが、その後も彼の中にはあり続けた。家庭はカーヴェに思いやりの心を教えたと同時に、彼から人を傷つける能力も奪ってしまったと言える。そのためか、それからの幾年も、カーヴェはずっと個性と理想に囚われ、求められるままにどんな人のことも力を尽くして助けた。抗おうとしたこともあったが、本気で他人と敵対できなかった。そして常に善行を重ねているのに、それでも不安を感じずにはいられず、時に罪悪感に蝕まれた。それだけではない…彼は純粋な厚意に応えることができない。何かを決断する度に、自分は罰を受けてしかるべきだと、苦しみの中にこそ慰めがあるといつも考えてしまうのだ。<br>カーヴェを彫像に例えれば、彼はどの角度から見ても完璧だ。しかし、核となる脆弱な一点さえ見つければ、それだけで全体は完全に打ち砕かれてしまう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "After graduating, Kaveh's first project was helping out with a group project with other students of the same Darshan, though they had different mentors. This being his debut as the person responsible for design, the work weighed heavily on him. But he is (by his own admission) a stubborn person, and he would spend all his energy on his work, and thus would he shoulder the work for others, heedless of the hour, on all manner of projects for two entire years.<br>Once he had gained enough experience, Kaveh left these cooperative projects behind to work in his own name, gaining a clientele who appreciated his style. Some would ask him to design buildings, and this marked the beginning of his career. By dint of his hard work, he was able to save up a good sum of Mora. It did not take long, however, for Kaveh to hit a bottleneck. The demands of the market were very different from academic design. It was more pragmatic, more snobbish, and the clients' requirements were far harder to meet than his mentors' had been. At the same time, academic trends in Sumeru were disrupting his work. He began to realize that his ideals and career goals were, as a certain someone had said, not easily attainable.<br>New iterations of the schools of thought and viewpoints amongst researchers were constantly being created, and there was no lack of those who would engage in self-critique and self-reflexive questioning, with changes and improvements in social factors encouraging such considerations. As such, things that were once recommended might someday become objects of criticism, whether they be actual books or art.<br>But other than those who had given themselves wholly over to art, no one could understand what artists in Sumeru had to endure. As academic accomplishment became ever more prized in Sumeru, researchers would in turn value pure academic accomplishments and practical skills more highly. The Six Sages would grow ever more radical in their ways, and the idea that \"the arts provide no real benefits\" started to become mainstream. Thus, those who worked in the arts would be marginalized, and those subjects that were often related to the arts sought to distance themselves.<br>The engineering projects that Kaveh came into contact with were highly streamlined, bereft of flair or style. He would suggest various beautiful designs, only to have them rejected on the grounds that they were \"meaningless presentation,\" or that \"this project only needs practical buildings.\" His original pursuit was to make good designs for all that incorporated both artistic beauty and practicality, but now that the arts had become a joke, and people rejected their necessity and value, no one would give him freedom to work on his designs. Kaveh, believing that architecture was indeed art, resolutely opposed such viewpoints. But his job required him to have technical support and investments, and so he could not escape these circles, nor could he simply put his views out there in the open for fear that he might drag too many others down with him.<br>With his dreams and career now at odds, Kaveh gave himself a long vacation. But when he returned home, he received an unexpected letter from Fontaine. It was from his mother, and she wrote that she had found someone to whom she could entrust the rest of her life, and as such was going to remarry in Fontaine. It was this news that she would, with great trepidation and expectation, relate to her only relative.<br>Kaveh wrote back and congratulated her, and would even go to Fontaine to take part in the wedding. It was a simple affair, and only a few guests were present. Seeing his mother smile once more, Kaveh felt glad, but felt lost again almost immediately afterwards.<br>His mother would leave all her property in Sumeru to him. Three days later, he would return to Sumeru, and once again felt the terror of the empty home — the mere act of sitting on the sofa tormented him with heretofore unmatched solitude. Here, he felt the old adage of all wise scholars being fulfilled: \"Do the right thing, no matter what it costs you.\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "卒業直後、カーヴェは同じ学院の先生や同級生のチームでプロジェクトの手伝いをしていた。デザインを任されていたが、駆け出しの彼は作業量の重さに押しつぶされていた。しかし強がりの彼は弱音も吐かず、すべての時間と精力を仕事に注ぎ込んだ。丸二年間、彼は様々なプロジェクトに呼び出されて、昼夜を分かたず他人のために働いた。<br>十分な経験を積んだ後、カーヴェは協力していたプロジェクトを離れ、個人の名義で仕事を受け始め、彼のスタイルを気に入ってくれる客を抱えるようになった。彼に設計を依頼してくる人は少なくなく、これが彼の事業の始まりだった。頑張り屋の彼はまとまったお金を貯めることができた。しかし、しばらく経つと、カーヴェはキャリアのスランプに陥った。実際の市場は学校でのデザインとはうって変わって現実的で、ある意味、現金とも言えるものだったのだ。それに、顧客の要望は指導教員の要望よりもさらに満足させにくい。また、スメールの学術的風潮もカーヴェに大きな影響をもたらした。誰かが言っていた通り、自身の理想とキャリアは簡単には実現できない…そうカーヴェは気づき始めた。<br>スメールの学者たちは新たな流派や観点を次々と生み出していく。そうした中で自己批判、自己懐疑を始める者は少なからずいたが、社会の進歩と変化はこれらの考え方を後押ししたのである。過去に称賛されていたものは、いつか批判の対象になるかもしれない…書籍や、芸術がそうだったように。<br>真に芸術に打ち込んでいる者以外に、芸術家がスメールでどんな扱いを受けているか、知る者はいなかった。教令院の学術的成果への崇拝と渇望が激しくなるにつれて、学者たちはますます単純に学術そのものと実用的な技術のみを信奉するようになった。六大賢者のやり方は極端になり、「芸術は無益」という見方がだんだんと主流になっていった。芸術従事者はのけ者にされ、芸術と関連する学科でさえ、いつの間にか芸術の要素を取り除くようになった。<br>カーヴェが担当していたプロジェクトの多くは、流れ作業だと思われていた。彼がプロジェクトのために提案した様々な美しいデザインは、「意味のない過度な装飾」「プロジェクトに必要なのは実用的な建築のみ」と言った理由で、すべて却下された。彼はかつて、人々のために芸術の美と実用的な価値を兼ね備えた良いデザインを目指していた。しかし、芸術が笑いものにされ、人々が芸術の存在する必要性と価値を否定してしまえば、カーヴェは自由にデザインすることなどできない。建築は芸術であることを貫くカーヴェは、芸術が無益という見方に断固反対するが、職業上、彼にはどうしても技術的サポートと投資が欠かせないのだ。そうすると、彼は輪から脱することも、自分の本音を言うこともできない。もしそんなことをして資金提供から手を引くと言われてしまえば、多くの人を巻き込んでしまうからだ。<br>夢とキャリアの挫折を経験したカーヴェは、長い休暇を取った。家に帰ると、思いがけないことにフォンテーヌから手紙が届いた。母からの手紙にはこうあった——残りの人生を託す相手を見つけた、フォンテーヌで再婚する、と。不安と期待を胸に、彼女はこれを唯一の肉親に伝えたのであった。<br>カーヴェは手紙の返信で母の幸せを願うとともに、心から祝福した。そして、フォンテーヌでの結婚式にもはるばる出席した。参列者は僅か数名しかいない、簡単な式だった。再び母の笑顔を見ることができて、カーヴェはとても嬉しかった。しかし、次に襲って来たのはどうすればいいのかわからない、行き場のない感覚だった。<br>母はスメールにあるすべての財産をカーヴェに残した。三日後スメールに帰った彼は、家の中がどんなに空っぽだったかということに、改めて気が付いた。ソファに座っただけで、人生に孤独を感じてしまうほどに。…まさに、昔の偉い学者が言った通りだ。「正しいと思うことをしなさい、たとえすべてを捧げることになっても」——",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The more he continued to work in the construction industry, the stronger Kaveh's displeasure with the current state of society grew. It was at this moment that a turning point came. The wealthy merchant, Lord Sangemah Bay, sought him out to construct a private mansion.<br>Lord Sangemah Bay had become fairly famous, but Kaveh had no idea that this \"Lord\"'s name was in fact Dori until they met, nor did he have any reckoning of her power and riches. She only had two conditions for this mansion, that it be large and extravagant. Kaveh would probe her concerning design style and other details, but she was unconcerned with such. Even amongst his clients, Dori stood out as a bit of an oddity. She did business, but seemed to care little for what researchers thought. She wanted her mansion built in a secluded place — for business needs, or so she claimed — and Kaveh was told not to ask too many questions and simply aim to make a truly awe-inspiring estate. As for aesthetics, Dori neither cared for nor stopped him from doing anything he wished.<br>Kaveh realized almost immediately how rare it was to come by such a commission. A mansion construction project without limitations meant that he could put his all into it. Party A would fork out the resources, while Party B would do the work — was this not how their business should be? And was allowing academic views to restrict development and growth not utterly wrong-headed? So it was with that Kaveh threw himself in planning these designs with a sudden fervor, and, in his role as \"Party B,\" he advised Dori to make some adjustments. A true mogul could not simply live in the mountains. If this estate was to go down in history, it had to be something of truly legendary beauty! A garden was a must, with the flowers carefully selected, of course, with the input of professional botanists. The conceptualization must be bold, the planning conscientious. The buildings themselves would prioritize practicality, but the requested warehouses and facilities would rest upon a luxuriant foundation. And as for location... the cliff-side in the northern mountains looked good. Lord Sangemah Bay would awaken every day with a window onto the loveliest natural views that could be had.<br>Though Dori would constantly insist that the mansion did not have to be close to a cliff, Kaveh's engineering spirit and aesthetic appetites drove him on to convince her otherwise. Thus did the project begin with a flourish, and as the days passed, work proceeded apace under Kaveh's watchful eye.<br>Yet his ideals would not be so easily achieved, for though Kaveh's diligence in selecting a site had been immaculate, and he had made every consideration, he could not have anticipated the speed at which the Withering would expand its reach that year. When the work was 70% complete, on a quiet night, the Withering crept in silently, destroying all that had been built overnight. The sight of his creation's devastated corpse struck Kaveh like a furious thunderbolt. Dori, who had rushed down upon receiving the news, was in incomparable fury, demanding that Kaveh leave the project. Though the Forest Rangers quickly dispersed The Withering, the buildings were beyond saving.<br>Yet he knew that it would be difficult to ever get a chance of this sort again, and so he begged Dori to let him finish the Palace of Alcazarzaray. Dori would point out the crucial problem with stark sharpness: He had been the one to insist on the change of site. Now that the palace had been destroyed, taking the investment put in thus far with it, how could the project continue, even assuming that she did not pursue the matter with him? If they were to rebuild the structure, who would bear the cost for the losses?<br>Kaveh sat atop the ruins as he contemplated this all night long. He had his savings, and the property his parents had left behind. That had once been his \"home,\" but now, it was just an empty building. And what was a \"home,\" anyway? An architect like him knew better than most that a construction bereft of a family or people to dwell in it was no \"home.\" It was simply a building.<br>When the sun rose, Kaveh returned to Sumeru City and sold that house. Adding all the proceeds from that sale, along with his savings, to the funds Dori had provided with him, he was able to come up with 70% of the necessary Mora required, with Dori coming up with the rest.<br>Thus was the Palace of Alcazarzaray built on a beautiful, sunny day. Kaveh had given all he possessed to build a legendary palace that did not belong to him in the slightest. He did not earn a single Mora on this project. On the contrary, some slight overspending on the follow-up work would leave him heavily in debt to Dori. While Kaveh made a token show of resisting, he knew in his heart that he could not deny the fact that he did indeed owe this debt. His heart was once again consumed by that old guilt, and Lord Sangemah Bay, shrewd merchant that she was, could immediately perceive that he was paying not for her sake, but for that of his ideals.<br>And if someone wanted to martyr their entire fortune on the altar of their ideals, who was she to stop them? Construction was ultimately just business, but ideals were priceless. As for how Kaveh would come to be homeless afterward, that is a different story.",
+                "Title": "キャラクターストーリー4",
+                "Content": "建築業界にいる期間が長くなるにつれて、社会の現状に対するカーヴェの不満は募っていった。そんなある日、彼は突然転機に恵まれた。大商人のサングマハベイ様が彼を訪ね、豪邸を作ってほしいと依頼してきたのだ。<br>業界でかなりの名声を博する「サングマハベイ様」が、実はドリーという、莫大な富を築いた気前のよい人物であることを、カーヴェは彼女に出会うまで知らなかった。彼女が邸宅に求めたたった二つの要望は、「広く、豪華に」。カーヴェはデザインのスタイルや細かい要望についても聞いてみたが、ドリーはさほど関心がないようだった。カーヴェが今までに抱えたすべての顧客と比べても、ドリーはかなり変わっていた。彼女は商売をするが、学者が何を考えていようがあまり気にしない。彼女が豪邸を静かでひと気のない場所に建てたい理由は、商売上必要だからだということらしい。深くは尋ねずに、ただ人に畏敬の念を抱かせるような豪邸を作ってくれればいいと、彼女はカーヴェに助言した。そして芸術性に関して、ドリーは感心も示さなければ、反対することもなかった。<br>目の前にあるこの仕事がどれだけ有難いものかということに、カーヴェはすぐ気が付いた。制限なしの豪邸——つまり、彼はやりたいデザインを思いっきり貫き通せるのだ。依頼主が資金を出し、依頼を受けた人は力を尽くす。もとより、これが商売のあるべき姿だ。学術の流派によって本領発揮を制限されるなど、本末転倒。突如溢れ出たやる気のままに、カーヴェは徹夜で設計案を作り、依頼される身でありながらドリーに更なる修正を提案した——本当の大商人様は山に住むだけじゃ足りない。歴史に名を刻む豪邸にするためには、もっと美しく、もっと伝説的なものにしないと！庭を付けるのはもちろん、そこに植える花も厳選しなければ。専門的な植物学者に意見を聞こう。構想は大胆に、提案は着実に。建物自体は実用性に重みを置きつつ、豪華にして…サングマハベイ様ご指定の倉庫と休憩室も増設しないと。場所は…北の山の崖が良さそうだ。これでサングマハベイ様は毎日、目を覚まして窓を開けたときに、山と川の絶景を目にできる。<br>ドリーは再三、崖はやめたほうがいいと止めたが、カーヴェは職人魂と芸術を追求するため、依頼主を全力で説得した。そうして始まった大掛かりな工事はカーヴェの監督の下、昼もなく夜もなく着実に進んでいった。<br>だが、理想とは叶え難いものだった。カーヴェはあらゆる要素を熟考して場所を選んだのだが、その年、死域の増加が大幅に加速するということだけはどうしても予想できなかったのだ。七割ほど工事が進んだ、ある静かな夜のこと。ひっそりと生まれた死域に、完成したものはすべて壊されてしまった。あちこちに散らばる残骸を目にしたカーヴェは、雷に打たれたかのような衝撃を受けた。これを聞きつけてやってきたドリーは憤慨し、プロジェクトから降りるようカーヴェに命じた。すぐにレンジャーたちが駆けつけて死域を処理したが、壊れた建物が戻ってくることはなかった。<br>このような機会は二度と得られるものではないと分かっていたカーヴェは、せめてアルカサルザライパレスが完成するまでは残りたいと、ドリーに何度も懇願した。しかしドリーは鋭く肝心な問題を指摘した。場所の変更を積極的に提案したのはカーヴェだった。建物が壊され、資金が水の泡になった今、彼女が責任を追及しなかったとしても、どのみち工事は続けられないだろう。もし建て直しになったら、損した分の資金は誰が出すのか——と。<br>カーヴェは廃墟に座り込んで、一晩中考えた。彼には貯金と、両親が残してくれた住宅がある。そこはかつて彼の「家」であったが、今やただの抜け殻だ。そもそも、「家」とは何なのか？建築デザインに携わる彼は、誰よりもよくその違いを分かっていた——家族を失った建物は、ただの家屋だ。本物の「家」なんかじゃない。<br>夜が明けると、カーヴェはスメールシティに戻って家を売り払った。そうして得たモラと、貯金、そしてドリーが支払ってくれた報酬をすべて工事に投じ、七割分の資金の穴を埋めた。足りない部分はドリーに立て替えてもらった。<br>そして美しく晴れたある日、ついにアルカサルザライパレスが落成した。カーヴェは己のすべてを捧げて、己のものではない伝説的な宮殿を作り上げた。プロジェクトは終了したのに、彼は一モラも得ることなく、そればかりか後半の工事が予算を超えたせいで、依頼主に大きな借金を作ることとなった。カーヴェは表面上抗議したものの、借金の現実は避けられないことを、心の奥底では分かっていた。そして、彼の心はまたも罪悪感に苛まれていた。サングマハベイ様は賢い商人だ。カーヴェは依頼主のためではなく、自身の理想のためにこうしたのだと一目でわかっただろう。<br>博打打ちがすべての財産を自分の理想に賭けるところを、商人が止めるわけがないのである。建築も所詮は商売だ。しかし、理想の価値というものは測ることができない。その後、カーヴェが帰る場所をなくしたのは、また別の話だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "After going bankrupt, Kaveh entered into a period of melancholy. The Palace of Alcazarzaray had ever so briefly filled the hole in his heart that had been ripped open by so many things, but it had also proved to him once again that no matter what he gave to attain his ideals, it wasn't enough. He was now directionless, and enmeshed in a world where he could not go anywhere without Mora. And yet he was accustomed since his youth to putting on a brave front, and so Kaveh was unwilling to let his colleagues and friends know that he was nigh penniless even after selling all he owned, and so he went to a tavern, where he would order a few bottles and chat to comfort himself. One bottle later, he would collapse at the table, only to wake up in the exact same position afterward.<br>Lambad, the tavern owner, had reserved a seat and a few free drinks for him out of kindness, and as thanks, Kaveh helped him redesign and refit the booth seating area of the tavern's second floor. He would occasionally meet friends from his Akademiya schooling days, and with them he would pretend that he was just here to drink and gather inspiration. He would spend over a fortnight in this manner, during which he would encounter that friend that he no longer called \"friend.\"<br>When discussing Kaveh's old friends, the current Akademiya Scribe, Alhaitham of Haravatat, will invariably get mentioned. Alhaitham enrolled at a later date than most of those his age, but his grades stood out above the rest. People didn't know who he was or where to find him normally, only that he was some student who had gotten high marks. And when his name was mentioned, even the old researchers from Kshahrewar would shake their heads and say that he was too intelligent by half and hard to get along with.<br>At that time, Kaveh had just parted ways with his mother and was living alone. He would meet this junior student in the library at times, and would speak to him out of curiosity, and thus did he meet the Haravatat genius Alhaitham. But time would go on to prove that wishful thinking alone does not make friends. For Kaveh quickly realized that Alhaitham, though two years his junior and admittedly both extremely talented and incredibly gifted, was also utterly different from him, whether it be in personality, dealing with people, academic direction, and convictions.<br>Kaveh's time in school would leave him with a great many memories, the least pleasant of which is the group project they undertook together. Each recognized the other's ability, and they decided to conduct research regarding ancient structures, ancient runes, and linguistics, with Kaveh suggesting that Alhaitham be the one responsible for selecting the topic. At first, others would take also take part in the cooperative project, but as the work progressed, the other students dropped out gradually as they could not keep up. That was the first time Kaveh realized the brutal and all-too-intuitive difference in talent between individuals. The Akademiya linked talent and resources to an extreme degree, and all here knew that. As Alhaitham liked to put it, certain matters have their upper limit determined by talent and their lower bound determined by hard work. Ordinary people and geniuses would be separated by various practical realities, and they did not have to force themselves to fit into a group they did not belong to. Kaveh, however, was resolute in his belief that this was all the result of obstacles that appeared during the process, and that wisdom should be uncovered by many people. To prevent the other students from backing out, Kaveh spent much time and effort helping them with their work, placing a great burden on his own shoulders. Alhaitham persisted in upholding the opposite view, believing Kaveh to be too idealistic in his ways — academia was not charity work, and temporary salvation would not change the reality of their differences in ability. Thus did discord arise between the two.<br>Finally, the day came when only two people remained working on the topic: Alhaitham and Kaveh. The disputes between them accumulated to a critical mass before exploding spectacularly. Kaveh maintained that Alhaitham was too much of an egoist, that he could be much better welcomed amongst people if he would just care about helping out more often. Alhaitham for his part pointed out that Kaveh's impractical idealism was just a flight from reality, and that it would come to be a burden on his existence someday, and the source of Kaveh's altruism was naught but his inescapable sense of guilt. At that moment, more than anything else, Kaveh felt cut to the quick by someone who was his best friend. Alhaitham had seen through the reality that he had never been able to face, causing him to feel reality's bite for the first time, a feeling that made Kaveh steadfastly declare that he regretted making friends with this all-too-intelligent person.<br>The two parted ways in a single stroke. Alhaitham would remove his name from that thesis, while Kaveh would rip his copy of the thesis apart in a fury — only to put it back together with deep regret. He sensed that he would not be able to change his friend, with the reverse also being true.<br>Afterwards, the two would later clash in academic journals several times, each criticizing the other's perspective. Before this, the \"Decoding the Runes and Architectural Philosophy of the Ruins of King Deshret's Civilization\" had made great progress. Its fruits on the linguistics front had filled various gaps in the grammatical logic of some ancient minor languages, allowing for the successful interpretation of many important texts. Similarly, the results achieved in architectural studies had successfully improved the load-bearing structures for some special terrain features in Sumeru, which greatly improved the lives of those living in remote regions. To encourage the project, the Akademiya had even specially designated a research site for its use. Unfortunately, lacking manpower and a united vision on the part of its primary researchers, it eventually ground to a halt.<br>This failed project became an unavoidable part of Kaveh's past. As the years passed, and he was beaten back by reality time and time again, Kaveh was forced to admit that his persistence born of wishful thinking was not always useful. It was only when he was rendered penniless that he finally understood the deeper meaning behind his friend's past words. A person who wished to ascend to the garden of heaven upon steps made of thin air would inevitably plant their feet on an empty stair and fall to their death. As a genius, Kaveh longed to belong in a crowd, subconsciously fearing separation from it — this was the difference between him and Alhaitham.<br>Returning to the matter of that table in the tavern, Kaveh was deeply shocked to see Alhaitham, who was coincidentally present to purchase some alcohol, in this place. Alhaitham for his part could immediately tell that Kaveh was in a very bad way. Having been oppressed by life for too long, Kaveh completely unloaded all his woes onto his erstwhile friend right there and then. After all, there was nowhere to hide from his problems, so what use was concealing them in front of the one friend with whom he had fallen out so acrimoniously? He would lament about a great many misfortunes that had befallen him, only falling silent when they left the tavern in the dead of night, and his eyes fell upon a place in the distance that he once called home. Alhaitham, on the other hand, listened intently to Kaveh's words, and seeing through him once more, asked him a difficult question: \"How has realizing your ideals gone for you?\"<br>Only reality can force a researcher to admit that they were wrong, but Kaveh did not know what he should consider reality. He yearned for a fantasy so perfect and beautiful that none need flee it, even if the price of this dream was losing himself. He still firmly believed that his ideals were in themselves not mistaken, and that the fault lay only in the methods used to achieve them.<br>People should not give up, for even if they are doing good in an attempt to make up for something, the results will still have meaning for some. Even if he could not enter that promised land of his ideals, that did not mean the radiance and the attraction of such a realm should be denied.<br>As for those phantasm-like realities, like how he found his homeless self living his friend's house by happenstance, or how this house, now under the Scribe's name, had been converted from that same research center the Akademiya had offered them back in the day, or how this excess academic asset would not have been turned into a residence at all after numerous transactions, had Kaveh not resolved to give it up... Or how, knowing full well that Alhaitham never did perform a good deed unconditionally, Kaveh would be plagued by guilty conscience and proactively mention helping with household chores, only to become saddled with all the domestic errands... These might be an annoyance for someone at a low point in life, but they are also proof the most unshakable part of one's past is a friend that will never change. Rationality and sensibility, language and architecture, knowledge and human feelings... Things that can never be integrated are what constitute the two sides of the mirror — indeed, of the entire world.",
+                "Title": "キャラクターストーリー5",
+                "Content": "破産した後、カーヴェはしばらく落ち込んでいた。アルカサルザライパレスは、様々な出来事で出来た彼の心の穴を一時的に埋めてくれたが、同時に彼に証明した——理想を叶えるには、いくら捧げても足りないということを。彼は戸惑い、モラがなければ何もできない世の中に苦しめられた。幼い頃から強がりだったカーヴェは、破産して懐に小銭しか残っていないことを同級生たちに知られたくなかった。仕方なく酒場でやけ酒にふけると、一本飲み干した後、テーブルの横で酔いつぶれてしまったようで、起きても同じ場所にいた。<br>酒場のマスターであるランバドがいつも好意で彼に席と無料の飲み物を取っておいてくれるもので、お返しに、カーヴェは酒場の二階にある特別席をデザインし直してあげた。たまに酒場で教令院の学友に出会うこともあったが、カーヴェはここで酒を飲みながらアイデアを練っているフリをした。そうしてカーヴェは酒場に半月以上も居続けた。その期間に、彼はもう友人とは呼べなくなった「彼」に再会したのである。<br>カーヴェの昔の友人と言えば、知論派出身の現書記官アルハイゼンを抜きには語れない。学生時代のアルハイゼンは同年齢の者たちよりも遅れて入学したが、成績はずば抜けていた。人々は高い点数を取った学生がいることのみ知っていたが、それが誰で、普段どこにいるのかまでは知らなかった。その学生のことと言えば、妙論派の年配学者までが首を横に振り、賢すぎて扱いにくい天才だと評するほどだった。<br>その年、カーヴェは母との離別を経験したばかりで、孤独な日々を送っていた。彼は偶然図書館でこの後輩と出会い、好奇心に駆られるまま話しかけた。こうしてカーヴェは知論派の天才アルハイゼンと知り合ったのだ。しかしその後…一方的な思い込みに頼って友人を作ろうとしてはいけないと、時間が証明することになる。自分より二歳年下のアルハイゼンは才能と知恵に富んでいるが、個性や人となり、学術の方向性から理想と観念に至るまで、すべてが自分とは真逆の人間だということにカーヴェはすぐ気が付いた。<br>学院にいた頃、カーヴェは様々な思い出を作ったが、最も不愉快だったのは、やはりあの共同研究課題だ。二人は互いに才能を認め合い、古代建築と古代文字および言語学の研究を行うプロジェクトを始動することに決めた。カーヴェはアルハイゼンに、研究チームの提唱者になることを勧めた。最初、研究グループには他の学生もいたが、課題が進むにつれ、みんなついて来られなくなった。個人間の、あまりに残酷で直観的な才能の差に、カーヴェは初めて気が付いた。教令院は才能と学術資源を限界まで結び付ける。そのため、人々はある理屈を切実に理解している。アルハイゼンの言葉を借りると、一部のことに関して上限を決めるのが才能で、下限を決めるのが努力だという。一般人と天才はいずれ現実的な要因によって分けられるのだから、属さないグループに無理やり入ろうとする必要はない——しかし当時のカーヴェは、それらは結果ではなく過程にある障害に過ぎず、知恵は多くの人によって共同で開発されるべきだと、頑なに考えていた。これ以上脱落者を出さないために、カーヴェは他の学生たちがやるべき仕事まで、己の時間と体力を割いて処理し、重い負担を自ら背負った。アルハイゼンはこれに始終反対していた…カーヴェがやることは理想主義的すぎる、と。学術は慈善事業ではないし、一時凌ぎの手助けでは現実を変えられないのだ。このようにして二人の意見は別れた。<br>そしてあるとき、ついにチームに残ったメンバーはアルハイゼンとカーヴェの二人だけになった。積み重なった問題は限界点に達し、一気に爆発した。カーヴェは、アルハイゼンは個人主義的すぎた、より多くの人を助けてやればもっとみんなに受け入れられたはずだと主張した。一方アルハイゼンは、カーヴェの現実離れした理想主義は現実逃避にすぎず、いつかは人生の負担になる。そしてその根源はカーヴェの内にある、避けられない罪悪感から来ていると指摘した。ここまで話してきて、何よりもカーヴェの心を刺したのは、最も親しい友人の核心を突く言葉だった。アルハイゼンは彼が長年直視出来なかった事実を突き付けた。そうしてカーヴェは初めて、現実に傷つけられた痛みを感じ、賢すぎるこの男と友人になったことを後悔したと宣言した。<br>別れた後、アルハイゼンはためらいもせず論文から署名を削除し、カーヴェは怒りのあまり、己が担当した箇所の論文を破った。しかし、しばらくするとまた後悔して、それらをかき集めて貼り合わせたのだった。カーヴェはあの友人を変えられないと気づいた。逆もまた然りだった。<br>後日、二人は学術的刊行物に何度も正反対の意見を出し、互いの論点に反駁し合った。『キングデシェレト文明の古代遺跡における古代文字と建築デザインの方向性についての解読』の研究はすでに、学術界に著しい進展をもたらしていた。言語学における成果について言えば、一部の古代文字における、欠けていた文法的理論の空白を埋めたおかげで、複数の重要な古文書の解読を可能にした。建築学における成果もなかなかのもので、一部スメールの特殊地形における家屋の耐力構造を最適化し、偏狭の地に住む民の生活を大幅に改善した。教令院はこれを奨励して、この研究プロジェクトに特別な研究場所を提供した。しかし、人材不足と、主たる研究者の価値観のすれ違いによって…このプロジェクトは最終的に中止となった。<br>研究課題の失敗は、カーヴェの人生における、消せない過去になった。あれから数年間、何度も挫折を経験したカーヴェは、独りよがりの考えを堅持することが必ずしも役に立つとは限らないことをようやく認めた。すべてを失って初めて、彼は過去の友人の言葉に含まれた深意を理解した。——何にも頼らず天上の花園へと登ろうとすれば、足を踏み外して落ちて死ぬことは避けられない。カーヴェは天才でありながら群集に憧れ、のけ者にされることを無意識に恐れている。彼とアルハイゼンの違いは、まさにそこにあった。<br>時を酒場のテーブルへと戻そう。それは数年ぶりの再会だった。カーヴェはたまたま酒を買いに来たアルハイゼンの出現に驚き、アルハイゼンは彼が置かれている最悪の現状を一目で見破った。長く生活に追い詰められていたカーヴェはすべての悩みを打ち明けた。問題はどうせ隠せるものではない。それに、唯一関係性が破綻しているこの友人の前でなら、取り繕う必要もなかったからだ。彼は様々な愚痴をこぼした。夜が更けて酒場をあとにし、かつて家だった方角を見るまで、彼は口を閉じなかった。アルハイゼンはと言えば、話を聞くと、またカーヴェのことを見透かしたように、答えにくい質問をした——「君の理想はどうなった？」<br>学者に間違いを認めさせられるのは現実だけだが、カーヴェは何が現実なのか分からなかった。逃げる必要など無いほどに美しい幻境を追い求める彼は、自分自身を代償として支払うことさえ厭わない。故に、この理想自体は間違いではなく、それを実現する自分の手段のほうが間違っていたと、彼は未だにそう信じていたのだ。<br>諦めてはいけない。たとえ彼の施した善行が埋め合わせのためだったとしても、それがもたらした結果は一部の人にとって有意義なことだった。理想の国に辿りつけなくても、その輝きが人々を惹きつけることは紛れもない事実なのだ。<br>幻のような現実…例えば、帰る場所をなくした彼がひょんなことから昔の友人の家に住み着いていること。この書記官名義の不動産は、まさに当時教令院が提供してくれた研究所を転用したもので、あの頃カーヴェがそれを放棄していなければ、余った学術資源も合法的なルートを辿って住宅になることはなかっただろうということ。アルハイゼンが無条件で善いことをしたりしないと知っているカーヴェは肩身が狭く、家事の手伝いを自ら提案したが、結局はすべての雑務を引き受けることになったこと…それらはドン底にいる人間にとって、一応の悩みではあるが、同時にあることを証明してもいる。変えられない友人こそが、人生の中で揺るぎない過去なのだと。理性と感性、言語と建築、知識と人情…これらの決して融け合うことのできないものたちは、いつも鏡の表と裏を、ないし世界全体を形作っている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Old Sketchbook",
-                "Content": "A thick old sketchbook with a leather cover. It does not merely contain doodles, but also some clippings. Its owner must have been using it as a sort of scrapbook of memorabilia:<br>Page 1: \"Architectural Drawing Basics,\" Author: Faranak. Postscript: \"Mother's book. Is it just me, or does the cover seem to be a bit washed out?\"<br>Page 15: A simple drawing that shows a person falling into quicksand. It is \"hidden\" because in the pages before and after it have been stuck together using glue.<br>Postcript: \"Father... Forgive me. I don't know what I should write in order to... Please, forgive me.\"<br>Page 26: A topic application form. Postscript: \"A fine beginning. Such an intelligent collaborator is hard to come by.\"<br>Page 31: Some academic notes and architectural drawings. Postscript: \"Our views are aligned, and they are complete.\" This line has been struck out.<br>\"Our views are contradictory, but it is through contradiction that more speculation and philosophy may be born.\" This line has been retained.<br>Page 42: The cover of a thesis that has been torn up, then put together again. No postscript.<br>Page 47: An excerpt from a school publication. The original title is unknown, and the preserved content is as follows:<br>\"The selfish cannot understand wisdom's final destination. Though all of us might claim to have a place in this great hall of learning, we must understand that it is people, and not knowledge, that make our world what it is. Without a vessel, knowledge shall have no home. Universal values must naturally have some merit to be named such, and denying their general meaning does not mean that minority viewpoints will arise accordingly. This is the case with aesthetics. Beauty is something objective that exists in human hearts. It will not lose its value simply because some people cannot understand it.<br>\"To view oneself as some mighty vessel is to fall to the narrowness of the researcher. Know that truth has never existed for the sake of individuals. The logic of the world coexists with nature, and this will not easily change whether it is interpreted as such or not. Excessive belief in the object is self-disclosure just the same, a manifestation of a lack of confidence in the subject. Moreover, one who is sufficiently self-confident will not need to constantly use plural forms of address, such as 'we.' I alone am sufficient to sustain this position — this I can assert.\"<br>Page 56: A hand-drawn sketch of the Akademiya. Postscript: \"I shall probably not return to work here, but I do hope that I can return to this place as a speaker on a pulpit one day.\"<br>The 20 pages that follow are full of work timetables and notes that accompany pictures. The handwriting goes from precise to messy, indicating that time is growing tighter, and the one writing the notes is busy with work.<br>Page 85: A sketch too lovely to be called such. It appears to be some mighty work of construction in miniature. Postscript: \"Workable, but requires far too many resources. Details to be considered.\"<br>Page 91: Messy doodles. All over the place. No postscript.<br>Page 92: A real estate transfer certificate. Postscript: \"This might be impulsive of me, but I cannot refuse this possibility that fills me with so much hope. May everything go smoothly.\"<br>Page 101: Some small doodles. Postscript: \"I'm done for! I can't draw. I won't draw tomorrow.\"<br>Page 107: Interior design images. This appears to be the second floor of Lambad's Tavern. Postscript: \"Could I ever do anything better?\"<br>Page 112: Rent records. Postscript: \"I mean, I wouldn't call this a bad thing... But how did things turn out like this? That guy definitely wouldn't take me in for no reason and without expecting anything... But what could I possibly do for him?\"<br>Page 115: Suitcase design draft. Postscript: \"Mehrak is an ancient word, one I have used as the name for this suitcase. It means 'little light.' More than anything, I hope it really can understand what I'm saying.\"",
+                "Title": "古い絵日記",
+                "Content": "革表紙の古く分厚い絵日記。落書きだけでなく、貼り付けられたものが大量にある。持ち主はこれを記念アルバムにしているようだ。<br>1ページ目：『建築製図の基本』、作：ファラナク。コメント：「母さんの著書。今こうして見てみると、印刷の色がちょっと思ってた色と違うかな？」<br>15ページ目：隠されたラフスケッチ。誰かの影が流砂に落ちるところが描かれている。隠された、というのは、前後の二ページがのりで貼り付けられているからだ。<br>コメント：「父さん…ごめん。何を書けばいいか分からない…ごめん。どうか僕を許して。」<br>26ページ目：一枚の課題申請表。コメント：「これは良い始まりだ。こんなに賢い協力者には、もう二度と出会えない可能性が高いだろう。」<br>31ページ目：学術メモと建築の図画。コメント：「僕たちの考えはまるっきり一致している。何一つ欠けのない、完全なものだ。」この一文は打ち消し線で消されている。<br>「僕たちの考えは相反するものだ。矛盾からは、多くの思弁と哲学が生み出される。」こちらの一文は残されている。<br>42ページ目：いったん破られ、つなぎ合わされた論文の表紙。コメントなし。<br>47ページ目：学内刊行物の抜粋。元のタイトルは不明だが、保存された本文の内容は以下の通りである。<br>「利己的な人間が知恵の終点を理解できないのは明白だ！たとえ誰もがこの広い学術の殿堂の一角を占めていると主張したところで、この俗世を形作っているものは結局人間であり、知識ではないということを、我々は理解すべきだ。媒体がなければ、知識は住処を失う。普遍的価値にはその名にふさわしい価値がある。大多数を否定しても、少数派の観点が認められるわけではない。例えば美学。美はずっと人の中にあった客観的な概念だ。一部の人間に理解されないからと言って、その価値を失うことはない。」<br>「自分自身を偉大な容器と考えているところが、まさに学者の狭隘なところだ。真理が個人のために存在している訳ではないと言うのは、分かり切ったことだ。この世の理は自然と共に在り、解釈されたかどうかに関わらず、それが変わることはない。客体の過信は自己開示とまったく同じであり、主体に自信がない現れなのだ。また、自身の観点に自信がある者は人称代名詞の複数形（例えば『我々』）を常用しない。俺なら一人でこの観点を十分に論証できると断言しよう。」<br>56ページ目：手書きの教令院の風景画。コメント：「もうここに戻ることはないだろう。でも、できればいつか、講師としてここに帰って来ることができたらいいな。」<br>次の二十ページは丸々、スケジュール表と図画付きのメモで埋まっている。筆跡は最初の方は整っているが、段々と雑になっていき、時間に追われていたことが見て取れる。メモを書いた人は仕事で忙しかったようだ。<br>85ページ目：ラフにしては繊細過ぎる、ある偉大な建築作品の設計図。コメント：「実行は可能だが、莫大なリソースが必要だ。細部を検討する必要がある。」<br>91ページ目：乱雑な落書き。めちゃくちゃになっている。コメントなし。<br>92ページ目：不動産の売買契約書。コメント：「衝動的だったと思う。でも、これが希望に満ちた可能性であることを考えると、どうしても抗えなかった。すべてがうまく行くといいな。」<br> 101ページ目：いくつかの小さな落書き。コメント：「これでおしまいだ！書けない。明日はもう書かない。」<br>107ページ目：室内の設計図。ランバド酒場の二階のものらしい。コメント：「僕は果たして、もっと立派なことができるのだろうか？」<br>112ページ目：家賃の記録。コメント：「悪いことだとは言えないが、どうしてこうなったんだ！？あいつは絶対、理由もなく僕の身を引き受けたりはしない…ただ、僕はあいつに何ができるのだろうか？」<br>115ページ目：工具箱の設計図。コメント：「メラックは古代の言葉だ。これを工具箱の名前にしたい。『小さな光』という意味だ。何はともあれ、こいつが僕の言葉を本当の意味で分かってくれるといいな。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "While he was still a student, Kaveh would often be busy with various projects. During this time, he would visit numerous ruins with fellow students. They were all very young at the time, and were as yet unable to descend to the heart of the tombs, but they managed to achieve significant results nonetheless.<br>However, the study of ancient ruins comes with its risks, and they would find themselves imperiled despite their professionalism. During one such search, the student team encountered some danger, and there was a cave-in. If not for Kaveh pushing two fellow Kshahrewar students out of the tomb, they would surely have died there. As for Kaveh himself, though he also escaped with some light injuries, he could not stop his fellow students' change of heart. He believed that he was helping them achieve results, but instead most of his fellow students saw only a perceived difference in ability, and troubled by the situation, they elected to quit the project.<br>Kaveh knew of the objects known as \"Visions.\" He had originally thought that they would appear at moments of crisis, but he had been through one such mortal crisis already, he had not received the favor of the gods, but instead had to use all his strength to drag everyone out of the fire.<br>Years later, Kaveh graduated, left the Akademiya, and threw himself into his work. He had by then ceased to think about Visions for some time, or even consider further as to what kind of people would come into possession of such an item. People said that only those with a wish could receive divine favor this way — perhaps he was just not such a person.<br>Everything that happened after flowed like a stream of water, dull and unchanging. He would busy himself with design work, for a while becoming overwhelmed, with the lack of acknowledgment of the arts causing him to feel fatigued. His mother would set up a new family in Fontaine, leaving the house and her other possessions to him, her son... He could do nothing about these things, and they also felt unremarkable and unworthy of mention.<br>This persisted till the day the first version of the Palace of Alcazarzaray was destroyed by The Withering, and he was sitting upon the wreck of that building, contemplating the whole night through. Suddenly, he would resolve to boldly bet it all on chasing the dream before him, come what may. Thus did he return home and quickly hit up the relevant departments to put things in order. Coincidentally, that day was a smooth one for transactions, and Kaveh spent only half a day transferring ownership of his house, coming to possess a sum of Mora that he would later redirect into that project.<br>After settling a host of trivial matters, Kaveh would return to the old home he had lived in for many years for the final time. He would use flatbread to place a simplified Palace of Alcazarzaray upon his plate, drizzled with sauce and yogurt, making himself a beautiful snack in the process.<br>This dish was not hard, and he had been taught to make it by his father in his youth. He had not made that dish much since his father's passing, and it was merely impulse that guided him to give it a try that day.<br>This was not his favorite dish, exactly, but a sudden bitterness stole its way up his throat when he made to smash the flatbread palace and start eating.<br>Within the shattered bread-palace lay a shimmering Vision.<br>Kaveh stared at it, unable to believe his eyes. It had arrived quite a few years late, but here it still lay before him, as gorgeous as some fantastic sky-realm — and thankfully, it was a lot closer to him than his ideals were.",
+                "Title": "神の目",
+                "Content": "学生時代のカーヴェは課題のために奔走し、幾度も同級生たちと様々な遺跡を訪れた。当時の参加者たちはみな若く、陵墓の奥深くまでは入れなかったが、収めた成果はかなりのものだった。<br>しかし、古代遺跡の探索にリスクは付き物だ。いくらプロとは言っても、参加した限りは、危険な目に遭うことは避けられない。とある調査の途中、学生たちのチームはかなりの危機——小部屋の崩壊に出くわしてしまった。カーヴェが、同行していた二人の妙論派の学生を陵墓から全力で押し出していなければ、彼らは中で命を落としていただろう。カーヴェ自身はと言えば、散々な目に遭った挙句、なんとか軽傷を負ったのみで脱出したが、同級生たちの気持ちの変化を止めることはできなかった。他人が成果を得られるようにカーヴェは手伝っているつもりだったが、結局大半の人は現状と己の能力の差に戸惑い、最終的には課題から降りてしまった。<br>カーヴェは「神の目」の存在を知っており、不思議な証は危険が訪れた際に与えられるものだと思っていたが、調査が進むなかで生きるか死ぬかの瀬戸際に立たされてもなお、彼は神から眼差しを向けられず、己の力を尽くしてみんなを救い出した。<br>数年後、カーヴェは卒業して教令院を離れ、職に就いた。もう長いこと、彼は神の目のことや、それがどんな人間に与えられるかについて、考えなくなっていた。願いある者だけが、神の眼差しを受けられると言われている。しかし恐らく自分は、そういった人物ではないということだろう。<br>その後、カーヴェは味気ない日々を送っていた。彼はデザインで忙しくなり、一時的に追い詰められていた。芸術が認められず、彼は疲弊していたのだ。母はフォンテーヌで新しい家庭を築き、不動産やその他の財産を息子である彼に残した…どれも彼にはどうすることもできない、論ずる価値すらないようなことだった——<br>アルカサルザライパレスが突如として現れた死域に破壊されたあの日まで。カーヴェは廃墟に座り込み、一晩中考えた。そして突然、とある考えが脳裏に浮かんだ。何も顧みず、すべてを捧げて目の前の夢を掴みたい…そう思った彼は家に戻り、関連機構に連絡して手続きを行った。偶然にも、不動産の売買がちょうど盛んな時期だったため、カーヴェは僅か半日で住宅を売却し、工事に投入するための資金を回収できた。<br>様々な雑用を処理し終えると、カーヴェは最後に長年生活していた旧宅に戻った。彼はピタパンで小さなアルカサルザライパレスを創り上げると、それをプレートに載せ、ソースとヨーグルトをかけて、精巧なデザートに仕上げた。<br>この料理は難しいものではなく、幼かったカーヴェは、父からこれの作り方を学んだ。しかし、父が亡くなってからは、あまり作らなくなっていた。今日はただの気まぐれで、久しぶりに味わいたかった。<br>厳密に言えば、これはカーヴェの一番好きなデザートではない。それでもこれを食べるために、築きあげられたアルカサルザライパレスを崩さなければならないとき、彼は喉の奥に苦いものを感じた。<br>そうして砕かれたピタパンの中には、輝かしい「神の目」が静かに横たわっていた。<br>カーヴェは信じられない心持ちでそれを眺めた。何年も遅れて、それはやっと彼の目の前に現れたのだ。それはあまりに眩しく、まるで天上にある幻の国のようだった。しかし幸い、それは理想と比べれば、こんなにも近くにある存在だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm glad you gave me a chance. I always think it takes people with similar tastes to sustain a pleasant conversation.<br>Nice to meet you — I'm Kaveh, an architect. If you have a project you'd like me to work on, then I'll need a detailed description of what you have in mind.",
+                "Title": "初めまして…",
+                "Content": "こうして会えたのは喜ばしいことだ。近しいビジョンを持つ人といてこそ、会話も弾むというものだからね。<br>初めまして、そしてこんにちは。僕は建築デザイナーのカーヴェだ。僕の協力がいるということなら、まずは詳しい要望を伺おうか。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Beauty",
-                "Content": "The ability to appreciate beauty is an important virtue.",
+                "Title": "世間話 · 美学",
+                "Content": "美の鑑賞というものを理解できるのは、ある種のいい品性だと言えるな。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Overcoming Boredom",
-                "Content": "It's good to get out and stretch your legs once in a while. People aren't made to stay cooped up inside all the time.",
+                "Title": "世間話 · 退屈しのぎ",
+                "Content": "家に閉じこもってばかりいないで、もっと出歩くんだ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Final Polish",
-                "Content": "My latest design's getting there, but there's still room for improvement. Better make my finishing touches before the deadline creeps up...",
+                "Title": "世間話 · 改善",
+                "Content": "前の案にはまだ改善点が残ってる。締め切りまでもう少し直すとしよう…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Huh? When did it start to rain? Oh no, I forgot to bring an umbrella...",
+                "Title": "雨の日…",
+                "Content": "あれ？雨が降ってきたな。まずいぞ、傘は持ってきてないのに…",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Did you see that? That bolt of lightning was such an interesting shape!",
+                "Title": "雷の日…",
+                "Content": "いまの落雷を見たか？面白い形をしてたな！",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Brrr... Feels like the wind's creeping in from the back of my shirt... and also the front...",
+                "Title": "雪の日…",
+                "Content": "スーーーッ…やけに背中の風通しがいいな…それに、胸元も…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "I get dizzy and sleepy when I'm under the sun for too long... It's a similar feeling to pulling an all-nighter on a work project.",
+                "Title": "晴れの日…",
+                "Content": "日光を浴びすぎると、眠くなるんだ。徹夜で仕事をしたときみたいに、頭がクラクラするよ…",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "This isn't my first trek into the desert, but I can never get used to the heat... *sigh* Is there no shade anywhere...?",
+                "Title": "砂漠にいる時…",
+                "Content": "初めて来たわけじゃないんだが、毎度毎度暑すぎるんだよ…はぁ、どこかに涼しい場所ないかな…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Did you sleep well? I hope you have a great day today. And that you don't run into someone who ruins your day first thing in the morning.",
+                "Title": "おはよう…",
+                "Content": "よく眠れたか？君の今日が順調で、かつ朝っぱらから機嫌を損なうようなやつに出会わないことを祈ってるよ。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "This midday sun is fierce... I should go check on the building materials I left out to dry.",
+                "Title": "こんにちは…",
+                "Content": "真昼の日差しは厳しい…外に干してた建材はどうなったかな…",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "There's supposed to be a great view of the stars tonight. Don't you think that's a good omen?",
+                "Title": "こんばんは…",
+                "Content": "今夜は星が沢山見えるなあ。何だか、いい兆しだと思わないか？",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Relax your mind, and let go of all your troubles. Have a good night.",
+                "Title": "おやすみ…",
+                "Content": "頭を空っぽにして、すべての悩みを忘れよう。おやすみ。",
                 "Tips": []
             },
             {
-                "Title": "About Kaveh: Expertise",
-                "Content": "It's fair to say I'm a pretty proud person when it comes to my area of expertise. Most scholars are when talking about their chosen fields. After all, we build our whole lives around it. I mean, if I ever stopped taking pride in my own work, then I would also forfeit the right to have any expectations of myself or anyone else.",
+                "Title": "カーヴェ自身について · 専門",
+                "Content": "専門分野の話となると、僕もプライドの高い方だと思うんだ。もっとも、ほとんどの学者がそうだろうし、むしろそれこそが僕たちの根幹を成していると言える。このプライドさえも失ってしまえば、自分にも他人にも、多くを求めることができなくなるだろう。",
                 "Tips": []
             },
             {
-                "Title": "About Kaveh: Artistry",
-                "Content": "Aesthetic isn't the number one priority in my work, and nor should it be: Quality and safety are paramount. But I never neglect the artistic side either. That's what sets my work apart from others'.",
+                "Title": "カーヴェ自身について · 芸術",
+                "Content": "芸術性は…僕が仕事で一番に求めるものじゃないし、そうなるべきでもない。品質と安全性こそが一番大切だ。だからといって、僕が一度でも芸術性を諦めたことはないぞ。何故なら、それが僕と他の人を根本から分かつものなんだからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Appreciation",
-                "Content": "You must've seen the Palace of Alcazarzaray before? That's my magnum opus. I sacrificed so much for that... Everyone else thought I'd lost my mind. Haha, well, if you're not me, and you don't share my trade, I wouldn't expect you to understand. Mmm... It'd be nice to meet someone who did understand, though.",
+                "Title": "鑑賞について…",
+                "Content": "アルカサルザライパレスは見たことあるだろ？あれは僕の一番のお気に入りだ。僕はあの作品に、それはもう、他のやつには到底理解できないほどの心血を注いだ…ははっ、君たちは僕じゃないし、この業界に従事しているわけでもないから、きっと理解できないだろう。まぁ…たまには、人にも理解してもらいたいんだけどね。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Ideals",
-                "Content": "I've always thought that you can never truly know a person until you understand their deepest wishes. But once you start exploring hopes and dreams, whether they're your own or someone else's... it can be a dangerous journey. You might unlock something that can't be put away again. Not everyone can face the potential consequences of that.",
+                "Title": "理想について…",
+                "Content": "その人の理想を見抜くことで、初めてその人の心に触れることができる…僕はずっとそう思ってる。だけど、理想とか夢とか…自分や人のそういったところに触れるのは、ある種のリスク、可能性を広げることにつながるかもしれない。そして、誰もがそれらに向き合える力を持ってるわけじゃないんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I almost don't want to say this out loud, but... Sometimes, hopes and dreams bring suffering instead of happiness. Luckily, I don't mind my Vision.",
+                "Title": "「神の目」について…",
+                "Content": "できれば、こんな言葉は口にしたくないんだが——「願いを持つことは、時には辛いことでもある」ってね。幸い、僕は自分の「神の目」のことは嫌いじゃない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "People who know what drives them to create deserve our respect. Wouldn't you agree?",
+                "Title": "シェアしたいこと…",
+                "Content": "自分が何のために創作をしているのか、これを理解している人は尊敬に値する。君もそう思うだろ？",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "The uninitiated often assume that the expertise of Kshahrewar architects starts with clay and ends with lumber. It's such an ignorant perspective that it's not even worth arguing against... If all it took to build a house was to smush a few random materials together, there'd be no need for this discipline in the first place... As well as being one of the building blocks of human culture and civilization, architecture is also an art form. Art does not exist in a vacuum, so I've always been mindful of the experiential factor for the occupants, and the emotional character conveyed to those looking on from the outside... Oh, and I'm always looking for better ways to integrate artistic expression and practical functionality.",
+                "Title": "興味のあること…",
+                "Content": "素人は、妙論派建築デザイナーたちの専門分野を、土やら木材やらだと思いがちだが…これはあまりにも浅い見解だ。議論の必要もない。材料をくっつけるだけで建物が完成するっていうなら、それはこの学科の存在意義を否定しているようなものだ。建築設計は人類の文化の一環であり、芸術でもある。芸術が人から離れ、独立して存在することは不可能なんだ。使う人の気持ち、見る人の心境…僕はこれらについて常々考えを巡らせている。ああ、そうだ。芸術表現と人文的なニーズをいかに融合させるかというのも、とても重要だからな。",
                 "Tips": []
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "Lesser Lord Kusanali is a wise and capable god. Not only is she extremely knowledgeable, she also possesses virtue far beyond mortal comprehension. I have only the utmost respect for her tolerance of others — especially in a nation of learning like Sumeru, that takes great equanimity.<br>Sometimes, though, I do stop to wonder... Surely even the gods must have their struggles, too? Oftentimes, confusion is the beginning of wisdom... In which case, how can we ever achieve true happiness?",
+                "Title": "クラクサナリデビについて…",
+                "Content": "クラクサナリデビ様はとても賢明な神だ。知恵に富み、常人とは比べようもない美徳を持っていらっしゃる。彼女は他人を理解し、包容してくれるんだ…スメールのような学術の国において、クラクサナリデビ様が落ち着いていられるのには…感心するばかりだよ。<br>たまに思うんだが、神様には悩みが何もないんだろうか？知恵は往々にして、困惑と共に生まれてくるものだ…そう考えると、一体何が本当の幸せなんだろうな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham: Temperament",
-                "Content": "I guarantee you'll never meet anyone else who's as infuriating as him! And for the record, yes, I would say that to his face. Sure, he's smart, and sure, geniuses often come with a bad temper, but that's only half the story with him... He knows perfectly well how to appear friendly and likable to others, he just doesn't want to.<br>If he ever gives you the impression that he doesn't really have a temper, or that he's rigidly logical like a machine, then you just don't know him well enough yet. He definitely has a personality, it's just... too big a personality. Most people wouldn't get it.",
+                "Title": "アルハイゼンについて · 性格",
+                "Content": "あいつほどあきれたやつは…人間がどれだけたくさんいようと、二人と見つけることはできないだろうな！この言葉、たとえ本人を目の前にしたって言えるぞ。<br>あいつは頭がいい、それは君も知ってるだろう。賢いやつほど短気だというが…それは半分しか合ってない。特にあいつの場合はな——一般的な友好の定義に沿って振舞う方法をよく知ってるにも関わらず、ただそうしたくないから、しないというだけなんだ。<br>もし君があいつのことを性格が普通にいいとか、お堅くて機械みたいなやつだとか思ってるのなら、それはあいつのことを十分に知らない証拠だ。あいつの個性は強烈すぎて、普通の人間には理解できないんだよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham: It's Complicated",
-                "Content": "Alhaitham helped me out a fair amount recently. If we were still as close as we were during our student days, then I'd be thanking him every chance I got. Now, though... I can't seem to get a word of appreciation out of my mouth. Even if I could, I wouldn't want to give him the satisfaction.<br>I guess you could say our relationship is something of a mixed bag these days? Honestly, with everything that's happened, it almost feels like the universe has been playing pranks on us... It's hard to make sense of it all... too much to process for one lifetime. I will say that it's not every day that you get to know someone like him — I just wish he could rein in some of the worst excesses of his personality. Okay, yeah, that's never gonna happen.",
+                "Title": "アルハイゼンについて · 複雑",
+                "Content": "確かに、アルハイゼンにはいくらか助けられてきた。もし学生時代の親しい間柄が続いていたとしたら…僕は今でもしょっちゅう、あいつに感謝の言葉を浴びせていただろう。けど…もうそんなことは口に出せないし、そんな気持ちを簡単に認めることもしたくないんだ。<br>まあ、何にでも善し悪しがあるだろ？色んなものがまるで運命のいたずらみたいで…これは、何回かやり直したくらいじゃ見抜けないんだ。もちろん、ああいうやつと知り合えるのも得難いことではある。あいつが自分の性格の特にひどい部分を抑えられたら、なおいいんだけどね。いや、そんなの不可能か。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Tighnari",
-                "Content": "Ah, Tighnari... He's one of the nicest guys you could know. If you've met him, you'll know what I mean. He's kind, and he has enormous expertise in his field, but he never brags about it in front of other people. And he seems to genuinely care about his work.<br>Back when I was building the Palace of Alcazarzaray, I asked him for some tips on how to pick out the right ornamental plants. After he wrote back to me, he also helped me out with some other issues, too. Oh, and I almost forgot — he was the one who first introduced me to Cyno.",
+                "Title": "ティナリについて…",
+                "Content": "ティナリか。会えばわかるけど、優しくて知識も豊富、決して自分の知恵をひけらかすようなこともしない、とてもいいやつだ。彼は自分の仕事を心から楽しんでいる。<br>アルカサルザライパレスを建設してた頃、ガーデニング用の花の選び方を聞いたことがあるんだ。彼から返事の手紙をもらって、それからは他の問題が起きたときも助けてもらった。そうそう、セノと知り合えたのも、彼のおかげだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "Dori is the owner of the Palace of Alcazarzaray... Excuse me? Mine? No, don't be ridiculous. I know full well that it doesn't belong to me... I know, I know, but... argh, please, let's not go there!<br>Dori is a shrewd one. She knows how to coerce others into doing things for her. I, uh... For, ahem, various reasons, I now owe her a large sum of money. It all got quite complicated in the end, but... A—Anyway, I wish she'd show me a little mercy, and stop making my life a misery for the sake of Mora. I swear, she doesn't seem like a bad person at heart, so... I just don't understand, how did she turn out like this?",
+                "Title": "ドリーについて…",
+                "Content": "ドリーはアルカサルザライパレスの主で…なんだって？当たり前じゃないか、もちろんあれは僕のじゃないぞ。…そんなこと聞くなよ！<br>彼女は賢くて抜け目なく、自分のために他人を動かす方法をよく知っている。僕は…ぐぅ…とある理由で彼女から金を借りた。その件はとても複雑で…と、とにかく、彼女にはもう少し手加減してほしいもんだ、金の問題で僕を四六時中苦しめるのはやめてほしいね。…彼女、もっと優しくていい人になれると思うんだけどな。どうしてああなってしまったんだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "Cyno can come across as cold and ruthless, but he's actually a very big-hearted guy. I still remember how shocked I was when Tighnari said he was gonna introduce me to his best friend, and then a couple of seconds later, an incredibly intimidating matra comes walking through the door... I honestly never expected to meet a matra who's so comfortable hanging out with scholars. Gotta say though, I can't stand his sense of humor. It really makes my skin crawl. If he ever invites you to a meal at Tighnari's place, make sure someone's bringing beer, because no one should have to endure Cyno's humor while sober.",
+                "Title": "セノについて…",
+                "Content": "セノは一見冷酷で非情に見えるけど、実は温かい心の持ち主さ。ある時、ティナリが一番の友達を紹介してくれるって言うから、彼の示す方を見たんだ…そしたら、えらく覇気のあるマハマトラが入って来るじゃないか…あのときは驚いたよ。だって、ああいうタイプのマハマトラが学者とそこまで親しくなるなんて…思いもよらないだろ。<br>まあ、僕は彼のジョークに耐えられなかったけどね。冬の日にあれを聞いたら、体中の毛という毛が逆立ってしまうだろうな。もしセノが、ティナリのところで一緒に食事しようって誘ってきたら、コートをもう一枚着ていったほうがいいぞ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "I've met Collei quite a few times now. As Tighnari's student and assistant, she follows him everywhere. With her diligence and patience, she's much more responsible than most other kids her age. But, umm... I can also tell that she's got a lot going on inside.",
+                "Title": "コレイについて…",
+                "Content": "コレイか、もう僕らは結構な数会ってるんじゃないかな。あの子はアシスタントであると同時に学生でもあるから、いつもティナリのそばにくっついているよ。何に対しても真剣に取り組むし、辛抱強くて、同年代の子たちよりずっと頼もしい。<br>でも…あの子が色々悩み事を抱えているのは、一目見れば分かる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "Nilou's talent as a dancer is indisputable. Zubayr Theater really lucked out when they recruited her. I've heard that she has a great personality too — she always smiles and says encouraging things to her audience when she's performing. Once I can find some time, I'll have to catch one of her shows.",
+                "Title": "ニィロウについて…",
+                "Content": "ニィロウの踊り子としての力量は疑いようがない。ズバイルシアターがあんな役者を雇えるなんてな…ちょっと運が良すぎるんじゃないか。<br>あの子は性格が良くて、踊っているときもずっと笑顔、客席のみんなに励ましの言葉までかけてくれるらしいぞ。時間があったら、僕もニィロウの公演を見に行ってみよう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Faruzan",
-                "Content": "Madam Faruzan doesn't mince her words, so I can understand why some students at the Akademiya are afraid of her. She doesn't have any bad intentions, though — all she wants is to devote herself completely to the research that interests her. Some people say that all Haravatat scholars are hard to get along with, and uh... heh, I'll let you be the judge of that.<br>I assume she's already asked you to be her student? She sure is a little intense when she's doing the hard sell, huh... But she can walk the walk too. She really does know her stuff.",
+                "Title": "ファルザンについて…",
+                "Content": "ファルザン先輩は…率直にものを言うタイプなんだ。教令院の一部の生徒は彼女を恐れているらしいが、それも無理ないな。でも、別に先輩は悪巧みをしようと考えてるわけじゃなくて、ただ興味のある学問に専念しているだけだ。知論派の人間は付き合いにくいと言う人もいるけど、それはまあ…ははは…<br>君も、彼女から生徒にならないかって誘われただろ？確かに、先輩は時々気の狂ったセールスマンに見えることもある…だけど彼女の学識は本物だ。その点は間違いない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kaveh: I",
-                "Content": "You heard that I've earned myself a little fame in Sumeru? Hahaha, don't believe everything you hear. They're exaggerating, trust me. It's easy enough to make a name for yourself in Sumeru if you stick around here long enough — honestly, I think managing to keep a low profile would be more of an achievement.<br>I hope you didn't first hear about me because of my bankruptcy scandal, though. Hmph... If you're actually willing to hear me out, I could tell you about some of my more redeeming qualities, heh...",
+                "Title": "カーヴェを知る · 1",
+                "Content": "スメールでそこそこ有名？僕が？はははっ、みんな適当に言っているだけさ。自分では…まずまずかなと思ってるよ。ここに長く住めば、誰だって有名になれる。むしろ、目立たないままでいるほうが難しいんじゃないか。<br>君が僕のことを破産の件で知ったわけじゃないことを祈るよ、ふん…僕について聞きたいなら、僕のいいところをいくつか教えてやってもいいぞ。",
                 "Tips": []
             },
             {
-                "Title": "More About Kaveh: II",
-                "Content": "You're not thinking about enrolling in the Akademiya, are you? ...Well, if you do sign up, from a pragmatic standpoint, I'd have to advise you to steer well clear of design. Don't get me wrong — it's a fascinating subject to study, but the work is... brutal. I spent some time working under one of my seniors after I first graduated, and they worked me to the bone every day... I was constantly being ordered around like a pack animal. I really don't know how I survived for as long as I did...",
+                "Title": "カーヴェを知る · 2",
+                "Content": "教令院の学生になろうとか、思ってないよな？現実的な角度から助言しよう。たとえそうなっても、設計だけはやめておけ。設計は面白い、だけど本当に疲れるんだ。卒業したての頃、僕は先輩の下で働いていた…毎日こき使われ、がむしゃらに働いたよ。長いこと持ちこたえたけど、危うく過労死するところだったんだぞ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Kaveh: III",
-                "Content": "While everyone's aesthetic preferences differ to a point, beauty is, on the whole, a pretty concrete concept. I do think it's possible to establish some basic objective aesthetic standards. It's possible to improve your aesthetic appreciation, too, although it takes a lot of time to get the experience. If you ever need any advice on that front, by the way, you're always welcome to come to me.",
+                "Title": "カーヴェを知る · 3",
+                "Content": "人間の美意識を統一するのは難しい。だが幸い、美という概念は、比較的具体的なほうだ。美学の中には、基礎となる基準があると僕は思っている。美意識そのものを向上させることは不可能ではないとはいえ、沢山の時間を費やして積み重ねることが必要なんだ。もし、もっと詳しく知りたいのなら、僕を訪ねてくれ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kaveh: IV",
-                "Content": "Some people think I like to stir up trouble, but they don't know what they're talking about. Anyone trying to make any sort of progress in life is inevitably gonna come into conflict with other people from time to time. You can't just ignore the situation because you don't wanna deal with it.",
+                "Title": "カーヴェを知る · 4",
+                "Content": "僕のことを「トラブルメーカー」って言う人もいるな。まったく、何だその言葉は？人が前に進む以上、他人や物事とのトラブルは避けられない。面倒事が嫌だってだけで、多くの事に目をつぶってしまう方がどうかと思うぞ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Kaveh: V",
-                "Content": "I like to have a drink or two when I've got the time — it's a good way to de-stress. Hm? Oh, yeah, I mean, mostly just to pass the time, heh.<br>Uh... Ahem, what's that look for...? Alright, alright! I admit it! Maybe I do drown my sorrows a little more often that I was letting on. It all gets a bit too much sometimes, what with the unfinished projects, obstacles that I can't overcome, misunderstandings with other people... Don't you struggle with those kinds of things as well?",
+                "Title": "カーヴェを知る · 5",
+                "Content": "休みの日には飲みに行くよ。酒は悩みを薄めてくれるんだ。ん？もちろん、ただの暇つぶしだぞ。<br>えっと…コホンッ！そんな目で見ないでくれ…わかったよ。山ほど悩みを抱えていることは認めるさ！やり残した仕事、解決できない難題、人と人のわだかまり…君は、そういうことに悩まされたりしないのか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Kaveh's Hobbies",
-                "Content": "Music, architecture, sculpting, painting... All are worth taking the time to appreciate properly.<br>I wouldn't say I'm an expert in all of them, but as long as I stay interested, maybe I can master them all one day. I mean, look — I already know how to play an instrument.",
+                "Title": "カーヴェの趣味…",
+                "Content": "音楽、建築、彫刻に絵画芸術、どれも時間をかけて鑑賞する価値のあるものだ。<br>今すぐ全部となると難しいが…興味さえ持っていれば、いつかすべてをマスターできるかもしれないな。ほら、少なくとも僕は演奏ができるぞ。",
                 "Tips": []
             },
             {
-                "Title": "Kaveh's Troubles",
-                "Content": "My troubles? ...Hmm, the most obvious one would be my financial situation.<br>It's not that I can't make Mora, it's just that I can't seem to hold on to it. So many things in life require money, and if you're not careful, it just disappears... Don't worry about me, though — I'm a lot better than I used to be. I'll be more careful to live within my means in the future.",
+                "Title": "カーヴェの悩み…",
+                "Content": "悩みか…うーん、やはりパッと浮かぶのは金銭的なものかな。<br>僕は稼げないんじゃなくて、貯めることができないんだ。日頃から金を使う場面が多くて、気を抜いてしまうと…でもまあ、心配するな。これでも昔よりはマシになったんだ。トラブルに巻き込まれないよう、用心しておくよ。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "My favorites are alcohol, warm soup, and anything with cream or cheese in it. Oh, and I'll never say no to fresh fruit.",
+                "Title": "好きな食べ物…",
+                "Content": "酒に温かいスープ、あとはクリームやチーズの入った料理かな。どれも僕の好物だ。ああ、新鮮なフルーツもいいな。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I can't deal with anything that's too hot or spicy. If I have to eat them, I leave them to cool first so I at least don't burn my tongue.",
+                "Title": "嫌いな食べ物…",
+                "Content": "熱くて辛いものは飲み込みにくいからダメだ。少なくとも冷めるまでは無理だ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This is marvelous! Can you teach me how to make it?",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "すっごく美味しい！なあ、作り方を教えてくれないか？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I bet this'd go great with a glass of wine!",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "酒のつまみにするといいかもね。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "...Huh? Uh... It's hmm... Umm...",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "…ん？うぅ…ちょっと…その…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Is it your birthday today? Well, congratulations! Birthdays are important days, and it's also one of those days in the year that gets you thinking about your family. However you spend today, I hope it makes you happy.",
+                "Title": "誕生日…",
+                "Content": "今日は君の誕生日だったのか？おめでとう！誕生日はとても大切な日だ。そして、一年の中で最も家族が恋しくなる日でもある。今日一日、君がご機嫌で過ごせますように。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "This'll do nicely... Thank you.",
+                "Title": "突破した感想 · 起",
+                "Content": "悪くない感じだ、ありがとう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Hmm? Got any more where that came from?",
+                "Title": "突破した感想 · 承",
+                "Content": "なあ、もう一回できないか？",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "My horizons have been broadened... I hope I can hold on to this feeling.",
+                "Title": "突破した感想 · 転",
+                "Content": "視野がさらに広がった…この感覚を、持ち続けていきたい。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The more power I wield, the more things I can accomplish. Even if achieving my goals comes at a cost, and even if all my hopes and dreams are built on pain and suffering... I don't want to turn back now.",
+                "Title": "突破した感想 · 結",
+                "Content": "力が多ければ多いほど、できることも増える。たとえ、そのために代償を払うことになっても…たとえ、それが苦しみの上にしか成り立たない理想だとしても…僕は、引き下がりたくない。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Scanning!",
+                "Title": "元素スキル · 1",
+                "Content": "スキャン！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Come at me!",
+                "Title": "元素スキル · 2",
+                "Content": "さあ、こい！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Site clear!",
+                "Title": "元素スキル · 3",
+                "Content": "障害物クリア！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Watch and learn!",
+                "Title": "元素爆発 · 1",
+                "Content": "ようく見てろ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Breaking new ground.",
+                "Title": "元素爆発 · 2",
+                "Content": "着工だ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Feast your eyes!",
+                "Title": "元素爆発 · 3",
+                "Content": "脚光を浴びるとしよう！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "A new discovery!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "新しい発見だな！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "What a lucky find! Bet that's made your day?",
+                "Title": "宝箱を開ける · 2",
+                "Content": "いいもの拾ったじゃないか、よかったな。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "This is incredible! No, extraordinary!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "驚いたというべきか、予想外というべきか…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "How annoying!",
+                "Title": "HP低下 · 1",
+                "Content": "チッ、面倒だな！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "That was your last chance.",
+                "Title": "HP低下 · 2",
+                "Content": "次はないぞ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Ugh... Shoo!",
+                "Title": "HP低下 · 3",
+                "Content": "くっ…あっちいけ！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Leave this to me!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "ここは僕に！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Get behind me.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "下がってくれ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "So many things... I never accomplished...",
+                "Title": "戦闘不能 · 1",
+                "Content": "まだ…やり残したことがある…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Why...",
+                "Title": "戦闘不能 · 2",
+                "Content": "なぜだ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Don't... crush my dreams...",
+                "Title": "戦闘不能 · 3",
+                "Content": "僕の理想を…踏みにじるな…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh, hey! Cut it out...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "くっ！よしてくれ…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Huh! I've been through worse.",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "ぐはっ…！なんてことないぞ！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Need a hand?",
+                "Title": "チーム加入 · 1",
+                "Content": "何かお困りかな？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I'll take care of this.",
+                "Title": "チーム加入 · 2",
+                "Content": "僕に任せてくれ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Is that the client...? Wait... Oh! It's you.",
+                "Title": "チーム加入 · 3",
+                "Content": "依頼主の方？それとも…おっと！違ったか。",
                 "Tips": []
             }
         ]
@@ -448,8 +448,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Gold Pinions in Flames Bathed",
-                "Desc": "Kaveh's outfit. A notable tailor from Treasures Street created these clothes in imitation of the lovely sight of birds extending their wings in flight and would only sell them to those who knew how to appreciate their beauty.",
+                "Name": "火を浴びた金羽",
+                "Desc": "カーヴェの衣装。トレジャーストリートの有名な仕立て屋が、翼を広げた鳥の優美な姿を模して作ったもの。その美しさがわかる人間にしか売らないそうだ。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -457,9 +457,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108509,
             "JD": 108505,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Kaveh's specialty. The golden crust of the biscuit is arranged to resemble the Palace of Alcazarzaray, and the meal rises like a tower from a pure-white pond of yogurt sauce. Though the creator of the dish has placed a monumental amount of effort into its creation, he seems to have missed the fact that all the biscuits must be broken during the process of consumption.",
+            "Name": "<b>丹精込めた一作</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の15%を回復し、さらにHPを550回復する。",
+            "Desc": "カーヴェのオリジナル料理。黄金色の生地は精巧なアルカサルザライパレスを形作り、真っ白いヨーグルトの上に聳え立っている。製作者は大変手間をかけて作ったのだが、料理を食べる時、これをすべて崩さないといけないということには気づかなかったようだ。",
             "Recipe": {
                 "110001": 3,
                 "100096": 2,
@@ -468,8 +468,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"When conceptualizing architecture, there is nothing wrong with imagining that the structure we build will surmount the firmament and outlast the stars.\"",
+            "Name": "<b>カーヴェ·天穹の庭</b>",
+            "Desc": "名刺の飾り紋。<br>「建築をデザインするときは、こう考えるといい——僕たちは今、天穹と星々をも越える永遠を構築しているのだと。」",
             "Pic": "UI_NameCardPic_Kaveh_P"
         }
     }

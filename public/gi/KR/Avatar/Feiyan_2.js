@@ -4,440 +4,440 @@ var _AvatarFetterConfig_ = {
     "48": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Liyue is a port that prizes contracts and trade, and it is a place where wealth accumulates.<br>Merchants from various nations are active here, which has contributed to Liyue's abundance, but has also brought up many disagreements. The Tianquan, Ningguang, has written a very comprehensive compendium of laws to deal with this, but not everyone has the patience to study them.<br>Thus was born the role of the legal adviser in Liyue society. Highly familiar with Liyue's laws, they help those in need to navigate any contradictions, earning recompense for their efforts.<br>Yanfei is the premier legal adviser in Liyue Harbor.<br>She is always able to obtain the most benefits for her clients, insofar as the law will allow. Some even call her \"the law that walks.\"<br>But in truth, what Yanfei — one of the few half-illuminated-beasts who have yet to sign a contract with Rex Lapis — really wants to do is live a free and happy life.<br>As for the copy of \"The General Law of Liyue\" that she carries around on her person, Yanfei has this to say:<br>\"If you don't wish to be bound by the rules, you have to first understand them all.\"",
+                "Title": "캐릭터 상세정보",
+                "Content": "리월은 계약과 무역을 중시하는 항구 도시이자 부가 쌓이는 곳이기도 하다.<br>각국의 상인들이 활발하게 활동하면서 리월에 번영을 가져다줬지만, 다양한 분쟁 또한 함께 생겨났다. 「천권」 응광은 이를 위해 상세한 법률을 제정했지만, 모든 사람이 인내심을 갖고 법률을 공부하진 않는다.<br>그리하여 자연스럽게 「법률 자문가」라는 직업이 생겨났다. 그들은 리월의 법에 능통해 도움이 필요한 사람들 대신 갈등을 해결하고 그에 상응하는 보수를 받는다.<br>연비가 바로 리월항에서 가장 명성 높은 법률 자문가다.<br>그녀는 항상 법이 허용하는 범위 안에서 자신의 고객을 위해 최대의 이익을 쟁취하기에 어떤 사람들은 그녀야말로 리월항의 걸어 다니는 「규칙」이라고 말하기도 한다.<br>그러나 자유롭고 즐거운 삶을 추구하는 그녀는 신수 혼혈 중 드물게 암왕제군과 계약을 맺지 않았다.<br>항상 《리월 법률 대백과》를 가지고 다니며 법전 전문가로 일하는 것에 대해 연비는 이렇게 설명한다——<br>「규칙에 속박당하고 싶지 않다면, 먼저 모든 규칙을 완벽하게 이해해야 해」",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "As the most sought-after legal adviser in Liyue Harbor, Yanfei's rates are also top-of-the-line.<br>Even so, she never lacks for people coming to seek appointments. After all, merchants are not stingy about mediation fees, but are very picky indeed about the mediator.<br>\"Money is no object — we must have Yanfei come and settle this matter for us.\"<br>Many rate Yanfei in this fashion, not only for her quick-thinking or her masterful oratory, but also because she very greatly emphasizes the cornerstone of the law — \"fairness.\"<br>Her mediations often end in win-win situations, and even merchants with daggers drawn will temporarily set their prejudices aside.<br>Though she is unbound by a contract, Yanfei has made her own contribution to the peace and prosperity of Liyue.",
+                "Title": "캐릭터 스토리1",
+                "Content": "연비는 리월항에서 가장 인기 있는 법률 자문가로, 상담 가격 역시 최고 수준이다.<br>그러나 비싼 가격에도 예약하려는 사람은 셀 수 없이 많다. 상인들은 중재 비용에 대해 개의치 않지만, 누가 중재를 맡는가에 대해서는 아주 엄격한 기준을 가지고 있다.<br>「돈을 얼마 쓰든 상관없어요. 이 일은 꼭 연비가 맡아야만 납득할 수 있어요.」<br>많은 사람들이 연비를 이렇게 평가하는 이유는 연비의 날카로운 사고와 예리한 말솜씨 때문이기도 하지만, 그녀가 법의 초석이 되는——「공평함」을 매우 중요시하기 때문이다.<br>연비의 중재를 거친 일은 보통 원만하게 마무리되고, 갈등을 겪었던 상인들도 서로에 대한 선입견을 내려놓는 경우가 많다.<br>계약을 맺진 않았지만, 그녀 역시 리월의 평안에 기여한 것은 분명하다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "As a legal adviser, Yanfei does have her fair share of weaknesses. An example is the mediation of civil disputes that involve emotions and relationships.<br>Divorces, inheritances, custody disputes, senior care, severances... The list continues.<br>It is said that upright officials are hapless in household affairs, and so it also is with Yanfei, who grew up surrounded by love — these matters fall right into her blind corner.<br>Sometimes, she will find that both sides have reason on their side, and other times she will find them to both be unreasonable. Child custody disputes are the absolute worst, as no matter how she settles them, the settlement will have a great psychological impact on the innocent children. Even if Yanfei chooses to soldier on, she will only tire herself out.<br>\"Hopefully, everyone can meet the right person and be spared this particular grief.\"",
+                "Title": "캐릭터 스토리2",
+                "Content": "법률 자문가인 연비 역시 자신 없는 분야가 있는데, 바로 「민사 분쟁」 사건 중에서도 사람 간의 감정 혹은 관계에 관련된 일이다.<br>이혼 재산 분할, 자녀 양육권 문제, 노인 부양 문제와 가족과의 관계 끊기 등등….<br>공정한 판사라도 집안일은 처리하기 어렵다는 말이 있듯, 어릴 때부터 사랑받으며 자란 연비에게 이런 문제는 늘 속수무책이다.<br>어떨 땐 양쪽 다 일리 있는 것 같고, 또 어떨 땐 양쪽 다 잘못됐다고 느끼기도 한다. 양육권 문제일 경우엔 어떻게 중재를 하더라도 결국 무고한 아이에게 상처를 주기 때문에 무리하게 중재를 해내더라도 연비는 항상 극심한 피로를 느낀다.<br>「다들 자기와 잘 맞는 사람을 만나서 이런 문제로 고통받지 않았으면 좋겠어」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "As a result of her greatly tolerant nature, Yanfei has a wide variety of personal relationships throughout Liyue.<br>There is no need to worry about rubbing a sore spot, and you'll be able to get along with her whether you're an avid conversationalist or not.<br>Of course, this is true as long as you don't attempt to debate with her or start a conversation about the legal profession... Yanfei in work mode is a completely different beast to deal with.<br>Additionally, Yanfei has cultivated the habit of being overly rigorous from her long years of studying the law. When chatting, Yanfei will vigorously eliminate any ambiguity or loopholes present in the discourse and can seem like a bit of a chatterbox. When she realizes this, Yanfei is wont to knock herself on the head with a book in irritation.<br>However, so long as she constantly bathes in a sea of legal literature, this habit will probably be quite hard to break.",
+                "Title": "캐릭터 스토리3",
+                "Content": "연비는 리월에서 발이 아주 넓은 편인데, 그건 다 그녀의 포용력 덕분이다.<br>그녀와 대화할 땐 예민한 화제를 조심할 필요도 없고, 말을 잘하든 못하든 그녀와 즐겁게 지낼 수 있을 것이다.<br>물론 그녀와 논쟁을 하거나, 그녀 앞에서 전문적인 법률 지식을 이야기하지만 않는다면 말이다…. 연비는 「업무 모드」에 진입하면 완전히 다른 사람이 되어 버리기 때문이다.<br>연비는 오랜 시간 법전을 연구한 탓에 「지나치게 엄격한」 성격을 갖게 됐다. 그녀는 대화할 때 최대한 중의적 표현이나 오류를 줄이기 위해 설명이 길어지는 경향이 있는데 이게 종종 잔소리처럼 들리기도 한다. 그리고 상대방이 불쾌해할 수도 있단 걸 깨달았을 때 연비는 늘 반성하며 책 모서리로 자신의 머리를 두드린다.<br>하지만 그녀가 법률 저서에 파묻히는 시간을 줄이지 않는 한, 이 버릇을 고치긴 힘들 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "When investigating the law, Yanfei's habit is to look past the cold letters of the law to perceive their point of origin.<br>As such, she is also something of a master of \"reading comprehension\" in her relationships.<br>Once, the Traveler met Yanfei by chance and said, \"Huh. Didn't expect to see you here.\"<br>This should have been a line that one might hear just about anywhere, but it wound up holding a completely different meaning for Yanfei.<br>\"Didn't expect to meet you here\" implied that the Traveler had at least thought about a scenario in which they would meet. Then why the use of \"didn't expect\"? One could only postulate that the Traveler had some expectation of where she might appear, and that her current location was not such a place. But whence came the expectation? Could it be that the Traveler had always been paying attention to her in secret?<br>\"Does this mean that the Traveler...?\"<br>Yanfei tossed and turned in bed that night, unable to sleep.",
+                "Title": "캐릭터 스토리4",
+                "Content": "연비는 법률을 연구할 때 칼같은 조항 뒤의 배경을 살피는 습관이 있다.<br>이로 인해 그녀는 인간관계에서도 남다른 이해 능력을 자랑한다.<br>예를 들면, 어느 날 여행자가 우연히 연비를 마주쳤을 때 「연비를 이런 곳에서 만날 줄이야」라는 아주 흔한 인사말을 건넸지만, 연비에겐 전혀 다른 의미로 해석되었다.<br>「연비를 이런 곳에서 만날 줄이야」란 말은 즉 여행자가 연비와 만나는 상황을 「생각」해본 적이 있다는 뜻이다. 그렇다면 왜 '이런 곳에서 만날 줄 몰랐다'고 말한 걸까? 그건 바로 여행자가 그녀가 나타날 만한 장소를 「대충 짐작」했지만, 예상과 전혀 다른 곳에서 마주쳤기 때문이다. 그렇다면 그 장소는 대체 무슨 근거로 짐작한 걸까? 여행자가 몰래 연비를 지켜보기라도 한 걸까?<br>「혹시 여행자는 내가 신경 쓰이나…?」<br>그날 밤, 연비는 밤새 뒤척이다 한숨도 못 잤다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Yanfei's most prized possession is the steelyard balance that her father gave her.<br>It is said that this balance was a treasure given by Rex Lapis that can be used to measure the value of all things. For convenience, Yanfei tends to use Mora to balance the scales, which is to say that she uses Mora to evaluate objects.<br>The prices of many objects have slowly changed over the years, but weighing an object with this balance only gives its value at the time Mora was created, leaving the rest to Yanfei to exercise her own wisdom and judgment.<br>Across the measurements of countless objects, Yanfei is able to see the changes in Liyue. Some objects that were once common have become vanishingly rare, and some exotic objects of the past have been rendered pedestrian today.<br>This steelyard balance reminds her that many things cannot be valued by the standards of the world.<br>Yanfei once tried to weigh the value of a Vision, but no matter how much Mora she added, the scales would not be balanced.<br>In frustration, she placed on the scale the box at her waist, which contained her heavy, handwritten legal notations. Only then did the weights at last even out.",
+                "Title": "캐릭터 스토리5",
+                "Content": "연비가 가장 아끼는 물건은 바로 아버지에게 받은 저울이다.<br>그 저울은 만물의 가치를 측정할 수 있는 제군이 내린 보물이라고 하는데, 연비는 보통 저울추 대신 모라로 사물의 가치를 측정한다.<br>세월이 흐름에 따라 사물의 가치가 변하듯이, 저울 또한 모라가 탄생했을 시기 만물의 가치만을 측정할 수 있기에 나머지는 연비 스스로 판단해야 한다.<br>끊임없이 측정하다 보니 천 년 전 흔했던 물건이 현재 천금의 가치를 지니고, 당시 귀했던 게 현재는 어디서나 볼 수 있는 게 되어 연비도 리월항의 변화를 몸소 느끼게 되었다.<br>이 저울은 연비에게 속세의 가치로 측정할 수 없는 물건들도 있다는 것을 일깨워주었다.<br>연비는 「신의 눈」의 가치를 측정해보려고 했으나 모라를 아무리 놓아도 저울의 수평이 맞지 않았다.<br>그러나 그녀가 짜증스럽게 항상 허리에 차고 다니던 친필 법전이 들어 있는 무거운 상자를 저울 위에 올려놓자 그제야 수평이 맞춰졌다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Codex Finalem",
-                "Content": "This is the most special of the many legal treatises that Yanfei collects.<br>As opposed to the codices that grow heavier and more complicated with time, this book is unbelievably light and thin.<br>After opening it and getting past the prologue, one will find naught but the most basic few principles of the law inscribed.<br>As Yanfei sees it, this is the final form of the law. In the far future, the law will have entered into the people's hearts. All people will be amiable, modest, and live happily in this world. The halls of judgment will lie empty and the mountains of legalese shall be caked in years of dust.<br>Though this may sound like something very far off, for someone like Yanfei, in whom flows the blood of an illuminated beast, living till that day is hardly a great accomplishment.<br>\"Hmm, but if I think about it more deeply, I'd be out of a job then, wouldn't I?\"<br>After encountering one of Xinyan's performances by chance, Yanfei was quite taken by this new wave of performance art.<br>That said, learning an instrument from scratch proved to be a bit difficult, so after consulting a great many resources, Yanfei came to what she considered to be a decent backup plan.<br>If such a day were to arrive, she would just become a rapper.<br>For someone who can recite tens of thousands of words' worth of Liyue law from front to back within an hour, speed at least should be no challenge.",
+                "Title": "최후의 법전",
+                "Content": "이건 연비가 갖고 있는 법전 중 가장 특이한 법전이다.<br>점점 복잡하고 두꺼워지는 다른 법률 서적들과는 다르게, 이 책은 믿기지 않을 정도로 얇고 가볍다.<br>책을 펼쳐 보면 서문을 제외하고는 가장 기본적인 법률 이론만 몇 가지 적혀 있다.<br>연비는 어쩌면 이게 법률의 최종 형태일지도 모른다고 생각했다. 먼 훗날 법이 사람들의 마음속 깊이 새겨져 모두가 우호적이고 겸손하고 또 즐겁게 살아가는 세상이 된다면, 사건이 없는 법정은 텅 비게 되고 산더미 같은 법전 역시 세월의 먼지가 쌓일 것이다.<br>매우 아득한 얘기처럼 들리지만, 신수의 피가 흐르는 연비에게 그날까지 사는 것은 그리 어려운 일이 아니다.<br>「하지만 그때가 되면 나도 실직 위기에 빠지겠네….」<br>그럼 미래의 자신은 뭘 할 수 있을까?<br>연비는 우연히 신염의 로큰롤 공연을 본 후 새로운 스타일의 예술에 사로잡혔다.<br>하지만 악기를 처음부터 배우는 건 쉬운 일이 아니라, 연비는 수많은 자료를 뒤져 자신에게 맞는 대안을 찾아냈다.<br>——만약 정말로 그날이 온다면, 래퍼가 되는 것도 괜찮겠어.<br>1시간 안에 수만 자에 달하는 리월 법률을 통째로 외울 수 있는 그녀는, 적어도 「속사포 랩」 실력만큼은 합격이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Yanfei's father is an illuminated beast, while her mother is an ordinary mortal merchant. Born into peaceful times, Yanfei did not sign a contract with Rex Lapis, but instead has one with her parents to \"live happily.\"<br>As Liyue's leading legal exegete, she is no stranger to exploiting some existing loopholes in the law — at times for herself, and sometimes for others.<br>It has been made clear often enough that Yanfei is not a stickler for the rules and has no wish to be shackled by strictures.<br>Still, she contributes to the betterment of Liyue as she seeks her own pleasure, and will not use these loopholes for ill.<br>When making amendments to legal loopholes each year, Ningguang the Tianquan will often study Yanfei's doings, as if she were Liyue's unofficial legal troubleshooter.<br>In a sense, one could argue that Yanfei makes the laws better at the lowest possible price... This principle is also the reason why she has never been convicted of exploiting any such loopholes.<br>Yanfei believes in \"no structure without laws,\" and what she wishes for is to \"live as one pleases without overstepping.\"<br>Everyone in Liyue, adeptus or mortal, protects it in their own way.<br>That is why Yanfei possesses a Vision, one that is of equal weight to her principles.",
+                "Title": "신의 눈",
+                "Content": "연비의 아버지는 신수고, 어머니는 평범한 상인이다. 평화로운 시기에 태어난 연비는 암왕제군과 계약을 맺는 대신 부모님과 「즐겁게 살겠다」는 약속만 했다.<br>리월항 최고의 법전 해독 전문가인 연비는 법전의 허점을 이용하는 경우도 있는데, 그건 자신을 위한 일이기도 하고, 타인을 위한 일이기도 하다.<br>가만히 살펴보면 그녀가 결코 규칙을 잘 지키는 사람이 아니라는 것을 알 수 있다. 그녀는 규칙에 얽매이기를 바라지 않는다.<br>하지만 그녀는 자신의 즐거움을 추구하는 동시에 리월을 좋은 방향으로 변화시키고자 하고, 법의 허점을 이용하긴 해도 절대 나쁜 짓은 하지 않는다.<br>「천권」 응광은 매년 법전을 개정할 때, 마치 연비가 리월 법전의 검사원인 것처럼 연비가 한 일들을 대량 참고한다.<br>어떤 면에서 연비는 최소한의 대가로 규칙을 더 좋게 만든다고 할 수 있다…. 이는 연비가 법의 허점을 이용하지만 한 번도 벌을 받지 않은 이유이기도 하다.<br>그녀는 「규칙이 없으면 일을 이룰 수 없다」고 믿으며, 「마음 가는 대로 행동하되 규칙을 어기지 않는 삶」을 바란다.<br>리월의 선인과 범인은 모두 각자의 방식으로 리월을 지킨다.<br>따라서 연비는 신의 눈을 가지게 되었고——그 신의 눈은 그녀가 신봉하는 「규칙」과 동등한 가치를 지닌다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "My name is Yanfei, top legal expert in Liyue — and for the avoidance of doubt, no one else comes close! From commercial litigation, to civil mediation, to criminal lawsuits, I'm fully versed in every area of the law, and I guarantee you a swift and satisfactory conclusion to your case! My contact details... Where should I write this down? ...Hmm, paper will just get lost, and it'll only rub off if I write it on the back of your hand, so... Aha! I know, I'll just write it here, on the clothes of this... whatever this thing is that follows you around.",
+                "Title": "첫 만남…",
+                "Content": "난 연비, 리월항 최고의 법률 전문가지! 상업 분쟁, 민사 조정, 형사 소송 모두 내 전문이야. 내가 나서면 한 방에 해결되지! 연락처는 어디 적어줄까? 종이에 쓰면 잃어버리기 쉽고 손에 써주면 지워질 텐데…. 아! 그래~ 네 옆에 있는 요 녀석 옷에 써줄게",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Law",
-                "Content": "I'll remind you again: The law can be both a help and a hindrance.",
+                "Title": "잡담 · 법률",
+                "Content": "법은 제약이자 도구야. 기억해! 기억 못 하겠으면 내가 옆에서 계속 알려줄게",
                 "Tips": []
             },
             {
-                "Title": "Chat: Work",
-                "Content": "Sometimes the law is compatible with human nature, but sometimes the two conflict. Balancing the two is a discipline in its own right...",
+                "Title": "잡담 · 일",
+                "Content": "법리와 인심은 서로 충돌하기도 하고 때론 호환되기도 해. 이 둘을 가늠하기란 참 어렵지",
                 "Tips": []
             },
             {
-                "Title": "Chat: Reading",
-                "Content": "The case before us... is a strange and unprecedented one indeed.",
+                "Title": "잡담 · 독서",
+                "Content": "흐음, 이런 안건도 있다니…!? 세상은 넓고 별의별 일이 다 있구나",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rain! Oh, Lord of Geo, please, do us a favor and clear this up at your earliest convenience... I submit that we cannot afford for the codices to get damp...",
+                "Title": "비가 올 때…",
+                "Content": "또 비야? 암왕제군님, 빨리 비 좀 멈춰주세요. 법전에 습기가 차면 안 된다구요",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "What the... What kind of injurious weather is this!? It's c—cold... Achoo...",
+                "Title": "눈이 올 때…",
+                "Content": "뭐, 뭐야 이 날씨! 좀 춥네…. 엣취…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, this weather's got me in the mood for reciting some laws. Let's see... \"Commercial Law of Liyue,\" Chapter 27, Section 6, Article 3 stipulates that— Wait, what was it...? Oh my goodness, I've completely forgotten! What is wrong with me today...?",
+                "Title": "햇살이 좋을 때…",
+                "Content": "날도 좋은데 법률 조항이나 외워볼까나? 응? 《리월 상업 법전》 제27장 제6조 제3항이 뭐더라…!? 이걸 까먹다니? 안 돼, 안 돼…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "I have to head out this morning to meet a client about a creditor dispute, but I also have to follow up on a consultation from last week by noon... Alright, time to get to work!",
+                "Title": "아침 인사…",
+                "Content": "오전엔 채무 분쟁 사건 때문에 외근해야 하고, 점심 전까진 지난주에 오셨던 의뢰인께 답을 드려야 하니깐…. 좋아! 일하자!",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "*yawn* I'm a little sleepy... I know, a vigorous debate should wake me up! And I've got just the topic: \"The Northland Bank's presence in Liyue does more harm than good for our economy.\" ...So, are you for or against?",
+                "Title": "점심 인사…",
+                "Content": "하암… 좀 졸리네…. 정신 차릴 겸 토론이나 해볼까?! 논제는 「북국 은행 개설은 리월 경제에 손해인가 이득인가」야. 음, 좋아. 그럼 너부터 발언해 봐",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "The night market? Hmm... I was planning on organizing some files this evening, but if you're going, I can join you. Oh, I should mention — lots of vendors go for the hard sell in the evenings, because they want to be able to start with fresh produce the next day, but also don't want to lose profit on what they have left today.<br>So, leave the negotiating to me. And... If you have any leftovers, those can be my fee.",
+                "Title": "저녁 인사…",
+                "Content": "야시장? 음… 집에서 노트 정리 좀 할까 했는데 네가 가고 싶다면 같이 가줄게. 참, 그거 알아? 어떤 가게들은 매일 신선한 상품을 팔고, 남은 물건도 낭비하지 않으려고 저녁이 되면 세일을 해.<br>흥정은 나한테 맡겨. 잔돈은… 나한테 주는 팁이라고 생각해~",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Need a cure for insomnia? Let me read you the history of the development of Liyue's legal system! None of my friends have ever lasted longer than 20 minutes... Oh, you want something more fast-acting? Then I'll recite from the legal codices! Let me know in the morning which section I got to before you fell asleep! Okay, here I go...",
+                "Title": "굿나잇…",
+                "Content": "빨리 잠들고 싶다고? 그럼 리월 법률의 변천 과정을 들려줄게, 내 친구 중에 20분을 버틴 애가 없거든. 음, 더 빨리 잠들고 싶다면 법전, 법전을 외워줄게! 내일 어디까지 들었는지 알려줘야 돼? 시작한다?",
                 "Tips": []
             },
             {
-                "Title": "About Yanfei: Atmosphere",
-                "Content": "You think I come across as quite imposing when I'm reading through case files? Huh. Well, that's only when I'm in work mode. It's like... I have an invisible switch, flick it one way and I'm in normal mode, flick it the other way and I switch to work mode. Surely you must have a switch like that, too?",
+                "Title": "연비 자신에 대해 · 분위기",
+                "Content": "내가 공문을 읽을 때 엄청 포스 있다고? 흠~ 그렇게 생각했구나. 근데 그건 그냥 일할 때 내 상태야. 그러니까, 내 몸엔 숨겨진 버튼이 있는데 이쪽으로 돌리면 평상시 모드고, 저쪽으로 돌리면 업무 모드지. 너한텐 그런 버튼 없어?",
                 "Tips": []
             },
             {
-                "Title": "About Yanfei: Weakness",
-                "Content": "Civil cases are the ones I dread the most. Divorces, custody disputes... It's a thankless task trying to unpack these kinds of cases with logic and reason. You have to be kind, courteous, and patient with your clients, even though half the time they are completely incapable of participating in a constructive discussion. *sigh* I know I advertise myself as being fully versed in every area of the law, but honestly, if it were up to me, I'd rather everyone could just get along, so we wouldn't have so many of these cases.",
+                "Title": "연비 자신에 대해 · 취약점",
+                "Content": "민사분쟁 맡는 게 제일 고역이야. 이혼이나 양육권 소송 같은 거 말이야…. 이런 문제는 이성과 논리로 통하지 않거든. 의뢰인을 친절하고 인내심 있게 대해야 하지만, 말이 안 통하는 상황일 때도 많지…. 하, 모두 내 전문이라고 말하고 다니긴 하는데, 마음 같아선 이런 사건이 발생하지 않게 다들 화목하게 살았으면 좋겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Rates",
-                "Content": "You want legal advice from me? Sure. For legal opinions, I charge a flat rate of 6,000 Mora, for advisory services, my hourly rate is 180,000 Mora, and for commercial law, I charge 710,000 Mora per case — final quote and commission rate depending on the details of your case. Not a bad deal, right?",
+                "Title": "우리에 대해 · 정가",
+                "Content": "네 고문이 되어달라고? 좋아, 법률 해석은 한 조당 6천 모라. 상담은 2시간에 18만 모라. 상업 관련 사건은 한 건당 71만 모라부터, 후속 비용과 공제금은 상황 보고 결정. 어때? 엄청 합리적인 가격이지?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Relationships",
-                "Content": "If you're concerned about what kind of complicated issues you might get tied up in during your travels, your best bet is to bring someone with you who knows and understands the law. Someone like me, for example, whose expertise goes beyond just the law of Liyue... Well, actually, having said that, Fontaine's law is notoriously complicated... Though, with my level of intelligence, getting acquainted with it should be no problem! Anyway... My point is, you can always rely on me!",
+                "Title": "우리에 대해 · 관계",
+                "Content": "여행하다가 성가신 문제를 마주치기 싫다면 법에 빠삭한 사람과 동행하는 게 제일 좋아! 나 연비는 리월 뿐만 아니라 다른 나라의 법에도 정통한 편이지. 으, 폰타인 법은 좀 복잡하긴 하지만, 내 뛰어난 두뇌로 그 정돈 식은 죽 먹기라구! 어… 아무튼! 날 믿어도 좋다니까!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Visions appear in response to strong desire, so as someone with ideals, it's only natural that I should have received one. Because, above all, I wish for all people to live honest lives and abide by the law. But some people will always insist on playing by their own rules and causing havoc for everyone else... Hah, those people can expect to be prosecuted so hard, they won't know what hit them!",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "「신의 눈」은 강렬한 바람에서부터 생겨나. 난 모든 사람이 법을 잘 지키고 얌전히 살았으면 좋겠다는 이상이 있으니, 당연히 신의 눈을 얻을 수 있지! 만약 법을 어기는 놈들이 있다면, 으흠, 절대 가만 안 둘 거야!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Balance",
-                "Content": "This steelyard balance was a gift from my father. It weighs objects to determine their value. I usually use Mora for the weight, but it can only give the original price. For example, a thousand years ago, Liyue was covered in Glaze Lilies, and they weren't worth anything in monetary terms. Then, when they suddenly declined in number, the price shot up in response, but the value shown by this steelyard wasn't updated. It still shows them as their original value... in other words, dirt cheap.<br>So, most of the time, this isn't a very useful tool for work purposes... Hmm? You want to try weighing something? How about... We could weigh your little friend here, will that do?",
+                "Title": "하고 싶은 이야기 · 저울",
+                "Content": "이 저울은 아버지가 나한테 준 보물이야. 사물의 「가치」를 측정할 수 있지. 보통 저울추는 모라로 대신하는데, 이건 최초의 가격만 잴 수 있어. 예를 들어, 천 년 전 리월엔 유리백합이 흔해서 당시엔 비싼 꽃이 아니었지만, 지금은 그 수가 줄어들어서 가격도 엄청 올랐잖아. 근데 이 저울이 보여주는 「가격」은 예전과 같이 「저렴」하지.<br>그래서 이 저울은 별 도움이 안 돼…. 물론 일할 때도 마찬가지고. 왜? 너도 뭐 재보고 싶은 거 있어? 그럼… 네 옆에 있는 저 쪼꼬미 재 보는 건 어때?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: The Rule of Law",
-                "Content": "I have a self-defense method that I call \"Wrath of the Flame,\" based on a punishment called the \"Wrath of the Rock,\" which is detailed in the ancient work \"The Comprehensive Compendium of Liyue Law.\" The Lord of Geo is the God of Contracts, and contracts, too, can be seen as a way of restraining people. Haha, ergo, Liyue Harbor has been the City of Contracts since time immemorial.",
+                "Title": "하고 싶은 이야기 · 법치",
+                "Content": "내가 직접 만든 「화염을 삼키는 벌」이란 기술은 고대 서적 《리월 법전 율례 총집》에 기록돼 있는 「돌을 먹는 형벌」에서 따온 거야. 암왕제군은 계약의 신이고, 계약은 일종의 제약이라고도 볼 수 있어. 그게 무슨 말이냐고? 후후, 먼 옛날부터 리월항은 계약의 도시였다는 거지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "The Historia Naturalis Liyue has an entry about a waterborne plant called the Horsetail. It claims that \"The Horsetail is a medicinal herb that stands alone on the banks of Dihua Marsh. Its color is that of the clouds at sunset.\" Apparently, if you grind it into a powder and mix it into your ink, it makes your writing water-resistant. But it's a shame, I've been to Dihua Marsh at least a hundred times, and each time I end up with baskets and baskets of the common purple variety, but not a single one of the kind that the book describes.",
+                "Title": "흥미있는 일…",
+                "Content": "《리월 풍물지》에 말총의 일종으로 「적화주 언덕에서 홀로 자라며 색은 노을과 같고 약으로 쓸 수 있다」라고 적혀있는 수생 식물이 있어. 그걸 가루로 빻아서 먹물에 넣으면 글씨가 물에 젖어도 번지지 않는대. 아쉽게도 적화주엔 수도 없이 가봤지만, 흔한 보라색 말총만 한 바구니 따고 책에 있는 건 보지도 못했어",
                 "Tips": []
             },
             {
-                "Title": "About Qiqi",
-                "Content": "I heard that little herb gatherer has written out a whole set of behavioral rules for herself. She may be small, but boy, has she got her head screwed on! She's definitely destined for greatness...<br>\"The young of today shall outperform us tomorrow,\" as they say. I must admit, she has my respect.",
+                "Title": "치치에 대해…",
+                "Content": "그 약초꾼은 자신만의 행동 준칙을 정했다던데? 몸집은 쪼그만데 일처리는 꽤 야무져. 큰일을 이룰 상이야.<br>어린 꼬마가 대단하다니까~ 인정!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Ganyu is kind and thoughtful, it's just a shame she's so busy all the time. Most of the time, she's buried in an endless pile of paperwork — the only exception being her nap at noon. Don't get me wrong, I have to put in some hours at work, too. But I'm happy with the job I've chosen, and it's certainly a lot less taxing than hers.",
+                "Title": "감우에 대해…",
+                "Content": "감우 선배는 정말 온유하고 다정하시긴 한데, 너무 바빠서 낮잠 자는 시간 말곤 항상 서류에 파묻혀서 일만 하셔. 나도 일을 하긴 하지만, 재밌기도 하고, 내가 선택한 일이기도 하잖아? 감우 선배가 하는 일보단 훨씬 수월하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "The Feiyun Commerce Guild is one of my oldest clients. Their approach to business is meticulous and thorough, and every business meeting I've had with them has always been attended by the head of the house himself. Last time, though, I happened to meet their youngest, Xingqiu. To my complete surprise, the lad had no trouble whatsoever keeping up with my train of thought. He was very eloquent, too, and had excellent manners. Mm, definitely not a simpleton.",
+                "Title": "행추에 대해…",
+                "Content": "비운 상회는 내 오랜 고객이야. 일 처리가 신중하고 빈틈없지. 나랑 중요한 얘기를 할 땐 항상 주인어른께서 직접 나오시는데 지난번엔 우연히 그 집 작은 도련님 행추 씨를 만났지 뭐야. 나이도 어린데 두뇌회전이 나만큼 빨라서 놀랐어. 말주변이 뛰어난데 무례하지도 않고. 음, 정말 대단해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "I always hear people saying that the director of the Wangsheng Funeral Parlor has an unorthodox approach to business. They think she's gone a little non compos mentis after being in the funeral business so long... What are these people talking about? The Wangsheng Funeral Parlor provides a legitimate and necessary service, which is the cornerstone of any successful enterprise. Work is just work — there are no good and bad jobs, or lucky and unlucky jobs, just jobs that need doing.<br>If I had one gripe, it would be that the director rarely comes to me for legal advice, hmph...",
+                "Title": "호두에 대해…",
+                "Content": "사람들은 「왕생당」 당주가 장례업에 종사하면서 이상한 버릇이 들었는지 좀 특이하다고 말하던데 그게 대체 무슨 말일까? 「왕생당」은 제대로 된 업계에 종사하는 비즈니스의 기본이 되는 곳이라구. 게다가 일에 귀천과 길흉이 어디 있어.<br>그나저나 그 당주는 일로 날 찾아온 적이 별로 없네, 흐음….",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Mr. Zhongli has so much in-depth knowledge on so many topics, he's like a walking library, you know what I mean? He's a total savant, though he never flaunts it. I could tell just by looking at him. People like him rarely shy away from taking on complex problems alone, so in my estimation he's certainly not a potential client.<br>And yet, somehow, I can't help but think I know him from somewhere, it's hard to describe the feeling... I asked my father about it, and he just said something to the effect of he didn't know either, though he seemed a little evasive. It was so strange... Anyway, makes me wonder if my father is hiding something from me. Hmph, alright then — if he won't tell me what's going on, I'll just have to find out for myself...",
+                "Title": "종려에 대해…",
+                "Content": "종려 선생님은 박학다식해서 그야말로 걸어 다니는 서재야. 그거 알아? 난 그가 범상치 않다는 걸 한눈에 알았어. 그런 사람들은 문제가 생겨도 나한테 도움을 청하지 않을 거야. 그러니 잠재 고객이 아닌 셈이지.<br>근데 왠지 모르게 계속 익숙한 느낌이 들어. 뭔진 모르겠지만, 아버지한테도 물어봤는데 우물쭈물하면서 모른다고 하시더라. 이상하단 말이지…? 아무래도 나한테 숨기는 게 있는 것 같아. 흥, 상관없어. 내가 직접 알아내면 되지~!?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "You must have heard of the Tianquan, Ningguang? She's the highest authority where the law is concerned, and often makes amendments to the legal codices. Every round of additions, retractions, and revisions generates mountains of material. Why, the latest edition of the legal codices contained three new laws, 121 revised legal annotations, and an array of new legal precedents. Archons know how long it's going to take me to commit them to memory...<br>Hmph... still, she's a businesswoman at heart, I'm not about to let her beat me when it comes to the law. Once I've finished memorizing these, I need to step up my productivity...",
+                "Title": "응광에 대해…",
+                "Content": "「천권성」 응광 씨 알지? 그녀는 율법을 주관하고 법전을 개정하기도 해. 개정되는 내용이 너무 많아서 지난번 새 법전엔 총 3조의 율법이 추가됐고, 121조의 주석이 수정됐어. 판례도 엄청나게 추가됐다니깐. 그걸 또 언제 다 외우냐구….<br>흥! 하지만 그녀는 상업계 출신이잖아. 법 쪽으론 질 수 없지. 이걸 다 외우고 나면 더 열심히 일할 거야….",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "The Yuheng doesn't deal with matters of the law, and thank goodness... Knowing Keqing's attitude toward work and ruthless efficiency, I'd end up losing a lot of work. Although... No, surely it wouldn't come to that. She's a stickler for doing things the right way — no doubt she'd offend people... but if she had someone like me as her legal assistant... No way! Why should an eminent legal expert such as myself be relegated to the role of assistant!? If she needs legal counsel, she can come and find me.",
+                "Title": "각청에 대해…",
+                "Content": "다행히 옥형성은 율법 분야에 간섭을 안 해. 안 그랬다면 각청 씨의 뛰어난 일 처리 때문에 내 업무를 다 뺏겼을지도 몰라. 아… 아니다, 그 정도까진 아닌가? 각청 씨는 성격이 워낙 강직해서 좀 밉상이니까, 내가 조수로 옆에서 돕는다면…. 아, 아니지, 이 법률 전문가가 왜 조수를 해야 돼? 상담할 일이 생기면 각청 씨가 직접 날 찾아와야지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula saved me once, and we've kept up correspondence ever since. She's very familiar with the Knights of Favonius' legislation, but has never been one to be bound by convention. She uses cunning logic to deal with problems flexibly... Perhaps the reason we get along so easily is that I'm a similar type myself. Still, I'll never acquire that carefree spirit of hers. We are in very different professions, after all.",
+                "Title": "유라에 대해…",
+                "Content": "유라는 날 구해준 적이 있어. 그때부터 서신을 주고받았지. 그녀는 항상 기사단의 규정을 잘 지키지만, 관례에 얽매이진 않아. 게다가 아주 기발한 논리로 융통성 있게 문제를 처리하지. 그런 점이 나랑 비슷해서 서로 더 편해진 것 같아. 근데 그녀의 시원시원한 성격은 못 따라잡겠어. 그건 우리가 직업이 달라서겠지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "Yelan is an employee of the Ministry of Civil Affairs — she once helped me crack a tough accounting fraud case. I treated her to dinner afterward. The only thing is... I feel like she's able to read my mind at any given moment when talking to her... Yes, in the future, I need to make absolutely sure I don't get on the wrong side of her.",
+                "Title": "야란에 대해…",
+                "Content": "야란 씨는 총무부 직원이야. 전에 장부 조작 사건 해결하는 걸 도와준 적이 있어서 식사 한 끼 대접했지. 다만… 야란 씨와 얘기하다 보면 내 속마음을 꿰뚫어 보는 듯한 느낌이 들어…. 음, 되도록 같은 편에 서는 게 좋겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "Shinobu? I remember her, she's the Inazuman girl that came to Liyue as an exchange student to specialize in law. When she was doing her coursework, she used to meet with me to discuss some cases, and after we were done, she'd always bow and thank me, which would always make me a little embarrassed. I always felt like she was going to make an excellent lawyer in the future. Thinking about it, Inazuma went into lockdown right around the time she would have graduated. I wonder how she's been doing since she went back...",
+                "Title": "쿠키 시노부에 대해…",
+                "Content": "시노부? 기억나. 법을 공부하러 리월까지 유학 왔던 이나즈마 사람이잖아. 실습 과제 때문에 나랑 사건에 대해 논의한 적이 있는데, 끝날 때마다 고맙다면서 허리 굽혀 인사해서 좀 민망할 지경이었지…. 그때부터 시노부가 꼭 훌륭한 법률 전문가가 될 거라는 생각이 들었어. 그러고 보니, 이나즈마의 쇄국이 시작된 시기가 딱 시노부가 졸업했을 때쯤이네. 돌아가서 잘 지내고 있으려나…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yanfei: I",
-                "Content": "A client? Very pleased to meet you, here's my card. I'm afraid I can't leave my desk today, if it's a dispute we're dealing with then please bring the relevant parties here to see me. Let me just give you a breakdown of my fees — one moment...<br>Huh? You came just to chat? Uh... no fee necessary then. So just to clarify... you came to chat as friends with a legal expert that you've never met before... care to explain?",
+                "Title": "연비에 대해 알기 · 첫 번째",
+                "Content": "손님? 만나서 반가워. 이건 내 명함이야. 오늘은 외근이 어려우니, 문제가 있다면 양쪽 사람들을 다 데리고 와줘. 상담 비용 기준표는 여기 있어. 잠시만 기다려줘….<br>뭐? 그냥 수다나 떨러 왔다고? 음… 그럼 따로 돈은 안 받을게. 친하지도 않은 법률 전문가랑 「수다」가 떨고 싶다니, 진짜 특이한 사람이네",
                 "Tips": []
             },
             {
-                "Title": "More About Yanfei: II",
-                "Content": "These antlers? Oh... well my father is an adeptus, so I have adeptus blood myself. Still, I was born during peacetime here in Liyue — I never signed a contract with Rex Lapis. Naturally, I don't have to concern myself with adeptal affairs — I'm free to focus on the life I want to live. Works for me! Hee-hee.",
+                "Title": "연비에 대해 알기 · 두 번째",
+                "Content": "머리에 있는 사슴뿔? 아, 이거? 우리 아버지가 선인이시거든. 선인의 피가 섞인 셈이지. 하지만 난 리월이 안정된 후에 태어나서 제군과 계약을 맺지 않았어. 그러니까 난 선인의 책임을 이행할 필요 없이 내가 살고 싶은 대로 살면 되는 거지. 꽤 만족스러워, 헤헤헤",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yanfei: III",
-                "Content": "Contracts of that magnitude — lifelong commitments... I've only ever signed one with my father. Uh... it's about living happily, I suppose. That's the kind of person he is. I'm proud of him for that. If he'd wanted me to sign a different contract, say... one about working myself into the ground, or stepping on others to achieve success... I would've ran away by now!",
+                "Title": "연비에 대해 알기 · 세 번째",
+                "Content": "일생을 지켜야 하는 계약이라… 아버지와 맺은 적은 있어. 음… 「즐겁게 살아야 한다」, 뭐 이런 거 있잖아. 우리 아버지가 좀 그런 분이야. 난 아버지가 이렇게 깨어있는 분인 게 자랑스러워. 「젊을 때 고생은 사서도 한다. 어딜 가든 으뜸이 돼야 한다」 이런 계약을 맺으라고 하셨다면 난 분명 도망쳐버렸을걸?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yanfei: IV",
-                "Content": "Sometimes, the commercial disputes I handle don't end very pleasantly. The other party might win compensation way in excess of the damages, or pay damages far exceeding the costs... Such is the price of violating a contract. Some people say I'm pretty terrifying, others try to avoid me altogether, but I don't need to explain myself to anyone. Since the very beginning, the welfare of Liyue has been my primary concern!<br>Think about it — the origin of disputes can be traced back to the violation of contracts. People are a lot less likely to violate contracts when they see the fallout. Making sure that people realize the importance of contracts is a crucial part of my work!",
+                "Title": "연비에 대해 알기 · 네 번째",
+                "Content": "내가 담당하는 상업 분쟁이 좋지 않게 끝날 때도 있어. 상대방이 수배의 배상을 한다든가 더 많은 대가를 치르게 되지만… 이건 모두 그 사람들이 「계약」을 어긴 대가야. 내가 무서운 사람이란 소문이 돌아서 날 피해 다니는 사람도 있어. 아무한테도 얘기한 적 없지만, 난 리월항 전체를 위해서 한 일이라구!<br>분쟁은 계약을 위반했기 때문에 시작되잖아? 하지만 그에 따른 결과를 보고도 계약을 함부로 어길 수 있을까? 사람들한테 「계약」의 중요성을 인지시키는 것도 내 중요한 업무 중에 하나야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Yanfei: V",
-                "Content": "Most of the time, I feel that I have a happy and laid back existence. I have a successful career, clothes on my back, and the freedom to go wherever I please. I've also got quite a way with words — nobody can beat me in a debate. And yet, there is no law or standard that can define a happy life.<br>For me... interesting people and engaging affairs, knowing where to go and which path to choose... these are all enough to bring me happiness. And on that note, you too are a source of happiness for me.<br>In any case, whatever the life you live, the most important thing is to respect and understand the law. After all, as soon as you stray from the law, the world begins to fall to ruin.",
+                "Title": "연비에 대해 알기 · 다섯 번째",
+                "Content": "난 내가 꽤 소탈하고 여유롭게 살고 있다고 생각해. 봐, 경력도 어느 정도 쌓았고 금전적으로도 부족하지 않아. 이곳저곳 다니며 경험을 쌓는 것도 문제없고, 말발로 날 당해 낼 사람도 몇 없지. 하지만 「즐거운 삶」이란 걸 정의할 수 있는 법이나 규정은 없어.<br>난 말이야, 재밌는 사건과 사람을 만나고 앞으로 어느 길로 가야 할지만 알면 충분히 즐겁게 사는 거라고 생각해. 너도 그중 하나고.<br>아! 근데 어떻게 살든 제일 중요한 건 법을 잘 알고 잘 지키는 거야. 법이 없으면 세상이 망할 테니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Yanfei's Hobbies",
-                "Content": "My hobbies are reading and appraisal. Reading begets knowledge, appraisal improves judgment. As such, I read everything and appraise anything. If you don't believe me, bring something over sometime. If there's a market for it, my estimate won't be far off. Take this stone for example... must be... 600 Mora.",
+                "Title": "연비의 취미…",
+                "Content": "내 취미는 독서와 감정이야. 독서는 지식을 키우고, 감정은 안목을 기르지. 그래서 난 모든 책을 읽고 모든 가격을 평가해. 못 믿겠으면 아무거나 하나 줘봐. 시중에서 팔고 있는 물건이면 거의 비슷하게 맞출 수 있어. 음~ 이 돌로 말할 것 같으면, 틀림없어! 600모라야",
                 "Tips": []
             },
             {
-                "Title": "Yanfei's Troubles",
-                "Content": "My friends from the Communications Office often get me to go fishing with them. They say it's to exchange angling tips, but deep down everyone's keen to show off. I've gotten the better of everyone a hundred different ways, but they continue to scrutinize my business... After so much success, it's gotten a little embarrassing... So every time, I end up taking advantage of my ingenious acting skills to make myself seem humble, you know? What's with the face — are you doubting me?",
+                "Title": "연비의 고민…",
+                "Content": "화기청 친구들이 항상 실력 겨루기랍시고 낚시 가자고 하는데, 사실은 자랑하고 싶어서 그런 거지. 나한텐 백전백승을 거둘 100가지 방법이 있긴 하지만, 그들은 내 장기적인 사업 파트너이기도 해서 계속 이기기만 하면 좀 그렇잖아. 그래서 난 매번 엄청난 연기 실력으로 꼴찌를 해줘…. 잠깐, 뭐야 그 표정은? 날 의심하는 거야?!",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Oh! On that note, let me recommend my one true love. Tofu — tofu all the way! Light in flavor, tender in texture, not to mention smooth and nourishing. It goes well with all manner of soups and dishes, and more importantly — it's available throughout the seasons! Beauty over complexity... tofu dishes are my kind of flavor.",
+                "Title": "좋아하는 음식…",
+                "Content": "오! 이런 주제라면 내가 애정하는 걸 제대로 추천해줘야 제맛이지. 두부, 무조건 두부라고! 두부는 담백한 식자재야. 식감이 연하고 영양가가 넘쳐서 어느 국물에나 잘 어울리지. 중요한 건 일 년 내내 먹을 수 있다는 거야! 최고는 아니지만 완벽해. 두부 요리가 딱 내가 원하는 그런 맛이야",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I don't like cold dishes... maybe it's because I rarely eat them. When I would get home late, my father used to keep a lantern lit for me. He'd hear me coming and ask me if I was hungry. In his words: \"The best dishes are served hot.\"",
+                "Title": "싫어하는 음식…",
+                "Content": "차가운 음식은 싫어. 그런 걸 많이 안 먹어봐서 그런가? 예전에 귀가가 늦어질 때면 아버지는 항상 불을 켜두셨어. 그리고 내가 들어오는 소리에 배는 안 고프냐고 물으셨지. 「밥은 뜨거운 게 최고」라면서",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Tastes pretty great! Seems like you did your homework when it comes to the unwritten Law of Tofu.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "맛이 괜찮네. 너도 「두부의 율법」을 잘 아는구나?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "There's a saying in Liyue: \"Food is life.\" I gotta admit, the supporting evidence is pretty compelling.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "리월 속담에 「식량은 민생의 근간」이란 말이 틀린 게 없다니까",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "...I got it! I'll put it back on the fire for a bit, that'll do the trick.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "…그래! 그냥 내가 좀 더 데워서 먹을게",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Here, this is for you. I've collated legislation from all the nations — you're planning to go traveling, right? It will serve you well to familiarize yourself with the law of the different lands.<br>Don't study too hard mind you, or else... I won't be of any use to you.",
+                "Title": "생일…",
+                "Content": "생일 축하해~ 이 상자 받아. 안엔 내가 널 위해 준비한 각국의 법률 자료가 있어. 넌 여행을 많이 하잖아? 다른 나라 법을 미리 알고 가면 분명 도움이 될 거야.<br>그렇다고 공부를 너무 많이 하면 안 돼. 그럼… 내가 도와줄 수가 없잖아~",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "\"Do not seek to emulate the past, for there is no law that can suffice for all time\"... This is a lesson I must always bear in mind.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "「옛것을 익히려 하지 말고, 정해진 규칙을 본받지 말라」, 이건 내가 반드시 기억해야 할 교훈이야",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Only by adhering to the law can the people solve life's myriad of problems.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "사람은 마땅히 지켜야 할 「율」을 따라야만 모든 문제를 해결할 「법」을 얻을 수 있어",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Studying the law allows one to have grounded conversations, whilst learning martial arts allows one to prevail against groundless violence. Hey, wait a minute... does this count as martial arts...?",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "법률을 배우는 건 남들과 논리정연하게 이야기하기 위함이고, 무예를 익히는 건 논리가 통하지 않는 상황에 대처하기 위해서야. 음, 잠깐…! 나도 무예를 익힌 셈인가?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Well, I guess I've mastered both the pen and the sword! I've been lucky to have you with me through to the end of my training. Compensation? Uhh... a twenty-four-hour specialist personal advisor? Sounds good... But no haggling!",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "나도 이젠 「문무」를 다 갖췄다고 할 수 있겠지! 네가 그동안 같이 수행해준 덕분이야. 보수는… 부르면 언제든 오는 네 전속 개인 고문? 어때, 괜찮지? 야… 흥정은 사절이야!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Boom boom!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "펑펑——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Incinerate!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "불타올라라!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Motion to compel!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "물러서!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Time for your arraignment!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "율화!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Wrath of the Flame!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "화염을 삼키는 벌!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Inadmissible evidence!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "단서철계!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Ooh, we can definitely write this off as \"incidental gains.\"",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "「뜻밖의 횡재」를 만난 건가?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Remarkable condition!",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "상태가 탁월하네!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Huh, let's appraise the value on this...",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "음, 가격 감정을 해볼까",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Objection!",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "실수를 수습해야 돼!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Keep within the law...",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "반칙이야…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "But my defense was watertight...",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "뭐? 오류가 있다고?",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Hey, leave it to me!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "그냥 나한테 맡겨!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "The verdict is... emergency measures!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "내 판단은… 「긴급 피난」!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "It's a... hung jury...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "판단을… 잘못했나…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "The law... has loopholes...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "법에… 아직 빈틈이 많아…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I... object...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "인정할 수… 없어…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh...",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "귀찮게 됐네…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Next time, be sure to make a proper appointment.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "이번엔 예약한 걸로 쳐줄게",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I charge a higher rate to meet outside the office.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "외근 비용은 별도야",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Ready for trial.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "얼마든지 덤벼!",
                 "Tips": []
             }
         ]
@@ -449,8 +449,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Golden Rule",
-                "Desc": "Yanfei's outfit. The dress that the legal adviser Yanfei wears when she heads out to visit clients.",
+                "Name": "소중한 법률",
+                "Desc": "연비의 코스튬. 법률 자문가 연비가 외근 나갈 때 입는 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -458,17 +458,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108244,
             "JD": 108178,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Yanfei's specialty is Crab Roe Tofu done to an incredible degree of regularity. Its dimensions and flavor are all faithfully rendered according to the \"Crab Roe Tofu Laws\" in the recipe, with not a single letter omitted.",
+            "Name": "<b>「나름의 규칙」</b>",
+            "Eff": "선택한 캐릭터를 부활시키며 HP 최대치의 15%를 회복하고 추가로 HP를 550pt 회복한다",
+            "Desc": "연비의 특제 요리. 특이하게 가공한 꽃게알 두부로 양과 맛 모두 엄격히 「꽃게알 두부 율법」 레시피에 따라 만들어 한 치의 오차도 없다",
             "Recipe": {
                 "100074": 1,
                 "100088": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Justice, signed in scarlet.",
+            "Name": "<b>연비·공정</b>",
+            "Desc": "명함 스킨.<br>주칠을 한 낙인은 공정을 의미한다",
             "Pic": "UI_NameCardPic_Feiyan_P"
         }
     }

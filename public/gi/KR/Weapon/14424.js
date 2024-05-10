@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "대기 상태가 5초를 초과하면, HP 최대치가 <color style='color:#99FFFFFF'>32%</color> / <color style='color:#99FFFFFF'>40%</color> / <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>56%</color> / <color style='color:#99FFFFFF'>64%</color> , 원소 마스터리가 <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color> pt 증가한다. 장착 캐릭터가 필드에 등장해 10초 동안 머물면, 해당 효과는 사라진다"
                 ]
             }
         }

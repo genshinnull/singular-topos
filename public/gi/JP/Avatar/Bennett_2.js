@@ -4,462 +4,462 @@ var _AvatarFetterConfig_ = {
     "32": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Benny's Adventure Team is an exception to the norm in the Adventurers' Guild, Mondstadt Branch.<br>Initially, the team mechanism requiring at least 3 or 4 regulars in each team was set up to promote mutual support and prevent accidents.<br>As for Benny's Adventure Team, however, its only regular member has been Bennett himself.<br>The lack of team members essentially has everything to do with Bennett's infamous bad luck.<br>However, being the passionate adventurer he is, Bennett never feels lonely.<br>Well, maybe once or twice, sometimes...",
+                "Title": "キャラクター詳細",
+                "Content": "「ベニー冒険団」は、冒険者協会モンド支部の一つの特例である。<br>「冒険団」というのは互いを支え合い、リスクの発生率を下げるために作られたシステムで、通常3から4名のメンバーがいる。<br>しかし、ベネットが団長を務める「ベニー冒険団」は、長い間団長一人だけの状態を維持している。<br>団員減少の最大原因といえば、それは団長ベネットの「不運体質」である。<br>しかし、冒険に対して常に情熱あふれるベネットは、団員がいないことを寂しいと思っていない——<br>いや、心の片隅で、たまに1、2回くらいは思うことはあったかもしれない。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The adventurer Jack was the first victim of Benny's Adventure Team.<br>Just a few feet away from the treasure, an extremely rare Geo Turbulence occurred, tearing the ground apart and opening a bottomless chasm right before everyone's eyes.<br>\"So close, yet so far... like love.\"<br>Jack only suffered minor injuries, but he was never the same as an adventurer thereafter. The event seemed to have left him with a broken heart.<br>Another member, Royce, heard someone shout \"Heyo!\" before losing consciousness in a huge explosion. The culprit, Klee, was sent to the confinement room for seven days for mistaking the cave the adventurers were still exploring in for a giant rabbit hole and blowing it up.<br>Heckler suffered from a severe bout of diarrhea for a week after joining the team. Although it turned out to be food poisoning, he insisted it was because of Bennett's bad luck.<br>\"They'll be back! They're just... on leave. Please don't invalidate my team's registration with the Guild...\"<br>Seeing Bennett beg and plead before her eyes, Katheryne sighed and decided to spare him the truth that his \"teammates\" had long jumped ship.",
+                "Title": "キャラクターストーリー1",
+                "Content": "冒険者ジャックは、かつての「ベニー冒険団」の最初の被害者である。<br>あの日、宝物まであと数歩という距離で、彼らは百年に一度発生するかどうかの岩元素乱流に巻き込まれ…一行と宝箱は深い溝で隔たれた。<br>「近いのに遠い…恋みたいだ。」<br>ジャックはそのアクシデントでかすり傷しか受けてなかったが、このことはまるで失恋のように、彼の冒険人生に大きな打撃を与えた。<br>団員ロイスは、秘境探索中「よいしょっ」という声を聞いた直後、盛大に響き渡る音の中で意識を失った。<br>その後、犯人のクレーは7日間も反省室に閉じ込められた。爆弾を投げた理由は、冒険者たちが探索している秘境を大きいウサギの巣だと思ったかららしい。<br>ヘッケラーは、「ベニー冒険団」に加入してから1週間も腹を下した。食中毒だと医者に言われたが、本人はかたくなに団長の不運体質のせいにしたという。<br>「あいつらはすぐに戻ってくるって…だから、ベニー冒険団の登録を削除しないでくれ…」<br>ベネットの頼みに対してキャサリンはため息をつき、団員たちはとうに辞めたという事実を告げないことにした。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "There was once a predicament of incomparable despair.<br>A predicament that had all but swallowed an old adventurer.<br>The scorching flames scalded his skin, the deafening thunder almost ruptured his eardrums, and the hollering winds threatened to rip his soul from him.<br>At the end of his hellish journey, what awaited him was... a baby.<br>The old adventurer thought he was the first living thing to pass through this arduous ordeal. But how could he explain that which lay before him?<br>In that moment, it hit him, and he believed it to be true.<br>\"This baby must be... a child abandoned by the world itself.\"<br>Though there were no mighty artifacts, jewelry, or gold, the old man's face did not seem disappointed in the slightest, for he regarded this baby, whose life hung by a mere thread, to be his treasure.<br>\"This child is what I was meant to find on this journey,\" he thought as he took the baby into his arms.<br>Even if what he was about to do opposed the will of the world itself, he was unafraid.",
+                "Title": "キャラクターストーリー2",
+                "Content": "かつて、攻略不可能とされる秘境があった。<br>ある年寄りの冒険者がこの秘境へ足を踏み入れた。<br>烈火に皮膚を焼かれ、雷鳴に鼓膜を刺され、狂風に魂が引き裂かれそうだった。<br>この地獄のような旅の終点で彼を待っていたのは、なんと赤子だった。<br>自分こそがこの「絶境」に足を踏み入れた最初の生き物だと、冒険者は思っていた。だからこそ、目の前の光景を理解できなかった。<br>「この赤ん坊は…世界に捨てられた子なのだろうな」<br>ふと彼の頭に浮かんだ考え、それが真実なのだと彼は信じた。<br>伝説の武器や数えきれない程の黄金は手に入れられなかったが、老人の顔に落胆の表情が浮かぶことはなかった。彼にとって、目の前で必死に生きようとする赤子こそが「宝物」であったからだ。<br>「この冒険にはきっと意味があるのだろう」そう思いながら、老人は赤子を抱きしめた。<br>たとえそれが世界の意思に背くことだったとしても。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The old adventurer died from severe injuries before being able to tell this story, leaving only the child he had saved.<br>On his deathbed, he only managed four final words: \"will,\" \"adventure,\" and \"final treasure.\"<br>Several single, childless, old adventurers in the Adventurers' Guild in Mondstadt raised the child as their own and named him Bennett.<br>Being raised by the Guild, Bennett referred to everyone as \"Dad.\"<br>\"Dad, your dentures fell into the bowl!\" \"Dad, you should stop wearing that old leather armor. Where are the undergarments I bought you?\" \"Dad, it's raining, better keep your distance from me so you don't get struck by lightning!\"<br>Taking care of all his aging dads who have no family has taken up most of his time outside of adventuring.<br>\"The dads certainly have found a treasure, haha!\"<br>Cyrus, the current Guild Master, laughed, giving Bennett a pat on the back.<br>Though he is unlucky himself, he can at least try to bring luck to those he cares about. At least, that's how Bennett feels.<br>Bennett the Unlucky still strives to find his own lucky treasure through his series of unfortunate events.",
+                "Title": "キャラクターストーリー3",
+                "Content": "老人はあの冒険を誰かに話す前に、「絶境」から救った子供を残して、この世を去った。<br>彼は亡くなる直前、「意志」「冒険」「終点の宝物」という言葉を残した。<br>冒険者協会モンド支部には、まだ妻子のいないベテラン冒険者が数人いた。彼らはその子供をベネットと呼び、我が子のように育てた。幼い頃から物わかりのいいベネットも、彼らを「オヤジ」と呼んでいる。<br>「オヤジ、入れ歯が茶碗に入ってたよ」「オヤジ、なんでまだそれ着てるんだよ？オレが買ったシャツは？」「雨の日はオレから離れたほうがいいぞ、オヤジ。雷が落ちてくるからな！」<br>今となっては、ベネットは冒険以外の時間を全て「オヤジたち」の世話に使っている。<br>「あいつらいい宝を拾ったな、ハハッ。」モンド支部長のサイリュスは笑いながら、ベネットの背中を叩いた。<br>自分は不運だけど、少なくとも愛する人たちに幸運をもたらすために頑張ろう——ベネットはそう思っている。<br>不運の冒険者ベネットは今日も「幸運」を象徴する宝物を探している。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Oz the Raven, Fischl's familiar, said Bennett is \"the most tenacious young man in the world.\"<br>Indeed, Bennett's share of bad luck throughout his life can be seen from his scars, old and new.<br>Attacked by monsters, buried in collapsed ruins, falling from cliffs... A wealth of \"unfortunate events\" has taught Bennett how to deal with more of them in the future.<br>Barbara, the Deaconess at the Church of Favonius, was once surprised by how skilled Bennett is at treating dislocated joints.<br>Another gift from his ordeals is his jaw-dropping talent for combat.<br>\"Look at his moves... Doesn't that hurt?\" Grand Master Varka of the Knights was extremely intrigued after seeing Bennett in combat.<br>It's not that Bennett doesn't feel pain — he has simply gotten used to it. He adapted to the pain as others would to pungent smells or blinding light.<br>Therefore, the way Bennett dives into battles head-on without reservation has become a signature of his.",
+                "Title": "キャラクターストーリー4",
+                "Content": "フィッシュルの眷属、鴉のオズはベネットのことを「世界で一番頑強な少年」と呼ぶ。<br>ベネットの体にある傷跡を見れば、彼が今までどれほどの不運を経験してきたかわかる。<br>怪物の襲撃、遺跡の崩壊、崖からの転落…どんな状況に遭遇しても、「不運経験」が十分にあるベネットはいつもすぐ対応策を思いつく。<br>大聖堂の祈祷牧師バーバラも、脱臼の応急処置に慣れているベネットには驚いたものだ。<br>不運がもたらしたもう一つの贈り物は「病的」な戦闘方法だった。<br>「あの子の動き…痛みを感じていないのか？」ベネットの戦い方を見た騎士団の大団長ファルカはそう思った。<br>痛みを感じないわけではないが、体はとうに痛みに慣れて、日常の一部となっている。<br>激しい痛みはベネットにとって、鼻にツンとくる匂いや眩しい光みたいなものだ。<br>だからこそ、人体の極限を超えた戦い方と何をも恐れない攻撃の動きは、冒険者ベネットのトレードマークになったのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "What does death mean, exactly? Always walking the thin line between life and death, Bennett can't help but wonder.<br>Bennett knows that the old adventurer who saved him has left many praiseworthy stories and legends after his death.<br>He knows that adventurers will not have weeping at their funerals, only toasts made in their names by old comrades.<br>He knows, to the adventurers of Mondstadt, a \"good death\" comes at the end of a life given to the pursuit of treasure and the secrets of the world. Once over, their souls are brought back to their homeland by Barbatos.<br>He once feared death.<br>However, after pondering on this matter some more, he now feels death may be something fortunate for an adventurer...<br>Not that fortune has anything to do with him.<br>\"Onto the next treasure!\" And with that, Bennett puts this thinking business behind him.",
+                "Title": "キャラクターストーリー5",
+                "Content": "死ぬって一体何なんだろう？いつも死の瀬戸際にいるベネットは、考えずにはいられなかった。<br>自分を「拾った」冒険者の「オヤジ」が死んだ後でも、その冒険伝説が語り継がれていることをベネットは知っている。<br>妻子のいない冒険者の葬式には涙がなく、旧友たちの乾杯する音だけが響くことをベネットは知っている。<br>モンドの冒険者にとって最高の終わり方は、宝物や大地の秘密を追い求めた道の先でその身を捧げ、風神の手で魂を故郷へ連れていってもらう事だとベネットは知っている。<br>かつての彼は死を恐れていた。<br>しかし何度も考えた後、冒険者にとって死はむしろ幸運なことかもしれないとベネットは思うようになった。<br>——まあ、幸運はオレとは関係ないけどな。<br>「行こう！宝物を探しに！」そしてベネットは、ネガティブな考えをやめた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Adhesive Bandage",
-                "Content": "Whenever he suffers severe injuries such as fractures or excessive loss of blood, Bennett will go to the Cathedral to seek treatment from Deaconess Barbara.<br>\"Sorry, it's me again...\" Bennett will say, scratching the back of his head.<br>Barbara, however, will just shake her head, and with a \"let's deal with those scratches as well,\" she will toss him some adhesive bandages.<br>Such displays of concern may be inadvertent, but they have a special place in Bennett's heart. He sticks those bandages on his wounds with the care of one pinning a medal to their chest, before thanking her wholeheartedly.<br>Bennett keeps many such bandages in his utility pouch when he goes on adventures. Ones he gets from his dads, from Barbara, from Katheryne... and from adventurers he sometimes meets by chance after getting injured.<br>These tiny tokens of goodwill form a tangible collection of fair fortune unique to Bennett.<br>\"Well, since everyone's by my side, I guess I'm not that unlucky after all.\"",
+                "Title": "絆創膏",
+                "Content": "骨折や出血が多い怪我をした時、ベネットは大聖堂に行って、牧師のバーバラに治療してもらう。<br>「またオレだ…わりぃな」と言いながら頭を掻くベネット。<br>バーバラはただ首を横に振り、「擦り傷も手当してね」と、絆創膏を渡した。<br>このさりげない優しさは、ベネットにとってまるで宝物のようだった。彼は勲章をつけるように絆創膏を傷口につけ、バーバラに情熱的な感謝を述べた。<br>ベネットが冒険する時は、いつもポケットにたくさんの絆創膏を入れている。オヤジさんたちの、バーバラさんの、キャサリンさんの…または怪我した後に出会った冒険者たちからもらったもの。<br>小さな気遣いを集めて、ベネットだけの触れられる幸運に変わる。<br>「少なくともオレにはみんながいるから、不運も大したことないみたいだな」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Bennett's passion for adventure is unstoppable.<br>He wants to constantly explore, challenge, sweat it out, and eventually grow old on the adventurer's path.<br>But there was once when he met with a true crisis.<br>Just as that old adventurer had so long ago, Bennett was in a predicament that would cause any other person to despair.<br>\"Losing this much blood... Not good.\"<br>But Bennett did not stop. \"There's no reason to turn back,\" he thought.<br>Somehow, he just knew that all the agonizing misfortune he had suffered up till this point was for the sake of overcoming this precarious position.<br>But at the end of his hellish journey, what he found at the end was — nothing at all.<br>\"Ha, returning empty-handed is... part of an adventure. I... don't mind...\"<br>At last, his tightly-wound emotions came loose, allowing his many injuries to rob him of his consciousness, and he collapsed.<br>When he reawakened, he found that his wounds had been cauterized by a mysterious flame, stopping both the bleeding and the pain.<br>A jewel pulsed warmly in the palm of his hand, its rhythm in time with the heartbeat in his chest — the beating heart of an adventurer.<br>This was not the mercy of the world, or that fate took pity on him. Rather, this was his \"final reward,\" one befitting a person with Bennett's burning passion.",
+                "Title": "神の目",
+                "Content": "ベネットの冒険への熱意を止められるものはない。<br>彼は「オヤジ」たちのように情熱を持って探索し続け、挑戦し続け、冒険に人生の全てを捧げる。<br>だが、今回のベネットは本当の危機に直面した。<br>オヤジたちが若い頃にあったような絶体絶命の危機。<br>「この出血量は…ヤバいぞ」<br>でもベネットは足を止めなかった。「このまま帰るわけにはいかない」彼はこう思った。<br>何故か分からないが、ベネットは過去に経験した全ての不幸が、この瞬間を突破するための試練だと思えた。<br>だが、地獄のような旅の終点で待っていたのは——何もなかった。<br>「収穫なしも冒険…の一部だからさ、き…気にすんな…」<br>強張った緊張感が弛緩した途端に、傷だらけのベネットは倒れた。<br>目を覚ました時、なぜか傷口が不思議の炎に焼かれた気がした。出血が止まり、痛みも感じなかった。<br>一枚の温かい宝珠が彼の手のひらで、冒険者の心拍に合わせて脈打っていた。<br>それは世界の慈悲や運命の憐憫ではなく、彼の炎のような意志に相応しい「終点の宝物」だった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "This is your team? Cool... I like the vibe. I'm Bennett, leader of Benny's Adventure Team. Any chance we can team up? Please?",
+                "Title": "初めまして…",
+                "Content": "これがお前の冒険団？いいな…賑やかで、人のぬくもりがある。あっ、オレは「ベニー冒険団」の団長、ベネットだ！オレを仲間に入れてくれないか？頼む！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Treasures",
-                "Content": "Let's go find some treasure!",
+                "Title": "世間話 · お宝",
+                "Content": "周りを探索してみないか？もしかしたらお宝が隠れてるかもしれないぞ！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Adventures",
-                "Content": "No one's joined me on an adventure in ages. C'mon, let's go!",
+                "Title": "世間話 · 冒険",
+                "Content": "他の人と一緒に冒険するのは久しぶりだ！行こうぜ！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Self-Deprecation",
-                "Content": "\"Good things come to those who don't wait around!\" That's what they say, anyway. Knowing my luck, the opposite is probably true for me...",
+                "Title": "世間話 · からかい",
+                "Content": "待ってるだけじゃダメって言うだろ。まあ、運に恵まれないオレはどこに行っても同じだけどな…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "It always rains when I go on an adventure.",
+                "Title": "雨の日…",
+                "Content": "オレが冒険に出かける時は、大体こういう天気なんだよな。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Don't stand too close to me, or you might get hit by lightning too.",
+                "Title": "雷の日…",
+                "Content": "あんまオレに近づかないほうがいい、雷が落ちてくるぞ。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Weather's not bad today... Oh crud, I jinxed it! Now it's bound to rain.",
+                "Title": "晴れの日…",
+                "Content": "今日は天気いいな…あっ、まずい、こう言ったら大体雨が降るんだよな。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Careful! In this kind of wind, it's easy to get hit in the head by flying rocks.",
+                "Title": "暴風の日…",
+                "Content": "風で飛んできた石に頭をぶつけないよう気をつけろよ！",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! Where's the adventure at today?",
+                "Title": "おはよう…",
+                "Content": "おはよう！今日はどこで冒険するんだ？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I brought a sandwich. You want some? I'll give you hal- *choking* *spluttering* ...Phew. Sorry, nearly choked to death there!",
+                "Title": "こんにちは…",
+                "Content": "サンドイッチを持ってきたが、食べるか？はんぶんこして…うん、うまい…っ！ゲホゲホッ…悪い、喉に詰まった。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Hey, wanna go talk to my dads for a bit? They tell the best adventure stories!",
+                "Title": "こんばんは…",
+                "Content": "一緒にオヤジたちの話を聞きに行かないか？ベテラン冒険者たちの話は面白いぞ！",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "You're headed off? Cool. It was awesome adventuring with you. We should totally do it again!",
+                "Title": "おやすみ…",
+                "Content": "もう行くのか？お前と一緒に冒険できて楽しかったよ！また次も呼んでくれよ！",
                 "Tips": []
             },
             {
-                "Title": "About Bennett: Adventure Team",
-                "Content": "I'm the leader of Benny's Adventure Team — a rising star in the Mondstadt Adventurers' Guild! ...Where are the others? Ah, haha, they're all on leave right now.",
+                "Title": "ベネット自身について · 冒険団",
+                "Content": "オレが「ベニー冒険団」の団長で、モンドの冒険者協会を復興する希望の星だ…何？他のメンバーを見たことがない？あ、ああ…最近休んでるんだよ、あははっ。",
                 "Tips": []
             },
             {
-                "Title": "About Bennett: Bad Luck",
-                "Content": "Eh, it's not as bad as you've heard! Everyone falls into a trapper's pit or gets hit on the head by a falling tree now and then, right?",
+                "Title": "ベネット自身について · 不運",
+                "Content": "オレの噂話なんて大したことないよ。歩いていたら狩人たちの掘った穴に落ちたり、突然倒れてきた木に押し潰されたりしただけだ、こんなの普通だろ？",
                 "Tips": []
             },
             {
-                "Title": "About Us: Teammates",
-                "Content": "Hahaha, you wish! Benny's Adventure Team has had no vacancies in ages... I mean, you must be spoiled for choice, right? Why'd you wanna join the unluckiest adventurer alive, anyway?",
+                "Title": "パートナーについて…",
+                "Content": "ハハハッ、ダメだ、「ベニー冒険団」はとっくに満員だぞ…他にもいい人材がたくさんいるのに、疫病神のオレに声をかけなくてもいいだろ？",
                 "Tips": []
             },
             {
-                "Title": "About Us: Division of Labor",
-                "Content": "From now on, I'll distract the monsters and set off the traps while you grab the treasure. Sound good? ...You don't like it? Oh — don't worry about me getting injured! It's what I'm best at... And for you, it would be my pleasure!",
+                "Title": "役割について…",
+                "Content": "これからはオレが囮や罠解除の担当で、お前が宝物を持って帰る担当な。えっ、ダメなのか？大丈夫だ、オレは慣れっこだから怪我の心配はすんな！それに、お前のためなら、オレは喜んでやるぞ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Dangerous Places",
-                "Content": "I think I get why you teamed up with me now. It's 'cause we're the same, you and I — we both like that adrenaline rush you get from being in dangerous situations. That's what makes adventuring so addictive!",
+                "Title": "危険について…",
+                "Content": "なんでお前がオレを仲間にしたかわかったぞ。お前はオレと同じ、リスクに身を置く快感が好きなんだろ！冒険はリスクがあるからこそハマるよな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Getting recognized by the gods was the last thing I expected, seeing as how I'm so unlucky all the time. But if the gods haven't given up on me, I guess that means I shouldn't give up on me either.",
+                "Title": "「神の目」について…",
+                "Content": "オレみたいな疫病神でも神に認められるとはな。神がオレを諦めてないんだ、オレも自分を諦められるわけないだろ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Do you wanna come and see the view of Mondstadt from above some time? It's real pretty at night, when the city's all lit up and you can see the moon reflected on Cider Lake... Huh? From where? Haha, well, there was this one time when I got picked up by a tornado and ended up on this cliff way up high— Not interested? Oh, okay then, never mind.",
+                "Title": "シェアしたいこと…",
+                "Content": "機会があったらオレと一緒にモンドの夜景を見に行かないか？モンドの灯り、そしてシードル湖に映った月がすごく綺麗でさ…どこで見たかって？ハハッ、この前竜巻に巻き込まれて高いところまで飛ばされてさ…ん？行きたくない？お、おう、わかった…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I actually quite like cabbage. It's not much to look at, but you can't imagine a world without it. You can grow it anywhere, it goes with everything, and the flavor never gets in the way. I dunno, there's something... nice about being ordinary.",
+                "Title": "興味のあること…",
+                "Content": "キャベツが好きなんだ。平凡な食材に見えるけど、料理によく使われるだろ。いろんな場所で栽培できて、様々な食材と合うし、味の邪魔もしない。うん、平凡もいいもんだよな。",
                 "Tips": []
             },
             {
-                "Title": "About Barbara",
-                "Content": "She's the best singer and dancer out there! I always go to watch her in concert after an adventure goes south — it really lifts my mood, chanting along with all the other fans, cheering her on. It's really kinda magical! It's no wonder she's so popular... Boy, if I had even half her popularity as leader of my adventure team...",
+                "Title": "バーバラについて…",
+                "Content": "バーバラは歌とダンスが得意だぞ！冒険がうまくいかない時は彼女のステージを見て、観客たちと一緒に応援すると気分がよくなるんだ、不思議だろ！たぶんこれが彼女が人気ある理由だろうな…オレも団長として人気だったらいいのに。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "She's a cute kid... but I have to keep my distance. Whenever she plays with me, her bombs always end up going off... It's not so much me I'm worried about, it would just be awful if something happened to Klee. The Knights of Favonius would never forgive me, that's for sure.",
+                "Title": "クレーについて…",
+                "Content": "あの子は…かわいいけど、距離を置かないといけない。一緒に遊んでると、クレーの爆弾が急に爆発するんだ…オレは別にいいけど、クレーが怪我したら大変だ。騎士団を敵に回すことになる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Fischl",
-                "Content": "Oh yeah, the Prinzessin der Verurteilung from the world beyond! She's amazing. I keep asking her if we can go adventuring in her home world together, but each time I bring it up she sort of avoids the topic... She's probably just worried about my safety. Her home world sounds like a dangerous place, for sure.",
+                "Title": "フィッシュルについて…",
+                "Content": "彼女は異世界から来た「断罪の皇女」で、すごいんだぞ！何回も彼女の故郷に行って冒険したいと言ったが、その話になるといつも話題をそらすんだ…きっとすごく危険な場所だから、オレを心配してるんだと思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "I keep meaning to ask Master Jean for some help with the Mondstadt Adventurers' Guild, but I don't know how to go about it. The Guild doesn't have as many rules and regulations as the Knights of Favonius, the dads and I are pretty laid back about everything. Pretty sure that attitude wouldn't fly with Jean though... I guess I should read up on the Knights' etiquette or something?",
+                "Title": "ジンについて…",
+                "Content": "ジン団長に冒険者協会への支援を要請しようと思うんだが、どう話せばいいか分からないんだ…冒険者協会は騎士団みたいにたくさんのルールがないし、オレもオヤジたちもこんな感じだからな。こういう態度でジン団長と話すのはダメだよな…騎士団の敬礼でも覚えたほうがいいのかな？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "He's my role model! Talk about team leaders — he's the Grand Master! Leads the whole darn Knights of Favonius! How incredible do you have to be to do that!? Recently, though, I've been thinking that having a smaller Adventure Team isn't such a bad thing after all. I mean, if things got too busy in the team, I'd have no time to look after all my dads in the guild, would I? Yeah... Yeah, things are fine the way they are.",
+                "Title": "ファルカについて…",
+                "Content": "名実ともにある大団長はオレの憧れなんだ。西風騎士団を率いてるなんて、それだけですごい人だろ！でもよく考えると、冒険団が大きくなりすぎるのもよくないよな。冒険団が忙しくなると、オヤジたちの世話ができないからな。ハハッ、やっぱり今のままのほうがいいや。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Razor",
-                "Content": "Wolvendom guy! Looks a little on the feral side... doesn't talk much... but he's alright! We both love eating meat, so we got that in common. I sometimes cook some meat for him, and he teaches me how wolves communicate in return. Haha! You should join us next time!",
+                "Title": "レザーについて…",
+                "Content": "奔狼領の男の子か、一見怖そうに見えるし、口数も少ないけど…面白いやつだぞ！オレもあいつも肉が好きだからな、オレが肉料理を作って食べさせると、狼の言葉を教えてくれるんだ。ハハッ、今度お前も一緒にどうだ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Amber",
-                "Content": "Oh, I know who you mean. The girl who's always charging around all over the place. She's always off adventuring in the wild, just like me... But if you ever see her near a cooking pot, you'll soon find a cloud of thick black smoke blowing in your direction, followed by the smell of burnt steak... Huh, maybe she was born unlucky too?",
+                "Title": "アンバーについて…",
+                "Content": "ああ、思い出したぞ、あの女の子はいつも全力疾走って感じがするよな…よく街の外へ冒険にいってるらしいから、オレと一緒だな！でも…道中で鍋を見つけると、黒い煙とともに何か焦げたにおいがしてくるとか…うん、まさか彼女も運に恵まれないタイプか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle",
-                "Content": "Noelle's someone I've been watching for a while. She's really talented, and extremely hardworking. But somehow she's still a maid — the Knights of Favonius still haven't made her a knight. It's a shame, don't you think? Boy, if she switched to the Adventurers' Guild, she'd easily be one of the best there is.",
+                "Title": "ノエルについて…",
+                "Content": "彼女のことはオレも長いこと注目してきたよ。彼女は才能があって、努力を惜しまないけど、騎士団では正式な騎士ではなくメイドとして働いてるっていうんだから、もったいないと思わないか？はあ、冒険者協会に来てくれたら、すごい冒険者になるかもしれないのに。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Bennett: I",
-                "Content": "Oh... you wanna know about me? Haha, I'm just your average adventurer. 'Cept I'm more unlucky than average. Anyway, I'm nothing compared to you — you're the star of all those legendary tales. What do I got to show for myself?",
+                "Title": "ベネットを知る · 1",
+                "Content": "なにっ、オレのことを知りたい？ハハッ、オレは運に恵まれない普通の冒険者だよ。お前が経験してきたことと比べたら、全然話にならない。",
                 "Tips": []
             },
             {
-                "Title": "More About Bennett: II",
-                "Content": "\"The dads...\" That's how I refer to all the older adventurers in Mondstadt. Apparently, I was an orphan kid that they rescued from the most perilous situation ever. How cool is that? I have such terrible luck all the time, and yet I was rescued against the odds and survived all this time. It's a miracle if you ask me.",
+                "Title": "ベネットを知る · 2",
+                "Content": "「オヤジたち」…オレはモンドのベテラン冒険者たちをそう呼んでる。あいつらの話だと、オレが赤ん坊の頃、とても危険な場所に捨てられていたが、オヤジたちが拾ってくれたらしい。不思議だろ？オレは不運なのに、誰かに拾われて今まで生きてこれたなんて、まるで奇跡だよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Bennett: III",
-                "Content": "You've, uh, noticed then... Heh. Yeah, Benny's Adventure Team has been me on my own for a long time now. Reason is, I have such bad luck that even the most benign of adventures end up turning into the adventure from hell, and no one wants to come with me... Do you feel the same way?",
+                "Title": "ベネットを知る · 3",
+                "Content": "見抜かれたか…ハハッ、そうだ、「ベニー冒険団」はかなり前からオレひとりだよ。オレは疫病神だから、どんなに簡単で安全な冒険でも危険にさらされることになる。誰もそんな団長にはついていきたくないんだ…お前もそう思うだろ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Bennett: IV",
-                "Content": "I was born unlucky. That's just the way it is, and I've lived with it so long now that I'm just used to it. But you know what? Maybe it's a good thing. It means I know that whatever luck I do have left is gonna run out sooner rather than later... so I'd better make the most of my life while it lasts. You know, go on plenty of adventures, meet loads of people... I mean, if I didn't live like that, I may never have even met you! Can you imagine? Haha!",
+                "Title": "ベネットを知る · 4",
+                "Content": "オレの不運は生まれつきで、もう慣れっこだよ。考え方を変えてみると、「不運」もいいことだぞ。だって、いつかオレは不運のせいで死ぬかもしれない、だからオレは生きてるうちにいろんな場所を冒険したいし、いろんな人と知り合いたいと強く思うようになった——でないと、お前と知り合う機会もきっとなかっただろう、ハハッ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Bennett: V",
-                "Content": "Time flies! We've been a team for a while now, haven't we? Anyway, I have a dream I wanna tell you about. Once the Mondstadt Adventurers' Guild becomes the biggest branch in Teyvat, I wanna go adventuring all over the whole world! Benny's Adventure Team will be the greatest adventure team there ever was, because you and me are the greatest adventurers! ...\"Since when?\" Uh... I don't remember exactly when you signed onto Benny's Adventure Team. But whatever, it's just details, right?",
+                "Title": "ベネットを知る · 5",
+                "Content": "いつのまにか、長い時間お前と一緒にいるんだな。実はオレには夢があって、モンドの冒険者協会が七国でもっとも立派な協会になったら、オレはテイワット大陸を周遊したいんだ！「ベニー冒険団」は最強の冒険団になって、オレたちは偉大な冒険者になる！…いつのまに入団したことになったんだって？まあまあ、細かいことは気にするな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Bennett's Hobbies",
-                "Content": "I like all kinds of things, but most of all, I like adventures! One day, I'm gonna find the most valuable treasure in the whole world, and then my dads can have a better life... and the Mondstadt Adventurers' Guild will be back in business!",
+                "Title": "ベネットの趣味…",
+                "Content": "何でも好きだけど、一番はやっぱ冒険だな！いつか世界一のお宝を見つけたい、そしたらオヤジたちにいい暮らしをさせてやれるし、モンドの冒険者協会も賑わうだろ！",
                 "Tips": []
             },
             {
-                "Title": "Bennett's Troubles",
-                "Content": "Hmm... Well, if you really wanna know... When I have a bad day, I feel a bit glum. Like, it sucks when I come back empty-handed from an adventure, or when one of my dads' old injuries starts acting up. But... they're just small things, really. After a good night's sleep, I forget all about them. New day, new start! Haha!",
+                "Title": "ベネットの悩み…",
+                "Content": "あえて言うなら…特別ツイてない日は気持ちが沈むかな。たとえば冒険の収穫がなかったとか、オヤジの持病がまたひどくなったとか、でも寝たら忘れるから悩みというレベルでもないよな。新しい一日には新しい始まりがないと！",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Meat! Meat is the best sustenance there is. Chicken-Mushroom Skewers, Steaks, and Sweet Madames are all my specialties. You won't go hungry if you come adventuring with me, that's for sure!",
+                "Title": "好きな食べ物…",
+                "Content": "肉だ！肉は一番元気が出る食べ物だよな！キノコ焼き鳥、ステーキ、それと鳥肉のスイートフラワー漬け焼きがオレの得意料理だ。オレと一緒に冒険すれば、腹が空くことはないぞ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "You can't really afford to be picky as an adventurer. That said, I can't really handle spicy food. I find it hard to breathe after eating Jueyun Chilis, like the spice went right into my lungs. And there's no avoiding the diarrhea afterward... It's the devil's fruit, I say. Who knows where it came from?",
+                "Title": "嫌いな食べ物…",
+                "Content": "冒険者は好き嫌いしないというけど、辛い物はあまり得意じゃないんだ。たとえば絶雲の唐辛子とか…食べると息が荒くなって、呼吸まで辛くなった気がするし、絶対に腹を下すよな。こういう悪魔みたいなものは一体どうやって生まれたんだか。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Whoa, lucky me! Haha... Oh wait! Does that mean I just used all of my good luck for today...?",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "すっげー幸せ！ハハッ…あっ！まさかこれって、当分の運を使い果たしたってことなんじゃ…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Literally everything you cook ends up tasting amazing. Hehe, you're awesome!",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "何を作っても美味いなんて、さすがお前だな！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Oh no... my stomach hurts...",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "しまった…腹が、痛くなってきた…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Best of luck in the year ahead. Don't worry, bad luck isn't contagious! As long as I'm around, it'll be drawn to me and not you, so you're safe.",
+                "Title": "誕生日…",
+                "Content": "誕生日おめでとう！新たな一年が最高の幸運に恵まれますように！安心しろ、不運は伝染しないぞ。オレがいる限り、不運はお前のほうに行かないからな。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "I feel stronger in every sense! Just as unlucky as ever, though. Hehe.",
+                "Title": "突破した感想 · 起",
+                "Content": "全ての力が上がった気がする！運以外な、ハハッ。",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I'm catching up with you, Traveler! One step at a time.",
+                "Title": "突破した感想 · 承",
+                "Content": "これでまたお前に一歩近づけたな、まだまだ頑張るぞ！",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Wow, check out all this power! How can I repay you, though? Hmm... Oh yeah! I know this Domain where there's a priceless treasure hidden somewhere inside! Let's go hit it up!",
+                "Title": "突破した感想 · 転",
+                "Content": "これほど強い力を手に入れて、お前にはどう感謝したらいいんだか。そうだ、すごいお宝が隠されてる秘境を知ってるから、一緒に冒険に行かないか？",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thanks to your help, I should finally be able to keep everyone safe now. Hopefully, people's opinions of me will start to change. Once the unluckiest guy alive, with a million cuts and bruises to show it. Now, a dependable adventurer at long last! ...Heh, well, I—I can hope.",
+                "Title": "突破した感想 · 結",
+                "Content": "お前のおかげで、今のオレは他人を守る力を手に入れた。これでみんなはオレのことを見直してくれるはずだ——あの疫病神で傷だらけだったベネットが、頼もしい冒険者になったってな！…へへっ、早くそう言われたい。",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Hah!",
+                "Title": "元素スキル · 1",
+                "Content": "えい！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Let's light it up!",
+                "Title": "元素スキル · 2",
+                "Content": "燃えろ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Get outta here!",
+                "Title": "元素スキル · 3",
+                "Content": "天に召せ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Haah!",
+                "Title": "元素スキル · 4",
+                "Content": "ハーッ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Take cover!",
+                "Title": "元素スキル · 5",
+                "Content": "吹き飛べ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Outta the way!",
+                "Title": "元素スキル · 6",
+                "Content": "全員どけ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Everybody stand back!",
+                "Title": "元素爆発 · 1",
+                "Content": "みんなはオレが守る！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "I'm going in!",
+                "Title": "元素爆発 · 2",
+                "Content": "全力攻撃だ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Teamwork is dreamwork!",
+                "Title": "元素爆発 · 3",
+                "Content": "みんながそばにいてくれれば、傷なんて痛まない！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Adventure time!",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "冒険だ、冒険！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Off we go!",
+                "Title": "ダッシュ開始 · 2",
+                "Content": "よしっ、出発だ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Now that's what I call treasure!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "正真正銘のお宝だ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Even better than I imagined! It's my lucky day!",
+                "Title": "宝箱を開ける · 2",
+                "Content": "オレがこんな幸運に恵まれるなんて！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "*chuckle* It's a miracle!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "まるで奇跡だ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Shoot, I can't afford any more bandages...",
+                "Title": "HP低下 · 1",
+                "Content": "まずい…最近、包帯が値上がりしたっていうのに！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Don't worry. I got this.",
+                "Title": "HP低下 · 2",
+                "Content": "心配ない…まだやれる。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I always bounce back, just watch me...",
+                "Title": "HP低下 · 3",
+                "Content": "起死回生の一撃？オレの得意分野だから任せろ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "You're in over your head! Lemme try!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "強がるな、オレに任せろ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hey, pick on someone your own size!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "やるならオレを狙え！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Benny's Adventure Team... I have failed you...",
+                "Title": "戦闘不能 · 1",
+                "Content": "オレは不出来な団長だな…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "This is just my luck...",
+                "Title": "戦闘不能 · 2",
+                "Content": "想定内の…不運だ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Couldn't break... the curse...",
+                "Title": "戦闘不能 · 3",
+                "Content": "不運の連鎖を…断ち切れなかった…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Didn't see that coming.",
+                "Title": "ダメージを受ける · 1",
+                "Content": "事故った。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "That's gonna hurt in the morning...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "いてぇ。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Why do they never miss?",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "また躱せなかった…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Y—You want me on your team?",
+                "Title": "チーム加入 · 1",
+                "Content": "ほ、本当にオレを呼んだのか？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I won't hold you back! ...Much.",
+                "Title": "チーム加入 · 2",
+                "Content": "絶対に足は引っ張らない！…できる限り",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Gonna be epic!",
+                "Title": "チーム加入 · 3",
+                "Content": "すごいなぁ！",
                 "Tips": []
             }
         ]
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Fortune's Favor",
-                "Desc": "Bennett's outfit. An old adventurer's uniform that has been patched and sewn up in various places.",
+                "Name": "悪運回避",
+                "Desc": "ベネットの衣装。縫ったり繕ったりを繰り返した古い冒険者の服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -480,16 +480,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108116,
             "JD": 108006,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Bennett's specialty. For some reason, every single fried egg is a little burnt around the edges. That said, the burnt crisp does lend a whole new flavor to the dish.",
+            "Name": "<b>テイワット風焦げ卵</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の10%を回復し、さらにHPを150回復する。",
+            "Desc": "ベネットのオリジナル料理。目玉焼きのまわりはどうしても焦げがちだが、そのパリパリした食感は新しい風味をもたらしてくれる。",
             "Recipe": {
                 "100062": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>A sign of recognition from Benny's Adventure Team.",
+            "Name": "<b>ベネット·認可</b>",
+            "Desc": "名刺の飾り紋。<br>ベネット冒険団の認可。",
             "Pic": "UI_NameCardPic_Bennett_P"
         }
     }

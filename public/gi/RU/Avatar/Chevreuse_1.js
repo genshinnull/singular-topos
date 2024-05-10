@@ -1991,14 +1991,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Line Bayonet Thrust EX",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Модифицированный ряд штыков",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "53.13%",
                                     "57.455%",
@@ -2018,7 +2018,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "49.311%",
                                     "53.324%",
@@ -2038,7 +2038,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "27.645%+32.453%",
                                     "29.895%+35.094%",
@@ -2058,7 +2058,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "77.262%",
                                     "83.55%",
@@ -2078,7 +2078,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "121.69%",
                                     "131.595%",
@@ -2098,27 +2098,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -2138,7 +2138,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -2160,14 +2160,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Short-Range Rapid Interdiction Fire",
-                        "Desc": "Chevreuse quickly shoulders her musket and fires at her opponent(s), dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>For a short duration after Chevreuse fires a shot, she will continuously restore HP to your active character on the field. The amount healed is based on her Max HP.<br>Hold to fire in a different fashion.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode, locking a target in her sights to fire a precise interdiction shot. If Chevreuse has an Overcharged Ball, then she will fire the Overcharged Ball instead, dealing greater <color style='color:#FF9999;'>Pyro DMG</color> in a larger area.<br>Chevreuse gains 1 Overcharged Ball every time a nearby character in the party triggers an Overloaded reaction, and can have up to 1 Overcharged Ball at a time.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, after Chevreuse's Short-Range Rapid Interdiction Fire hits, a Surging Blade will be called forth that deals Ousia-aligned <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><i>\"Actually, training regulations only had the phrase \"interdiction fire,\" but the protagonist of this novel believes that even how stylish your terminology is can affect how motivated your troops are, which can put your opponents on the back foot right from the get-go... I think that's a good point, so I changed the regulations!\"</i>",
+                        "Name": "Быстрый преграждающий выстрел вблизи",
+                        "Desc": "Шеврёз быстро вскидывает мушкет к плечу и стреляет в противника, нанося <color style='color:#FF9999;'>Пиро урон по площади</color>.<br>В течение некоторого времени после выстрела Шеврёз периодически восстанавливает HP вашего активного персонажа пропорционально собственному макс. HP.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания и фиксирует одну цель, чтобы совершить точный преграждающий выстрел. Если у Шеврёз есть Перегруженный заряд, она выстрелит им и нанесёт повышенный <color style='color:#FF9999;'>Пиро урон</color> по большей площади.<br>Каждый раз, когда член отряда поблизости вызывает реакцию Перегрузка, Шеврёз получает 1 Перегруженный заряд. Одновременно можно иметь не более 1 Перегруженного заряда.<br><br><br><color style='color:#FFD780;'>Архэ: Усия</color><br>После попадания навыка Быстрый преграждающий выстрел вблизи Шеврёз периодически призывает Клинок бурных вод, который наносит <color style='color:#FF9999;'>Пиро урон</color> усии.<br><br><i>«Вообще-то в обучающей инструкции есть только термин \"преграждающий выстрел\", но по мнению героя этого романа стильная терминология повышает боевой дух и ставит противника в проигрышное положение ещё на старте... Мне это показалось разумным, и я изменила инструкцию!»</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Chevreuse_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "Урон быстрого нажатия",
                                 "ParamLevelList": [
                                     "115.2%",
                                     "123.84%",
@@ -2187,7 +2187,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "Урон долгого нажатия",
                                 "ParamLevelList": [
                                     "172.8%",
                                     "185.76%",
@@ -2207,7 +2207,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Overcharged Ball DMG",
+                                "Desc": "Урон Перегруженного заряда",
                                 "ParamLevelList": [
                                     "282.4%",
                                     "303.58%",
@@ -2227,47 +2227,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration Over Time",
+                                "Desc": "Периодическое лечение",
                                 "ParamLevelList": [
-                                    "2.667% Max HP+256.79184",
-                                    "2.867% Max HP+282.47458",
-                                    "3.067% Max HP+310.29758",
-                                    "3.333% Max HP+340.26077",
-                                    "3.533% Max HP+372.36423",
-                                    "3.733% Max HP+406.60788",
-                                    "4.0% Max HP+442.99179",
-                                    "4.267% Max HP+481.51593",
-                                    "4.533% Max HP+522.1803",
-                                    "4.8% Max HP+564.98486",
-                                    "5.067% Max HP+609.92969",
-                                    "5.333% Max HP+657.01471",
-                                    "5.667% Max HP+706.24",
-                                    "6.0% Max HP+757.60553",
-                                    "6.333% Max HP+811.11127"
+                                    "2.667% от макс. HP + 256.79184",
+                                    "2.867% от макс. HP + 282.47458",
+                                    "3.067% от макс. HP + 310.29758",
+                                    "3.333% от макс. HP + 340.26077",
+                                    "3.533% от макс. HP + 372.36423",
+                                    "3.733% от макс. HP + 406.60788",
+                                    "4.0% от макс. HP + 442.99179",
+                                    "4.267% от макс. HP + 481.51593",
+                                    "4.533% от макс. HP + 522.1803",
+                                    "4.8% от макс. HP + 564.98486",
+                                    "5.067% от макс. HP + 609.92969",
+                                    "5.333% от макс. HP + 657.01471",
+                                    "5.667% от макс. HP + 706.24",
+                                    "6.0% от макс. HP + 757.60553",
+                                    "6.333% от макс. HP + 811.11127"
                                 ]
                             },
                             {
-                                "Desc": "Healing Duration",
+                                "Desc": "Длительность лечения",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "Урон Клинка бурных вод",
                                 "ParamLevelList": [
                                     "28.8%",
                                     "30.96%",
@@ -2287,56 +2287,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "Интервал Клинка бурных вод",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Ring of Bursting Grenades",
-                        "Desc": "Chevreuse fires an explosive grenade at opponents with her musket, dealing <color style='color:#FF9999;'>AoE Pyro DMG.</color> After the projectile hits, it will split into many secondary explosive shells.<br>The secondary explosive shells will burst after a short interval, dealing <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br><i>\"Theoretically, a rectangular blast would be most efficient at destroying enemy formations. Unfortunately, the cross-section of an explosive shock wave is round, like most cakes. So, the secondary explosive shells can only be arranged like the fruit on a cake, forming a ring around the edge.\"</i>",
+                        "Name": "Кольцо разрывных гранат",
+                        "Desc": "Шеврёз выстреливает во врагов разрывной гранатой и наносит <color style='color:#FF9999;'>Пиро урон по площади</color>. После попадания граната разделяется на множество вторичных разрывных снарядов.<br>Через короткий промежуток времени разрывные снаряды взрываются, нанося <color style='color:#FF9999;'>Пиро урон</color> врагам поблизости.<br><br><i>«По идее, для уничтожения вражеских формаций наиболее эффективен обстрел по прямоугольной площади. К сожалению, поперечное сечение взрывной волны, как и у большинства тортов, это окружность. Поэтому вторичные снаряды, разлетаясь, могут распределяться только как фрукты по краю торта, а именно по кругу».</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chevreuse_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Explosive Grenade DMG",
+                                "Desc": "Урон разрывной гранаты",
                                 "ParamLevelList": [
                                     "368.16%",
                                     "395.772%",
@@ -2356,7 +2356,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Secondary Explosive Shell DMG",
+                                "Desc": "Урон мелкого разрывного заряда",
                                 "ParamLevelList": [
                                     "49.088%",
                                     "52.77%",
@@ -2376,27 +2376,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2420,56 +2420,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Vanguard's Coordinated Tactics",
-                        "Desc": "When all party members are <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> characters and there is at least one Pyro and one Electro character each in the party:<br>Chevreuse grants \"Coordinated Tactics\" to nearby party members: After a character triggers the Overloaded reaction, the <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> RES of the opponent(s) affected by this Overloaded reaction will be decreased by 40% for 6s.<br>The \"Coordinated Tactics\" effect will be removed when the Elemental Types of the characters in the party do not meet the basic requirements for the Passive Talent.",
+                        "Name": "Согласованная тактика авангарда",
+                        "Desc": "Если отряд полностью состоит из <color style='color:#FF9999;'>Пиро</color> и <color style='color:#FFACFF;'>Электро</color> персонажей и в отряде есть хотя бы по одному персонажу Электро или Пиро:<br>Шеврёз наделяет персонажей поблизости Согласованной тактикой: когда персонаж активирует реакцию Перегрузка, <color style='color:#FF9999;'>Пиро</color> и <color style='color:#FFACFF;'>Электро</color> сопротивление противника, который был поражён данной реакцией, понижается на 40% на 6 сек.<br>Если элементы персонажей отряда не соответствуют требованиям этого пассивного навыка, все существующие эффекты Согласованной тактики прерываются.",
                         "Icon": "UI_Talent_S_Chevreuse_05"
                     },
                     {
-                        "Name": "Vertical Force Coordination",
-                        "Desc": "After Chevreuse fires an Overcharged Ball using <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color>, nearby <color style='color:#FF9999;'>Pyro</color> and <color style='color:#FFACFF;'>Electro</color> characters in the party gain 1% increased ATK for every 1,000 Max HP Chevreuse has for 30s. ATK can be increased by up to 40% in this way.",
+                        "Name": "Вертикальное координирование сил",
+                        "Desc": "После того как Шеврёз выстреливает Перегруженным зарядом <color style='color:#FFD780;'>Быстрого преграждающего выстрела вблизи</color>, сила атаки персонажей <color style='color:#FF9999;'>Пиро</color> и <color style='color:#FFACFF;'>Электро</color> в отряде поблизости на 30 сек. увеличится на 1% за каждые 1000 ед. макс. HP Шеврёз. Силу атаки этим способом можно повысить максимум на 40%.",
                         "Icon": "UI_Talent_S_Chevreuse_06"
                     },
                     {
-                        "Name": "Double Time March",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "Манёвр скорого марша",
+                        "Desc": "Уменьшает потребление выносливости активного персонажа во время спринта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Stable Front Line's Resolve",
-                        "Desc": "When the active character with the \"Coordinated Tactics\" status (not including Chevreuse herself) triggers the Overloaded reaction, they will recover 6 Energy. This effect can be triggered once every 10s.<br>You must first unlock the Passive Talent \"Vanguard's Coordinated Tactics.\"",
+                        "Name": "Решительность прочного фронта",
+                        "Desc": "Когда активный персонаж (кроме самой Шеврёз), находящийся под воздействием эффекта «Согласованная тактика», активирует реакцию Перегрузка, он восстанавливает 6 ед. энергии. Эффект может возникнуть один раз в 10 сек.<br>Требуется разблокировать пассивный талант «Согласованная тактика авангарда».",
                         "Icon": "UI_Talent_S_Chevreuse_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Sniper Induced Explosion",
-                        "Desc": "After Holding <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> and hitting a target, 2 chain explosions will be triggered near the location where said target is hit. Each explosion deals <color style='color:#FF9999;'>Pyro DMG</color> equal to 120% of Chevreuse's ATK. This effect can be triggered up to once every 10s, and DMG dealt this way is considered Elemental Skill DMG.",
+                        "Name": "Вызванный метким выстрелом взрыв",
+                        "Desc": "При попадании долгого нажатия навыка <color style='color:#FFD780;'>Быстрый преграждающий выстрел вблизи</color> рядом с местом попадания вызывается 2 цепных взрыва. Каждый взрыв наносит <color style='color:#FF9999;'>Пиро урон</color> в 120% от силы атаки Шеврёз. Эффект возникает раз в 10 сек. Этот урон считается уроном элементального навыка.",
                         "Icon": "UI_Talent_S_Chevreuse_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Practiced Field Stripping Technique",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Отработанная разборка в поле",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Быстрый преграждающий выстрел вблизи</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Chevreuse_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Secret to Rapid-Fire Multishots",
-                        "Desc": "After using <color style='color:#FFD780;'>Ring of Bursting Grenades</color>, the Hold mode of <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color> will not go on cooldown when Chevreuse uses it. This effect is removed after Short-Range Rapid Interdiction Fire has been fired twice using Hold or after 6s.",
+                        "Name": "Секрет частого огня",
+                        "Desc": "После применения <color style='color:#FFD780;'>Кольца разрывных гранат</color>, <color style='color:#FFD780;'>Быстрый преграждающий выстрел вблизи</color> Шеврёз, активированный долгим нажатием, не уходит в откат. Через 6 сек. или после двух активаций Быстрого преграждающего выстрела вблизи удержанием эффект исчезает.",
                         "Icon": "UI_Talent_S_Chevreuse_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Enhanced Incendiary Firepower",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ring of Bursting Grenades</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Урон усиленного огня",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Кольцо разрывных гранат</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Chevreuse_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "In Pursuit of Ending Evil",
-                        "Desc": "After 12s of the healing effect from <color style='color:#FFD780;'>Short-Range Rapid Interdiction Fire</color>, all nearby party members recover HP equivalent to 10% of Chevreuse's Max HP once.<br>After a party member is healed by Short-Range Rapid Interdiction Fire, they gain a 20% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 8s. Max 3 stacks. Each stack's duration is counted independently.",
+                        "Name": "В погоне за искоренением зла",
+                        "Desc": "После 12 сек. действия эффекта лечения навыка <color style='color:#FFD780;'>Быстрый преграждающий выстрел вблизи</color> все окружающие члены отряда один раз восстанавливают HP в размере 10% от макс. HP Шеврёз.<br>После получения лечения Быстрого преграждающего выстрела вблизи персонаж отряда на 8 сек. наделяется 20% бонусом <color style='color:#FF9999;'>Пиро</color> и <color style='color:#FFACFF;'>Электро</color> урона. Этот эффект может складываться до 3 раз. Длительность каждого уровня рассчитывается отдельно.",
                         "Icon": "UI_Talent_S_Chevreuse_04"
                     }
                 ]

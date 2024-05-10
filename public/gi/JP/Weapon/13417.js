@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "燃焼、原激化、超激化、草激化、開花、超開花、または烈開花反応を起こすと、キャラクターの周囲に最大10秒間存在する「蘇生の葉」を生成する。「蘇生の葉」を拾うと、キャラクターの攻撃力+ <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> 、継続時間12秒。この方法で生成できる「蘇生の葉」は20秒毎に1つのみ。キャラクターが待機中でも発動できる。"
                 ]
             }
         }

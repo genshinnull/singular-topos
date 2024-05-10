@@ -26,14 +26,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Ripping Fang Fletching",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, stone crystals will accumulate on the arrowhead. A fully charged crystalline arrow will deal <color style='color:#FFE699;'>Geo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Оперение терзающего клыка",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака</color><br>До четырёх выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания стрела накапливает энергию земли. Полностью заряженная энергией земли стрела наносит <color style='color:#FFE699;'>Гео урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении</color><br>Выпускает град стрел, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "37.754%",
                                     "40.827%",
@@ -53,7 +53,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "37.152%",
                                     "40.176%",
@@ -73,7 +73,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "49.45%",
                                     "53.475%",
@@ -93,7 +93,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "58.996%",
                                     "63.798%",
@@ -113,7 +113,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -133,7 +133,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -153,7 +153,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -173,7 +173,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -195,14 +195,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Inuzaka All-Round Defense",
-                        "Desc": "Deals <color style='color:#FFE699;'>AoE Geo DMG</color> and sets up a General's War Banner.<br><br><color style='color:#FFD780;'>General's War Banner</color><br>Provides up to 3 buffs to active characters within the skill's AoE based on the number of <color style='color:#FFE699;'>Geo</color> characters in the party at the time of casting:<br> ·  1 Geo character: Adds \"Standing Firm\" - DEF Bonus.<br> ·  2 Geo characters: Adds \"Impregnable\" - Increased resistance to interruption.<br> ·  3 Geo characters: Adds \"Crunch\" - <color style='color:#FFE699;'>Geo DMG Bonus</color>.<br><br>Gorou can deploy only 1 General's War Banner on the field at any one time. Characters can only benefit from 1 General's War Banner at a time. When a party member leaves the field, the active buff will last for 2s.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjust the location of the skill.<br><br><i>\"Take up this formation and we'll be safe — I guarantee it!\" As a general and a leader of troops, the last thing Gorou wants is to see is those who follow him getting hurt.</i>",
+                        "Name": "Всесторонняя защита Инудзаки",
+                        "Desc": "Наносит <color style='color:#FFE699;'>Гео урон по площади</color> и устанавливает Боевой штандарт генерала.<br><br><color style='color:#FFD780;'>Боевой штандарт генерала</color><br>Даёт усиления активному персонажу в области действия штандарта в зависимости от числа персонажей <color style='color:#FFE699;'>Гео</color> в отряде:<br> ·  Если в отряде есть один персонаж Гео, даётся эффект Стойкость, увеличивающий защиту.<br> ·  При наличии двух персонажей Гео в отряде действует Крепость: к эффекту Стойкости добавляется сопротивление прерыванию.<br> ·  Три персонажа Гео в отряде дают эффект Ярость: к прошлым эффектам прибавляется <color style='color:#FFE699;'>бонус Гео урона</color>.<br><br>Горо не может установить больше одного своего Боевого штандарта генерала на поле боя одновременно. Персонажи могут одновременно использовать эффекты только одного Боевого штандарта генерала. Эффект области действует в течение 2 сек. после выхода из области.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Используется для выбора места действия навыка.<br><br><i>«Займите места в этом построении, и мы будем в безопасности - я гарантирую это!» - как генерал и настоящий лидер Горо меньше всего хочет, чтобы те, кто следует за ним, пострадали.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Gorou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "107.2%",
                                     "115.24%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DEF Increase",
+                                "Desc": "Повышение защиты",
                                 "ParamLevelList": [
                                     "206.16",
                                     "221.62199",
@@ -242,7 +242,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Geo DMG Bonus",
+                                "Desc": "Бонус Гео урона",
                                 "ParamLevelList": [
                                     "15.0%",
                                     "15.0%",
@@ -262,136 +262,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Juuga: Forward Unto Victory",
-                        "Desc": "Displaying his valor as a general, Gorou deals <color style='color:#FFE699;'>AoE Geo DMG</color> and creates a field known as General's Glory to embolden his comrades.<br><br><color style='color:#FFD780;'>General's Glory</color><br>This field has the following properties:<br> ·  Like the General's War Banner created by Inuzaka All-Round Defense, provides buffs to active characters within the skill's AoE based on the number of <color style='color:#FFE699;'>Geo</color> characters in the party. Also moves together with your active character.<br> ·  Generates 1 Crystal Collapse every 1.5s that deals <color style='color:#FFE699;'>AoE Geo DMG</color> to 1 opponent within the skill's AoE.<br> ·  Pulls 1 elemental shard in the skill's AoE to your active character's position every 1.5s (elemental shards are created by Crystallize reactions).<br><br>If a General's War Banner created by Gorou currently exists on the field when this ability is used, it will be destroyed. In addition, for the duration of General's Glory, Gorou's Elemental Skill \"Inuzaka All-Round Defense\" will not create the General's War Banner.<br> If Gorou falls, the effects of General's Glory will be cleared.<br><br><i>\"We have the high ground!\" Gorou can ever so slightly change the terrain of the battlefield to help win victory. This technique has seen him through many battles against seemingly superior opposition.</i>",
+                        "Name": "Дзюга: Вперёд к победе",
+                        "Desc": "Демонстрируя свой талант полководца, Горо наносит <color style='color:#FFE699;'>Гео урон по площади</color> и создаёт область Влияния генерала для поддержки соратников.<br><br><color style='color:#FFD780;'>Влияние генерала</color><br>Обладает следующими свойствами:<br> ·  Даёт те же эффекты, что элементальный навык «Всесторонняя защита Инудзаки», в зависимости от количества <color style='color:#FFE699;'>Гео</color> персонажей в отряде на момент запуска. Область перемещается вместе с активным персонажем.<br> ·  Каждые 1,5 сек. запускает Кристальный обвал, нанося <color style='color:#FFE699;'>Гео урон по площади</color>.<br> ·  Каждые 1,5 сек. 1 элементальный осколок, созданный реакцией Кристалл притягивается к активному персонажу.<br><br>Если при запуске Влияния генерала на поле есть установленный самим Горо Боевой штандарт генерала, штандарт исчезает. Если Горо запускает элементальный навык Всесторонняя защита Инудзаки во время действия Влияния генерала, Боевой штандарт не создаётся.<br>Собственный эффект Влияния генерала Горо исчезает, если Горо повержен.<br><br><i>«Преимущество у нас!» - чтобы одержать победу, Горо может в некоторой степени изменять рельеф поля боя. Благодаря этому он выстоял во множестве битв против превосходящих сил противника.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Gorou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
-                                    "98.216% DEF",
-                                    "105.582% DEF",
-                                    "112.948% DEF",
-                                    "122.77% DEF",
-                                    "130.136% DEF",
-                                    "137.502% DEF",
-                                    "147.324% DEF",
-                                    "157.146% DEF",
-                                    "166.967% DEF",
-                                    "176.789% DEF",
-                                    "186.61% DEF",
-                                    "196.432% DEF",
-                                    "208.709% DEF",
-                                    "220.986% DEF",
-                                    "233.263% DEF"
+                                    "98.216% защиты",
+                                    "105.582% защиты",
+                                    "112.948% защиты",
+                                    "122.77% защиты",
+                                    "130.136% защиты",
+                                    "137.502% защиты",
+                                    "147.324% защиты",
+                                    "157.146% защиты",
+                                    "166.967% защиты",
+                                    "176.789% защиты",
+                                    "186.61% защиты",
+                                    "196.432% защиты",
+                                    "208.709% защиты",
+                                    "220.986% защиты",
+                                    "233.263% защиты"
                                 ]
                             },
                             {
-                                "Desc": "Crystal Collapse DMG",
+                                "Desc": "Урон Кристального обвала",
                                 "ParamLevelList": [
-                                    "61.3% DEF",
-                                    "65.898% DEF",
-                                    "70.495% DEF",
-                                    "76.625% DEF",
-                                    "81.222% DEF",
-                                    "85.82% DEF",
-                                    "91.95% DEF",
-                                    "98.08% DEF",
-                                    "104.21% DEF",
-                                    "110.34% DEF",
-                                    "116.47% DEF",
-                                    "122.6% DEF",
-                                    "130.262% DEF",
-                                    "137.925% DEF",
-                                    "145.588% DEF"
+                                    "61.3% защиты",
+                                    "65.898% защиты",
+                                    "70.495% защиты",
+                                    "76.625% защиты",
+                                    "81.222% защиты",
+                                    "85.82% защиты",
+                                    "91.95% защиты",
+                                    "98.08% защиты",
+                                    "104.21% защиты",
+                                    "110.34% защиты",
+                                    "116.47% защиты",
+                                    "122.6% защиты",
+                                    "130.262% защиты",
+                                    "137.925% защиты",
+                                    "145.588% защиты"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -415,56 +415,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Heedless of the Wind and Weather",
-                        "Desc": "After using <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color>, all nearby party members' DEF is increased by 25% for 12s.",
+                        "Name": "Бросая вызов стихии",
+                        "Desc": "В течение 12 сек. после запуска навыка <color style='color:#FFD780;'>Дзюга: Вперёд к победе</color> защита всех членов отряда поблизости увеличивается на 25%.",
                         "Icon": "UI_Talent_S_Gorou_05"
                     },
                     {
-                        "Name": "A Favor Repaid",
-                        "Desc": "Gorou receives the following DMG Bonuses to his attacks based on his DEF:<br> ·  <color style='color:#FFD780;'>Inuzaka All-Round Defense</color>: Skill DMG increased by 156% of DEF<br> ·  <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color>: Skill DMG and Crystal Collapse DMG increased by 15.6% of DEF",
+                        "Name": "Ответная услуга",
+                        "Desc": "Урон атак Горо увеличивается пропорционально его защите:<br> ·  Урон навыка <color style='color:#FFD780;'>Всесторонняя защита Инудзаки</color> повышается на 156% защиты.<br> ·  Урон навыка <color style='color:#FFD780;'>Дзюга: Вперёд к победе</color> и кристального обвала увеличивается на 15,6% защиты.",
                         "Icon": "UI_Talent_S_Gorou_06"
                     },
                     {
-                        "Name": "Seeker of Shinies",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Inazuma</color> on the mini-map.",
+                        "Name": "Искатель сияния",
+                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Инадзумы</color> на мини-карте.",
                         "Icon": "UI_Talent_S_Gorou_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Rushing Hound: Swift as the Wind",
-                        "Desc": "When characters (other than Gorou) within the AoE of Gorou's <color style='color:#FFD780;'>General's War Banner</color> or <color style='color:#FFD780;'>General's Glory</color> deal Geo DMG to opponents, the CD of Gorou's <color style='color:#FFD780;'>Inuzaka All-Round Defense</color> is decreased by 2s.<br>This effect can occur once every 10s.",
+                        "Name": "Бег собаки: Скорость ветра",
+                        "Desc": "Когда активный персонаж (не Горо), находясь под действием созданного самим Горо <color style='color:#FFD780;'>Боевого штандарта генерала</color> или области <color style='color:#FFD780;'>Влияния генерала</color>, наносит Гео урон врагу, время отката <color style='color:#FFD780;'>Всесторонней защиты Инудзаки</color> Горо снижается на 2 сек.<br>Эффект возникает раз в 10 сек.",
                         "Icon": "UI_Talent_S_Gorou_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Sitting Hound: Steady as a Clock",
-                        "Desc": "While <color style='color:#FFD780;'>General's Glory</color> is in effect, its duration is extended by 1s when a nearby active character obtains an Elemental Shard from a Crystallize reaction. <br>This effect can occur once every 0.1s. Max extension is 3s.",
+                        "Name": "Ожидание собаки: Точность часов",
+                        "Desc": "Если активный персонаж поблизости во время действия <color style='color:#FFD780;'>Влияния генерала</color> получает созданный реакцией Кристалл элементальный осколок, то длительность Влияния генерала Горо увеличивается на 1 сек.<br>Эффект может возникнуть раз в 0,1 сек. Нельзя увеличить длительность больше чем на 3 сек.",
                         "Icon": "UI_Talent_S_Gorou_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Mauling Hound: Fierce as Fire",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Inuzaka All-Round Defense</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Укус собаки: Ярость огня",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Всесторонняя защита Инудзаки</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Gorou_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Lapping Hound: Warm as Water",
-                        "Desc": "When <color style='color:#FFD780;'>General's Glory</color> is in the \"Impregnable\" or \"Crunch\" states, it will also heal active characters within its AoE by 50% of Gorou's own DEF every 1.5s.",
+                        "Name": "Забота собаки: Нежность воды",
+                        "Desc": "У активного персонажа в области <color style='color:#FFD780;'>Влияния генерала</color> при наличии эффектов Крепость или Ярость каждые 1,5 сек. восстанавливается HP в размере 50% защиты самого Горо.",
                         "Icon": "UI_Talent_S_Gorou_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Striking Hound: Thunderous Force",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Удар собаки: Сила грома",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Дзюга: Вперёд к победе</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Gorou_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Valiant Hound: Mountainous Fealty",
-                        "Desc": "For 12s after using <color style='color:#FFD780;'>Inuzaka All-Round Defense</color> or <color style='color:#FFD780;'>Juuga: Forward Unto Victory</color>, increases the CRIT DMG of all nearby party members' <color style='color:#FFE699;'>Geo DMG</color> based on the buff level of the skill's field at the time of use:<br> ·  \"Standing Firm\": +10%<br> ·  \"Impregnable\": +20%<br> ·  \"Crunch\": +40%<br><br>This effect cannot stack and will take reference from the last instance of the effect that is triggered.",
+                        "Name": "Доблесть собаки: Надёжность гор",
+                        "Desc": "В течение 12 сек. после запуска <color style='color:#FFD780;'>Всесторонней защиты Инудзаки</color> или <color style='color:#FFD780;'>Дзюга: Вперёд к победе</color> у всех членов отряда поблизости увеличивается крит. <color style='color:#FFE699;'>Гео урон</color> в соответствии с уровнем области:<br> ·  Стойкость - на 10%;<br> ·  Крепость - на 20%;<br> ·  Ярость - на 40%.<br><br>Эффект не складывается, действует последний сработавший эффект.",
                         "Icon": "UI_Talent_S_Gorou_04"
                     }
                 ]

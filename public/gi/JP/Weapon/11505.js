@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "HP+ <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> 。また、キャラクターのHP上限の <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.5%</color> / <color style='color:#99FFFFFF'>1.8%</color> / <color style='color:#99FFFFFF'>2.1%</color> / <color style='color:#99FFFFFF'>2.4%</color> 分、攻撃力がアップする。"
                 ]
             }
         }

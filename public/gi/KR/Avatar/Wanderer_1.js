@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Yuuban Meigen",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 attacks using wind blades, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina, gathers a build up of high wind pressure, and deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the power of Anemo, the Wanderer plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
+                        "Name": "일반 공격 · 깃발과 메이겐",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>바람의 칼날로 3단 공격을 날려서 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해, 짧은 영창 후 전방에 고압 필드를 생성하여 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>바람 원소의 힘을 하나로 모은 다음 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "68.714%",
                                     "74.307%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "65.016%",
                                     "70.308%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "47.644%+47.644%",
                                     "51.522%+51.522%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "132.08%",
                                     "141.986%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Hanega: Song of the Wind",
-                        "Desc": "Concentrates the power of the winds to break free from the shackles of the earth, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color> before leaping into the air and entering the Windfavored state.<br><br><color style='color:#FFD780;'>Windfavored</color><br>The Wanderer cannot perform Plunging Attacks in this state. When he uses Normal and Charged Attacks, they will be converted into Kuugo: Fushoudan and Kuugo: Toufukai respectively; the DMG they deal and their AoE will be increased, and their DMG will be considered Normal and Charged Attack DMG respectively. Kuugo: Toufukai will not consume Stamina.<br>The Wanderer will hover persistently during this time. While this state is active, the Wanderer's movements gain the following properties:<br> · Persistently consumes Kuugoryoku Points to maintain this hovering state.<br> · When sprinting, additional Kuugoryoku Points will be consumed for the Wanderer to accelerate mid-air. Holding sprint will cause persistent Kuugoryoku Point consumption to maintain speed. This effect will replace his default sprint.<br> · Jumping expends extra Kuugoryoku Points to increase hovering height. Holding jump will cause persistent Kuugoryoku Point consumption to keep increasing hovering height.<br><br>Running out of Kuugoryoku Points will end the Windfavored state.<br>A second cast during the duration of Windfavored will also end it.<br><br><i>\"The world dances in a weightless whirl, presenting a secret that can only be found in the flowers.\"</i>",
+                        "Name": "우화 · 바람이 전하는 노래",
+                        "Desc": "대기의 힘을 응축해서 대지의 속박으로부터 벗어난다. 주변에 <color style='color:#80FFD7;'>바람 원소 피해</color>를 주고, 공중으로 날아올라 「바람의 자태」 상태에 진입한다.<br><br><color style='color:#FFD780;'>바람의 자태</color><br>해당 상태에서 방랑자는 낙하 공격을 할 수 없으며, 일반 공격과 강공격이 부유 · 단절과 부유 · 칼바람 영역으로 전환되어 주는 피해와 영향 범위가 증가한다. 해당 피해는 일반 공격과 강공격 피해로 간주하며, 부유 · 칼바람 영역 발동 시 스태미나를 소모하지 않는다.<br>방랑자는 해당 상태에서 계속 공중에 부유하며, 아래와 같은 특징을 보유한다:<br> · 지속적으로 「부유력」을 소모해 부유 상태를 유지한다.<br> · 대시 시, 부유력을 추가로 소모해 공중 가속을 한다. 대시 키를 홀드할 경우, 부유력을 지속적으로 소모해 빠른 이동을 유지한다. 해당 효과는 기존 대시를 대체한다.<br> · 점프 시, 부유력을 추가로 소모해 더 높이 상승한다. 점프 키를 홀드할 경우, 부유력을 지속적으로 소모해 계속 상승한다.<br><br>부유력을 모두 소모하면 해당 상태가 종료된다.<br>바람의 자태 지속 시간 동안 다시 스킬을 발동할 경우 바람의 자태 상태가 종료된다.<br><br><i>「뜬세상의 춤, 그 비밀은 꽃 속에 숨어 있나니」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Wanderer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "95.2%",
                                     "102.34%",
@@ -191,136 +191,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Kuugo: Fushoudan DMG",
+                                "Desc": "부유 · 단절 피해",
                                 "ParamLevelList": [
-                                    "132.983% Normal Attack DMG",
-                                    "134.958% Normal Attack DMG",
-                                    "136.933% Normal Attack DMG",
-                                    "139.5% Normal Attack DMG",
-                                    "141.475% Normal Attack DMG",
-                                    "143.45% Normal Attack DMG",
-                                    "146.018% Normal Attack DMG",
-                                    "148.585% Normal Attack DMG",
-                                    "151.153% Normal Attack DMG",
-                                    "153.72% Normal Attack DMG",
-                                    "156.288% Normal Attack DMG",
-                                    "158.855% Normal Attack DMG",
-                                    "161.423% Normal Attack DMG",
-                                    "163.99% Normal Attack DMG",
-                                    "166.558% Normal Attack DMG"
+                                    "일반 공격 피해의 132.983%",
+                                    "일반 공격 피해의 134.958%",
+                                    "일반 공격 피해의 136.933%",
+                                    "일반 공격 피해의 139.5%",
+                                    "일반 공격 피해의 141.475%",
+                                    "일반 공격 피해의 143.45%",
+                                    "일반 공격 피해의 146.018%",
+                                    "일반 공격 피해의 148.585%",
+                                    "일반 공격 피해의 151.153%",
+                                    "일반 공격 피해의 153.72%",
+                                    "일반 공격 피해의 156.288%",
+                                    "일반 공격 피해의 158.855%",
+                                    "일반 공격 피해의 161.423%",
+                                    "일반 공격 피해의 163.99%",
+                                    "일반 공격 피해의 166.558%"
                                 ]
                             },
                             {
-                                "Desc": "Kuugo: Toufukai DMG",
+                                "Desc": "부유 · 칼바람 영역 피해",
                                 "ParamLevelList": [
-                                    "126.386% Charged Attack DMG",
-                                    "127.966% Charged Attack DMG",
-                                    "129.546% Charged Attack DMG",
-                                    "131.6% Charged Attack DMG",
-                                    "133.18% Charged Attack DMG",
-                                    "134.76% Charged Attack DMG",
-                                    "136.814% Charged Attack DMG",
-                                    "138.868% Charged Attack DMG",
-                                    "140.922% Charged Attack DMG",
-                                    "142.976% Charged Attack DMG",
-                                    "145.03% Charged Attack DMG",
-                                    "147.084% Charged Attack DMG",
-                                    "149.138% Charged Attack DMG",
-                                    "151.192% Charged Attack DMG",
-                                    "153.246% Charged Attack DMG"
+                                    "강공격 피해의 126.386%",
+                                    "강공격 피해의 127.966%",
+                                    "강공격 피해의 129.546%",
+                                    "강공격 피해의 131.6%",
+                                    "강공격 피해의 133.18%",
+                                    "강공격 피해의 134.76%",
+                                    "강공격 피해의 136.814%",
+                                    "강공격 피해의 138.868%",
+                                    "강공격 피해의 140.922%",
+                                    "강공격 피해의 142.976%",
+                                    "강공격 피해의 145.03%",
+                                    "강공격 피해의 147.084%",
+                                    "강공격 피해의 149.138%",
+                                    "강공격 피해의 151.192%",
+                                    "강공격 피해의 153.246%"
                                 ]
                             },
                             {
-                                "Desc": "Initial Kuugoryoku Points",
+                                "Desc": "초기 부유력",
                                 "ParamLevelList": [
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0",
-                                    "100.0"
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt",
+                                    "100.0pt"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Kyougen: Five Ceremonial Plays",
-                        "Desc": "Compresses the atmosphere into a singular vacuum that grinds all troubles away, dealing multiple instances of <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>If the character is in the Windfavored state due to the skill \"Hanega: Song of the Wind,\" Windfavored state will end after casting.<br><br><i>\"Bright be the narrowed gaze of the sky, casting its sight on dreams both past and present, like radiance washing over dust on the winds.\"</i>",
+                        "Name": "교겐 · 악극 제5번",
+                        "Desc": "대기를 압축해서 모든 번뇌를 분쇄하는 공동을 생성한다. 여러 번에 걸쳐 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다.<br>원소전투 스킬 「우화 · 바람이 전하는 노래」의 바람의 자태 상태 시, 해당 스킬 발동 후 바람의 자태 상태가 종료된다.<br><br><i>「어슴푸레 날이 밝아오면 옛꿈은 마치 그림자처럼 바람 속에서 흩날리네」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Wanderer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
-                                    "147.2%×5",
-                                    "158.24%×5",
-                                    "169.28%×5",
-                                    "184.0%×5",
-                                    "195.04%×5",
-                                    "206.08%×5",
-                                    "220.8%×5",
-                                    "235.52%×5",
-                                    "250.24%×5",
-                                    "264.96%×5",
-                                    "279.68%×5",
-                                    "294.4%×5",
-                                    "312.8%×5",
-                                    "331.2%×5",
-                                    "349.6%×5"
+                                    "147.2%*5",
+                                    "158.24%*5",
+                                    "169.28%*5",
+                                    "184.0%*5",
+                                    "195.04%*5",
+                                    "206.08%*5",
+                                    "220.8%*5",
+                                    "235.52%*5",
+                                    "250.24%*5",
+                                    "264.96%*5",
+                                    "279.68%*5",
+                                    "294.4%*5",
+                                    "312.8%*5",
+                                    "331.2%*5",
+                                    "349.6%*5"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Jade-Claimed Flower",
-                        "Desc": "If <color style='color:#FFD780;'>Hanega: Song of the Wind</color> comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> when it is unleashed, this instance of the Windfavored state will obtain buffs according to the contacted element(s):<br> · <color style='color:#80C0FF;'>Hydro</color>: Kuugoryoku Point cap increases by 20.<br> · <color style='color:#FF9999;'>Pyro</color>: ATK increases by 30%.<br> · <color style='color:#99FFFF;'>Cryo</color>: CRIT Rate increases by 20%.<br> · <color style='color:#FFACFF;'>Electro</color>: When Normal and Charged Attacks hit an opponent, 0.8 Energy will be restored. Energy can be restored this way once every 0.2s.<br><br>You can have up to 2 different kinds of these buffs simultaneously.",
+                        "Name": "꽃이 된 옥",
+                        "Desc": "<color style='color:#FFD780;'>우화 · 바람이 전하는 노래</color> 발동 시 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>와 접촉하면 원소 종류에 따라 이번 바람의 자태 상태에서 상응하는 강화 효과를 획득한다.<br> · <color style='color:#80C0FF;'>물 원소</color>: 최대 부유력 20pt 증가<br> · <color style='color:#FF9999;'>불 원소</color>: 공격력 30% 증가<br> · <color style='color:#99FFFF;'>얼음 원소</color>: 치명타 확률 20% 증가<br> · <color style='color:#FFACFF;'>번개 원소</color>: 일반 공격과 강공격이 적에게 명중한 후 원소 에너지를 0.8pt 회복한다. 해당 효과는 0.2초마다 최대 1회 발동한다.<br><br>강화 효과는 동시에 최대 2종류까지만 획득할 수 있다",
                         "Icon": "UI_Talent_S_Wanderer_05"
                     },
                     {
-                        "Name": "Gales of Reverie",
-                        "Desc": "When the Wanderer hits opponents with Kuugo: Fushoudan or Kuugo: Toufukai in his <color style='color:#FFD780;'>Windfavored</color> state, he has a 16% chance to obtain the Descent effect: The next time the Wanderer accelerates in mid-air while in this instance of the Windfavored state, this effect will be removed, this acceleration instance will not consume any Kuugoryoku Points, and he will fire off 4 wind arrows that deal 35% of his ATK as <color style='color:#80FFD7;'>Anemo DMG</color> each.<br>For each Kuugo: Fushoudan and Kuugo: Toufukai that does not produce this effect, the next attack of those types will have a 12% increased chance of producing it. The calculation of the effect production is done once every 0.1s.",
+                        "Name": "몽상의 바람",
+                        "Desc": "<color style='color:#FFD780;'>바람의 자태</color> 상태일 때 방랑자의 부유 · 단절 또는 부유 · 칼바람 영역이 적에게 명중 시 16% 확률로 「내리꽂기」 효과를 획득한다. 「내리꽂기」 효과: 방랑자가 바람의 자태 상태에서 공중 가속 시, 내리꽂기 효과가 사라진다. 대신 이번 가속은 부유력을 소모하지 않으며, 바람 화살 4개를 발사해 각각 공격력의 35%만큼 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br>부유 · 단절과 부유 · 칼바람 영역으로 내리꽂기 효과를 획득하지 못할 경우 다음에 효과를 획득할 확률이 12% 증가한다. 0.1초 내 최대 1회 발동 여부를 판정한다",
                         "Icon": "UI_Talent_S_Wanderer_06"
                     },
                     {
-                        "Name": "Strum the Swirling Winds",
-                        "Desc": "Mora expended when ascending Bows and Catalysts is decreased by 50%.",
+                        "Name": "몰아치는 바람의 현",
+                        "Desc": "활과 법구 무기 돌파 시 소모하는 모라가 50% 감소한다",
                         "Icon": "UI_Talent_S_Wanderer_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Shoban: Ostentatious Plumage",
-                        "Desc": "When in the <color style='color:#FFD780;'>Windfavored</color> state, the Attack SPD of the Wanderer's Kuugo: Fushoudan and Kuugo: Toufukai is increased by 10%.<br>Additionally, the wind arrows fired by the Passive Talent \"Gales of Reverie\" will deal an additional 25% of his ATK as DMG. You must unlock the Passive Talent \"Gales of Reverie\" first.",
+                        "Name": "1번 악극 · 바람을 타는 깃",
+                        "Desc": "<color style='color:#FFD780;'>바람의 자태</color> 상태일 때 방랑자의 부유 · 단절과 부유 · 칼바람 영역의 공격 속도가 10% 증가한다.<br>고유 특성 「몽상의 바람」이 발사한 바람 화살이 추가로 공격력의 25%만큼 피해를 가한다. 해당 효과는 고유 특성 「몽상의 바람」을 해금해야 한다",
                         "Icon": "UI_Talent_S_Wanderer_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Niban: Isle Amidst White Waves",
-                        "Desc": "When in the <color style='color:#FFD780;'>Windfavored</color> state, <color style='color:#FFD780;'>Kyougen: Five Ceremonial Plays</color> will see its DMG increased by 4% per point of difference between the max amount of Kuugoryoku Points contrasted with Kuugoryoku's present capacity when using this skill.<br>Through this method, you can increase Kyougen: Five Ceremonial Plays's DMG by a maximum of 200%.",
+                        "Name": "2번 악극 · 흰 파도가 치는 섬",
+                        "Desc": "<color style='color:#FFD780;'>바람의 자태</color> 상태일 때 최대 부유력과 현재 부유력 차이 값의 1pt마다 <color style='color:#FFD780;'>교겐 · 악극 제5번</color>으로 주는 피해가 4% 증가한다.<br>해당 방식으로 교겐 · 악극 제5번이 주는 피해는 최대 200%까지 증가한다",
                         "Icon": "UI_Talent_S_Wanderer_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Sanban: Moonflower Kusemai",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kyougen: Five Ceremonial Plays</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "3번 악극 · 월광화 쿠세마이",
+                        "Desc": "<color style='color:#FFD780;'>교겐 · 악극 제5번</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Wanderer_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Yonban: Set Adrift into Spring",
-                        "Desc": "When casting <color style='color:#FFD780;'>Hanega: Song of the Wind</color>, should the Passive Talent \"Jade-Claimed Flower\" be triggered, the character will gain buffs in correspondence to the contacted Elemental Type(s), and also obtain a random untriggered buff. A maximum of 3 such corresponding elemental buffs can exist simultaneously.<br>You must unlock the Passive Talent \"Jade-Claimed Flower\" first.",
+                        "Name": "4번 악극 · 부유하는 달과 꽃의 노래",
+                        "Desc": "<color style='color:#FFD780;'>우화 · 바람이 전하는 노래</color> 발동 시, 고유 특성 「꽃이 된 옥」의 원소 타입에 따른 강화 효과를 발동했을 경우, 발동 안 된 랜덤 강화 효과 1개를 추가로 획득한다. 강화 효과는 동시에 최대 3종류까지 획득할 수 있다.<br>고유 특성 「꽃이 된 옥」을 해금해야 한다",
                         "Icon": "UI_Talent_S_Wanderer_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Matsuban: Ancient Illuminator From Abroad",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hanega: Song of the Wind</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "최종 악극 · 현재와 과거에서 온 깨달음",
+                        "Desc": "<color style='color:#FFD780;'>우화 · 바람이 전하는 노래</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Wanderer_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Shugen: The Curtains' Melancholic Sway",
-                        "Desc": "When the Wanderer actively hits an opponent with Kuugo: Fushoudan while in the <color style='color:#FFD780;'>Windfavored</color> state, the following effects will occur:<br> · Deals an additional instance of Kuugo: Fushoudan at the position hit, dealing 40% of the attack's original DMG. This DMG will be considered Normal Attack DMG.<br> · When the Wanderer falls below 40 Kuugoryoku Points, restores 4 Points to him. Kuugoryoku Points can be restored in this manner once every 0.2s. This restoration can occur up to 5 times within one Windfavored duration.",
+                        "Name": "축언 · 안개막을 흔드는 솔바람",
+                        "Desc": "<color style='color:#FFD780;'>바람의 자태</color> 상태일 때 방랑자가 직접 발동한 부유 · 단절이 적에게 명중 시, 아래 효과가 생성된다:<br> · 명중한 위치에 추가로 부유 · 단절을 1회 발동하여 기존의 40%에 해당하는 피해를 준다. 해당 피해는 일반 공격 피해로 간주한다.<br> · 방랑자의 부유력이 40pt보다 적을 경우, 방랑자는 부유력을 4pt 회복한다. 해당 효과는 0.2초마다 최대 1회 발동되며 한 번의 바람의 자태 지속 시간 동안 최대 5회까지 발동된다",
                         "Icon": "UI_Talent_S_Wanderer_04"
                     }
                 ]

@@ -4,436 +4,436 @@ var _AvatarFetterConfig_ = {
     "36": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Throughout its long history, Liyue has never had a lack of rumors and myths regarding all manner of evil spirits and demons. And regardless of the truth of such rumors, someone has to do something about them.<br>Chongyun was born into a renowned family of exorcists, and has possessed a natural ability to drive away evil spirits from a young age due to his pure-yang spirit. His powers of exorcism are far beyond the norm: his mere presence is sufficient to scatter evil spirits. <br>However, this has proven to be an inconvenience for Chongyun himself, for though he has undertaken hundreds of successful exorcisms, he has never come face-to-face with a single ghost or demon.<br>Chongyun believes in his heart that a true exorcist should exorcize evil with charms and swordsmanship. This natural ability that he has... is just not orthodox.<br>Therefore, he has dedicated himself to the study of exorcism techniques and martial arts, as well as seeking the haunts of evil spirits to prove himself an able and professional exorcist even without his unique physical condition.<br>Yet, when will that condition stop being a stumbling block on his path to self-realization?",
+                "Title": "О персонаже",
+                "Content": "В Ли Юэ всегда было полно мифов и легенд о всевозможных злых духах и демонах. Но вне зависимости, правдивы они или нет, кто-то должен с ними что-то сделать.<br>Чун Юнь родился в семье известных экзорцистов и с детства обладал особым даром изгонять злых духов благодаря своей чистой энергии Ян. Его предрасположенность к экзорцизму настолько велика, что лишь его присутствия хватает, чтобы разогнать всех злых духов.<br>Это определённо великий дар, но сам Чун Юнь с радостью бы от него отказался, ведь успешно изгнав сотни демонов, он так и не увидел ни одного из них.<br>Чун Юнь имеет традиционные представления об изгнании демонов, и он считает, что настоящий экзорцист должен бороться со злыми духами с помощью заклинаний, ритуалов и меча. А его врождённая способность является, мягко сказать... нетрадиционной.<br>Поэтому всю свою жизнь Чун Юнь посвятил изучению техник экзорцизма и боевых навыков, а также занимается посещением мест, в которых, по слухам, водятся злые духи, чтобы доказать, что он может с ними бороться и без своего особого дара.<br>И всё же, когда его дар перестанет быть камнем преткновения на его пути к самореализации?..",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "When Chongyun first ventured out as an exorcist, there had been much talk of an evil spirit lurking inside Liyue Harbor.<br>The victim of these hauntings was a woman from a family with a high enough stature to even have a word or two with the Liyue Qixing.<br>From a time she knew not when, her sleep began to be harassed by sounds that kept her awake, but every time she tried to follow the sound, it would suddenly shift behind her, and begin ringing again in her ears.<br>This shock caused her unspeakable distress, and she even lost weight for loss of appetite.<br>Her wealth was enough to hire the best exorcists from all over, but no matter what they tried, they had to retreat empty-handed. And not only did the noises persist, they even grew in boldness.<br>It was then, just when she had given up all hope, that Chongyun walked through her door.<br>\"I apologize for coming just now, it has been far too sunny lately... I heard that this place houses a very stubborn ghost. Please, leave it to me.\"<br>Then Chongyun brought a chair over, and sat upon it in the middle of the house for a time.<br>That night, the strange sounds were no more.<br>The wealthy woman finally had a good night's sleep, and she came running to Chongyun the next morning with an overabundance of gold and jewelry as a reward.<br>But Chongyun, as was his wont, only accepted his usual fee of a few hundred Mora without an ounce of emotion on his face.<br>Ever since that incident, Chongyun has found that his reputation precedes him for miles around. He has become beloved in Liyue for his \"style and character,\" and indeed scholars have given him this appellation: \"a heart of clear water, and a face of ice.\"",
+                "Title": "История персонажа 1",
+                "Content": "По Ли Юэ ходили слухи о злом духе, когда Чун Юнь отважился начать карьеру экзорциста.<br>Жертвой этого духа была одна богатая женщина из знатной семьи, которая даже могла общаться с группировкой Цисин.<br>С неизвестных пор её сон каждую ночь тревожили странные звуки. Когда она шла на звук, он внезапно оказывался у неё за спиной, беспрестанным звоном раздаваясь в ушах.<br>От жизни в постоянном ужасе она потеряла аппетит и угасала с каждым днём.<br>Её богатств хватало, чтобы нанять самых лучших экзорцистов со всего мира, но что бы они ни пытались делать, звук никуда не пропадал, а только рос.<br>Когда женщина уже совсем потеряла надежду, на пороге показался Чун Юнь.<br>«Простите, что не пришёл раньше, последние дни были особенно жаркими... Я слышал, вам досаждает крайне настырный дух. Пожалуйста, предоставьте это мне».<br>Чун Юнь вытащил в центр комнаты кресло и немного в нём посидел.<br>В ту ночь странные звуки прекратились.<br>Наконец-то женщина могла спать спокойно.<br>На следующий день она принесла Чун Юню в качестве награды горы золота и драгоценностей.<br>Без капли эмоций он всего лишь принял свою обычную плату в пару сотен моры.<br>Куда бы ни пошёл Чун Юнь после этого случая, его везде узнают. В Ли Юэ полюбили его «характер и манеру вести дела», а учёные наделили его характеристикой: «твёрдый, как скала, и холодный, как снег».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "However, calling his mannerisms and style \"frosty\" couldn't be farther from the truth.<br>Due to the abundance of yang energy in his constitution, he is constantly troubled by increased body temperature and sudden urges or impulses.<br>He has tried everything to alleviate the issues both physically and psychologically.<br>His methods include not drinking hot water, not eating hot or spicy food, wearing light clothes, not getting into arguments, keeping himself from being angered, staying indoors on sweltering days, and always bringing a parasol when on the job.<br>In short, he attempted to stay away from everything that might aggravate his condition.<br>Despite all this, his yang energy did not subside a whit.<br>A little depressed, Chongyun began to wrestle with his own body. When he heard about an evil spirit in Dragonspine, he made for the peak wearing only a shirt.<br>Though it was hard enough to keep himself warm, he still felt this insufficient. Digging a hole in a frozen lake, he jumped in and soaked in the icy water while waiting for the evil spirit to show itself.<br>After staying in the lake for half a day, he finally caught a glimpse of his target.<br>However, after pursuing it down to the mountainside, he discovered it was only a snow rabbit that had been frightened off by his flying swords and floating charms.<br>The fever that he ran afterward lasted far longer than it would in a normal person.",
+                "Title": "История персонажа 2",
+                "Content": "Такое сравнение было бы не вполне уместным.<br>Организм Чун Юня, имеющий природные способности изгнания демонов, не даёт ему покоя постоянной высокой температурой и пылким темпераментом.<br>Он прибегал к различным духовным и физическим методам борьбы с этой проблемой: перестал пить тёплую воду, есть острую еду, носить тёплую одежду, ссориться и злиться. В жаркие дни, если он и выходил, так только в компании зонта.<br>Однако от всех этих ограничений нет никакого толка.<br>Однажды от отчаяния Чун Юнь решил пойти на крайние меры.<br>Как-то раз он услышал историю о злом духе на Драконьем хребте. Недолго думая, он накинул тонкую рубаху и отправился в путь.<br>Чун Юнь жара не чувствовал, но всё же решил, что этого было недостаточно. Он прорубил в ледяной шапке горного озера полынью, нырнул и стал ждать появления злого духа.<br>Так прошло полдня, пока дух наконец-таки не объявился. Чун Юнь, было, пустился за ним по склону, пока не понял, что это был снежный кролик, которого привлекли парящие над озером амулеты и меч.<br>После этой охоты за злым духом сражённый жаром Чун Юнь пролежал в постели куда дольше, чем обычные люди.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Chongyun's pure-yang spirit is not only a huge obstacle in his path as an exorcist, but a constant daily hassle.<br>He must be extra careful to stay away from \"heaty\" things, to which he is very sensitive, or risk his yang energy and emotions going out of control.<br>Chongyun's clan once held a celebration party at Wanmin Restaurant. And though he waited until all the dishes had gone cold, he did not expect the tender rice balls to be stuffed with Jueyun Chili.<br>After but a single bite... Chongyun had no recollection of what happened next.<br>However, according to the victim, chef Xiangling of Wanmin Restaurant, many unforgettable things happened.<br>Chongyun first jumped onto the reception desk and shouted, \"Everything's on me tonight!\" — never mind that he did not actually have any money on him.<br>He then began to chat with customers at other tables as if they were old pals, bragging to them of how incredible his clan's exorcist arts were, never forgetting to taste other people's dishes on the tables before he left.<br>Lastly, he claimed to have sensed an evil spirit in Wanmin Restaurant. This he did not find, but he did slap a charm on Xiangling's forehead and chase her around with his sword.<br>Afterwards, Chongyun scrimped and saved for an entire month to pay Wanmin Restaurant back for the mess and any damages he might have caused; he also gave Xiangling an evil-warding talisman that he carved by hand.<br>But Xiangling, for her part, didn't mind Chongyun's \"transgressions\" at all. Instead, she felt that the crazy Chongyun was the real Chongyun, without any personal walls up.",
+                "Title": "История персонажа 3",
+                "Content": "Чистая энергия Ян мешает Чун Юню не только в работе экзорциста, но и в повседневной жизни.<br>Ему нужно быть осторожным и держаться подальше от «горячих штучек», иначе он потеряет контроль над собой.<br>Как-то раз его семья устроила пир в ресторане «Народный выбор». Чун Юнь ждал, пока все блюда не остынут, но он никак не ожидал, что шеф-повар ресторана Сян Лин решит начинить шарики из клейкого риса заоблачным перчиком.<br>Чун Юнь не помнит, что происходило дальше, но, по словам очевидцев, особенно самой Сян Лин, произошло достаточно незабываемых вещей.<br>Сначала Чун Юнь запрыгнул на приёмную стойку и начал кричать, что «сегодня всё за его счёт», не имея при себе ни единой моры.<br>Затем он начал подсаживаться к гостям и болтать с ними, как будто они старые приятели, хвастаясь им, как крута его работа, не стесняясь пробовать их еду.<br>После всего этого он заявил, что чувствует присутствие злого духа в ресторане, подошёл к Сян Лин, налепил ей на лоб заговор и принялся гоняться за ней с мечом по всему ресторану.<br>После инцидента Чун Юнь месяц копил на то, чтобы заплатить ресторану за нанесённый ущерб, а также подарил Сян Лин оберег от злых духов, который сделал сам.<br>Но Сян Лин не была против его «проступков», потому что она считала, что сумасшедший Чун Юнь - это настоящий Чун Юнь, который не огораживает себя ментальными стенами.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Chongyun has had the privilege of meeting a true friend in his long journey as an exorcist: Xingqiu.<br>In contrast to the hard-working Chongyun, Xingqiu was naturally gifted, and had a more flexible way of looking at problems.<br>After learning about Chongyun's troubles, Xingqiu came up with a possible solution.<br>\"If you can't reduce the effects of your yang energy, what if you sought out an evil spirit that is immune to it?\"<br>This was a eureka moment for Chongyun. Since then, Chongyun has no longer sought to alleviate his condition. Instead, he now tries to get Xingqiu to come with him to find such a spirit.<br>\"What? Sightings of the legendary Aoyin near the Sea of Clouds? Leave it to me!\"<br>\"The old house at Feiyun Slope has been taken over by an evil spirit? My bad. I'll attend to it right away.\"<br>\"A master exorcist is staying over at Wangshu Inn? I could learn a lot from him... Hmm, better go with a gift.\"<br>Xingqiu usually just makes these \"leads\" up as he goes, and thanks to his \"advice,\" Chongyun often comes back empty-handed, blaming his bad luck.<br>\"I tried my best to look for it, and even spent quite a sum purchasing more intelligence on that evil spirit — but I wound up missing it by a hair anyway,\" Chongyun says, abashed.<br>If Xingqiu has time to spare when such an occasion arises, he will encourage Chongyun, treat him to some new cold dishes he has found and then set off to get Chongyun's swindled money back.<br>A warm and reliable companion, indeed! — So Chongyun thinks at such moments. Who could he possibly trust, if not his fine friend Xingqiu?",
+                "Title": "История персонажа 4",
+                "Content": "В путешествиях Чун Юню посчастливилось встретить хорошего друга - Син Цю.<br>По сравнению с трудолюбивым Чун Юнем, Син Цю смотрит на вещи шире, и ему всё даётся само.<br>Узнав о том, что беспокоит его друга, Син Цю придумал решение: «Если тебе не получается подавить свою энергию Ян, то почему бы тебе тогда не отыскать злого духа, у которого будет на неё иммунитет?»<br>Чун Юнь загорелся этой идеей и теперь, вместо борьбы со своим телом, каждый раз собираясь на поиски такого духа он звал с собой Син Цю.<br>«Что? Легендарного Ао Инь видели в Облачном море? Уже бегу».<br>«Злой дух поселился в старом доме на торговой площади Фэйюнь? Не беда, я сейчас же отправлюсь туда».<br>«Профессиональный экзорцист остановился на постоялом дворе \"Ваншу\"? Мне обязательно нужно с ним встретиться... Хм, наверное, нужно захватить подарок».<br>Поскольку Син Цю на ходу придумывает подобные задания для него, Чун Юнь обычно возвращается с пустыми руками и винит себя за то, что не успел всё выполнить вовремя, да ещё и потратил кучу денег на поиски дополнительной информации.<br>Когда у Син Цю находится время, он пытается ободрить Чун Юня, угощает его холодными блюдами и старается вернуть его потраченное состояние.<br>Разве можно винить Чун Юня в том, что он полностью доверяет такому надёжному и доброму другу, как Син Цю?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "In truth, Chongyun wishes that he could fit in more, but he is often forced to reject the invitations of others on account of his need to control his abundance of yang energy.<br>Of these practices, he finds one particularly incomprehensible: hot springs.<br>Bathing and \"relaxing\" in steaming-hot water? Even the sound of that scares him a hundred times more than freezing in a lake on Dragonspine.<br>However, he has also heard everyone sing yearning praises of these hot springs, praising their comfort, and asserting that they become more so the hotter they are, and that one is filled with energy for a whole week afterward.<br>Chongyun still doesn't know if this is true or if people are just teasing him.<br>And he would have dared to try it out, if not for the ever-present problem of his pure-yang spirit.<br>Xingqiu once asked him this:<br>\"If you were able to master your yang energy and rid the world of all evil spirits someday...what would you do after that?\"<br>This seemingly off-the-cuff remark troubled Chongyun deeply.<br>Perhaps he had indeed missed out on a lot in life on account of his condition.<br>But he doesn't regret spending time. If one way of living doesn't work, he just needs to find himself another — and in any case, he already has his answer.<br>If that day comes, well, he'll go to the hot springs then.",
+                "Title": "История персонажа 5",
+                "Content": "На самом деле Чун Юнь очень хочет стать более общительным, но из-за необходимости контролировать энергию Ян в своём теле ему приходится отказывать людям, приглашающим его провести время вместе.<br>Особенно он не понимает приглашений на горячие источники.<br>Сидеть и «расслабляться» в горячей воде? Даже обычное упоминание горячей воды пугает его больше, чем воспоминания о ледяном озере на Драконьем хребте.<br>Но люди вокруг него продолжают твердить, что горячие источники расслабляют и заряжают тело энергией на неделю вперёд, и чем вода горячее, тем лучше эффект.<br>Чун Юнь до сих пор не понимает, правда ли это, или его разыгрывают.<br>Чун Юнь с радостью бы попробовал, если бы не извечная проблема его чистого духа Ян.<br>Как-то раз Син Цю спросил его: «Вот, допустим, если бы ты мог контролировать свою энергию Ян и избавил мир от всех злых духов... Чем бы ты тогда занялся?»<br>Этот простой вопрос заставил Чун Юня глубоко задуматься.<br>Хоть он и упускает больше прелестей жизни по сравнению с обычными людьми, но Чун Юнь не сожалеет. Ему просто нужно больше времени, чтобы разобраться в себе.<br>Когда всё будет кончено, он, скорее всего, наконец-то посетит горячие источники.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Field Guide to Demons and Beasts",
-                "Content": "The tomes that Chongyun's family has passed down from generation to generation detail every evil spirit they have ever subdued.<br>From little critters to the monstrous demons found in tall tales of horror, their varieties are almost dazzling.<br>It was one such terrifying story that inspired Chongyun's vow to rid the world of evil spirits.<br>But as far as he is concerned, inheriting these books has... also proved inconvenient.<br>Other than textual descriptions, the books also contain illustrations of said evil spirits that carefully detail their unique characteristics — even if the artist may not have been the greatest talent.<br>But Chongyun has never seen an evil spirit in his life. Unwilling to break with this artistic tradition, he was at a loss.<br>Ultimately, he would attempt to use his imagination to draw some suitably strange images.<br>—Thus did the Field Guide to Demons and Beasts grow ever more exotic. Best not to think too deeply about that seven-winged, five-legged chicken-beast or that half-fish, half-hilichurl demon.",
+                "Title": "«Справочник по демонологии»",
+                "Content": "Передаваемые из поколения в поколение архивы семьи Чун Юня подробно описывают каждого злого духа, которого им когда-либо пришлось подчинить.<br>От мелких безымянных вредителей до могучих демонов из легенд, количество их видов поражает воображение.<br>Истребить всех злых духов Чун Юня вдохновила как раз одна из таких легенд.<br>Но книжное наследие это было сопряжено с некоторым неудобством.<br>Письменные описания подкреплялись иллюстрациями, зачастую нарисованными неумело, но стремившимися передать каждую характерную деталь того или иного духа.<br>Чун Юнь, доселе духов не видавший, художественную традицию прерывать не желал, и не знал, как поступить.<br>Ему ничего не оставалось, как довериться воображению и рисовать весьма странные рисунки.<br>Таким образом «Справочник по демонологии» стал ещё более причудливым. Если вдруг вам повстречается тварь о семи куриных крыльях и пяти ножках, или наполовину хиличурл, наполовину рыба, браться за их изучение всерьёз не стоит.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "\"Those other exorcists at least have the courtesy to wave their swords or tack on some talismans. You just sat here for a while, and now you say you're done, and that I should pay you? Who are you trying to fool?\"<br>Chongyun faced a great deal of suspicion when he first took up the role of an exorcist.<br>He immediately faced one big hurdle: it was a lot easier to prove that \"evil spirits are present\" than not.<br>Of course he would seem a charlatan even compared to \"exorcists\" who just went through the motions.<br>With all the ability in the world but no place to use it, looked on with suspicion, and needing to suppress any passionate impulses...<br>Those who eventually apologized to him were also few.<br>But even so, Chongyun would not go with the flow, and use some fancy act to cover for his real method of conducting exorcism.<br>Even with his unique composition posing countless obstacles for him, Chongyun has never once considered giving up.<br>One day, he will become the greatest exorcist in Liyue, control his abundance of yang energy, and rid the world of evil spirits.<br>Perhaps it was this resolve that earned him the gods' favor — that said, the Vision granted to Chongyun was one of \"Cryo\" rather than \"Pyro.\"<br>As to which of his goals it was that the Vision responded to, that is also a mystery.",
+                "Title": "Глаз Бога",
+                "Content": "«Другие хоть мечом размахивают или вешают всякие талисманы. А ты пришёл, посидел, и говоришь, что дело сделано? За что тебе платить? Ты что, держишь меня за дурака?!»<br>В начале своей карьеры Чун Юнь часто подвергался сомнениям.<br>Перед ним стояла тяжёлая задача: было куда проще доказать присутствие злых духов, нежели их отсутствие.<br>Немудрено, что в сравнении с исполнявшими привычные всем действия экзорцистами Чун Юнь производил впечатление шарлатана.<br>С талантом, который негде было применить, под постоянной тяжестью сомнений, и подавляя любые чувственные импульсы...<br>Со временем извинения принесли лишь немногие.<br>Но даже при этом Чун Юнь отказывался плыть по течению и заниматься притворством, чтобы скрыть свои истинные методы изгнания зла.<br>Он и не думал сдаваться, даже если ему препятствовало собственное тело.<br>Однажды он станет величайшим экзорцистом Ли Юэ, обуздает свою энергию Ян и избавит мир от злых духов.<br>Возможно, признание богов он заслужил своей непоколебимостью - Глаз Бога, который получил Чун Юнь, оказался Крио, а не Пиро.<br>Мотивы, благодаря которым он получил Глаз Бога, тоже остаются загадкой.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "My name is Chongyun. My family has practiced the art of exorcism in Liyue for many generations. Fate has been generous in allowing my path to cross with that of your distinguished self. ...Oh, no — my services are free of charge!",
+                "Title": "Привет...",
+                "Content": "Я Чун Юнь. Мои предки поколениями изгоняли демонов в Ли Юэ. Судьба великодушно пересекла наши пути. Э? Мои услуги бесплатны! Бесплатны!",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Art of Exorcism",
-                "Content": "Exorcism uses thaumaturgy and martial arts to conquer evil. There are other means to the same end, but they are not the true way.",
+                "Title": "Поболтаем: Изгнание демонов",
+                "Content": "Экзорцист полагается на заклинания и меч. Проложить новый путь можно, но это не истинный путь.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Diet",
-                "Content": "I take my meals cold to quiet the spirit and calm my vital energies. Qingxin-infused water with ice is the most effective.",
+                "Title": "Поболтаем: Диета",
+                "Content": "Холодная еда остужает дух и успокаивает жизненную энергию... Настой цветка цинсинь со льдом эффективней всего.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mantras",
-                "Content": "\"Heart be pure, evil be erased. Mind be purged, world be...\" Um... Ugh, I always forget that last part.",
+                "Title": "Поболтаем: Мантры",
+                "Content": "Сердце очистить, зло изгнать, разум просветлить, мир... эээм... хмм... всегда забываю, что там в конце.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "There is no purer form of water than rain. It can aid us greatly in the purging of evil.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Дождь - наичистейшая вода. Она поможет нам в борьбе со злом.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Before the resounding thunder, evil must cower in fear.",
+                "Title": "Когда гремит гром...",
+                "Content": "Перед раскатами грома нечисть прячется в ужасе.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Ah, this weather is delightful.",
+                "Title": "Когда идёт снег...",
+                "Content": "Ах... Хорошая погода, как приятно.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "It is unwise to waste the precious morning hours. Time to train!",
+                "Title": "Доброе утро...",
+                "Content": "Так глупо тратить утренние часы впустую. Время для тренировки.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "One's spiritual energies are at their peak at noon. We must take that time to practice.",
+                "Title": "Добрый день...",
+                "Content": "Духовные силы расцветают в полдень. Подходящее время для тренировки.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "As the day winds down and the quiet of evening sets in, the atmosphere is ripe for focusing your mind. There is no better time than this for training.",
+                "Title": "Добрый вечер...",
+                "Content": "Когда день подходит к концу, и вечерняя тишина благоприятствует сосредоточению. Лучшее время для тренировки.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Whew. What a tiring day. You should get some rest. Don't forget what we agreed — we will investigate that haunted house tomorrow.",
+                "Title": "Спокойной ночи...",
+                "Content": "Уф, это был трудный день. Тебе тоже пора спать. Не забудь, что мы договорились осмотреть тот дом с привидениями.",
                 "Tips": []
             },
             {
-                "Title": "About Chongyun: Exorcists",
-                "Content": "We exorcists have been protectors of Liyue since ancient times, and our techniques have been passed down from generation to generation. Purging evil is second nature to us.",
+                "Title": "О Чун Юне: Экзорцисты",
+                "Content": "Наш род экзорцистов защищал Ли Юэ с древних времён, передавая знания по наследству. Естественно, бороться со злом для нас легко.",
                 "Tips": []
             },
             {
-                "Title": "About Chongyun: Commissions",
-                "Content": "*sigh* I didn't actually do anything. I just walked into that haunted house, and the problem was resolved... Do you think I should still take payment for this exorcism?",
+                "Title": "О Чун Юне: Поручения",
+                "Content": "Я вообще ничего не делал. Только зашёл в проклятый дом, и проблема разрешилась. Думаешь, стоит брать плату за такую работу?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Companions",
-                "Content": "Your skills are impressive. When you finish with a hilichurl— I mean, an evil spirit, it is surely banished from this world for good. How about we team up?",
+                "Title": "О нас: Компаньоны",
+                "Content": "Твои навыки впечатляют. Когда разберёшься с хиличур... эм... злыми духами, давай путешествовать вместе.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Ghost Stories",
-                "Content": "By now, you must be well acquainted with Liyue's supernatural phenomena. Now, about the evil beings you speak of in lands beyond... I would very much like to see them too.",
+                "Title": "О нас: Истории о призраках",
+                "Content": "Ты уже хорошо знаком{F#а} со сверхъестественным в Ли Юэ. Я бы хотел посмотреть на призраков из других земель, о которых ты рассказывал{F#а}.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Visions are powerful, but one would be foolish to place blind faith in them. Personally, I trust more in thaumaturgy and martial arts. In the end, one cannot become truly proficient without vigorous training.",
+                "Title": "Глаз Бога...",
+                "Content": "Глаз Бога, конечно, очень силён, но нельзя слепо полагаться на него. Я всё же больше доверяю заклинаниям и своему мечу. Нет мастерства без усердной тренировки.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "There are rumors abound concerning evil spirits in Liyue, but not all have truth to them. In fact, some strange commissions wind up having nothing to do with them at all.",
+                "Title": "Давай поделимся...",
+                "Content": "Ли Юэ полон слухами о злобных духах, но сложно отделить истину от выдумки. Много странных заказов в итоге вообще не имеют к ним никакого отношения.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I have heard there are many strange and rare things sealed within the amber from Mt. Hulao. Could some of them be the fabled demons of which the ancient legends speak? I would love to investigate.",
+                "Title": "Интересные вещи...",
+                "Content": "Говорят, в янтарных ловушках на горе Хулао можно обнаружить много странных вещей. Может быть, среди них есть и монстры из древних легенд? Очень хотелось бы посмотреть.",
                 "Tips": [
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "That Zhongli from the Wangsheng Funeral Parlor seems to be quite an incredible man. Just think, common folk might gang up to commit a murder, we exorcists vanquish demons — but he alone buries the bodies of the adepti.",
+                "Title": "О Чжун Ли...",
+                "Content": "Этот Чжун Ли из ритуального бюро «Ваншэн» - интересный персонаж. Толпа крестьян может убить человека, экзорцисты могут изгнать демона, а он может похоронить Адепта.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "I do admire Xingqiu for his devotion to chivalry and his martial arts proficiency. However — I must warn you that he definitely has a mean side, too. If you find that you fall foul of any of his antics, come to me and we'll form a \"Victims of Xingqiu\" alliance. There is strength in numbers.",
+                "Title": "О Син Цю...",
+                "Content": "Я восхищаюсь боевым навыкам и благородством Син Цю. Но знай, у него есть и тёмная сторона. Если он всё-таки заденет тебя своими выходками, то обращайся ко мне, мы создадим «Общество жертв Син Цю». Вместе мы сила.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "The Conqueror of Demons himself has defended Liyue side-by-side with we exorcists for generations, day after day, night after night. I have the utmost respect for Adeptus Xiao. It's just... Why must he be so disparaging toward us? He says our repertoire is lacking and our power is trivial. I'm sorry, but I just can't accept that.",
+                "Title": "О Сяо...",
+                "Content": "Охотник на демонов защищал Ли Юэ бок о бок с поколениями экзорцистов. День за днём, ночь за ночью. Я очень уважаю Адепта Сяо. Но этот великий человек... он говорит, что экзорцисты малочисленны и слабы и не заслуживают внимания. Я не могу этого принять!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "The Wangsheng Funeral Parlor is a reputable institution that acts with integrity. But whenever I see that cheeky smile that says, \"It's nothing you exorcists need to worry about,\" it just makes my blood boil... Whoa, deep breaths, Chongyun. Stay calm.",
+                "Title": "О Ху Тао...",
+                "Content": "Методы ритуального бюро «Ваншэн» заслуживают доверия, но когда я вижу эту наглую улыбку, которая как бы говорит «экзорцистам тут не о чем беспокоиться», то я просто закипаю... Фух, спокойствие, только спокойствие.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Qiqi",
-                "Content": "She looks like a zombie, but as an exorcist, I feel there's... something different about her. Hmm, her name is also absent from all the praised names I've seen... Where exactly does she fit in among the deities?",
+                "Title": "О Ци Ци...",
+                "Content": "На вид она просто зомби, но как экзорцист я вижу, что... она особенная. Хм... Я не видел её имени среди почитаемых имён. Какое же отношение она имеет к божествам?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xinyan",
-                "Content": "I avoid Xinyan's performances like the plague. That heated atmosphere... Even if you don't intend to get involved, it still... Let's just say that it gets me all hot and bothered.",
+                "Title": "О Синь Янь...",
+                "Content": "Я избегаю выступлений Синь Янь, словно чумы. Эта зажигательная атмосфера... Даже не желая того, сложно удержаться... Короче говоря, не нравится мне всё это.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Xiangling's cooking is universally praised, but I personally don't touch any of her spicy dishes. Why? Oh, you know — just, uh... personal preference, that's all. I mean, come on, Mushroom Slime Stew... Does that sound appetizing to you?",
+                "Title": "О Сян Лин...",
+                "Content": "Все хвалят кулинарное искусство Сян Лин, но сам я держусь подальше от её острых блюд... Да нет, ничего такого... Ну вот грибы в слизи слайма, это съедобно вообще?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "The elders in my clan have mentioned her before. The fate of her family... *sigh* It's something we can all sympathize with. I originally thought we would be able to bring a long-lost relative back into our clan. The elders were overjoyed, too, when they heard she was still alive — they even prepared gifts for her, and picked an auspicious day for a grand reunion. What we hadn't counted on was that most of the time, she's extremely difficult to track down. Wait a minute, based on our relative positions in the family tree, does that mean that I... There's no way I'd have to call her \"Auntie Shenhe\"... right?",
+                "Title": "О Шэнь Хэ...",
+                "Content": "Старейшины моего клана говорили о ней. Участь её семьи... ей можно лишь сочувствовать. Мне казалось, что нам удастся вернуть её в клан. Узнав, что она жива, старшие тоже были вне себя от радости. Они даже приготовили ей подарки и выбрали подходящий день для воссоединения. Но мы не учли, что обычно её просто не найти... Погоди, согласно нашему положению в генеалогическом древе мне надлежит... Н-нет, я ни за что не стану называть Шэнь Хэ тётей...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "I met her once, back when I'd just become an exorcist. I'd taken a commission to perform an exorcism in someone's home, and was just leaving at the end when I ran into her. She wrote my name down in a booklet — I guess she just wanted to confirm I wasn't doing anything suspicious... Anyway, it was just that one time, I never saw her again after that.<br>Now that I think about it, it's probably because the sight of me meditating motionless must be pretty boring to watch. Not exactly suspicious.",
+                "Title": "О Е Лань...",
+                "Content": "Мы встречались однажды, когда я только-только стал экзорцистом. Я получил заказ на проведение экзорцизма в одном доме, и уже собирался уходить, когда столкнулся с ней. Она записала моё имя. Думаю, она просто хотела убедиться, что я не делал ничего подозрительного... В общем, больше мы не встречались. <br>Наверное, смотреть на медитирующего меня было очень скучно. Ничего подозрительного.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Chongyun: I",
-                "Content": "Discipline is everything. Unbridled passion can have disastrous consequences. Trust me, I would know. ...Oh, no no no, not from personal experience, of course. Haha... Uh... I'm just stating my observations from what I've seen in my travels around Liyue.",
+                "Title": "Узнать больше о Чун Юне I",
+                "Content": "Дисциплина превыше всего. Без неё горячность приведёт лишь к беде. Уж я-то знаю. Эм, в смысле, не на собственном опыте, конечно... Э... я много путешествовал по Ли Юэ и всякого навидался.",
                 "Tips": []
             },
             {
-                "Title": "More About Chongyun: II",
-                "Content": "I was born with a pure yang spirit, meaning I have too much positive energy... Apparently it's so rare it only happens once every thousand generations or so. It means I repel all evil for miles around... *sigh* Actually, that's a bad thing. I must be the only exorcist in history who can't get within ten miles of an evil spirit.",
+                "Title": "Узнать больше о Чун Юне II",
+                "Content": "Говорят, что такая способность, как у меня, называется «чистой энергией Ян» и появляется раз в тысячу поколений. Из-за неё все злые духи разбегаются, едва завидев меня... Эх, в этом нет ничего хорошего. Я, наверное, единственный экзорцист, который ни разу не видел призрака.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Chongyun: III",
-                "Content": "One of the main consequences of having a pure yang spirit is excess passion, something which has gotten me into many embarrassing situations. In an effort to alleviate these symptoms, I have to abstain from eating chilis and all hot food. I also have to take a parasol with me everywhere, and I avoid listening to rousing music. I wonder, will I ever find a way to work around my condition?",
+                "Title": "Узнать больше о Чун Юне III",
+                "Content": "«Чистая энергия Ян» приводит к излишней горячности, из-за которой я не раз попадал в постыдные ситуации. Поэтому я не ем горячего и острого, всегда ношу зонтик и не слушаю зажигательную музыку. Эх... Когда же она перестанет меня мучить?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Chongyun: IV",
-                "Content": "Waiting for evil to show up at the doorstep will get you nowhere — you have to go out and hunt it down. By purging Liyue of evil spirits, I bring peace of mind to people and also broaden my horizons. If an evil spirit ever bothers you, just let me know. I'll come and help you out right away.",
+                "Title": "Узнать больше о Чун Юне IV",
+                "Content": "Бесполезно сидеть и ждать, пока зло покажется, нужно самому выслеживать его. Изгоняя призраков, я охраняю спокойствие жителей Ли Юэ и расширяю свой кругозор. Если кого-то беспокоит злой дух, то я обязательно приду на помощь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Chongyun: V",
-                "Content": "To permanently banish the forces of evil from the world is my ultimate goal as an exorcist. If that grand day ever comes, I suppose I should be able to consider trying many new things, such as hot springs, Jueyun Chilis, and... partaking in other activities of a more passionate nature. Ugh, what am I doing... Ugh, I shouldn't be dwelling on these things, even thinking about them is too stimulating for me...",
+                "Title": "Узнать больше о Чун Юне V",
+                "Content": "Моя высшая цель как экзорциста - полностью избавить мир от злых духов. Если эта великая мечта исполнится, то я, возможно, смогу попробовать горячие источники, или заоблачный перчик, или... другие волнующие занятия... Ох, нет, нельзя. Даже думать об этом слишком волнующе... Нельзя.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Chongyun's Hobbies",
-                "Content": "I like listening to Tea Master Liu's stories. His narration really brings the hair-raising tales of the supernatural to life. Why not come with me some time?",
+                "Title": "Хобби Чун Юня...",
+                "Content": "Мои? Мне нравится слушать рассказчиков. От рассказов Чайного доктора о сверхъестественном всегда волосы дыбом встают. Давай вместе сходим послушать, когда время будет.",
                 "Tips": []
             },
             {
-                "Title": "Chongyun's Troubles",
-                "Content": "After making numerous inquiries and putting in an enormous amount of effort, I finally tracked down the location of an old haunted temple. So I camped out there for four whole days, ready to exorcise the hell out of that place... and nothing happened. Not even the faintest glimpse of an evil spirit. *sigh* Sadly, this is a regular occurrence for me.",
+                "Title": "Беспокойство Чун Юня...",
+                "Content": "Потратив много сил, после долгих поисков я, наконец, обнаружил старый храм с привидениями. И вот я провёл в засаде четыре дня, но даже намёка на привидения не увидел. Эх... Такое со мной случается постоянно.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Nothing makes me happier than sitting down to an authentic Inazuman meal, ingredients imported of course. After training hard all day, the ice-cold freshness of Inazuman cuisine takes the exhaustion away.",
+                "Title": "Любимая еда...",
+                "Content": "После дня тренировок нет ничего лучше, чем свежие морепродукты из Инадзумы с холодной закуской. От приятной прохлады инадзумской кухни сразу забываешь об усталости.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Anything piping hot and laden with chilis is an absolute no-go for me. The mere thought of a Jueyun Chili gives me hot flashes.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Всё горячее и острое для меня под запретом. Если в блюде попадётся заоблачный перчик... ох, даже думать страшно.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Cold dishes are just to my liking! I'll save some for after my training.",
+                "Title": "Подарок I",
+                "Content": "Холодные блюда как раз по мне! Съем после тренировки.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I'm sorry, I know you mean well, but I really need to wait for it to cool off before I eat it.",
+                "Title": "Подарок II",
+                "Content": "Прости, понимаю, ты хотел{F#а} как лучше, но мне придётся подождать, чтобы блюдо остыло, прежде чем его есть...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Oh no! Did you put Jueyun Chilis in this?",
+                "Title": "Подарок III",
+                "Content": "О нет! Ты добавил{F#а} заоблачный перчик?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "On the anniversary of your birth, please accept this gift of a flower, made of ice crystals. I carved it myself. If you ever encounter an evil spirit, cast this toward it — the spell I have cast upon it will immediately come into effect and hopefully get you out alive. Also... Happy birthday.",
+                "Title": "День рождения...",
+                "Content": "В день твоего рождения прими этот ледяной цветок, который я вырезал сам. Если столкнёшься со злым духом, то брось в него цветок. Внутри заключено заклинание, которое поможет тебе сбежать. Ах, да... с днём рождения.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "We often use these materials for thaumaturgy during exorcisms — I never knew they could be used to purify one's own spirit, too.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Экзорцисты тоже часто используют эти материалы для своих заклинаний. Не думал, что с их помощью можно очистить свой дух.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Martial arts and thaumaturgy are alike in that there are always new dimensions to explore. Thanks to your guidance, I can see myself making progress.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "В искусстве боя и в искусстве заклинаний есть много неизведанного. С твоей помощью я узнал много нового.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Never before have I fathomed such lofty heights of martial prowess! For eye and hand, man and blade to act in unity... Truly, I have been enlightened.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Я раньше и не задумывался о таких вершинах боевого искусства. Рука следует за взглядом, меч и человек едины... Наконец, я осознал!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "With all the secrets arts that I have learned, my goal of banishing all evil from the world is finally in view. I will never forget how much you have done for me. Maybe now I even have what it takes to face the flames of my positive energy, and see if I can take the heat.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Овладев этими техниками, я стал ещё ближе к воплощению мечты о мире без злых духов. Я вечно буду помнить, как много ты для меня сделал{F#а}. Возможно, теперь я готов пройти через огонь своей души.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "A touch of frost!",
+                "Title": "Элементальный навык I",
+                "Content": "Морозное касание!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Forth, my blade!",
+                "Title": "Элементальный навык II",
+                "Content": "Вперёд, мой клинок!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Swift and merciful!",
+                "Title": "Элементальный навык III",
+                "Content": "Быстрота и сострадание!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "One with my blade!",
+                "Title": "Элементальный навык IV",
+                "Content": "Одно целое с клинком!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "From whence you came!",
+                "Title": "Взрыв стихии I",
+                "Content": "Возвращайся туда, откуда ты пришёл!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Spirit blade, attack!",
+                "Title": "Взрыв стихии II",
+                "Content": "Клинок духа, в атаку!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Submit for judgment!",
+                "Title": "Взрыв стихии III",
+                "Content": "Подчинись правосудию!",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "I ride on wind and cloud alike.",
+                "Title": "Запуск планера I",
+                "Content": "Я могу оседлать ветер и тучи!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Hmm, objects like this may prove useful when purging evil spirits.",
+                "Title": "Открытие сундука I",
+                "Content": "Хм, это может оказаться полезным при изгнании злых духов.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "It was worth the trouble!",
+                "Title": "Открытие сундука II",
+                "Content": "Не зря трудились!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Unexpected, but welcome.",
+                "Title": "Открытие сундука III",
+                "Content": "Неожиданно, но приятно.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Barely a scratch.",
+                "Title": "Низкий уровень HP I",
+                "Content": "Просто царапина.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I cannot underestimate my enemy.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Не надо было недооценивать врага.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Curb your fury!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Обуздай свой гнев!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "I'm in position.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Я помогу.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hang on!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Держись!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "After all that training...",
+                "Title": "Без сознания I",
+                "Content": "После стольких лет тренировок...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "The scourge of evil remains...",
+                "Title": "Без сознания II",
+                "Content": "Бич зла никуда не делся...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "This spells the end of the exorcists...",
+                "Title": "Без сознания III",
+                "Content": "Это конец для экзорцистов...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "But how!?",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Но как?!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Present.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Тут.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "My demon-expelling mantra is ready.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Моя мантра, изгоняющая демонов, готова.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Time for some training?",
+                "Title": "Присоединяется к группе III",
+                "Content": "Пора потренироваться?",
                 "Tips": []
             }
         ]
@@ -445,8 +445,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Pure Spirit",
-                "Desc": "Chongyun's outfit. A traditional thaumaturge's trappings.",
+                "Name": "Чистый дух",
+                "Desc": "Наряд Чун Юня. Традиционное облачение экзорцистов.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -454,9 +454,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108144,
             "JD": 108143,
-            "Name": "<b></b>",
-            "Eff": "Restores 80 Stamina",
-            "Desc": "Chongyun's specialty. Though these springy noodles would be irresistible in the sweltering summer, Chongyun insists on dining on them even in the chattering cold of winter. What a guy.",
+            "Name": "<b>Холодная лапша «Дары гор»</b>",
+            "Eff": "Восстанавливает 80 ед. выносливости.",
+            "Desc": "Особое блюдо Чун Юня. Знойным летом перед этой упругой прохладной лапшой при всём желании не устоять, но Чун Юнь налегает на неё даже в зимнюю стужу. Вот чудак.",
             "Recipe": {
                 "100011": 3,
                 "100061": 2,
@@ -464,8 +464,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>This was originally a peachwood sword made of ice. But a big enough ice block makes a better exorcist's tool than peachwood.",
+            "Name": "<b>Духовные лезвия</b>",
+            "Desc": "Именная карта.<br>Сначала Чун Юнь хотел сделать себе ритуальный меч из персикового дерева, но обычной глыбой льда изгонять демонов оказалось куда проще.",
             "Pic": "UI_NameCardPic_Chongyun_P"
         }
     }

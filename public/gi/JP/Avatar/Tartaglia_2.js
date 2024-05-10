@@ -4,526 +4,526 @@ var _AvatarFetterConfig_ = {
     "33": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Despite holding one of the most senior positions in the Fatui as one of the Eleven Harbingers, Childe very much looks like the young adult that he still is.<br>He is a wolf in sheep's clothing, however, for under the cheerful and confident appearance lies a deadly swordsman.<br>He is the youngest among the Harbingers, but one of the most dangerous among their number.<br>That said, Childe doesn't seem to fit in well with the others.<br>As a fighter first and foremost, he is quite at odds with this organization of deceit and treachery.",
+                "Title": "キャラクター詳細",
+                "Content": "ファデュイの頂点たる「ファトゥス」に属しはするものの、「公子」タルタリヤという青年には、どこかあどけなさが残っている。<br>まるでベルベットに包まれた白銀の刃のように、その朗らかな態度と自信に満ち溢れた内には、鍛え抜かれた戦士の肉体が隠されている。<br>彼は最も若いファトゥスでありながら、最も危険なファトゥスの一人でもある。<br>だが「公子」は、ファデュイの同輩たちとそりが合わないようだ。<br>純粋な戦士である彼には、この陰謀が渦巻く集団は噛み合っていないかのように見える。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "As the youngest Harbinger in the history of the Fatui, Childe is hardly bound by convention, and plays by his own rules accordingly.<br>Though this lone wolf is not so well-received by his peers and is also at odds with their methods, his cavalier demeanor hides a responsible, watertight meticulousness.<br>He is a proud man of his word. Even if the promise he makes is absurd, he will never break it.<br>Be it exterminating all the dragons inside their lairs, venturing into a domain of extreme danger, or single-handedly overthrowing the territory of a nobleman...<br>He not only keeps his promises, but does so with finesse and surgical precision. As the Harbingers' vanguard, Childe always appears in the vulnerable underbellies of Snezhnaya's enemy states, striking as a conflict is about to erupt.",
+                "Title": "キャラクターストーリー1",
+                "Content": "ファデュイ成立以来最も若い執行官として、タルタリヤは束縛を受けずに、自分のやり方を貫き通す資格がある。<br>このやり方は、ファデュイの中では好ましく思われておらず、他の執行官とも風格がずれていた。しかし、その自分勝手なやり方の裏には、責任に対する堅い覚悟と隙のない慎重さがある。<br>誇り高い故、彼は必ず約束を守る。不可能に思われる約束であっても、彼が反故することは一度もない。<br>単騎で巣窟内の龍を全て倒したり、危険な秘境から無事に帰ってきたり、または、一人でとある大貴族の領地を転覆させたり…<br>約束を果たすだけでなく、その首尾もあざやかなものだ。<br>ファデュイ執行官の先鋒として、「公子」タルタリヤは常に、スネージナヤの敵の弱点の周りに姿を現し、矛盾が爆発する前に攻撃を仕掛ける。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Many myths in Snezhnaya say that Tartaglia has been on the battlefield since he was 14 years old.<br>Oddly enough, at that young age he already seemed to be a skilled slaughterer with mastery of many forms of martial arts.<br>But more terrifying than his skill in combat was his passion for it.<br>Perilous battles would only excite him, and terrifying foes would exhilarate him all the more.<br>Childe's arrogance and conceit are derived from honing himself across countless battles, and from unmatched combat experience.<br>On the other hand, because they fret about the way his quarrelsome personality tends to invite unwanted trouble, the other Harbingers constantly try to get him sent on missions to places as far from Snezhnaya as possible, so that they can avoid the fallout.<br>The man is incomprehensibly ever in the eye of the storm, and these unusual experiences have also made him quite the show-off who revels in the praise of others.<br>Unlike other members of the Harbingers, who prefer to keep a low profile, Tartaglia will often go to watch public performances — occasionally even becoming part of the show himself.",
+                "Title": "キャラクターストーリー2",
+                "Content": "スネージナヤの噂によると、タルタリヤは14歳から戦場に立っている<br>そして不思議なことに、彼は生まれつき武芸の達人であり、様々な殺戮の技に精通している。<br>そして、もっと恐ろしいのは、この「公子」が戦闘に対する激情である。難しい戦闘に興味津々で、恐ろしい敵がいると狂ったように喜ぶのだ。<br>「公子」が傲慢さは、数えきれないほどの戦闘による錬磨と、戦いの中で得た経験から来ている。<br>そんな争いを好む彼の本性が、不必要なトラブルを起さないように、他のファデュイ執行官たちは、いつも彼をスネージナヤから離れた土地に派遣する。<br>しかし、なぜかこの男はいつだって混乱の中心にいるようだ。<br>非凡な経歴は彼を目立たせ、他人からの称賛を得られた。<br>ファデュイの控えめなメンバーたちとは違い、タルタリヤはよく演劇を観に行く。時には、自らその中の一員になることもある。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Ice fishing has been one of Tartaglia's hobbies since childhood.<br>In those days, he was known neither by the names Tartaglia nor \"Childe,\" as the Fatui call him, but as Ajax, named by his father after some hero's tale. He and his father would cut holes open upon frozen lakes before sitting beside them and tending to their fishing lines.<br>This was no easy task, and would sometimes take the entire morning.<br>But whether it was chiseling away at the thick ice or the long waits in between catches, he was always accompanied by his father's unending tales of adventure.<br>These were stories of his father's adventures from when he was young, and they became the future that Tartaglia secretly envisioned for himself.<br>So he would pay close attention, putting himself into the shoes of the protagonist of those tales, immersing himself fully in them even as they waited for a fish to bite.<br>Even after leaving home, Ajax, later to be known as \"Childe\" Tartaglia, would keep up that hobby of his.<br>No longer accompanied by the stories of bygone days, fishing instead became an opportunity to train — to hone his endurance, and reflect on combat techniques.<br>Such long periods of meditation to refine his skills swiftly relegated the question of a successful catch to irrelevance.",
+                "Title": "キャラクターストーリー3",
+                "Content": "氷上釣りは、タルタリヤの幼い頃からの趣味の一つである。<br>あの頃の彼はタルタリヤでも、ファデュイの「公子」でもなく、父親の憧れの冒険英雄物語から名付けられたアヤックスという名前だった。<br>父親と凍った湖の水面に穴を開け、魚釣りをする。それは楽な作業ではなく、時には半日かける時もあった。<br>しかし、厚い氷に穴を開ける間も、魚がかかるまでの長い間も、いつだって父親は物語を語ってくれた。<br>それは父親の若い頃の冒険であり、タルタリヤが心の中でなりたいと誓った未来である。<br>そのため、彼はいつも真面目に聞き、物語の主人公に自分を重ねながら、魚が釣れるまで物語を楽しんでいた。<br>家を出た後のアヤックスも、その後の「公子」タルタリヤも、氷上釣りを趣味にしている。<br>ただ、昔のように物語を楽しむのではなく、釣りは戦士の根気を鍛錬し、戦い方を反省する修行となった。<br>こうして、武芸の鍛錬を目的とした長い瞑想が終わった後、魚が釣れたどうかは、彼にとってはもはや重要ではないのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Unlike what the rest of the world may think, Tartaglia was not born with his exceptional skills in battle.<br>But he would never speak to anyone about that critical, fateful encounter of his...<br>When he was 14, he fled his monotonous life at home with nothing but a shortsword and a bag of bread in hand.<br>That 14-year-old boy got lost in the snowy forest.<br>Pursued by bears and wolf packs, he lost his footing and fell into a bottomless crack in the earth's surface.<br>There, he witnessed the endless possibilities of another ancient world. There, he would meet a mysterious swordswoman...<br>Or perhaps one should say that this dark realm had sensed the burning ambition in this boy's heart.<br>This darkness was something that the Harbinger Childe could never again delve into.<br>In those three months, the swordswoman taught Tartaglia how to pass through the Abyss unhindered, and more importantly, nurtured the ability to stir up endless havoc from within Ajax's trouble-mongering nature.<br>No one knew what happened within that darkness during those three months, nor would Ajax ever speak of this to anyone.<br>When his worried mother and sisters finally found him in that forest, only 3 days had passed in this world.<br>Thus did Ajax's first adventure end, with his now-rusty shortsword in hand.<br>This would mark the end of his youth and the beginning of his days as a warrior.",
+                "Title": "キャラクターストーリー4",
+                "Content": "世間の想像とは異なり、タルタリヤの戦闘スキルは、生まれ持った才能ではない。<br>しかし、その肝心な体験について、タルタリヤは絶対に他人に教えようとしない。<br>14歳のあの年、平凡な毎日から逃げようと、少年は短剣とパンを持って家を飛び出た。<br>軽率な少年は雪森の中で迷い、熊や狼の群れに追われ、気付いたら底の見えない暗い隙間に落ちていた。<br>そこで、彼はもう一つの古い世界に無限なる可能性を見た。そして、彼は謎の剣客と出会った。<br>彼がうっかり落ちたというより、暗闇の国が野心家な少年に気付いた方が正しいのかもしれない…<br>それは後に、ファトゥス「公子」が二度と探ることのできない暗闇だった。<br>3ヶ月間、少年は剣客から深淵で自由に行き来する特技を教わった。そして何より、この3か月の間、少年の激動を好む本性の中から、闘争の力が呼び起こされた。<br>あの3か月の間に、一体何があったかは誰も知らないし、アヤックスも教えようとはしない。<br>しかし、母親と姉妹が森で少年を見つけた時、「この世界の時間」は3日しか経っていなかった。<br>錆びた短剣を握りしめ、少年はこうして初めての冒険を完成した。<br>彼にとってそれは少年時代の終わりであり、武人の道への始まりである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "By the time he returned home, the young man was no longer the same.<br>He was no longer frightened and hesitant but had become frivolous and confident. He acted as if this world revolved around him, and as if battle existed for his sake.<br>Conflict often brings about change, and this capricious, incalculable change attracted Ajax like a revolving kaleidoscope.<br>In the eyes of his father, that third son that he had so worried about had changed for the worse, bringing much uncalled-for havoc to the seaside village of Morepesok.<br>Or perhaps it would be more accurate to say that Ajax had become a nexus of strife, for no matter where he went, fights and squabbles would follow — and he reveled in it.<br>Ultimately, after a huge brawl was pacified with some difficulty and with some near-fatal misses, his father had no choice but to hand his beloved son over for conscription into the Fatui.<br>He hoped that the strict military training of the Fatui could hone his son's temper, but wound up watching fully-armed troops getting the stuffing beaten out of them by a mere child.<br>This was a great disappointment to his father, but it also caught the attention of Pulcinella, the 5th Harbinger.<br>Shocked by Ajax's great strength and curious about how he invariably became the eye of a vortex of discord, Pulcinella inducted Ajax into the Fatui under the pretext of meting out punishment, ordering him to start from the bottom and take up the duty of serving the Tsaritsa.<br>His insatiable desire for conquest would thus be constantly satiated in fighting for the Fatui, and his ever-burgeoning ego would gorge upon the elation of vanquishing mighty foes...<br>Until at last, Ajax was chosen to be one of the Fatui Harbingers, donning the mantle of \"Childe\" Tartaglia and becoming one of the most powerful people in Snezhnaya.<br>But becoming Tartaglia was far from his end goal. To someone who sought to conquer the world, this was but a tiny step in his journey.",
+                "Title": "キャラクターストーリー5",
+                "Content": "故郷に戻った後、少年には少し変化があった。<br>臆病や躊躇いを捨て、軽薄で自信に満ちた姿になった。<br>まるで、彼こそがこの世界の中心であり、戦いそのものは彼のために存在するようだった。<br>闘争は常に変化をもたらす。予測不能の変化は、万華鏡のようにアヤックスを吸い込んだ。<br>父親から見れば、元々やんちゃだった三男が、さらに暴れん坊になり、平和な海屑町に数々のトラブルを引き起こした。<br>というよりも、彼が闘争の中心になり、彼が行くところでは必ず争いが起きる。——そして、彼自身もそれを楽しんでいる。<br>ついにある日、危うく死人を出しかけた喧嘩の後、父は仕方なく、愛する息子をファデュイ徴兵団に送り込んだ。<br>ファデュイの厳しいルールによって、息子の性格が改善されるだろうというのが父親の願いだったが、実際目にしたのは、完全武装したファデュイが一人のガキにボコボコにされ、逃げ出した光景だった。<br>この件で、父親は大いに失望したが、ファトゥス第五位「プルチネッラ」は、タルタリヤの存在に興味を持つようになった。<br>彼はアヤックスの戦闘力に驚き、その闘争の中心にいる己を楽しむ性格に、興味を持つようになった…<br>「プルチネッラ」は処罰という名目で、アヤックスをファデュイの傘下に入れた。下っ端として働いてもらい、「氷の女皇」のために戦うことを命じた。<br>こうして、ファデュイの戦闘は、少年の限りなき征服の欲望を満たし、彼の膨れ上がった自我も、強敵に勝った快感で満たされていった…<br>そして、ついにアヤックスは、ファデュイの「執行官」として抜擢された。「公子」タルタリヤの名を手に入れ、スネージナヤで最も権力を持つ人間の一人になった。<br>しかし、タルタリヤになったことは終点ではなく、世界を征服する野望の一小節にすぎない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Tartaglia's Letters to Home",
-                "Content": "\"Dearest Sister, are you all keeping well at home? Has the old man's headache gotten any better?<br>Please send my regards to our parents and our siblings.<br>I've sent some wind chill medication over from Liyue Harbor. It's very effective, and will probably keep him from nagging for a while. It should reach you after a few days.<br>Apart from our father's affairs, I naturally haven't forgotten about gifts for you all.<br>This letter should come with two kites from Liyue, a rattle drum, two porcelain dolls from Inazuma, and a crate full of various snacks.<br>And please break it to Anthon that the residents of Liyue are just boring old ordinary humans, like us.<br>They're not made of stone, and they don't even eat stones.<br>Do not fret for my sake, Tonia, and refrain from making trouble for anyone at home. I will be home soon. When I have seized the seven stars of Liyue and laid them at the feet of Her Majesty the Tsaritsa, I will take the first ship home, just as I promised — and you know how I always keep my promises.<br>Yours faithfully, Your loyal knight.\"",
+                "Title": "タルタリヤの手紙",
+                "Content": "「愛しい妹ちゃんへ、家族のみんなは元気？オヤジの頭痛は治ったか？<br>オヤジとオフクロ、それと兄貴や姉貴によろしく伝えてといて。<br>璃月港から頭痛の特効薬を送ったんだ。これで少しはオヤジも楽になるだろう。薬は数日で届くはずだ。<br>もちろん、君たちへのプレゼントも用意したぞ。<br>手紙と璃月の凧2つ、でんでん太鼓1つ、稲妻産の磁器人形2つと色々なお菓子詰め合わせを送った。<br>後アントンに、璃月港の人々は石でできた人じゃなくて、俺たちと同じく人間だって教えてあげてくれ。<br>やつらは石は食べない。つまらないよな。<br>トーニャ、焦る必要はない、家でいい子にしてろよ。<br>俺はもうすぐ帰るよ。前に言ってたように、璃月の7つの星を手に入れ、女皇陛下に捧げる願いが叶ったらすぐ帰る。俺は約束は守るからな。<br>あなたの忠誠な騎士より」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Delusion",
-                "Content": "Tartaglia's Delusion is his old badge of honor and the proof of his strength.<br>He still remembers with perfect clarity the day when he received his Delusion and ascended to become a member of the Harbingers.<br>As he stood before the cold, stern Tsaritsa, The Jester, the very first of the Fatui, personally pinned this insignia onto him.<br>It was his reward for slaying many terrible beasts, and a memento of countless battles.<br>But it was not this that brought Tartaglia joy, for honor is the natural reward of the warrior.<br>Nor did he pay any mind to the odd looks his new \"colleagues\" gave him, for the opinions and bellyaches of others meant nothing to him.<br>The sight of the Tsaritsa on her lofty throne alone stirred the young man's heart with respect and admiration, not merely because she opened the way for him to find an abundance of looming battles, but also because of the way she looked upon him.<br>Her gaze was cold but pure, arrogant yet sharp.<br>She was not only the sacrosanct Cryo Archon but also a true warrior.<br>Thus did Childe, having received his Delusion, swear an oath of fealty to the one and only Tsaritsa of Snezhnaya.",
+                "Title": "邪眼",
+                "Content": "タルタリヤの「邪眼」は、過去の栄誉を象徴する勲章であり、現在の力の証でもある。<br>邪眼を授かり、ファトゥスになったあの日のことを、彼は未だにはっきりと覚えている。<br>冷酷かつ荘厳な神「氷の女皇」の前で、ファデュイ最初の執行官「道化」は、彼にこの勲章を授けた。<br>あれは恐るべし魔獣を討伐した褒美であり、無数の戦いを乗り越えてきた記念でもある。<br>だが、タルタリヤは特に喜びを感じなかった。あれは、戦士として当たり前の栄誉だったからだ。<br>新しい「仲間」の怪訝な顔も彼は無視した。他人の指摘や誹謗は、彼にとって無意味である。<br>「公子」になった少年が唯一尊敬する相手は、高台に鎮座する女皇のみである。<br>それは、女皇からより広い舞台と戦いの理由を授かったからだけでなく、彼女の睥睨の目付きも一因だ——<br>その目付きは、冷酷で純粋で傲慢で鋭かった。<br>彼女は尊い神であると同時に、真の戦士でもある。<br>こうして邪眼を授かった「公子」は、スネージナヤで唯一無二の女皇に忠誠を誓った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm No. 11 of the Fatui Harbingers, codename Childe, but I also go by Tartaglia. And you... Hmm, you too like to cause quite the stir, don't you? Something tells me we're going to get along splendidly.",
+                "Title": "初めまして…",
+                "Content": "俺はファデュイ執行官第十一位、「公子」タルタリヤだ。そして君は——争いを招く者だね、実に愉快だ。きっと相性がいいと思うよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Idleness",
-                "Content": "You know, there are better ways to seek out our enemies than... well, standing here.",
+                "Title": "世間話 · 暇",
+                "Content": "ここに立ってても、相手はやってこないよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Test of Skills",
-                "Content": "This place is pretty dead... By which I mean, there's nothing to kill.",
+                "Title": "世間話 · 手合わせ",
+                "Content": "んーー、この辺りに戦い甲斐のある強敵はいないんだろうか？",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Fatui",
-                "Content": "I wonder what the rest of the Harbingers are up to? Plotting and scheming on an ever-grander scale, no doubt.",
+                "Title": "世間話 · ファデュイ",
+                "Content": "他の執行官たちは何してるんだろうね。まあ、どうせ訳の分からない「壮大な計画」とやらを進めてるんだろうけど。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Snezhnaya",
-                "Content": "Where I'm from, if we didn't keep moving, we'd freeze to death. Literally.",
+                "Title": "世間話 · 故郷の雪原",
+                "Content": "俺の故郷の雪原でこんな風に立ってたら凍死してしまうよ、ハハハッ。",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "Ah, perfect weather for fishing! The sound of the rain scares them away, but once it stops, they're yours for the taking.",
+                "Title": "雨上がり…",
+                "Content": "雨が水面を打つ音は魚を驚かしてしまう。それに比べ、雨上がりは釣りをするのに絶好の時間だ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows: Foreign Country",
-                "Content": "Haha, ahh... could it be snowing in Snezhnaya too?",
+                "Title": "雪の日 · 異国",
+                "Content": "ハハッ、故郷の方でも今は雪が降っているのかな？",
                 "Tips": []
             },
             {
-                "Title": "When It Snows: Snezhnaya",
-                "Content": "The world looks glorious in the snow. Pure white, like the light of the moon. A perfect backdrop for bloodshed.",
+                "Title": "雪の日 · スネージナヤ",
+                "Content": "素晴らしい雪だね！天地が月光のように綺麗だ。こんな舞台で流れる鮮血はより際立つだろうね。",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "The wind is picking up. There is conflict in the air.",
+                "Title": "風の日…",
+                "Content": "ほう、風から争いの気配を感じる。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing: Foreign Country",
-                "Content": "Just look at that wind blow!",
+                "Title": "暴風の日 · 異国",
+                "Content": "清々しい風だ！",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing: Snezhnaya",
-                "Content": "The wind permeates all, cleansing both mind and body. Excellent.",
+                "Title": "暴風の日 · スネージナヤ",
+                "Content": "頭も体も、この身を通り抜ける風に洗われたようだ。気持ちいいね。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning, comrade! You're raring to go today, I see.",
+                "Title": "おはよう…",
+                "Content": "やあ、相棒！今日は元気そうだね。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "You look well. What's your secret? Care to exchange notes?",
+                "Title": "こんにちは…",
+                "Content": "調子よさそうだ、俺と手合わせしてみるか？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Whew, dinner was quite the feast. A spot of exercise is in order.",
+                "Title": "こんばんは…",
+                "Content": "ぷはーーッ、食った食った。体を動かしてこよう。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Today was great. See you tomorrow, comrade!",
+                "Title": "おやすみ…",
+                "Content": "楽しい一日だった。また明日だ、相棒！",
                 "Tips": []
             },
             {
-                "Title": "About Tartaglia",
-                "Content": "A warrior must always be ready to face any challenge with his blade. The outcome of the battle is irrelevant — what matters is that you learn from the experience.",
+                "Title": "タルタリヤ自身について…",
+                "Content": "戦士たる者、常に挑む心を刃の先に留めなければならない。勝とうが負けようが、それによりかけがえのない貴重な経験を得られるんだ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Comrades",
-                "Content": "Ah, I'm sure the Harbingers must know of my dealings with you by now. Oh, I'd love to see the look on their faces... Hahaha...",
+                "Title": "同僚について…",
+                "Content": "君と同行してることは、他の執行官の間でとうに広まってるだろうね。あいつらの顔を見てみたいもんだよ、ハハハッ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Weapons",
-                "Content": "I am the least adept with a bow. And that is precisely why I must master it.",
+                "Title": "武器について…",
+                "Content": "実は弓が一番苦手な武器なんだ。だからこそ、使ってるよ。手強い相手ほど、征服し甲斐がある。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Survival",
-                "Content": "You wield such powers without owning a Vision... I really am excited to see what you have in store for us... Let's see how far you can go. Just don't go dying on me before you lay it all on the line in our final battle! I won't allow it!",
+                "Title": "生存について…",
+                "Content": "神の目を持たない君がこれほどの力を持つとは、実に楽しみだ…君が自身の限界に達する前に、すべてを捨てて俺と命を賭けた戦いをしよう、それまで絶対に倒れるなよ！死ぬなんてもってのほかだからね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Invitation",
-                "Content": "Comrade, how would you like to join the Fatui? ...Actually, scrap that. With your capabilities, you and I could head-to-head with the Harbingers and win. Wouldn't want to miss an opportunity like that.",
+                "Title": "誘いについて…",
+                "Content": "相棒、ファデュイに入ってみないか？…いや、やっぱ今のはなし。今の君の立場だからこそ、一緒にいる俺に他の執行官と殺し合う理由ができるんだから。こんなチャンス、そう易々と捨てられるわけがないよね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "If it makes me stronger, I'll take it. Vision? Great. Delusion? Don't mind if I do. Heretical teachings from the Abyss? Sign me up.",
+                "Title": "「神の目」について…",
+                "Content": "ハハッ、強くなれるなら、「神の目」でも「邪眼」でも、アビスの罪人から学ぶことさえも厭わないさ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "The skeletal-white snowscape devours life without leaving any trace. It is the invisible enemy we fight against each day.",
+                "Title": "シェアしたいこと…",
+                "Content": "果てしない雪原では、命はいつだって骨を砕くような一面の純白と隣り合わせで、足跡さえもそこには残せない。そう、俺たちは毎日見えない敵と戦っていたんだ。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I once ventured deep into the abyss and came face-to-face with an enormous beast. I don't know its name, all I know is the sight of it chilled me to the bone. But mark my words, one day I will march back in there and behead that beast, and you, comrade, will be my witness!",
+                "Title": "興味のあること…",
+                "Content": "かつて俺は世界の深淵で巨大な魔獣とにらみ合った。いつの日か、あの骨さえも凍るような強大な怪物を正々堂々と倒してみせる。その時は、君に見届けてほしいんだ、相棒！",
                 "Tips": []
             },
             {
-                "Title": "About Skirk",
-                "Content": "It's been years since I last saw my master. I should hope that next we meet, I'll at least be able to force her to use both hands to beat me...",
+                "Title": "スカークについて…",
+                "Content": "もう何年師匠に会ってないんだろうな。次に彼女と手合わせする時は、少なくとも両手を使わせてやりたいよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli: Pondering",
-                "Content": "There's far more to that man than meets the eye. As for the extent of his power... lots to look forward to, I think.",
+                "Title": "鍾離について · 推量",
+                "Content": "あいつは只者じゃないね、真の実力はどんなものだろうか…期待してしまうよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli: Challenge",
-                "Content": "Tell me, how has Mr. Zhongli been lately? Not bad, you say? Seems he's had no problem acclimating to \"mortal\" life. Hmph, he sure had me fooled. Such a fiasco mustn't be so easily forgiven! The only way to reconciliation is fierce combat! What do you mean I'm no match for him? Hahaha...",
+                "Title": "鍾離について · 挑戦",
+                "Content": "鍾離先生は最近どうしてる？うん…順調？どうやら「凡人」の生活にも慣れ始めたみたいだね。はぁ…いろいろあったけど、鍾離先生とも一回戦って見たいものだな。<br>何…俺は勝てない？ハハッ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Tsaritsa",
-                "Content": "Her Royal Highness the Tsaritsa is actually a gentle soul. Too gentle, in fact, and that's why she had to harden herself. Likewise, she declared war against the whole world only because she dreams of peace. And because she made an enemy of the world, I had the chance to become acquainted with you.",
+                "Title": "「女皇」について…",
+                "Content": "女皇様は実に優しい人だよ。優しすぎるからこそ、冷酷にならなければならない。平和を夢見ているからこそ、世界に宣戦布告した。それに、彼女が世界の敵になったからこそ、俺たちは出会えたのさ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "Varka? Just the thought of one day going head-to-head with him in combat, the fabled Knight of Boreas himself, titan of the Knights of Favonius... It makes me buzz with excitement. It's a beautiful life we live in this world.",
+                "Title": "ファルカについて…",
+                "Content": "ファルカかい？いつか西風騎士団の頂点、伝説の「北風騎士」と戦えると思うと、興奮して震えてしまうよ。生きるって素晴らしいね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Jester",
-                "Content": "He was the first ever Fatui Harbinger, and today he is our leader. He only appears on important occasions. As for his accomplishments... To be honest, I don't really care. I owe my loyalty and devotion to the Tsaritsa, no one else.",
+                "Title": "「道化」について…",
+                "Content": "彼はファデュイ最初の執行官で、今の執行官たちのリーダーでもある。ただ、重要な場面でしか姿を見せないんだ。彼の功績については…正直、興味がない。俺が忠誠を誓うのは女皇様だからね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Captain",
-                "Content": "I've seen him in battle before, and oh what a sight it was. Perhaps I'm ranked too low for him to notice me right now. Well, he may not recognize my strengths yet, but one day, I'll show him what I'm made of.",
+                "Title": "「隊長」について…",
+                "Content": "昔、戦場で彼の戦いを見たことがある。その姿はあまりに勇猛なものだったよ。ただ俺の席は後ろすぎる、たぶん彼は俺のことに気付いていなかっただろう。けど、たとえ今日見向きされなくても、明日こそは、俺の実力を彼に見せてやりたい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Doctor",
-                "Content": "I heard that he took segments of himself at different ages, made prostheses out of them, and assigned different tasks to each one. I know... all my comrades are a little weird. Well, come to think of it, if I met another version of myself... Hah, we'd have to fight then and there to decide which one of us gets to survive.",
+                "Title": "「博士」について…",
+                "Content": "彼は年齢別に自分の義体を作って、様々な任務を担当させているらしい。しょうがないさ、俺の同僚はみんな変わり者ばかりだからね。でも、逆に考えよう、仮に俺が自分の義体と出会ったら…ハハッ、きっと生き残るほうを決めるために、そいつと戦うことになるよね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Damselette",
-                "Content": "The Fatui Harbingers are ranked by strength, and I have no idea why that girl is No. 3. I'd test my skills with every Harbinger who ranks above me if I had the chance, but when it comes to her... something just doesn't feel right. Anyway, you should be careful around her.",
+                "Title": "「少女」について…",
+                "Content": "ファトゥスの席は実力によって決まる。けど、なんであの子が「第三位」にいるのかはよく分からないんだ。もし機会があったら、俺より前にいる執行官たちと一度戦ってみたいね。ただ、どうしてか彼女とはあまり戦う気が起きないんだ…とにかく、君も気を付けたほうがいい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Knave",
-                "Content": "Look, I've got nothing against people who have their own agendas — I myself joined the Fatui to get more experience in combat. But I don't like her at all. If she stood to benefit from betraying others, she'd turn against the Tsaritsa in a heartbeat. There isn't a sane bone in her body.",
+                "Title": "「召使」について…",
+                "Content": "打算的な人は別に嫌いじゃない。何しろ、俺がファデュイに入ったのだって、戦う機会がもっと欲しいからだ。けど、俺はどうしてもこいつのことが気に入らない。裏切ることで利益を手にできるのなら、彼女は躊躇なく女皇様に刃を向けるだろう。彼女の目には、狂気しかないからね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Rooster",
-                "Content": "I don't know what his motivations could be, but he seems genuine about wanting to help me. He treats me just like family. Oh, and speaking of family — Tonia and Teucer are always telling me about the pastries and other gifts he brings them when they write. So while I've been away from Snezhnaya, he's kept his promise to take care of my family.",
+                "Title": "「雄鶏」について…",
+                "Content": "俺は義理や人情といったものがよく分からない。けど、彼が本当に俺のことを助けたいと思っているのは知っている。俺を見る時の彼の眼差しは、まるで家族を見るもののようだよ。ああ、そういえば、トーニャとテウセルからの手紙には、彼がうちに送ってくれたパイやプレゼントのことがよく書いてある。どうやら、俺が冬国を離れている間、彼は約束通り、俺の家族の面倒をよく見てくれているみたいだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Marionette",
-                "Content": "She always seems engrossed in her research. Hmm... I wonder if those machines have anything to do with her? Anyway, I've only met her a few times, but every time she looked like she wanted to murder me. I have no idea what I possibly could have done to annoy her, though.",
+                "Title": "「傀儡」について…",
+                "Content": "研究に没頭している人らしい。ということは、あれらの機械も彼女と何か関係があるんだろうか。とにかく、彼女と会ったのはたった数回だけだというのに、いつも俺を殺したそうな目で見てくる。彼女を怒らせるようなことをした覚えは、まったくないんだけどね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Regrator",
-                "Content": "Oh, now that guy has a head full of grandiose plans fueled by raw ambition. I don't understand a word he says once he starts talking about his theories... Eh, but as long as he keeps our cash reserves stocked up, I'm not complaining.",
+                "Title": "「富者」について…",
+                "Content": "ああ、「壮大な計画」ばかり考えているあの野心家のことか。彼の理論はまったくもって頭に入ってこないよ。とにかく、不測の事態に備えた資本が十分にあるならそれでいい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Fair Lady",
-                "Content": "I never got along with her, you know that. I guess there's not much more worth saying about her at this point. When you're a harbinger, you have to accept that death could come at any time... But don't worry about me. No matter what happens, I'll do whatever it takes to keep myself alive.",
+                "Title": "「淑女」について…",
+                "Content": "君も知っていると思うけど、俺は彼女と馬が合わないんだ。それに、今となっては、彼女のことを語る必要もないだろう。ファトゥスにとって、死期は自分で決められるようなものじゃない…でも安心してくれ、何があろうとも、俺は全力で生きていくから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About The Balladeer",
-                "Content": "After he took the Gnosis, we lost all contact with him. Now comes the task of trying to hunt it down and get it back... I actually don't mind it — it means I get to travel all over. Wonder if I'll run into you somewhere along the way?",
+                "Title": "「散兵」について…",
+                "Content": "彼は「神の心」を手に入れた後、俺たちとの連絡を断ってしまってね。だから、その心を取り戻すために行動を開始した。俺は色んな場所を回るのは別に構わない。もしかすると、偶然どこかで君に会うかもしれないね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "More About Tartaglia: I",
-                "Content": "Remember, comrade, one day I will conquer the world!",
+                "Title": "タルタリヤを知る · 1",
+                "Content": "覚えておいてくれ、相棒、俺こそがいつか世界を征服する者だ。",
                 "Tips": []
             },
             {
-                "Title": "More About Tartaglia: II",
-                "Content": "Face me in person, man to man, and I'll always have a chance of beating you. Same goes if you're a deity or a monster from the abyss. But the Harbingers? They are more enamored with their intangible methods, spending their days scheming and maneuvering. This is why we cannot get along.",
+                "Title": "タルタリヤを知る · 2",
+                "Content": "戦う相手が神でもアビスの魔獣でも、形さえあれば勝てる可能性がある。けど執行官の中には、権謀術数や陰謀とか…「見えない手段」に熱心な輩がいる。俺はそういったつまらないヤツらは性に合わないんだよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Tartaglia: III",
-                "Content": "However far away my motherland may be, we all live under the same sky. That snow-white moon... My family must be able to see it too. I hope my siblings... *sigh* I hope that they have turned out to be formidable warriors as well.",
+                "Title": "タルタリヤを知る · 3",
+                "Content": "ここの空と故郷の空は繋がっている。顔を上げて雪のような月光を見ると、故郷の人々も同じ月を見ているのかと思いを馳せてしまう。弟や妹は…優れた戦士になれているだろうか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Tartaglia: IV",
-                "Content": "Comrade, a word of advice: Don't go yelling stupid things in the heat of battle. They might sound good in your head, but if you think about it, they make no sense at all. I'm talking about things like, \"I'm on fire!\" That's the last thing we want. Fire leaves behind nothing but ashes. And you must survive at all costs.",
+                "Title": "タルタリヤを知る · 4",
+                "Content": "相棒、これだけは忘れるなよ。殺し合う時、「燃えてきた」なんて馬鹿な言葉で自分を奮い立たせるな。燃え尽きれば、灰以外何も残らない。何があっても、生き抜くんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Tartaglia: V",
-                "Content": "Ah, how time flies. One day, you will see how I conquer the world and crush the thrones of gods beneath my heel. In the meantime... no dying, comrade! Keep yourself alive! Hahaha.",
+                "Title": "タルタリヤを知る · 5",
+                "Content": "時間が経つのは早いものだ。いつか君に、俺が世界を征服して、神の王座を踏みつける姿を見せてあげるよ。それまで、絶対に倒れるなよ、相棒！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Tartaglia's Hobbies",
-                "Content": "Ice fishing and combat follow the same principle. Patience and decisiveness are key. Though having said that... I suppose the same is true of everything in life.",
+                "Title": "タルタリヤの趣味…",
+                "Content": "氷上の穴釣りと決闘には通ずるものがある、その心は我慢強さと決断だよ。そういえば、これは人生においてあらゆる局面で使えると思わないかい？",
                 "Tips": []
             },
             {
-                "Title": "Tartaglia's Troubles",
-                "Content": "My pet peeves? Hmm, well, to be honest, I'm far too busy journeying with you and slaying powerful enemies to dwell on such trifling matters.",
+                "Title": "タルタリヤの悩み…",
+                "Content": "ん？悩み…君と一緒にいると、いつも挑戦し甲斐のある強敵に出会えるから、悩みなんてつまらないことを考える暇もないよ。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "There's plenty of delicious food to sink your teeth into in this world... and plenty of fights to sink your teeth into as well. Life is beautiful.",
+                "Title": "好きな食べ物…",
+                "Content": "この世界は美味しい料理と心躍る戦闘に満ち溢れている。生きるって素晴らしい！",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Food is like weaponry. A true warrior never deliberates unduly over their choice of weapon, nor do they do so over the food they eat. Neither should you.",
+                "Title": "嫌いな食べ物…",
+                "Content": "食べ物と武器は同じだ。真の戦士は武器の好き嫌いがないし、食べ物の好き嫌いもない。君も好き嫌いするなよ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Eating delicious food really has a way of taking all your cares away. Now, how should I repay you?",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "美味しいものを食べると、気分まで晴れやかになるね。…さて、君にどうお返ししたらいいかな？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Your cooking skills seem to have improved quite a lot. Does that mean you're getting stronger all the time, too?",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "料理の腕がだいぶ上がったようだね。腕っぷしも強くなってるのかな？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Um, I'll admit the taste surprises me a little. Hmm? Okay... I'll try one more bite.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "想像をしてなかった口当たりだけど。うん…もう少し食べてみよう。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday, comrade! Anyone you need knocked off their perch today? Let me know. I'll happily oblige...",
+                "Title": "誕生日…",
+                "Content": "やあ、相棒、誕生日おめでとう！むちゃくちゃ殴りたい相手とかいる？いたら遠慮なく俺に言ってくれ！",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Hohoho, I feel like I've gotten stronger! Now, who shall I use as my guinea pig...",
+                "Title": "突破した感想 · 起",
+                "Content": "おっ！少し強くなったみたいだ。誰で試してみようかな…",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "\"A warrior's strength is like a dome. The bigger the dome, the more opponents he can challenge inside it.\" Hmm, who was it that said this again?",
+                "Title": "突破した感想 · 承",
+                "Content": "「戦士の力は円のようだ。その円が大きいほど、戦える相手が多い。」これって誰の言葉だったっけ…",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Bravo, comrade! Thanks to your help, I am one step closer to my goal of conquering the world. I doubt even the Tsaritsa herself ever expected I would make it this far.",
+                "Title": "突破した感想 · 転",
+                "Content": "悪くない！相棒、君のおかげでまた「世界征服」という目標に一歩近づいた。きっと女皇様も、俺がここまで成長することを予想してなかっただろうね。",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Comrade. Make sure you keep training too. Otherwise, who will be left to fight me to the death when the world lies defeated at my feet? Hahaha.",
+                "Title": "突破した感想 · 結",
+                "Content": "相棒、君もちゃんと腕を磨いておいてくれよ！でないと、俺が世界の頂点に立った時、命を賭けて殺し合える相手がいなくなっちゃうだろ？",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "You're mine!",
+                "Title": "元素スキル · 1",
+                "Content": "行くぞ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Ha!",
+                "Title": "元素スキル · 2",
+                "Content": "ハーッ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Tidal wave!",
+                "Title": "元素スキル · 3",
+                "Content": "狂瀾怒濤！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Bring it on!",
+                "Title": "元素スキル · 4",
+                "Content": "来い！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Who's next?",
+                "Title": "元素スキル · 5",
+                "Content": "さーて。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Hah...",
+                "Title": "元素スキル · 6",
+                "Content": "ふう——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Riptide!",
+                "Title": "元素爆発 · 1",
+                "Content": "止水の矢！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "You can run, but you can't hide!",
+                "Title": "元素爆発 · 2",
+                "Content": "逃げられるかな！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Shouldn't let your guard down!",
+                "Title": "元素爆発 · 3",
+                "Content": "隙を見せるのは、ほんの一瞬だ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: IV",
-                "Content": "Brace yourself, this is gonna hurt!",
+                "Title": "元素爆発 · 4",
+                "Content": "痛いから我慢しろよ。",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "No time to lose.",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "兵貴神速。",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "I could get used to this.",
+                "Title": "風の翼を広げる · 1",
+                "Content": "ハッ、悪くないね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Alright, now we're talkin'!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "よし！もっとお宝を見つけに行こう！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Not bad... Not bad at all!",
+                "Title": "宝箱を開ける · 2",
+                "Content": "ああ、最高だ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Now I just need to get my hands on the rest!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "あはは、ワクワクするね！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Heh, this is getting interesting.",
+                "Title": "HP低下 · 1",
+                "Content": "ハッ、面白い。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "You're pretty good!",
+                "Title": "HP低下 · 2",
+                "Content": "やるじゃないか！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Death looms. My time to shine!",
+                "Title": "HP低下 · 3",
+                "Content": "瀬戸際だろ、俺の得意分野さ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "What's the matter, out of practice?",
+                "Title": "仲間HP低下 · 1",
+                "Content": "君たち、最近運動不足なんじゃないか？",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Step aside, it's my turn!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "退け！ここは俺がやる！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "How... I had only just...",
+                "Title": "戦闘不能 · 1",
+                "Content": "そんな馬鹿な…せっかく手に入れたのに…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Drat!",
+                "Title": "戦闘不能 · 2",
+                "Content": "やっちまった…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I'm... quite impressed...",
+                "Title": "戦闘不能 · 3",
+                "Content": "なかなか…やるな…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Amateur mistake.",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "チッ、油断した。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Need to end a few enemies?",
+                "Title": "チーム加入 · 1",
+                "Content": "あはっ、強いやつはどこかな？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Keep your eyes wide open!",
+                "Title": "チーム加入 · 2",
+                "Content": "しっかり見ててくれよな！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "C'mon, don't keep me waiting!",
+                "Title": "チーム加入 · 3",
+                "Content": "待ちくたびれてたところだ！",
                 "Tips": []
             }
         ]
@@ -535,8 +535,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Blades of Glory",
-                "Desc": "Tartaglia's outfit. Illustrious attire that signifies Childe's position as the eleventh Fatui Harbinger.",
+                "Name": "栄光の刃",
+                "Desc": "タルタリヤの衣装。ファトゥス第十一位「公子」の身分を表した輝かしい服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -544,9 +544,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108175,
             "JD": 108051,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' DEF by 282 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Tartaglia's specialty. It looks like a trapped beast floundering in an ocean of blood, its death throes an inaudible scream... But Tartaglia smiles and explains that this is something he fished out of the sea, with some products from his homeland on the side.",
+            "Name": "<b>極みの一釣り</b>",
+            "Eff": "チーム全員の防御力+282、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "タルタリヤのオリジナル料理。海を漂う野獣が、野垂れ死ぬ前に発した音のない咆哮のようだ…ただ、タルタリヤは笑いながら、海釣りの戦利品が勝手に故郷の土産を持ってきたのだろうと説明した。",
             "Recipe": {
                 "100073": 4,
                 "100056": 1,
@@ -554,8 +554,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>This bears all the marks of that fellow who gallivants as he pleases across the continent with his ever-changing combat styles. Yet, his \"Foul Legacy\" was not originally his. Rather, it was taught to him by that solitary girl who dwelt in the darkest corners of the universe.",
+            "Name": "<b>公子·魔装</b>",
+            "Desc": "名刺の飾り紋。<br>多様に変化する技を身に着け、思うまま大地を駆ける彼の記号。だが「魔王」と名付けた武芸は彼が作り出したものではなく、暗い宇宙にいるあの孤高の少女から授かったものだ…",
             "Pic": "UI_NameCardPic_Tartaglia_P"
         }
     }

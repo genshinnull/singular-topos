@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Fudou Style Martial Arts",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 fisticuffs empowered by a mighty wind, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and performs a sweeping kick that deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the surging wind, Heizou plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
+                        "Name": "일반 공격 · 부동류 격투술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>강풍의 힘을 받아 적과 격투를 펼친다. 최대 5번 공격해 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 먼지바람을 일으키는 발차기를 시전해 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>강풍의 힘을 모아 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "37.474%",
                                     "40.284%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "36.852%",
                                     "39.616%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "51.06%",
                                     "54.89%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "14.782%+16.261%+19.218%",
                                     "15.891%+17.48%+20.659%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "61.45%",
                                     "66.058%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "73.0%",
                                     "78.475%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Heartstopper Strike",
-                        "Desc": "<color style='color:#FFD780;'>Tap</color><br>Wields the swift winds to launch a Heartstopper Strike that deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Charges energy to unleash an even stronger blow. He will obtain the Declension effect while charging, which will increase the power of the Heartstopper Strike. When the skill button is released or the skill finishes charging, he will strike forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Declension</color><br>Increases the power of the next Heartstopper Strike. Max 4 stacks.<br>When you possess 4 Declension stacks, the Conviction effect will be produced, which will cause the next Heartstopper Strike to be even stronger and have a larger AoE.<br><br><i>This seemingly ordinary strike contains Heizou's desire for criminals to honestly confess and repent.</i>",
+                        "Name": "쇄심권",
+                        "Desc": "<color style='color:#FFD780;'>짧은 터치</color><br>질풍을 휘둘러 전방에 쇄심권을 시전해 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>힘을 모아 더욱 강력한 권법을 펼친다. 차지 기간 동안 쇄심권의 위력을 강화시키는 「변격」 효과를 지속적으로 획득한다. 스킬 버튼에서 손을 떼거나 차지가 종료되면 전방으로 쇄심권을 발동해 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>변격</color><br>다음 쇄심권으로 주는 피해가 증가한다. 최대 중첩수: 4스택.<br>4스택의 「변격」 보유 시, 「정론」 효과가 발생해 다음 쇄심권으로 주는 피해가 다시 한번 증가하고 더 큰 영향 범위를 가지게 된다.<br><br><i>그저 힘을 모은 일격처럼 보이지만, 그 안에는 평소 죄를 저지른 자들이 참회하길 바라는 헤이조의 마음이 담겨 있다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Heizo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "227.52%",
                                     "244.584%",
@@ -231,27 +231,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Declension DMG Bonus",
+                                "Desc": "변격 피해 증가",
                                 "ParamLevelList": [
-                                    "56.88%/stack",
-                                    "61.146%/stack",
-                                    "65.412%/stack",
-                                    "71.1%/stack",
-                                    "75.366%/stack",
-                                    "79.632%/stack",
-                                    "85.32%/stack",
-                                    "91.008%/stack",
-                                    "96.696%/stack",
-                                    "102.384%/stack",
-                                    "108.072%/stack",
-                                    "113.76%/stack",
-                                    "120.87%/stack",
-                                    "127.98%/stack",
-                                    "135.09%/stack"
+                                    "56.88%/스택",
+                                    "61.146%/스택",
+                                    "65.412%/스택",
+                                    "71.1%/스택",
+                                    "75.366%/스택",
+                                    "79.632%/스택",
+                                    "85.32%/스택",
+                                    "91.008%/스택",
+                                    "96.696%/스택",
+                                    "102.384%/스택",
+                                    "108.072%/스택",
+                                    "113.76%/스택",
+                                    "120.87%/스택",
+                                    "127.98%/스택",
+                                    "135.09%/스택"
                                 ]
                             },
                             {
-                                "Desc": "Conviction DMG Bonus",
+                                "Desc": "정론 피해 증가",
                                 "ParamLevelList": [
                                     "113.76%",
                                     "122.292%",
@@ -271,56 +271,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Declension Duration",
+                                "Desc": "변격 지속 시간",
                                 "ParamLevelList": [
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s"
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Windmuster Kick",
-                        "Desc": "Leaps into the air and uses the Fudou Style Vacuum Slugger and kicks his opponent. The Vacuum Slugger will explode upon hit and create an Arresting Windtunnel that pulls in nearby objects and opponents, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>When Vacuum Slugger hits opponents affected by <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, these opponents will be afflicted with Windmuster Iris. This Windmuster Iris will explode after a moment and dissipate, dealing AoE DMG of the corresponding aforementioned elemental type.<br>Vacuum Slugger can afflict a maximum of 4 opponents with the Windmuster Iris. A single opponent cannot be under the effect of Windmuster Irises of different elements at the same time.<br><br><i>A unique technique that gathers Anemo in one place before unleashing it all in one kick. Is always there in a pinch to land on some criminal's fleeing back.</i>",
+                        "Name": "선풍각",
+                        "Desc": "공중으로 뛰어오르며 발로 부동류 · 진공탄을 차 공격한다. 부동류 · 진공탄이 적에게 명중 시, 폭발하며 포박의 풍혈을 생성해 주변의 적과 물체를 끌어당기고 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다.<br>부동류 · 진공탄이 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>를 부착한 적에게 명중하면 해당 적에게 「선풍진안」 효과를 부여한다. 해당 효과는 잠시 후 폭발하며 사라지고 상응하는 원소 속성의 범위 피해를 준다.<br>부동류 · 진공탄은 최대 4명의 적에게 「선풍진안」 효과를 부여할 수 있으며, 적에게 동시에 여러 원소 속성의 「선풍진안」 효과를 부여할 수 없다.<br><br><i>바람 원소를 한곳에 모은 다음 발로 차서 공격하는 독특한 기술. 보통 범행이 드러나 도망가는 범인의 등 뒤를 공격할 때 사용한다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Heizo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Fudou Style Vacuum Slugger DMG",
+                                "Desc": "부동류 · 진공탄 피해",
                                 "ParamLevelList": [
                                     "314.688%",
                                     "338.29%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Windmuster Iris DMG",
+                                "Desc": "선풍진안 피해",
                                 "ParamLevelList": [
                                     "21.456%",
                                     "23.065%",
@@ -360,27 +360,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Paradoxical Practice",
-                        "Desc": "When Shikanoin Heizou activates a Swirl reaction while on the field, he will gain 1 Declension stack for <color style='color:#FFD780;'>Heartstopper Strike</color>. This effect can be triggered once every 0.1s.",
+                        "Name": "반론의 고찰",
+                        "Desc": "시카노인 헤이조가 필드에서 확산 반응을 일으키면 <color style='color:#FFD780;'>쇄심권</color>의 「변격」 효과를 1스택 획득한다. 해당 효과는 0.1초마다 최대 1회 발동된다",
                         "Icon": "UI_Talent_S_Heizo_05"
                     },
                     {
-                        "Name": "Penetrative Reasoning",
-                        "Desc": "After Shikanoin Heizou's <color style='color:#FFD780;'>Heartstopper Strike</color> hits an opponent, increases all party members' (excluding Shikanoin Heizou) Elemental Mastery by 80 for 10s.",
+                        "Name": "원인 간파",
+                        "Desc": "<color style='color:#FFD780;'>쇄심권</color>이 적에게 명중한 후, 파티 내 모든 캐릭터(시카노인 헤이조 자신 제외)의 원소 마스터리가 80pt 증가한다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Heizo_06"
                     },
                     {
-                        "Name": "Pre-Existing Guilt",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "범인보다 한발 먼저",
+                        "Desc": "파티 내 자신의 캐릭터의 대시 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Named Juvenile Casebook",
-                        "Desc": "For 5s after Shikanoin Heizou takes the field, his Normal Attack SPD is increased by 15%. He also gains 1 Declension stack for <color style='color:#FFD780;'>Heartstopper Strike</color>. This effect can be triggered once every 10s.",
+                        "Name": "소년 사건부",
+                        "Desc": "시카노인 헤이조 등장 후 5초 동안 일반 공격의 공격 속도가 15% 증가하고 <color style='color:#FFD780;'>쇄심권</color>의 「변격」 효과 1스택을 획득한다. 해당 효과는 10초마다 최대 1회 발동한다",
                         "Icon": "UI_Talent_S_Heizo_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Investigative Collection",
-                        "Desc": "The pull effect of the Arresting Windtunnel created by <color style='color:#FFD780;'>Windmuster Kick</color> is enhanced, and its duration is increased to 1s.",
+                        "Name": "진상 조사 사건집",
+                        "Desc": "<color style='color:#FFD780;'>선풍각</color>에 의해 생성된 포박의 풍혈의 끌어당기는 효과가 강화되고, 지속 시간이 1초까지 증가한다",
                         "Icon": "UI_Talent_S_Heizo_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Esoteric Puzzle Book",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Heartstopper Strike</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "은밀한 수수께끼 모음집",
+                        "Desc": "<color style='color:#FFD780;'>쇄심권</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Heizo_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Tome of Lies",
-                        "Desc": "The first Windmuster Iris explosion in each <color style='color:#FFD780;'>Windmuster Kick</color> will regenerate 9 Elemental Energy for Shikanoin Heizou. Every subsequent explosion in that Windmuster Kick will each regenerate an additional 1.5 Energy for Heizou.<br>One <color style='color:#FFD780;'>Windmuster Kick</color> can regenerate a total of 13.5 Energy for Heizou in this manner.",
+                        "Name": "황당무계한 모노가타리",
+                        "Desc": "첫 번째 <color style='color:#FFD780;'>선풍각</color> 발동 중, 「선풍진안」이 첫 폭발을 일으키면 시카노인 헤이조의 원소 에너지가 9pt 회복된다. 이후 폭발할 때마다 시카노인 헤이조의 원소 에너지가 추가로 1.5pt씩 회복된다.<br>첫 번째 <color style='color:#FFD780;'>선풍각</color> 발동 중, 해당 방식으로 시카노인 헤이조의 원소 에너지를 최대 13.5pt 회복할 수 있다",
                         "Icon": "UI_Talent_S_Heizo_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Secret Archive",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Windmuster Kick</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "밀실 대도감",
+                        "Desc": "<color style='color:#FFD780;'>선풍각</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Heizo_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Curious Casefiles",
-                        "Desc": "Each Declension stack will increase the CRIT Rate of the <color style='color:#FFD780;'>Heartstopper Strike</color> unleashed by 4%. When Heizou possesses Conviction, this Heartstopper Strike's CRIT DMG is increased by 32%.",
+                        "Name": "기상천외 사건 기록부",
+                        "Desc": "<color style='color:#FFD780;'>쇄심권</color>을 발동 시, 「변격」 1스택 당 이번 쇄심권의 치명타 확률이 4% 증가한다. 「정론」 보유 시, 이번 쇄심권의 치명타 피해가 32% 증가한다",
                         "Icon": "UI_Talent_S_Heizo_04"
                     }
                 ]

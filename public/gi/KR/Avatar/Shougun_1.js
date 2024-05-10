@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Origin",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform an upward slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 원류",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 올려베기 공격을 한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "39.646%",
                                     "42.873%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "39.732%",
                                     "42.966%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "49.88%",
                                     "53.94%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "28.982%+28.982%",
                                     "31.341%+31.341%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "65.446%",
                                     "70.773%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "99.588%",
                                     "107.694%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Transcendence: Baleful Omen",
-                        "Desc": "The Raiden Shogun unveils a shard of her Euthymia, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents, and granting nearby party members the Eye of Stormy Judgment.<br><br><color style='color:#FFD780;'>Eye of Stormy Judgment</color><br> · When characters with this buff attack and deal DMG to opponents, the Eye will unleash a coordinated attack, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> at the opponent's position.<br> · Characters who gain the Eye of Stormy Judgment will have their Elemental Burst DMG increased based on the Energy Cost of the Elemental Burst during the Eye's duration.<br><br>The Eye can initiate one coordinated attack every 0.9s per party.<br>Coordinated attacks generated by characters not controlled by you deal 20% of the normal DMG.<br><br><i>Beings of great divinity might affect all that they survey, and the Electro Archon can manipulate the very inauspicious stars themselves to defend her retainers and bring a thundering sentence down on their foes.</i>",
+                        "Name": "초월 · 악요개안",
+                        "Desc": "라이덴 쇼군이 정토의 일각을 펼쳐 주변의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고 근처 파티 내 모든 캐릭터에게 「뇌벌 악요의 눈」을 부여한다.<br><br><color style='color:#FFD780;'>뇌벌 악요의 눈</color><br> · 뇌벌 악요의 눈을 부여받은 캐릭터가 적에게 피해를 주면, 뇌벌 악요의 눈이 협동 공격을 가해 적의 위치에 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다.<br> · 뇌벌 악요의 눈을 부여받은 캐릭터가 지속 시간 동안 주는 원소폭발 피해가 증가하며, 증가량은 원소폭발의 원소 에너지에 영향을 받는다.<br><br>각 파티의 뇌벌 악요의 눈은 0.9초마다 협동 공격을 최대 1회 가한다.<br>파티 중 자신의 캐릭터를 제외한 다른 캐릭터가 협동 공격을 가할 경우 기존 피해의 20%에 해당하는 피해를 준다.<br><br><i>「수안(手眼)」은 본디 신통력을 가진 자가 보고 행하는 모든 일을 뜻한다. 번개 신은 흉성의 수안을 내려 권속을 수호하고 자신을 대신해 뇌벌을 내린다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shougun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "117.2%",
                                     "125.99%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Coordinated ATK DMG",
+                                "Desc": "협동 공격 피해",
                                 "ParamLevelList": [
                                     "42.0%",
                                     "45.15%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s"
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초",
+                                    "25.0초"
                                 ]
                             },
                             {
-                                "Desc": "Elemental Burst DMG Bonus",
+                                "Desc": "원소폭발 피해 증가",
                                 "ParamLevelList": [
-                                    "0.22% Per Energy",
-                                    "0.23% Per Energy",
-                                    "0.24% Per Energy",
-                                    "0.25% Per Energy",
-                                    "0.26% Per Energy",
-                                    "0.27% Per Energy",
-                                    "0.28% Per Energy",
-                                    "0.29% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy"
+                                    "원소 에너지 1pt당 0.22%",
+                                    "원소 에너지 1pt당 0.23%",
+                                    "원소 에너지 1pt당 0.24%",
+                                    "원소 에너지 1pt당 0.25%",
+                                    "원소 에너지 1pt당 0.26%",
+                                    "원소 에너지 1pt당 0.27%",
+                                    "원소 에너지 1pt당 0.28%",
+                                    "원소 에너지 1pt당 0.29%",
+                                    "원소 에너지 1pt당 0.3%",
+                                    "원소 에너지 1pt당 0.3%",
+                                    "원소 에너지 1pt당 0.3%",
+                                    "원소 에너지 1pt당 0.3%",
+                                    "원소 에너지 1pt당 0.3%",
+                                    "원소 에너지 1pt당 0.3%",
+                                    "원소 에너지 1pt당 0.3%"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Secret Art: Musou Shinsetsu",
-                        "Desc": "Gathering truths unnumbered and wishes uncounted, the Raiden Shogun unleashes the Musou no Hitotachi and deals <color style='color:#FFACFF;'>AoE Electro DMG</color>, using Musou Isshin in combat for a certain duration afterward. The DMG dealt by Musou no Hitotachi and Musou Isshin's attacks will be increased based on the number of Chakra Desiderata's Resolve stacks consumed when this skill is used.<br><br><color style='color:#FFD780;'>Musou Isshin</color><br>While in this state, the Raiden Shogun will wield her tachi in battle, while her Normal, Charged, and Plunging Attacks will be infused with <color style='color:#FFACFF;'>Electro DMG</color>, which cannot be overridden. When such attacks hit opponents, she will regenerate Energy for all nearby party members. Energy can be restored this way once every 1s, and this effect can be triggered 5 times throughout this skill's duration.<br>While in this state, the Raiden Shogun's resistance to interruption is increased, and she is immune to <color style='color:#FFACFF;'>Electro-Charged</color> reaction DMG.<br>While Musou Isshin is active, the Raiden Shogun's Normal, Charged, and Plunging Attack DMG will be considered Elemental Burst DMG.<br><br>The effects of Musou Isshin will be cleared when the Raiden Shogun leaves the field.<br><br><color style='color:#FFD780;'>Chakra Desiderata</color><br>When nearby party members (excluding the Raiden Shogun herself) use their Elemental Bursts, the Raiden Shogun will build up Resolve stacks based on the Energy Cost of these Elemental Bursts.<br>The maximum number of Resolve stacks is 60.<br><br>The Resolve gained by Chakra Desiderata will be cleared 300s after the Raiden Shogun leaves the field.<br><br><i>This is the Raiden Shogun's new secret technique. Abandoning the void-like \"Musou,\" she now shoulders a new \"Musou\" — the dreams and ambitions of all. Just as \"shinsetsu,\" \"the truth,\" also means \"the new,\" so too has Inazuma entered a new chapter.</i>",
+                        "Name": "오의 · 몽상진설",
+                        "Desc": "수만 개의 진언을 모아 염원이 깃든 백안의 원력을 사용해 모든 저주를 베어버리는 몽상의 일태도를 날려 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 주고, 일정 시간 동안 「몽상의 일심」을 사용해 전투한다. 발동 시 소모한 염원이 깃든 백안지륜의 원력 스택에 따라 몽상의 일태도와 몽상의 일심으로 주는 피해가 증가한다.<br><br><color style='color:#FFD780;'>몽상의 일심</color><br>해당 상태에서 라이덴 쇼군은 검으로 전투한다. 일반 공격, 강공격 및 낙하 공격으로 주는 피해는 다른 원소 부여 효과로 대체될 수 없는 <color style='color:#FFACFF;'>번개 원소 피해</color>로 전환되고, 해당 공격들이 적에게 명중하면 근처에 있는 파티 내 모든 캐릭터의 원소 에너지를 회복한다. 해당 방식으로 1초마다 원소 에너지를 최대 1회 회복할 수 있으며, 지속 시간 동안 최대 5회 발동한다.<br>해당 상태에서 라이덴 쇼군의 경직 저항력이 증가하고 <color style='color:#FFACFF;'>감전</color> 반응 피해에 면역된다.<br>몽상의 일심 상태에서 라이덴 쇼군이 일반 공격, 강공격과 낙하 공격으로 주는 피해는 원소폭발 피해로 간주한다.<br><br>몽상의 일심 효과는 라이덴 쇼군이 퇴장하면 사라진다.<br><br><color style='color:#FFD780;'>염원이 깃든 백안지륜</color><br>파티 내 주변 캐릭터(라이덴 쇼군 자신 제외)가 원소폭발을 발동할 때, 원소폭발의 원소 에너지에 따라 라이덴 쇼군의 염원이 깃든 백안지륜 원력이 쌓인다.<br>원력은 최대 60스택까지 쌓인다.<br><br>염원이 깃든 백안지륜에 쌓인 원력은 전투 이탈 300초 후에 사라진다.<br><br><i>이는 번개 신이 새롭게 터득한 비검이다. 그녀는 「무상」을 버리고 사람들의 「몽상」을 짊어지기로 했다. 「진설」이 「새로운 이야기」를 의미하듯, 이나즈마 역시 새로운 이야기의 막을 맞았다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shougun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Musou no Hitotachi Base DMG",
+                                "Desc": "몽상의 일태도 기본 피해",
                                 "ParamLevelList": [
                                     "400.8%",
                                     "430.86%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Resolve Bonus",
+                                "Desc": "원력 보너스",
                                 "ParamLevelList": [
-                                    "3.888% Initial/0.726% ATK DMG Per Stack",
-                                    "4.18% Initial/0.781% ATK DMG Per Stack",
-                                    "4.471% Initial/0.835% ATK DMG Per Stack",
-                                    "4.86% Initial/0.908% ATK DMG Per Stack",
-                                    "5.152% Initial/0.962% ATK DMG Per Stack",
-                                    "5.443% Initial/1.017% ATK DMG Per Stack",
-                                    "5.832% Initial/1.089% ATK DMG Per Stack",
-                                    "6.221% Initial/1.162% ATK DMG Per Stack",
-                                    "6.61% Initial/1.235% ATK DMG Per Stack",
-                                    "6.998% Initial/1.307% ATK DMG Per Stack",
-                                    "7.387% Initial/1.38% ATK DMG Per Stack",
-                                    "7.776% Initial/1.452% ATK DMG Per Stack",
-                                    "8.262% Initial/1.543% ATK DMG Per Stack",
-                                    "8.748% Initial/1.634% ATK DMG Per Stack",
-                                    "9.234% Initial/1.725% ATK DMG Per Stack"
+                                    "1스택당 3.888%/공격력의 0.726%",
+                                    "1스택당 4.18%/공격력의 0.781%",
+                                    "1스택당 4.471%/공격력의 0.835%",
+                                    "1스택당 4.86%/공격력의 0.908%",
+                                    "1스택당 5.152%/공격력의 0.962%",
+                                    "1스택당 5.443%/공격력의 1.017%",
+                                    "1스택당 5.832%/공격력의 1.089%",
+                                    "1스택당 6.221%/공격력의 1.162%",
+                                    "1스택당 6.61%/공격력의 1.235%",
+                                    "1스택당 6.998%/공격력의 1.307%",
+                                    "1스택당 7.387%/공격력의 1.38%",
+                                    "1스택당 7.776%/공격력의 1.452%",
+                                    "1스택당 8.262%/공격력의 1.543%",
+                                    "1스택당 8.748%/공격력의 1.634%",
+                                    "1스택당 9.234%/공격력의 1.725%"
                                 ]
                             },
                             {
-                                "Desc": "Resolve Stacks Gained",
+                                "Desc": "축적된 원력 스택",
                                 "ParamLevelList": [
-                                    "0.15 Per Energy Consumed",
-                                    "0.16 Per Energy Consumed",
-                                    "0.16 Per Energy Consumed",
-                                    "0.17 Per Energy Consumed",
-                                    "0.17 Per Energy Consumed",
-                                    "0.18 Per Energy Consumed",
-                                    "0.18 Per Energy Consumed",
-                                    "0.19 Per Energy Consumed",
-                                    "0.19 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed"
+                                    "원소 에너지 1pt당 0.15",
+                                    "원소 에너지 1pt당 0.16",
+                                    "원소 에너지 1pt당 0.16",
+                                    "원소 에너지 1pt당 0.17",
+                                    "원소 에너지 1pt당 0.17",
+                                    "원소 에너지 1pt당 0.18",
+                                    "원소 에너지 1pt당 0.18",
+                                    "원소 에너지 1pt당 0.19",
+                                    "원소 에너지 1pt당 0.19",
+                                    "원소 에너지 1pt당 0.2",
+                                    "원소 에너지 1pt당 0.2",
+                                    "원소 에너지 1pt당 0.2",
+                                    "원소 에너지 1pt당 0.2",
+                                    "원소 에너지 1pt당 0.2",
+                                    "원소 에너지 1pt당 0.2"
                                 ]
                             },
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "44.737%",
                                     "47.788%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "43.956%",
                                     "46.953%",
@@ -420,7 +420,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "53.822%",
                                     "57.491%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "30.888%+30.976%",
                                     "32.994%+33.088%",
@@ -460,7 +460,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "73.944%",
                                     "78.985%",
@@ -480,7 +480,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "61.6%+74.36%",
                                     "65.8%+79.43%",
@@ -500,27 +500,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -540,7 +540,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -560,7 +560,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Musou Isshin Energy Restoration",
+                                "Desc": "몽상의 일심 에너지 회복",
                                 "ParamLevelList": [
                                     "1.6",
                                     "1.7",
@@ -580,47 +580,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Musou Isshin Duration",
+                                "Desc": "몽상의 일심 지속 시간",
                                 "ParamLevelList": [
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s"
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "90.0",
                                     "90.0",
@@ -644,13 +644,13 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Wishes Unnumbered",
-                        "Desc": "When nearby party members gain Elemental Orbs or Particles, <color style='color:#FFD780;'>Chakra Desiderata</color> gains 2 Resolve stacks.<br>This effect can occur once every 3s.",
+                        "Name": "수천수만의 염원",
+                        "Desc": "근처에 있는 파티 내 캐릭터가 원소 구슬 또는 원소 입자를 획득하면 <color style='color:#FFD780;'>염원이 깃든 백안지륜</color>에 원력이 2스택 쌓인다.<br>해당 효과는 3초마다 최대 1회 발동한다",
                         "Icon": "UI_Talent_S_Shougun_05"
                     },
                     {
-                        "Name": "Enlightened One",
-                        "Desc": "Each 1% above 100% Energy Recharge that the Raiden Shogun possesses grants her:<br> · 0.6% greater Energy restoration from <color style='color:#FFD780;'>Musou Isshin</color><br> · 0.4% <color style='color:#FFACFF;'>Electro DMG Bonus</color>.",
+                        "Name": "비범한 옥체",
+                        "Desc": "라이덴 쇼군은 원소 충전 효율의 100%를 초과한 수치에 따라 다음과 같은 효과를 획득한다:<br> · <color style='color:#FFD780;'>몽상의 일심</color> 상태에서 원소 에너지 회복이 0.6% 증가한다.<br> · <color style='color:#FFACFF;'>번개 원소 피해 보너스</color>가 0.4% 증가한다",
                         "Icon": "UI_Talent_S_Shougun_06"
                     },
                     {
@@ -659,46 +659,46 @@ var _AvatarSkillPConfig_ = {
                         "Icon": ""
                     },
                     {
-                        "Name": "All-Preserver",
-                        "Desc": "Mora expended when ascending Swords and Polearms is decreased by 50%.",
+                        "Name": "천하명물 사냥",
+                        "Desc": "한손검과 장병기 무기 돌파 시 소모하는 모라가 50% 감소한다",
                         "Icon": "UI_Talent_S_Shougun_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Ominous Inscription",
-                        "Desc": "<color style='color:#FFD780;'>Chakra Desiderata</color> will gather Resolve even faster. When <color style='color:#FFACFF;'>Electro</color> characters use their Elemental Bursts, the Resolve gained is increased by 80%. When characters of other Elemental Types use their Elemental Bursts, the Resolve gained is increased by 20%.",
+                        "Name": "악요 명문(銘文)",
+                        "Desc": "<color style='color:#FFD780;'>염원이 깃든 백안지륜</color>이 더욱 빠르게 원력을 축적한다. 원소 타입이 <color style='color:#FFACFF;'>번개 원소</color>인 캐릭터가 원소폭발을 발동하면, 축적한 원력이 80% 증가하고, 기타 원소 타입의 캐릭터가 원소폭발을 발동하면 축적한 원력이 20% 증가한다",
                         "Icon": "UI_Talent_S_Shougun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Steelbreaker",
-                        "Desc": "While using Musou no Hitotachi and in the Musou Isshin state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color>, the Raiden Shogun's attacks ignore 60% of opponents' DEF.",
+                        "Name": "강철 절단",
+                        "Desc": "<color style='color:#FFD780;'>오의 · 몽상진설</color>의 몽상의 일태도와 몽상의 일심 상태에서 라이덴 쇼군의 공격은 적의 방어력 60%를 무시한다",
                         "Icon": "UI_Talent_S_Shougun_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Shinkage Bygones",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "진영의 과거",
+                        "Desc": "<color style='color:#FFD780;'>오의 · 몽상진설</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Shougun_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Pledge of Propriety",
-                        "Desc": "When the <color style='color:#FFD780;'>Musou Isshin</color> state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color> expires, all nearby party members (excluding the Raiden Shogun) gain 30% bonus ATK for 10s.",
+                        "Name": "진리의 맹세",
+                        "Desc": "<color style='color:#FFD780;'>오의 · 몽상진설</color>이 부여하는 <color style='color:#FFD780;'>몽상의 일심</color> 상태가 끝난 후, 파티 내 모든 캐릭터(라이덴 쇼군 자신 제외)의 공격력이 30% 증가한다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Shougun_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Shogun's Descent",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Transcendence: Baleful Omen</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "쇼군의 현형",
+                        "Desc": "<color style='color:#FFD780;'>초월 · 악요개안</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Shougun_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Wishbearer",
-                        "Desc": "While in the <color style='color:#FFD780;'>Musou Isshin</color> state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color>, attacks by the Raiden Shogun that are considered part of her Elemental Burst will decrease all nearby party members' (not including the Raiden Shogun herself) Elemental Burst CD by 1s when they hit opponents.<br>This effect can trigger once every 1s and can trigger a total of 5 times during Musou Isshin's duration.",
+                        "Name": "염원의 대행인",
+                        "Desc": "<color style='color:#FFD780;'>오의 · 몽상진설</color>이 부여하는 <color style='color:#FFD780;'>몽상의 일심</color> 상태에서 라이덴 쇼군의 원소폭발이 적에게 명중 시, 근처 파티 내 모든 캐릭터(라이덴 쇼군 자신 제외)의 원소폭발 재사용 대기시간이 1초 감소한다.<br>해당 효과는 1초마다 1회 발동하며, 지속 시간 동안 최대 5번 발동한다",
                         "Icon": "UI_Talent_S_Shougun_04"
                     }
                 ]

@@ -4,468 +4,468 @@ var _AvatarFetterConfig_ = {
     "89": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "It is unlikely that travelers from other nations will understand why the god of this land is regarded as a \"superstar\" unless they set foot in the Opera Epiclese.<br>Whether at performances or trials, she will always be in the seat reserved for her above the audience, laughing, scolding, falling into hysterics, to the point where more often than not she makes a stronger impression than the action onstage.<br>People buy tickets to indulge in new sensory experiences, and in this regard, Furina is by far more popular than the absolute justice that Neuvillette represents.<br>The forms respect can take are not limited to just lifting one's eyes up to a being above, and the unique form of respect Fontainians have for Furina is perhaps described better as \"affection and fondness.\"<br>She is not perfect, and may not even be very powerful, but while onstage, she is the personage the people trust the most, for she never disappoints.<br>Among Fontainian literary circles, there is a popular saying that Furina is a memory of spring never-fading, present in the hearts of all. And who does not wish for an eternal spring?<br>Spring is transient, but she is ever there — follow the stage lights, and you shall see her.",
+                "Title": "О персонаже",
+                "Content": "Люди, никогда не переступавшие порог оперного театра «Эпиклез», и гости из других стран порой не в состоянии понять, почему здешняя богиня получила статус величайшей звезды. Будь то театральная постановка или судебное заседание, она всегда вовремя появляется на своём особом месте в зрительном зале, живо (а иногда и чересчур живо) реагирует на всё вокруг - и скоро внимание зрителей полностью переключается с происходящего на сцене на неё. Публика приходит в театр, чтобы получить как можно больше ярких впечатлений, и в этом смысле Фурина далеко превосходит абсолютно беспристрастного Нёвиллета. Не всегда почтение выражается в виде благоговейных взглядов снизу вверх, вот и отношение фонтейнцев к Фурине весьма своеобразно - пожалуй, для него больше подойдёт слово «пристрастие». Она неидеальна, не слишком могущественна, но люди знают, что на сцене она их не разочарует. В литературных кругах Фонтейна широко известна следующая метафора: Фурина - неувядающее воспоминание о весне молодости, что присутствует в каждом сердце. А кому не хочется навсегда продлить пору юности? И пусть вёсны пролетают без следа, вы только взгляните туда, где сверкают софиты - Фурина всё ещё там.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "As the icon of the Opera Epiclese, Furina has the right to speak freely during all stages of a trial.<br>Most of her questions are born from her curiosity and often have tenuous logical connections with the case at best, which at times can provoke raucous bursts of laughter from the audience.<br>But just as one might begin to suspect that Furina is just there for laughs and gags, and lacks even the capability to grasp the case in its entirety, she throws out opinions worth their weight in gold.<br>Of course, there are also times when she will express little interest in the whole process due to having earlier eaten snacks ill to her liking or missed some parade, but it is said that audience members lucky enough to be there are still pleased with this, as a god who speaks in anger is equally enchanting.<br>There is but one circumstance in which she will not appear to act quite so willfully, and that is when she takes the stage as an actress in a musical.<br>Fontaine has a great many musical theater classics passed down from antiquity that are, from time to time, performed at the Opera Epiclese, with key roles being played by the most popular actors of the day.<br>Before such productions are put on, there is a phase during preparations that resembles nothing so much as a lucky draw, where the troupe will send Furina an invitation. Should the mood strike her, she will agree to appear, resulting in a stage shared by a god and humans.<br>Once Furina has agreed to participate, the performance date for that show becomes a Fontainian festival in its own right, so popular that the Opera Epiclese couldn't possibly meet the fervent demand even if they sold nothing but standing tickets and were filled to capacity.<br>And when the music sounds and a god takes the stage, the audience will see not their lovable deity, who does as she pleases, but the character in the script.<br>Whether majestic or valiant, conniving or covetous, Furina is a dab hand at playing them all, perfect down to the last gesture, as if she were born to act.<br>And it is because of her record of wondrous performances that she very much deserves to be called \"superstar\" by her people.<br>Even a famous reporter from The Steambird who had barely squeaked their way backstage was completely awestruck, such that it was a long while before they remembered the interview questions in their notebook.<br>\"Lady Furina, might I ask how you were able to attain such great mastery acting as an Archon, though no one has ever seen you practice?\"<br>Furina's reply was proud, albeit uncharacteristically simple. \"Why, because I am a god. Next question!\"",
+                "Title": "История персонажа 1",
+                "Content": "Будучи символом оперного театра «Эпиклез», Фурина имеет право свободно вмешиваться в судебные процессы. Большинство её вопросов служат лишь проявлением любопытства и не имеют особой логической связи с делом, а иногда даже вызывают громогласный смех публики. Но каждый раз, когда зрителям начинает казаться, что Фурина здесь лишь для того, чтобы шуточками оживлять обстановку, и что сама она не в состоянии даже понять полную картину дела, Фурина вдруг извлекает на свет мысли огромной важности. Конечно, порой она остаётся равнодушна к процессу, потому что съела не самую подходящую сладость или пропустила парад украшенных цветами повозок, но утверждают, что публика всё равно остаётся довольной, потому что наблюдать за бурчащим божеством весьма забавно. Только в одном случае Фурина изменяет своей спонтанности - когда исполняет роль в опере. В Фонтейне с древности до наших дней было создано немало опер, и периодически их ставят в оперном театре «Эпиклез», причём главные роли исполняют самые востребованные артисты своего времени. Перед каждой постановкой труппа испытывает удачу, отправляя приглашение Фурине. Если у неё подходящее настроение, она соглашается участвовать в спектакле с простыми людьми. Такие дни становятся праздником для Фонтейна, все билеты распродаются, но даже стоячих мест не хватает, чтобы вместить всю разгорячённую публику. Когда же раздаётся музыка, божество выходит на сцену, и на глазах людей из взбалмошной очаровательной богини она превращается в персонажа пьесы. Величественная и решительная, коварная и алчная - в любой роли перевоплощение Фурины идеально. Благодаря этим выдающимся выступлениям Фурину и прозвали величайшей звездой. С трудом протиснувшийся на место очередного представления репортёр газеты «Паровая птица», кое-как справившись с остолбенением и вспомнив, что пришёл за интервью, спросил: «Будучи богиней, вы не участвуете в репетициях. Как же вам удаётся обеспечить столь высокий уровень исполнения?» На что Фурина ответила просто и горделиво: «Так я ведь богиня! Следующий вопрос!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Cases and performances take up a great deal of Furina's time, and even without these two things, she still shows up for all kinds of social activities and dinner parties related to government business and diplomacy.<br>Of course, social engagement is usually the limit of her remit, while the real behind-the-scenes work, and sometimes even certain important speeches made during these interactions, are handled by others.<br>Furina is quite thankful for these proxies, for she has heard that her life of leisure is a rare privilege in a world where most other gods have an endless parade of duties large and small to attend to.<br>She once considered that it might be right to set a... godly example, so to speak, and so she attempted to take part in the Palais Mermonia's day-to-day work when she had an excessive amount of free time on her hands...<br>However, her offers were respectfully yet consistently declined by both humans and Melusines, who insisted that \"there are no great duties at present that need to be handed over to our god.\"<br>Though these words did make her glad, of course, after a few attempts she quickly realized how impractical it would be to use the work of the Palais Mermonia to escape her boredom.<br>Furina actually has another hobby, known to very few, and that is playing with little animals.<br>Fontaine's waterscapes are vast and beautiful, as well as blessed with innumerable adorable creatures. For one who always finds herself interacting with humans like Furina, this serves as an excellent change of pace.<br>However, animal habits are inconsistent and unpredictable, and Furina's carefree attitude always seems to rub them the wrong way. As in the \"if she's not being blasted in the face by Hat Jellyfish, then she's being pursued to the ends of the ocean by Hunter's Rays\" kind of wrong way.<br>It can be argued that the underwater world is more primitive and wild than the surface world, considering how little respect the animals here give a god on account of her status alone.<br>Nonetheless, Furina did eventually discover the animal for her ministrations — the sunbathing, beach-loving, horizontal alignment-enjoying Blubberbeasts.<br>Cheek squeezes, belly rubs, and even flipping them over, then over again, gets at most a turn of the head and noiseless protest.<br>\"Hmm? You like it? Hehe, so do I!\"<br>A few mild miscommunications aside, they have since become the best of friends.",
+                "Title": "История персонажа 2",
+                "Content": "Судебные дела и выступления занимают большую часть времени Фурины, кроме того, она часто появляется на различных дипломатических и политических мероприятиях. Её работа обычно ограничивается одной лишь публичной стороной, а закулисная подготовка и даже написание некоторых важных речей для этих мероприятий - дело рук других людей. Фурина весьма благодарна своим помощникам. Она слышала, что у Архонтов в других странах всегда полно дел, и жизнь их весьма нелегка. Одно время она даже пыталась взять этих других божеств за образец и в свободное время пробовала участвовать в реальной работе Дворца Мермония... Но в итоге люди и мелюзины раз за разом тактично отказывались от её помощи, утверждая, что «в настоящее время никаких дел, достойных внимания божества, нет». Фурина была рада это слышать, но после многочисленных отказов поняла - напрасно она надеялась, что работа во Дворце Мермония поможет ей разогнать скуку. Вообще-то у Фурины есть хобби, о котором мало кому известно: она любит проводить время с животными. Воды Фонтейна обширны и чисты, пейзажи живописны, и в этой стране водится множество очаровательных существ, которые помогают вечно находящейся в окружении людей Фурине переключиться и отдохнуть. Вот только у животных есть свои привычки, которые часто плохо согласуются с живым и спонтанным характером Фурины. В итоге то её обольёт шляповидная медуза, то за ней погонится остроскат... В каком-то смысле подводный мир куда проще и грубее, чем мир на суше, местные обитатели не станут оказывать ей одолжений всего лишь потому, что она богиня. Но со временем Фурина нашла подходящих для тесного общения зверьков - забирающихся погреться на солнышке пухленей. Чешет ли она им мордочки, гладит ли животики - они никогда не оказывают сопротивления, разве что повернут голову с молчаливым укором. «Что случилось? Говоришь, тебе это нравится! Хи-хи, и мне тоже!». Может, в их общении и есть недопонимания, но они стали добрыми друзьями.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Although Furina does tend to give people the impression of one prone to wandering thoughts and only tangential concern for the rules, she does have strict standards — in certain circumstances, anyway, especially before or after performances.<br>Everything must be to her satisfaction, be it the make or color of the props, the timing of the brightening and dimming of the lighting, or the pace and rhythm of the music.<br>As such, sharing the stage with a god is not some shortcut to glory, but one paved with blood, sweat, and tears, to the point where even the stories of a hard-to-please superstar prima donna fond of shows and with theatrical swagger to spare has reached even the lowliest street stalls.<br>Indeed, there was once a famous troupe that won the chance to perform with her, and pretended to agree to her exacting demands, only to default to methods they were more accustomed to during real rehearsals and performance prep.<br>The troupe director was confident in this method, believing that given Furina's personality, she would be most willing to back down on said demands if she were appropriately flattered and saw that everything was already complete and thus too late to change — a most excellent way to save effort and trouble.<br>But when the director began moving their props to the Opera Epiclese, he found Furina there, directing another troupe as they set up the stage rigging.<br>\"Why, hello. You didn't seem interested in my opinions, so I arranged to perform with a different troupe.\"<br>The director was stunned. He had planned for Furina to discover the \"flaws\" in her view only after setup was complete.<br>But he could already tell that the stage sections that had been constructed precisely in accordance with her directions were significantly superior. Ordinary audience members couldn't necessarily tell, of course, but to professionals, the difference was always in the details, and these were obvious at a glance.<br>Still, this director was unwilling to simply turn back, criticizing Furina for not adhering to the spirit of contractual obligation by not informing them beforehand of her contingency arrangements.<br>Furina would not let this villain cast the first stone, instead scrunching her face into an expression of disbelief.<br>\"You don't really think I'm that much of a gullible fool, do you? Guards! Send them on their way.\"",
+                "Title": "История персонажа 3",
+                "Content": "Фурина может создать впечатление поклонницы нестандартного мышления и бунтарки, но в некоторых ситуациях - особенно до и после спектаклей - она придерживается строжайших стандартов. Например, изготовление и покраска реквизита, момент включения и выключения софитов, время начала музыки и её ритм - во всё это она строго вносит бесконечные правки, пока не будет полностью довольна. Спектакль с участием Архонта - дело нелёгкое и хлопотное, из-за этого ходят слухи, что величайшая звезда Фонтейна высокомерна и ей сложно угодить. Однажды известная труппа получила возможность выступить вместе с Фуриной. Получив её требования, они пообещали, что всё сделают, но на деле организовали дело так, как им было привычнее. Руководитель труппы решил, что с учётом характера Фурины он сможет поставить её перед свершившимся фактом, а потом парой добрых слов убедить её снизить требования, и это избавит его от многих хлопот. В итоге, когда актёры ценой немалых усилий доставили реквизит в оперный театр «Эпиклез», они обнаружили, что под руководством Фурины на сцене уже устанавливает декорации другая труппа. «О, поскольку вы не стали меня слушать, я буду выступать с другими актёрами». Руководитель труппы был ошарашен: по его плану, Фурина должна была обнаружить некоторые «упущения» лишь после того, как сцена будет готова. Глядя на подготовленные другой труппой строго по указаниям Фурины части декораций, он осознал, что так они действительно выглядели на порядок лучше. Для обычного зрителя разница могла быть не заметна, но для профессионала было очевидно, что так все достоинства спектакля можно будет узреть во всех подробностях. И всё же руководитель не хотел отступать так просто. Он обвинил Фурину в том, что она нарушила дух сотрудничества, заранее найдя замену и ничего им об этом не сообщив. Фурина, разумеется, не осталась в долгу: показав лицом, что просто поверить не может в подобную наглость, она громко объявила: «Ты же не думаешь, что меня правда так легко одурачить? Эй, вышвырните их вон!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Round and round the interminable performance went, the day of the curtain call ever beyond reach, but so long as the prophecy loomed, the tale of this god must go on.<br>Though Fontainians found no real reason to doubt Furina over the years, she knew that the collapse of trust could begin with a single crack. No matter how small, once it appeared, it would be irreversible.<br>And the consequences of being exposed would be to reduce all her long years of work to dust, to allow Fontaine to fall — that was unconscionable!<br>So she did her best to laugh loudly when she should be glad, and weep bitterly when she should grieve, and display the divine bearing of an Archon when it was time to show off, all without fail, all without rest.<br>She knew that this was a performance. If she could endure until the danger had passed, she could finally take off her mask and regain the freedom to express her feelings.<br>Yet, she slowly began to realize that the godly role she was playing was eating into her.<br>A horrifying doubt began to creep up on her — how should she react when glad, if not to laugh loudly?<br>Perhaps she was once a girl who did not much enjoy laughter. Perhaps she had once been the sort to give up on herself at the first sign of difficulty, but such emotions had already slipped away, bit by bit.<br>Those in the performance arts often say that one must become a character to play them.<br>From that perspective, Furina's performance as the Hydro Archon has been flawless. Her painstaking perseverance produced the perfect product.<br>But no one has ever spoken of what might transpire once the last light had dimmed, for to them, the stage is fleeting.<br>For one such as Furina, who has acted for far too long, even the path back offstage has faded into dust, buried by the sands of time.",
+                "Title": "История персонажа 4",
+                "Content": "Долгий спектакль подобен череде перерождений, в которой финальный занавес недостижим. Пока сохраняется угроза пророчества, эта божественная история должна продолжаться. Хотя за всё это время фонтейнцы не раскрыли правды о Фурине, она понимала, что крушение доверия начинается с крохотных трещин, и однажды начавшись, этот процесс необратим. Цена подобного фиаско была для неё неприемлемой - все её долгие усилия оказались бы тщетны, а Фонтейн прекратил бы своё существование. Поэтому она не жалела сил: смеялась, когда следует радоваться, плакала, когда положено грустить, бравировала своей божественной природой, когда наступал момент похвастаться, и ни на минуту не расслаблялась. Фурина знала, что это спектакль и что ей нужно только продержаться до того момента, когда опасность минует, после чего она сможет отбросить маскарад и получить свободу выражать собственные эмоции. Но со временем она поняла, что исполняемая ей роль божества начала разъедать её собственную сущность. Фурина ощутила смятение: как ещё она может выразить радость, кроме демонстративно громкого смеха? Может, она от природы не слишком любила смеяться? Может, она впадала в отчаяние при столкновении с трудностями? Теперь всё это исчезло. Артисты часто говорят, что для того, чтобы хорошо сыграть персонажа, нужно на время стать им. С этой точки зрения, Фурина безукоризненно овладела ролью Гидро Архонта, и её старания принесли должный результат. Вот только никто не говорит о том, что произойдёт после спектакля, ведь обычно он длится лишь краткий миг. Выступление же Фурины было таким долгим, что обратный путь к себе для неё оказался глубоко погребён средь пыли и праха - и не разглядишь.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Masquerade of the Guilty\""
+                    "Уровень дружбы 5",
+                    "Завершите главу «Маскарад виновных»"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The crisis of original sin was resolved, and Fontaine came under a new order. The affected areas were gradually rebuilt, and the people held high hopes for the future.<br>Furina was the only one with no place in this new world. She was quick to pack her bags and leave the Palais Mermonia, nor did she return to the Opera Epiclese.<br>She simply wanted to leave the memories that brought her so much pain as far behind as possible, and she was uninterested in the debates surrounding her — the Hydro Archon's tale was over, as it should be.<br>But where should an actress who had finished her part and fulfilled her duty go? None could say, and the concept of \"freedom\" rang hollow.<br>Furina's luggage remained piled up in her new rental apartment, and she lacked all will even to tidy up or get moved in. All she could do was lie in bed and stare at the bare ceiling.<br>Those she knew had very quickly found their place in the new order. Whether due to their strength, duties, or friendships, their importance made them irreplaceable.<br>In circumstances such as these, didn't \"free\" simply mean being someone who no one needed?<br>Just as she had reached this conclusion, her new residence received its first guest — Clorinde the Champion Duelist.<br>The duelist was shocked at Furina's living conditions, quickly expressing her willingness to pay for better accommodations, a notion Furina expended no small amount of effort disabusing her of. Despite this, she was dragged, however reluctantly, into at least properly unpacking and tidying up the room.<br>Clorinde then explained that she was here to invite Furina to a gathering. The duelist rarely took part in social events, but this gathering was one of old friends, who, as it happened, also knew Furina, and whom Clorinde had not seen in a while, anyway, so she thought she'd extend an invitation.<br>In days past, Furina would certainly have refused, for the greater the intimacy of her association with others, the more difficult it would be to conceal her true identity.<br>The duelist smiled as Furina guiltily lifted her eyes, having seemingly already guessed the latter's feelings as well as her old reasons for snubbing such events.<br>\"I don't suppose you have any reason to refuse now, do you?\"<br>\"Well... I'm not very good at this sort of thing, so, um... Don't you think I'd, you know, be a bit of a wet blanket?\"<br>That night, Furina finally got to experience what it was like to revel and drink with friends. In truth, she was cautious at first but was restored to her normal self within two cups — indeed, so much so that at one point Clorinde had to restrain her from leaping onto the table.<br>For someone as reticent as the duelist, the real Furina's explosiveness was quite the surprise.<br>As for Furina, she still knew not where to go, but if nothing else, she now knew that \"freedom\" did not mean solitude.",
+                "Title": "История персонажа 5",
+                "Content": "Опасность, связанная с первородным грехом, была окончательно устранена, в Фонтейне возник новый порядок, в пострадавших районах кипела работа по восстановлению, а люди с надеждой смотрели в будущее. И только Фурина словно бы не являлась частью этого нового мира: она стремительно покинула Дворец Мермония и больше не появлялась в оперном театре «Эпиклез». Она хотела только одного - поскорее избавиться от причинявших ей боль воспоминаний, и её мало заботило, что говорят о ней люди, - истории Гидро Архонта пришло время закончиться. Вот только никто не мог дать ей ответ, куда направиться после того, как она исполнила свой долг. «Свобода» в этот момент была для неё бессмысленным словом. Вещи Фурины оставались сваленными в углу недавно снятой квартиры, и у неё не хватало духу, чтобы навести в комнате порядок. Она лежала на кровати, глядя в пустой потолок. Её знакомые быстро нашли себе место в новом мироустройстве, оказавшись незаменимыми из-за своей силы, ответственности или дружеских отношений. Означало ли это, что человек, получивший в этих условиях «свободу», попросту никому не нужен? Её размышления прервал визит гостьи - судебной дуэлянтки Клоринды. Клоринда с удивлением осмотрела новое место жительства Фурины и тут же предложила оплатить ей дом получше. Фурина долго её отговаривала, но несмотря на её сопротивление, вскоре дом и багаж были готовы. После этого Клоринда наконец рассказала, почему пришла: ей редко удаётся выбрать время для общения, но вот сегодня она как раз встречается со старыми друзьями, которые хорошо знают Фурину, поэтому Клоринда хочет пригласить и её - они ведь так давно не виделись. Раньше Фурина непременно отказалась бы, ведь человеку, скрывающему правду о себе, не следует с кем-то сближаться. Фурина нерешительно подняла голову. На лице Клоринды играла улыбка, словно бы она догадывалась о прошлых мыслях Фурины и о том, что она чувствует в данный момент. «Теперь-то у тебя нет причины отказываться?» - «Я... не очень в этом разбираюсь. Я ведь не испорчу вам веселье, правда?» В тот вечер Фурина наконец-то узнала, что значит как следует повеселиться с друзьями. Сначала она немного осторожничала, но после пары бокалов пришла в прежнюю форму и, если бы не вовремя оттянувшая её Клоринда, запрыгнула бы на стол. Для немногословной Клоринды подобное буйство Фурины стало неожиданностью. А Фурина... Пускай она всё ещё не знала, в каком направлении двигаться, но по крайней мере теперь она знала, что «свобода» не означает одиночество.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Masquerade of the Guilty\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Маскарад виновных»"
                 ]
             },
             {
-                "Title": "Salon Solitaire",
-                "Content": "Furina once found a relatively unknown book in a library of Fontaine, and the story's main character was a servant working in an opulent mansion.<br>The idealistic young Mademoiselle Crabaletta, following a newspaper advertisement, came to a remote manor in the mountains to apply for employment, and despite her clumsiness, became a maid there all the same.<br>The Master of said mansion did not appear often, and though his loquacious surintendante and etiquette-minded gentilhomme managed it in his absence, she led a carefree life there.<br>None of the manor's attendants had been to the city in quite a long while, and so the maid taught them to sing the latest songs, play the latest tabletop games, and thus the servants grew closer and enjoyed one another's company.<br>There was but one ironclad rule, which was that none should approach the heavy wooden door that led three floors underground, behind which was locked a secret that only the Master of the mansion was privy to.<br>Though the maid was curious, she treasured her vibrant life there too much to pry. Time passed quietly, and one day, they were told by the gentilhomme that the Master was about to visit, and so the servants hurriedly began to prepare.<br>The banquet was akin to a festival, and laughter and cheer filled every corner of the mansion — at least, until the Master was late the second day, and upon investigating, the maid was to discover his already-cold corpse.<br>The Gardes narrowed the suspects down to the servants, but the maid, convinced that the Master's death had something to do with the mansion's secret, at last decided to open that forbidden gate.<br>To her surprise, what awaited her on the other side was the mansion's main hall, upon the central stairs of which stood the all-too-familiar surintendante of the house. The words she spoke, too, were bizarrely known to the maid.<br>\"Ah, you must be our newest applicant. Crabaletta, I believe?\"<br>Furina was quite dumbfounded when she read that, for the story here recalled similar events in her memories.<br>She admired the happy lives of the maid and the other servants, and the maid's courage in facing down the ancient secret to defend that life.<br>Later, Furina dreamt of that same mansion. In her dream, she was Crabaletta, huffing and puffing as she ran to that door of secrets, and, with one deep breath, pushed it open.<br>Behind it was a torrent of seawater that drowned the mansion in an instant, dissolving all in its wake — the Gardes, the surintendante of the house, the gentilhomme, and even herself.<br>Furina woke with a start, looking around her to gather her wits, and the rest of the story sprang to her mind, unbidden...<br>Crabaletta made use of the time loop triggered by opening the door to solve the mystery of the Master's death and discover the mansion's secret, freeing all its inhabitants from an ancient curse.<br>\"Thank you, Crabaletta.\"<br>She thanked the brave, stalwart girl for giving that tale a happy ending.<br>And as for several vivid figures from the story, they would eventually be given lovely forms, that they might be by Furina's side.",
+                "Title": "Салон одиноких сердец",
+                "Content": "Как-то Фурина прочитала в библиотеке Фонтейна никому не известную книгу о девушке, работающей служанкой в богатом поместье. Юная идеалистка Крабалетта, прочитав объявление в газете, прибывает в отдалённый особняк в горах устраиваться на работу и, несмотря на некоторую неуклюжесть, устраивается горничной. Хозяин особняка редко в нём появляется, и хотя в его отсутствие всем заправляют его говорливая жена и скрупулёзно придерживающийся этикета месье, девушка ведёт там беззаботную жизнь. Похоже, местные обитатели давно не бывали в городе, так что служанка учит их новым песням и играм, сближается с другими слугами и от души наслаждается их обществом. В особняке действует лишь одно нерушимое правило: никто не должен приближаться к тяжёлой деревянной двери, ведущей на третий этаж подвала. Запертая за ней тайна принадлежит только хозяину особняка. Хотя служанку одолевает любопытство, прекрасная жизнь в поместье ей дороже секретов. Незаметно проходит время, и вот однажды месье сообщает им о скором визите хозяина, после чего слуги начинают спешные приготовления. Праздничный пир удаётся на славу, смех и веселье наполняют каждый уголок замка. Вот только на следующий день хозяин опаздывает на пиршество, а отправившаяся за ним служанка обнаруживает его мёртвым. Жандармы полагают, что подозреваемых следует искать среди слуг, но не находящая себе места служанка уверена, что убийство связано с тайной особняка, и решается наконец открыть двери. Неожиданно для неё по ту сторону двери обнаруживается главный зал особняка, а на лестнице стоит хорошо знакомая ей хозяйка дома, которая произносит подозрительно знакомые слова: «А, ты должно быть Крабалетта, по объявлению о найме?» Фурину поразило, как эта история перекликается с её воспоминаниями. Она завидовала привольной жизни девушки и восхищалась смелостью, с которой та защищала свою жизнь и готовилась встретиться лицом к лицу со старой тайной. Позже Фурине приснился тот особняк, она была в нём Крабалеттой - запыхавшись, она подбежала к загадочной двери и, сделав глубокий вдох, толкнула створки. За дверью оказалось бушующее море, готовое поглотить особняк вместе с жандармами, госпожой, месье и ей самой, чтобы растворить без следа. Фурина проснулась, огляделась по сторонам, немного успокоилась и невольно вспомнила, что произошло в книге дальше. Открыв дверь, Крабалетта воспользовалась временной петлей, чтобы разгадать тайну смерти хозяина и открыть секрет особняка, освободив всех его обитателей от древнего проклятия. «Спасибо, Крабалетта», поблагодарила она смелую и упорную девчушку, которая обеспечила истории счастливый финал. А яркие персонажи этой истории со временем обрели очаровательную форму, став спутниками Фурины.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"The Little Oceanid\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Маленькая океанида»"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "\"If you become human, you can reveal your secret to no-one. You will face suffering and loneliness... Is this still what you want?\"<br>By a twist of fate, the musical \"The Little Oceanid\" which nearly died before it could live, got the chance to be performed, and proved a resounding success at the Opera Epiclese.<br>Furina, standing in for the real actress, played the heroine Clio, who sacrificed herself to guide the freshwater upon which human survival depended back to them.<br>According to the script, she was not to take up the Vision that would appear before her as she disappeared, but instead allow it to fall into the ocean depths alone.<br>But during the actual performance, a real Vision appeared, and it belonged to Furina.<br>Visions are usually objects that appear in response to humankind's most fervent wishes, but this one, in particular, seemed more like a reward for her past deeds.<br>As Furina grasped it, its reflected radiance seemed to contain her heart, filled once again by this performance.<br>Performing had, in the past, brought her much pain, to the point where she had turned her back on the stage, but she indubitably understood the glory and brilliance of the stage best of all, and could give those who chase their dreams on the stage her matchless guidance and support.<br>As to the question of what to do next, which had plagued her for so long, she now had a clear answer:<br>To see this world from the perspective of the audience, and create the greatest performances without stepping onstage.<br>No longer would her attention be focused only on musicals — as long as it's related to performance, Furina is interested in taking part from behind the curtain.<br>Also, it is worth mentioning that though she seemed quite calm upon receiving that Vision, so much so that she even managed a few fine words, upon leaving the theater troupe, Furina immediately set off afterward to avenge herself on the \"Local Legend\" she had once angered by accident... which ended quite poorly for her.<br>She returned home, dejected but not defeated. She spent all night studying her Vision, which ended up causing the entire building to flood.<br>And once she had finally cleaned things up together with the Salon Members, she received a final missive from the apartment manager.<br>\"No pets allowed in these apartments — not even if they are a Gentilhomme or Surintendante.\"",
+                "Title": "Глаз Бога",
+                "Content": "«Если станешь человеком, то никому не сможешь открыть свою тайну. Тебя ждут страдания и одиночество... Ты действительно этого хочешь?» По воле случая, с самого начала столкнувшийся со сложностями мюзикл «Маленькая океанида» получил шанс быть представленным на сцене оперного театра «Эпиклез» и завоевал оглушительный успех. Его главная героиня Клио, которую сыграла Фурина, жертвует собой, чтобы вернуть пресную воду и тем самым спасти людей. По сценарию, когда она исчезает, с небес к ней спускается Глаз Бога, но она не протягивает руку, чтобы взять его, а позволяет ему безвольно упасть в глубины моря. Однако появившийся во время премьеры Глаз Бога был настоящим и предназначался Фурине. Глаза Бога обычно появляются в ответ на проявление страстных желаний, этот же был скорее наградой за её прошлые деяния. Когда Фурина взяла его в руки, в исходящем от него сиянии она отчётливо увидела, как благодаря этому спектаклю снова наполнилось её сердце. В прошлом актёрская игра принесла ей немало страданий, заставляя снова и снова возвращаться на сцену. Но как никто другой она понимала притягательность и яркость этой сцены и могла помочь тем, кого влекла к ней мечта. Наконец-то у неё появился ясный ответ на мучивший её так долго вопрос - куда идти и что делать дальше. Теперь она знала: она хочет увидеть мир глазами тех, кто не выходит на сцену, и создать величайшее представление. Она не собиралась ограничиваться операми, она хотела проникнуть за кулисы самых разных представлений. Стоит отметить также, что, хотя после окончания премьеры «Маленькой океаниды» Фурина с Глазом Бога в руках выглядела очень серьёзной и произнесла трогательную речь, стоило ей только выйти из театра, как она тут же отправилась навестить неосторожно разгневавшую её «местную легенду», чтобы отомстить... что закончилось для неё весьма плачевно. После бесславного возвращения она сразу же принялась изучать свой Глаз Бога, затопив при этом всё здание. После того как с помощью участников салона Фурина наконец справилась с последствиями потопа, она получила извещение от управляющего зданием: «Присутствие в доме животных запрещено, даже если эти животные носят титул месье или мадам».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"The Little Oceanid\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Маленькая океанида»"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Why are you just standing there with your mouth gaping? Ah, you must be stunned and at a loss for words... Understandable, it is I after all... Fontaine's most beloved star, Furina. I'm on a very tight schedule, so you're lucky to even get an appointment with me.",
+                "Title": "Привет...",
+                "Content": "Что ты стоишь, разинув рот? Ах да, наверное, не можешь найти слов от ошеломления. Всё же это я - звезда Фонтейна Фурина. У меня плотный график, так что тебе повезло со мной встретиться.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Tea Party",
-                "Content": "Tea parties are a must for the well-mannered. If you'd like to learn the proper etiquette, I'd be happy to teach you.",
+                "Title": "Поболтаем: Чаепитие",
+                "Content": "Все утончённые дамы должны знать толк в чаепитиях. Если захочешь разобраться в этикете, я с радостью тебя научу.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Fun",
-                "Content": "Boring... Isn't there anything else more interesting to do?",
+                "Title": "Поболтаем: Веселье",
+                "Content": "Как скучно... Мы не можем заняться чем-то поинтереснее?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Popularity",
-                "Content": "*sigh* Being too popular can be such a hassle. Who knew the people would adore me so much?",
+                "Title": "Поболтаем: Популярность",
+                "Content": "Ах, популярность иногда очень утомительна. Кто бы мог подумать, что люди будут меня так обожать?",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "It's pouring out here! Wait, the water levels aren't rising, are they?",
+                "Title": "Когда идёт дождь...",
+                "Content": "Вот так льёт! Постой-ка, уровень воды ведь не поднимается?",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Wow, this would be the perfect location for shooting a film.",
+                "Title": "Когда идёт снег...",
+                "Content": "Ух ты, это было бы идеальное место для съёмок фильма.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The sun feels almost as hot as those studio lights I'm in front of all the time... Good thing there can only be one sun.",
+                "Title": "Когда светит солнце...",
+                "Content": "Солнце так же обжигает, как вечно нацеленные на меня софиты... Хорошо, что солнце всего одно.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "\"Listen, there is a disturbing growling in the wind. That's the sound of a long-forgotten sea monster having a nightmare.\" Huh? Why is it having a nightmare? Uh... I dunno, because fear has to manifest itself somehow?",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "«Вслушайся, в ветре звучит тревожный рык. Это давно забытое чудовище морских глубин видит кошмары...» Почему ему снятся кошмары?.. Хм, может, он чувствует опасность?",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "What a wild and desolate sight... Allow me to grant you the blessing of water!",
+                "Title": "В пустыне...",
+                "Content": "Какое дикое и пустынное зрелище... Позвольте мне даровать вам благословение воды!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning... Must I really get up this early? Just let me sleep a little longer...",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро... А мне обязательно так рано вставать? Дай мне поспать подольше...",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Good afternoon! Where's my cake? What? I just had cake for breakfast? Well, I think it's been long enough!",
+                "Title": "Добрый день...",
+                "Content": "Добрый день! А где моё пирожное? Что? Я уже ела пирожные на завтрак? Так ведь это когда было!",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. *sigh* Mademoiselle Crabaletta has been muttering about getting in shape lately and even said that she wanted to drag me along with her. Hmph, I'm already eating much healthier than last month. I work very hard to maintain my figure. Hey, you can tell, can't you!?",
+                "Title": "Добрый вечер...",
+                "Content": "Добрый вечер. Мадемуазель Крабалетта последнее время всё бормочет, что хочет привести себя в форму, да ещё и меня с собой тащит. Пф, если сравнить с прошлым месяцем, я стала питаться куда более здоровой пищей. Стараюсь поддерживать фигуру изо всех сил. Эй, скажи, что это заметно!",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Whew, I'm getting sleepy myself. See you tomorrow. Remember to wake me up on time...",
+                "Title": "Спокойной ночи...",
+                "Content": "Фух, я уже хочу спать. До завтра. Не забудь разбудить меня вовремя...",
                 "Tips": []
             },
             {
-                "Title": "About Furina: Besties",
-                "Content": "Hmm? Who are these people at the tea party? Why, they are my loyal followers of course! *sigh* Alright, I suppose I'll introduce them to you. This is Mademoiselle Crabaletta, my most adorable maid... although she accidentally cuts my outfits from time to time... This is Surintendante Chevalmarin, my reliable housekeeper who keeps my busy life in order. And finally, the one keeping everybody in line is Gentilhomme Usher, my loyal conferencier. Hehe, I may have allowed you to participate in my tea party, but you'll still need to work hard to gain their approval!",
+                "Title": "О Фурине: Лучшие друзья",
+                "Content": "М? Кто все эти люди на чаепитии? Конечно же, мои верные последователи! Ох, ладно, я вас представлю. Это Мадемуазель Крабалетта, моя служанка. Она просто очаровательна, хоть порой и портит случайно мои наряды. Это Управляющая Шевальмарин, моя надёжная экономка, поддерживающая порядок в моей суетной жизни. И, наконец, мастер ставить всех на место, Месье Уше. Хе-хе. Я-то, может, и разрешила тебе принять участие в моём чаепитии, но, чтобы получить их одобрение, тебе придётся потрудиться!",
                 "Tips": []
             },
             {
-                "Title": "About Furina: Singing",
-                "Content": "I'm very confident in my singing skills, but there aren't many pieces of music that are worthy of my vocal prowess. I hope the creatives in the theater troupe get their act together and don't keep me waiting in vain...",
+                "Title": "О Фурине: Пение",
+                "Content": "Я уверена в своих способностях певицы, но не так много музыкальных произведений, которые достойны моего вокального мастерства. Надеюсь, мастера театра возьмут себя в руки и не заставят меня ждать напрасно...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Relationships",
-                "Content": "*sigh* Given that we know each other, you may relax a little and needn't act so respectfully in my presence. Wait, what's that expression on your face? Don't tell me that you've never respected me from the very beginning!?",
+                "Title": "О нас: Отношения",
+                "Content": "Ох. Учитывая степень нашего знакомства, ты можешь немного расслабиться и не вести себя так почтительно в моем присутствии. Подожди, что это за выражение у тебя на лице? Только не говори мне, что ты с самого начала не испытывал{F#а} ко мне никакого почтения?!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Our Story Together",
-                "Content": "My story has already come to an end, and so the next act shall be about OUR story... In which case, we should probably start charging double for public appearances... Oh, I'm so happy!",
+                "Title": "О нас: Совместная история",
+                "Content": "Моя история уже подошла к концу, поэтому следующий акт будет посвящён НАШЕЙ с тобой истории... Нам, наверное, стоит брать двойную плату за публичные выступления... О, я так счастлива!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Little Oceanid\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Once the ancient prophecy came to an end and everything was over, I fell into low spirits for a very long time. People who stand on the stage basking in the adulation of their audience must also bear the pressures of being in the public eye and living up to everyone's expectations. But I knew very well my person wouldn't be enough, and that putting on the act of a god would be able the only way to satisfy their adoration... And at the end of the day, all I ever experienced was loneliness. So there came a point when I loathed the very thought of acting and locked myself in my room. It wasn't until the moment I stood on stage and faced the audience again that I realized the anxiety in my heart had dissipated. The reason I can now stand before the crowd's watchful gaze is perhaps because... I have finally started to act as myself.",
+                "Title": "Глаз Бога...",
+                "Content": "Когда древнее пророчество исполнилось и всё закончилось, я надолго впала в уныние. Люди на сцене греются в лучах общего внимания, но расплачиваются за это грузом публичности и всеобщих ожиданий. Я прекрасно знала, что им нужна не я, а божество, которое я играла... При этом я испытывала одно только одиночество. Поэтому в какой-то момент актёрство опротивело мне, и я заперлась у себя, не выходя из комнаты. Но только когда я снова поднялась на сцену к зрителям, моя тревога рассеялась. Думаю, что теперь я могу предстать перед публикой, потому что... наконец-то я могу играть саму себя.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Little Oceanid\""
                 ]
             },
             {
-                "Title": "Something to Share: Opera",
-                "Content": "Fontaine's opera house has seen several reforms, and with each reform, opposition was to be expected. As I remember, crowds would often gather in the opera house making a ruckus... That one time, it became so loud my ears were ringing. I frightened them by stating, \"I forbid anyone from discussing such pointless matters!\", I clearly remember Neuvillette tapping his cane on the ground at that precise moment while the whole place immediately fell silent. Sometimes I can't help but inadvertently show my intimidating side... I hope my people understands.",
+                "Title": "Давай поделимся: Опера",
+                "Content": "Оперный театр Фонтейна пережил несколько реформ, и каждый раз изменения встречал хор недовольных голосов. Помню, как толпа собралась в театре и принялась шуметь так, что у меня уши разболелись. Тогда я припугнула их, заявив: «Я запрещаю обсуждать подобный вздор!». Отчётливо помню, как Нёвиллет тогда стукнул тростью по полу, и все сразу замолчали. Иногда так сложно удержаться от того, чтобы показать людям мою устрашающую сторону... Надеюсь, они относятся к этому с пониманием.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Lumitoile",
-                "Content": "I really like the Lumitoile. Those creatures can glow and shine even in places where no one sees them... That's what I call a true \"star.\" Ah, if only there were an opera about the Lumitoile, then I could literally play the role of a lovely rogue starfish on stage.",
+                "Title": "Интересные вещи: Темнозвёздники",
+                "Content": "Я люблю темнозвёздники. Эти существа сияют и сверкают даже там, где их никто не может увидеть - вот какой должна быть «настоящая звезда». Ах, если бы кто-то написал оперу о темнозвёздниках, я смогла бы сыграть милую морскую звезду-изгоя.",
                 "Tips": []
             },
             {
-                "Title": "About Lyney and Lynette",
-                "Content": "Of course I know Lyney and Lynette. I used to frequently attend their magic shows. Though they're very popular, they're still much less popular than me. Only my performances would draw a completely sold-out crowd... even standing tickets would be out. But now... Uh... I've already decided to hang up my acting career, so it's perfectly normal for my popularity to decline!",
+                "Title": "О Лини и Линетт...",
+                "Content": "Конечно, я знаю Лини и Линетт. Я частенько наведывалась на их магические шоу. Они хоть и очень известны, но всё же гораздо менее популярны, чем я. Только на мои представления собирался полный аншлаг... Даже на стоячие места билетов не было. Но сейчас... Я решила завязать с актёрской карьерой, так что падение моей популярности - вполне нормальное явление!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "I'm very grateful to Neuvillette for all the hard work he's done for Fontaine in the past few centuries. It seems he doesn't intend to investigate my crimes of deceiving the people. Anyway, we're no longer working in tandem, and it's been a long time since I've been to the Palais Mermonia. I imagine that this is good for both of us, right?",
+                "Title": "О Нёвиллете...",
+                "Content": "Я очень благодарна Нёвиллету за тяжёлый труд, которым он занимался ради Фонтейна на протяжении последних веков. Похоже, он не собирается преследовать меня за то, что я так долго всех обманывала. Как бы то ни было, больше мы вместе не работаем, и я давно не бывала во Дворце Мермония. Думаю, это только к лучшему для нас обоих, правда?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Navia: Desserts",
-                "Content": "Have you tried Navia's macarons? I have to admit that her skills in dessert-making are comparable to mine. The design she paints on the macarons is so cute, don't you think? Not to mention the texture and sweetness... They truly are a work of art! How does she do it? Does it really all boil down to talent? Ugh, I can't believe I'm feeling a little jealous... I'll have to ask her for some tips next time!",
+                "Title": "О Навии: Десерты",
+                "Content": "Ты пробовал{F#а} пирожные макароны, которые делает Навия? Должна признать, в изготовлении сладостей она мне не уступает: картинки, которые она рисует на макаронах, такие милые, правда? Я уж не говорю о текстуре пирожных и сладости... Настоящее произведение искусства! И как ей это удаётся? Неужели всё дело и правда в таланте? Уф, поверить не могу, что чувствую себя проигравшей... Надо будет выспросить у неё все секреты в следующий раз!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Navia: Inner Thoughts",
-                "Content": "She's a very strong person. Strong people will always manage to keep themselves together no matter what happens, acting like everything is fine. Doing so prevents other people around them from needlessly bearing additional pressure. I saw the duel between Callas and Clorinde... and I can say that in this respect, Navia is becoming more and more like her father.",
+                "Title": "О Навии: Внутреннее состояние",
+                "Content": "Она очень сильная личность. Сильным людям всегда удаётся держать себя в руках, что бы ни случилось, и делать вид, что всё в порядке. Так они не навешивают ненужный груз на других. Я видела поединок между Калласом и Клориндой... И могу сказать, что в этом отношении Навия всё больше и больше становится похожа на своего отца.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About The Knave",
-                "Content": "The Knave? Wh—Who's that? Oh... Uh, I'd already forgotten about her... Keeping such a terrible figure like her in your mind will only give you nightmares.",
+                "Title": "О Слуге...",
+                "Content": "Слуга? К-кто? Ах да, совсем про неё забыла... Она такая жуткая, если не выкинуть её сразу из головы, того и гляди явится в кошмарах.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Cataclysm's Quickening\""
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "I've often seen Charlotte busily running back and forth lately. She still seems to be hoping to arrange an exclusive interview with me. No matter how many times I refuse, she still hasn't given up. To be honest, her persistence made me angry at first... but then she told me with a resolute look in her eyes that she wanted to let people understand the real Furina, and that she believed people would understand my troubles. I don't know how to respond to her kind intentions... I suppose she might be right, but I'm just not ready yet...",
+                "Title": "О Шарлотте...",
+                "Content": "В последнее время я часто вижу Шарлотту, которая деловито снуёт туда-сюда в округе. Похоже, она всё ещё надеется договориться со мной об эксклюзивном интервью. Сколько бы я ни отказывалась, она всё равно не сдаётся. Честно говоря, её настойчивость меня сначала разозлила... Но потом она с такой решимостью сказала, что хочет показать всем настоящую Фурину и что она верит, люди поймут мои беды. Я и не знаю, чем ответить на её добрые намерения... Наверное, она права, но я ещё не готова...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Wriothesley",
-                "Content": "I haven't communicated with him much, but Neuvillette claims he's trustworthy, so I suppose he must be a good person. Oh, come to think of it, I've received some tea from Wriothesley before and it was exquisite!",
+                "Title": "О Ризли...",
+                "Content": "Я с ним мало общалась, но Нёвиллет утверждает, что Ризли заслуживает доверия, так что, наверное, он хороший человек. О, вспомнила, я как-то получила от него чай, просто восхитительный!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "As I remember, Clorinde isn't very talkative, but she has stood by me and protected me on several occasions, so I trust her very much. Hmm... I do miss her ever so slightly, but I don't have any real reason to see her now. Oh, right! I should invite her to my next tea party!",
+                "Title": "О Клоринде...",
+                "Content": "У меня осталось впечатление, что Клоринда не очень разговорчива, но она неоднократно поддерживала и защищала меня, поэтому я ей доверяю. Хм... Я немного скучаю по ней, но сейчас у меня нет никаких причин, чтобы с ней повидаться. О, точно! Надо будет пригласить её на следующее чаепитие!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "More About Furina: I",
-                "Content": "You're interested in hearing about me? *sigh* I suppose there's no helping that... After all, I was once the biggest celebrity of all Fontaine! Every day, countless journalists would come flocking around me, trying to get the inside scoop on my personal life, so I have loads of experience rejecting them. Of course, I don't intend to use this experience on you. With the right delicacies, I might be willing to exchange some of my secrets.",
+                "Title": "Узнать больше о Фурине I",
+                "Content": "Тебе интересно больше узнать обо мне? Ох, что ж поделать?.. В конце концов когда-то я была главной знаменитостью во всём Фонтейне! Каждый день вокруг меня сновали толпы журналистов, пытаясь выведать подробности моей личной жизни, так что у меня есть богатый опыт отказов. Конечно, я не собираюсь использовать этот опыт с тобой. Я готова поделиться кое-какими секретами в обмен на сладости.",
                 "Tips": []
             },
             {
-                "Title": "More About Furina: II",
-                "Content": "Someone recently recommended me to try surfing, so I went and gave it a shot. Keeping balance on the rolling waves was a little tricky at first, but I managed to get the hang of it pretty quickly. Maybe I'm just a natural surfer... Anyway, feeling the wind and waves up close and riding along the horizon was rather amazing. You should give it a try!",
+                "Title": "Узнать больше о Фурине II",
+                "Content": "Недавно кто-то посоветовал мне заняться сёрфингом, и я попробовала. Поначалу держать равновесие среди накатывающих волн было сложновато, но я довольно быстро освоилась. Может быть, я просто прирожденная сёрфингистка... Чувствовать ветер и волны рядом и скользить к горизонту было просто потрясающе. Попробуй и ты!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Furina: III",
-                "Content": "If you have time, could you tell me more about your journey? I would love to hear all your fantastic stories. How should I put it... I easily feel interested in all kinds of things, but it isn't long before I feel bored again. Perhaps the more easily enthusiasm sparks, the more quickly it fades. But, when I'm with you, I seem to constantly feel happy... Such an amazing feeling!",
+                "Title": "Узнать больше о Фурине III",
+                "Content": "Можешь рассказать о своём путешествии, если у тебя есть время? Я бы с удовольствием послушала все твои фантастические истории. Как бы это сказать?.. Во мне легко пробуждается интерес к самым разным вещам, но вскоре мне снова становится скучно. Наверное, чем легче вспыхивает энтузиазм, тем быстрее он угасает. Но когда я с тобой, я, кажется, постоянно чувствую себя счастливой... Просто потрясающе!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Furina: IV",
-                "Content": "Recently, I've been wondering if I've been a little too hard on myself in the past. In my efforts to maintain the reserved manner of a deity, I never got the chance to enjoy my life, which is why I've become obsessed with shopping lately. I've bought many new precious things... like dazzling rainbow-colored tea bags, fully-automated extendable cutlery, and a saddle specially made for riding Seahorses... But in the end, I realized that most of the stuff I bought was useless, so I sent them all to the troupe to be used as props in performances. Strange... before I bought those things, I was certain they would all be of good use to me...",
+                "Title": "Узнать больше о Фурине IV",
+                "Content": "В последнее время я подумываю, не слишком ли строга я была к себе в прошлом. Стараясь сохранять приличествующую божеству сдержанность, я не могла как следует наслаждаться жизнью. Так что теперь я просто помешалась на покупках. Я столько всего замечательного накупила... Например, радужные чайные пакетики, полностью автоматические раздвижные столовые приборы, седло для езды на морских коньках... Но в итоге я обнаружила, что от всех этих вещей мало толка, и отправила их в труппу, чтобы использовать в качестве реквизита на спектаклях. Странно... Перед покупкой я была уверена, что всё это мне пригодится...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"The Little Oceanid\""
                 ]
             },
             {
-                "Title": "More About Furina: V",
-                "Content": "People love talking about the past and often regret the beautiful things that have now faded into history. They also love to talk about the future, as if they're willing to sacrifice everything for an uncertain tomorrow. I don't agree with their way of thinking, yet I also feel very envious... I once lived in a world without a past or a future. To cope with that anxiety, I tried to create and act out a stronger, more god-like version of myself. Over the centuries, the stronger role I tried to play gradually merged with my real self. Even I can't separate the two now... but perhaps there's no need to distinguish them. Experiences of the past have formed who I am now, and that flawed performance has also become the most important part of me.",
+                "Title": "Узнать больше о Фурине V",
+                "Content": "Люди любят вспоминать о прошлом и часто сожалеют о прекрасных вещах, отошедших в историю. А ещё они любят поговорить о будущем, они как будто на всё готовы ради туманных перспектив, которые оно им сулит. Я не слишком одобряю подобный образ мыслей, но в то же время очень им завидую... Наверное, всё потому, что раньше я жила в мире без прошлого и будущего. Чтобы справиться со страхом, я пыталась создать и воплотить в жизнь более сильную, более «божественную» версию себя. С течением веков роль, которую я пыталась играть, постепенно слилась с моей настоящей сущностью. Сейчас даже я не могу разделить их... но, возможно, это и не нужно. Опыт прошлого сформировал то, чем я являюсь сейчас, и этот несовершенный спектакль стал самой важной частью меня.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "Furina's Hobbies",
-                "Content": "The Queen's Crown still doesn't have a sequel yet? Pity, a classic like that where justice overcomes evil never gets old.",
+                "Title": "Хобби Фурины",
+                "Content": "У «Короны властительницы» всё ещё нет продолжения? Как жаль. Классика о победе добра над злом никогда не устаревает.",
                 "Tips": []
             },
             {
-                "Title": "Furina's Troubles",
-                "Content": "Hmm, what sauce should I pick for my macaroni tonight?",
+                "Title": "Беспокойство Фурины...",
+                "Content": "Хм, какой соус выбрать к макаронам сегодня?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "No one complains about exquisite confectioneries, but it'll take a lot of effort to make some that I like. Listen carefully, desserts are like operas... Everything from choosing the characters to imagining the setting requires a lot of effort in order to make the final performance a hit!",
+                "Title": "Любимая еда...",
+                "Content": "Пирожные всем по душе, но чтобы угодить моим вкусам, требуется приложить немало усилий. Слушай внимательно, десерты - как оперы... Всё, начиная от выбора «персонажей» и заканчивая правильной «композицией», должно быть выполнено на высочайшем уровне, чтобы «спектакль» прошёл с успехом!",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Simply put, I detest most of those \"creative\" dishes. I have tasted many wonderful dishes throughout the years which did nothing but leave me with some moments that I never want to look back on.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Если говорить попросту, я не люблю большинство «оригинальных» блюд. За эти годы я перепробовала столько странной еды, которая не оставила после себя ничего, кроме неприятных воспоминаний...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Oh? What a rich aroma and delicate texture... I didn't expect you to be such an accomplished cook... with refined taste, as well!",
+                "Title": "Подарок I",
+                "Content": "О? Какой богатый аромат и нежная текстура... Я не ожидала, что ты так здорово готовишь... да ещё и отличаешься изысканным вкусом!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Too ordinary! Hmph, such an uninspired dish will never have my approval!",
+                "Title": "Подарок II",
+                "Content": "Какая скукота! Ха, такому банальному блюду никогда не снискать моего одобрения!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ugh. Is this what you usually eat? *sigh* Seems I'll have to share some of my macaroni with you.",
+                "Title": "Подарок III",
+                "Content": "Вот этим ты обычно питаешься? Ох... Кажется, мне придётся поделиться с тобой макаронами.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy Birthday! Here, please take this ticket as your gift. It's a VIP seat to see Happy Day, just don't forget to show up to the performance! Hmm? What's \"Happy Day\"? *sigh* Well, I wanted to keep it a surprise... But it's an opera that I've rehearsed personally. It's about a big group of people that gather together to celebrate a certain very important person. You understand now, right? Just don't forget to come!",
+                "Title": "День рождения...",
+                "Content": "С днём рождения! Вот, пожалуйста, прими в подарок этот билет. Это лучшее место в зале на «Счастливый день». Не забудь явиться на представление! Хочешь знать, что это за «Счастливый день»? Уф. Я хотела, чтобы это осталось сюрпризом... Ладно, это опера, в репетициях которой я лично участвовала. Она о большой группе людей, которые собираются, чтобы поздравить одного очень важного человека. Теперь тебе понятно? Только не забудь прийти!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "I'm really not accustomed to using a Vision. Why don't you teach me? Ah, I nearly forgot... you've never used a Vision either.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Я не привыкла пользоваться Глазом Бога. Почему бы тебе не научить меня? Ах да, совсем забыла... У тебя ведь тоже нет опыта в обращении с ним.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "The strength gained through my own hard work is truly fulfilling. Hehe, thanks for your support.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Сила, полученная в результате собственного упорного труда, приносит истинное удовлетворение. Спасибо.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "That's more like it! As expected, my dazzling side comes through in any situation.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "А я вхожу во вкус! Как и ожидалось, я блистательна во всём.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I didn't know you cared so much about me. Does that mean that you still need my power? But given the way I am now... there's a chance I won't be able to give you everything you need. Hmm? All you really care about is... me? In that case, then let us act out our future journey together!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Я не знала, что я тебе так дорога. Значит ли это, что тебе по-прежнему нужна моя сила? Но учитывая то, какая я сейчас... не уверена, что ты получишь то, что тебе нужно. Важнее всего для тебя... я? Тогда мы можем устроить из нашего будущего отличный совместный спектакль!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Shower me with praise!",
+                "Title": "Элементальный навык I",
+                "Content": "Осыпьте меня похвалами!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Strike a pose!",
+                "Title": "Элементальный навык II",
+                "Content": "Принять позу!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Yoo-hoo~!",
+                "Title": "Элементальный навык III",
+                "Content": "Та-дам!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "The show begins.",
+                "Title": "Элементальный навык IV",
+                "Content": "Представление начинается.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "How brilliant.",
+                "Title": "Элементальный навык V",
+                "Content": "Блестяще.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "May I present...!",
+                "Title": "Элементальный навык VI",
+                "Content": "Представляю вашему вниманию...",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Let the world come alive, hehe!",
+                "Title": "Взрыв стихии I",
+                "Content": "Взбодримся немного!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Time to shine!",
+                "Title": "Взрыв стихии II",
+                "Content": "Время блистать!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Let my name echo in song!",
+                "Title": "Взрыв стихии III",
+                "Content": "Пусть моё имя восславят в песнях!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "What a pleasant surprise, truly an extra slice of joy.",
+                "Title": "Открытие сундука I",
+                "Content": "Какой приятный сюрприз, как вишенка на тортике.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Take it... *sigh* Go on, you have my approval!",
+                "Title": "Открытие сундука II",
+                "Content": "Возьми. Эх... Я разрешаю!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Splendid! More interesting trinkets for me.",
+                "Title": "Открытие сундука III",
+                "Content": "Великолепно! Ещё больше забавных безделушек!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Let's call a ceasefire...",
+                "Title": "Низкий уровень HP I",
+                "Content": "Давай объявим перемирие...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "This is trouble!",
+                "Title": "Низкий уровень HP II",
+                "Content": "Вот так неприятность!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Ah! Someone help me!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Ай! На помощь!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Witness my power!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Узри мою силу!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "My turn to take the spotlight!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Пора мне выйти на первый план!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Am I... free?",
+                "Title": "Без сознания I",
+                "Content": "Я... свободна?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I still... couldn't do it...",
+                "Title": "Без сознания II",
+                "Content": "Я не смогла...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Don't look at me... like this...",
+                "Title": "Без сознания III",
+                "Content": "Не смотрите на меня в таком виде...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "How dare you!?",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Ты что творишь?!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Stop that!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "А ну прекрати драться!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I knew you'd miss me.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Знаю, без меня не обойтись.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I have high hopes for this journey!",
+                "Title": "Присоединяется к группе II",
+                "Content": "Я возлагаю большие надежды на это путешествие!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Witness my magnificence!",
+                "Title": "Присоединяется к группе III",
+                "Content": "Смотри во все глаза!",
                 "Tips": []
             }
         ]
@@ -477,8 +477,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Coronated Prima Donna",
-                "Desc": "Furina's outfit. When the curtain rises, the star of the show is meant to shine bright on the stage, and even gorgeous costumes adorned with diamonds pale in comparison to her own dazzling brilliance.",
+                "Name": "Коронованная примадонна",
+                "Desc": "Наряд Фурины. Когда поднимается занавес, звезда спектакля должна ярко сиять на сцене, и даже великолепные костюмы, украшенные бриллиантами, меркнут по сравнению с её собственным ослепительным блеском.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -486,9 +486,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108611,
             "JD": 108607,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Max HP by 30% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Furina's specialty. \"Pour la Justice\" means \"veneration of justice\" in Fontaine, and she who once performed on the greatest of stages bore witness to the birth of sublime justice. Its layered flavors seem to swell and fade like the waves of the sea, before finally relaxing as though laying down a heavy burden. Perhaps it reflects something she personally experienced?",
+            "Name": "<b>«Пор ля Жюстис»</b>",
+            "Eff": "Увеличивает макс. HP всех членов отряда на 30% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Фурины. В Фонтейне «Пор ля Жюстис» означает «почитание справедливости», и она, выступавшая когда-то на величайших сценах, стала свидетельницей рождения этой возвышенной справедливости. От многослойного вкуса этого блюда вы, словно на волнах, то взмываете к небесам, то замираете, стараясь распробовать. И лишь потом полностью успокаиваетесь, будто сбросив с себя тяжёлую ношу. Может быть, это отражение её личных переживаний?",
             "Recipe": {
                 "100062": 4,
                 "110001": 3,
@@ -497,8 +497,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Can one person eat every cake? If they eat one per day, they should be able to enjoy cake for a week or so, right? But will the cakes stay fresh that long? Hmm... Well, don't worry, because there will be friends coming to eat the cakes together.",
+            "Name": "<b>Банкет</b>",
+            "Desc": "Именная карта.<br>Может ли один человек съесть все пирожные? Если съедать по одному в день, то на недельку хватит, верно? Но будут ли пирожные оставаться свежими так долго? Хм... Не волнуйтесь, ведь к нам придут друзья, чтобы насладиться ими вместе.",
             "Pic": "UI_NameCardPic_Furina_P"
         }
     }

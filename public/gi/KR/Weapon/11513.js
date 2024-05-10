@@ -25,7 +25,7 @@ var _WeaponAffixPConfig_ = {
             },
             "L": {
                 "Affix": [
-                    " "
+                    "장착 캐릭터의 현재 HP가 증가 또는 감소 시, 원소전투 스킬로 주는 피해가 <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color>  증가한다. 지속 시간: 6초. 최대 중첩수: 3회. 0.2초마다 최대 1회 발동된다. 파티 내 다른 캐릭터의 현재 HP가 증가 또는 감소 시, 장착 캐릭터 HP 최대치가 <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>17.5%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24.5%</color> / <color style='color:#99FFFFFF'>28%</color>  증가한다. 지속 시간: 6초. 최대 중첩수: 2회. 0.2초마다 최대 1회 발동된다. 상술한 효과는 장착 캐릭터가 대기 시에도 발동할 수 있다"
                 ]
             }
         }

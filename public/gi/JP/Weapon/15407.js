@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "通常攻撃と重撃が命中する時、攻撃力+ <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color> 、通常攻撃速度+ <color style='color:#99FFFFFF'>1.2%</color> / <color style='color:#99FFFFFF'>1.5%</color> / <color style='color:#99FFFFFF'>1.8%</color> / <color style='color:#99FFFFFF'>2.1%</color> / <color style='color:#99FFFFFF'>2.4%</color> 。継続時間6秒、最大4重まで。0.3秒に1回のみ発動可能。"
                 ]
             }
         }

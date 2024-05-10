@@ -1067,14 +1067,14 @@ var _AvatarSkillPConfig_ = {
             "3": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Oath of Hunting Shadows",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and fires Suppressing Shots in a fan pattern with her pistolet.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 影追いの誓い",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、銃による扇状の制圧射撃を行う。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "54.06%",
                                     "58.46%",
@@ -1094,7 +1094,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "51.628%",
                                     "55.831%",
@@ -1114,7 +1114,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "34.185%+34.185%",
                                     "36.968%+36.968%",
@@ -1134,7 +1134,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "23.134%+23.134%+23.134%",
                                     "25.017%+25.017%+25.017%",
@@ -1154,7 +1154,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "90.01%",
                                     "97.337%",
@@ -1174,7 +1174,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "128.14%",
                                     "138.57%",
@@ -1194,7 +1194,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -1214,7 +1214,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -1234,7 +1234,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -1256,14 +1256,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Hunter's Vigil",
-                        "Desc": "Preparing her pistolet, she enters the \"Night Vigil\" state, using steel and shot together. In this state, Clorinde's Normal Attacks will be transformed into \"Swift Hunt\" pistolet attacks, and the DMG dealt is converted into <color style='color:#FFACFF;'>Electro DMG</color> that cannot be overridden by infusions. Using her Elemental Skill will transform it into \"Impale the Night\": Perform a lunging attack, dealing <color style='color:#FFACFF;'>Electro DMG</color>. The DMG done through the aforementioned method is considered Normal Attack DMG.<br><br><color style='color:#FFD780;'>Swift Hunt</color><br> ·  When her Bond of Life is equal to or greater than 100% of her max HP: Performs a pistolet shot.<br> ·  When her Bond of Life is less than 100%, firing her pistolet will grant her Bond of Life, with the amount gained based on her max HP. The shots she fires can pierce opponents, and DMG dealt to opponents in their path is increased.<br><br><color style='color:#FFD780;'>Impale the Night</color><br>The current percentage value of Clorinde's Bond of Life determines its effect:<br> ·  When the Bond of Life value is 0%, perform a normal lunging strike;<br> ·  When the Bond of Life value is less than 100% of her max HP, Clorinde is healed based on the Bond of Life Value, and the AoE of the lunging attack and the DMG dealt is increased;<br> ·  When the value of the Bond of Life is equal to or greater than 100% of her max HP, use Impale the Night: Pact. The healing multiplier is increased, and the AoE and DMG dealt by the lunge is increased even further.<br><br>In addition, when Clorinde is in the Night Vigil state, healing effects other than Impale the Night will not take effect and will instead be converted into a Bond of Life that is a percentage of the healing that would have been received.<br><br>Clorinde will exit the \"Night Vigil\" state when she leaves the field.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, when Clorinde's Swift Hunt shots strike opponents, a Surging Blade will fall on their position, dealing Ousia-aligned <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><i>Though the evil that lurked in the shadows of the night had been purged across thousands of years, a shadow that the light could not reach clouded human hearts.<br>Even now, the warning left by the Golden Hunter is etched into her memory: Those of the Night Vigil, carrying aloft lit candles against the blackness, have greater need still to remain vigilant. Be not corrupted by the cold dark.</i>",
+                        "Name": "夜狩の巡回",
+                        "Desc": "装填を完了させ、剣と銃を組み合わせて戦う「夜巡り」状態に入る。この状態のクロリンデの通常攻撃は銃射撃「駆猟」となり、与えるダメージが元素付与によって他の元素に変化しない<color style='color:#FFACFF;'>雷元素ダメージ</color>へと変わる。また、元素スキルボタンを押すと、「穿夜」を行うようになり、突進剣撃を仕掛けて<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。これらの方法によるダメージは通常攻撃ダメージと見なされる。<br><br><color style='color:#FFD780;'>駆猟</color><br> · 命の契約がHP上限の100%を超えている場合、銃射撃を行う。<br> · 命の契約がHP上限の100%未満の場合、銃を撃つ時、クロリンデのHP上限を基に自身に一定の命の契約を付与する。さらに、貫通弾を発射して経路上の敵により高いダメージを与える。<br><br><color style='color:#FFD780;'>穿夜</color><br>クロリンデの現在の命の契約のパーセンテージを基に、穿夜の効果を1回分強化する。<br> · 命の契約が0%の場合、突進剣撃を行う。<br> · 命の契約がHP上限の100%未満の場合、クロリンデのHPを自身の命の契約の数値を基に回復する。さらに、穿夜の攻撃範囲と与えるダメージを1回分アップする。<br> · 命の契約がHP上限の100%以上の場合、穿夜 · 契約を行い、クロリンデのHPをより多く回復する。さらに、穿夜の攻撃範囲と与えるダメージを1回分さらにアップする。<br><br>また、クロリンデが夜巡り状態にある時、穿夜以外の治療効果は無効になり、代わりに自身に回復量の一定割合の命の契約を付与する。<br><br>「夜巡り」状態はクロリンデが退場すると解除される。<br><br><color style='color:#FFD780;'>アルケー：ウーシア</color><br>クロリンデの駆猟が敵に命中する時、敵の位置に迸発の刃を召喚し、ウーシアを帯びた<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。一定時間ごとに発動可能。<br><br><i>闇に潜む邪悪なものは千年の間に狩り尽くされたが、人の心には依然として光の届かない場所が残されている。<br>今日に至っても、彼女は「黄金の狩人」の警告を心に刻んでいる——燭火を灯した夜巡りが極寒の闇に染まらぬように、常に警戒を怠るべからず、と。</i>",
                         "Num": 1,
                         "Lock": 12.0,
                         "Icon": "Skill_S_Clorinde_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Swift Hunt DMG",
+                                "Desc": "駆猟ダメージ",
                                 "ParamLevelList": [
                                     "26.763%/38.786%",
                                     "28.942%/41.943%",
@@ -1283,87 +1283,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Swift Hunt Bond of Life Gain",
+                                "Desc": "駆猟が付与する命の契約",
                                 "ParamLevelList": [
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP"
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%",
+                                    "HP上限35.0%"
                                 ]
                             },
                             {
-                                "Desc": "Impale the Night DMG",
+                                "Desc": "穿夜のダメージ",
                                 "ParamLevelList": [
-                                    "32.972%/43.963%/23.392%×3",
-                                    "35.656%/47.542%/25.296%×3",
-                                    "38.34%/51.12%/27.2%×3",
-                                    "42.174%/56.232%/29.92%×3",
-                                    "44.858%/59.81%/31.824%×3",
-                                    "47.925%/63.9%/34.0%×3",
-                                    "52.142%/69.523%/36.992%×3",
-                                    "56.36%/75.146%/39.984%×3",
-                                    "60.577%/80.77%/42.976%×3",
-                                    "65.178%/86.904%/46.24%×3",
-                                    "69.779%/93.038%/49.504%×3",
-                                    "74.38%/99.173%/52.768%×3",
-                                    "78.98%/105.307%/56.032%×3",
-                                    "83.581%/111.442%/59.296%×3",
-                                    "88.182%/117.576%/62.56%×3"
+                                    "32.972%/43.963%/23.392%*3",
+                                    "35.656%/47.542%/25.296%*3",
+                                    "38.34%/51.12%/27.2%*3",
+                                    "42.174%/56.232%/29.92%*3",
+                                    "44.858%/59.81%/31.824%*3",
+                                    "47.925%/63.9%/34.0%*3",
+                                    "52.142%/69.523%/36.992%*3",
+                                    "56.36%/75.146%/39.984%*3",
+                                    "60.577%/80.77%/42.976%*3",
+                                    "65.178%/86.904%/46.24%*3",
+                                    "69.779%/93.038%/49.504%*3",
+                                    "74.38%/99.173%/52.768%*3",
+                                    "78.98%/105.307%/56.032%*3",
+                                    "83.581%/111.442%/59.296%*3",
+                                    "88.182%/117.576%/62.56%*3"
                                 ]
                             },
                             {
-                                "Desc": "Impale the Night Healing",
+                                "Desc": "穿夜の回復量",
                                 "ParamLevelList": [
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life"
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%",
+                                    "0%/104.0%/命の契約110.0%"
                                 ]
                             },
                             {
-                                "Desc": "Bond of Life Conversion",
+                                "Desc": "命の契約の変換",
                                 "ParamLevelList": [
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing"
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%",
+                                    "回復量80.0%"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "迸発の刃のダメージ",
                                 "ParamLevelList": [
                                     "43.2%",
                                     "46.44%",
@@ -1383,76 +1383,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "迸発の刃の間隔",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Night Vigil Duration",
+                                "Desc": "夜巡り状態の継続時間",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s"
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Last Lightfall",
-                        "Desc": "Grants herself a Bond of Life based upon her own max HP before swiftly evading and striking with saber and sidearm as one, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>It is said the legacy of the ancient art of resisting non-human beings with but a mortal body can be traced back to the Lochknights who resisted the Remurian Empire.<br>Be that as it may, so long as one can find a way to control the level of force used, it's not as if it cannot be used in duels against ordinary opponents.</i>",
+                        "Name": "消えゆく残光",
+                        "Desc": "HP上限を基に自身に命の契約を付与する。その後、剣と銃を駆使して素早く攻撃を仕掛け、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br><br><i>人の身で人ならざるものに立ち向かうための、古代の技術。その伝承の歴史は、レムリア帝国に反旗を翻した純水騎士までさかのぼると言われている。<br>力をコントロールすることさえできれば、決闘において普通の相手に使うことが出来ないわけでもない…</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Clorinde_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "126.88%×5",
                                     "136.396%×5",
@@ -1472,47 +1472,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bond of Life Gain",
+                                "Desc": "付与する命の契約",
                                 "ParamLevelList": [
-                                    "66.0% Max HP",
-                                    "72.0% Max HP",
-                                    "78.0% Max HP",
-                                    "84.0% Max HP",
-                                    "90.0% Max HP",
-                                    "96.0% Max HP",
-                                    "102.0% Max HP",
-                                    "108.0% Max HP",
-                                    "114.0% Max HP",
-                                    "120.0% Max HP",
-                                    "126.0% Max HP",
-                                    "132.0% Max HP",
-                                    "138.0% Max HP",
-                                    "144.0% Max HP",
-                                    "150.0% Max HP"
+                                    "HP上限66.0%",
+                                    "HP上限72.0%",
+                                    "HP上限78.0%",
+                                    "HP上限84.0%",
+                                    "HP上限90.0%",
+                                    "HP上限96.0%",
+                                    "HP上限102.0%",
+                                    "HP上限108.0%",
+                                    "HP上限114.0%",
+                                    "HP上限120.0%",
+                                    "HP上限126.0%",
+                                    "HP上限132.0%",
+                                    "HP上限138.0%",
+                                    "HP上限144.0%",
+                                    "HP上限150.0%"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -1536,56 +1536,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Dark-Shattering Flame",
-                        "Desc": "After a nearby party member triggers a <color style='color:#FFACFF;'>Electro-related reaction</color> against an opponent, <color style='color:#FFACFF;'>Electro DMG</color> dealt by Clorinde's Normal Attacks and <color style='color:#FFD780;'>Last Lightfall</color> will be increased by 20% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. The Maximum DMG increase achievable this way for the above attacks is 1,800.",
+                        "Name": "夜を裂く紫焔",
+                        "Desc": "付近にいるチーム内キャラクターが敵に<color style='color:#FFACFF;'>雷元素関連反応</color>を起こした後、クロリンデの攻撃力の20%を基に、クロリンデの通常攻撃と<color style='color:#FFD780;'>消えゆく残光</color>による<color style='color:#FFACFF;'>雷元素ダメージ</color>をアップする。この効果の継続時間は15秒、最大3層まで重ね掛け可能。継続時間は層ごとに独立してカウントされる。この方法でアップできるクロリンデの上記の攻撃によるダメージは最大1800まで。",
                         "Icon": "UI_Talent_S_Clorinde_05"
                     },
                     {
-                        "Name": "Lawful Remuneration",
-                        "Desc": "If Clorinde's Bond of Life is equal to or greater than 100% of her Max HP, her CRIT Rate will increase by 10% for 15s whenever her Bond of Life value increases or decreases. Max 2 stacks. Each stack is counted independently.<br>Additionally, <color style='color:#FFD780;'>Hunter's Vigil</color>'s Night Vigil state is buffed: While it is active, the percent of healing converted to Bond of Life increases to 100%.",
+                        "Name": "契約の報償",
+                        "Desc": "クロリンデの命の契約がHP上限の100%を超えている場合、命の契約の数値が増減する時、クロリンデの会心率+10%。この効果の継続時間は15秒、最大2層まで重ね掛け可能。継続時間は層ごとに独立してカウントされる。<br>また、<color style='color:#FFD780;'>夜狩の巡回</color>の夜巡り状態も強化され、継続期間中、回復量の命の契約への変換率が100%になる。",
                         "Icon": "UI_Talent_S_Clorinde_06"
                     },
                     {
-                        "Name": "Night Vigil's Harvest",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Fontaine</color> on the mini-map.",
+                        "Name": "夜巡の収穫",
+                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>フォンテーヌ地域の特産</color>の位置を表示する。",
                         "Icon": "UI_Talent_S_Liney_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"From This Day, I Pass the Candle's Shadow-Veil\"",
-                        "Desc": "While <color style='color:#FFD780;'>Hunter's Vigil</color>'s Night Vigil state is active, when <color style='color:#FFACFF;'>Electro DMG</color> from Clorinde's Normal Attacks hit opponents, they will trigger 2 coordinated attacks from a Nightvigil Shade summoned near the hit opponent, each dealing 30% of Clorinde's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.<br>This effect can occur once every 1.2s. DMG dealt this way is considered Normal Attack DMG.",
+                        "Name": "「ここより、燭影の帳を通る」",
+                        "Desc": "<color style='color:#FFD780;'>夜狩の巡回</color>の夜巡り状態継続期間中、クロリンデの通常攻撃による<color style='color:#FFACFF;'>雷元素ダメージ</color>が敵に命中した時、敵の近くに夜巡りの影を召喚して連携攻撃を2回行い、それぞれクロリンデの攻撃力30%に相当する<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>この効果は1.2秒毎に1回のみ発動でき、この方法によるダメージは通常攻撃ダメージと見なされる。",
                         "Icon": "UI_Talent_S_Clorinde_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"Now, As We Face the Perils of the Long Night\"",
-                        "Desc": "Enhance the Passive Talent \"Dark-Shattering Flame\": After a nearby party member triggers a <color style='color:#FFACFF;'>Electro-related reaction</color> against an opponent, <color style='color:#FFACFF;'>Electro DMG</color> dealt by Normal Attacks and <color style='color:#FFD780;'>Last Lightfall</color> will be increased by 30% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. When you have 3 stacks, Clorinde's interruption resistance will be increased. The Maximum DMG increase achievable this way for the above attacks is 2,700.<br>You must first unlock the Passive Talent \"Dark-Shattering Flame.\"",
+                        "Name": "「以降、永夜の危険に臨む」",
+                        "Desc": "固有天賦「夜を裂く紫焔」の効果が以下のように強化される。付近にいるチーム内キャラクターが敵に<color style='color:#FFACFF;'>雷元素関連反応</color>を起こした後、クロリンデの攻撃力の30%を基に、通常攻撃と<color style='color:#FFD780;'>消えゆく残光</color>による<color style='color:#FFACFF;'>雷元素ダメージ</color>がアップする。継続時間は15秒、最大3層まで重ね掛け可能。また、継続時間は層ごとに独立してカウントされる。3層の時、クロリンデの中断耐性がアップする。この方法でアップできるクロリンデの上記の攻撃ダメージは最大2700まで。<br>固有天賦「夜を裂く紫焔」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Clorinde_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"I Pledge to Remember the Oath of Daylight\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hunter's Vigil</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「白昼の誓いを忘れるな」",
+                        "Desc": "<color style='color:#FFD780;'>夜狩の巡回</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Clorinde_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"To Enshrine Tears, Life, and Love\"",
-                        "Desc": "When <color style='color:#FFD780;'>Last Lightfall</color> deals DMG to opponent(s), DMG dealt is increased based on Clorinde's Bond of Life percentage. Every 1% of her current Bond of Life will increase <color style='color:#FFD780;'>Last Lightfall</color> DMG by 2%. The maximum <color style='color:#FFD780;'>Last Lightfall</color> DMG increase achievable this way is 200%.",
+                        "Name": "「涙と命、仁愛を心に刻め」",
+                        "Desc": "<color style='color:#FFD780;'>消えゆく残光</color>が敵にダメージを与えた時、クロリンデの現在の命の契約パーセンテージを基に以下の通りダメージがアップする。命の契約1%につき、その攻撃の<color style='color:#FFD780;'>消えゆく残光</color>によるダメージ+2%。この方法でアップできる<color style='color:#FFD780;'>消えゆく残光</color>ダメージは最大200%まで。",
                         "Icon": "UI_Talent_S_Clorinde_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"Holding Dawn's Coming as My Votive\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Last Lightfall</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「やがて夜明けは訪れる」",
+                        "Desc": "<color style='color:#FFD780;'>消えゆく残光</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Clorinde_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"And So Shall I Never Despair\"",
-                        "Desc": "For 12s after <color style='color:#FFD780;'>Hunter's Vigil</color> is used, Clorinde's CRIT Rate will be increased by 10%, and her CRIT DMG by 70%.<br>Additionally, while Night Vigil is active, a Glimbright Shade will appear under specific circumstances, attacking opponents and dealing 200% of Clorinde's ATK as <color style='color:#FFACFF;'>Electro DMG</color>. DMG dealt this way is considered Normal Attack DMG.<br>The Glimbright Shade will appear under the following circumstances:<br> ·  When Clorinde is about to be attacked by an opponent.<br> ·  When Clorinde uses Impale the Night: Pact.<br>1 Glimbright Shade can be summoned in the aforementioned ways every 1s. 6 Shades can be summoned per single Night Vigil duration.<br>In addition, while Night Vigil is active, the DMG Clorinde receives is decreased by 80% and her interruption resistance is increased. This effect will disappear after the Night Vigil state ends or 1s after she summons 6 Glimbright Shades.",
+                        "Name": "「だから——希望を捨てるな」",
+                        "Desc": "<color style='color:#FFD780;'>夜狩の巡回</color>発動後の12秒間、クロリンデの会心率+10%、会心ダメージ+70%。<br>また、夜巡り状態継続期間中、特定の状況で「明燭の影」が現れて敵を追撃し、クロリンデの攻撃力200%分の<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。この方法によるダメージは通常攻撃ダメージと見なされる。<br>明燭の影は以下の状況で現れる。<br> · クロリンデが敵の攻撃に当たる直前。<br> · クロリンデが穿夜 · 契約を繰り出した時。<br>この2つの方法による明燭の影の召喚は、1秒毎に1回のみ可能。夜巡り状態継続期間中は、明燭の影を最大6回召喚できる。<br>また、夜巡り状態継続期間中、クロリンデの受けるダメージ-80%、中断耐性がアップする。この効果は夜巡り状態終了時、あるいは明燭の影を6回召喚した1秒後に解除される。",
                         "Icon": "UI_Talent_S_Clorinde_04"
                     }
                 ]

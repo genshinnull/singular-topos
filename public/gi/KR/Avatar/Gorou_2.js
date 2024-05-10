@@ -4,462 +4,462 @@ var _AvatarFetterConfig_ = {
     "55": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Gorou is the great general of Watatsumi Island's military, and he is deeply loved by his subordinates.<br>During the period of the Vision Hunt Decree, Gorou led the forces of Watatsumi against the Shogun's Army, and successfully held the line against them.<br>The troops call him the \"ever-victorious pointy-eared general,\" a nickname that has also seen broad use among Shogunate warriors.<br>In private, however, Gorou puts on no airs and is a straightforward person, which has led him to be regarded by all as the man with the plan.<br>But even such an exemplary general must have his fair share of troubles...",
+                "Title": "캐릭터 상세정보",
+                "Content": "고로는 와타츠미섬의 대장이다. 군대에서 명성이 높으며, 부하들의 존경을 받는다.<br>안수령 기간에 고로는 와타츠미섬의 군대를 이끌고 막부군과 싸웠다. 악조건에도 방어선을 지켰다.<br>장병들은 그를 「뾰족 귀의 상승 장군」이라고 부른다. 이 이름은 막부 쪽에서도 유명하다.<br>사적인 자리에서 고로는 허세를 부리지 않는다. 진지하고 솔직해서 병사들이 인정하는 고민 해결사 형님이다.<br>하지만 이렇게 뛰어난 장성이라고 해도 자신만의 고민이 있는 듯하다…",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Gorou was once an ordinary Watatsumi soldier.<br>During a certain special operation, Gorou's unit, Gorgasia II, faced an unprecedented crisis.<br>Their captain had been felled by a stray arrow, and the survivors were surrounded deep in the mountains.<br>To continue their mission, to ask for reinforcements, to open negotiations with the enemy... Countless choices lay before them, but the mountain was silent.<br>Leaderless and without any supplies, the unit was on its last legs. With their morale flagging, thoughts of surrender shrouded many minds.<br>At this critical moment, Gorou stood up. He rejected negotiation and surrender, and instead proposed a bold plan.<br>They would not hide any longer. Instead, he would lead the larger part of the platoon in a feigned attack to buy the others a chance to call for reinforcements. Once those reinforcements arrived, they could perform a pincer attack together.<br>When asked what they should do if they failed, Gorou replied:<br>\"If the enemy surrounds us any further, our options will be even more limited. The way I see it, we still have a chance, so we've got to give it all we've got.\"<br>\"I'll take responsibility if the plan fails.\"<br>After holding the line for several days without rest, the exhausted Gorou and his companions were finally relieved by a force led by Sangonomiya Kokomi herself.<br>After that, he was promoted to serve as the captain of Gorgasia II, and from there he would work his way up to the rank of General.",
+                "Title": "캐릭터 스토리1",
+                "Content": "고로는 원래 와타츠미섬의 평범한 병사였다.<br>한 특별 작전에서 고로가 있는 「뱀장어 2번대」가 전무후무한 위기를 맞았다.<br>대장은 화살에 희생되고, 소대의 생존자는 산속에 갇혔다.<br>임무를 계속 수행할 건지, 사람을 보내 적진을 뚫고 지원을 요청할 건지, 적군과 교섭할 건지… 해결해야 할 문제가 쌓여있었지만, 산속엔 침묵뿐이었다.<br>대장이 사라지고, 식량도 부족한 소대는 매우 위태로웠다. 사기가 떨어져, 「항복」하자는 병사도 있었다.<br>이 중요한 순간에, 고로가 나서서 「교섭」과 「항복」을 부결했다. 그리고 대담한 계획을 제안했다.<br>위장을 포기하고 그가 대다수의 병사를 이끌고 공격하는 척을 해, 다른 사람들이 구조 요청을 할 기회를 만들고, 지원군이 도착하면 고로와 함께 양쪽에서 협공하는 계획이었다.<br>계획이 실패하면 어떻게 하냐고 묻자, 고로는 이렇게 대답한다.<br>「적이 포위망을 좁혀오면, 상황은 더욱 걷잡을 수 없어질 거야. 아직 기회가 남아 있을 때 싸워야 해.」<br>「계획에 실패하면 내가 전부 책임질게.」<br>며칠 밤을 새워가며 수비한 탓에 기진맥진한 고로 일행은 산고노미야 코코미가 직접 이끌고 온 지원군을 맞이했다.<br>그 후 고로는 뱀장어 2번대 대장으로 승진했고, 그 이후 천천히 와타츠미섬의 「대장」으로 승진하게 된다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "In the eyes of the men, Gorou is a strict but humble general.<br>He is straightforward and easy-going, and he treats his subordinates like his own family, sharing weal and woe with them.<br>Sangonomiya Kokomi once told Gorou that material, supplies, and salaries were the three most important things to an army.<br>From that day on, he would personally explain weapon maintenance to his subordinates. Every time the granaries were opened, he would supervise the process strictly to prevent any unlawful deductions.<br>And as General Gorou, he will always lead from the front.<br>The sight of him charging at the tip of the spear is like a rallying banner, encouraging the troops behind him to continue advancing.<br>These are all reasons why the troops greatly respect him. As with Kokomi, Gorou greatly treasures the lives of his troops, but by contrast, values his own quite little.<br>Some who understand little of the thought process behind this occasionally joke that Gorou is a \"kid\" who doesn't seem like a general at all.<br>But to the soldiers of Watatsumi Island, this kid is the best general they could ask for.",
+                "Title": "캐릭터 스토리2",
+                "Content": "병사들 눈에 비치는 고로는 위엄 있지만 거만하진 않은 장군이다.<br>그는 통쾌하고 솔직한 성격으로 부하를 자신의 손과 발로 여기며 동고동락한다.<br>산고노미야 코코미는 고로에게 장비, 군량, 급료 이 세 가지가 군대에서 가장 중요한 것이라고 말했다.<br>그때부터 고로는 부하에게 직접 무기를 정비하는 법을 가르쳤고, 식량과 급료를 분배할 때마다 누군가가 가로채는 상황이 없도록 엄격하게 감시한다.<br>그외에도 와타츠미섬의 「장성」 고로는 싸울 때 직접 군대를 이끌고 돌진한다.<br>선봉인 그의 뒷모습은 깃발처럼 뒤쪽의 병사들이 전진하도록 격려한다.<br>위와 같은 이유로 병사들은 고로를 존경한다. 고로는 코코미처럼 병사의 목숨을 중요하게 생각하지만, 정작 자신은 중요하게 여기지 않는다.<br>이런 생각을 모르는 사람들이 가끔 고로는 장성의 품격이 없는 「애송이」라고 비웃는다.<br>하지만 와타츠미섬의 병사들에겐 그 「애송이」가 그들의 가장 좋은 대장이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Gorou is valiant and decisive, often leading inferior forces to victory over superior opposition.<br>However, he does have a shortcoming of his own — a sometimes unstable temper.<br>That is to say that the blood sometimes rushes to his head at the height of a battle.<br>War is cruel, and Gorou does indeed lack experience compared to veterans who have been scrapping it out on battlefields for decades.<br>Fortunately, he learns fast and is currently trying to make up for his various small failings.<br>Sangonomiya Kokomi often provides her various commanders with directives, but how they are used is up to the skill of the commander in question.<br>For his part, Gorou is always able to execute the courses of action that best suit the present situation from the directives he has been given.<br>Gorou believes that over time, he will come to internalize the concepts behind them. Perhaps then, he can take the field with even more confidence than before.",
+                "Title": "캐릭터 스토리3",
+                "Content": "고로는 용감하고 결단력 있다. 종종 부하들과, 열세인 상황에서 강한 적을 상대로 승리를 이끌어 낸다.<br>하지만 그에게도 문제가 한 가지 있는데, 바로 불안이다.<br>전투가 한창일 때, 고로는 피가 머리로 쏠리는 것을 느낀다.<br>전쟁은 참혹하다. 전장에서 여러 해를 구른 노장에 비하자면, 고로의 실전 경험은 매우 부족하다.<br>그나마 다행인 것은 배우는 속도가 빨라, 작은 결함을 빠르게 메꿔가고 있다.<br>산고노미야 코코미가 장성에게 묘책 모음집을 제공하지만, 이를 사용하는 것은 결국 장성의 수준에 달려있다.<br>고로는 묘책 모음집에서 현재 상황에 가장 적합한 전략을 찾아내 완벽하게 실행한다.<br>이런 시간이 쌓이면, 고로도 언젠가는 통달할 수 있을 거라 믿는다. 그날이 오면 고로도 자신감을 가질 수 있을 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "At Yae Miko's request, Gorou has taken up a certain extra \"job\" at Yae Publishing House.<br>With the end of the Vision Hunt Decree, and the successful negotiations between Watatsumi Island and the Shogunate, relations between the two sides are beginning to warm.<br>Gorou has also visited Narukami Island quite a few times to check out the changes, buy a few popular books, and go to Yae Publishing House to complete the task he agreed to help with.<br>Yae Miko set up an anonymous column for Gorou in the \"That's Life\" magazine. Here, readers will write about the things that trouble them and send them to Yae Publishing House, upon which Gorou will give them some suggestions.<br>Yae Publishing House will take special care to redact any personal information revealed on the part of the write-ins or Gorou's replies, and will replace real names with pseudonyms.<br>According to Yae Miko, she chose him because she'd heard that he often listened to his subordinates when they chatted about personal matters.<br>The column proved to be very popular indeed, but for whatever reason, every time an editor delivers the royalties to Gorou, they might sheepishly ask:<br>\"Ah, speaking of which, Gorou, have you heard of Ms. Hina?\"<br>\"I've heard that she's a rather popular columnist, and a recent one, too. Is something the matter?\"<br>\"Oh, no, no... It's nothing...\"",
+                "Title": "캐릭터 스토리4",
+                "Content": "야에 미코의 부탁으로 고로는 야에 출판사에서 「부업」을 하고 있다.<br>안수령이 끝나고, 와타츠미섬과 막부의 협상도 순조롭게 끝났으며, 양측의 왕래도 갈수록 많아졌다.<br>고로도 나루카미섬에 여러 번 방문해 변화를 관찰하고, 책을 사며 야에 출판사가 맡긴 일을 수행한다.<br>야에 미코가 《가십 월간지》에 고로를 위해 익명 칼럼을 게재했다. 독자가 고민을 편지에 적어 야에 출판사로 보내면 고로가 조언을 해준다.<br>이 과정에서 독자의 편지와 고로의 대답은 야에 출판사의 특수 처리 과정을 통해 실제 정보는 생략하고, 가명으로 대체된다.<br>야에 미코의 말에 따르면, 고로가 군에서 부하와 자주 마음을 터놓고 얘기하기 때문에 고로를 선택했다고 한다.<br>칼럼의 인기는 대단했다. 하지만 왠지 모르게 야에 출판사의 편집자가 고로에게 원고료를 건넬 때마다 제발 저리는 것처럼 짧은 질문을 던진다.<br>「근데 고로 씨는 히나 씨에 대해 아시나요?」<br>「요즘 인기가 많은 칼럼 작가라고 들었습니다. 무슨 일이라도 있습니까?」<br>「아뇨, 아뇨. 아무 일도 없습니다…」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Just as the troops don't exactly tell Gorou everything happening in their lives, Gorou, too, has some troubles that are difficult to share.<br>For example, how his tail fur starts to get dull and look haggard after being exposed to the elements for too long, and how he'd love to tend to it — if he could only spare the time out in the field.<br>Or how he sometimes feels a bit inferior about his slight physique when bathing together with his subordinates.<br>Or about how encountering inscrutable women like Yae Miko sends him into defense mode instantly, rendering him unable to properly interact with them...<br>In trying to maintain a respectable image, Gorou refrains from telling his soldiers about such troubles.<br>And while they have been able to guess at his troubles to some extent, the Watatsumi soldiers often just play along and pretend that they don't notice.<br>As such, his worries just kept piling up, until the Traveler arrived, thus granting the Watatsumi general, ever good at banishing the worries of others, someone who could help relieve him of his own woes.",
+                "Title": "캐릭터 스토리5",
+                "Content": "병사들이 고로에게 모든 얘기를 하지 않는 것처럼, 고로도 말하기 힘든 고민이 있다.<br>예를 들어 꼬리의 털이 바람과 햇빛에 색이 바래는데, 어떻게 손질해야 할지 모르겠다는 것.<br>그리고 부하와 목욕할 때, 몸이 더 건장하지 않아서 아쉬운 것.<br>평소 야에 미코 같은 종잡을 수 없는 여성을 만나면, 즉시 경계 상태에 돌입, 소통하기 힘들다는 것…<br>위엄을 유지하려고 노력하는 고로는 이런 고민을 부하에게 얘기하지 않는다.<br>와타츠미섬의 병사들은 어느 정도 짐작하고 있지만, 고로를 위해 모르는 척해준다.<br>그래서 고민은 갈수록 많아졌다. 여행자가 나타나고 나서야 와타츠미섬 대장은 자기 고민을 해결해 줄 동료를 만난 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Mountaineering Gear",
-                "Content": "Of Gorou's various hobbies, \"mountaineering\" is likely up there in the top three.<br>Sweating it out while climbing a mountain with companions before admiring the beauty all around you helps to train both the mind and body and is a great camaraderie-builder.<br>To better enjoy this hobby of his, Gorou bought a set of mountaineering gear from a traveling merchant.<br>The set is not particularly pricey, but it is both sturdy and durable and has seen Gorou through many dangerous ascents.<br>Just as he maintains his weapons well, Gorou has also kept this set of gear in tip-top shape. There is little doubt that it will accompany him through many future journeys as well.",
+                "Title": "등산 세트",
+                "Content": "고로의 취미 중, 「등산」은 3위 안에 든다.<br>동료와 함께 등산하고, 땀을 흘리며 산의 경치를 즐기면, 건강에도 좋고 동료 사이도 좋아진다.<br>등산의 즐거움을 더 즐기기 위해, 고로는 여행 상인에게 등산 세트를 구매했다.<br>장비는 비싸지 않지만, 튼튼해서 고로가 험난한 산들을 넘는 데 큰 도움이 됐다.<br>고로는 무기를 정비하는 것처럼 등산 장비를 정비한다. 아마 이 등산 장비들은 미래에도 고로와 함께 더 많은 곳을 누빌 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "There was a time when Gorou ascribed responsibility for victory or loss in battle entirely to himself.<br>\"If only I became a little stronger, perhaps I'd be able to turn the tide.\"<br>It was in this spirit that Gorou trained his archery day and night, hoping to rely on his strength to lead his comrades to victory.<br>But after some time on the battlefield, Gorou saw powerful warriors being isolated and captured alive, while weak troops in inferior positions could rout their enemies through unity.<br>That was when Gorou realized that a single person's battlefield capabilities are limited.<br>Getting stronger is important, naturally, but uniting the troops to fight as one is even more crucial.<br>A troop can only be unbeatable if they are strong together.<br>Having realized this, Gorou no longer pursued the apex of excellence in archery, but instead invested time and effort in those around him, helping everyone improve together.<br>Thinking back on it, this may have opened the door for Gorou to obtain his Vision.",
+                "Title": "신의 눈",
+                "Content": "한동안 고로는 전장의 실패를 온전히 자신의 책임이라고 생각했다.<br>「더 강했더라면 전세를 뒤집을 수 있었을 텐데.」<br>이런 생각에 고로는 낮밤을 가리지 않고 궁술을 연습하며 개인의 힘으로 동료를 이끌고 승리를 거두려고 했다.<br>하지만 전장에서 단련을 통해, 고로는 강한 전사가 무리에서 떨어져 생포되기도 하고, 열악한 상황 속 약한 병사들이 힘을 모아 적을 격파하는 것을 보았다.<br>그제서야 고로는 전장에서 개인의 힘엔 한계가 있다는 것을 깨달았다.<br>실력 단련도 중요하지만, 가장 중요한 건 장병들이 힘을 합쳐 나아가는 것이다.<br>하나의 집단으로 강한 힘을 가진 소대만이 전장에서 승리할 수 있는 것이다.<br>이를 깨달은 고로는 이제 궁극의 궁술을 추구하기보다는 그 힘을 동료의 상태를 주시하며 모두의 발전을 돕는데 쏟는다.<br>이제 와서 생각해 보면, 이것이 바로 고로가 신의 눈을 얻게 된 계기일지도 모른다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "General Gorou of the Watatsumi Island resistance, ready and waiting! I've long heard of your sterling reputation and I look forward to fighting our way to victory side-by-side! ...Heh, so what do you think? Did that sound inspiring?",
+                "Title": "첫 만남…",
+                "Content": "와타츠미섬 저항군 대장 고로, 도우러 왔어! 네 명성은 익히 들어 알고 있지. 난 네 옆에서 함께 싸우고, 함께 승리할 거야! 어때? 방금 내 대사? 꽤 괜찮은 기세였지?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Tactics",
-                "Content": "Keep your weapon at the ready. You never know what's around the corner...",
+                "Title": "잡담 · 군사 전략",
+                "Content": "항상 전투태세를 갖춰야 변수에 대응할 수 있어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Training",
-                "Content": "The fighting has ceased for now... Commence physical training!",
+                "Title": "잡담 · 훈련",
+                "Content": "모처럼 전투가 없으니까, 체력 훈련이나 하자!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Physique",
-                "Content": "A strong body shows strength and instills confidence in others around you. I must always stay at the top of my game!",
+                "Title": "잡담 · 체격",
+                "Content": "건장한 체격은 힘의 상징이지. 사기를 높이는 데도 도움이 되고. 더 노력해야겠어!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Ugh, my tail's getting wet... Let's find a fire and dry off.",
+                "Title": "비가 올 때…",
+                "Content": "꼬리가 젖었네…. 모닥불에서 좀 말려야겠어",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Stay alert!",
+                "Title": "번개가 칠 때…",
+                "Content": "적군인가!?",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Whew *shivering*... it's cold. These conditions are unsuitable for outdoor maneuvers.",
+                "Title": "눈이 올 때…",
+                "Content": "추워… 이런 날씨에 야외활동은 안 하는 게 좋지…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "It'd be nice to just lie in the sun... Ahem, but I must set an example for the others.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "햇볕을 쬐는 건 좋지만, 사기가 해이해지면 안 돼",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "We can attack downwind and press the advantage. Or, bolster our courage and fight upwind!",
+                "Title": "강풍이 불 때…",
+                "Content": "순풍일 땐 우리가 유리해. 역풍이래도 겁먹을 필요 없어!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "The sun is up and it is time to train. Shall we go climb a mountain?",
+                "Title": "아침 인사…",
+                "Content": "아침 훈련 시간인데, 같이 등산 갈래?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Let's have Radish and Fish Stew with plain rice for lunch today. It's been a favorite among the troops lately, so I suggest you try it, too.",
+                "Title": "점심 인사…",
+                "Content": "점심은 생선 무조림과 흰 쌀밥이야. 이 조합이 저항군들 사이에서 유행이거든, 너도 한번 먹어봐",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Though the sun is setting, our guard must remain high. We should let our eyes adapt to the dark... Even in the darkness of night, a battle may be looming.",
+                "Title": "저녁 인사…",
+                "Content": "밤에도 태만하지 말고 눈이 어둠에 익숙해질 수 있게 해야 돼. 칠흑같이 어두운 곳이 전쟁터가 될 수도 있으니까",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "If you're feeling fatigued, then best turn in for the night. I'll take watch! Don't worry, you have my word that everything will still be in good order on your return.",
+                "Title": "굿나잇…",
+                "Content": "피곤해? 그럼 보초는 내가 설 테니까 넌 좀 쉬어! 네가 돌아왔을 때 모든 게 전과 똑같은 모습일 거라고 내가 보장할게",
                 "Tips": []
             },
             {
-                "Title": "About Gorou: Top Dog",
-                "Content": "Huh? \"Top Dog Gorou\"? Where did you hear that? *sigh* To be honest, I've grown quite close with my fellow officers, and always share any good news I might have with them. In private, they've all started calling me Top Dog out of respect... But in terms of age, they are all my seniors.",
+                "Title": "고로 자신에 대해 · 형님",
+                "Content": "「고로 형님」? 어디서 들은 거야? 휴… 솔직히 말할게. 평소 장병들과 친하게 지내거든. 좋은 물건이 있으면 다 같이 공유하기도 하고. 그래서 그들이 날 존중하는 의미로 사석에서 형님이라고 부르곤 해. 하지만 다들 나보다 나이가 많은걸…",
                 "Tips": []
             },
             {
-                "Title": "About Gorou: Advice",
-                "Content": "The troops seem to picture me as someone of extraordinary abilities — I think it might be because of our streak of victories lately. Now they always come to me for advice on even the most trivial matters. When I see the expectant look in their eyes, it's impossible for me to turn them away, but at the same time, my strategic ability is limited... All I can do is give some general pointers, or failing that, respond based on my gut feeling alone. *sigh* I just hope I'm not letting them down.",
+                "Title": "고로 자신에 대해 · 의견",
+                "Content": "내가 항상 전투에서 이겨서 그런지 장병들은 날 대단한 사람이라고 생각하는 모양이야. 아주 작은 일에도 내 의견을 묻곤 해. 그들의 눈빛을 보면 거절할 수 없지만, 내 계략에도 한계가 있어서… 원칙적인 얘기나, 감으로 대답을 해줄 수밖에 없거든. 에휴, 뭔가 좀 미안한 것 같네…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Speaking Your Mind",
-                "Content": "If there's anything ever troubling you, don't keep it all muzzled up inside. You can always speak your mind with me! Although I can't guarantee that I'll always have an answer, I'll certainly offer you my best advice! Even when I can't muster much of a response, you can always count on me to be a good listener. Whatever it is, I'm all ears.",
+                "Title": "우리에 대해 · 고민 상담",
+                "Content": "고민 있으면 마음속에 묻어두지 말고, 나한테 얘기해. 내가 모든 일을 다 잘하진 않지만, 최선을 다해서 방법을 생각해 볼게! 내 대답이… 좀 못 미더울 수도 있지만, 너의 가장 좋은 청중이 되어줄게",
                 "Tips": []
             },
             {
-                "Title": "About Us: Camaraderie",
-                "Content": "We train together, eat together, and relax together. There's no better way to strengthen communication and build tacit understanding between everyone on the team. In the heat of battle, just a simple glance can transmit crucial information. Hmm? You don't think it's very appropriate? Huh... Well, I mean, that's how the troops and I have been bonding as a team.",
+                "Title": "우리에 대해 · 동고동락",
+                "Content": "같이 훈련하고, 같이 밥 먹고, 같이 쉬면… 소통하기도 편하고, 호흡도 잘 맞게 돼. 중요한 순간에 눈빛만으로 메시지를 전달할 수도 있고… 어? 그러면 안 돼? 음… 나랑 다른 형제들은 다 이렇게 친해졌는데",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "My Vision amplifies my abilities in battle. It allows me to take greater responsibility on the battlefield and forge a way forward for the troops. But I also understand that one person alone, no matter how strong, is never enough to turn the tide of a battle. The key to victory is everyone's united effort, fighting for a common cause.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "「신의 눈」은 내가 전장에서 더 큰 책임을 지고, 전우들을 위해 길을 열 수 있도록 많은 도움을 주지. 하지만 개인의 힘이 아무리 강해도 전쟁의 승패를 좌우할 수 없어. 모두가 힘을 합치는 게 제일 중요하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Dressed for Battle",
-                "Content": "I don't like to enter battle wearing lots of heavy equipment. I travel light, that's my style. My strength is in moving quickly around the battlefield, seeking out opportunities to take control of the fight. I always target the strongest warriors first to weaken the enemy's morale.",
+                "Title": "하고 싶은 이야기 · 가벼운 옷차림",
+                "Content": "가벼운 옷차림으로 전투에 나가는 게 나랑 잘 맞아. 난 전장을 빠르게 누비며 승기를 잡는 데 자신 있거든. 내 화살은 가장 강한 장병을 겨누고, 상대방의 기세를 꺾어버리지",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Ever-Victorious General",
-                "Content": "The troops have come up with a nickname for me, the \"ever-victorious pointy-eared general.\" Now there's even a rumor going around saying that \"if you want Top Dog Gorou's victorious luck, give his pointy ears a rub.\" Grrr, there will be no rubbing of my ears, and that's final. If they think they can smile their way into persuading me otherwise, well, they've got another thing... Hmm? Hey, wh—what are you doing? Not you too...? Come on now, I... I thought I... Mm... Mm...",
+                "Title": "하고 싶은 이야기 · 상승장군",
+                "Content": "장병들이 내게 「뾰족 귀의 상승 장군」이라는 별명을 붙여줬어. 게다가 「고로 형님의 귀를 만지면 상승 장군의 행운을 얻을 수 있다」는 이상한 소문까지 돌고 있지. 아… 만지는 건 절대 안 돼! 그들이 아무리 재밌어하더라도 안 된다고! 음? 너도 만져보고 싶다고? 야, 야…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I've heard that there's a mountain range in Liyue that reaches all the way up into the clouds. Ah, I'd relish a chance to go climbing there!",
+                "Title": "흥미있는 일…",
+                "Content": "리월엔 구름 위로 높이 솟은 산들이 많다던데, 직접 가서 보고 등산도 해보고 싶어",
                 "Tips": []
             },
             {
-                "Title": "About Beidou",
-                "Content": "Captain Beidou values camaraderie, and her exceptional abilities command respect. She once said that she prefers to avoid involving her companions in disputes that don't concern them, which I can completely understand. That's why I only request her help when we have no one else to turn to.",
+                "Title": "북두에 대해…",
+                "Content": "북두 선장은 의리를 중시하고 실력도 뛰어나서 존경받을 만해. 동료들이 분쟁에 휘말리는 걸 원치 않는다고 했던 그녀의 말을 우리도 이해해. 그래서 꼭 필요할 때만 도움을 청하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "I've seen all kinds of wandering samurai before, and Kazuha is categorically a different breed from the others. He's like a gust of wind that sweeps through the land. Though he never stays for long, he is always able to contribute something to those who are around him. When I fought alongside him, I learned more about what it means to be truly carefree and without constraints. In any case, I think that Kazuha and I make a great team together!",
+                "Title": "카에데하라 카즈하에 대해…",
+                "Content": "아주 다양한 방랑자를 만나봤지만, 카즈하는 그중에서도 가장 특이한 사람이야. 바람처럼 어디에도 머물지 않지만, 항상 주변 사람에게 뭔가를 가져다주거든. 카즈하와 함께 싸우면서 난 「소탈함」을 배웠어. 어쨌든 난 카즈하랑 꽤 잘 맞아!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi: Duties",
-                "Content": "As the leader of Watatsumi Island, Her Excellency is responsible for assessing the scenario and formulating a plan. It is then my duty to put every detail of the plan into action and to keep the situation under control on the front line. We are united with the whole resistance in achieving a single purpose: victory.",
+                "Title": "산고노미야 코코미에 대해 · 직책",
+                "Content": "산고노미야 님은 와타츠미섬의 최고 지도자로서 현재 정세를 파악하고 계획을 세우는 일을 맡고 계셔. 난 세부 사항을 실행하고, 전선의 형세를 통제하는 걸 맡고 있고. 저항군은 모두가 한마음으로 승리만을 좇지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi: Attitude",
-                "Content": "I have only the utmost respect for Her Excellency. Without her ingenious and insightful strategies, the resistance could never have come as far as it has today. But if you ask me, it seems that deep down she prefers a much quieter existence. So when there's no pressing military matters, I try not to disturb her too much.",
+                "Title": "산고노미야 코코미에 대해 · 태도",
+                "Content": "나는 산고노미야 님을 마음 깊이 존경해. 만약 산고노미야 님의 신묘한 계략이 없었다면 저항군은 전쟁에서 지금과 같은 성과를 거둘 수 없었을 거야. 하지만 사석에서 산고노미야 님은 조용한 생활을 더 좋아하시는 것 같아. 군사 업무 때문이 아니라면 굳이 그분을 방해하는 일은 없어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Grr, the Raiden Shogun... I could never bring myself to accept her past actions, no matter what her reasoning may have been. Though a peace treaty has been signed between Watatsumi Island and the Shogunate, I refuse to let my guard down. If conflict ever breaks out again, I will resume my place back on the front line.",
+                "Title": "라이덴 쇼군에 대해…",
+                "Content": "라이덴 쇼군… 어떤 이유 때문이었든, 예전 그녀의 행동엔 동의 못 해. 현재 와타츠미섬과 막부가 평화 조약을 맺긴 했지만, 결코 경계를 늦출 순 없어. 다시 충돌하는 일이 생긴다면, 난 반드시 전선으로 돌아갈 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "I have nothing good to say about the Shogun's Army, but Kujou Sara is perhaps the most honorable officer among their ranks. We've met each other countless times in battle, emerging both victorious and defeated at different times. *sigh* I know now that it's not realistic to think this way, but I did use to wonder what things would be like if those like her could value the wishes of the people and be free from the grip of the Shogunate.",
+                "Title": "쿠죠 사라에 대해…",
+                "Content": "막부군에 좋은 감정은 없지만, 쿠죠 사라는 아마 막부군 중에서도 가장 정직한 장성일 거야. 여러 번 겨뤄봤는데, 이길 때도 있고 질 때도 있었지. 전엔 성숙하지 못하게도 저런 사람이 민중의 염원을 소중히 여기고, 막부의 통제를 받지 않으면 좋겠다고 생각한 적이 있어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Oh, her... I'd prefer not to talk about her. Can we change the topic? Or, if there are any tasks I can take off your hand, I'll gladly oblige! Anything at all? ...Ahem, let's just say it'd be best for my general well-being if we can we avoid talking about her...",
+                "Title": "야에 미코에 대해…",
+                "Content": "그 여자 얘기는 안 하면 안 돼? 네가 하라는 거 다 도와줄게, 허드렛일도 괜찮아…. 으… 내 정신건강을 위해서라도 화제를 바꾸는 게 어때?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "The Yashiro Commission operates as part of the Shogunate, but on many issues they tend to side with the people of Inazuma. In fact, the Shirasagi Himegimi has managed to establish an excellent reputation for herself, despite facing pressure from both sides. I suppose she must know how to keep her composure at all times and navigate sensitive situations tactfully... There's much I could learn from her.",
+                "Title": "카미사토 아야카에 대해…",
+                "Content": "야시로 봉행은 막부에 속해있긴 하지만 민중의 입장에 더 가까이 서 있지. 이런 곤란한 상황에서 「백로공주」가 자신의 입장을 확고히 할 수 있었던 걸 보면 굉장히 냉정하고 일처리를 잘하는 사람 같아. 그 점은 배울만해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Hmm, according to our intel, she is a ninja proficient in the art of infiltration — a skill set which could prove very useful in some of Her Excellency's special operations... However, our intel also indicates that she could be difficult to recruit as she is rather unruly, and often disappears without a trace. Hmm? She's with the Yashiro Commission? Oh, well forget it then.",
+                "Title": "사유에 대해…",
+                "Content": "우리 쪽 정보에 의하면 그 닌자는 잠입술법이 뛰어나다던데, 산고노미야 님의 묘책 속에서 그녀의 인술이 유용하게 쓰이지 않을까 싶어…. 하지만 행방이 워낙 묘연하다는 소문도 있어서 불러오기 쉽지 않을 것 같은데… 음? 야시로 봉행 사람이라고? …어, 그럼 됐어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "You mean that sneaky detective that never seems to actually be working on a case? Well, no one from the Shogunate can be fully trusted, so I'll be keeping my eyes and ears on him! On a separate note, he does have some talent for investigation. But how can we know that this isn't all part of some nefarious scheme? Hmm. Only time will tell, I suppose.",
+                "Title": "시카노인 헤이조에 대해…",
+                "Content": "그 수상하기 짝이 없고 빈둥거리기만 하는 탐정 선생? 어쨌든 막부 출신인 사람을 완전히 믿을 순 없어. 계속 주시할 거야! 그나저나 그 사람 추리 능력은 꽤 있던데. 그게 어떤 음모인지 아닌지는… 음, 시간이 말해주겠지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Gorou: I",
-                "Content": "Hmm, I'm afraid that most of my days have been spent on the battlefield, so there's not much to tell about me. But if you'd really like to hear my stories, I'm happy to sit down and tell you everything!",
+                "Title": "고로에 대해 알기 · 첫 번째",
+                "Content": "난 대부분의 시간을 전쟁터에서 보내니까, 내 얘기가 재밌진 않을 텐데… 그래도 네가 듣고 싶다면 천천히 말해줄게! 생각나면 생각나는 대로!",
                 "Tips": []
             },
             {
-                "Title": "More About Gorou: II",
-                "Content": "I may not have superior cunning or intelligence, but what I do have is my own two hands and my life to lay on the line. Countless battles in, I'm still here, so I guess these hands and my will to survive were both strong enough to see me through. Some even say that no matter how dire the battle may be, everyone will emerge unscathed as long as they follow me. And with that, I've somehow gained enough reputation among our forces to become the leader that I am now.",
+                "Title": "고로에 대해 알기 · 두 번째",
+                "Content": "난 대단한 지략도 없고, 가진 거라곤 오직 두 손과 목숨뿐이야. 어쩌면 내 손이 그만큼 강하고, 생명력이 질긴 거겠지. 수많은 악전고투 속에서도 살아남았으니까. 누군가는 날 따르기만 하면 절망적인 전투에서도 무사할 수 있을 거라고 말하곤 해. 그러다 보니 어느새 사람들이 인정해 주는 장성이 된 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Gorou: III",
-                "Content": "At first, our only enemies were roaming bandits, pirates, and monsters. But then, everything changed when the Raiden Shogun enacted the Vision Hunt Decree. The Shogun's Army marched up expecting to put us in our place, but we were ready for them, and we hit them hard. Hehe, I bet they never expected to meet such fierce resistance.",
+                "Title": "고로에 대해 알기 · 세 번째",
+                "Content": "처음에 우리의 적은 도적 떼와 해적 그리고 마물이었지만, 후에 라이덴 쇼군이 「안수령」을 내렸어. 기고만장한 막부군이 우리 앞으로 몰려왔지만, 우리에게 호되게 당했지. 하하, 그들도 아마 이렇게 격렬한 저항에 부딪히게 될 거라곤 생각도 못 했을 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Gorou: IV",
-                "Content": "Her Excellency once warned me of my fatal flaw... I tend to get too engrossed in battle, fighting deep into enemy lines and forgetting about everything else. She told me that my bravery is commendable, but as a ranking officer, it's not my place to do this. I'm doing my best to improve, but... Would you also be able to keep an eye on me?",
+                "Title": "고로에 대해 알기 · 네 번째",
+                "Content": "난 전투가 시작되면 무아지경이 돼서 적진 속으로 너무 깊게 돌격하는 치명적인 단점이 있다고 산고노미야 님이 말씀해 주셨어. 용맹한 건 좋지만, 군대를 통솔하는 장성이라면 결코 그래선 안 된다고 말이야. 나… 나도 고치려고 노력하고 있어! 네가… 내 옆에서 지켜봐 줄 수 있을까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Gorou: V",
-                "Content": "We are not fighting against any particular group or faction. No, we fight against a destructive malice — a malice that has trampled the aspirations of the people and destroyed the peaceful lives they once knew. After I rid the land of such evil I will be able to peacefully lay down my weapon. Only then will I trade my uniform for civilian attire... and finally stroll the beautiful landscape of Watatsumi Island together with you.",
+                "Title": "고로에 대해 알기 · 다섯 번째",
+                "Content": "내가 끝까지 저항해야 할 대상은 특정 단체나 진영이 아닌 「악의」야. 이런 「악의」는 모두의 염원을 짓밟고 평온한 생활을 파괴하고 제멋대로 모두를 해하지…. 그것들을 완전히 소멸시키면 난 안심하고 무기를 내려놓을 수 있을 거야. 그때가 오면 편한 옷으로 갈아입고… 와타츠미섬에서 너랑 산책하고 싶어!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Gorou's Hobbies",
-                "Content": "I love mountain climbing! The steeper, the better. Climbing trains my body and mind, making me stronger with every grip and every foothold. Better yet is climbing mountains with fellow companions. After hours of dirt and sweat scaling the summit, we can sit down and enjoy the view together. It's one of life's greatest joys! Ahem, however, I have absolutely no desire to scale the tallest peak in Inazuma...",
+                "Title": "고로의 취미…",
+                "Content": "난 등산을 좋아해. 험준한 산일수록 좋아! 등산은 내 육체와 정신을 단련시켜서 날 더 강하게 만들어 주거든. 그리고 동료와 함께 산에 올라 땀을 흘린 뒤 같이 산속의 절경을 감상하는 것도 인생의 큰 즐거움이지! 근데… 이나즈마의 최고봉에 오를 용기… 아니… 그럴 생각은 없어…",
                 "Tips": []
             },
             {
-                "Title": "Gorou's Troubles",
-                "Content": "There are times when being lightly armored has its shortcomings... For example, I have to be particularly careful of my tail when the enemy attacks with fire.",
+                "Title": "고로의 고민…",
+                "Content": "가벼운 옷차림으로 전투에 나서도 불편할 때가 있어. 불 공격이라도 당하면, 내 꼬리를 특별히 조심해야 하거든",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "My favorites are cake and Tricolor Dango, probably because I seldom get the chance to enjoy the luxury of sweets. The rations we have in the field are intended to be simple, effective, and quick, and are seldom served with any seasonings at all, let alone sugar... It's probably the most precious commodity of all. Ah, what can I say — I guess I just have a sweet tooth!",
+                "Title": "좋아하는 음식…",
+                "Content": "난 케이크와 삼색 경단을 좋아해! 음… 아마 이런 정교한 디저트는 자주 안 먹어서 그런가 봐. 군대 음식은 간편하고 빠르게 조리해야 해서 조미료를 많이 안 쓰거든. 설탕은 그중에서도 더 귀하고. 단맛은… 정말 참을 수 없어!",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I'll pretty much eat anything, but onions are an exception. One time, the logistics division added ground onion to my food and I bawled in front of everyone, right there at the mess table... *sigh* Talk about embarrassing. The soldiers from logistics felt terrible about it, too.",
+                "Title": "싫어하는 음식…",
+                "Content": "편식은 잘 안 하지만, 양파는 예외야. 한 번은 보급병이 밥에 다진 양파를 넣은 적이 있는데, 그 자리에서 엉엉 울어버렸어… 어휴, 창피해라! 보급병도 엄청 미안해했지",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mm! I become powerless in the face of sweets!",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "이 달콤한 맛은 정말 참을 수 없어!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Oh, I feel invigorated! Is there anything I can help you with?",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "오! 사기가 마구 오르는걸! 내가 도울 만한 일 있어?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "It's a little spicier than I expected... *sniff* I—I don't think I can keep going.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "생각보다 맵네… 우으, 나… 나 몸에 힘이 안 들어가",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Today's a momentous occasion, your birthday! Allow me to arrange all the celebrations for you! We can make a bonfire on the beach and catch some fresh fish and crabs. I'll personally prepare a morale-boosting meal that would make even the highest-ranking generals jealous.",
+                "Title": "생일…",
+                "Content": "오늘은 네 생일이잖아, 아주 의미 있는 날이지! 내가 축하해 줄게! 우리 해변에서 모닥불 피워놓고 싱싱한 물고기랑 꽃게도 잡자! 내가 직접 대장 특급 「사기충전 만찬」을 만들어 줄게!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "With this newfound strength, I will defend those who fight alongside me.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "강한 힘은 동료를 지키기 위해 존재해",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Protecting my soldiers doesn't just mean having a robust defense in place. Sometimes, it means going on the attack!",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "방어만으로는 동료를 지킬 수 없어. 적극적으로 공격해야 해",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The key to seizing victory in battle lies in remembering the meaning of battle and employing the right tactics to generate momentum, making your forces unstoppable.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "승리하는 비법은, 전투의 의미를 되새기며 올바른 전술에 따라 예리한 기세로 공격하는 거야",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "With momentum on our side and close camaraderie, we are unstoppable. Thank you for your guidance. This is a victory that belongs to the both of us.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "막을 수 없는 기세로 전우들과 호흡을 잘 맞추면 어떤 상황에서든 승리할 수 있구나. 알려줘서 고마워! 이건 우리 두 사람이 함께 이뤄낸 승리야",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Advance!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "진군하라!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Charge!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "공격!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Fall in!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "대열을 맞춰!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Everyone on me!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "나와 함께 출정!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Press the advantage!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "파죽지세!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Rally!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "기선제압이다!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "The tide of battle is in our favor!",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "오늘 운이 좋은데!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Let's distribute these among our forces.",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "동료들과 나눠 가지자!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Careful, it could be a trap... Oh? Never mind.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "이 보물상자… 여기서 날 매복한 건가?",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Follow my lead!",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "날 따라와",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I can still fight!",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "아직 싸울 수 있어!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I got careless!",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "방심했군!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Surrender is not an option!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "항복하긴 아직 일러!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Fall back!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "잠깐 후퇴해!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Stay in formation!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "전열을 지켜!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "We're... defeated...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "패배했군…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "For... Watatsumi Island...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "와타츠미섬의… 모두들…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "All forces... retreat...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "전군… 후퇴하라…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Shake it off!",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "간지럽지도 않군!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "C'mon!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "더 해보시지!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Ready and waiting!",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "언제든 출발할 수 있어!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Prepare to move out!",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "진군 준비!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Company, fall in!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "대열을 맞춰라!",
                 "Tips": []
             }
         ]
@@ -471,8 +471,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Panoply of a Hundred Hunts",
-                "Desc": "Gorou's outfit. This light armor is designed to allow the marksman-general Gorou to handle his bow with ease. The armoring at the shoulder and elbow is also designed with this in mind.",
+                "Name": "백수(百狩)의 갑옷",
+                "Desc": "고로의 코스튬. 명사수 고로 장성이 활을 더 쉽게 사용할 수 있도록 제작된 가벼운 갑옷이다. 어깨와 팔꿈치 부분이 갑옷으로 이루어져 있어 활을 제어하기 훨씬 편리하다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -480,9 +480,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108365,
             "JD": 108263,
-            "Name": "<b></b>",
-            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
-            "Desc": "Gorou's specialty. The side dishes have been piled high to form a sight as moving as Gorou's own motivations. As you finish the noodles and soup all in one go and pat your stomach in satisfaction, you look up and see Gorou... smiling radiantly as his tail wags from side to side (the latter probably unbeknownst to him!).",
+            "Name": "<b>무패의 전설</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 40%를 회복하고 추가로 HP를 2,350pt 회복한다",
+            "Desc": "고로의 특제 요리. 높게 많이 쌓은 곁들임 요리는 그의 마음처럼 사람을 감동시킨다. 단숨에 면을 먹고, 국물을 마시고 난 후, 배를 만지면서 옆에 있는 고로를 보면… 찬란한 미소를 짓는 그가 보인다. 뒤에서 꼬리를 흔든다는 건 고로 자신도 모를 것이다…",
             "Recipe": {
                 "100061": 4,
                 "110001": 3,
@@ -491,8 +491,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>As long as you believe in the path you are walking, then everything you encounter on your journey will be a source of happiness.",
+            "Name": "<b>고로·한가한 강아지</b>",
+            "Desc": "명함 스킨.<br>자신이 믿는 길을 걷는다면, 긴 여정에서 만난 모든 것이 즐거울 것이다",
             "Pic": "UI_NameCardPic_Gorou_P"
         }
     }

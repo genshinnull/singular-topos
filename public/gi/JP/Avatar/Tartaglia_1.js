@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Cutting Torrent",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Hydro will accumulate on the arrowhead. An arrow fully charged with the torrent will deal <color style='color:#80C0FF;'>Hydro DMG</color> and apply the Riptide status.<br><br><color style='color:#FFD780;'>Riptide</color><br>Opponents affected by Riptide will suffer from <color style='color:#80C0FF;'>AoE Hydro DMG</color> effects when attacked by Tartaglia in various ways. DMG dealt in this way is considered Normal Attack DMG.<br> · Riptide Flash: A fully-charged Aimed Shot that hits an opponent affected by Riptide deals consecutive bouts of AoE DMG. Can occur once every 0.7s.<br> · Riptide Burst: Defeating an opponent affected by Riptide creates a Hydro burst that inflicts the Riptide status on nearby opponents hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.<br>When Tartaglia is in Foul Legacy: Raging Tide's Melee Stance, he cannot perform a plunging attack.",
+                        "Name": "通常攻撃 · 断雨",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大6段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、水元素の力が矢先に集まる。激流を込めた矢が敵に命中する時に<color style='color:#80C0FF;'>水元素ダメージ</color>を与え、断流効果を付与する。<br><br><color style='color:#FFD780;'>断流</color><br>断流状態の敵がタルタリヤの攻撃を受けると、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>が発生する。これらの効果によるダメージは通常攻撃ダメージと見なされる。<br> · 断流 · 閃：フルチャージの狙い撃ち攻撃が断流状態の敵に命中した場合、連続範囲ダメージが発生する。断流 · 閃は0.7秒毎に1回のみ発動可能。<br> · 断流 · 破：断流効果の敵を倒した時にウォーターブルームを放ち、近くの敵に断流効果を付与する。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。<br>魔王の武装 · 荒波の近接モード時、落下攻撃をすることはできない。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "41.28%",
                                     "44.64%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "46.268%",
                                     "50.034%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "55.384%",
                                     "59.892%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "57.018%",
                                     "61.659%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "60.888%",
                                     "65.844%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6段ダメージ",
                                 "ParamLevelList": [
                                     "72.756%",
                                     "78.678%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Flash DMG",
+                                "Desc": "断流 · 閃 ダメージ",
                                 "ParamLevelList": [
                                     "12.4%×3",
                                     "13.33%×3",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Burst DMG",
+                                "Desc": "断流 · 破 ダメージ",
                                 "ParamLevelList": [
                                     "62.0%",
                                     "66.65%",
@@ -222,27 +222,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Duration",
+                                "Desc": "断流継続時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -262,7 +262,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -284,14 +284,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Foul Legacy: Raging Tide",
-                        "Desc": "Unleashes a set of weaponry made of pure water, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents and entering Melee Stance.<br>In this Stance, Tartaglia's Normal and Charged Attacks are converted to <color style='color:#80C0FF;'>Hydro DMG</color> that cannot be overridden by any other elemental infusion and change as follows:<br><br><color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive <color style='color:#80C0FF;'>Hydro</color> strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a cross slash, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Riptide Slash</color><br>Hitting an opponent affected by Riptide with a melee attack unleashes a Riptide Slash that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color>. DMG dealt in this way is considered Elemental Skill DMG, and can only occur once every 1.5s.<br><br>After 30s, or when the ability is unleashed again, this skill will end. Tartaglia will return to his Ranged Stance and this ability will enter CD. The longer Tartaglia stays in his Melee Stance, the longer the CD.<br>If the return to a ranged stance occurs automatically after 30s, the CD is even longer.<br><br><i>He chose the bow as his weapon precisely to overcome his weakness with it. But a serious fight demands that he gets serious...</i>",
+                        "Name": "魔王の武装 · 荒波",
+                        "Desc": "水で構成された武装を解放し、周囲の敵に<color style='color:#80C0FF;'>水元素ダメージ</color>を与え、近接モードに入る。<br>この状態の時、タルタリヤの通常攻撃と重撃は<color style='color:#80C0FF;'>水元素ダメージ</color>となり、元素付与によって他の元素に変化することはない。また、攻撃は下記のように変化する。<br><br><color style='color:#FFD780;'>通常攻撃</color><br>最大6段の<color style='color:#80C0FF;'>水元素</color>斬撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>スタミナを消費して前方に斬撃を2回放ち、<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>断流 · 斬</color><br>近接攻撃が断流状態の敵に命中すると断流 · 斬を1回発動し、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。断流 · 斬が与えたダメージは元素スキルダメージと見なされ、1.5秒毎に1回のみ発動可能。<br><br>スキル発動30秒後、または再びスキルを発動すると効果が解除され、遠隔モードに戻り、クールタイムに入る。近接モードの継続時間が長いほど、クールタイムは長くなる。<br>30秒継続した後に自動的に遠隔モードに戻った場合、スキルのクールタイムは更に長くなる。<br><br><i>弓が苦手という弱点を克服するために、わざわざ弓を武器にしたのだ。しかし本当の戦いの中では、実力を見せなければならない時がある…</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Tartaglia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Stance Change DMG",
+                                "Desc": "状態切替時に与えるダメージ",
                                 "ParamLevelList": [
                                     "72.0%",
                                     "77.4%",
@@ -311,7 +311,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "38.872%",
                                     "42.036%",
@@ -331,7 +331,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "41.624%",
                                     "45.012%",
@@ -351,7 +351,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "56.33%",
                                     "60.915%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "59.942%",
                                     "64.821%",
@@ -391,7 +391,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "55.298%",
                                     "59.799%",
@@ -411,7 +411,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6段ダメージ",
                                 "ParamLevelList": [
                                     "35.432%+37.668%",
                                     "38.316%+40.734%",
@@ -431,7 +431,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "60.2%+71.982%",
                                     "65.1%+77.841%",
@@ -451,7 +451,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -471,7 +471,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Slash",
+                                "Desc": "断流 · 斬 ダメージ",
                                 "ParamLevelList": [
                                     "60.2%",
                                     "65.1%",
@@ -491,76 +491,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Preemptive CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s"
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒",
+                                    "6.0~36.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Max CD",
+                                "Desc": "継続時間終了後のクールタイム",
                                 "ParamLevelList": [
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s"
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒",
+                                    "45.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Havoc: Obliteration",
-                        "Desc": "Performs different attacks based on what stance Tartaglia is in when casting.<br><br><color style='color:#FFD780;'>Ranged Stance: Flash of Havoc</color><br>Swiftly fires a Hydro-imbued magic arrow, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> and applying the Riptide status.<br>Returns a portion of its Energy Cost after use.<br><br><color style='color:#FFD780;'>Melee Stance: Light of Obliteration</color><br>Performs a slash with a large AoE, dealing massive <color style='color:#80C0FF;'>Hydro DMG</color> to all surrounding opponents, which triggers Riptide Blast.<br><br><color style='color:#FFD780;'>Riptide Blast</color><br>When the obliterating waters hit an opponent affected by Riptide, it clears their Riptide status and triggers a Hydro Explosion that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br>DMG dealt in this way is considered Elemental Burst DMG.<br><br><i>Rushing waters are rarely seen in his snowy homeland. Perhaps his ability to command water is due to his understanding of just how precious it is.</i>",
+                        "Name": "極悪技 · 尽滅閃",
+                        "Desc": "タルタリヤの戦闘モードによって、異なる攻撃を発動する。<br><br><color style='color:#FFD780;'>遠隔モード · 魔弾一閃</color><br>前方に素早く水元素を込めた魔矢を放ち、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与え、敵に断流効果を付与する。<br>発動後、元素エネルギーが一部返還される。<br><br><color style='color:#FFD780;'>近接モード · 尽滅の水光</color><br>広範囲の斬撃を1回仕掛け、周囲全ての敵に大量の<color style='color:#80C0FF;'>水元素ダメージ</color>を与え、断流 · 爆を発動する。<br><br><color style='color:#FFD780;'>断流 · 爆</color><br>尽滅の水光が断流状態の敵に命中した場合、断流効果が消耗され、スチームバーストを発生させて<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。断流 · 爆が与えたダメージは元素爆発ダメージと見なされる。<br><br><i>激しく流れる水、彼の故郷の雪国ではあまり見られない。水を操られるのは、水の大切さを理解しているからだろう。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Tartaglia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG: Melee",
+                                "Desc": "スキルダメージ · 近接",
                                 "ParamLevelList": [
                                     "464.0%",
                                     "498.8%",
@@ -580,7 +580,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Skill DMG: Ranged",
+                                "Desc": "スキルダメージ · 遠隔",
                                 "ParamLevelList": [
                                     "378.4%",
                                     "406.78%",
@@ -600,7 +600,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Blast DMG",
+                                "Desc": "断流 · 爆 ダメージ",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -620,7 +620,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Energy Return (Ranged)",
+                                "Desc": "スキルによる元素エネルギー回復（遠隔）",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -640,27 +640,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -684,56 +684,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Never Ending",
-                        "Desc": "Extends Riptide duration by 8s.",
+                        "Name": "無尽蔵",
+                        "Desc": "断流効果の継続時間+8秒。",
                         "Icon": "UI_Talent_S_Tartaglia_03"
                     },
                     {
-                        "Name": "Sword of Torrents",
-                        "Desc": "When Tartaglia is in <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color>'s Melee Stance, on dealing a CRIT hit, Normal and Charged Attacks apply the Riptide status effect to opponents.",
+                        "Name": "水形剣",
+                        "Desc": "<color style='color:#FFD780;'>魔王の武装 · 荒波</color>の近接モード時、通常攻撃と重撃が会心を発生すると、命中した敵に断流効果を付与する。",
                         "Icon": "UI_Talent_S_Tartaglia_06"
                     },
                     {
-                        "Name": "Master of Weaponry",
-                        "Desc": "Increases your own party members' <color style='color:#FFD780;'>Normal Attack</color> Level by 1.",
+                        "Name": "武芸マスター",
+                        "Desc": "チーム内の自身のキャラクター全員の<color style='color:#FFD780;'>通常攻撃</color>Lv.+1。",
                         "Icon": "UI_Talent_S_Tartaglia_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Foul Legacy: Tide Withholder",
-                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> by 20%",
+                        "Name": "魔王の武装 · 押波",
+                        "Desc": "<color style='color:#FFD780;'>魔王の武装 · 荒波</color>のクールタイム-20%。",
                         "Icon": "UI_Talent_S_Tartaglia_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Foul Legacy: Understream",
-                        "Desc": "When opponents affected by Riptide are defeated, Tartaglia regenerates 4 Elemental Energy.",
+                        "Name": "魔王の武装 · 暗流",
+                        "Desc": "断流効果の影響を受けている敵が倒されると、タルタリヤの元素エネルギーが4回復する。",
                         "Icon": "UI_Talent_S_Tartaglia_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Abyssal Mayhem: Vortex of Turmoil",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "淵の災い · 紛争の源",
+                        "Desc": "<color style='color:#FFD780;'>魔王の武装 · 荒波</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Tartaglia_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Abyssal Mayhem: Hydrospout",
-                        "Desc": "If Tartaglia is in <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color>'s Melee Stance, triggers Riptide Slash against opponents on the field affected by Riptide every 4s, otherwise, triggers Riptide Flash.<br>Riptide Slashes and Riptide Flashes triggered by this Constellation effect are not subject to the time intervals that would typically apply to these two Riptide effects, nor do they have any effect on those time intervals.",
+                        "Name": "淵の災い · 復水放流",
+                        "Desc": "4秒毎に、タルタリヤによって発動された断流効果がフィールドに存在する時、タルタリヤが<color style='color:#FFD780;'>魔王の武装 · 荒波</color>の近接モードの場合、断流 · 斬を発動する。それ以外の場合、断流 · 閃を発動する。<br>この効果によって発動された断流 · 斬と断流 · 閃は、この二つのスキル本来の発動時間制限を受けない。また、本来のスキルへの発動時間制限にも影響を与えない。",
                         "Icon": "UI_Talent_S_Tartaglia_05"
                     },
                     {
                         "Level": 5,
-                        "Name": "Havoc: Formless Blade",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Havoc: Obliteration</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "極悪技 · 雨斬り",
+                        "Desc": "<color style='color:#FFD780;'>極悪技 · 尽滅閃</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Tartaglia_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Havoc: Annihilation",
-                        "Desc": "When <color style='color:#FFD780;'>Havoc: Obliteration</color> is cast in Melee Stance, the CD of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> is reset.<br>This effect will only take place once Tartaglia returns to his Ranged Stance.",
+                        "Name": "極悪技 · 天使の滅び",
+                        "Desc": "<color style='color:#FFD780;'>極悪技 · 尽滅閃</color>発動時、<color style='color:#FFD780;'>魔王の武装 · 荒波</color>のクールタイムをリセットする。<br>この効果は遠隔モードに戻った後に発動する。",
                         "Icon": "UI_Talent_S_Tartaglia_04"
                     }
                 ]

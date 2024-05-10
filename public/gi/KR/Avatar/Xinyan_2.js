@@ -4,446 +4,446 @@ var _AvatarFetterConfig_ = {
     "44": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Rock 'n' roll originates in Fontaine and is just starting to find its feet in Liyue Harbor, where Xinyan is pioneering the art.<br>Every night, she slings on her self-built instrument, steps onto her self-constructed stage, and plays her self-composed songs to a crowd of enthusiastic supporters.<br>Her music reflects her personality: bold and defiant, loud and proud.<br>She is no virtuoso, but this doesn't bother her dedicated fans one bit as they let loose and enjoy the show, singing their hearts out and shaking off the stress of the day.<br>In the heat of the moment, the fire that leaps from Xinyan's Vision seems ready to turn night into day.<br>\"She is a rare rock 'n' roll talent and a master performer who really knows how to create an atmosphere,\" said a review of one of her live shows in The Steambird.<br>Living in Liyue is expensive, especially when you want to enjoy the finer things in life. But as Xinyan would say to those tied down by worldly worries:<br>\"If you know how to rock, then it's easier to roll.\"",
+                "Title": "캐릭터 상세정보",
+                "Content": "록은 폰타인에서 시작된 것으로 리월항에서는 새로운 예술에 속한다. 신염은 이 예술을 몸소 실현하는 사람이다.<br>밤이 되면 그녀는 손수 만든 악기를 매고 손수 만든 무대에 올라 그녀의 음악을 듣기 위해 온 청중들을 위해 자작곡을 연주한다.<br>그녀의 곡은 그녀처럼 솔직하고 호탕하며, 자신감 넘치고 거만하다.<br>그녀의 음악적인 조예가 최고가 아닐 수도 있지만 그녀의 충실한 관객들은 모든 걸 잊고 그녀와 함께 환호하며 소리와 몸으로 일상 속의 고민들을 날려버린다.<br>신염이 자신을 잊어버릴 때면 사람들을 어두운 밤에서 대낮으로 이끌듯 그녀의 신의 눈에서 불꽃이 뿜어져 나온다.<br>「록을 연주하는 천재이자 분위기 연주의 대가」<br>「스팀버드사」는 그녀를 이렇게 평가한 적 있다.<br>리월은 물가가 비싸 생계를 유지하기가 어렵지만 신염은 번잡한 속세에 갇힌 사람들에게 말한다--<br>로큰롤!",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Xinyan does not adhere to traditional performance norms at all. Anything can be used as her instrument.<br>The pillars on-stage, the floorboards, the cheers and yells of the audience, and even the explosions and sparks created by her Vision are valid brushes with which she paints her performance.<br>The impromptu stage often starts to burn somewhere after the halfway mark of the performance, till all that's left is a smoking pile of charcoal.<br>After many warnings, the Millelith were finally forced to tighten their patrols and try to find ways to stop Xinyan from staging her performances.<br>The subsequent battles of wits tended to turn out in Xinyan's favor — she was often able to find a place to perform, set up a stage with frightening speed, and begin a raucous night with her audience.<br>The more reliable word on the street is that many patrolling Millelith were themselves infected by the \"spirit of rock 'n' roll,\" becoming her loyal fans in the process.<br>Xinyan would get wind of the Millelith's latest patrol plans from these \"friends of rock,\" and was thus able to avoid their eyes with ease.<br>Eventually, tiring of the lack of results, and in the absence of any evidence that anyone was harmed during Xinyan's performances, the Millelith came to adopt a \"one eye open, one eye shut\" approach to her actions.",
+                "Title": "캐릭터 스토리1",
+                "Content": "신염은 연주할 때 규율을 지키지 않아 모든 물건이 그녀의 악기가 된다.<br>무대의 기둥, 바닥, 관중의 환호와 외침, 그리고 신의 눈의 스파크와 폭발 모두가 그녀의 록 음악의 마침표가 될 수 있다.<br>공연을 위해 만든 임시 무대는 연출을 다 끝내기도 전에 이미 불타오르다 결국엔 열기 가득한 숯만 남기게 된다.<br>천암군의 수차례 조언에도 불구하고 변하지 않자 순찰을 강화하고 신염의 공연을 저지할 방법을 생각하게 된다.<br>신염과 천암군의 머리싸움은 늘 신염의 승리로 끝이 난다. 그녀는 늘 공연할 수 있는 장소를 찾아내서 빠른 속도로 무대를 만들어 관중들과 함께 밤새도록 노래한다.<br>믿을만한 소문은 바로 수많은 천암군 순찰대가 신염을 막으러 다니다가 「로큰롤」에 빠져 그녀의 열광적인 팬이 됐다는 것이다.<br>신염은 「로큰롤 프렌드」로부터 천암군의 순찰 계획을 손에 넣을 수 있기에 순찰을 손쉽게 피할 수 있었다.<br>천암군은 오랫동안 아무런 소득도 없고 공연에서 다친 사람이 나왔다는 걸 듣지 못하자 결국 신염의 행동을 모르는 척 눈감아주었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Xinyan is tall, has a sharp gaze, and always wears her stage costume in public to keep herself in the right mood for her music.<br>In the eyes of bystanders, this makes her quite the imposing sight as she walks down the street, and many assume she means trouble.<br>When she lines up to buy a snack, people in front of her in the queue will panic and move well out of her way.<br>If she happens to lock eyes with a young child, even for a brief moment, they will run crying to their parents.<br>Even when she has done nothing at all, Xinyan is often suspected of wrongdoing, purely because her fierce appearance makes her look like some sort of heinous villain in the eyes of some people.<br>Xinyan didn't care all that much about how other people saw her, but she did think that it wasn't a good thing to scare others and make trouble for them, if she could at all help it. Thus, she constantly looked for ways to make a change.<br>Every day when she woke up in the morning, she would look at herself in the mirror and massage her face with her fingers to stretch and relax her eyes a little.<br>She would even practice smiling and study expressions — verbal and facial alike — of great elegance.<br>After a significant amount of practice, she once came across a group of children bullying another child, and instinctually she went over to rescue the bullied child.<br>She gave the kid what she thought was a friendly smile and a gentle pat on the head. To say that the upset child quietened down after this would not be incorrect...<br>However, the reality of the matter was that the child was stood there frozen in fear as urine dribbled down their pants.<br>As for the would-be bullies, they screamed and fled in panic.<br>\"Run! Run! The angry lady's turned into a monster! Sh—She's gonna eat us all!\"<br>\"Hey!!! I ain't gonna eat y'all! ...And I ain't no monster, either!\"<br>But it was to no avail. The moment she raised her voice, all her hard work was undone.",
+                "Title": "캐릭터 스토리2",
+                "Content": "신염은 큰 키에 까무잡잡한 피부, 그리고 날카롭기 그지없는 눈을 가지고 있다. 그녀는 록의 기분을 유지하고자 공연 때의 과장된 화장을 매일 유지하고 있다.<br>평소에 그녀가 흉악한 얼굴로 길을 걷는 모습은 마치 시정잡배처럼 보인다.<br>그녀가 간식을 사기 위해 줄을 서면 앞에 줄 서 있던 사람들은 모두 깜짝 놀라 흩어지며 자리를 양보했다.<br>그녀가 실수로 어린아이와 눈이라도 마주친다면 그 아이는 바로 부모의 뒤에 숨어 울음을 터트렸다.<br>그저 천하의 나쁜 놈처럼 생긴 흉악한 얼굴 때문에 신염이 아무 짓도 하지 않았음에도 자주 모함을 받았다.<br>신염은 다른 사람들을 신경 쓰지 않았지만 다른 사람을 놀라게 하거나 불편하게 하는 건 안 좋은 일이라고 여겨 이를 바꾸려고 노력했었다.<br>매일 아침 일어나 거울을 보며 손가락으로 얼굴을 마사지하여 눈썹과 눈꼬리를 내렸다.<br>그리고 거울을 보며 웃는 얼굴을 연습하고 우아한 표정과 말투로 말하는 걸 배웠다.<br>이를 어느 정도 배운 뒤 한 번은 길을 걷다 아이 여럿이 아이 한 명을 괴롭히는 걸 발견한다. 그녀는 고민하지도 않고 바로 뛰어들어 그 아이를 구했다.<br>그리곤 그녀 자신이 가장 친절하다고 생각되는 미소를 짓고 가장 따뜻하다고 생각되는 동작으로 아이의 머리를 쓰다듬었다.<br>아이는 확실히 조용해졌다——<br>정확히 말하면 아이는 두려움에 영혼이 가출한 듯 완전히 얼어버렸고 바지에 오줌도 지렸다.<br>괴롭히던 아이들도 화들짝 놀라 뿔뿔이 도망쳤다.「그 무서운 아줌마가 결국 사람 잡아먹는 귀신이 됐어! 빨리 도망쳐!」<br>「누구보고 아줌마래! 또 누구보고 귀신이래!」<br>분노에 찬 고함 소리와 함께 노력이 모두 물거품이 됐다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Xinyan has one standard by which she judges all things: is it or isn't it \"rock 'n' roll?\"<br>All that is just and upright — standing up for those who have been wronged, taking on challenges — is \"rock 'n' roll,\" and all that is reprehensible — fearing the wicked, oppressing the kind, dirty tricks, scheming ways — is \"not rock 'n' roll.\"<br>Rock is the spirit of rebellion and resistance, yes, but patently immoral acts are nonetheless \"not rock 'n' roll.\"<br>Xinyan reserves the right to make these judgments, and whether these judgments are based on results or her mood, the difference between the things covered by these two opposing terms is clear.<br>The only catch is that these standards sound odd in certain contexts.<br>Due to her fierce appearance, Xinyan nearly has no friends, with Xiangling of Wanmin Restaurant being one of the few exceptions with whom she can speak most freely.<br>Xinyan has a special reason for coming to Wanmin Restaurant — for musical inspiration.<br>Whenever Xiangling is researching new recipes, others may run for the hills, but not Xinyan. She intentionally eats all the experimental products, and amid the taste bud explosion that results from the never-before-seen flavors, inspiration flows into her mind.<br>\"Tell you what, Xiangling, that dish rocked!\"<br>Though Xinyan considers this to be the highest praise, Xiangling finds it a little hard to be happy about such ratings.",
+                "Title": "캐릭터 스토리3",
+                "Content": "세상만물을 평가할 때 신염은 자신만의 기준이 존재한다. 그리고 평가 결과는 오로지 「록같다」와 「록같지 않다」로만 결정된다.<br>정의롭고 정직한 일일 경우 예를 들어 불의를 참지 않고 어려움에 굴복하지 않는 건 바로 「록같다」. 품격 낮은 일일 경우 예를 들어 약자에게 강하고 강자에게 약하거나 잔꾀를 부리는 건 「록같지 않다」.<br>록 스피릿에는 반골 기질과 반항기가 가득하지만 도덕에 위배되는 일은 「록같지 않다」이다.<br>정확한 판단 기준은 신염 본인에게 있기에 이는 사건의 결과나 그녀의 기분에 의해 결정될 수 있지만 이 두 단어가 표현하는 뜻은 아주 명확하다.<br>그저 이러한 기준이 어쩔 땐 이상하게 사실이다.<br>흉악한 생김새로 인해 신염은 친구가 거의 없다. 하지만 「만민당」의 향릉은 그녀와 스스럼없이 대화할 수 있는 사람이다.<br>신염은 특별한 이유 때문에 「만민당」을 방문한다. 이는 바로 여기서 편곡의 영감을 얻기 때문이다.<br>신염은 향릉이 새로운 요리를 개발할 때마다 다른 사람들의 피하기 급급한 반응과는 달리 자발적으로 맛을 본다.<br>전대미문의 시고 달고 쓰고 매운맛이 입안에서 폭발할 때면 그녀의 머릿속에서도 영감이 폭발한다.<br>「향릉, 또 아주 록같은 음식을 만들었네!」<br>신염에게 이는 최고의 찬사지만 향릉은 이에 불만인 듯하다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The eternal subject of rock 'n' roll is resistance.<br>But the thing that Xinyan resists is not a concrete thing, but rather, the conceptual shackles of \"prejudice.\"<br>She was born into a poor family, and her parents placed great stock in her, giving her the best of what little they had in the hopes that she would be able to rise to \"become a phoenix.\"<br>Of course, this \"phoenix\" would have to be something that they would recognize.<br>But things don't always turn out as planned. Xinyan grew to be taller than most girls, and her looks were far from anything that might be considered \"cute.\" Nor was she any good at any of the feminine arts, whether it was cooking, chores, needlework.<br>So, since her childhood was so deeply impacted by such \"prejudices,\" Xinyan understands how terrifying they could be.<br>Yet becoming a rock 'n' roll star has not caused her to give up on these other arts.<br>This is not only because she hates losing, but because she feels that \"giving up because you have no talent\" is itself a prejudiced belief.<br>Not long ago, a fan of Xinyan's named Yun Jin was invited to her place as a guest.<br>But if Xinyan hadn't opened the door herself, Yun Jin would have thought that she had the wrong house.<br>The house was spick and span, the windows were clean, and the home ornaments were hand-made and immaculately arranged.<br>The cooktop was still moist, indicating that someone had been cooking not long before, and there was half-sewn cloth by the bedside that looked much like the decorations Xinyan wore during her performances.<br>Why, this was practically the room of some refined lady of reputable upbringing, with nary any spirit of rock 'n' roll to be found!<br>Xinyan was quite worried that this fan of hers would find the difference between their impression of \"rock 'n' roll\" and this reality too jarring.<br>Unexpectedly, Yun Jin's support and fandom would only grow more intense after this.",
+                "Title": "캐릭터 스토리4",
+                "Content": "록의 스피릿은 반항이다.<br>신염이 반항하길 원하는 건 실체가 아닌 「편견」이라는 족쇄이다.<br>그녀는 아주 가난한 농민 가정에서 태어났다. 그녀의 부모는 그녀에게 큰 기대를 걸며 그녀에겐 가장 좋은 것만 주며 허물을 벗고 누구보다 아름다운 봉황이 되길 바랐다.<br>——당연히 이 「봉황」은 그들 마음속에 있는 그런 모습이다.<br>하지만 하늘도 무심하게 신염은 평범한 여자아이보다 많이 커졌고 생김새도 「귀여움」이라는 단어와는 멀어졌다. 그리고 요리, 집안일 등은 전혀 하지 못했다.<br>아주 깊었던 「편견」이 어린 시절을 집어삼켰었기에 신염은 「편견」이 얼마나 무서운 건지 알 수 있었다.<br>그녀는 록 가수가 되었지만 수행을 멈추지 않았다.<br>이는 지기 싫어하는 성격 때문일 뿐만 아니라 재능이 없어서 포기한다는 것조차 일종의 「편견」이라고 여기기 때문이다.<br>얼마 전 그녀는 그녀의 팬 운근을 집으로 초대했었다.<br>신염이 문을 열어주지 않았다면 운근은 자기가 길을 잘못 들었다고 생각했을 것이다.<br>방과 창문은 먼지나 얼룩 하나 없이 깨끗했고 방에 있는 물건들은 모두 수공예품으로 깔끔하게 정리되어 있었다.<br>부뚜막이 축축한 걸 보니 이는 얼마 전에 밥을 해 먹었다는 뜻이다. 게다가 신염의 공연복에 쓸 장식처럼 보이는 짜다만 천이 침대 앞에 놓여 있었다.<br>——이건 완전히 현모양처 같은 여성의 방으로 록과는 절대 매칭되지 않는다.<br>「록」이 주는 인상과는 정반대였기 때문에 신염은 이 팬이 이를 받아들이지 못할까 걱정했다.<br>하지만 이날 이후 신염에 대한 운근의 추종은 예전보다 더 뜨거워졌다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The way Xinyan sees it, many adults fail to realize their potential because they are tied down by prejudice, giving in to fear and endless anxiety.<br>They do not understand what life is about, or where they are going.<br>She wrote these thoughts into her songs, but invited scorn from the very same adults. \"What does this brat know?\"<br>Even so, Xinyan did not waver. After all, such mockery was born of prejudice towards her age.<br>And if prejudice were something so easily overthrown, there would be no value in resisting it, would there?<br>She believes that rock 'n' roll is like a seed. After every performance, some seeds might sprout within the hearts of those adults who listen.<br>When they wake up the next day, perhaps they might receive some inspiration, or perhaps a change of mood will come over them...<br>Even if it only changes their thinking a little bit... Perhaps they might find that the real-life troubles they are facing are nothing but a storm in a teacup.<br>Of course, few people other than her audience and the \"friends of rock\" would credit this to rock 'n' roll.<br>But people do nonetheless say this around the tables after tea.<br>\"Well, having a girl who plays rock 'n' roll is pretty interesting, no?\"",
+                "Title": "캐릭터 스토리5",
+                "Content": "신염의 눈에는, 많은 어른들이 「편견」에 사로잡혀서 자신이 쏟은 노력에 비해 성과가 적다며 늘 가슴 졸이며 살아가는 것처럼 보였다.<br> 자신들이 무엇을 위해 살아가고 있는지, 미래가 어디로 향하고 있는지 역시 모르는 것 같았다.<br>그녀는 이러한 생각을 노래에 적었지만 어른들의 비아냥거림을 받았다.<br>「꼬맹이 따위가 어떻게 삶의 어려움을 알겠어?」<br>신염은 이를 전혀 신경 쓰지 않았다. 이런 조소는 모두 그녀의 나이에 대한 「편견」 때문이니까.<br>만약 「편견」이 이렇게 쉽게 사라지는 것이었다면 반항할 가치조차 없었을 것이다.<br>그녀는 록은 씨앗처럼 공연이 끝날 때마다 어른 2~3명의 마음속에서 싹을 틔우리라 믿었다.<br>그들이 다음날 잠에서 깬 뒤 영감을 얻든 아니면 생각이 바뀌든…<br>생각이 조금이라도 변한다면… 어쩌면 그들은 그들을 오랫동안 괴롭히던 「어려운 현실」이 그저 찻잔 속의 폭풍일 뿐이라는 것을 알아차릴 수도 있을 것이다.<br>청중과 「로큰롤 프렌드」 외에 이게 「록」의 공로라는 걸 아는 사람은 많지 않다.<br>하지만 사람들은 휴식 시간에 이야기를 나누다 이런 말을 하게 됐다.<br>「록 하는 아가씨 한 명 있는데, 재밌더라」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Xinyan's Instrument",
-                "Content": "Xinyan's main instrument is a hand-made guitar of a very unique design. She based it off the rock 'n' roll instruments that were imported from Fontaine before adding additional modifications based on personal understanding.<br>For example, she mounted a crescent-shaped axe-blade on the tail end of the instrument so it might serve as a weapon in a pinch.<br>She also connected it to her Vision, allowing it to spew flames and sparks. Its internals can also spew flame, all the better for it to self-destruct if it falls into the wrong hands, preventing its misuse...<br>The list of modifications goes on, and they are too numerous to count.<br>This instrument is thus unique, and its sound profile is also special.<br>—Sorry, what? What do you mean, \"these modifications sound like they have nothing to do with music?\"<br>Sounds like you, too, need to attend one of her performances. You'll understand then.",
+                "Title": "신염의 악기",
+                "Content": "신염의 메인 악기——그녀가 손수 제작한 독특한 외형의 기타. 폰타인의 록 악기를 따라 만든 것으로 자신의 해석에 따라 개조했다.<br>예를 들어 악기 끝부분에 초승달 형태의 도끼날을 달아 위급할 때 무기로 사용한다.<br>또 「신의 눈」의 힘을 악기에 주입해 화염을 손쉽게 분출하며 스파크를 뿜어낸다.<br>게다가 사실 악기 내부에서도 불을 뿜어낼 수 있다. 만약 다른 사람이 악기를 손에 넣게 된다면 악기 스스로 불타오를 것이기에 이상한 용도로 사용되지 않을 것이다.<br>…이런 것들이 한두 가지가 아니다.<br>때문에 이는 세상에 존재하는 모든 악기와는 다르며, 연주할 수 있는 음악도 극히 드물다.<br>——응? 음악과는 전혀 상관없는 개조 같다고?<br>그럼 신염의 록을 좀 더 이해해야만 그 진정한 의미를 알 수 있을 거야",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Xinyan was someone who never fit in in Liyue Harbor, and she only found where she belonged when she encountered rock 'n' roll.<br>But because she lived in a land that had no place for rock 'n' roll yet, she needed to be able to attract enough attention.<br>She immersed herself in the world of music, looking for a way to move people's hearts. She broke many an instrument and played till calluses formed on both hands, but still, it was unsatisfactory.<br>\"Who'd want to listen to this racket?\"<br>The rotten-tomato reviews she received were starting to get to her. She wondered if she should quit.<br>Sitting on top of Mt. Tianheng, she looked down over Liyue Harbor. But though the lights lit the streets and alleys of the harbor, they could not light the flame of the spirit of rock 'n' roll.<br>She considered leaving, to go someplace where rock 'n' roll was appreciated. But would this not be running away? Would it not be a betrayal of rock 'n' roll's spirit of resistance?<br>No, she would not leave. She would become a \"flame\" that could light Liyue Harbor up.<br>She started experimenting with the use of fire to move people, adding sparks and explosions to her music.<br>But this was no mean feat for an ordinary person.<br>Who knows how many times she must have burnt her fingers or blown her instrument up. But still, she continued to practice every single day on top of Mt. Tianheng.<br>And perhaps it was that the gods themselves had great expectations of this new form of music that would soon grace the seven nations...<br>But regardless, the boiling-hot Vision would be the final stroke of perfection.<br>Xinyan dashed down the mountain and began her very first rock 'n' roll concert in Liyue Harbor.<br>Thus did her musical journey begin, with showers of sparks and explosions keeping time.",
+                "Title": "신의 눈",
+                "Content": "신염은 리월항에 전혀 어울리지 않는 사람이다. 그녀가 「록」과 조우하던 그날, 그녀는 진정한 고향을 찾게 됐다.<br>하지만 그녀가 사는 곳에는 록이 뿌리내리지 않았기에 이곳 사람들에게 그녀의 음악을 받아들이게 하기 위해선 이목을 확실히 끌어야 할 필요가 있었다.<br>그녀는 음악의 세계에 빠져 사람의 마음을 뒤흔들 수 있는 방법을 찾으려 했다. 수많은 악기가 망가지고 양손에 굳은살이 박일 정도로 연습했지만 결과는 시원찮았다.<br>「이렇게 시끄러운 음악을 누가 들어!」<br>이러한 악평을 받을 때마다 신염은 포기하고 싶다는 마음이 피어났다.<br>그녀는 천형산에 앉아 리월항의 야경을 바라봤다. 불빛이 거리를 밝혔지만 이 상업 도시의 「록 스피릿」은 밝히지 못했다.<br>그녀도 멀리멀리 떠나 록을 즐길 줄 아는 곳에 가고 싶은 생각을 가진 적 있다. 하지만 이건 일종의 도피로 록의 반항 정신에 위배되는 것이다.<br>——그녀는 리월에 남았을 뿐만 아니라 진정으로 리월항을 밝힐 수 있는 「불」이 되고자 했다.<br>그녀는 불꽃으로 사람들의 마음을 뒤흔들고자 시도하여 음악 속에 불꽃과 폭발을 가미했다.<br>하지만 일반인들이 화염을 통제하는 게 어디 쉬운 일인가?<br>훈련할 때 그녀는 손에 얼마나 많은 화상을 입고 얼마나 많은 악기들을 날려버렸는지 모른다. 하지만 그녀는 천형산에서 매일매일 연습에 매진했다.<br>어쩌면 신도 어떤 새로운 음악 장르가 속세를 휩쓰는 걸 기대했을까?<br>아주 뜨거운 「신의 눈」이 화룡점정이 됐다.<br>신염은 산을 뛰쳐내려가 리월항에서 그녀의 첫 번째 록 콘서트를 거행했다.<br>불꽃과 폭발이 장단을 맞추는 그녀의 음악의 길은 이렇게 시작됐다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Xinyan's the name, an' rock 'n' roll's the game — and I'm the only one who plays it in Liyue Harbor. Been thinking about staging concerts elsewhere lately, but... Hmm... Well, word is that you've been all over the place, Traveler. So, what say you sign me up for your world tour? Anywhere's good!",
+                "Title": "첫 만남…",
+                "Content": "난 신염이야. 리월항의 유일한 로커지. 요즘 순회공연 좀 다녀볼까 하는데, 목적지는…. 넌 여러 곳을 돌아다니는 여행자지? 어디든 좋으니 나도 좀 끼워줘라!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Vigor",
-                "Content": "If there's fire in your soul, you gotta rock 'n' roll. So c'mon! Let's get movin'!",
+                "Title": "잡담 · 기세",
+                "Content": "로큰롤에 열정은 필수야——이봐, 뭘 멍하니 있는 거야, 움직이라고!",
                 "Tips": []
             },
             {
-                "Title": "Chat: New Song",
-                "Content": "I just came up with an awesome new riff, wanna hear it?",
+                "Title": "잡담 · 신곡",
+                "Content": "아니면 내가 새로 쓴 곡 연주해줄까?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Look!",
-                "Content": "Whatever's going on over there... Looks pretty rock 'n' roll to me!",
+                "Title": "잡담 · 주목",
+                "Content": "저길 봐! 엄청 로큰롤한 게 있어!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "It's really comin' down... Would be all sorts of bad if my guitar got wet.",
+                "Title": "비가 올 때…",
+                "Content": "비가 많이 오네…. 내 악기가 젖으면 안 되는데",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "This rain ain't clearin' any time soon... but the show's still on, people!",
+                "Title": "번개가 칠 때…",
+                "Content": "당분간 비가 계속 내릴 것 같아…. 흠, 그래도 공연을 미룰 순 없지!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Hmm... How do we attract more folks in this weather? Right! How about we stage a rock-till-you-drop snowstorm endurance challenge?",
+                "Title": "눈이 올 때…",
+                "Content": "흐음… 이런 날씨엔 관중들을 어떻게 모으지? 그래! 「눈보라 속 극한의 인내심으로 로큰롤에 도전」 같은 건 어때?!",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Ack! Gotta find some cover, quick, or my hairdo's gonna fall apart!",
+                "Title": "강풍이 불 때…",
+                "Content": "으악, 빨리 피해야겠어. 안 그럼 헤어 스타일이 다 망가질 거야!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Mornin'! I was just warmin' my voice up. We're in real good shape today.",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침, 방금 목 좀 풀어봤는데 오늘도 상태가 좋아",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Alright, that's a wrap! *yawns* If there's nothin' else, I'll go take a nap somewhere...",
+                "Title": "점심 인사…",
+                "Content": "끝났다, 끝났어. 하암——별일 없으면 잠깐 좀 잘래…",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Almost about to go live over here. You comin'?",
+                "Title": "저녁 인사…",
+                "Content": "곧 공연 시작이야. 너도 같이 놀아볼래?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Me? Oh, I've got a guitar to maintain, tunes to rewrite... I mean, I just got offstage, there's no way I can sleep right now.",
+                "Title": "굿나잇…",
+                "Content": "알겠어. 먼저 가서 자. 나? 난 악기도 관리해야 하고 편곡도 하고 싶은데. 헤헤, 막 무대에서 내려오면 피곤해도 잠이 안 와",
                 "Tips": []
             },
             {
-                "Title": "About Xinyan: Frightening",
-                "Content": "Not afraid of me, are you? Some folks say I've got eyes like knives, that I don't wear my clothes right, that I don't speak right. They give me a pretty wide berth, too. Really, can't a girl sport her own style without bein' looked at like she's some weird creature outta who-knows-where?",
+                "Title": "신염 자신에 대해 · 흉악",
+                "Content": "넌 내가 무섭지 않다고? 허, 어떤 사람들은 내 눈빛이 날카롭고, 옷과 말투도 단정치 못하다면서 날 보면 멀찌감치 도망가버려. 휴…스타일이 다른 것뿐이지, 내가 무슨 괴물도 아닌데 말이야…",
                 "Tips": []
             },
             {
-                "Title": "About Xinyan: Rock 'N' Roll",
-                "Content": "Rock 'n' roll came to Liyue from Fontaine, so I guess you could call it a new thing. But it's not too hot around here. Most think it's an awful racket not fit for human ears. And that's why I appreciate everyone who does come listen, haha!",
+                "Title": "신염 자신에 대해 · 록",
+                "Content": "로큰롤은 폰타인에서 건너온 신문물이야. 음, 하지만 리월에선 인기가 없어. 보통 시끄럽다고 싫어하더라구. 그래서 내 노랠 들으러 와주는 팬들이 더 고마워. 하하",
                 "Tips": []
             },
             {
-                "Title": "About Us: The Audience",
-                "Content": "You wanna hear me play? Come to the front — it sounds best from there! *clears throat* Alright then, comin' at you from the one and only rock stage in Liyue!",
+                "Title": "우리에 대해 · 관람",
+                "Content": "내 공연 보러 온 거야? 하하, 앞으로 와! 앞쪽이 더 좋아. 흠흠, 그럼 지금부터 리월항의 하나뿐인 로큰롤 공연을 시작합니다!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Kindred Spirits",
-                "Content": "And here I was wonderin' why we got on so well! So you're not from this world, and that's why you don't care for its rules. Now that's how life should be like! Lose the red tape, and live free!",
+                "Title": "우리에 대해 · 의기투합",
+                "Content": "너랑은 왜 이렇게 말이 잘 통하나 했더니 넌 이 세계 사람이 아니었구나. 그래서 이 세계의 규율을 신경 쓸 필요가 없었던 거야——인생이 그래야지! 허례허식 따위 개나 주라고 해. 구속 없이, 자유롭게!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Invitation",
-                "Content": "I'd sure love to add some extra flavor to my rock 'n' roll. Wanna get on the drums next time? You've got a good sense of rhythm. ...You've never played? Don't sweat it, it's a question of soul, not skill! Give it a go, I just know you'll be great!",
+                "Title": "우리에 대해 · 초대",
+                "Content": "난 내 로큰롤을 더 풍부하게 만들고 싶어. 너 리듬감 좋던데, 드럼 좀 쳐볼래? 안 해봤다고? 에이, 주눅들 필요 없어. 자신감이 제일 중요해! 한번 해봐, 분명 재능 있을 거야!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I'm guessin' that I'm the only person in Teyvat who uses the fire from their Vision in rock performances. Some say I should respect that power more... But the way I see it, the gods gave the Vision to me, so they like my style, don'cha think?",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "「신의 눈」의 불을 로큰롤 반주로 사용하는 사람은 아마 티바트 대륙에서 나밖에 없을 거야. 존귀한 힘을 이런 데 썼다고 비난하는 사람들도 있지만…신이 나한테 「신의 눈」을 주셨다는 건, 내가 사용하는 방법을 인정해주신 거 아닐까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Naming",
-                "Content": "I made this guitar myself, y'know? Based it off a rock 'n' roll instrument from Fontaine at first, but it stopped looking like the original real fast. I wanted to give it a rad name, like \"The Fyre Lyre,\" or \"The Jadebreaker,\" or \"The Hill Stiller.\" Still, feels like we're missin' something... Any ideas?",
+                "Title": "하고 싶은 이야기 · 이름 짓기",
+                "Content": "이 악기는 내가 직접 만든 거야. 원래는 폰타인의 록 악기를 따라 만든 건데, 만들다 보니 완전 다른 게 됐지 뭐야. 듣기 좋으면서도 기억하기 쉬운 이름을 지어주고 싶어. 「염금」, 「쇄옥」, 「정산」? 뭔가 입에 착 안 붙는데…. 혹시 좋은 아이디어 없어?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Opera",
-                "Content": "You ever heard of opera? It's what those rich guys listen to at their banquets. It's all tenor this and falsetto that... Gettin' so uptight about music, ugh — it's just not rock 'n' roll.",
+                "Title": "하고 싶은 이야기 · 연악",
+                "Content": "「연악」이라고 들어봤어? 돈 많은 사람들이 연회에서 듣는 음악인데, 이 사람이 얼마나 대단한지 또 저 사람이 얼마나 위대한지에 대해 노래해…. 음악을 그렇게 사용하다니, 쳇, 전혀 로큰롤하지 않다고",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "My favorite stage outfit's one I made by hand outta Silk Flowers. You must've seen those flowers before, haven'tcha? Passion-red, they are — a perfect match for my music!",
+                "Title": "흥미있는 일…",
+                "Content": "내가 제일 좋아하는 무대의상은 내가 직접 「예상꽃」으로 짠 거야. 너도 그 꽃 본 적 있지? 빨갛고 정열적이잖아! 게다가 내 로큰롤하고도 잘 어울린다구!",
                 "Tips": []
             },
             {
-                "Title": "About Xiangling",
-                "Content": "I have dinner at the Wanmin Restaurant often. If Xiangling's got some time on her hands, we'll chat till it's real late. Eh? You wanna know what I order? See... I actually eat everything she makes. It's never the same thing, and the flavor's different each time, too. Ooh, she's the rock star of the culinary world, she is!",
+                "Title": "향릉에 대해…",
+                "Content": "난 「만민당」에 자주 야식을 먹으러 가. 향릉이 바쁘지 않으면 밤늦게까지 수다를 떨어. 응? 뭘 시키냐고? 음… 사실 향릉이 만드는 건 다 먹어, 하하. 매번 달라. 맛도 천차만별이고. 향릉은 요리계의 「로큰롤 스타」라고 할 수 있지!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "There was this one fellow who invited me to perform at his place, back when there weren't many who would give my music the time of day. I was touched, let me tell you what. Like, hey, someone gets it! I agreed right away... But when I got there, I found out that he was the consultant at the Wangsheng Funeral Parlor. What a weird guy. I mean, how was that appropriate?",
+                "Title": "종려에 대해…",
+                "Content": "아무도 내 로큰롤을 들어주지 않던 어느 날, 그가 날 찾아와서 그가 있는 곳에서 연주해보지 않겠냐는 거야. 합이 맞으면 전속 가수가 될 수 있다면서 말이지. 드디어 내 음악을 알아주는 사람이 있다는 생각에 설레더라구! 바로 오케이하고 따라갔는데, 그제서야 그 사람이 「왕생당」의 객경이란 걸 알았어…. 너무 안 어울리잖아. 정말 괴짜 같은 사람이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "Y'know, the Millelith used to get in my way all the time. Can't set up a stage here, can't perform there. Real bother, it was... Ahem. But after I wrote to the Ministry of Civil Affairs, I heard that the Tianquan amended one of Liyue's... Uh, some rule or something. She designated some spots for performances to take place, so long as you apply. *sigh* It's still a load of trouble if you ask me, but it's better than being harangued by those Millelith every time, so...",
+                "Title": "응광에 대해…",
+                "Content": "천암군 알지? 예전에 그 녀석들이 날 엄청 방해했었어. 여기에 무대를 세우면 안 된다, 저기도 안 된다. 귀찮아 죽는 줄 알았다니깐! 흠흠, 그러다 내가 총무부에 신고하니까 그 「천권성」이 리월의 그…뭐더라, 아무튼 무슨 규율을 개정했는데 공연 전용 장소를 정했다더라고. 허가도 받아야 된다던데. 휴…여전히 귀찮긴 하지만 그래도 예전처럼 이리저리 쫓겨나지 않아도 되니깐",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baizhu",
-                "Content": "Dr. Baizhu's prescriptions are the tops at preserving my voice. I did an impromptu performance for him as thanks, but... the snake he keeps around his neck fainted away. Haha, now it ducks up Dr. Baizhu's sleeve every time I'm around. I only discovered afterwards that snakes are very sensitive to vibrations.",
+                "Title": "백출에 대해…",
+                "Content": "백출 선생의 목 관리 처방전은 효과가 최고야. 한번은 고마워서 즉흥적으로 로큰롤을 불렀는데…백출 선생이 기르던 그 뱀이 기절해 버리더라고. 그때부터 그 뱀은 나만 보면 백출 선생 옷깃으로 숨어. 하하하, 뱀이 진동에 예민한 동물이란 걸 그때 알았어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Her? She speaks her mind and has a big heart, and we get on great. The Crux's adventures are real epic. They've given me tons of inspiration in the past! I even wrote them a song. Nowadays, I just need to sing the first line, and most all the sailors will join in. It's fast becoming a new sea shanty, it is.",
+                "Title": "북두에 대해…",
+                "Content": "아, 그녀는 시원시원하고 통이 커서 말이 잘 통해. 「사조성」호에서 겪은 이야기들은 너무 멋있어서 내 로큰롤에 지대한 영감을 주지! 헤헤, 그들을 위해 노래도 따로 만들어줬어. 이제 내가 첫 소절만 불러도 선원들이 다 따라 부른다니까. 이러다 그냥 뱃노래가 되겠어!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chongyun",
-                "Content": "He's one interesting guy. He looks introverted enough, but there was this one time when he came to one of my performances. A friend brought him or something, and he had some words for me, but I couldn't hear 'em over the music. Before I knew it, he was right up there on the stage with me, singing and rockin' his heart out. Guess you really can't judge a book by its cover!",
+                "Title": "중운에 대해…",
+                "Content": "걘 얌전하고 내성적인 것 같지만 진짜 재밌어! 한번은 공연하는데 친구한테 불려 나온 것 같더라고. 나한테 무슨 말을 하려던 거 같았는데, 무대 소리가 너무 커서 제대로 듣지도 못했어. 근데 어느샌가 쏜살같이 무대로 올라오더니 나랑 같이 노랠 부르는 거야. 그것도 엄청 로큰롤답게. 역시 「사람은 외모로 판단하면 안 된다」니까!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "I've no clue what she's thinking, going around looking all happy-clappy like that when she's the head of the Wangsheng Funeral Parlor. Always greets me cheerily too, saying \"I like people who play with fire, they're good for business\" or somethin' like that... She's a bit bizarre, I tell you.",
+                "Title": "호두에 대해…",
+                "Content": "호두는 왕생당의 당주인데도 언제나 즐거워 보여. 무슨 생각을 하는 건지 도통 모르겠다니까. 거리에서 마주치면 나한테 거리낌 없이 인사하면서 「불장난을 좋아하는 사람은 장사에 도움이 돼」라나 뭐라나. 음… 조, 좀 이상해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "Tell you a secret — but you gotta keep it that way, you hear? She's real fond of rock 'n' roll. Comes to watch me at least three times a week no matter how packed her schedule is. You'd think that the head of Heyu Tea House's troupe would be into finer arts and all, eh? But I guess it gets suffocating after a while. Haha.",
+                "Title": "운근에 대해…",
+                "Content": "이건 비밀이니까 여기저기 말하고 다니면 안 돼. 그 사람은 로큰롤을 엄청 좋아해. 아무리 바빠도 일주일에 세 번 이상은 내 노랠 들으러 온다니까. 「화유다관」 극단 최고의 배우는 취미도 고상할 줄 알았는데, 평소에 쌓인 게 많았나 봐, 하하하",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gaming",
-                "Content": "The first time Gaming told me I had a bad case of \"rock 'n' roll fever,\" I checked my forehead to see if he was right. My temperature was fine, so I denied it. But he insisted it was true. We went back and forth arguing about it for hours before I realized it was all just a misunderstanding. Gaming explained that it was just another way to say you're a fan of something. Hahaha, there's never a dull moment when Gaming's around. Anyway, I've definitely come 'round to \"rock 'n' roll fever\" as an expression — I'll have to work it into the lyrics next time I write a song!",
+                "Title": "가명에 대해…",
+                "Content": "그 애가 처음 나 보고 「로큰롤 피버」라고 했을 때 난 내 이마를 짚어보곤 아니라고 했어. 근데 계속 「무조건 맞다」는 거야! 그래서 한참 동안 실랑이를 벌였는데, 알고 보니 오해였더라구. 「피버」가 「마니아」라는 뜻으로 쓰인다나? 하하하, 정말 재밌는 친구야. 이 단어를 노래 가사에 넣어야겠어!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Xinyan: I",
-                "Content": "You wanna know more about me? Haha! Well, aren't you just odd? Most people would do just the opposite. Well, where should we start? ...Eh, I guess we'll start with rock 'n' roll.",
+                "Title": "신염에 대해 알기 · 첫 번째",
+                "Content": "나에 대해 알고 싶어? 하하, 사람들은 보통 날 보면 멀찌감치 피하던데 넌 참 이상해. 좋아, 그럼…내 로큰롤부터 알아가 볼래?",
                 "Tips": []
             },
             {
-                "Title": "More About Xinyan: II",
-                "Content": "Back when I was little, the adults all said I had to be more girly, that I should learn and study all these things. Wasn't ever any good at it, though, and I'd often get roasted bad. Rock 'n' roll's a different story. No one ever taught me, but I can do it just fine. And of course, the adults say \"that's unladylike!\" *sigh* Talk about prejudice.",
+                "Title": "신염에 대해 알기 · 두 번째",
+                "Content": "어릴 때, 어른들은 다들 나한테 얌전하게 이거 배워라 저거 배워라 했지만, 성격상 잘 안 되더라고. 항상 꾸중만 들었지. 하지만 로큰롤은 달라. 누가 가르쳐주지 않았는데도 잘했거든. 어른들은 「여자애답지 않다」라고 하는데…. 휴, 이런 걸 고정 관념이라고 하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Xinyan: III",
-                "Content": "Say, do you notice anything different 'bout me today? I did some facial massages to relax my mouth and eyes, and practiced smiling less broadly in front of a mirror for half an hour. So, how'd it go? Do I look a bit less fierce than usual? ...Even scarier? Huh, okay...",
+                "Title": "신염에 대해 알기 · 세 번째",
+                "Content": "나 오늘 좀 달라진 거 없어? 사실 널 만나려고 얼굴 마사지도 하고 눈이랑 입 좀 풀어주면서 거울 보고 30분 동안이나 웃는 연습을 했어. 어때? 덜 사나워 보이지?…예전보다 더 사나워 보인다고? 으…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Xinyan: IV",
-                "Content": "Thanks for staying to jam with me! It's almost time for lunch. I've brought your share as well! We've got tomatoes, sausages, fried eggs... Say what? I don't seem like the type? H—Hey now, don't you look down on me. M—Making a nice-looking meal was no problem at all!",
+                "Title": "신염에 대해 알기 · 네 번째",
+                "Content": "나랑 같이 악기 연습하느라 수고했어! 곧 점심시간이니까 밥 먹자. 네 몫도 준비했어! 토마토랑 소시지, 계란후라이도 있어…. 뭐? 난 이런 거 못 하게 생겼다고? 야, 얕잡아보지 마! 요리하고 귀여운 포즈를 잡는 것쯤이야, 못, 못할 것도 없지!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Xinyan: V",
-                "Content": "I believe in rock 'n' roll's spirit of resistance, but I don't think it means that I have to go around shoving it in people's faces. I'm perfectly capable of living normally. I can sew, I can grow flowers and keep fish, and make nice-looking meals. I'm allowed to like anything... or anyone I want, right?",
+                "Title": "신염에 대해 알기 · 다섯 번째",
+                "Content": "난 로큰롤의 반항 정신이 맘에 들어. 그렇다고 내가 개성 강한 것만 좋아하는 건 아니야. 나도 평범한 생활을 할 줄 안다고. 바느질도 하고, 꽃이나 물고기도 키우고, 아기자기하게 요리도 하고, 뭐든, 그리고…누구든 좋아할 수 있는 거잖아. 안 그래?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Xinyan's Hobbies",
-                "Content": "Hobbies? Rock 'n' roll, of course! You ever have that something you put your all into? When everything you love comes together into one thing, the place and time loses all importance. You just need to enjoy it to the fullest, and express yourself to your heart's content! Haha... Ah, I can never get enough of that feeling.",
+                "Title": "신염의 취미…",
+                "Content": "취미는 당연히 로큰롤이지! 뭔가에 완전히 빠져든 적 있어? 가장 좋아하는 것과 하나가 될 땐, 시간이나 공간 따윈 중요치 않아. 맘껏 즐기고 발산하는 거지——맞아맞아! 그런 느낌은 수백 번, 수천 번 느껴도 모자라!",
                 "Tips": []
             },
             {
-                "Title": "Xinyan's Troubles",
-                "Content": "*sigh* I send children a-crying every time I accidentally lock eyes with them on the road. *sigh* If only there was a way to make me look a little less scary. But I've tried everythin', and nothing sticks...",
+                "Title": "신염의 고민…",
+                "Content": "어린애들이 길에서 나랑 눈이 마주치면 항상 놀라서 울어. 휴, 덜 사납게 보이는 법 어디 없을까? 생각나는 방법은 다 써봤는데 아무런 소용도 없었어…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "The lunch down at the Liyue dockyards rocks! Ahh, oily, meaty... Bit skimpy on the vegetables, but I could never get tired of it! Far as I'm concerned, a whole day in the dockyards is worth it just for the lunch!",
+                "Title": "좋아하는 음식…",
+                "Content": "리월항 선박 관리국의 점심은 정말 맛있어! 기름기도 적당하고, 고기도 넉넉해. 종류가 다양하진 않지만 아무리 먹어도 질리질 않아! 그러니까 점심 한 끼 먹자고 관리국에서 온종일 일하는 것도 손해는 아니라니까!",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Not that I'm picky, but I can't stand bland food. If it's supposed to be salty or spicy, make it salty or spicy! You can't have a good time if you don't go all-in on the flavor! Even if all I had on hand were enough ingredients for one serving of Jewelry Soup, I'd make sure I'd do right by them!",
+                "Title": "싫어하는 음식…",
+                "Content": "딱히 편식하는 건 없지만 멀겋고 싱거운 요리는 별로 안 좋아해. 음식은 짜고 매워야 먹을 맛이 나지! 「진주비취백옥탕」 만들 재료밖에 없다면 찍어 먹을 고춧가루라도 준비하겠어!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Wowee, you've rocked my socks off with this one. I am moving to the groove of your awesome food! Mm-mm!",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "몸이 저절로 리듬 타게 돼. 진짜 멋진데!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "The taste ain't bad, but it's lackin' that special spark... I can help you with the presentation if you want?",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "맛은 괜찮은데 반짝하는 「스파크」가 부족해…. 내가 플레이팅 좀 도와줄까?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hmm... You don't mind if I add a little something to spice things up, do ya?",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "혹시 내가 소스 좀 만들어서 먹어도 돼?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! I made some embroidery especially for you. Check it out — I sewed both our images on in the style of Fontaine's dolls. Pretty cute, eh? ...Why are you looking at me like that? Wh—What, it's not that weird that I can do embroidery!",
+                "Title": "생일…",
+                "Content": "생일 축하해! 봐, 내가 특별히 만든 자수야. 폰타인의 인형 모양을 참고해서 우리 둘을 위에 새겼어. 너무 귀엽지? …왜 그렇게 쳐다봐? 내, 내가 자수 놓는 게 그렇게 이상한 일이야?",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "That's the groove, alright! That's what I'm talkin' about!",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "응! 바로 이 리듬이지!",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I'm on fire lately. Look out for my next performance!",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "열기가 엄청난걸! 다음 공연도 기대해줘!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "With such power, who knows what never-before-seen bangers I'll be able to come up with? Thanks so much! My next work won't disappoint!",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "이렇게 강력한 힘을 손에 넣었으니 독창적인 로큰롤을 만들어 낼 수 있겠어! 고마워, 신곡은 절대 널 실망시키지 않을 거야!",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I feel your awesome, overflowing passion! Tell you what, I'll write you a rock song. It'll be your song — and I'll play it just for you!",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "멋져! 네 「열정」이 느껴져! 그럼 내가 너만을 위한 로큰롤을 만들어서 연주해 줄게!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Feel the beat!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "리듬을 따라올 수 있겠어?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Power chord!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "열정이 부족해!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Pyrotechnics!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "불꽃 좀 터뜨려볼까!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Time to rock!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "로큰롤 타임!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Shred 'til I'm dead!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "반항을 위한 노래!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Amp it up!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "내 최강음을 들어라!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Time to celebrate! Ready? 1, 2, 3, 4...",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "축하할 겸 노래 한 곡 연주해볼까!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "This rocks!",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "「로큰롤」하네?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Woohoo! Let me hear ya!",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "분위기가 달아올랐어!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "That was jus' the intro...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "아직 전주밖에 못 했는데…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Alright, that sounded kinda bad.",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "음감이 별로야",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I'm used to this much.",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "이 정도는 적응됐어",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Rockin' to the rescue!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "내 로큰롤로 널 도와줄게",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hey now, don't rock till you drop!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "이건 로큰롤 하지 않아!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "The beat's all... messed up.",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "리듬이… 엉망이야",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Didn't make it... to the chorus...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "아직… 클라이맥스가 아닌데…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Went... out of tune...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "삑사리를 내면… 안 됐었어",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Tch! Not cool.",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "이건 로큰롤이 아니야",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Hey! Not the guitar!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "아, 내 악기!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I'm takin' the stage!",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "내 차례군!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Aw yeah, rock on!",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "로큰롤다운 선택이야!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's jam!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "같이 연주하자!",
                 "Tips": []
             }
         ]
@@ -455,8 +455,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Ardent Soul",
-                "Desc": "Xinyan's outfit. A rocker's stage costume adorned with spikes.",
+                "Name": "열렬한 영혼",
+                "Desc": "신염의 코스튬. 스터드 장식이 특징인 로커의 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -464,9 +464,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108174,
             "JD": 108085,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' CRIT Rate by 16% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Xinyan's specialty. Its demonic appearance hides an absolutely demonic spiciness. Eat it, tear up, eat some more, and don't stop till you drop! Surely only a demon could have invented such a dish!",
+            "Name": "<b>로·큰·닭!</b>",
+            "Eff": "파티 내 모든 캐릭터의 치명타 확률이 16% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "신염의 특제 요리. 악마 같은 모양에 악마 같은 매운맛이 숨겨져 있다. 눈물을 흘리면서 먹지만, 먹을수록 중독되는 맛이다. 이런 요리를 만들어낼 수 있는 건 악마뿐이다!",
             "Recipe": {
                 "100064": 2,
                 "100027": 1,
@@ -474,8 +474,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Xinyan only has time to examine her instrument carefully after the performance is over. Even in silence, it is a beauty.",
+            "Name": "<b>신염·연주 끝</b>",
+            "Desc": "명함 스킨.<br>신염이 노래를 마쳤을 때에야 그녀의 악기를 자세히 관찰할 수 있다. 악기는 가만히 있을 때도 아름답다",
             "Pic": "UI_NameCardPic_Xinyan_P"
         }
     }

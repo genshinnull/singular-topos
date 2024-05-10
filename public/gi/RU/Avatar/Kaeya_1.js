@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Ceremonial Bladework",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Ритуальное фехтование",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "53.75%",
                                     "58.125%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "51.686%",
                                     "55.893%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "65.274%",
                                     "70.587%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "70.864%",
                                     "76.632%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "88.236%",
                                     "95.418%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "55.04%+73.1%",
                                     "59.52%+79.05%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Frostgnaw",
-                        "Desc": "Unleashes a frigid blast, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in front of Kaeya.<br><br><i>Kaeya seems affable, but his nature is that of unyielding ice.</i>",
+                        "Name": "Выпад холода",
+                        "Desc": "Совершает выпад холода, который наносит <color style='color:#99FFFF;'>Крио урон</color> врагам впереди.<br><br><i>Кэйа кажется тёплым человеком, однако его характер словно нетающий лёд.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Kaeya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "191.2%",
                                     "205.54%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Glacial Waltz",
-                        "Desc": "Coalescing the frost in the air, Kaeya summons 3 icicles that revolve around him.<br>These icicles will follow the character around and deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in their path for the ability's duration.<br><br><i>A winsome smile, genial words, and the merciless hoarfrost that lies beneath... These are all Kaeya's weapons.</i>",
+                        "Name": "Ледниковый вальс",
+                        "Desc": "Собрав остатки инея из утреннего воздуха, Кэйа создаёт три вращающиеся вокруг него льдинки.<br>Они следуют за активным персонажем и наносят <color style='color:#99FFFF;'>Крио урон</color> врагам, которых касаются.<br><br><i>Обворожительная улыбка, остроумные комментарии и скрытый глубоко жестокий иней... Всё это оружие Кэйи.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kaeya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "77.6%",
                                     "83.42%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Cold-Blooded Strike",
-                        "Desc": "Every hit with <color style='color:#FFD780;'>Frostgnaw</color> regenerates HP for Kaeya equal to 15% of his ATK.",
+                        "Name": "Клинок холодной крови",
+                        "Desc": "Каждое попадание навыком <color style='color:#FFD780;'>Выпад холода</color> восстанавливает Кэйе HP в размере 15% от силы атаки.",
                         "Icon": "UI_Talent_S_Kaeya_05"
                     },
                     {
-                        "Name": "Glacial Heart",
-                        "Desc": "Opponents <color style='color:#99FFFF;'>Frozen</color> by <color style='color:#FFD780;'>Frostgnaw</color> will drop additional Elemental Particles.<br>Frostgnaw may only produce a maximum of 2 additional Elemental Particles per use.",
+                        "Name": "Ледниковое сердце",
+                        "Desc": "Противники, <color style='color:#99FFFF;'>замороженные</color> навыком <color style='color:#FFD780;'>Выпад холода</color>, роняют больше элементальных частиц.<br>Каждый удар навыка Выпад холода генерирует до 2 элементальных частиц.",
                         "Icon": "UI_Talent_S_Kaeya_06"
                     },
                     {
-                        "Name": "Hidden Strength",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "Скрытые силы",
+                        "Desc": "Уменьшает потребление выносливости активного персонажа во время спринта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Excellent Blood",
-                        "Desc": "The CRIT Rate of Kaeya's Normal and Charge Attacks against opponents affected by <color style='color:#99FFFF;'>Cryo</color> is increased by 15%.",
+                        "Name": "Превосходная кровь",
+                        "Desc": "Увеличивает шанс крит. попадания обычной и заряженной атаки Кэйи по противникам с эффектом <color style='color:#99FFFF;'>Крио</color> на 15%.",
                         "Icon": "UI_Talent_S_Kaeya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Never-Ending Performance",
-                        "Desc": "While <color style='color:#FFD780;'>Glacial Waltz</color> is in effect, for each opponent defeated, its duration is increased by 2.5s, up to a maximum of 15s.",
+                        "Name": "Бесконечный вальс",
+                        "Desc": "Каждый побеждённый во время длительности навыка <color style='color:#FFD780;'>Ледниковый вальс</color> враг увеличивает его длительность на 2,5 сек. Макс. 15 сек.",
                         "Icon": "UI_Talent_S_Kaeya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Dance of Frost",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Frostgnaw</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Танец холода",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Выпад холода</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Kaeya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Frozen Kiss",
-                        "Desc": "Triggers automatically when Kaeya's HP falls below 20%:<br>Creates a shield that absorbs damage equal to 30% of Kaeya's Max HP. Lasts for 20s.<br>This shield absorbs <color style='color:#99FFFF;'>Cryo DMG</color> with 250% efficiency.<br>Can only occur once every 60s.",
+                        "Name": "Поцелуй холода",
+                        "Desc": "Активируется, когда HP Кэйи падает ниже 20%:<br>Создаёт щит, в течение 20 сек. поглощающий урон, равный 30% от макс. HP Кэйи.<br><color style='color:#99FFFF;'>Крио урон</color> поглощается с эффективностью 250%.<br>Может возникнуть раз в 60 сек.",
                         "Icon": "UI_Talent_S_Kaeya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Frostbiting Embrace",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Glacial Waltz</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Объятья холода",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Ледниковый вальс</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Kaeya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Glacial Whirlwind",
-                        "Desc": "<color style='color:#FFD780;'>Glacial Waltz</color> will generate 1 additional icicle, and will regenerate 15 Energy when cast.",
+                        "Name": "Ледниковый вихрь",
+                        "Desc": "Использование навыка <color style='color:#FFD780;'>Ледниковый вальс</color> создаёт одну дополнительную льдинку, и при активации восстанавливает 15 ед. энергии.",
                         "Icon": "UI_Talent_S_Kaeya_04"
                     }
                 ]

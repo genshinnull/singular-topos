@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Kätzlein Style",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, biting frost will accumulate on the arrowhead. A fully charged frost arrow will deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Стиль котёнка",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается холодом. Полностью заряженная холодом стрела наносит <color style='color:#99FFFF;'>Крио урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "36.12%",
                                     "39.06%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "33.54%",
                                     "36.27%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "45.58%",
                                     "49.29%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "43.0%",
                                     "46.5%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "53.75%",
                                     "58.125%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,123 +204,123 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Icy Paws",
-                        "Desc": "Fires an Icy Paw that deals <color style='color:#99FFFF;'>Cryo DMG</color> to opponents and forms a shield on hit.<br>The shield's DMG Absorption scales based on Diona's Max HP, and its duration scales off the number of Icy Paws that hit their target.<br><br><color style='color:#FFD780;'>Press</color><br>Rapidly fires off 2 Icy Paws.<br><br><color style='color:#FFD780;'>Hold</color><br>Dashes back quickly before firing 5 Icy Paws.<br>The shield created by a Hold attack will gain a 75% DMG Absorption Bonus.<br><br>The shield has a 250% <color style='color:#99FFFF;'>Cryo DMG</color> Absorption Bonus, and will cause your active character to become affected by <color style='color:#99FFFF;'>Cryo</color> at the point of formation for a short duration.<br><br><i>When she first started bartending, Diona found that no matter how much ice she put in her cocktails, it would never do a drunkard any harm. That all changed when she received her Vision — now she can form ice cold enough to cause severe brainfreeze. Five out of five stars!</i>",
+                        "Name": "Морозные коготочки",
+                        "Desc": "Выпускает Морозные коготочки, которые наносят противнику <color style='color:#99FFFF;'>Крио урон</color> и создают элементальный щит при ударе.<br>Поглощение урона щитом зависит от макс. HP Дионы, а длительность его существования - от количества попавших в цель Морозных коготочков.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Моментально выпускает два Морозных коготочка.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Отпрыгивая назад, выпускает пять Морозных коготочков.<br>Щит, образованный заряженным навыком, даёт 75% бонус поглощения урона.<br><br>Щит поглощает <color style='color:#99FFFF;'>Крио урон</color> с эффективностью 250%. Кроме того, при активации щит накладывает на персонажа кратковременный <color style='color:#99FFFF;'>эффект Крио</color>.<br><br><i>Обычно никакое количество льда в напитке здоровью не вредит, но тот лёд, что создаёт Диона с помощью Глаза Бога, заставляет мозг покрываться льдом. 10 из 10!</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Diona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Icy Paw DMG",
+                                "Desc": "Урон от когтей",
                                 "ParamLevelList": [
-                                    "41.92% per Paw",
-                                    "45.064% per Paw",
-                                    "48.208% per Paw",
-                                    "52.4% per Paw",
-                                    "55.544% per Paw",
-                                    "58.688% per Paw",
-                                    "62.88% per Paw",
-                                    "67.072% per Paw",
-                                    "71.264% per Paw",
-                                    "75.456% per Paw",
-                                    "79.648% per Paw",
-                                    "83.84% per Paw",
-                                    "89.08% per Paw",
-                                    "94.32% per Paw",
-                                    "99.56% per Paw"
+                                    "Каждый 41.92%",
+                                    "Каждый 45.064%",
+                                    "Каждый 48.208%",
+                                    "Каждый 52.4%",
+                                    "Каждый 55.544%",
+                                    "Каждый 58.688%",
+                                    "Каждый 62.88%",
+                                    "Каждый 67.072%",
+                                    "Каждый 71.264%",
+                                    "Каждый 75.456%",
+                                    "Каждый 79.648%",
+                                    "Каждый 83.84%",
+                                    "Каждый 89.08%",
+                                    "Каждый 94.32%",
+                                    "Каждый 99.56%"
                                 ]
                             },
                             {
-                                "Desc": "Base Shield DMG Absorption",
+                                "Desc": "Базовое поглощение щита",
                                 "ParamLevelList": [
-                                    "7.2% Max HP+692.80658",
-                                    "7.74% Max HP+762.09686",
-                                    "8.28% Max HP+837.16132",
-                                    "9.0% Max HP+918.0",
-                                    "9.54% Max HP+1004.61285",
-                                    "10.08% Max HP+1097.0",
-                                    "10.8% Max HP+1195.16113",
-                                    "11.52% Max HP+1299.09656",
-                                    "12.24% Max HP+1408.80615",
-                                    "12.96% Max HP+1524.29004",
-                                    "13.68% Max HP+1645.54797",
-                                    "14.4% Max HP+1772.5802",
-                                    "15.3% Max HP+1905.3866",
-                                    "16.2% Max HP+2043.96716",
-                                    "17.1% Max HP+2188.32202"
+                                    "7.2% от макс. HP + 692.80658",
+                                    "7.74% от макс. HP + 762.09686",
+                                    "8.28% от макс. HP + 837.16132",
+                                    "9.0% от макс. HP + 918.0",
+                                    "9.54% от макс. HP + 1004.61285",
+                                    "10.08% от макс. HP + 1097.0",
+                                    "10.8% от макс. HP + 1195.16113",
+                                    "11.52% от макс. HP + 1299.09656",
+                                    "12.24% от макс. HP + 1408.80615",
+                                    "12.96% от макс. HP + 1524.29004",
+                                    "13.68% от макс. HP + 1645.54797",
+                                    "14.4% от макс. HP + 1772.5802",
+                                    "15.3% от макс. HP + 1905.3866",
+                                    "16.2% от макс. HP + 2043.96716",
+                                    "17.1% от макс. HP + 2188.32202"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "1.8s per Paw",
-                                    "1.9s per Paw",
-                                    "2.0s per Paw",
-                                    "2.1s per Paw",
-                                    "2.2s per Paw",
-                                    "2.3s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw",
-                                    "2.4s per Paw"
+                                    "1.8 сек/коготь",
+                                    "1.9 сек/коготь",
+                                    "2.0 сек/коготь",
+                                    "2.1 сек/коготь",
+                                    "2.2 сек/коготь",
+                                    "2.3 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь",
+                                    "2.4 сек/коготь"
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "Откат быстрого нажатия",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "Откат долгого нажатия",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Signature Mix",
-                        "Desc": "Tosses out a special cold brew that deals <color style='color:#99FFFF;'>AoE Cryo DMG</color> and creates a Drunken Mist in an AoE.<br><br><color style='color:#FFD780;'>Drunken Mist</color><br> · Deals continuous <color style='color:#99FFFF;'>Cryo DMG</color> to opponents within the AoE.<br> · Continuously regenerates the HP of characters within the AoE.<br><br><i>A horrific mix that even Diona considers inhumane. The horrifying foretaste should be left for one's opponents. It has a crisp aftertaste, but unfortunately, one can only feel it on one's nose and skin.</i>",
+                        "Name": "Авторский коктейль",
+                        "Desc": "Бросает приготовленный по особому рецепту ледяной коктейль, который наносит <color style='color:#99FFFF;'>Крио урон по площади</color> и создаёт область Прохладительной дымки.<br><br><color style='color:#FFD780;'>Прохладительная дымка:</color><br> ·  Наносит <color style='color:#99FFFF;'>Крио урон</color> врагам, находящимся в области;<br> ·  Периодически восстанавливает HP персонажам, находящимся в области.<br><br><i>Чудовищная смесь, которую даже Диона считает бесчеловечной. Ужас неизбежности лучше оставить врагам. К сожалению, резкое послевкусие этого напитка им придётся прочувствовать только своим носом и кожей.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Diona_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Continuous Field DMG",
+                                "Desc": "Периодический урон области",
                                 "ParamLevelList": [
                                     "52.64%",
                                     "56.588%",
@@ -360,67 +360,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration Over Time",
+                                "Desc": "Периодическое лечение",
                                 "ParamLevelList": [
-                                    "5.336% Max HP+513.19006",
-                                    "5.736% Max HP+564.51617",
-                                    "6.136% Max HP+620.11951",
-                                    "6.67% Max HP+680.0",
-                                    "7.07% Max HP+744.15765",
-                                    "7.47% Max HP+812.59253",
-                                    "8.004% Max HP+885.30457",
-                                    "8.538% Max HP+962.29376",
-                                    "9.071% Max HP+1043.56018",
-                                    "9.605% Max HP+1129.10376",
-                                    "10.138% Max HP+1218.92444",
-                                    "10.672% Max HP+1313.02234",
-                                    "11.339% Max HP+1411.39746",
-                                    "12.006% Max HP+1514.0498",
-                                    "12.673% Max HP+1620.97925"
+                                    "5.336% от макс. HP + 513.19006",
+                                    "5.736% от макс. HP + 564.51617",
+                                    "6.136% от макс. HP + 620.11951",
+                                    "6.67% от макс. HP + 680.0",
+                                    "7.07% от макс. HP + 744.15765",
+                                    "7.47% от макс. HP + 812.59253",
+                                    "8.004% от макс. HP + 885.30457",
+                                    "8.538% от макс. HP + 962.29376",
+                                    "9.071% от макс. HP + 1043.56018",
+                                    "9.605% от макс. HP + 1129.10376",
+                                    "10.138% от макс. HP + 1218.92444",
+                                    "10.672% от макс. HP + 1313.02234",
+                                    "11.339% от макс. HP + 1411.39746",
+                                    "12.006% от макс. HP + 1514.0498",
+                                    "12.673% от макс. HP + 1620.97925"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Cat's Tail Secret Menu",
-                        "Desc": "Characters shielded by <color style='color:#FFD780;'>Icy Paws</color> have their Movement SPD increased by 10% and their Stamina Consumption decreased by 10%.",
+                        "Name": "Секретное меню",
+                        "Desc": "Щит навыка <color style='color:#FFD780;'>Морозные коготочки</color> увеличивает скорость передвижения персонажа на 10% и уменьшает его потребление выносливости на 10%.",
                         "Icon": "UI_Talent_S_Diona_05"
                     },
                     {
-                        "Name": "Drunkards' Farce",
-                        "Desc": "Opponents who enter the AoE of <color style='color:#FFD780;'>Signature Mix</color> have 10% decreased ATK for 15s.",
+                        "Name": "Пьяный балаган",
+                        "Desc": "Уменьшает силу атаки вошедших в зону действия навыка <color style='color:#FFD780;'>Авторский коктейль</color> врагов на 10% в течение 15 сек.",
                         "Icon": "UI_Talent_S_Diona_06"
                     },
                     {
-                        "Name": "Complimentary Bar Food",
-                        "Desc": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
+                        "Name": "За счёт заведения",
+                        "Desc": "При приготовлении идеального блюда с восстанавливающими свойствами имеет 12% шанс получить дополнительное блюдо.",
                         "Icon": "UI_Talent_Cook_Heal"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Lingering Flavor",
-                        "Desc": "Regenerates 15 Energy for Diona after the effects of <color style='color:#FFD780;'>Signature Mix</color> end.",
+                        "Name": "Затяжное послевкусие",
+                        "Desc": "После окончания эффектов навыка <color style='color:#FFD780;'>Авторский коктейль</color> восстанавливает Дионе 15 ед. энергии.",
                         "Icon": "UI_Talent_S_Diona_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Shaken, Not Purred",
-                        "Desc": "Increases <color style='color:#FFD780;'>Icy Paws</color>' DMG by 15%, and increases its shield's DMG Absorption by 15%.<br>Additionally, when paws hit their targets, creates a shield for other nearby characters on the field with 50% of the <color style='color:#FFD780;'>Icy Paws</color> shield's DMG Absorption for 5s.",
+                        "Name": "Взболтать, но не мурлыкать",
+                        "Desc": "Увеличивает урон и поглощение щита навыка <color style='color:#FFD780;'>Морозные коготочки</color> на 15%.<br>Также при попадании навык создаёт другим находящимся неподалёку персонажам на 5 сек. щит, поглощение урона которого составляет 50% от поглощения щита навыка <color style='color:#FFD780;'>Морозные коготочки</color>.",
                         "Icon": "UI_Talent_S_Diona_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "A—Another Round?",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Signature Mix</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Ещё стаканчик?",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Авторский коктейль</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Diona_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Wine Industry Slayer",
-                        "Desc": "Within the radius of <color style='color:#FFD780;'>Signature Mix</color>, Diona's charge time for aimed shots is reduced by 60%",
+                        "Name": "Конец винной индустрии",
+                        "Desc": "Нахождение в области навыка <color style='color:#FFD780;'>Авторский коктейль</color> уменьшает время зарядки выстрела Дионы на 60%.",
                         "Icon": "UI_Talent_S_Diona_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Double Shot, on the Rocks",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Icy Paws</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Двойной шот со льдом",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Морозные коготочки</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Diona_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Cat's Tail Closing Time",
-                        "Desc": "Characters within <color style='color:#FFD780;'>Signature Mix</color>'s radius will gain the following effects based on their HP amounts:<br> · Increases Incoming Healing Bonus by 30% when HP falls below or is equal to 50%.<br> · Elemental Mastery increased by 200 when HP is above 50%.",
+                        "Name": "Мы закрываемся!",
+                        "Desc": "Персонажи, находящиеся в области навыка <color style='color:#FFD780;'>Авторский коктейль</color>, получают следующие эффекты, зависящие от их HP:<br> ·  При HP равном или ниже 50% увеличивает бонус получаемого лечения на 30%.<br> ·  При HP выше 50% увеличивает мастерство стихий на 200 ед.",
                         "Icon": "UI_Talent_S_Diona_04"
                     }
                 ]

@@ -4,481 +4,481 @@ var _AvatarFetterConfig_ = {
     "91": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Fontaine's laws are very strict, but its people are quite free-spirited. Fontainian society contains all manner of social organizations, clubs, or factions, all of which have their own origins, development, goals, and style.<br>For example, the short-lived Hat Jellyfish Association ostensibly promoted the protection of the waters and those living within, but was in truth founded by a band of explosives enthusiasts.<br>By comparison, the Spina di Rosula are a law-abiding, reliable lot, their overly rambunctious young President notwithstanding.<br>In official statements, the Spina proclaims itself to be a citizen-oriented society that involves many walks of life and focuses its efforts on solving difficult issues amongst the common folk, and that it will cooperate with the Fontainian authorities where needed.<br>If you ask Navia, she'd tell you that the Spina serves as a business partner with all sorts of people in it, that will help with any problem, using the velvet glove or the iron fist as appropriate.<br>Neither of these descriptions are mistaken, at least in broad strokes, so you may choose the one you prefer — though it is worth noting that those who choose the latter wording will find it easier to make friends with Navia.",
+                "Title": "캐릭터 상세정보",
+                "Content": "폰타인의 법률은 엄격하기 그지없지만, 그곳에 사는 사람들은 대체로 자유분방하다. 폰타인 사회에는 다양한 민간 조직, 혹은… 파벌이 존재한다. 그리고 그 조직들은 기원에서부터 발전 과정, 목표, 스타일에 이르기까지 전부 제각각이다.<br>예를 들어 잠깐 모습을 드러냈다가 금세 자취를 감춘 「모자 해파리파」는 자기들이 바다와 그 안에 사는 생물들을 보호하기 위한 조직이라 주장했지만, 그 실체는 다름 아닌 폭발물 애호가들이 모인 조직이었다.<br>그에 비하면 가시 장미회는 기본적으로 법을 준수하는 믿을 만한 조직이라 할 수 있다. 젊은 회장의 활달함이 다소 지나치다는 점만 제외하면 말이다.<br>가시 장미회는 공식 성명을 통해 본인들을 각계각층의 시민들이 모여서 만들어진 단체로 소개했다. 또한 시민들의 어려움을 해결하기 위해 노력할 것이며, 필요하다면 폰타인 당국과도 협력할 것이라 밝혔다.<br>만약 나비아에게 묻는다면 가시 장미회를 이렇게 소개할 것이다. 다양한 부류가 모여 있고, 어떤 문제라도 도우며, 온건한 태도를 유지하되 필요할 경우에는 망설임 없이 총을 뽑는 사람들이라고.<br>두 가지 설명 모두 크게 틀린 부분은 없으므로 마음에 드는 쪽을 선택하면 된다. 다만 후자를 선택하는 사람이라면 아마 나비아와 더 쉽게 친구가 될 수 있으리라",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "In Fontaine, to say that you grew up watching the theater is no different from claiming that you were raised drinking water: Simply so ordinary that it barely bears mentioning.<br>So it was with Navia. So enamored was she with the scenes on stage that as a little girl she would pester her father to buy her tickets so that she could experience each part of the tale alongside the characters.<br>These feelings would take on a different note after she became involved in the affairs of the Spina di Rosula. The staged conflicts seemed fewer than the twists and turns at the negotiating table, and she could see the cosmetic scars imagined by makeup artists permanently carved into the bodies of those dwelling in the Fleuve Cendre.<br>Gradually, her visits to the opera house became less and less frequent, and she instead spent more and more time on those around her. Tragedy onstage was captivating, of course, but Navia did not wish for such tales of misfortune to befall real people.<br>How might one mediate between separated lovers mired in the battlefields of differing perspectives? How might one in middle age robbed of their ability to work by an accident find a new way to be the breadwinner?<br>The world is filled with problems of this sort, and while they bring little profit when resolved, unlike the core businesses that sustain the Spina, Navia throws herself into solving them.<br>And if anyone should accuse her of being a busybody, she will counter thusly.<br>\"Such presumption, to call such matters trivial,\" she'd say, using lofty language to stymie the other party's reply. \"This is called 'a stitch in time saving nine.' And wouldn't you agree that we're doing the Palais Mermonia a favor by preventing someone from being hauled up onstage at the opera house?\"<br>At such times, Navia will not identify herself as the Demoiselle, President, or any fancy title, but as simply as Navia, an enthusiastically civic-minded citizen.",
+                "Title": "캐릭터 스토리1",
+                "Content": "폰타인에서 어렸을 때부터 연극을 보며 자랐다는 말은 어렸을 때부터 물을 마시며 자랐다는 말과 별 차이가 없다. 안 그런 사람이 없다는 소리다.<br>물론 나비아도 마찬가지였다. 어린 시절 무대 위에서 펼쳐진 공연에 매료되었던 그녀는 항상 아버지에게 표를 사달라고 졸랐다. 무대 아래에서나마 극 중 인물들과 파란만장한 이야기를 함께 하고 싶었기 때문이다.<br>다만 이러한 성향은 그녀가 가시 장미회에서 활동을 시작한 이후 살짝 변하게 된다. 무대 위에서 벌어지는 갈등은 엎치락뒤치락하는 협상 테이블에 비하면 담백했다. 또한 잿빛의 강 주민들의 흉터는 분장으로 만들어 낸 것보다 훨씬 깊고, 선명했기 때문이다.<br>시간이 지남에 따라 나비아는 오페라 하우스에 가는 대신 주변 사람들과 더 많은 시간을 보냈다. 물론 무대 위의 비극은 매혹적이었지만, 그녀가 바라는 것은 그러한 비극이 현실에서 벌어지지 않는 것이었다.<br>어떻게 해야 서로 다른 입장이 되어버린 두 연인을 진흙탕 싸움 속에서 끌어낼 수 있을까? 어떻게 해야 일할 능력을 잃어버린 중년에게 가족을 먹여 살릴 새로운 길을 열어줄 수 있을까?<br>세상은 이런 문제들로 가득 차 있었지만, 가시 장미회를 지탱해 주는 핵심 사업이 아닐뿐더러 문제를 해결하더라도 돌아오는 것은 거의 없었다. 그럼에도 나비아는 문제 해결을 위해 힘을 아끼지 않았다.<br>누군가가 쓸데없는 참견이라며 나비아를 비난하면 그녀는 이렇게 반박했다.<br>「이런 문제가 별거 아니라고 생각하시는 건가요?」 그녀는 상대의 입을 틀어막기 위해 일부러 고상한 말투로 말했다. 「작은 문제로 생길 수 있는 큰 문제를 미리 막는 거죠. 게다가 누군가가 오페라 하우스의 무대 위로 끌려가는 걸 막아주기도 하니, 멜모니아궁을 도와주는 것이라고도 할 수 있지 않을까요?」<br>이런 순간에 그녀는 아가씨나 보스, 혹은 그럴듯한 칭호가 달린 사람이 아닌 단순한 열혈 시민 나비아로 변한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Navia, presently the one helping people out of trouble, used to be the one getting into it as a child.<br>President Callas, busy as he was, had to rely on Spina di Rosula members to take care of her, which was no mean feat when their charge could disappear in the blink of an eye. After much searching, they would at most find the barest hint of a fancy hat's rim visible on some rooftop... only for them to find naught but the hat itself upon finally climbing up.<br>The hat's owner would at that time already be playing somewhere on Mont Automnequi. Her curiosity was so intense that she could easily enjoy and entertain herself even without any companions. Give her a pond, and she could stare at it the whole day, watching birds flapping about as they bathed in the shallows and otters rising from the bottom to do the backstroke. Just this alone could bring her great joy for quite some time, and she would give gifts in gratitude for those who brought her such happiness — millet for the birds to eat, and shells for the otters to play with.<br>Sometimes, she would also seek out playmates. The children of Fleuve Cendre owned no toys for the most part, so she would play hide-and-seek with them, dragging her silk skirts with her through the pipes. Win or lose, she would always gain a little extra compared to the other kids. She would emerge from her hiding place brandishing a component or two she found in some nook or cranny, a few lost Mora, or a fifty-percent new portable toolbox, and bask in the admiration of her companions.<br>Though she would often run off on her own, most of the adults were exceptionally tolerant of her behavior (her father being the exception). Spina members would help bandage her bruised knees, and the women of the Fleuve Cendre would help mend her torn clothes. Navia would think, Ah, I am loved by so many, and such thoughts would make her happier still.<br>At one point, Navia heard an elderly lady next door say gossipingly thusly with others: \"...That girl only has her father, and he's got no time to accompany her... Poor girl, always having to roam outside by herself...\"<br>Such words made Navia unhappy for a while. She thought herself quite fortunate. Her father loved her lots, and the adults and children around her also liked her. So why would someone regard her as one to be pitied? Perhaps, Navia thought, it was a matter of unclear communication leading to confusion. In which case, that wouldn't do, not at all.<br>From then on, whenever little Navia felt loved, she would loudly declare: \"Thanks for liking me so much. That makes me very happy!\"",
+                "Title": "캐릭터 스토리2",
+                "Content": "지금은 곤경에 처한 사람들을 도와주는 나비아지만, 어렸을 적 그녀는 그야말로 엄청난 말괄량이였다.<br>칼라스 회장은 언제나 바빴기 때문에 가시 장미회 멤버들이 아가씨를 돌봐줘야만 했다. 하지만 정작 보살핌이 필요했던 그 아이는 매번 눈 깜빡하는 사이에 사라져 버렸다. 사방을 뒤져보던 사람들은 처마 바깥으로 살짝 삐져나와 있는 모자 귀퉁이를 발견하고는 허겁지겁 옥상으로 뛰어 올라갔지만, 거기에 있는 건 조그만 모자뿐이었다.<br>아마 그때 모자의 주인은 오똔산 근처 들판에서 놀고 있었을 것이다. 왕성한 호기심을 가지고 있었던 그녀는 같이 놀 친구가 없어도 혼자서 잘 놀았다. 작은 연못으로 데려다주면 어린 나비아는 하루 종일 연못가에서 새들이 몸단장을 하고, 날갯짓을 하는 것을 구경했다. 그러다 해달이 수면 위로 올라와 느긋하게 헤엄이라도 치면 더없이 기뻐 했다. 그리고는 자기를 즐겁게 해준 답례로 새들에게는 곡식 알갱이를, 해달에게는 조개껍데기를 선물로 주었다.<br>가끔은 그녀 역시 같이 놀 친구를 찾기도 했다. 잿빛의 강 아이들은 대부분 장난감이 없었기 때문에 나비아는 실크 치마를 바닥에 끌고 파이프 사이를 지나다니며 아이들과 숨바꼭질을 했다. 놀이의 승패와는 상관없이 그녀는 언제나 다른 아이들보다 많은 것을 주웠다. 구석진 곳에서 찾은 부품 두어 개나 누군가가 떨어뜨린 모라 몇 개, 절반은 새것처럼 보이는 공구상자 등을 들고 나타나면 꼬맹이들은 감탄을 터뜨리고는 했다.<br>항상 말썽을 피우고 다니는 그녀였지만 어른들은 항상 관대함을 보여주었다(아버지는 예외였다). 가시 장미회 멤버들은 멍이 든 그녀의 무릎에 붕대를 감아 주었고, 잿빛의 강 아주머니들은 찢어진 그녀의 옷을 꿰매주었다. 나비아는 생각했다. 아, 나는 이렇게 많은 사람들에게 사랑받고 있구나.<br>언젠가 한 번, 나비아는 옆집 할머니가 누군가에게 이렇게 말하는 것을 듣게 되었다. 「…그 애는 지 아버지밖에 없는데, 정작 그 사람은 애를 돌봐줄 시간이 없으니…. 그러니까 애가 밖으로만 나돌지. 애고, 불쌍해라…」<br>그 말을 들은 나비아는 한동안 슬픔에 잠겼다. 나는 너무나 행복하고, 아버지도 날 사랑해 주시고, 주변 어른들이랑 꼬마애들도 날 좋아해 주는데 내가 왜 불쌍하다는 거지?<br>아, 그래. 내가 표현을 제대로 안 해서 오해하셨나 보다. 그러면 안 되지. 나비아는 생각했다.<br>그래서 그 이후로 꼬마 나비아는 누군가로부터 호의를 받으면 큰 소리로 그 사람에게 말했다. 「절 아껴주셔서 고마워요. 정말 기뻐요!」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Navia's original intention behind combining a gun with an umbrella was quite simple: she just didn't want to carry too much around, as this would affect her ability to conduct other business.<br>It rains often in Fontaine, and the rain gives way to merciless sun, so umbrellas are a must when going outdoors. And it would not do for the Demoiselle of the Spina to go without a gun, for surely none would think it an ornament in her hands.<br>Her sharpshooting skills are born of much practice, with her principle being that any stance will do so long as you hit your shots — even propping your barrel atop a Blubberbeast is fine.<br>Clorinde, trained in the art of Marechaussee Hunter marksmanship, tends to shake her head at this, even as words of affirmation tumble out of her mouth. \"I find your optimism regarding battle is quite admirable.\"<br>Navia takes that as praise. She met Clorinde when she was a (self-proclaimed) big girl of something over ten years, and is thus quite used to the latter's mannerisms. Yes, those are accurate words of praise, indeed!<br>Optimism is indeed a rare psychological quality not to be undervalued. Many are those who intentionally seek to cultivate such a characteristic, yet prove unable to smile amidst life's struggles, while Navia appears to have been born with this ability. To her, there are only two types of trouble in this world: The solvable, and the unsolvable. Immediate action is the panacea to problems that can be eliminated, and as for those problems beyond one's power to change, then change yourself and learn acceptance.<br>Apart from optimism, Navia finds tolerance to be a value that brings real improvement to one's quality of life, and it is a virtue that extends to the Spina. Why, look at all the varied business ventures, and the people of all sorts — indeed, even a Tent Tortoise calls the place home!<br>It is said that this creature was a friend of Callas's named Consigliere, roughly meaning \"Counselor.\" Navia has also taken counsel with it in the past, finding it patient, quiet, and long-lived — just the sort of person you'd confide in. One day, Charlotte happened upon Navia babbling away to Consigliere, and out came her Kamera. The next thing anyone knew, many would come to speak to the Tent Tortoise on the picture's account. Navia herself would seek it out less from then on.<br>\"Others should have a chance to chat with Monsieur Consigliere too,\" she would say with a straight face.",
+                "Title": "캐릭터 스토리3",
+                "Content": "나비아가 처음에 총과 우산을 합친 이유는 실로 단순했다. 그녀는 그저 짐을 최대한 줄이고 싶었을 뿐이었다. 쓸데없이 물건을 많이 들고 다니면 업무 수행에 지장이 가니까.<br>폰타인에는 비가 자주 내리는 데다, 비가 그치고 나면 따가울 정도로 햇살이 내리쬐기 때문에 외출할 때 우산은 필수품이다. 게다가 가시 장미회의 리더가 총 없이 돌아다닌다는 건 말이 안 되었다. 물론 나비아가 총을 장식용으로 들고 다닌다고 생각하는 사람은 아무도 없었다.<br>그녀의 정확한 사격 실력은 오랜 연습의 산실이다. 원칙적으로 그녀는 목표에 맞힐 수만 있다면 총을 지지하는 게 탱탱 물범이라도 상관하지 않는다.<br>그림자 사냥꾼 사격술 훈련을 수료한 클로린드는 그 의견에 고개를 절레절레 젓지만, 평가는 긍정적이다. 「싸움을 바라보는 그 낙관적인 시선만큼은 높이 사줄게」<br>나비아는 그것을 칭찬으로 받아들인다. 열댓 살 먹은 숙녀(자칭)일 때부터 클로린드를 알아 왔기 때문에 나비아는 그녀의 말투에 꽤 익숙했다. 정말 딱 알맞은 칭찬이야! 나비아는 생각했다.<br>낙관주의는 절대 과소평가해서는 안 되는 마음가짐이다. 삶의 고난 속에서도 웃음을 잃지 않는 태도는 대부분의 경우 아무리 노력해도 손에 넣기 힘들지만, 나비아는 날 때부터 그것을 가지고 있었다. 그녀의 눈에 세상의 모든 문제는 두 가지로 나뉘었다. 해결할 수 있는 것과 해결할 수 없는 것. 해결할 수 있는 문제는 행동으로 처리하면 되었고, 어떻게 해도 방법이 없으면 그냥 받아들이면 되는 것이었다.<br>낙관주의 이외에도 나비아는 관용이 삶의 질을 크게 향상시켜주는 미덕이라고 생각한다. 그것은 가시 장미회로부터 이어받은 미덕이다. 보라, 가시 장미회는 사업 범위뿐만 아니라 멤버들의 구성마저도 다채롭지 않은가? 심지어는 어디서 굴러들어 온 건지도 모르는 텐트 거북까지 있으니 말이다!<br>칼라스 씨의 친구인 이 생물의 이름은 콘시글리에레, 그 뜻은 「참모」다. 나비아도 그에게 상담을 받은 적이 있다. 그는 인내심 많고, 입이 무거운 데다, 오래 살기까지 한다. 뭔가를 털어놓기에는 최적의 대상이라 할 수 있었다. 한번은 나비아가 그에게 속내를 말하는 모습을 지나가던 샤를로트가 사진기로 찍었는데, 그 사진을 본 사람들이 「상담」을 하려고 텐트 거북에게 몰려든 적도 있었다. 그 일 이후로 나비아가 거북이를 찾는 일은 많이 줄어들었다.<br>「다른 분들에게도 콘시글리에레 씨와 이야기할 기회를 드려야 하잖아」 나비아는 밝은 얼굴로 말했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "This world was probably full of contradictions from the beginning.<br>Take Navia's father Callas for example. If the Spina di Rosula was more influential, a lot of things could get done more easily, but Callas stubbornly refused to accept the honorary title that the Palais Mermonia sought to grant him after the completion of the aquabus lines.<br>Again, Callas would never intentionally hide what the Spina did from his daughter, and would speak to her of all manner of business techniques, even personally or engaging others to teach her how to use weapons, as well as bringing her to the negotiating table, as if intending to groom her to be his successor. But at the same time, he never spoke of the cause of her mother's death, nor would he ever share his feelings with her. For a time, Navia was even confused as to whether she and her father were close or distant.<br>Later, Navia slowly came up with a theory: That her father may have treated her so to protect her. He let her learn and build up wisdom in the hopes that she would become independent and be able to survive the crushing stresses of life. As for why he would not speak of his own pressures or pain, or even Clementine's death, it was most likely to spare his daughter sorrow or unnecessary guilt. And so he remained silent, never having a heart-to-heart with his own daughter, no matter how much he missed his wife.<br>As for his rejection of the title, this was possibly because he felt that Spina di Rosula would often be working with the common folk and a title like \"Duke Callas\" might create the perception of a difference in status between them, causing the Spina in turn to lose the trust of the people.<br>Still, all of these are just Navia's own conclusions.<br>This is another area where Navia found herself conflicted. She was in all things valiant, and in business straightforward, but she never did seek her father out to confirm her conjectures.<br>—Did you make those choices to protect me, Papa? Did you underestimate my ability to sort out my feelings, even though you trusted me?<br>She never spoke these thoughts aloud to her father. After all, she thought, they had time. Could she not wait until her stubborn old man stopped being so closed off, or until she had found better footing of her own, for them to have that conversation?<br>It was time that would answer her question, and teach her that which her father could not.<br>Some things in life are like that, leaving only time for on-the-spot learning and no time for preparation, just as she would go on to organize her own memos after Melus's departure.<br>Well, everyone makes mistakes at first, right? But don't worry — Navia's a fast learner.",
+                "Title": "캐릭터 스토리4",
+                "Content": "어쩌면 이 세상은 애초부터 모순으로 가득 차 있었을지도 모른다.<br>나비아의 아버지 칼라스를 예로 들어보자. 가시 장미회가 더 큰 영향력을 가지고 있었다면 많은 일이 순조롭게 이루어졌을 것이다. 하지만 칼라스는 수로 완공 이후 멜모니아궁에서 수여하려던 명예 칭호를 완강하게 거절했다.<br>이뿐만이 아니다. 칼라스는 자기 딸에게 가시 장미회가 하는 일을 전혀 숨기지 않았다. 마치 딸을 자기 후계자로 키우려는 듯 사업에 필요한 온갖 기술을 가르쳤고, 자기가 직접 혹은 다른 사람의 손을 빌려 무기 사용법을 전수했다. 심지어는 그녀를 협상 테이블에 데리고 나가기도 했다. 반면에 그는 나비아 어머니의 죽음에 대해서는 철저히 함구했고, 그 일에 대한 어떤 감정도 드러내지 않았다. 한동안 나비아는 자기가 아버지와 사이가 가까운 건지, 아니면 먼 건지 알 수 없어 혼란스러워했다.<br>이후 나비아는 하나의 가설을 세웠다. 아버지는 혹시 날 보호하려고 그러시는 거 아닐까? 하고 말이다. 아버지는 그녀가 먼 미래에 삶에 휩쓸리지 않고 홀 로설 수 있도록 많은 것을 가르쳐 주었다. 하지만 그는 중압감과 슬픔, 클레멘타인의 죽음에 대해서는 어떤 말도 하지 않았다. 그건 아마 딸에게 불필요한 죄책감을 안겨주고 싶지 않았기 때문일 것이다. 그래서 아무리 아내가 그리워도, 딸에게는 그러한 마음을 내비치지 않았다.<br>아버지가 작위를 거절한 것은 가시 장미회가 일반 시민에게 보다 친근하게 다가설 수 있도록 하기 위함이었을지도 모른다. 만약 사람들이 그분을 「칼라스 백작님」이라 불러야 했다면 아버지와 그들 사이에는 벽이 세워졌을 테고, 그것은 가시 장미회가 민중의 신뢰를 잃는 것으로 이어졌을지도 모른다.<br>하지만 이러한 것들은 전부 나비아의 추측일 뿐이었다.<br>여기서 나비아는 모순을 느꼈다. 그녀는 언제나 용감했고, 모든 일을 정직하게 처리했다. 하지만 아버지를 찾아가 자신의 추측이 맞는지 직접 확인하지는 않았다.<br>——아버지, 당신의 선택은 절 보호하기 위해서였나요? 저를 믿어주셨지만, 정작 제 마음은 아직 미숙하다고 생각하신 건가요?<br>그녀는 이런 말을 아버지에게 하지 않았다. 시간은 많이 있다고 생각했으니까. 고집불통인 아버지가 마음의 문을 열 때까지, 내가 더 성숙해질 때까지 기다렸다가 천천히 대화하면 되겠지?<br>시간은 그녀에게 답을 알려줬다. 아버지가 가르쳐주지 않은 것들을 시간이 그녀에게 알려준 것이다.<br>어떤 일은 미리 준비해 둘 수 없고, 직접 부딪히면서 배우는 수밖에 없다. 마르시악이 떠난 이후, 나비아가 스스로 비망록을 정리하는 법을 배운 것처럼.<br>누구나 처음에는 실수를 하지 않는가? 걱정할 필요는 없었다. 나비아는 빨리 배우는 사람이니까",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Masquerade of the Guilty\""
+                    "호감도 Lv.5 달성 후 개방",
+                    "「죄인의 원무곡」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Fontaine is the Nation of Hydro, and thus, from time immemorial, many tales about water have been flowing through it, such as the belief that the rain that falls is the Hydro Dragon Sovereign's tears and that the Great Terrestrial Lake holds the emotions of humanity...<br>The former is regarded as a ditty meant to pacify unruly children, while the latter is regarded by most to be unprovable, but as the matter of the \"prophecy\" progressed, people gradually turned to it for emotional sustenance.<br>As Fontaine's post-disaster reconstruction work steadily progressed, Navia found that more and more people began to stay a while and tarry by the water, especially around Poisson.<br>After her accession as President, Navia was never one for slowing down or taking breaks. But once, when she was walking by the waterfront, she glimpsed her reflection in the surface and was suddenly struck by the desire to stop and stare, just as she had gazed at ponds when she was little.<br>She stooped down and scooped up some water, and watched as it drained away through the gaps between her fingers, till there was but a little left in her palm. Navia felt little from the water cupped in her hand, remembering only the traces of blood washed out by the rain, and the clothes left behind when the waters had retreated.<br>She had always been one to see the bright side of things, and did not wish for her sorrow to spread to her companions, and so she seldom cried. But thus did the unshed tears swollen with the river of the years at last find their outlet.<br>Those tears were blown dry by the wind, and did not fall into the waters, but Navia believed that they would not fade with time.<br>Her tears were utterly insignificant, but a drop in the ocean, but just as all other waters in this world, they would evaporate, condense, and fall as light rain, and with the wetness of each rainy season that came, they would meet again.",
+                "Title": "캐릭터 스토리5",
+                "Content": "물의 나라인 폰타인에는 물과 관련된 이야기가 많이 전해져 내려온다. 가령 하늘에서 내리는 비는 물의 용왕이 흘리는 눈물이라든지, 지상 대호수에는 사람의 마음이 담겨 있다든지 하는 것들이 말이다.<br>전자는 말썽꾸러기들을 달래기 위한 이야기로, 후자는 옳고 그름을 증명할 수 없는 종류의 것으로 받아들여졌다. 하나 「예언」과 관련된 문제가 갈수록 불거지자 사람들은 마음의 안정을 얻기 위해 이러한 이야기에 점차 귀를 기울이기 시작했다.<br>재난 이후, 폰타인 재건 작업이 꾸준히 이어지면서 나비아는 물가 주변, 특히 푸아송 일대에 머무르는 사람들이 늘어나고 있다는 사실을 알게 되었다.<br>가시 장미회 회장으로 취임한 이후 나비아는 단 한시도 쉬지 않았다. 그런데 언젠가 한번은 물가를 걷다가 수면에 비친 자신의 모습을 보고는, 어렸을 때처럼 멍하니 연못을 바라보고 싶다는 충동에 휩싸였다.<br>나비아는 허리를 굽혀 손으로 물을 담아 올리고는, 손가락 틈 사이로 물이 빠져나가는 것을 지켜보았다. 그 모습에서 그녀는 아무것도 느끼지 못했다. 다만 피에 씻겨 내려간 혈흔과, 바닷물이 흘러간 후 그 자리에 남은 옷가지만이 떠올랐을 뿐이다.<br>나비아는 언제나 밝은 면을 바라보는 사람이었던 데다, 주변 동료들에게 슬픔을 전염시키고 싶지 않았기 때문에 그녀가 우는 일은 거의 없었다. 그러나 오랜 세월 동안 쌓여왔던 눈물은 그 순간 흘러 나갈 곳을 찾아내고 말았다.<br>바람에 말라버린 눈물은 바다로 떨어지지 않았다. 하지만 나비아는 생각했다. 그 눈물은 아무리 시간이 지나도 사라지지 않을 거라고.<br>눈물은 고작 한 방울의 물에 불과하지만, 세상의 모든 물과 같이 기화되고, 응결되고, 마침내 비가 되어… 장마철마다 다시 만나게 될 테니까",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Masquerade of the Guilty\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「죄인의 원무곡」 스토리 클리어"
                 ]
             },
             {
-                "Title": "The Right Time",
-                "Content": "When Navia no longer needed to tiptoe to touch the shelf tops, Callas gave her a notebook. The book contained no dates and had no format, and even contained some text without punctuation — and was written by her mother, Clementine.<br>While it was initially a welcome surprise, frustration and gloom took root in her heart as she read on.<br>The short essays began from the time Clementine went with Callas to visit the Fountain of Lucine. It seemed that from the moment they became intent on having a child, her mother would often think about her. In the golden sunflowers, she would see her child's hair, and in the bright lakes, her child's eyes.<br>She wrote down every last one of these hopes and blessings: May our child brim with beautiful virtues, try the many adventures and lovely cuisines the world has to offer, and experience all manner of joy and happiness.<br>This was not the first time Navia had read things her mother had written, but this instance certainly made her the happiest and angriest all at once. Why had her father only chosen to give this to her now!?<br>But her fury was not to last. She soon finished reading all the thin book had to offer, and its ending was one of devastating simplicity.<br>\"Though I have written much about our child, I suppose these are, in the end, just my own wishes.\"<br>For some reason — their connection by blood, perhaps — Navia immediately understood the meaning of those words. Her mother had not wished for these hopes become a burden upon her growing child, and thus, her father had given this book into her keeping only after she had already grown into an adult by following her own path.<br>That day, Navia, did something quite rare, and did not go out, instead spending a long time in her room. Equally rare, also, was her acknowledgment of her father's arbitrary exercise of authority in this case.<br>Perhaps her mother had once intended to give her this notebook herself, once she was grown... when the time was right.",
+                "Title": "적당한 때",
+                "Content": "나비아의 손이 까치발을 하지 않아도 찬장 꼭대기에 닿게 되자 칼라스는 그녀에게 공책 한 권을 줬다. 거기에는 날짜도, 특별한 형식도, 심지어 마침표도 찍혀 있지 않은 글이 적혀 있었다. 그것은 그녀의 어머니 클레멘타인이 쓴 것이었다.<br>처음에는 깜짝 놀랐지만, 아래로 읽어 내려갈수록 나비아의 마음은 점점 괴로워졌다.<br>짤막한 수기는 그녀가 칼라스와 함께 루키나 분수에 방문하는 것으로 시작되었다. 아이를 갖기로 한 순간부터 어머니는 나비아의 모습을 상상했던 것 같았다. 그녀는 황금빛 해바라기에서 아이의 머리카락을, 맑은 호수에서 아이의 눈동자를 떠올렸다.<br>그녀는 본인의 소망과 축복의 말을 하나하나 적어 내려갔다. 우리의 아이가 좋은 품성을 많이 지니게 되기를, 온갖 맛있는 음식을 맛보고, 신나는 모험을 즐길 수 있기를, 세상의 기쁨과 행복을 전부 누리게 되기를….<br>나비아가 처음으로 어머니가 남긴 글을 읽은 것은 아니었지만, 그 공책은 그녀를 지금까지 느껴보지 못했던 행복감과 분노를 동시에 느끼게 만들었다. 도대체 왜 아버지는 이제야 이걸 내게 주신 거야?!<br>그러나 그녀의 분노는 그리 오래가지 않았다. 공책은 너무나 얇았기에 그녀의 시선은 금세 공책의 마지막 장에 닿았고, 어머니의 글은 아주 간결한 한마디로 맺어져 있었다.<br>「우리 아이에 대한 내용을 잔뜩 적기는 했지만, 결국 이건 내 바람일 뿐이겠지」<br>서로 피가 이어져 있기 때문일까? 나비아는 즉시 그 말의 의미를 이해했다. 어머니는 본인의 기대가 아이에게 짐이 되는 것을 원치 않았고, 그래서 아버지는 자신이 다 자라고 나서야 그 공책을 줬던 것이었다.<br>그날 나비아는 이례적으로 밖으로 나가지 않은 채 방 안에서 오랜 시간을 보냈다. 또한 그날은 아주 드물게 그녀가 아버지의 독단적인 행동에 공감한 날이었다.<br>아마 어머니 역시 그녀가 다 자라고 나서, 적당한 때에… 그녀에게 이 공책을 보여줬을 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「이유 없이 내리는 비처럼」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "At a birthday party many years ago, Navia took her favorite tabletop game out.<br>Perhaps it was because this was also her coming of age, but the participants playing that day were especially numerous. Amid this lively atmosphere, everyone — apart from the birthday girl, the star of the show — racked their brains coming up with characters exceedingly ill-suited to themselves.<br>Melus, the steady hand, became the rash and careless commissioner, inviting all present to solve — or suffer under, more like — the ancient curse afflicting his family. Sonny, ever elegant in speech and etiquette, would play a potty-mouthed petty thief, even making the grand sacrifice of shedding his pale outer coat, which usually stuck to him like a second skin. The nervous rookie, Silver, having been dragged into this by dint of passing by, was made a mighty, mysterious mage.<br>The most lethal blow came when Clorinde, who usually took charge of proceedings, decided to \"band together\" with the famed adventurer known as \"Demoiselle\" as a private doctor who missed every shot she fired. Someone had to do the healing, she reasoned — but alas, this left the role of game master open, with Callas unfortunate enough to be the only one left to fill that post. Thus was he forced to put his soft drink aside, and leave the audience stands (the bench) for the crowd of players (the sofa).<br>Navia was most pleased with this start.<br>The game, however, got off to a bumpy beginning, with the strange commissioner bursting his way into Demoiselle's residence during her birthday party, only to misjudge and crash head first into a triple-layered cake, nearly drowning himself in dessert and ending the millennia-spanning family curse by his own hand within the first five minutes.<br>Demoiselle would quickly get the good-hearted doctor to save the man, with the doctor musing if letting him live on was tantamount to helping their enemies as she rolled the dice.<br>The game master's expression did not change as he went faithfully about his duty in a low voice:<br>\"The young man, having braved the rain, was soaked to the bone, and both his hands were set a-trembling.\"<br>\"He did his best to clean the cream off his face and body, though he missed a few spots.\"<br>\"'Thank you, kind souls, thank you, for joining in my battle against this curse most wicked!'\"<br>They were unusually lucky during the middle portion of the game. To solve a problem, one must investigate its source. According to the mage's hypothesis, the commissioner's ancestor must have made a contract with a demon for some reason. \"Ah, if I had only rolled higher, we would already know that reason...\" grumbled the mage. \"Bloody signed a high-interest contract without a care for his descendants, didn't 'e, the blithering idiot?\" The thief blurted out. \"Well then, can we steal the document and destroy it?\" Demoiselle asked offhandedly.<br>The inexperienced game master would regret allowing their actions for all time, for the thief's luck was truly ludicrous.<br>\"...Demoiselle was clever indeed, and the thief just as profoundly skilled.\"<br>\"No one thought that the contract would fall into their hands so easily, and yet the words written upon it were nigh indecipherable...\"<br>The ending, too, was unusually happy. Thanks to the hardworking and kind (and also sufficiently rusty) game master, Demoiselle would finally drag the rest of the party, riddled as they were with status effects, into a confrontation with the ancient demon. The battle was as chaotic as ever, with the mage losing his sanity first, and the doctor not landing a single shot. But just as everyone's hit points were about to bottom out, the adventurer Demoiselle would hazard a venture. Using up a turn to move beside the demon, and tanking a full round of its attacks head-on, she knowingly gave the doctor a desperate order, as everything was going to hell: \"Shoot me instead!\"<br>The doctor's dice were rolled before the game master could say anything. Callas counted the dice in silence, before taking three deep breaths.<br>\"...The bullet pierces the demon’s weak spot, and the giant creature collapses into the abyss.\"<br>\"It returns to the darkness, and into slumber, taking that absurd curse with it.\"<br>\"Rejoice, rejoice, for the adventurer's courage and for her ill-omened ally!\"<br>Perhaps it was to go with the President's flow or out of genuine emotion, but there was indeed much rejoicing. Amidst the din, only Callas, who had begun to sort out the various items used for play, was stunned. He retrieved a golden-yellow jewel from within the dice box.<br>\"Navia... I think this is yours.\"<br>There were many people present, but this Vision did indeed belong to Navia, for it was with a flash of her thought that a great blade of Geo would slice her birthday cake in two... along with the table.<br>Later at night, when the party and her excitement both had settled down, Navia would lie on her bed, unable to remember what she had been thinking when she had obtained the Vision. Had her mind lingered on the final victory, obtained only after much struggle and hardship? Or had she wished that her birthdays henceforth would be spent surrounded by friends, just like this one?<br>If it was the former, that seemed to obliquely indicate that a happy ending must be preceded by many tribulations... so best to go with the latter.<br>Thus were her thoughts as she lay at dreamland's door, still clutching the Vision.",
+                "Title": "신의 눈",
+                "Content": "몇 년 전 생일날, 나비아는 자기가 가장 좋아하는 보드게임을 꺼냈다.<br>그날은 나비아가 성인이 되는 날이어서 그랬는지 게임에 참가한 사람이 유난히 많았다. 활기찬 분위기 속에서 생일의 주인공을 제외한 나머지 참가자들은 자기와 전혀 어울리지 않는 인물을 연기하기 위해 갖은 애를 썼다.<br>점잖은 마르시악은 경솔하고 부주의한 의뢰인이 되어 자기 가문의 오래된 저주를 풀어달라며(혹은 같이 고통받자며) 모두를 모험으로 초대했다. 젠틀하고 맵시 있는 소니는 입이 거친 도둑으로 변신하기 위해 항상 입고 다니는 그 밝은 색 외투를 벗어던지는 큰 희생을 치렀다. 지나가다가 붙잡혀 온 긴장한 신참 실버는 강력한 힘을 지닌 신비로운 마법사로 거듭났다.<br>걸작이었던 것은 평소 마스터 역할을 맡았던 클로린드가 이번에는 「아가씨」라는 코드 네임으로 불리는 유명한 모험가와 「한패가 되기로」 한 것이었다. 그녀는 총을 쏘면 반드시 빗맞힌다는 백발무중의 의사로 등장했다. 누군가는 치료를 맡아야 한다는 것이 클로린드의 이유였다. 때문에 마스터 역할은 공석이 되었고, 그 자리를 채울 수 있는 사람은 칼라스뿐이었다. 그래서 그는 어쩔 수 없이 손에 든 잔을 내려놓고는 관중석(한 켠에 놓여있던 의자)에서 일어나 선수들 사이(소파)로 이동했다.<br>이러한 시작에 나비아는 대단히 만족스러워했다.<br>하지만 게임은 처음부터 삐걱거렸다. 아가씨의 생일 파티 자리에 침입한 낯선 의뢰인이 기가 막힌 판정으로 인해 3단 케이크에 얼굴을 처박아 질식사의 위기에 처해 버린 것이었다. 덕분에 그는 천 년을 내려온 가문의 저주를 5분 만에 자기 손으로 끝낼 뻔했다. 아가씨는 마음씨 좋은 의사에게 그를 도울 것을 지시했다. 그러자 의사는 주사위를 굴리면서 이렇게 중얼거렸다. 이 사람을 계속 살려두면 우리가 불리해질 것 같은데?<br>마스터는 안색 하나 바꾸지 않은 채 낮은 목소리로 자신의 역할을 다했다.<br>「비를 맞으며 온 청년은 온몸이 젖은 채 두 손을 떨고 있었습니다」<br>「그는 정신없이 얼굴과 몸에 묻은 크림을 닦아내었지만, 몇 군데는 그대로 남아 있었습니다」<br>「『사… 사악한 저주와 맞서 싸우기를 선택해 주신 여러분, 정말 감사합니다』」<br>중간 부분에서는 유난히 행운이 따라주었다. 문제를 해결하려면 그 원인을 조사해야 하는 법이므로, 여기서 마술사는 가설을 하나 세웠다. 그것은 바로 의뢰인의 선조가 어떤 이유에서인지 악마와 계약을 맺은 것 같다는 것이었다. 「주사위 눈이 조금만 더 높게 나왔으면 정확한 이유까지 알아낼 수 있었을 텐데…」 마법사가 투덜거렸다. 「그러니까 그 멍청한 선조 놈이 후손은 생각하지도 않고 고리대금 계약을 했다 이거지?」 도둑이 툭 내뱉듯이 말했다. 「그럼 계약서를 훔쳐서 없애버리면 되지 않을까요?」 아가씨가 대뜸 물었다.<br>아직은 서툴렀던 마스터는 그 행동을 허용한 것을 아마 평생 후회하리라. 도둑의 행운은 어처구니가 없을 정도였다.<br>「…『아가씨』의 지략은 뛰어났고, 『괴도』의 솜씨 또한 그러했습니다」<br>「그렇게 쉽게 계약서를 손에 넣을 수 있을 줄은 아무도 예상하지 못했으나, 그 위에 적힌 글은 거의 해독이 불가능했습니다…」<br>게임의 종반부는 뜻밖에도 상당히 부드럽게 흘러갔다. 마스터의 땀나는 노력과 그 선량함(그리고 미숙함) 덕분에 아가씨는 마침내 온갖 상태이상에 시달리고 있는 파티원들을 고대의 악마 앞으로 이끄는 데 성공했다. 전투는 언제나 그랬듯이 혼란스러웠다. 마법사는 아니나 다를까 가장 먼저 정신줄을 놓아버렸고, 의사의 탄환은 역시나 단 한 발도 명중하지 않았다. 모두의 HP가 바닥을 향해 가던 그 순간, 모험가 아가씨가 움직였다. 그녀는 한 번의 행동 기회를 소모해서 악마의 곁으로 이동했다. 그리고는 간신히 정면에서 오는 한 차례의 공격을 버텨낸 다음, 자포자기하는 심정으로 의사를 향해 외쳤다. 「그냥 날 쏴!」<br>마스터가 뭐라 말을 하기도 전에 의사는 주사위를 굴렸다. 주사위 눈을 계산해 본 칼라스는 세 번이나 심호흡을 해야만 했다.<br>「…탄환은 악마의 약점을 정확히 꿰뚫었고, 그 커다란 몸은 심연을 향해 가라앉았습니다」<br>「그는 저주와 함께 암흑 속으로 돌아가 기나긴 잠에 빠져들었습니다」<br>「갈채하라, 찬양하라! 모험가의 용기를, 그리고 그녀의 불운한 동료들을!」<br>회장의 기분을 맞춰주기 위해서였는지는 모르지만, 어쨌든 모두가 환호성을 터뜨렸다. 시끌벅적한 분위기 속에서 홀로 소품을 정리하던 칼라스는 깜짝 놀랐다. 주사위 상자 속에서 황금빛 보석을 발견했기 때문이다. 「나비아… 아무래도 이건 네 것 같구나」<br>그 자리에는 정말 많은 사람이 있었지만, 그 신의 눈은 나비아의 것임이 분명했다. 그녀가 생각을 떠올리자마자 바위 원소로 이루어진 거대한 칼날이 나타나 생일 케이크뿐만 아니라 탁자까지 두 동강을 내버렸기 때문이다.<br>늦은 밤, 생일 파티의 흥분을 가라앉힌 그녀는 침대 위에 누웠다. 하지만 신의 눈을 얻었을 때 자기가 무슨 생각을 했었는지 아무리 되짚어봐도 기억이 나지 않았다. 천신만고 끝에 얻어낸 승리에 대한 생각? 아니면 앞으로도 생일이 올 때마다 가족과 친구들과 함께 있었으면 좋겠다는 생각?<br>전자라면 해피 엔딩을 위해선 반드시 고생을 해야한다는 걸 의미하는 것 같으니까… 그냥 후자인 걸로 하자.<br>이미 꿈속 세계에 반쯤 발을 걸치고 있던 나비아는 그렇게 생각하며 잠이 들었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Nice to meet you! I am Navia, the esteemed president, leader, commander-in-chief, executive director, and Boss of Spina di Rosula. You strike me as somebody special — a person of character. Something tells me that this is the beginning of a long partnership between us... perhaps even as long as all the titles in front of my name.",
+                "Title": "첫 만남…",
+                "Content": "난 명성이 자자한 가시 장미회의 현임 회장, 리더, 통솔자, 책임자, 그리고 보스인 나비아야. 만나서 반가워! 넌 외모도 재능도 출중하고, 기질이 범상치 않은 걸 보니, 우리의 인연이 내 호칭처럼 길 것 같다는 예감이 들어!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Traveling",
-                "Content": "I really wanna go traveling! I don't mind where we go, as long as I have my friends with me, hehe.",
+                "Title": "잡담 · 여행",
+                "Content": "여행 가고 싶다~ 친구들이랑 같이 놀 수만 있다면 어디든 좋아, 헤헤",
                 "Tips": []
             },
             {
-                "Title": "Chat: Speaking From Experience",
-                "Content": "My time with the Spina has taught me that carrying an unreliable weapon is worse than not carrying one at all.",
+                "Title": "잡담 · 경험담",
+                "Content": "몇 년 동안 조직에 몸담은 경험으로 볼 때, 자기한테 맞지 않는 무기를 쓰는 건 무기가 없는 것보다 더 위험한 일이야",
                 "Tips": []
             },
             {
-                "Title": "Chat: Logo",
-                "Content": "I do love Spina di Rosula's logo. It was designed by my mother. Have you noticed how it's shaped like a heart?",
+                "Title": "잡담 · 마크",
+                "Content": "가시 장미회의 마크는 어머니가 디자인하셨어. 봐, 꼭 심장처럼 생겨서 마음에 들어",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Ugh... It's raining again...",
+                "Title": "비가 올 때…",
+                "Content": "아… 또 비네…",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Aaah! Ugh, I should have covered my ears when I saw the flash!",
+                "Title": "번개가 칠 때…",
+                "Content": "으앗! 방금 번개를 봤을 때 얼른 귀 막을걸!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Maybe I should take off my hat, and let the snowflakes fall onto my face... I feel like that would be really refreshing.",
+                "Title": "눈이 올 때…",
+                "Content": "모자를 벗고 얼굴에 떨어지는 눈송이를 느껴볼까? 분명 엄청 시원할 거야",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Quick, look! Up in the sky! Look at that scorching sun, it's like a blast furnace! You know what this means? It means we have to drop everything, right now, and make a run for the ice cream store! We need to get two of the biggest cones they sell, and then it's an all-out race to see who can finish before it melts!",
+                "Title": "햇살이 좋을 때…",
+                "Content": "지금이야! 어서 고개를 들어봐! 불덩이처럼 뜨겁게 타오르는 태양이 보이지? 저게 뭘 의미하는지 알아?<br>지금 당장 가장 큰 사이즈의 아이스크림을 사서 누가 가장 빨리 먹어 치우는지 시합하라는 계시라고!",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "Finally! The rain has stopped!",
+                "Title": "비가 그친 후…",
+                "Content": "다행이다, 비가 그쳤어!",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "*gasp* My hat! No, my skirt! Aah, don't make me choose!",
+                "Title": "강풍이 불 때…",
+                "Content": "모자랑 드레스… 둘 다 포기할 수 없어!",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Sunglasses are great at keeping the sand out of your eyes so you can see your way! Except at night... then you can't see anything at all...",
+                "Title": "사막에 있을 때…",
+                "Content": "선글라스를 쓰면 모래가 눈에 들어가는 걸 막을 수 있어! 날이 어두울 땐 앞이 좀 안 보이긴 하지만…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! Any plans for the day yet? If not, why don't you hang out with me?",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침! 오늘 뭘 할지 생각해 뒀어? 아직 결정 못 했으면 나랑 같이 갈래?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I've heard about this weird new kind of lasagna that's just come out. You wanna try it together? Sounds like it'll taste pretty strange... but I still gotta try it!",
+                "Title": "점심 인사…",
+                "Content": "요즘 새로운 맛의 라자냐가 출시됐다던데, 관심 있어? 맛은 없을 것 같은데, 한번 시도해 보고 싶어!",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "In the headlines tonight, President of Spina di Rosula in \"awesome\" mood after spending another fantastic day with her favorite partner!",
+                "Title": "저녁 인사…",
+                "Content": "저녁 뉴스를 보도합니다. 「오늘도 가시 장미회 회장은 파트너와 함께 완벽한 하루를 보냈습니다」 아주 좋아!",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Come on now, time to empty your mind and get a good night's sleep! I'll see you tomorrow~",
+                "Title": "굿나잇…",
+                "Content": "머리에 든 고민은 전부 비우고 얼른 푹 자! 그럼 내일 보자",
                 "Tips": []
             },
             {
-                "Title": "About Navia: Optimism",
-                "Content": "I always say that blind optimism isn't the answer — if you want a bright future, you have to go out and seize it with your own two hands! So, come over here... Now, take my hands in yours and give them a good shake. There! See, doesn't that feel good?",
+                "Title": "나비아 자신에 대해 · 낙천주의",
+                "Content": "맹목적인 낙천주의는 금물이야. 행복은 스스로 쟁취해야 하거든! 그러니까 여기, 내 두 손을 잡고 좌우로 흔들어 봐. 어때? 기분 좋아졌지?",
                 "Tips": []
             },
             {
-                "Title": "About Navia: Luck",
-                "Content": "People who know about my past might think I've suffered a lot of misfortune, but I don't see it like that at all.<br>I count myself lucky to have received so much love in life.",
+                "Title": "나비아 자신에 대해 · 운",
+                "Content": "내 과거를 아는 사람이라면 내가 운이 나쁘다고 생각할지도 몰라. 근데 난 그렇게 생각 안 해.<br>이렇게 많은 사랑을 받을 수 있는 건 내 삶에 있어서 최대의 행운이니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "About Us: Partners",
-                "Content": "Some people call me \"Boss,\" others \"Demoiselle,\" but none of that does anything for me. My favorite thing to be called is \"partner\" — but only by you, of course. So, just know that my vainer side would be over the moon if you could indulge me a little more often.",
+                "Title": "우리에 대해 · 파트너",
+                "Content": "날 보스라고 부르는 사람도 있고 아가씨라고 부르는 사람도 있는데, 난 딱히 신경 안 써. 그래도 역시 네가 날 「파트너」라고 불러줄 때가 제일 좋더라! 그러니까 내 허영심을 만족시키기 위해서라도 자주 그렇게 불러줘!",
                 "Tips": [
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Us: Keeping Secrets",
-                "Content": "People say that a secret shared is a secret no more, but I like to think that true friends keep each other's secrets. ...What? Veiled threat? No, of course not! Granted, as president of Spina di Rosula, I do have my ways of making people keep their mouths shut, but don't worry — I promise not to use those on you.",
+                "Title": "우리에 대해 · 비밀",
+                "Content": "비밀은 말하는 순간 비밀이 아니랬어. 하지만 친구와 공유할 수 있는 비밀이야말로 정말 소중한 거 아닐까?<br>…뭐야, 협박하는 거 아니거든! 물론 가시 장미회 회장으로서 비밀을 지키게 만드는 방법은 수도 없이 알지만, 그걸 너한테 쓰진 않을 테니 걱정 마",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Here, take a look at my Vision! I love how shiny it is. Doesn't it go great with my dress?<br>Still, it's nothing compared to using the elements without a Vision... And with no training or anything either, right? So cool.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "봐, 이게 내 신의 눈이야! 엄청 반짝거리고 색도 내 옷이랑 잘 어울리지?<br>근데 나보단 네가 훨씬 대단한 것 같아. 신의 눈 없이도 여러 가지 원소를 다룰 수 있잖아. 연습만으로는 안 되는 일이겠지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Dogs",
-                "Content": "My favorite dog breed of all is the chestnut hunting hound. You know how they have the little spots above their eyes? They look just like eyebrows, don't they? That's why they look so innocent and earnest all the time. Please keep this a secret for me, though — I don't wanna hurt the other dogs' feelings!",
+                "Title": "하고 싶은 이야기 · 강아지",
+                "Content": "난 강아지 중에서 밤색 사냥개가 제일 좋아. 눈 위의 무늬가 꼭 눈썹 같지 않아? 그래서 항상 순박하고 성실해 보여.<br>대신 이건 비밀로 해줘. 다른 강아지들한테 얘기하면 안 돼!",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: The Dependable Spina di Rosula",
-                "Content": "If you've spent long enough in the Fleuve Cendre, you might have noticed that there are a lot of other groups in Fontaine besides the Spina di Rosula. Beware of them — they each have their own agenda, and they're not all friendly like us. If you ever find yourself in a tight spot, you can always ask Mr. Tetreaux at the bar for help. Unless you're dealing with someone who isn't in the mood to sit down and have a conversation, in which case... White Glove will sort things out. You can count on him.",
+                "Title": "하고 싶은 이야기 · 든든한 가시 장미회",
+                "Content": "잿빛의 강에서 한동안 지내다 보면, 폰타인에 다른 조직도 꽤 많다는 걸 알게 될 거야. 다들 목적이 달라서 가시 장미회처럼 우호적이진 않으니까 꼭 조심해야 해. 도움이 필요할 땐 바텐더 테토를 찾아가 봐. 상대방이 순순히 대화해 주지 않으면, 우리의 든든한 흰 장갑 씨가 나설 수밖에",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I really love the Pluie Lotus — it's such a beautiful color. Plus, when you see them in full bloom, it's a sure sign that the rainy season is finally over.",
+                "Title": "흥미있는 일…",
+                "Content": "장마 연꽃은 색이 참 예뻐. 하나둘 꽃이 피면 기나긴 장마가 드디어 끝났다는 걸 의미하지",
                 "Tips": []
             },
             {
-                "Title": "About Clorinde",
-                "Content": "She might not say much, or show a lot of emotion, but I can tell that she feels deeply. After my father's death, I... well, it caused quite a rift between us for a long time. But even then, I never did like having her constantly walking on eggshells around me... I much prefer how things are now.",
+                "Title": "클로린드에 대해…",
+                "Content": "전에 아버지 일 때문에, 음… 약간 서먹서먹했었는데, 그때 그 조심스러워하던 태도는 정말 마음에 안 들었어…. 평소에 말수도 적고 표정도 거의 없지만, 그래도 감정 변화는 나름 드러나는 편이거든. 역시 지금 같은 모습이 좋아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "Charlotte's known for her fast-and-furious reporting, but it's her photography skills that really impress me. She once snapped a quick photo of me, a waist-up shot, and the result was absolutely stunning — it was like looking at an oil painting. She seems to have a knack for writing extraordinary news stories and taking the most eye-catching photos. Guess she was born to be a journalist.",
+                "Title": "샤를로트에 대해…",
+                "Content": "난 샤를로트가 취재하러 다닐 때의 열정과 속도보다 그 애의 촬영 기술에 더 놀랐어. 전에 내 상반신 사진을 찍어준 적이 있는데, 조명 효과가 꼭 정성껏 그린 유화 같았다니까. 뻔하지 않은 기사를 쓸 뿐만 아니라 사람들의 시선을 확 잡아끄는 사진도 찍을 줄 알다니, 샤를로트는 꼭 기자가 되려고 태어난 사람 같아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chiori",
-                "Content": "Ah, the fashion designer who brought the coolest Inazuman trends to Fontaine? She's actually been a great help to the Spina behind the scenes. She says my unorthodox ideas always give her a lot of inspiration for her work, and from what I can tell, I think she means it. Still, she drew the line at my request for a ten-meter-tall top hat. *sigh* Missed opportunity, if you ask me... Imagine seeing one of those in front of the shop! It would be a great way to draw in customers.",
+                "Title": "치오리에 대해…",
+                "Content": "폰타인 패션계에 이국적인 느낌을 불어넣어 준 그 패션 디자이너는 사적으로 가시 장미회를 여러 번 도운 적이 있어. 내 기발한 아이디어 덕분에 창작 영감이 많이 떠올랐다고 하더라. 내가 알고 있는 치오리라면, 빈말을 한 건 아닐 거야. 근데 전에 10미터 높이의 모자를 만들어 달라고 했더니 엄청 단호하게 거절한 거 있지? 휴, 가게 앞에 두면 분명 아주 눈에 띄는 홍보 효과를 볼 수 있을 텐데!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "I was lucky enough to catch her in an opera when I was young. Even though it was a charity show, the tickets were nearly impossible to get! She was performing in character then, but I thought she seemed more in her element then than she ever did as an Archon, giving speeches up in the opera box... Looking back, I guess my intuition was right.",
+                "Title": "푸리나에 대해…",
+                "Content": "어릴 때 그분이 자선 공연 형식으로 참여하신 오페라를 관람한 적이 있어. 표를 구하기가 정말 힘들었다구! 그땐 다른 등장인물을 연기하셨지만, 높은 곳에서 연설할 때보다 더 자연스러워 보이셨어…. 지금 생각해 보면 그게 내 착각이 아니었나 봐",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "Ah, how to describe Monsieur Neuvillette... He's... complex, in some ways — but very straightforward in others. I guess a good analogy would be rocky reefs in the sea: Trying to navigate through obstacles you can't see makes for a bumpy ride, but if you can figure out how they work, you start to spot the signs.",
+                "Title": "느비예트에 대해…",
+                "Content": "느비예트 씨는… 복잡하면서도 단순해. 뭐랄까… 바닷속 암초처럼 울퉁불퉁하지만, 그 안의 규칙을 이해하면 아예 예측할 수 없는 것도 아니야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Wriothesley",
-                "Content": "Trying to discuss anything with that guy is an exhausting process. Clorinde says I needn't have any reservations about collaborating with him in the scope of our preexisting agreement, but I still shouldn't trust everything that comes out of his mouth. No wonder my father never tried to get involved with the affairs of the Fortress... I think I'll play it safe and keep things that way.",
+                "Title": "라이오슬리에 대해…",
+                "Content": "그 사람이랑 대화 한번 하려면 정말 힘이 든다니까. 이미 계약을 한 상황이라면 안심하고 협력해도 되지만, 그가 하는 말은 단 한 마디도 믿지 말라고 클로린드가 그랬어. 그래서 아버지가 물 아래 일에는 절대 관여하지 않으셨었나 봐. 혹시 모르니까 지금 상태를 쭉 유지하는 게 좋을 것 같네",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About The Knave",
-                "Content": "She is a formidable but caring leader, and definitely comes across like a master of the house. But she's still a Fatui Harbinger, and that means she must have a more ruthless side. So don't worry — while I'll always appreciate what she did for Poisson, I'm not about to let my guard down around her completely.",
+                "Title": "「아를레키노」에 대해…",
+                "Content": "그분은 카리스마 있으면서도 자애로운 리더야. 한 집의 「가장」 같은 느낌이랄까. 하지만 우인단 집행관 자리에 있는 이상, 분명 무자비한 면도 있겠지.<br>그러니까 걱정 마. 「아를레키노」 씨가 푸아송 마을을 도운 은혜는 기억해도 다른 일에서는 조심할게",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "About Lyney and Lynette",
-                "Content": "I know magicians can often be all bravado and razzmatazz, but I can tell that Lyney is a sincere guy who cares deeply about his friends and family. He's so mature for his age, it catches me off guard sometimes... Oh, and how could I forget — it was so kind of him to try and cheer up the children in Poisson with an impromptu free magic show during the flood! I'll have to invite him and Lynette over for some macarons at my place when I get the chance. I know Lynette's always conjuring teacups out of thin air, so surely at least she's a fan of a proper tea break?",
+                "Title": "리니와 리넷에 대해…",
+                "Content": "마술사가 과장된 말투를 사용한다는 건 알지만, 리니가 친구들을 진심으로 대한다는 건 알겠더라. 가끔 그가 보여주는 책임감은 그의 나이보다 훨씬 성숙한 것 같아….<br>아 참, 전에 리니가 푸아송 마을 아이들에게 무료로 마술을 보여준 적이 있어! 나중에 기회 되면 리니랑 리넷을 초대해서 같이 마카롱 먹자. 리넷은 종종 마술로 찻잔을 만들어서 차를 마시니까, 분명 디저트도 좋아하겠지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "More about Navia: I",
-                "Content": "The Spina's work is basically... well, a little bit of everything, but the focus is always on solving other people's problems. ...That probably makes it sound worse than it is, though. Sure, I'm making other people's problems my own, but I always get a real boost out of being able to help people.",
+                "Title": "나비아에 대해 알기 · 첫 번째",
+                "Content": "가시 장미회의 업무는 아주 잡다하지만, 우리의 가장 중요한 목적은 사람들의 성가신 문제를 해결해 주는 거야. 성가시다는 건 단순히 문제 자체가 그렇다는 거지, 내가 그 일들 때문에 귀찮다는 건 아니야. 오히려 모두를 도울 수 있어서 기분이 상쾌한걸",
                 "Tips": []
             },
             {
-                "Title": "More about Navia: II",
-                "Content": "I've always thought that it's important to appreciate the beauty in the world. The blossoms in the spring, summers by the sea, the smiles on your friends' faces... You shouldn't take those things for granted.",
+                "Title": "나비아에 대해 알기 · 두 번째",
+                "Content": "사람은 역시 낭만을 품고 살아야 해. 봄날의 꽃, 여름날의 바다, 그리고 친구의 웃음! 모두 지나쳐서는 안 되는 풍경이지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More about Navia: III",
-                "Content": "Sometimes, I like to go out into the wild, find a quiet place with no one else around, and do some target practice.<br>It's a great way to destress! Wanna try? I can walk you through it step by step. You'd be my first student, but I feel like I'd be a great teacher. I still remember everything that my father and Nanny Bracari ever taught me!",
+                "Title": "나비아에 대해 알기 · 세 번째",
+                "Content": "가끔은 인적이 드문 야외에서 이런저런 물건을 과녁 삼아 사격 연습을 해.<br>그러면 스트레스가 확 풀리거든! 너도 해볼래? 내가 차근차근 가르쳐 줄게. 누군가를 가르치는 건 처음이지만, 난 분명 좋은 선생님이 될 거야. 아버지와 브라카리 할머니가 가르쳐 주신 것들을 아직 기억하고 있거든!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Navia: IV",
-                "Content": "I won't become the same kind of person as my father was. Some veterans of the Spina think that I'm becoming more and more like him, but I think the trend they're referring to is a superficial one, born out of the simple fact that some problems only have so many solutions. Spina di Rosula has changed a lot since my father's day, and I intend to be the president for the Spina of today.",
+                "Title": "나비아에 대해 알기 · 네 번째",
+                "Content": "난 아버지 같은 사람이 되지 않을 거야. 가시 장미회의 일부 오래된 간부들은 내가 점점 아버지를 닮아간다고 하지만, 난 그게 아주 작은 경향에 불과하다고 봐. 어떤 문제들은 제한된 방법으로만 해결할 수 있으니까. 지금의 가시 장미회가 그때와 다른 것처럼, 회장도 달라지는 게 당연해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "More about Navia: V",
-                "Content": "I also don't think I'm going to turn into my mother, either. People say we have similar personalities, and I can kind of understand her reasons for making the decisions she did back in the day, but even so...<br>Huh, I have a sudden urge to take a trip on the Clementine Line. Could you come with me? I don't have a particular goal in mind, but... maybe we could take a walk around the city afterwards?",
+                "Title": "나비아에 대해 알기 · 다섯 번째",
+                "Content": "난 어머니 같은 사람이 되지도 않을 것 같아. 다들 내 성격이 어머니랑 닮았다고 하고, 그때 당시 어머니가 하신 여러 선택의 이유도 어렴풋이 알 것 같지만…<br>하아, 갑자기 클레멘타인선을 타고 싶어졌어. 지금 바로 같이 가줄 수 있을까? 딱히 특별한 목적 같은 건 없어. 그냥 같이 시내 구경하러 간다고 생각해 줄래?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Braving the Tides Together\""
                 ]
             },
             {
-                "Title": "Navia's Hobbies",
-                "Content": "I've loved baking ever since I was a child. Don't you think it's magical? You throw a bunch of random ingredients together in the right amounts, put the mixture in the oven, and then just watch as it slowly balloons up and transforms into a delicious treat...<br>Hey, do you wanna make gingerbread together sometime? We can make it into a fun little competition — see who can build the biggest, most beautiful gingerbread house!",
+                "Title": "나비아의 취미…",
+                "Content": "난 어릴 때부터 베이킹을 좋아했어. 흩어져 있는 재료들을 비율에 따라 섞은 다음, 오븐에 넣어 굽는 과정에서 조금씩 부풀어 오르면, 모양이 잡힌 향긋한 디저트가 된다는 게 신기하지 않아?<br>참, 나중에 기회 되면 같이 생강 쿠키 구울래? 누가 더 높고 예쁜 쿠키 집을 만드는지 대결하는 거야!",
                 "Tips": []
             },
             {
-                "Title": "Navia's Troubles",
-                "Content": "Ugh, cleaning up after baking a cake is a nightmare. The flour just gets everywhere, and the leftover egg whites and cream go all sticky and gross... I'll, um... I'll just go find a helper!",
+                "Title": "나비아의 고민…",
+                "Content": "흐아, 케이크를 굽고 나서 흩어진 밀가루는 치우기가 정말 번거로운 것 같아. 그리고 베이킹 용기에 붙은 달걀흰자와 크림도…. 으으, 도와줄 사람을 불러올게!",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I like trying new things, for the surprise factor. But before you question my sense of taste, let me clarify that just because I can appreciate the novelty in a dish doesn't mean I'm claiming it tastes amazing.",
+                "Title": "좋아하는 음식…",
+                "Content": "난 뻔하지 않은 참신한 음식이 좋아. 그렇다고 내 미각을 의심하진 마. 난 그냥 음식에 담긴 기발함을 높이 사는 것뿐이거든. 물론 창의적인 요리가 대부분 맛이 없다는 사실은 바뀌지 않지만",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I never enjoy leftovers that have been left too long. It just feels like sacrilege to neglect the poor food when it's fresh, then eat after it's gone stale...",
+                "Title": "싫어하는 음식…",
+                "Content": "오랫동안 보관한 음식은 별로야. 신선한 식자재의 일생을 낭비해 버린 것 같은 느낌이 든달까…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This is some incredible cooking! Next time we head out together, looks like I should carry the ingredients and cookware, and let you be the chef.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "놀라운 요리 실력이야! 너랑 외출하게 되면 식자재와 조리도구는 내가 챙길게",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Not bad! Next time, you cook the food and I'll plate it. Then, it'll look as good as it tastes.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "맛 좋은데? 내 데코레이션 스킬까지 더하면 더 완벽할 것 같아",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Don't feel discouraged! The world needs people who aren't afraid to innovate.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "낙담하지 마. 세상엔 이런 참신한 요리도 필요한 법이니까",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Do you believe that wishes can come true? You know, like when you toss a coin into a fountain for good luck? As long as you throw enough coins in, one of your wishes is sure to come true, right?<br>Well anyway, today's your birthday, so I'm not leaving anything to chance — I've got a whole bag of Mora here dedicated to making your birthday wish come true. Whatever you want, I'll do everything in my power to make it happen!",
+                "Title": "생일…",
+                "Content": "넌 소원을 빌면 이뤄질 거라고 믿어? 샘물에 모라를 던지고, 행운이 찾아오길 기다리는 그런 거 말이야. 모라를 많이 던진다면 그중 하나는 이루어지지 않을까?<br>그런 불확실한 일에 희망을 걸기보단, 오늘은 모라 한 주머니로 너의 소원을 들어줄게. 이 나비아가 할 수 있는 일이라면 뭐든지 말이야!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "This feeling, it's like... Like a lemon cheesecake!",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "이 느낌은… 꼭 레몬 치즈케이크 같아!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "As the cream melts on the tip of my tongue, all my stress fades away.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "크림이 혀끝에서 녹으면 스트레스도 같이 녹아버리지",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Do you know that chocolate candy that's made in the shape of a bullet? It's so sweet, it's like an instant shot of energy to your whole body. Well, that's what this feels like!",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "그거 알아? 총알 모양의 초콜릿 사탕이 있는데, 아주 달아서 먹는 순간 온몸에 힘이 넘쳐. 꼭 지금 내 기분처럼!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "All I need now is a nice pot of soothing tea with a little milk, and our tea party can finally commence... But seriously, one tea party wouldn't begin to repay you after everything you've done for me. So if there's ever something you need in Fontaine, know that Spina di Rosula will always be happy to help you.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "마지막으로 속이 편안해지는 밀크티를 준비한 다음 우리만의 티타임을 시작하는 거야. 넌 나에게 아주 많은 도움을 줬으니까, 고작 디저트 따위로 퉁칠 순 없지. 앞으로 폰타인에서 도움이 필요할 땐 언제든 가시 장미회를 찾아와!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Watch out~!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "조심해!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Comin' at ya!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "정면 기습이다!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Hey there!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "거기 안녕!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Feelin' lucky?",
+                "Title": "원소전투 스킬 · 네 번째",
+                "Content": "피할 수 있겠어?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "This one's got your name on it!",
+                "Title": "원소전투 스킬 · 다섯 번째",
+                "Content": "몇 발 남았게?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "...Umbrella warfare, I guess?",
+                "Title": "원소전투 스킬 · 여섯 번째",
+                "Content": "이건… 우산탄?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Fire!!! ...Well, with rocks.",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "발포! 바위 원소긴 하지만",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "A proper sendoff! From the Spina, with love.",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "장미 축포! 가시 장미회 특별 제작 버전이야",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Attack! Mm-hmm, that's the way.",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "계속 공격해! 응~ 바로 그거야",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Whoa! What a stroke of good luck!",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "우와~ 행운이 끊이질 않네!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Quick! Let's pack it up!",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "얼, 얼른 챙겨!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I'm loving this treasure hunt~!",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "보물찾기 대성공!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Just... a little longer!",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "좀 더… 버텨보자!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "...I must do my duty!",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "…내 책임을 다해야 해!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "C'mon, Navia, focus!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "집중, 집중!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Leave it to the president!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "이 회장님한테 맡겨둬!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Reinforcements are here!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "지원군 등장!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Guess I'm... going home...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "집에 가는 셈… 치지 뭐…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Sorry, partner...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "내… 잘못…인가…?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "No... not me, too...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "결국, 나까지…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "What's your problem?",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "뭐야?",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Where'd that come from!?",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "어디서 튀어나온 거야?!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Ow... I'm fine!",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "칫… 별거 아냐!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Count me in.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "당장 출발하자",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "The Spina's on the case!",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "가시 장미회가 나설 시간이군!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "I'll take the lead today!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "오늘은 나만 따라와!",
                 "Tips": []
             }
         ]
@@ -490,8 +490,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Yellow Velvet Salon",
-                "Desc": "Navia's outfit. An elegant dress that cleaves perfectly to the image of a Fontainian lady, lending this adventurous, far-from-traditional young woman a fresh look indeed.",
+                "Name": "옐로우 벨벳 살롱",
+                "Desc": "나비아의 코스튬. 폰타인 숙녀 이미지에 가장 잘 어울리는 우아한 드레스이지만 전통과는 거리가 먼, 모험을 좋아하고 큰 소리로 웃는 숙녀에 의해 새로운 느낌을 자아낸다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -499,9 +499,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108620,
             "JD": 108618,
-            "Name": "<b></b>",
-            "Eff": "Decreases all party members' climbing and sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Navia's specialty. \"Come on, pick the one you like!\" Along with the familiar cries of joy, you see before your eyes the aesthetically pleasing double-layered dessert stand and the neat rows of macarons with different expressions painted onto them. One thought suddenly fascinates you... What expression would Navia make if you were to give in to greed and steal all of them for yourself?",
+            "Name": "<b>「마음에 드는 걸 골라 봐!」</b>",
+            "Eff": "파티 내 모든 캐릭터의 등반/대시 시 소모하는 스태미나가 25% 감소한다. 지속 시간: 1500초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "나비아의 특제 요리. 「빨리 와서 마음에 드는 걸 골라 봐!」 귀에 익은 들뜬 목소리를 따라가자, 당신의 눈에 들어온 것은 화려하고 아름다운 2단 디저트 플레이트와 가지런히 놓인 마카롱이었다. 그 위에 그려진 각양각색의 표정도 아기자기하다…. 혹시 이걸 전부 가져가 버린다면 나비아는 과연 어떤 표정을 지을까?",
             "Recipe": {
                 "100062": 3,
                 "110006": 2,
@@ -510,8 +510,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Roses shall bloom, and thus does Ms. Navia's umbrella flower. Yet beware, for roses have thorns, and Navia's booming brolly packs a powerful punch.",
+            "Name": "<b>나비아·가시 장미</b>",
+            "Desc": "명함 스킨.<br>가시 장미가 피어나고 나비아의 우산이 펼쳐진다. 하지만 장미의 가시는 날카롭고, 나비아의 우산에선 강력한 우산탄이 발사될 수 있으니 조심하길",
             "Pic": "UI_NameCardPic_Navia_P"
         }
     }

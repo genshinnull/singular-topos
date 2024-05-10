@@ -806,14 +806,14 @@ var _AvatarSkillPConfig_ = {
             "3": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Royal Reed Archery",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Electro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an arrow carrying the power of lightning that deals <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Charge Level 2: Fires off a <color style='color:#FFD780;'>Shadowpiercing Shot</color> which can pierce enemies, dealing <color style='color:#FFACFF;'>Electro DMG</color> to enemies along its path. After the Shadowpiercing Shot is fully charged, Sethos cannot move around.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 왕가의 갈대 궁술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 3번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>더 강력하고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 뇌정의 힘이 화살촉에 계속 모이고 공격과 동시에 발사된다. 차지 시간에 따라 다른 효과가 발동된다:<br> · 1단 차지: 번개 원소가 부착된 화살을 발사해 <color style='color:#99FF88;'>번개 원소 피해</color>를 준다.<br> · 2단 차지: 적을 관통하는 <color style='color:#FFD780;'>그림자 관통 화살</color>을 발사해 경로상의 적에게 <color style='color:#99FF88;'>번개 원소 피해</color>를 준다. 그림자 관통 화살 차지 완료 후 세토스는 움직일 수 없다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "52.614%",
                                     "56.897%",
@@ -833,7 +833,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "23.796%+26.608%",
                                     "25.733%+28.774%",
@@ -853,7 +853,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "73.987%",
                                     "80.0%",
@@ -873,7 +873,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "조준 사격",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -893,7 +893,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot Charge Level 1",
+                                "Desc": "1단 차지 조준 사격",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -913,27 +913,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shadowpiercing Shot DMG",
+                                "Desc": "그림자 관통 화살 피해",
                                 "ParamLevelList": [
-                                    "140.0% ATK+134.56% Elemental Mastery",
-                                    "150.5% ATK+144.652% Elemental Mastery",
-                                    "161.0% ATK+154.744% Elemental Mastery",
-                                    "175.0% ATK+168.2% Elemental Mastery",
-                                    "185.5% ATK+178.292% Elemental Mastery",
-                                    "196.0% ATK+188.384% Elemental Mastery",
-                                    "210.0% ATK+201.84% Elemental Mastery",
-                                    "224.0% ATK+215.296% Elemental Mastery",
-                                    "238.0% ATK+228.752% Elemental Mastery",
-                                    "252.0% ATK+242.208% Elemental Mastery",
-                                    "266.0% ATK+255.664% Elemental Mastery",
-                                    "280.0% ATK+269.12% Elemental Mastery",
-                                    "297.5% ATK+285.94% Elemental Mastery",
-                                    "315.0% ATK+302.76% Elemental Mastery",
-                                    "332.5% ATK+319.58% Elemental Mastery"
+                                    "공격력의 140.0%+원소 마스터리의 134.56%",
+                                    "공격력의 150.5%+원소 마스터리의 144.652%",
+                                    "공격력의 161.0%+원소 마스터리의 154.744%",
+                                    "공격력의 175.0%+원소 마스터리의 168.2%",
+                                    "공격력의 185.5%+원소 마스터리의 178.292%",
+                                    "공격력의 196.0%+원소 마스터리의 188.384%",
+                                    "공격력의 210.0%+원소 마스터리의 201.84%",
+                                    "공격력의 224.0%+원소 마스터리의 215.296%",
+                                    "공격력의 238.0%+원소 마스터리의 228.752%",
+                                    "공격력의 252.0%+원소 마스터리의 242.208%",
+                                    "공격력의 266.0%+원소 마스터리의 255.664%",
+                                    "공격력의 280.0%+원소 마스터리의 269.12%",
+                                    "공격력의 297.5%+원소 마스터리의 285.94%",
+                                    "공격력의 315.0%+원소 마스터리의 302.76%",
+                                    "공격력의 332.5%+원소 마스터리의 319.58%"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -953,7 +953,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -975,14 +975,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ancient Rite: The Thundering Sands",
-                        "Desc": "Gathers the might of thunder, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> and quickly retreating. If this attack triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or Electro Swirl reactions, Sethos recovers a certain amount of Elemental Energy.<br><br><i>\"The God indwelt Priest, the Magi who turned pits to springs, the singers of the sea of sand still spread their stories... But I know those are not legends, for they are our ancestors.\"</i>",
+                        "Name": "고대 의식 · 울리는 천둥과 모래",
+                        "Desc": "우레를 모아 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 주고 빠르게 후퇴한다. 만약 이번 공격이 적에게 감전, 초전도, 과부하, 활성, 촉진, 만개, 또는 번개 원소 확산 반응을 발동시키면, 세토스는 일정 원소 에너지를 회복한다. <br><br><i>「신령이 빙의한 제사장, 샘을 뚫는 술사, 모래바다의 가수 사이에서는 그들의 이야기가 전해지고 있어…. 하지만 그 이야기는 단순한 전설이 아니야, 그들이 바로 내 선배거든」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Sethos_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "115.6%",
                                     "124.27%",
@@ -1002,116 +1002,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Energy Regeneration",
+                                "Desc": "원소 에너지 회복",
                                 "ParamLevelList": [
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0"
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt",
+                                    "12.0pt"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Secret Rite: Twilight Shadowpiercer",
-                        "Desc": "Perform a secret rite, entering the \"Twilight Meditation\" state, during which Sethos's Normal Attacks will be converted into enemy-piercing <color style='color:#FFD780;'>Dusk Bolts</color>: Deal <color style='color:#FFACFF;'>Electro DMG</color> to opponents in its path, with DMG increased based on Sethos's Elemental Mastery.<br>DMG dealt by Dusk Bolts is considered Charged Attack DMG.<br>This effect will be canceled when Sethos leaves the field.<br><br><i>The archives of the Temple of Silence preserve many tomes left behind by Akhtamun, from the era of King Deshret. Many secret rituals of great power are recorded within, but even among the Temple of Silence, very few could master them.</i>",
+                        "Name": "비밀 의식 · 그림자를 꿰뚫는 황혼",
+                        "Desc": "비밀스러운 의식을 발동해 「황혼 명상」 상태에 진입한다. 해당 기간 동안 세토스의 일반 공격이 적을 관통하는 <color style='color:#FFD780;'>황혼 화살</color> 발사로 전환된다: 경로상의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고 세토스의 원소 마스터리에 기반해 주는 피해가 증가한다.<br>황혼 화살이 주는 피해는 강공격 피해로 간주한다.<br>효과는 세토스 퇴장 시 사라진다.<br><br><i>침묵의 신전 장서실에는 적왕 시대의 아흐타몬이 남긴 책들이 많이 보관되어 있다. 거기에는 수많은 강력하고 비밀스러운 의식이 기록되어 있는데, 침묵의 신전에서도 그 힘을 다룰 수 있는 자는 극소수다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sethos_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Dusk Bolt DMG Increase",
+                                "Desc": "황혼 화살 피해 증가",
                                 "ParamLevelList": [
-                                    "196.16% Elemental Mastery",
-                                    "210.872% Elemental Mastery",
-                                    "225.584% Elemental Mastery",
-                                    "245.2% Elemental Mastery",
-                                    "259.912% Elemental Mastery",
-                                    "274.624% Elemental Mastery",
-                                    "294.24% Elemental Mastery",
-                                    "313.856% Elemental Mastery",
-                                    "333.472% Elemental Mastery",
-                                    "353.088% Elemental Mastery",
-                                    "372.704% Elemental Mastery",
-                                    "392.32% Elemental Mastery",
-                                    "416.84% Elemental Mastery",
-                                    "441.36% Elemental Mastery",
-                                    "465.88% Elemental Mastery"
+                                    "원소 마스터리의 196.16%",
+                                    "원소 마스터리의 210.872%",
+                                    "원소 마스터리의 225.584%",
+                                    "원소 마스터리의 245.2%",
+                                    "원소 마스터리의 259.912%",
+                                    "원소 마스터리의 274.624%",
+                                    "원소 마스터리의 294.24%",
+                                    "원소 마스터리의 313.856%",
+                                    "원소 마스터리의 333.472%",
+                                    "원소 마스터리의 353.088%",
+                                    "원소 마스터리의 372.704%",
+                                    "원소 마스터리의 392.32%",
+                                    "원소 마스터리의 416.84%",
+                                    "원소 마스터리의 441.36%",
+                                    "원소 마스터리의 465.88%"
                                 ]
                             },
                             {
-                                "Desc": "Twilight Meditation Duration",
+                                "Desc": "황혼 명상 지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -1135,56 +1135,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Black Kite's Enigma",
-                        "Desc": "When Aiming, the charging time is decreased by 0.285s based on each point of Sethos's current Elemental Energy. Charging time can be reduced to a minimum of 0.3s through this method and a maximum of 20 Energy can be tallied. If a <color style='color:#FFD780;'>Shadowpiercing Shot</color> is fired, consume the tallied amount of Elemental Energy; if it is a Charge Level 1 shot, then consume 50% of the tallied amount of Elemental Energy.",
+                        "Name": "솔개의 수수께끼",
+                        "Desc": "조준 사격 시, 세토스의 현재 원소 에너지 1pt당 차지 시간이 0.285초 감소한다. 해당 방식으로 차지 시간이 최대 0.3초까지 감소하고 원소 에너지 20pt가 계산된다. 발동 시 <color style='color:#FFD780;'>그림자 관통 화살</color>을 발사하면 계산된 원소 에너지가 소모되고, 1단 차지 화살을 발사하면 계산된 원소 에너지의 50%를 소모한다",
                         "Icon": "UI_Talent_S_Sethos_05"
                     },
                     {
-                        "Name": "The Sand King's Boon",
-                        "Desc": "Sethos gains the \"Scorching Sandshade\" effect, increasing the DMG dealt by <color style='color:#FFD780;'>Shadowpiercing Shots</color> by 600% of Sethos's Elemental Mastery.<br>The Scorching Sandshade effect will be canceled when any of the following conditions are met:<br> ·  5s after a Shadowpiercing Shot first hits an opponent.<br> ·  After 4 Shadowpiercing Shots strike opponents.<br><br> When a Shadowpiercing Shot affected by Scorching Sandshade first hits an opponent, Sethos will regain Scorching Sandshade after 15s.",
+                        "Name": "모래왕의 선물",
+                        "Desc": "세토스가 「모래 그림자」 효과를 획득해 <color style='color:#FFD780;'>그림자 관통 화살</color>이 주는 피해가 증가한다. 증가량은 세토스 원소 마스터리의 600%에 해당한다.<br>모래 그림자 기간 동안 아래 임의의 조건 충족 시 효과는 사라진다:<br> · 그림자 관통 화살이 처음으로 적에게 명중한 뒤 5초 후.<br> · 4발의 그림자 관통 화살이 적에게 명중 후.<br><br>모래 그림자 효과를 받는 그림자 관통 화살이 적에게 처음으로 명중한 뒤 15초 후, 다시 모래 그림자 효과를 획득한다",
                         "Icon": "UI_Talent_S_Sethos_06"
                     },
                     {
-                        "Name": "Thoth's Revelation",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Sumeru</color> on the mini-map.",
+                        "Name": "떠오른 토트의 달",
+                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>수메르 지역 특산물</color> 위치가 나타난다",
                         "Icon": "UI_Talent_S_Tighnari_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Sealed Shrine's Spiritsong",
-                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Shadowpiercing Shot</color> is increased by 15%.",
+                        "Name": "봉인된 감실의 진혼가",
+                        "Desc": "<color style='color:#FFD780;'>그림자 관통 화살</color>의 치명타 확률이 15% 증가한다",
                         "Icon": "UI_Talent_S_Sethos_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Papyrus Scripture of Silent Secrets",
-                        "Desc": "When Sethos uses <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> or meets any of the following conditions, he gains a 15% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 10s:<br> ·  Consuming Elemental Energy through the Passive Talent \"Black Kite's Enigma.\" You must first unlock \"Black Kite's Enigma.\"<br> ·  Regaining Elemental Energy via <color style='color:#FFD780;'>Ancient Rite: The Thundering Sands</color>.<br>When triggered multiple times, this <color style='color:#FFACFF;'>Electro DMG Bonus</color> effect can stack twice. Each stack duration is counted independently.",
+                        "Name": "침묵의 파피루스 경전",
+                        "Desc": "세토스가 <color style='color:#FFD780;'>비밀 의식 · 그림자를 꿰뚫는 황혼</color> 발동 또는 다음 임의의 조건 충족 시, <color style='color:#FFACFF;'>번개 원소 피해 보너스</color>가 15% 증가한다, 지속 시간: 10초.<br> · 고유 특성 「솔개의 수수께끼」 효과로 원소 에너지 소모. 해당 효과는 고유 특성 「솔개의 수수께끼」를 해금해야 한다.<br> · <color style='color:#FFD780;'>고대 의식 · 울리는 천둥과 모래</color>로 원소 에너지 회복.<br>해당 <color style='color:#FFACFF;'>번개 원소 피해 보너스</color> 증가 효과는 중복 발동 시 최대 2스택 중첩되며, 지속 시간을 독립적으로 계산한다",
                         "Icon": "UI_Talent_S_Sethos_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ode to the Moonrise Sage",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Royal Reed Archery</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "달맞이 현자 찬송가",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격 · 왕가의 갈대 궁술</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Sethos_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Beneficent Plumage",
-                        "Desc": "When <color style='color:#FFD780;'>Shadowpiercing Shot</color> or <color style='color:#FFD780;'>Dusk Bolt</color> strike 2 or more opponents, all nearby party members gain 80 Elemental Mastery for 10s.",
+                        "Name": "자비로운 타조 깃털",
+                        "Desc": "<color style='color:#FFD780;'>그림자 관통 화살</color> 또는 <color style='color:#FFD780;'>황혼 화살</color>이 2기 이상의 적에게 명중 시, 주변에 있는 파티 내 모든 캐릭터의 원소 마스터리가 80pt 증가한다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Sethos_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Record of the Desolate God's Burning Sands",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "황량한 신과 모래의 기록",
+                        "Desc": "<color style='color:#FFD780;'>비밀 의식 · 그림자를 꿰뚫는 황혼</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Sethos_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Pylon of the Sojourning Sun Temple",
-                        "Desc": "After <color style='color:#FFD780;'>Shadowpiercing Shot</color> strikes an opponent, the Elemental Energy consumed by the Passive Talent \"Black Kite's Enigma\" will be returned. This effect can be triggered up to once every 15s. You must first unlock the Passive Talent \"Black Kite's Enigma.\"",
+                        "Name": "순환하는 태양의 파일론",
+                        "Desc": "<color style='color:#FFD780;'>그림자 관통 화살</color>이 적에게 명중 후, 고유 특성 「솔개의 수수께끼」로 소모한 원소 에너지를 반환한다. 해당 효과는 15초마다 최대 1회 발동한다. 고유 특성 「솔개의 수수께끼」를 해금해야 한다",
                         "Icon": "UI_Talent_S_Sethos_04"
                     }
                 ]

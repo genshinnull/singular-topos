@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "При переключении на персонажа в течение 10 сек. играет случайная музыкальная тема. Может возникнуть раз в 30 сек. Речитатив: увеличивает силу атаки на <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> ; Ария: увеличивает элементальный урон на <color style='color:#99FFFFFF'>48%</color> / <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>72%</color> / <color style='color:#99FFFFFF'>84%</color> / <color style='color:#99FFFFFF'>96%</color> ; Интерлюдия: увеличивает мастерство стихий на <color style='color:#99FFFFFF'>240</color> / <color style='color:#99FFFFFF'>300</color> / <color style='color:#99FFFFFF'>360</color> / <color style='color:#99FFFFFF'>420</color> / <color style='color:#99FFFFFF'>480</color> ."
                 ]
             }
         }

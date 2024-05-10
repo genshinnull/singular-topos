@@ -15,7 +15,7 @@ var _WeaponAffixPConfig_ = {
             },
             "3": {
                 "Affix": [
-                    " "
+                    "元素エネルギーが減少した後、装備者の元素熟知+ <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>50</color> / <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>70</color> / <color style='color:#99FFFFFF'>80</color> 。継続時間18秒、最大2層まで重ね掛け可能。"
                 ]
             }
         }

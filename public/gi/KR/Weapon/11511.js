@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "HP가 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  증가한다. 원소전투 스킬이 적을 명중하면 20초 동안 지속되는 「웅장한 시편」 효과를 획득한다: 장착한 캐릭터 HP 최대치의 <color style='color:#99FFFFFF'>0.12%</color> / <color style='color:#99FFFFFF'>0.15%</color> / <color style='color:#99FFFFFF'>0.18%</color> / <color style='color:#99FFFFFF'>0.21%</color> / <color style='color:#99FFFFFF'>0.24%</color> 만큼 원소 마스터리를 획득한다. 해당 효과는 0.3초마다 최대 1회 발동할 수 있다. 최대 중첩수: 3스택. 해당 효과가 3스택 중첩 또는 3스택 중첩 지속 시간이 갱신되면 장착한 캐릭터 HP 최대치의 <color style='color:#99FFFFFF'>0.2%</color> / <color style='color:#99FFFFFF'>0.25%</color> / <color style='color:#99FFFFFF'>0.3%</color> / <color style='color:#99FFFFFF'>0.35%</color> / <color style='color:#99FFFFFF'>0.4%</color> 만큼 근처 파티 내 모든 캐릭터의 원소 마스터리가 증가한다. 지속 시간: 20초"
                 ]
             }
         }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Spear of the Church",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 성당 창술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하며 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "52.46%",
                                     "56.73%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "51.6%",
                                     "55.8%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
-                                    "31.82%×2",
-                                    "34.41%×2",
-                                    "37.0%×2",
-                                    "40.7%×2",
-                                    "43.29%×2",
-                                    "46.25%×2",
-                                    "50.32%×2",
-                                    "54.39%×2",
-                                    "58.46%×2",
-                                    "62.9%×2",
-                                    "67.34%×2",
-                                    "71.78%×2",
-                                    "76.22%×2",
-                                    "80.66%×2",
-                                    "85.1%×2"
+                                    "31.82%*2",
+                                    "34.41%*2",
+                                    "37.0%*2",
+                                    "40.7%*2",
+                                    "43.29%*2",
+                                    "46.25%*2",
+                                    "50.32%*2",
+                                    "54.39%*2",
+                                    "58.46%*2",
+                                    "62.9%*2",
+                                    "67.34%*2",
+                                    "71.78%*2",
+                                    "76.22%*2",
+                                    "80.66%*2",
+                                    "85.1%*2"
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "69.66%",
                                     "75.33%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "41.624%+43.0%",
                                     "45.012%+46.5%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "136.74%",
                                     "147.87%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ravaging Confession",
-                        "Desc": "Rosaria swiftly shifts her position to appear behind her opponent, then stabs and slashes them with her polearm, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>This ability cannot be used to travel behind opponents of a larger build.<br><br><i>Those who confess to Sister Rosaria will be granted no absolution. All sinners shall be met with the piercing cold of punishment proportionate to the weight of their sins.</i>",
+                        "Name": "죄를 삼키는 고해",
+                        "Desc": "로자리아가 빠르게 타깃의 뒤편으로 이동한 후 창으로 찌르고 휘둘러 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br>몸집이 비교적 큰 적 뒤로는 이동할 수 없다.<br><br><i>로자리아 수녀에게 하는 고해성사로는 죄를 용서받을 수 없다. 오히려 죄가 무거울수록, 뼈에 사무치는 처벌이 내려질 것이다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Rosaria_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "58.4%+136.0%",
                                     "62.78%+146.2%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Rites of Termination",
-                        "Desc": "Rosaria's unique take on this prayer ritual: First, she swings her weapon to slash surrounding opponents; then, she summons a frigid Ice Lance that strikes the ground. Both actions deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br>While active, the Ice Lance periodically releases a blast of cold air, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to surrounding opponents.<br><br><i>Judgment is such a tedious ordeal — much easier to skip that phase and get straight to the last rites. Rosaria was never very devoted to the Anemo God anyway, which makes performing them all too easy.</i>",
+                        "Name": "죽음의 성례",
+                        "Desc": "로자리아만의 기도 의식. 무기를 휘둘러 주변의 적을 공격한 후, 혹한이 응집된 얼음 창으로 지면을 내리찍어 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br>얼음 창은 존재하는 동안 간헐적으로 한기를 방출하여 주변의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>심판은 매우 번거롭기에 심판 과정을 건너뛰고 바로 종부성사를 거행한다. 원래부터 바람의 신을 믿지 않는 로자리아에게 이 일은 아주 간단하다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Rosaria_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "104.0%+152.0%",
                                     "111.8%+163.4%",
@@ -280,7 +280,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Ice Lance DoT",
+                                "Desc": "얼음 창 지속 피해",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -300,47 +300,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Regina Probationum",
-                        "Desc": "When Rosaria strikes an opponent from behind using <color style='color:#FFD780;'>Ravaging Confession</color>, Rosaria's CRIT Rate increases by 12% for 5s.",
+                        "Name": "참회의 경청자",
+                        "Desc": "<color style='color:#FFD780;'>죄를 삼키는 고해</color>로 타깃의 뒤에서 공격할 시, 로자리아의 치명타 확률이 12% 증가한다. 지속 시간: 5초",
                         "Icon": "UI_Talent_S_Rosaria_05"
                     },
                     {
-                        "Name": "Shadow Samaritan",
-                        "Desc": "Casting <color style='color:#FFD780;'>Rites of Termination</color> increases CRIT Rate of all nearby party members (except Rosaria herself) by 15% of Rosaria's CRIT Rate for 10s.<br>CRIT Rate Bonus gained this way cannot exceed 15%.",
+                        "Name": "어둠 속 조력자",
+                        "Desc": "<color style='color:#FFD780;'>죽음의 성례</color> 발동 시, 로자리아 치명타 확률의 15%에 기반하여 주변에 있는 파티 내 모든 캐릭터(로자리아 자신 제외)의 치명타 확률이 증가한다. 지속 시간: 10초.<br>이러한 방식으로 증가한 치명타 확률은 15%를 넘을 수 없다",
                         "Icon": "UI_Talent_S_Rosaria_06"
                     },
                     {
-                        "Name": "Night Walk",
-                        "Desc": "At night (18:00 – 06:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "야행",
+                        "Desc": "야간(18시-6시)에 파티 내 자신의 캐릭터의 속행 효과를 획득한다: 이동 속도 10% 증가<br>속행 효과는 비경, 영역 토벌, 나선 비경에서 적용되지 않는다. 또한 속행 효과는 중첩되지 않는다",
                         "Icon": "UI_Talent_Rosaria_NightRunner"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Unholy Revelation",
-                        "Desc": "When Rosaria deals a CRIT Hit, her ATK SPD increases by 10% and her Normal Attack DMG increases by 10% for 4s.",
+                        "Name": "죄의 속삭임",
+                        "Desc": "로자리아의 공격으로 치명타 발생 후, 자신의 공격 속도가 10% 증가하고, 일반 공격으로 주는 피해가 10% 증가한다. 지속 시간: 4초",
                         "Icon": "UI_Talent_S_Rosaria_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Land Without Promise",
-                        "Desc": "The duration of the Ice Lance created by <color style='color:#FFD780;'>Rites of Termination</color> is increased by 4s.",
+                        "Name": "축복이 끊긴 땅",
+                        "Desc": "<color style='color:#FFD780;'>죽음의 성례</color>로 생성된 얼음 창의 지속 시간이 4초 증가한다",
                         "Icon": "UI_Talent_S_Rosaria_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The Wages of Sin",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ravaging Confession</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "고해의 의식",
+                        "Desc": "<color style='color:#FFD780;'>죄를 삼키는 고해</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Rosaria_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Painful Grace",
-                        "Desc": "<color style='color:#FFD780;'>Ravaging Confession</color>'s CRIT Hits regenerate 5 Energy for Rosaria.<br>Can only be triggered once each time Ravaging Confession is cast.",
+                        "Name": "고통의 은혜",
+                        "Desc": "<color style='color:#FFD780;'>죄를 삼키는 고해</color>로 치명타 발생 시, 로자리아 자신의 원소 에너지가 5pt 회복된다.<br>죄를 삼키는 고해는 해당 효과를 매번 최대 1번 발동한다",
                         "Icon": "UI_Talent_S_Rosaria_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Last Rites",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rites of Termination</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "종부성사",
+                        "Desc": "<color style='color:#FFD780;'>죽음의 성례</color> 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Rosaria_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Divine Retribution",
-                        "Desc": "<color style='color:#FFD780;'>Rites of Termination</color>'s attack decreases opponents' Physical RES by 20% for 10s.",
+                        "Name": "재판의 대행인",
+                        "Desc": "<color style='color:#FFD780;'>죽음의 성례</color> 공격은 적의 물리 내성을 20% 감소시킨다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Rosaria_04"
                     }
                 ]

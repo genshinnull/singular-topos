@@ -1067,14 +1067,14 @@ var _AvatarSkillPConfig_ = {
             "3": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Oath of Hunting Shadows",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and fires Suppressing Shots in a fan pattern with her pistolet.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Клятва Сумеречного двора",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Ведёт веерообразный подавляющий огонь из мушкета, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "54.06%",
                                     "58.46%",
@@ -1094,7 +1094,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "51.628%",
                                     "55.831%",
@@ -1114,7 +1114,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "34.185%+34.185%",
                                     "36.968%+36.968%",
@@ -1134,7 +1134,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "23.134%+23.134%+23.134%",
                                     "25.017%+25.017%+25.017%",
@@ -1154,7 +1154,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "90.01%",
                                     "97.337%",
@@ -1174,7 +1174,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "128.14%",
                                     "138.57%",
@@ -1194,27 +1194,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -1234,7 +1234,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -1256,14 +1256,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Hunter's Vigil",
-                        "Desc": "Preparing her pistolet, she enters the \"Night Vigil\" state, using steel and shot together. In this state, Clorinde's Normal Attacks will be transformed into \"Swift Hunt\" pistolet attacks, and the DMG dealt is converted into <color style='color:#FFACFF;'>Electro DMG</color> that cannot be overridden by infusions. Using her Elemental Skill will transform it into \"Impale the Night\": Perform a lunging attack, dealing <color style='color:#FFACFF;'>Electro DMG</color>. The DMG done through the aforementioned method is considered Normal Attack DMG.<br><br><color style='color:#FFD780;'>Swift Hunt</color><br> ·  When her Bond of Life is equal to or greater than 100% of her max HP: Performs a pistolet shot.<br> ·  When her Bond of Life is less than 100%, firing her pistolet will grant her Bond of Life, with the amount gained based on her max HP. The shots she fires can pierce opponents, and DMG dealt to opponents in their path is increased.<br><br><color style='color:#FFD780;'>Impale the Night</color><br>The current percentage value of Clorinde's Bond of Life determines its effect:<br> ·  When the Bond of Life value is 0%, perform a normal lunging strike;<br> ·  When the Bond of Life value is less than 100% of her max HP, Clorinde is healed based on the Bond of Life Value, and the AoE of the lunging attack and the DMG dealt is increased;<br> ·  When the value of the Bond of Life is equal to or greater than 100% of her max HP, use Impale the Night: Pact. The healing multiplier is increased, and the AoE and DMG dealt by the lunge is increased even further.<br><br>In addition, when Clorinde is in the Night Vigil state, healing effects other than Impale the Night will not take effect and will instead be converted into a Bond of Life that is a percentage of the healing that would have been received.<br><br>Clorinde will exit the \"Night Vigil\" state when she leaves the field.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, when Clorinde's Swift Hunt shots strike opponents, a Surging Blade will fall on their position, dealing Ousia-aligned <color style='color:#FFACFF;'>Electro DMG</color>.<br><br><i>Though the evil that lurked in the shadows of the night had been purged across thousands of years, a shadow that the light could not reach clouded human hearts.<br>Even now, the warning left by the Golden Hunter is etched into her memory: Those of the Night Vigil, carrying aloft lit candles against the blackness, have greater need still to remain vigilant. Be not corrupted by the cold dark.</i>",
+                        "Name": "Охота на тьму",
+                        "Desc": "Подготавливает мушкет и входит в состояние Ночного дозора, одновременно используя клинок и стрельбу. В этом состоянии обычная атака Клоринды превращаются в мушкетные атаки Неистовой охоты, а их урон конвертируется в <color style='color:#FFACFF;'>урон Электро</color>, который не может быть отменён другими инфузиями. Её элементальный навык превращается в Пронзание ночи: выполняет рывок и наносит <color style='color:#FFACFF;'>Электро урон</color>. Урон, наносимый таким способом, считается уроном обычной атаки.<br><br><color style='color:#FFD780;'>Неистовая охота</color><br> ·  Когда Долг жизни Клоринды равен или превышает 100% от её макс. HP, она стреляет из мушкета.<br> ·  Когда Долг жизни Клоринды составляет менее 100% от её макс. HP, мушкетный выстрел наделяет её Долгом жизни пропорционально её макс. HP. Выстреливаемые ею пули способны пронзать врагов, а урон по врагам на их пути увеличивается.<br><br><color style='color:#FFD780;'>Пронзание ночи</color><br>Эффект Пронзания ночи определяется процентным значением текущего Долга жизни Клоринды:<br> ·  Если Долг жизни равен 0%, Клоринда выполняет рывок.<br> ·  Если значение Долга жизни меньше 100% от её макс. HP, Клоринда восстанавливает HP пропорционально значению Долга жизни, а область и урон последующего Пронзания ночи увеличивается.<br> ·  Если значение сброшенного Долга жизни равно или превышает 100% от её макс. HP, она применит Пронзание ночи: Пакт, ещё больше увеличивая область и урон последующего Пронзания ночи, а также повышая значение восстановления HP Клоринды.<br><br>Кроме того, когда Клоринда пребывает в состоянии Ночного дозора, эффекты лечения помимо Пронзания ночи не срабатывают и преобразовываются в Долг жизни, равный определённому значению получаемого лечения.<br><br>Состояние Ночного дозора исчезает, когда Клоринда покидает поле боя.<br><br><color style='color:#FFD780;'>Архэ: Усия</color><br>Когда выстрелы Неистовой охоты Клоринды поражают противников, периодически на их позиции будет нисходить Клинок бурных вод и наносить <color style='color:#FFACFF;'>Электро</color> урон усии.<br><br><i>Зло, скрывавшееся во тьме ночи, за тысячелетия было истреблено, но в сердцах людей живут тени, не видевшие света дня.<br>Она до сих пор отчётливо помнит предостережение Золотого охотника: ночным дозорным, несущим зажжённые свечи, следует быть особенно бдительными и не поддаваться хладной тьме.</i>",
                         "Num": 1,
                         "Lock": 12.0,
                         "Icon": "Skill_S_Clorinde_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Swift Hunt DMG",
+                                "Desc": "Урон Неистовой охоты",
                                 "ParamLevelList": [
                                     "26.763%/38.786%",
                                     "28.942%/41.943%",
@@ -1283,87 +1283,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Swift Hunt Bond of Life Gain",
+                                "Desc": "Долг жизни от Неистовой охоты",
                                 "ParamLevelList": [
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP",
-                                    "35.0% Max HP"
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP",
+                                    "35.0% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Impale the Night DMG",
+                                "Desc": "Урон Пронзания ночи",
                                 "ParamLevelList": [
-                                    "32.972%/43.963%/23.392%×3",
-                                    "35.656%/47.542%/25.296%×3",
-                                    "38.34%/51.12%/27.2%×3",
-                                    "42.174%/56.232%/29.92%×3",
-                                    "44.858%/59.81%/31.824%×3",
-                                    "47.925%/63.9%/34.0%×3",
-                                    "52.142%/69.523%/36.992%×3",
-                                    "56.36%/75.146%/39.984%×3",
-                                    "60.577%/80.77%/42.976%×3",
-                                    "65.178%/86.904%/46.24%×3",
-                                    "69.779%/93.038%/49.504%×3",
-                                    "74.38%/99.173%/52.768%×3",
-                                    "78.98%/105.307%/56.032%×3",
-                                    "83.581%/111.442%/59.296%×3",
-                                    "88.182%/117.576%/62.56%×3"
+                                    "32.972%/43.963%/23.392% ×3",
+                                    "35.656%/47.542%/25.296% ×3",
+                                    "38.34%/51.12%/27.2% ×3",
+                                    "42.174%/56.232%/29.92% ×3",
+                                    "44.858%/59.81%/31.824% ×3",
+                                    "47.925%/63.9%/34.0% ×3",
+                                    "52.142%/69.523%/36.992% ×3",
+                                    "56.36%/75.146%/39.984% ×3",
+                                    "60.577%/80.77%/42.976% ×3",
+                                    "65.178%/86.904%/46.24% ×3",
+                                    "69.779%/93.038%/49.504% ×3",
+                                    "74.38%/99.173%/52.768% ×3",
+                                    "78.98%/105.307%/56.032% ×3",
+                                    "83.581%/111.442%/59.296% ×3",
+                                    "88.182%/117.576%/62.56% ×3"
                                 ]
                             },
                             {
-                                "Desc": "Impale the Night Healing",
+                                "Desc": "Лечение Пронзания ночи",
                                 "ParamLevelList": [
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life",
-                                    "0%/104.0%/110.0% Bond of Life"
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни",
+                                    "0%/104.0%/110.0% Долга жизни"
                                 ]
                             },
                             {
-                                "Desc": "Bond of Life Conversion",
+                                "Desc": "Конвертация Долга жизни",
                                 "ParamLevelList": [
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing",
-                                    "80.0% Healing"
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения",
+                                    "80.0% лечения"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "Урон Клинка бурных вод",
                                 "ParamLevelList": [
                                     "43.2%",
                                     "46.44%",
@@ -1383,76 +1383,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "Интервал Клинка бурных вод",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Night Vigil Duration",
+                                "Desc": "Длительность Ночного дозора",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек.",
+                                    "9.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s"
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек.",
+                                    "16.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Last Lightfall",
-                        "Desc": "Grants herself a Bond of Life based upon her own max HP before swiftly evading and striking with saber and sidearm as one, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>It is said the legacy of the ancient art of resisting non-human beings with but a mortal body can be traced back to the Lochknights who resisted the Remurian Empire.<br>Be that as it may, so long as one can find a way to control the level of force used, it's not as if it cannot be used in duels against ordinary opponents.</i>",
+                        "Name": "Последние лучи света",
+                        "Desc": "Наделяет себя Долгом жизни, пропорциональным собственному макс. HP, а затем резко уходит в сторону и в одночасье атакует саблей и мушкетом, нанося <color style='color:#FFACFF;'>Электро урон по площади</color>.<br><br><i>Согласно преданию, наследие древнего искусства сражаться с нелюдями лишь смертным телом восходит к Рыцарям чистых родников, боровшихся с ремурийским царством.<br>Тем не менее нельзя сказать, что его невозможно использовать против обычного врага - нужно лишь найти способ управлять его силой.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Clorinde_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "126.88%×5",
                                     "136.396%×5",
@@ -1472,47 +1472,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bond of Life Gain",
+                                "Desc": "Получаемый Долг жизни",
                                 "ParamLevelList": [
-                                    "66.0% Max HP",
-                                    "72.0% Max HP",
-                                    "78.0% Max HP",
-                                    "84.0% Max HP",
-                                    "90.0% Max HP",
-                                    "96.0% Max HP",
-                                    "102.0% Max HP",
-                                    "108.0% Max HP",
-                                    "114.0% Max HP",
-                                    "120.0% Max HP",
-                                    "126.0% Max HP",
-                                    "132.0% Max HP",
-                                    "138.0% Max HP",
-                                    "144.0% Max HP",
-                                    "150.0% Max HP"
+                                    "66.0% макс. HP",
+                                    "72.0% макс. HP",
+                                    "78.0% макс. HP",
+                                    "84.0% макс. HP",
+                                    "90.0% макс. HP",
+                                    "96.0% макс. HP",
+                                    "102.0% макс. HP",
+                                    "108.0% макс. HP",
+                                    "114.0% макс. HP",
+                                    "120.0% макс. HP",
+                                    "126.0% макс. HP",
+                                    "132.0% макс. HP",
+                                    "138.0% макс. HP",
+                                    "144.0% макс. HP",
+                                    "150.0% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -1536,56 +1536,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Dark-Shattering Flame",
-                        "Desc": "After a nearby party member triggers a <color style='color:#FFACFF;'>Electro-related reaction</color> against an opponent, <color style='color:#FFACFF;'>Electro DMG</color> dealt by Clorinde's Normal Attacks and <color style='color:#FFD780;'>Last Lightfall</color> will be increased by 20% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. The Maximum DMG increase achievable this way for the above attacks is 1,800.",
+                        "Name": "Разрывающее мрак пламя",
+                        "Desc": "После того как член отряда поблизости активирует <color style='color:#FFACFF;'>Электро реакцию</color> на противнике, <color style='color:#FFACFF;'>Электро урон</color> обычной атаки и <color style='color:#FFD780;'>Последних лучей света</color> Клоринды на 15 сек. увеличивается на 20% от её силы атаки. Эффект складывается до 3 раз, а отсчёт времени каждого уровня происходит отдельно. Максимальное увеличение урона атак Клоринды, получаемое таким способом, не может превышать 1800 ед.",
                         "Icon": "UI_Talent_S_Clorinde_05"
                     },
                     {
-                        "Name": "Lawful Remuneration",
-                        "Desc": "If Clorinde's Bond of Life is equal to or greater than 100% of her Max HP, her CRIT Rate will increase by 10% for 15s whenever her Bond of Life value increases or decreases. Max 2 stacks. Each stack is counted independently.<br>Additionally, <color style='color:#FFD780;'>Hunter's Vigil</color>'s Night Vigil state is buffed: While it is active, the percent of healing converted to Bond of Life increases to 100%.",
+                        "Name": "Законное вознаграждение",
+                        "Desc": "Если Долг жизни Клоринды равен или превышает 100% от её макс. HP, при снижении или повышении значения Долга жизни её шанс крит. попадания на 15 сек. повышается на 10%. Эффект складывается до 2 раз, отсчёт времени каждого уровня происходит отдельно.<br>Кроме того, состояние Ночного дозора навыка <color style='color:#FFD780;'>Охота на тьму</color> получает усиление: во время его действия лечение конвертируется в процентное значение Долга жизни до 100% максимум.",
                         "Icon": "UI_Talent_S_Clorinde_06"
                     },
                     {
-                        "Name": "Night Vigil's Harvest",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Fontaine</color> on the mini-map.",
+                        "Name": "Добыча ночного дозора",
+                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Фонтейна</color> на мини-карте.",
                         "Icon": "UI_Talent_S_Liney_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"From This Day, I Pass the Candle's Shadow-Veil\"",
-                        "Desc": "While <color style='color:#FFD780;'>Hunter's Vigil</color>'s Night Vigil state is active, when <color style='color:#FFACFF;'>Electro DMG</color> from Clorinde's Normal Attacks hit opponents, they will trigger 2 coordinated attacks from a Nightvigil Shade summoned near the hit opponent, each dealing 30% of Clorinde's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.<br>This effect can occur once every 1.2s. DMG dealt this way is considered Normal Attack DMG.",
+                        "Name": "«И вот я прохожу завесу тени от свечи»",
+                        "Desc": "Когда во время действия Ночного дозора навыка <color style='color:#FFD780;'>Охота на тьму</color> <color style='color:#FFACFF;'>Электро урон</color> обычной атаки Клоринды поражает противников, вызываемая рядом с противником Тень ночного дозора проводит две совместные атаки, каждая из которых наносит <color style='color:#FFACFF;'>Электро урон</color>, равный 30% от силы атаки Клоринды.<br>Этот эффект может возникнуть раз в 1,2 сек. Урон, наносимый таким способом, считается уроном обычной атаки.",
                         "Icon": "UI_Talent_S_Clorinde_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"Now, As We Face the Perils of the Long Night\"",
-                        "Desc": "Enhance the Passive Talent \"Dark-Shattering Flame\": After a nearby party member triggers a <color style='color:#FFACFF;'>Electro-related reaction</color> against an opponent, <color style='color:#FFACFF;'>Electro DMG</color> dealt by Normal Attacks and <color style='color:#FFD780;'>Last Lightfall</color> will be increased by 30% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. When you have 3 stacks, Clorinde's interruption resistance will be increased. The Maximum DMG increase achievable this way for the above attacks is 2,700.<br>You must first unlock the Passive Talent \"Dark-Shattering Flame.\"",
+                        "Name": "«И вот мы лицом к лицу с опасностью долгой ночи»",
+                        "Desc": "Пассивный талант Разрывающее мрак пламя получает усиление: после того как член отряда поблизости применяет <color style='color:#FFACFF;'>Электро реакцию</color> на противнике, <color style='color:#FFACFF;'>Электро урон</color> обычной атаки и <color style='color:#FFD780;'>Последних лучей света</color> на 15 сек. увеличивается на 30% от силы атаки Клоринды. Эффект складывается до 3 раз, а отсчёт времени каждого уровня происходит отдельно. С 3 уровнями сопротивление прерыванию Клоринды повышается. Максимальное увеличение урона атак Клоринды, получаемое таким способом, не может превышать 2700 ед.<br>Требуется разблокировать пассивный талант Разрывающее мрак пламя.",
                         "Icon": "UI_Talent_S_Clorinde_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"I Pledge to Remember the Oath of Daylight\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hunter's Vigil</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«Я обязуюсь помнить клятву дневного света»",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Охота на тьму</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Clorinde_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"To Enshrine Tears, Life, and Love\"",
-                        "Desc": "When <color style='color:#FFD780;'>Last Lightfall</color> deals DMG to opponent(s), DMG dealt is increased based on Clorinde's Bond of Life percentage. Every 1% of her current Bond of Life will increase <color style='color:#FFD780;'>Last Lightfall</color> DMG by 2%. The maximum <color style='color:#FFD780;'>Last Lightfall</color> DMG increase achievable this way is 200%.",
+                        "Name": "«Помнить слёзы, жизнь и любовь»",
+                        "Desc": "Урон, наносимый навыком <color style='color:#FFD780;'>Последние лучи света</color>, увеличивается пропорционально процентному значению Долга жизни Клоринды. За 1% текущего Долга жизни урон <color style='color:#FFD780;'>Последних лучей света</color> увеличивается на 2%. Максимальное увеличение урона <color style='color:#FFD780;'>Последних лучей света</color>, полученное таким способом, может составить 200%.",
                         "Icon": "UI_Talent_S_Clorinde_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"Holding Dawn's Coming as My Votive\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Last Lightfall</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«Помнить, что рассвет наступит»",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Последние лучи света</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Clorinde_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"And So Shall I Never Despair\"",
-                        "Desc": "For 12s after <color style='color:#FFD780;'>Hunter's Vigil</color> is used, Clorinde's CRIT Rate will be increased by 10%, and her CRIT DMG by 70%.<br>Additionally, while Night Vigil is active, a Glimbright Shade will appear under specific circumstances, attacking opponents and dealing 200% of Clorinde's ATK as <color style='color:#FFACFF;'>Electro DMG</color>. DMG dealt this way is considered Normal Attack DMG.<br>The Glimbright Shade will appear under the following circumstances:<br> ·  When Clorinde is about to be attacked by an opponent.<br> ·  When Clorinde uses Impale the Night: Pact.<br>1 Glimbright Shade can be summoned in the aforementioned ways every 1s. 6 Shades can be summoned per single Night Vigil duration.<br>In addition, while Night Vigil is active, the DMG Clorinde receives is decreased by 80% and her interruption resistance is increased. This effect will disappear after the Night Vigil state ends or 1s after she summons 6 Glimbright Shades.",
+                        "Name": "«Посему я никогда не утрачу надежду»",
+                        "Desc": "В течение 12 сек. после применения <color style='color:#FFD780;'>Охоты на тьму</color> шанс крит. попадания Клоринды увеличивается на 10%, а крит. урон - на 70%.<br>Кроме того, пока активен Ночной дозор, в определённых ситуациях появляется Тень яркой свечи и атакует противников, нанося 200% <color style='color:#FFACFF;'>Электро урона</color> от силы атаки Клоринды. Урон, наносимый таким способом, считается уроном обычной атаки.<br>Тень яркой свечи появляется в следующих ситуациях:<br> ·  Когда Клоринда будет атакована врагом.<br> ·  Когда Клоринда применяет Пронзание ночи: Пакт.<br>Одна Тень яркой свечи может призываться такими способами не чаще чем один раз в X сек. Во время действия одного и того же состояния Ночного дозора Тень яркой свечи можно призывать до 6 раз.<br>Кроме того, в состоянии Ночного дозора получаемый Клориндой урон снижается на 80%, а её сопротивление прерыванию повышается. Этот эффект исчезнет, когда действие Ночного дозора завершится или в течение 1 сек. после призывания Тени яркой свечи 6 раз.",
                         "Icon": "UI_Talent_S_Clorinde_04"
                     }
                 ]

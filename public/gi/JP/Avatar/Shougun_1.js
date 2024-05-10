@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Origin",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform an upward slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 源流",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、斬り上げ攻撃を発動する。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "39.646%",
                                     "42.873%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "39.732%",
                                     "42.966%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "49.88%",
                                     "53.94%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "28.982%+28.982%",
                                     "31.341%+31.341%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "65.446%",
                                     "70.773%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "99.588%",
                                     "107.694%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Transcendence: Baleful Omen",
-                        "Desc": "The Raiden Shogun unveils a shard of her Euthymia, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents, and granting nearby party members the Eye of Stormy Judgment.<br><br><color style='color:#FFD780;'>Eye of Stormy Judgment</color><br> · When characters with this buff attack and deal DMG to opponents, the Eye will unleash a coordinated attack, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> at the opponent's position.<br> · Characters who gain the Eye of Stormy Judgment will have their Elemental Burst DMG increased based on the Energy Cost of the Elemental Burst during the Eye's duration.<br><br>The Eye can initiate one coordinated attack every 0.9s per party.<br>Coordinated attacks generated by characters not controlled by you deal 20% of the normal DMG.<br><br><i>Beings of great divinity might affect all that they survey, and the Electro Archon can manipulate the very inauspicious stars themselves to defend her retainers and bring a thundering sentence down on their foes.</i>",
+                        "Name": "神変 · 悪曜開眼",
+                        "Desc": "雷電将軍が浄土の一角を展開し、周囲の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与え、周囲のチーム全員に「雷罰悪曜の眼」を授ける。<br><br><color style='color:#FFD780;'>雷罰悪曜の眼</color><br> · 雷罰悪曜の眼を持つキャラクターの攻撃が敵にダメージを与えると、雷罰悪曜の眼は連携攻撃を行い、敵の位置に<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br> · 雷罰悪曜の眼を持つキャラクターは継続時間内に、元素爆発の元素エネルギーを基準に、元素爆発ダメージがアップする。<br><br>チーム毎の雷罰悪曜の眼は、0.9秒毎に1回のみ連携攻撃を行う。<br>チーム内自身以外のキャラクターが連携攻撃を発動した場合、与えるダメージは本来のダメージの20%となる。<br><br><i>「手眼」とは、偉大なる神通者が見るものすべてを支配することを指している。雷神は凶星の手眼を操り、眷属に加護を与え、敵に雷罰を下すことができる。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shougun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "117.2%",
                                     "125.99%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Coordinated ATK DMG",
+                                "Desc": "連携攻撃ダメージ",
                                 "ParamLevelList": [
                                     "42.0%",
                                     "45.15%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s"
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Elemental Burst DMG Bonus",
+                                "Desc": "元素爆発ダメージアップ",
                                 "ParamLevelList": [
-                                    "0.22% Per Energy",
-                                    "0.23% Per Energy",
-                                    "0.24% Per Energy",
-                                    "0.25% Per Energy",
-                                    "0.26% Per Energy",
-                                    "0.27% Per Energy",
-                                    "0.28% Per Energy",
-                                    "0.29% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy",
-                                    "0.3% Per Energy"
+                                    "元素エネルギー1につき0.22%",
+                                    "元素エネルギー1につき0.23%",
+                                    "元素エネルギー1につき0.24%",
+                                    "元素エネルギー1につき0.25%",
+                                    "元素エネルギー1につき0.26%",
+                                    "元素エネルギー1につき0.27%",
+                                    "元素エネルギー1につき0.28%",
+                                    "元素エネルギー1につき0.29%",
+                                    "元素エネルギー1につき0.3%",
+                                    "元素エネルギー1につき0.3%",
+                                    "元素エネルギー1につき0.3%",
+                                    "元素エネルギー1につき0.3%",
+                                    "元素エネルギー1につき0.3%",
+                                    "元素エネルギー1につき0.3%",
+                                    "元素エネルギー1につき0.3%"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Secret Art: Musou Shinsetsu",
-                        "Desc": "Gathering truths unnumbered and wishes uncounted, the Raiden Shogun unleashes the Musou no Hitotachi and deals <color style='color:#FFACFF;'>AoE Electro DMG</color>, using Musou Isshin in combat for a certain duration afterward. The DMG dealt by Musou no Hitotachi and Musou Isshin's attacks will be increased based on the number of Chakra Desiderata's Resolve stacks consumed when this skill is used.<br><br><color style='color:#FFD780;'>Musou Isshin</color><br>While in this state, the Raiden Shogun will wield her tachi in battle, while her Normal, Charged, and Plunging Attacks will be infused with <color style='color:#FFACFF;'>Electro DMG</color>, which cannot be overridden. When such attacks hit opponents, she will regenerate Energy for all nearby party members. Energy can be restored this way once every 1s, and this effect can be triggered 5 times throughout this skill's duration.<br>While in this state, the Raiden Shogun's resistance to interruption is increased, and she is immune to <color style='color:#FFACFF;'>Electro-Charged</color> reaction DMG.<br>While Musou Isshin is active, the Raiden Shogun's Normal, Charged, and Plunging Attack DMG will be considered Elemental Burst DMG.<br><br>The effects of Musou Isshin will be cleared when the Raiden Shogun leaves the field.<br><br><color style='color:#FFD780;'>Chakra Desiderata</color><br>When nearby party members (excluding the Raiden Shogun herself) use their Elemental Bursts, the Raiden Shogun will build up Resolve stacks based on the Energy Cost of these Elemental Bursts.<br>The maximum number of Resolve stacks is 60.<br><br>The Resolve gained by Chakra Desiderata will be cleared 300s after the Raiden Shogun leaves the field.<br><br><i>This is the Raiden Shogun's new secret technique. Abandoning the void-like \"Musou,\" she now shoulders a new \"Musou\" — the dreams and ambitions of all. Just as \"shinsetsu,\" \"the truth,\" also means \"the new,\" so too has Inazuma entered a new chapter.</i>",
+                        "Name": "奥義 · 夢想真説",
+                        "Desc": "無数の真言を集結し、諸願百目の願力を尽くす。全ての呪詛を切り裂く夢想の一太刀を繰り出し、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。その後一定時間内、「夢想の一心」を使用して戦う。発動時に消費した諸願百目の輪の願力層数を基準に、夢想の一太刀と夢想の一心の攻撃によるダメージをアップさせる。<br><br><color style='color:#FFD780;'>夢想の一心</color><br>この状態の雷電将軍は刀で攻撃を行う。通常攻撃、重撃、落下攻撃のダメージは、元素付与によって他の元素に変化しない<color style='color:#FFACFF;'>雷元素ダメージ</color>へと変わる。さらに、攻撃が敵に命中すると、周囲のチーム全員の元素エネルギーを回復する。この方法での元素エネルギー回復は1秒毎に1回のみ可能で、継続時間内に最大5回まで発動可能。<br>この状態の雷電将軍は中断耐性がアップし、<color style='color:#FFACFF;'>感電</color>反応のダメージを受けなくなる。<br>夢想の一心状態の時、雷電将軍の通常攻撃、重撃、落下攻撃のダメージは元素爆発ダメージと見なされる。<br><br>夢想の一心による効果は雷電将軍が退場する時に解除される。<br><br><color style='color:#FFD780;'>諸願百目の輪</color><br>周囲のチーム全員（雷電将軍自身を除く）が元素爆発を発動すると、元素爆発の元素エネルギーを基に、雷電将軍の諸願百目の輪に願力を蓄積する。<br>蓄積できる願力は最大60層まで。<br><br>戦闘状態が解除されてから300秒後、諸願百目の輪に蓄積した願力はクリアされる。<br><br><i>これぞ雷電将軍が新たに悟った秘剣。「無想」を捨て、人々の「夢想」を背負うようになった。「真説」が「新説」を意味するように、稲妻も新章の幕開けを迎えた。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shougun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Musou no Hitotachi Base DMG",
+                                "Desc": "夢想の一太刀基礎ダメージ",
                                 "ParamLevelList": [
                                     "400.8%",
                                     "430.86%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Resolve Bonus",
+                                "Desc": "願力アップ効果",
                                 "ParamLevelList": [
-                                    "3.888% Initial/0.726% ATK DMG Per Stack",
-                                    "4.18% Initial/0.781% ATK DMG Per Stack",
-                                    "4.471% Initial/0.835% ATK DMG Per Stack",
-                                    "4.86% Initial/0.908% ATK DMG Per Stack",
-                                    "5.152% Initial/0.962% ATK DMG Per Stack",
-                                    "5.443% Initial/1.017% ATK DMG Per Stack",
-                                    "5.832% Initial/1.089% ATK DMG Per Stack",
-                                    "6.221% Initial/1.162% ATK DMG Per Stack",
-                                    "6.61% Initial/1.235% ATK DMG Per Stack",
-                                    "6.998% Initial/1.307% ATK DMG Per Stack",
-                                    "7.387% Initial/1.38% ATK DMG Per Stack",
-                                    "7.776% Initial/1.452% ATK DMG Per Stack",
-                                    "8.262% Initial/1.543% ATK DMG Per Stack",
-                                    "8.748% Initial/1.634% ATK DMG Per Stack",
-                                    "9.234% Initial/1.725% ATK DMG Per Stack"
+                                    "1層につき3.888%/0.726%攻撃力",
+                                    "1層につき4.18%/0.781%攻撃力",
+                                    "1層につき4.471%/0.835%攻撃力",
+                                    "1層につき4.86%/0.908%攻撃力",
+                                    "1層につき5.152%/0.962%攻撃力",
+                                    "1層につき5.443%/1.017%攻撃力",
+                                    "1層につき5.832%/1.089%攻撃力",
+                                    "1層につき6.221%/1.162%攻撃力",
+                                    "1層につき6.61%/1.235%攻撃力",
+                                    "1層につき6.998%/1.307%攻撃力",
+                                    "1層につき7.387%/1.38%攻撃力",
+                                    "1層につき7.776%/1.452%攻撃力",
+                                    "1層につき8.262%/1.543%攻撃力",
+                                    "1層につき8.748%/1.634%攻撃力",
+                                    "1層につき9.234%/1.725%攻撃力"
                                 ]
                             },
                             {
-                                "Desc": "Resolve Stacks Gained",
+                                "Desc": "蓄積する願力の層数",
                                 "ParamLevelList": [
-                                    "0.15 Per Energy Consumed",
-                                    "0.16 Per Energy Consumed",
-                                    "0.16 Per Energy Consumed",
-                                    "0.17 Per Energy Consumed",
-                                    "0.17 Per Energy Consumed",
-                                    "0.18 Per Energy Consumed",
-                                    "0.18 Per Energy Consumed",
-                                    "0.19 Per Energy Consumed",
-                                    "0.19 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed",
-                                    "0.2 Per Energy Consumed"
+                                    "元素エネルギー1につき0.15",
+                                    "元素エネルギー1につき0.16",
+                                    "元素エネルギー1につき0.16",
+                                    "元素エネルギー1につき0.17",
+                                    "元素エネルギー1につき0.17",
+                                    "元素エネルギー1につき0.18",
+                                    "元素エネルギー1につき0.18",
+                                    "元素エネルギー1につき0.19",
+                                    "元素エネルギー1につき0.19",
+                                    "元素エネルギー1につき0.2",
+                                    "元素エネルギー1につき0.2",
+                                    "元素エネルギー1につき0.2",
+                                    "元素エネルギー1につき0.2",
+                                    "元素エネルギー1につき0.2",
+                                    "元素エネルギー1につき0.2"
                                 ]
                             },
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "44.737%",
                                     "47.788%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "43.956%",
                                     "46.953%",
@@ -420,7 +420,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "53.822%",
                                     "57.491%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "30.888%+30.976%",
                                     "32.994%+33.088%",
@@ -460,7 +460,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "73.944%",
                                     "78.985%",
@@ -480,7 +480,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "61.6%+74.36%",
                                     "65.8%+79.43%",
@@ -500,7 +500,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -520,7 +520,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -540,7 +540,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -560,7 +560,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Musou Isshin Energy Restoration",
+                                "Desc": "夢想の一心エネルギー回復",
                                 "ParamLevelList": [
                                     "1.6",
                                     "1.7",
@@ -580,47 +580,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Musou Isshin Duration",
+                                "Desc": "夢想の一心継続時間",
                                 "ParamLevelList": [
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s"
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "90.0",
                                     "90.0",
@@ -644,61 +644,61 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Wishes Unnumbered",
-                        "Desc": "When nearby party members gain Elemental Orbs or Particles, <color style='color:#FFD780;'>Chakra Desiderata</color> gains 2 Resolve stacks.<br>This effect can occur once every 3s.",
+                        "Name": "千万の願望",
+                        "Desc": "周囲のチーム全員が元素オーブまたは元素粒子を獲得した時、<color style='color:#FFD780;'>諸願百目の輪</color>に願力を2層蓄積する。<br>この効果は3秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Shougun_05"
                     },
                     {
-                        "Name": "Enlightened One",
-                        "Desc": "Each 1% above 100% Energy Recharge that the Raiden Shogun possesses grants her:<br> · 0.6% greater Energy restoration from <color style='color:#FFD780;'>Musou Isshin</color><br> · 0.4% <color style='color:#FFACFF;'>Electro DMG Bonus</color>.",
+                        "Name": "殊勝な御体",
+                        "Desc": "元素チャージ効率が100%を超えている場合、超えた分1%につき、雷電将軍は下記の効果を獲得する。<br> · <color style='color:#FFD780;'>夢想の一心</color>状態で提供する元素エネルギー回復+0.6%。<br> · <color style='color:#FFACFF;'>雷元素ダメージ</color>+0.4%。",
                         "Icon": "UI_Talent_S_Shougun_06"
                     },
                     {
-                        "Name": "",
-                        "Desc": "",
+                        "Name": "暫くなし",
+                        "Desc": "料理に参加できません",
                         "Icon": ""
                     },
                     {
-                        "Name": "All-Preserver",
-                        "Desc": "Mora expended when ascending Swords and Polearms is decreased by 50%.",
+                        "Name": "天下名物狩り",
+                        "Desc": "片手剣と長柄武器を突破する時、消費するモラ-50%。",
                         "Icon": "UI_Talent_S_Shougun_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Ominous Inscription",
-                        "Desc": "<color style='color:#FFD780;'>Chakra Desiderata</color> will gather Resolve even faster. When <color style='color:#FFACFF;'>Electro</color> characters use their Elemental Bursts, the Resolve gained is increased by 80%. When characters of other Elemental Types use their Elemental Bursts, the Resolve gained is increased by 20%.",
+                        "Name": "悪曜の呪詛",
+                        "Desc": "<color style='color:#FFD780;'>諸願百目の輪</color>の願力をより早く蓄積できるようになる。<color style='color:#FFACFF;'>雷元素</color>タイプのキャラクターによる元素爆発が蓄積する願力+80%。他の元素タイプのキャラクターによる元素爆発が蓄積する願力+20%。",
                         "Icon": "UI_Talent_S_Shougun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Steelbreaker",
-                        "Desc": "While using Musou no Hitotachi and in the Musou Isshin state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color>, the Raiden Shogun's attacks ignore 60% of opponents' DEF.",
+                        "Name": "斬鉄断金",
+                        "Desc": "<color style='color:#FFD780;'>奥義 · 夢想真説</color>の夢想の一太刀と夢想の一心状態下の雷電将軍による攻撃は敵の防御力60%を無視する。",
                         "Icon": "UI_Talent_S_Shougun_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Shinkage Bygones",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "眞影旧事",
+                        "Desc": "<color style='color:#FFD780;'>奥義 · 夢想真説</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Shougun_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Pledge of Propriety",
-                        "Desc": "When the <color style='color:#FFD780;'>Musou Isshin</color> state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color> expires, all nearby party members (excluding the Raiden Shogun) gain 30% bonus ATK for 10s.",
+                        "Name": "常道への誓い",
+                        "Desc": "<color style='color:#FFD780;'>奥義 · 夢想真説</color>による<color style='color:#FFD780;'>夢想の一心</color>状態終了後、周囲のチーム全員（雷電将軍自身を除く）の攻撃力+30%、持続時間10秒。",
                         "Icon": "UI_Talent_S_Shougun_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Shogun's Descent",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Transcendence: Baleful Omen</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "凶将の顕現",
+                        "Desc": "<color style='color:#FFD780;'>神変 · 悪曜開眼</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Shougun_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Wishbearer",
-                        "Desc": "While in the <color style='color:#FFD780;'>Musou Isshin</color> state applied by <color style='color:#FFD780;'>Secret Art: Musou Shinsetsu</color>, attacks by the Raiden Shogun that are considered part of her Elemental Burst will decrease all nearby party members' (not including the Raiden Shogun herself) Elemental Burst CD by 1s when they hit opponents.<br>This effect can trigger once every 1s and can trigger a total of 5 times during Musou Isshin's duration.",
+                        "Name": "願いの代行者",
+                        "Desc": "<color style='color:#FFD780;'>奥義 · 夢想真説</color>による<color style='color:#FFD780;'>夢想の一心</color>状態の時、雷電将軍の元素爆発ダメージが敵に命中すると、周囲のチーム全員（雷電将軍自身を除く）の元素爆発のクールタイム-1秒。<br>この効果は1秒毎に1回のみ発動可能で、継続時間内に最大5回まで発動できる。",
                         "Icon": "UI_Talent_S_Shougun_04"
                     }
                 ]

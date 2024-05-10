@@ -53,14 +53,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Kamisato Art - Kabuki",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a flurry of sword ki.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging enemies along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 카미사토류 · 경(傾)",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 거합 중 연속으로 검풍을 방출한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "45.725%",
                                     "49.447%",
@@ -80,7 +80,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "48.685%",
                                     "52.647%",
@@ -100,7 +100,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "62.622%",
                                     "67.719%",
@@ -120,27 +120,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
-                                    "22.646%×3",
-                                    "24.49%×3",
-                                    "26.333%×3",
-                                    "28.966%×3",
-                                    "30.81%×3",
-                                    "32.916%×3",
-                                    "35.813%×3",
-                                    "38.71%×3",
-                                    "41.606%×3",
-                                    "44.766%×3",
-                                    "47.926%×3",
-                                    "51.086%×3",
-                                    "54.246%×3",
-                                    "57.406%×3",
-                                    "60.566%×3"
+                                    "22.646%*3",
+                                    "24.49%*3",
+                                    "26.333%*3",
+                                    "28.966%*3",
+                                    "30.81%*3",
+                                    "32.916%*3",
+                                    "35.813%*3",
+                                    "38.71%*3",
+                                    "41.606%*3",
+                                    "44.766%*3",
+                                    "47.926%*3",
+                                    "51.086%*3",
+                                    "54.246%*3",
+                                    "57.406%*3",
+                                    "60.566%*3"
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "78.182%",
                                     "84.545%",
@@ -160,47 +160,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
-                                    "55.126%×3",
-                                    "59.613%×3",
-                                    "64.1%×3",
-                                    "70.51%×3",
-                                    "74.997%×3",
-                                    "80.125%×3",
-                                    "87.176%×3",
-                                    "94.227%×3",
-                                    "101.278%×3",
-                                    "108.97%×3",
-                                    "116.662%×3",
-                                    "124.354%×3",
-                                    "132.046%×3",
-                                    "139.738%×3",
-                                    "147.43%×3"
+                                    "55.126%*3",
+                                    "59.613%*3",
+                                    "64.1%*3",
+                                    "70.51%*3",
+                                    "74.997%*3",
+                                    "80.125%*3",
+                                    "87.176%*3",
+                                    "94.227%*3",
+                                    "101.278%*3",
+                                    "108.97%*3",
+                                    "116.662%*3",
+                                    "124.354%*3",
+                                    "132.046%*3",
+                                    "139.738%*3",
+                                    "147.43%*3"
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -220,7 +220,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -242,14 +242,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Hyouka",
-                        "Desc": "Summons blooming ice to launch nearby opponents, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"Clouds shroud the moonlit night. Longing descends like a fog, filling the one detained with wanderlust.\"</i>",
+                        "Name": "카미사토류 · 얼음꽃",
+                        "Desc": "활짝 핀 얼음꽃을 소환한 뒤 주위의 적을 공중에 띄워 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><i>「맑은 구름과 희미한 달빛이 내린 밤, 집념은 안개와 같아 어지러운 마음 쓸쓸히 먼 곳을 바라보네」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Ayaka_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "239.2%",
                                     "257.14%",
@@ -269,36 +269,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Soumetsu",
-                        "Desc": "Summons forth a snowstorm with flawless poise, unleashing a Frostflake Seki no To that moves forward continuously.<br><br><color style='color:#FFD780;'>Frostflake Seki no To</color><br> · A storm of whirling icy winds that slashes repeatedly at every enemy it touches, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · The snowstorm explodes after its duration ends, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>\"The blizzard veils the heron's thoughts, pity heavy in its heart.\"</i>",
+                        "Name": "카미사토류 · 멸망의 서리",
+                        "Desc": "독특한 자태로 차가운 서리를 모아 앞으로 나아가는 서리의 관문을 방출한다.<br><br><color style='color:#FFD780;'>서리의 관문</color><br> · 칼날처럼 날카로운 서리 바람으로 지속해서 접촉한 적을 베어 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br> · 지속 시간이 끝나면 피어나 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><i>「흩날리는 눈발이 백로를 적시면, 그리움은 서리처럼 쌓이고 마음속엔 안타까움만 가득하네」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Ayaka",
                         "ParamDesc": [
                             {
-                                "Desc": "Cutting DMG",
+                                "Desc": "절단 피해",
                                 "ParamLevelList": [
                                     "112.3%",
                                     "120.722%",
@@ -318,7 +318,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bloom DMG",
+                                "Desc": "만개 피해",
                                 "ParamLevelList": [
                                     "168.45%",
                                     "181.084%",
@@ -338,47 +338,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -400,28 +400,28 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Senho",
-                        "Desc": "<color style='color:#FFD780;'>Alternate Sprint</color><br>Ayaka consumes Stamina and cloaks herself in a frozen fog that moves with her.<br><br>In Senho form, she moves swiftly upon water.<br>When she reappears, the following effects occur:<br> · Ayaka unleashes frigid energy to apply <color style='color:#99FFFF;'>Cryo</color> on nearby opponents.<br> · Coldness condenses around Ayaka's blade, infusing her attacks with <color style='color:#99FFFF;'>Cryo</color> for a brief period.<br><br><i>\"Feathers fleeting wet / the white heron treads water / a sight without flaw\"</i>",
+                        "Name": "카미사토류 · 싸락눈 걸음",
+                        "Desc": "<color style='color:#FFD780;'>대시를 대체한다.</color><br>부서진 얼음에 몸을 숨긴 후 스태미나를 소모해 빠른 속도로 이동한다.<br><br>해당 상태에서 카미사토 아야카는 수면 위를 빠르게 이동할 수 있다.<br>싸락눈 걸음 상태 종료 후 모습을 드러낼 때 아래의 효과가 발생한다:<br> · 얼음의 힘을 방출해 주변의 적에게 <color style='color:#99FFFF;'>얼음 원소를 부착</color>한다.<br> · 한기를 검에 모아 카미사토 아야카는 짧은 시간 동안 <color style='color:#99FFFF;'>얼음 원소 부여 효과</color>를 얻게 된다.<br><br><i>「물방울은 깃털을 적시고 순식간에 사라지는데, 백로가 물 위를 걷는다고 어찌 원망할 수 있겠는가?」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Ayaka_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Activation Stamina Consumption",
+                                "Desc": "발동 시 소모 스태미나",
                                 "ParamLevelList": [
-                                    "10.0"
+                                    "10.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Stamina Drain",
+                                "Desc": "지속 스태미나 소모",
                                 "ParamLevelList": [
-                                    "15.0/s"
+                                    "초당 15.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Infusion Duration",
+                                "Desc": "원소 부여 지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s"
+                                    "5.0초"
                                 ]
                             }
                         ]
@@ -429,56 +429,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Amatsumi Kunitsumi Sanctification",
-                        "Desc": "After using <color style='color:#FFD780;'>Kamisato Art: Hyouka</color>, Kamisato Ayaka's Normal and Charged Attacks deal 30% increased DMG for 6s.",
+                        "Name": "천죄국죄 진사",
+                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 얼음꽃</color> 발동 후 6초 동안 카미사토 아야카의 일반 공격과 강공격으로 주는 피해가 30% 증가한다",
                         "Icon": "UI_Talent_S_Ayaka_05"
                     },
                     {
-                        "Name": "Kanten Senmyou Blessing",
-                        "Desc": "When the Cryo application at the end of <color style='color:#FFD780;'>Kamisato Art: Senho</color> hits an opponent, Kamisato Ayaka gains the following effects:<br> · Restores 10 Stamina<br> · Gains 18% <color style='color:#99FFFF;'>Cryo DMG Bonus</color> for 10s.",
+                        "Name": "한천선명 축사",
+                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 싸락눈 걸음</color>이 종료될 때 방출되는 차가운 얼음이 적에게 명중 시, 카미사토 아야카는 아래의 효과를 획득한다:<br> · 스태미나를 10pt 회복한다.<br> · <color style='color:#99FFFF;'>얼음 원소 피해 보너스</color>를 18% 획득한다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Ayaka_06"
                     },
                     {
-                        "Name": "Fruits of Shinsa",
-                        "Desc": "When Ayaka crafts Weapon Ascension Materials, she has a 10% chance to receive double the product.",
+                        "Name": "감별 노하우",
+                        "Desc": "무기 돌파 소재 합성 시 10%의 확률로 생산량의 2배를 획득한다",
                         "Icon": "UI_Talent_Combine_Weapon_Double"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Snowswept Sakura",
-                        "Desc": "When Kamisato Ayaka's Normal or Charged Attacks deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents, it has a 50% chance of decreasing the CD of <color style='color:#FFD780;'>Kamisato Art: Hyouka</color> by 0.3s. This effect can occur once every 0.1s.",
+                        "Name": "서리에 검게 물든 벚꽃",
+                        "Desc": "카미사토 아야카의 일반 공격 혹은 강공격이 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 주면, 50%의 확률로 <color style='color:#FFD780;'>카미사토류 · 얼음꽃</color>의 재사용 대기시간이 0.3초 감소한다. 해당 효과는 0.1초마다 1회만 발동한다",
                         "Icon": "UI_Talent_S_Ayaka_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Blizzard Blade Seki no To",
-                        "Desc": "When casting <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color>, unleashes 2 smaller additional Frostflake Seki no To, each dealing 20% of the original storm's DMG.",
+                        "Name": "삼중 서리 관문",
+                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 멸망의 서리</color> 발동 시 추가로 작은 규모의 서리의 관문 2개를 생성해 각각 기존 공격력 20%의 피해를 준다",
                         "Icon": "UI_Talent_S_Ayaka_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Frostbloom Kamifubuki",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "흩날리는 카미후부키",
+                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 멸망의 서리</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Ayaka_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Ebb and Flow",
-                        "Desc": "Opponents damaged by <color style='color:#FFD780;'>Kamisato Art: Soumetsu</color>'s Frostflake Seki no To will have their DEF decreased by 30% for 6s.",
+                        "Name": "영고성쇠",
+                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 멸망의 서리</color>로 생성된 서리의 관문이 주는 피해를 받은 적의 방어력이 30% 감소한다. 지속 시간: 6초",
                         "Icon": "UI_Talent_S_Ayaka_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Blossom Cloud Irutsuki",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Hyouka</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "화운종월경",
+                        "Desc": "<color style='color:#FFD780;'>카미사토류 · 얼음꽃</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Ayaka_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Dance of Suigetsu",
-                        "Desc": "Kamisato Ayaka gains Usurahi Butou every 10s, increasing her Charged Attack DMG by 298%. This buff will be cleared 0.5s after Ayaka's Charged ATK hits an opponent, after which the timer for this ability will restart.",
+                        "Name": "물에 비친 달",
+                        "Desc": "카미사토 아야카가 10초마다 「살얼음의 춤」 상태를 획득해 강공격으로 주는 피해가 298% 증가한다. 살얼음의 춤 효과는 강공격이 적을 명중하고 0.5초 후에 사라지며 다시 카운트다운이 시작된다",
                         "Icon": "UI_Talent_S_Ayaka_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Активация элементального навыка или взрыва стихии наделяет персонажа эффектом Наставлений лесов, который увеличивает его мастерство стихий на <color style='color:#99FFFFFF'>60</color> / <color style='color:#99FFFFFF'>80</color> / <color style='color:#99FFFFFF'>100</color> / <color style='color:#99FFFFFF'>120</color> / <color style='color:#99FFFFFF'>140</color>  ед. на 12 сек. При переключении персонажа эффект пропадёт. Когда время действия эффекта заканчивается или он пропадёт, одному из противников поблизости наносится урон в <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>140%</color> / <color style='color:#99FFFFFF'>160%</color> / <color style='color:#99FFFFFF'>180%</color>  от силы атаки. Этот эффект может возникнуть раз в 20 сек."
                 ]
             }
         }

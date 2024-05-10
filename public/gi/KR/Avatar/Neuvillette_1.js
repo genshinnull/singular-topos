@@ -57,14 +57,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: As Water Seeks Equilibrium",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>With light flourishes, Neuvillette commands the tides to unleash a maximum of 3 attacks, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack Empowerment: Legal Evaluation</color><br>While charging up, Neuvillette will gather the power of water, forming it into a Seal of Arbitration. In this state, Neuvillette can move and change facing, and also absorb any Sourcewater Droplets in a certain AoE.<br>Every Droplet he absorbs will increase the formation speed of the Seal, and will heal Neuvillette.<br>When the charging is stopped, if the Symbol has yet to be formed, then a Charged Attack will be unleashed. If it has been formed, then a Charged Attack: Equitable Judgment will be unleashed.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina to attack opponents with a rupturing blast of water, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack: Equitable Judgment</color><br>Unleashes surging torrents, dealing continuous <color style='color:#80C0FF;'>AoE Hydro DMG</color> to all opponents in a straight-line area in front of him.<br>Equitable Judgment will not consume any Stamina and lasts 3s.<br>If Neuvillette's HP is above 50%, he will continuously lose HP while using this attack.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Neuvillette plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
+                        "Name": "일반 공격 · 공평한 물처럼",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>가볍게 지팡이를 휘둘러 일으킨 파도로 최대 3번 공격해 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>차지 강공격 · 심증 형성</color><br>차지 시 느비예트는 원천의 힘을 모아 중재의 문양을 만들어 낸다. 이 상태에서 느비예트는 이동 및 방향 전환이 가능하고, 일정 범위 내의 원천의 방울을 흡수한다.<br>원천의 방울을 흡수할 때마다 문양이 더 빨리 완성되고, 느비예트의 HP를 회복시킨다.<br>차지를 멈췄을 때 문양이 미완성이라면 강공격을 발동하고, 문양이 완성됐다면 강공격 · 공정한 판결을 발동한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 물의 고리로 적을 맹렬하게 공격하여 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격 · 공정한 판결</color><br>격류로 전방 직선 구역 내의 적에게 지속적인 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br>강공격 · 공정한 판결은 스태미나를 소모하지 않는다. 지속 시간: 3초.<br>느비예트의 HP가 50% 초과인 상태에서 발동 시 지속적으로 자신의 HP를 소모한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>물 원소의 힘을 응축해 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "54.577%",
                                     "58.67%",
@@ -84,7 +84,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "46.246%",
                                     "49.714%",
@@ -104,7 +104,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "72.338%",
                                     "77.763%",
@@ -124,7 +124,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "136.8%",
                                     "147.06%",
@@ -144,87 +144,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack: Equitable Judgment",
+                                "Desc": "강공격 · 공정한 판결 지속 피해",
                                 "ParamLevelList": [
-                                    "7.319% Max HP",
-                                    "7.914% Max HP",
-                                    "8.51% Max HP",
-                                    "9.361% Max HP",
-                                    "9.957% Max HP",
-                                    "10.638% Max HP",
-                                    "11.574% Max HP",
-                                    "12.51% Max HP",
-                                    "13.446% Max HP",
-                                    "14.467% Max HP",
-                                    "15.488% Max HP",
-                                    "16.509% Max HP",
-                                    "17.531% Max HP",
-                                    "18.552% Max HP",
-                                    "19.573% Max HP"
+                                    "HP 최대치의 7.319%",
+                                    "HP 최대치의 7.914%",
+                                    "HP 최대치의 8.51%",
+                                    "HP 최대치의 9.361%",
+                                    "HP 최대치의 9.957%",
+                                    "HP 최대치의 10.638%",
+                                    "HP 최대치의 11.574%",
+                                    "HP 최대치의 12.51%",
+                                    "HP 최대치의 13.446%",
+                                    "HP 최대치의 14.467%",
+                                    "HP 최대치의 15.488%",
+                                    "HP 최대치의 16.509%",
+                                    "HP 최대치의 17.531%",
+                                    "HP 최대치의 18.552%",
+                                    "HP 최대치의 19.573%"
                                 ]
                             },
                             {
-                                "Desc": "HP Restored",
+                                "Desc": "HP 회복",
                                 "ParamLevelList": [
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet",
-                                    "16.0% Max HP/Droplet"
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%",
+                                    "방울당 HP 최대치의 16.0%"
                                 ]
                             },
                             {
-                                "Desc": "HP Loss",
+                                "Desc": "손실 HP",
                                 "ParamLevelList": [
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s",
-                                    "8.0% Max HP/0.5s"
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초",
+                                    "HP 최대치의 8.0%/0.5초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -244,7 +244,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -266,34 +266,34 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "O Tears, I Shall Repay",
-                        "Desc": "Summons a Raging Waterfall that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> to opponents in front of Neuvillette based on his Max HP. After hitting an opponent, this skill will generate 3 Sourcewater Droplets near that opponent.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, when the Raging Waterfall descends, a Spiritbreath Thorn will descend that will pierce opponents, dealing Pneuma-aligned <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><i>\"The law can restrict all manner of crimes, but it cannot extirpate evil itself.</i>",
+                        "Name": "눈물이여, 반드시 갚으리라",
+                        "Desc": "거센 폭포를 내려 전방의 적에게 느비예트 HP 최대치에 기반한 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 주고, 적에게 명중 후 적 주변에 원천의 방울 3개를 생성한다.<br><br><color style='color:#FFD780;'>아르케의 힘: 프뉴마</color><br>일정 시간마다 거센 폭포를 내린 후, 적을 꿰뚫는 영혼의 쐐기를 내려 프뉴마 성질의 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><i>「법률이 다양한 죄행을 억제할 수 있다고는 하지만, 죄악 자체를 제거하지는 못합니다」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Neuvillette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
-                                    "12.864% Max HP",
-                                    "13.829% Max HP",
-                                    "14.794% Max HP",
-                                    "16.08% Max HP",
-                                    "17.045% Max HP",
-                                    "18.01% Max HP",
-                                    "19.296% Max HP",
-                                    "20.582% Max HP",
-                                    "21.869% Max HP",
-                                    "23.155% Max HP",
-                                    "24.442% Max HP",
-                                    "25.728% Max HP",
-                                    "27.336% Max HP",
-                                    "28.944% Max HP",
-                                    "30.552% Max HP"
+                                    "HP 최대치의 12.864%",
+                                    "HP 최대치의 13.829%",
+                                    "HP 최대치의 14.794%",
+                                    "HP 최대치의 16.08%",
+                                    "HP 최대치의 17.045%",
+                                    "HP 최대치의 18.01%",
+                                    "HP 최대치의 19.296%",
+                                    "HP 최대치의 20.582%",
+                                    "HP 최대치의 21.869%",
+                                    "HP 최대치의 23.155%",
+                                    "HP 최대치의 24.442%",
+                                    "HP 최대치의 25.728%",
+                                    "HP 최대치의 27.336%",
+                                    "HP 최대치의 28.944%",
+                                    "HP 최대치의 30.552%"
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn DMG",
+                                "Desc": "영혼의 쐐기 피해",
                                 "ParamLevelList": [
                                     "20.8%",
                                     "22.36%",
@@ -313,136 +313,136 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn Interval",
+                                "Desc": "영혼의 쐐기 간격",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "Sourcewater Droplet Duration",
+                                "Desc": "원천의 방울 지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "O Tides, I Have Returned",
-                        "Desc": "Unleashes waves that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Neuvillette's Max HP. After a short interval, 2 waterfalls will descend and deal <color style='color:#80C0FF;'>Hydro DMG</color> in a somewhat smaller AoE, and will generate 6 Sourcewater Droplets within an area in front.<br><br><i>\"The law is only established after its publication, and above that, the laws of nature have governed all species and eras since ancient times.</i>",
+                        "Name": "밀물이여, 내가 돌아왔노라",
+                        "Desc": "거친 파도를 분출해 느비예트의 HP 최대치에 기반한 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다. 짧은 시간 후, 주변에 두 개의 폭포가 내려치며 작은 범위의 <color style='color:#80C0FF;'>물 원소 피해</color>를 주고 전방의 일정 범위 내에 원천의 방울 6개를 생성한다.<br><br><i>「법률은 공포된 후에야 성립됩니다. 하나, 자고이래로 자연의 법칙이 그보다 먼저 모든 종과 세대를 제약해 왔죠」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Neuvillette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
-                                    "22.258% Max HP",
-                                    "23.927% Max HP",
-                                    "25.596% Max HP",
-                                    "27.822% Max HP",
-                                    "29.492% Max HP",
-                                    "31.161% Max HP",
-                                    "33.387% Max HP",
-                                    "35.612% Max HP",
-                                    "37.838% Max HP",
-                                    "40.064% Max HP",
-                                    "42.29% Max HP",
-                                    "44.516% Max HP",
-                                    "47.298% Max HP",
-                                    "50.08% Max HP",
-                                    "52.862% Max HP"
+                                    "HP 최대치의 22.258%",
+                                    "HP 최대치의 23.927%",
+                                    "HP 최대치의 25.596%",
+                                    "HP 최대치의 27.822%",
+                                    "HP 최대치의 29.492%",
+                                    "HP 최대치의 31.161%",
+                                    "HP 최대치의 33.387%",
+                                    "HP 최대치의 35.612%",
+                                    "HP 최대치의 37.838%",
+                                    "HP 최대치의 40.064%",
+                                    "HP 최대치의 42.29%",
+                                    "HP 최대치의 44.516%",
+                                    "HP 최대치의 47.298%",
+                                    "HP 최대치의 50.08%",
+                                    "HP 최대치의 52.862%"
                                 ]
                             },
                             {
-                                "Desc": "Waterfall DMG",
+                                "Desc": "폭포 피해",
                                 "ParamLevelList": [
-                                    "9.105% Max HP",
-                                    "9.788% Max HP",
-                                    "10.471% Max HP",
-                                    "11.382% Max HP",
-                                    "12.065% Max HP",
-                                    "12.748% Max HP",
-                                    "13.658% Max HP",
-                                    "14.569% Max HP",
-                                    "15.479% Max HP",
-                                    "16.39% Max HP",
-                                    "17.3% Max HP",
-                                    "18.211% Max HP",
-                                    "19.349% Max HP",
-                                    "20.487% Max HP",
-                                    "21.625% Max HP"
+                                    "HP 최대치의 9.105%",
+                                    "HP 최대치의 9.788%",
+                                    "HP 최대치의 10.471%",
+                                    "HP 최대치의 11.382%",
+                                    "HP 최대치의 12.065%",
+                                    "HP 최대치의 12.748%",
+                                    "HP 최대치의 13.658%",
+                                    "HP 최대치의 14.569%",
+                                    "HP 최대치의 15.479%",
+                                    "HP 최대치의 16.39%",
+                                    "HP 최대치의 17.3%",
+                                    "HP 최대치의 18.211%",
+                                    "HP 최대치의 19.349%",
+                                    "HP 최대치의 20.487%",
+                                    "HP 최대치의 21.625%"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -466,56 +466,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Heir to the Ancient Sea's Authority",
-                        "Desc": "When a party member triggers a Vaporize, Frozen, Electro-Charged, Bloom, Hydro Swirl, or a Hydro Crystallize reaction on opponents, 1 stack of Past Draconic Glories will be granted to Neuvillette for 30s. Max 3 stacks. Past Draconic Glories causes Charged Attack: Equitable Judgment to deal 110%/125%/160% of its original DMG.<br>The stacks of Past Draconic Glories created by each kind of Elemental Reaction exist independently.",
+                        "Name": "생존한 고대바다의 계승자",
+                        "Desc": "파티 내 캐릭터가 적에게 증발, 빙결, 감전, 개화, 물 원소 확산 또는 물 원소 결정 반응을 발동할 시 느비예트에게 「생존한 용의 영광」 효과가 생성된다. 이 효과를 얻은 느비예트의 강공격 · 공정한 판결은 기존의 110%/125%/160%에 해당하는 피해를 준다. 지속 시간: 30초, 최대 중첩수: 3스택.<br>생성된 「생존한 용의 영광」 효과는 각 원소 반응마다 독립적으로 존재한다",
                         "Icon": "UI_Talent_S_Neuvillette_05"
                     },
                     {
-                        "Name": "Discipline of the Supreme Arbitration",
-                        "Desc": "For each 1% of Neuvillette's current HP greater than 30% of Max HP, he will gain 0.6% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>. A maximum bonus of 30% can be obtained this way.",
+                        "Name": "드높은 중재의 규율",
+                        "Desc": "현재 HP 중 HP 최대치의 30%를 초과하는 부분을 기반으로 느비예트가 1%당 0.6%의 <color style='color:#80C0FF;'>물 원소 피해 보너스</color>를 획득한다. 해당 방식으로 최대 30%까지 증가한다",
                         "Icon": "UI_Talent_S_Neuvillette_06"
                     },
                     {
-                        "Name": "Gather Like the Tide",
-                        "Desc": "Increases underwater Sprint SPD for your own party members by 15%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "모이는 파도처럼",
+                        "Desc": "파티 내 자신의 캐릭터의 수중 대시 이동 속도가 15% 증가한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
                         "Icon": "UI_Talent_S_Neuvillette_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Venerable Institution",
-                        "Desc": "When Neuvillette takes the field, he will obtain 1 stack of Past Draconic Glories from the Passive Talent \"Heir to the Ancient Sea's Authority.\" You must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"<br>Additionally, his interruption resistance will be increased while using the Charged Attack Empowerment: Legal Evaluation and the Charged Attack: Equitable Judgment.",
+                        "Name": "위대한 제정",
+                        "Desc": "느비예트 등장 시, 고유 특성 「생존한 고대바다의 계승자」의 「생존한 용의 영광」을 1스택 획득한다. 고유 특성 「생존한 고대바다의 계승자」를 해금해야 한다.<br>또한, 차지 강공격 · 심증 형성과 강공격 · 공정한 판결 진행 시 느비예트의 경직 저항력이 증가한다",
                         "Icon": "UI_Talent_S_Neuvillette_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Juridical Exhortation",
-                        "Desc": "The Passive Talent \"Heir to the Ancient Sea's Authority\" will be enhanced: Each stack of Past Draconic Glories will increase the CRIT DMG of Charged Attack: Equitable Judgment by 14%. The maximum increase that can be achieved this way is 42%.<br>You must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"",
+                        "Name": "법의 계율",
+                        "Desc": "고유 특성 「생존한 고대바다의 계승자」가 강화된다: 「생존한 용의 영광」 1스택마다 강공격 · 공정한 판결의 치명타 피해가 14% 증가한다. 해당 방식으로 최대 42%까지 증가한다.<br>고유 특성 「생존한 고대 바다의 계승자」를 해금해야 한다",
                         "Icon": "UI_Talent_S_Neuvillette_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ancient Postulation",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: As Water Seeks Equilibrium</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "고대의 의제",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격 · 공평한 물처럼</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Neuvillette_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Crown of Commiseration",
-                        "Desc": "When Neuvillette is on the field and is healed, 1 Sourcewater Droplet will be generated. This effect can occur once every 4s.",
+                        "Name": "연민의 왕관",
+                        "Desc": "느비예트가 현재 필드에서 치유를 받을 시 원천의 방울 1개를 생성한다. 해당 효과는 4초마다 최대 1회 발동된다",
                         "Icon": "UI_Talent_S_Neuvillette_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Axiomatic Judgment",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>O Tides, I Have Returned</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "정의의 판결",
+                        "Desc": "<color style='color:#FFD780;'>밀물이여, 내가 돌아왔노라</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Neuvillette_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Wrathful Recompense",
-                        "Desc": "When using Charged Attack: Equitable Judgment, Neuvillette can absorb nearby Sourcewater Droplets in an AoE. Each absorbed Droplet will increase the duration of Charged Attack: Equitable Judgment by 1s.<br>Additionally, when Equitable Judgment hits opponents, it will fire off 2 additional currents every 2s, each of which will deal 10% of Neuvillette's Max HP as <color style='color:#80C0FF;'>Hydro DMG</color>. DMG dealt this way will count as DMG dealt by Equitable Judgment.",
+                        "Name": "분노의 보상",
+                        "Desc": "강공격 · 공정한 판결 발동 시 느비예트가 주변 일정 범위 내의 원천의 방울을 흡수한다. 흡수한 원천의 방울마다 강공격 · 공정한 판결의 지속 시간이 1초 연장된다.<br>또한, 강공격 · 공정한 판결이 적에게 명중 시 2초마다 추가로 두 개의 격류를 내뿜는다. 각 격류는 느비예트의 HP 최대치 10%에 해당하는 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다. 해당 방식으로 주는 피해는 강공격 · 공정한 판결이 주는 피해로 간주한다",
                         "Icon": "UI_Talent_S_Neuvillette_04"
                     }
                 ]

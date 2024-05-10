@@ -44,8 +44,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
-            "Title": "Wisdom's End: Guardian of Apep's Oasis",
-            "Story": "Apep found itself swallowed alone amidst the scenery of the catastrophe. All the people, gods, dragons, beasts, birds, and fish. All memories, wisdom, words, and hatred were ground into colorless dust, and the last of the moonlight burned away into a rain of pale fire, falling on the barren land.<br>...<br>Apep once deemed the bottom of the sea of sand to be its grave, not the palace of a dispossessed king. The poison of \"wisdom\" would soon free Apep from the hatred and anger festering within it over countless moons. Apep had grown weary of the colorless apocalypse. Then, finally, the young god and the golden Traveler let it recall once again, even though the verdant land it once ruled had been reduced to this gilded wasteland, even though Apep and its many offspring had grown twisted and wretched to secure their continued survival therein, Apep still treasured the sight and scenes of the oasis, sparkling in its heart.",
+            "Title": "知恵の終景 · アペプのオアシス守護者",
+            "Story": "アペプはかつて独りで世界の滅亡の景色に溺れていた。すべての人、神、龍、獣、鳥、魚と——それからすべての記憶、知恵、言葉、怨嗟は色のない塵となって、最後の月光は白炎の雨となり荒土に落ちる。<br>……<br>アペプはかつて砂海の底を行宮ではなく、そこを自身の墓だと考えていた。「知恵」の毒は、すぐさまアペプを幾星霜の怨嗟と怒りから解放させた。アペプは既に、終末の色を欠いた景色に退屈を感じていた。やがて、もっとも若い神と金色の旅人によってアペプは思い出すことになる。自分が過去に支配していた青々とした土地が金メッキの荒原となり、自分の子孫がそこで生きるために醜く姿を歪めていようとも、その心の中にはかつてのオアシスの景色がずっと大切に残っていることを。",
             "K": [
                 107,
                 100,
@@ -71,8 +71,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_ChrysopeleaSacred",
-            "Title": "Remnant Squall: Consecrated Flying Serpent",
-            "Story": "A flying serpent that became twisted and warped by eating some great being. Now, it commands the fearsome winds.",
+            "Title": "亡骸の悪風 · 聖骸トビヘビ",
+            "Story": "偉大なる生命体を蝕むことで歪み、変異したトビヘビ。凄まじい狂風を操る。",
             "K": [
                 56,
                 105,
@@ -97,10 +97,11 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_ScorpionSacred",
-            "Title": "Venomous Remains: Consecrated Scorpion",
-            "Story": "A poisonous scorpion that became twisted and warped by eating some great being. It now commands perilous lightning.",
+            "Title": "亡骸の残毒 · 聖骸サソリ",
+            "Story": "偉大なる生命体を蝕むことで歪み、変異したサソリ。恐ろしい迅雷を操る。",
             "K": [
                 104,
+                56,
                 100
             ]
         },
@@ -121,8 +122,8 @@ var _card = [
             "HP": 5,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
-            "Title": "Cryptic Creature: All-Devouring Narwhal",
-            "Story": "In the most fantastical of fables, or perhaps in the most rabid of ravings, the true stars in the depths of cosmos are full of life, just as it is on Teyvat, while the universe is akin to an ocean.<br>Perhaps the universe's infiltration of Teyvat has never ceased, and perhaps the drawing of borders around this world was the work of a higher will, meant to protect it.",
+            "Title": "深秘の異獣 · 呑星の鯨",
+            "Story": "最も幻想的な物語、または荒唐無稽なでたらめの中で、宇宙の最奥にある真の星々もまた、テイワットのように活気に溢れている。そして宇宙そのものは、まるで海原のようだ。<br>もしかすると宇宙は、テイワットへと浸入し続けているのかもしれない。より上位の意志が彼らとの境界を定めたのは、おそらくこの世界を守るためだろう。",
             "K": [
                 56,
                 100,
@@ -146,8 +147,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Kaveh",
-            "Title": "\"Empyrean Reflection\" Kaveh",
-            "Story": "Knowledge of comprehension, benevolence, and aesthetics.",
+            "Title": "天穹の鏡 · カーヴェ",
+            "Story": "仁愛と体験と美の認識。",
             "K": [
                 107,
                 100
@@ -171,8 +172,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Yunjin",
-            "Title": "\"Stage Lucida\" Yun Jin",
-            "Story": "Elegance on the stage, in decorous harmony.",
+            "Title": "紅絨毯に舞う麗姿 · 雲菫",
+            "Story": "紅絨毯に舞う麗姿、荘諧併持。JP0H",
             "K": [
                 100,
                 106,
@@ -197,8 +198,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Xinyan",
-            "Title": "\"Blazing Riff\" Xinyan",
-            "Story": "Time to rock!",
+            "Title": "爆熱リズム · 辛炎",
+            "Story": "ロックの時間だぞ！",
             "K": [
                 56,
                 100,
@@ -251,8 +252,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Furina",
-            "Title": "\"Endless Solo of Solitude\" Furina",
-            "Story": "Perpetual muse of chansons and rondeaux.",
+            "Title": "不休のソリスト · フリーナ",
+            "Story": "果てなき先唱、終わりなき円舞。",
             "K": [
                 100,
                 102
@@ -278,8 +279,8 @@ var _card = [
             "HP": 10,
             "SP": 3,
             "Icon": "UI_Gcg_CardFace_Char_Avatar_Wriothesley",
-            "Title": "\"Emissary of Solitary Iniquity\" Wriothesley",
-            "Story": "Guilty waters run deep.",
+            "Title": "寂罪の密使 · リオセスリ",
+            "Story": "罪はここに囚われ、深き海に波紋は生まれない。",
             "K": [
                 101
             ]
@@ -2371,7 +2372,7 @@ var _card = [
     [
         {
             "_id": 4706,
-            "Name": "Guardian of Apep's Oasis",
+            "Name": "アペプのオアシス守護者",
             "Tag": [
                 "GCG_TAG_ELEMENT_DENDRO",
                 "GCG_TAG_WEAPON_NONE",
@@ -2394,7 +2395,7 @@ var _card = [
         },
         {
             "_id": 4705,
-            "Name": "Guardian of Apep's Oasis",
+            "Name": "アペプのオアシス守護者",
             "Tag": [
                 "GCG_TAG_ELEMENT_DENDRO",
                 "GCG_TAG_WEAPON_NONE",
@@ -2406,7 +2407,7 @@ var _card = [
                 27023,
                 27024
             ],
-            "HP": 20,
+            "HP": 15,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
             "K": [
@@ -2417,7 +2418,7 @@ var _card = [
         },
         {
             "_id": 4208,
-            "Name": "All-Devouring Narwhal",
+            "Name": "呑星の鯨",
             "Tag": [
                 "GCG_TAG_ELEMENT_HYDRO",
                 "GCG_TAG_WEAPON_NONE",
@@ -2441,7 +2442,7 @@ var _card = [
         },
         {
             "_id": 4207,
-            "Name": "All-Devouring Narwhal",
+            "Name": "呑星の鯨",
             "Tag": [
                 "GCG_TAG_ELEMENT_HYDRO",
                 "GCG_TAG_WEAPON_NONE",
@@ -2453,7 +2454,7 @@ var _card = [
                 22043,
                 22044
             ],
-            "HP": 12,
+            "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
             "K": [
@@ -4916,7 +4917,7 @@ var _card = [
         {
             "_id": 323008,
             "Name": "クサヴァ",
-            "Desc": "<color style='color:#FFFFFFFF'>アクションフェーズ開始時：</color>元素サイコロのコストが最も高い手札を最大2枚する。したカード1枚につき、このカードに<color style='color:#FFFFFFFF'>「記憶と夢」</color>を1蓄積する。（最大2まで）<br><color style='color:#FFFFFFFF'>味方のキャラがスキルを発動する時</color>、本ラウンドで味方がアクションカードを使用していない場合、<color style='color:#FFFFFFFF'>「記憶と夢」</color>を1消費し、このスキルに必要な元素サイコロの数-1。JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>アクションフェーズ開始時：</color>元素サイコロのコストが最も高い手札を最大2枚<color style='color:#FFFFFFFF'>破棄</color>JP0Hする。<color style='color:#FFFFFFFF'>破棄</color>JP0Hしたカード1枚につき、このカードに<color style='color:#FFFFFFFF'>「記憶と夢」</color>を1蓄積する。（最大2まで）<br><color style='color:#FFFFFFFF'>味方のキャラがスキルを発動する時</color>、本ラウンドで味方がアクションカードを使用していなかった場合、<color style='color:#FFFFFFFF'>「記憶と夢」</color>を1消費し、そのスキルに必要な元素サイコロの数-1。",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -4930,7 +4931,7 @@ var _card = [
         {
             "_id": 322026,
             "Name": "サー · アーサー",
-            "Desc": "<color style='color:#FFFFFFFF'>味方がカードを1枚またはした後</color>、このカードに<color style='color:#FFFFFFFF'>「スクープ」</color>を1蓄積する。（最大2まで蓄積可能）<br><color style='color:#FFFFFFFF'>エンドフェーズ：</color><color style='color:#FFFFFFFF'>「スクープ」</color>がすでに2ある場合、<color style='color:#FFFFFFFF'>「スクープ」</color>を2消費し、相手のデッキの一番上にあるカードを1枚コピーし、味方の手札に加える。JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>味方がカードを1枚<color style='color:#FFFFFFFF'>破棄</color>JP0Hまたは<color style='color:#FFFFFFFF'>調和</color>JP0Hした後</color>、このカードに<color style='color:#FFFFFFFF'>「スクープ」</color>を1蓄積する。（最大2まで蓄積可能）<br><color style='color:#FFFFFFFF'>エンドフェーズ：</color><color style='color:#FFFFFFFF'>「スクープ」</color>が2ある場合、<color style='color:#FFFFFFFF'>「スクープ」</color>を2消費し、相手のデッキの一番上にあるカードを1枚コピーして味方の手札に加える。",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -4945,7 +4946,7 @@ var _card = [
         {
             "_id": 321021,
             "Name": "中央実験室跡地",
-            "Desc": "<color style='color:#FFFFFFFF'>味方が手札を1枚またはした後</color>、このカードに<color style='color:#FFFFFFFF'>「実験進捗」</color>を1蓄積する。<color style='color:#FFFFFFFF'>「実験進捗」</color>が3、6、9に達するたびに、万能元素サイコロを1個獲得する。<color style='color:#FFFFFFFF'>「実験進捗」</color>が9以上の場合、このカードは破棄される。JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>味方が手札を1枚<color style='color:#FFFFFFFF'>破棄</color>JP0Hまたは<color style='color:#FFFFFFFF'>調和</color>JP0Hした後</color>、このカードは<color style='color:#FFFFFFFF'>「実験進捗」</color>を1蓄積する。<color style='color:#FFFFFFFF'>「実験進捗」</color>が3、6、9に達するたびに、万能元素サイコロを1個獲得する。<color style='color:#FFFFFFFF'>「実験進捗」</color>が9以上になると、このカードは破棄される。",
             "Tag": [
                 "GCG_TAG_PLACE"
             ],
@@ -4962,7 +4963,7 @@ var _card = [
         {
             "_id": 321020,
             "Name": "キングデシェレトの霊廟",
-            "Desc": "<color style='color:#FFFFFFFF'>相手が累計で手札を4枚引いた後</color>、このカードを破棄し、相手のデッキの一番上に<color style='color:#FFFFFFFF'>禁忌の知識</color>を2枚配置する。その後、本ラウンド終了まで、相手が手札を2枚引くたびに、相手のデッキの一番上に<color style='color:#FFFFFFFF'>禁忌の知識</color>を1枚配置する。JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>相手が累計で手札を4枚引いた後</color>、このカードを破棄し、相手のデッキの一番上に<color style='color:#FFFFFFFF'>禁忌の知識</color>を2枚配置する。その後、本ラウンド終了まで、相手が手札を2枚引くたびに、相手のデッキの一番上に<color style='color:#FFFFFFFF'>禁忌の知識</color>を1枚配置する。",
             "Tag": [
                 "GCG_TAG_PLACE"
             ],
@@ -4975,8 +4976,8 @@ var _card = [
         },
         {
             "_id": 423055,
-            "Name": "Mastery Talisman: Press the Advantage",
-            "Desc": "<color style='color:#FFFFFFFF'>After an opposing character takes Elemental Reaction damage:</color> Draw 2 cards, and create <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color> ×1. (Can be triggered up to 2 times per Round)",
+            "Name": "機巧符呪 · 勝ちに乗ずる",
+            "Desc": "<color style='color:#FFFFFFFF'>相手のキャラが元素反応によるダメージを受けた後</color>、手札を2枚引き、<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>を1個生成する。（各ラウンド最大2回まで）",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -4987,8 +4988,8 @@ var _card = [
         },
         {
             "_id": 423054,
-            "Name": "Mastery Talisman: Fear No Pain",
-            "Desc": "<color style='color:#FFFFFFFF'>After your active character takes DMG:</color> Heal your active character for 1 HP.",
+            "Name": "機巧符呪 · 痛み知らず",
+            "Desc": "<color style='color:#FFFFFFFF'>味方の出撃キャラがダメージを受けると</color>、味方の出撃キャラのHPを1回復する。",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -4997,8 +4998,8 @@ var _card = [
         },
         {
             "_id": 423053,
-            "Name": "Mastery Talisman: Frugality as Countermeasure",
-            "Desc": "<color style='color:#FFFFFFFF'>When you play an Action Card:</color> Spend 2 less Elemental Dice and draw 1 card. (Up to 3 times per Round)",
+            "Name": "機巧符呪 · 節約対策JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>味方がアクションカードを使用する時</color>、必要な元素サイコロの数-2。また、手札を1枚引く。（各ラウンド最大3回まで）",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5007,8 +5008,8 @@ var _card = [
         },
         {
             "_id": 423052,
-            "Name": "Mastery Talisman: All or Nothing",
-            "Desc": "If you have no more than 1 card in your Hand, your characters deal +2 DMG.",
+            "Name": "機巧符呪 · 一か八か",
+            "Desc": "味方の手札の数が1枚以下の場合、味方キャラの与えるダメージ+2。",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5017,8 +5018,8 @@ var _card = [
         },
         {
             "_id": 422056,
-            "Name": "Ley Line Disorder: Cunning Command",
-            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 2 of your opponent's Hand cards with the highest Elemental Dice cost. If your opponent has less than 2 cards in their Hand, they will lose 2 Elemental Dice instead.",
+            "Name": "地脈異常 · 猛将捕り",
+            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 2 cards from your opponent's Hand with the highest original Elemental Dice cost. If your opponent has less than 2 cards in their Hand, they will lose 2 Elemental Dice instead.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5029,8 +5030,8 @@ var _card = [
         },
         {
             "_id": 422055,
-            "Name": "Ley Line Disorder: Cunning Leadership",
-            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 1 of your opponent's Hand cards with the highest Elemental Dice cost. If your opponent has no cards in their Hand, they will lose 1 Elemental Die instead.",
+            "Name": "地脈異常 · 頭領捕り",
+            "Desc": "<color style='color:#FFFFFFFF'>When the Action Phase begins:</color> <color style='color:#FFFFFFFF'>Discard</color> 1 card from your opponent's Hand with the highest original Elemental Dice cost. If your opponent has no cards in their Hand, they will lose 1 Elemental Die instead.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5041,8 +5042,8 @@ var _card = [
         },
         {
             "_id": 422054,
-            "Name": "Ley Line Disorder: Shattering Momentum",
-            "Desc": "Your characters deal +2 DMG.",
+            "Name": "地脈異常 · 撃破の勢い",
+            "Desc": "味方キャラの与えるダメージ+2。",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5051,8 +5052,8 @@ var _card = [
         },
         {
             "_id": 422053,
-            "Name": "Ley Line Disorder: Smashing Momentum",
-            "Desc": "Your characters deal +1 DMG.",
+            "Name": "地脈異常 · 略奪の勢い",
+            "Desc": "味方キャラの与えるダメージ+1。",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5061,8 +5062,8 @@ var _card = [
         },
         {
             "_id": 422052,
-            "Name": "Ley Line Disorder: Induced Enervation",
-            "Desc": "<color style='color:#FFFFFFFF'>When the battle begins:</color> Create 1 Mysterious Enervation on your opponent's play area. (Using Skills will cost 2 more Elemental Dice)",
+            "Name": "地脈異常 · 力尽きの誘因JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>戦闘開始時</color>、相手のフィールドに原因不明の死因を生成する。（スキル発動に必要な元素サイコロの数+2）",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5073,8 +5074,8 @@ var _card = [
         },
         {
             "_id": 422051,
-            "Name": "Ley Line Disorder: Induced Weakness",
-            "Desc": "<color style='color:#FFFFFFFF'>When the battle begins:</color> Create 1 Mysterious Weakening on your opponent's play area. (Using Skills will cost 1 more Elemental Die)",
+            "Name": "地脈異常 · 衰弱の誘因JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>戦闘開始時</color>、相手のフィールドに謎の衰弱を生成する。（スキル発動に必要な元素サイコロの数+1）",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5085,8 +5086,8 @@ var _card = [
         },
         {
             "_id": 422050,
-            "Name": "Ley Line Disorder: Arrogant Bluster",
-            "Desc": "<color style='color:#FFFFFFFF'>When your opponent plays an Action Card:</color> Gain 4 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> to protect your active character. (Can stack)",
+            "Name": "地脈異常 · 狂気のオーラ",
+            "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを使用した後</color>、[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を4獲得し、味方の出撃キャラを守る。（重ね掛け可能）",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5097,8 +5098,8 @@ var _card = [
         },
         {
             "_id": 422049,
-            "Name": "Ley Line Disorder: Prideful Bluster",
-            "Desc": "<color style='color:#FFFFFFFF'>When your opponent plays an Action Card:</color> Gain 2 [b]4007[a]<color style='color:#FFFFFFFF'>Shield</color> to protect your active character. (Can stack)",
+            "Name": "地脈異常 · 跋扈のオーラ",
+            "Desc": "<color style='color:#FFFFFFFF'>相手がアクションカードを使用した後</color>、[b]4007[a]<color style='color:#FFFFFFFF'>シールド</color>を2獲得し、味方の出撃キャラを守る。（重ね掛け可能）",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5110,7 +5111,7 @@ var _card = [
         {
             "_id": 323007,
             "Name": "流明石の触媒",
-            "Desc": "<color style='color:#FFFFFFFF'>味方がアクションカードを使用した後</color>、このカードがフィールドに存在する間に、本ラウンドにおいて味方がアクションカードをすでに3枚使用していた場合、手札を1枚引き、万能元素サイコロを1個生成する。（各ラウンドで1回のみ）<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>：3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>After you play an Action Card:</color> If, while this card is on the field, you have already played 3 Action Cards this Round, draw 1 card and create 1 <color style='color:#FFFFFFFF'>[b]1111[a]Omni Element</color>. (Once per Round)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -5120,6 +5121,7 @@ var _card = [
             },
             "C": [],
             "K": [
+                411,
                 3
             ]
         },
@@ -5305,7 +5307,7 @@ var _card = [
         {
             "_id": 322019,
             "Name": "セタレ",
-            "Desc": "<color style='color:#FFFFFFFF'>味方が任意のアクションをした後、手札の数が0の場合</color>、手札を1枚引く。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>使用可能回数</color>:3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>After either player performs any action, if you have 0 cards in your hand: </color>Draw 1 card.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 3</color>",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -7215,7 +7217,7 @@ var _card = [
         {
             "_id": 312028,
             "Name": "楽園の絶花",
-            "Desc": "<color style='color:#FFFFFFFF'>装備したキャラが出撃キャラで、相手がダメージを受けた後</color>、受けたダメージが[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>または<color style='color:#7EC236FF'>[b]2107[a]草元素関連反応</color>を引き起こした場合、<color style='color:#FFFFFFFF'>「花冠の水晶」</color>を2枚蓄積する。<color style='color:#FFFFFFFF'>「花冠の水晶」</color>が味方の手札の数以上の場合、<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>を1個生成する。<br>（各ラウンドで最大2個まで）<br>（キャラが装備できる「[b]3004[a]聖遺物」は最大1つまで）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>装備したキャラが出撃キャラで、相手がダメージを受けた後</color>、受けたダメージが[b]2107[a]<color style='color:#7EC236FF'>草元素ダメージ</color>または<color style='color:#7EC236FF'>[b]2107[a]草元素関連反応</color>を引き起こした場合、<color style='color:#FFFFFFFF'>「花冠の水晶」</color>を2枚蓄積する。<color style='color:#FFFFFFFF'>「花冠の水晶」</color>が味方の手札の数以上の場合、<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>を1個生成する。<br>（各ラウンドで最大2個まで）<br>（キャラが装備できる「[b]3004[a]聖遺物」は最大1つまで）",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
@@ -7247,13 +7249,13 @@ var _card = [
         {
             "_id": 312024,
             "Name": "ファントムハンター",
-            "Desc": "<color style='color:#FFFFFFFF'>キャラがダメージ、または治療効果を受けた後</color>、本ラウンドでこの効果を発動した回数に応じて、異なる効果を発動する。<br><color style='color:#FFFFFFFF'>1回目の発動：</color>該当キャラの元素タイプに応じた元素サイコロが1個生成される。<br><color style='color:#FFFFFFFF'>2回目の発動：</color>手札を1枚引く。<br><color style='color:#FFFFFFFF'>3回目の発動：</color>該当キャラの元素タイプに応じた元素サイコロが1個生成される。<br>（キャラが装備できる「[b]3004[a]聖遺物」は最大1つまで）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>キャラがダメージ、または治療効果を受けた後</color>、本ラウンドでの発動回数に応じて、異なる効果を発動する。<br><color style='color:#FFFFFFFF'>1回目の発動：</color>該当キャラの元素タイプに応じた元素サイコロが1個生成される。<br><color style='color:#FFFFFFFF'>2回目の発動：</color>手札を1枚引く。<br><color style='color:#FFFFFFFF'>3回目の発動：</color>該当キャラの元素タイプに応じた元素サイコロが1個生成される。<br>（キャラが装備できる「[b]3004[a]聖遺物」は最大1つまで）",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Artifact_ZhuYingDa",
             "Cost": {
-                "GCG_COST_DICE_VOID": 3
+                "GCG_COST_DICE_SAME": 3
             },
             "C": [],
             "K": []
@@ -7261,7 +7263,7 @@ var _card = [
         {
             "_id": 311508,
             "Name": "静水流転の輝き",
-            "Desc": "<color style='color:#FFFFFFFF'>味方のキャラがダメージ、または治療効果を受けた後</color>、このカードに<color style='color:#FFFFFFFF'>「湖光」</color>を1重ねる。<br><color style='color:#FFFFFFFF'>キャラが通常攻撃を行う時</color>、<color style='color:#FFFFFFFF'>「湖光」</color>がすでに10ある場合、「カウント」を10消費し、このスキルに必要な<color style='color:#FFFFFFFF'>[b]1109[a]無色元素</color>-2、かつ与えるダメージ+1。さらに、付与されたキャラのHPを1回復する。<br>（<color style='color:#FFFFFFFF'>「[b]3205[a]片手剣」キャラ</color>のみ装備可能。キャラが装備できる「[b]3003[a]武器」は最大1つまで）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>味方のキャラがダメージ、または治療効果を受けた後</color>、このカードは<color style='color:#FFFFFFFF'>「湖光」</color>を1蓄積する。<br><color style='color:#FFFFFFFF'>キャラが通常攻撃を行う時</color>、<color style='color:#FFFFFFFF'>「湖光」</color>が10に達していた場合、「カウント」を10消費し、このスキルに必要な<color style='color:#FFFFFFFF'>[b]1109[a]無色元素</color>-2、かつ与えるダメージ+1。さらに、付与されたキャラのHPを1回復する。<br>（<color style='color:#FFFFFFFF'>「[b]3205[a]片手剣」キャラ</color>のみ装備可能。キャラが装備できる「[b]3003[a]武器」は1つのみ）",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_SWORD"
@@ -7278,7 +7280,7 @@ var _card = [
         {
             "_id": 311307,
             "Name": "森林のレガリア",
-            "Desc": "<color style='color:#FFFFFFFF'>キャラの与えるダメージ+1</color>。<br><color style='color:#FFFFFFFF'>登場時</color>、付与されたキャラが本ラウンドで次に「通常攻撃」を発動した後、該当キャラの元素タイプに応じた元素サイコロが2個生成される。<br>（<color style='color:#FFFFFFFF'>「[b]3203[a]両手剣」キャラ</color>のみ装備可能。キャラが装備できる「[b]3003[a]武器」は最大1つまで）",
+            "Desc": "<color style='color:#FFFFFFFF'>The character deals +1 DMG</color>.<br><color style='color:#FFFFFFFF'>When played:</color> When the character to which this is attached next uses a Normal Attack during this Round: Create 2 Elemental Dice of this character's Elemental Type.<br>(<color style='color:#FFFFFFFF'>Only [b]3203[a]Claymore Characters</color> can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_CLAYMORE"
@@ -7293,7 +7295,7 @@ var _card = [
         {
             "_id": 311207,
             "Name": "竭沢",
-            "Desc": "<color style='color:#FFFFFFFF'>味方が初期デッキにないアクションカードを使用した後</color>、このカードは<color style='color:#FFFFFFFF'>「漁猟」</color>を1蓄積する。（最大2まで重ねられる）<br><color style='color:#FFFFFFFF'>キャラがスキルを発動する時</color>、<color style='color:#FFFFFFFF'>「漁猟」</color>がすでにある場合、<color style='color:#FFFFFFFF'>「漁猟」</color>をすべて消費してこのスキルダメージ+1。さらに<color style='color:#FFFFFFFF'>「漁猟」</color>を1消費するごとに手札を1枚引く。<br>（<color style='color:#FFFFFFFF'>「[b]3202[a]弓」キャラ</color>のみ装備可能。キャラが装備できる「[b]3003[a]武器」は最大1つまで）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>After you play an Action Card and no cards of the same name were in your initial deck:</color> This card gains 1 <color style='color:#FFFFFFFF'>Catch</color> point. (Max 2 stacks)<br><color style='color:#FFFFFFFF'>When a character uses a Skill:</color> If there are <color style='color:#FFFFFFFF'>Catch</color> points already, consume all points for this Skill to deal +1 DMG, then draw 1 card for each point consumed.<br>(Only <color style='color:#FFFFFFFF'>[b]3202[a]</color>Bow Characters can equip this. A character can equip a maximum of 1 [b]3003[a]Weapon)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_BOW"
@@ -7308,7 +7310,7 @@ var _card = [
         {
             "_id": 311109,
             "Name": "凛流の監視者",
-            "Desc": "<color style='color:#FFFFFFFF'>キャラがダメージ、または治療効果を受けた後</color>、本ラウンドでキャラが次に<color style='color:#FFFFFFFF'>「通常攻撃」</color>を発動する時、必要な<color style='color:#FFFFFFFF'>[b]1109[a]無色元素</color>-1、かつ与えるダメージ+1。（各ラウンドで最大2回まで）<br>（<color style='color:#FFFFFFFF'>「[b]3201[a]法器」キャラ</color>のみ装備可能。キャラが装備できる「[b]3003[a]武器」は最大1つまで）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>キャラがダメージ、または治療効果を受けた後</color>、本ラウンドでキャラが次に<color style='color:#FFFFFFFF'>「通常攻撃」</color>を発動する時、必要な<color style='color:#FFFFFFFF'>[b]1109[a]無色元素</color>-1、かつ与えるダメージ+1。（各ラウンドで最大2回まで）<br>（<color style='color:#FFFFFFFF'>「[b]3201[a]法器」キャラ</color>のみ装備可能。キャラが装備できる「[b]3003[a]武器」は1つのみ）",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_CATALYST"
@@ -7324,8 +7326,8 @@ var _card = [
         },
         {
             "_id": 227021,
-            "Name": "幾千万の子孫JP0H",
-            "Desc": "<color style='color:#FFFFFFFF'>登場時</color>、<color style='color:#FFFFFFFF'>眷属召喚JP0H</color>を4枚生成し、ランダムで味方のデッキに配置する。<br>このカードを装備したアペプのオアシス守護者がフィールドに存在する時、味方の増殖生命体JP0Hの与えるダメージ+1。JP0H",
+            "Name": "幾千万の子孫",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Create 4 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> cards and randomly place them in your deck.<br>When your <color style='color:#FFFFFFFF'>Guardian of Apep's Oasis</color>, who has this card equipped, is on the field: Your <color style='color:#FFFFFFFF'>Proliferated Organism</color> deals +1 DMG.<br>(You must have Guardian of Apep's Oasis in your deck to add this card to your deck)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7341,8 +7343,8 @@ var _card = [
         },
         {
             "_id": 225031,
-            "Name": "死風の咆哮JP0H",
-            "Desc": "<color style='color:#FFFFFFFF'>登場時</color>、<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を1枚生成し、味方の手札に加える。<br>このカードを装備した聖骸トビヘビがフィールドに存在する時、味方が喰骸エネルギークラスターJP0Hを使用した後、本ラウンドで味方が次にキャラチェンジした後、出撃キャラの元素タイプに応じた元素サイコロが1個生成される。JP0H",
+            "Name": "死風咆哮",
+            "Desc": "<color style='color:#FFFFFFFF'>When played: </color>Create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place it into your Hand.<br>When your <color style='color:#FFFFFFFF'>Consecrated Flying Serpent</color>, who has this card equipped, is on the field and after you play <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color>: The next time you switch characters this Round, create 1 Elemental Die of your active character's Elemental Type.<br>(You must have Consecrated Flying Serpent in your deck to add this card to your deck)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7357,8 +7359,8 @@ var _card = [
         },
         {
             "_id": 224051,
-            "Name": "死雷凝集JP0H",
-            "Desc": "<color style='color:#FFFFFFFF'>登場時</color>、<color style='color:#FFFFFFFF'>喰骸エネルギークラスターJP0H</color>を1枚生成し、味方の手札に加える。<br>このカードを装備した聖骸サソリがフィールドに存在する時、味方が喰骸エネルギークラスターJP0Hを使用した後、手札を1枚引く。その後、喰骸エネルギークラスターJP0Hを1枚生成し、ランダムで味方のデッキに配置する。JP0H",
+            "Name": "死雷凝集",
+            "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and place it into your Hand.<br>When your <color style='color:#FFFFFFFF'>Consecrated Scorpion</color>, who has this card equipped, is on the field and after you play <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color>: Draw 1 card, then create 1 <color style='color:#FFFFFFFF'>Bonecruncher's Energy Block</color> and randomly place it into your deck.<br>(You must have Consecrated Scorpion in your deck to add this card to your deck)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7373,8 +7375,8 @@ var _card = [
         },
         {
             "_id": 222041,
-            "Name": "光無き鯨の呑噬JP0H",
-            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>呑星の鯨</color>の時、このカードを装備できる。<br>呑星の鯨がこのカードを装備した後、直ちに<color style='color:#FFD780FF'></color>を1回発動する。<br>このカードを装備した呑星の鯨が<color style='color:#FFFFFFFF'></color>を発動して手札を1枚した後、下記の効果が発動する。該当する手札に元素サイコロのコスト分のHPを回復する。（各ラウンドで1回のみ）<br>（このカードはデッキに呑星の鯨が含まれている場合のみ、デッキに追加できる）JP0H",
+            "Name": "光無き鯨の呑噬",
+            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>呑星の鯨</color>の時、このカードを装備できる。<br>呑星の鯨がこのカードを装備した後、直ちに<color style='color:#FFD780FF'>降り注ぐ星の雨</color>を1回発動する。<br>このカードを装備した呑星の鯨が<color style='color:#FFFFFFFF'>降り注ぐ星の雨</color>を発動して手札を1枚<color style='color:#FFFFFFFF'>破棄</color>JP0Hすると、該当する手札のHPを元素サイコロのコストの分だけ回復する。（各ラウンドで1回のみ）<br>（このカードはデッキに呑星の鯨が含まれている場合のみ、デッキに追加できる）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7392,7 +7394,7 @@ var _card = [
         {
             "_id": 217081,
             "Name": "積算士の技巧",
-            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>カーヴェ</color>の時、このカードを装備できる。<br>カーヴェがこのカードを装備した後、直ちに<color style='color:#FFD780FF'>精緻なる絵図</color>を1回発動する。<br>このカードを装備した<color style='color:#FFFFFFFF'>カーヴェ</color>が出撃キャラで、味方が炸裂スキャンJP0Hの効果を発動した後、下記の効果が発動する。されたカードのコピーを1枚手札に加える。そのカードが「[b]3104[a]支援」カードの場合、本ラウンドで、味方が次に「[b]3104[a]支援」カードを使用する時、必要な元素サイコロの数-2。（各ラウンドで1回のみ）<br>（このカードはデッキにカーヴェが含まれている場合のみ、デッキに追加できる）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>：When your active character is <color style='color:#FFFFFFFF'>Kaveh</color>, equip this card.<br>After Kaveh equips this card, immediately use <color style='color:#FFD780FF'>Artistic Ingenuity</color> once.<br>When <color style='color:#FFFFFFFF'>Kaveh</color>, who has this card equipped, is on the field, and after you trigger <color style='color:#FFFFFFFF'>Burst Scan</color>'s effects: Add 1 copy of the <color style='color:#FFFFFFFF'>Discard</color>ed card into your Hand. If this card is a [b]3104[a]Location Card, then the next [b]3104[a]Location Card you play this Round will cost 2 less Elemental Dice. (Once per Round)<br>(You must have Kaveh in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7412,7 +7414,7 @@ var _card = [
         {
             "_id": 216071,
             "Name": "荘諧併持",
-            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>雲菫</color>の時、このカードを装備できる。<br>雲菫がこのカードを装備した後、直ちに<color style='color:#FFD780FF'>破嶂の旌儀</color>を1回発動する。<br>このカードを装備した雲菫がフィールドにいる時、味方に手札がない場合、飛雲旗陣の効果により通常攻撃の与えるダメージがさらに+2。<br>（このカードはデッキに雲菫が含まれている場合のみ、デッキに追加できる）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Yun Jin</color>, equip this card.<br>After Yun Jin equips this card, immediately use <color style='color:#FFD780FF'>Cliffbreaker's Banner</color>.<br>When Yun Jin, who has this card equipped, is on the field, and if you have no cards in your Hand, <color style='color:#FFFFFFFF'>Flying Cloud Flag Formation</color> will cause your Normal Attack to deal +2 additional DMG.<br>(You must have Yun Jin in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7432,7 +7434,7 @@ var _card = [
         {
             "_id": 213121,
             "Name": "地獄のシェーク",
-            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>辛炎</color>の時、このカードを装備できる。<br>辛炎がこのカードを装備した後、直ちに<color style='color:#FFD780FF'>炎舞</color>を1回発動する。<br>このカードを装備した辛炎がスキルを発動する時、味方の手札の数が1枚以下の場合、与えるダメージ+2。（各ラウンドで1回のみ）<br>（このカードはデッキに辛炎が含まれている場合のみ、デッキに追加できる）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>辛炎</color>の時、このカードを装備できる。<br>辛炎がこのカードを装備した後、直ちに<color style='color:#FFD780FF'>炎舞</color>を1回発動する。<br>このカードを装備した辛炎がスキルを発動する時、味方の手札の数が1枚以下の場合、与えるダメージ+2。（各ラウンドで1回のみ）<br>（このカードはデッキに辛炎が含まれている場合のみ、デッキに追加できる）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7449,8 +7451,8 @@ var _card = [
         },
         {
             "_id": 212111,
-            "Name": "「僕の歌を聴きたまえ——さあ 愛の杯を掲げよう！」JP0H",
-            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>フリーナ</color>の時、このカードを装備できる。<br>フリーナがこのカードを装備した後、直ちに<color style='color:#FFD780FF'>サロン · ソリティア</color>を1回発動する。<br>このカードを装備したフリーナが<color style='color:#FFFFFFFF'>サロン · ソリティア</color>を発動する時、自身に<color style='color:#FFFFFFFF'></color>を付与する。（キャラの通常攻撃は形態によって異なる効果を発動する）<br>（このカードはデッキにフリーナが含まれている場合のみ、デッキに追加できる）JP0H",
+            "Name": "「僕の歌を聴きたまえ——さあ 愛の杯を掲げよう！」",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When your active character is <color style='color:#FFFFFFFF'>Furina</color>, equip this card.<br>After Furina equips this card, immediately use <color style='color:#FFD780FF'>Salon Solitaire</color> once.<br>When Furina, who has this card equipped, uses <color style='color:#FFFFFFFF'>Salon Solitaire</color>, she will apply <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Center of Attention</color></color> to herself. (Normal Attack will trigger different effects depending on state)<br>(You must have Furina in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7468,7 +7470,7 @@ var _card = [
         {
             "_id": 211111,
             "Name": "悪を為す者に恐れを",
-            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：味方の出撃キャラが<color style='color:#FFFFFFFF'>リオセスリ</color>の時、このカードを装備できる。<br>リオセスリがこのカードを装備した後、直ちに<color style='color:#FFD780FF'>フロストコンビネーション</color>を1回発動する。<br>このカードを装備したリオセスリがダメージ、または治療を受けた後、このカードは<color style='color:#FFFFFFFF'>「懲戒カウント」</color>を1蓄積する。<br>このカードを装備したリオセスリがスキルを発動する時、<color style='color:#FFFFFFFF'>「懲戒カウント」</color>がすでに3ある場合、<color style='color:#FFFFFFFF'>「懲戒カウント」</color>を3消費し、このスキルのダメージ+1。<br>（このカードはデッキにリオセスリが含まれている場合のみ、デッキに追加できる）JP0H",
+            "Desc": "<color style='color:#FFFFFFFF'>Combat Action</color>: When <color style='color:#FFFFFFFF'>Wriothesley</color> is your active character, equip this card.<br>After Wriothesley equips this card, immediately use <color style='color:#FFD780FF'>Forceful Fists of Frost</color> once.<br>When Wriothesley, who has this card equipped, takes DMG or is healed, accumulate 1 <color style='color:#FFFFFFFF'>\"Penalty\"</color> point.<br>When Wriothesley, with this card equipped, uses a Skill: If there are 3 <color style='color:#FFFFFFFF'>\"Penalty\"</color> points, consume 3 points to cause this Skill to deal +1 DMG.<br>(You must have Wriothesley in your deck to add this card to your deck.)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -9654,15 +9656,15 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Yoyimiya",
             "Cost": {
-                "GCG_COST_DICE_PYRO": 2
+                "GCG_COST_DICE_PYRO": 1
             },
             "C": [
                 113051
             ],
             "K": [
                 1,
-                3,
-                103
+                103,
+                3
             ]
         },
         {
@@ -9984,7 +9986,7 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Qiqi",
             "Cost": {
-                "GCG_COST_DICE_CRYO": 5,
+                "GCG_COST_DICE_CRYO": 4,
                 "GCG_COST_ENERGY": 3
             },
             "C": [],
@@ -10212,7 +10214,7 @@ var _card = [
         {
             "_id": 114031,
             "Name": "雷楔",
-            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：刻晴を出撃キャラにチェンジし、直ちに星辰帰位を発動する。この星辰帰位は刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える。ただし、雷楔は生成しない。<br>（刻晴が星辰帰位を発動する時、このカードが手札にある場合：雷楔が生成されない代わりに、このカードをし、刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える）",
+            "Desc": "<color style='color:#FFFFFFFF'>戦闘アクション</color>：刻晴を出撃キャラにチェンジし、直ちに星辰帰位を発動する。この星辰帰位は刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える。ただし、雷楔は生成しない。<br>（刻晴が星辰帰位を発動する時、このカードが手札にある場合：雷楔が生成されない代わりに、このカードを<color style='color:#FFFFFFFF'>破棄</color>JP0Hし、刻晴に<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>雷元素付与</color></color>を与える）",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -10230,8 +10232,8 @@ var _card = [
         },
         {
             "_id": 332032,
-            "Name": "トリックカウントダウン：3JP0H",
-            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。<br><color style='color:#FFFFFFFF'>このカードが手札またはデッキでされた後</color>、元素サイコロのコストがこのカードより-1の「トリックカウントダウン」を味方のデッキの一番上に配置する。JP0H",
+            "Name": "トリックカウントダウン：3",
+            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。<br><color style='color:#FFFFFFFF'>このカードが手札またはデッキで<color style='color:#FFFFFFFF'>破棄</color>JP0Hされた後</color>、このカードのコスト-1の元素サイコロコストで使用できる「トリックカウントダウン」を味方のデッキの一番上に配置する。",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount3",
             "Cost": {
@@ -10245,20 +10247,20 @@ var _card = [
         },
         {
             "_id": 331805,
-            "Name": "水と正義JP0H",
-            "Desc": "戦闘不能になっていない味方キャラのHPを均等にし、さらに味方のチーム全員のHPを1回復する。<br>（デッキに「[b]3404[a]フォンテーヌ」のキャラが2体以上含まれている場合のみ、デッキに追加できる）JP0H",
+            "Name": "水と正義",
+            "Desc": "戦闘不能になっていない味方キャラのHPを均等にし、さらに味方のチーム全員のHPを1回復する。<br>（デッキに「[b]3404[a]フォンテーヌ」のキャラが2体以上含まれている場合のみ、デッキに追加できる）",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_WaterJustice",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_VOID": 2
             },
             "C": [],
             "K": []
         },
         {
             "_id": 330008,
-            "Name": "往日の激戦JP0H",
-            "Desc": "相手の出撃キャラが<color style='color:#FFFFFFFF'>[b]1110[a]チャージ</color>を1失う。<br>（「（ICON）秘伝」カードは各対戦ごとに1枚しか使用できない。このカードは必ず初期手札に含まれる）JP0H",
+            "Name": "往日の激戦",
+            "Desc": "相手の出撃キャラが<color style='color:#FFFFFFFF'>[b]1110[a]チャージ</color>を1失う。<br>（「（ICON）秘伝」カードは各対戦ごとに1枚しか使用できない。このカードは必ず初期手札に含まれる）",
             "Tag": [
                 "GCG_TAG_LEGEND"
             ],
@@ -10273,8 +10275,8 @@ var _card = [
         },
         {
             "_id": 332035,
-            "Name": "トリックスタート！JP0H",
-            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。JP0H",
+            "Name": "トリックスタート！",
+            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount0",
             "Cost": {},
@@ -10285,8 +10287,8 @@ var _card = [
         },
         {
             "_id": 332034,
-            "Name": "トリックカウントダウン：1JP0H",
-            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。<br><color style='color:#FFFFFFFF'>このカードが手札またはデッキでされた後</color>、元素サイコロのコストがこのカードより-1の「トリックカウントダウン」を味方のデッキの一番上に配置する。JP0H",
+            "Name": "トリックカウントダウン：1",
+            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。<br><color style='color:#FFFFFFFF'>このカードが手札またはデッキで<color style='color:#FFFFFFFF'>破棄</color>JP0Hされた後</color>、このカードのコスト-1の元素サイコロコストで使用できる「トリックカウントダウン」を味方のデッキの一番上に配置する。",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount1",
             "Cost": {
@@ -10300,8 +10302,8 @@ var _card = [
         },
         {
             "_id": 332033,
-            "Name": "トリックカウントダウン：2JP0H",
-            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。<br><color style='color:#FFFFFFFF'>このカードが手札またはデッキでされた後</color>、元素サイコロのコストがこのカードより-1の「トリックカウントダウン」を味方のデッキの一番上に配置する。JP0H",
+            "Name": "トリックカウントダウン：2",
+            "Desc": "味方のすべての元素サイコロを<color style='color:#FFFFFFFF'>[b]1111[a]万能元素</color>に変え、手札を4枚引く。<br><color style='color:#FFFFFFFF'>このカードが手札またはデッキで<color style='color:#FFFFFFFF'>破棄</color>JP0Hされた後</color>、このカードのコスト-1の元素サイコロコストで使用できる「トリックカウントダウン」を味方のデッキの一番上に配置する。",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount2",
             "Cost": {
@@ -10316,7 +10318,7 @@ var _card = [
         {
             "_id": 301020,
             "Name": "禁忌の知識",
-            "Desc": "このカードは元素調和に使用できない。「禁忌の知識」は各ラウンドで1枚のみ使用可能。<br>味方の出撃キャラに<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、手札を1枚引く。JP0H",
+            "Desc": "このカードは元素調和に使用できない。「禁忌の知識」は各ラウンドで1枚のみ使用可能。<br>味方の出撃キャラに<color style='color:#FFFFFFFF'>貫通ダメージ</color>を1与え、手札を1枚引く。",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
@@ -10327,8 +10329,8 @@ var _card = [
         },
         {
             "_id": 127021,
-            "Name": "眷属召喚JP0H",
-            "Desc": "<color style='color:#FFFFFFFF'>このカードを使用、またはする時</color>、独立した増殖生命体JP0Hを1体召喚する。JP0H",
+            "Name": "眷属召喚",
+            "Desc": "<color style='color:#FFFFFFFF'>このカードを使用、または<color style='color:#FFFFFFFF'>破棄</color>JP0Hする時</color>、独立した増殖生命体を1体召喚する。",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_Apep",
             "Cost": {
@@ -10343,8 +10345,8 @@ var _card = [
         },
         {
             "_id": 124051,
-            "Name": "喰骸エネルギークラスターJP0H",
-            "Desc": "元素サイコロのコストが最も高い手札をランダムで1枚し、味方の出撃キャラの元素タイプに応じた元素サイコロを1個生成する。味方の出撃キャラが「[b]3506[a]聖骸獣」キャラの場合、<color style='color:#FFFFFFFF'>[b]1110[a]チャージ</color>を1獲得する。（各ラウンドで1枚のみ使用可能）JP0H",
+            "Name": "喰骸エネルギークラスター",
+            "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card from your Hand whose original Elemental Dice Cost is the highest and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, then they gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>. (Can play 1 such card per Round)",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
@@ -10357,7 +10359,7 @@ var _card = [
         {
             "_id": 112113,
             "Name": "聖俗の座客",
-            "Desc": "「[b]3504[a]アルケー：ウーシア」と「[b]3505[a]アルケー：プネウマ」のうち、フリーナの状態を切り替える。<br>味方のフィールドに<color style='color:#FFFFFFFF'></color>または<color style='color:#FFFFFFFF'>が存在する場合</color>、その形態も切り替える。JP0H",
+            "Desc": "「[b]3504[a]アルケー：ウーシア」と「[b]3505[a]アルケー：プネウマ」のうち、フリーナの状態を切り替える。<br>味方のフィールドに<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>サロンメンバー</color></color>または<color style='color:#FFFFFFFF'>が存在する場合<color style='color:#FFFFFFFF'>衆の水の歌い手</color></color>、その形態も切り替える。",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange",
             "Cost": {},
@@ -10582,7 +10584,7 @@ var _card = [
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_SAME": 2
             },
             "C": [],
             "K": [

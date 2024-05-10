@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: The Classics of Acupuncture",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks that deal <color style='color:#99FF88;'>Dendro DMG</color> to opponents in front of him.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#99FF88;'>AoE Dendro DMG</color> to opponents in front of him after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the might of Dendro, Baizhu plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 金匱鍼解",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>前方に最大4段の連続攻撃を行い、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、前方のエリアに<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から草元素の力を凝集させながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "37.37%",
                                     "40.173%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "36.425%",
                                     "39.157%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "22.542%×2",
                                     "24.232%×2",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "54.138%",
                                     "58.198%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "121.04%",
                                     "130.118%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Universal Diagnosis",
-                        "Desc": "Controls a Gossamer Sprite that cruises and attacks nearby opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color>.<br>After it performs 3 attacks or if there are no opponents nearby, the Sprite will return, healing all nearby party members based on Baizhu's Max HP.<br><br><i>Those in the medical field who can read true signs of illness from false ones may even cure people before any symptoms can show.</i>",
+                        "Name": "太素診要",
+                        "Desc": "遊糸徴霊を使役して近くの敵の間を駆け巡らせ、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br>最大3回の攻撃を行った後、または近くに敵がいない場合、遊糸徴霊は戻って周囲チーム全員のHPを回復する。回復量は白朮のHP上限によって決まる。<br><br><i>医者は虚実を見極められるが故に、「内なる精神を診て、病状が出る前に取り除く」ことができるのです。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Baizhuer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "79.2%",
                                     "85.14%",
@@ -211,116 +211,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Healing",
+                                "Desc": "回復量",
                                 "ParamLevelList": [
-                                    "8.0% Max HP+770.37549",
-                                    "8.6% Max HP+847.42377",
-                                    "9.2% Max HP+930.8927",
-                                    "10.0% Max HP+1020.78235",
-                                    "10.6% Max HP+1117.09265",
-                                    "11.2% Max HP+1219.82361",
-                                    "12.0% Max HP+1328.97534",
-                                    "12.8% Max HP+1444.54773",
-                                    "13.6% Max HP+1566.54077",
-                                    "14.4% Max HP+1694.95459",
-                                    "15.2% Max HP+1829.78906",
-                                    "16.0% Max HP+1971.04419",
-                                    "17.0% Max HP+2118.71997",
-                                    "18.0% Max HP+2272.81641",
-                                    "19.0% Max HP+2433.33374"
+                                    "8.0%HP上限+770.37549",
+                                    "8.6%HP上限+847.42377",
+                                    "9.2%HP上限+930.8927",
+                                    "10.0%HP上限+1020.78235",
+                                    "10.6%HP上限+1117.09265",
+                                    "11.2%HP上限+1219.82361",
+                                    "12.0%HP上限+1328.97534",
+                                    "12.8%HP上限+1444.54773",
+                                    "13.6%HP上限+1566.54077",
+                                    "14.4%HP上限+1694.95459",
+                                    "15.2%HP上限+1829.78906",
+                                    "16.0%HP上限+1971.04419",
+                                    "17.0%HP上限+2118.71997",
+                                    "18.0%HP上限+2272.81641",
+                                    "19.0%HP上限+2433.33374"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Holistic Revivification",
-                        "Desc": "Enters the Pulsing Clarity state, creating a Seamless Shield that absorbs <color style='color:#99FF88;'>Dendro DMG</color> with 250% effectiveness.<br>While in this state, Baizhu will generate a new Seamless Shield every 2.5s.<br><br>The Seamless Shield will heal your own active character based on Baizhu's Max HP and attack opponents by unleashing Spiritveins, dealing <color style='color:#99FF88;'>Dendro DMG</color> under the following circumstances:<br> · When a character is under the protection of a Seamless Shield and a new Seamless Shield is generated.<br> · When the Seamless Shield's effects expire, or when it is shattered.<br><br><i>If you can perceive the heavens and the earth, defend against malignant auras with the flow of qi, and keep your mind clear, surely nothing can hinder you.</i>",
+                        "Name": "癒気全形論",
+                        "Desc": "脈象宣明状態に入り、<color style='color:#99FF88;'>草元素ダメージ</color>に対して250%の吸収効果を持つ無隙シールドを生成する。<br>脈象宣明状態にある時、2.5秒ごとに新たな無隙シールドを生成する。<br><br>無隙シールドは、以下のいずれかの状態にある時、フィールド上の自身のキャラクターのHPを回復する。この回復量は白朮のHP上限によって決まる。また、霊気脈を発動して敵を攻撃し、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br> · キャラクターが無隙シールド状態にあり、新たな無隙シールドが生成された時。<br> · 無隙シールドの効果終了時、またはシールドがダメージを受けて破壊された時。<br><br><i>天地の摂理に任せ、気を以って身を守り、精神を落ち着かせれば…健康は自ずと保たれるでしょう。</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_E_Baizhuer_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Seamless Shield DMG Absorption",
+                                "Desc": "無隙シールド吸収量",
                                 "ParamLevelList": [
-                                    "0.8% Max HP+77.03752",
-                                    "0.86% Max HP+84.74235",
-                                    "0.92% Max HP+93.08924",
-                                    "1.0% Max HP+102.0782",
-                                    "1.06% Max HP+111.70923",
-                                    "1.12% Max HP+121.98233",
-                                    "1.2% Max HP+132.89749",
-                                    "1.28% Max HP+144.45473",
-                                    "1.36% Max HP+156.65404",
-                                    "1.44% Max HP+169.49541",
-                                    "1.52% Max HP+182.97885",
-                                    "1.6% Max HP+197.10435",
-                                    "1.7% Max HP+211.87193",
-                                    "1.8% Max HP+227.28157",
-                                    "1.9% Max HP+243.3333"
+                                    "0.8%HP上限+77.03752",
+                                    "0.86%HP上限+84.74235",
+                                    "0.92%HP上限+93.08924",
+                                    "1.0%HP上限+102.0782",
+                                    "1.06%HP上限+111.70923",
+                                    "1.12%HP上限+121.98233",
+                                    "1.2%HP上限+132.89749",
+                                    "1.28%HP上限+144.45473",
+                                    "1.36%HP上限+156.65404",
+                                    "1.44%HP上限+169.49541",
+                                    "1.52%HP上限+182.97885",
+                                    "1.6%HP上限+197.10435",
+                                    "1.7%HP上限+211.87193",
+                                    "1.8%HP上限+227.28157",
+                                    "1.9%HP上限+243.3333"
                                 ]
                             },
                             {
-                                "Desc": "Seamless Shield Duration",
+                                "Desc": "無隙シールドの継続時間",
                                 "ParamLevelList": [
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s"
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒"
                                 ]
                             },
                             {
-                                "Desc": "Seamless Shield Healing",
+                                "Desc": "無隙シールド回復量",
                                 "ParamLevelList": [
-                                    "5.2% Max HP+500.74408",
-                                    "5.59% Max HP+550.82544",
-                                    "5.98% Max HP+605.08026",
-                                    "6.5% Max HP+663.50854",
-                                    "6.89% Max HP+726.11023",
-                                    "7.28% Max HP+792.88538",
-                                    "7.8% Max HP+863.83398",
-                                    "8.32% Max HP+938.95605",
-                                    "8.84% Max HP+1018.25153",
-                                    "9.36% Max HP+1101.72046",
-                                    "9.88% Max HP+1189.36292",
-                                    "10.4% Max HP+1281.17871",
-                                    "11.05% Max HP+1377.16797",
-                                    "11.7% Max HP+1477.33069",
-                                    "12.35% Max HP+1581.66687"
+                                    "5.2%HP上限+500.74408",
+                                    "5.59%HP上限+550.82544",
+                                    "5.98%HP上限+605.08026",
+                                    "6.5%HP上限+663.50854",
+                                    "6.89%HP上限+726.11023",
+                                    "7.28%HP上限+792.88538",
+                                    "7.8%HP上限+863.83398",
+                                    "8.32%HP上限+938.95605",
+                                    "8.84%HP上限+1018.25153",
+                                    "9.36%HP上限+1101.72046",
+                                    "9.88%HP上限+1189.36292",
+                                    "10.4%HP上限+1281.17871",
+                                    "11.05%HP上限+1377.16797",
+                                    "11.7%HP上限+1477.33069",
+                                    "12.35%HP上限+1581.66687"
                                 ]
                             },
                             {
-                                "Desc": "Spiritvein DMG",
+                                "Desc": "霊気脈のスキルダメージ",
                                 "ParamLevelList": [
                                     "97.064%",
                                     "104.344%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Pulsing Clarity Duration",
+                                "Desc": "脈象宣明の継続時間",
                                 "ParamLevelList": [
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s",
-                                    "14.0s"
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒",
+                                    "14.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Five Fortunes Forever",
-                        "Desc": "Baizhu gains different effects according to the current HP of your current active character:<br> · When their HP is less than 50%, Baizhu gains 20% Healing Bonus.<br> · When their HP is equal to or more than 50%, Baizhu gains 25% <color style='color:#99FF88;'>Dendro DMG Bonus</color>.",
+                        "Name": "五運終天",
+                        "Desc": "フィールド上にいるチーム内の自身のキャラクターのHPに応じて、白朮は異なる効果を得る。<br> · HPが50%未満の時、白朮の与える治療効果+20%。<br> · HPが50%以上の時、白朮の<color style='color:#99FF88;'>草元素ダメージ</color>+25%。",
                         "Icon": "UI_Talent_S_Baizhuer_05"
                     },
                     {
-                        "Name": "All Things Are of the Earth",
-                        "Desc": "Characters who are healed by <color style='color:#FFD780;'>Seamless Shields</color> will gain the Year of Verdant Favor effect: Each 1,000 Max HP that Baizhu possesses that does not exceed 50,000 will increase the Burning, Bloom, Hyperbloom, and Burgeon reaction DMG dealt by these characters by 2%, and will increase the DMG Bonus provided by Aggravate and Spread by 0.8%. This effect lasts 6s.",
+                        "Name": "地に在りて形を成す",
+                        "Desc": "<color style='color:#FFD780;'>無隙シールド</color>の治療効果を受けたキャラクターは、「木運の歳」の効果を得られる。白朮のHP上限のうち50000以下の部分をもとに、1000毎に該当キャラクターが起こした燃焼、開花、超開花、烈開花反応によるダメージ+2%、超激化、草激化反応によるダメージアップ効果+0.8%。継続時間6秒。",
                         "Icon": "UI_Talent_S_Baizhuer_06"
                     },
                     {
-                        "Name": "Herbal Nourishment",
-                        "Desc": "When Baizhu is in the party, interacting with certain harvestable items will heal your current active character for 2.5% of Baizhu's Max HP.",
+                        "Name": "草木の滋養",
+                        "Desc": "白朮がチームにいる時、一部の採集物を採取すると、フィールド上にいるチーム内の自身のキャラクターのHPが回復する。回復量は白朮のHP上限の2.5%に相当する。",
                         "Icon": "UI_Talent_S_Baizhuer_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Attentive Observation",
-                        "Desc": "<color style='color:#FFD780;'>Universal Diagnosis</color> gains 1 additional charge.",
+                        "Name": "至微呻吟",
+                        "Desc": "<color style='color:#FFD780;'>太素診要</color>の使用可能回数+1。",
                         "Icon": "UI_Talent_S_Baizhuer_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Incisive Discernment",
-                        "Desc": "When your own active character hits a nearby opponent with their attacks, Baizhu will unleash a Gossamer Sprite: Splice.<br>Gossamer Sprite: Splice will initiate 1 attack before returning, dealing 250% of Baizhu's ATK as <color style='color:#99FF88;'>Dendro DMG</color> and healing for 20% of <color style='color:#FFD780;'>Universal Diagnosis</color>'s Gossamer Sprite's normal healing.<br>DMG dealt this way is considered Elemental Skill DMG.<br>This effect can be triggered once every 5s.",
+                        "Name": "脈絡明哲",
+                        "Desc": "フィールド上にいるチーム内の自身のキャラクターの攻撃が近くの敵に命中した時、白朮は遊糸徴霊 · 切を発動する。<br>遊糸徴霊 · 切は1回のみ攻撃を行ってから戻り、白朮の攻撃力250%の<color style='color:#99FF88;'>草元素ダメージ</color>を与え、さらに<color style='color:#FFD780;'>太素診要</color>の遊糸徴霊による回復量の20%分のHPを回復する。<br>これによるダメージは元素スキルダメージと見なされる。<br>5秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Baizhuer_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "All Aspects Stabilized",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Holistic Revivification</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "八正之気",
+                        "Desc": "<color style='color:#FFD780;'>癒気全形論</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Baizhuer_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Ancient Art of Perception",
-                        "Desc": "For 15s after <color style='color:#FFD780;'>Holistic Revivification</color> is used, Baizhu will increase all nearby party members' Elemental Mastery by 80.",
+                        "Name": "古法故視",
+                        "Desc": "<color style='color:#FFD780;'>癒気全形論</color>を発動した後の15秒間、周囲チーム全員の元素熟知+80。",
                         "Icon": "UI_Talent_S_Baizhuer_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "The Hidden Ebb and Flow",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Universal Diagnosis</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "盈虚蔵象",
+                        "Desc": "<color style='color:#FFD780;'>太素診要</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Baizhuer_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Elimination of Malicious Qi",
-                        "Desc": "Increases the DMG dealt by <color style='color:#FFD780;'>Holistic Revivification</color>'s Spiritveins by 8% of Baizhu's Max HP.<br>Additionally, when a <color style='color:#FFD780;'>Gossamer Sprite</color> or Gossamer Sprite: Splice hits opponents, there is a 100% chance of generating one of <color style='color:#FFD780;'>Holistic Revivification</color>'s Seamless Shields. This effect can only be triggered once by each Gossamer Sprite or Gossamer Sprite: Splice.",
+                        "Name": "真邪離合",
+                        "Desc": "<color style='color:#FFD780;'>癒気全形論</color>の霊気脈のダメージ量が、白朮のHP上限の8%分アップする。<br>また、<color style='color:#FFD780;'>遊糸徴霊</color>あるいは遊糸徴霊 · 切が敵に命中した時、100%の確率で<color style='color:#FFD780;'>癒気全形論</color>の無隙シールドを生成する。この効果は遊糸徴霊あるいは遊糸徴霊 · 切1体につき、1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Baizhuer_04"
                     }
                 ]

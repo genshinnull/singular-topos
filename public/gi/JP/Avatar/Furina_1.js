@@ -2576,14 +2576,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Soloist's Solicitation",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a solo dance, dealing Physical DMG to nearby opponents and changing her Arkhe alignment. If Salon Members or the Singer of Many Waters summoned by her Elemental Skill \"Salon Solitaire\" is present, their lineup will switch in response.<br><br><color style='color:#FFD780;'>Arkhe: Seats Sacred and Secular</color><br>At intervals, when Furina's Normal Attacks hit, a Spiritbreath Thorn or a Surging Blade will descend based on her current Arkhe alignment, dealing Pneuma- or Ousia-aligned <color style='color:#80C0FF;'>Hydro DMG</color>.<br>When Furina takes the field, her starting Arkhe alignment will be Ousia.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · ソリストの誘い",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費してソリストのオーラを放ち、近くの敵に物理ダメージを与えて自身のアルケー属性を切り替える。フィールドに元素スキル「サロン · ソリティア」によって召喚された「サロンメンバー」や「衆の水の歌い手」が存在する場合、それらもアルケー属性に対応するゲストに切り替わる。<br><br><color style='color:#FFD780;'>アルケー：聖俗の座客</color><br>フリーナの通常攻撃が命中した時、フリーナの現在のアルケー属性を基に、命中位置に霊息の棘、あるいは迸発の刃を降らせ、プネウマ、またはウーシアを帯びた<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。一定時間ごとに発動が可能。<br>登場時、フリーナのアルケー属性はウーシアである。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "48.386%",
                                     "52.325%",
@@ -2603,7 +2603,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "43.729%",
                                     "47.289%",
@@ -2623,7 +2623,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "55.12%",
                                     "59.606%",
@@ -2643,7 +2643,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "73.298%",
                                     "79.264%",
@@ -2663,7 +2663,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "74.218%",
                                     "80.259%",
@@ -2683,7 +2683,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -2703,7 +2703,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -2723,7 +2723,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -2743,7 +2743,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn/Surging Blade DMG",
+                                "Desc": "霊息の棘/迸発の刃のダメージ",
                                 "ParamLevelList": [
                                     "9.46%",
                                     "10.23%",
@@ -2763,285 +2763,285 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn/Surging Blade DMG Interval",
+                                "Desc": "霊息の棘/迸発の刃のダメージ間隔",
                                 "ParamLevelList": [
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s",
-                                    "6.0s/6.0s"
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒",
+                                    "6.0秒/6.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Salon Solitaire",
-                        "Desc": "Invites the guests of the Salon Solitaire to come forth and aid in Furina's performance. Will summon either the Salon Members or the Singer of Many Waters based on Furina's current <color style='color:#FFD780;'>Arkhe alignment</color>.<br><br><color style='color:#FFD780;'>Ousia</color><br>Foaming bubbles like celebrants shall dance, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Furina's Max HP and summoning 3 Salon Members: the Ball Octopus-shaped Gentilhomme Usher, the Bubbly Seahorse-shaped Surintendante Chevalmarin, and the Armored Crab-shaped Mademoiselle Crabaletta.<br>They will attack nearby opponents at intervals, prioritizing the target of the active character, dealing <color style='color:#80C0FF;'>Hydro</color> DMG based on Max HP.<br>When they attack, if character(s) with more than 50% HP are nearby, the Members will increase their current attack's power based on the number of such characters, and consume said characters' HP. If 1/2/3/4 (or more) characters meet these requirements, the Members' attacks will deal 110%/120%/130%/140% of their original DMG.<br><br><color style='color:#FFD780;'>Pneuma</color><br>Summons the Singer of Many Waters, who will heal nearby active character(s) based on Max HP at intervals.<br><br>The Salon Members and Singer of Many Waters share a duration, and when Furina uses her Charged Attack to change the guest type, the new guests will inherit the remaining duration.<br>While the Salon Members or the Singer of Many Waters is on the field, Furina can move on the water's surface.<br><br><i>A fixed roster of regulars frequent Furina's Salon Solitaire. At other times, Mademoiselle Crabaletta, Surintendante Chevalmarin, and Gentilhomme Usher shall visit, and on gloomy Wednesdays, it is the singer who comes by.</i>",
+                        "Name": "サロン · ソリティア",
+                        "Desc": "サロン · ソリティアのゲストたちを招き、フリーナのショーを盛り上げる。フリーナの現在の<color style='color:#FFD780;'>アルケー属性</color>によって、「サロンメンバー」あるいは「衆の水の歌い手」がゲストとして召喚される。<br><br><color style='color:#FFD780;'>ウーシア</color><br>歓喜の泡を飛ばしてフリーナのHP上限を基とした<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与え、「サロンメンバー」であるマンマルタコ姿の「ジェントルマン · アッシャー」、アワアワタツノコ姿の「シュヴァルマラン婦人」、重甲ヤドカニ姿の「クラバレッタさん」の三体を召喚する。<br>「サロンメンバー」は一定時間ごとに近くの敵に攻撃を仕掛ける。この時、フィールド上にいるキャラクターのターゲットを優先的に攻撃し、HP上限を基とした<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br>「サロンメンバー」攻撃時、周囲のチームにHPが50%を超えているキャラクターが存在する場合、それらのキャラクターのHPを消費して攻撃の威力を上げる。条件を満たすキャラクターが1/2/3/4名またはそれ以上のとき、与えるダメージは本来のダメージの110%/120%/130%/140%となる。<br><br><color style='color:#FFD780;'>プネウマ</color><br>「衆の水の歌い手」を召喚し、HP上限を基に、周囲のフィールド上にいるキャラクターのHPを一定時間ごとに回復する。<br><br>なお、「サロンメンバー」と「衆の水の歌い手」は継続時間を共有し、フリーナが重撃でゲストの編成を変更した場合、継続時間も継承される。<br>「サロンメンバー」、または「衆の水の歌い手」が存在している間、フリーナは水面を移動できる。<br><br><i>フリーナのサロン · ソリティアには、いつも決まったメンバーが訪れる。しかしその他にも、クラバレッタさんやシュヴァルマラン婦人、ジェントルマン · アッシャーが訪れることもある。そして、憂鬱な水曜日には歌い手が現れる。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Furina_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Ousia Bubble DMG",
+                                "Desc": "ウーシアの泡のダメージ",
                                 "ParamLevelList": [
-                                    "7.864% Max HP",
-                                    "8.454% Max HP",
-                                    "9.044% Max HP",
-                                    "9.83% Max HP",
-                                    "10.42% Max HP",
-                                    "11.01% Max HP",
-                                    "11.796% Max HP",
-                                    "12.582% Max HP",
-                                    "13.369% Max HP",
-                                    "14.155% Max HP",
-                                    "14.942% Max HP",
-                                    "15.728% Max HP",
-                                    "16.711% Max HP",
-                                    "17.694% Max HP",
-                                    "18.677% Max HP"
+                                    "7.864%HP上限",
+                                    "8.454%HP上限",
+                                    "9.044%HP上限",
+                                    "9.83%HP上限",
+                                    "10.42%HP上限",
+                                    "11.01%HP上限",
+                                    "11.796%HP上限",
+                                    "12.582%HP上限",
+                                    "13.369%HP上限",
+                                    "14.155%HP上限",
+                                    "14.942%HP上限",
+                                    "15.728%HP上限",
+                                    "16.711%HP上限",
+                                    "17.694%HP上限",
+                                    "18.677%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Gentilhomme Usher DMG",
+                                "Desc": "ジェントルマン · アッシャーのダメージ",
                                 "ParamLevelList": [
-                                    "5.96% Max HP",
-                                    "6.407% Max HP",
-                                    "6.854% Max HP",
-                                    "7.45% Max HP",
-                                    "7.897% Max HP",
-                                    "8.344% Max HP",
-                                    "8.94% Max HP",
-                                    "9.536% Max HP",
-                                    "10.132% Max HP",
-                                    "10.728% Max HP",
-                                    "11.324% Max HP",
-                                    "11.92% Max HP",
-                                    "12.665% Max HP",
-                                    "13.41% Max HP",
-                                    "14.155% Max HP"
+                                    "5.96%HP上限",
+                                    "6.407%HP上限",
+                                    "6.854%HP上限",
+                                    "7.45%HP上限",
+                                    "7.897%HP上限",
+                                    "8.344%HP上限",
+                                    "8.94%HP上限",
+                                    "9.536%HP上限",
+                                    "10.132%HP上限",
+                                    "10.728%HP上限",
+                                    "11.324%HP上限",
+                                    "11.92%HP上限",
+                                    "12.665%HP上限",
+                                    "13.41%HP上限",
+                                    "14.155%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Surintendante Chevalmarin DMG",
+                                "Desc": "シュヴァルマラン婦人のダメージ",
                                 "ParamLevelList": [
-                                    "3.232% Max HP",
-                                    "3.474% Max HP",
-                                    "3.717% Max HP",
-                                    "4.04% Max HP",
-                                    "4.282% Max HP",
-                                    "4.525% Max HP",
-                                    "4.848% Max HP",
-                                    "5.171% Max HP",
-                                    "5.494% Max HP",
-                                    "5.818% Max HP",
-                                    "6.141% Max HP",
-                                    "6.464% Max HP",
-                                    "6.868% Max HP",
-                                    "7.272% Max HP",
-                                    "7.676% Max HP"
+                                    "3.232%HP上限",
+                                    "3.474%HP上限",
+                                    "3.717%HP上限",
+                                    "4.04%HP上限",
+                                    "4.282%HP上限",
+                                    "4.525%HP上限",
+                                    "4.848%HP上限",
+                                    "5.171%HP上限",
+                                    "5.494%HP上限",
+                                    "5.818%HP上限",
+                                    "6.141%HP上限",
+                                    "6.464%HP上限",
+                                    "6.868%HP上限",
+                                    "7.272%HP上限",
+                                    "7.676%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Mademoiselle Crabaletta DMG",
+                                "Desc": "クラバレッタさんのダメージ",
                                 "ParamLevelList": [
-                                    "8.288% Max HP",
-                                    "8.91% Max HP",
-                                    "9.531% Max HP",
-                                    "10.36% Max HP",
-                                    "10.982% Max HP",
-                                    "11.603% Max HP",
-                                    "12.432% Max HP",
-                                    "13.261% Max HP",
-                                    "14.09% Max HP",
-                                    "14.918% Max HP",
-                                    "15.747% Max HP",
-                                    "16.576% Max HP",
-                                    "17.612% Max HP",
-                                    "18.648% Max HP",
-                                    "19.684% Max HP"
+                                    "8.288%HP上限",
+                                    "8.91%HP上限",
+                                    "9.531%HP上限",
+                                    "10.36%HP上限",
+                                    "10.982%HP上限",
+                                    "11.603%HP上限",
+                                    "12.432%HP上限",
+                                    "13.261%HP上限",
+                                    "14.09%HP上限",
+                                    "14.918%HP上限",
+                                    "15.747%HP上限",
+                                    "16.576%HP上限",
+                                    "17.612%HP上限",
+                                    "18.648%HP上限",
+                                    "19.684%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Gentilhomme Usher HP Consumption",
+                                "Desc": "ジェントルマン · アッシャーのHP消費",
                                 "ParamLevelList": [
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP",
-                                    "2.4% Max HP"
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限",
+                                    "2.4%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Surintendante Chevalmarin HP Consumption",
+                                "Desc": "シュヴァルマラン婦人のHP消費",
                                 "ParamLevelList": [
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP",
-                                    "1.6% Max HP"
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限",
+                                    "1.6%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Mademoiselle Crabaletta HP Consumption",
+                                "Desc": "クラバレッタさんのHP消費",
                                 "ParamLevelList": [
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP",
-                                    "3.6% Max HP"
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限",
+                                    "3.6%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Singer of Many Waters Healing",
+                                "Desc": "衆の水の歌い手の回復量",
                                 "ParamLevelList": [
-                                    "4.8% Max HP+462.22531",
-                                    "5.16% Max HP+508.45425",
-                                    "5.52% Max HP+558.53564",
-                                    "6.0% Max HP+612.46942",
-                                    "6.36% Max HP+670.25562",
-                                    "6.72% Max HP+731.89423",
-                                    "7.2% Max HP+797.38519",
-                                    "7.68% Max HP+866.72864",
-                                    "8.16% Max HP+939.9245",
-                                    "8.64% Max HP+1016.97278",
-                                    "9.12% Max HP+1097.87341",
-                                    "9.6% Max HP+1182.62646",
-                                    "10.2% Max HP+1271.23206",
-                                    "10.8% Max HP+1363.68994",
-                                    "11.4% Max HP+1460.0"
+                                    "4.8%HP上限+462.22531",
+                                    "5.16%HP上限+508.45425",
+                                    "5.52%HP上限+558.53564",
+                                    "6.0%HP上限+612.46942",
+                                    "6.36%HP上限+670.25562",
+                                    "6.72%HP上限+731.89423",
+                                    "7.2%HP上限+797.38519",
+                                    "7.68%HP上限+866.72864",
+                                    "8.16%HP上限+939.9245",
+                                    "8.64%HP上限+1016.97278",
+                                    "9.12%HP上限+1097.87341",
+                                    "9.6%HP上限+1182.62646",
+                                    "10.2%HP上限+1271.23206",
+                                    "10.8%HP上限+1363.68994",
+                                    "11.4%HP上限+1460.0"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Let the People Rejoice",
-                        "Desc": "Rouses the impulse to revel, creating a stage of foam that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Furina's Max HP and cause nearby party members to enter the Universal Revelry state: During this time, when nearby party members' HP increases or decreases, 1 Fanfare point will be granted to Furina for each percentage point of their Max HP by which their HP changes.<br>At the same time, Furina will increase the DMG dealt by and Incoming Healing Bonus of all nearby party members based on the amount of Fanfare she has.<br>When the duration ends, Furina's Fanfare points will be cleared.<br><br><i>\"Cheer! Give praise! Be awed! Raise your glasses! Every night bereft of banqueting is a sordid squandering of sore, sober daylight... And, uh, those who are not yet of age may have grape juice instead!\"</i>",
+                        "Name": "万民のカルナバル",
+                        "Desc": "歓喜の意を集めて水飛沫の舞台を構築し、フリーナのHP上限を基とした<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。また、周囲のチーム全員が「もろびとこぞりて」状態に入る。本状態時、キャラクターの現在HPが増減する時、HP上限からみた増減率を基に、フリーナは1%につき1ポイントの「テンション」を獲得する。<br>そして、フリーナの所持する「テンション」を基に、周囲のチーム全員の与えるダメージおよび受ける治療効果をアップする。<br>継続時間終了時、フリーナの所持する「テンション」はクリアされる。<br><br><i>「喝采せよ！讃えよ！刮目せよ！さあ、杯を掲げよう！宴のない毎夜など、醒めた苦痛な昼間を浪費しているに過ぎない…あっ、えっと、その…未成年者は代わりにブドウジュースを飲むのが良いと思うよ！」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Furina_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
-                                    "11.406% Max HP",
-                                    "12.262% Max HP",
-                                    "13.117% Max HP",
-                                    "14.258% Max HP",
-                                    "15.113% Max HP",
-                                    "15.969% Max HP",
-                                    "17.11% Max HP",
-                                    "18.25% Max HP",
-                                    "19.391% Max HP",
-                                    "20.531% Max HP",
-                                    "21.672% Max HP",
-                                    "22.813% Max HP",
-                                    "24.239% Max HP",
-                                    "25.664% Max HP",
-                                    "27.09% Max HP"
+                                    "11.406%HP上限",
+                                    "12.262%HP上限",
+                                    "13.117%HP上限",
+                                    "14.258%HP上限",
+                                    "15.113%HP上限",
+                                    "15.969%HP上限",
+                                    "17.11%HP上限",
+                                    "18.25%HP上限",
+                                    "19.391%HP上限",
+                                    "20.531%HP上限",
+                                    "21.672%HP上限",
+                                    "22.813%HP上限",
+                                    "24.239%HP上限",
+                                    "25.664%HP上限",
+                                    "27.09%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Maximum Fanfare",
+                                "Desc": "テンション上限",
                                 "ParamLevelList": [
                                     "300.0",
                                     "300.0",
@@ -3061,7 +3061,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fanfare to DMG Increase Conversion Ratio",
+                                "Desc": "テンションのダメージアップ効果への変換率",
                                 "ParamLevelList": [
                                     "0.0%",
                                     "0.0%",
@@ -3081,7 +3081,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fanfare to Incoming Healing Bonus Conversion Ratio",
+                                "Desc": "テンションの受ける治療効果への変換率",
                                 "ParamLevelList": [
                                     "0.0%",
                                     "0.0%",
@@ -3101,27 +3101,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -3145,56 +3145,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Endless Waltz",
-                        "Desc": "When the active character in your party receives healing, if the source of the healing is not Furina herself and the healing overflows, then Furina will heal nearby party members for 2% of their Max HP once every 2s for the next 4s.",
+                        "Name": "終わりなき円舞",
+                        "Desc": "フィールド上にいるチーム内のキャラクターがフリーナ自身以外からHP上限を超えて回復する治療を受けたとき、その後の4秒間、フリーナは2秒毎に周囲のチーム全員のHPを回復する。回復量は回復を受けるキャラクターのHP上限の2%に相当する。",
                         "Icon": "UI_Talent_S_Furina_05"
                     },
                     {
-                        "Name": "Unheard Confession",
-                        "Desc": "Every 1,000 points of Furina's Max HP can buff the different Arkhe-aligned <color style='color:#FFD780;'>Salon Solitaire</color> in the following ways:<br>Will increase Salon Members' DMG dealt by 0.7%, up to a maximum of 28%.<br>Will decrease the Singer of Many Waters' healing interval for nearby active characters by 0.4%, up to a maximum of 16%.",
+                        "Name": "聴き手なき独白",
+                        "Desc": "HP上限1000ポイント毎に、フリーナの<color style='color:#FFD780;'>サロン · ソリティア</color>に、異なるアルケー属性に応じた強化効果を付与する。<br>「サロンメンバー」の与えるダメージ+0.7%。この方法でアップできる「サロンメンバー」のダメージは最大28%まで。<br>「衆の水の歌い手」が周囲のフィールド上にいるキャラクターのHPを回復する時間間隔-0.4%。この方法で短縮できる、前述の「衆の水の歌い手」の回復間隔は最大16%まで。",
                         "Icon": "UI_Talent_S_Furina_06"
                     },
                     {
-                        "Name": "The Sea Is My Stage",
-                        "Desc": "Xenochromatic Fontemer Aberrant ability CD decreased by 30%.",
+                        "Name": "蒼海もまた舞台なり",
+                        "Desc": "原海アベラント亜種の能力のクールタイム-30%。",
                         "Icon": "UI_Talent_S_Furina_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"Love Is a Rebellious Bird That None Can Tame\"",
-                        "Desc": "When using <color style='color:#FFD780;'>Let the People Rejoice</color>, Furina will gain 150 Fanfare.<br>Additionally, Furina's Fanfare limit is increased by 100.",
+                        "Name": "「愛は野の鳥 哀願しても手懐けられぬ」",
+                        "Desc": "<color style='color:#FFD780;'>万民のカルナバル</color>発動時、フリーナは150ポイントの「テンション」を獲得する。<br>また、フリーナの「テンション」保持上限+100ポイント。",
                         "Icon": "UI_Talent_S_Furina_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"A Woman Adapts Like Duckweed in Water\"",
-                        "Desc": "While <color style='color:#FFD780;'>Let the People Rejoice</color> lasts, Furina's Fanfare gain from increases or decreases in nearby characters' HP is increased by 250%. Each point of Fanfare above the limit will increase Furina's Max HP by 0.35%. Her maximum Max HP increase is 140%.",
+                        "Name": "「女は気まぐれ 水面に揺らぐ浮草のよう」",
+                        "Desc": "<color style='color:#FFD780;'>万民のカルナバル</color>継続期間中、周囲のチーム全員の現在HPが増減する時、フリーナの獲得する「テンション」が250%増加する。さらに「テンション」が上限を超えた部分について、1ポイントごとに、フリーナのHP上限が0.35%増える。この方法で増やせるフリーナのHP上限は最大140%まで。",
                         "Icon": "UI_Talent_S_Furina_04"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"My Secret Is Hidden Within Me, No One Will Know My Name\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Let the People Rejoice</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「秘密は心に秘められた 誰もこの名を知り得ない」",
+                        "Desc": "<color style='color:#FFD780;'>万民のカルナバル</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Furina_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"They Know Not Life, Who Dwelt in the Netherworld Not!\"",
-                        "Desc": "When the Salon Members from <color style='color:#FFD780;'>Salon Solitaire</color> hit an opponent, or the Singer of Many Waters restores HP to nearby active characters, Furina will restore 4 Energy. This effect can be triggered once every 5s.",
+                        "Name": "「地獄に堕ちずして いかに生の価値を知る！」",
+                        "Desc": "<color style='color:#FFD780;'>サロン · ソリティア</color>の「サロンメンバー」が攻撃を敵に命中させたり、「衆の水の歌い手」が周囲のフィールド上にいるキャラクターのHPを回復したりすると、フリーナは元素エネルギーを4ポイント獲得する。この効果は5秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Furina_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"His Name I Now Know, It Is...!\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Salon Solitaire</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「あぁ！その者の名は…！」",
+                        "Desc": "<color style='color:#FFD780;'>サロン · ソリティア</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Furina_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"Hear Me — Let Us Raise the Chalice of Love!\"",
-                        "Desc": "When using <color style='color:#FFD780;'>Salon Solitaire</color>, Furina gains \"Center of Attention\" for 10s.<br>Throughout the duration, Furina's Normal Attacks, Charged Attacks, and Plunging Attacks are converted into <color style='color:#80C0FF;'>Hydro DMG</color> which cannot be overridden by any other elemental infusion. DMG is also increased by an amount equivalent to 18% of Furina's max HP.<br>Throughout the duration, Furina's Normal Attacks (not including Arkhe: Seats Sacred and Secular Attacks), Charged Attacks, and the impact of Plunging Attacks will cause different effects up to every 0.1s after hitting opponents depending on her current Arkhe alignment:<br><br>Arkhe: Ousia<br>Every 1s, all nearby characters in the party will be healed by 4% of Furina's max HP, for a duration of 2.9s. Triggering this effect again will extend its duration.<br>Arkhe: Pneuma<br>This Normal Attack (not including Arkhe: Seats Sacred and Secular Attacks), Charged Attack, or Plunging Attack ground impact DMG will be further increased by an amount equivalent to 25% of Furina's max HP. When any of the attacks mentioned previously hit an opponent, all nearby characters in the party will consume 1% of their current HP.<br><br>During the duration of each instance of \"Center of Attention,\" the above effects can be triggered up to 6 times. \"Center of Attention\" will end when its effects have triggered 6 times or when the duration expires.",
+                        "Name": "「僕の歌を聴きたまえ—— さあ{NON_BREAK_SPACE}愛の杯を掲げよう！」",
+                        "Desc": "<color style='color:#FFD780;'>「サロン · ソリティア」</color>発動時、フリーナは「万民のまなざし」効果を獲得する。継続時間10秒。<br>継続時間中、フリーナの通常攻撃、重撃および落下攻撃ダメージは、元素付与によって他の元素に変化しない<color style='color:#80C0FF;'>水元素ダメージ</color>へと変わる。そして、フリーナ自身のHP上限の18%分、与えるダメージがアップする。<br>継続時間中、フリーナの通常攻撃（「アルケー：聖俗の座客」の攻撃を含まない）や重撃、着地時の落下攻撃が敵に命中すると、命中時のアルケー属性を基に、異なる効果を発動する。0.1秒毎に発動可能。<br><br>アルケー：ウーシア<br>1秒毎に、周囲のチーム全員のHPをフリーナのHP上限の4%分回復する。継続時間2.9秒。再び発動すると、継続時間が延長される。<br>アルケー：プネウマ<br>今回の通常攻撃（「アルケー：聖俗の座客」の攻撃を含まない）、重撃、着地時の落下攻撃によるダメージを、さらにフリーナのHP上限の25%分アップさせる。それの攻撃が敵に命中した時、周囲のチームは全員、現在HPの1%分のHPを消費する。<br><br>「万民のまなざし」継続期間中、上記効果は最大6回発動可能。この効果は発動回数が6回に達したとき、または継続時間終了時に解除される。",
                         "Icon": "UI_Talent_S_Furina_02"
                     }
                 ]

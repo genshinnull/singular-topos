@@ -4,469 +4,469 @@ var _AvatarFetterConfig_ = {
     "83": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "When asked who the most famous magician in the Court of Fontaine is, audiences will almost certainly think of the stylish, vibrant Lyney and his stage presence.<br>But if you were to ask after its most renowned magic assistant, people would scratch their heads and be at quite a loss to answer.<br>The adulation is not for her, after all, nor is the resounding applause directed at her skill and presence. As an assistant, she needs only misdirect the audience at opportune moments, ensuring the spotlight stays on the protagonist.<br>Whether on or offstage, Lynette habitually hides behind Lyney, in shadows that neither lights nor compliments can penetrate.<br>For an assistant, keeping a low profile is a professional matter.<br>And as for a child of the \"House\"... being cloaked in shadow is how one survives.",
+                "Title": "О персонаже",
+                "Content": "Если спросить, кто в Кур-де-Фонтейне самый знаменитый иллюзионист, зрители наверняка сразу же вспомнят блистающего на сцене своим обаянием Лини. Но если вы поинтересуетесь, кто самая известная ассистентка иллюзиониста, собеседники, скорее всего, растеряются. Всё-таки восхищение и аплодисменты публики предназначаются не ей. Ассистентка должна лишь в нужный момент отвлекать зрителей, основное же место в центре внимания принадлежит главному персонажу. На сцене и вне её Линетт привыкла прятаться за Лини - в тени, куда не проникает свет и похвалы. Оставаться в тени - отличный профессиональный навык для ассистентки. А для ребёнка из Дома - это способ выжить...",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Lynette often uses phrases like \"standby\" and \"power-saving\" to avoid unwanted trouble.<br>Now, if one were to use a term like \"idling\" to avoid work, one has an 80-90% chance of getting \"doesn't that mean you're free, then!?\" as a reply, followed by renewed haranguing.<br>But, say, if you were to very seriously proclaim yourself to be in \"standby mode\" to \"save energy,\" and combine that with a statue-like expression like Lynette's, you can stupefy the other party for a while.<br>It is through such momentary gaps that Lynette will calmly slip away, all the while wearing a most serious expression.<br>This method, of course, does not work on friends, but those who know Lynette well are more than aware of her dislike of work, and still more clear with regards to the... consequences of making her do errands.<br>Though she might spout machine-related lingo often, that is about as far as Lynette understands machines.<br>There is a saying in her home: No matter what you do, do not leave her unattended in a room with the dishwasher, the vacuum cleaner... or any machine, really.<br>Failing this, by the time a third party (usually Freminet) arrives on the scene, the machine will have suffered one of two fates:<br>One, it will have broken down, somehow — the dishwasher will foam at the mouth, the vacuum cleaner will suffer convulsions, all while Lynette stands amidst the disaster zone with an innocent expression.<br>Two, the machines are mercifully spared, but there has been no progress with the task, with Lynette cat-napping in a corner somewhere.<br>Considering that the result of any one incident is unpredictable, and neither result is desirable, Lynette has, to her relief, been relieved of all housework.<br>It is strange, however, that she is able to wreck even the simplest machines due to mishandling...<br>Yet, when onstage operating magical props, Lynette is even more focused than her brother, never having made a single mistake over the years.",
+                "Title": "История персонажа 1",
+                "Content": "Линетт часто использует в качестве отговорки слова «режим ожидания» и «энергосбережение». Ведь если в ответ на поручение сказать, что ты сейчас отдыхаешь, то с вероятностью 80-90% получишь в ответ: «То есть ты как раз можешь взяться за работу?» А вот если на полном серьёзе заявить, что находишься в режиме ожидания в целях энергосбережения, да ещё добавить к этому безэмоциональное выражение лица, как у Линетт, то можно на время ошарашить собеседника. И пока он не пришёл в себя, Линетт может спокойно проскользнуть мимо с самым что ни на есть серьёзным выражением лица. Конечно, на друзей этот метод не действует. Но они и так знают, насколько Линетт не любит хлопоты. А что важнее - они знают, к каким последствиям приводят попытки заставить её чем-то заняться. Хоть она и пользуется порой «машиноподобными» словечками, но, пожалуй, этим и ограничиваются её познания в технике. В Доме считается, что Линетт нельзя оставлять без присмотра в одном помещении с посудомоечной машиной, пылесосом... или любой другой техникой. В противном случае к тому времени, когда на место происшествия прибудет третья сторона (обычно Фремине), возможны два варианта: 1) техника каким-то образом придёт в негодность - посудомоечная машина начнёт исходить пеной, а пылесос биться в конвульсиях, - а Линетт будет наблюдать за бедствием с невинным выражением лица; 2) злая участь обойдёт машины стороной, но работа так и не будет сделана, а сама Линетт кошкой забьётся куда-нибудь в угол. Поскольку, несмотря на непредсказуемость результата, ни один из исходов нельзя назвать удачным, Линетт, к её облегчению, освободили от всей домашней работы. Хотя то, что она неправильным обращением способна вывести из строя даже самую простую технику, довольно странно... Управляясь с магическим реквизитом на сцене, Линетт даже более сосредоточена, чем её брат, и за все годы не совершила ни одной ошибки.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "From a certain point of view, a \"magician's assistant\" is a contradictory sort of work.<br>The cheers and applause are for the magician, the protagonist, and similarly, the flowers and fame are not directed at the protagonist's sidekick.<br>Yet a brilliant performance cannot exist without an assistant's cooperation.<br>As the one closest to the magician onstage, the assistant knows all the magician's secrets, and in dangerous performances, the assistant's every move means life or death for the magician.<br>Onstage, the magician and assistant are like a double-sided mirror. One tends toward the light, absorbing the audience's attention. The other faces the darkness, pulling levers and strings in the rear to complete the trick — each side turns the other in endless permutations.<br>If they are to operate in harmony, the assistant's skills cannot be far behind those of the magician themselves.<br>But with such skill, how could one long be content to live in another's shadow? Thus do many assistants, once their skills are fully developed, strike out on their own — they will not forever remain the pupil.<br>When Lyney became famous, many notables took notice of Lynette's potential, believing that she could achieve greater stardom still should she become an independent act. Some even asked her to take up the role of a leading actress in their films.<br>Cat ears on young lady, who was also a magician... Even with those gimmicks alone, there was a fortune to be made!<br>Alas, these passionate entreaties fell on deaf ears, and not only would Lynette reject them... She could not even be bothered to come up with reasons for doing so, instead leaving the task of coming up with them to Lyney instead.<br>This was quite the conundrum indeed, for many of those making requests were distinguished members of society. \"Father\" had left clear instructions — they were not to be treated with contempt.<br>And if his authorship were to be discovered, any further meetings with them might turn awkward.<br>So Lyney had no choice but to write letter after letter of refusal in Lynette's manner of speech, filling each to the margins with polite and earnest words.<br>Even one as silver-tongued as Lyney found it exceeding difficult to mimic her laconic manner of speech.<br>Exhausted in hand and spirit, glancing at his sister lounging on the sofa, Lyney could not help but think — why not try it for real? He could play the assistant, no problem.<br>\"...Don't even think about it.\" Even that flicker of thought could not escape Lynette. She stretched, before flipping over to face him. \"I like being your assistant.\"",
+                "Title": "История персонажа 2",
+                "Content": "В каком-то смысле ассистент фокусника - профессия противоречивая. Аплодисменты и крики «Браво!» на сцене достаются фокуснику, да и за кулисами цветами и славой ассистентов не балуют. И всё же, чтобы устроить отличное шоу, помощь ассистента необходима. Ассистент - самый близкий человек для фокусника на сцене. Этот человек знает все секреты иллюзиониста, а во время опасных трюков от каждого движения ассистента зависит сама жизнь фокусника. Иллюзионист и его помощник на сцене подобны двум сторонам одного зеркала: одна сторона обращена к свету и привлекает внимание публики, а другая - к темноте, где в тайне выполняется трюк. Две стороны вращаются, непредсказуемо сменяя друг друга. Чтобы помогать иллюзионисту, ассистент должен разбираться в фокусах не хуже главного «мага». Но кто, обладая подобным мастерством, согласится по доброй воле оставаться на вторых ролях? Из-за этого, как правило, помощники-подмастерья долго не задерживаются в роли ассистента и начинают работать самостоятельно. Когда Лини прославился, не последние люди Фонтейна увидели в Линетт потенциал и посчитали, что если она будет выступать самостоятельно, то станет ещё более яркой звездой. Её даже приглашали сняться в фильме в главной роли. Кошачьи ушки, девушка, иллюзионист... Одного этого достаточно, чтобы привлечь внимание публики! Вопреки ожиданиям, все эти предложения Линетт и слушать не стала. Мало того, что она всем отказывает, так ведь даже причину отказа ей лень выдумать, и все ответные письма сочиняет за неё Лини. Лини это не слишком-то по душе: большинство адресатов занимает заметное положение в обществе, и, согласно указаниям «Отца», ими не стоит пренебрегать. Если бы выяснилось, что ответы на попытки переманить у Лини ассистентку пишет сам Лини, при следующей встрече все испытали бы немалую неловкость. Поэтому ему остаётся только подражать тону самой Линетт и отказывать в предельно вежливой и искренней манере. Даже такому мастеру красноречия, как Лини, непросто писать в стиле Линетт, которая так бережёт слова в обычной жизни. Устав сочинять очередной отказ и глядя на вольготно расположившуюся на диване Линетт, Лини каждый раз не может не думать: может, пусть она и правда попробует? А я мог бы стать ассистентом. «Даже не думай», - тут же улавливает его мысль Линетт и переворачивается, чтобы посмотреть на Лини: «Мне нравится быть твоей ассистенткой».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Brewing tea is one of Lynette's few hobbies.<br>Watching the steam swirl above the tea cup, getting a whiff of its elegant flavor, and the day's troubles all but melt away.<br>Whenever a guest comes to visit, Lyney is usually the one who receives them, while Lynette waits with tea in the back. When words are had over tea at home, she is also usually the one who makes it while others do the talking.<br>As others discuss all manner of things or engage in light and idle talk, Lynette can be found sitting at the side, holding her cup in two hands, blowing on it to cool it before drinking in small sips.<br>Her tongue is naturally sensitive, and she cannot drink tea that is too hot.<br>But to use merely warm water to make tea would be an abominable waste, and to add ice to tea, or pour the tea between two cups to cool it down... Lynette would consider such actions blasphemy.<br>Ice dilutes the thickness of the drink, and the pouring will affect its layered flavor... Only by blowing on it, puff by small puff of air at a time, may one achieve the ideal temperature, so as to neither scald nor be shorn of flavor.<br>And once this ideal temperature has been achieved, one should not also drink it all immediately.<br>Some teas have greater flavor as you near the bottom of the cup, and a wait of several minutes should be imposed after one mouthful before one may continue on and savor the next sip. That is why she always takes her time when drinking tea.<br>By the time the teapot is empty, the conversation is usually also just about over.<br>And as for the teaware on the table... That might be best left to someone else, lest she wreck the dishwasher again.",
+                "Title": "История персонажа 3",
+                "Content": "Одно из немногих увлечений Линетт - заваривание чая. Глядя на то, как клубится над чашкой пар, и вдыхая прекрасный аромат, можно ощутить, как рассеивается дневная усталость. Когда приходят гости, Лини обычно встречает их у дверей, а Линетт угощает чаем. И на семейных чаепитиях она отвечает за приготовление чая, в то время как остальные члены семьи - за разговоры. Пока все обсуждают высокие материи или просто болтают о том о сём, Линетт сидит в сторонке, обхватив чашку двумя руками, тихонько дует на чай, чтобы остудить его, и пьёт маленькими глотками. Её язык от природы очень чувствителен, так что она не может пить слишком горячий чай. Но заваривать чай тёплой водой - пустой перевод продуктов. Что же касается добавления льда или переливания чая из одной кружки в другую для охлаждения, эти методы Линетт осуждала не меньше. Добавление льда изменяет крепость чая, а переливание портит иерархию вкусов... Только небольшие дуновения способны довести чай до оптимальной температуры - при которой исключается риск ошпариться, но сохраняется вкус. Но даже после того, как чай перестанет быть слишком горячим, его нельзя сразу выпить. У некоторых видов чая вкус ощущается тем сильнее, чем ближе дно чашки. После каждого глотка нужно подождать пару минут, пока не исчезнет послевкусия, и только после этого продолжать. Поэтому Линетт всегда пьёт чай крайне неторопливо. К тому моменту, когда пустеет чайник, беседа обычно уже стихает. Что же до оставшейся на столе посуды... Лучше оставить её кому-то ещё, чтобы снова не сломать посудомоечную машину.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "There was once an official in Fontaine who wanted to investigate the cash flow of the Hotel Bouffes d'ete in the previous few months.<br>However, no sooner had he finished drawing up a draft than his superior hastily called the whole business to a halt.<br>This poor official could never have imagined how this was due to a letter his superior had received, complete with an attached set of photos featuring a tryst the latter had enjoyed with a famous socialite.<br>This superior, too, could never have imagined that this secret had been exposed thanks to his whipping out a handkerchief that did not belong to his wife during a magic show.<br>At that time, he had been all too absorbed in the exciting goings-on onstage, thus failing to notice the gaze directed his way from the shadows.<br>This momentary distraction allowed Lynette to \"steal\" intel from him, all but picking him clean.<br>People will unconsciously reveal themselves through their outfits, eyes, movements, and even the slight pauses and shifts in their tone...<br>While most will be unable to get much out of such signs, buried as they are under many confusing details, Lynette is able to use her uncanny powers of observation to catch all such critical details.<br>And after she connects all these seemingly trivial details, she can tease out intel useful to the Hotel.<br>These \"eyes\" of the Hotel, one in the light and the other in darkness, have stolen all manner of secrets from the famous in Fontaine. Nor have any of these people noticed the theft — to them, it may as well have been magic.<br>And because she must maintain this razor focus while working, Lynette speaks little to conserve her energy and not divide her attention.<br>Even in her daily life, or when she is at rest, she habitually filters out all kinds of useless information...<br>That said, what information counts as useful and what counts as useless is completely up to her.<br>For example, what about machine operating and housework-related skills? Why, if one never does them, one can safely and confidently tuck them away in the back of one's mind.<br>And when caught up in teatime gossip, one merely needs to occasionally append the conversation with \"I see,\" \"Is that so,\" and \"And then...\" to ensure a smooth-running chat.<br>Economy of energy — just the way she prefers it.",
+                "Title": "История персонажа 4",
+                "Content": "Как-то один фонтейнский чиновник решил проверить движение капитала особняка «Буфф д'эте» за последние несколько месяцев. Но стоило ему составить план расследования, как начальство отклонило инициативу. Автор плана не мог и предположить, что начальник наложил вето на расследование из-за того, что получил письмо с фотографиями, на которых было запечатлено его свидание с известной красавицей. Начальнику же было невдомёк, что его секрет был раскрыт, когда во время магического представления он вытащил из кармана платок, не принадлежащий супруге. В тот момент он был так растроган чудесным представлением, что совершенно не заметил взгляд, устремлённый из тени. Этой недолгой рассеянности Линетт хватило, чтобы незаметно «украсть» информацию. Люди часто бессознательно выдают себя деталями одежды, взглядами, движениями и даже молчанием... Обычно этого никто не замечает, поскольку важная информация погребена среди моря деталей. Но Линетт способна выхватить из этого моря самое важное благодаря своей экстраординарной наблюдательности. Складывая воедино бесчисленные «пустяковые» детали, она способна получить полезную для особняка информацию. Один человек у всех на виду, а другой в тени... И эта неприметная пара глаз похищает у влиятельных людей Фонтейна один секрет за другим. Обворованные ни о чём и не подозревают, словно сами угодили в центр фокуса. Подобная наблюдательность требует полнейшей концентрации, поэтому во время работы Линетт старается молчать и не тратить силы зря. Даже на отдыхе она привычно фильтрует информацию, отбрасывая ненужное. Вот только какая информация нужна, а какая нет, Линетт выбирает на своё усмотрение. Например, если ничего не делать по дому, можно легко выбросить из головы тонкости управления техникой и дела по хозяйству. А во время праздных бесед за чаем достаточно отвечать на всё словами «вот оно как», «ну надо же» и «а что было потом?», и разговор сам будет двигаться своим чередом. Сбережение энергии - отличный путь.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "Уровень дружбы 5",
+                    "Завершите главу «Словно лёгкий дождь без причины»"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "People often believe that Lynette's cat ears are a part of her performance attire, as the same blood flows in her and Lyney's veins, yet he appears no different from ordinary people.<br>However, Lynette's ears and tail do, in fact, grow on her body — they are real as real can be.<br>It is said that these cat-like features are inherited, but that even as such a bloodline grows thin across generations, instances of \"atavism\" can still occur from time to time.<br>When she was young, Lynette did not love this particular gift from her ancestors.<br>There would always be some curious kid who would, whether intentionally or inadvertently, point at them and ask her: Why are you different from everyone else? Are you and Lyney not real siblings?<br>The introverted Lynette did not know how to reply, nor could Lyney always be with her. Whenever such things would happen, she could only push her ears down, curl her tail up, and squat in a corner, by herself and beside herself with misery.<br>Only alley cats would come to comfort her, coiling around and rubbing against her ankles.<br>She could not let her brother see her like this, she knew. He already had a great many things to worry about — he did not need this kind of trivial matter on his mind as well.<br>But she could not simply pretend that nothing was wrong — to deceive the genius magician, she had to fool herself first.<br>So she hugged the cat tightly to herself, softly brushing the fur on its back. As she felt its light breath, calm slowly returned to her heart.<br>By the time the cat leapt from her arms, her face had regained its usual placid appearance.<br>Among Fontaine's nobility, there are also some novelty-seeking degenerates. During one party, a certain \"important person\" found themselves taken with Lynette's unusual appearance.<br>Over her protests, despite her struggling, the siblings' foster father stuffed her into that person's carriage without a second thought, almost as if giving away a sofa-scratching cat.<br>Why her? Why was she born with these ears?<br>In her suffocating solitude, Lynette once again covered her ears in pain, unable to hold back the bitterness repressed over long years.<br>\"Stop hiding. Cowering will get you nowhere.\" That voice shone through the darkness with the moonlight. \"Come out. The one who wished to harm you is dead.\"<br>That voice was cruel ice, and yet it had a spellbinding, comforting power also. Lynette lifted her eyes, and there she saw the person she would in later days call \"Father.\"<br>\"You have good ears. Learn to use them.\"<br>\"Father\" kneaded Lynette's ears. That touch was not gentle. Indeed, they were as cold as the moon's light.<br>And like that light, it illuminated a corner of the darkness.<br>...<br>\"When a cat's ears are folded backward, that often indicates fear or vigilance, and if they stand up and point forward, that usually indicates a good mood...\"<br>Whenever Lyney tells new members of Hotel Bouffes d'ete about the habits of ordinary cats, he will often steal a glance at his younger sister nearby.<br>Lynette's ears are straight, they face the front, and they occasionally flutter outward.<br>It has been a long time since she last folded them back.",
+                "Title": "История персонажа 5",
+                "Content": "Многие полагают, что кошачьи ушки Линетт - часть сценического костюма. Ведь в её брате Лини течёт та же кровь, что и в ней, а он внешне ничем не отличается от обычных людей. Но уши и хвост Линетт самые что ни на есть настоящие. Говорят, что подобная кошачья внешность обычно связана с наследственностью, это атавизм, который порой проявляется даже через много поколений. Когда Линетт была маленькой, этот дар предков ей не нравился. Всегда находились какие-нибудь любопытные детишки, которые со злыми намерениями или нет указывали на её уши и хвост и спрашивали: «Почему ты не такая, как все? А вы с Лини правда брат и сестра?» У замкнутой Линетт не всегда находился подходящий ответ, а Лини порой не оказывалось рядом. Каждый раз ей оставалось только, прижав уши и виляя хвостом, куда-нибудь забиться, чтобы погоревать в одиночестве. Только уличные кошки утешали Линетт и нежно тёрлись о её ноги. В таком виде она не могла отправиться к Лини, это она знала точно. У брата и так хватает забот, ни к чему беспокоить его детскими пустяками. Но если притвориться, что ничего не случилось, он сразу всё разгадает. Если хочешь скрыть что-то от талантливого иллюзиониста, для начала нужно скрыть это от самой себя. Линетт взяла свернувшегося у её ног котёнка и погладила шёрстку у него на спинке. Прислушиваясь к его дыханию, Линетт постепенно успокоилась. Котёнок выпрыгнул из рук, а её лицо обрело привычное спокойствие. Среди фонтейнской знати хватает негодяев, гоняющихся за новизной. Во время одного из банкетов необычная внешность Линетт привлекла внимание одного важного деятеля. Тогдашний приёмный отец без колебаний сунул Линетт в экипаж «поклонника», не обращая внимания на её возражения и борьбу, словно просто отдал кошку, которая может поцарапать диван. Почему она такая? Почему у неё выросли эти уши? В удушающем одиночестве Линетт, не в силах сдержать горечь, которую подавляла долгие годы, закрыла уши. «Хватит прятаться. Малодушие никому не приносит пользы, - темноту вместе с лунным светом прорезал голос. - Выходи. Тот, кто хотел причинить тебе вред, мёртв». Голос был холодным и строгим, но в нём ощущалась успокаивающая магия. Линетт подняла глаза и посмотрела на будущего «Отца». «Хорошие уши, такими удобно подслушивать. Тебе пора научиться ими пользоваться». «Отец» потрепала Линетт по ушам. Её жесты не были мягкими. Как и её слова, они были холодными, как лунный свет в ту ночь. И, как лунный свет, способны были разогнать хоть немного тьмы. «Если уши прижаты назад, значит, кошка испугана или насторожена. А вот приподнятые и направленные вперёд уши обычно показывают, что кошка счастлива...» - рассказывая новому жителю особняка «Буфф д'эте» о кошачьих повадках, Лини не мог удержаться, чтобы не бросить взгляд на сестру. Уши Линетт были направлены вперёд, а иногда часто двигались. Они давно не оказывались прижаты назад.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Словно лёгкий дождь без причины»"
                 ]
             },
             {
-                "Title": "Non-Automated Feeding Machine",
-                "Content": "This is a made-to-order automated feeding machine that Freminet helped construct, intended to deal with the ever-increasing number of small animals at home.<br>After a certain performance ended, Lynette discovered an abandoned box at the theater's back door.<br>As she opened it, a few kittens, barely a month old, raised their heads in alarm. Yet they had not the strength to flee, and thus could only stare into her eyes anxiously.<br>Lynette said nothing, nor did she reach out to further startle them. Instead, she simply looked back at them in silence.<br>Slowly they seemed to come to the understanding that she meant them no harm, and eventually dipped their straining necks.<br>Only then did Lynette pick the box of cats up, and they laid down in silence, allowing this young lady to take them back to their new \"home.\"<br>There was some small debate amongst family members as to whether the animals should be taken in, but the usually reticent Lynette put her foot down, insisting that they stay.<br>The argument somehow managed to reach the ears of none other than \"Father,\" and she had the final word — which was that her children should cease the silly squabbling.<br>\"Those who wish to raise them, do so yourselves — but do it well. Don't make trouble for others.\"<br>After a short silence, she then added, \"And if you have not taught them how to follow the rules by the end of winter, get rid of them yourselves.\"<br>That statement put paid to the rest of the argument. As for the task of teaching the cats, it fell to Lynette.<br>Considering that Lynette was usually averse to busywork, Freminet had the automated feeding machine custom made.<br>The machine came with an internal clock and a weighing machine that could allow it to feed the kittens various foods at precise times and in fixed amounts.<br>This machine, in turn, became one of the few machines to survive Lynette's tender mercies, never breaking down across many years of service. Indeed, its inner components have remained spanking new, with only the plate beneath the food outlet showing much sign of use.<br>And this... is because Lynette has never used it properly.<br>The sort of food to add into each box, how to input feeding times and amounts... Rather than memorize that, she found it more convenient to personally prepare the cat food in a plate.<br>Moreover, if she had to leave even feeding to a machine...<br>Lynette squatted next to the Non-Automated Feeding Machine, stroking the satisfied cats' fur in silent thought.<br>...How would she be able to teach these children?",
+                "Title": "Неавтоматическая кормушка",
+                "Content": "Фремине сделал автоматическую кормушку, чтобы помочь обеспечить едой прибавившихся в доме животных. После одного из представлений Линетт обнаружила у задней двери театра выброшенную коробку. Когда она сняла крышку, в коробке испуганно вскинули головы несколько крошечных котят, которым ещё не исполнилось и месяца. От голода они так обессилели, что не могли сбежать, и только смотрели на неё. Линетт ничего не произнесла и даже не стала протягивать руку, чтобы не напугать их, а лишь молча глядела на них. Постепенно котята, кажется, поняли, что Линетт не желает им вреда и наконец опустили заболевшие от неудобной позы головы. Линетт подхватила коробку, в которой котята, спокойно лежали и ждали, когда эта юная девушка заберёт их в новую семью. В доме разгорелись споры, стоит ли брать животных. Но всегда немногословная Линетт в этот раз была непривычно категорична и настаивала на том, чтобы котята остались. В итоге история дошла до «Отца», и она сказала решающее слово, велев детям прекратить несносный шум. «Хочешь оставить их - занимайся ими сама. И не забывай как следует их воспитывать, чтобы они не докучали другим. - Помолчав, она добавила. - А если к концу этой зимы ты не приучишь их к порядку, то должна будешь сама от них избавиться». После того, как «Отец» высказалась подобным образом, никто больше не смел возражать. А задача по воспитанию котят легла на плечи Линетт. Помня, как Линетт не любит хлопоты, Фремине сделал для котят автоматическую кормушку. В неё он встроил таймер и весы, а также влагонепроницаемый выкатной ящик для корма - всё необходимое, чтобы регулярно обеспечивать котят разнообразной едой. Это устройство стало одним из немногих выживших рядом с Линетт. С ним ни разу не возникло неполадок, внутри оно сияло чистотой, и лишь на мисках для корма виднелись следы использования. Всё дело в том, что Линетт никогда не пользовалась машиной. Куда какой вид корма засыпать, как настраивать время кормёжки и количество необходимой еды... Вместо того, чтобы держать всё это в голове, куда проще каждый день насыпать корм вручную. «К тому же, если уж даже кормление поручить технике... - размышляла Линетт, присев рядом с «неавтоматической кормушкой» и поглаживая сытую кошку, - как тогда можно чему-то научить этих малышей?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "When Lynette was young, she often heard stories about Visions from Lyney.<br>The protagonists of these tales seemed omnipotent, capable of summoning storms with a flick of the finger or dispelling dark haze with a puff of air.<br>Those were not meticulously prepared magic tricks, no — this was the realm of true miracles.<br>If only we had Visions too, Lynette often thought.<br>Then they could turn magic tricks into real magic. They could pull food to fill their stomachs or fire to keep themselves warm from a hat. Lyney wouldn't constantly be busy just keeping them both alive.<br>But the gods never answered her prayers. In the days that followed, she and Lyney would wander on, and after several twists and turns on the city streets and in noble mansions, they found a place to plant their feet, under the aegis of their \"Father.\"<br>Both of them knew how hard this chance was to come by, and so they endured the harsh training and supported each other through countless missions.<br>Reality had eroded their childish innocence all too early, and the dream of possessing a Vision, too, had fallen by the wayside, relegated to a long-gone past.<br>During one particular mission, they were dispatched to perform at a noble's mountain villa in order to steal incriminating evidence that their target had hidden in a study.<br>The mission itself was ordinary, and it went quite well. During their performance, the two tampered with a window in the villa. Once the show was over, they would be able to re-enter stealthily and make off with the evidence without a trace.<br>But just as they thought they had succeeded, three flares went up in the forest outside the window — a message from their \"family members\" keeping watch.<br>Three flares meant the worst-case scenario: that the Maison Gardiennage was also targeting this person, and indeed had already dispatched forces to the scene.<br>If they retreated the way they came, there was a high chance of encountering Maison personnel, and if they were exposed as having used their status as magicians to conduct their mission, not only would they be doomed, but their \"family members\" would be implicated as well.<br>The voices outside the study were growing louder — if they wished to escape as quickly and stealthily as possible, they would have to make a desperate gamble.<br>The villa retreat was built against the mountain, and outside the window was a cliff, beneath which flowed a swift river.<br>Lynette exchanged a glance with her brother, and without a word, they grasped each others' hands tightly, and leapt out the window together.<br>The rippling waves below slammed into Lyney with a terrible crash.<br>He had attempted to absorb the impact with his shoulder just as they hit, protecting his sister once again, but the shock of the collision with the water swallowed his consciousness.<br>Desperate, Lynette grabbed onto a floating piece of wood, and by sheer dint of will managed to drag her unconscious brother to shore, coughing up water as she struggled on.<br>Fighting the searing pain in her lungs, she checked his condition in a panic. He was deathly pale, his eyes squeezed shut — there was no trace of his usual vitality to be seen.<br>She hugged him tightly to prevent his temperature from dropping further, even as she surveyed her surroundings. The forest was dark and gloomy, and under cover of night the twisted trees seemed even more malevolent.<br>She called his name softly, hoping that he might stand up again with a grin, just as he would do in their prior performances. But this time, the only reply she received was his weak and fragile breathing.<br>The same loneliness and fear of that fateful night so many years ago seized her heart once again.<br>\"It's been so long, and we've been through so much — I thought I had grown beyond this!<br>Why, then, is it just like that night? Can I do nothing but wait under the protection of another? As I do nothing but tremble in the darkness?<br>No. No. It should be different. We made so many miracles by our own hands, conquered so many obstacles.<br>...I wished so dearly, so ardently, to stand behind you, supporting you, back to back, shoulder to shoulder.\"<br>The Maison personnel could be patrolling nearby. She dared not call out to their \"family members,\" nor could they stay here.<br>The only thing she could do now was grasp Lyney's hand tightly, and haul him onto her shoulders.<br>If she could not see the way forward, then she would hear it.<br>Extending her ears as much as she could, she listened intently for even the slightest wisp of wind.<br>And then, as the breeze sang through the branches and through the bushes, and brushed against her face... and it gradually painted her a blurry picture.<br>Lynette groped forward in the dark, the thorns along the path piercing her skin, staining her clothes red.<br>Slowly, the scene before her eyes became clearer. Perhaps her ears had grown used to listening to the wind, or her eyes accustomed to the darkness, but her steps grew more agile, more resolute.<br>On this stage without spotlights, in this performance without plaudits, Lynette had at last become the star.<br>As the rays of dawn lanced into the woods, Lynette carried her brother back to the rendezvous point of their \"family,\" only to encounter someone wholly unexpected — their \"Father\" had arrived, having especially made the trip in person the previous night.<br>Using the last of her strength, Lynette retrieved the sodden evidence from her bosom, but before she could hand it over, her legs gave out, taking Lyney down with her as she collapsed.<br>\"Father\" grabbed them both, allowing the incriminating information to fall to the earth and be soiled.<br>\"Sleep now. You've retrieved... a far more valuable prize.\"<br>A Vision, reflecting both the dawn sun and the twins' sleeping faces, hung at Lynette's waist, glowing silently.",
+                "Title": "Глаз Бога",
+                "Content": "В детстве Линетт слушала рассказы Лини об обладателях Глаза Бога. Главные герои этих историй казались всемогущими - они могли одним движением пальца поднять бурю и лёгким дуновением разогнать мрак. Это были не хитроумные фокусы, а настоящие чудеса. «Вот бы и нам заполучить Глаз Бога», - думала Линетт. Мы могли бы творить настоящие чудеса - доставать из шляпы сытную еду и костёр для тепла. Тогда Лини не нужно было бы носиться по улицам, пытаясь свести концы с концами. Но боги не вняли её молитвам. Они с Лини продолжали скитаться по улицам и домам знати, пока наконец не нашли приют под покровительством «Отца». Они знали, что это редкий шанс, а потому терпели суровые тренировки и выполняли бесчисленные задания. Реальность давно избавила их от детской наивности, и фантазии о Глазе Бога остались далеко в прошлом. Во время одной из операций они отправились в горную виллу представителя знати - устроить магическое шоу и под этим прикрытием выкрасть доказательства вины, спрятанные в кабинете хозяина. Задание было вполне обычным и прошло гладко. Под завесой представления они взломали окна и двери виллы. Так после окончания представления они смогли незаметно проникнуть внутрь, чтобы выкрасть улики. Но когда они уже добрались до цели, в глухом лесу за окном загорелись три огня - послание от «членов семьи», наблюдавших за происходящим со стороны. Три огня означали худший из возможных сценариев - за целью наблюдала Палата Жардинаж, и к дверям уже отправили жандармов. Если бы брат с сестрой воспользовались намеченным путём отступления, то с большой вероятностью столкнулись бы с жандармами. Разоблачение их «магического» прикрытия обернулось бы бедой не только для них самих, но и для других «членов семьи». Голоса возле кабинета становились всё громче. Чтобы уйти максимально быстро и незаметно, оставалось только пойти на риск. Вилла была построена на утёсе, так что за окном располагался обрыв, а внизу текла быстрая река. Линетт и Лини обменялись взглядами и, ни слова не говоря, взялись за руки и прыгнули из окна. «Плюх!» - взметнувшаяся пена толкнула Лини. При падении он изо всех сил старался принять удар себе на плечи и спину, чтобы в очередной раз прикрыть Линетт. Но из-за мощного удара теперь он потерял сознание. В смятении Линетт ухватилась за плывущее мимо бревно и из последних сил выбралась на берег, волоча за собой бесчувственного Лини и безостановочно выкашливая воду. Пока её лёгкие горели от боли, Линетт напряжённо проверяла состояние Лини. Его кожа была бледной, глаза плотно закрыты, с лица стёрлось обычное сияющее выражение. Линетт крепко обняла Лини, чтобы предотвратить дальнейшую потерю тепла, и стала напряжённо вглядываться в окрестности - вокруг был глухой лес, и под покровом ночи его скрюченные деревья выглядели зловеще. Линетт тихо позвала Лини по имени в надежде, что он, как во время представления, поднимется и улыбнётся. Но в этот раз ответом ей стало лишь молчание и его слабое дыхание. Спустя годы одиночество и ужас той роковой ночи вновь нагнали её. Прошло так много лет, она столько всего испытала, так выросла. Так почему же она вновь может только ждать под чужой защитой? Почему способна только дрожать в темноте? Нет. Нет. Всё должно быть иначе... Они своими руками совершили столько чудес, преодолели столько препятствий. Она хотела всегда быть с ним - спина к спине, плечо к плечу. Рядом могли сновать патрульные Палаты Жардинаж. Они не могли позвать «членов семьи» на помощь, и им нельзя было оставаться здесь. Всё, что Линетт могла, - это как следует ухватить за руку Лини и взвалить его на себя. Если она не может увидеть дорогу, она различит её на слух. Подняв уши торчком, Линетт стала прислушиваться к малейшим дуновениям ветра. И ветер пел среди ветвей и трав, касался её лица... и рисовал перед ней размытую картину. Линетт пробиралась вперёд в темноте, колючки на пути больно царапали её кожу, окрашивая одежду в алый цвет. Постепенно картина перед её глазами становилась всё более чёткой. Может быть, её уши привыкли к ветру, или глаза - к темноте, но её шаги становились всё более проворными и решительными. На этой сцене без софитов, на этом представлении без рукоплещущих зрителей Линетт наконец стала главной героиней. Когда над лесом загорелся рассвет, Линетт принесла брата к месту сбора «семьи». На месте её ждала неожиданная встреча - «Отец» лично явилась туда ночью. Из последних сил Линетт достала из-за пазухи промокшую улику, но, не успев отдать её, упала, потому что у неё подкосились колени. «Отец» подхватила Линетт и Лини, давая важному доказательству упасть на землю и испачкаться. «А теперь спи. Вы принесли с собой... ещё более ценный трофей». На поясе Линетт, отражая рассвет и лица близнецов, тихо светился Глаз Бога.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Словно лёгкий дождь без причины»"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Pleased to make your acquaintance. I am Lyney's magic assistant, and if you have work-related inquiries, please ask Lyney. If you have questions related to seeing a magic show, please ask the ticket office. You want to talk to me? ...Then get to the point.",
+                "Title": "Привет...",
+                "Content": "Рада познакомиться. Я ассистентка Лини. По всем рабочим вопросам лучше сразу обращаться к нему. Если же тебе необходима информация о посещении магического шоу, её можно получить в кассе. Ты хочешь просто поговорить со мной? Тогда переходи к делу.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Drinking Tea",
-                "Content": "Tea is ready, now it's time for a short rest.",
+                "Title": "Поболтаем: Чай",
+                "Content": "Чай готов, пора немного отдохнуть.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Older Brother",
-                "Content": "Seems Lyney is saying some strange things again... it's really worrying.",
+                "Title": "Поболтаем: Старший брат",
+                "Content": "Кажется, Лини опять говорит что-то странное... Это внушает беспокойство.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Spacing Out",
-                "Content": "Entering Standby Mode... I hope nobody disturbs me.",
+                "Title": "Поболтаем: Отключение",
+                "Content": "Перехожу в режим ожидания... Надеюсь, никто не будет меня беспокоить.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rainy days are perfect for spacing out...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Дождливые дни как нельзя лучше подходят, чтобы отключиться от внешних воздействий...",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "The skies have cleared? What a pity.",
+                "Title": "После дождя...",
+                "Content": "Небо стало ясным? Как жаль.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Ow... that hurts my ears.",
+                "Title": "Когда гремит гром...",
+                "Content": "Ох... Ушам больно.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "So cold... let's hide you in a hat!",
+                "Title": "Когда идёт снег...",
+                "Content": "Так холодно... Давай спрячем тебя в шляпе!",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "There is nothing new under the sun... Is that really true?",
+                "Title": "Когда светит солнце...",
+                "Content": "Нет ничего нового под солнцем... Это правда?",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "*sniff* What's that on the breeze? ...Nope, it's nothing.",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Что это за запах принёс ветер?.. Нет, показалось.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning... Not fully recharged. Now snoozing again.",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро... Моя подзарядка не закончена, подремлю ещё.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I usually drink a cup of tea before work. Not only does it change my mood, but also helps me stay alert.",
+                "Title": "Добрый день...",
+                "Content": "Обычно перед работой я выпиваю чашку чая. Это не только поднимает мне настроение, но и помогает оставаться бодрой.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "After the sun goes down, the desires hidden in people's hearts will rise to the surface... I mean, evening shows are spectacular. Should I reserve a ticket for you?",
+                "Title": "Добрый вечер...",
+                "Content": "Когда заходит солнце, тайные страсти в сердцах людей находят выход... Я хочу сказать, вечерние представления очень увлекательны. Забронировать тебе билет?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Go to sleep, I still have some loose ends to tie up from work today... (I still have to fix the vacuum cleaner I broke.)",
+                "Title": "Спокойной ночи...",
+                "Content": "Ступай спать, мне ещё нужно кое-что закончить... (Например, починить пылесос, который я сломала.)",
                 "Tips": []
             },
             {
-                "Title": "About Lynette: Magic",
-                "Content": "During our shows, I'm usually Lyney's assistant. Because I never speak or change expressions, people often mistake me for a puppet... this kind of misunderstanding can prevent unnecessary social interactions, so it's actually quite nice.",
+                "Title": "О Линетт: Магия",
+                "Content": "Во время наших представлений я обычно выступаю в роли ассистентки Лини. Поскольку я всегда молчу и никогда не меняю выражения лица, люди часто принимают меня за волшебную куклу... Благодаря этому мне удаётся избегать ненужных социальных взаимодействий, так что я вполне довольна.",
                 "Tips": []
             },
             {
-                "Title": "About Lynette: Intelligence Reports",
-                "Content": "Staying silent is beneficial for maintaining focus and gathering intelligence. Once, a VIP audience member at our show took out a handkerchief that didn't belong to his wife... as for how such information is used, now... that depends on what \"Father\" wants.",
+                "Title": "О Линетт: Сбор информации",
+                "Content": "Молчание помогает удерживать концентрацию, что очень полезно для сбора информации. Как-то во время представления один важный зритель достал из кармана носовой платок, явно не принадлежащий его супруге... Как именно используется информация... зависит от воли Отца.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Listening",
-                "Content": "I'm not accustomed to expressing myself, but I consider myself a good listener. If you have any troubles, come find me. I'll guard your secrets.",
+                "Title": "О нас: Готовность выслушать",
+                "Content": "Я не привыкла активно выражать себя, зато считаю, что я хороший слушатель. Обращайся ко мне, если что-то омрачит твоё настроение. Я не выдам твои секреты.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Interests",
-                "Content": "I used to think that the golden sun and dark shadows of the night could never understand one another. But in you, I see a kind of strange complexity that has needlessly piqued my curiosity... I'll have to keep a close eye on you.",
+                "Title": "О нас: Интересы",
+                "Content": "Раньше мне казалось, что золотое солнце и тени ночи никогда не смогут понять друг друга. Но в тебе я вижу некую странную сложность, которая пробуждает во мне ненужное любопытство... Придётся внимательно за тобой следить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I prefer to use my eyes to understand the situation and find an appropriate solution, as opposed to using martial prowess. But having brute force as an option greatly increases the potential cards at your disposal, and enables you to protect those most important to you in a crisis.",
+                "Title": "Глаз Бога...",
+                "Content": "Я предпочитаю использовать не воинское искусство, а наблюдательность, благодаря которой можно как следует оценить ситуацию и найти подходящее решение. Но, когда обладаешь грубой силой, в твоём распоряжении куда больше карт, которые ты можешь разыграть, чтобы защитить важных для тебя людей.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Making tea looks simple on the surface, but it is actually quite complex. The quality of the tea leaves, the temperature of the water, the number of times to add water... Only when every variable is properly controlled can tea of the purest taste be brewed. Would you like a cup?",
+                "Title": "Давай поделимся...",
+                "Content": "Может показаться, что заваривать чай легко, но на самом деле это не так. Качество чайных листьев, температура воды, количество завариваний... Только когда каждый из этих факторов оптимально подобран, можно заварить по-настоящему вкусный чай. Хочешь чашечку?",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Animals can also express their feelings. If you listen carefully, you can tell what state they are in. For a kitty, \"Meow~\" means they are much happier than \"Meow meow meow!\", and in that situation, you can pet them as much as you want and they won't run away.",
+                "Title": "Интересные вещи...",
+                "Content": "Животные тоже могут выражать чувства. Если внимательно прислушаться, можно понять, как они себя ощущают. Котёнок, когда произносит «Мяу!», чувствует себя гораздо лучше, чем если пищит «Мяу-мяу-мяу!», а значит, можно его погладить, и он никуда не убежит.",
                 "Tips": []
             },
             {
-                "Title": "About Lyney: Unspoken Understanding",
-                "Content": "I have always been together with Lyney, and we can tell what the other is thinking without speaking. Thus, he tends to be more quiet than normal when we are alone. Hmm? Can I tell when he's lying or telling the truth? Of course I can, but this matter is top secret.",
+                "Title": "О Лини: Понимание без слов",
+                "Content": "Мы с Лини всегда вместе, так что без слов можем понять мысли друг друга. Из-за этого, когда мы вдвоём, он ведет себя тише обычного. А? Могу ли я определить, лжёт он или говорит правду? Конечно. Но это строго секретная информация.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney: Worries",
-                "Content": "Lyney is normally quite confident, and does everything with incredible ease... or at least, that's how he wants everyone else to see him. So when he runs into difficulties, he always wants to solve everything perfectly on his own... if this happens, please be sure to take good care of him.",
+                "Title": "О Лини: Тревоги",
+                "Content": "Лини обычно очень уверен в себе и всё делает с невероятной лёгкостью... Или, по крайней мере, он хочет, чтобы все так думали. Поэтому, когда он сталкивается с трудностями, то всегда хочет разобраться с ними в одиночку... Если такое случится, пожалуйста, позаботься о нём как следует.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Freminet",
-                "Content": "He is a delicate and gentle child, but also tends to belittle himself... perhaps due to his previous experiences. Sometimes he feels like the antithesis of Lyney... but since they're both family, when their opinions clash, I will bridge their differences.",
+                "Title": "О Фремине...",
+                "Content": "Он нежный и мягкий мальчик и часто скромничает... Возможно, это связано с его прошлым. Иногда он кажется противоположностью Лини... Но поскольку они оба члены моей семьи, когда их мнения не совпадают, я берусь сгладить их разногласия.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About \"Father\"",
-                "Content": "Oh, how \"Father\" expresses love... well, not everyone can accept it. But it is only because of \"Father\" that home... can be called home.",
+                "Title": "Об «Отце»",
+                "Content": "Выражение любви «Отца»... Не каждый может такое принять. Но только благодаря «Отцу» наш дом можно считать домом.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "The Chief Justice always feels strangely aloof, though his words are always humble... or perhaps he just doesn't like dealing with humans? After all, when he speaks with Melusines, he's actually quite friendly.",
+                "Title": "О Нёвиллете...",
+                "Content": "Верховный судья всегда производит на меня странное впечатление: он кажется отстранённым, хотя слова его звучат приветливо... Может, ему просто не нравится общаться с людьми? А вот с мелюзинами он очень сердечен.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "Lady Furina's behavior is incredibly hard to explain, and I can't discern any useful intelligence from observing her. I always feel like her every move and action is an act, and she is playing different people... She truly is an Archon, one cannot apply the logic of ordinary humans to her.",
+                "Title": "О Фурине...",
+                "Content": "Поведение госпожи Фурины трудно разгадать, из наблюдений за ней я не могу извлечь никакой информации. У меня такое чувство, что каждое её действие - спектакль, причём она всё время играет разных людей... Всё-таки она Архонт, к ней неприменима логика простых людей.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Navia",
-                "Content": "Though she's the new president of Spina di Rosula, her style is more like the nosy big sister next door. If we really had a sister like her in the \"House of the Hearth,\" that would be really great... I know I probably shouldn't be wishing for anyone to be an orphan, but...",
+                "Title": "О Навии...",
+                "Content": "Она, конечно, новый президент Спина-ди-Росула, но больше похожа на живущую по соседству сестрицу, которой до всего есть дело. Как было бы хорошо, если бы в нашем доме была такая старшая сестра... Ох, я знаю, нельзя желать кому-то стать сиротой, но...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "I was once ordered to observe a duel of hers. Even just as a bystander, the coldness radiating from her was absolutely chilling... I don't know what it would be like to face her directly in a duel, and I hope I will never find out.",
+                "Title": "О Клоринде...",
+                "Content": "Мне однажды приказали следить за её дуэлью. Даже в роли сторонней наблюдательницы я ощутила исходящий от неё пугающий холод... Каково же тогда встретиться с ней в поединке? Я не знаю и надеюсь, что не узнаю никогда.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Chiori",
-                "Content": "The costumes Lyney and I wear for performances were specially tailored by Chiori. Once, Lyney was using a small knife for a magic trick, and accidentally cut the cuff of his sleeve a bit. She scolded us nonstop... it was scary. Luckily, I can hide behind Lyney whenever we go to her shop.",
+                "Title": "О Тиори...",
+                "Content": "Наши с Лини костюмы для выступлений сшиты Тиори по специальному заказу. Как-то Лини во время исполнения трюка с ножом случайно порезал обшлаг рукава. Тиори потом так ругалась... Просто ужас. К счастью, когда мы к ней приходим, я всегда могу спрятаться за Лини.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "Uh... I was eventually cornered by her for interviews a few times. The way she persistently asked even after Lyney rejected her all those times, I really have to commend her perseverance. Too bad for her, though... despite preparing all those questions, I never answered a single one.",
+                "Title": "О Шарлотте...",
+                "Content": "Ох... Она несколько раз пыталась взять у меня интервью. То, как настойчиво она продолжала расспросы после отказа Лини, достойно уважения. Но, к её сожалению, сколько бы она ни готовила вопросы, я так и не ответила ни на один.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Emilie",
-                "Content": "Her perfume products are so popular that you have to get in line before the break of dawn to have a chance at snapping any up. However, I'm far too sensitive to the smell of perfume, and it's really rude to sneeze... so I have to take the long way around.",
+                "Title": "Об Эмилии...",
+                "Content": "Её парфюмерная продукция настолько популярна, что если хочешь успеть хоть что-то купить, нужно занимать очередь ещё до рассвета. Но я слишком чувствительна к запаху духов, а стоять там и чихать было бы невежливо... Так что мне приходится обходить её лавку стороной.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Lynette: I",
-                "Content": "If you explain a magic trick, then the allure of the performance is lost. Personal relationships are the same. If you want to understand me, why not learn a bit at a time, and gradually piece together a complete picture?",
+                "Title": "Узнать больше о Линетт I",
+                "Content": "Если объяснить суть фокуса, то всё очарование представления потеряется. Отношения устроены так же. Если хочешь понять меня получше, почему бы тебе не узнавать обо мне понемногу, постепенно собирая полную картину?",
                 "Tips": []
             },
             {
-                "Title": "More About Lynette: II",
-                "Content": "Humans are complicated creatures. Even when they are not doing so intentionally, they will still unconsciously hide their true selves. Though I can always notice a few \"redundant\" details, I won't expose their facades when it isn't necessary.",
+                "Title": "Узнать больше о Линетт II",
+                "Content": "Люди - сложные существа. Даже ненамеренно, они всё равно бессознательно скрывают свою истинную сущность. Хотя я всегда могу заметить несколько «лишних» деталей, но без необходимости не буду срывать чужих масок.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Lynette: III",
-                "Content": "Magic shows were once our livelihood, but now they are more of a convenient identity to present to society. In the name of magic performances, we can easily gain more access throughout the city, and be the \"eyes\" of our House.",
+                "Title": "Узнать больше о Линетт III",
+                "Content": "Когда-то мы устраивали шоу, чтобы заработать на жизнь, но сейчас это скорее удобный способ завоевать определённое положение в обществе. Благодаря магическим представлениям мы вхожи в самые разные места в городе и можем служить «глазами» нашего дома.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "More About Lynette: IV",
-                "Content": "Before Lyney and I came to our new home, we were constantly adrift on the streets. We experienced many hardships and dangerous situations... It was then that I developed the habit of paying attention to any sign of danger, and also gradually learned to understand what others were thinking. Fortunately, we now have a safe place to live.",
+                "Title": "Узнать больше о Линетт IV",
+                "Content": "До того как мы с Лини обрели новый дом, нам пришлось немало поскитаться по улицам. Мы пережили немало трудностей и опасностей... Тогда-то у меня и появилась привычка отмечать любые признаки подступающей угрозы. Так я постепенно научилась понимать, о чём люди думают. Хорошо, что теперь у нас есть безопасное пристанище.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "More About Lynette: V",
-                "Content": "Building a relationship with someone is like gambling. No matter how much information you have, it's hard to predict how other people might change. I've always had the habit of keeping a safe distance from others, but in your case... I'm willing to shoulder the risk of losing a bet.",
+                "Title": "Узнать больше о Линетт V",
+                "Content": "Когда строишь с кем-то отношения, это похоже на азартную игру. Ты можешь накопить множество информации, но всё равно трудно предсказать, как именно человек изменится. Я привыкла держаться от других на расстоянии, но с тобой... я готова рискнуть проиграть ставку.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Lynette's Hobbies",
-                "Content": "A person's mental state is like a bowstring. If it's constantly under high tension, it will be at risk of suddenly snapping. So outside of work, I prefer to do things that relax my brain, like making tea, feeding cats, and just zoning out. The calmer one normally is, the easier it is to deal with crises when they do pop up.",
+                "Title": "Хобби Линетт...",
+                "Content": "Психическое состояние человека подобно тетиве. Если она постоянно находится в сильном напряжении, то в любой момент может оборваться. Поэтому вне работы я стараюсь расслабляться: заваривать чай, кормить кошек и просто отдыхать. Чем спокойнее человек, тем легче ему справляться с трудностями, когда они возникают.",
                 "Tips": []
             },
             {
-                "Title": "Lynette's Troubles",
-                "Content": "I tend to have difficulties operating any kind of machinery. As soon as I stop paying attention, all kinds of things start to go wrong. Once, I even broke the dryer on a rainy day... At least Freminet is good at fixing things.",
+                "Title": "Беспокойство Линетт...",
+                "Content": "Я плохо управляюсь с техникой. Стоит мне чуть отвлечься, сразу всё идёт не так. Как-то я сломала сушилку в дождливый день... Хорошо, что Фремине отлично умеет всё чинить.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Pry open the shells, squeeze a bit of lemon juice onto the fresh shellfish... no plate necessary. Perfection.",
+                "Title": "Любимая еда...",
+                "Content": "Открыть раковину, полить мясо моллюска лимонным соком... Даже тарелка не нужна. Идеально.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Dishes should not be over-seasoned. Good food preserves the original taste of the ingredients.",
+                "Title": "Нелюбимая еда...",
+                "Content": "В еде не должно быть слишком много приправ. Хорошая еда сохраняет первоначальный вкус ингредиентов.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Delicious. I've already memorized the recipe.",
+                "Title": "Подарок I",
+                "Content": "Как вкусно. Я уже запомнила рецепт.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Thank you for your generosity.",
+                "Title": "Подарок II",
+                "Content": "Спасибо за заботу.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Perhaps you could reconsider the spice ratio a bit?",
+                "Title": "Подарок III",
+                "Content": "Может, стоит изменить количество приправ?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy Birthday! Let me give you this card... it's not a greeting card, so of course nothing's written on it. Write down what kind of present you want, place it in my hat, and no matter what it might be, you'll get it.",
+                "Title": "День рождения...",
+                "Content": "С днём рождения! Позволь мне вручить тебе эту карточку... Ну конечно, на ней ничего не написано, это же не поздравительная открытка. Напиши на карточке, какой подарок ты хочешь получить, положи карточку в мою шляпу - и ты непременно получишь желаемое.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "My perception has been heightened.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Моё восприятие обострилось.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "My processing speed... has become even faster.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Скорость обработки информации... увеличилась.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I can see the conditions for victory now.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Теперь я знаю необходимые условия для победы.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I never imagined I could become this powerful... looks like I won't need to hide behind you anymore.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Никогда бы не подумала, что могу стать такой сильной... Похоже, теперь мне не нужно больше прятаться за тобой.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Step on up!",
+                "Title": "Элементальный навык I",
+                "Content": "Сделайте шаг.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Over here.",
+                "Title": "Элементальный навык II",
+                "Content": "Сюда.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Surprise!",
+                "Title": "Элементальный навык III",
+                "Content": "Сюрприз!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Let the magic begin!",
+                "Title": "Взрыв стихии I",
+                "Content": "Пусть начнётся магия!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Cue the spotlight!",
+                "Title": "Взрыв стихии II",
+                "Content": "Включите софиты!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Be amazed!",
+                "Title": "Взрыв стихии III",
+                "Content": "Удивляйтесь!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "The scent of treasure.",
+                "Title": "Открытие сундука I",
+                "Content": "Запах сокровищ.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Just as I expected.",
+                "Title": "Открытие сундука II",
+                "Content": "Как я и ожидала.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Piece of cake!",
+                "Title": "Открытие сундука III",
+                "Content": "Проще простого!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Stay calm.",
+                "Title": "Низкий уровень HP I",
+                "Content": "Спокойно.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I need to focus.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Нужно сосредоточиться.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Entering Combat Mode...",
+                "Title": "Низкий уровень HP III",
+                "Content": "Перехожу в режим битвы...",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take a bow!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Время поклона!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Let me take the heat!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Принимаю огонь на себя!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "What detail... did I miss...",
+                "Title": "Без сознания I",
+                "Content": "Что... я упустила...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Saw through... my trick...",
+                "Title": "Без сознания II",
+                "Content": "Мой фокус разгадали...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Lyney...",
+                "Title": "Без сознания III",
+                "Content": "Лини...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "I'll live!",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Жить буду!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ah, didn't quite dodge it.",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Ах, не смогла увернуться.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Is it time for a magic show?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Не пора ли устроить магическое шоу?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Time for afternoon tea.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Время пить чай.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "You lead the way.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Веди.",
                 "Tips": []
             }
         ]
@@ -478,8 +478,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Phantomeow",
-                "Desc": "Lynette's outfit. A cat resides in the shadows until it wishes to show itself — inscrutable, just like a magician's assistant.",
+                "Name": "Фантомяу",
+                "Desc": "Наряд Линетт. Кошка скрывается в тени, пока сама не решит себя показать - непроницаемая, прямо как ассистентка иллюзиониста.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -487,9 +487,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108565,
             "JD": 108562,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Lynette's specialty. It was time for afternoon tea, and Lynette laid down a snack made especially for you. The image of the young lady who taking small sips from the cup and the image of the kitten-shaped dessert seemed to overlap. Your heart was filled with sweetness, but you were also a bit concerned about the state of the kitchenware...",
+            "Name": "<b>Послеполуденный чай</b>",
+            "Eff": "Увеличивает бонус лечения всех членов отряда на 25% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Линетт. Наступило время послеобеденного чая, и Линетт поставила на стол лакомство, которое она приготовила специально для вас. Девушка, делающая маленькие глотки из чашки, и образ десерта в форме котёнка наложились друг на друга. Ваше сердце наполнилось сладостью, но в то же время вы были немного обеспокоены состоянием кухонной утвари...",
             "Recipe": {
                 "100062": 3,
                 "110001": 2,
@@ -498,8 +498,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>One major type of magic revolves around \"appearing suddenly.\" Lynette is usually conserving her energy, but her serious side can \"appear\" as abruptly as pigeons from a hat.",
+            "Name": "<b>Серьёзность</b>",
+            "Desc": "Именная карта.<br>Один из основных видов магии основывается на «внезапном появлении». Линетт обычно бережёт свою энергию, но её серьёзная сторона может «появиться» так же внезапно, как голубь из шляпы.",
             "Pic": "UI_NameCardPic_Linette_P"
         }
     }

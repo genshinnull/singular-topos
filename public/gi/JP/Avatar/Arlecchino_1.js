@@ -57,14 +57,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Invitation to a Beheading",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a fixed amount of Stamina, dashing toward a nearby opponent and cleaving once.<br>Continuously holding this button will cause Arlecchino to consume Stamina and engage in up to 5s of high-speed movement.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.<br><br><color style='color:#FFD780;'>Masque of the Red Death</color><br>When Arlecchino has a Bond of Life equal to or greater than 30% of her Max HP, she will enter the \"Masque of the Red Death\" state, where her Normal, Charged, and Plunging Attacks will be converted to deal <color style='color:#FF9999;'>Pyro DMG</color>. This cannot be overridden.<br>When in the \"Masque of the Red Death\" state, Arlecchino's Normal Attacks will deal extra DMG to opponents on hit that scales off her ATK multiplied by a certain ratio of her current Bond of Life percentage. This will consume 7.5% of said current Bond of Life. Her Bond of Life can be consumed this way every 0.03s. When her Bond of Life is consumed in this manner, All Is Ash's CD will decrease by 0.8s.",
+                        "Name": "通常攻撃 · 斬首への招待状",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>槍による最大6段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費して近くの敵に突進し、斬撃を1回仕掛ける。<br>長押しを続けると、アルレッキーノはスタミナを消費する代わりに、最大5秒間続く高速移動を行う。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。<br><br><color style='color:#FFD780;'>赤死の宴</color><br>アルレッキーノの「命の契約」がHP上限の30%以上の時、アルレッキーノは赤死の宴状態に入る。通常攻撃、重撃、落下攻撃ダメージは、元素付与によって他の元素に変化しない<color style='color:#FF9999;'>炎元素ダメージ</color>へと変わる。<br>赤死の宴状態時、アルレッキーノの通常攻撃が敵に命中すると、その攻撃によるダメージはアルレッキーノの攻撃力×その時の「命の契約」パーセンテージ×一定の割合をもとにアップする。同時に、その時点における「命の契約」を7.5%消費する。これによって「命の契約」を消費するのは0.03秒毎に1回のみ。この方法で「命の契約」を消費するとき、元素スキル「万象、灰に帰す」のクールタイム-0.8秒。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "Masque of the Red Death Increase",
+                                "Desc": "赤死の宴ダメージアップ",
                                 "ParamLevelList": [
                                     "120.4%",
                                     "130.2%",
@@ -84,7 +84,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "47.5%",
                                     "51.367%",
@@ -104,7 +104,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "52.106%",
                                     "56.347%",
@@ -124,7 +124,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "65.386%",
                                     "70.708%",
@@ -144,7 +144,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "37.145%+37.145%",
                                     "40.169%+40.169%",
@@ -164,7 +164,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "69.982%",
                                     "75.678%",
@@ -184,7 +184,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6段ダメージ",
                                 "ParamLevelList": [
                                     "85.378%",
                                     "92.328%",
@@ -204,7 +204,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "90.816%",
                                     "98.208%",
@@ -224,7 +224,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "25.0",
                                     "25.0",
@@ -244,27 +244,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "High-Speed Movement Stamina Cost",
+                                "Desc": "高速移動のスタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -284,7 +284,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -306,14 +306,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "All Is Ash",
-                        "Desc": "Summons forth Balemoon Bloodfire, dealing <color style='color:#FF9999;'>Pyro DMG</color> to multiple nearby opponents and performing a dash-cleave against one of them, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>Opponents hit by the aforementioned attack will have a Blood-Debt Directive applied to them.<br><br><color style='color:#FFD780;'>Blood-Debt Directive</color><br> ·  Lasts 30s. Every 5s, it will deal 1 instance of <color style='color:#FF9999;'>Pyro DMG</color> to the opponent. Max 2 instances. This DMG will be considered Elemental Skill DMG.<br> ·  When Arlecchino uses a Charged Attack or her Elemental Burst, Balemoon Rising, she will absorb and clear nearby Blood-Debt Directives. Each Directive absorbed grants her a Bond of Life worth 65% of her Max HP.<br> ·  The maximum value of the Bond of Life she can be granted through Blood-Debt Directives within 35s after using her Elemental Skill is 145% of her Max HP. Using the Elemental Skill again during this duration will restart the count on duration and the limit on the value of Bond of Life she may gain from Blood-Debt Directives.<br><br><i>As she sees it, not every grain of wheat that falls upon the earth will grow into an ear, while those who obstruct her, once burned to ashes, can certainly be used to nourish flowers.</i>",
+                        "Name": "万象、灰に帰す",
+                        "Desc": "凶月血炎を遣わして近くの複数の敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を与え、そのうち1名の敵には猛進の斬撃を繰り出し、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br>この攻撃が命中した敵には血償の勅令が付与される。<br><br><color style='color:#FFD780;'>血償の勅令</color><br> · 血償の勅令は30秒間継続し、5秒毎に敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を1回与える（最大2回まで）。これによるダメージは元素スキルダメージと見なされる。<br> · アルレッキーノが重撃、または元素爆発「昇りゆく凶月」を行う時、周囲の血償の勅令は回収及びクリアされ、1つ回収するたびにアルレッキーノにHP上限65%の「命の契約」を付与する。<br> · 元素スキルを発動した後の35秒間、血償の勅令でアルレッキーノに付与できる「命の契約」はHP上限の145%まで。継続期間中に再び元素スキルを発動すると、継続時間と、血償の勅令で付与可能な「命の契約」の上限が再計算される。<br><br><i>彼女に言わせれば、孤独な小麦の粒が大地に落ちたとしても、必ず麦の穂が実るとは限らない。音もなく腐っていくだけということもあるからだ。しかし、彼女の邪魔をしてくるものが燃え滓となれば——きっとその灰で花を育てることができるだろう。</i>",
                         "Num": 1,
                         "Lock": 12.0,
                         "Icon": "Skill_S_Arlecchino_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Spike DMG",
+                                "Desc": "棘のダメージ",
                                 "ParamLevelList": [
                                     "14.84%",
                                     "15.953%",
@@ -333,7 +333,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cleave DMG",
+                                "Desc": "突進斬撃のダメージ",
                                 "ParamLevelList": [
                                     "133.56%",
                                     "143.577%",
@@ -353,7 +353,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Blood-Debt Directive DMG",
+                                "Desc": "血償の勅令のダメージ",
                                 "ParamLevelList": [
                                     "31.8%",
                                     "34.185%",
@@ -373,36 +373,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒",
+                                    "30.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Balemoon Rising",
-                        "Desc": "Arlecchino's great wings of Balemoon Bloodfire beat, absorbing and clearing Blood-Debt Directives around her, and dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> before clearing the CD of All Is Ash and healing her. The healing is based on her Bond of Life value and ATK.<br><br><i>It is commonly believed throughout Teyvat that moon phases other than the full moon are mere metaphors of ill-omen, used only by those who practice alchemy and astrology.<br>She saw this crimson moon in her dreams many times. Were those portents of disaster? Indeed they were, but the destined catastrophes belonged to those who enraged her.</i>",
+                        "Name": "昇りゆく凶月",
+                        "Desc": "凶月血炎の翼を振り回し、周囲の血償の勅令を回収して<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。その後、元素スキル「万象、灰に帰す」のクールタイムをリセットし、アルレッキーノ自身の「命の契約」の数値と攻撃力を基に、自身のHPを回復する。<br><br><i>テイワットの常識では、満月以外の月相はすべて、錬金術や占星術でしか使われない、災いの隠喩である。<br>彼女は夢の中でこの赤い月を何度も見た。これは凶事の前触れなのだろうか？——その通り。しかし、哀れな運命に苦しめられるのは、彼女を怒らせた者だけだ。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Arlecchino_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "370.4%",
                                     "398.18%",
@@ -422,47 +422,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Amount of HP Restored",
+                                "Desc": "回復量",
                                 "ParamLevelList": [
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK",
-                                    "150.0% Bond of Life+150.0% ATK"
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力",
+                                    "150.0%命の契約+150.0%攻撃力"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -486,56 +486,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Agony Alone May Be Repaid",
-                        "Desc": "<color style='color:#FFD780;'>Blood-Debt Directives</color> have the following characteristics:<br> ·  When defeating an opponent with a Directive, Arlecchino will be granted a Life Bond worth 130% of her Max HP.<br> ·  5s after a Directive is applied, it will be upgraded to a Blood-Debt Due. When absorbed, it will instead grant Arlecchino a Bond of Life worth 130%.<br>A Bond of Life created in the aforementioned ways cannot exceed the original limit on the value of Bonds of Life obtained through <color style='color:#FFD780;'>All Is Ash</color>.",
+                        "Name": "償えるものは苦痛のみ",
+                        "Desc": "<color style='color:#FFD780;'>血償の勅令</color>は以下の特性を持つ。<br> · 血償の勅令が付与されている敵を倒す時、アルレッキーノにHP上限の130%の「命の契約」を付与する。<br> · 付与から5秒後、血償の勅令 · 結に強化され、回収時、アルレッキーノに130%の「命の契約」を提供するようになる。<br>この方法で「命の契約」を付与する時も、付与された「命の契約」の数値の上限が<color style='color:#FFD780;'>万象、灰に帰す</color>の本来の制限を超えることはない。",
                         "Icon": "UI_Talent_S_Arlecchino_05"
                     },
                     {
-                        "Name": "Strength Alone Can Defend",
-                        "Desc": "Arlecchino gains 1% All Elemental and Physical RES for every 100 ATK she has in excess of 1,000. The maximum RES increase she can gain this way for each is 20%.",
+                        "Name": "護れるものは力のみ",
+                        "Desc": "アルレッキーノの攻撃力が1000を超えている時、1000を超えた分の数値100につき、アルレッキーノの全元素耐性と物理耐性が+1%。この方法でアップできるアルレッキーノの全元素耐性と物理耐性は最大20%まで。",
                         "Icon": "UI_Talent_S_Arlecchino_06"
                     },
                     {
-                        "Name": "The Balemoon Alone May Know",
-                        "Desc": "While in combat, Arlecchino gains a 40% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and can only be healed through <color style='color:#FFD780;'>Balemoon Rising</color>.",
+                        "Name": "悟れるものは凶月のみ",
+                        "Desc": "戦闘状態において、アルレッキーノの<color style='color:#FF9999;'>炎元素ダメージ</color>+40%。また、<color style='color:#FFD780;'>昇りゆく凶月</color>による治療しか受けられない。",
                         "Icon": "UI_Talent_S_Arlecchino_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"All Reprisals and Arrears Are Mine to Bear...\"",
-                        "Desc": "Masque of the Red Death is further enhanced, the value of the increase is 100%. Additionally, Arlecchino's interruption resistance is increased when she performs Normal Attacks while affected by the Masque of the Red Death.",
+                        "Name": "「あらゆる怨みと借りは 私が清算しよう…」",
+                        "Desc": "赤死の宴の強化効果の効果量+100%。また、赤死の宴状態で通常攻撃を行う時、アルレッキーノの中断耐性がアップする。",
                         "Icon": "UI_Talent_S_Arlecchino_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"All Rewards and Retribution, Mine to Bestow...\"",
-                        "Desc": "<color style='color:#FFD780;'>Blood-Debt Directives</color> are now already Blood-Debt Due when first applied.<br>When Arlecchino absorbs such a Due, she unleashes Balemoon Bloodfire in front of her, dealing 900% of her ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>. This effect can trigger once every 10s.<br>You must first unlock the Passive Talent \"Agony Alone May Be Repaid.\"",
+                        "Name": "「あらゆる褒賞と罰は この手によるもの…」",
+                        "Desc": "<color style='color:#FFD780;'>血償の勅令</color>を付与する時、代わりに血償の勅令 · 結を付与するようになる。<br>アルレッキーノが血償の勅令 · 結を回収する時、前方に凶月血炎を召喚し、アルレッキーノの攻撃力900%分の<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。この効果は10秒毎に1回のみ発動可能。<br>固有天賦「償えるものは苦痛のみ」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Arlecchino_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"You Shall Become a New Member of Our Family...\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Invitation to a Beheading</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「君は私たちの 新しい家族になるんだ…」",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃 · 斬首への招待状</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Arlecchino_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"You Shall Love and Protect Each Other Henceforth...\"",
-                        "Desc": "When Arlecchino successfully absorbs a Blood-Debt Directive, <color style='color:#FFD780;'>Balemoon Rising</color>'s CD will decrease by 2s and 15 Energy will be restored to her. This effect can occur once every 10s.",
+                        "Name": "「これからは互いを慈しみ 手を取り合うとしよう…」",
+                        "Desc": "アルレッキーノが血償の勅令の回収に成功した時、<color style='color:#FFD780;'>昇りゆく凶月</color>のクールタイムが2秒減少し、自身の元素エネルギーを15ポイント回復する。この効果は10秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Arlecchino_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"For Alone, We Are as Good as Dead...\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Balemoon Rising</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "「私たちはみな独法師だ 我らが身は屍も同然…」",
+                        "Desc": "<color style='color:#FFD780;'>昇りゆく凶月</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Arlecchino_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"From This Day On, We Shall Delight in New Life Together.\"",
-                        "Desc": "The DMG of <color style='color:#FFD780;'>Balemoon Rising</color> is increased by Arlecchino's ATK multiplied by 700% of Arlecchino's current Life Bond percentage.<br>For 20s after Arlecchino uses <color style='color:#FFD780;'>All Is Ash</color>, both her Normal Attacks and Elemental Burst gain 10% increased CRIT Rate and 70% increased CRIT DMG. This effect can be triggered up to once every 15s.",
+                        "Name": "「この先、我々は ——新しき生に興じる」",
+                        "Desc": "<color style='color:#FFD780;'>昇りゆく凶月</color>のダメージがアップする。アップ量は、アルレッキーノの攻撃力×その時点における命の契約パーセンテージ×700%。<br><color style='color:#FFD780;'>万象、灰に帰す</color>を発動した後の20秒間、アルレッキーノの通常攻撃と元素爆発の会心率+10%、会心ダメージ+70%。この効果は15秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Arlecchino_04"
                     }
                 ]

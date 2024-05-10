@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Dance of Samser",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive sword strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to perform a twirling slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Танец шамшира",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До трёх быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Удар с вращением, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "50.307%",
                                     "54.402%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "45.439%",
                                     "49.138%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "70.354%",
                                     "76.081%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "50.224%+54.438%",
                                     "54.312%+58.869%",
@@ -102,27 +102,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -164,243 +164,243 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Dance of Haftkarsvar",
-                        "Desc": "Enters the Pirouette state, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to nearby opponents based on Nilou's Max HP.<br>While she is in the Pirouette state, Nilou's Normal Attacks and Elemental Skill will cause her to enter the Sword Dance and Whirling Steps stances respectively, causing DMG she deals to be converted to <color style='color:#80C0FF;'>Hydro DMG</color> that cannot be overridden and that is considered Elemental Skill DMG.<br><br>In these stances, Nilou's third dance step will end Pirouette, and has the following effects based on the type of said dance step:<br> · Sword Dance: unleashes a Luminous Illusion that deals <color style='color:#80C0FF;'>Hydro DMG</color> to opponents it touches and grants Nilou the Lunar Prayer effect. This effect converts Nilou's Normal Attacks into Sword Dance techniques, and her final hit will unleash a Luminous Illusion.<br> · Whirling Steps: Nilou unleashes a Whirling Water Wheel that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> and creates a Tranquility Aura that follows your active character around and applies <color style='color:#80C0FF;'>Wet</color> to opponents within its AoE.<br><br>Nilou is unable to perform Charged Attacks when under the effect of Pirouette or Lunar Prayer. These effects will be removed once she leaves the field.<br><br><i>\"Daintily her toes touch the water's face, and the light that ripples forth equals even the seven heavens.\"</i>",
+                        "Name": "Танец Хафткаршвар",
+                        "Desc": "Входит в состояние Пируэта и наносит противникам поблизости <color style='color:#80C0FF;'>Гидро урон</color>, пропорциональный макс. HP Нилу.<br>Совершив в состоянии Пируэта обычную атаку или атаку элементальным навыком, Нилу переходит в состояние Танца мечей или Кружащих шагов соответственно. Урон, наносимый в этих состояниях, преобразуется в <color style='color:#80C0FF;'>Гидро урон</color>, который считается уроном элементального навыка и не может быть отменён другими инфузиями.<br><br>В этих состояниях третий танцевальный шаг Нилу завершает Пируэт и, в зависимости от текущего состояния, производит следующие эффекты:<br> ·  Танец мечей: выпускает Сияющую иллюзию, которая при соприкосновении с врагами наносит <color style='color:#80C0FF;'>Гидро урон</color> и наделяет Нилу Лунной молитвой. Этот эффект превращает её обычные атаки в техники Танца мечей, а последний удар выпускает Сияющую иллюзию.<br> ·  Кружащие шаги: Нилу выпускает Водяное колесо, которое наносит <color style='color:#80C0FF;'>Гидро урон по площади</color> и создаёт Ауру покоя, которая следует за активным персонажем и накладывает на врагов в радиусе действия статус <color style='color:#80C0FF;'>Мокрый</color>.<br><br>Пребывая в состояниях Пируэта и Лунной молитвы, Нилу не может наносить заряженные атаки. Эти состояния исчезают, когда Нилу покидает поле боя.<br><br><i>«Сиянием семи небес сверкает рябь, где изящные ступни её легко коснулись зерцала вод».</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Nilou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
-                                    "3.339% Max HP",
-                                    "3.589% Max HP",
-                                    "3.84% Max HP",
-                                    "4.174% Max HP",
-                                    "4.424% Max HP",
-                                    "4.674% Max HP",
-                                    "5.008% Max HP",
-                                    "5.342% Max HP",
-                                    "5.676% Max HP",
-                                    "6.01% Max HP",
-                                    "6.344% Max HP",
-                                    "6.678% Max HP",
-                                    "7.095% Max HP",
-                                    "7.513% Max HP",
-                                    "7.93% Max HP"
+                                    "3.339% макс. HP",
+                                    "3.589% макс. HP",
+                                    "3.84% макс. HP",
+                                    "4.174% макс. HP",
+                                    "4.424% макс. HP",
+                                    "4.674% макс. HP",
+                                    "5.008% макс. HP",
+                                    "5.342% макс. HP",
+                                    "5.676% макс. HP",
+                                    "6.01% макс. HP",
+                                    "6.344% макс. HP",
+                                    "6.678% макс. HP",
+                                    "7.095% макс. HP",
+                                    "7.513% макс. HP",
+                                    "7.93% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Sword Dance/Whirling Steps 1-Hit DMG",
+                                "Desc": "Урон Танца мечей/Кружащих шагов 1",
                                 "ParamLevelList": [
-                                    "4.553%/3.262% Max HP",
-                                    "4.894%/3.507% Max HP",
-                                    "5.235%/3.751% Max HP",
-                                    "5.691%/4.077% Max HP",
-                                    "6.032%/4.322% Max HP",
-                                    "6.373%/4.567% Max HP",
-                                    "6.829%/4.893% Max HP",
-                                    "7.284%/5.219% Max HP",
-                                    "7.739%/5.545% Max HP",
-                                    "8.195%/5.872% Max HP",
-                                    "8.65%/6.198% Max HP",
-                                    "9.105%/6.524% Max HP",
-                                    "9.674%/6.932% Max HP",
-                                    "10.243%/7.339% Max HP",
-                                    "10.812%/7.747% Max HP"
+                                    "4.553%/3.262% макс. HP",
+                                    "4.894%/3.507% макс. HP",
+                                    "5.235%/3.751% макс. HP",
+                                    "5.691%/4.077% макс. HP",
+                                    "6.032%/4.322% макс. HP",
+                                    "6.373%/4.567% макс. HP",
+                                    "6.829%/4.893% макс. HP",
+                                    "7.284%/5.219% макс. HP",
+                                    "7.739%/5.545% макс. HP",
+                                    "8.195%/5.872% макс. HP",
+                                    "8.65%/6.198% макс. HP",
+                                    "9.105%/6.524% макс. HP",
+                                    "9.674%/6.932% макс. HP",
+                                    "10.243%/7.339% макс. HP",
+                                    "10.812%/7.747% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Sword Dance/Whirling Steps 2-Hit DMG",
+                                "Desc": "Урон Танца мечей/Кружащих шагов 2",
                                 "ParamLevelList": [
-                                    "5.144%/3.961% Max HP",
-                                    "5.53%/4.258% Max HP",
-                                    "5.916%/4.555% Max HP",
-                                    "6.431%/4.951% Max HP",
-                                    "6.816%/5.248% Max HP",
-                                    "7.202%/5.545% Max HP",
-                                    "7.717%/5.941% Max HP",
-                                    "8.231%/6.337% Max HP",
-                                    "8.746%/6.733% Max HP",
-                                    "9.26%/7.129% Max HP",
-                                    "9.775%/7.525% Max HP",
-                                    "10.289%/7.921% Max HP",
-                                    "10.932%/8.416% Max HP",
-                                    "11.575%/8.911% Max HP",
-                                    "12.218%/9.406% Max HP"
+                                    "5.144%/3.961% макс. HP",
+                                    "5.53%/4.258% макс. HP",
+                                    "5.916%/4.555% макс. HP",
+                                    "6.431%/4.951% макс. HP",
+                                    "6.816%/5.248% макс. HP",
+                                    "7.202%/5.545% макс. HP",
+                                    "7.717%/5.941% макс. HP",
+                                    "8.231%/6.337% макс. HP",
+                                    "8.746%/6.733% макс. HP",
+                                    "9.26%/7.129% макс. HP",
+                                    "9.775%/7.525% макс. HP",
+                                    "10.289%/7.921% макс. HP",
+                                    "10.932%/8.416% макс. HP",
+                                    "11.575%/8.911% макс. HP",
+                                    "12.218%/9.406% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Luminous Illusion/Water Wheel DMG",
+                                "Desc": "Урон Сияющей иллюзии/Водяного колеса",
                                 "ParamLevelList": [
-                                    "7.169%/5.062% Max HP",
-                                    "7.706%/5.441% Max HP",
-                                    "8.244%/5.821% Max HP",
-                                    "8.961%/6.327% Max HP",
-                                    "9.499%/6.707% Max HP",
-                                    "10.036%/7.086% Max HP",
-                                    "10.753%/7.592% Max HP",
-                                    "11.47%/8.099% Max HP",
-                                    "12.187%/8.605% Max HP",
-                                    "12.904%/9.111% Max HP",
-                                    "13.621%/9.617% Max HP",
-                                    "14.338%/10.123% Max HP",
-                                    "15.234%/10.756% Max HP",
-                                    "16.13%/11.389% Max HP",
-                                    "17.026%/12.021% Max HP"
+                                    "7.169%/5.062% макс. HP",
+                                    "7.706%/5.441% макс. HP",
+                                    "8.244%/5.821% макс. HP",
+                                    "8.961%/6.327% макс. HP",
+                                    "9.499%/6.707% макс. HP",
+                                    "10.036%/7.086% макс. HP",
+                                    "10.753%/7.592% макс. HP",
+                                    "11.47%/8.099% макс. HP",
+                                    "12.187%/8.605% макс. HP",
+                                    "12.904%/9.111% макс. HP",
+                                    "13.621%/9.617% макс. HP",
+                                    "14.338%/10.123% макс. HP",
+                                    "15.234%/10.756% макс. HP",
+                                    "16.13%/11.389% макс. HP",
+                                    "17.026%/12.021% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Pirouette Duration",
+                                "Desc": "Длительность Пируэта",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Lunar Prayer Duration",
+                                "Desc": "Длительность Лунной молитвы",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Tranquility Aura Duration",
+                                "Desc": "Длительность Ауры покоя",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Dance of Abzendegi: Distant Dreams, Listening Spring",
-                        "Desc": "Begins the dance of faraway dreams and springs that hear, causing a Lotus of Distant Waters to bloom, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Nilou's Max HP and applying the Lingering Aeon effect to all opponents hit.<br>After an interval, opponents affected by Lingering Aeon will take <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><i>\"We have never witnessed that distant dream, but this dance can bring it to life.\"</i>",
+                        "Name": "Танец Абзендеги: Далёкие мечты, внемлющий ручей",
+                        "Desc": "Пускается в танец дальних мечтаний и внемлющего ручья, от чего распускается Лотос далёких вод, нанося <color style='color:#80C0FF;'>Гидро урон по площади</color> пропорционально макс. HP Нилу и накладывая на поражённых противников Течение вечности.<br>Вскоре противники под влиянием этого эффекта получают <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><i>«Лишь этот танец явит нам далёкие мечтанья, каких не доводилось видеть нам».</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Nilou_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
-                                    "18.432% Max HP",
-                                    "19.814% Max HP",
-                                    "21.197% Max HP",
-                                    "23.04% Max HP",
-                                    "24.422% Max HP",
-                                    "25.805% Max HP",
-                                    "27.648% Max HP",
-                                    "29.491% Max HP",
-                                    "31.334% Max HP",
-                                    "33.178% Max HP",
-                                    "35.021% Max HP",
-                                    "36.864% Max HP",
-                                    "39.168% Max HP",
-                                    "41.472% Max HP",
-                                    "43.776% Max HP"
+                                    "18.432% макс. HP",
+                                    "19.814% макс. HP",
+                                    "21.197% макс. HP",
+                                    "23.04% макс. HP",
+                                    "24.422% макс. HP",
+                                    "25.805% макс. HP",
+                                    "27.648% макс. HP",
+                                    "29.491% макс. HP",
+                                    "31.334% макс. HP",
+                                    "33.178% макс. HP",
+                                    "35.021% макс. HP",
+                                    "36.864% макс. HP",
+                                    "39.168% макс. HP",
+                                    "41.472% макс. HP",
+                                    "43.776% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Lingering Aeon DMG",
+                                "Desc": "Урон Течения вечности",
                                 "ParamLevelList": [
-                                    "22.528% Max HP",
-                                    "24.218% Max HP",
-                                    "25.907% Max HP",
-                                    "28.16% Max HP",
-                                    "29.85% Max HP",
-                                    "31.539% Max HP",
-                                    "33.792% Max HP",
-                                    "36.045% Max HP",
-                                    "38.298% Max HP",
-                                    "40.55% Max HP",
-                                    "42.803% Max HP",
-                                    "45.056% Max HP",
-                                    "47.872% Max HP",
-                                    "50.688% Max HP",
-                                    "53.504% Max HP"
+                                    "22.528% макс. HP",
+                                    "24.218% макс. HP",
+                                    "25.907% макс. HP",
+                                    "28.16% макс. HP",
+                                    "29.85% макс. HP",
+                                    "31.539% макс. HP",
+                                    "33.792% макс. HP",
+                                    "36.045% макс. HP",
+                                    "38.298% макс. HP",
+                                    "40.55% макс. HP",
+                                    "42.803% макс. HP",
+                                    "45.056% макс. HP",
+                                    "47.872% макс. HP",
+                                    "50.688% макс. HP",
+                                    "53.504% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Court of Dancing Petals",
-                        "Desc": "When all characters in the party are all <color style='color:#99FF88;'>Dendro</color> or <color style='color:#80C0FF;'>Hydro</color>, and there are at least one Dendro character and one Hydro character:<br>The completion of the third dance step of Nilou's <color style='color:#FFD780;'>Dance of Haftkarsvar</color> will grant all nearby characters the Golden Chalice's Bounty for 30s.<br>Characters under the effect of Golden Chalice's Bounty will increase the Elemental Mastery of all nearby characters by 100 for 10s whenever they are hit by <color style='color:#99FF88;'>Dendro attacks</color>. Also, triggering the Bloom reaction will create Bountiful Cores instead of Dendro Cores.<br>Such Cores will burst very quickly after being created, and they have larger AoEs.<br>Bountiful Cores cannot trigger Hyperbloom or Burgeon, and they share an upper numerical limit with Dendro Cores. Bountiful Core DMG is considered DMG dealt by Dendro Cores produced by Bloom.<br>Should the party not meet the conditions for this Passive Talent, any existing Golden Chalice's Bounty effects will be canceled.",
+                        "Name": "Зал кружащих лепестков",
+                        "Desc": "Если отряд полностью состоит из <color style='color:#99FF88;'>Дендро</color> и <color style='color:#80C0FF;'>Гидро</color> персонажей, и в отряде есть хотя бы по одному персонажу Гидро и Дендро:<br>Нилу по завершении третьего шага <color style='color:#FFD780;'>Танца Хафткаршвар</color> на 30 сек. наделяет всех персонажей поблизости Изобилием золотого кубка.<br>Если персонажи под воздействием Изобилия золотого кубка <color style='color:#99FF88;'>атакованы Дендро</color>, мастерство стихий всех персонажей поблизости увеличивается на 100 ед. на 10 сек. Кроме того, активация реакции Бутонизация вместо Дендро ядер создаёт Ядра изобилия.<br>Ядра изобилия быстрее взрываются и обладают большей зоной поражения.<br>Они не активируют Вегетацию и Цветение, и обладают тем же количественным ограничением, что и Дендро ядра. Урон Ядер изобилия считается уроном от Дендро ядер, созданных реакцией Бутонизация.<br>Если элементы персонажей отряда не соответствуют требованиям этого пассивного навыка, все существующие эффекты Изобилия золотого кубка прерываются.",
                         "Icon": "UI_Talent_S_Nilou_05"
                     },
                     {
-                        "Name": "Dreamy Dance of Aeons",
-                        "Desc": "Every 1,000 points of Nilou's Max HP above 30,000 will cause the DMG dealt by Bountiful Cores created by characters affected by Golden Chalice's Bounty to increase by 9%.<br>The maximum increase in Bountiful Core DMG that can be achieved this way is 400%.",
+                        "Name": "Сон танцующих веков",
+                        "Desc": "За каждые 1000 ед. HP выше 30 000 ед. макс. HP Нилу повышает урон Ядер изобилия, созданных персонажами под действием Изобилия золотого кубка, на 9%.<br>Максимальное увеличение урона Ядер изобилия, полученное таким образом, не может превышать 400%.",
                         "Icon": "UI_Talent_S_Nilou_06"
                     },
                     {
-                        "Name": "White Jade Lotus",
-                        "Desc": "When Perfect Cooking is achieved on Food with Adventure-related effects, there is a 12% chance to obtain double the product.",
+                        "Name": "Лотос белого нефрита",
+                        "Desc": "При приготовлении идеального блюда для приключений имеет 12% шанс получить дополнительное блюдо.",
                         "Icon": "UI_Talent_S_Yunjin_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Dance of the Waning Moon",
-                        "Desc": "<color style='color:#FFD780;'>Dance of Haftkarsvar</color> will be enhanced as follows:<br> · Luminous Illusion DMG is increased by 65%.<br> · The Tranquility Aura's duration is extended by 6s.",
+                        "Name": "Танец убывающей луны",
+                        "Desc": "<color style='color:#FFD780;'>Танец Хафткаршвар</color> усиливается следующим образом:<br> ·  Урон Сияющей иллюзии повышается на 65%.<br> ·  Длительность Ауры покоя увеличивается на 6 сек.",
                         "Icon": "UI_Talent_S_Nilou_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "The Starry Skies Their Flowers Rain",
-                        "Desc": "After characters affected by the Golden Chalice's Bounty deal <color style='color:#80C0FF;'>Hydro DMG</color> to an opponent, that opponent's <color style='color:#80C0FF;'>Hydro RES</color> will be decreased by 35% for 10s. After a triggered Bloom reaction deals DMG to opponents, their <color style='color:#99FF88;'>Dendro RES</color> will be decreased by 35% for 10s.<br>You need to have unlocked the \"Court of Dancing Petals\" Talent.",
+                        "Name": "Дождь лепестков звёздного неба",
+                        "Desc": "<color style='color:#80C0FF;'>Гидро сопротивление</color> противников, получивших <color style='color:#80C0FF;'>Гидро урон</color> от персонажей под воздействием Изобилия золотого кубка, понижается на 35% на 10 сек. <color style='color:#99FF88;'>Дендро сопротивление</color> противников, получивших урон от реакции Бутонизация, понижается на 35% на 10 сек.<br>Требуется разблокировать пассивный талант «Зал кружащих лепестков».",
                         "Icon": "UI_Talent_S_Nilou_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Beguiling Shadowstep",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dance of Abzendegi: Distant Dreams, Listening Spring</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Грациозная поступь тени",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Танец Абзендеги: Далёкие мечты, внемлющий ручей</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Nilou_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Fricative Pulse",
-                        "Desc": "After the third dance step of <color style='color:#FFD780;'>Dance of Haftkarsvar</color>'s Pirouette hits opponents, Nilou will gain 15 Elemental Energy, and DMG from her <color style='color:#FFD780;'>Dance of Abzendegi: Distant Dreams, Listening Spring</color> will be increased by 50% for 8s.",
+                        "Name": "Ритм зыби",
+                        "Desc": "Попадание по врагу третьего шага <color style='color:#FFD780;'>Танца Хафткаршвар</color> во время действия Пируэта восстанавливает 15 ед. энергии Нилу и на 8 сек. увеличивает урон её <color style='color:#FFD780;'>Танца Абзендеги: Далёкие мечты, внемлющий ручей</color> на 50%.",
                         "Icon": "UI_Talent_S_Nilou_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Twirling Light",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dance of Haftkarsvar</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Кружащиеся лунные блики",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Танец Хафткаршвар</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Nilou_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Frostbreaker's Melody",
-                        "Desc": "For every 1,000 points of Max HP, Nilou's CRIT Rate and CRIT DMG will increase by 0.6% and 1.2% respectively.<br>The maximum increase in CRIT Rate and CRIT DMG via this method is 30% and 60% respectively.",
+                        "Name": "Мелодия разбитого хлада",
+                        "Desc": "За каждые 1000 ед. макс. HP шанс критического попадания Нилу увеличивается на 0,6%, а её критический урон - на 1,2%.<br>Шанс критического попадания Нилу может таким образом увеличиться на 30%, а критический урон - на 60%.",
                         "Icon": "UI_Talent_S_Nilou_04"
                     }
                 ]

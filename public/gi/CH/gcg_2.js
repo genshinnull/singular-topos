@@ -504,7 +504,7 @@ var _skills = {
     "11113": {
         "_id": 11113,
         "Name": "黑金狼噬",
-        "Desc": "造成 <b>3</b> 点<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>余威冰锥</color>。<br><color style='color:#FFFFFFFF'>本角色在本回合中受到伤害或治疗每累计到2次时：</color>此技能少花费1个元素骰（最多少花费2个）。",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>余威冰锥</color>。<br><color style='color:#FFFFFFFF'>本角色在本回合中受到伤害或治疗每累计到2次时：</color>此技能少花费1个元素骰（最多少花费2个）。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -999,7 +999,7 @@ var _skills = {
     "12093": {
         "_id": 12093,
         "Name": "渊图玲珑骰",
-        "Desc": "造成 <b>1</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>玄掷玲珑</color>。",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>玄掷玲珑</color>。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -1093,7 +1093,7 @@ var _skills = {
     "12111": {
         "_id": 12111,
         "Name": "独舞之邀",
-        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。<br><color style='color:#FFFFFFFF'>每回合1次：</color>：如果手牌中没有<color style='color:#FFFFFFFF'>圣俗杂座</color>，则生成手牌<color style='color:#FFFFFFFF'>圣俗杂座</color>。",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>。<br><color style='color:#FFFFFFFF'>每回合1次：</color>如果手牌中没有<color style='color:#FFFFFFFF'>圣俗杂座</color>，则生成手牌<color style='color:#FFFFFFFF'>圣俗杂座</color>。",
         "Tag": [
             "GCG_SKILL_TAG_A"
         ],
@@ -1125,12 +1125,12 @@ var _skills = {
     "12113": {
         "_id": 12113,
         "Name": "万众狂欢",
-        "Desc": "造成 <b>3</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>普世欢腾</color>。",
+        "Desc": "造成 <b>2</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，生成<color style='color:#FFFFFFFF'>普世欢腾</color>。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
         "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_DICE_HYDRO": 4,
             "GCG_COST_ENERGY": 2
         },
         "SP": 0,
@@ -3934,7 +3934,7 @@ var _skills = {
     "22042": {
         "_id": 22042,
         "Name": "迸落星雨",
-        "Desc": "造成 <b>2</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，此角色每有3点<color style='color:#FFFFFFFF'>无尽食欲</color>提供的额外最大生命，此伤害+1（最多+4）。然后<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌。",
+        "Desc": "造成 <b>1</b> 点<b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color></color></b>，此角色每有3点<color style='color:#FFFFFFFF'>无尽食欲</color>提供的额外最大生命，此伤害+1（最多+5）。然后<color style='color:#FFFFFFFF'>舍弃</color>1张原本元素骰费用最高的手牌。",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3942,9 +3942,7 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3
         },
         "SP": 1,
-        "C": [
-            122042
-        ]
+        "C": []
     },
     "22043": {
         "_id": 22043,
@@ -4692,7 +4690,7 @@ var _skills = {
     "24053": {
         "_id": 24053,
         "Name": "雷锥散射",
-        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>，弃置手牌中最多3张<color style='color:#FFFFFFFF'>噬骸能量块</color>，在对方场上生成<color style='color:#FFFFFFFF'>雷锥陷阱</color>。",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFACFF;'>[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color></color></b>，<color style='color:#FFFFFFFF'>舍弃</color>手牌中最多3张<color style='color:#FFFFFFFF'>噬骸能量块</color>，在对方场上生成<color style='color:#FFFFFFFF'>雷锥陷阱</color>。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -5717,7 +5715,7 @@ var _skills = {
     },
     "30102": {
         "_id": 30102,
-        "Name": "能量增幅 ·  · 芒",
+        "Name": "能量增幅 · 芒",
         "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>能量强化 · 芒</color>。",
         "Tag": [
             "GCG_SKILL_TAG_E"
@@ -5733,7 +5731,7 @@ var _skills = {
     "30103": {
         "_id": 30103,
         "Name": "能量爆轰 · 芒",
-        "Desc": "造成 <b>2</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>能量强化 · 芒</color>。",
+        "Desc": "造成 <b>3</b> 点<b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color></color></b>，本角色附属<color style='color:#FFFFFFFF'>能量强化 · 芒</color>。",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -6717,7 +6715,7 @@ var _skills = {
     },
     "32085": {
         "_id": 32085,
-        "Name": "能源特性 · 荒",
+        "Name": "能源特征 · 荒性",
         "Desc": "<color style='color:#FFFFFFFF'>受到具有「[b]3505[a]始基力：芒性」的角色造成的伤害后：</color>此角色转换为<color style='color:#FFFFFFFF'>「失能形态」</color>，并且直到本回合结束前<color style='color:#FFFFFFFF'>无法使用技能</color>。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
@@ -7824,7 +7822,7 @@ var _skills = {
     },
     "34115": {
         "_id": 34115,
-        "Name": "能源特性 · 芒",
+        "Name": "能源特征 · 芒性",
         "Desc": "<color style='color:#FFFFFFFF'>受到具有「[b]3504[a]始基力：荒性」的角色造成的伤害后：</color>此角色转换为<color style='color:#FFFFFFFF'>「失能形态」</color>，并且直到本回合结束前<color style='color:#FFFFFFFF'>无法使用技能</color>。",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
@@ -8617,7 +8615,7 @@ var _ref = {
     "111081": {
         "_id": 111081,
         "Name": "寒病鬼差",
-        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color><br><color style='color:#FFFFFFFF'>此召唤物在场时，七七使用「普通攻击」后：</color>治疗受伤最多的我方角色1点。",
+        "Desc": "<color style='color:#FFFFFFFF'>结束阶段：</color>造成1点[b]2101[a]<color style='color:#99FFFFFF'>冰元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color><br><color style='color:#FFFFFFFF'>此召唤物在场时，七七使用「普通攻击」后：</color>治疗受伤最多的我方角色1点；每回合1次：再治疗我方出战角色1点。",
         "Tag": [],
         "Cost": {}
     },
@@ -8668,7 +8666,7 @@ var _ref = {
     "111111": {
         "_id": 111111,
         "Name": "寒烈的惩裁",
-        "Desc": "<color style='color:#FFFFFFFF'>角色进行普通攻击时：</color>如果角色生命至少为6，则此技能少花费1个[b]1101[a]<color style='color:#99FFFFFF'>冰元素</color>，伤害+2，且对自身造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>。<br>如果角色生命不多于5，则使此伤害+1，并且技能结算后治疗角色2点。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>角色进行普通攻击时：</color>如果角色生命至少为6，则此技能少花费1个[b]1101[a]<color style='color:#99FFFFFF'>冰元素</color>，伤害+1，且对自身造成1点<color style='color:#FFFFFFFF'>穿透伤害</color>。<br>如果角色生命不多于5，则使此伤害+1，并且技能结算后治疗角色2点。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -8810,14 +8808,14 @@ var _ref = {
     "112092": {
         "_id": 112092,
         "Name": "玄掷玲珑",
-        "Desc": "<color style='color:#FFFFFFFF'>我方角色普通攻击后：</color>造成2点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>持续回合</color>：2</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>我方角色普通攻击后：</color>造成1点[b]2102[a]<color style='color:#80C0FFFF'>水元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>持续回合</color>：2</color>",
         "Tag": [],
         "Cost": {}
     },
     "112101": {
         "_id": 112101,
         "Name": "源水之滴",
-        "Desc": "<color style='color:#FFFFFFFF'>那维莱特进行普通攻击后：</color>治疗角色2点，然后角色<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>衡平推裁</color></color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>（可叠加，最多叠加到3次）",
+        "Desc": "<color style='color:#FFFFFFFF'>那维莱特进行普通攻击后：</color>治疗那维莱特2点。如果那维莱特是我方「出战角色」，则<color style='color:#FFFFFFFF'>准备技能</color>：<color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>衡平推裁</color></color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：1</color>（可叠加，最多叠加到3次）",
         "Tag": [],
         "Cost": {}
     },
@@ -8889,7 +8887,7 @@ var _ref = {
     "113051": {
         "_id": 113051,
         "Name": "庭火焰硝",
-        "Desc": "所附属角色<color style='color:#FFFFFFFF'>普通攻击</color>伤害+1，造成的[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>变为[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>",
+        "Desc": "所附属角色<color style='color:#FFFFFFFF'>普通攻击</color>伤害+1，造成的[b]2100[a]<color style='color:#FFFFFFFF'>物理伤害</color>变为[b]2103[a]<color style='color:#FF9999FF'>火元素伤害</color>。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：3</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -9564,17 +9562,10 @@ var _ref = {
         "Tag": [],
         "Cost": {}
     },
-    "122042": {
-        "_id": 122042,
-        "Name": "奇异之躯",
-        "Desc": "每层为<color style='color:#FFFFFFFF'>吞星之鲸</color>提供1点最大生命。",
-        "Tag": [],
-        "Cost": {}
-    },
     "122043": {
         "_id": 122043,
         "Name": "黑色幻影",
-        "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>获得我方已吞噬卡牌中最高元素骰费用值的「攻击力」，获得该费用的已吞噬卡牌数量的<color style='color:#FFFFFFFF'>可用次数</color>。<br><color style='color:#FFFFFFFF'>结束阶段和我方宣布结束时：</color>造成此牌「攻击力」值的[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>。<br><color style='color:#FFFFFFFF'>我方出战角色受到伤害时：</color>如果此牌<color style='color:#FFFFFFFF'>可用次数</color>至少为3，则先消耗1次<color style='color:#FFFFFFFF'>可用次数</color>以抵消1点伤害。伤害结算后，此牌<color style='color:#FFFFFFFF'>可用次数</color>-1。",
+        "Desc": "<color style='color:#FFFFFFFF'>入场时：</color>获得我方已吞噬卡牌中最高元素骰费用值的「攻击力」，获得该费用的已吞噬卡牌数量的<color style='color:#FFFFFFFF'>可用次数</color>。<br><color style='color:#FFFFFFFF'>结束阶段和我方宣布结束时：</color>造成此牌「攻击力」值的[b]2104[a]<color style='color:#FFACFFFF'>雷元素伤害</color>。<br><color style='color:#FFFFFFFF'>我方出战角色受到伤害时：</color>抵消1点伤害，然后此牌<color style='color:#FFFFFFFF'>可用次数</color>-2。",
         "Tag": [],
         "Cost": {}
     },
@@ -10641,7 +10632,7 @@ var _keyword = {
     },
     "1022": {
         "Name": "<color style='color:#FFFFFFFF'>暗流的诅咒</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>所在阵营的角色使用元素战技或元素爆发时：</color>需要多花费1个元素骰。<br><color style='color:#FFFFFFFF'>所在阵营的角色使用2个技能后：</color>移除此效果。"
+        "Desc": "<color style='color:#FFFFFFFF'>所在阵营的角色使用元素战技或元素爆发时：</color>需要多花费1个元素骰。<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>可用次数</color>：2</color>"
     },
     "1023": {
         "Name": "<color style='color:#FFFFFFFF'>重甲蟹壳</color>",

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: The Shape of Water",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive attacks that take the form of swimming fish, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Kokomi plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 水の常形",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>水元素で形成した遊魚による最大3段の連続攻撃を行い、<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、敵に<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から水元素の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "68.376%",
                                     "73.504%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "61.538%",
                                     "66.154%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "94.306%",
                                     "101.379%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "148.32%",
                                     "159.444%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,34 +164,34 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kurage's Oath",
-                        "Desc": "Summons a \"Bake-Kurage\" created from water that can heal her allies.<br>Using this skill will apply the <color style='color:#80C0FF;'>Wet</color> status to Sangonomiya Kokomi.<br><br><color style='color:#FFD780;'>Bake-Kurage</color><br>Deals <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents and heals nearby active characters at fixed intervals. This healing is based on Kokomi's Max HP.<br><br><i>Kokomi needs timely \"refreshment\" in order to maintain optimal work efficiency</i>.",
+                        "Name": "海月の誓い",
+                        "Desc": "仲間を治療できる水元素の生命体「化海月」を召喚する。<br>発動した瞬間、珊瑚宮心海に<color style='color:#80C0FF;'>湿潤</color>状態を付与する。<br><br><color style='color:#FFD780;'>化海月</color><br>一定時間ごとに、周囲の敵に<color style='color:#80C0FF;'>水元素ダメージ</color>を与え、周囲のフィールド上のキャラクターのHPを回復する。回復量は珊瑚宮心海のHP上限によって決まる。<br><br><i>完璧な仕事モードを保つために、心海は適宜「エネルギー」を補充する必要がある。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Kokomi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Regeneration",
+                                "Desc": "回復量",
                                 "ParamLevelList": [
-                                    "4.4% Max HP+423.7063",
-                                    "4.73% Max HP+466.08282",
-                                    "5.06% Max HP+511.99072",
-                                    "5.5% Max HP+561.43",
-                                    "5.83% Max HP+614.40063",
-                                    "6.16% Max HP+670.90265",
-                                    "6.6% Max HP+730.9361",
-                                    "7.04% Max HP+794.50085",
-                                    "7.48% Max HP+861.59705",
-                                    "7.92% Max HP+932.22455",
-                                    "8.36% Max HP+1006.38348",
-                                    "8.8% Max HP+1084.07373",
-                                    "9.35% Max HP+1165.29541",
-                                    "9.9% Max HP+1250.04846",
-                                    "10.45% Max HP+1338.33289"
+                                    "4.4%HP上限+423.7063",
+                                    "4.73%HP上限+466.08282",
+                                    "5.06%HP上限+511.99072",
+                                    "5.5%HP上限+561.43",
+                                    "5.83%HP上限+614.40063",
+                                    "6.16%HP上限+670.90265",
+                                    "6.6%HP上限+730.9361",
+                                    "7.04%HP上限+794.50085",
+                                    "7.48%HP上限+861.59705",
+                                    "7.92%HP上限+932.22455",
+                                    "8.36%HP上限+1006.38348",
+                                    "8.8%HP上限+1084.07373",
+                                    "9.35%HP上限+1165.29541",
+                                    "9.9%HP上限+1250.04846",
+                                    "10.45%HP上限+1338.33289"
                                 ]
                             },
                             {
-                                "Desc": "Ripple DMG",
+                                "Desc": "波紋ダメージ",
                                 "ParamLevelList": [
                                     "109.19%",
                                     "117.38%",
@@ -211,196 +211,196 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "存在時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Nereid's Ascension",
-                        "Desc": "Summons the might of Watatsumi, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents, before robing Kokomi in a Ceremonial Garment made from the flowing waters of Sangonomiya.<br><br><color style='color:#FFD780;'>Ceremonial Garment</color><br> · Sangonomiya Kokomi's Normal Attack, Charged Attack and Bake-Kurage DMG are increased based on her Max HP.<br> · When her Normal and Charged Attacks hit opponents, Kokomi will restore HP for all nearby party members, and the amount restored is based on her Max HP.<br> · Increases Sangonomiya Kokomi's resistance to interruption and allows her to walk on the water's surface.<br><br>These effects will be cleared once Sangonomiya Kokomi leaves the field.<br><br><i>Clear light coalesces into robes around Her Excellency, Sangonomiya Kokomi, reflecting her magnificent form.</i>",
+                        "Name": "海人の羽衣",
+                        "Desc": "海祇の力を降臨させ、周囲の敵に<color style='color:#80C0FF;'>水元素ダメージ</color>を与え、珊瑚宮の水を凝縮してできた「儀来羽衣」を羽織る。<br><br><color style='color:#FFD780;'>儀来羽衣</color><br> · 珊瑚宮心海の通常攻撃、重撃、及び元素スキルの「化海月」によるダメージをアップさせる。ダメージアップ量は珊瑚宮心海のHP上限によって決まる。<br> · 通常攻撃と重撃が敵に命中すると、周囲のチーム全員のHPを回復する。HP回復量は珊瑚宮心海のHP上限によって決まる。<br> · 珊瑚宮心海の中断耐性をアップさせ、水面上での移動を可能にする。<br><br>効果は珊瑚宮心海が退場する時に解除される。<br><br><i>彼女を包む透き通った光は羽衣に変化し、珊瑚宮様の華麗なる姿を映し出す。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kokomi_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
-                                    "10.416% Max HP",
-                                    "11.197% Max HP",
-                                    "11.978% Max HP",
-                                    "13.02% Max HP",
-                                    "13.801% Max HP",
-                                    "14.582% Max HP",
-                                    "15.624% Max HP",
-                                    "16.666% Max HP",
-                                    "17.707% Max HP",
-                                    "18.749% Max HP",
-                                    "19.79% Max HP",
-                                    "20.832% Max HP",
-                                    "22.134% Max HP",
-                                    "23.436% Max HP",
-                                    "24.738% Max HP"
+                                    "10.416%HP上限",
+                                    "11.197%HP上限",
+                                    "11.978%HP上限",
+                                    "13.02%HP上限",
+                                    "13.801%HP上限",
+                                    "14.582%HP上限",
+                                    "15.624%HP上限",
+                                    "16.666%HP上限",
+                                    "17.707%HP上限",
+                                    "18.749%HP上限",
+                                    "19.79%HP上限",
+                                    "20.832%HP上限",
+                                    "22.134%HP上限",
+                                    "23.436%HP上限",
+                                    "24.738%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Normal Attack DMG Bonus",
+                                "Desc": "通常攻撃ダメージアップ",
                                 "ParamLevelList": [
-                                    "4.84% Max HP",
-                                    "5.203% Max HP",
-                                    "5.566% Max HP",
-                                    "6.05% Max HP",
-                                    "6.413% Max HP",
-                                    "6.776% Max HP",
-                                    "7.26% Max HP",
-                                    "7.744% Max HP",
-                                    "8.228% Max HP",
-                                    "8.712% Max HP",
-                                    "9.196% Max HP",
-                                    "9.68% Max HP",
-                                    "10.285% Max HP",
-                                    "10.89% Max HP",
-                                    "11.495% Max HP"
+                                    "4.84%HP上限",
+                                    "5.203%HP上限",
+                                    "5.566%HP上限",
+                                    "6.05%HP上限",
+                                    "6.413%HP上限",
+                                    "6.776%HP上限",
+                                    "7.26%HP上限",
+                                    "7.744%HP上限",
+                                    "8.228%HP上限",
+                                    "8.712%HP上限",
+                                    "9.196%HP上限",
+                                    "9.68%HP上限",
+                                    "10.285%HP上限",
+                                    "10.89%HP上限",
+                                    "11.495%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG Bonus",
+                                "Desc": "重撃ダメージアップ",
                                 "ParamLevelList": [
-                                    "6.776% Max HP",
-                                    "7.284% Max HP",
-                                    "7.792% Max HP",
-                                    "8.47% Max HP",
-                                    "8.978% Max HP",
-                                    "9.486% Max HP",
-                                    "10.164% Max HP",
-                                    "10.842% Max HP",
-                                    "11.519% Max HP",
-                                    "12.197% Max HP",
-                                    "12.874% Max HP",
-                                    "13.552% Max HP",
-                                    "14.399% Max HP",
-                                    "15.246% Max HP",
-                                    "16.093% Max HP"
+                                    "6.776%HP上限",
+                                    "7.284%HP上限",
+                                    "7.792%HP上限",
+                                    "8.47%HP上限",
+                                    "8.978%HP上限",
+                                    "9.486%HP上限",
+                                    "10.164%HP上限",
+                                    "10.842%HP上限",
+                                    "11.519%HP上限",
+                                    "12.197%HP上限",
+                                    "12.874%HP上限",
+                                    "13.552%HP上限",
+                                    "14.399%HP上限",
+                                    "15.246%HP上限",
+                                    "16.093%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Bake-Kurage DMG Bonus",
+                                "Desc": "化海月ダメージアップ",
                                 "ParamLevelList": [
-                                    "7.096% Max HP",
-                                    "7.628% Max HP",
-                                    "8.161% Max HP",
-                                    "8.87% Max HP",
-                                    "9.403% Max HP",
-                                    "9.935% Max HP",
-                                    "10.644% Max HP",
-                                    "11.354% Max HP",
-                                    "12.064% Max HP",
-                                    "12.773% Max HP",
-                                    "13.483% Max HP",
-                                    "14.193% Max HP",
-                                    "15.08% Max HP",
-                                    "15.967% Max HP",
-                                    "16.854% Max HP"
+                                    "7.096%HP上限",
+                                    "7.628%HP上限",
+                                    "8.161%HP上限",
+                                    "8.87%HP上限",
+                                    "9.403%HP上限",
+                                    "9.935%HP上限",
+                                    "10.644%HP上限",
+                                    "11.354%HP上限",
+                                    "12.064%HP上限",
+                                    "12.773%HP上限",
+                                    "13.483%HP上限",
+                                    "14.193%HP上限",
+                                    "15.08%HP上限",
+                                    "15.967%HP上限",
+                                    "16.854%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration Per Hit",
+                                "Desc": "命中回復量",
                                 "ParamLevelList": [
-                                    "0.808% Max HP+77.03738",
-                                    "0.869% Max HP+84.74218",
-                                    "0.929% Max HP+93.08906",
-                                    "1.01% Max HP+102.078",
-                                    "1.071% Max HP+111.70901",
-                                    "1.131% Max HP+121.98209",
-                                    "1.212% Max HP+132.89723",
-                                    "1.293% Max HP+144.45445",
-                                    "1.374% Max HP+156.65373",
-                                    "1.454% Max HP+169.49507",
-                                    "1.535% Max HP+182.97849",
-                                    "1.616% Max HP+197.10397",
-                                    "1.717% Max HP+211.87152",
-                                    "1.818% Max HP+227.28113",
-                                    "1.919% Max HP+243.33281"
+                                    "0.808%HP上限+77.03738",
+                                    "0.869%HP上限+84.74218",
+                                    "0.929%HP上限+93.08906",
+                                    "1.01%HP上限+102.078",
+                                    "1.071%HP上限+111.70901",
+                                    "1.131%HP上限+121.98209",
+                                    "1.212%HP上限+132.89723",
+                                    "1.293%HP上限+144.45445",
+                                    "1.374%HP上限+156.65373",
+                                    "1.454%HP上限+169.49507",
+                                    "1.535%HP上限+182.97849",
+                                    "1.616%HP上限+197.10397",
+                                    "1.717%HP上限+211.87152",
+                                    "1.818%HP上限+227.28113",
+                                    "1.919%HP上限+243.33281"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -424,61 +424,61 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Tamakushi Casket",
-                        "Desc": "If Sangonomiya Kokomi's own Bake-Kurage is on the field when she uses <color style='color:#FFD780;'>Nereid's Ascension</color>, the Bake-Kurage's duration will be refreshed.",
+                        "Name": "葛籠の中の玉櫛",
+                        "Desc": "<color style='color:#FFD780;'>海人の羽衣</color>発動時、フィールド上に珊瑚宮心海自身の化海月が存在する場合、化海月の継続時間をリセットする。",
                         "Icon": "UI_Talent_S_Kokomi_05"
                     },
                     {
-                        "Name": "Song of Pearls",
-                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, the Normal and Charged Attack DMG Bonus Sangonomiya Kokomi gains based on her Max HP will receive a further increase based on 15% of her Healing Bonus.",
+                        "Name": "真珠の御唄",
+                        "Desc": "<color style='color:#FFD780;'>海人の羽衣</color>の儀来羽衣状態にある時、珊瑚宮心海のHP上限を基準にアップする通常攻撃と重撃のダメージがさらに増えるようになる。アップする量は珊瑚宮心海の与える治療効果の15%となる。",
                         "Icon": "UI_Talent_S_Kokomi_06"
                     },
                     {
-                        "Name": "Princess of Watatsumi",
-                        "Desc": "Decreases swimming Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "海祇の姫君",
+                        "Desc": "チーム内の自身のキャラクター全員が泳ぎに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
                         "Icon": "UI_Talent_Explosion_Swim"
                     },
                     {
-                        "Name": "Flawless Strategy",
-                        "Desc": "Sangonomiya Kokomi has a 25% Healing Bonus, but a 100% decrease in CRIT Rate.",
+                        "Name": "余すことなき策略",
+                        "Desc": "珊瑚宮心海の与える治療効果+25%、会心率-100%。",
                         "Icon": "UI_Talent_S_Kokomi_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "At Water's Edge",
-                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, the final Normal Attack in Sangonomiya Kokomi's combo will unleash a swimming fish to deal 30% of her Max HP as <color style='color:#80C0FF;'>Hydro DMG</color>.<br>This DMG is not considered Normal Attack DMG.",
+                        "Name": "水を渓に決する",
+                        "Desc": "<color style='color:#FFD780;'>海人の羽衣</color>による「儀来羽衣」状態の時、珊瑚宮心海の通常攻撃の最後の一撃は追加で遊魚を一匹召喚し、珊瑚宮心海のHP上限30%分の<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br>このダメージは通常攻撃ダメージとみなされない。",
                         "Icon": "UI_Talent_S_Kokomi_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "The Clouds Like Waves Rippling",
-                        "Desc": "Sangonomiya Kokomi gains the following Healing Bonuses with regard to characters with 50% or less HP via the following methods:<br> · <color style='color:#FFD780;'>Kurage's Oath</color> Bake-Kurage: 4.5% of Kokomi's Max HP.<br> · <color style='color:#FFD780;'>Nereid's Ascension</color> Normal and Charged Attacks: 0.6% of Kokomi's Max HP.",
+                        "Name": "雲海の波立ち",
+                        "Desc": "珊瑚宮心海のHP上限を基準に、HP50%以下のキャラクターに対し、下記方法による回復量がアップする。<br> · <color style='color:#FFD780;'>海月の誓い</color>の化海月：HP上限の4.5%<br> · <color style='color:#FFD780;'>海人の羽衣</color>の通常攻撃と重撃：HP上限の0.6%。",
                         "Icon": "UI_Talent_S_Kokomi_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The Moon, A Ship O'er the Seas",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Nereid's Ascension</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "月舟霧渚",
+                        "Desc": "<color style='color:#FFD780;'>海人の羽衣</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Kokomi_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Moon Overlooks the Waters",
-                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, Sangonomiya Kokomi's Normal Attack SPD is increased by 10%, and Normal Attacks that hit opponents will restore 0.8 Energy for her.<br>This effect can occur once every 0.2s.",
+                        "Name": "月に摂す千の川",
+                        "Desc": "<color style='color:#FFD780;'>海人の羽衣</color>による儀来羽衣状態の時、珊瑚宮心海の通常攻撃の攻撃速度+10%。そして通常攻撃が敵に命中すると、元素エネルギーを0.8ポイント回復する。<br>この効果は0.2秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Kokomi_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "All Streams Flow to the Sea",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kurage's Oath</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "百川集海",
+                        "Desc": "<color style='color:#FFD780;'>海月の誓い</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Kokomi_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Sango Isshin",
-                        "Desc": "While donning the Ceremonial Garment created by <color style='color:#FFD780;'>Nereid's Ascension</color>, Sangonomiya Kokomi gains a 40% <color style='color:#80C0FF;'>Hydro DMG Bonus</color> for 4s when her Normal and Charged Attacks heal, or would heal, any party member with 80% or more HP.",
+                        "Name": "珊瑚一心",
+                        "Desc": "<color style='color:#FFD780;'>海人の羽衣</color>による儀来羽衣状態の時、珊瑚宮心海の通常攻撃または重撃でHP80%以上のキャラクターに治療を行うと、<color style='color:#80C0FF;'>水元素ダメージ</color>+40%、継続時間4秒。",
                         "Icon": "UI_Talent_S_Kokomi_04"
                     }
                 ]

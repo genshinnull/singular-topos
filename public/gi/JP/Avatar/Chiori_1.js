@@ -1693,14 +1693,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Weaving Blade",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 心織刀流",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "49.41%",
                                     "53.432%",
@@ -1720,7 +1720,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "46.834%",
                                     "50.646%",
@@ -1740,7 +1740,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "30.417%+30.417%",
                                     "32.892%+32.892%",
@@ -1760,7 +1760,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "75.123%",
                                     "81.237%",
@@ -1780,7 +1780,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "54.309%+54.309%",
                                     "58.729%+58.729%",
@@ -1800,7 +1800,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -1820,7 +1820,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -1840,7 +1840,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -1862,110 +1862,110 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Fluttering Hasode",
-                        "Desc": "Dashes nimbly forward with silken steps. Once this dash ends, Chiori will summon the automaton doll \"Tamoto\" beside her and sweep her blade upward, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> to nearby opponents based on her ATK and DEF.<br>Holding the Skill will cause it to behave differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode to adjust the dash direction.<br><br><color style='color:#FFD780;'>Tamoto</color><br> ·  Will slash at nearby opponents at intervals, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> based on Chiori's ATK and DEF.<br> ·  While active, if there are nearby <color style='color:#FFE699;'>Geo Construct(s)</color> or <color style='color:#FFE699;'>Geo Construct(s)</color> are created nearby, an additional Tamoto will be summoned next to your active character. Only 1 additional Tamoto can be summoned in this manner, and its duration is independently counted.<br><br><i>\"Sakura red dyes the brocade, the fragrance suffuses the sleeves, the orioles intoxicated.\"</i>",
+                        "Name": "羽袖一触",
+                        "Desc": "織物をなびかせながら素早く突進する。突進終了時、自身の近くに自動制御人形の「たもと」を召喚し、斬り上げ攻撃を繰り出し、千織の攻撃力と防御力を基に近くの敵に<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br>長押しによって攻撃方法が変わる。<br><br><color style='color:#FFD780;'>長押し</color><br>照準モードに入り、突進方向を調整する。<br><br><color style='color:#FFD780;'>たもと</color><br> · 一定時間ごとに近くの敵に裁ち切りを放ち、千織の攻撃力と防御力を基に<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br> · 存在している間、近くに<color style='color:#FFE699;'>岩元素創造物</color>が存在したり、創造されたりすると、フィールドにいる自身のキャラクターの近くに「たもと」をもう1体召喚する。この方法で召喚できる「たもと」は最大1体で、存在時間は独立してカウントされる。<br><br><i>「うぐひすや 緋櫻染まりし 錦絵と」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Chiori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tamoto DMG",
+                                "Desc": "「たもと」のダメージ",
                                 "ParamLevelList": [
-                                    "82.08% ATK+102.6% DEF",
-                                    "88.236% ATK+110.295% DEF",
-                                    "94.392% ATK+117.99% DEF",
-                                    "102.6% ATK+128.25% DEF",
-                                    "108.756% ATK+135.945% DEF",
-                                    "114.912% ATK+143.64% DEF",
-                                    "123.12% ATK+153.9% DEF",
-                                    "131.328% ATK+164.16% DEF",
-                                    "139.536% ATK+174.42% DEF",
-                                    "147.744% ATK+184.68% DEF",
-                                    "155.952% ATK+194.94% DEF",
-                                    "164.16% ATK+205.2% DEF",
-                                    "174.42% ATK+218.025% DEF",
-                                    "184.68% ATK+230.85% DEF",
-                                    "194.94% ATK+243.675% DEF"
+                                    "82.08%攻撃力+102.6%防御力",
+                                    "88.236%攻撃力+110.295%防御力",
+                                    "94.392%攻撃力+117.99%防御力",
+                                    "102.6%攻撃力+128.25%防御力",
+                                    "108.756%攻撃力+135.945%防御力",
+                                    "114.912%攻撃力+143.64%防御力",
+                                    "123.12%攻撃力+153.9%防御力",
+                                    "131.328%攻撃力+164.16%防御力",
+                                    "139.536%攻撃力+174.42%防御力",
+                                    "147.744%攻撃力+184.68%防御力",
+                                    "155.952%攻撃力+194.94%防御力",
+                                    "164.16%攻撃力+205.2%防御力",
+                                    "174.42%攻撃力+218.025%防御力",
+                                    "184.68%攻撃力+230.85%防御力",
+                                    "194.94%攻撃力+243.675%防御力"
                                 ]
                             },
                             {
-                                "Desc": "Tamoto Duration",
+                                "Desc": "「たもと」の存在時間",
                                 "ParamLevelList": [
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s",
-                                    "17.0s"
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒",
+                                    "17.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Tamoto Attack Interval",
+                                "Desc": "「たもと」の攻撃間隔",
                                 "ParamLevelList": [
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s",
-                                    "3.6s"
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒",
+                                    "3.6秒"
                                 ]
                             },
                             {
-                                "Desc": "Upward Sweep Attack DMG",
+                                "Desc": "斬り上げ攻撃のダメージ",
                                 "ParamLevelList": [
-                                    "149.28% ATK+186.6% DEF",
-                                    "160.476% ATK+200.595% DEF",
-                                    "171.672% ATK+214.59% DEF",
-                                    "186.6% ATK+233.25% DEF",
-                                    "197.796% ATK+247.245% DEF",
-                                    "208.992% ATK+261.24% DEF",
-                                    "223.92% ATK+279.9% DEF",
-                                    "238.848% ATK+298.56% DEF",
-                                    "253.776% ATK+317.22% DEF",
-                                    "268.704% ATK+335.88% DEF",
-                                    "283.632% ATK+354.54% DEF",
-                                    "298.56% ATK+373.2% DEF",
-                                    "317.22% ATK+396.525% DEF",
-                                    "335.88% ATK+419.85% DEF",
-                                    "354.54% ATK+443.175% DEF"
+                                    "149.28%攻撃力+186.6%防御力",
+                                    "160.476%攻撃力+200.595%防御力",
+                                    "171.672%攻撃力+214.59%防御力",
+                                    "186.6%攻撃力+233.25%防御力",
+                                    "197.796%攻撃力+247.245%防御力",
+                                    "208.992%攻撃力+261.24%防御力",
+                                    "223.92%攻撃力+279.9%防御力",
+                                    "238.848%攻撃力+298.56%防御力",
+                                    "253.776%攻撃力+317.22%防御力",
+                                    "268.704%攻撃力+335.88%防御力",
+                                    "283.632%攻撃力+354.54%防御力",
+                                    "298.56%攻撃力+373.2%防御力",
+                                    "317.22%攻撃力+396.525%防御力",
+                                    "335.88%攻撃力+419.85%防御力",
+                                    "354.54%攻撃力+443.175%防御力"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s",
-                                    "16.0s"
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒",
+                                    "16.0秒"
                                 ]
                             }
                         ],
@@ -1973,54 +1973,54 @@ var _AvatarSkillPConfig_ = {
                         "Icon3": "Skill_S_Chiori_03"
                     },
                     {
-                        "Name": "Hiyoku: Twin Blades",
-                        "Desc": "Twin blades leave their sheaths as Chiori slices with the clean cuts of a master tailor, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> based on her ATK and DEF.<br><br><i>\"Master one principle, and the path to all others shall open to you.\"</i>",
+                        "Name": "二刀の型 · 比翼",
+                        "Desc": "双刀を抜き、布を手際よく裁断する勢いで猛烈な一太刀を繰り出し、千織の攻撃力と防御力を基に<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。<br><br><i>「一理に達すれば万法に通ず」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chiori_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
-                                    "256.32% ATK+320.4% DEF",
-                                    "275.544% ATK+344.43% DEF",
-                                    "294.768% ATK+368.46% DEF",
-                                    "320.4% ATK+400.5% DEF",
-                                    "339.624% ATK+424.53% DEF",
-                                    "358.848% ATK+448.56% DEF",
-                                    "384.48% ATK+480.6% DEF",
-                                    "410.112% ATK+512.64% DEF",
-                                    "435.744% ATK+544.68% DEF",
-                                    "461.376% ATK+576.72% DEF",
-                                    "487.008% ATK+608.76% DEF",
-                                    "512.64% ATK+640.8% DEF",
-                                    "544.68% ATK+680.85% DEF",
-                                    "576.72% ATK+720.9% DEF",
-                                    "608.76% ATK+760.95% DEF"
+                                    "256.32%攻撃力+320.4%防御力",
+                                    "275.544%攻撃力+344.43%防御力",
+                                    "294.768%攻撃力+368.46%防御力",
+                                    "320.4%攻撃力+400.5%防御力",
+                                    "339.624%攻撃力+424.53%防御力",
+                                    "358.848%攻撃力+448.56%防御力",
+                                    "384.48%攻撃力+480.6%防御力",
+                                    "410.112%攻撃力+512.64%防御力",
+                                    "435.744%攻撃力+544.68%防御力",
+                                    "461.376%攻撃力+576.72%防御力",
+                                    "487.008%攻撃力+608.76%防御力",
+                                    "512.64%攻撃力+640.8%防御力",
+                                    "544.68%攻撃力+680.85%防御力",
+                                    "576.72%攻撃力+720.9%防御力",
+                                    "608.76%攻撃力+760.95%防御力"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s"
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -2044,56 +2044,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Tailor-Made",
-                        "Desc": "Gain different effects depending on the next action you take within 1s after using <color style='color:#FFD780;'>Fluttering Hasode</color>'s upward sweep, during which Chiori is uninterruptible. If you Press the Elemental Skill, you will trigger the Tapestry effect. If you Press your Normal Attack, the Tailoring effect will be triggered instead.<br><br><color style='color:#FFD780;'>Tapestry</color><br> ·  Switches to the next character in your roster.<br> ·  Grants all your party members \"Seize the Moment\": When your active party member's Normal Attacks, Charged Attacks, and Plunging Attacks hit an opponent, \"Sode\" will execute a coordinated attack, dealing 100% of Fluttering Hasode's upward sweep DMG as <color style='color:#FFE699;'>AoE Geo DMG</color> at the opponent's location. DMG dealt this way is considered Elemental Skill DMG.<br> ·  \"Seize the Moment\" lasts 8s, and 1 of \"Sode\"'s coordinated attack can be unleashed every 2s. 2 such coordinated attacks can occur per \"Seize the Moment\" effect duration.<br><br><color style='color:#FFD780;'>Tailoring</color><br> ·  Chiori gains <color style='color:#FFE699;'>Geo infusion</color> for 5s.<br><br>When on the field, if Chiori does not either Press her Elemental Skill or use a Normal Attack within a short time after using Fluttering Hasode's upward sweep, the Tailoring effect will be triggered by default.",
+                        "Name": "量体裁衣",
+                        "Desc": "<color style='color:#FFD780;'>羽袖一触</color>の斬り上げ攻撃を発動した後の短い間、その後の操作によって異なる効果を得られる。元素スキルボタンを押すと、「織錦」が発動する。通常攻撃ボタンを押すと、「裁錦」が発動する。<br><br><color style='color:#FFD780;'>織錦</color><br> · キャラクターを切り替え、チーム内にいる次の自身のキャラクターを登場させる。<br> · チーム内の自身キャラクター全員に「当意即妙」を付与する。「当意即妙」：フィールド上にいるチーム内の自身のキャラクターによる通常攻撃、重撃、落下攻撃が近くの敵に命中した時、「たもと」は連携攻撃を行い、敵の位置に羽袖一触の斬り上げ攻撃ダメージ100%分に相当する<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。これによるダメージは元素スキルダメージと見なされる。<br> · 「当意即妙」の継続時間は8秒。「たもと」による連携攻撃は2秒毎に1回のみ発動可能。「当意即妙」継続期間中、連携攻撃は最大2回まで。<br><br><color style='color:#FFD780;'>裁錦</color><br> · 千織は<color style='color:#FFE699;'>岩元素付与</color>を獲得、継続時間5秒。<br><br>千織がフィールドにいる時、羽袖一触の斬り上げ攻撃を発動した直後に元素スキルや通常攻撃ボタンを押さなかった場合、後続効果「裁錦」が発動する。",
                         "Icon": "UI_Talent_S_Chiori_05"
                     },
                     {
-                        "Name": "The Finishing Touch",
-                        "Desc": "When a nearby party member creates a <color style='color:#FFE699;'>Geo Construct</color>, Chiori will gain 20% <color style='color:#FFE699;'>Geo DMG Bonus</color> for 20s.",
+                        "Name": "錦上添花",
+                        "Desc": "近くにいるチームキャラクターが<color style='color:#FFE699;'>岩元素創造物</color>を創造した時、千織の<color style='color:#FFE699;'>岩元素ダメージ</color>+20%、継続時間20秒。",
                         "Icon": "UI_Talent_S_Chiori_06"
                     },
                     {
-                        "Name": "Brocaded Collar's Beauteous Silhouette",
-                        "Desc": "When any party member is wearing an outfit apart from their default outfit, or is wearing a wind glider other than the Wings of First Flight, your party members will obtain the Swift Stride effect: Movement SPD is increased by 10%.<br>This effect does not take effect in Domains, Trounce Domains, and the Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "衣香襟影",
+                        "Desc": "チーム内の自身キャラクターが「デフォルトコスチューム」以外のコスチューム、または「始まりの翼」以外の風の翼を装備している時、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%。<br>この効果は秘境、征討領域、深境螺旋では発動されない。また、疾走効果は重ね掛け不可。",
                         "Icon": "UI_Talent_S_Chiori_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Six Paths of Sage Silkcraft",
-                        "Desc": "The AoE of the automaton doll \"Tamoto\" summoned by <color style='color:#FFD780;'>Fluttering Hasode</color> is increased by 50%.<br>Additionally, if there is a <color style='color:#FFE699;'>Geo</color> party member other than Chiori, Fluttering Hasode will trigger the following after the dash is completed:<br> ·  Summon an additional Tamoto. Only one additional Tamoto can exist at the same time, whether summoned by Chiori this way or through the presence of a Geo Construct.<br> ·  Triggers the Passive Talent \"The Finishing Touch.\" This effect requires you to first unlock the Passive Talent \"The Finishing Touch.\"",
+                        "Name": "正絹六通",
+                        "Desc": "<color style='color:#FFD780;'>羽袖一触</color>の自動制御人形の「たもと」の攻撃範囲+50%。<br>また、チームに千織以外の<color style='color:#FFE699;'>岩元素</color>キャラクターが存在する場合、羽袖一触の突進終了時、以下の効果を発動する。<br> · 「たもと」を追加で1体召喚する。この方法で召喚した千織自身の「たもと」と、岩元素創造物を通して追加召喚した千織自身の「たもと」は同時に最大1体まで存在可能。<br> · 固有天賦「錦上添花」の効果を発動する。固有天賦「錦上添花」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Chiori_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "In Five Colors Dyed",
-                        "Desc": "For 10s after using <color style='color:#FFD780;'>Hiyoku: Twin Blades</color>, a simplified automaton doll, \"Kinu,\" will be summoned next to your active character every 3s. Kinu will attack nearby opponents, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> equivalent to 170% of Tamoto's DMG. DMG dealt this way is considered Elemental Skill DMG.<br>Kinu will leave the field after 1 attack or after lasting 3s.",
+                        "Name": "落染五色",
+                        "Desc": "<color style='color:#FFD780;'>二刀の型 · 比翼</color>を発動した後の10秒間、3秒毎にフィールド上にいる自身のキャラクターの近くに簡易型自動制御人形の「きぬ」を1体召喚する。「きぬ」は近くの敵に攻撃を仕掛け、「たもと」の170%分に相当する<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。これによるダメージは元素スキルダメージと見なされる。<br>「きぬ」は攻撃を1回行う、または3秒間継続した後に退場する。",
                         "Icon": "UI_Talent_S_Chiori_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Four Brocade Embellishments",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fluttering Hasode</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "綴錦四分",
+                        "Desc": "<color style='color:#FFD780;'>羽袖一触</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Chiori_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "A Tailor's Three Courtesies",
-                        "Desc": "For 8s after triggering either follow-up effect of the Passive Talent \"Tailor-Made,\" when your current active character's Normal, Charged, or Plunging Attacks hit a nearby opponent, a simplified automaton doll, \"Kinu,\" will be summoned near this opponent. You can summon 1 Kinu every 1s in this way, and up to 3 Kinu may be summoned this way during each instance of \"Tailor-Made\"'s Seize the Moment or Tailoring effect. The above effect can be triggered up to once every 15s.<br>Must unlock the Passive Talent \"Tailor-Made\" first.",
+                        "Name": "衣裁三礼",
+                        "Desc": "固有天賦「量体裁衣」の後続効果を発動した後の8秒間、フィールド上にいるチーム内自身のキャラクターの通常攻撃、重撃、落下攻撃が近くの敵に命中した時、敵の付近に簡易型自動制御人形の「きぬ」を1体召喚する。この方法で召喚できる「きぬ」は1秒毎に1体のみ。固有天賦「量体裁衣」の当意即妙または裁錦効果の継続期間中、上記方法で召喚できる「きぬ」は最大3体まで。上記効果は15秒毎に1回のみ発動可能。<br>固有天賦「量体裁衣」を解放する必要がある。",
                         "Icon": "UI_Talent_S_Chiori_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "Two Silken Plumules",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Hiyoku: Twin Blades</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "綾羽二重",
+                        "Desc": "<color style='color:#FFD780;'>二刀の型 · 比翼</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Chiori_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Sole Principle Pursuit",
-                        "Desc": "The DMG dealt by Chiori's Normal Attacks is increased by an amount equal to 235% of her DEF.<br>If the Passive \"Tailor-Made\" is unlocked, after triggering any follow-up effect of \"Tailor-Made,\" the CD of <color style='color:#FFD780;'>Fluttering Hasode</color> is decreased by 12s.",
+                        "Name": "万理一空",
+                        "Desc": "固有天賦「量体裁衣」の後続効果を発動した後、千織自身の<color style='color:#FFD780;'>羽袖一触</color>のクールタイム-12秒。固有天賦「量体裁衣」を解放する必要がある。<br>また、千織自身の通常攻撃によるダメージは、千織自身の防御力の235%分アップする。",
                         "Icon": "UI_Talent_S_Chiori_04"
                     }
                 ]

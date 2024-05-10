@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Fight Club Legend",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br>When the 2nd and 4th strikes hit opponents, Itto will gain 1 and 2 stacks of Superlative Superstrength, respectively.<br>Max 5 stacks. Triggering this effect will refresh the current duration of any existing stacks.<br><br>Additionally, Itto's Normal Attack combo does not immediately reset after sprinting or using his Elemental Skill, \"Masatsu Zetsugi: Akaushi Burst!\"<br><br><color style='color:#FFD780;'>Charged Attack</color><br>When holding to perform a Charged Attack, Itto unleashes a series of Arataki Kesagiri slashes without consuming Stamina. Instead, each Arataki Kesagiri slash consumes 1 stack of Superlative Superstrength. When the final stack is consumed, Itto delivers a powerful final slash.<br>If no stacks of Superlative Superstrength are available, Itto will perform a single Saichimonji Slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Легенда бойцовского клуба",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака</color><br>До четырёх рубящих ударов.<br>При попадании второго удара по врагу персонаж получает 1 ур. эффекта Невероятная сила, при попадании четвёртого удара - 2 ур.<br>Невероятная сила может складываться до 5 раз. При каждом срабатывании длительность обновляется для всех уровней Невероятной силы.<br><br>Кроме этого, комбо обычных атак не сбрасывается в течение короткого периода после запуска элементального навыка Масацу дзэцуги: Взрыв акауси или спринта.<br><br><color style='color:#FFD780;'>Заряженная атака</color><br>Если у персонажа есть Невероятная сила, то, удерживая кнопку заряженной атаки, можно наносить рубящие удары Аратаки кэсагири, не расходуя выносливость. Каждый удар Аратаки кэсагири расходует 1 ур. Невероятной силы. При расходе последнего уровня Невероятной силы Итто наносит особенно мощный удар.<br>Если нет накопленных уровней Невероятной силы, Итто выполняет одиночный рубящий удар Сайтимондзи.<br><br><color style='color:#FFD780;'>Атака в падении</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 7.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "79.232%",
                                     "85.681%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "76.368%",
                                     "82.584%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "91.642%",
                                     "99.101%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "117.225%",
                                     "126.766%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Arataki Kesagiri Combo Slash DMG",
+                                "Desc": "Урон комбо атаки Аратаки кэсагири",
                                 "ParamLevelList": [
                                     "91.16%",
                                     "98.58%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Arataki Kesagiri Final Slash DMG",
+                                "Desc": "Финальный урон Аратаки кэсагири",
                                 "ParamLevelList": [
                                     "190.92%",
                                     "206.46%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Superlative Superstrength Duration",
+                                "Desc": "Длительность Невероятной силы",
                                 "ParamLevelList": [
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s"
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Saichimonji Slash DMG",
+                                "Desc": "Урон Сайтимондзи",
                                 "ParamLevelList": [
                                     "90.472%",
                                     "97.836%",
@@ -182,27 +182,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Saichimonji Slash Stamina Cost",
+                                "Desc": "Потребление выносливости на Сайтимондзи",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -244,14 +244,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Masatsu Zetsugi: Akaushi Burst!",
-                        "Desc": "Hurls Ushi, the young akaushi bull and auxiliary member of the Arataki Gang, dealing <color style='color:#FFE699;'>Geo DMG</color> to opponents on hit. When Ushi hits opponents, Arataki Itto gains 1 stack of Superlative Superstrength.<br><br>Ushi will remain on the field and provide support in the following ways:<br> ·  Taunts surrounding opponents and draws their attacks.<br> ·  Inherits HP based on a percentage of Arataki Itto's Max HP.<br> ·  When Ushi takes DMG, Arataki Itto gains 1 stack of Superlative Superstrength. Only 1 stack can be gained in this way every 2s.<br> ·  Ushi will flee when its HP reaches 0 or its duration ends. It will grant Arataki Itto 1 stack of Superlative Superstrength when it leaves.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjust throwing angle.<br><br>Ushi is considered a <color style='color:#FFE699;'>Geo construct</color>. Arataki Itto can only deploy 1 Ushi on the field at any one time.<br><br><i>The name of this technique is derived from Onibudou (a light novel series written by Junkichi). However, calling it \"Onisatsu Zetsugi\" probably constitutes copyright infringement — not to mention how Itto himself is an oni and all...</i>",
+                        "Name": "Масацу дзэцуги: Взрыв акауси!",
+                        "Desc": "Забрасывает Уси, бычка породы акауси и внештатного бойца банды Аратаки, который наносит врагам <color style='color:#FFE699;'>Гео урон</color>! Когда Уси попадает во врага, Аратаки Итто получает 1 ур. Невероятной силы.<br><br>Уси остаётся на поле боя для поддержки:<br> ·  Уси дразнит врагов, отвлекая их на себя.<br> ·  Его макс. HP зависит от макс. HP Аратаки Итто.<br> ·  Когда Уси получает урон, Аратаки Итто получает 1 ур. Невероятной силы (не чаще чем раз в 2 сек.).<br> ·  Когда у Уси заканчивается HP или время его действия подходит к концу, он убегает, добавляя Аратаки Итто 1 ур. Невероятной силы.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Позволяет отрегулировать направление заброски Уси.<br><br>Уси считается <color style='color:#FFE699;'>Гео конструкцией</color>. У Аратаки может быть только один свой Уси одновременно.<br><br><i>Название техники заимствовано из романа Дзюнкити «Онибудо». Правда, там оно звучит немного иначе - Онисацу дзэцуги, «уникальная техника убийства óни». Пришлось немного подправить название и заменить в названии «óни» на «ма» - «нечисть». Во-первых, это позволяет избежать нарушения авторских прав. А во-вторых, Итто ведь и сам óни, так что...</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Itto_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "307.2%",
                                     "330.24%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Inherited HP",
+                                "Desc": "HP быка",
                                 "ParamLevelList": [
                                     "100.0%",
                                     "100.0%",
@@ -291,76 +291,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Royal Descent: Behold, Itto the Evil!",
-                        "Desc": "Time to show 'em the might of the Arataki Gang! For a time, Itto lets out his inner Raging Oni King, wielding his Oni King's Kanabou in battle.<br>This state has the following special properties:<br> ·  Converts Itto's Normal, Charged, and Plunging Attacks to <color style='color:#FFE699;'>Geo DMG</color>. This cannot be overridden.<br> ·  Increases Itto's Normal Attack SPD. Also increases his ATK based on his DEF.<br> ·  On hit, the 1st and 3rd strikes of his attack combo will each grant Arataki Itto 1 stack of Superlative Superstrength.<br> ·  Decreases Itto's Elemental and Physical RES by 20%.<br><br>The Raging Oni King state will be cleared when Itto leaves the field.<br><br><i>This is the pinnacle technique of the ultimate fighting style (according to Itto). It would be pointless for Arataki Itto to reference any other fighting styles to improve his own, for he, and no other, is the strongest, most terrible oni in the land.</i><br><i>Shouta thinks it looks really cool.</i>",
+                        "Name": "Явление короля: Итто Жестокий!",
+                        "Desc": "Пора показать врагам силу банды Аратаки! На некоторое время Итто позволяет проявиться своему внутреннему Яростному королю óни и использует в бою Канабо короля óни.<br>Этот статус характеризуется следующими свойствами:<br> ·  Обычные и заряженные атаки, а также атаки в падении наносят <color style='color:#FFE699;'>Гео урон</color>. Этот эффект не может быть отменён другими инфузиями.<br> ·  Увеличивается скорость обычных атак Аратаки Итто, сила атаки возрастает пропорционально его защите.<br> ·  У Аратаки Итто прибавляется по одному уровню Невероятной силы за попадание по врагу первым или третьим ударом комбо-атаки.<br> ·  Все виды элементального сопротивления и физ. сопротивление Аратаки Итто снижаются на 20%.<br><br>Статус Яростного короля óни снимается, если Аратаки Итто покидает поле боя.<br><br><i>Величайшая непревзойдённая техника боя (по мнению самого Аратаки). Аратаки Итто ни к чему подражать чему-либо другому, чтобы стать сильнее, ведь он, и никто другой, является самым сильным и самым ужасным óни в мире.</i><br><i>Сёта думает, это очень круто.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Itto_01",
                         "ParamDesc": [
                             {
-                                "Desc": "ATK Bonus",
+                                "Desc": "Повышение атаки",
                                 "ParamLevelList": [
-                                    "57.6% DEF",
-                                    "61.92% DEF",
-                                    "66.24% DEF",
-                                    "72.0% DEF",
-                                    "76.32% DEF",
-                                    "80.64% DEF",
-                                    "86.4% DEF",
-                                    "92.16% DEF",
-                                    "97.92% DEF",
-                                    "103.68% DEF",
-                                    "109.44% DEF",
-                                    "115.2% DEF",
-                                    "122.4% DEF",
-                                    "129.6% DEF",
-                                    "136.8% DEF"
+                                    "57.6% защиты",
+                                    "61.92% защиты",
+                                    "66.24% защиты",
+                                    "72.0% защиты",
+                                    "76.32% защиты",
+                                    "80.64% защиты",
+                                    "86.4% защиты",
+                                    "92.16% защиты",
+                                    "97.92% защиты",
+                                    "103.68% защиты",
+                                    "109.44% защиты",
+                                    "115.2% защиты",
+                                    "122.4% защиты",
+                                    "129.6% защиты",
+                                    "136.8% защиты"
                                 ]
                             },
                             {
-                                "Desc": "ATK SPD Bonus",
+                                "Desc": "Ускорение атаки",
                                 "ParamLevelList": [
                                     "10.0%",
                                     "10.0%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s"
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек.",
+                                    "11.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Arataki Ichiban",
-                        "Desc": "When Arataki Itto uses consecutive Arataki Kesagiri, he obtains the following effects:<br> ·  Each slash increases the ATK SPD of the next slash by 10%. Max ATK SPD increase is 30%.<br> ·  Increases his resistance to interruption.<br><br>These effects will be cleared once he stops performing consecutive slashes.",
+                        "Name": "Аратаки итибан",
+                        "Desc": "Когда Аратаки Итто выполняет серию выпадов Аратаки кэсагири, действуют следующие эффекты:<br> ·  Каждый выпад увеличивает скорость атаки следующего выпада в серии на 10%. Максимальное увеличение скорости атаки - 30%.<br> ·  Увеличивается сопротивление прерыванию.<br><br>Эти эффекты исчезают, когда серия прерывается.",
                         "Icon": "UI_Talent_S_Itto_05"
                     },
                     {
-                        "Name": "Bloodline of the Crimson Oni",
-                        "Desc": "Arataki Kesagiri DMG is increased by 35% of Arataki Itto's DEF.",
+                        "Name": "Наследие Багрового Óни",
+                        "Desc": "Урон Аратаки кэсагири увеличивается на 35% от защиты Аратаки Итто.",
                         "Icon": "UI_Talent_S_Itto_06"
                     },
                     {
-                        "Name": "Woodchuck Chucked",
-                        "Desc": "When a party member uses attacks to obtain wood from a tree, they have a 25% chance to get an additional log of wood.",
+                        "Name": "Дровосек",
+                        "Desc": "У участников отряда есть шанс 25% получить дополнительную древесину при рубке деревьев.",
                         "Icon": "UI_Talent_S_Itto_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Stay a While and Listen Up",
-                        "Desc": "After using <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color>, Arataki Itto gains 2 stacks of Superlative Superstrength. After 1s, Itto will gain 1 stack of Superlative Superstrength every 0.5s for 1.5s.",
+                        "Name": "Слушай мой наказ",
+                        "Desc": "При запуске <color style='color:#FFD780;'>Явления короля: Итто Жестокий!</color> Аратаки Итто получает 2 ур. Невероятной силы. Через 1 сек. после запуска Аратаки Итто начинает получать по 1 ур. Невероятной силы каждые 0,5 сек. в течение 1,5 сек.",
                         "Icon": "UI_Talent_S_Itto_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Gather 'Round, It's a Brawl!",
-                        "Desc": "After using <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color>, each party member whose Element is <color style='color:#FFE699;'>Geo</color> will decrease that skill's CD by 1.5s and restore 6 Energy to Arataki Itto.<br>CD can be decreased by up to 4.5s in this manner. Max 18 Energy can be restored in this manner.",
+                        "Name": "Все в круг для драки!",
+                        "Desc": "После активации навыка <color style='color:#FFD780;'>Явление короля: Итто Жестокий!</color> за каждого члена отряда с элементом <color style='color:#FFE699;'>Гео</color> время отката навыка уменьшается на 1,5 сек., а Аратаки Итто восстанавливает 6 ед. элементальной энергии.<br>Этим способом можно снизить откат не более чем на 4,5 сек. и восстановить не более 18 ед. энергии.",
                         "Icon": "UI_Talent_S_Itto_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Horns Lowered, Coming Through",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Masatsu Zetsugi: Akaushi Burst!</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Быка за рога",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Масацу дзэцуги: Взрыв акауси!</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Itto_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Jailhouse Bread and Butter",
-                        "Desc": "When the Raging Oni King state caused by <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color> ends, all nearby party members gain 20% DEF and 20% ATK for 10s.",
+                        "Name": "Тюремное угощение",
+                        "Desc": "После окончания действия статуса Яростный король óни от навыка <color style='color:#FFD780;'>Явление короля: Итто Жестокий!</color> на 10 сек. у всех членов отряда поблизости защита повышается на 20%, атака также повышается на 20%.",
                         "Icon": "UI_Talent_S_Itto_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "10 Years of Hanamizaka Fame",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "10 лет славы Ханамидзаки",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Явление короля: Итто Жестокий!</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Itto_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Arataki Itto, Present!",
-                        "Desc": "Arataki Itto's Charged Attacks deal +70% Crit DMG. Additionally, when he uses Arataki Kesagiri, he has a 50% chance to not consume stacks of Superlative Superstrength.",
+                        "Name": "Аратаки Итто к вашим услугам!",
+                        "Desc": "Крит. урон заряженных атак Аратаки Итто повышается на 70%. С вероятностью 50% запуск Аратаки кэсагири не расходует Невероятную силу.",
                         "Icon": "UI_Talent_S_Itto_04"
                     }
                 ]

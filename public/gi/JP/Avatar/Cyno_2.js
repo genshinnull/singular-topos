@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "71": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "As the leader of all matra, General Mahamatra Cyno is well known to everyone in the Akademiya.<br>His duties are to arrest those who violate the Akademiya's rules and regulations, terminate illegal studies, and uphold discipline of the Akademiya. Nevertheless, researchers feel that this General Mahamatra does nothing but undermine academic progress and prohibit scientific research. Some even claim that he is \"cutting off the path to knowledge\" and can be seen as a dire threat to any researcher eager to seek knowledge...<br>Over time, researchers have come to shrink away from Cyno in silence whenever they so much as see him, wanting to have nothing to do with him.<br>But the General Mahamatra is hardly bothered by such things.<br>If this exaggerated public image can really deter some researchers, that will in no way be an inconvenience for his work.<br>Plus, in the words of that Forest Watcher friend of his,<br>\"The research conducted by most researchers is nowhere significant enough to result in a talk with a matra.\"",
+                "Title": "キャラクター詳細",
+                "Content": "教令院のマハマトラたちを率いる大マハマトラ · セノ、彼の教令院内における「威信」を知らぬ者はいない。<br>彼の責務は教令に違反する者の捕縛、禁令に抵触する研究を中止させることである。それらは院内の風紀を維持するためのものであるが…学者たちからは学術を破壊し、研究を徹底的に禁止するもの、さらには「知識を求める道を断つこと」だと思われている。院内で知識を渇望する学者たちは、その全員が彼の「威嚇」を受けていると言えるだろう…<br>やがて、セノの姿を見ただけで学者たちは皆、彼とは関わるまいと静かに避けるようになった。<br>しかし大マハマトラは、このような状況をまったく意に介さない。<br>もし、その大げさな「威信」が本当に学者たちを震撼させているのなら、院内の風紀を保つ者にとってこれ以上に相応しいものはないからだ。<br>それに友人であるレンジャー長の言葉を借りると——<br>「彼らのほとんどの研究は、マハマトラが直接出向くほど重要なものじゃない」そうだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Wisdom can bring enlightenment to scholars, but can also lead to utter arrogance.<br>In the history of the Akademiya, many researchers have used their \"wisdom\" to commit crimes.<br>For example, in order to test the limit of the Specters' body inflation, one Amurta researcher adopted an illegal catalyst and created a mega-sized Specter, which later exploded during the experiment and leveled the entire research center. Then, there was a researcher from Spantamad who had aimed to test a Ruin Guard's ability to cultivate fields, but lost control of the modified machine, resulting in the ruin of many farmlands and grave injuries for several farmers. There have also been numerous criminal cases concerning academic fraud and the abuse of intelligence for personal gain...<br>Such researchers, who do not abide by the law and pose dangers to others, will all be pursued and judged by the matra led by Cyno.<br>When they stand before the matra, these researchers will almost always spare no effort to justify themselves. Their reasons have included but are not limited to suddenly cut funds, the Akademiya's favoritism towards other researchers, the results of their work being stolen... Some may even accuse the matra of stopping them from completing their research out of jealousy of their talents.<br>Cyno's response to such sophistry is always to stay silent and press forward in subduing all those garrulous criminals and sending them to trial.<br>Those who violate the rules can always come up with a million excuses. However, only one ending awaits them.",
+                "Title": "キャラクターストーリー1",
+                "Content": "知恵は人を啓発するが、同時に人を傲慢にもさせる。<br>教令院の歴史上、教令を無視して自身の「知恵」を利用し、罪を犯した学者は少なくない。<br>例えば、とあるアムリタ学院の学者はフライムの身体が膨張する限界を検証するため、禁止されている活性剤を使って超巨大なフライムへと成長させた。しかし、そのフライムは実験中に爆発し、研究所を丸ごと吹き飛ばしてしまったという事例がある。また、あるスパンタマッド学院の学者は、遺跡守衛の田畑を耕す能力をテストしようとしたところ、彼の改造した遺跡守衛が制御不能になり大量の農耕地を破壊し、さらには多大な人的被害を出した。他にも学術の偽造や、私利私欲のために知恵を働かせた事件などが数多とある…<br>このように教令を無視して他者に危害を加える学者は皆、セノが統率する「マハマトラ」たちによって捕縛され裁判の対象となった。<br>マハマトラたちと対峙したそういった学者たちは口を揃えて、研究費が絶たれた、教令院が不公平な扱いをしている、自分の研究が盗用された…さらにはマハマトラが自分の才能に嫉妬しているから研究の邪魔をするんだろう、と弁解や非難をする。<br>それらの詭弁に対して、セノは常に沈黙を保ったまま多言な罪人たちを取り押さえて裁判にかけるのだ。<br>教令に違反した者は、必ず口八丁に理由を主張するが、必ず同じ結末を迎えることとなる。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The name of the General Mahamatra has traveled well beyond the Akademiya's walls.<br>According to a Forest Watcher in the Avidya Forest, he once caught a glimpse of this General Mahamatra quietly traveling through the woods in the middle of the night. A person living on the outskirts of Apam Woods can still clearly remember how a white-haired teenager asked them for a bowl of water, before venturing deep into the forest alone with just a traveling pack on his back. Adventurers resting in Sobek Oasis claim to have given directions to Cyno, though the area he was heading to had been packed with monsters. Even the proudest mercenaries and Treasure Hoarders in the Great Red Sand dare not make things difficult for the General Mahamatra, having learned this lesson well from the example of a mercenary group that was annihilated in the desert for sheltering wanted researchers.<br>However, for those criminals who have fallen into the hands of Cyno, their reverence for the General Mahamatra usually comes from another aspect of his character.<br>When escaping from the Akademiya, criminals tend to flee in an extreme panic, and can sometimes stray into perilous places. Yet, instead of letting them suffer the consequences, Cyno will come to their rescue without hesitation, just so that he can bring them back to the Akademiya to face their proper punishment.<br>Once, a criminal who had crossed the Great Red Sand with Cyno asked him about the point of doing all this. Cyno replied,<br>\"Only the law can judge you, and my role here is to bring you to face the scales.\"<br>After being released from prison, the researcher, who had been a Vahumana graduate, turned their adventures returning to the Akademiya into a novel titled \"The Goon,\" which remains a bestseller in the Akademiya. The researcher was even invited by Vahumana to give a lecture, during which they went into great detail about the portrayal of \"justice\" in the book.<br>If you ask Cyno, however, he would say that certain parts of the book were heavily exaggerated. In truth, they did not encounter any monsters created by the descendants of King Deshret, nor did they stray into a living labyrinth at the bottom of the desert or survive a sandstorm in the folds of a humongous Wenut.<br>Nevertheless, Cyno did appreciate the candidness with which the author described their own crimes, and would like to remind them to not commit such crimes ever again.",
+                "Title": "キャラクターストーリー2",
+                "Content": "大マハマトラのセノの名声は教令院だけに留まらない。<br>アビディアの森のレンジャー長いわく、大マハマトラが深夜の密林を無言で歩いているのを見たそうだ。アパーム叢林の外周部に住んでいる人は鮮明に覚えている。白い髪の少年が彼から飲み水をもらい、一人で荷物を背負って森の深くへ入っていったのを。ソベクオアシスで休息をとる冒険者は、セノに道案内をしたことがあると主張した。しかし、その行き先は魔物がはびこる地である。大赤砂海では無法な振る舞いをする傭兵や宝盗団でさえ、大マハマトラの前で問題を起こす勇気などない。法を犯した学者を匿ったことで砂漠の中に葬られた傭兵団の存在が、狂人たちの教訓となっている。<br>だが、セノの手に落ちた罪人たちからすると、大マハマトラに対する畏敬の念はまた別の事情が由来していた。<br>教令院から逃亡する際、罪人たちの大半はパニックに陥り、時には危険な状況に身を置かれて逃げられなくなる。しかし、それを捕らえに来たセノは罪人をそのまま危険な状況に置いておくのではなく、身の安全を必ず確保してから教令院に連れ戻し裁判を受けさせるのだ。<br>セノと共に大赤砂海を越えたことのある罪人が、審問の前に「なぜ、あのような行動を取ったのか」とセノに質問した。するとセノはこう答えた——<br>「お前を裁けるのは教令のみ、俺の職務はお前を裁判にかけるため連れ戻すことだ。」<br>このヴァフマナ学院出身の学者は刑期を終えた後、セノと共に経験した冒険から『極悪人』という小説を書き、現在でも教令院では人気の読み物となっている。さらにこの学者はヴァフマナ学院の要請で講座を開き、彼の著書で「正義」が描写されている理由を詳しく語った。<br>しかし、セノによればこの本のいくつかのエピソードは「誇張されすぎている」そうだ。彼らはキングデシェレトの末裔が作った魔物に遭遇していないし、砂漠の底にある生きた迷宮に迷い込んでいない。巨大ワームのヒダで砂嵐を凌いでもいないという。<br>だが、少なくとも学者が本の中で記述している自身の罪に対する説明は、非常に正確で称賛に値するものであり、今後二度と繰り返さぬようにとセノは言葉を残している。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "In the Akademiya, the mere mention of the matra's office can make any researcher's heart seize up.<br>Apart from the renowned \"evil deeds\" of the matra, what disturbs them even more is how creepy, dry laughter can be heard from the office whenever Cyno walks in...<br>Researchers firmly believe that this must be the matra's way of expressing smug satisfaction at the sight of Cyno passing judgment on some hapless researcher.<br>But only the matra know that the laughter is a response to Cyno's unique sense of humor.<br>\"I once worked on a case where the researcher involved was under great pressure because his paper had been rejected multiple times at the review stage. He eventually rammed it through by successfully bribing the members of his review committee. However, the data in that paper was so wrong that it didn't even take long to be exposed as academic fraud. When I went to arrest this researcher, he asked me 'what have I done wrong?'...\"<br>After a pause, Cyno continued,<br>\"I answered, 'Your paper.'\"<br>Seeing the matra all sit there in silence, Cyno seemed to be worried that they did not get the joke, so he went on to explain it with a serious expression,<br>\"You see, the interesting part of this story lies in how, when he asked me what he had done wrong, he expected me to say that his fault lay with his bribing of the committee due to academic pressure, yet I told him that his error was in not reaching the correct conclusions in his paper. The clever part about this joke is that I changed the subject that was being discussed...\"<br>After he finished explaining, the matra all exchanged looks before letting out a few dry, strangled laughs in concert...<br>The awkward laughter lent a strange sense of human warmth then to the often somber and solemn matra office.<br>However, to prevent such an awkward situation from ever happening again, the matra gradually came to a consensus that after Cyno finishes telling a joke, everyone in the room must force out a laugh or two in response so that he will not start explaining it.<br>On the other hand, any matra who attempts to imitate Cyno's style will be harshly punished by the others through extreme means such as confiscating their canteen meal tickets.<br>After all, one Cyno is enough for the whole division.",
+                "Title": "キャラクターストーリー3",
+                "Content": "教令院において、マハマトラたちの事務室の話になると学者たちはいつも顔を青ざめさせる。<br>マハマトラたちの「度重なる悪行」に加えて、学者たちをさらに不安にさせるのが、セノが事務室に足を踏み入れると中から背筋の凍るような乾いた笑いが必ず起こる点だ…<br>学者たちによれば、あれは間違いなくセノが誰を処罰するか決定し、マハマトラたちが満足している時の反応だという。<br>だが、実際はセノの独特なユーモアセンスのせいで笑い声が起きていることを、マハマトラたちだけが知っている。<br>「俺がかつて扱った案件だが、ある学者が論文を何度書いても審査に通らず、そのせいで巨大な学術的プレッシャーを背負っていた。だが、やつがとある論文を書いた時、審査委員を密かに買収してそれを通過させたんだ。しかし、その論文のデータはあまりにも杜撰で、あり得ないものだった。そのため、すぐに学術の不正改ざんが発覚して通報された。事件に関与したその学者を捕らえに行った時、やつは『一体何が間違っていたんだ』と俺に聞いてきた…」<br>一息の間を入れた後、セノは言葉を続けた。<br>「俺は『お前の論文が間違っている』と答えた。」<br>黙り込むマハマトラたちを見て、セノは今のジョークが通じなかったのかと少し心配になり、真剣な面持ちで説明を始めた。<br>「この話の面白いところはだな。その学者が言う『間違い』とは、そいつがプレッシャーに負けて審査委員を買収し論文を通した点だが、俺の言う『間違い』とはやつの論文自体が間違いだらけだったという点だ。このジョークの巧妙なところは、指示語がすり替わっているところで…」<br>彼の説明が終わるとマハマトラたちは顔を見合わせ、なんとも言えない苦笑いを浮かべたそうだ…<br>ぎこちない彼らの笑い声の中、いつもは殺伐としたマハマトラの事務室に奇妙な人間味が満ち始めていた。<br>この気まずい雰囲気が再び訪れないようにと、マハマトラたちはセノがジョークを言い終えた後、必ず全員で笑ってジョークの解説を始めないようにと示し合わせた。<br>セノの真似をしてジョークを言ったマハマトラは、他の者に食堂のチケットを没収されるなど厳しい手段をもって重い制裁が加えられる。<br>マハマトラたちのチームにおいて、「セノ」は一人で十分だということだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Cyno has always believed that the matra are not the enemies of those who seek knowledge.<br>Cyrus, a scholar who tutored Cyno before, once told him that without the Akademiya's laws, \"wisdom\" will soon turn into \"calamity.\"<br>These floating scraps of out-of-control \"wisdom\" are like bait on a sea of ignorance, luring innocent knowledge seekers into the abyss.<br>They will make researchers far too arrogant and reckless, to the point where they may even attempt to tamper with life and death due to their lack of respect for human life. Eventually, they shall cause irreparable damage to the world.<br>The sages keep introducing new rules and regulations precisely to ensure that the knowledge seekers of the Akademiya will not be misled and go astray because of such bait.<br>The matra who hunt down those who violate the law and judge them according to those same laws are in fact the \"guardians\" of all those who seek knowledge in the Akademiya.<br>However, in the eyes of researchers, they are but a bunch of \"demolishers\" who constantly, violently cut off their paths to knowledge.<br>\"Dumb humanoid Fungi,\" \"Mr. You-Can't-Do-This,\" \"Paper Shredders\"... These are all nicknames they have come up with for the matra.<br>Among them, the most notorious one is \"the Akademiya's Sumpter Beasts,\" a name coined by a Haravatat researcher.<br>When they first heard of this nickname, most of the matra were rather enraged, reckoning that the researchers thought too little of their hard work.<br>On the contrary, Cyno noted that he actually fancied it quite a bit.<br>\"We matra are indeed Sumpter Beasts who walk the Akademiya's halls, carrying the rules and regulations on our backs.\"<br>\"When exercising our rights, each of us must always keep that weight in mind.\"<br>After pondering the matter for a while, this General Mahamatra added,<br>\"Plus, we could stand to be more like Sumpter Beasts in avoiding pointless arguments and focusing on, ahem, getting to our desired destination.\"",
+                "Title": "キャラクターストーリー4",
+                "Content": "セノは、マハマトラとは知識を求める者の敵ではないと常々思っている。<br>セノに教えを授けた学者ジュライセンはかつて、もし「知恵」が教令の制約を失ったら「災い」となることを彼に教えていた。<br>暴走した「知恵」は無知の海に浮かぶ餌となり、分別のない者たちを深淵へと引き入れる。<br>暴走した「知恵」は学者たちを傲慢で身勝手にし、畏敬の念を失うばかりか生命を蔑視して生死に対して妄言を吐き、世の中に取り返しのつかない傷を残す。<br>故に賢者たちは絶えず新たな教令を発布した。それは、教令院内の知識を求める者たちがそのような「餌」に導かれ、誤った道を進まないようにするためだ。<br>つまり、違反した者を逮らえて教令に従い彼らを裁くマハマトラたちは、教令院で知識を求めるすべての人々の「守護者」なのである。<br>しかし、学者たちが持つマハマトラのイメージは、暴力的な手段で知識を排除しようとする「破壊者」であった。<br>「脳みそが単純なヒト型キノコン」、「ミスター『禁止』マン」、「シュレッダー」…これらはいずれも学者たちがマハマトラに付けたあだ名だ。<br>だがもっとも有名なあだ名は、やはりハルヴァタット学院の学者が作った「教令駄獣！」だろう。<br>初めてそのあだ名を耳にした時、多くのマハマトラは怒りを覚え、学者たちがマハマトラの仕事を蔑んでいると感じた。<br>しかしセノは、このあだ名を逆にとても気に入っているという。<br>「マハマトラとは教令を背負って教令院を駆け回る『駄獣』そのものだ。」<br>「風紀監察権の執行中は、俺たちの誰もが自分の背負っている教令の重みを心に刻んでおかなければならない。」<br>そう言ったあと、大マハマトラはさらに付け加えた。<br>「…まあ、別の視点から言えば、責務を遂行するとき俺たちも駄獣のように他人と争わず、仕事を『妥当』に処理すべきだが。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "When the Akademiya was first established, its researchers wielded their boundless imagination and innovation to the fullest with the abundant resources available at their beck and call.<br>They had reshaped terrain, controlled the weather, recreated ancient relics... But when the knowledge of the earth could no longer satisfy their insatiable curiosity, some researchers turned their focus to the starry skies, whereas some others attempted to tamper with life and death.<br>However, these kinds of knowledge were not things they should or could have touched upon.<br>To prevent researchers from being devastated by their own knowledge, the sages laid out six cardinal sins.<br>They held that all the crimes in this world derive from these six sins.<br>The first is to interfere with human evolution;<br>The second is to tamper with life and death;<br>The third is to delve beyond the universe;<br>The fourth is to investigate the origin of words;<br>The fifth is to revere gods without acts of devotion;<br>The sixth is to attempt the forbidden and fear none.<br>Since then, the sages have been introducing new rules and regulations according to these six deadly sins while amending and revising old ones. The matra enforce the laws, and the researchers perform their roles accordingly as well.<br>In this way, everything in the Akademiya functions in a desirable manner, and the Akademiya and its researchers have been marching forward with thriving clarity of wisdom ever since.<br>As time has passed, the six ancient sins seem to have been forgotten by most, and ambitious people have been on the move since...<br>However, for Cyno, the current General Mahamatra, what he ought to do has not changed.<br>He will, according to the six ancient deadly sins, justly judge all the lawbreakers.<br>Even sages shall not be exempt.",
+                "Title": "キャラクターストーリー5",
+                "Content": "教令院が建設されたばかりの頃、院内の学者たちは望むままに資源を使って、自身の想像力と創造力を発揮していた。<br>地形の改変、天候の制御、古代遺物の再構築…地上の知識だけで彼らの好奇心を満たせなくなると、一部の学者は星空や生死に干渉しようとした。<br>…しかし、それらの学識は当時の彼らに干渉できるようなものではなかった。<br>学者たちが学識のために自らを破滅に追いやらぬよう、賢者たちは六つの「根源の罪」を制定する。<br>彼らは、この世における万般の罪は六つの「根源の罪」によって、すべて引き起こされるものだとした。<br>その一、人類の進化にまつわること。<br>その二、生死に対して妄言を吐くこと。<br>その三、宇宙の向こう側を探究すること。<br>その四、言語の起源について追求すること。<br>その五、神明を畏れることなく奉らないこと。<br>その六、恐れを知らずに奥秘について語ること。<br>これら六つの罪に基づいて賢者たちは教令を制定し、続けて新旧様々な院内の規範を改定する。そして、マハマトラたちは教令に則り正義を執行した。マハマトラの監督のもと、学者たちも教令を大人しく遵守するようになった。<br>このように、教令院内の全員が法に従って自身の義務を果たしている。明晰な叡智と繁栄によって、教令院と学者たちは進歩を続けているのだ。<br>時が過ぎて状況も変わり、古びた六つの罪は人々に忘れ去られたのか、野心を抱く者たちが現れ始めた…<br>だが、現代の「大マハマトラ」であるセノにとって、彼がすべきことは何も変わらない。<br>彼はもっとも古いその「根源の六罪」に基づき、すべての違反者を公正に裁くのだ。<br>そう、賢者もまた然りである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Cyno's Genius Invokation TCG Deck Box",
-                "Content": "This deck box, which contains Cyno's Genius Invokation TCG deck, is his favorite physical possession.<br>The exterior of this deck box is wrapped with multiple layers of high-quality leather, and every seam has been carefully handled. As long as the rope fixed on the leather remains tightly tied, the entire deck box will be completely sealed, and not even a drop of water can get through. The interior is padded with silk, which can minimize the bending of card corners. According to the shop owner, the silk used was all imported from Liyue and made from top-quality Silk Flowers. This deck box even comes with a tough leather strap, so the buyer can easily affix the box to any part of their body. The surface of the deck box is even engraved with the Genius Invokation TCG emblem and the name of one who purchased it.<br>Cyno has put his strongest deck in this box. He believes that as long as he gets to duel with this deck, he will be nothing short of invincible.<br>Of course, the next thing to do is to find a couple players who are willing to play against him.<br>Hmm... Would that Forest Watcher be available at the moment?",
+                "Title": "セノの「七聖召喚」カードケース",
+                "Content": "「七聖召喚」のデッキが入ったこのカードケースは、セノがもっとも気に入っている品である。<br>外装は高品質な革によって何重にも巻かれ、丁寧に縫合がされている。革のところの紐をしっかりと締め付ければ、ケース全体が完全に密封され、水滴ひとつ入る余地もない。さらに内部にはシルクが敷かれており、カードの角が折れるのを効果的に防いでくれる。店主によると、これらはすべて璃月から輸入したもので、霓裳花から織られた上質なシルクを使っているそうだ。しかも、このカードケースには頑丈なベルトが付いており、購入者は好きな位置にこのカードケースを簡単に固定できる。さらにケースの表面には「七聖召喚」のマークと購入者の名前が刻まれている。<br>セノは、自分が構築した最強のデッキをこのケースに入れていた。このデッキと共に戦う限り、自分は決して負けることがないと彼は信じている。<br>次にすべきことは、彼と対戦したい相手を探すことだろう。<br>…もしかしたら、あのレンジャー長なら少し暇をしているかもしれない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "When it comes to how Cyno got his Vision, many versions of the story can be found circulating in the Akademiya.<br>Some say that he was once instructed to arrest a researcher who had been studying methods of making counterfeit Visions. The researcher had previously bought a masterless Vision for research, which then became Cyno's Vision. Some believe that Cyno is actually a descendant of King Deshret. They say that he grew up in a temple located in the Great Red Sand and was raised by a nameless Hermanubis priest who cultivated Cyno's will and strength before, when he was ready, bestowing upon him a Vision and requiring him to cross the desert all by himself to arrive at the Akademiya and enact Hermanubis' will. Of course, according to some conspiracy theories, Cyno's Vision is closely connected with certain forbidden technologies hidden within the Akademiya. Otherwise, how could this member of the desert ilk earn a spot in the Akademiya?<br>No one dares to check any of the stories' authenticity with Cyno in person, and Cyno himself cannot be bothered to waste energy on these ridiculous rumors.<br>The truth is that the way he obtained his Vision was rather simple.<br>It was the day before he was about to become the new General Mahamatra. As per usual, after finishing his work as a matra, Cyno went to the library to read books relating to the Akademiya's rules and regulations. He can still well remember that the book he was reading that day mainly talked about the six cardinal sins that the sages had decided on, which they held to be the origins of all crimes and thus served as the foundation for all the modern rules and regulations of the Akademiya. While he was reading the chapter on \"to attempt the forbidden and fear none,\" he failed to fathom some chunks of the content depicted in the book, so he closed his eyes and ruminated. The moment he opened his eyes, the first thing he saw was a Vision, laid nicely on the page.<br>Cyno looked at the Vision and fell into contemplation. He first confirmed that there was no existing rule that prohibited someone from being granted a Vision. Then he went over several academic cases with Visions involved and ensured that this Vision was not some malicious trap. He went on to ponder the challenges he might encounter after becoming the General Mahamatra and how this Vision might help in these future trials... After carefully weighing up the pros and cons, Cyno finally accepted this gift from the gods earnestly.<br>By then, the morning light was already shining through the windows. Cyno left the library with the Vision and his as-yet-unfinished read in hand before heading over to the location where he was to be inaugurated as the General Mahamatra.<br>If all went well, in half an hour, he would become the Akademiya's new General Mahamatra.<br>He was about to be entrusted with the sacred power to judge those who had erred, and this Vision would ensure that this sacred privilege could be exercised as intended.",
+                "Title": "神の目",
+                "Content": "セノが「神の目」を手に入れた方法について、教令院内では様々な説が流れている。<br>ある者は、「神の目」を模造する方法を研究していた学者を捕らえる命令を受けたセノが、その過程で得たと言っている。その学者は主のいない「神の目」を研究のために購入しており、それによってセノは手に入れたらしい。またある者は、セノが実はキングデシェレトの末裔であると唱えている。彼は小さい頃から大赤砂海のとある神殿に暮らしており、ある無名のヘルマヌビスの祭司に育てられたそうだ。その祭司がセノの武芸と精神を鍛え、準備が整うと彼に「神の目」を与えたという。そして、彼一人で砂漠を越えさせて教令院に向かわせた後、ヘルマヌビスの意志を遂行させていると説いている。またセノの「神の目」は、教令院の禁じられた技術と関係があると説く陰謀論もあった。でなければ、どうして砂漠の民が教令院であのような地位に就くことができるのか、と。<br>誰もセノに直接問いただすこともしなければ、彼自身もそんなおかしな流言に無駄な気力を費やそうと思わなかった。<br>実際のところ、彼が「神の目」を手に入れた経緯はとても簡単なものだ。<br>それは彼が「大マハマトラ」として着任する前日のこと。いつものようにマハマトラとしての仕事を終えたセノは、図書館に行き教令に関する書物を読んでいた。彼ははっきりと覚えている、その日、彼が読んでいた本は賢者たちが総括した「六つの罪」について述べたものであった。賢者たちによれば、それら罪は数々の罪悪の根源であり、現在の教令院における様々な教令の基礎は「六つの罪」から派生したものだという。彼が「恐れを知らずに奥秘について語ること」の罪を論述した章節を読んでいた時、いくつか内容の理解できないものがあった。そのため、彼は目を閉じて知恵を絞り深く考え込んだ。彼が目を開けると、「神の目」が本のページの上に横たわっていたという。<br>セノは「神の目」をじっくりと観察し、考えに耽った。彼はまず、既存の教令に「神の目」を授けられることを禁じた条項がないことを確認し、「神の目」に関するいくつかの学術的事例を調べ、この「神の目」が悪意を持った罠でないことを確信する。そして、自分が「大マハマトラ」となった後に直面するであろう課題と、この「神の目」が自分に与えてくれる力について熟考した…様々な判断を繰り返し、最終的にセノはこの神からの贈り物を真摯に受け取ることを決意した。<br>彼が考えを終えた時、窓の外には朝日が上り始めていたという。セノは「神の目」とまだ読み終えていない本を手にして図書館を去り、「大マハマトラ」の着任儀式の場所へと赴いた。<br>すべてが順調に進めば、彼は三十分後に教令院の新たな「大マハマトラ」となる。<br>彼にはまもなく神聖な裁決権が授けられ、そしてその「神の目」は神聖な権力のもと職権を円滑に行使できることを保証していた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello: The Past",
-                "Content": "I'm Cyno, the former General Mahamatra. Now I use my abilities to punish evil as I see fit. If you share my devotion to rules and justice, then I can lend you my strength.",
+                "Title": "初めまして · 過去",
+                "Content": "俺はセノ、かつての「大マハマトラ」だ。今は己の力で悪しき罪を裁いている。もし、お前も規則と正義を求める心を持つならば、助けになろう。",
                 "Tips": []
             },
             {
-                "Title": "Hello: The Present",
-                "Content": "I'm Cyno, General Mahamatra of the Akademiya. It's my duty to uphold the rules, and punish wrongdoing. I will protect you on your journey.",
+                "Title": "初めまして · 今",
+                "Content": "俺はセノ。教令院の「大マハマトラ」で、規則を保ち、悪しき罪を裁くのが俺の仕事だ。今後の旅でも、お前の安全をしっかり守ろう。",
                 "Tips": [
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "Chat: Weighing the Heart",
-                "Content": "Good deeds and bad... In the end, all will be placed upon the scales.",
+                "Title": "世間話 · 秤量",
+                "Content": "善悪は、いずれ秤にかけられる。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Luck of the Draw",
-                "Content": "Luck can swing the results of a single game, but it's bound to run out sooner or later.",
+                "Title": "世間話 · カードゲームの運勢",
+                "Content": "運が結末を左右することはあるが、永遠に影響し続けるわけじゃない。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Doubt",
-                "Content": "I do try to lighten the mood sometimes, but... I'm not the best judge of other people's sense of humor.",
+                "Title": "世間話 · 戸惑う",
+                "Content": "場の雰囲気を和らげたい時があるんだが…どんなジョークで人が笑うのか、俺には分からないんだ。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Hm, it's raining again...",
+                "Title": "雨の日…",
+                "Content": "また雨だ…",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "In some legends, thunderbolts are a form of judgment from the gods above.",
+                "Title": "雷の日…",
+                "Content": "一部の伝説によれば、雷は神が俗世に下す審判らしい。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "I love seeing everything covered in a fresh blanket of snow. There's a perfect stillness to it that's not lifeless, but calm and peaceful.",
+                "Title": "雪の日…",
+                "Content": "雪が止んだ後の世界が好きだ。完全な沈黙というわけじゃないこの静けさは落ち着く。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The sunshine will eventually illuminate every hidden corner.",
+                "Title": "晴れの日…",
+                "Content": "太陽の光は、あらゆる場所に降り注ぐ。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Careful, the wind is picking up.",
+                "Title": "暴風の日…",
+                "Content": "強い風だな…気を付けろ。",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "A familiar sight...",
+                "Title": "砂漠にいる時…",
+                "Content": "おなじみの風景だ…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Get ready. It's time to go.",
+                "Title": "おはよう…",
+                "Content": "元気を出せ、出発の時間だ。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Want me to prepare lunch today? It's fine with me, but I should warn you, I can't promise it'll be any good.",
+                "Title": "こんにちは…",
+                "Content": "昼食を用意しようか？先に言っておくが、味は保証できないからな。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Remember what I told you? There's always danger lurking in the night, so whatever you do, keep your guard up.",
+                "Title": "こんばんは…",
+                "Content": "俺の言ったことを覚えてるな？夜は常に危険が伴う。何をするにしても、油断は禁物だ。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Goodnight. Now, there's some criminal activity nearby that I'll go deal with.",
+                "Title": "おやすみ…",
+                "Content": "おやすみ。近くに犯罪者がいるから、片付けてくるよ。",
                 "Tips": []
             },
             {
-                "Title": "About Cyno: Unfunny Jokes",
-                "Content": "Hmm... a joke? Ah, I've got just the one. Ahem... There once was a traveler, stranded in the desert and dying of thirst, who in desperation prayed for a Hydro Slime to come their way. But the traveler didn't realize that at that very moment, a starving Hydro Slime was praying to meet a lone, stranded traveler... What, not funny? Tsk, I think it's hysterical.",
+                "Title": "セノ自身について · ジョーク",
+                "Content": "昔、砂漠に渇いた旅人がいて、水スライムに出会えるように祈った。しかしやつは、ちょうど腹の減った水スライムも、はぐれた旅人に出会えるように祈っているとは思ってもみなかった…ん？その表情…面白くなかったか？",
                 "Tips": []
             },
             {
-                "Title": "About Cyno: Desert Strolls",
-                "Content": "Sometimes I'll take a stroll through the desert at night... The cold, dry air out there helps me clear my mind.",
+                "Title": "セノ自身について · 散歩",
+                "Content": "たまに、夜の砂漠へ散歩に行くんだ。冷たく乾いた風は心をすっきりさせてくれる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: TCG Duel",
-                "Content": "Up for a game of Genius Invokation TCG? I'll show you the new deck I built.",
+                "Title": "決闘について…",
+                "Content": "「七聖召喚」をやらないか？新しいデッキを見せるよ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: The Present",
-                "Content": "The past cannot be changed, and the future cannot be foretold. As a result, I make sure to always cherish the here and now.",
+                "Title": "目の前の時間について…",
+                "Content": "過去を変えることはできないし、未来を予測することもできない。だから、俺は目の前の時間を大切にしているんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "You may say that I have received much divine favor, with the spirit that dwells within me, and the god that took heed of my ambition. But I have no intention of letting this affect my code of justice. I will simply continue to do whatever is required to fulfill my duty.",
+                "Title": "「神の目」について…",
+                "Content": "「人ならざる存在」に憑依されようが、魔神に目を留められていようが…俺は神に寵愛されているからと言って己の道義を変えるつもりは毛頭ない。ただ、負うべき責任となすべきことを貫こうと思ってる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Lust for Knowledge",
-                "Content": "I think most people understand that an excess of desire will lead to disaster, but people seldom admit that when it comes to the pursuit of knowledge, they're only willing to put it in a positive light. In my opinion, chasing after knowledge is still a form of desire, and must also be reined in.",
+                "Title": "シェアしたいこと · 知識欲",
+                "Content": "「欲深ければ災い重し」——誰もがそう分かっている。だが、人々はこと「知識欲」においてはポジティブな面のみを語ってしまう…俺に言わせれば、知識欲だって欲望の一種だ。制限を課すべきだと思う。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Solemn Respect",
-                "Content": "Any decision I make during a mission can have a profound effect on the fates of others. This is why I must always maintain a solemn respect for my position as a matra, the same way I respect knowledge and power.",
+                "Title": "シェアしたいこと · 畏敬の念",
+                "Content": "任務を遂行する上で、俺の判断は他人の運命を変えてしまうかもしれない。だから常に、「マハマトラ」としての立場に畏敬の念を抱くよう努めてきた——知識や力を畏れ敬うのと同じようにな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I'm fond of the shrubs that grow in the desert. The desert is a symbol of repose and solitude, and all civilizations will eventually be buried by a sandstorm. But despite these desolate conditions, there are still signs of growth. Sometimes, I really find myself impressed by their tenacity.",
+                "Title": "興味のあること…",
+                "Content": "砂漠に生える低木が好きだ。砂漠は帰元の象徴であり、すべての文明を砂と風に埋もれさせてしまう。だが、荒涼とした土地にもかかわらず、生命の芽生えをはっきりと見届けられる…その逞しさには俺ですら心が震えることがあるよ。",
                 "Tips": []
             },
             {
-                "Title": "About Tighnari: Knowledge",
-                "Content": "Tighnari is different from other scholars I've met. He has the same wholehearted dedication to knowledge, but he will never cross the most important boundaries. Some scholars see themselves as gods within their own laboratories, but not Tighnari — he has always shown the same respect for every form of life. I've heard that he even declined a position in the Akademiya, and I support his decision.",
+                "Title": "ティナリについて · 知識",
+                "Content": "ティナリは、俺がこれまで出会ったどの学者とも違う。知識に対する深い執念を持ちながら、一線を越えることは決してなかった。自分のことを「研究室の神」だと思っている学者もいるが、ティナリはそうじゃない。あいつはあらゆる生命を等しく尊重してるんだ。教令院の仕事を断ったと聞いたが、俺もその判断は正しいと思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Tighnari: Jokes",
-                "Content": "Tighnari once told me not to tell jokes at the dinner table, insisting that my jokes weren't funny at all. I did not share his opinion, so I told three of my best jokes in a row, and explained the premise of each in great detail. By the time I was done talking, my food was cold.",
+                "Title": "ティナリについて · ジョーク",
+                "Content": "食卓でジョークを言うなって、ティナリに忠告されたことがあるんだ。理由は、俺のジョークが全然笑えないかららしい。俺は納得できずに、とっておきのネタを三つ一斉に披露して、笑いどころを一つずつ解説したんだが…俺の食事まで冷めてしまった。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "I once helped Collei seal away the god's remains in her body, but the process was an unthinkably painful one. To many, enduring that kind of pain would be a prospect more terrifying than death, so it was very admirable that she was able to persevere through it all.",
+                "Title": "コレイについて…",
+                "Content": "以前、あいつの身体に巣くう魔神の残滓を封印するのを助けたんだが…封印の過程ではあいつにひどい苦痛を味わわせてしまった。それは恐らく、死にも勝るほどだったろう。よく耐えてくれた。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham",
-                "Content": "I don't really like people who are too smart. They think they can control everything, and constantly venture to the fringes of danger. But Alhaitham is one of the more reliable ones. In most cases, he is actually in control of things and has the ability to avert potential disaster.",
+                "Title": "アルハイゼンについて…",
+                "Content": "俺は、賢すぎるやつとはあまり仲良くしたくない。やつらは自分がすべてをコントロールできると思って、常に危ない橋を渡ろうとするからな。でもまあ、例外もある。アルハイゼンはかなり安定している方だ。あいつは確かに大概の状況をコントロールできるし、さらにそれを好転させる能力も持ってる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"King Deshret and the Three Magi\""
                 ]
             },
             {
-                "Title": "About Kaveh",
-                "Content": "Tighnari and Collei never said it to my face, but they found Kaveh's personal anecdotes far more entertaining than the jokes I had prepared... I could see it on their faces. Hmm? What did I think about that? Well, I thought it was funny that they could laugh at such a situation.",
+                "Title": "カーヴェについて…",
+                "Content": "ティナリやコレイが直接そうと言ったわけじゃないが、二人の目はすべてを物語っていた。俺のジョークより、カーヴェの体験談のほうがずっと面白かったってな。俺の感想？うーん…あんなことで笑ってしまうなんて、逆に面白いとは思うが。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Nahida",
-                "Content": "Commenting on a god might be overstepping my position a little... But when I was working with her, I personally witnessed her wisdom, courage, and determination. Compared with those sages who constantly undermined and criticized her without a shred of evidence, I think I can provide a more reliable assessment: She is an exceptional deity who is worthy of everyone's respect.",
+                "Title": "ナヒーダについて…",
+                "Content": "神について評せと言うのか…それはちょっと、俺には僭越なことだ。だが、あの方と一緒にいる間、確かに俺はこの目でその知恵と勇気、そして決心を見届けた。単なる憶測であの方のことをあれこれ言う賢者なんかよりも、俺のほうがこう結論づける資格はあるだろう——あの方は尊敬に値する立派な神だよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "I can sense her enthusiasm and passion for dancing — it has become an integral part of her being. I hope that she will always be able to use the art she loves to bring happiness to other people.",
+                "Title": "ニィロウについて…",
+                "Content": "あいつからは、踊りに対する強い情熱と執念を感じる。その執念は驚くほどに堅く、そう簡単には曲げられない。これからも、踊りへの情熱を活かし、人々に喜びを与えてくれればいいと思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Faruzan",
-                "Content": "I've carefully browsed through the case files regarding Faruzan's disappearance. At the time, I thought maybe she had been conducting some kind of dangerous research, but once I met her in person, I completely abandoned that idea. Though it might be a little hard for me to get along with her, she mostly reminds me of a kindly and chatty parent. She is considerate of others, and would never do anything imprudent.",
+                "Title": "ファルザンについて…",
+                "Content": "以前、ファルザン先輩の失踪に関する書類を念入りに調べたことがある。先輩がとある危険な研究に関わっていたのではないかと疑ったんだ…だが、実際に彼女と会って、その考えは完全に覆された。多少付き合いにくくは感じたが、口うるさくも世話焼きな年長者のように、心の中ではいつも人のためを想ってる人だ。彼女が常軌を逸するようなことなどするはずがないと思ったよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Of course I know about Lisa, we once both studied under the same sage. As General Mahamatra, I've seen many tragedies befall those seeking knowledge too assiduously, so it's easy for me to understand her decision.",
+                "Title": "リサについて…",
+                "Content": "ああ、当然知ってる。リサと俺は同じ賢者に師事していたからな。大マハマトラとして、知識の過剰な追求が引き起こす悲劇を数多く見てきた——あいつの選択も理解できる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Cyno: I",
-                "Content": "Huh? You want to know more about me? Hm, I suppose many people see me as a thorn in their side... But don't worry, as long as you don't do anything dangerous, you won't have any trouble with me.",
+                "Title": "セノを知る · 1",
+                "Content": "俺のことが知りたいのか？まあ確かに、多くの人にとって、俺は無視できない「面倒な存在」だからな…だが心配するな。お前が危ない真似をしない限り、お前を悩ませるようなことはしないさ。",
                 "Tips": []
             },
             {
-                "Title": "More About Cyno: II",
-                "Content": "With my body as a vessel, I can harness the power of the spirit that dwells within me. This is possible in part due to my natural constitution, but also due to a deal I willingly made in the past. There's no reason to shy away from the topic. If I am to weigh the souls of others in this world as a matra, then I must also place my own soul on the scales to be judged in the same manner.",
+                "Title": "セノを知る · 2",
+                "Content": "この身を器として、俺は人ならざる存在の力を顕現させられる。これは、生まれつきの体質のおかげとも言えるし、後の取引で得たものとも言える。別に隠すようなことでもない。マハマトラとしてこの世の悪を計るように、己の魂も審判の秤にかけるのは当然のことだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Cyno: III",
-                "Content": "Rather than thinking about the \"why\" of things, I prefer to focus on \"what\" has been done. There are countless reasons why people do things in this world, and upon hearing some of those reasons, you can't help but start to feel that the wrongdoer had a point, or that the public is being too harsh on them. The disadvantaged side will always garner people's sympathy, but the judge must abandon all such feelings. We may empathize with the pain and motivations of the accused, but a crime, once committed, cannot be left unpunished.",
+                "Title": "セノを知る · 3",
+                "Content": "俺は「何故そうしたか」より、「何をしたか」ってことの方をずっと大切にしてる。何故なら、世の中には幾千万の理由があるからだ。理由を耳にしてしまえば、悪いことをした人が正義だと思ったり、野次馬が厳しすぎると感じたりしてしまうだろう？逆風はいとも簡単に他人の同情を引くものだが、審判する側はこういった感情を押し殺さなければならない。情状酌量の余地はあっても、罪をまぬがれる言い訳など決して存在しないんだからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Cyno: IV",
-                "Content": "In the gloomy sea of ignorance, a faint glimmer of light will occasionally appear, luring those who do not understand the truth toward it. People will often see that glimmer as a beacon to guide their way, but in doing so overlook the great dangers still lurking in the pitch-black waters. Steering those who have long resided in darkness away from the light is a cruel thing in itself, but I must continue to do so until we can finally defeat the enemies that lay hidden beneath the water's surface.",
+                "Title": "セノを知る · 4",
+                "Content": "昏き無知の海には時折微かな光が輝き、真実を知らない者を引き寄せる。人々は度々それを灯台だと思い、漆黒の海に隠された巨大な危機を無視してしまう。長きにわたって暗闇の中で生きてきた人を光の導きから遠ざけること自体残酷なことだが、俺はそれをやらなければならない——いつか、海の深くに潜む敵に打ち勝つ日が来るまで。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Cyno: V",
-                "Content": "I've already told you everything that I think is worth sharing. What else could you possibly want to hear from me? Heh, your curiosity is remarkable... Alright, let's hear your questions. For someone who is used to interrogating others, the feeling of being questioned is... interesting.",
+                "Title": "セノを知る · 5",
+                "Content": "価値のありそうな情報はすべて打ち明けたが、まだ何か期待してるのか？はぁ…好奇心旺盛なやつだ。それじゃ、お前から質問してくれ。尋問に慣れた身で、それをされる側になるとは…新鮮な感覚だな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Cyno's Hobbies",
-                "Content": "In my free time, I like to play Genius Invokation TCG with other people. Being able to express so much creativity and variation within a working rule set makes it more than just a game — it's an art form.",
+                "Title": "セノの趣味…",
+                "Content": "暇な時は、「七聖召喚」を皆と一緒に何度かプレイするんだ。規則に基づきながらも柔軟性に富んだこのゲームは、俺にとって芸術みたいなものだ。",
                 "Tips": []
             },
             {
-                "Title": "Cyno's Troubles",
-                "Content": "Just recently, I saw a light novel from Inazuma based on Genius Invokation TCG. When the main character found themselves in a rough spot, they somehow drew a card that wasn't even supposed to exist. This shook me to the core, and presented me with a great conundrum: Through directly manipulating the deck, they were able to pull off a miracle that nobody could have expected. The question is... should it be seen as breaking the rules, or is this, too, ultimately within the rules of the game?",
+                "Title": "セノの悩み…",
+                "Content": "この前、稲妻の娯楽小説を読んだ。「七聖召喚」をテーマにした小説でな、ある場面で、追い込まれた主人公がいきなりデッキから存在しないカードを引いたんだ。俺は衝撃を受けたと同時に、戸惑いを覚えた——デッキに特殊な操作を行い、わけのわからない奇跡を作り出す…これは規則を破ったってことか？それとも、これも規則の一環なのか…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Rice, meat, and dried nuts, mixed with some yogurt and roasted together... what a wonderful mix of flavors. You can feel the aroma seeping out with the steam as you cut into the crispy outside. It doesn't even take very long to make, definitely my favorite dish.",
+                "Title": "好きな食べ物…",
+                "Content": "米に肉やドライフルーツを混ぜ、ヨーグルトと一緒に焼くと、さまざまな香りが一つに混じり合う。パリッとした殻を割ると、湯気と一緒に香りが立ち昇ってくるんだ。作るのにあまり時間もかからないし、俺が一番気に入ってる料理だ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "The rations I take with me when traveling through the desert are usually completely tasteless. Once you've eaten enough of those, you'll be grateful for just about anything with some flavor. If I had to pick something, though... I wouldn't say I relish eating bugs or anything bug-related...",
+                "Title": "嫌いな食べ物…",
+                "Content": "砂漠を歩く時、持っていく食糧は大抵硬くて味が薄い。これにも慣れてしまったし、嫌いなものはないな。強いて言えば、虫関連の食べ物はやっぱり受け入れ難い…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Tastes great. You have my gratitude.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "美味かった——手を煩わせてしまったな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I accept. Thank you.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "確かに受け取った。感謝する。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Agh... This is for me? ...Are you sure?",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "これを俺に？何かの間違いじゃないのか？",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Ahem... I'd like to wish you a happy birthday. Though I don't have much experience with celebrations, once I realized your birthday was coming, I decided to make some preparations. First, I have this deck for you that I worked on for a few days, I think it'll really suit your style. Also, I adjusted my schedule to open up some time, so is there anywhere you'd like to go? I'd be happy to accompany you. A birthday only lasts a day, but you should take the chance to really enjoy it. Just make sure we can be back within three days.",
+                "Title": "誕生日…",
+                "Content": "うむ…とりあえず、誕生日おめでとう。誰かを祝った経験はあまりないが、お前の誕生日だからと思って少し準備をしてみた。まずは数日かけて研究し、手に入れたデッキ——お前のスタイルにも合ってるはずだ。それから、この数日間のスケジュールを調整したんだが、どこか行きたい場所はないか？俺も同行しよう。誕生日は1日だけだが、せっかくなら思う存分楽しまないとな。3日以内に戻れば大丈夫だ。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "I can feel new power surging within me, a testament to my growth.",
+                "Title": "突破した感想 · 起",
+                "Content": "新たな力を感じた。確実に強くなった証だ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I vow to uphold the rules and punish evil.",
+                "Title": "突破した感想 · 承",
+                "Content": "罪を審判し、規則を維持させる。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Nice boost. Thanks a ton.",
+                "Title": "突破した感想 · 転",
+                "Content": "おかげでしっかり鍛えられた、感謝する。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "My strength has reached its peak, but there are still many things I can never accomplish relying on my fighting power alone. There will still be many times when emotions and rules do not agree, but I think I'll find the key to striking the right balance in the journeys to come.",
+                "Title": "突破した感想 · 結",
+                "Content": "力が頂点に達したようだ。だが、この力だけではまだやり遂げられないことが沢山ある。人情と規則は常にぶつかり合うものだ…そのバランスをどう取っていくか、これからの旅で答えを見つけよう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Surrender!",
+                "Title": "元素スキル · 1",
+                "Content": "降伏しろ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Futile.",
+                "Title": "元素スキル · 2",
+                "Content": "無意味な抵抗を。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Nowhere to run!",
+                "Title": "元素スキル · 3",
+                "Content": "逃げ場はないぞ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "You stand condemned.",
+                "Title": "元素スキル · 4",
+                "Content": "審判の時だ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Guilty!",
+                "Title": "元素スキル · 5",
+                "Content": "罪過を断つ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Your penance is due!",
+                "Title": "元素スキル · 6",
+                "Content": "罪を償うがいい！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Through me, justice is served!",
+                "Title": "元素爆発 · 1",
+                "Content": "この身で…万象を粛清する。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Judgment is upon you.",
+                "Title": "元素爆発 · 2",
+                "Content": "判決からは逃れられない。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Your sins weigh upon your soul.",
+                "Title": "元素爆発 · 3",
+                "Content": "秤量してやる——お前の罪を。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "A well-deserved find.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "相応の報酬だな。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Our perseverance has paid off.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "大事なのはコツコツ積み重ねることだ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Wealth is the foundation on which civilization is built.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "蓄積された富は、文明の礎となる。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Stronger than I anticipated...",
+                "Title": "HP低下 · 1",
+                "Content": "予想以上の脅威だ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I'm used to it.",
+                "Title": "HP低下 · 2",
+                "Content": "そろそろ慣れてきた。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Ugh... come at me again!",
+                "Title": "HP低下 · 3",
+                "Content": "くっ…もう一度！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Fall back. Don't try to act tough.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "無理しないで休んでろ！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I'll take it from here.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "俺が代わってやる。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Has my... time come...",
+                "Title": "戦闘不能 · 1",
+                "Content": "俺の番か…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "In death... a new cycle begins...",
+                "Title": "戦闘不能 · 2",
+                "Content": "滅亡と…新生…これも循環。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "My judgment... has failed...",
+                "Title": "戦闘不能 · 3",
+                "Content": "審判…し損じたか…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Pointless.",
+                "Title": "ダメージを受ける · 1",
+                "Content": "無駄だ。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "A tough crowd.",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "手強いな。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Well played.",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "やるじゃないか。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Ready to do my utmost.",
+                "Title": "チーム加入 · 1",
+                "Content": "最善を尽くそう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Our mission begins.",
+                "Title": "チーム加入 · 2",
+                "Content": "行動開始。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Who's our next target?",
+                "Title": "チーム加入 · 3",
+                "Content": "今回のターゲットは誰だ？",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Heart of the Scales",
-                "Desc": "Cyno's outfit. This garb displays the General Mahamatra's dignity and the just principles he sticks by. It was a rather complicated piece to commission due to Cyno's request for the custom-made head ornaments and requires regular maintenance.",
+                "Name": "裁量の心",
+                "Desc": "セノの衣装。大マハマトラの威厳と公正の原則を反映している。頭の飾りはセノ本人の希望で特別に作られたもの。精巧な仕上がりとなっているため、定期的なメンテナンスが必要だ。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108467,
             "JD": 108420,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Cyno's specialty. The golden grains of rice have been piled up like a most remarkable hill. As you scoop out a chunk and place the fragrant meat into your mouth, an impulse you cannot name rises within your chest — a desire to whip out your Genius Invokation deck and duel!",
+            "Name": "<b>決闘の魂</b>",
+            "Eff": "選択したキャラのHP上限の34%を回復し、その後30秒間、5秒毎にHPを980回復する。",
+            "Desc": "セノのオリジナル料理。黄金色に輝く米粒が、不可思議な丘のように積み重なっている。スプーンですくい上げ、香ばしい肉を口に入れると、言いようのない衝動があふれ出す——今すぐ「七聖召喚」カードを出して、思う存分決闘をやりたい！",
             "Recipe": {
                 "100092": 4,
                 "100064": 2,
@@ -512,8 +512,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Whenever Cyno falls into a profound silence, he must be considering some weighty judgment... Or perhaps he is simply considering something amusing.",
+            "Name": "<b>セノ·噤閉</b>",
+            "Desc": "名刺の飾り紋。<br>セノが暗い顔で黙っている時、必ずしも真面目に審判のことを考えているとは限らない。うける冗談を考えているだけかもしれない…",
             "Pic": "UI_NameCardPic_Cyno_P"
         }
     }

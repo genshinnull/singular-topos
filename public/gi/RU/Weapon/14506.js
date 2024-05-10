@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Увеличивает бонус лечения на <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12,5%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>17,5%</color> / <color style='color:#99FFFFFF'>20%</color> , также повышает урон обычной атаки на <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1,5%</color> / <color style='color:#99FFFFFF'>2%</color> / <color style='color:#99FFFFFF'>2,5%</color> / <color style='color:#99FFFFFF'>3%</color>  от макс. HP экипированного этим оружием персонажа. В течение 12 сек. после использования взрыва стихии попадания обычной атакой по противнику восстанавливают 0,6 ед. энергии. Энергию можно восстановить не чаще чем раз в 0,1 сек."
                 ]
             }
         }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Kamisato Art - Marobashi",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to dash forward and performs an iai.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 神里流 · 転",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方へ突進と同時に居合斬りを見舞う。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "44.962%",
                                     "48.621%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "47.157%",
                                     "50.996%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "58.612%",
                                     "63.383%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "29.449%×2",
                                     "31.846%×2",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "75.604%",
                                     "81.758%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "129.53%",
                                     "140.073%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Kyouka",
-                        "Desc": "Kamisato Ayato shifts positions and enters the Takimeguri Kanka state.<br>After this shift, he will leave a watery illusion at his original location. After it is formed, the watery illusion will explode if opponents are nearby or after its duration ends, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Takimeguri Kanka</color><br>In this state, Kamisato Ayato uses his Shunsuiken to engage in blindingly fast attacks, causing DMG from his Normal Attacks to be converted into <color style='color:#80C0FF;'>AoE Hydro DMG</color>. This cannot be overridden.<br>It also has the following properties:<br> · After a Shunsuiken attack hits an opponent, it will grant Ayato the Namisen effect, increasing the DMG dealt by Shunsuiken based on Ayato's current Max HP. The initial maximum number of Namisen stacks is 4, and 1 stack can be gained through Shunsuiken every 0.1s. This effect will be dispelled when Takimeguri Kanka ends.<br> · Kamisato Ayato's resistance to interruption is increased.<br> · Unable to use Charged or Plunging Attacks.<br><br>Takimeguri Kanka will be cleared when Ayato leaves the field. Using Kamisato Art: Kyouka again while in the Takimeguri Kanka state will reset and replace the pre-existing state.<br><br><i>\"When, I wonder, did you come under the illusion that you were winning?\"</i><br><i>— Ayato is like this in both matter of martial prowess and political intrigue, but to preserve the dignity of his fellow Commissioners, he does not say such things to them. As such, only Thoma, Itto, and Ayaka have ever heard this line.</i>",
+                        "Name": "神里流 · 鏡花",
+                        "Desc": "神里綾人は素早く移動後、「滝廻鑑花」状態に入り、元の位置に「水の幻影」を創造する。<br>水の幻影は形成後、周囲に敵が存在する場合または継続時間終了時に破裂し、<color style='color:#80C0FF;'>水元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>滝廻鑑花</color><br>この状態の神里綾人は瞬水剣で素早い攻撃を繰り出し、通常攻撃は元素付与によって他の元素に変化しない<color style='color:#80C0FF;'>水元素範囲ダメージ</color>へと変わる。<br>その他、以下の効果を持つ。<br> · 瞬水剣が敵に命中すると、神里綾人に「浪閃」効果を付与し、神里綾人自身の現在のHP上限を基準に、瞬水剣のダメージがアップする。初期状態では、浪閃を最大4層重ね掛けでき、瞬水剣の攻撃を通して0.1秒ごとに最大1層獲得できる。滝廻鑑花状態が終了した時に効果は消失する。<br> · 神里綾人の中断耐性がアップする。<br> · 重撃と落下攻撃が発動できなくなる。<br><br>滝廻鑑花状態は神里綾人が退場する時に解除される。滝廻鑑花状態で再度神里流 · 鏡花を発動すると、既存の滝廻鑑花状態が解除される。<br><br><i>「一体いつから、手応えを感じていたように錯覚していたのですか？」</i><br><i>——武芸だけでなく、計略に関することも同様である。しかし、他の二つの奉行に座している当主の面子を立てるためにも、この言葉は言うべきではない。それゆえ、これを聞いたことのある人はトーマ、一斗、綾華の三人だけである。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Ayato_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Shunsuiken 1-Hit DMG",
+                                "Desc": "瞬水剣1段ダメージ",
                                 "ParamLevelList": [
                                     "52.89%",
                                     "57.195%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shunsuiken 2-Hit DMG",
+                                "Desc": "瞬水剣2段ダメージ",
                                 "ParamLevelList": [
                                     "58.91%",
                                     "63.705%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shunsuiken 3-Hit DMG",
+                                "Desc": "瞬水剣3段ダメージ",
                                 "ParamLevelList": [
                                     "64.93%",
                                     "70.215%",
@@ -271,47 +271,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Takimeguri Kanka Duration",
+                                "Desc": "滝廻鑑花継続時間",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Namisen DMG Bonus",
+                                "Desc": "浪閃ダメージアップ",
                                 "ParamLevelList": [
-                                    "0.561%Max HP/Stack",
-                                    "0.607%Max HP/Stack",
-                                    "0.652%Max HP/Stack",
-                                    "0.718%Max HP/Stack",
-                                    "0.763%Max HP/Stack",
-                                    "0.816%Max HP/Stack",
-                                    "0.887%Max HP/Stack",
-                                    "0.959%Max HP/Stack",
-                                    "1.031%Max HP/Stack",
-                                    "1.109%Max HP/Stack",
-                                    "1.187%Max HP/Stack",
-                                    "1.266%Max HP/Stack",
-                                    "1.344%Max HP/Stack",
-                                    "1.422%Max HP/Stack",
-                                    "1.5%Max HP/Stack"
+                                    "0.561%HP上限/層",
+                                    "0.607%HP上限/層",
+                                    "0.652%HP上限/層",
+                                    "0.718%HP上限/層",
+                                    "0.763%HP上限/層",
+                                    "0.816%HP上限/層",
+                                    "0.887%HP上限/層",
+                                    "0.959%HP上限/層",
+                                    "1.031%HP上限/層",
+                                    "1.109%HP上限/層",
+                                    "1.187%HP上限/層",
+                                    "1.266%HP上限/層",
+                                    "1.344%HP上限/層",
+                                    "1.422%HP上限/層",
+                                    "1.5%HP上限/層"
                                 ]
                             },
                             {
-                                "Desc": "Water Illusion DMG",
+                                "Desc": "水の幻影ダメージ",
                                 "ParamLevelList": [
                                     "101.48%",
                                     "109.74%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Water Illusion Duration",
+                                "Desc": "水の幻影継続時間",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Kamisato Art: Suiyuu",
-                        "Desc": "Unveils a garden of purity that silences the cacophony within.<br>While this space exists, Bloomwater Blades will constantly rain down and attack opponents within its AoE, dealing <color style='color:#80C0FF;'>Hydro DMG</color> and increasing the Normal Attack DMG of characters within.<br><br><i>\"I can see them, you know. The ripples of your beating heart within this realm of still waters.\"</i>",
+                        "Name": "神里流 · 水囿",
+                        "Desc": "清浄之園囿を展開し、その場に存在する雑音をすべて消し去る。<br>持続的に水沫剣を落とし、範囲内の敵に<color style='color:#80C0FF;'>水元素ダメージ</color>を与え、中にいるキャラクターの通常攻撃ダメージをアップさせる。<br><br><i>「見えましたよ。この静水の中、貴方の脈打つ心の波紋が。」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Ayato_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Bloomwater Blade DMG",
+                                "Desc": "水沫剣ダメージ",
                                 "ParamLevelList": [
                                     "66.456%",
                                     "71.44%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Normal Attack DMG Bonus",
+                                "Desc": "通常攻撃ダメージアップ",
                                 "ParamLevelList": [
                                     "11.0%",
                                     "12.0%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Kamisato Art: Mine Wo Matoishi Kiyotaki",
-                        "Desc": "<color style='color:#FFD780;'>Kamisato Art: Kyouka</color> has the following properties:<br> · After it is used, Kamisato Ayato will gain 2 Namisen stacks.<br> · When the water illusion explodes, Ayato will gain a Namisen effect equal to the maximum number of stacks possible.",
+                        "Name": "神里流 · 峰を纏いし清滝",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 鏡花</color>は下記の効果を持つ。<br> · 発動後、神里綾人は2層の浪閃効果を獲得する。<br> · 水の幻影が破裂すると、神里綾人は重ね掛け上限に相当する浪閃効果を獲得する。",
                         "Icon": "UI_Talent_S_Ayato_05"
                     },
                     {
-                        "Name": "Kamisato Art: Michiyuku Hagetsu",
-                        "Desc": "If Kamisato Ayato is not on the field and his Energy is less than 40, he will regenerate 2 Energy for himself every second.",
+                        "Name": "神里流 · 満ちゆく破月",
+                        "Desc": "神里綾人が待機中の時、元素エネルギーが40未満の場合、1秒毎に元素エネルギーを2回復する。",
                         "Icon": "UI_Talent_S_Ayato_06"
                     },
                     {
-                        "Name": "Kamisato Art: Daily Cooking",
-                        "Desc": "When Ayato cooks a dish perfectly, he has a 18% chance to receive an additional \"Suspicious\" dish of the same type.",
+                        "Name": "神里流 · 日常茶飯",
+                        "Desc": "料理を完璧調理した時、18%の確率で「微妙な」品質の同一料理を獲得する。",
                         "Icon": "UI_Talent_S_Ayato_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Kyouka Fuushi",
-                        "Desc": "<color style='color:#FFD780;'>Shunsuiken</color> DMG is increased by 40% against opponents with 50% HP or less.",
+                        "Name": "鏡華風姿",
+                        "Desc": "HP50%以下の敵に対して、<color style='color:#FFD780;'>瞬水剣</color>によるダメージ+40%。",
                         "Icon": "UI_Talent_S_Ayato_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "World Source",
-                        "Desc": "<color style='color:#FFD780;'>Namisen</color>'s maximum stack count is increased to 5. When Kamisato Ayato has at least 3 Namisen stacks, his Max HP is increased by 50%.",
+                        "Name": "世に源泉ありて",
+                        "Desc": "<color style='color:#FFD780;'>浪閃</color>の重ね掛け上限が5層になる。神里綾人が3層以上の浪閃状態の時、HP上限が50%アップする。",
                         "Icon": "UI_Talent_S_Ayato_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "To Admire the Flowers",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Kyouka</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "無意弄花",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 鏡花</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Ayato_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Endless Flow",
-                        "Desc": "After using <color style='color:#FFD780;'>Kamisato Art: Suiyuu</color>, all nearby party members will have 15% increased Normal Attack SPD for 15s.",
+                        "Name": "細流厭わず",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 水囿</color>発動後、周囲チーム全員の通常攻撃速度+15%、継続期間15秒。",
                         "Icon": "UI_Talent_S_Ayato_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Bansui Ichiro",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kamisato Art: Suiyuu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "万水一露",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 水囿</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Ayato_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Boundless Origin",
-                        "Desc": "After using <color style='color:#FFD780;'>Kamisato Art: Kyouka</color>, Ayato's next Shunsuiken attack will create 2 extra Shunsuiken strikes when they hit opponents, each one dealing 450% of Ayato's ATK as DMG.<br>Both these Shunsuiken attacks will not be affected by Namisen.",
+                        "Name": "濫觴無底",
+                        "Desc": "<color style='color:#FFD780;'>神里流 · 鏡花</color>発動後、神里綾人の次に発動する瞬水剣が敵に命中した時、神里綾人の攻撃力450%分のダメージを持つ瞬水剣を2回追加で発動する。<br>追加で発動する2回の瞬水剣は浪閃の効果を受けない。",
                         "Icon": "UI_Talent_S_Ayato_04"
                     }
                 ]

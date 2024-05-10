@@ -4,469 +4,469 @@ var _AvatarFetterConfig_ = {
     "83": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "When asked who the most famous magician in the Court of Fontaine is, audiences will almost certainly think of the stylish, vibrant Lyney and his stage presence.<br>But if you were to ask after its most renowned magic assistant, people would scratch their heads and be at quite a loss to answer.<br>The adulation is not for her, after all, nor is the resounding applause directed at her skill and presence. As an assistant, she needs only misdirect the audience at opportune moments, ensuring the spotlight stays on the protagonist.<br>Whether on or offstage, Lynette habitually hides behind Lyney, in shadows that neither lights nor compliments can penetrate.<br>For an assistant, keeping a low profile is a professional matter.<br>And as for a child of the \"House\"... being cloaked in shadow is how one survives.",
+                "Title": "캐릭터 상세정보",
+                "Content": "폰타인에서 가장 유명한 마술사가 누구인지를 물으면 관중들은 흔히 무대 위에서 자신감 있게 공연을 펼치는 리니를 떠올린다.<br>하지만 폰타인에서 가장 유명한 마술사 조수가 누구인지를 물으면 다들 의견이 분분하다.<br>박수갈채는 그녀를 향해 울려 퍼지지 않는다. 그녀는 조수로서 필요한 순간에 관중의 시선을 끌 뿐, 하이라이트는 주인공에게로 돌린다.<br>무대 위에서든 무대 아래에서든, 리넷은 언제나 조명과 찬사가 닿지 않는 리니 뒤편의 조그만 그림자 속에 숨는다.<br>마술사 조수에게 있어 겸손이란 직업의식과 다름없다.<br>「집」에 있는 아이에게 있어… 그림자 속에 숨는 건 생존 법칙에 가깝다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Lynette often uses phrases like \"standby\" and \"power-saving\" to avoid unwanted trouble.<br>Now, if one were to use a term like \"idling\" to avoid work, one has an 80-90% chance of getting \"doesn't that mean you're free, then!?\" as a reply, followed by renewed haranguing.<br>But, say, if you were to very seriously proclaim yourself to be in \"standby mode\" to \"save energy,\" and combine that with a statue-like expression like Lynette's, you can stupefy the other party for a while.<br>It is through such momentary gaps that Lynette will calmly slip away, all the while wearing a most serious expression.<br>This method, of course, does not work on friends, but those who know Lynette well are more than aware of her dislike of work, and still more clear with regards to the... consequences of making her do errands.<br>Though she might spout machine-related lingo often, that is about as far as Lynette understands machines.<br>There is a saying in her home: No matter what you do, do not leave her unattended in a room with the dishwasher, the vacuum cleaner... or any machine, really.<br>Failing this, by the time a third party (usually Freminet) arrives on the scene, the machine will have suffered one of two fates:<br>One, it will have broken down, somehow — the dishwasher will foam at the mouth, the vacuum cleaner will suffer convulsions, all while Lynette stands amidst the disaster zone with an innocent expression.<br>Two, the machines are mercifully spared, but there has been no progress with the task, with Lynette cat-napping in a corner somewhere.<br>Considering that the result of any one incident is unpredictable, and neither result is desirable, Lynette has, to her relief, been relieved of all housework.<br>It is strange, however, that she is able to wreck even the simplest machines due to mishandling...<br>Yet, when onstage operating magical props, Lynette is even more focused than her brother, never having made a single mistake over the years.",
+                "Title": "캐릭터 스토리1",
+                "Content": "리넷은 「대기 모드」나 「에너지 절약」 같은 말을 입에 달고 산다. 불필요한 문제를 피하기 위해서다.<br>하기 싫은 잡일을 부탁받을 때 지금 「멍때리고 있다」고 말하면, 「한가하다는 말이잖아!」라는 말을 듣게 될 것이 뻔하다. 그렇게 되면 십중팔구 하기 싫은 일을 강요받게 된다.<br>하지만 리넷 특유의 그 조각상 같은 표정을 지으며 진지하게 「대기 모드」라 「에너지를 절약해야 한다」라고 말하면 상대방을 잠깐 당황하게 만들 수 있다.<br>리넷은 그 틈을 타 태연하게 현장을 벗어난다.<br>비록 지인에게는 통하지 않는 방법이지만, 리넷과 친한 사람이라면 귀찮은 일을 싫어하는 리넷의 성격을 잘 알고 있고… 잡일을 시키면 어떻게 되는지는 더욱 잘 알고 있다.<br>리넷은 기계 분야의 전문 용어를 자주 중얼거리지만, 실제로 아는 것은 아마 그게 다일 것이다.<br>리넷네 집안에는 가훈이 있다. 식기세척기, 청소기를 비롯한 그 어떤 기계도 리넷과 혼자 두지 말라는 것이다.<br>그러지 않을 경우 제삼자——보통은 프레미네다——가 도착할 때쯤 기계는 다음 두 가지 상황 중 하나에 처하게 된다.<br>1. 기계가 뜬금없이 고장 나는 경우. 식기세척기는 거품을 토하고, 청소기는 바닥에 쓰러져 경련한다. 그리고 리넷은 아무것도 모른다는 듯 난장판 한가운데 우두커니 서 있다.<br>2. 기계가 무사한 경우. 이 경우 집안일은 전혀 해결되지 않으며, 리넷은 이불 속에서 편하게 자고 있다.<br>문을 열 때 두 가지 중 어떤 결과일지 예측할 수 없고, 어느 쪽이든 좋을 게 하나도 없기 때문에 리넷은 그냥 속 편하게 모든 집안일과 작별하기로 결심했다.<br>다만 이와는 대조적으로… 보통은 아무리 단순한 기계라도 조작법을 까먹고, 손만 까딱하면 고장 내버리는 그녀지만<br>마술 장치를 조작할 때 리넷은 리니보다도 철저하게 집중을 유지하며, 절대 실수하지 않는다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "From a certain point of view, a \"magician's assistant\" is a contradictory sort of work.<br>The cheers and applause are for the magician, the protagonist, and similarly, the flowers and fame are not directed at the protagonist's sidekick.<br>Yet a brilliant performance cannot exist without an assistant's cooperation.<br>As the one closest to the magician onstage, the assistant knows all the magician's secrets, and in dangerous performances, the assistant's every move means life or death for the magician.<br>Onstage, the magician and assistant are like a double-sided mirror. One tends toward the light, absorbing the audience's attention. The other faces the darkness, pulling levers and strings in the rear to complete the trick — each side turns the other in endless permutations.<br>If they are to operate in harmony, the assistant's skills cannot be far behind those of the magician themselves.<br>But with such skill, how could one long be content to live in another's shadow? Thus do many assistants, once their skills are fully developed, strike out on their own — they will not forever remain the pupil.<br>When Lyney became famous, many notables took notice of Lynette's potential, believing that she could achieve greater stardom still should she become an independent act. Some even asked her to take up the role of a leading actress in their films.<br>Cat ears on young lady, who was also a magician... Even with those gimmicks alone, there was a fortune to be made!<br>Alas, these passionate entreaties fell on deaf ears, and not only would Lynette reject them... She could not even be bothered to come up with reasons for doing so, instead leaving the task of coming up with them to Lyney instead.<br>This was quite the conundrum indeed, for many of those making requests were distinguished members of society. \"Father\" had left clear instructions — they were not to be treated with contempt.<br>And if his authorship were to be discovered, any further meetings with them might turn awkward.<br>So Lyney had no choice but to write letter after letter of refusal in Lynette's manner of speech, filling each to the margins with polite and earnest words.<br>Even one as silver-tongued as Lyney found it exceeding difficult to mimic her laconic manner of speech.<br>Exhausted in hand and spirit, glancing at his sister lounging on the sofa, Lyney could not help but think — why not try it for real? He could play the assistant, no problem.<br>\"...Don't even think about it.\" Even that flicker of thought could not escape Lynette. She stretched, before flipping over to face him. \"I like being your assistant.\"",
+                "Title": "캐릭터 스토리2",
+                "Content": "어떤 면에서 「마술사 조수」는 모순적인 직업이다.<br>무대 위에서 받는 박수갈채는 주인공인 마술사의 몫이고, 무대 아래에서 받는 꽃과 명예 역시 조수에게는 돌아가지 않는다.<br>그러나 멋진 공연에는 조수의 보조가 반드시 필요하다.<br>무대 위에서 마술사와 가장 가까운 사람인 조수는 마술사의 비밀을 속속들이 알고 있다. 위험한 공연에서는 조수의 동작 하나하나가 마술사의 생사와 직결된다.<br>무대 위에 선 마술사와 조수는 양면의 거울과 같다. 한쪽은 빛을 받으며 관중의 시선을 끌고, 다른 한쪽은 뒤에서 트릭을 완성한다. 양쪽은 서로 돌아가며 끊임없이 변화한다.<br>완벽한 보조를 위해 조수는 마술사에 비견될 정도의 마술 실력을 갖춰야 한다.<br>하지만 그런 실력을 갖추고 있는 조수가 계속 마술사 밑에서 일하고 싶어 할까? 마술사의 제자로 시작한 조수는 대부분 실력을 쌓고 나면 그 자리에 만족하지 못해 독립한다.<br>리니가 유명해지자, 리넷의 잠재력을 알아보는 유명 인사들도 많아졌다. 그들은 리넷에게 독립하면 더 밝게 빛나는 스타가 될 수 있다고 말했고, 심지어 영화 여주인공으로 캐스팅하려 하기도 했다.<br>고양이 귀, 소녀, 마술사…. 모든 요소가 사람들의 관심을 끌기에 충분했다.<br>하지만 리넷은 이런 호의에도 아랑곳하지 않은 채 모든 이직 제안을 거절했다. 심지어 거절하는 이유를 전하는 것조차 귀찮아서 답장 보내는 일도 전부 리니에게 맡겨버렸다.<br>덕분에 리니는 골치가 아팠다. 그런 사람들은 대부분 유명 인사였던 데다, 내용을 신중하게 작성하라는 「아버님」의 분부가 있었기 때문이다.<br>만약 리니의 손에서 리넷을 빼내려던 편지에 대한 답장을 리니 본인이 작성했다는 사실을 들키면, 나중에 만났을 때 분위기가 어색해지리라는 것은 너무나 자명했다.<br>그래서 리니는 리넷의 말투를 흉내 내 예의 바르고 정중한 거절 편지를 보낼 수밖에 없었다.<br>말주변이 좋았던 리니였지만, 말수가 적은 리넷의 말투로 편지를 쓰려니 골치가 아팠다.<br>답장을 쓰다가 피곤해진 리니는 옆의 소파에 한가하게 엎드려 있는 리넷을 바라보며 자기도 모르게 생각했다. 그냥 정말 리넷에게 한번 해보라고 할까? 내가 조수를 맡아도 괜찮은데.<br>「…꿈도 꾸지 마」 순간 스쳐 지나간 생각을 예리하게 포착한 리넷이 기지개를 켜고는, 몸을 돌려 리니를 바라봤다. 「난 오빠 조수로 있는 게 좋으니까」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Brewing tea is one of Lynette's few hobbies.<br>Watching the steam swirl above the tea cup, getting a whiff of its elegant flavor, and the day's troubles all but melt away.<br>Whenever a guest comes to visit, Lyney is usually the one who receives them, while Lynette waits with tea in the back. When words are had over tea at home, she is also usually the one who makes it while others do the talking.<br>As others discuss all manner of things or engage in light and idle talk, Lynette can be found sitting at the side, holding her cup in two hands, blowing on it to cool it before drinking in small sips.<br>Her tongue is naturally sensitive, and she cannot drink tea that is too hot.<br>But to use merely warm water to make tea would be an abominable waste, and to add ice to tea, or pour the tea between two cups to cool it down... Lynette would consider such actions blasphemy.<br>Ice dilutes the thickness of the drink, and the pouring will affect its layered flavor... Only by blowing on it, puff by small puff of air at a time, may one achieve the ideal temperature, so as to neither scald nor be shorn of flavor.<br>And once this ideal temperature has been achieved, one should not also drink it all immediately.<br>Some teas have greater flavor as you near the bottom of the cup, and a wait of several minutes should be imposed after one mouthful before one may continue on and savor the next sip. That is why she always takes her time when drinking tea.<br>By the time the teapot is empty, the conversation is usually also just about over.<br>And as for the teaware on the table... That might be best left to someone else, lest she wreck the dishwasher again.",
+                "Title": "캐릭터 스토리3",
+                "Content": "차를 우리는 건 리넷의 몇 안 되는 취미 중 하나다.<br>찻잔 위로 올라오는 김을 바라보며, 부드러운 향기를 맡으면 그녀는 하루의 피로가 다 날아가는 듯한 기분을 느낀다.<br>귀한 손님이 방문할 때면, 리니가 나서서 대화하고 리넷은 차로 손님을 대접한다. 집에서 다과회를 열 때도 리넷은 차를 우리고, 대화는 다른 가족 구성원이 담당할 때가 많다.<br>옆 사람이 열렬하게 사족을 늘어놓든, 한가하게 잡담을 하든 리넷은 늘 한쪽에 앉아서 양손으로 찻잔을 들고 차를 호호 불어서 식힌 다음 홀짝인다.<br>민감한 혓바닥을 가지고 태어난 리넷은 차가 너무 뜨거우면 마시지 못한다.<br>하지만 미지근한 물로 차를 우리는 건 찻잎을 낭비하는 것이나 마찬가지다. 차에 얼음을 넣거나 찻잔 두 개로 찻물을 번갈아 옮겨 담아 식히는 등의 행위를 하면 리넷에게 순 엉터리라고 혼이 난다.<br>얼음을 넣으면 차의 농도가 변하고, 차를 옮겨 담으면 풍부한 맛이 파괴되기 때문이다…. 조심스럽게 후후 불어야만 최적의 온도로 맞추면서 맛과 향도 보존할 수 있다.<br>차가 알맞게 식었다고 한입에 꿀꺽 삼켜버려서도 안 된다.<br>어떤 차는 다 마셔갈수록 맛과 향이 진해지기 때문에, 마신 다음 몇 분 동안은 뒷맛을 곱씹어야만 한다. 그래서 리넷은 늘 차를 느긋하게 음미한다.<br>찻주전자가 비면 대화도 끝이 난다.<br>이후 다탁에 남은 다기는… 다른 사람에게 맡기도록 하자. 식기세척기가 고장 나지 않도록 말이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "There was once an official in Fontaine who wanted to investigate the cash flow of the Hotel Bouffes d'ete in the previous few months.<br>However, no sooner had he finished drawing up a draft than his superior hastily called the whole business to a halt.<br>This poor official could never have imagined how this was due to a letter his superior had received, complete with an attached set of photos featuring a tryst the latter had enjoyed with a famous socialite.<br>This superior, too, could never have imagined that this secret had been exposed thanks to his whipping out a handkerchief that did not belong to his wife during a magic show.<br>At that time, he had been all too absorbed in the exciting goings-on onstage, thus failing to notice the gaze directed his way from the shadows.<br>This momentary distraction allowed Lynette to \"steal\" intel from him, all but picking him clean.<br>People will unconsciously reveal themselves through their outfits, eyes, movements, and even the slight pauses and shifts in their tone...<br>While most will be unable to get much out of such signs, buried as they are under many confusing details, Lynette is able to use her uncanny powers of observation to catch all such critical details.<br>And after she connects all these seemingly trivial details, she can tease out intel useful to the Hotel.<br>These \"eyes\" of the Hotel, one in the light and the other in darkness, have stolen all manner of secrets from the famous in Fontaine. Nor have any of these people noticed the theft — to them, it may as well have been magic.<br>And because she must maintain this razor focus while working, Lynette speaks little to conserve her energy and not divide her attention.<br>Even in her daily life, or when she is at rest, she habitually filters out all kinds of useless information...<br>That said, what information counts as useful and what counts as useless is completely up to her.<br>For example, what about machine operating and housework-related skills? Why, if one never does them, one can safely and confidently tuck them away in the back of one's mind.<br>And when caught up in teatime gossip, one merely needs to occasionally append the conversation with \"I see,\" \"Is that so,\" and \"And then...\" to ensure a smooth-running chat.<br>Economy of energy — just the way she prefers it.",
+                "Title": "캐릭터 스토리4",
+                "Content": "「부프 데테 저택」의 최근 몇 달간 유동 자금을 조사하려던 폰타인 관료가 있었다.<br>그러나 초안을 작성하자마자 계획은 상사에 의해 급작스럽게 중단되었다.<br>관료는 상사가 한 통의 편지와, 그 안에 첨부된 유명 규수와의 밀회가 찍힌 사진 때문에 조사를 중단시켰다는 사실을 꿈에도 모를 것이다.<br>상사 역시 단지 자신이 마술 공연에서 부인의 것이 아닌 다른 손수건을 꺼냈기 때문에 비밀이 들통났다는 사실은 상상조차 할 수 없을 것이다.<br>무대 위의 훌륭한 공연에 감동하고 있던 그는 어둠 속에서 빛나던 또 다른 시선을 눈치채지 못했다.<br>순간의 방심은 리넷이 그의 모든 정보를 「훔치기」에 충분했다.<br>사람들은 자기도 모르게 자신을 드러낸다. 옷, 눈빛, 동작, 심지어는… 침묵을 통해서도.<br>정보는 수많은 디테일 속에 묻혀 있기 때문에 평범한 사람은 아무것도 읽어내지 못하지만, 리넷은 비범한 관찰력으로 중요한 요소를 포착해낸다.<br>수많은 잡다한 디테일을 한데 모으면 부프 데테 저택에 유용한 정보를 도출할 수 있다.<br>한 사람은 밝은 곳에서, 한 사람은 어두운 곳에서… 저택의 「눈」은 각자 폰타인 유명 인사들의 수많은 비밀을 훔쳐 갔다. 정보를 도난당한 사람은 마치 마술 공연의 관객처럼 아무것도 눈치채지 못했다.<br>예리함을 유지하려면 절대적인 집중력이 필요하기 때문에 업무 시간 동안 리넷은 입을 다문 채 정신력을 비축한다.<br>평소 휴식을 취할 때도 그녀는 습관적으로 쓸모없는 정보는 걸러낸다.<br>…다만 이때 정보의 가치 유무는 리넷의 개인적인 취향에 따라 결정된다.<br>예를 들어 집안일을 아예 안 하면 각종 기계 조작과 집안일 기술은 당당하게 잊어버릴 수 있다.<br>그리고 다과회의 잡담은 「그렇구나」, 「어떻게 그런 일이」, 「그래서요」… 등의 말로 적당히 이어가면 대화를 순조롭게 이어갈 수 있다.<br>에너지 절약이란 참으로 유용한 삶의 태도라 하겠다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "호감도 Lv.5 달성 후 개방",
+                    "「이유 없이 내리는 비처럼」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "People often believe that Lynette's cat ears are a part of her performance attire, as the same blood flows in her and Lyney's veins, yet he appears no different from ordinary people.<br>However, Lynette's ears and tail do, in fact, grow on her body — they are real as real can be.<br>It is said that these cat-like features are inherited, but that even as such a bloodline grows thin across generations, instances of \"atavism\" can still occur from time to time.<br>When she was young, Lynette did not love this particular gift from her ancestors.<br>There would always be some curious kid who would, whether intentionally or inadvertently, point at them and ask her: Why are you different from everyone else? Are you and Lyney not real siblings?<br>The introverted Lynette did not know how to reply, nor could Lyney always be with her. Whenever such things would happen, she could only push her ears down, curl her tail up, and squat in a corner, by herself and beside herself with misery.<br>Only alley cats would come to comfort her, coiling around and rubbing against her ankles.<br>She could not let her brother see her like this, she knew. He already had a great many things to worry about — he did not need this kind of trivial matter on his mind as well.<br>But she could not simply pretend that nothing was wrong — to deceive the genius magician, she had to fool herself first.<br>So she hugged the cat tightly to herself, softly brushing the fur on its back. As she felt its light breath, calm slowly returned to her heart.<br>By the time the cat leapt from her arms, her face had regained its usual placid appearance.<br>Among Fontaine's nobility, there are also some novelty-seeking degenerates. During one party, a certain \"important person\" found themselves taken with Lynette's unusual appearance.<br>Over her protests, despite her struggling, the siblings' foster father stuffed her into that person's carriage without a second thought, almost as if giving away a sofa-scratching cat.<br>Why her? Why was she born with these ears?<br>In her suffocating solitude, Lynette once again covered her ears in pain, unable to hold back the bitterness repressed over long years.<br>\"Stop hiding. Cowering will get you nowhere.\" That voice shone through the darkness with the moonlight. \"Come out. The one who wished to harm you is dead.\"<br>That voice was cruel ice, and yet it had a spellbinding, comforting power also. Lynette lifted her eyes, and there she saw the person she would in later days call \"Father.\"<br>\"You have good ears. Learn to use them.\"<br>\"Father\" kneaded Lynette's ears. That touch was not gentle. Indeed, they were as cold as the moon's light.<br>And like that light, it illuminated a corner of the darkness.<br>...<br>\"When a cat's ears are folded backward, that often indicates fear or vigilance, and if they stand up and point forward, that usually indicates a good mood...\"<br>Whenever Lyney tells new members of Hotel Bouffes d'ete about the habits of ordinary cats, he will often steal a glance at his younger sister nearby.<br>Lynette's ears are straight, they face the front, and they occasionally flutter outward.<br>It has been a long time since she last folded them back.",
+                "Title": "캐릭터 스토리5",
+                "Content": "사람들은 흔히 리넷의 고양이 귀가 분장이라고 생각한다. 오빠인 리니는 평범한 사람들과 똑같은 생김새를 가지고 있기 때문이다.<br>하지만 리넷의 두 귀와 꼬리는 의심의 여지 없이 진짜이며, 확실하게 몸과 붙어 있다.<br>이런 고양이 형질은 핏줄을 따라 유전된 것으로, 대를 거쳐 혈통이 점점 희석되어도 간혹 「환원 유전」 현상이 나타날 수 있다고 한다.<br>어렸을 적 리넷은 조상으로부터 받은 선물을 좋아하지 않았다.<br>심술궂은 아이들이 일부러, 혹은 별생각 없이 귀와 꼬리를 가리키며 리넷에게 물었다. 「왜 넌 다른 사람이랑 달라? 너랑 리니는 친남매 맞아?」<br>내향적인 리넷은 뭐라고 대답해야 할지 몰랐지만, 리니가 늘 리넷의 곁에 있어 줄 수는 없었다. 그럴 때마다 리넷은 힘없이 귀를 접고 꼬리를 말은 채 구석에 혼자 쪼그려 앉아 슬퍼했다.<br>그럴 때면 길고양이들이 리넷의 발목에 몸을 부비며 위로를 건넸다.<br>리넷은 그런 얼굴로 리니를 보러 가면 안 된다는 걸 알았다. 리니는 신경 쓸 일이 많았으니까. 이런 별것도 아닌 일로 오빠를 귀찮게 하면 안 되니까.<br>하지만 아무리 태연하게 아무 일도 없는 척해도 리니는 항상 눈치를 챘다. 천재 마술사를 속이려면 자신부터 속여야 했다.<br>리넷은 발밑의 고양이를 안아 올리고는 그 보드라운 등을 쓰다듬으며 고양이의 숨결을 느꼈다. 그렇게 리넷은 조금씩 마음을 진정시켰다.<br>고양이가 리넷의 품을 벗어날 때쯤이면, 리넷도 평정심을 되찾았다.<br>폰타인 귀족 중에는 항상 신기한 것을 좋아하는 파렴치한이 있었다. 그리고 언젠가 열렸던 연회에서 어떤 「거물」이 리넷의 특이한 외모에 반해버린 일이 있었다.<br>당시 양아버지였던 자는 리넷의 반대와 발버둥에도 불구하고, 마치 소파를 긁어대는 애완 고양이를 선물하듯 그녀를 「거물」의 차에 집어넣었다.<br>왜 나일까? 왜 난 이런 귀가 달렸을까?<br>숨 막히는 고독 속에서 수년 동안 쌓여온 울분을 억누를 수 없었던 리넷은 고통스럽게 귀를 막았다.<br>「숨어다니는 건 이제 그만둬. 두려움은 아무런 쓸모도 없으니까」 어떤 목소리가 마치 달빛처럼 어둠 속을 비추었다. 「나와. 널 해치려던 자는 이미 죽었어」<br>냉혹하고 서늘했지만, 사람을 안심시키는 마력이 있는 목소리였다. 리넷은 고개를 들어 훗날의 「아버지」를 바라보았다.<br>「좋은 귀를 가졌네. 도청하기에 좋겠어. 앞으로 그 귀를 이용할 방법을 배워보도록 해」<br>「아버지」는 리넷의 귀를 매만졌다. 그 손길은 전혀 부드럽지 않았고, 말투는 전혀 상냥하지 않았지만… 그녀는 그날 밤의 달빛처럼 투명했다.<br>그리고 마치 달빛처럼, 어두운 한 구석을 밝게 비추었다.<br>…….<br>「고양이의 귀가 뒤로 젖혀지면 보통 무섭거나 경계하고 있다는 뜻이고, 앞으로 세워지면 기분이 좋다는 뜻이야…」<br>부프 데테 저택의 새로운 멤버에게 고양이의 습성을 설명할 때면 리니는 자기도 모르게 옆에 있는 여동생을 힐끔거렸다.<br>리넷의 귀는 앞으로 세워진 채 가끔 바깥쪽을 향해 까딱였다.<br>그날 이후로 그녀의 두 귀가 다시 뒤로 젖혀진 적은 없었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「이유 없이 내리는 비처럼」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Non-Automated Feeding Machine",
-                "Content": "This is a made-to-order automated feeding machine that Freminet helped construct, intended to deal with the ever-increasing number of small animals at home.<br>After a certain performance ended, Lynette discovered an abandoned box at the theater's back door.<br>As she opened it, a few kittens, barely a month old, raised their heads in alarm. Yet they had not the strength to flee, and thus could only stare into her eyes anxiously.<br>Lynette said nothing, nor did she reach out to further startle them. Instead, she simply looked back at them in silence.<br>Slowly they seemed to come to the understanding that she meant them no harm, and eventually dipped their straining necks.<br>Only then did Lynette pick the box of cats up, and they laid down in silence, allowing this young lady to take them back to their new \"home.\"<br>There was some small debate amongst family members as to whether the animals should be taken in, but the usually reticent Lynette put her foot down, insisting that they stay.<br>The argument somehow managed to reach the ears of none other than \"Father,\" and she had the final word — which was that her children should cease the silly squabbling.<br>\"Those who wish to raise them, do so yourselves — but do it well. Don't make trouble for others.\"<br>After a short silence, she then added, \"And if you have not taught them how to follow the rules by the end of winter, get rid of them yourselves.\"<br>That statement put paid to the rest of the argument. As for the task of teaching the cats, it fell to Lynette.<br>Considering that Lynette was usually averse to busywork, Freminet had the automated feeding machine custom made.<br>The machine came with an internal clock and a weighing machine that could allow it to feed the kittens various foods at precise times and in fixed amounts.<br>This machine, in turn, became one of the few machines to survive Lynette's tender mercies, never breaking down across many years of service. Indeed, its inner components have remained spanking new, with only the plate beneath the food outlet showing much sign of use.<br>And this... is because Lynette has never used it properly.<br>The sort of food to add into each box, how to input feeding times and amounts... Rather than memorize that, she found it more convenient to personally prepare the cat food in a plate.<br>Moreover, if she had to leave even feeding to a machine...<br>Lynette squatted next to the Non-Automated Feeding Machine, stroking the satisfied cats' fur in silent thought.<br>...How would she be able to teach these children?",
+                "Title": "「수동」 급식기",
+                "Content": "프레미네는 집 안에 점점 늘어나는 동물들을 위해 자동 급식 장치를 주문했다.<br>한번은 공연이 끝난 후, 리넷이 극장 뒷문에서 버려진 상자를 발견했다.<br>상자를 열자 태어난 지 한 달도 안 된 새끼 고양이들이 당황하며 고개를 들어 올렸다. 하지만 녀석들은 도망갈 힘도 없이 긴장한 표정으로 리넷의 눈만 바라볼 뿐이었다.<br>리넷은 말을 하거나 손을 내밀지도 않은 채 그저 묵묵히 그들의 시선을 마주했다.<br>새끼 고양이들은 리넷에게 악의가 없다는 사실을 깨닫고는 힘겹게 들고 있던 고개를 떨구었다.<br>그제야 리넷은 상자를 들어 올렸다. 고양이들은 조용히 상자 바닥에 엎드린 채 눈앞의 소녀가 새로운 「집」으로 데려다주길 기다렸다.<br>그 녀석들을 거두냐 마느냐를 두고 가족들끼리 작은 논쟁이 벌어졌다. 말수가 적은 리넷은 평소와 다르게 고양이들을 기르겠다고 고집을 부렸다.<br>결국 이 일은 「아버지」의 귀까지 들어갔다. 그녀는 결단을 내려 아이들의 시시한 논쟁을 끝냈다.<br>「키우고 싶으면 혼자 키워. 다른 사람에게 폐를 끼치지 않도록 알아서 잘 가르치고」<br>그녀는 잠깐의 침묵 뒤에 한 마디를 덧붙였다. 「올해 겨울이 지나기 전에 예의범절을 가르치지 못하면 네가 알아서 처리하도록」<br>「아버지」의 말에 찬반 양쪽 모두 입을 다물었고, 고양이를 가르치는 임무는 리넷의 몫이 되었다.<br>평소 귀찮은 일을 싫어하는 리넷을 고려해 프레미네는 특별히 자동 급식기를 주문했다.<br>기계에는 타이머와 계량기, 그리고 방습형 회전 급식통이 내장되어 있어서 주기적으로 고양이들에게 정량의 사료를 줄 수 있었다.<br>자동 급식기는 리넷의 손에서 살아남은 몇 안 되는 기계 중 하나가 되었다. 몇 년 동안 고장도 안 났고 내부 구조는 새것과 같았지만, 배식구 아래에 있는 그릇은 사용한 티가 났다.<br>——리넷이 급식기를 원래 용도대로 사용하지 않았기 때문이다.<br>각 칸에 넣는 사료의 종류, 배식 시간 설정과 배식량…. 이런 걸 기억하는 것보다는 매일 직접 그릇에 사료를 주는 게 편했다.<br>게다가 배식까지 기계에 맡겨 버리면….<br>리넷은 「수동」 급식기 옆에 쪼그리고 앉아서 배불리 먹은 고양이들의 털을 쓰다듬으며 생각했다.<br>…얘들을 어떻게 가르쳐야 할까?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "When Lynette was young, she often heard stories about Visions from Lyney.<br>The protagonists of these tales seemed omnipotent, capable of summoning storms with a flick of the finger or dispelling dark haze with a puff of air.<br>Those were not meticulously prepared magic tricks, no — this was the realm of true miracles.<br>If only we had Visions too, Lynette often thought.<br>Then they could turn magic tricks into real magic. They could pull food to fill their stomachs or fire to keep themselves warm from a hat. Lyney wouldn't constantly be busy just keeping them both alive.<br>But the gods never answered her prayers. In the days that followed, she and Lyney would wander on, and after several twists and turns on the city streets and in noble mansions, they found a place to plant their feet, under the aegis of their \"Father.\"<br>Both of them knew how hard this chance was to come by, and so they endured the harsh training and supported each other through countless missions.<br>Reality had eroded their childish innocence all too early, and the dream of possessing a Vision, too, had fallen by the wayside, relegated to a long-gone past.<br>During one particular mission, they were dispatched to perform at a noble's mountain villa in order to steal incriminating evidence that their target had hidden in a study.<br>The mission itself was ordinary, and it went quite well. During their performance, the two tampered with a window in the villa. Once the show was over, they would be able to re-enter stealthily and make off with the evidence without a trace.<br>But just as they thought they had succeeded, three flares went up in the forest outside the window — a message from their \"family members\" keeping watch.<br>Three flares meant the worst-case scenario: that the Maison Gardiennage was also targeting this person, and indeed had already dispatched forces to the scene.<br>If they retreated the way they came, there was a high chance of encountering Maison personnel, and if they were exposed as having used their status as magicians to conduct their mission, not only would they be doomed, but their \"family members\" would be implicated as well.<br>The voices outside the study were growing louder — if they wished to escape as quickly and stealthily as possible, they would have to make a desperate gamble.<br>The villa retreat was built against the mountain, and outside the window was a cliff, beneath which flowed a swift river.<br>Lynette exchanged a glance with her brother, and without a word, they grasped each others' hands tightly, and leapt out the window together.<br>The rippling waves below slammed into Lyney with a terrible crash.<br>He had attempted to absorb the impact with his shoulder just as they hit, protecting his sister once again, but the shock of the collision with the water swallowed his consciousness.<br>Desperate, Lynette grabbed onto a floating piece of wood, and by sheer dint of will managed to drag her unconscious brother to shore, coughing up water as she struggled on.<br>Fighting the searing pain in her lungs, she checked his condition in a panic. He was deathly pale, his eyes squeezed shut — there was no trace of his usual vitality to be seen.<br>She hugged him tightly to prevent his temperature from dropping further, even as she surveyed her surroundings. The forest was dark and gloomy, and under cover of night the twisted trees seemed even more malevolent.<br>She called his name softly, hoping that he might stand up again with a grin, just as he would do in their prior performances. But this time, the only reply she received was his weak and fragile breathing.<br>The same loneliness and fear of that fateful night so many years ago seized her heart once again.<br>\"It's been so long, and we've been through so much — I thought I had grown beyond this!<br>Why, then, is it just like that night? Can I do nothing but wait under the protection of another? As I do nothing but tremble in the darkness?<br>No. No. It should be different. We made so many miracles by our own hands, conquered so many obstacles.<br>...I wished so dearly, so ardently, to stand behind you, supporting you, back to back, shoulder to shoulder.\"<br>The Maison personnel could be patrolling nearby. She dared not call out to their \"family members,\" nor could they stay here.<br>The only thing she could do now was grasp Lyney's hand tightly, and haul him onto her shoulders.<br>If she could not see the way forward, then she would hear it.<br>Extending her ears as much as she could, she listened intently for even the slightest wisp of wind.<br>And then, as the breeze sang through the branches and through the bushes, and brushed against her face... and it gradually painted her a blurry picture.<br>Lynette groped forward in the dark, the thorns along the path piercing her skin, staining her clothes red.<br>Slowly, the scene before her eyes became clearer. Perhaps her ears had grown used to listening to the wind, or her eyes accustomed to the darkness, but her steps grew more agile, more resolute.<br>On this stage without spotlights, in this performance without plaudits, Lynette had at last become the star.<br>As the rays of dawn lanced into the woods, Lynette carried her brother back to the rendezvous point of their \"family,\" only to encounter someone wholly unexpected — their \"Father\" had arrived, having especially made the trip in person the previous night.<br>Using the last of her strength, Lynette retrieved the sodden evidence from her bosom, but before she could hand it over, her legs gave out, taking Lyney down with her as she collapsed.<br>\"Father\" grabbed them both, allowing the incriminating information to fall to the earth and be soiled.<br>\"Sleep now. You've retrieved... a far more valuable prize.\"<br>A Vision, reflecting both the dawn sun and the twins' sleeping faces, hung at Lynette's waist, glowing silently.",
+                "Title": "신의 눈",
+                "Content": "리넷은 어렸을 때 리니로부터 종종 신의 눈에 대한 이야기를 들었다.<br>이야기 속 주인공은 못 하는 게 없는 것 같았다. 손가락을 까딱하는 것만으로도 폭풍을 불러왔고, 입김을 훅 불어 어둠을 물리칠 수도 있었다.<br>그건 철저하게 준비한 마술이 아니라 진짜 기적이었다.<br>당시 리넷은 종종 생각했다. 신의 눈이 있었으면 좋을 텐데.<br>마술을 진짜 마법으로 바꿀 수 있고, 모자에서 배불리 먹을 수 있는 음식과 따뜻한 모닥불을 꺼낼 수 있겠지. 리니도 더는 생계를 위해서 바쁘게 일하지 않아도 될 거야.<br>하지만 신은 그녀의 기도를 들어주지 않았다. 훗날 리넷과 리니는 거리와 귀족 저택을 떠돌다가 「아버지」의 보호 아래 발붙일 곳을 찾았다.<br>그것이 힘들게 얻은 기회라는 걸 잘 알고 있었던 두 사람은 엄격한 훈련을 버텨냈고, 서로에게 의지하며 수많은 임무를 완수했다.<br>현실은 어린 시절의 순수함을 일찍 씻어내었고, 신의 눈을 향한 환상은 이미 과거가 되어 잊혔다.<br>하루는 귀족의 산장에서 마술 공연을 하는 틈에 목표가 서재에 숨긴 범행 증거를 훔치는 작전을 수행했다.<br>임무 자체는 평범했고, 순조롭게 진행되었다. 두 사람은 공연을 핑계로 별장의 문과 창문에 손을 썼고, 공연이 끝나면 몰래 잠입해서 증거를 훔칠 예정이었다.<br>그러나 거의 다 성공하려던 참에 창밖 너머 숲에서 세 개의 불빛이 보였다. 그것은 바깥에서 대기하던 「가족」이 보낸 신호였다.<br>세 개의 불빛은 최악의 상황을 의미했다. 법률 집행청도 목표를 노리고 있으며, 심지어 이미 사람을 파견했다는 뜻이었다.<br>왔던 길로 철수할 경우, 법률 집행청과 부딪히게 될 확률이 높았다. 마술사 신분으로 임무를 수행하던 것이 드러나면 자신은 영원히 은퇴하게 되는 것은 물론이었고, 「가족」들까지 연루될 가능성이 컸다.<br>서재 밖이 점점 시끄러워졌다. 신속하고 은밀하게 철수하려면 위험을 무릅써야만 했다.<br>산에 지어진 별장의 창밖 너머에는 깎아지른 절벽이 있었고, 그 아래는 거센 물살이 몰아치는 강이 흐르고 있었다.<br>리넷과 리니는 시선을 교환한 후, 말없이 서로의 손을 잡고 창밖으로 뛰어내렸다.<br>「풍덩——」 커다란 물보라가 리니를 덮쳤다.<br>리니는 물에 빠지기 전에 최대한 등으로 충격을 흡수해서 다시 한번 리넷을 보호했다. 강렬한 충격은 리니의 의식을 집어삼켰다.<br>황급히 부목을 붙잡은 리넷은 기절한 리니를 끌고 육지로 올라와 물을 토했다.<br>리넷은 폐가 타는 듯한 고통을 참으며 리니의 상태를 확인했다. 창백한 얼굴과 꼭 감은 두 눈, 리니의 상태는 평소와 달랐다.<br>그의 체온이 떨어질까 걱정한 리넷은 리니를 품에 꼭 안았다. 동시에 주변을 경계했다. 어두운 깊은 숲속, 구불구불한 나무는 어둠 속에서 더욱 흉악해 보였다.<br>리넷은 마치 공연 때처럼 장난을 치며 깨어나 주기를 바라며 리니의 이름을 나지막이 불렀다. 하지만 돌아온 것은 침묵과 미약한 호흡뿐이었다.<br>몇 년 만에 그날 밤의 고독과 공포가 다시 엄습해 왔다.<br>리넷은 자신이 오랜 시간 동안 많은 일을 겪으면서 성장했다고 믿어왔다.<br>그런데 왜 여전히 그날 밤처럼 그저 보호받기만 하면서 어둠 속에서 떨 수밖에 없는 걸까?<br>이러면 안 돼. 이러면 안 되는데…. 함께 그렇게 많은 기적을 손수 만들어 내고, 수많은 곤경을 극복했는데.<br>…뒤에서 등을 맞대고 어깨를 나란히 할 수 있게 해달라고 간절히 빌었었는데.<br>법률 집행청 사람들이 근처를 돌아다니고 있을지도 몰랐기 때문에 리넷은 큰 소리로 「가족」을 부르지 못했다.<br>지금의 리넷은 리니를 등에 업고 그의 손을 꼭 잡을 수밖에 없었다.<br>앞길이 보이지 않으면 귀로 듣자.<br>리넷은 귀를 꼿꼿이 세운 채 바람 소리 하나 놓치지 않았다.<br>바람이 나뭇가지를 지나가는 소리, 관목을 스치는 소리, 뺨을 쓸고 가는 소리…. 그녀의 눈앞에서 흐릿한 풍경이 조금씩 그려졌다.<br>리넷은 어둠을 더듬으며 나아갔다. 가시나무에 찔려 흐르는 피가 옷을 물들였다.<br>눈앞의 풍경이 점차 뚜렷해졌다. 귀가 바람 소리에 익숙해진 건지, 아니면 눈이 어둠에 적응한 건지는 알 수 없었다. 리넷의 발걸음은 민첩해졌고, 점점 힘이 실렸다.<br>조명 없는 무대, 박수갈채 없는 공연에서 리넷은 드디어 주인공이 되었다.<br>아침 햇살이 숲을 비췄다. 리니를 업고 「가족」과 만나기로 한 야영지에 도착한 리넷은 생각지도 못한 사람과 만났다. 그것은 어젯밤에 일어난 일을 듣고 곧장 달려온 그들의 「아버지」였다.<br>리넷은 온 힘을 다해 이미 젖어버린 증거를 품속에서 꺼냈다. 그러나 그것을 「아버지」에게 건네기도 전에 체력이 바닥나 버린 그녀는 리니와 함께 허물어졌다.<br>「아버지」는 쓰러지려던 두 사람을 부축했다. 증거가 땅에 떨어져 진흙투성이가 되었지만, 그것에는 눈길조차 주지 않았다.<br>「푹 자렴. 너희는 이미… 더 귀한 전리품을 가져왔으니까」<br>아침 햇살이 쌍둥이의 얼굴을 비추었다. 그리고 리넷의 허리춤에서는 신의 눈이 조용히 빛을 발하고 있었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「이유 없이 내리는 비처럼」 스토리 클리어"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Pleased to make your acquaintance. I am Lyney's magic assistant, and if you have work-related inquiries, please ask Lyney. If you have questions related to seeing a magic show, please ask the ticket office. You want to talk to me? ...Then get to the point.",
+                "Title": "첫 만남…",
+                "Content": "안녕, 난 리니의 마술 조수야. 업무 관련은 리니에게, 공연은 매표소에 문의해 줘. 날 찾아왔다고? …용건만 간단히 해줘",
                 "Tips": []
             },
             {
-                "Title": "Chat: Drinking Tea",
-                "Content": "Tea is ready, now it's time for a short rest.",
+                "Title": "잡담 · 티타임",
+                "Content": "차를 우렸으니 이제 조금 쉴 수 있겠어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Older Brother",
-                "Content": "Seems Lyney is saying some strange things again... it's really worrying.",
+                "Title": "잡담 · 오빠",
+                "Content": "리니 오빠가 또 이상한 말을 하는 모양이네…. 안심할 수 없다니까",
                 "Tips": []
             },
             {
-                "Title": "Chat: Spacing Out",
-                "Content": "Entering Standby Mode... I hope nobody disturbs me.",
+                "Title": "잡담 · 멍때리기",
+                "Content": "대기 모드 진입…. 아무도 방해하지 않았으면 좋겠어",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rainy days are perfect for spacing out...",
+                "Title": "비가 올 때…",
+                "Content": "비 오는 날은 멍하니 있기 좋아…",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "The skies have cleared? What a pity.",
+                "Title": "비가 그친 후…",
+                "Content": "벌써 하늘이 개었어. 아쉽네",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Ow... that hurts my ears.",
+                "Title": "번개가 칠 때…",
+                "Content": "윽… 귀가 아파",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "So cold... let's hide you in a hat!",
+                "Title": "눈이 올 때…",
+                "Content": "춥다…. 널 모자 안에 숨겨줄게",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "There is nothing new under the sun... Is that really true?",
+                "Title": "햇살이 좋을 때…",
+                "Content": "태양 아래 새로운 것은 없다라… 정말 그럴까?",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "*sniff* What's that on the breeze? ...Nope, it's nothing.",
+                "Title": "강풍이 불 때…",
+                "Content": "바람에 섞인 숨결이… 아니, 아무것도 아니야",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning... Not fully recharged. Now snoozing again.",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침이야…. 충전이 끝나지 않아 다시 수면 모드에 들어갑니다",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I usually drink a cup of tea before work. Not only does it change my mood, but also helps me stay alert.",
+                "Title": "점심 인사…",
+                "Content": "난 일하기 전에 차를 마셔. 기분 전환도 되고 머리가 맑아지지",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "After the sun goes down, the desires hidden in people's hearts will rise to the surface... I mean, evening shows are spectacular. Should I reserve a ticket for you?",
+                "Title": "저녁 인사…",
+                "Content": "해가 지면 사람 마음속에는 숨겨둔 욕망이 드러나…. 그러니까 저녁 공연이 재밌을 거라는 뜻이야. 표를 남겨줄까?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Go to sleep, I still have some loose ends to tie up from work today... (I still have to fix the vacuum cleaner I broke.)",
+                "Title": "굿나잇…",
+                "Content": "어서 자. 난 낮에 못 끝낸 일을 처리해야 해… (망가진 청소기도 고쳐야 하고)",
                 "Tips": []
             },
             {
-                "Title": "About Lynette: Magic",
-                "Content": "During our shows, I'm usually Lyney's assistant. Because I never speak or change expressions, people often mistake me for a puppet... this kind of misunderstanding can prevent unnecessary social interactions, so it's actually quite nice.",
+                "Title": "리넷 자신에 대해 · 마술",
+                "Content": "공연할 때 난 오빠의 조수를 담당해. 말도 표정도 없어서 마술 인형인 줄 아는 사람도 있지만… 이런 오해로 불필요한 교류를 피할 수 있는 건 좋아",
                 "Tips": []
             },
             {
-                "Title": "About Lynette: Intelligence Reports",
-                "Content": "Staying silent is beneficial for maintaining focus and gathering intelligence. Once, a VIP audience member at our show took out a handkerchief that didn't belong to his wife... as for how such information is used, now... that depends on what \"Father\" wants.",
+                "Title": "리넷 자신에 대해 · 정보",
+                "Content": "침묵하면 집중해서 정보를 파악하기 좋아. 한번은 공연을 보러 왔던 어느 귀빈이 아내의 것이 아닌 손수건을 꺼낸 적이 있는데… 정보의 구체적인 용도는, 음… 그 사람 본인에게 달렸지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Listening",
-                "Content": "I'm not accustomed to expressing myself, but I consider myself a good listener. If you have any troubles, come find me. I'll guard your secrets.",
+                "Title": "우리에 대해 · 경청",
+                "Content": "난 적극적인 표현은 잘 못하지만, 청중으로선 괜찮다고 생각해. 고민이 있다면 날 찾아와. 비밀은 지켜줄게",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Interests",
-                "Content": "I used to think that the golden sun and dark shadows of the night could never understand one another. But in you, I see a kind of strange complexity that has needlessly piqued my curiosity... I'll have to keep a close eye on you.",
+                "Title": "우리에 대해 · 관심사",
+                "Content": "금빛의 「태양」과 어두운 「그림자」는 서로 이해할 수 없다고 생각했었어. 하지만 네 특이한 복잡성은 불필요한 호기심을 유발해…. 앞으로도 계속 관찰하게 해줘",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I prefer to use my eyes to understand the situation and find an appropriate solution, as opposed to using martial prowess. But having brute force as an option greatly increases the potential cards at your disposal, and enables you to protect those most important to you in a crisis.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "난 무력보다 내 눈으로 지금 상황을 파악하고 적합한 해결책을 찾는 게 좋아. 하지만 힘이 있는 건 더 많은 패가 있는 거니 위험한 상황에서 소중한 사람을 지킬 수 있겠지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Making tea looks simple on the surface, but it is actually quite complex. The quality of the tea leaves, the temperature of the water, the number of times to add water... Only when every variable is properly controlled can tea of the purest taste be brewed. Would you like a cup?",
+                "Title": "하고 싶은 이야기…",
+                "Content": "차를 우리는 건 쉬워 보여도 까다로운 일이야. 찻잎의 품질, 물의 온도, 우려내는 횟수, 모든 변수를 알맞게 통제해야 가장 순수한 차를 우려낼 수 있지. 그런 의미에서 한잔할래?",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Animals can also express their feelings. If you listen carefully, you can tell what state they are in. For a kitty, \"Meow~\" means they are much happier than \"Meow meow meow!\", and in that situation, you can pet them as much as you want and they won't run away.",
+                "Title": "흥미있는 일…",
+                "Content": "동물도 감정을 표현할 줄 알아. 귀를 기울이면 그들의 상태를 알 수 있지. 고양이는 「냥냥냥」보다 「야옹~」이 더 기분이 좋은 거야. 그럴 때는 아무리 만져도 도망치지 않지",
                 "Tips": []
             },
             {
-                "Title": "About Lyney: Unspoken Understanding",
-                "Content": "I have always been together with Lyney, and we can tell what the other is thinking without speaking. Thus, he tends to be more quiet than normal when we are alone. Hmm? Can I tell when he's lying or telling the truth? Of course I can, but this matter is top secret.",
+                "Title": "리니에 대해 · 파트너",
+                "Content": "나랑 리니 오빠는 줄곧 함께였어. 말을 하지 않아도 서로의 생각을 알 수 있지. 그래서 단둘이 있을 때 오빠는 평소보다 조용해. 오빠의 말 중에 뭐가 진실이고 뭐가 거짓이냐고? 사실 난 다 알고 있지만 그건 최고 기밀 사항이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney: Worries",
-                "Content": "Lyney is normally quite confident, and does everything with incredible ease... or at least, that's how he wants everyone else to see him. So when he runs into difficulties, he always wants to solve everything perfectly on his own... if this happens, please be sure to take good care of him.",
+                "Title": "리니에 대해 · 고민",
+                "Content": "오빠는 평소에도 자신감이 넘치고 여유로워. 아니, 모두가 그렇게 생각하도록 만들었다고 할 수 있지. 그래서 문제가 생기면 늘 혼자 완벽하게 해결하려고 해…. 그러니까 그런 상황이 생기면 오빠를 잘 챙겨줬으면 좋겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Freminet",
-                "Content": "He is a delicate and gentle child, but also tends to belittle himself... perhaps due to his previous experiences. Sometimes he feels like the antithesis of Lyney... but since they're both family, when their opinions clash, I will bridge their differences.",
+                "Title": "프레미네에 대해…",
+                "Content": "섬세하고 다정한 아이지만 자신을 하찮게 여겨…. 아마 과거에 겪은 일이랑 관련이 있겠지. 가끔 프레미네는 오빠와 정반대로 느껴지기도 하지만… 둘 다 가족이니까 의견이 충돌할 때는 내가 중재를 담당하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About \"Father\"",
-                "Content": "Oh, how \"Father\" expresses love... well, not everyone can accept it. But it is only because of \"Father\" that home... can be called home.",
+                "Title": "「아버지」에 대해…",
+                "Content": "「아버지」가 사랑을 표현하는 방식은… 모두가 받아들일 수 있는 건 아니지만, 「아버지」가 있어서 집이… 집다운 집이 될 수 있었어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "The Chief Justice always feels strangely aloof, though his words are always humble... or perhaps he just doesn't like dealing with humans? After all, when he speaks with Melusines, he's actually quite friendly.",
+                "Title": "느비예트에 대해…",
+                "Content": "최고 심판관은 이상하게 거리감이 느껴져. 말투랑 행동은 상냥하지만 말이야…. 심판관도 사람과 교류하는 걸 별로 안 좋아하는 걸까? 근데 멜뤼진들과 대화할 때는 엄청 친절하더라",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "Lady Furina's behavior is incredibly hard to explain, and I can't discern any useful intelligence from observing her. I always feel like her every move and action is an act, and she is playing different people... She truly is an Archon, one cannot apply the logic of ordinary humans to her.",
+                "Title": "푸리나에 대해…",
+                "Content": "푸리나 님의 행동은 이해하기 어려워. 유용한 정보도 발견할 수 없고. 왠지 일거수일투족이 다른 사람을 연기하는 것 같아…. 역시 신은 평범한 사람의 관점에서 추측할 수 없나 봐",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Navia",
-                "Content": "Though she's the new president of Spina di Rosula, her style is more like the nosy big sister next door. If we really had a sister like her in the \"House of the Hearth,\" that would be really great... I know I probably shouldn't be wishing for anyone to be an orphan, but...",
+                "Title": "나비아에 대해…",
+                "Content": "「가시 장미회」의 새로운 회장이라지만, 오지랖 넓은 옆집 언니 같아. 「집」에 이런 언니가 있으면 좋을 텐데…. 아, 이런 말은 부적절하겠지…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "I was once ordered to observe a duel of hers. Even just as a bystander, the coldness radiating from her was absolutely chilling... I don't know what it would be like to face her directly in a duel, and I hope I will never find out.",
+                "Title": "클로린드에 대해…",
+                "Content": "명령에 따라 클로린드의 결투를 관전한 적이 있어. 옆에서 관찰하기만 했는데도 무서운 한기가 느껴졌지…. 결투장에서 만나면 어떤 느낌일지 모르겠는데… 음, 그 느낌은 평생 몰랐으면 좋겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Chiori",
-                "Content": "The costumes Lyney and I wear for performances were specially tailored by Chiori. Once, Lyney was using a small knife for a magic trick, and accidentally cut the cuff of his sleeve a bit. She scolded us nonstop... it was scary. Luckily, I can hide behind Lyney whenever we go to her shop.",
+                "Title": "치오리에 대해…",
+                "Content": "나랑 오빠의 공연 의상을 제작한 사람이야. 오빠가 작은 칼로 마술 공연을 하다가 실수로 소매를 자른 적이 있는데, 한참 동안 잔소리를 들어야 했어…. 정말 무서웠지. 가게에 갈 때마다 오빠 뒤에 숨어있을 수 있어서 다행이라고 생각해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "Uh... I was eventually cornered by her for interviews a few times. The way she persistently asked even after Lyney rejected her all those times, I really have to commend her perseverance. Too bad for her, though... despite preparing all those questions, I never answered a single one.",
+                "Title": "샤를로트에 대해",
+                "Content": "아… 나도 몇 번 붙잡혀서 인터뷰한 적이 있어. 오빠가 그렇게 거절했는데, 끈기는 정말 칭찬할 만해…. 나한테도 질문을 많이 했는데 난 하나도 대답하지 않았어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Emilie",
-                "Content": "Her perfume products are so popular that you have to get in line before the break of dawn to have a chance at snapping any up. However, I'm far too sensitive to the smell of perfume, and it's really rude to sneeze... so I have to take the long way around.",
+                "Title": "에밀리에 대해…",
+                "Content": "이 조향사의 작품은 인기가 너무 많아서 새벽부터 줄이 설 정도야. 하지만 난 향수 냄새에 민감해서, 재채기라도 하면 실례니까… 길을 돌아서 가야 해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Lynette: I",
-                "Content": "If you explain a magic trick, then the allure of the performance is lost. Personal relationships are the same. If you want to understand me, why not learn a bit at a time, and gradually piece together a complete picture?",
+                "Title": "리넷에 대해 알기 · 첫 번째",
+                "Content": "마술을 설명해 주면 공연을 관람하는 재미가 없듯이 인간관계도 같아. 날 알고 싶다면 정보를 조금씩 수집해서 직접 답안을 맞춰봐",
                 "Tips": []
             },
             {
-                "Title": "More About Lynette: II",
-                "Content": "Humans are complicated creatures. Even when they are not doing so intentionally, they will still unconsciously hide their true selves. Though I can always notice a few \"redundant\" details, I won't expose their facades when it isn't necessary.",
+                "Title": "리넷에 대해 알기 · 두 번째",
+                "Content": "인간은 아주 복잡한 생물이야. 고의적인 기만은 아니지만 자기도 모르게 진짜 모습을 숨기지. 내 눈엔 「쓸데없는」 디테일이 자꾸 들어오지만, 필요한 상황이 아니면 남의 위장을 폭로하진 않아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Lynette: III",
-                "Content": "Magic shows were once our livelihood, but now they are more of a convenient identity to present to society. In the name of magic performances, we can easily gain more access throughout the city, and be the \"eyes\" of our House.",
+                "Title": "리넷에 대해 알기 · 세 번째",
+                "Content": "마술은 오빠와 나의 생계 수단이었어. 지금은 편리한 사회적 신분에 더 가깝고. 마술 공연 명의로 이 도시에 녹아들어 집의 「눈」이 될 수 있거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "More About Lynette: IV",
-                "Content": "Before Lyney and I came to our new home, we were constantly adrift on the streets. We experienced many hardships and dangerous situations... It was then that I developed the habit of paying attention to any sign of danger, and also gradually learned to understand what others were thinking. Fortunately, we now have a safe place to live.",
+                "Title": "리넷에 대해 알기 · 네 번째",
+                "Content": "오빠랑 나는 새집에 오기 전까지 떠돌이 생활을 하면서 험난하고 위험한 상황을 많이 겪었어. 그때부터 늘 모든 위험한 기색을 살피고, 타인의 생각을 읽는 법도 배워갔지. 다행히 지금은 안식처가 생겼지만 말이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "More About Lynette: V",
-                "Content": "Building a relationship with someone is like gambling. No matter how much information you have, it's hard to predict how other people might change. I've always had the habit of keeping a safe distance from others, but in your case... I'm willing to shoulder the risk of losing a bet.",
+                "Title": "리넷에 대해 알기 · 다섯 번째",
+                "Content": "인간관계를 만드는 건 일종의 도박이야. 아무리 많은 정보를 파악해도 사람의 변심은 예측하기 어려우니까. 난 안전거리를 유지하는 게 익숙해. 하지만 너라면… 그 위험을 무릅쓰고 싶어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Lynette's Hobbies",
-                "Content": "A person's mental state is like a bowstring. If it's constantly under high tension, it will be at risk of suddenly snapping. So outside of work, I prefer to do things that relax my brain, like making tea, feeding cats, and just zoning out. The calmer one normally is, the easier it is to deal with crises when they do pop up.",
+                "Title": "리넷의 취미…",
+                "Content": "사람의 정신은 활시위 같아. 너무 팽팽하면 끊어질 수도 있지. 그래서 난 업무 외의 시간에 긴장을 푸는 일을 해. 차를 우리거나 고양이에게 먹이를 주거나 멍을 때리지. 평소에 마음이 평온할수록 앞으로의 위험에 더 잘 대처할 수 있거든",
                 "Tips": []
             },
             {
-                "Title": "Lynette's Troubles",
-                "Content": "I tend to have difficulties operating any kind of machinery. As soon as I stop paying attention, all kinds of things start to go wrong. Once, I even broke the dryer on a rainy day... At least Freminet is good at fixing things.",
+                "Title": "리넷의 고민…",
+                "Content": "난 기계 조작이 서툴러서 방심하면 뜻밖의 상황이 일어나. 한번은 비 오는 날에 건조기를 망가트렸는데… 프레미네가 기계 수리를 잘해서 다행이었어",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Pry open the shells, squeeze a bit of lemon juice onto the fresh shellfish... no plate necessary. Perfection.",
+                "Title": "좋아하는 음식…",
+                "Content": "조개껍데기를 까서 싱싱한 조갯살에 레몬즙을 조금 뿌리면 접시도 필요 없어. 완벽하지",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Dishes should not be over-seasoned. Good food preserves the original taste of the ingredients.",
+                "Title": "싫어하는 음식…",
+                "Content": "간이 센 음식은 안 돼. 식재료는 본연의 맛을 보존하는 게 좋아",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Delicious. I've already memorized the recipe.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "맛있네. 레시피는 이미 기억했어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Thank you for your generosity.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "잘 먹었어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Perhaps you could reconsider the spice ratio a bit?",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "조미료의 비율을 더 고민해 보는 게 어때?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy Birthday! Let me give you this card... it's not a greeting card, so of course nothing's written on it. Write down what kind of present you want, place it in my hat, and no matter what it might be, you'll get it.",
+                "Title": "생일…",
+                "Content": "생일 축하해! 자, 여기 카드. 축하 카드가 아니니까 아무 내용도 없어. 거기에 원하는 선물을 적어서 내 모자에 넣어. 그게 뭐든지 다 준비해 줄게",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "My perception has been heightened.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "감각이 더 예리해졌어",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "My processing speed... has become even faster.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "사고 속도가… 계속 증가하고 있어",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I can see the conditions for victory now.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "승리의 조건을 봤어",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I never imagined I could become this powerful... looks like I won't need to hide behind you anymore.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "내가 이런 힘을 얻다니…. 이제 나도 네 앞에 설 수 있겠네",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Step on up!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "잔재주일 뿐이야",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Over here.",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "여기 있어",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Surprise!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "서프라이즈",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Let the magic begin!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "마술쇼 시작",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Cue the spotlight!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "조명 부탁해",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Be amazed!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "이쪽을 봐",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "The scent of treasure.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "보물의 숨결이 느껴져",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Just as I expected.",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "예상대로네",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Piece of cake!",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "식은 죽 먹기지",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Stay calm.",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "침착하자",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I need to focus.",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "집중해야 해",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Entering Combat Mode...",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "응전 모드 가동…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take a bow!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "뒤로 물러서",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Let me take the heat!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "내가 적을 유인할게",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "What detail... did I miss...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "내가… 뭔갈 놓친 걸까…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Saw through... my trick...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "마술이 실패했어…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Lyney...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "오빠…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "I'll live!",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "이 정도는",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ah, didn't quite dodge it.",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "아, 못 피했어",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Is it time for a magic show?",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "마술이 시작되는 걸까?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Time for afternoon tea.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "애프터눈 티 시간이야",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "You lead the way.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "앞장서",
                 "Tips": []
             }
         ]
@@ -478,8 +478,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Phantomeow",
-                "Desc": "Lynette's outfit. A cat resides in the shadows until it wishes to show itself — inscrutable, just like a magician's assistant.",
+                "Name": "환영 고양이",
+                "Desc": "리넷의 코스튬. 고양이는 그림자 속에 숨어있다가 자신이 모습을 드러내고 싶을 때만 나타난다. 마치 한 마술 조수처럼 도무지 종잡을 수 없다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -487,9 +487,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108565,
             "JD": 108562,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Healing Bonus by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Lynette's specialty. It was time for afternoon tea, and Lynette laid down a snack made especially for you. The image of the young lady who taking small sips from the cup and the image of the kitten-shaped dessert seemed to overlap. Your heart was filled with sweetness, but you were also a bit concerned about the state of the kitchenware...",
+            "Name": "<b>애프터눈 티</b>",
+            "Eff": "파티 내 모든 캐릭터의 치유 보너스가 25% 증가한다. 지속 시간: 300초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "리넷의 특제 요리. 평소 오후 티타임이 되면 리넷은 말없이 손님에게 차를 내어준다. 우아하게 앉아서 차를 마시는 그녀를 보고 있으면, 문득 귀여운 고양이의 모습이 겹쳐 보인다. 마음속은 달콤함으로 가득 차지만, 한편으로는 주방의 상황이 걱정스러워지기도 하는데…",
             "Recipe": {
                 "100062": 3,
                 "110001": 2,
@@ -498,8 +498,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>One major type of magic revolves around \"appearing suddenly.\" Lynette is usually conserving her energy, but her serious side can \"appear\" as abruptly as pigeons from a hat.",
+            "Name": "<b>리넷·진심</b>",
+            "Desc": "명함 스킨.<br>「깜짝 나타나기」는 마술에서 큰 부분을 차지한다. 평소에 리넷은 상당히 절제되어 있지만, 때론 마술사 모자 속 비둘기처럼 진지한 모습이 튀어나오곤 한다",
             "Pic": "UI_NameCardPic_Linette_P"
         }
     }

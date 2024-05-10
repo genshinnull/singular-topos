@@ -918,14 +918,14 @@ var _AvatarSkillPConfig_ = {
             "3": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Targeted Treatment",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive attacks.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Hydro will continually accumulate on the arrow. After fully charging, Sigewinne will periodically fire slow-moving Mini-Stration Bubbles toward the target, dealing <color style='color:#80C0FF;'>Hydro DMG</color>. When released, an arrow imbued with torrential energy will deal <color style='color:#80C0FF;'>Hydro DMG</color> to the opponent hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Прицельная терапия",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака</color><br>До трёх атак из лука.<br><br><color style='color:#FFD780;'>Заряженная атака</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания стрела постепенно накапливает энергию Гидро. При полном заряде Сиджвин периодически выпускает в цель медленно передвигающиеся Пузырьки состраданияЪЪЪ, нанося <color style='color:#80C0FF;'>Гидро урон</color>. Когда выпускается наделённая силой потоков стрела, при попадании она наносит <color style='color:#80C0FF;'>Гидро урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении</color><br>Выпускает град стрел, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "52.614%",
                                     "56.897%",
@@ -945,7 +945,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "51.071%",
                                     "55.228%",
@@ -965,7 +965,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "78.291%",
                                     "84.663%",
@@ -985,7 +985,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -1005,7 +1005,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "114.08%",
                                     "122.636%",
@@ -1025,7 +1025,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Mini-Stration Bubble DMG",
+                                "Desc": "Урон Пузырька сострадания",
                                 "ParamLevelList": [
                                     "22.816%",
                                     "24.527%",
@@ -1045,7 +1045,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -1065,7 +1065,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -1087,203 +1087,203 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Rebound Hydrotherapy",
-                        "Desc": "Blows a <color style='color:#FFD780;'>Bolstering Bubblebalm</color> that can stimulate blood flow and help patients drift off to sleep using a bubblegun specially made in the Fortress of Meropide.<br>Bolstering Bubblebalms will bounce between nearby opponents, dealing <color style='color:#80C0FF;'>Hydro DMG</color> based on Sigewinne's max HP to opponents it hits. When it hits an opponent, it will restore HP to all nearby party members except Sigewinne herself. The amount healed is based on Sigewinne's max HP.<br>After bouncing 5 times, the Bolstering Bubblebalm will disappear and restore HP to Sigewinne based on her max HP value.<br>When no opponents are present, the Bolstering Bubblebalm will bounce nearby. Only one Bolstering Bubblebalm created by a Sigewinne may exist at once.<br>When Held, the Bolstering Bubblebalm can be boosted to an even bigger size.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode to begin blowing an even bigger, even more breathtaking Bolstering Bubblebalm!<br>The Bolstering Bubblebalm will grow bigger the longer the skill is Held, until it grows up to two tiers in size. Each tier it grows increases its DMG by 5% and healing by 5%. When a Bolstering Bubblebalm bounces, it will drop down a tier in size, until it returns to being a normal Bolstering Bubblebalm.<br>After weaker opponents are hit by big Bolstering Bubblebalms, they will be imprisoned and will be unable to move.<br><br>In addition, 2 Sourcewater Droplets will be created near Sigewinne when she uses this Skill. Each Sourcewater Droplet Sigewinne collects will grant her a Bond of Life worth 10% of her Max HP.<br>When Sigewinne's Bond of Life is cleared, she regains 1 Elemental Energy for every 2,000 HP worth of the Bond of Life that was cleared. Sigewinne can regain up to 5 Elemental Energy in this way.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Bolstering Bubblebalms periodically call down a Surging Blade on the position they hit an opponent, dealing Ousia-aligned <color style='color:#80C0FF;'>Hydro DMG</color> based on Sigewinne's max HP.<br><br><i>\"What do you think? Not only can this kind of hydrotherapy stimulate the circulatory system, but it can also cheer patients up, ooh, and that's not all, it can even help patients who ought to get some rest have a nice nap...\"</i>",
+                        "Name": "Прыгучая гидротерапия",
+                        "Desc": "Выпускает из пузырькового пистолета, изготовленного в крепости Меропид, <color style='color:#FFD780;'>Бодрящий бальзам-пузырь</color>, который улучшает кровообращение и помогает пациентам уснуть.<br>Бодрящий бальзам-пузырь, прыгает между противниками поблизости и наносит поражённым врагам <color style='color:#80C0FF;'>Гидро урон</color>, пропорциональный макс. HP Сиджвин. При попадании он восстанавливает HP всем членам отряда поблизости за исключением Сиджвин. Объём лечения зависит от макс. HP Сиджвин.<br>Отпрыгнув 5 раз, Бодрящий бальзам-пузырь исчезает и восстанавливает HP Сиджвин пропорционально её макс. HP.<br>Если врагов нет, Бодрящий бальзам-пузырь прыгает поблизости. Одновременно может существовать только один Бодрящий бальзам-пузырь, созданный самой Сиджвин.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Переходит в режим прицеливания, собирает заряд и выдувает более крупный, более сильный Бодрящий бальзам-пузырь! Пузырь в зависимости от длительности удержания растёт, причём его рост делится на два уровня. За каждый уровень роста наносимый им урон и лечение увеличивается на 5%. При каждом отскоке Крупный Бодрящий бальзам-пузырь теряет один уровень размера, пока не станет обычным Бодрящим бальзам-пузырём.<br>Слабые враги, поражённые большим бальзам-пузырём, оказываются в заключении и теряют способность двигаться.<br><br>Кроме того, когда Сиджвин активирует этот навык, рядом с ней создаётся 2 Капли источника. Каждая поглощённая Сиджвин Капля источника даёт ей Долг жизни, равный 10% от её макс. HP.<br>Когда Долг жизни Сиджвин снимается, за каждые 2000 единиц снятого Долга жизни она восстанавливает 1 ед. энергии. Таким способом Сиджвинн может восстановить до 5 ед. энергии.<br><br><color style='color:#FFD780;'>Архэ: Усия</color><br>С некоторым интервалом на позицию противника, поражённого Бодрящим бальзам-пузырём, нисходит Клинок бурных вод, который наносит <color style='color:#80C0FF;'>Гидро урон</color> усии, пропорциональный макс. HP Сиджвин.<br><br><i>«Что скажешь? Подобная гидротерапия не только стимулирует кровоток, но и доставляет пациентам массу удовольствия. О, а ещё она помогает больным, которым нужен отдых, хорошо поспать...»</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sigewinne_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Bolstering Bubblebalm DMG",
+                                "Desc": "Урон Бодрящего бальзам-пузыря",
                                 "ParamLevelList": [
-                                    "2.28% Max HP",
-                                    "2.451% Max HP",
-                                    "2.622% Max HP",
-                                    "2.85% Max HP",
-                                    "3.021% Max HP",
-                                    "3.192% Max HP",
-                                    "3.42% Max HP",
-                                    "3.648% Max HP",
-                                    "3.876% Max HP",
-                                    "4.104% Max HP",
-                                    "4.332% Max HP",
-                                    "4.56% Max HP",
-                                    "4.845% Max HP",
-                                    "5.13% Max HP",
-                                    "5.415% Max HP"
+                                    "2.28% макс. HP",
+                                    "2.451% макс. HP",
+                                    "2.622% макс. HP",
+                                    "2.85% макс. HP",
+                                    "3.021% макс. HP",
+                                    "3.192% макс. HP",
+                                    "3.42% макс. HP",
+                                    "3.648% макс. HP",
+                                    "3.876% макс. HP",
+                                    "4.104% макс. HP",
+                                    "4.332% макс. HP",
+                                    "4.56% макс. HP",
+                                    "4.845% макс. HP",
+                                    "5.13% макс. HP",
+                                    "5.415% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Bolstering Bubblebalm Healing",
+                                "Desc": "Лечение Бодрящего бальзам-пузыря",
                                 "ParamLevelList": [
-                                    "2.8% Max HP+269.63141",
-                                    "3.01% Max HP+296.5983",
-                                    "3.22% Max HP+325.81244",
-                                    "3.5% Max HP+357.2738",
-                                    "3.71% Max HP+390.98242",
-                                    "3.92% Max HP+426.93826",
-                                    "4.2% Max HP+465.14136",
-                                    "4.48% Max HP+505.59167",
-                                    "4.76% Max HP+548.28925",
-                                    "5.04% Max HP+593.23407",
-                                    "5.32% Max HP+640.42615",
-                                    "5.6% Max HP+689.86542",
-                                    "5.95% Max HP+741.55194",
-                                    "6.3% Max HP+795.48572",
-                                    "6.65% Max HP+851.66675"
+                                    "2.8% макс. HP + 269.63141",
+                                    "3.01% макс. HP + 296.5983",
+                                    "3.22% макс. HP + 325.81244",
+                                    "3.5% макс. HP + 357.2738",
+                                    "3.71% макс. HP + 390.98242",
+                                    "3.92% макс. HP + 426.93826",
+                                    "4.2% макс. HP + 465.14136",
+                                    "4.48% макс. HP + 505.59167",
+                                    "4.76% макс. HP + 548.28925",
+                                    "5.04% макс. HP + 593.23407",
+                                    "5.32% макс. HP + 640.42615",
+                                    "5.6% макс. HP + 689.86542",
+                                    "5.95% макс. HP + 741.55194",
+                                    "6.3% макс. HP + 795.48572",
+                                    "6.65% макс. HP + 851.66675"
                                 ]
                             },
                             {
-                                "Desc": "Final Bounce Healing",
+                                "Desc": "Лечение завершения прыжков",
                                 "ParamLevelList": [
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP",
-                                    "50.0% Max HP"
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP",
+                                    "50.0% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "Урон Клинка бурных вод",
                                 "ParamLevelList": [
-                                    "0.684% Max HP",
-                                    "0.735% Max HP",
-                                    "0.787% Max HP",
-                                    "0.855% Max HP",
-                                    "0.906% Max HP",
-                                    "0.958% Max HP",
-                                    "1.026% Max HP",
-                                    "1.094% Max HP",
-                                    "1.163% Max HP",
-                                    "1.231% Max HP",
-                                    "1.3% Max HP",
-                                    "1.368% Max HP",
-                                    "1.453% Max HP",
-                                    "1.539% Max HP",
-                                    "1.624% Max HP"
+                                    "0.684% макс. HP",
+                                    "0.735% макс. HP",
+                                    "0.787% макс. HP",
+                                    "0.855% макс. HP",
+                                    "0.906% макс. HP",
+                                    "0.958% макс. HP",
+                                    "1.026% макс. HP",
+                                    "1.094% макс. HP",
+                                    "1.163% макс. HP",
+                                    "1.231% макс. HP",
+                                    "1.3% макс. HP",
+                                    "1.368% макс. HP",
+                                    "1.453% макс. HP",
+                                    "1.539% макс. HP",
+                                    "1.624% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "Интервал Клинка бурных вод",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Super Saturated Syringing",
-                        "Desc": "Take out a special Fortress of Meropide-made syringe and assault the area in front with waves of kindness and medicine, dealing <color style='color:#80C0FF;'>AoE Hydro DMG.</color><br>In addition, Sigewinne absorbs up to 2 nearby Sourcewater Droplets within a certain range right before using the skill.<br><br><i>\"Hey, overdosing on medicine is no different from poison, you know, it's real dangerous! But patients need care and concern, and nobody can overdose on that!\"</i>",
+                        "Name": "Сверхнасыщенная инъекция",
+                        "Desc": "Достаёт специальный шприц крепости Меропид и атакует перед собой волнами доброты и лекарств, нанося периодический <color style='color:#80C0FF;'>Гидро урон по площади</color>.<br>Кроме того, во время применения навыка Сиджвин поглощает до 2 Капель источника в определённом радиусе поблизости.<br><br><i>«Ох, лекарство в чересчур больших дозах ничем не лучше яда. Это очень опасно! Но заботы и ухода, которые так нужны пациентам, никогда не может быть чересчур!»</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sigewinne_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
-                                    "11.771% Max HP",
-                                    "12.654% Max HP",
-                                    "13.536% Max HP",
-                                    "14.714% Max HP",
-                                    "15.596% Max HP",
-                                    "16.479% Max HP",
-                                    "17.656% Max HP",
-                                    "18.833% Max HP",
-                                    "20.01% Max HP",
-                                    "21.187% Max HP",
-                                    "22.365% Max HP",
-                                    "23.542% Max HP",
-                                    "25.013% Max HP",
-                                    "26.484% Max HP",
-                                    "27.956% Max HP"
+                                    "11.771% макс. HP",
+                                    "12.654% макс. HP",
+                                    "13.536% макс. HP",
+                                    "14.714% макс. HP",
+                                    "15.596% макс. HP",
+                                    "16.479% макс. HP",
+                                    "17.656% макс. HP",
+                                    "18.833% макс. HP",
+                                    "20.01% макс. HP",
+                                    "21.187% макс. HP",
+                                    "22.365% макс. HP",
+                                    "23.542% макс. HP",
+                                    "25.013% макс. HP",
+                                    "26.484% макс. HP",
+                                    "27.956% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s"
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -1307,56 +1307,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Requires Appropriate Rest",
-                        "Desc": "Sigewinne grants herself the \"Semi-Strict Bedrest\" effect for 18s after using <color style='color:#FFD780;'>Rebound Hydrotherapy</color>: Sigewinne gains an 8% <color style='color:#80C0FF;'>Hydro DMG Bonus</color> and 10 stacks of Convalescence. When the Elemental Skills of your own characters on standby other than Sigewinne deal DMG, consume 1 stack of Convalescence, and increase the DMG dealt by this instance of Elemental Skill DMG. Every 1,000 HP Sigewinne has above 30,000 increases the DMG by 80. The maximum DMG increase for Elemental Skills that can be gained in this way is 2,800.",
+                        "Name": "Требуется полноценный отдых",
+                        "Desc": "Активировав <color style='color:#FFD780;'>Прыгучую гидротерапию</color>, Сиджвин на 18 сек. наделяет себя эффектом Полупринудительного покоя: она получает 8%<color style='color:#80C0FF;'>бонус Гидро урона</color> и 10 уровней Выздоровления. Когда элементальные навыки неактивных персонажей вашего отряда (за исключением Сиджвин) наносят урон, расходуется 1 уровень Выздоровления и урон данного элементального навыка увеличивается. За каждую 1000 ед. макс. HP свыше 30 000 ед. макс. HP Сиджвин урон увеличивается на 80 ед. Урон применяемого элементального навыка таким способом можно увеличить не более чем на 1800 ед.",
                         "Icon": "UI_Talent_S_Sigewinne_05"
                     },
                     {
-                        "Name": "Detailed Diagnosis, Thorough Treatment",
-                        "Desc": "When Sigewinne performs healing, the amount healed is increased based on the total current value of the Bonds of Life on all party members: For each 1,000 HP worth of Bonds of Life, the outgoing healing is increased by 3%. The amount of healing provided can be increased by up to 30% in this way.",
+                        "Name": "Скрупулёзная диагностика и лечение",
+                        "Desc": "Когда Сиджвин исцеляет персонажей, исцеление увеличивается согласно общему значению текущего Долга жизни всех персонажей отряда: за каждые 1000 ед. Долга жизни Сиджвин получает 3% бонус лечения. Максимальный бонус лечения, полученный таким способом, не может превышать 30%.",
                         "Icon": "UI_Talent_S_Sigewinne_06"
                     },
                     {
-                        "Name": "Emergency Dose",
-                        "Desc": "While underwater, heal your active character over 2.5s when their HP falls under 50%. The amount healed is equal to 50% of their Max HP, and their All Elemental RES and Physical RES will be decreased by 10% for 10s. This effect can be triggered up to once every 20s.",
+                        "Name": "Экстренная дозировка",
+                        "Desc": "Под водой исцеляет вашего активного персонажа в течение 2,5 сек., если его HP ниже 50%. Исцеление пропорционально 50% его макс. HP. Кроме того, сопротивление всем элементам и физическое сопротивление этого персонажа снижается на 10% на 10 сек. Эффект может возникнуть один раз в 20 сек.",
                         "Icon": "UI_Talent_S_Sigewinne_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "\"Can the Happiest of Spirits Understand Anxiety?\"",
-                        "Desc": "<color style='color:#FFD780;'>Rebound Hydrotherapy</color>'s Bolstering Bubblebalm can bounce 3 extra times, and the first 3 bounces will not cause big Bubblebalms to become smaller.<br>The Passive Talent \"Requires Appropriate Rest\" is enhanced: Each Bubblebalm bounce adds 1 stack to her Convalescence tally, and the values for the Convalesence stacks' DMG bonus will be modified to: Every 1,000 max HP Sigewinne has above 30,000 increases the DMG by 100. The maximum DMG increase for Elemental Skills that can be gained in this way is 3,500. You must first unlock the Passive Talent \"Requires Appropriate Rest.\"",
+                        "Name": "«Ведома ли счастливейшим душам тревога?»",
+                        "Desc": "<color style='color:#FFD780;'>Бодрящий бальзам-пузырь</color> при первых трёх отскоках не становится меньше и получает 3 дополнительных отскока.<br>Кроме того, пассивный талант Требуется полноценный отдых получает усиление: каждый отскок бальзам-пузыря наделяет Сиджвин 1 уровнем Выздоровления. Увеличение урона с помощью Выздоровления изменяется следующим образом: за каждую 1000 ед. HP свыше 30 000 ед. HP Сиджвин урон увеличивается на 100 ед. Урон таким способом можно увеличить не более чем на 3500 ед. Необходимо разблокировать пассивный талант Требуется полноценный отдых.",
                         "Icon": "UI_Talent_S_Sigewinne_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "\"Can the Most Merciful of Spirits Defeat Its Foes?\"",
-                        "Desc": "When using <color style='color:#FFD780;'>Rebound Hydrotherapy</color> and <color style='color:#FFD780;'>Super Saturated Syringing</color>, Sigewinne can create a Bubbly Shield worth 30% of her Max HP that absorbs <color style='color:#80C0FF;'>Hydro DMG</color> with 250% efficiency.<br>Additionally, after Rebound Hydrotherapy's Bolstering Bubblebalm or Super Saturated Syringing hits an opponent, that opponent's <color style='color:#80C0FF;'>Hydro RES</color> will be decreased by 35% for 8s.",
+                        "Name": "«Могут ли милосерднейшие из душ победить врагов?»",
+                        "Desc": "Используя <color style='color:#FFD780;'>Прыгучую гидротерапию</color> и <color style='color:#FFD780;'>Сверхнасыщенную инъекцию</color>, Сиджвин создаёт щит-пузырь, равный 30% от её макс. HP, который поглощает <color style='color:#80C0FF;'>Гидро урон</color> с эффективностью 250%.<br>Кроме того, после того как Бодрящий бальзам-пузырь Прыгучей гидротерапии или Сверхнасыщенная инъекция попадают во врага, его <color style='color:#80C0FF;'>Гидро сопротивление</color> на 8 сек. снижается на 35%.",
                         "Icon": "UI_Talent_S_Sigewinne_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "\"Can the Healthiest of Spirits Cure Fevers?\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rebound Hydrotherapy</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«Могут ли здоровейшие из душ излечить жар?»",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Прыгучая гидротерапия</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Sigewinne_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "\"Can the Loveliest of Spirits Keep Decay at Bay?\"",
-                        "Desc": "The duration of <color style='color:#FFD780;'>Super Saturated Syringing</color> is extended by 3s.",
+                        "Name": "«Могут ли прекраснейшие из душ предотвратить увядание?»",
+                        "Desc": "Длительность <color style='color:#FFD780;'>Сверхнасыщенной инъекции</color> увеличивается на 3 сек.",
                         "Icon": "UI_Talent_S_Sigewinne_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "\"Can the Most Joyful of Spirits Alleviate Agony?\"",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Super Saturated Syringing</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "«Могут ли радостнейшие из душ избавить от страданий?»",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Сверхнасыщенная инъекция</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Sigewinne_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "\"Can the Most Radiant of Spirits Pray For Me?\"",
-                        "Desc": "When Sigewinne performs healing, she will increase the CRIT Rate and CRIT DMG of her <color style='color:#FFD780;'>Super Saturated Syringing</color> based on her Max HP. Every 1,000 Max HP she has will increase CRIT Rate by 0.4% and CRIT DMG by 2.2% for 15s. The maximum increase achievable this way is 20% CRIT Rate and 110% CRIT DMG.",
+                        "Name": "«Вознесут ли светлейшие из душ за меня молитвы?»",
+                        "Desc": "Исцеляя персонажей, Сиджвин повышает шанс крит. попадания и крит. урон её <color style='color:#FFD780;'>Сверхнасыщенной инъекции</color>: за каждую 1000 ед. макс. HP шанс крит. попадания увеличится на 0,4%, крит. урон - на 2,2% на 15 сек. Максимальное увеличение шанса крит. попадания, которого можно добиться таким способом, составляет 20%, а крит. урон - 110%.",
                         "Icon": "UI_Talent_S_Sigewinne_04"
                     }
                 ]

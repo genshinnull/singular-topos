@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Strike of Fortune",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 행운의 검",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "44.548%",
                                     "48.174%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "42.742%",
                                     "46.221%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "54.61%",
                                     "59.055%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "59.684%",
                                     "64.542%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "71.896%",
                                     "77.748%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "55.9%+60.716%",
                                     "60.45%+65.658%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Passion Overload",
-                        "Desc": "Bennett puts all his fire and passion for adventuring into his sword. Results may vary based on how fired up he is...<br><br><color style='color:#FFD780;'>Press</color><br>A single, swift flame strike that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Hold (Short)</color><br>Charges up, resulting in different effects when unleashed based on the Charge Level.<br> · Level 1: Strikes twice, dealing <color style='color:#FF9999;'>Pyro DMG</color> and launching opponents.<br> · Level 2: Unleashes 3 consecutive attacks that deal impressive <color style='color:#FF9999;'>Pyro DMG</color>, but the last attack triggers an explosion that launches both Bennett and the enemy.<br>Bennett takes no damage from being launched.<br><br><i>An attack that combines Bennett's dreams and passion with Pyro. But passion is sometimes overblown, and Pyro sometimes blows over.</i>",
+                        "Name": "열정 과부하",
+                        "Desc": "베넷이 불 원소와 모험의 열정을 검의 끝에 모은다. 열정이 모인 정도에 따라 다른 일이 발생할지도 모른다…<br><br><color style='color:#FFD780;'>짧은 터치</color><br>빠른 속도로 전방을 향해 화염의 일격을 날려 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>길게 차지하며 차지 단수에 시간에 따라 다른 효과가 발동된다.<br> · 1단 차지: 2단 공격을 발동해 <color style='color:#FF9999;'>불 원소 피해</color>를 주고 적을 공중에 띄운다.<br> · 2단 차지: 3단 공격을 발동해 대량의 <color style='color:#FF9999;'>불 원소 피해</color>를 준다. 최후의 일격은 폭발을 일으키며 베넷과 적을 동시에 공중에 띄운다. 이때 베넷은 피해를 받지 않는다.<br><br><i>베넷이 열정과 꿈, 그리고 불 원소를 담을 일격을 날린다. 하지만 열정이 너무 과할 때가 있듯, 불 원소도 폭발할 때가 있다</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Bennett_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "짧은 터치 피해",
                                 "ParamLevelList": [
                                     "137.6%",
                                     "147.92%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charge Level 1 DMG",
+                                "Desc": "1단 차지 피해",
                                 "ParamLevelList": [
                                     "84.0%+92.0%",
                                     "90.3%+98.9%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charge Level 2 DMG",
+                                "Desc": "2단 차지 피해",
                                 "ParamLevelList": [
                                     "88.0%+96.0%",
                                     "94.6%+103.2%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Explosion DMG",
+                                "Desc": "폭발 피해",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s"
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초",
+                                    "5.0/7.5/10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Fantastic Voyage",
-                        "Desc": "Bennett performs a jumping attack that deals <color style='color:#FF9999;'>Pyro DMG</color>, creating an Inspiration Field.<br><br><color style='color:#FFD780;'>Inspiration Field</color><br> · If the health of a character within the AoE is equal to or falls below 70%, their health will continuously regenerate. The amount of HP restored scales off Bennett's Max HP.<br> · If the health of a character within the AoE is higher than 70%, they gain an ATK Bonus that is based on Bennett's Base ATK.<br> · Imbues characters within the AoE with <color style='color:#FF9999;'>Pyro</color>.<br><br><i>Benny's Adventure Team's adventures are always fraught with unexpected danger. However, Bennett is more inclined to call them \"journeys full of wonder, excitement, and beauty.\"</i>",
+                        "Name": "아름다운 여정",
+                        "Desc": "베넷이 도약 공격을 진행해 <color style='color:#FF9999;'>불 원소 피해</color>를 주고 격려의 영역을 만들어낸다.<br><br><color style='color:#FFD780;'>격려의 영역</color><br> · 영역 내 캐릭터의 HP가 70% 이하일 때 HP를 지속해서 회복한다. 회복량은 베넷 HP 최대치의 영향을 받는다.<br> · 영역 내 캐릭터의 HP가 70%를 초과할 때 베넷의 기초 공격력에 기반하여 일정 비율의 공격력 보너스를 획득한다.<br> · 영역 내의 캐릭터에게 <color style='color:#FF9999;'>불 원소를 부착</color>한다.<br><br><i>베니 모험단은 탐험할 때마다 예상외의 위험에 봉착한다. 비록 유일한 단원인 베넷은 이걸 「재미있고, 흥분되며 아름다운 여정」이라고 말하지만 말이다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Bennett_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "232.8%",
                                     "250.26%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Continuous Regeneration Per Sec",
+                                "Desc": "지속 치유",
                                 "ParamLevelList": [
-                                    "6.0% Max HP+577.33881",
-                                    "6.45% Max HP+635.08069",
-                                    "6.9% Max HP+697.63446",
-                                    "7.5% Max HP+765.0",
-                                    "7.95% Max HP+837.17737",
-                                    "8.4% Max HP+914.16656",
-                                    "9.0% Max HP+995.96765",
-                                    "9.6% Max HP+1082.58044",
-                                    "10.2% Max HP+1174.00513",
-                                    "10.8% Max HP+1270.2417",
-                                    "11.4% Max HP+1371.29004",
-                                    "12.0% Max HP+1477.15015",
-                                    "12.75% Max HP+1587.82214",
-                                    "13.5% Max HP+1703.30591",
-                                    "14.25% Max HP+1823.60156"
+                                    "초당 HP 최대치의 6.0%+577.33881",
+                                    "초당 HP 최대치의 6.45%+635.08069",
+                                    "초당 HP 최대치의 6.9%+697.63446",
+                                    "초당 HP 최대치의 7.5%+765.0",
+                                    "초당 HP 최대치의 7.95%+837.17737",
+                                    "초당 HP 최대치의 8.4%+914.16656",
+                                    "초당 HP 최대치의 9.0%+995.96765",
+                                    "초당 HP 최대치의 9.6%+1082.58044",
+                                    "초당 HP 최대치의 10.2%+1174.00513",
+                                    "초당 HP 최대치의 10.8%+1270.2417",
+                                    "초당 HP 최대치의 11.4%+1371.29004",
+                                    "초당 HP 최대치의 12.0%+1477.15015",
+                                    "초당 HP 최대치의 12.75%+1587.82214",
+                                    "초당 HP 최대치의 13.5%+1703.30591",
+                                    "초당 HP 최대치의 14.25%+1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "ATK Bonus Ratio",
+                                "Desc": "공격 보너스 비율",
                                 "ParamLevelList": [
                                     "56.0%",
                                     "60.2%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Rekindle",
-                        "Desc": "Decreases <color style='color:#FFD780;'>Passion Overload</color>'s CD by 20%.",
+                        "Name": "되살아난 열정",
+                        "Desc": "<color style='color:#FFD780;'>열정 과부하</color>의 재사용 대기시간이 20% 감소한다",
                         "Icon": "UI_Talent_S_Bennett_05"
                     },
                     {
-                        "Name": "Fearnaught",
-                        "Desc": "Within the area created by <color style='color:#FFD780;'>Fantastic Voyage</color>, <color style='color:#FFD780;'>Passion Overload</color> takes on the following effects:<br> · CD is reduced by 50%.<br> · Bennett will not be launched by the effects of Charge Level 2.",
+                        "Name": "두려움 없는 뜨거운 피",
+                        "Desc": "<color style='color:#FFD780;'>아름다운 여정</color>의 영역 내에서 <color style='color:#FFD780;'>열정 과부하</color>는 아래의 효과가 발동한다:<br> · 재사용 대기시간이 50% 감소한다.<br> · 2단 차지로 인해 자신이 날려지지 않는다",
                         "Icon": "UI_Talent_S_Bennett_06"
                     },
                     {
-                        "Name": "It Should Be Safe...",
-                        "Desc": "When dispatched on an expedition in Mondstadt, time consumed is reduced by 25%.",
+                        "Name": "안전하겠지",
+                        "Desc": "몬드에서 탐색 임무 수행 시 소모하는 시간이 25% 감소한다",
                         "Icon": "UI_Talent_Expedition_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Grand Expectation",
-                        "Desc": "<color style='color:#FFD780;'>Fantastic Voyage</color>'s ATK increase no longer has an HP restriction, and gains an additional 20% of Bennett's Base ATK.",
+                        "Name": "모험 동경",
+                        "Desc": "<color style='color:#FFD780;'>아름다운 여정</color>의 공격력 증가 효과는 더 이상 HP의 제한을 받지 않고 공격력 수치에 베넷 기초 공격력의 20%가 추가된다",
                         "Icon": "UI_Talent_S_Bennett_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Impasse Conqueror",
-                        "Desc": "When Bennett's HP falls below 70%, his Energy Recharge is increased by 30%.",
+                        "Name": "궁지 돌파",
+                        "Desc": "베넷의 HP가 70% 미만일 때 원소 충전 효율이 30% 증가한다",
                         "Icon": "UI_Talent_S_Bennett_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Unstoppable Fervor",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Passion Overload</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "타오르는 열정",
+                        "Desc": "<color style='color:#FFD780;'>열정 과부하</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Bennett_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Unexpected Odyssey",
-                        "Desc": "Using a Normal Attack as the second attack of <color style='color:#FFD780;'>Passion Overload</color>'s Charge Level 1 will perform a follow-up attack.<br>This additional attack does 135% of the second attack's DMG.",
+                        "Name": "사그러들지 않는 열정",
+                        "Desc": "1단 차지로 <color style='color:#FFD780;'>열정 과부하</color> 발동 시 스킬의 2단 공격 중 일반 공격을 발동하면 추가 공격을 할 수 있다.<br>추가 공격 피해는 2단 공격의 135%이다",
                         "Icon": "UI_Talent_S_Bennett_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "True Explorer",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fantastic Voyage</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "넓어진 마음",
+                        "Desc": "<color style='color:#FFD780;'>아름다운 여정</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Bennett_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Fire Ventures With Me",
-                        "Desc": "Sword, Claymore, or Polearm-wielding characters inside <color style='color:#FFD780;'>Fantastic Voyage</color>'s radius gain a 15% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and their weapons are infused with <color style='color:#FF9999;'>Pyro</color>.",
+                        "Name": "열화와 용기",
+                        "Desc": "<color style='color:#FFD780;'>아름다운 여정</color> 영역 내에 있는 한손검, 양손검, 장병기 무기 캐릭터는 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 15% 획득하고 <color style='color:#FF9999;'>불 원소 부여</color> 효과를 얻는다",
                         "Icon": "UI_Talent_S_Bennett_04"
                     }
                 ]

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Favonius Bladework - Edel",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 페보니우스 검술 · 왕실",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 빠른 속도로 연속 베기를 한다.<br>강공격 종료 시 추가로 대검을 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "89.732%",
                                     "97.036%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "93.551%",
                                     "101.165%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "56.799%+56.799%",
                                     "61.422%+61.422%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "112.643%",
                                     "121.811%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "71.834%+71.834%",
                                     "77.681%+77.681%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Spinning DMG",
+                                "Desc": "강공격 순환 피해",
                                 "ParamLevelList": [
                                     "68.8%",
                                     "74.4%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "강공격 종결 피해",
                                 "ParamLevelList": [
                                     "124.399%",
                                     "134.525%",
@@ -162,47 +162,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "최대 지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -244,14 +244,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Icetide Vortex",
-                        "Desc": "Sharp frost, swift blade.<br><br><color style='color:#FFD780;'>Press</color><br>Slashes swiftly, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When it hits an opponent, Eula gains a stack of Grimheart that stacks up to 2 times. These stacks can only be gained once every 0.3s.<br><br><color style='color:#FFD780;'>Grimheart</color><br>Increases Eula's resistance to interruption and DEF.<br><br><color style='color:#FFD780;'>Hold</color><br>Wielding her sword, Eula consumes all the stacks of Grimheart and lashes forward, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> to opponents in front of her.<br>If Grimheart stacks are consumed, surrounding opponents will have their Physical RES and <color style='color:#99FFFF;'>Cryo RES</color> decreased.<br>Each consumed stack of Grimheart will be converted into an Icewhirl Brand that deals <color style='color:#99FFFF;'>Cryo DMG</color> to nearby opponents.<br><br><i>\"So the waves roiled, swallowing the crown of the nobles. And ever after did each drop amidst the icy waves reflect a golden crown, each and every droplet of the spray shining with its light.\"</i>",
+                        "Name": "얼음 파도의 와류",
+                        "Desc": "얼음과 같은 한기, 날렵한 검무.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>대검을 빠르게 휘둘러 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br>적을 명중하면 유라는 냉혹한 마음 효과를 1스택 얻는다. 최대 중첩수: 2회. 0.3초마다 1회만 발동한다.<br><br><color style='color:#FFD780;'>냉혹한 마음</color><br>유라의 경직 저항력과 방어력이 증가한다.<br><br><color style='color:#FFD780;'>홀드</color><br>냉혹한 마음 효과를 모두 소모하고 대검을 앞으로 휘둘러 전방의 적에게 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br>냉혹한 마음 효과를 소모하면, 주변에 있는 적의 물리 내성과 <color style='color:#99FFFF;'>얼음 원소 내성</color>이 감소한다.<br>소모된 「냉혹한 마음」은 1스택당 얼음 소용돌이의 검 한 자루로 전환되어 주변의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>「그렇게 소용돌이치던 파도는 고귀한 왕관을 집어삼켰다. 그리고 차가운 물결엔 황금빛 왕관이, 물보라엔 눈부신 빛이 반짝였다」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Eula_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "짧은 터치 피해",
                                 "ParamLevelList": [
                                     "146.4%",
                                     "157.38%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "홀드 피해",
                                 "ParamLevelList": [
                                     "245.6%",
                                     "264.02%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Icewhirl Brand DMG",
+                                "Desc": "얼음 소용돌이의 검 피해",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -311,47 +311,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DEF Bonus",
+                                "Desc": "방어력 증가",
                                 "ParamLevelList": [
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack"
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%",
+                                    "1스택당 30.0%"
                                 ]
                             },
                             {
-                                "Desc": "Grimheart Duration",
+                                "Desc": "냉혹한 마음 지속 시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             },
                             {
-                                "Desc": "Physical RES Decrease",
+                                "Desc": "물리 내성 감소",
                                 "ParamLevelList": [
                                     "16.0%",
                                     "17.0%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cryo RES Decrease",
+                                "Desc": "얼음 원소 내성 감소",
                                 "ParamLevelList": [
                                     "16.0%",
                                     "17.0%",
@@ -391,76 +391,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "RES Decrease Duration",
+                                "Desc": "내성 감소 시간",
                                 "ParamLevelList": [
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s"
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초",
+                                    "7.0초"
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "짧은 터치 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초",
+                                    "4.0초"
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "홀드 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Glacial Illumination",
-                        "Desc": "Brandishes her greatsword, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to nearby opponents and creating a Lightfall Sword that follows her around for a duration of up to 7s.<br>While present, the Lightfall Sword increases Eula's resistance to interruption. When Eula's own Normal Attack, Elemental Skill, and Elemental Burst deal DMG to opponents, they will charge the Lightfall Sword, which can gain an energy stack once every 0.1s.<br>Once its duration ends, the Lightfall Sword will descend and explode violently, dealing Physical DMG to nearby opponents.<br>This DMG scales on the number of energy stacks the Lightfall Sword has accumulated.<br>If Eula leaves the field, the Lightfall Sword will explode immediately.<br><br><i>It is easy to sink. But even so, she desires to freeze this oncoming tide.</i>",
+                        "Name": "파도를 얼리는 광검",
+                        "Desc": "맹렬하게 대검을 휘둘러 주변의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 주며, 유라를 따르는 빛의 검을 만들어 낸다. 빛의 검 지속 시간: 최대 7초.<br>지속 시간 동안 빛의 검은 유라의 경직 저항력을 높이고, 유라가 일반 공격, 원소전투 스킬 혹은 원소폭발로 적에게 피해를 줄 때 빛의 검 에너지가 쌓인다. 에너지는 0.1초마다 1스택만 쌓인다.<br>지속 시간이 끝나면 빛의 검은 추락한 뒤 폭발해 주변의 적에게 물리 피해를 준다.<br>해당 피해는 현재 쌓인 빛의 검의 에너지 스택에 의해 결정된다.<br>유라가 퇴장할 때 빛의 검은 바로 폭발한다.<br><br><i>몰락하는 건 아주 쉬운 일이지만, 그럼에도 그녀는 이 격류를 얼리고 싶어 한다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Eula_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "245.6%",
                                     "264.02%",
@@ -480,7 +480,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Lightfall Sword Base DMG",
+                                "Desc": "빛의 검 기초 피해",
                                 "ParamLevelList": [
                                     "367.048%",
                                     "396.924%",
@@ -500,7 +500,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DMG Per Stack",
+                                "Desc": "에너지 1스택당 피해",
                                 "ParamLevelList": [
                                     "74.992%",
                                     "81.096%",
@@ -520,7 +520,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Maximum Stacks",
+                                "Desc": "에너지 스택 최대치",
                                 "ParamLevelList": [
                                     "30.0",
                                     "30.0",
@@ -540,27 +540,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -584,56 +584,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Roiling Rime",
-                        "Desc": "If 2 stacks of Grimheart are consumed upon unleashing the Holding Mode of <color style='color:#FFD780;'>Icetide Vortex</color>, a Shattered Lightfall Sword will be created that will explode immediately, dealing 50% of the basic Physical DMG dealt by a Lightfall Sword created by <color style='color:#FFD780;'>Glacial Illumination</color>.",
+                        "Name": "소용돌이치는 서리",
+                        "Desc": "홀드하여 <color style='color:#FFD780;'>얼음 파도의 와류</color> 발동 시 한 번에 냉혹한 마음 효과를 2스택 소모하면, 즉시 폭발하는 부서진 빛의 검이 생성된다. 이는 <color style='color:#FFD780;'>파도를 얼리는 광검</color>으로 생성된 빛의 검 기초 피해의 50%에 해당하는 물리 피해를 준다",
                         "Icon": "UI_Talent_S_Eula_05"
                     },
                     {
-                        "Name": "Wellspring of War-Lust",
-                        "Desc": "When <color style='color:#FFD780;'>Glacial Illumination</color> is cast, the CD of <color style='color:#FFD780;'>Icetide Vortex</color> is reset and Eula gains 1 stack of Grimheart.",
+                        "Name": "솟구치는 전투의 욕망",
+                        "Desc": "<color style='color:#FFD780;'>파도를 얼리는 광검</color> 발동 시, <color style='color:#FFD780;'>얼음 파도의 와류</color>의 재사용 대기시간이 초기화되고 유라에게 냉혹한 마음 효과를 1스택 부여한다",
                         "Icon": "UI_Talent_S_Eula_06"
                     },
                     {
-                        "Name": "Aristocratic Introspection",
-                        "Desc": "When Eula crafts Character Talent Materials, she has a 10% chance to receive double the product.",
+                        "Name": "귀족의 자아성찰",
+                        "Desc": "캐릭터 특성 소재 합성 시 10%의 확률로 생산량의 2배를 획득한다",
                         "Icon": "UI_Talent_Eula_Combine"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Tidal Illusion",
-                        "Desc": "Every time <color style='color:#FFD780;'>Icetide Vortex</color>'s Grimheart stacks are consumed, Eula's Physical DMG is increased by 30% for 6s.<br>Each stack consumed will increase the duration of this effect by 6s up to a maximum of 18s.",
+                        "Name": "빛의 환상",
+                        "Desc": "<color style='color:#FFD780;'>얼음 파도의 와류</color>의 냉혹한 마음 효과를 소모하면, 유라의 물리 피해 보너스가 30% 증가한다. 지속 시간: 6초.<br>냉혹한 마음을 1스택 소모할 때마다 해당 효과의 지속 시간이 6초 증가하며, 최대 18초까지 증가한다",
                         "Icon": "UI_Talent_S_Eula_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Lady of Seafoam",
-                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Icetide Vortex</color>'s Holding Mode, rendering it identical to Press CD.",
+                        "Name": "물보라 소녀",
+                        "Desc": "<color style='color:#FFD780;'>얼음 파도의 와류</color>의 홀드 재사용 대기시간이 짧은 터치 재사용 대기시간과 같아질 만큼 감소한다",
                         "Icon": "UI_Talent_S_Eula_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Lawrence Pedigree",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Glacial Illumination</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "로렌스의 혈통",
+                        "Desc": "<color style='color:#FFD780;'>파도를 얼리는 광검</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Eula_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Obstinacy of One's Inferiors",
-                        "Desc": "Lightfall Swords deal 25% increased DMG against opponents with less than 50% HP.",
+                        "Name": "열등감 속 고집",
+                        "Desc": "HP가 50% 미만인 적에게 빛의 검으로 주는 피해가 25% 증가한다",
                         "Icon": "UI_Talent_S_Eula_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Chivalric Quality",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Icetide Vortex</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "기사의 소양",
+                        "Desc": "<color style='color:#FFD780;'>얼음 파도의 와류</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Eula_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Noble Obligation",
-                        "Desc": "Lightfall Swords created by <color style='color:#FFD780;'>Glacial Illumination</color> start with 5 stacks of energy. Normal Attacks, Elemental Skills, and Elemental Bursts have a 50% chance to grant the Lightfall Sword an additional stack of energy.",
+                        "Name": "고귀한 자의 의무",
+                        "Desc": "<color style='color:#FFD780;'>파도를 얼리는 광검</color>에 의해 생성된 빛의 검은 즉시 에너지를 5스택 획득한다. 일반 공격, 원소전투 스킬, 혹은 원소폭발로 적에게 피해를 줘서 에너지 스택을 쌓으면 50%의 확률로 1스택이 더 쌓인다",
                         "Icon": "UI_Talent_S_Eula_04"
                     }
                 ]

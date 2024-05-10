@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "李甫熙"
         },
         "NA": [
-            "Sethos",
+            "Clorinde",
             "Sigewinne",
-            "Clorinde"
+            "Sethos"
         ],
         "NW": [
             15513,

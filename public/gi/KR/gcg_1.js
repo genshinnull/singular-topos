@@ -44,8 +44,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
-            "Title": "지혜의 마지막 모습 · 아펩의 오아시스 파수꾼KR0H",
-            "Story": "아펩曾独自沉溺于末日的风景当中。所有的人、神、龙、走兽、飞鸟与헤엄치는 물고기，所有记忆、智慧、话语与仇恨将都磨为无色尘粉，最后一轮明月之光则化作白焰之雨落在荒土之上。<br>……<br>아펩曾视모래바다之底为自己的墓场，而非失乡之王的行宫。「智慧」的毒很快就会让它从无数个月亮的仇恨与愤怒中解脱。它已经对终末缺乏颜色的景象感到厌倦了。直到最终年轻的神明与金色的나그네让它再度回想起，即便自己曾经主宰的青绿土地已经化作饰金的荒原，即便自己与子嗣为了在其中生存而变得扭曲丑陋，但它的心中始终珍藏着那一角오아시스的景象。KR0H",
+            "Title": "종말을 맞은 지혜 · 아펩의 오아시스 파수꾼",
+            "Story": "한때 아펩은 홀로 최후의 풍경에 빠졌다. 모든 인간, 신, 용, 들짐승, 새, 물고기와 모든 기억, 지혜, 말 그리고 증오는 색 없는 가루가 되었고 마지막 달빛은 밝은 불의 비가 되어 황야에 내렸다.<br>……<br>한때 아펩은 고향 잃은 왕의 행궁이 아닌 모래바다 아래를 자신의 무덤으로 여겼다. 그러나 「지혜」의 독은 곧 그를 무수히 많은 달이 지나간 세월의 증오와 분노에서 해방시킬 것이다. 그는 색 없는 최후의 경치에 염증을 느꼈고 마침내 젊은 신과 금색의 여행자를 통해 떠올렸기 때문이다, 비록 자신이 지배하던 푸른 땅은 도금된 황야가 되었고 자신의 자손은 생존을 위해 뒤틀려졌으나, 여전히 마음속 한구석에 오아시스의 경치를 품고 있었다는 것을 말이다",
             "K": [
                 107,
                 100,
@@ -71,8 +71,8 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_ChrysopeleaSacred",
-            "Title": "맹렬한 바람을 타는 유해 · 성해 날뱀KR0H",
-            "Story": "위대한 존재를 삼켜 기이하게 뒤틀린 날뱀, 驾驭着凌厉的狂风。KR0H",
+            "Title": "유해의 광풍 · 성해 날뱀",
+            "Story": "위대한 존재를 삼켜 기이하게 뒤틀린 날뱀, 맹렬하고 세찬 바람을 몬다",
             "K": [
                 56,
                 105,
@@ -97,10 +97,11 @@ var _card = [
             "HP": 10,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_ScorpionSacred",
-            "Title": "유골에 남은 독 · 성해 독전갈KR0H",
-            "Story": "위대한 존재를 삼켜 기이하게 뒤틀린 독전갈，操纵着险恶的轰雷。KR0H",
+            "Title": "유해의 독 · 성해 독전갈",
+            "Story": "위대한 존재를 삼켜 기이하게 뒤틀린 독전갈. 사악한 번개를 조종한다",
             "K": [
                 104,
+                56,
                 100
             ]
         },
@@ -121,8 +122,8 @@ var _card = [
             "HP": 5,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
-            "Title": "우주 심연의 괴수 · 별을 삼킨 고래KR0H",
-            "Story": "在最魔幻的故事里或是最疯癫的诳语中，宇宙深处真正的星辰或许也如티바트一般充满了生机，而宇宙本身就如同海洋。<br>或许宇宙渗入티바트的过程从未停止；也许更高的意志为它划定了边界是为了保护这个世界。KR0H",
+            "Title": "심비한 괴수 · 별을 삼킨 고래",
+            "Story": "가장 환상적인 이야기 또는 가장 허무맹랑한 허풍에 따르면 우주의 깊은 곳에 있는 진정한 별은 티바트처럼 생기가 가득하고, 우주 본연은 바다와 같다고 한다.<br>우주가 티바트로 스며드는 과정은 단 한 번도 멈춘 적이 없을지도 모른다. 어쩌면 더 강한 의지가 경계를 그어 이 세계를 보호하려 했을지도…",
             "K": [
                 56,
                 100,
@@ -2406,7 +2407,7 @@ var _card = [
                 27023,
                 27024
             ],
-            "HP": 20,
+            "HP": 15,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Apep",
             "K": [
@@ -2453,7 +2454,7 @@ var _card = [
                 22043,
                 22044
             ],
-            "HP": 12,
+            "HP": 9,
             "SP": 2,
             "Icon": "UI_Gcg_CardFace_Char_Monster_Ptahur",
             "K": [
@@ -4916,7 +4917,7 @@ var _card = [
         {
             "_id": 323008,
             "Name": "쿠사바",
-            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시:</color> <color style='color:#FFFFFFFF'>버리기</color>KR0H 최대 2장의 원소 주사위 코스트가 가장 높은 카드를 최대 2장 보유한다. 해당 카드 1장당 <color style='color:#FFFFFFFF'>「기억과 꿈」</color>을 1pt 누적한다. (최대 2pt)<br><color style='color:#FFFFFFFF'>아군 캐릭터가 스킬 사용 시:</color> 아군이 이번 턴에 행동 카드를 사용하지 않았다면 <color style='color:#FFFFFFFF'>「기억과 꿈」</color>을 1pt 소모하여 해당 스킬의 원소 주사위 코스트가 1개 감소한다KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시:</color> 원소 주사위 코스트가 가장 높은 카드를 최대 2장 <color style='color:#FFFFFFFF'>버리기</color>하고, 이 카드 1장당 <color style='color:#FFFFFFFF'>「기억과 꿈」</color>을 1pt 누적한다. (최대 2pt)<br><color style='color:#FFFFFFFF'>아군 캐릭터가 스킬 사용 시:</color> 아군이 이번 턴에 행동 카드를 사용하지 않았다면 <color style='color:#FFFFFFFF'>「기억과 꿈」</color>을 1pt 소모하고 해당 스킬의 원소 주사위 코스트를 1개 감소한다.",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -4930,7 +4931,7 @@ var _card = [
         {
             "_id": 322026,
             "Name": "아르튀르 씨",
-            "Desc": "<color style='color:#FFFFFFFF'>아군이 <color style='color:#FFFFFFFF'>버리기</color>KR0H 또는 <color style='color:#FFFFFFFF'>조정</color>KR0H 카드를 1장 사용한 후: </color>해당 카드에 <color style='color:#FFFFFFFF'>「뉴스 단서」</color>를 1pt 누적한다. (최대 2pt까지 누적)<br><color style='color:#FFFFFFFF'>종료 단계: </color>해당 카드에 <color style='color:#FFFFFFFF'>「뉴스 단서」</color>가 2pt 누적되었을 경우 2pt 차감하고 상대방 카드 더미 꼭대기 1장을 복제해 아군 핸드 카드에 추가한다.KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>아군이 카드 1장을<color style='color:#FFFFFFFF'>버리기</color> 또는 <color style='color:#FFFFFFFF'>조정</color>한 후: </color>이 카드에 <color style='color:#FFFFFFFF'>「뉴스 단서」</color>를 1pt 누적한다. (최대 누적수: 2pt)<br><color style='color:#FFFFFFFF'>종료 단계: </color>이 카드에 <color style='color:#FFFFFFFF'>「뉴스 단서」</color>가 2pt 누적되었을 경우 2pt 차감하고 상대방 카드 더미 맨 위에 있는 카드 1장을 복제해 아군 핸드 카드에 추가한다.",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -4944,8 +4945,8 @@ var _card = [
         },
         {
             "_id": 321021,
-            "Name": "중앙 실험실 유적KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>아군이 <color style='color:#FFFFFFFF'>버리기</color>KR0H 또는 <color style='color:#FFFFFFFF'>조정</color>KR0H 카드를 1장 사용한 후: </color>해당 카드에 <color style='color:#FFFFFFFF'>「실험 진행도」</color>를 1pt 누적한다. <color style='color:#FFFFFFFF'>「실험 진행도」</color>가 3pt, 6pt, 9pt에 도달할 때마다 만능 원소 주사위를 1개 획득한다. 그 후 <color style='color:#FFFFFFFF'>「실험 진행도」</color>가 9pt 이상일 경우 해당 카드를 버린다.KR0M",
+            "Name": "중앙 실험실 유적",
+            "Desc": "<color style='color:#FFFFFFFF'>아군이 카드를 1장 <color style='color:#FFFFFFFF'>버리기</color> 또는 <color style='color:#FFFFFFFF'>조정</color>한 후: </color>이 카드에 <color style='color:#FFFFFFFF'>「실험 진도」</color>를 1pt 누적한다. <color style='color:#FFFFFFFF'>「실험 진도」</color>가 3pt, 6pt, 9pt에 도달할 때마다 만능 원소 주사위를 1개 획득한다. 그 후 <color style='color:#FFFFFFFF'>「실험 진도」</color>가 9pt 이상일 경우 이 카드를 포기한다.",
             "Tag": [
                 "GCG_TAG_PLACE"
             ],
@@ -4962,7 +4963,7 @@ var _card = [
         {
             "_id": 321020,
             "Name": "적왕의 무덤",
-            "Desc": "<color style='color:#FFFFFFFF'>상대가 카드를 4장 누적 드로우 후: </color>해당 카드를 버리고 상대 카드 더미 꼭대기에 <color style='color:#FFFFFFFF'>금단의 지식</color>를 2장 생성한다. 그리고 이번 턴이 끝나기 전까지 상대가 2장을 뽑을 때마다 상대 카드 더미 꼭대기에 <color style='color:#FFFFFFFF'>금단의 지식</color>를 1장 생성한다.KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>상대가 카드를 4장 누적 드로우 후: </color>이 카드를 버리고 상대 카드 더미 맨 위에 <color style='color:#FFFFFFFF'>금단의 지식</color>를 2장 생성한다. 그리고 이번 턴이 끝나기 전까지 상대가 2장을 뽑을 때마다 상대 카드 더미 맨 위에 <color style='color:#FFFFFFFF'>금단의 지식</color>을 1장 생성한다.",
             "Tag": [
                 "GCG_TAG_PLACE"
             ],
@@ -4987,8 +4988,8 @@ var _card = [
         },
         {
             "_id": 423054,
-            "Name": "노련한 부적술 · 고통 감수KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>아군 출전 캐릭터에게 피해를 준 후:</color> 아군 출전 캐릭터를 1pt 치유한다.KR0H",
+            "Name": "노련한 부적술 · 고통 각오",
+            "Desc": "<color style='color:#FFFFFFFF'>아군 출전 캐릭터가 피해를 받은 후: </color>아군 출전 캐릭터를 1pt 치유한다.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -4997,8 +4998,8 @@ var _card = [
         },
         {
             "_id": 423053,
-            "Name": "노련한 부적술 · 절약 대책KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>아군이 행동 카드 사용 시:</color> 원소 주사위 소모 개수-2 및 카드 1장 드로우(턴당 최대 3회 적용)KR0M",
+            "Name": "노련한 부적술 · 절약 대책",
+            "Desc": "<color style='color:#FFFFFFFF'>아군이 행동 카드 사용 시:</color> 원소 주사위 소모 개수-2 및 카드 1장 드로우(턴당 최대 3회 발동)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5007,8 +5008,8 @@ var _card = [
         },
         {
             "_id": 423052,
-            "Name": "노련한 부적술 · 극한 싸움KR0M",
-            "Desc": "아군 핸드 카드가 1장 이하일 경우 아군 캐릭터가 주는 피해+2ptKR0M",
+            "Name": "노련한 부적술 · 전력 분투",
+            "Desc": "아군 핸드 카드가 1장 이하일 경우 아군 캐릭터가 주는 피해+2pt",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5017,8 +5018,8 @@ var _card = [
         },
         {
             "_id": 422056,
-            "Name": "지맥 이상 ·  용사 격파KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시: </color>적의 원소 주사위 코스트가 가장 높은 2장의 핸드 카드에 <color style='color:#FFFFFFFF'>버리기</color>KR0H를 한다. 만약 적의 핸드 카드가 2장 미만일 경우, 적은 원소 주사위 2개를 잃는다.KR0M",
+            "Name": "지맥 이상 · 맹장 제거",
+            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시: </color>상대의 기본 원소 주사위 코스트가 가장 높은 핸드 카드 2장을 <color style='color:#FFFFFFFF'>버리기</color>한다. 만약 상대의 핸드 카드가 2장 미만일 경우, 상대는 원소 주사위 2개를 잃는다.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5029,8 +5030,8 @@ var _card = [
         },
         {
             "_id": 422055,
-            "Name": "지맥 이상 · 교묘한 공격KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시: </color>적의 <color style='color:#FFFFFFFF'>버리기</color>KR0H 원소 주사위 코스트가 가장 높은 핸드 카드를 1장 바로 쓰고, 만약 적에게 핸드 카드가 없으면 원소 주사위를 1개 잃는다.KR0M",
+            "Name": "지맥 이상 · 대장 제거",
+            "Desc": "<color style='color:#FFFFFFFF'>행동 단계 시작 시: </color>상대의 기본 원소 주사위 코스트가 가장 높은 핸드 카드 1장을 <color style='color:#FFFFFFFF'>버리기</color>한다. 만약 상대에게 핸드 카드가 없는 경우, 상대는 원소 주사위 1개를 잃는다.",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5041,8 +5042,8 @@ var _card = [
         },
         {
             "_id": 422054,
-            "Name": "지맥 이상 · 파괴 기세KR0M",
-            "Desc": "아군 캐릭터가 주는 피해+2ptKR0M",
+            "Name": "지맥 이상 · 파괴의 기세",
+            "Desc": "아군 캐릭터가 주는 피해+2pt",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5051,8 +5052,8 @@ var _card = [
         },
         {
             "_id": 422053,
-            "Name": "지맥 이상 · 조력 기세KR0M",
-            "Desc": "아군 캐릭터가 주는 피해+1ptKR0M",
+            "Name": "지맥 이상 · 제압의 기세",
+            "Desc": "아군 캐릭터가 주는 피해+1pt",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5061,8 +5062,8 @@ var _card = [
         },
         {
             "_id": 422052,
-            "Name": "지맥 이상 · 탈진 요인KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 시작 시: </color>상대 측 필드에 수수께끼 진화KR0M을 생성한다. (스킬 사용 시 원소 주사위 2개 추가 소모)KR0M",
+            "Name": "지맥 이상 · 탈진 요인",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 시작 시: </color>상대 필드에 의문의 탈진을 생성한다. (스킬 사용 시 원소 주사위 2개 추가 소모)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5073,8 +5074,8 @@ var _card = [
         },
         {
             "_id": 422051,
-            "Name": "지맥 이상 · 허약 유발KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 시작 시: </color>상대 측 필드에 수수께끼 허약KR0M을 생성한다. (스킬 사용 시 원소 주사위 1개 추가 소모)KR0M",
+            "Name": "지맥 이상 · 허약 요인",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 시작 시: </color>상대 필드에 의문의 허약을 생성한다. (스킬 사용 시 원소 주사위 1개 추가 소모)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5085,8 +5086,8 @@ var _card = [
         },
         {
             "_id": 422050,
-            "Name": "지맥 이상 · 뜨거운 화염KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>상대가 행동 카드 사용 후: </color>[b]4007[a]<color style='color:#FFFFFFFF'>보호막</color>을 4pt 획득하여 아군 출전 캐릭터를 보호한다. (중첩 가능)KR0M",
+            "Name": "지맥 이상 · 방자한 기염",
+            "Desc": "<color style='color:#FFFFFFFF'>상대가 행동 카드 사용 후: </color>[b]4007[a]<color style='color:#FFFFFFFF'>보호막</color>을 4pt 획득하여 아군 출전 캐릭터를 보호한다. (중첩 가능)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5097,8 +5098,8 @@ var _card = [
         },
         {
             "_id": 422049,
-            "Name": "지맥 이상 · 오만의 화염KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>상대가 행동 카드 사용 후: </color>[b]4007[a]<color style='color:#FFFFFFFF'>보호막</color>을 2pt 획득하여 아군 출전 캐릭터를 보호한다. (중첩 가능)KR0M",
+            "Name": "지맥 이상 · 오만한 기염",
+            "Desc": "<color style='color:#FFFFFFFF'>상대가 행동 카드 사용 후: </color>[b]4007[a]<color style='color:#FFFFFFFF'>보호막</color>을 2pt 획득하여 아군 출전 캐릭터를 보호한다. (중첩 가능)",
             "Tag": [],
             "Icon": "",
             "Cost": {},
@@ -5110,7 +5111,7 @@ var _card = [
         {
             "_id": 323007,
             "Name": "유명석 촉매",
-            "Desc": "<color style='color:#FFFFFFFF'>아군이 행동 카드 사용 후: </color>이 카드가 필드에 있는 동안 이번 턴에 아군이 행동 카드를 3장 사용했을 경우, 카드를 1장 드로우하고 만능 원소 주사위를 1개 생성한다. (턴당 1회)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>아군이 행동 카드 사용 후: </color>이 카드가 필드에 있는 동안 이번 턴에 아군이 행동 카드를 3장 사용했을 경우, 카드를 1장 드로우하고 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 생성한다. (턴당 1회)<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 3</color>",
             "Tag": [
                 "GCG_TAG_ITEM"
             ],
@@ -5120,6 +5121,7 @@ var _card = [
             },
             "C": [],
             "K": [
+                411,
                 3
             ]
         },
@@ -5305,7 +5307,7 @@ var _card = [
         {
             "_id": 322019,
             "Name": "세타르",
-            "Desc": "<color style='color:#FFFFFFFF'>아군이 임의의 행동을 한 후, 핸드 카드 수량이 0일 경우:</color> 카드를 1장 드로우한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 3</color>",
+            "Desc": "<color style='color:#FFFFFFFF'>양측이 임의의 행동을 한 후, 아군의 핸드 카드 수량이 0일 경우:</color> 카드를 1장 드로우한다.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>사용 가능 횟수</color>: 3</color>",
             "Tag": [
                 "GCG_TAG_ALLY"
             ],
@@ -7215,7 +7217,7 @@ var _card = [
         {
             "_id": 312028,
             "Name": "잃어버린 낙원의 꽃",
-            "Desc": "<color style='color:#FFFFFFFF'>부착 캐릭터가 출전 캐릭터일 때 상대가 피해를 받은 후:</color> 이 피해가 [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>이거나 <color style='color:#7EC236FF'>[b]2107[a]풀 원소 관련 반응</color>이 발생하면 <color style='color:#FFFFFFFF'>「화관 수정」</color>을 2개 누적한다. <color style='color:#FFFFFFFF'>「화관 수정」</color>이 아군 핸드 카드 수 이상일 경우, <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 생성한다.<br>(턴당 최대 2개 생성)<br>(캐릭터는 「[b]3004[a]성유물」을 최대 1개만 장착할 수 있다)",
+            "Desc": "<color style='color:#FFFFFFFF'>부착 캐릭터가 출전 캐릭터일 때 상대가 피해를 받은 후:</color> 해당 피해가 [b]2107[a]<color style='color:#7EC236FF'>풀 원소 피해</color>거나 <color style='color:#7EC236FF'>[b]2107[a]풀 원소 관련 반응</color>이 발생하면 <color style='color:#FFFFFFFF'>「화관 수정」</color>을 2pt 누적한다. 만약 <color style='color:#FFFFFFFF'>「화관 수정」</color>이 아군 핸드 카드 수 이상일 경우, <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>를 1개 생성한다.<br>(턴당 최대 2개 생성)<br>(캐릭터는 「[b]3004[a]성유물」을 최대 1개만 장착할 수 있다)",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
@@ -7233,7 +7235,7 @@ var _card = [
         {
             "_id": 312026,
             "Name": "황금 극단",
-            "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color>부착 캐릭터가 대기 중일 경우, 이 카드에 <color style='color:#FFFFFFFF'>「보수」</color>를 2pt 누적한다.(최대 4pt 누적)<br><color style='color:#FFFFFFFF'>캐릭터에게 「[b]3006[a]특성」을 사용하거나 캐릭터가 「원소전투 스킬」 사용 시:</color> 이 카드의 <color style='color:#FFFFFFFF'>「보수」</color>를 소모하고 1pt당 원소 주사위 소모 개수-1.<br>(캐릭터는 「[b]3004[a]성유물」을 최대 1개만 장착할 수 있다)",
+            "Desc": "<color style='color:#FFFFFFFF'>종료 단계: </color>부착 캐릭터가 대기 중일 경우, 이 카드에 <color style='color:#FFFFFFFF'>「보수」</color>를 2pt 누적한다.(최대 누적수: 4pt)<br><color style='color:#FFFFFFFF'>캐릭터에게 「[b]3006[a]특성」을 사용하거나 캐릭터가 「원소전투 스킬」 사용 시:</color> 이 카드의 <color style='color:#FFFFFFFF'>「보수」</color>를 소모하고 1pt당 원소 주사위 소모 개수-1<br>(캐릭터는 「[b]3004[a]성유물」을 최대 1개만 장착할 수 있다)",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
@@ -7247,13 +7249,13 @@ var _card = [
         {
             "_id": 312024,
             "Name": "그림자 사냥꾼",
-            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 피해 또는 치유를 받은 후:</color> 이번 턴에 이 효과를 발동한 횟수에 따라 서로 다른 효과를 발동한다.<br><color style='color:#FFFFFFFF'>첫 번째 발동:</color> 이 캐릭터 타입의 원소 주사위를 1개 생성한다.<br><color style='color:#FFFFFFFF'>두 번째 발동:</color> 카드를 1장 드로우한다.<br><color style='color:#FFFFFFFF'>세 번째 발동:</color> 이 캐릭터 타입의 원소 주사위를 1개 생성한다.<br>(캐릭터는 「[b]3004[a]성유물」을 1개만 장착할 수 있다)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 피해 또는 치유를 받은 후:</color> 이번 턴에 이 효과를 발동한 횟수에 따라 서로 다른 효과를 발동한다.<br><color style='color:#FFFFFFFF'>첫 번째 발동:</color> 이 캐릭터 타입의 원소 주사위를 1개 생성한다.<br><color style='color:#FFFFFFFF'>두 번째 발동:</color> 카드를 1장 드로우한다.<br><color style='color:#FFFFFFFF'>세 번째 발동:</color> 이 캐릭터 타입의 원소 주사위를 1개 생성한다.<br>(캐릭터는 「[b]3004[a]성유물」을 1개만 장착할 수 있다)",
             "Tag": [
                 "GCG_TAG_ARTIFACT"
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Artifact_ZhuYingDa",
             "Cost": {
-                "GCG_COST_DICE_VOID": 3
+                "GCG_COST_DICE_SAME": 3
             },
             "C": [],
             "K": []
@@ -7261,7 +7263,7 @@ var _card = [
         {
             "_id": 311508,
             "Name": "고요히 샘솟는 빛",
-            "Desc": "<color style='color:#FFFFFFFF'>아군 캐릭터가 피해 또는 치유를 받은 후:</color> 해당 카드에 <color style='color:#FFFFFFFF'>「호수빛」</color>을 1pt 누적한다.<br><color style='color:#FFFFFFFF'>캐릭터가 일반 공격 시:</color> 만약 <color style='color:#FFFFFFFF'>「호수빛」</color>을 10pt 보유하고 있을 경우, 10pt를 소모하고 해당 스킬의 <color style='color:#FFFFFFFF'>[b]1109[a]무색 원소</color> 소모 개수가 2개 감소하며, 주는 피해가 1pt 증가하고 부착 캐릭터의 HP를 1pt 치유한다.<br>(<color style='color:#FFFFFFFF'>「[b]3205[a]한손검」 캐릭터</color>만 장착 가능. 캐릭터는 「[b]3003[a]무기」를 1개만 장착할 수 있다)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>아군 캐릭터가 피해 또는 치유를 받은 후:</color> 이 카드에 <color style='color:#FFFFFFFF'>「호숫빛」</color>을 1pt 누적한다.<br><color style='color:#FFFFFFFF'>캐릭터가 일반 공격 시:</color> 만약 <color style='color:#FFFFFFFF'>「호숫빛」</color>을 10pt 보유하고 있을 경우, 10pt를 소모해 이 스킬의 <color style='color:#FFFFFFFF'>[b]1109[a]무색 원소</color> 소모 개수를 2개 감소시킨다. 또한 주는 피해가 1pt 증가하고 부착 캐릭터의 HP를 1pt 치유한다.<br>(<color style='color:#FFFFFFFF'>「[b]3205[a]한손검」 캐릭터</color>만 장착 가능. 캐릭터는 「[b]3003[a]무기」를 1개만 장착할 수 있다)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_SWORD"
@@ -7278,7 +7280,7 @@ var _card = [
         {
             "_id": 311307,
             "Name": "숲의 리게일리어",
-            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 주는 피해+1pt</color><br><color style='color:#FFFFFFFF'>필드 입장 후: </color>이번 턴에 부착 캐릭터가 다음번 「일반 공격」 사용 후: 이 캐릭터와 동일한 타입의 원소 주사위를 2개 생성한다.<br>(<color style='color:#FFFFFFFF'>「[b]3203[a]양손검」 캐릭터</color>만 장착할 수 있으며 「[b]3003[a]무기」를 최대 1개만 장착할 수 있다)",
+            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 주는 피해+1pt</color><br><color style='color:#FFFFFFFF'>필드 입장 시:</color> 이번 턴에서 부착 캐릭터가 다음번 「일반 공격」 사용 후: 이 캐릭터와 동일한 타입의 원소 주사위를 2개 생성한다.<br>(<color style='color:#FFFFFFFF'>「[b]3203[a]양손검」 캐릭터</color>만 장착할 수 있으며 「[b]3003[a]무기」를 최대 1개만 장착할 수 있다)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_CLAYMORE"
@@ -7293,7 +7295,7 @@ var _card = [
         {
             "_id": 311207,
             "Name": "메마른 연못",
-            "Desc": "<color style='color:#FFFFFFFF'>아군이 초기 덱에 없는 행동 카드 사용 후:</color> 이 카드에 <color style='color:#FFFFFFFF'>「사냥」</color>을 1pt 누적한다. (최대 2pt)<br><color style='color:#FFFFFFFF'>캐릭터가 스킬 사용 시: </color>만약 해당 카드가 <color style='color:#FFFFFFFF'>「사냥」</color>을 보유하고 있을 경우, 모든 <color style='color:#FFFFFFFF'>「사냥」</color>을 소모하여 스킬 피해+1, 또한 <color style='color:#FFFFFFFF'>「사냥」</color>을 1pt 소모할 때마다 카드를 1장 드로우한다.<br>(<color style='color:#FFFFFFFF'>「[b]3202[a]활」 캐릭터</color>만 장착 가능. 캐릭터는 「[b]3003[a]무기」를 1개만 장착할 수 있다)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>아군이 시작 덱에 이름이 존재하지 않는 행동 카드 사용 후:</color> 이 카드에 <color style='color:#FFFFFFFF'>「어렵」</color>을 1pt 누적한다. (최대 누적수: 2pt)<br><color style='color:#FFFFFFFF'>캐릭터가 스킬 사용 시: </color>만약 이 카드가 <color style='color:#FFFFFFFF'>「어렵」</color>을 이미 보유하고 있을 경우, 모든 <color style='color:#FFFFFFFF'>「어렵」</color>을 소모하고 해당 스킬의 피해를 1pt 증가하며, 소모한 <color style='color:#FFFFFFFF'>「어렵」</color> 1pt마다 카드를 1장 드로우한다.<br>(<color style='color:#FFFFFFFF'>「[b]3202[a]활」 캐릭터</color>만 장착 가능. 캐릭터는 「[b]3003[a]무기」를 1개만 장착할 수 있다)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_BOW"
@@ -7308,7 +7310,7 @@ var _card = [
         {
             "_id": 311109,
             "Name": "현금 흐름 감독",
-            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 피해 또는 치유를 받은 후:</color> 이번 턴에 캐릭터가 다음번 <color style='color:#FFFFFFFF'>「일반 공격」</color> 시 <color style='color:#FFFFFFFF'>[b]1109[a]무색 원소</color> 소모 개수-1, 주는 피해+1.(턴당 최대 2회)<br>(<color style='color:#FFFFFFFF'>「[b]3201[a]법구」 캐릭터</color>만 장착할 수 있고 캐릭터는 「[b]3003[a]무기」를 최대 1개만 장착할 수 있다)",
+            "Desc": "<color style='color:#FFFFFFFF'>캐릭터가 피해 또는 치유를 받은 후:</color> 이번 턴에서 캐릭터가 다음번에 <color style='color:#FFFFFFFF'>「일반 공격」</color> 시 <color style='color:#FFFFFFFF'>[b]1109[a]무색 원소</color> 소모 개수-1, 주는 피해+1pt (턴당 최대 2회)<br>(<color style='color:#FFFFFFFF'>「[b]3201[a]법구」 캐릭터</color>만 장착 가능. 캐릭터는 「[b]3003[a]무기」를 최대 1개만 장착할 수 있다)",
             "Tag": [
                 "GCG_TAG_WEAPON",
                 "GCG_TAG_WEAPON_CATALYST"
@@ -7324,8 +7326,8 @@ var _card = [
         },
         {
             "_id": 227021,
-            "Name": "수천수만 자손KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시:</color> <color style='color:#FFFFFFFF'>권속 소환KR0M</color>를 4장 생성하고 아군 카드 덱에 랜덤으로 넣는다.<br>이 카드를 장착한 아펩의 오아시스 파수꾼이 필드에 있을 때: 아군 증식 생명체KR0M가 주는 피해+1KR0H",
+            "Name": "수많은 자손",
+            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시:</color> <color style='color:#FFFFFFFF'>권속 소환</color>을 4장 생성하고 아군 카드 더미에 랜덤으로 넣는다.<br>이 카드를 장착한 <color style='color:#FFFFFFFF'>아펩의 오아시스 파수꾼</color>이 필드에 있을 때: 아군 <color style='color:#FFFFFFFF'>증식 생명체</color>가 주는 피해+1.<br>(카드 덱에 아펩의 오아시스 파수꾼이 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7341,8 +7343,8 @@ var _card = [
         },
         {
             "_id": 225031,
-            "Name": "망향의 포효KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시:</color> <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>를 1장 생성하고 아군 핸드 카드에 넣는다.<br>이 카드를 장착한 성해 날뱀이 필드에 있을 때 아군이 성해 섭취 에너지 덩어리KR0M 사용 후: 이번 턴에서 아군이 다음번 캐릭터 교체 후 출전 캐릭터 타입의 원소 주사위를 1개 생성한다KR0H",
+            "Name": "휩쓰는 죽음의 바람",
+            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시:</color> <color style='color:#FFFFFFFF'>성해 에너지 덩어리</color>를 1장 생성하고 아군 핸드 카드에 넣는다.<br>이 카드를 장착한 <color style='color:#FFFFFFFF'>성해 날뱀</color>이 필드에 있을 때 아군이 <color style='color:#FFFFFFFF'>성해 에너지 덩어리</color> 사용 후: 이번 턴에서 아군이 다음번에 캐릭터 교체 후 출전 캐릭터 타입의 원소 주사위를 1개 생성한다.<br>(카드 덱에 성해 날뱀이 있어야 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7357,8 +7359,8 @@ var _card = [
         },
         {
             "_id": 224051,
-            "Name": "뇌전 응집KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시:</color> <color style='color:#FFFFFFFF'>성해 섭취 에너지 덩어리KR0M</color>를 1장 생성하고 아군 핸드 카드에 넣는다.<br>이 카드를 장착한 성해 독전갈이 필드에 있을 때 아군이 성해 섭취 에너지 덩어리KR0M 사용 후: 카드를 1장 드로우하고 성해 섭취 에너지 덩어리KR0M을 1장 생성하여 아군 카드 덱에 랜덤으로 넣는다KR0H",
+            "Name": "응축된 죽음의 번개",
+            "Desc": "<color style='color:#FFFFFFFF'>필드 입장 시:</color> <color style='color:#FFFFFFFF'>성해 에너지 덩어리</color>를 1장 생성하고 아군 핸드 카드에 넣는다.<br>이 카드를 장착한 <color style='color:#FFFFFFFF'>성해 독전갈</color>이 필드에 있을 때 아군이 <color style='color:#FFFFFFFF'>성해 에너지 덩어리</color> 사용 후: 카드를 1장 드로우하고 <color style='color:#FFFFFFFF'>성해 에너지 덩어리</color>를 1장 생성하여 아군 카드 더미에 랜덤으로 넣는다.<br>(카드 덱에 성해 독전갈가 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT"
             ],
@@ -7373,8 +7375,8 @@ var _card = [
         },
         {
             "_id": 222041,
-            "Name": "빛을 삼키는 고래KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>별을 삼킨 고래</color>일 때 이 카드를 장착할 수 있다.<br>별을 삼킨 고래가 이 카드를 장착 후 즉시 <color style='color:#FFD780FF'>쏟아치는 유성우KR0H</color>를 1회 사용한다.<br>이 카드를 장착한 별을 삼킨 고래가 <color style='color:#FFFFFFFF'>쏟아치는 유성우KR0H</color>의 <color style='color:#FFFFFFFF'>버리기</color>KR0H 카드 1장을 사용 후: 해당 캐릭터의 핸드 카드 원소 주사위 코스트의 점수만큼 치유한다. (턴당 1회)<br>(카드 덱에 별을 삼킨 고래가 있어야만 카드 덱에 추가할 수 있다)KR0M",
+            "Name": "빛 없는 포식자",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>별을 삼킨 고래</color>일 때 이 카드를 장착할 수 있다.<br>별을 삼킨 고래가 이 카드 장착 후 즉시 <color style='color:#FFD780FF'>빗발치는 유성우</color>를 1회 사용한다.<br>이 카드를 장착한 별을 삼킨 고래가 <color style='color:#FFFFFFFF'>빗발치는 유성우</color>로 카드 1장을 <color style='color:#FFFFFFFF'>버리기</color>한 후: 이 캐릭터를 해당 핸드 카드의 원소 주사위 코스트만큼 치유한다. (턴당 1회)<br>(카드 덱에 별을 삼킨 고래가 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7392,7 +7394,7 @@ var _card = [
         {
             "_id": 217081,
             "Name": "예산의 마술사",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>카베</color>일 때 이 카드를 장착할 수 있다.<br>카베이 이 카드를 장착 후 즉시 <color style='color:#FFD780FF'>기예 발휘</color>를 1회 사용한다.<br>이 카드를 장착한 <color style='color:#FFFFFFFF'>카베</color>가 출전 캐릭터일 때 아군이 폭발 스캔KR0M의 효과를 발동하면: 당신의 손에 「<color style='color:#FFFFFFFF'>버리기</color>KR0H」 카드 1장의 복제가 추가된다. 해당 카드가 「[b]3104[a]필드」 카드일 경우 이번 턴에서 아군이 다음번에 「[b]3104[a]필드」 카드 사용 시 원소 주사위 소모 개수-2(턴당 1회)<br>(카드 덱에 카베이 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>카베</color>일 때 이 카드를 장착할 수 있다.<br>카베가 이 카드를 장착하면 즉시 <color style='color:#FFD780FF'>기예 발휘</color>를 1회 사용한다.<br>이 카드를 장착한 <color style='color:#FFFFFFFF'>카베</color>가 필드에 있고, 아군이 <color style='color:#FFFFFFFF'>폭발 스캔</color>의 효과를 발동하면, 핸드 카드에 <color style='color:#FFFFFFFF'>버리기</color>한 카드의 복제 카드가 1장 추가된다. 이 카드가 「[b]3104[a]필드」 카드일 경우 이번 턴에서 아군이 다음번에 「[b]3104[a]필드」 카드 사용 시, 원소 주사위 소모 개수-2(턴당 1회)<br>(카드 덱에 카베가 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7412,7 +7414,7 @@ var _card = [
         {
             "_id": 216071,
             "Name": "장엄하고 익살스러운 노랫소리",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>운근</color>일 때 해당 카드를 장착할 수 있다.<br>운근이 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>절벽을 깎는 깃발</color>을 1회 사용한다.<br>해당 카드를 장착한 운근이 필드에 있을 시, 아군에게 핸드 카드가 없을 경우 비운의 깃발은 일반 공격이 주는 피해를 추가로 2pt 증가시킨다.<br>(카드 덱에 운근이 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>운근</color>일 때 이 카드를 장착할 수 있다.<br>운근이 이 카드를 장착하면 즉시 <color style='color:#FFD780FF'>절벽을 깎는 깃발</color>을 1회 사용한다.<br>이 카드를 장착한 운근이 필드에 있을 때 아군에게 핸드 카드가 없는 경우, 즉시 <color style='color:#FFFFFFFF'>비운의 깃발</color>이 일반 공격으로 주는 피해 추가+2pt<br>(카드 덱에 운근이 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7432,7 +7434,7 @@ var _card = [
         {
             "_id": 213121,
             "Name": "지옥의 연주",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>신염</color>일 때 해당 카드를 장착할 수 있다.<br>신염가 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>염무</color>을 1회 사용한다.<br>해당 카드를 장착한 신염가 스킬 사용 시: 아군 핸드 카드가 1장 이하일 경우 주는 피해+2pt (턴당 1회)<br>(카드 덱에 신염가 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>신염</color>일 때 이 카드를 장착할 수 있다.<br>신염이 이 카드 장착 후 즉시 <color style='color:#FFD780FF'>염무</color>를 1회 사용한다.<br>이 카드를 장착한 신염이 스킬 사용 시: 아군 핸드 카드가 1장 이하일 경우 주는 피해+2pt (턴당 1회)<br>(카드 덱에 신염이 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7450,7 +7452,7 @@ var _card = [
         {
             "_id": 212111,
             "Name": "「모두 사랑의 축배를 들렴!」",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>푸리나</color>일 때 해당 카드를 장착할 수 있다.<br>푸리나이 해당 카드를 장착 후 즉시 <color style='color:#FFD780FF'>고고한 살롱</color>을 1회 사용한다.<br>해당 카드를 장착한 푸리나이 <color style='color:#FFFFFFFF'>고고한 살롱</color>을 사용 시 자신에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>만인의 주목</color>KR0H</color>을 부착한다. (캐릭터가 일반 공격 시 형태에 따라 다른 효과가 발동한다)<br>(카드 덱에 푸리나이 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>푸리나</color>일 때 이 카드를 장착할 수 있다.<br>푸리나가 이 카드 장착 후 즉시 <color style='color:#FFD780FF'>고고한 살롱</color>을 1회 사용한다.<br>이 카드를 장착한 푸리나가 <color style='color:#FFFFFFFF'>고고한 살롱</color> 사용 시 자신에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>만인의 주목</color></color>을 부착한다. (캐릭터가 일반 공격 시 형태에 따라 다른 효과가 발동한다)<br>(카드 덱에 푸리나가 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -7468,7 +7470,7 @@ var _card = [
         {
             "_id": 211111,
             "Name": "악행자에게 징벌을",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>라이오슬리</color>일 때 해당 카드를 장착할 수 있다.<br>라이오슬리가 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>된서리 연타</color>을 1회 사용한다.<br>해당 카드를 장착한 라이오슬리가 피해 또는 치유를 받은 후, 해당 카드에 <color style='color:#FFFFFFFF'>「징벌 카운트」</color>를 1pt 누적한다.<br>해당 카드를 장착한 라이오슬리가 스킬 사용 시: <color style='color:#FFFFFFFF'>「징벌 카운트」</color>가 3pt 이상이면 3pt를 소모해 스킬 피해+1pt<br>(카드 덱에 라이오슬리가 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>라이오슬리</color>일 때 이 카드를 장착할 수 있다.<br>라이오슬리가 이 카드를 장착하면 즉시 <color style='color:#FFD780FF'>된서리 연타</color>를 1회 사용한다.<br>이 카드를 장착한 라이오슬리가 피해 또는 치유를 받은 후, 이 카드에 <color style='color:#FFFFFFFF'>「징벌 카운트」</color>를 1pt 누적한다.<br>이 카드를 장착한 라이오슬리가 스킬 사용 시: <color style='color:#FFFFFFFF'>「징벌 카운트」</color>를 3pt 보유한 경우, 즉시 3pt를 소모하고 이번 스킬의 피해+1<br>(카드 덱에 라이오슬리가 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -8590,7 +8592,7 @@ var _card = [
         {
             "_id": 227011,
             "Name": "포자 증식",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>공포의 취령 버섯</color>일 때 해당 카드를 장착할 수 있다.<br>공포의 취령 버섯이 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>불안정한 포자 구름</color>을 1회 사용한다.<br>해당 카드를 장착한 공포의 취령 버섯의 조달 가능한 <color style='color:#FFFFFFFF'>「활력 자극」</color> 스택 수+1<br>(카드 덱에 공포의 취령 버섯이 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>공포의 취령 버섯</color>일 때 이 카드를 장착할 수 있다.<br>공포의 취령 버섯이 이 카드를 장착하면 즉시 <color style='color:#FFD780FF'>불안정한 포자 구름</color>을 1회 사용한다.<br>이 카드를 장착한 공포의 취령 버섯의 <color style='color:#FFFFFFFF'>「활력 자극」</color> 누적 스택 최대치+1<br>(카드 덱에 공포의 취령 버섯이 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -9420,7 +9422,7 @@ var _card = [
         {
             "_id": 214071,
             "Name": "수천수만의 염원",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>라이덴 쇼군</color>일 때 해당 카드를 장착할 수 있다.<br>라이덴 쇼군이 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>오의 · 몽상진설</color>을 1회 사용한다.<br>해당 카드를 장착한 라이덴 쇼군이 <color style='color:#FFFFFFFF'>오의 · 몽상진설</color>을 사용할 시: <color style='color:#FFFFFFFF'>「원력」</color>을 1pt 소모할 때마다 주는 피해 추가+1pt<br>(카드 덱에 라이덴 쇼군이 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>라이덴 쇼군</color>일 때 이 카드를 장착할 수 있다.<br>라이덴 쇼군이 이 카드를 장착하면 즉시 <color style='color:#FFD780FF'>오의 · 몽상진설</color>을 1회 사용한다.<br>이 카드를 장착한 라이덴 쇼군이 <color style='color:#FFFFFFFF'>오의 · 몽상진설</color>을 사용할 시: 소모한 <color style='color:#FFFFFFFF'>「원력」</color> 1pt당 주는 피해 추가+1pt<br>(카드 덱에 라이덴 쇼군이 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -9654,15 +9656,15 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Yoyimiya",
             "Cost": {
-                "GCG_COST_DICE_PYRO": 2
+                "GCG_COST_DICE_PYRO": 1
             },
             "C": [
                 113051
             ],
             "K": [
                 1,
-                3,
-                103
+                103,
+                3
             ]
         },
         {
@@ -9984,7 +9986,7 @@ var _card = [
             ],
             "Icon": "UI_Gcg_CardFace_Modify_Constellation_Qiqi",
             "Cost": {
-                "GCG_COST_DICE_CRYO": 5,
+                "GCG_COST_DICE_CRYO": 4,
                 "GCG_COST_ENERGY": 3
             },
             "C": [],
@@ -10014,7 +10016,7 @@ var _card = [
         {
             "_id": 211061,
             "Name": "솟구치는 전투의 욕망",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>유라</color>일 때 해당 카드를 장착할 수 있다.<br>유라가 해당 카드를 장착하면 즉시 <color style='color:#FFD780FF'>파도를 얼리는 광검</color>을 1회 사용한다.<br>해당 카드를 장착한 유라가 <color style='color:#FFFFFFFF'>얼음 파도의 와류</color> 사용 시: 추가로 <color style='color:#FFFFFFFF'>빛의 검</color>에 <color style='color:#FFFFFFFF'>「에너지 스택」</color>을 1pt 누적한다.<br>(카드 덱에 유라가 있어야만 카드 덱에 추가 가능)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 아군 출전 캐릭터가 <color style='color:#FFFFFFFF'>유라</color>일 때 이 카드를 장착할 수 있다.<br>유라가 이 카드를 장착하면 즉시 <color style='color:#FFD780FF'>파도를 얼리는 광검</color>을 1회 사용한다.<br>이 카드를 장착한 유라가 <color style='color:#FFFFFFFF'>얼음 파도의 와류</color> 사용 시: 추가로 <color style='color:#FFFFFFFF'>빛의 검</color>에 <color style='color:#FFFFFFFF'>「에너지 스택」</color>을 1pt 누적한다.<br>(카드 덱에 유라가 있어야만 카드 덱에 추가 가능)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -10212,7 +10214,7 @@ var _card = [
         {
             "_id": 114031,
             "Name": "뇌설",
-            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 각청을 필드로 교체하고 성신 회귀를 즉시 발동한다. 이번 성신 회귀는 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 주지만 뇌설을 재생성하지 않는다.<br>(각청이 성신 회귀를 사용 시, 만약 핸드에 이 카드가 있으면 뇌설을 재생성하지 않고 해당 카드를 <color style='color:#FFFFFFFF'>버리기</color>KR0H하고 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 준다)KR0M",
+            "Desc": "<color style='color:#FFFFFFFF'>전투 행동</color>: 각청을 필드로 교체하고 성신 회귀를 즉시 발동한다. 이번 성신 회귀는 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 주지만 뇌설을 재생성하지 않는다.<br>(각청이 성신 회귀를 사용 시, 만약 핸드에 이 카드가 있으면 뇌설을 재생성하지 않고 이 카드를 <color style='color:#FFFFFFFF'>버리기</color>하고 각청에게 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>번개 원소 부여</color></color> 효과를 준다)",
             "Tag": [
                 "GCG_TAG_TALENT",
                 "GCG_TAG_SLOWLY"
@@ -10230,8 +10232,8 @@ var _card = [
         },
         {
             "_id": 332032,
-            "Name": "환상극 카운트다운: 3KR0M",
-            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.<br><color style='color:#FFFFFFFF'>해당 카드가 핸드 카드 또는 카드 덱에서 <color style='color:#FFFFFFFF'>버리기</color>KR0H된 후: </color>원소 주사위 코스트가 해당 카드보다 1개 적은 「환상극 카운트다운」을 카드 덱 위에 배치한다.KR0M",
+            "Name": "마술쇼 카운트다운: 3",
+            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.<br><color style='color:#FFFFFFFF'>이 카드가 핸드 카드 또는 카드 더미에서 <color style='color:#FFFFFFFF'>버리기</color>된 후: </color>원소 주사위 코스트가 이 카드보다 1개 적은 「마술쇼 카운트다운」을 카드 더미 맨 위에 배치한다.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount3",
             "Cost": {
@@ -10245,20 +10247,20 @@ var _card = [
         },
         {
             "_id": 331805,
-            "Name": "물과 정의KR0H",
-            "Desc": "생존한 아군 캐릭터의 HP를 공평하게 나누고 모든 아군 캐릭터의 HP를 1pt 치유한다.<br>(카드 덱에 「[b]3405[a]폰타인」 캐릭터가 최소 2명 이상 있어야만 카드 덱에 추가할 수 있다)",
+            "Name": "물과 정의",
+            "Desc": "처치되지 않은 아군 캐릭터의 HP를 동일하게 분배한 후, 모든 아군 캐릭터의 HP를 1pt 치유한다.<br>(카드 덱에 「[b]3405[a]폰타인」 캐릭터가 최소 2명 이상 있어야만 카드 덱에 추가 가능)",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_WaterJustice",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_VOID": 2
             },
             "C": [],
             "K": []
         },
         {
             "_id": 330008,
-            "Name": "옛 전쟁KR0M",
-            "Desc": "상대의 출전 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 잃는다.<br>(「[b]3007[a]비기」 카드는 한 번의 대전에서 한 장만 사용할 수 있으며, 이 카드는 시작 카드에 반드시 포함된다)KR0H",
+            "Name": "지난날의 격전",
+            "Desc": "상대 출전 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 잃는다.<br>(「[b]3007[a]비기」 카드는 한 번의 대전에서 한 장만 사용할 수 있으며, 이 카드는 시작 카드에 반드시 포함된다)",
             "Tag": [
                 "GCG_TAG_LEGEND"
             ],
@@ -10273,8 +10275,8 @@ var _card = [
         },
         {
             "_id": 332035,
-            "Name": "환상 시작!KR0M",
-            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.KR0M",
+            "Name": "마술쇼 시작!",
+            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount0",
             "Cost": {},
@@ -10285,8 +10287,8 @@ var _card = [
         },
         {
             "_id": 332034,
-            "Name": "환상극 카운트다운: 1KR0M",
-            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.<br><color style='color:#FFFFFFFF'>해당 카드가 핸드 카드 또는 카드 덱에서 <color style='color:#FFFFFFFF'>버리기</color>KR0H된 후: </color>원소 주사위 코스트가 해당 카드보다 1개 더 적은 「환상극 카운트다운」을 카드 덱 가장 위에 배치한다.KR0M",
+            "Name": "마술쇼 카운트다운: 1",
+            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.<br><color style='color:#FFFFFFFF'>이 카드가 핸드 카드 또는 카드 더미에서 <color style='color:#FFFFFFFF'>버리기</color>된 후: </color>원소 주사위 코스트가 이 카드보다 1개 적은 「마술쇼 카운트다운」을 카드 더미 맨 위에 배치한다.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount1",
             "Cost": {
@@ -10300,8 +10302,8 @@ var _card = [
         },
         {
             "_id": 332033,
-            "Name": "환상극 카운트다운: 2KR0M",
-            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.<br><color style='color:#FFFFFFFF'>해당 카드가 핸드 카드 또는 카드 덱에서 <color style='color:#FFFFFFFF'>버리기</color>KR0H된 후: </color>원소 주사위 코스트가 해당 카드보다 1개 더 적은 「환상극 카운트다운」을 카드 덱 가장 위에 배치한다.KR0M",
+            "Name": "마술쇼 카운트다운: 2",
+            "Desc": "아군의 모든 원소 주사위를 <color style='color:#FFFFFFFF'>[b]1111[a]만능 원소</color>로 전환하고 카드를 4장 드로우한다.<br><color style='color:#FFFFFFFF'>이 카드가 핸드 카드 또는 카드 더미에서 <color style='color:#FFFFFFFF'>버리기</color>된 후: </color>원소 주사위 코스트가 이 카드보다 1개 적은 「마술쇼 카운트다운」을 카드 더미 맨 위에 배치한다.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_MagicCount2",
             "Cost": {
@@ -10316,7 +10318,7 @@ var _card = [
         {
             "_id": 301020,
             "Name": "금단의 지식",
-            "Desc": "이 카드를 사용하여 원소 조정을 할 수 없으며 턴당 「금단의 지식」을 최대 1장만 사용할 수 있다.<br>아군 출전 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 주고 카드를 1장 드로우한다KR0H",
+            "Desc": "이 카드는 원소 조정에 사용할 수 없다. 또한 턴당 「금단의 지식」을 최대 1장만 사용할 수 있다.<br>아군 출전 캐릭터에게 <color style='color:#FFFFFFFF'>관통 피해</color>를 1pt 주고 카드를 1장 드로우한다.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_ChiWangLin",
             "Cost": {},
@@ -10327,8 +10329,8 @@ var _card = [
         },
         {
             "_id": 127021,
-            "Name": "권속 소환KR0M",
-            "Desc": "<color style='color:#FFFFFFFF'>이 카드를 사용 또는 <color style='color:#FFFFFFFF'>버리기</color>KR0H 시:</color> 독립된 증식 생명체KR0M를 1개 소환한다KR0H",
+            "Name": "권속 소환",
+            "Desc": "<color style='color:#FFFFFFFF'>이 카드를 사용 또는 <color style='color:#FFFFFFFF'>버리기</color> 시:</color> 독립된 증식 생명체를 1기 소환한다.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_Apep",
             "Cost": {
@@ -10343,8 +10345,8 @@ var _card = [
         },
         {
             "_id": 124051,
-            "Name": "성해 섭취 에너지 덩어리KR0M",
-            "Desc": "랜덤으로 <color style='color:#FFFFFFFF'>버리기</color>KR0H이 원소 주사위 코스트가 가장 높은 카드를 1장 사용하고 아군 출전 캐릭터 타입의 원소 주사위를 1개 생성한다. 아군 출전 캐릭터가 「[b]3506[a]성해 짐승」 캐릭터일 경우, 해당 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 획득한다. (턴당 최대 1장 사용)KR0M",
+            "Name": "성해 에너지 덩어리",
+            "Desc": "랜덤으로 기본 원소 주사위 코스트가 가장 높은 카드를 1장 <color style='color:#FFFFFFFF'>버리기</color>하고 아군 출전 캐릭터 타입의 원소 주사위를 1개 생성한다. 아군 출전 캐릭터가 「[b]3506[a]성해 짐승」 캐릭터일 경우, 해당 캐릭터가 <color style='color:#FFFFFFFF'>[b]1110[a]원소 에너지</color>를 1pt 획득한다. (턴당 최대 1장 사용)",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Summon_ScorpionSacred",
             "Cost": {},
@@ -10357,7 +10359,7 @@ var _card = [
         {
             "_id": 112113,
             "Name": "성과 속",
-            "Desc": "「[b]3504[a]아르케의 힘: 우시아」와 「[b]3505[a]아르케의 힘: 프뉴마」 중에 푸리나의 형태를 전환한다.<br>아군 필드에 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>살롱 멤버</color></color> 또는 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>물들의 가수</color></color>이 있을 경우 형태를 전환한다.KR0M",
+            "Desc": "「[b]3504[a]아르케의 힘: 우시아」와 「[b]3505[a]아르케의 힘: 프뉴마」 중에 푸리나의 형태를 전환한다.<br>아군 필드에 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>살롱 멤버</color></color> 또는 <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>물들의 가수</color></color>가 있을 경우에 그것 또한 형태를 전환한다.",
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_FurinaOusiaChange",
             "Cost": {},
@@ -10582,7 +10584,7 @@ var _card = [
             "Tag": [],
             "Icon": "UI_Gcg_CardFace_Event_Event_Xunbao",
             "Cost": {
-                "GCG_COST_DICE_SAME": 1
+                "GCG_COST_DICE_SAME": 2
             },
             "C": [],
             "K": [

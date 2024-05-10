@@ -4,486 +4,486 @@ var _AvatarFetterConfig_ = {
     "69": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Those who travel through Avidya Forest will sometimes meet a rather special Forest Watcher.<br>He has large ears, a long tail, and a slightly delicate face. If a less discerning eye were to appraise him, he might even look like some kind of small, rare animal native to the forests.<br>But anyone who has ever been acquainted with him will know that there is clarity to his words and steadiness in his bearing.<br>\"One moment, please. Judging from your equipment, you're a traveling merchant bound for Sumeru City, aren't you? Come back, please, you're going the wrong way.\"<br>\"I mean, just look over there. The leaves are dense and the air grows damper. That doesn't seem like the main road leading to the city, no matter how you slice it.\"<br>\"Oh dear, your waterskin is empty, isn't it?\"<br>\"Come, let me share some with you. Being in a rainforest is no reason to skimp on your water supply.\"<br>\"If you drink any old water you find out here, you might next find yourself at Bimarstan, you know?\"<br>\"Of course, if that is part of your itinerary, then I suppose you have... interesting opinions.\"<br>Amidst the flurry of instructions, the lost lamb will have all the arrangements made for them before they know it.<br>\"Um... Thank you so much! Still, uh, might I ask who you are...?\"<br>As the other Forest Rangers look upon the traveling merchant bowing to the diminutive Forest Watcher, they cannot help but laugh.<br>\"Pfft-haha! Ahem. This is our G— Well, Forest Watcher Tighnari.\"",
+                "Title": "О персонаже",
+                "Content": "Проезжая через лес Авидья, можно встретить удивительного лесного стража. У него большие уши, длинный хвост и мальчишеское выражение лица. Если не присматриваться, то его можно принять за какого-нибудь редкого лесного зверька. Однако всем, кто с ним встречался, знакома его прямая и серьёзная манера речи. «Подожди. Судя по поклаже, ты странствующий торговец и направляешься в город Сумеру. Тебе в другую сторону. Поворачивай!» «Посмотри вон туда. Видишь, какая густая листва? А воздух, как в парной. Не очень похоже на дорогу в город, правда?» «Ох, почему у тебя с собой нет воды?» «Я дам тебе немного. Не думай, что в тропическом лесу не нужна чистая питьевая вода». «Если будешь пить неочищенную воду, окажешься в Бимарстане». «Если только там ты и хотел оказаться. Тогда ты на правильном пути». Выслушав серию наставлений, заблудившийся торговец даже не успел понять, как оказался на верном пути. «Это... Спасибо вам... Но... Кто вы?» Наблюдая за сценой, разыгравшейся между озадаченным торговцем и маленьким лесным стражем, который отчитывал его с таким серьёзным выражением лица, другие лесные стражи не могли сдержать смеха. «Пф-пф... Кхе... Это наш ком... Наш командир, лесной страж господин Тигнари».",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Other than the most basic of forest maintenance, the Forest Rangers will often encounter a great number of problems whose origins lie in human hands:<br>Arbitrarily occupied camps, shacks built by the destruction of vegetation, domestic waste dumps that may become sources of pollution, bonfire embers that have yet to fully be extinguished...<br>In response to such situations, they must not only solve the problem at hand but also try to admonish the perpetrators, and yet these exhortations are not always accurately communicated.<br>This would improve greatly after Tighnari joined the Forest Watchers.<br>Part of this is his scholarly rigor — the way in which he will unceremoniously \"teach\" the troublemakers.<br>But more importantly, Tighnari is able to communicate the correct way to act and the reasons behind that in a manner most comprehensible to those he teaches.<br>The way he sees it, these crafts of living out in the wilds are also knowledge, and getting people to accept knowledge is an art in and of itself.<br>It is far more useful to be straightforward about the other part's errors and what is at stake as opposed to dryly giving advice.<br>This is also why Tighnari has disagreements with the Akademiya's purveying of the Akasha Terminal.<br>Knowledge is, in truth, the treasure of all living things. It should be passionately embraced by those who are curious about it as opposed to becoming a tool for survival, doled out in limited amounts.<br>Unfortunately, as a young researcher, Tighnari did not have anywhere near the clout to stand against the Akademiya, and even now he can only do what he can in a limited capacity.<br>At the same time, reality does not quite match up to one's ideals—<br>As such, some unlucky soul getting lectured by Tighnari is no uncommon sight in Avidya Forest.",
+                "Title": "История персонажа 1",
+                "Content": "Помимо основного ухода за тропическим лесом, лесные дозорные сталкиваются с большим количеством проблем, вызванными деятельностью человека. Беспорядочно разбитые лагеря и хижины, построенные путём вырубки растительности, свалки бытовых отходов, которые могут стать источниками загрязнения, не до конца прогоревшие костры... В таких случаях, помимо решения непосредственной проблемы, лесным дозорным необходимо провести воспитательную работу с их создателями, однако назидания не всегда доходили до них. Ситуация значительно улучшилась после того как Тигнари присоединился к лесным дозорным. Отчасти благодаря тому, что Тигнари учёный и привык с невозмутимым видом «читать лекции» нарушителям спокойствия. Но что более важно, Тигнари способен донести до тех, кого он учит, правила поведения и их причины в наиболее понятной для нарушителей форме. По его мнению, руководства по выживанию в дикой природе также являются знаниями, а заставить людей принять знания - это само по себе искусство. Гораздо полезнее прямо указать на ошибки другой стороны и рассказать об их цене, чем просто сухо давать советы. Именно поэтому у Тигнари есть разногласия с Академией по поводу широкого распространения терминала Акаши. Знания - это без преувеличения сокровище, которое принадлежит всем живым существам и должно с энтузиазмом восприниматься теми, кому оно интересно, а не превращаться в инструмент выживания, выдаваемый в ограниченном количестве. К сожалению, будучи молодым учёным, Тигнари не обладал достаточным влиянием, чтобы противостоять Академии, и даже сейчас он может делать только то немногое, что в его силах. В то же время реальность не всегда идеальна. Поэтому в лесу Авидья нередки случаи, когда какой-нибудь несчастный вынужден слушать лекцию Тигнари.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "When Tighnari first arrived at Gandharva Ville, he was still a normal member of the Forest Rangers, no different from any other Forest Watcher.<br>\"Rather than taking part in all these babbling debates about all these 'big ideas,' I might as well change the forest for the better in a practical manner, using what I’ve learned.\"<br>—This was how Tighnari originally felt when he first joined the Forest Rangers, a fresh graduate from the Amurta school who had parted ways with the Akademiya.<br>But he soon discovered that the Forest Rangers had significant problems of their own.<br>They were passionate about protecting the forest, yes, but the organization as a whole lacked rational structure and instruction with any measure of scientific rigor.<br>Alas, change could never come without any difficulty, and yet Tighnari was never good at leaving things to rot.<br>As such, the highly active Tighnari leapt into action to turn things around.<br>He created a rationalized forest patrol log, assigned tasks according to each person’s strengths, and regularly conducted natural history training for his fellow team members...<br>With the enthusiastic cooperation of his fellow rangers, the forest patrols around Avidya Forest grew ever more effective, especially around Gandharva Ville, where it could be said to be perfect.<br>Naturally, this knowledgeable and highly active researcher would become someone whom the Forest Rangers looked up to.<br>One day, Tighnari would discover that he had a new name amongst his colleagues.<br>\"Hey there, General Watchleader! Could you look over the journal entry I wrote for today?\"<br>\"General Watchleader! I’ve found some baggage down in the Chinvat Ravine. I've placed at the lost and found section.\"<br>\"Oh no, where has Sag gone... Um, General Watchleader, have you seen it around?\"<br>He at first took this for slips of the tongue, but many recurrences later, this sign would see his brows burrow.<br>\"Do we actually have that rank? Or are we going for something similar to 'General Mahamatra'?\"<br>Whatever the case, Tighnari would eventually prevail upon everyone to go back to calling him \"Forest Watcher,\" \"Master,\" or \"Mr. Tighnari.\"<br>\"I'm afraid 'General Watchleader' is too great a title for me to bear,\" or so he said.<br>\"Heh, that actually reminded me of a joke someone once told about the title of 'General Mahamatra'...\"<br>He did not make mention of this other reason for his refusal of that title.",
+                "Title": "История персонажа 2",
+                "Content": "Когда Тигнари впервые прибыл в Гандхарву, он был обычным лесным дозорным, таким же, как любой лесной страж. «Вместо того чтобы участвовать во всех этих бесполезных дебатах о \"больших идеях\", я мог бы изменить лес к лучшему практическим путём, используя свои знания». Именно так чувствовал себя Тигнари, когда только вступил в ряды лесных дозорных. Новоиспечённый выпускник Амурты, расставшийся с Академией. Но вскоре он обнаружил, что у лесных дозорных есть свои проблемы. Они страстно желали защитить лес, но им не хватало рациональной организации и строгих инструкций, основанных на научном подходе. Увы, перемены никогда не проходят без труда, но Тигнари не умел останавливаться на полпути. Поэтому он начал предпринимать активные действия, чтобы изменить ситуацию. Он создал научный журнал патрулирования, распределил задачи в соответствии с сильными сторонами каждого дозорного и регулярно проводил занятия по природоведению для своих сослуживцев... Благодаря энтузиазму Лесного дозора, патрулирование леса стало более эффективным, особенно в районе Гандхарвы, который очень быстро стал образцовым. Вполне естественно, что лесные дозорные во всём равнялись на этого знающего и активного учёного. И вот однажды Тигнари заметил, что сослуживцы стали называть его «предводителем дозора». «Предводитель дозора! Журнал заполнен, прошу вас проверить его». «Предводитель дозора! Я нашёл багаж в ущелье Чинват и отнёс его в отдел находок». «Проклятье, Саг убежал... Э-э, предводитель дозора, вы не видели его сегодня?» Сначала Тигнари подумал, что это случайность, но вскоре заметил, что это была закономерность, и нахмурился. «У нас есть такое звание? Или мы собираемся использовать что-то похожее на генерала махаматру?» В итоге Тигнари убедил всех вернуться к обращению лесной страж, наставник или господин Тигнари. «Боюсь, что \"предводитель дозора\" - слишком большой титул для меня», - сказал Тигнари. «Хех, это напомнило мне шутку о \"генерале махаматре\"...»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "There was a time when a certain vibrantly-colored flower was all the rage amongst the people of Sumeru. Many people would buy it to adorn their houses, and thus it gradually became a trend.<br>Unfortunately, this flower was not long for the world if removed from the rainforest, and would only last two days at best if so plucked.<br>Flowers that were no longer fresh would soon be discarded, left by the wayside to rot — a shame by any standard of imagination.<br>This could not go on. Never mind the garbage or pollution-related issues, this trend ran the risk of damaging the forest ecosystem if it persisted long enough.<br>However, just as the Forest Rangers were mulling over this problem, Tighnari would send out an offer of cooperation with the flower sellers in the city:<br>The Forest Rangers would help them gather fresh flowers for free, but that they should provide an additional service, informing those who came to purchase the flowers that if they sent them back by the second day, they would obtain a receipt that could then be exchanged within the next 3 days for a dried flower decoration.<br>These decorations were of course provided by Tighnari and the Forest Rangers. The option to pay for them and how much to pay would be left up to the buyer of the flowers, just as things might go at a charity bazaar.<br>Part of this Mora would go to the store owner as service charge for collecting the leftover flowers, and the rest would be used for funding the Forest Rangers' efforts to maintain the rainforest.<br>This cooperation went quite smoothly indeed. The flower shop owners saved themselves the trouble of searching deep within the rainforest for their floral quarry and got some extra income; the Forest Rangers got to control the process and amount of flowers gathered, and also got some extra funds; those who bought flowers would not only receive a temporary flower as a companion, but also a more permanent memento.<br>This all went quite swimmingly, but some rangers did not understand, asking: \"Why didn't we just ban the gathering of such flowers in the first place? Wouldn't that have been simpler?\"<br>Tighnari shook his head when he heard this answer, causing his ears to shake.<br>\"We shouldn't make such simple calculations. If we were to force our requests through, we would be just like a stolid lecturer who fails to have others understand, but who stirs up feelings of rebellion instead.\"<br>\"If that were to happen, our reputation would be the least of our woes — we would have our hands full trying to deal with those who were coming to pick flowers illegally!\"<br>\"In any case, trends will change. Don't worry. I'm sure the people's attention will shift to something else soon.\"<br>Pragmatic as these words were, they quickly found traction with the Forest Rangers. Collei's nods were particularly rapid.<br>\"The dried flower decorations that Master taught us to make have been pretty popular with the children, too!\"",
+                "Title": "История персонажа 3",
+                "Content": "Давным-давно жители Сумеру стали испытывать пристрастие к яркому цветку, полному жизненной силы. Многие люди настолько хотели разместить его в своих домах в качестве украшения, что это желание, подобно эпидемии, захватило всю страну. К сожалению, этот цветок недолговечен. Если его сорвать в тропическом лесу, он увядал через пару дней. Увядшие цветы просто выбрасывали, и они превращались в груды гниющего мусора - позор по любым меркам. Так не могло больше продолжаться. Помимо проблем, связанных с мусором и загрязнением окружающей среды, в случае, если бы эта тенденция сохранялась слишком долго, она могла нарушить экосистему тропического леса. Пока лесные дозорные думали, как решить эту проблему, Тигнари предложил сотрудничество продавцам цветов в городе. Согласно этому соглашению, лесные дозорные бесплатно будут помогать собирать цветы. В обмен на это торговцы должны предоставить дополнительную услугу, сообщив покупателям, что если они отправят цветы обратно в магазин до конца второго дня, то получат чек, который можно будет обменять на украшение из засушенных цветов в течение следующих трёх дней. Украшения из сухих цветов, разумеется, делали лесные дозорные под руководством Тигнари. Что касается стоимости их работы, то человек, покупающий цветы, сам решает, платить или нет и сколько платить, как в благотворительности. Часть вырученной моры шла владельцу магазина в качестве платы за услуги по сбору цветов, а остальная часть шла на финансирование усилий лесных дозорных по поддержанию экосистемы тропического леса. Сотрудничество шло довольно гладко. Владельцы цветочных магазинов избавили себя от необходимости искать в глубине тропического леса цветочную добычу и получили дополнительный доход; лесные дозорные получили возможность контролировать процесс и количество собранных цветов, а также дополнительные средства на свою деятельность; покупатели получали не только свежий цветок в качестве компаньона, но и более долгую память о нём. Результат оправдал ожидания, но некоторые дозорные не понимали смысла этого сотрудничества. «Почему просто не запретить собирать цветы? К чему все эти сложности?» Услышав сомнения, Тигнари покачал головой, отчего его уши затряслись. «Нельзя делать такие поверхностные выводы. Если мы установим такие требования, то уподобимся твердолобому лектору, который навязывает свои правила и не может добиться понимания других, вместо этого разжигая в них чувство бунтарства». «Если бы это произошло, наша репутация была бы наименьшей из проблем. Мы бы не успевали справляться с теми, кто приходит в лес незаконно собирать цветы!» «Не волнуйтесь, тенденции будут меняться. Я уверен, что внимание людей скоро переключится на что-то другое». Разумные доводы быстро нашли отклик у лесных дозорных. Особенно быстро их приняла Коллеи. «Украшения из сухоцветов, которые наставник научил нас делать, очень понравились детям!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Beings of Tighnari's race are a rare and unpredictable sort, and usually give off the impression of being loners.<br>But Tighnari's circumstances appear to have been somewhat different.<br>Although he has spent much time meditating on his research and has spent comparatively little on cultivating relationships, he did wind up stumbling into a good number of comrades nonetheless.<br>Tighnari had excellent grades in the Akademiya early on, and many would come to him for help with their coursework. When his seminar courses would end, he would often go along with requests for group photos.<br>Not that he really understood them, but he agreed anyway.<br>That was how \"Tighnari knows everything, and he's so nice to talk to!\" became a widespread saying, causing many to fight for his time. Even students from other Darshans would want to collaborate with him.<br>This went on till one day, when his popularity also attracted the attention of the General Mahamatra Cyno—<br>Forming factions and gathering forces... these were nothing if not the harbingers of academic corruption!<br>Yet with some time spent observing Tighnari, Cyno found that the former had only received people out of the goodness of his heart.<br>Tighnari himself only really had eyes for his work, and was dispassionate concerning the offers of others.<br>Certainly he would agree to collaborate, but only in the interests of furthering his research in the best way possible.<br>Ultimately, Cyno's judgment was as such: \"This is an upright and reliable talent who has no questionable dealings. Threat resolved.\"<br>It was perhaps due to this pure impression that the General Mahamatra, known for distancing himself from scholarship and scholars alike, would let down his guard and become friends with Tighnari in the days to come.<br>These factors would all culminate in yet another meeting with another comrade.<br>\"This young lady's name is Collei?\"<br>\"It's okay if you can't read or write. We all start having no knowledge — in this you are no different from anyone else.\"<br>\"Shall we start with writing your name, then?\"",
+                "Title": "История персонажа 4",
+                "Content": "Представители народа Тигнари - редкий вид, который не имеет постоянного местопребывания, поэтому обычно они производят впечатление одиночек. Но жизнь самого Тигнари сложилась иначе. Хотя он проводил много времени, размышляя над своими исследованиями, и сравнительно мало времени уделял налаживанию отношений, тем не менее, он нашёл большое количество соратников. У Тигнари с самого начала были отличные оценки в Академии, и многие приходили к нему за помощью. Когда семинарские занятия заканчивались, он соглашался на просьбы сделать групповые фотографии. Он не понимал их смысл, но всё равно соглашался. Вскоре в Академии распространилось убеждение, что Тигнари приятный и всезнающий собеседник, которое заставляло всех конкурировать за его время. Даже студенты из других даршанов хотели сотрудничать с ним. Так продолжалось до тех пор, пока однажды его популярность не привлекла внимание генерала махаматры Сайно. Формирование фракций и собирание сил... это не что иное, как предвестники деградации Академии. Однако проведя некоторое время с Тигнари Сайно обнаружил, что тот помогает им исключительно по доброте душевной. Сам Тигнари интересовался исключительно наукой и не принимал во внимание чужие предложения. Конечно, он согласился бы сотрудничать, но только в интересах наилучшего продвижения своих исследований. Заключение Сайно было таким: «Это честный и надёжный талант, который никогда не был вовлечён в сомнительные дела. Угроза отсутствует». Возможно, именно благодаря этому впечатлению генерал махаматра, который всегда стремился держаться подальше от знаний и учёных, впоследствии ослабил бдительность и даже подружился с Тигнари. Таким образом у Тигнари появился ещё один соратник. «Эту девушку зовут Коллеи?» «Нет ничего страшного в том, что ты не умеешь читать или писать. Мы все начинаем с незнания - в этом ты ничем не отличаешься от других людей». «Как насчёт того, чтобы начать первый урок с написания своего имени?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "All who love research share the enjoyment of performing that research and a curiosity for the unknown.<br>This is also true of Tighnari, and indeed, his curiosity seems to have been with him since birth.<br>While children his age were still reading fairy tales, Tighnari was already flipping through crates and shelves in his parents' study.<br>From his father, who studied insects, he would take general textbooks, and from his paleontologist mother, he would borrow some images of fossils.<br>Thus did Tighnari absorb all this knowledge, whether he understood it or not, while hugging his tail.<br>Slowly, however, he found that as his knowledge increased, the unknowns that he wished to explore also grew more numerous.<br>For example, why were other people born without ears and tails like that of his family?<br>Flipping through all the ancient tomes he could find in his home, Tighnari discovered a manuscript left behind by an ancestor of his that concerned \"Valuka Shuna.\"<br>As the records claimed, Valuka Shuna were a race subject to King Deshret, and who dwelled in the vast desert, mostly possessing light-colored fur and large ears that were excellent at dissipating heat.<br>Later, calamity would descend and destroy King Deshret's realm, with the Valuka Shuna only surviving due to the grace of the Dendro Archon, which turned their fur green.<br>\"It is worth noting that while Valuka Shuna were noted to have been more like foxes, the meaning of their name was 'large desert dog.'\"<br>\"According to a human friend of mine who has a very close relationship with the forest, it was a little creature known as an Aranara that gave them this name.\"<br>\"Oh my,\" Young Tighnari thought in shock, \"so I'm a 'large desert dog!'\"<br>To be more precise, it was the fact that his ancestors had lived alongside the Valuka Shuna that they did end up inheriting some of their traits.<br>But of course, such technicalities were of no importance to an excited child. Thus did Tighnari immediately ask his father to bring him — the 'large desert dog' — back to the desert to have a look on his next surveying trip.<br>Unfortunately, they met with an accident. Not a few meters into the desert, Tighnari fell into a faint from the heat and had to be rushed back to the rainforest.<br>\"Oh no,\" Tighnari thought sadly as he convalesced in his treehouse, \"the 'large desert dogs' have devolved in my generation.\"<br>Many years later, the ignorant child had become a reliable researcher, and this event had become a joke consigned to the past.<br>Nowadays, Tighnari not only knows why those little Aranara gave them this name, but also why he faints easily from the desert heat.<br>The former is simple. Foxes and dogs are, biologically speaking, both canines, so the Aranara might have viewed them as interchangeable.<br>As for the latter, though Tighnari is loath to admit it, it probably had something to do with what his father said then as he tousled his hair.<br>\"This lad's fur is an intensely dark shade of green. He's going to have trouble in the desert heat for sure!\"",
+                "Title": "История персонажа 5",
+                "Content": "Все, кто любит исследования, разделяют удовольствие от их проведения и любопытство к неизвестному. И Тигнари не исключение. Создаётся ощущение, что эта часть его натуры была с ним с самого рождения. В то время как дети его возраста ещё читали сказки, Тигнари уже рылся в академических книгах своих родителей. У своего отца энтомолога он брал учебники по общеобразовательным дисциплинам, а у своей матери палеонтолога - изображения окаменелостей... Так малыш Тигнари, обнимая свой хвост, впитывал все эти знания, независимо от того, понимал он их или нет. Постепенно он стал понимать, что по мере того как его знания увеличивались, неизведанного становилось всё больше, и оно манило его. Например, почему у других не было ушей и хвостов, как у его народа? Пролистав все древние книги, которые он смог найти дома, Тигнари обнаружил рукопись о валука шуна, оставленную его предками. Как утверждалось в записях, валука шуна была расой, подвластной царю Дешрету, и обитала в пустыне. Её представители обладали светлым мехом и большими ушами, которые великолепно защищали от жары. Позднее на владения царя Дешрета обрушилось бедствие, и валука шуна выжили только благодаря милости Дендро Архонта, который окрасил их мех в зелёный цвет. «Стоит отметить, что хотя валука шуна были похожи на лис, это название означает \"большая пустынная собака\". По словам моего друга-человека, который очень тесно связан с тропическим лесом, это имя им дало маленькое существо, известное как аранара». «Подумать только, - потрясённо подумал Тигнари, - так я \"большая пустынная собака!» Точнее говоря, дело было в том, что его предки жили бок о бок с валука шуна, поэтому унаследовали некоторые их черты. Но в глазах взволнованного маленького ребёнка это не имело значения. Тигнари сразу же попросил отца взять его - большую пустынную собаку - с собой в пустыню во время следующего похода, чтобы он посмотрел на неё. К сожалению, с ними произошёл несчастный случай. Не пройдя и нескольких метров по пустыне, Тигнари упал в обморок от жары, и его пришлось срочно вернуть в тропический лес. «О нет, - думал Тигнари, выздоравливая в своём домике на дереве, - в моём поколении большие пустынные собаки деградировали». Спустя столько лет незадачливый ребёнок вырос в надёжного учёного, а это событие превратилось в шутку и осталось в прошлом. Сегодня Тигнари не только знает, почему аранара дал им такое название, но и почему он легко теряет сознание от жары в пустыне. Первое просто. Лисы и собаки биологически относятся к одному семейству собачьих, и аранара, придумавший это название, возможно, был особенно образован. Что касается второго, то, хотя Тигнари и не хочет признавать этого, вероятно, это как-то связано с тем, что сказал его отец, когда ворошил его волосы. «У этого парня мех настолько глубокого зелёного цвета, что похож на чёрный. В жаркой пустыне ему точно придётся несладко!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Researcher's First Magnifying Glass",
-                "Content": "When little Tighnari would explore alone in the rainforest, he would carry a magnifying glass with him.<br>That was a gift from his mother. Light and cogent in design, it could immediately be recognized as a tool suited for children.<br>\"Your ears can already help you hear sounds from reeeaaally far away, so let this magnifying glass help you see smaller things!\"<br>Thus did Tighnari use this device to see the veins on the back of leaves, the powder that hung off butterfly wings, and the trails of the rainforest snakes...<br>It was through this gradual observation, collection, and consideration that he was eventually admitted into Amurta early, beginning his official learning journey under the Sage there.<br>Tighnari placed the magnifying glass, scarred and weathered by many years of use, on top of his brand new invitation letter, placed his hands on his cheeks, and thought for a good long while.<br>Finally, he had this constant companion of his converted into an ornament that he might wear on his person.<br>He knew that once he entered the Akademiya, he would study more complex books and access more marvelous instruments, and that there was little place for this old beginner's magnifying glass.<br>However, it would always be his companion in his search for knowledge, and would follow him to see lands wider and vaster still.",
+                "Title": "Лупа первого учёного",
+                "Content": "Когда маленький Тигнари в одиночку исследовал тропический лес, он брал с собой лупу. Это был подарок его матери. Лёгкая и простая, она сразу была признана подходящим для ребёнка инструментом. «Твои уши уже позволяют слышать очень-очень далеко, так пусть эта лупа поможет тебе увидеть ещё более мелкие вещи!» Так Тигнари использовал её, чтобы увидеть прожилки на обратной стороне листьев, пыльцу, которая осыпалась с крыльев бабочек, и следы змей в тропическом лесу... Именно благодаря этим небольшим наблюдениям, сбору информации и размышлениям он был рано принят в Амурту, крупнейшее подразделение Академии, чтобы начать свой официальный академический путь под руководством мудреца. Тигнари положил лупу, поцарапанную и изношенную за долгие годы использования, поверх новенького пригласительного письма Академии, опёрся на руку щекой и глубоко задумался. После долгих размышлений он превратил своего верного спутника в украшение, которое он сможет всегда носить с собой. Он знал, что когда поступит в Академию, он будет изучать более сложные книги и пользоваться чудесными приборами, и там не будет места для этой старой лупы начинающего исследователя. Но она всегда будет его спутником в поисках знаний и будет следовать за ним, чтобы увидеть бескрайние земли.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Academic conferences are unavoidable at the Akademiya, no matter whether one is here to learn or work.<br>Those at the podium will wax lyrical, and those in the audience will give their support. This sight is most commonplace at such conferences.<br>But strictly speaking, what researcher, adrift amidst the vast sea of information, will not make mistakes in their investigations?<br>At one such conference that Tighnari attended, one speaker spoke of things that Tighnari knew to be untrue.<br>Then, he was just a bystander and a listener. Glancing around his surroundings almost subconsciously, he noticed that neither his classmates nor his teachers had said anything.<br>What should he do? Perhaps everyone indeed knew what the problem was, but did not want to make the speaker lose face.<br>Or perhaps he was the only one who had noticed the problem, and his silence now would cause misinformation to spread...<br>But Tighnari did not hesitate long before steeling himself.<br>Though both his status and the scene were obstacles in his path, the rigor of knowledge eventually won out.<br>After all, knowledge was like a star blazing through the night sky. Nothing would divert its path.<br>So thinking, Tighnari raised his hand—<br>\"My apologies. If I may interject—\"<br>The researcher onstage was at first a bit shocked to hear his gentle voice, but reacted swiftly and invited him to elaborate.<br>As it turned out, Tighnari had done the right thing.<br>The speaker, after having processed enough of the information, accepted his corrections earnestly.<br>And once their exchange had ended, other students and teachers in attendance would also speak in their turn, leading to new research angles opening up for the topics discussed at the conference. Tighnari himself would also receive namecards from some well-known researchers.<br>Once the whole incident was over, Tighnari would heave a sigh of relief.<br>That was a fortunate... No, indeed, a joyous thing that those who studied alongside him also accorded knowledge the gravitas it deserved.<br>But he had not yet counted on something still more fortunate and joyous to occur.<br>When the meeting ended and Tighnari stood to leave, he heard a crisp, clear \"clink!\"<br>—Lo and behold, a Vision rolled off his garments onto the chair below.",
+                "Title": "Глаз Бога",
+                "Content": "Посещение научных конференций неизбежно в Академии, независимо от того, учитесь вы здесь или работаете. Те, кто выступает на трибуне, произносят красивые речи, а те, кто находится в аудитории, выражают свою поддержку. Но какой исследователь, дрейфующий в бескрайнем море информации, не допустит ошибок в своих исследованиях? На одной из таких конференций учёный произносил речь, которая не соответствовала тому, что знал Тигнари. Тогда он был просто сторонним слушателем. Подсознательно оглядываясь по сторонам, он заметил, что ни другие студенты, ни преподаватели ничего не сказали. Что делать? Возможно, все знали, в чём проблема, но не хотели, чтобы выступающий потерял лицо. Или же он был единственным, кто заметил проблему, и его молчание может стать причиной распространения ложной информации... Тигнари недолго поколебался и принял решение. На его пути были такие препятствия, как статус и сцена, но интеллектуальная строгость взяла верх. Знание подобно звезде, сияющей в ночном небе, ничем не поколебленной. С этой мыслью Тигнари поднял руку. «Извините, что прерываю...» Исследователь на сцене сначала был немного шокирован, услышав его мягкий голос, но быстро отреагировал и предложил ему высказаться. Как оказалось, Тигнари поступил правильно. Докладчик спокойно принял исправление Тигнари, после того, как получил достаточно информации. Когда они закончили обмен мнениями, другие студенты и преподаватели, присутствующие на конференции, тоже вступили в дискуссию, благодаря чему были открыты новые направления в исследованиях тем, по которым на конференции зачитывались доклады. Сам Тигнари получил визитные карточки нескольких именитых учёных. Когда всё закончилось, Тигнари вздохнул с облегчением. Какое счастье... какое счастье, что те, кто учился рядом с ним, относились к знаниям с той серьёзностью, которой они заслуживали. Но он и не предполагал, что вскоре произойдёт нечто ещё более радостное. Когда конференция закончилась, и Тигнари собрался уходить, он услышал чёткий и ясный звук «Бам!» Глаз Бога скатился по его одежде и упал на стул.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hi there. I'm Tighnari, Forest Watcher of the Avidya Forest. My duty is to preserve both the rainforest's ecosystem and the safety of its visitors. If this is your first time here, I suggest you first peruse the Avidya Forest Survival Guide, paying particular attention to the chapter \"Distinguishing Between Edible and Poisonous Mushrooms.\"",
+                "Title": "Привет...",
+                "Content": "Привет! Меня зовут Тигнари, я страж леса Авидья, отвечаю за сохранение естественной среды тропического леса и безопасность людей в лесу. Если ты здесь впервые, советую прежде всего внимательно прочесть «Руководство по выживанию в лесу Авидья» и обратить особое внимание на главу «Как отличить съедобные грибы от ядовитых».",
                 "Tips": []
             },
             {
-                "Title": "Chat: Leaf Bookmark",
-                "Content": "If you press a leaf between dry sheets of paper, you can make an attractive and handy bookmark.",
+                "Title": "Поболтаем: Закладки из листьев",
+                "Content": "Если взять зелёный лист и просто придавить его сухими страницами, получится красивая и удобная закладка.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mistakes",
-                "Content": "Don't be afraid to make mistakes. It's all part of the learning process.",
+                "Title": "Поболтаем: Ошибки",
+                "Content": "Не нужно бояться ошибок, без них ничему не научишься.",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Value of Knowledge",
-                "Content": "The value of knowledge cannot simply be quantified in monetary terms.",
+                "Title": "Поболтаем: Ценность знаний",
+                "Content": "Ценность знаний невозможно измерить морой.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "I'm used to the rain, but you should probably use an umbrella.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Я к такой погоде привык, а тебе лучше спрятаться под зонт.",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "I applied a plant-based waterproofing oil to my tail. One swish and it's dry.",
+                "Title": "После дождя...",
+                "Content": "Я натираю хвост специальным эфирным маслом с защитой от влаги. Отряхнул немного, и он снова сухой!",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Ah, the thunder's so loud! Ugh... My head hurts...",
+                "Title": "Когда гремит гром...",
+                "Content": "Ничего себе, какой гром! Ох... Даже голова разболелась.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "I don't see weather like this very often! Oh, are you cold? If you want, you can tuck your hands into my tail.",
+                "Title": "Когда идёт снег...",
+                "Content": "Это бывает так редко! Ой, тебе холодно? Если хочешь, можешь погреть руки у меня в хвосте.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "My ears... My ears... They're going to be blown inside out!",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Мои уши!.. Того и гляди вывернутся наизнанку!",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Gah, it's so hot... Even a Mist Flower would melt in this heat... Ah, now that I think about it, it wouldn't... but you get what I mean, hehe... Ugh...",
+                "Title": "В пустыне...",
+                "Content": "Ну и жара... Под таким солнцем растают даже туманные цветки... Хотя... Ничего им не будет, аха-ха-ха... Ох...",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Shh, listen! That's the sound of dew dripping upon the leaves.",
+                "Title": "Доброе утро...",
+                "Content": "Слышишь? Это капля росы сорвалась с листка.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "During lunch breaks, I like to sit in a tree and admire the sunlight streaming through the canopy. If I'm not careful, I'll fall asleep... Hehe.",
+                "Title": "Добрый день...",
+                "Content": "После обеда я люблю забраться на дерево и наблюдать, как солнце играет на зелёных листьях. Иногда так засмотришься, что даже уснёшь. Хе-хе.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. I'm preparing to go observe bioluminescent flora. Want to come?",
+                "Title": "Добрый вечер...",
+                "Content": "Добрый вечер. Я иду понаблюдать за лесом при свете луны. Пойдём вместе?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Get some sleep. I'll be on guard duty — it'll be a good time to write today's patrol log entry.",
+                "Title": "Спокойной ночи...",
+                "Content": "Ложись спать, а я пока подежурю. Заодно заполню журнал патрулирования.",
                 "Tips": []
             },
             {
-                "Title": "About Tighnari: Profession",
-                "Content": "I studied botany in the Amurta Darshan. My academic adviser wanted me to join the faculty after graduation, but to be quite honest, I prefer a somewhat freer research environment. From my observations, the way that the Akademiya handles certain matters leaves much to be desired. Fortunately, my adviser didn't push the issue — heh, not like that would've worked.",
+                "Title": "О Тигнари: Профессия",
+                "Content": "Я учился в даршане Амурта, специализировался на ботанике. Наставник хотел, чтобы после выпуска я остался в Академии преподавать, но, если честно, мне требуется чуть более свободная среда для исследований. И ещё я не разделяю некоторые принципы, которых придерживаются учёные Академии. Хорошо, что наставник не стал меня уговаривать... Хотя я бы всё равно его не послушал.",
                 "Tips": []
             },
             {
-                "Title": "About Tighnari: Kin",
-                "Content": "Many people think that my kind are loners, and I don't blame them for thinking that. The few of us around are mostly scholars, and we're always chasing our research — so you'd be lucky to spy a single tuft of tail fur in a whole year. Like my father, for example. He's an entomologist, and lately, he's been studying the evolution of beetles in the desert... I have no intention of joining him. I'm ashamed to admit that I don't tolerate the sun very well. Prolonged exposure turns my brain and body into mush.",
+                "Title": "О Тигнари: Род",
+                "Content": "Многие считают мой народ замкнутым и нелюдимым, и это представление появилось не на пустом месте. Нас на самом деле очень мало, и каждый второй - учёный, мы постоянно заняты своими исследованиями. Бывает, что за целый год даже хвостами друг другу не помашем. Например, папа у меня - энтомолог, последнее время он живёт в пустыне, изучает эволюционные процессы жуков. Ну не буду же я путаться у него под ногами. Стыдно признаться, но я плохо переношу палящее солнце. У меня от него все мысли плавятся.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Getting Along",
-                "Content": "I believe that the best way to achieve mutual understanding with someone is to spend time with them. Other methods are less realistic. That's why there is no need to rush introductions. Time will settle everything.",
+                "Title": "О нас: Узнать друг друга",
+                "Content": "Мне кажется, лучший способ узнать друг друга - провести вместе достаточно времени, а всё остальное - ерунда. Поэтому не пытайся сразу подать себя в выгодном свете, время всё расставит по своим местам.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Friends",
-                "Content": "\"Are we officially friends?\" What, so this sort of thing needs official documentation now? Okay then... Well, hand over your \"friendship certificate.\" I assume it'll need my signature.",
+                "Title": "О нас: Друзья",
+                "Content": "Ты спрашиваешь, можем ли мы считаться друзьями? А что, тут нужно какое-то официальное подтверждение? Тогда давай скорее сюда своё «Удостоверение друга», я на нём распишусь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I remember praying as a kid that if I were lucky enough to receive a Vision, it had to be a Dendro one. It wasn't because of research. I just wanted to make a vine ladder to reach high-hanging fruit.",
+                "Title": "Глаз Бога...",
+                "Content": "Помню, в детстве я молился: если однажды мне посчастливится обрести Глаз Бога, пусть это будет Дендро. Тогда я ещё не интересовался никакими исследованиями, мне просто хотелось смастерить себе лестницу из лозы и забираться по ней на фруктовые деревья.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Aranara",
-                "Content": "I've heard about the Aranara for some time now, but I haven't personally seen any. Sometimes, I hear rustling sounds from the forest's depths, but they disappear when I go closer. That's a good thing, though. At least they know how to protect themselves, unlike those stupid adventurers whose first thought when they run into an Avidya Leopard is \"Ooh, maybe I'll form an inter-species friendship today.\"",
+                "Title": "Давай поделимся: Аранары",
+                "Content": "Я наслышан об этих существах, но сам никогда их не видел. Иногда из глубины леса доносятся какие-то шорохи, но когда я подхожу ближе, всё стихает. И к лучшему: значит, аранары умеют себя защитить. Не то что некоторые искатели приключений: встретят в лесу леопарда Авидьи и лезут к нему пообщаться.",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Karkata",
-                "Content": "Don't worry about Karkata. I told the matra I know that it's my research assistant. If anyone wants to do anything to it, they'll need to go through me. ...Since you seem to care a lot about Karkata, why don't you enroll in some courses at the Spantamad Darshan? That way, you can care for it even if I'm gone.",
+                "Title": "Давай поделимся: Карката",
+                "Content": "Не переживай о Каркате. Я поговорил с одним знакомым матрой. Сказал, что Карката - мой ассистент, теперь без моего разрешения его никто пальцем не тронет. Хм, вижу, тебя очень беспокоит его судьба. Может, возьмёшь пару курсов в даршане Спантамад? Тогда, если меня однажды не станет, ты сможешь о нём позаботиться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Unanswerable Problems\""
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Did you know that plants can camouflage themselves? Some mimic insects or birds to intimidate their natural predators, others produce bait to attract pollinators, and still others are obligate carnivores that utilize enticing fragrances or honey to lure in their prey... Hmm, I feel like I'm not just talking about plants anymore.",
+                "Title": "Интересные вещи...",
+                "Content": "Знаешь, растения отлично умеют маскироваться. Одни мимикрируют под насекомых и птиц, чтобы отпугивать естественных врагов. Другие умеют приманивать опылителей. Третьи ведут себя как настоящие хищники: завлекают добычу запахом или сладкой пыльцой... Гм, да ведь так ведут себя не только растения.",
                 "Tips": []
             },
             {
-                "Title": "About Collei",
-                "Content": "When that child was first brought here, she was effectively illiterate. It wasn't a huge issue, though. She's a hard worker and a diligent student, so she's made good progress. Still, her goal is to learn advanced medical techniques, so she still has a long way to go. She sometimes puts too much pressure on herself... Help her out when you can, would you? Consider it a favor for me as her mentor. Thanks a lot.",
+                "Title": "О Коллеи...",
+                "Content": "Когда она сюда попала, то не умела толком ни читать, ни писать. Но это не беда, она очень старается и хорошо учится, у неё быстрый прогресс. Правда, она задалась целью стать хорошим врачом, а до этого ей ещё далеко. Иногда она бывает очень строга к себе... Гм, помоги ей как-нибудь при случае? Прошу тебя как её наставник. Спасибо.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Cyno: General Mahamatra",
-                "Content": "You want to see Cyno...? Well, firstly, a word of caution: if he ever comes chasing you down for work-related reasons, prepare for the nightmare of a lifetime. Other than that, General Mahamatra is a high-ranking position, so it usually isn't easy to find him. But he does occasionally go to Gandharva Ville to see Collei. As much as he might want to stay unnoticed, he can't fool my ears.",
+                "Title": "О Сайно: Генерал махаматра",
+                "Content": "Хочешь увидеть Сайно? Скажу тебе так: не завидую тем, кого он преследует по служебной надобности. Махаматра - человек большой, просто так с ним не повидаешься. Но иногда он появляется в окрестностях Гандхарвы, чтобы издалека посмотреть на Коллеи. Он старается, чтобы его никто не видел, но я всё равно слышу его шаги.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Cyno: Good Question",
-                "Content": "After my adviser's rescue, I wrote him a letter to send my regards. To my surprise, he wrote back saying that someone had already given him my regards in person. He ended the letter with a question \"The General Mahamatra said he hopes that the sages will enjoy 'a more tasteful reputation' thanks to the efforts of our Darshan. Whatever do you suppose he meant by 'a more tasteful reputation'?\" ...It's a good question. I'd like to know, too.",
+                "Title": "О Сайно: Хороший вопрос",
+                "Content": "После спасения моего наставника я отправил ему письмо, чтобы справиться о его здоровье. К моему удивлению, он ответил, что кто-то уже лично передал ему мои пожелания. А закончил он письмо вопросом: «Почему генерал махаматра сказал, что собирается использовать всю мощь Сумеру, чтобы восстановить репутацию мудрецов?»<br>...Хороший вопрос. Действительно, почему?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Alhaitham",
-                "Content": "Be careful of Alhaitham. I'm not saying he's a bad guy, but he purely operates by rationality, so people often find his actions unacceptable. If you don't believe me, just ask his roommate — thanks to Alhaitham, he has more pent-up frustration than an angry Anemo Slime.",
+                "Title": "Об аль-Хайтаме...",
+                "Content": "Будь с ним {F#осторожна}{M#осторожен}. Я не в том смысле, что он какой-то злодей, просто им всегда и во всём руководит рассудок, и обычному человеку порой непросто это принять. Если не веришь, спроси у его соседа - иногда аль-Хайтам так выводит его из себя, что он раздувается от злости, словно настоящий Анемо слайм.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaveh",
-                "Content": "Kaveh is a famous architect in Sumeru. The Palace of Alcazarzaray is his magnum opus. During the initial planning, he even asked me to recommend suitable ornamental flora. I don't know why or how, but he ended up heavily in debt after the palace was completed. Alhaitham is helping out by letting him stay at his place, but... I don't know whether that's a blessing or a curse...",
+                "Title": "О Кавехе...",
+                "Content": "Кавех - известный архитектор Сумеру, его главное творение - великолепный Алькасар-сарай. Выполняя проект, Кавех даже обращался ко мне за консультацией, просил порекомендовать подходящие декоративные растения. Но когда дворец был уже построен, Кавех почему-то оказался весь в долгах. Теперь аль-Хайтам приютил его у себя дома и помог с деньгами. Не знаю, к добру это или к худу...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "The renowned Lord Sangemah Bay is none other than Dori. I became acquainted with her through a previous research project. It had required very rare materials, and the only way I could get them was through her and her mysterious supply network. Uh... never you mind what I was buying and what I was researching, thank you very much!",
+                "Title": "О Дори...",
+                "Content": "Знаменитая госпожа Сангема-бай. В одном из исследований мне понадобился очень редкий материал, который можно было получить только через секретные каналы Дори, так мы и познакомились. Гм... Даже не спрашивай, что это был за материал и что за исследование.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Layla",
-                "Content": "I've heard of her, the famous \"Sleepwalking Eccentric.\" The rumors about her sleepwalking are really quite absurd: feats of superhuman strength, sprinting through Aaru Village at night, scaling the Wall of Samiel with her bare hands... Some even say that she can write a 100,000-word thesis while asleep! What a load of nonsense.",
+                "Title": "О Лайле...",
+                "Content": "Я слышал о ней. Знаменитая «Чудаковатая полуночница». Слухи о её лунатизме довольно абсурдные: нечеловеческая сила, ночной забег по деревне Аару, преодоление Стены Самиэль голыми руками... Некоторые даже говорят, что она во сне может написать работу в десять тысяч слов! Ну и небылицы.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Cyno has mentioned her before — an extraordinary genius with a veritable wealth of knowledge and talent. A pity that she returned to Mondstadt so long ago. Perhaps, in the course of her study, she witnessed the horrifying side of knowledge...",
+                "Title": "О Лизе...",
+                "Content": "Сайно много о ней рассказывал. По его словам, Лиза - незаурядная личность. Образованная, талантливая - жаль, что она так скоро вернулась в Мондштадт. Может, «знания» повернулись к ней своей пугающей стороной?..",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "As a student, I once heard this saying: \"Plants and the Land of Dendro share the same history.\" It could just be one of those things that people say, but I've always felt that there's a deeper meaning to those words... If I meet Lesser Lord Kusanali one day, I wonder if she would explain them to me?",
+                "Title": "О малой властительнице Кусанали...",
+                "Content": "Однажды в Академии я услышал такую фразу: «История растений есть история царства Дендро». Возможно, сказавший эту фразу не имел в виду ничего особенного, но мне всегда казалось, что в ней сокрыт глубокий смысл. Если однажды я повстречаю малую властительницу Кусанали, она мне всё объяснит?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dehya",
-                "Content": "Everything happened so fast, and I didn't get the chance to properly thank her. To have a capable and reliable person like her on your side is extremely fortunate. I'm sure she must have many groups trying to persuade her to join their ranks. But she definitely doesn't strike me as the kind of person who would be interested in joining the Akademiya or the Forest Rangers, so I'll spare myself the inevitable rejection.",
+                "Title": "О Дэхье...",
+                "Content": "Всё так быстро случилось, что у меня совсем не было возможности её как следует поблагодарить. Это большая удача - иметь рядом такого способного и надёжного человека. Уверен, что многие пытались переманить её на свою сторону, но не похоже, чтобы Дэхью интересовала служба в Академии или Лесном дозоре. Так что я не буду напрашиваться на неизбежный отказ.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Faruzan",
-                "Content": "Madam Faruzan possesses an extensive wealth of knowledge. I often invite her to inspect the mechanisms in the rainforest. The next time she's in Gandharva Ville... *sigh* I hope she doesn't sneak Collei more food. Nutrition is like medicine: moderation is key.",
+                "Title": "О Фарузан...",
+                "Content": "Профессор Фарузан обладает обширными познаниями. Я часто приглашаю её осмотреть разные механизмы в тропическом лесу... Надеюсь, во время следующего своего визита она не станет тайком подсовывать Коллеи разные угощения. Пища подобна лекарству, в питании главное - умеренность, а переедание ещё никому не шло на пользу.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Tighnari: I",
-                "Content": "Are you acclimating to the rainforest? I suggest that you keep your eyes and ears open. Take care of yourself, and if anything happens, just flag down a Forest Ranger.",
+                "Title": "Узнать больше о Тигнари I",
+                "Content": "Ты уже {F#освоилась}{M#освоился} в тропическом лесу? Ни в коем случае не теряй бдительности, соблюдай правила безопасности и не стесняйся обращаться за помощью к Лесному дозору.",
                 "Tips": []
             },
             {
-                "Title": "More About Tighnari: II",
-                "Content": "*sigh* Sometimes I really do envy those simpletons who go around touching and eating anything and everything. In their minds, it must feel like miracles happen every day.",
+                "Title": "Узнать больше о Тигнари II",
+                "Content": "Эх, иногда я даже завидую этим чудакам, которые ничегошеньки не знают, но всюду тянут свои руки и всё тащат в рот. Наверное, их мир полон разных «чудес», да?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Tighnari: III",
-                "Content": "To better serve the Avidya Forest, I occasionally offer training courses to the Forest Rangers. If you want to split hairs, then yes, these courses would be considered as \"dissemination of information\" by the Akademiya. But what are they gonna do — lock me up? I dare them. We'll see how many patients suffering from weird and wonderful ailments start flooding into the Bimarstan every day!",
+                "Title": "Узнать больше о Тигнари III",
+                "Content": "Как командир Лесного дозора время от времени я читаю своим подчинённым лекции. Если вдуматься, эти лекции нарушают запрет Академии на «распространение знаний», но что они мне сделают? Давайте, посадите меня под замок, посмотрим, справится ли Бимарстан с притоком новых больных, страдающих от странных недугов.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Tighnari: IV",
-                "Content": "I'll let you in on a secret: I actually really like the atmosphere in the Grand Bazaar. Business is booming, everyone's so lively, and the theater is full of song and dance. Unfortunately, my ears don't tolerate loud sounds very well... Huh? You'll cover my ears for me? ...It'd be way too hard to walk like that! Thanks for the thought, though.",
+                "Title": "Узнать больше о Тигнари IV",
+                "Content": "Скажу тебе по секрету: я обожаю Большой базар. Бойкие торговцы, весёлая толпа, сцена с артистами и музыкантами. Жаль только, что мои уши плохо выносят весь этот шум. А? Ты будешь ходить за мной и прикрывать мне уши? Ха-ха, так нам будет не слишком удобно идти. Но всё равно, спасибо за предложение!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Tighnari: V",
-                "Content": "I had many beautiful and fantastical dreams as a child, but they vanished from my memory one day after I grew up. Do you still have dreams? Tell me about them.",
+                "Title": "Узнать больше о Тигнари V",
+                "Content": "Когда я был маленьким, мне постоянно снились прекрасные и удивительные сны, но однажды я вырос, и сны навсегда исчезли, даже в памяти их не отыскать. Ты ещё видишь сны? Расскажи, что тебе снится?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Tighnari's Hobbies",
-                "Content": "Leaves and flowers often drop onto the ground of the Avidya Forest, sometimes perfectly intact. Leaving them on the ground would be such a pity... I can't help but pick them up and keep them as biological specimens. They can be used as educational materials for Forest Rangers or as decorative pieces. Very versatile.",
+                "Title": "Хобби Тигнари...",
+                "Content": "В лесу Авидья часто можно увидеть опавшие листья или цветы, многие ещё совсем целые. Мне жаль оставлять их лежать на земле, и я собираю гербарий. Во-первых, гербарий - отличный учебный инструмент для подготовки дозорных. А ещё это просто красиво.",
                 "Tips": []
             },
             {
-                "Title": "Tighnari's Troubles",
-                "Content": "Troubles? Let me think... Pollution in the Avidya Forest, adventurers who constantly stir up trouble, and rescue dogs that always want to mess with my tail... But these problems all have solutions. If you're talking about bigger concerns, then I really don't have any. In this regard, the life of a Forest Watcher is pretty simple.",
+                "Title": "Беспокойство Тигнари...",
+                "Content": "Беспокойство? Гм, дай-ка подумать... Загрязнение в лесу Авидья, искатели приключений, которые постоянно попадают в разные истории, собаки-спасатели, которые норовят вцепиться мне в хвост... Но это всё мелочи. А настоящих поводов для беспокойства у меня нет. Если так посмотреть, жизнь у лесных стражей довольно простая.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "This may sound strange, but although the blood of a carnivore runs through my veins, mushrooms are the one food that I can't give up. There are many species of edible mushrooms. Whether fresh or dried, they all give off a unique scent. Even when stewed with meat, it's the mushrooms' aroma that comes out on top.",
+                "Title": "Любимая еда...",
+                "Content": "Странно, хотя в моих жилах течёт кровь плотоядного существа, но больше всего на свете я люблю грибы. Существует огромное множество съедобных грибов, их можно есть свежими и сухими. Ни на что не променяю этот аромат... А вкусом грибы затмевают даже тушёное мясо.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "My olfactory system is overly sensitive, so I lack the good fortune to enjoy heavily spiced foods... Quite the shame in Sumeru.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Чувствительное обоняние не даёт мне наслаждаться слишком пряными блюдами. Эх, в Сумеру я многое теряю.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Excellent ingredients and impeccable seasoning. In short — it's delicious.",
+                "Title": "Подарок I",
+                "Content": "Превосходные ингредиенты, сдобренные изысканными приправами. Словом, так вкусно, что пальчики оближешь!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Nice flavor pairing. Could you give me a copy of the recipe? I want to put this on the menu for the Forest Rangers' next meal.",
+                "Title": "Подарок II",
+                "Content": "Интересное сочетание. Можешь написать мне рецепт? Включу его в меню угощений на следующем застолье нашего отряда.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "...Do I need to teach you some new recipes?",
+                "Title": "Подарок III",
+                "Content": "...Может, научить тебя каким-нибудь новым рецептам?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! I picked out a potted plant in full bloom for you, along with a gardening guide. If anything happens to it, don't hesitate to find me at any time. This plant comes with a Forest Watcher lifetime guarantee.<br>I'll have you know a lot of flowers are in season on your birthday. It took me forever to choose one. I'll get you a different species next year!",
+                "Title": "День рождения...",
+                "Content": "С днём рождения! Я решил подарить тебе бонсай, который как раз расцвёл, к нему прилагается руководство по уходу. Если с ним вдруг что-то случится, не стесняйся просить помощи, на этот бонсай распространяется «Пожизненное обслуживание от Лесного дозора».<br>Знаешь, к твоему дню рождения распустилось столько цветов, я долго не мог выбрать. В следующем году подарю какой-нибудь другой!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Germinating seeds break through the soil and take root.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Семена прорастают и пускают корни.",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Seedlings grow, reaching out with their branches and leaves.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Ростки тянутся к солнцу, появляются первые листья.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Branches dotted with flower buds herald the advent of spring.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Почки набухают, и распускаются цветы.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "A rich harvest that will lead to even richer ones.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Плоды с каждым днём тяжелеют.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "One with the forest.",
+                "Title": "Элементальный навык I",
+                "Content": "Деревья заслоняют лес.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Enshroud!",
+                "Title": "Элементальный навык II",
+                "Content": "Фокус!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Can't see?",
+                "Title": "Элементальный навык III",
+                "Content": "Что, ничего не видно?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "I'll uproot you!",
+                "Title": "Взрыв стихии I",
+                "Content": "Вырвать корни!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Let's nip that in the bud!",
+                "Title": "Взрыв стихии II",
+                "Content": "Обрубить все ветки!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "I hear everything!",
+                "Title": "Взрыв стихии III",
+                "Content": "Я слышу всё!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Keep up.",
+                "Title": "Начало спринта I",
+                "Content": "Не отставай.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Why is there a chest here?",
+                "Title": "Открытие сундука I",
+                "Content": "Откуда здесь сундук?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Erm... I think we can forgo the lost-and-found report.",
+                "Title": "Открытие сундука II",
+                "Content": "Наверное, можно не обращаться в бюро находок.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "*sniff* Smells like something good is inside.",
+                "Title": "Открытие сундука III",
+                "Content": "Приятный запах.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Ugh, what a drag.",
+                "Title": "Низкий уровень HP I",
+                "Content": "Ай, вот же...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "My tail's all messed up...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Даже хвост распушился...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Time to pull some weeds.",
+                "Title": "Низкий уровень HP III",
+                "Content": "Пора выполоть эти сорняки.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Go get yourself patched up.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Здесь нужен врач.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Safety first.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "На кону твоя жизнь.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Dust... to dust...",
+                "Title": "Без сознания I",
+                "Content": "Опавшие листья... Вернутся к корням...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I've not finished... my research...",
+                "Title": "Без сознания II",
+                "Content": "Мои исследования...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Flowers haven't bloomed yet...",
+                "Title": "Без сознания III",
+                "Content": "Я не увидел, как распускаются цветы...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Excuse me?",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Ох.",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: II",
-                "Content": "Who do you think you are?",
+                "Title": "Получен лёгкий удар II",
+                "Content": "И всё?",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "One thing after another!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Да что ж такое!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "I'll bury you.",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Я тебя закопаю!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I'll lead the way.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Я покажу дорогу.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "*sigh*... Who ate a poisonous mushroom this time?",
+                "Title": "Присоединяется к группе II",
+                "Content": "Эй! Кто опять наелся ядовитых грибов?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's go gather some samples!",
+                "Title": "Присоединяется к группе III",
+                "Content": "Идём собирать новые образцы!",
                 "Tips": []
             }
         ]
@@ -495,8 +495,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Woodland Song",
-                "Desc": "Tighnari's outfit. Clad in the colors of wood, tree, and flower, Tighnari is surrounded at all times by natural life, determined even in fashion sense to put the \"forest\" in \"Forest Watcher.\"",
+                "Name": "Песнь леса",
+                "Desc": "Наряд Тигнари. Благодаря тканям в тонах деревьев, травы и цветов, Тигнари всегда окутан жизненной силой природы. Даже в вопросах одежды лесной страж отдаёт предпочтение лесным мотивам.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -504,9 +504,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108436,
             "JD": 108405,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' DEF by 151 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Tighnari's specialty. The Forest Watcher personally picked out these edible mushrooms — not only the common ones but also a few mysterious-looking shrooms that you have never seen before. No condiments were added, for the limelight should go to the ingredients' unmarred freshness. It must have taken him quite some time to prepare this delicious dish.",
+            "Name": "<b>Выбор лесного стража</b>",
+            "Eff": "Увеличивает защиту всех членов отряда на 151 ед. на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Тигнари. Приготовлено из съедобных грибов, собранных командиром Лесного дозора. Здесь есть и обычные грибы, и неизвестные вам доселе редкие виды. Приправы не нужны, они только заглушат вкус грибов... Такой деликатес наверняка отнял у Тигнари уйму времени, которое он мог бы потратить на свои исследования.",
             "Recipe": {
                 "101213": 1,
                 "100011": 1,
@@ -514,8 +514,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Tighnari takes good care of his big, fluffy tail. The essential oil he uses was extracted from flowers and mixed together meticulously. It gives off a faint, calming scent.",
+            "Name": "<b>Омовение росами</b>",
+            "Desc": "Именная карта.<br>Тигнари тщательно ухаживает за своим большим пушистым хвостом. Он пользуется особой смесью эфирных масел и цветочных рос, от которой исходит слабый, успокаивающий аромат.",
             "Pic": "UI_NameCardPic_Tighnari_P"
         }
     }

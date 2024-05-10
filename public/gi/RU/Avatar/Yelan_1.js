@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Stealthy Bowshot",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flowing water will accumulate on the arrowhead. A fully charged torrential arrow will deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Breakthrough</color><br>Yelan will enter a \"Breakthrough\" state after spending 5s out of combat, which will cause her next Charged Aimed Shot to have 80% decreased charge time, and once charged, she can fire a \"Breakthrough Barb\" that will deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> based on Yelan's Max HP.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Незаметная стрела",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака</color><br>До четырёх выстрелов из лука подряд.<br><br><color style='color:#FFD780;'>Заряженная атака</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается водным потоком. Полностью заряженная стрела наносит <color style='color:#80C0FF;'>Гидро урон</color>.<br><color style='color:#FFD780;'>Прорыв</color><br>Через 5 сек. вне боя Е Лань входит в состояние Прорыва, которое сокращает время зарядки её следующего полностью заряженного прицельного выстрела на 80%. После полной зарядки она выстрелит Прорывной стрелой, которая наносит <color style='color:#80C0FF;'>Гидро урон по площади</color>, зависящий от макс. HP Е Лань.<br><br><color style='color:#FFD780;'>Атака в падении</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "40.678%",
                                     "43.989%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "39.044%",
                                     "42.222%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "51.6%",
                                     "55.8%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "32.508%+32.508%",
                                     "35.154%+35.154%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Breakthrough Barb DMG",
+                                "Desc": "Урон Прорывной стрелы",
                                 "ParamLevelList": [
-                                    "11.576% Max HP",
-                                    "12.444% Max HP",
-                                    "13.312% Max HP",
-                                    "14.47% Max HP",
-                                    "15.338% Max HP",
-                                    "16.206% Max HP",
-                                    "17.364% Max HP",
-                                    "18.522% Max HP",
-                                    "19.679% Max HP",
-                                    "20.837% Max HP",
-                                    "21.994% Max HP",
-                                    "23.152% Max HP",
-                                    "24.599% Max HP",
-                                    "26.046% Max HP",
-                                    "27.493% Max HP"
+                                    "11.576% макс. HP",
+                                    "12.444% макс. HP",
+                                    "13.312% макс. HP",
+                                    "14.47% макс. HP",
+                                    "15.338% макс. HP",
+                                    "16.206% макс. HP",
+                                    "17.364% макс. HP",
+                                    "18.522% макс. HP",
+                                    "19.679% макс. HP",
+                                    "20.837% макс. HP",
+                                    "21.994% макс. HP",
+                                    "23.152% макс. HP",
+                                    "24.599% макс. HP",
+                                    "26.046% макс. HP",
+                                    "27.493% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,163 +204,163 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Lingering Lifeline",
-                        "Desc": "Fires off a Lifeline that allows her to move rapidly, entangling and marking opponents along its path.<br>When this rapid movement ends, the Lifeline will explode, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to the marked opponents based on Yelan's Max HP.<br><br><color style='color:#FFD780;'>Tap</color><br>Moves a certain distance forward swiftly.<br><br><color style='color:#FFD780;'>Hold</color><br>Engages in continuous, swift movement, during which Yelan's resistance to interruption is increased.<br>During this time, Yelan can control this rapid movement and end it by using this Skill again.<br><br>Additionally, each opponent marked by the Lifeline when it explodes grants Yelan a 34% chance to reset her Breakthrough state.<br><br><i>Not until she begins to tug on the strings do evildoers, crooks, and scheming villains alike know that there is no escape.</i>",
+                        "Name": "Переплетённая нить жизни",
+                        "Desc": "Быстро движется, опутывая и отмечая противников по пути Нитью жизни.<br>После окончания движения Нить жизни взрывается, нанося отмеченным противникам <color style='color:#80C0FF;'>Гидро урон</color>, который зависит от макс. HP Е Лань. <br><br><color style='color:#FFD780;'>Быстрое нажатие</color><br>Быстро продвигается вперёд на определённое расстояние.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Стремительно движется некоторое время, а её сопротивление прерыванию в этом состоянии повышается.<br>Е Лань может контролировать направление движения. При повторном использовании навыка движение прекращается.<br><br>Каждый противник, отмеченный Нитью жизни, даёт Е Лань 34% шанс на получение Прорыва при взрыве.<br><br><i>Только когда она начинает дёргать за ниточки, коварные злодеи и подлые разбойники понимают, что спасения нет.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Yelan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
-                                    "22.614% Max HP",
-                                    "24.31% Max HP",
-                                    "26.006% Max HP",
-                                    "28.267% Max HP",
-                                    "29.963% Max HP",
-                                    "31.659% Max HP",
-                                    "33.92% Max HP",
-                                    "36.182% Max HP",
-                                    "38.443% Max HP",
-                                    "40.705% Max HP",
-                                    "42.966% Max HP",
-                                    "45.227% Max HP",
-                                    "48.054% Max HP",
-                                    "50.881% Max HP",
-                                    "53.707% Max HP"
+                                    "22.614% макс. HP",
+                                    "24.31% макс. HP",
+                                    "26.006% макс. HP",
+                                    "28.267% макс. HP",
+                                    "29.963% макс. HP",
+                                    "31.659% макс. HP",
+                                    "33.92% макс. HP",
+                                    "36.182% макс. HP",
+                                    "38.443% макс. HP",
+                                    "40.705% макс. HP",
+                                    "42.966% макс. HP",
+                                    "45.227% макс. HP",
+                                    "48.054% макс. HP",
+                                    "50.881% макс. HP",
+                                    "53.707% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration (Hold)",
+                                "Desc": "Макс. длительность долгого нажатия",
                                 "ParamLevelList": [
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s"
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек.",
+                                    "3.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Depth-Clarion Dice",
-                        "Desc": "Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> and creates an \"Exquisite Throw,\" which aids her in battle.<br><br><color style='color:#FFD780;'>Exquisite Throw</color><br>Follows the character around and will initiate a coordinated attack under the following circumstances, dealing <color style='color:#80C0FF;'>Hydro DMG</color> based on Yelan's Max HP:<br> · Can occur once every second when your active character uses a Normal Attack.<br> · Will occur each time Yelan's Lifeline explodes and hits opponents.<br><br><i>\"A gambling addiction is going to do you no good. I mean, let me just do the math for you as the dealer. What do you think your odds of beating me are, when I have seven dice and you, only one?\"</i>",
+                        "Name": "Изысканные игральные кости",
+                        "Desc": "Наносит <color style='color:#80C0FF;'>Гидро урон по площади</color> и создаёт Изысканный бросок, который помогает в битве. <br><br><color style='color:#FFD780;'>Изысканный бросок</color><br>Следует за персонажем и при совместной атаке наносит <color style='color:#80C0FF;'>Гидро урон</color>, зависящий от макс. HP Е Лань. Совершает совместную атаку в следующих ситуациях:<br> ·  когда собственный активный персонаж совершает обычную атаку. Может возникать раз в секунду;<br> ·  когда собственная Нить жизни Е Лань взрывается и попадает по противнику.<br><br><i>«Зависимость от азартных игр не приведёт ни к чему хорошему. Давай я поясню тебе расклад? Как думаешь, каковы твои шансы победить, когда у меня семь игральных кубиков, а у тебя только один?»</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Yelan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
-                                    "7.308% Max HP",
-                                    "7.856% Max HP",
-                                    "8.404% Max HP",
-                                    "9.135% Max HP",
-                                    "9.683% Max HP",
-                                    "10.231% Max HP",
-                                    "10.962% Max HP",
-                                    "11.693% Max HP",
-                                    "12.424% Max HP",
-                                    "13.154% Max HP",
-                                    "13.885% Max HP",
-                                    "14.616% Max HP",
-                                    "15.529% Max HP",
-                                    "16.443% Max HP",
-                                    "17.356% Max HP"
+                                    "7.308% макс. HP",
+                                    "7.856% макс. HP",
+                                    "8.404% макс. HP",
+                                    "9.135% макс. HP",
+                                    "9.683% макс. HP",
+                                    "10.231% макс. HP",
+                                    "10.962% макс. HP",
+                                    "11.693% макс. HP",
+                                    "12.424% макс. HP",
+                                    "13.154% макс. HP",
+                                    "13.885% макс. HP",
+                                    "14.616% макс. HP",
+                                    "15.529% макс. HP",
+                                    "16.443% макс. HP",
+                                    "17.356% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Exquisite Throw DMG",
+                                "Desc": "Урон Изысканного броска",
                                 "ParamLevelList": [
-                                    "4.872% Max HP ×3",
-                                    "5.237% Max HP ×3",
-                                    "5.603% Max HP ×3",
-                                    "6.09% Max HP ×3",
-                                    "6.455% Max HP ×3",
-                                    "6.821% Max HP ×3",
-                                    "7.308% Max HP ×3",
-                                    "7.795% Max HP ×3",
-                                    "8.282% Max HP ×3",
-                                    "8.77% Max HP ×3",
-                                    "9.257% Max HP ×3",
-                                    "9.744% Max HP ×3",
-                                    "10.353% Max HP ×3",
-                                    "10.962% Max HP ×3",
-                                    "11.571% Max HP ×3"
+                                    "4.872% макс. HP ×3",
+                                    "5.237% макс. HP ×3",
+                                    "5.603% макс. HP ×3",
+                                    "6.09% макс. HP ×3",
+                                    "6.455% макс. HP ×3",
+                                    "6.821% макс. HP ×3",
+                                    "7.308% макс. HP ×3",
+                                    "7.795% макс. HP ×3",
+                                    "8.282% макс. HP ×3",
+                                    "8.77% макс. HP ×3",
+                                    "9.257% макс. HP ×3",
+                                    "9.744% макс. HP ×3",
+                                    "10.353% макс. HP ×3",
+                                    "10.962% макс. HP ×3",
+                                    "11.571% макс. HP ×3"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Turn Control",
-                        "Desc": "When the party has 1/2/3/4 Elemental Types, Yelan's Max HP is increased by 6%/12%/18%/30%.",
+                        "Name": "Перехват инициативы",
+                        "Desc": "Если в отряде 1/2/3/4 типа элементов, макс. HP Е Лань увеличивается на 6%/12%/18%/30% соответственно.",
                         "Icon": "UI_Talent_S_Yelan_05"
                     },
                     {
-                        "Name": "Adapt With Ease",
-                        "Desc": "So long as an <color style='color:#FFD780;'>Exquisite Throw</color> is in play, your own active character deals 1% more DMG. This increases by a further 3.5% DMG every second. The maximum increase to DMG dealt is 50%.<br>The pre-existing effect will be dispelled if Depth-Clarion Dice is recast during its duration.",
+                        "Name": "Лёгкая приспособляемость",
+                        "Desc": "Пока активен <color style='color:#FFD780;'>Изысканный бросок</color>, урон, наносимый своим активным персонажем, увеличивается на 1% и продолжает увеличиваться на 3,5% каждую сек. Максимальное увеличение наносимого урона - 50%.<br>Повторная активация Изысканных игральных костей во время действия эффекта прервёт его.",
                         "Icon": "UI_Talent_S_Yelan_06"
                     },
                     {
-                        "Name": "Necessary Calculation",
-                        "Desc": "Gains 25% more rewards when dispatched on a Liyue Expedition for 20 hours.",
+                        "Name": "Необходимый расчёт",
+                        "Desc": "На 25% увеличивает награду экспедиций в Ли Юэ длительностью 20 ч.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Enter the Plotters",
-                        "Desc": "<color style='color:#FFD780;'>Lingering Lifeline</color> gains 1 additional charge.",
+                        "Name": "Игра с мошенниками",
+                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>Переплетённая нить жизни</color> на 1.",
                         "Icon": "UI_Talent_S_Yelan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Taking All Comers",
-                        "Desc": "When <color style='color:#FFD780;'>Exquisite Throw</color> conducts a coordinated attack, it will fire an additional water arrow that will deal 14% of Yelan's Max HP as Hydro DMG.<br>This effect can trigger once every 1.8s.",
+                        "Name": "Принимаем всех желающих",
+                        "Desc": "Когда <color style='color:#FFD780;'>Изысканный бросок</color> проводит совместную атаку, то запускает дополнительную водяную стрелу, которая наносит Гидро урон в 14% макс. HP Е Лань.<br>Эффект может возникнуть один раз в 1,8 сек.",
                         "Icon": "UI_Talent_S_Yelan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Beware the Trickster's Dice",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Depth-Clarion Dice</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Остерегайся мошенников",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Изысканные игральные кости</color> на 3.<br>Макс. уровень: 15.",
                         "Icon": "UI_Talent_U_Yelan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Bait-and-Switch",
-                        "Desc": "Increases all party members' Max HP by 10% for 25s for every opponent marked by <color style='color:#FFD780;'>Lifeline</color> when the Lifeline explodes. A maximum increase of 40% Max HP can be attained in this manner.",
+                        "Name": "Заманить и подменить",
+                        "Desc": "После взрыва <color style='color:#FFD780;'>Нити жизни</color> на 25 сек. увеличивает макс. HP всех членов отряда на 10% за каждого противника, отмеченного ею. Максимальное увеличение HP - 40%.",
                         "Icon": "UI_Talent_S_Yelan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Dealer's Sleight",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lingering Lifeline</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Ловкость дилера",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Переплетённая нить жизни</color> на 3.<br>Макс. уровень: 15.",
                         "Icon": "UI_Talent_U_Yelan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Winner Takes All",
-                        "Desc": "After using <color style='color:#FFD780;'>Depth-Clarion Dice</color>, Yelan will enter the Mastermind state.<br>In this state, all of Yelan's Normal Attacks will be special Breakthrough Barbs. These Breakthrough Barbs will have similar abilities to normal ones and the DMG dealt will be considered Charged Attack DMG, dealing 156% of a normal Breakthrough Barb's DMG.<br><br>The Mastermind state lasts 20s and will be cleared after Yelan fires 5 arrows.",
+                        "Name": "Победитель получает всё",
+                        "Desc": "После использования навыка <color style='color:#FFD780;'>Изысканные игральные кости</color> Е Лань войдёт в состояние Стратега.<br>В этом состоянии все обычные атаки Е Лань становятся особыми Прорывными стрелами. Эти стрелы обладают схожими характеристиками с обычными Прорывными стрелами, наносимый ими урон считается уроном заряженной атаки и составляет 156% от обычного урона Прорывных стрел.<br><br>Состояние Стратега исчезнет через 20 сек. или после 5 выпущенных стрел.",
                         "Icon": "UI_Talent_S_Yelan_04"
                     }
                 ]

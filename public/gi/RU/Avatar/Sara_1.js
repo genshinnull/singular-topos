@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Tengu Bowmanship",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, crackling lightning will accumulate on the arrowhead. An arrow fully charged with the storm's might will deal <color style='color:#FFACFF;'>Electro DMG</color>.<br>When in the Crowfeather Cover state, a fully-charged arrow will leave a Crowfeather behind after it hits.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Стрелковое искусство тэнгу",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается потрескивающей молнией. Полностью заряженная силой грозы стрела наносит <color style='color:#FFACFF;'>Электро урон</color>.<br>Когда персонаж находится в состоянии Укрытия вороньего пера, полностью заряженный выстрел при попадании оставляет после себя Воронье перо.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "36.894%",
                                     "39.897%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "38.7%",
                                     "41.85%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "48.504%",
                                     "52.452%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "50.396%",
                                     "54.498%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "58.05%",
                                     "62.775%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "Заряженный выстрел",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Tengu Stormcall",
-                        "Desc": "Retreats rapidly with the speed of a tengu, summoning the protection of the Crowfeather.<br>Gains Crowfeather Cover for 18s, and when Kujou Sara fires a fully-charged Aimed Shot, Crowfeather Cover will be consumed, and will leave a Crowfeather at the target location.<br>Crowfeathers will trigger Tengu Juurai: Ambush after a short time, dealing <color style='color:#FFACFF;'>Electro DMG</color> and granting the active character within its AoE an ATK Bonus based on Kujou Sara's Base ATK.<br><br>The ATK Bonuses from different Tengu Juurai will not stack, and their effects and duration will be determined by the last Tengu Juurai to take effect.<br><br><i>The tengu race have never lacked for exceptional talents who have received an Electro Vision. It's just that they often habitually chant praises to the Electro Archon while manipulating Electro. The chants go something like this</i><br><i>\"Show forth your might, O praiseworthy Narukami, and grant this supplicant your thunderous might! Sowaka!\"</i>",
+                        "Name": "Призыв грозы тэнгу",
+                        "Desc": "Быстро отступает со скоростью тэнгу и призывает защиту Вороньего пера.<br>Кудзё Сара получает Укрытие вороньего пера на 18 сек., и когда она совершает полностью заряженный прицельный выстрел, Укрытие вороньего пера тратится и оставляет на месте цели Воронье перо.<br>Через короткое время Вороньи перья активируют Тэнгу дзюрай: Засада, которые наносят противникам в зоне действия <color style='color:#FFACFF;'>Электро урон</color> и дают активному персонажу, находящемуся в зоне действия, бонус атаки, зависящий от базовой атаки Кудзё Сары.<br><br>Бонусы атаки от разных Тэнгу дзюрай не складываются, а их эффекты и длительность считаются по последнему появившемуся Тэнгу дзюрай.<br><br><i>У расы тэнгу не было недостатка в представителях исключительного таланта, получивших Электро Глаз Бога, и они до сих пор по старой привычке во время манипуляций с Электро восхваляют Электро Архонта. Их моление звучит примерно так:</i><br><i>«Покажи своё превосходство, о достойнейшая Наруками! Даруй слуге твоему силу грозы! Совака!»</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tengu Juurai: Ambush DMG",
+                                "Desc": "Урон Тэнгу дзюрай: Засада",
                                 "ParamLevelList": [
                                     "125.76%",
                                     "135.192%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ATK Bonus Ratio",
+                                "Desc": "Отношение бонуса атаки",
                                 "ParamLevelList": [
                                     "42.96%",
                                     "46.182%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ATK Bonus Duration",
+                                "Desc": "Длительность бонуса атаки",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Subjugation: Koukou Sendou",
-                        "Desc": "Casts down Tengu Juurai: Titanbreaker, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>. Afterwards, Tengu Juurai: Titanbreaker spreads out into 4 consecutive bouts of Tengu Juurai: Stormcluster, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br>Tengu Juurai: Titanbreaker and Tengu Juurai: Stormcluster can provide the active character within their AoE with the same ATK Bonus as given by the Elemental Skill, Tengu Stormcall.<br><br>The ATK Bonus provided by various kinds of Tengu Juurai will not stack, and their effects and duration will be determined by the last Tengu Juurai to take effect.<br><br><i>Sara departed from her people, the tengu, and also temporarily lost her faith in the Tenryou Commission. But once the clouds over her heart cleared, she found her own lightning anew.</i>",
+                        "Name": "Подчинение: Коко сэндо",
+                        "Desc": "По позиции цели бьёт Тэнгу дзюрай: Крушитель титанов, который наносит <color style='color:#FFACFF;'>Электро урон по площади</color>. После этого Тэнгу дзюрай: Крушитель титанов разделяется на 4 линии последовательных Тэнгу дзюрай: Громокластер, которые наносят <color style='color:#FFACFF;'>Электро урон по площади</color>.<br>Тэнгу дзюрай: Крушитель титанов и Тэнгу дзюрай: Громокластер позволяют активному персонажу в зоне действия получить тот же бонус атаки, что и во время элементального навыка Призыв грозы тэнгу.<br><br>Бонусы атаки от разных Тэнгу дзюрай не складываются, а их эффекты и длительность считаются по последнему появившемуся Тэнгу дзюрай.<br><br><i>Сара покинула свой народ, тэнгу, и на время потеряла веру в комиссию Тэнрё. Но когда тучи в её сердце рассеялись, она заново нашла свою молнию.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tengu Juurai: Titanbreaker DMG",
+                                "Desc": "Урон Тэнгу дзюрай: Крушитель титанов",
                                 "ParamLevelList": [
                                     "409.6%",
                                     "440.32%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Tengu Juurai: Stormcluster DMG",
+                                "Desc": "Урон Тэнгу дзюрай: Громокластер",
                                 "ParamLevelList": [
                                     "34.12%",
                                     "36.679%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Immovable Will",
-                        "Desc": "While in the Crowfeather Cover state provided by <color style='color:#FFD780;'>Tengu Stormcall</color>, Aimed Shot charge times are decreased by 60%.",
+                        "Name": "Недвижимая воля",
+                        "Desc": "Нахождение в состоянии Укрытия вороньего пера навыка <color style='color:#FFD780;'>Призыв грозы тэнгу</color> уменьшает время заряда прицельного выстрела на 60%.",
                         "Icon": "UI_Talent_S_Sara_01"
                     },
                     {
-                        "Name": "Decorum",
-                        "Desc": "When Tengu Juurai: Ambush hits opponents, Kujou Sara will restore 1.2 Energy to all party members for every 100% Energy Recharge she has. This effect can be triggered once every 3s.",
+                        "Name": "Этикет",
+                        "Desc": "Когда Тэнгу дзюрай: Засада попадает атакой по противнику, Кудзё Сара восстанавливает 1,2 ед. энергии всем членам отряда за каждые 100% своего показателя восстановления энергии.<br>Этот эффект может возникнуть только 1 раз каждые 3 сек.",
                         "Icon": "UI_Talent_S_Sara_06"
                     },
                     {
-                        "Name": "Land Survey",
-                        "Desc": "When dispatched on an expedition in Inazuma, time consumed is reduced by 25%.",
+                        "Name": "Обзор местности",
+                        "Desc": "Уменьшает длительность экспедиций в Инадзуме на 25%.",
                         "Icon": "UI_Talent_S_Sara_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Crow's Eye",
-                        "Desc": "When Tengu Juurai grant characters ATK Bonuses or hits opponents, the CD of <color style='color:#FFD780;'>Tengu Stormcall</color> is decreased by 1s.<br>This effect can be triggered once every 3s.",
+                        "Name": "Глаз ворона",
+                        "Desc": "Когда Тэнгу дзюрай дают персонажам бонус атаки или попадают по противнику, время отката навыка <color style='color:#FFD780;'>Призыв грозы тэнгу</color> уменьшается на 1 сек.<br>Этот эффект может возникнуть только 1 раз каждые 3 сек.",
                         "Icon": "UI_Talent_S_Sara_05"
                     },
                     {
                         "Level": 2,
-                        "Name": "Dark Wings",
-                        "Desc": "Unleashing <color style='color:#FFD780;'>Tengu Stormcall</color> will leave a weaker Crowfeather at Kujou Sara's original position that will deal 30% of its original DMG.",
+                        "Name": "Тёмные крылья",
+                        "Desc": "Активация навыка <color style='color:#FFD780;'>Призыв грозы тэнгу</color> оставляет на месте Кудзё Сары Воронье перо, которое призывает слабого Тэнгу дзюрай: Засада, наносящего 30% изначального урона.",
                         "Icon": "UI_Talent_S_Sara_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The War Within",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Subjugation: Koukou Sendou</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Внутренняя война",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Подчинение: Коко сэндо</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Sara_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Conclusive Proof",
-                        "Desc": "The number of Tengu Juurai: Stormcluster released by <color style='color:#FFD780;'>Subjugation: Koukou Sendou</color> is increased to 6.",
+                        "Name": "Неоспоримое доказательство",
+                        "Desc": "Количество призванных навыком <color style='color:#FFD780;'>Подчинение: Коко сэндо</color> Тэнгу дзюрай: Громокластер увеличено до 6.",
                         "Icon": "UI_Talent_S_Sara_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Spellsinger",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Tengu Stormcall</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Заклинательная песнь",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Призыв грозы тэнгу</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Sara_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Sin of Pride",
-                        "Desc": "The <color style='color:#FFACFF;'>Electro DMG</color> of characters who have had their ATK increased by Tengu Juurai has its Crit DMG increased by 60%.",
+                        "Name": "Грех гордыни",
+                        "Desc": "Критический <color style='color:#FFACFF;'>Электро урон</color> персонажей, получивших бонус атаки от Тэнгу дзюрай, увеличивается на 60%.",
                         "Icon": "UI_Talent_S_Sara_04"
                     }
                 ]

@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "22": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "An unknown bard that came from nowhere. He sometimes sings outdated songs, other times he hums new ones that none have ever heard of.<br>He likes apples and lively atmospheres, but hates cheese and anything that is slimy.<br>When channeling Anemo, it appears in the form of feathers, because he likes things that look light.",
+                "Title": "캐릭터 상세정보",
+                "Content": "정체불명의 음유시인. 가끔 아주 오래전의 노래를 부르고, 누구도 들어보지 못한 새로운 노래를 흥얼대기도 한다.<br>사과와 왁자지껄한 분위기를 좋아하고 치즈와 끈적끈적한 걸 싫어한다.<br>「바람」 원소의 힘을 인도할 때 원소의 모양이 깃털처럼 보인다. 이는 그가 하늘하늘거리는 물건을 좋아하기 때문이다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Back when traveling bard Venti had only been in Mondstadt for a few months, his income was far less than the other more established bards in town. But once he had a few Mora in the pot from his performance, you could be sure he would hurry off to spend it at the same place every time — one of the city's taverns.<br>Unfortunately for Venti, his childlike appearance meant that his attempts to acquire alcohol failed at every turn.<br>The first time he was refused service, he was heard grumbling: \"I'm sure there were no such preposterous regulations last time I was here...\" Once he realized that the same rule applied to all taverns in town, he decided he would have to change his approach...<br>The strategy he developed was drinking on the job — that is to say, playing the lyre while holding a wine cup in his mouth, urging his audience to buy him a drink from the bar if they liked his performances instead of giving him Mora.<br>The novelty of this made him quite popular in Mondstadt.<br>There was just one snag — he couldn't help but sneeze if a cat came close...<br>And if he happened to be holding a wine cup in his mouth when it happened... needless to say, it would spell disaster.<br>Venti, therefore, has one golden rule when selecting a spot to perform, and that is that there must be no cats in the vicinity.<br>Easier said than done — the stray cats of Mondstadt seem to be quite drawn to him.",
+                "Title": "캐릭터 스토리1",
+                "Content": "몬드에 온 지 몇 개월도 채 되지 않은 음유시인으로서 벤티의 수입은 오랫동안 머무른 다른 음유시인보다 훨씬 적다. 하지만 「일」을 끝내면 그는 항상 모자 위에 쌓여있는 모라를 들고 목적지로 향한다. 목적지는 늘 시내에 있는 술집이다.<br>하지만 벤티는 외모로 인해 늘 미성년자 취급을 받아 술을 사지 못한다.<br>처음 퇴짜를 맞았을 땐 「지난번에 몬드에 왔을 땐 이런 규칙 없었는데」라고 몇 마디 투덜대기도 했다. 그러다 모든 술집에서 그에게 무알코올 음료를 제공하는 걸 보곤 다른 방법을 생각하게 된다….<br>이에 벤티는 하프를 키면서 술잔을 입에 물고 술을 마시는 묘기를 개발한다. 음유시인의 「일」을 할 때 그는 관중들에게 돈 대신 술을 달라고 간청한다. 그의 노래가 마음에 들면 술집의 좋은 술을 한잔 사 와 대접하는 방식이다.<br>벤티는 이 묘기로 인해 마침내 물 만난 고기처럼 몬드를 누볐다.<br>하지만 고양이가 다가올 때면 그는 반사적으로 재채기를 하는데, 만약 이때 술잔을 물고 있다면… 상상하지 않아도 된다.<br>그래서 벤티는 「일」하는 장소를 택할 때 늘 고양이를 피한다.<br>그러나 대부분의 고양이는 그를 아주 좋아한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "There is a towering oak tree at the center of Windrise, said to have sprouted when Vennessa ascended to the heavens a millennium ago.<br>In the past few months, travelers resting in the shade of the great oak sometimes hear a young boy singing the tales of Barbatos, the Anemo Archon.<br>Unlike the ruling deities of the other nations, Barbatos has long left Mondstadt. In fact, the only visible proof of his connection with Mondstadt is the Statues of The Seven that appear across the land — even then, the resemblance is vague at best. Fortunately, Barbatos's past deeds are recorded in books and epics, sung and passed on by the bards.<br>In contrast to these more canonical works, Venti's ballads tend to include bizarre adventures and acts of mischief, such as the time that Barbatos pinched the Cryo Archon's scepter and replaced it with a hilichurl's wooden club...<br>Worshippers of Barbatos are quick to decry these frivolous tales as blasphemous fabrications. But whenever someone confronts Venti about this, his response suggests that he has not an ounce of remorse.<br>\"How can you know that they're fabrications?\"<br>He has a point — even the most devoted sister could not possibly know the details of all of Barbatos's deeds from a millennium ago.<br>Only Venti knows the truth behind his song lyrics, and it is a truth he hides behind an enigmatic smile.<br>Reason being, yes — Venti's tall tales of Barbatos's unorthodox exploits are entirely fabricated.<br>Hey, Venti finds that a few drinks really gets his muse going. Can you really blame him?",
+                "Title": "캐릭터 스토리2",
+                "Content": "바람이 시작되는 곳 중앙에 우뚝 솟아있는 거대한 참나무는 천 년 전 몬드를 해방시킨 대영웅 바네사가 죽었을 때 싹트기 시작했다고 전해진다.<br>최근엔 나무 아래에서 쉬고 있으면 가끔 바람의 신 바르바토스의 이야기를 노래하는 소년의 노랫소리를 어렴풋이 들을 수 있다고 한다.<br>영토를 여전히 통치하고 있는 여타 신들과 달리 바르바토스는 몬드를 떠난 지 오래며, 남아있는 형상도 「일곱신상」의 흐릿한 모습뿐이다. 그러나 신의 업적은 모두 역사책과 경전에 쓰여 음유시인들의 입을 통해 전해진다.<br>하지만, 벤티 노래 속의 「바르바토스」는 늘 다양한 모험을 겪고 이상한 행동을 거리낌 없이 한다. 예를 들면 얼음 신의 지팡이를 훔치고 그 자리에 츄츄족의 몽둥이를 놓는 것처럼 말이다….<br>바람 신을 믿는 성직자들은 이에 대해 불만이다. 벤티는 그들의 문책에 거리낌 없이 답한다.<br>「그게 거짓인지 아닌지 어떻게 알지?」<br>그렇다, 가장 신앙심이 깊은 수녀라도 바르바토스 님이 수천 수백 년 전에 했던 일을 알지 못한다.<br>오직 신비한 미소를 짓고 있는 벤티 본인만이 알고 있다. 그가 부르는 노래 속의 모든 내용들이——<br>확실히 거짓이라는 걸.<br>술에 취해 그냥 멋대로 부르는 노래일 뿐이니 신경 쓰지 않아도 된다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Around 2,600 years ago, the Archon War had yet to end, and the world had yet to fall under the dominion of The Seven.<br>In those days, the city called \"Mondstadt\" was surrounded on all sides by gales impenetrable even to the birds of the air. The wind's ceaseless howling ground the soil and the rock of that city into smooth, flowing dust.<br>The Lord of Wind who lived in his high tower was Decarabian, God of Storms. He squinted from on high at his subjects, who bowed before him in the unceasing wind, and, believing them submissive, thought this good.<br>In those days, Venti was but a single thread of the thousand winds that roared through the northern lands.<br>He who would in latter days be known as \"Barbatos\" was but a tiny elemental spirit, without a shred of divine dignity, a breeze that brought subtle changes for the better, or tiny seeds of hope.<br>In Mondstadt of old, Venti met a young boy. This lad knew how to play the lyre, and longed to write the greatest poem of all.<br>\"I do so wish to see the birds in flight.\"<br>So said the boy who had never seen the blue sky, eagles, or the green grass, his voice almost utterly drowned by the wind.<br>\"Friend, will you not come along?\"",
+                "Title": "캐릭터 스토리3",
+                "Content": "2600여 년 전, 마신 전쟁의 불씨는 아직 사라지지 않았고, 세상 역시 일곱 신의 통치로 나뉘지 않았다.<br>이때 「몬드」라 불리는 도시가 폭풍에 휩싸여 새 한 마리 조차 통과하지 못했다. 멈추지 않는 바람은 도시의 땅과 바위를 모두 깎아, 물처럼 고운 모래로 만들어 버렸다.<br>고탑 위의 바람의 군왕 「폭풍의 마신」 데카라비안은 끝없는 재앙 아래 몸을 굽힌 백성들을 업신여기며, 그들이 복종한 것에 매우 만족했다.<br>이때 벤티는 원래 북쪽 대지에서 포효하던 한 줄기 바람에 불과했다.<br>훗날 「바르바토스」라 불리는 그는 당시엔 마신의 자격을 얻지 못한 작디작은 원소 정령으로 「조그만 호전과 희망을 가져다주는 바람」일 뿐이었다.<br>벤티는 옛 몬드에서 소년 한 명을 사귀게 된다. 소년은 하프를 연주할 줄 알고 가장 좋은 시를 쓰길 갈망했다.<br>「새가 하늘을 나는 모습을 보고 싶어」<br>바람의 장벽 안에서 살아가며 파란 하늘과 매, 그리고 푸른 풀을 본 적 없는 소년이 이렇게 말한다. 그의 목소리는 울부짖는 바람 소리에 거의 묻히게 된다.<br>「친구야, 나랑 같이 가지 않을래?」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Should You Be Trapped in a Windless Land\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「바람이 없는 곳에 갇힌다면」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The elemental being Venti obtained the feather of an eagle for the lad living in that storm-shrouded city, who had never seen a bird in his life.<br>Then, war broke out in Mondstadt, in the name of freedom.<br>With the feather tucked away in his breast pocket, Venti watched the fall of the eccentric ruler amid the wrack and ruin of revolt together with his friend.<br>The ruler had believed that he had given his subjects a city free from the bitter cold, and to the end, he believed that they had loved him as he loved them.<br>Yet, despite the victory, Venti was never able to give that feather to the lad, for that lad had fallen in the battle for the sake of song, sky, and birds, and for the people who, like him, had dwelled within the storm-wall.<br>With the crumbling of an ancient seat of divinity, a new god was born. The Anemo Archon Barbatos felt power flowing at his fingertips.<br>His first use of this power was to reconstitute himself in the likeness of that young lad.<br>For only if he wore human shape could he play the lyre that the lad so loved.<br>Plucking its strings, he scattered the ice and snow and split the mountains with a divine wind.<br>He bade Mondstadt become a city of freedom, a nation without a king.<br>In future, he believed, it would become a better, more romantic city.<br>\"Surely, he too would have wanted to live in such a place.\"<br>Thus, a new age began for Mondstadt.",
+                "Title": "캐릭터 스토리4",
+                "Content": "원소 정령 벤티는 도시 안에서 태어나 한 번도 하늘을 나는 새를 보지 못한 소년을 위해 매의 깃털을 모았다.<br>이후 몬드에 「자유」를 되찾기 위한 전쟁이 발발하게 된다.<br>깃털은 벤티의 품에 숨겨긴 채 그와 함께 저항의 연기 속에서 비뚤어진 군왕의 죽음을 보게 된다.<br>군왕은 그의 백성들을 위해 혹한이 없는 도시를 제공했다. 그는 마지막까지 백성들이 그가 그들을 사랑하는 만큼 사랑한다고 여겼다.<br>승리했음에도 불구하고 벤티는 깃털을 소년에게 건네지 못한다. 소년은 항쟁 도중 시와 파란 하늘, 새, 그리고 그처럼 바람의 장벽 안에서 태어난 이들을 위해 죽었기 때문이다.<br>오래된 신좌가 무너지고 새로운 신이 탄생한다. 바람의 신 바르바토스는 손끝에 흐르는 힘을 느끼게 된다.<br>그는 이 힘을 가진 뒤 제일 먼저 한 일은 바로 소년의 모습으로 자신의 신체를 변형한 것이다.<br>오직 인간의 형체로만 소년이 사랑하던 하프를 연주할 수 있기 때문에…<br>그는 하프를 켜면서 신의 바람으로 눈보라를 날리고 산봉우리를 갈라버렸다.<br>새로운 몬드는 누구도 왕을 자처하지 않는 자유의 도시가 되게 하라.<br>시간이 지나면 아주 좋고 아주 낭만적인 도시가 되겠지….<br>「그도 이런 곳에서 살길 바랐겠지」<br>이것이 바로 「새로운 몬드」의 시작이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Should You Be Trapped in a Windless Land\""
+                    "호감도 Lv.5 달성 후 개방",
+                    "「바람이 없는 곳에 갇힌다면」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The Anemo Archon cannot take credit for everything in Mondstadt.<br>Credit should be given where credit is due, I shall sing now the praises of things beauteous and true:<br>We thank the West Wind, whose enduring caress<br>Brings the blossoms of Spring, by whose scent we are blessed.<br><br>Finches, ducks, rabbits and boars,<br>Mondstadt's revival bid them thrive evermore.<br>In summer the lion walks the plains,<br>No words one finds to praise it but these:<br>Do you sweat out your water to make way for wine?<br>Comes the heat of the summer from your mane of sunshine?<br><br>The mountain mouths and gorges low like drunkards wayward lie...<br>But the East Wind cares not, for it doesn't walk — it flies!<br>Over the fruit trees it brushes low,<br>And its wings bring the harvest of things that grow.<br><br>The North Wind in the silent forest slumbers,<br>And around it pace the wolves in their numbers.<br>Though most have never a glimpse of them seen, for the Wind knows that none is of winter too keen,<br>Yet the Anemo Archon glimpses and sees, that it dreams each night of warm reverie.<br><br>—As the four seasons in turn shall say their piece, so the four winds too shall never cease.<br>Of course, to look at it differently, I am the one who should be credited here, and not they.<br>Credits should be given where credits belong — if not for the bard who pens the song, then who shall ensure that these tales are passed on?",
+                "Title": "캐릭터 스토리5",
+                "Content": "몬드의 모든 것이 바람 신의 덕분인 것은 아니야.<br>널 위해서, 지금 여기서 아름다운 만물을 찬양하는 노래를 해줄게——<br>서풍이 오랫동안 어루만져 준 것에 감사를 해야 해,<br>덕분에 봄날의 꽃이 이렇게 아름답게 필 수 있었으니까.<br><br>참새, 오리, 토끼, 그리고 멧돼지,<br>몬드가 재생하며 만물이 자라기 시작했지.<br>여름에는 사자가 들판을 천천히 거닐어,<br>음, 나는 사자를 칭찬하고 싶은데, 가사가 생각이 안 나네.<br>땀을 많이 흘리고 나서, 차가운 술을 마시는 것이 좋지 않을까?<br>날이 이렇게 더운 건, 사자의 갈기가 태양처럼 보이기 때문은 아닐까?<br><br>산의 좁은 길과 협곡은 술에 취한 주정뱅이처럼 비틀거리지만,<br>어차피 동풍은 걷지 않고 날아다니니 문제없지.<br>과일나무와 같은 높이로 날아오르니, 날개에는 과일향이 가득해.<br><br>북풍은 숲속에서 고요히 잠들어있어.<br>원래라면 그의 주변에는 늑대들이 둘러 싸고 있어야 하지만,<br>그 누구도 그들을 본 적 없어. 늑대 떼가 겨울을 싫어한다는 것을 북풍은 알고 있기 때문이야.<br>그의 꿈속에는 반드시 따뜻한 공상이 있어, 이를 바람의 신도 알고 있지.<br><br>——사계절이 지나도 서풍은 절대 그치지 않아.<br>뭐, 당연하게도 이 노래의 주역은 그들이 아니라 나야.<br>음유시인이 없다면 누가 이걸 노래하겠어?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Should You Be Trapped in a Windless Land\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「바람이 없는 곳에 갇힌다면」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Where the Wind Doth Not Blow",
-                "Content": "After 1,600 years of history, Mondstadt's \"freedom\" had sunk to a heretofore unseen low.<br>Barbatos, unwilling to become a tyrant, had departed. But he had never imagined that those to whom he had gifted freedom would make for themselves a tyrant.<br>The aristocracy ruled Mondstadt with a cruel hand, bringing slaves into this land and ignoring the cries of the oppressed.<br>Thus the Anemo Archon returned after these 1,600 years to what was once the City of Freedom. He heard the cry of the slave girl Vennessa, and together with her raised a rebellion that overthrew the aristocracy.<br>—Now, the above is what all know to be the official history of Mondstadt.<br>The story has an interesting, little-known twist, however.<br>The one who united the people of Mondstadt in this conflict was indeed the hero Vennessa — but that which caused many of the aristocracy's troops to turn coat was a \"treachery against the wind.\"<br>A secret treaty was found, a betrayal of the city — the aristocrats had forsaken the wind, and sold everything in Mondstadt to the Geo Archon of the neighboring land.<br>At the treaty's end was carved an insignia inimitable by all save the deity so named: Rex Lapis.<br>How the soldiers that had once oppressed the slaves shuddered when they saw that they too would become slaves in a foreign land.<br>The news, and the conflict, spread like wildfire, consuming the aristocracy. It was only many years later that historians would discover that this treaty was fake.<br>As it turned out, Venti had once practiced the art of forgery in order to play pranks on the Geo Archon, but could never deceive the god of wealth and transactions. Even so, his adeptness would come into play after several hundred years.<br>What a happy coincidence.",
+                "Title": "「바람을 등진 밀약」",
+                "Content": "도시가 건설된 지 1600년 뒤, 지금으로부터 천 년 전, 몬드의 「자유」가 전대미문의 공포에 의해 바닥까지 떨어졌었다.<br>바르바토스는 폭군이 되기 싫어 떠나갔었다. 하지만 그는 자유를 얻은 사람들이 「인간」의 폭군을 만들어낼지는 상상조차 못했을 것이다.<br>귀족이 몬드를 잔혹하게 통치하며, 노예제도를 이 땅에 도입해 사람들을 억압하며 그들의 목소리를 완전히 무시한다.<br>1600년 후 바람 신은 예전의 「자유의 도시」로 다시 돌아오게 된다. 신은 노예 소녀 바네사의 외침을 듣고 그녀와 함께 귀족을 전복시키는 혁명을 일으킨다.<br>——이게 바로 모든 이들이 알고 있는 몬드의 역사이다.<br>이 역사 속에서 재밌는 에피소드가 발생했었다.<br>투쟁 중 몬드의 민중을 단결시킨 건 대영웅 바네사이나 귀족의 수많은 병사들의 창을 거꾸로 돌리게 만든 건 바로 「바람을 등진 밀약」이다.<br>밀약의 내용은 바로 고층 귀족들이 바람을 버리고 몬드의 모든 걸 인접 국가의 바위 신에게 판매한다는 매국적인 거래였다.<br>이 밀약 끝부분에는 신성하기 그지없는 「암왕제군」의 신성한 인장이 찍혀 있었다.<br>노예를 억압하던 병사들은 자신들도 외국의 노예가 된다는 것을 알게 된 후 두려움을 가지게 된다.<br>전쟁의 불꽃이 귀족을 집어삼킨다. 하지만 수년 후 역사학자들은 해당 밀약이 위조품이라는 것을 발견하게 된다.<br>——사실 벤티는 바위 신을 놀리기 위해 그의 사인을 연습했으나 앞에서는 그 재물과 거래의 신을 한 번도 속이지 못했었다. 하지만 이를 써먹을 길이 없던 그는 몇 백 년이 지난 뒤에 사용해 볼 기회를 얻게 된다.<br>경사 났네, 경사 났어!",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Song of the Dragon and Freedom\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「드래곤과 자유의 노래」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The Seven Archons do not need Visions, for they already have great power.<br>Yet Barbatos was fond of the mortal world, and wanted to roam Mondstadt more freely as \"Venti.\" As such, he constructed a glass ornament very much like the Visions worn by those chosen by the gods.<br>The imitation has no special abilities, nor does Venti rely on it to channel elemental power.<br>However, since Venti does not keep the Holy Lyre der Himmel by his side, and since he is too lazy to bring a normal lyre, he gave his fake Vision the ability to turn into the wooden lyre \"Der Frühling.\"",
+                "Title": "신의 눈",
+                "Content": "「7명의 집정관」들은 「신의 눈」이 없어도 대단한 힘을 지니고 있다.<br>하지만 인간 세계를 좋아하는 바르바토스는 「벤티」의 신분으로 몬드에서 자유롭게 살아가길 바라고 있다. 그는 신에게 선택받은 자의 상징인 「신의 눈」과 아주 비슷하게 생긴 유리구슬을 만들었다.<br>모방해 만든 구슬은 특별한 기능이 전혀 없다. 벤티 또한 원소력을 사용할 때 이것에 의존하지 않는다.<br>하지만 천공의 하프를 지니고 있지 않은 데다 평범한 하프를 허리에 달고 다니기 싫었던 벤티는 그 구슬에 나무 하프 「프륄링」으로 변할 수 있는 능력을 부여했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Song of the Dragon and Freedom\""
+                    "호감도 Lv.6 달성 후 개방",
+                    "「드래곤과 자유의 노래」 스토리 클리어"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "*Yawn* That was a refreshing sleep. Ah, Traveler, we meet again! What? You don't remember me? Ahaha, well, allow me to join you on your quest once again. I must see to it that the bards of the world tell the Traveler's tales!",
+                "Title": "첫 만남…",
+                "Content": "음냐… 잘 잤다, 엇, 안녕, 여행자, 또 만났네~ 날 기억 못하는 거야? 헤헤, 그럼 다시 네 여행에 동행할게. 네 시편은 세상에서 가장 뛰어난 음유시인인 내가 널리 부를 만해!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Playing the Lyre",
-                "Content": "Sure, I'll play you another tune, but it'll cost you an apple.",
+                "Title": "잡담 · 하프 연주",
+                "Content": "계속 듣고 싶다면 내게 사과 하나 줘~",
                 "Tips": []
             },
             {
-                "Title": "Chat: Apple Cider",
-                "Content": "Right now I wish I was sitting at the top of a tree, looking out over a meadow, cider in hand...",
+                "Title": "잡담 · 사과주",
+                "Content": "아름드리 나무에 앉아 영원히 줄지 않는 사과주를 즐기고 싶어~ 하아",
                 "Tips": []
             },
             {
-                "Title": "Chat: Ballads",
-                "Content": "Come on Traveler, let's go! The world is full of lost ballads just waiting to be rediscovered.",
+                "Title": "잡담 · 시편",
+                "Content": "움직여, 여행자. 잃어버린 시편이 아직 우릴 기다리고 있어~",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Let's go jumping in puddles and see who can make the biggest splash!",
+                "Title": "비가 올 때…",
+                "Content": "와서 물웅덩이를 밟아봐! 누가 물보라를 더 크게 일으키나 보자고!",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "It's stopped raining already? A shame, I wanted to play some more.",
+                "Title": "비가 그친 후…",
+                "Content": "엇~ 이렇게 날이 개는 건가? 좀 더 놀고 싶은데",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Let's wait till the snow gets heavier and have a snowball fight!",
+                "Title": "눈이 올 때…",
+                "Content": "눈이 쌓이면… 눈싸움하자!",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "The wind has returned! Quick, let's go gliding!",
+                "Title": "강풍이 불 때…",
+                "Content": "모처럼의 기회인데, 같이 날아볼까?",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! Ah... what's in store for today?",
+                "Title": "아침 인사…",
+                "Content": "안녕, 새로운 모험을 시작하려고?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "My tummy is rumbling, but I can't get caught pilfering food from the Dawn Winery again... Oh, it's you! Where are you heading? May I join?",
+                "Title": "점심 인사…",
+                "Content": "배고파… 하지만 다운 와이너리에 빌붙으러 갈 수도 없고… 어, 너구나! 헤헤, 외출하려고? 나도 데리고 가",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Hmm, I'm still not sleepy. Fancy an evening stroll?",
+                "Title": "저녁 인사…",
+                "Content": "나 안 졸린데, 함께 산책해줄까?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Off to the land of nod? Haha, farewell, my friend!",
+                "Title": "굿나잇…",
+                "Content": "쉬려고? 헤헤, 잘 자",
                 "Tips": []
             },
             {
-                "Title": "About Venti",
-                "Content": "Practice? Me? There's no need — I already know every song in Teyvat!",
+                "Title": "벤티 자신에 대해…",
+                "Content": "연습? 흥, 물론 필요없지, 이 티바트에서 내가 못하는 노래는 없어",
                 "Tips": []
             },
             {
-                "Title": "About Us: New Songs",
-                "Content": "I have decided to write a song about you! What are you giving me that look for? Can't afford it? Don't be preposterous, the price for you, my friend, is precisely zero Mora! Although... one thing you could do is tell me a few more of your stories!",
+                "Title": "우리에 대해 · 신곡",
+                "Content": "널 가사에 넣고 싶어! 아, 왜 그런 표정을 짓는 거야? 비용이 걱정되는구나? 하하, 모라는 됐어… 네 이야기를 들려줘!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Heroes",
-                "Content": "Haha, once the {M#hero}{F#heroine} in the song has actually rescued the {M#princess}{F#prince}, I will ensure this song spreads to every corner of the continent!",
+                "Title": "우리에 대해 · 용사",
+                "Content": "아… 아… 음…! 헤헤, 용자가 나타나 {M#왕자}{F#공주}를 구하면, 당장 전 대륙에 이 노래를 퍼트리겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Apostles",
-                "Content": "Ahh... an evening breeze really sets the mood for becoming my disciple, don't you think? We can do it right now... you just need to make me a small offering...",
+                "Title": "우리에 대해 · 사도",
+                "Content": "밤 바람 시원하구나, 신의 사도가 되기 딱 좋은 날씨야! 그럼 늦기 전에 빨리 내게 공양을 바쳐야지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "About Us: Requests",
-                "Content": "What's that? You think I should try harder to be a good Anemo Archon? Well, you could be a better devotee too... you could be more pious, more passionate, or... um...",
+                "Title": "우리에 대해 · 부탁",
+                "Content": "엇, 바람의 신인 내가 더 노력해야 되나? 그럼 너도 성의를 보여봐, 간절하거나 열렬한 사랑, 아니면…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Hmm? You want to know about my Vision? Oh, go on then, take a look for yourself. I can make you a matching one if you like! Hehehe.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "응? 내 신의 눈이 궁금해? 흠… 자, 받아. 마음에 들면 똑같은 걸 하나 만들어줄까? 헤헤헤",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Olah! Haha, that's how the Hilichurls say \"hello.\" Why, I learned it to aid with my songwriting, of course! Vast knowledge makes for a richer composition... That said, I haven't actually written any songs in Hilichurlian so far...",
+                "Title": "하고 싶은 이야기…",
+                "Content": "Olah! 헤헤, 이건 츄츄족 인사야, 이걸 배워서 뭐 하냐고? 와, 아는 게 많을수록 좋은 작품이 나오는 거야, 음, 그러고 보니 츄츄족 언어로 가사를 써본 적이 없구나…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Traveler, have you ever seen a Cecilia? It's a magnificent white wildflower that only grows on the most remote mountains and clifftops. To me, at least, it is the most beautiful flower in all of Teyvat.",
+                "Title": "흥미있는 일…",
+                "Content": "여행자, 세실리아를 본 적 있어? 조용한 절벽 꼭대기에 말 없이 피는 흰 야생화야, 내 생각엔 티바트에서 가장 아름다운 꽃인 것 같아",
                 "Tips": []
             },
             {
-                "Title": "About Jean",
-                "Content": "Acting Grand Master Jean... Well, what do you think of her? Yes, I couldn't agree more: conscientious, courageous... kind and considerate too. Reminds me of another good friend...",
+                "Title": "진에 대해…",
+                "Content": "기사단 단장 대행… 그녀가 어떤 사람이라고 생각해? 헤헤, 내 생각과 같네, 진지하고 용감하면서도 따스하지, 내 친구와 닮았어…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc",
-                "Content": "I'm not surprised you want to befriend Master Diluc. Just think of all the vintage wine he must have stored away... Mwuhahaha... Huh? He doesn't let you sample it? Not even the slightest drop? Huh... Well, I guess you can still appreciate the aroma. That's still better than no wine at all, right? No?",
+                "Title": "다이루크에 대해…",
+                "Content": "다이루크 어르신과 좋은 관계가 되고 싶다고? 그 사람 집에는 술이 엄~청~나~게~ 많아! 헤헤헤, 난 술 마시면 안 된다고? 그럼… 가서 냄새만 맡아볼게! 너도 맡아봐, 맡기만 하는 건 괜찮아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "The darling Deaconess with the sweet singing voice — do you know her? You do? Idol, huh? Meet and greets? Concerts? Wow... That's the power of music for you...",
+                "Title": "바바라에 대해…",
+                "Content": "노래를 기막히게 하는 프리스트 소녀를 알아? …응, 아이돌? …음, 하이터치회? 올 live? …그렇구나, 음악은 정말 심오해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Razor",
-                "Content": "Ah yes, the white-haired fellow from Wolvendom? Raised by wolves? Really? ... No wonder his scent is so familiar...",
+                "Title": "레이저에 대해…",
+                "Content": "그 늑대 영지의 백발 소년, 아아, 그래? 늑대에게 키워졌구나… 어쩐지, 그 아이의 체취가 그립더라니…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Mona",
-                "Content": "Oh, that astrologer? How should I put it? Fortune-telling and my singing are the same: Both lead to you being so poor you can't even cough up the money for a drink! ...You think that astrology is a cultural tradition, so at least still has some value? Hmph, so rude. In that case, so too is singing, so it still has its value too!",
+                "Title": "모나에 대해…",
+                "Content": "아, 그 점성술사? 이렇게 말할게. 점술은 내 시와 마찬가지로 술값도 못 모으는 돈 안 되는 쓸모없는 기술이야. 점성술은 그래도 문화적인 전통이라 쓸모없는 것이 아니라고? 흥, 무례하잖아. 그러면 시도 마찬가지로 유용하다구",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diona",
-                "Content": "There's a special drink known far and wide at Cat's Tail. But it ah... ahh... ACHOO! *sniffs* How about you go and fetch one for me? I'll be truly thankful, I promise.",
+                "Title": "디오나에 대해…",
+                "Content": "명성이 자자한 캣테일 술집의 술. 하지만…. 으윽, 재, 재채기가. 엣츄! 아니면 가서 술 한잔 사 와. 후하게 사례할게. 정말이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "How do you explain white chalk in black soil, or the earth's dense crust amidst the emptiness of space? Same reason the purest soil gave birth to human life... It's an ancient power with unmistakable properties. Trying to harness it is dangerous indeed, I can't imagine what would happen if someone lost control of it in the city... Ah, never mind! What goes on within Mondstadt's walls is up to Mondstadt's people to deal with!",
+                "Title": "알베도에 대해…",
+                "Content": "흑토와 백악, 우주와 지층, 순결한 흙에서 나온 최초의 인간… 특징이 너무 뚜렷해서 차마 지나칠 수 없군. 이렇게 위험하고 오래된 기술이 만에 하나 통제 불능 상태가 된다면——휴우, 됐어, 몬드의 문제는 몬드 사람이 해결해야지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Morax",
-                "Content": "Have you seen that gentleman around? Huh? He's just a normal man by the name of Zhongli now? That must be quite the change for that old block-head. Come with me to see him, will you? I have a vintage I dug up from Windrise that I can take as a condolence gift. Oh, ahh... did he still seem strong when you saw him? How strong? Am I likely to get blown away?",
+                "Title": "모락스에 대해…",
+                "Content": "너, 그 어르신을 만났어? 그는 요즘 어때? 「종려」라는 이름의 일반인이 됐다고? 그 꼰대에게 그건 엄청난 변화일걸. 위로의 의미로 바람이 시작되는 곳에 묻어둔 이 좋은 술을 가지고 만나러 가자. 아 참 그 사람 아직도 강해? 실력이 얼마 남았어? 이렇게 갔다가 얻어터지진 않겠지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula has good taste when it comes to beverages of the alcoholic variety. Come summer or winter, she always likes them ice-cold. That's rare among Mondstadters these days! She and I would make great drinking buddies. Huh? My songs about the Lawrence Clan... She's heard them already? Eh, no harm done. Maybe she and I can do a duet sometime!",
+                "Title": "유라에 대해…",
+                "Content": "유라는 술에 대한 센스가 꽤 좋은 편이야. 여름 겨울 불문하고 차가운 걸 마시는 습관은 지금의 몬드에선 아주 드물거든. 헤헤, 그녀와 좋은 술친구가 될 수 있을 것 같아. 응? 내가 로렌스 가문에 대해 만든 노래가… 벌써 유라 귀에 들어갔다고? 하하, 뭐 어때, 같이 부르게 될지도 모르잖아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baal",
-                "Content": "So, I hear you defeated the mighty Raiden Shogun? Ah, I recall the days when she was a kagemusha, seeking to perfect her martial prowess. Hehe, she now no doubt employs a wide range of reasoning to get you to train with her. Oh but yes, come close and I shall let you in on her weakness — desserts!",
+                "Title": "바알에 대해…",
+                "Content": "듣자니 너 그 안하무인인 라이덴 쇼군도 이겼다면서? 아… 그녀는 그림자 무사였을 때부터 극강의 무예를 추구했지. 이제 별 이상한 구실을 다 갖다 대면서 너한테 대련을 청할 거야. 음, 그녀의 약점을 귀띔해줄 테니 가까이 와봐——바로 「달달한 간식」이야!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Buer",
-                "Content": "The first thing you think of when you hear \"Dendro Archon\" is her power over dreams. Her dreams are akin to my ballads: full of emotion and imagination. It goes without saying that we get along really well.",
+                "Title": "부에르에 대해…",
+                "Content": "풀의 신이라… 풀의 신 하면 아무래도 「꿈」과 관련된 권능이 먼저 떠오르겠지? 내가 쓴 시처럼 풀의 신이 만든 꿈에도 낭만과 상상이 가득하거든. 나랑 여러모로 잘 맞는다니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "A bard must be versed in both music and song, but a stage performer requires far more skills than just these... Hey, don't you think we should invite her over to put on a show at the next Windblume Festival? ...Huh? You want me to talk about how she saved Fontaine? Well, I mean, she's such a talented artiste, it's no wonder. I wouldn't be surprised even if she'd saved the entire world.",
+                "Title": "푸리나에 대해…",
+                "Content": "음유시인이 잘하는 건 연주와 노래에 그치지만, 연극 배우는 훨씬 더 많은 걸 해내야 하지…. 다음 윈드블룸 축제 때 푸리나를 데려와서 같이 공연하는 건 어떨까? 응? 푸리나가 폰타인을 구한 얘길 하자고? 에이, 굳이 그럴 필요가 있을까? 그런 뛰어난 예술가가 세상을 구하는 건 흔히 있는 일이지, 안 그래?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "More About Venti: I",
-                "Content": "Perfect timing, Traveler! I was about to ask you — what is your greatest wish?",
+                "Title": "벤티에 대해 알기 · 첫 번째",
+                "Content": "마침 잘 왔어, 여행자, 네 소원이 뭔지 들어보고 싶어",
                 "Tips": []
             },
             {
-                "Title": "More About Venti: II",
-                "Content": "There's never a dull moment traveling with you! The only minor inconvenience is that pesky little pixie thing that follows you everywhere... She never stops eating — I can't begin to imagine how much you spend on food!",
+                "Title": "벤티에 대해 알기 · 두 번째",
+                "Content": "너와 함께하는 여행은 정말 재미난 일이야, 한 가지 흠이 있다면 네 곁의 그 쪼매난 녀석이지. 너무 잘 먹어~ 너희 식비 어마어마하지? 하하",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Venti: III",
-                "Content": "The Pyro Archon is a wayward, warmongering wretch, and the Geo Archon is a brutish, blundering buffoon! How do I know? Because, this is written in the epic poems of days gone by!",
+                "Title": "벤티에 대해 알기 · 세 번째",
+                "Content": "불의 신은 제멋대로 날뛰는 전투광이야. 바위의 신은 사람 마음을 모르는 꽉 막힌 놈이고. 그런 걸 어떻게 아냐고? 하하, 서사시에 그들의 이야기가 다 나와있어. 그 시절의 이야기들이 전부",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Venti: IV",
-                "Content": "Celestia... I'm not sure even I could fly that far. In any case, the water there tastes foul, and the fruit is bland. You know what that means? No cider! Haha, in that case, I wouldn't go there even if I was invited.",
+                "Title": "벤티에 대해 알기 · 네 번째",
+                "Content": "셀레스티아, 나도 그곳까지 날아갈 수 없을지 몰라. 게다가 거기에는 감로수가 없어서 맛난 과일이 열리지 않아, 그러니 술맛은 더욱 별로겠지? 헷, 초대를 해도 가고 싶지 않아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Venti: V",
-                "Content": "My greatest wish? It has always been to roam free and experience the whole world. Now, I would add that wherever I go, it simply must be with you! Each day with you is an adventure, and where adventurers go, storytellers must follow!",
+                "Title": "벤티에 대해 알기 · 다섯 번째",
+                "Content": "내 소원? 음, 예전엔 온 세상을 떠돌아다니는 거였어. 지금도 그런데 바람이 하나 더 생겼어. 너와 함께 떠돌고 싶어, 네가 있어야지만 완전해져. 기록하는 사람은 모험가와 함께해야만 완전해지는 법이지, 헤헤헤!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Venti's Hobbies",
-                "Content": "I like to drink! And I like the wind! If only there were such a thing as wind-brewed cider...",
+                "Title": "벤티의 취미…",
+                "Content": "나 술 좋아해! 바람도! 아, 바람으로 빚은 술이 있다면 좋겠네",
                 "Tips": []
             },
             {
-                "Title": "Venti's Troubles",
-                "Content": "I'm actually highly allergic to cats. I start sneezing as soon as they enter the vicinity, and... Aah... Aa-choo! Ugh, apparently I can't even THINK about cats without sneezing. Do you think there is a cure for this monstrous affliction?",
+                "Title": "벤티의 고민…",
+                "Content": "사실 고양이가 근처에 있으면 난 재채기를 참을 수 없어…. 에-에-에취! 으후…. 생각만 해도 재채기가 나오네…. 하, 이 병을 고칠 방법이 있을까?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Here, have an apple. I just picked it. Look how ripe and juicy it is... *munching* ... Truly the fruit of the gods.",
+                "Title": "좋아하는 음식…",
+                "Content": "너도 사과 하나 먹을래? 방금 땄어. 음, 아~ 사각사각하고 달아. 사과야말로 신의 선물이지!",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Hmm, what's that tasty morsel you've got there...? Eww! A melted cheese pancake? A smelly, sticky, slimy, disgusting mess!",
+                "Title": "싫어하는 음식…",
+                "Content": "뭐 맛난 거 만들고 있는 거야? 엇? 뜨거운 치즈 케이크! 이거… 안 돼. 뜨겁고 찐득찐득, 너무 느끼해…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Ahh, quite delightful! So... could I get the same again tomorrow? ...And maybe the day after that?",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "아, 대만족이야! 내일도 해줄 거지? 모레도 해줄 거지?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Oof, I'm so full... I'll have to pass on the post-meal fruits this time...",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "후, 배불러라. 과일도 못 먹겠어…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I can't believe it, but I don't think I can stomach this... Oh boy... What a predicament.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "나조차도 먹기 힘든 음식이라니. 음… 이것 참 곤란한걸",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Someone once told me you're supposed to eat a cake on your birthday... Tada! Here's your birthday cake — it's apple-flavored! And here's a spoon. The cake didn't rise properly in the oven... That's why it looks more akin to an apple pie... Ugh, baking is really quite complicated!",
+                "Title": "생일…",
+                "Content": "예전에 친구가 생일에는 케이크를 먹어야 한다고 했는데…. 자, 사과 케이크! 숟가락 받아, 오븐에서 꺼낼 때 좀 무너져서 사과 파이처럼 보여. 아, 디저트는 역시 어렵군",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Woah! What was that?",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "우옷! 방금 무슨 일이 일어난 거지?!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Good work. Shall we repose for a moment with a tune? Shall it be a capriccio or a serenade?",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "수고했어. 음악 좀 들으며 쉴래? 기상곡이 좋아? 아니면 세레나데?",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Come, sit with me. I've written a new poem. I call it \"Wind of the Traveler.\"",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "자, 여기 앉아. 내가 새로운 시를 썼다고~ 「여행자의 바람」이라는 시야",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Hmm... Though I've long since viewed this scenery a great many times, there is something different about seeing it again with you. Surely you're not still concealing some other wondrous abilities? Hmm, even if you were, it would simply further prove that my intuition is correct.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "아…. 이 풍경들 질리도록 봤는데, 네가 옆에 있으니 또 다르네. 너 기이한 능력을 한 무더기 숨기고 있는 건 아니지…? 음, 그것도 괜찮네. 내가 사람 보는 눈이 정확하다는 거니까, 하하핫",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Yoo-Hoo!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "와우——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Here we go!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "여기야",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Brace yourselves!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "발 밑을 조심해",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Let's play!",
+                "Title": "원소전투 스킬 · 네 번째",
+                "Content": "함께 놀자",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Think you can get away?",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "도망갈 생각 마!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Time for takeoff!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "바람이 불고 있어!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Wouldn't gliding be faster?",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "나 빠르지?",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "Yahoo!",
+                "Title": "바람의 날개 사용 · 첫 번째",
+                "Content": "휘이~",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "*clears throat* Have you heard The Ballad of the Treasure Chest?",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "큼큼, 「보물상자의 노래」를 들어봐!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Thank Barbatos! Wait a minute...",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "헤헤, 「바람 신의 가호」에 감사 인사를 올리지 않을래?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "What a find! I wonder how many bottles this'll be worth...",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "수확이 엄청나. 술을 잔뜩 바꿀 수 있겠어~",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Ugh, I'm not in the mood for this!",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "잠깐, 이건 장난이 아니야!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Oh, dear!",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "아야, 왜 나만 때리는 거야",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "That was uncalled for.",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "너무한 거 아냐~",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Let me try!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "내게 맡겨",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Don't give up!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "아직 포기할 수 없어",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Let me sleep a while...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "잠깐 눈 좀 붙이자…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Oh no, my lyre is broken...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "아야, 줄이 끊어졌어…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Ah... Ugh...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "으악…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ah!",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "아야…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "How rude!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "정말 거칠구나",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Give me a moment to compose myself.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "조율 완료~",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Didn't keep you waiting, did I?",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "오래 기다렸지?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Ready for a rehearsal?",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "몸 풀 준비는 됐어?",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Breezy Ode",
-                "Desc": "Venti's outfit. The clothes of a carefree bard.",
+                "Name": "푸른 바람의 시",
+                "Desc": "벤티의 코스튬. 자유롭고 캐주얼한 음유시인의 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108113,
             "JD": 108112,
-            "Name": "<b></b>",
-            "Eff": "Decreases all party members' gliding and sprinting Stamina consumption by 25% for 1800s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Venti's specialty. Other than the Cecilia flowers used for decoration, the ingredients are no different from normal. But if you taste it carefully, you can taste the flavor of \"a wind that brings hope and tiny twists of fate.\" Perhaps... this is exactly what he wants.",
+            "Name": "<b>찐·바람신의 잡채</b>",
+            "Eff": "파티 내 모든 캐릭터의 활강/대시 시 소모하는 스태미나가 25% 감소한다. 지속 시간: 1800초. 다인 모드 시 자신의 캐릭터에만 적용된다",
+            "Desc": "벤티의 특제 요리. 세실리아꽃으로 장식한 것을 제외하곤 별다른 특별한 재료가 없다. 하지만 자세히 음미하면 「작디작은 계기와 희망의 바람」의 맛을 느낄 수 있다. 혹시… 이게 바로 벤티의 마음?",
             "Recipe": {
                 "100013": 4,
                 "100080": 4,
@@ -511,8 +511,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The bright blue of a cloudless sky and the melodious tone of Der Frühling complement each other perfectly.",
+            "Name": "<b>벤티·맑은 하늘</b>",
+            "Desc": "명함 스킨.<br>하늘색과 「프륄링」의 음색은 아주 잘 어울리겠지",
             "Pic": "UI_NameCardPic_Venti_P"
         }
     }

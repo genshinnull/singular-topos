@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Akara",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 attacks that deal <color style='color:#99FF88;'>Dendro DMG</color> to opponents in front of her.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#99FF88;'>AoE Dendro DMG</color> to opponents in front of her after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the might of Dendro, Nahida plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#99FF88;'>AoE Dendro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · 行相",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>前方に最大4段の連続攻撃を行い、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、前方のエリアに<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から草元素の力を凝集させながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "40.305%",
                                     "43.328%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "36.974%",
                                     "39.748%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "45.874%",
                                     "49.315%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "58.406%",
                                     "62.787%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "All Schemes to Know",
-                        "Desc": "Sends forth karmic bonds of wood and tree from her side, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color> and marking up to 8 opponents hit with the Seed of Skandha.<br>When held, this skill will trigger differently.<br><br><color style='color:#FFD780;'>Hold</color><br>Enters Aiming Mode, which will allow you to select a limited number of opponents within a limited area. During this time, Nahida's resistance to interruption will be increased.<br>When released, this skill deals <color style='color:#99FF88;'>Dendro DMG</color> to these opponents and marks them with the Seed of Skandha.<br>Aiming Mode will last up to 5s and can select a maximum of 8 opponents.<br><br><color style='color:#FFD780;'>Seed of Skandha</color><br>Opponents who have been marked by the Seed of Skandha will be linked to one another up till a certain distance.<br>After you trigger Elemental Reactions on opponents who are affected by the Seeds of Skandha or when they take DMG from Dendro Cores (including Burgeon and Hyperbloom DMG), Nahida will unleash Tri-Karma Purification on the opponents and all connected opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> based on her ATK and Elemental Mastery.<br>You can trigger at most 1 Tri-Karma Purification within a short period of time.<br><br><i>Lo, the god of grass and trees shines her ultimate truth into the void, illuminating the origin and destruction of the three karmas.</i>",
+                        "Name": "所聞遍計",
+                        "Desc": "自身を中心に草木の纏縛を発動し、<color style='color:#99FF88;'>草元素範囲ダメージ</color>を与え、命中した最大8体の敵に蘊種印を付与する。<br>長押しによって攻撃方法が変わる。<br><br><color style='color:#FFD780;'>長押し</color><br>照準モードに入り、一定範囲内にいる一定数の敵を選定する。なお、本状態中は中断耐性がアップする。<br>長押し終了時、選定された敵に<color style='color:#99FF88;'>草元素ダメージ</color>を与え、蘊種印を付与する。<br>照準モードは最大5秒継続でき、最大8体の敵を選定できる。<br><br><color style='color:#FFD780;'>蘊種印</color><br>蘊種印状態の敵は、一定の距離内で互いにリンクするようになる。<br>蘊種印状態の敵に元素反応を起こす、または該当の敵が草原核によるダメージ（烈開花、超開花を含む）を受けた後、ナヒーダは攻撃力と元素熟知を基に、該当の敵およびその敵とリンクしているすべての相手に滅浄三業を放ち、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br>滅浄三業は短時間内に1回のみ発動可能。<br><br><i>草木の神は空蔵から諸法実相を悟る。故に三際因縁起滅の機を究尽できる。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Nahida_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "一回押しダメージ",
                                 "ParamLevelList": [
                                     "98.4%",
                                     "105.78%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "長押しダメージ",
                                 "ParamLevelList": [
                                     "130.4%",
                                     "140.18%",
@@ -231,276 +231,276 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Tri-Karma Purification DMG",
+                                "Desc": "滅浄三業ダメージ",
                                 "ParamLevelList": [
-                                    "103.2% ATK+206.4% Elemental Mastery",
-                                    "110.94% ATK+221.88% Elemental Mastery",
-                                    "118.68% ATK+237.36% Elemental Mastery",
-                                    "129.0% ATK+258.0% Elemental Mastery",
-                                    "136.74% ATK+273.48% Elemental Mastery",
-                                    "144.48% ATK+288.96% Elemental Mastery",
-                                    "154.8% ATK+309.6% Elemental Mastery",
-                                    "165.12% ATK+330.24% Elemental Mastery",
-                                    "175.44% ATK+350.88% Elemental Mastery",
-                                    "185.76% ATK+371.52% Elemental Mastery",
-                                    "196.08% ATK+392.16% Elemental Mastery",
-                                    "206.4% ATK+412.8% Elemental Mastery",
-                                    "219.3% ATK+438.6% Elemental Mastery",
-                                    "232.2% ATK+464.4% Elemental Mastery",
-                                    "245.1% ATK+490.2% Elemental Mastery"
+                                    "103.2%攻撃力+206.4%元素熟知",
+                                    "110.94%攻撃力+221.88%元素熟知",
+                                    "118.68%攻撃力+237.36%元素熟知",
+                                    "129.0%攻撃力+258.0%元素熟知",
+                                    "136.74%攻撃力+273.48%元素熟知",
+                                    "144.48%攻撃力+288.96%元素熟知",
+                                    "154.8%攻撃力+309.6%元素熟知",
+                                    "165.12%攻撃力+330.24%元素熟知",
+                                    "175.44%攻撃力+350.88%元素熟知",
+                                    "185.76%攻撃力+371.52%元素熟知",
+                                    "196.08%攻撃力+392.16%元素熟知",
+                                    "206.4%攻撃力+412.8%元素熟知",
+                                    "219.3%攻撃力+438.6%元素熟知",
+                                    "232.2%攻撃力+464.4%元素熟知",
+                                    "245.1%攻撃力+490.2%元素熟知"
                                 ]
                             },
                             {
-                                "Desc": "Tri-Karma Purification Trigger Interval",
+                                "Desc": "滅浄三業の発動間隔",
                                 "ParamLevelList": [
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s"
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒",
+                                    "2.5秒"
                                 ]
                             },
                             {
-                                "Desc": "Seed of Skandha Duration",
+                                "Desc": "蘊種印の継続時間",
                                 "ParamLevelList": [
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s",
-                                    "25.0s"
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒",
+                                    "25.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "一回押しクールタイム",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "長押しクールタイム",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Illusory Heart",
-                        "Desc": "Manifests the Court of Dreams and expands the Shrine of Maya.<br><br>When the Shrine of Maya field is unleashed, the following effects will be separately unleashed based on the Elemental Types present within the party.<br> · <color style='color:#FF9999;'>Pyro</color>: While Nahida remains within the Shrine of Maya, the DMG dealt by Tri-Karma Purification from \"All Schemes to Know\" is increased.<br> · <color style='color:#FFACFF;'>Electro</color>: While Nahida remains within the Shrine of Maya, the interval between each Tri-Karma Purification from \"All Schemes to Know\" is decreased.<br> · <color style='color:#80C0FF;'>Hydro</color>: The Shrine of Maya's duration is increased.<br><br>If there are at least 2 party members of the aforementioned Elemental Types present when the field is deployed, the aforementioned effects will be increased further.<br><br>Even if Nahida is not on the field, these bonuses will still take effect so long as party members are within the Shrine of Maya.<br><br><i>Perhaps all that dwell under the bowers of trees are naught but a fleeting upside-down dream in the eyes of the God of Wisdom.</i>",
+                        "Name": "心景幻成",
+                        "Desc": "夢想の殿堂を顕現し、領域「摩耶の宮殿」を展開する。<br><br>領域展開時、チーム内に以下の元素タイプのキャラクターがいる場合、それぞれ異なる効果を発動する。<br> · <color style='color:#FF9999;'>炎元素</color>：ナヒーダが摩耶の宮殿にいる時、元素スキル「所聞遍計」の滅浄三業によるダメージがアップする。<br> · <color style='color:#FFACFF;'>雷元素</color>：ナヒーダが摩耶の宮殿にいる時、元素スキル「所聞遍計」の滅浄三業の発動間隔を短縮する。<br> · <color style='color:#80C0FF;'>水元素</color>：摩耶の宮殿の継続時間を延長する。<br><br>領域展開時、上記元素タイプのキャラクターが2名以上いる場合、対応する効果はさらにアップする。<br><br>ナヒーダが待機中でも、該当チームが摩耶の宮殿範囲内にいる限り、上記の効果を受けることができる。<br><br><i>知恵の神にとって、森羅万象もただの逆さになった幻の摩耶の夢に過ぎないのかもしれない。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Nahida_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Pyro: DMG Bonus",
+                                "Desc": "炎：ダメージアップ",
                                 "ParamLevelList": [
-                                    "1 Character 14.88%",
-                                    "1 Character 15.996%",
-                                    "1 Character 17.112%",
-                                    "1 Character 18.6%",
-                                    "1 Character 19.716%",
-                                    "1 Character 20.832%",
-                                    "1 Character 22.32%",
-                                    "1 Character 23.808%",
-                                    "1 Character 25.296%",
-                                    "1 Character 26.784%",
-                                    "1 Character 28.272%",
-                                    "1 Character 29.76%",
-                                    "1 Character 31.62%",
-                                    "1 Character 33.48%",
-                                    "1 Character 35.34%"
+                                    "キャラクター1名14.88%",
+                                    "キャラクター1名15.996%",
+                                    "キャラクター1名17.112%",
+                                    "キャラクター1名18.6%",
+                                    "キャラクター1名19.716%",
+                                    "キャラクター1名20.832%",
+                                    "キャラクター1名22.32%",
+                                    "キャラクター1名23.808%",
+                                    "キャラクター1名25.296%",
+                                    "キャラクター1名26.784%",
+                                    "キャラクター1名28.272%",
+                                    "キャラクター1名29.76%",
+                                    "キャラクター1名31.62%",
+                                    "キャラクター1名33.48%",
+                                    "キャラクター1名35.34%"
                                 ]
                             },
                             {
-                                "Desc": "Pyro: DMG Bonus",
+                                "Desc": "炎：ダメージアップ",
                                 "ParamLevelList": [
-                                    "2 Characters 22.32%",
-                                    "2 Characters 23.994%",
-                                    "2 Characters 25.668%",
-                                    "2 Characters 27.9%",
-                                    "2 Characters 29.574%",
-                                    "2 Characters 31.248%",
-                                    "2 Characters 33.48%",
-                                    "2 Characters 35.712%",
-                                    "2 Characters 37.944%",
-                                    "2 Characters 40.176%",
-                                    "2 Characters 42.408%",
-                                    "2 Characters 44.64%",
-                                    "2 Characters 47.43%",
-                                    "2 Characters 50.22%",
-                                    "2 Characters 53.01%"
+                                    "キャラクター2名22.32%",
+                                    "キャラクター2名23.994%",
+                                    "キャラクター2名25.668%",
+                                    "キャラクター2名27.9%",
+                                    "キャラクター2名29.574%",
+                                    "キャラクター2名31.248%",
+                                    "キャラクター2名33.48%",
+                                    "キャラクター2名35.712%",
+                                    "キャラクター2名37.944%",
+                                    "キャラクター2名40.176%",
+                                    "キャラクター2名42.408%",
+                                    "キャラクター2名44.64%",
+                                    "キャラクター2名47.43%",
+                                    "キャラクター2名50.22%",
+                                    "キャラクター2名53.01%"
                                 ]
                             },
                             {
-                                "Desc": "Electro: Trigger Interval Decrease",
+                                "Desc": "雷：間隔短縮",
                                 "ParamLevelList": [
-                                    "1 Character 0.248s",
-                                    "1 Character 0.2666s",
-                                    "1 Character 0.2852s",
-                                    "1 Character 0.31s",
-                                    "1 Character 0.3286s",
-                                    "1 Character 0.3472s",
-                                    "1 Character 0.372s",
-                                    "1 Character 0.3968s",
-                                    "1 Character 0.4216s",
-                                    "1 Character 0.4464s",
-                                    "1 Character 0.4712s",
-                                    "1 Character 0.496s",
-                                    "1 Character 0.527s",
-                                    "1 Character 0.558s",
-                                    "1 Character 0.589s"
+                                    "キャラクター1名0.248秒",
+                                    "キャラクター1名0.2666秒",
+                                    "キャラクター1名0.2852秒",
+                                    "キャラクター1名0.31秒",
+                                    "キャラクター1名0.3286秒",
+                                    "キャラクター1名0.3472秒",
+                                    "キャラクター1名0.372秒",
+                                    "キャラクター1名0.3968秒",
+                                    "キャラクター1名0.4216秒",
+                                    "キャラクター1名0.4464秒",
+                                    "キャラクター1名0.4712秒",
+                                    "キャラクター1名0.496秒",
+                                    "キャラクター1名0.527秒",
+                                    "キャラクター1名0.558秒",
+                                    "キャラクター1名0.589秒"
                                 ]
                             },
                             {
-                                "Desc": "Electro: Trigger Interval Decrease",
+                                "Desc": "雷：間隔短縮",
                                 "ParamLevelList": [
-                                    "2 Characters 0.372s",
-                                    "2 Characters 0.3999s",
-                                    "2 Characters 0.4278s",
-                                    "2 Characters 0.465s",
-                                    "2 Characters 0.4929s",
-                                    "2 Characters 0.5208s",
-                                    "2 Characters 0.558s",
-                                    "2 Characters 0.5952s",
-                                    "2 Characters 0.6324s",
-                                    "2 Characters 0.6696s",
-                                    "2 Characters 0.7068s",
-                                    "2 Characters 0.744s",
-                                    "2 Characters 0.7905s",
-                                    "2 Characters 0.837s",
-                                    "2 Characters 0.8835s"
+                                    "キャラクター2名0.372秒",
+                                    "キャラクター2名0.3999秒",
+                                    "キャラクター2名0.4278秒",
+                                    "キャラクター2名0.465秒",
+                                    "キャラクター2名0.4929秒",
+                                    "キャラクター2名0.5208秒",
+                                    "キャラクター2名0.558秒",
+                                    "キャラクター2名0.5952秒",
+                                    "キャラクター2名0.6324秒",
+                                    "キャラクター2名0.6696秒",
+                                    "キャラクター2名0.7068秒",
+                                    "キャラクター2名0.744秒",
+                                    "キャラクター2名0.7905秒",
+                                    "キャラクター2名0.837秒",
+                                    "キャラクター2名0.8835秒"
                                 ]
                             },
                             {
-                                "Desc": "Hydro: Duration Extension",
+                                "Desc": "水：継続時間延長",
                                 "ParamLevelList": [
-                                    "1 Character 3.344s",
-                                    "1 Character 3.5948s",
-                                    "1 Character 3.8456s",
-                                    "1 Character 4.18s",
-                                    "1 Character 4.4308s",
-                                    "1 Character 4.6816s",
-                                    "1 Character 5.016s",
-                                    "1 Character 5.3504s",
-                                    "1 Character 5.6848s",
-                                    "1 Character 6.0192s",
-                                    "1 Character 6.3536s",
-                                    "1 Character 6.688s",
-                                    "1 Character 7.106s",
-                                    "1 Character 7.524s",
-                                    "1 Character 7.942s"
+                                    "キャラクター1名3.344秒",
+                                    "キャラクター1名3.5948秒",
+                                    "キャラクター1名3.8456秒",
+                                    "キャラクター1名4.18秒",
+                                    "キャラクター1名4.4308秒",
+                                    "キャラクター1名4.6816秒",
+                                    "キャラクター1名5.016秒",
+                                    "キャラクター1名5.3504秒",
+                                    "キャラクター1名5.6848秒",
+                                    "キャラクター1名6.0192秒",
+                                    "キャラクター1名6.3536秒",
+                                    "キャラクター1名6.688秒",
+                                    "キャラクター1名7.106秒",
+                                    "キャラクター1名7.524秒",
+                                    "キャラクター1名7.942秒"
                                 ]
                             },
                             {
-                                "Desc": "Hydro: Duration Extension",
+                                "Desc": "水：継続時間延長",
                                 "ParamLevelList": [
-                                    "2 Characters 5.016s",
-                                    "2 Characters 5.3922s",
-                                    "2 Characters 5.7684s",
-                                    "2 Characters 6.27s",
-                                    "2 Characters 6.6462s",
-                                    "2 Characters 7.0224s",
-                                    "2 Characters 7.524s",
-                                    "2 Characters 8.0256s",
-                                    "2 Characters 8.5272s",
-                                    "2 Characters 9.0288s",
-                                    "2 Characters 9.5304s",
-                                    "2 Characters 10.032s",
-                                    "2 Characters 10.659s",
-                                    "2 Characters 11.286s",
-                                    "2 Characters 11.913s"
+                                    "キャラクター2名5.016秒",
+                                    "キャラクター2名5.3922秒",
+                                    "キャラクター2名5.7684秒",
+                                    "キャラクター2名6.27秒",
+                                    "キャラクター2名6.6462秒",
+                                    "キャラクター2名7.0224秒",
+                                    "キャラクター2名7.524秒",
+                                    "キャラクター2名8.0256秒",
+                                    "キャラクター2名8.5272秒",
+                                    "キャラクター2名9.0288秒",
+                                    "キャラクター2名9.5304秒",
+                                    "キャラクター2名10.032秒",
+                                    "キャラクター2名10.659秒",
+                                    "キャラクター2名11.286秒",
+                                    "キャラクター2名11.913秒"
                                 ]
                             },
                             {
-                                "Desc": "Base Duration",
+                                "Desc": "基礎継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s",
-                                    "13.5s"
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒",
+                                    "13.5秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Compassion Illuminated",
-                        "Desc": "When unleashing <color style='color:#FFD780;'>Illusory Heart</color>, the Shrine of Maya will gain the following effects:<br>The Elemental Mastery of the active character within the field will be increased by 25% of the Elemental Mastery of the party member with the highest Elemental Mastery.<br>You can gain a maximum of 250 Elemental Mastery in this manner.",
+                        "Name": "浄善摂受明論",
+                        "Desc": "<color style='color:#FFD780;'>心景幻成</color>発動時、摩耶の宮殿は下記効果を獲得する。<br>チーム内にいる元素熟知の最も高いキャラクターを参照し、その元素熟知の25%を基にフィールド上の領域内キャラクターの元素熟知をアップする。<br>この方法でアップできる元素熟知は最大250までとなる。",
                         "Icon": "UI_Talent_S_Nahida_05"
                     },
                     {
-                        "Name": "Awakening Elucidated",
-                        "Desc": "Each point of Nahida's Elemental Mastery beyond 200 will grant 0.1% Bonus DMG and 0.03% CRIT Rate to Tri-Karma Purification from <color style='color:#FFD780;'>All Schemes to Know</color>.<br>A maximum of 80% Bonus DMG and 24% CRIT Rate can be granted to Tri-Karma Purification in this manner.",
+                        "Name": "慧明縁覚智論",
+                        "Desc": "ナヒーダの元素熟知が200を超えている時、その200を超えた分の元素熟知の数値1につき、<color style='color:#FFD780;'>所聞遍計</color>の滅浄三業によるダメージ+0.1%、会心率+0.03%。<br>この方法でアップできる滅浄三業のダメージは最大80%、会心率は最大24%までとなる。",
                         "Icon": "UI_Talent_S_Nahida_06"
                     },
                     {
-                        "Name": "On All Things Meditated",
-                        "Desc": "Nahida can use <color style='color:#FFD780;'>All Schemes to Know</color> to interact with some harvestable items within a fixed AoE.<br>This skill may even have some other effects...",
+                        "Name": "諸相随念浄行",
+                        "Desc": "ナヒーダは<color style='color:#FFD780;'>所聞遍計</color>を通して、一定範囲内の一部採集物をマークすることができる。<br>他の効果もあるかもしれない…",
                         "Icon": "UI_Talent_S_Nahida_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "The Seed of Stored Knowledge",
-                        "Desc": "When the <color style='color:#FFD780;'>Shrine of Maya</color> is unleashed and the Elemental Types of the party members are being tabulated, the count will add 1 to the number of Pyro, Electro, and Hydro characters respectively.",
+                        "Name": "心識蘊蔵の種",
+                        "Desc": "<color style='color:#FFD780;'>摩耶の宮殿</color>を展開し、チーム内特定の元素タイプのキャラクター数をカウントする際、炎元素、雷元素、水元素のキャラクター数がそれぞれ+1される。",
                         "Icon": "UI_Talent_S_Nahida_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "The Root of All Fullness",
-                        "Desc": "Opponents that are marked by <color style='color:#FFD780;'>Seeds of Skandha</color> applied by Nahida herself will be affected by the following effects:<br> · Burning, Bloom, Hyperbloom, and Burgeon Reaction DMG they receive can score CRIT Hits. CRIT Rate and CRIT DMG are fixed at 20% and 100% respectively.<br> · Within 8s of being affected by Quicken, Aggravate, Spread, DEF is decreased by 30%.",
+                        "Name": "正覚善見の根",
+                        "Desc": "ナヒーダ自身が付与した<color style='color:#FFD780;'>蘊種印</color>状態にある敵は、下記の効果を受ける。<br> · 燃焼、開花、超開花、烈開花反応によるダメージを受けると、一定の確率で会心が発生する。なお会心率は20%、会心ダメージは100%に固定される。<br> · 原激化、超激化、または草激化反応を受けた後の8秒間、防御力-30%。",
                         "Icon": "UI_Talent_S_Nahida_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The Shoot of Conscious Attainment",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>All Schemes to Know</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "薫習成就の芽",
+                        "Desc": "<color style='color:#FFD780;'>所聞遍計</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Nahida_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Stem of Manifest Inference",
-                        "Desc": "When 1/2/3/4 (or more) nearby opponents are affected by <color style='color:#FFD780;'>All Schemes to Know</color>'s Seeds of Skandha, Nahida's Elemental Mastery will be increased by 100/120/140/160.",
+                        "Name": "比量現行の茎",
+                        "Desc": "近くに<color style='color:#FFD780;'>所聞遍計</color>の蘊種印状態にある敵が1/2/3/4体またはそれ以上いる時、ナヒーダの元素熟知が100/120/140/160アップする。",
                         "Icon": "UI_Talent_S_Nahida_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "The Leaves of Enlightening Speech",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Illusory Heart</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "妙諦破愚の葉",
+                        "Desc": "<color style='color:#FFD780;'>心景幻成</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Nahida_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "The Fruit of Reason's Culmination",
-                        "Desc": "When Nahida hits an opponent affected by <color style='color:#FFD780;'>All Schemes to Know</color>'s Seeds of Skandha with Normal or Charged Attacks after unleashing <color style='color:#FFD780;'>Illusory Heart</color>, she will use Tri-Karma Purification: Karmic Oblivion on this opponent and all connected opponents, dealing <color style='color:#99FF88;'>Dendro DMG</color> based on 200% of Nahida's ATK and 400% of her Elemental Mastery.<br>DMG dealt by Tri-Karma Purification: Karmic Oblivion is considered Elemental Skill DMG and can be triggered once every 0.2s.<br>This effect can last up to 10s and will be removed after Nahida has unleashed 6 instances of Tri-Karma Purification: Karmic Oblivion.",
+                        "Name": "大辯円成の実",
+                        "Desc": "<color style='color:#FFD780;'>心景幻成</color>発動後、ナヒーダの通常攻撃や重撃が<color style='color:#FFD780;'>所聞遍計</color>の蘊種印状態の敵に命中すると、該当の敵およびその敵とリンクしているすべての相手に滅浄三業 · 破業障を発動し、ナヒーダの攻撃力200%と元素熟知400%分を基に、<color style='color:#99FF88;'>草元素ダメージ</color>を与える。<br>滅浄三業 · 破業障によるダメージは元素スキルダメージと見なされ、0.2秒ごとに1回のみ発動可能。<br>この効果は最大で10秒間継続でき、ナヒーダが滅浄三業 · 破業障を6回発動した後に解除される。",
                         "Icon": "UI_Talent_S_Nahida_04"
                     }
                 ]

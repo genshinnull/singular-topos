@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Shinobu's Shadowsword",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 시노부류 비인참",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "48.762%",
                                     "52.731%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "44.548%",
                                     "48.174%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "59.34%",
                                     "64.17%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "76.11%",
                                     "82.305%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "55.633%+66.765%",
                                     "60.162%+72.2%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Sanctifying Ring",
-                        "Desc": "Creates a Grass Ring of Sanctification at the cost of part of her HP, dealing <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents.<br><br><color style='color:#FFD780;'>Grass Ring of Sanctification</color><br>Follows your current active character around. Deals <color style='color:#FFACFF;'>Electro DMG</color> to nearby opponents every 1.5s and restores HP for active character(s) within the ring's AoE based on Kuki Shinobu's Max HP.<br><br>The HP consumption from using this skill can only bring her to 20% HP.<br><br>\"<i>Band the Naku Weed into a loop around your waist, and it shall exorcise evil.</i>\"",
+                        "Name": "제액의 뇌초지륜",
+                        "Desc": "제액의 륜을 만들어 HP 일부를 소모해 주변의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>제액의 륜</color><br>현재 필드 위 캐릭터를 따라다니며 1.5초마다 주변의 적에게 <color style='color:#FFACFF;'>번개 원소 피해</color>를 주고, 현재 범위 내에 있는 필드 위 캐릭터의 HP를 회복한다. 회복량은 쿠키 시노부 HP 최대치의 영향을 받는다.<br><br>해당 스킬 사용으로 쿠키 시노부 HP의 20%까지만 소모된다.<br><br><i>울림풀을 묶어 허리에 차면 사악한 기운을 물리칠 수 있어</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shinobu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "75.712%",
                                     "81.39%",
@@ -211,27 +211,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Grass Ring of Sanctification Healing",
+                                "Desc": "제액의 륜 치유량",
                                 "ParamLevelList": [
-                                    "3.0% Max HP+288.89081",
-                                    "3.225% Max HP+317.78391",
-                                    "3.45% Max HP+349.08475",
-                                    "3.75% Max HP+382.79337",
-                                    "3.975% Max HP+418.90976",
-                                    "4.2% Max HP+457.43387",
-                                    "4.5% Max HP+498.36575",
-                                    "4.8% Max HP+541.70538",
-                                    "5.1% Max HP+587.45282",
-                                    "5.4% Max HP+635.60797",
-                                    "5.7% Max HP+686.1709",
-                                    "6.0% Max HP+739.14154",
-                                    "6.375% Max HP+794.52002",
-                                    "6.75% Max HP+852.30621",
-                                    "7.125% Max HP+912.50012"
+                                    "HP 최대치의 3.0%+288.89081",
+                                    "HP 최대치의 3.225%+317.78391",
+                                    "HP 최대치의 3.45%+349.08475",
+                                    "HP 최대치의 3.75%+382.79337",
+                                    "HP 최대치의 3.975%+418.90976",
+                                    "HP 최대치의 4.2%+457.43387",
+                                    "HP 최대치의 4.5%+498.36575",
+                                    "HP 최대치의 4.8%+541.70538",
+                                    "HP 최대치의 5.1%+587.45282",
+                                    "HP 최대치의 5.4%+635.60797",
+                                    "HP 최대치의 5.7%+686.1709",
+                                    "HP 최대치의 6.0%+739.14154",
+                                    "HP 최대치의 6.375%+794.52002",
+                                    "HP 최대치의 6.75%+852.30621",
+                                    "HP 최대치의 7.125%+912.50012"
                                 ]
                             },
                             {
-                                "Desc": "Grass Ring of Sanctification DMG",
+                                "Desc": "제액의 륜 피해",
                                 "ParamLevelList": [
                                     "25.24%",
                                     "27.133%",
@@ -251,156 +251,156 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Activation Cost",
+                                "Desc": "스킬 소모",
                                 "ParamLevelList": [
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP",
-                                    "30.0% Current HP"
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%",
+                                    "현재 HP의 30.0%"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Gyoei Narukami Kariyama Rite",
-                        "Desc": "Stabs an evil-excoriating blade into the ground, creating a field that cleanses the area of all that is foul, dealing continuous <color style='color:#FFACFF;'>Electro DMG</color> to opponents within its AoE based on Shinobu's Max HP.<br>If Shinobu's HP is less than or equal to 50% when this skill is used, the field will last longer.<br><br><i>This was originally a technique used in weeding and in ritual prayers for the yearly harvest, but Shinobu has not forgotten it, though her career as a shrine maiden may have ended.</i>",
+                        "Name": "교에 나루카미 카리야마 의식",
+                        "Desc": "퇴마의 칼날을 지면에 꽂아 전방에 있는 요괴를 처단하는 결계를 생성한다. 쿠키 시노부의 HP 최대치에 따라 결계 안의 적에게 지속적으로 <color style='color:#FFACFF;'>번개 원소 피해</color>를 준다.<br>발동 시 쿠키 시노부의 HP가 50% 이하일 경우 결계 지속 시간이 연장된다.<br><br><i>원래는 잡초를 베고 풍작을 기원하는 제사 술법이었다. 시노부는 무녀 생활을 그만두고도 이 술법을 기억하고 있다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shinobu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Single Instance DMG",
+                                "Desc": "1회 피해",
                                 "ParamLevelList": [
-                                    "3.605% Max HP",
-                                    "3.875% Max HP",
-                                    "4.145% Max HP",
-                                    "4.506% Max HP",
-                                    "4.776% Max HP",
-                                    "5.047% Max HP",
-                                    "5.407% Max HP",
-                                    "5.768% Max HP",
-                                    "6.128% Max HP",
-                                    "6.489% Max HP",
-                                    "6.849% Max HP",
-                                    "7.21% Max HP",
-                                    "7.66% Max HP",
-                                    "8.111% Max HP",
-                                    "8.561% Max HP"
+                                    "HP 최대치의 3.605%",
+                                    "HP 최대치의 3.875%",
+                                    "HP 최대치의 4.145%",
+                                    "HP 최대치의 4.506%",
+                                    "HP 최대치의 4.776%",
+                                    "HP 최대치의 5.047%",
+                                    "HP 최대치의 5.407%",
+                                    "HP 최대치의 5.768%",
+                                    "HP 최대치의 6.128%",
+                                    "HP 최대치의 6.489%",
+                                    "HP 최대치의 6.849%",
+                                    "HP 최대치의 7.21%",
+                                    "HP 최대치의 7.66%",
+                                    "HP 최대치의 8.111%",
+                                    "HP 최대치의 8.561%"
                                 ]
                             },
                             {
-                                "Desc": "Total DMG",
+                                "Desc": "총 피해",
                                 "ParamLevelList": [
-                                    "25.234%/43.258% Max HP",
-                                    "27.126%/46.502% Max HP",
-                                    "29.019%/49.746% Max HP",
-                                    "31.542%/54.072% Max HP",
-                                    "33.435%/57.316% Max HP",
-                                    "35.327%/60.561% Max HP",
-                                    "37.85%/64.886% Max HP",
-                                    "40.374%/69.212% Max HP",
-                                    "42.897%/73.538% Max HP",
-                                    "45.421%/77.864% Max HP",
-                                    "47.944%/82.189% Max HP",
-                                    "50.467%/86.515% Max HP",
-                                    "53.621%/91.922% Max HP",
-                                    "56.776%/97.33% Max HP",
-                                    "59.93%/102.737% Max HP"
+                                    "HP 최대치의 25.234%/43.258%",
+                                    "HP 최대치의 27.126%/46.502%",
+                                    "HP 최대치의 29.019%/49.746%",
+                                    "HP 최대치의 31.542%/54.072%",
+                                    "HP 최대치의 33.435%/57.316%",
+                                    "HP 최대치의 35.327%/60.561%",
+                                    "HP 최대치의 37.85%/64.886%",
+                                    "HP 최대치의 40.374%/69.212%",
+                                    "HP 최대치의 42.897%/73.538%",
+                                    "HP 최대치의 45.421%/77.864%",
+                                    "HP 최대치의 47.944%/82.189%",
+                                    "HP 최대치의 50.467%/86.515%",
+                                    "HP 최대치의 53.621%/91.922%",
+                                    "HP 최대치의 56.776%/97.33%",
+                                    "HP 최대치의 59.93%/102.737%"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s",
-                                    "2.0s/3.5s"
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초",
+                                    "2.0초/3.5초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Breaking Free",
-                        "Desc": "When Shinobu's HP is not higher than 50%, her Healing Bonus is increased by 15%.",
+                        "Name": "우리를 부수는 의지",
+                        "Desc": "쿠키 시노부의 HP가 50% 미만일 때, 치유 보너스가 15% 증가한다",
                         "Icon": "UI_Talent_S_Shinobu_05"
                     },
                     {
-                        "Name": "Heart's Repose",
-                        "Desc": "<color style='color:#FFD780;'>Sanctifying Ring</color>'s abilities will be boosted based on Shinobu's Elemental Mastery:<br> · Healing amount will be increased by 75% of Elemental Mastery.<br> · DMG dealt is increased by 25% of Elemental Mastery.",
+                        "Name": "안식처",
+                        "Desc": "쿠키 시노부의 원소 마스터리에 따라 <color style='color:#FFD780;'>제액의 뇌초지륜</color>이 다음 효과를 획득한다.<br> · 치유량 증가: 원소 마스터리의 75%<br> · 피해량 증가: 원소 마스터리의 25%",
                         "Icon": "UI_Talent_S_Shinobu_06"
                     },
                     {
-                        "Name": "Protracted Prayers",
-                        "Desc": "Gains 25% more rewards when dispatched on an Inazuma Expedition for 20 hours.",
+                        "Name": "오랜 기도",
+                        "Desc": "이나즈마에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다",
                         "Icon": "UI_Talent_S_Shinobu_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "To Cloister Compassion",
-                        "Desc": "<color style='color:#FFD780;'>Gyoei Narukami Kariyama Rite</color>'s AoE is increased by 50%.",
+                        "Name": "연민을 떨쳐내는 마음",
+                        "Desc": "<color style='color:#FFD780;'>교에 나루카미 카리야마 의식</color>의 영향 범위가 50% 증가한다",
                         "Icon": "UI_Talent_S_Shinobu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "To Forsake Fortune",
-                        "Desc": "<color style='color:#FFD780;'>Grass Ring of Sanctification</color>'s duration is increased by 3s.",
+                        "Name": "요행을 떨쳐내는 마음",
+                        "Desc": "<color style='color:#FFD780;'>제액의 륜</color>의 지속 시간을 3초 연장한다",
                         "Icon": "UI_Talent_S_Shinobu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "To Sequester Sorrow",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sanctifying Ring</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "고통을 떨쳐내는 마음",
+                        "Desc": "<color style='color:#FFD780;'>제액의 뇌초지륜</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Shinobu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "To Sever Sealing",
-                        "Desc": "When the Normal, Charged, or Plunging Attacks of the character affected by Shinobu's <color style='color:#FFD780;'>Grass Ring of Sanctification</color> hit opponents, a Thundergrass Mark will land on the opponent's position and deal <color style='color:#FFACFF;'>AoE Electro DMG</color> based on 9.7% of Shinobu's Max HP.<br>This effect can occur once every 5s.",
+                        "Name": "단절을 떨쳐내는 마음",
+                        "Desc": "쿠키 시노부 <color style='color:#FFD780;'>제액의 륜</color> 상태인 캐릭터의 일반 공격, 강공격, 낙하 공격이 적에게 명중 시, 적의 위치에 번개풀이 떨어져 쿠키 시노부 HP 최대치의 9.7%에 해당하는 <color style='color:#FFACFF;'>번개 원소 범위 피해</color>를 준다.<br>해당 효과는 5초마다 최대 1회 발동한다",
                         "Icon": "UI_Talent_S_Shinobu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "To Cease Courtesies",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Gyoei Narukami Kariyama Rite</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "영합을 떨쳐내는 마음",
+                        "Desc": "<color style='color:#FFD780;'>교에 나루카미 카리야마 의식</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Shinobu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "To Ward Weakness",
-                        "Desc": "When Kuki Shinobu takes lethal DMG, this instance of DMG will not take her down. This effect will automatically trigger when her HP reaches 1 and will trigger once every 60s.<br>When Shinobu's HP drops below 25%, she will gain 150 Elemental Mastery for 15s. This effect will trigger once every 60s.",
+                        "Name": "나약을 떨쳐내는 마음",
+                        "Desc": "쿠키 시노부가 전투 불능 상태에 빠질 정도의 피해를 받아도 해당 공격으로 전투 불능 상태에 빠지지 않는다. 해당 효과는 쿠키 시노부의 HP가 1일 때 자동으로 발동하며 60초마다 최대 1회 발동한다.<br>쿠키 시노부의 HP가 25% 이하로 감소하면 15초 동안 원소 마스터리가 150pt 증가한다. 해당 효과는 60초마다 최대 1회 발동한다",
                         "Icon": "UI_Talent_S_Shinobu_04"
                     }
                 ]

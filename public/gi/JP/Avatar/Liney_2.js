@@ -4,475 +4,475 @@ var _AvatarFetterConfig_ = {
     "84": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The people of Fontaine love their tales of mystery. The intricate case setups and unexpected twists and turns are captivating for all.<br>Magic recreates this experience under the converging spotlights. For the price of a ticket and some of your free time, you can embark on a wondrous journey amidst thunderous applause and astounded cries.<br>If you were to ask around as to which of Fontaine's \"guides\" is best at setting up such fantastical tours, most fans will tell you that it is Lyney.<br>Suave, romantic, and talented, he performs miracle after miracle with a casual air.<br>In this industry, one needs only a stable of staple tricks to ensure a renowned reputation and comfortable life.<br>However, Lyney's shows always feature some new trick. Some say that he was born into poverty, and the resultant burning hunger for fame and fortune drives his boundless desire to create.<br>In truth, he simply pursues novelty in his capacity as a performer — indeed, he feels that if he cannot put his whole heart into the show, his deep desire to perform cannot be fully satiated.<br>This is why, despite the applause rising to a fever pitch and beyond, he will rarely satisfy the crowd's calls for a reprise of his most well-known tricks. Some devoted fans consider this to be a bit of a shame...<br>...And for them, such regret will only continue to increase each time they purchase a ticket and go in to watch his show.",
+                "Title": "キャラクター詳細",
+                "Content": "フォンテーヌの人々は様々な推理小説に熱中しており、精巧に作り込まれた事件の構想や意表をついたストーリーの逆転劇について、いつも興味津々に語り合っている。<br>マジックはこのような体験をスポットライトの下で再現し、チケット一枚と余暇さえあれば、拍手と歓声に包まれた不思議な旅を楽しませてくれる。<br>一番期待値が高いのはどのマジシャンの「ツアー」かと問われれば…ほとんどの愛好家たちはリネの名をあげるだろう。<br>スマートでロマンに溢れる彼は、豊かな才能の持ち主だ。何事にも頓着しないように見えるリネだが、彼は次々と奇跡を起こすことができる魔術師なのである。<br>マジックの業界では、「十八番」さえあれば名声を我が物にでき、かなりの期間、衣食住に困ることはない。<br>しかしリネのパフォーマンスは常に、新しい趣向に溢れている。貧しい出自のリネは、名声や利益に対して貪欲であるがゆえに、創作の歩みを止めないのだろうと人々は語る。<br>しかし実際には、彼はただパフォーマーとして常に真新しさを追求したいと思っているだけだ。全力で臨まなければ溢れんばかりのパフォーマンスへの意欲を完全燃焼できないと感じているのだ。<br>だから彼は、どれほど要望があっても同じショーを繰り返し観たいという観客の期待に応えることはない。そのため、もう一度観たいと願う熱心なファンを落胆させることもある。<br>——そして、チケットを手にして彼のショーを観るたび、今日見たショーは二度と見られないのだろうと、観客たちは口惜しさを募らせるのだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "While Lyney first began his journey in magic to fill his stomach, he has continued to perfect his art even after becoming a person of some renown in Fontaine.<br>Magic, after all, has been his benefactor. Not only has it allowed him and his sister to survive, but it has also allowed them to gain the \"acknowledgment\" that most children, growing up in a loving home, would have received from their parents.<br>Even from an early age, performance was something closely tied to Lyney's life. Each time he would go on stage, Lyney would have the audience whooping and clapping. And yet, he did not lose himself in their adulation — if anything, it often troubled him.<br>If audiences were simply drawn to the spectacle of magic, then who was to say that they wouldn't abandon Lyney's stage as soon as they caught wind of a more enthralling show in town?<br>In other words, just as an audience would be attracted by petals and cards, they would also be pulled away by grander fireworks and crackling gun salutes. What else did magicians have up their sleeves to capture the hearts of their audience, beyond enticing them with ever more grandiose impressions of shock and awe?<br>In all of Lyney's performances afterward, audiences would begin to notice a change — Lyney would add many segments between performances in which he would interact with them.<br>Indeed, this magician seemed without any airs, sharing various fascinating anecdotes about his life, not even minding if the audience should try to guess at the secret behind his tricks.<br>Of course, the sharper wits amongst them would notice that Lyney's tales were not truth, but instead a way to build up the atmosphere, a bedding laid for a greater magic trick to land upon.<br>Yet no one would quibble about these white lies. After all, truth and falsehoods were already inextricable in many parts of the performance — why, even the magician himself could be said to have become a part of the magic.<br>Thus does Lyney sometimes appear near and dear, and other times just out of the reach of his audience, balancing human affinity and magical mystery perfectly in the palm of his hand, his smile leaving the audiences' imaginations free to run wild.<br>No matter how rich or poor, sad or glad the audience member, imagination is the great equalizer, carrying the charm of magic to all.<br>Thus did the mystery and elegance of this magician spread far and wide, with people even opining that his skill at creating an atmosphere is itself as exquisite as magic.<br>\"Is that so? Well, I'm just trying to invite everyone to take a brief break from reality, that's all.\"",
+                "Title": "キャラクターストーリー1",
+                "Content": "ただ、空腹を満たしたかったから。それがマジックの世界に足を踏み入れた最初のきっかけだった。しかしフォンテーヌで自分の居場所を手に入れてからも、リネは技を磨き続けた。<br>マジックの恩恵によって自分や妹は生きるチャンスを得ただけでなく、本来両親から与えられるはずだった「初めての称賛」をも手に入れた。<br>彼にとって、パフォーマンスは早くから生活の一部であった。ステージに上がるたび観客は歓声を上げたが、リネが人気に酔うことはなく、むしろ彼は困惑していた。<br>マジックショー自体に夢中になっているのなら、観客たちはどうしてわざわざ「リネ」のステージに注目してくれるのだろう？<br>言い換えれば——花びらやカードのトリックに魅了されている観客たちも、より派手なショーがあれば次はそちらに引き寄せられていってしまうだろう。マジシャンは、常に新しいショーを見せ続けることしかないのだろうか？<br>その後のショーで、観客たちはある変化に気づく——マジックショーの合間合間で、リネが観客とやり取りをする機会が増えたのだ。<br>彼は少しももったいぶる事なく日常の様々な面白い事を喜んで共有し、観客がマジックのタネを知りたいと求ても一向に気にしなかった。<br>とはいえ…洞察力のある観客は、リネの話が真実ではなく、ショーの雰囲気を盛り上げるための伏線に過ぎないことに気が付いただろう。<br>それでも、この善意の嘘にこだわる者はいなかった。彼のショーには真偽を見極められない部分が多すぎて、マジシャン本人でさえマジックの一部と化していたのだ。<br>彼はこれからも観客とつかず離れずの距離を保ち、他人への優しさと奇妙なマジックのバランスを意のままに操り、その微笑みで人々にあらゆる想像力を与えていくことだろう。<br>富める者にも貧しき者にも、悲しむ者にも喜ぶ者にも、どんな者にだって、想像力さえあればマジックの魅力は等しく伝わるのだ。<br>不思議で優雅なイメージで広く知られるリネだが、ある人の評価によれば、ショーの雰囲気を作り出す技もマジックと同じくらい巧みなのだという。<br>「そうかな？僕はただ、みんなに現実からちょっと離れて、一休みしてもらいたいだけだよ。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Lyney's new home was the Hotel Bouffes d'ete, located in a corner of the Court of Fontaine.<br>The place was home to many orphans who shared similar experiences with him and his sister. The people here helped each other like a family would, greeting the fallout and consequences of those tragic years together.<br>But the siblings, even with a recommendation from the manager of the Hotel, did not find it all that easy to fit in, nor was it easy for the children there to immediately accept these new \"outsiders.\"<br>And in this environment, oppressive in its gloom, the water pumping equipment broke while Lynette was using it, right before everyone's eyes, deepening the distrust to the extreme.<br>Lyney could only step up and take responsibility, agreeing to fix the equipment so as not to affect everyone's daily lives.<br>In truth, he did not know all that much about repair work, but given Lynette's propensity for damaging various small devices, he had long gotten used to following his intuition to do some fixes here and there.<br>Unfortunately, he underestimated the complexity of the pumping equipment and difficulty of fixing it. While he succeeded in restoring it to normal operations, he remained at a complete loss as to whether he had solved the root problem or not, he could not tell.<br>But just as he was at his wit's end, a seemingly reticent young fellow stepped forth, examined, and restored the facilities, even expressing his apologies.<br>As it turned out, he was the one in charge of maintenance at the Hotel, and as he saw it, Lynette had been the unfortunate victim of his failure to detect and replace the aging components in the system in a timely manner.<br>Lyney, for his part, was far more impressed by the young fellow's skills than any talk of responsibility. He wanted to learn from the youth — if nothing else, this would make helping Lynette all the easier.<br>The youth was, for his part, no good at refusing, and thus did Lyney become his assistant in the Hotel's small workroom — and over time, he and this Freminet would become friends.<br>Lyney would prove unselfish in spending time on other Hotel residents, whether it be Freminet or others, but he would keep them company in comforting silence rather than ask them about their experiences.<br>In this he was guided by Lynette's succinct life advice: \"No one needs self-satisfied concern.\"<br>In time, the residents became more willing to share some of their pasts with him, and Lyney would thus become better able to help them with their issues.<br>Freminet was somewhat perplexed by this, believing that Lyney, who was slowly becoming the core around which the Hotel spun, did not need to go this far.<br>Lyney joked that he had helped Freminet when they first met because he knew that his sister would cause further machine-related troubles down the line, and he was uncomfortable with that.<br>But at this point, there was no fooling Freminet with such words. Under his attentive gaze, Lyney could only tell him the truth.<br>\"Because Lynette's my one and only family, I've learned from her how one should treat all members of their family.\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "リネの新しい家は、フォンテーヌ廷の一角にある「ブーフ · ド · エテの館」だった。<br>そこにはリネ兄妹と同じような経歴を持つ孤児が沢山いて、家族のように助け合い、孤児としての自分たちの人生を受け入れようとしていた。<br>しかし、リネたちがこの場所に溶け込むまでの過程は、あまり順調なものではなかった。館の管理者から紹介されたところで、元からいた子供たちにとって新たな「よそ者」をすぐに受け入れるのは難しいことだったのだ。<br>そんな重苦しい雰囲気の中、リネットが衆目の中で館の取水設備を壊してしまい、皆の不信感は頂点に達した。<br>そこでリネは自ら責任を負い、日常生活に支障をきたさないよう設備を修理することを約束した。<br>リネは機械の原理についてはちっとも詳しくなかったが、リネットがよく小型設備を壊してしまうことがあったので、感覚のみに頼って修理することには慣れていた。<br>しかし残念なことに、取水設備の複雑さは彼の想像を遥かに上回るものであった。どうにかもう一度動かすことには成功したものの、根本的な問題を解決できたかどうかは分からなかった。<br>リネが途方に暮れていると、ある物静かな少年が設備の点検と修理を買って出てくれて、謝罪までしてくれた。<br>どうやら、その少年は「ブーフ · ド · エテの館」の設備の維持補修を一身に担っているようだった。パーツの老朽化をすぐに発見できなかったのは自分の責任で、壊したのはリネットのせいではないと彼は話した。<br>リネは責任の話にはほとんど関心がなかったが、少年の素晴らしい手際を何度も褒めた。そしてリネは、リネットが物を壊してしまった時にすぐ対応できるように、少年から技術を学びたいと考えた。<br>断ることが苦手だった少年は、小さな作業部屋でリネに助手をしてもらうことにした。時が経つにつれ、リネと少年——「フレミネ」は確かな友情を築いていった。<br>リネはフレミネにせよ他の仲間にせよ、館の仲間たちのためには時間を惜しまなかったが、仲間たちの過去には一切触れず、ただいつも静かに側にいてあげるのだった。<br>「エゴを満たすための思いやりを必要とする人なんていない。」——これはリネも納得する、リネットが導き出した答えだ。<br>更に時が経つにつれ、館の仲間たちはリネに昔の話をするようになり、リネも次第に家の用事をよりうまく処理できるようになっていった。<br>どんどん館の中心人物になっていくリネに向けて、フレミネは、そこまでする必要はないのにと、理解できずにいる本心を露わにしたこともある。<br>それに対してリネは最初、今後も妹のリネットが色々な機械を壊してしまいそうで申し訳ないから、フレミネの助手を買って出たのだと冗談混じりに言った。<br>しかし、そんな言い訳がフレミネにもう通用しないことは明らかだったので、彼の目線に応えて、リネは正直に告げた。<br>「リネットは唯一の家族だから。僕はあいつから『家族』との接し方を学んだんだ。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "On the Hotel Bouffes d'ete's Founding Day, all the children were abustle, draping festive colors all over the place.<br>To the residents, outside festivals and events were cold and emotionless things, foreign elements in their lives, and only this dwelling could bring them true warmth.<br>Everyone worked in concert to execute Lyney's plan. Lynette had purchased large amounts of festive ornaments, and together with the other children, she strung up colored streamers and hung handwritten festive greetings.<br>Freminet was ensuring that the magical props would operate properly — Lyney had faith in his craftsmanship, so much so that Freminet was completely entrusted with all the magic props this time.<br>Lyney himself was the busiest of all — not only did he have to ascertain everyone's progress, but he was also laying the final groundwork for a grand, unique magic trick in secret.<br>And thus was the banquet successfully held with everyone's support. The children danced to the joyous music playing from the grand hall's phonograph and enjoyed delicious food — this was the birthday of no one in particular, but this was the day they all felt they had gained new lives.<br>The finale, of course, was Lyney, Lynette, and Freminet's Founding Day magic show. The magic box was at the center of the room, and all waited with bated breath.<br>To preserve the secret behind the magic trick, even Lynette and Freminet knew not what was within. But as the room darkened and all eyes turned to Lyney, standing as he was in front of the box, even the highly-experienced magician showed some rare signs of trepidation.<br>\"Now, you might consider the following words an exaggeration, but the \"present\" I am about to present to you all is, without doubt, the most important one we have received in our lives.\"<br>The paper firecrackers burst, and the once-empty box suddenly opened by itself. The crowd cheered, amazed — then fell suddenly into stunned silence.<br>What stood onstage was no present — nay, this was the Hotel's manager, its owner, and their \"Father.\"<br>Her image was one of unsmiling dignity, and thus, though she did not come by often, no one dared to horse around whenever she was around.<br>Surely, Lyney had gone completely mad to have her make her appearance in such a frivolous way.<br>Yet, upon seeing the crowd's reaction, \"Father\" did not snap at anyone, opining merely that Lyney had kept this secret perfectly, just as a magic show should, declaring it worthy of praise.<br>That night, the children and their \"Father\" delighted in the various desserts together, and she personally sliced a serving of cake for each of them, which she herself enjoyed some of as well.<br>Perhaps the most amazing aspect of Lyney's Founding Day magic show was its ability to have even \"Father\" lay down her heavy burden and enjoy a brief moment of familial love.",
+                "Title": "キャラクターストーリー3",
+                "Content": "「ブーフ · ド · エテの館」の創立記念日、子供たちは家の飾り付けに大忙しだった。<br>館のメンバーにとって、外で開かれるお祭りなど、彼らの暮らしとはまったく無関係な、冷たく無情なものであり、彼らに確かな温もりをもたらしてくれるのはこの家だけだった。<br>リネの計画のもと、みんなは動き出した。リネットは記念日の飾り付けに使うものを山ほど買ってきて、他の子供たちと一緒に色とりどりのテープを飾り、手書きのお祝いメッセージを掲げた。<br>フレミネはマジックの小道具がちゃんと動くかチェックしていた。リネはフレミネの腕を信頼していたので、今回の装置の設計をすべて彼に委ねたのだ。<br>そしてリネはといえば、誰よりも忙しく動き回ってみんなの進捗状況を確認するとともに、オリジナルの盛大なマジックのために、最後の仕掛けを密かに仕上げていた。<br>みんなの協力のおかげで、パーティーは無事に開催された。ホールはレコーダーから響く軽やかな歌声で満たされ、子供たちは踊ったり食事を楽しんだりした。この日は誰の誕生日でもなかったが、自分たちが生まれ変わる記念日だと、誰もが感じていた。<br>クライマックスはもちろんリネ、リネット、フレミネが準備した創立記念日を祝う大がかりなマジックだ。部屋の真ん中にはマジックボックスが置かれ、みんな息を呑んで待っている。<br>マジックの驚きを損なわないよう、その中身についてはリネットとフレミネですら知らされていなかった。辺りが暗くなり、箱の前にいるリネに視線が注がれた。期待が高まりすぎたせいか、慣れっこのはずの彼も、さすがに少し固い表情だ。<br>「これから僕が言うことはちょっと大げさかもしれないけど…僕が贈りたいのは、僕たちの人生において一番大事な『プレゼント』さ」<br>クラッカーがパンパンと鳴り響き、空っぽだったはずのマジックボックスがひとりでに開くと、みんなは歓声を上げ、驚き、呆然として…やがてあたりはシンと静まった。<br>そこに現れたのはプレゼントなどではなく、館の管理者でありオーナーでもある人物…つまり、みんなの「お父様」だったのだ。<br>「お父様」は厳格で慎み深いイメージで、普段はあまり姿を現さない。そして、「お父様」がいるときは誰も勝手な発言や行動をすることはない。<br>こんなにふざけた方法で「お父様」を登場させるなんて、リネは気でも狂ったのか——<br>しかしそんな子供たちの反応を見ても、「お父様」は声を尖らせることはなく、リネが完璧に秘密を守り、マジックを期待通り成功させたことを褒めた。<br>その夜、子供たちは「お父様」とデザートを分け合い、「お父様」はその場にいる子供たちにケーキを切り分けてやり、自身もそれを少し味わった。<br>彼らの「お父様」がしばし重責を忘れて家族愛に満ちたひとときを楽しむことができたのは、リネの創立記念日のマジックにおける、最も不思議な部分であったと言えるだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Magic and secrets piled up at Lyney's feet, growing ever taller like a tower. Gazing down from the top at the people as they passed by in the world below, Lyney knew there was no going back.<br>Both the dazzling sleights of hand and the missions he would come to receive from Hotel Bouffes d'ete had made a habitual liar out of him.<br>And while lies could sometimes be useful for seizing an advantage, they were more often employed to keep more people from being dragged into trouble.<br>Lyney knew very well that once trust had collapsed, the scales of judgment would no longer remain impartial, and even noble goals would become twisted and thought of as evil.<br>As such, not revealing more than was absolutely necessary was prudent when working with others. More often than not, this makes things go more smoothly, with everyone getting the results they want.<br>But lies will not simply scatter on the wind, and Lyney must maintain this illusion with utmost care, all the while keeping his distance from those affected.<br>As so the tower extended towards the skies, until there would be no one to take his hand if he reached out, and even their visages blurred in his eyes.<br>Falsehood was Lyney's constant and only companion on the path that he walked, and this road was long and lonely — this he was always clear-minded about.<br>Everyone knew the brilliant \"Great Magician Lyney,\" but they loved only the mystery, the romance, the unattainable nature. They knew no love for the heart that lay deeper within.<br>He felt he had no right to pour out his mind to others, and yet he must carry on with gritted teeth, for the price of a fall from such heights was more than he could bear.<br>Having played too many parts, even Lyney would sometimes find himself questioning who \"he\" really was.<br>His dreams often took him back to the tower, where his resting place at the pinnacle vantage would grow smaller and smaller, and with the fog of death they called \"betrayal\" extending all around, there was nowhere for him to go.<br>But just before he could plummet, a hand grabbed onto him — and from it, he felt a familiar warmth that drew his soul back into his body, steadying \"him\" within himself once more.<br>\"Thank you, Lynette...\"<br>The awakening youth mumbled to himself.",
+                "Title": "キャラクターストーリー4",
+                "Content": "マジックと秘密はリネの足元にどんどん積み重なっていき、やがて塔の如くそびえ立つようになった。彼は塔の頂上に立って風の匂いを感じ、行き交う人々を見下ろしながらもう後戻りできないことを自覚していた。<br>次から次へと観客の目線を惹きつけるマジックの技のためにも、後に「ブーフ · ド · エテの館」で背負うことになる責任のためにも、彼は嘘を利用することに慣れざるを得なかった。<br>時に利益を得るために嘘を使うこともあったが、大抵は大勢の者を面倒に巻き込まないようにするために使った。<br>リネは、一度信頼が崩れてしまえば評判の天秤は二度と機能しなくなり、良い目標ですら悪と曲解されてしまう事を理解している。<br>そのため、彼は他者と協力する際にも、不必要な情報は一切公開しなかった。おかげで作戦はより順調に進み、全員にとって理想的な結果が得られるのが常だった。<br>しかし、嘘が風とともに消え去ることはない。だからリネはいつも精巧な幻たちを注意深く保ち、利害関係者と距離を置く必要があった。<br>——塔が高くなりすぎて、いつしか彼に触れられる者がいなくなり、彼らの姿さえ曖昧にぼやけてしまうまで。<br>しかしリネは常に冷静であり続けた。彼は嘘と共存する道を選んだのだ。その道は長く、孤独だ。<br>誰もがステージの上でライトに照らされて輝く「大魔術師リネ」を知っているが、彼らが愛するのはその不思議でロマンチックな一面や手が届かない存在という一面のみであって、その奥底にある彼自身の心を知るわけではない。<br>それでも、彼には他人に打ち明ける資格はなく、日々歯を食いしばって前進するしかない。高所から落下したときの痛みという代償に彼は耐えられないからだ。<br>リネはあまりに多くのキャラクターを演じてきたためか、「自分」というものがよく分からなくなり、困惑することがある。<br>彼はまた、塔の夢を見た。塔の上にある足場はますます狭まり、塔の下には「裏切り」という名の死の霧が立ち込め、行き場がない。<br>しかし、墜ちる前に彼の手を掴む者があった。その手から伝わってくる懐かしくて温かい感覚が、魂を肉体に引き戻し、自分を取り戻させてくれた。<br>「ありがとう、リネット…」<br>少年は目覚め、静かにひとりごちた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "好感度Lv.5後に解放",
+                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "While Hotel Bouffes d'ete's operations in Fontaine work toward a just cause, its methods can often be radical. Only the influence of \"Father\" and her control over the inner workings of the Court of Fontaine prevent any serious incidents from occurring.<br>There was once an official funded by Lyney who served in the Maison Gardiennage. This person provided both intel in support of the Hotel's operations and scrubbed clean the effects of some of the Hotel's clandestine actions.<br>These were actions that came with no small risk, but the official always performed them well, for he believed that the Fontaine of the present day needed someone like \"Father\" who could bypass the many layers of laws and regulations and take direct action.<br>Lyney once joked to him: \"I'll be there if you ever need help, and if you're in danger, I'll come to rescue you... Well, don't expect too much of that last bit. Just stay on guard, alright?\"<br>The official knew that this was Lyney's way of expressing concern, of course. Yet even words spoken in jest could prove prophetic later, and so they did — this official's deeds were eventually discovered, and on the brink of capture, he used an emergency communication device to send a message to Lyney.<br>Upon discovering the device, the Gardes who arrived at the scene mocked the official's naivete, claiming that the signal sent merely informed his compatriots to save themselves — no one would be stupid enough to try to save him.<br>The official's reply was also quite simple — even such an ending would have been fine for him, for he did not believe that his prior cooperation was the wrong decision.<br>But just as the Gardes were about to arrest the official, thick smoke began billowing forth from dispensers pre-planted nearby, and the official caught sight of a brilliant blaze—<br>The next moment, he was in the drink in the Fleuve Cendre, and was rescued by Freminet.<br>It was said that the Gardes spent a great deal of time chasing after the skyborne flame-trail, believing that the criminal must have used some flying machine to flee the scene, only to discover later naught but wood dressed in clothes, affixed to a glider.<br>In truth, Lyney had earlier used this device to draw the Gardes' attention away before getting the official out of his predicament.<br>The official admitted that he had not had high hopes when pressing the device. Magicians were untrustworthy, after all — but still, he had chosen to gamble on that tiny chance.<br>\"Haha. Well, it is indeed a gamble to place your trust in others.\"<br>\"But don't worry. Magicians might be full of hot air, but we will never betray the expectations of our audience.\"",
+                "Title": "キャラクターストーリー5",
+                "Content": "フォンテーヌで活動を行う「ブーフ · ド · エテの館」の目的は正当なものだったが、彼らはいつも過激な手段を取った。「お父様」の影響力を使ってフォンテーヌ廷の内部をコントロールしなくては、問題が起きないことを保証できないからである。<br>「執律庭」にはリネからの資金援助を受ける役人がおり、館の作戦のために情報を提供し、不当な行為による影響を排除してくれる。<br>役人にとっても、このようなやり方にはそれなりのリスクが伴うのだが、現在のフォンテーヌには「お父様」のように冗長な規則を避けて直接行動を起こせるだけの力を持つ者がいないと役人は感じていたため、すべてを完璧にこなした。<br>リネはかつて、「これからは何があっても協力するし、君が危険な目に遭ったときは僕が助けにいくよ…ああ、でもあんまり期待はせずに、自己防衛もしっかりね。」と冗談混じりで言った。<br>役人は、リネが「気遣い」を表する方法としてそんな科白を言っただけだとわかっていたが、それでも不吉な予感が的中することを常に恐れていた。そしてついに彼の行ったことが発覚し、逮捕されようとした瞬間…役人は緊急連絡用の装置でリネに連絡を入れた。<br>現場に到着した警察隊員はこの装置を見つけ、役人の幼稚さを笑った。連絡装置など、有事の際に館側が自分たちを守れるよう知らせてもらうことが目的で持たせたのであり、助けに来るような愚か者はいるはずがないのだ。<br>しかし、役人の答えは非常にシンプルだった。たとえこれが、単に彼らを捜査の手から逃がすためのものだったとしても、今までの協力が間違った選択だとは思えなかった。<br>ところが、警察隊員が役人を護送しようとした矢先…周囲にあらかじめ設置されていた発煙装置から濃い煙が立ちのぼり、役人はその数秒間にまばゆい炎の光を見た——<br>その後、「サーンドル河」に落ちた役人は、フレミネによって救出された。<br>後に聞いた話では、警察隊員たちは犯人が飛行装置を使って現場を逃亡したと考え、空に光る火の手を追いかけるのに時間を費やしたらしい。しかし、結局発見されたのは、グライダーの下にある服を着た状態の丸太のみであった…<br>これは、リネが前もって警察隊の注意をそらすために仕掛けておいた装置であった。実際、役人は地下から脱出していたのだ。<br>役人は、魔術師のことも館のこともさほど信頼していなかったので、装置のボタンを押したときもあまり期待はしていなかったと認めた。それでも、わずかな可能性に賭けてみようと思ったのだった。<br>「あははっ！他人を信じるのも一種の賭けだからね。」<br>「まぁ安心してよ。魔術師はいつもでたらめばかり言うものだけど、観客の期待に背くことは絶対にないんだからさ。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
                 ]
             },
             {
-                "Title": "Rosseland",
-                "Content": "There is a special entity amongst the cats adopted by Lyney and Lynette, and its name is \"Rosseland.\"<br>Every cat in the Hotel has its own territory, but Rosseland has a special affinity for Lyney's hat.<br>A hat is a magician's most important prop, and each time Lyney must use it, he must first chase Rosseland out — a difficult affair when its displeased meows in response are so heartrending, especially to siblings like Lyney and Lynette, who themselves once struggled to find a home.<br>Thus the siblings began their search for a replacement, only to be met by refusal each time, no matter how lovely the new home — indeed, Rosseland would not even give them a second glance.<br>Lyney even specially commissioned an identical hat, thinking that this might put an end to the cat's choosiness, only for Rosseland to lay claim that new hat also, becoming aggrieved no matter which was whisked away.<br>But this was no feline tyranny. Indeed, Rosseland's requests were not terribly excessive. After much thought, Lyney eventually came up with a solution — to incorporate the cat into his magic shows.<br>He and Lynette constructed a little puppet inside the hat that would normally serve as Rosseland's cushion. During performances, Rosseland would burrow inside the puppet, causing it to jink this way and that in a mischievous and adorable manner.<br>And as it turned out, Rosseland was not at all shy — indeed, it greatly enjoyed its new job. Perhaps the spotlight brought it much enjoyment indeed, for it would never prove quite so predisposed to exclusive ownership again, even when it had to temporarily leave its nest when off-stage.<br>During one of his shows, Lyney once made a rare error, having left a card he needed to produce on-stage backstage.<br>With all eyes on him, he had mere seconds to think of a way to save the situation while maintaining his easy-going demeanor.<br>But to his surprise, there was an unexpected weight in his hovering hat — it should have been empty, but Rosseland had somehow found its way inside.<br>Out came the puppet, and out with it came the card Lyney had needed, to the instantaneous applause of all. Lyney heaved a sigh of relief, but he was also quite shocked, in truth.<br>Some thought was put into this matter — but Lyney could only conclude that Rosseland had, influenced by the twins as it was, also mastered the art of the magical performance somehow.",
+                "Title": "ロスランド",
+                "Content": "リネとリネットが飼っている猫たちの中に、「ロスランド」という名の特殊な猫がいる。<br>猫たちはそれぞれ館内に自分の縄張りを持つが、中でもロスランドはリネのハットに夢中だった。<br>ハットはマジシャンにとって重要な道具だ。つまり、リネがそれを使うときはロスランドを追い出さなければいけないわけであり、不満そうに鳴いて出ていく姿を見るのはとても心苦しい——ましてや、ようやく「家」を手に入れたリネとリネットなのだから、尚更だ。<br>そこで二人は代わりになるものを探し始めたのだが、どんなにきれいで快適そうなねぐらを探してきても、ロスランドは見向きもしなかった。<br>そこでリネは、まったく同じハットを用意した。さすがにこれならロスランドもケチを付けないだろうと思ったのだが、すると今度はなんと新しいハットまで独占し、どちらを持っていこうとしても恨めしそうな顔をするのだった。<br>とはいえ、この程度の気ままな行動を責めることもできないので、リネはあれこれ考えた末にある解決策を思いついた。それは、ロスランドもマジックの一部にしてしまうというものだった。<br>リネとリネットは、ハットのぬいぐるみを作った。普段はロスランドのクッションだが、ショーのときにはロスランドに中に入ってもらうと、とても粋で可愛い姿になった。<br>ロスランドがまったく人見知りせず、むしろ新しい仕事を気に入った様子だったのは意外だった。ひょっとすると、舞台照明が楽しかったのだろうか？ショーの最中、少しの間「ねぐら」を離れることがあっても、ロスランドはさほど独り占めをしたがらなくなった。<br>ある時、ショーでリネが珍しくミスをして、本来変化させるべきカードをステージ裏に置いてきてしまったことがあった。<br>観客の期待の目がリネに注がれる中、応急策を考える猶予はわずか数秒。しかも、常に余裕なふうでいなければならない。<br>ふと、宙に浮かべたハットが予想外に重いことに気づいた。見れば、空っぽだったはずのハットの中に、いつの間にかロスランドが隠れているではないか。<br>ハット姿の「ぬいぐるみ」がおしゃれに登場し、更に小さなシルクハットの中からリネのカードがこぼれると、会場はあっという間に湧き上がった。リネはホッとすると同時に、とても驚いた。<br>きっとロスランドは見たり聞いたりするうちに、いつの間にかマジックショーの技を身につけていたのだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "After Lynette gained the favor of the gods, the missions she had to undertake grew more dangerous and difficult.<br>Only Vision-wielders like Lynette could fulfill the most dangerous missions while remaining completely anonymous, and the twins began to operate separately more often as a result.<br>Lyney found himself unable to adapt to this. Not only had the siblings been together since childhood, but he knew that he was not the only one who felt disturbed by this split.<br>He still desired to be beside her, lending her all the help he could — this was his non-negotiable desire.<br>Knowing his desire for power was no longer pure, Lyney concluded that he had become undeserving of divine favor. Yet he still desired a means to bridge the vast gulf in strength between him and his sister, which he did not possess. Unless...<br>To this end, he solemnly sought out \"Father,\" expressing his belief that he needed the mysterious and perilous might of a Delusion to operate alongside his sister.<br>\"Father\" was silent for a long while, till at last two slanted crosses pinned him in place with a wrath rarely shown to the children of the Hotel, her gaze seeming to pierce his very soul.<br>\"And would Lynette want you to do this?\"<br>Her simple yet powerful question cut through the strings that bound his heart, and in a daze, his sister's words once more reverberated in his ears.<br>\"No one needs self-satisfied concern.\"<br>Lyney did not need to ask his sister to know that she would never accept his desire to stay by her side with the use of a Delusion. It was only then that he realized the absurdity of his wish.<br>\"Father\" stood up and left, but not before reminding him that this was not the first time he had lacked power, but that he had found an answer before.<br>Lyney would lock himself in his room, trying to digest the reasoning behind the words \"Father\" had left him with. When he and his sister had been out on the streets, the answer he had found then had been \"magic.\" What, then, would the answer be now?<br>Lyney found the dossiers for all the missions Lynette had taken up during this period, carefully analyzing the process of each one and modeling his sister's every action.<br>Was it really necessary to pass through this dangerous valley to get close to a target?<br>Was it really a must to leap into such a swift river to flee the scene?<br>No, this was just the Vision's light covering her.<br>Thus did Lyney start to make comprehensive plans for his sister's missions, using his understanding of her to design the most suitable routes, make the most practical tools, and choose the best rendezvous points.<br>The trust between them did not change. The look in Lynette's eyes when she left was no longer so strained, and they often embraced heartily and happily when meeting at the rendezvous point.<br>The pure desire to protect one's family would not be moved, gods' favor or no.<br>But even the best laid plans of mice and men may go awry. After conducting dozens of successful missions, the children of the Hotel were caught up in a betrayal, and as a result, Lynette's movements were exposed.<br>Before the siblings was a towering cliff, just like the night when Lynette had gained her Vision — but this time, it was Lyney's turn to reverse their fortunes in a moment of crisis.<br>He opened his emergency paraglider, and grabbing her, threw himself off the edge. But their pursuers followed, raining gunfire down on them.<br>Lyney twisted this way and that, avoiding many a shot, but still the glider was punctured in several spots. Unable to maintain balance, they began to plummet downward towards the embrace of the ground below.<br>Still, Lyney grit his teeth and refused to despair — should fate itself conspire to refute the answer he had come up with to protect his family, he would defy it to the end.<br>Their pursuers began to snicker, knowing that a fall at such speeds would be fatal — only to have a flame light up the skies, pushing the stricken glider toward a fast-flowing river nearby.<br>The power of Pyro changed the direction of their fall, while Anemo defended them from harm — and thus did the twin lights intertwine and spread under the moonlight, fading slowly like the applause that fills the stage during a curtain call.<br>Lyney did not guess at the meaning of the shining Vision he saw in his hand. The answer was, after all, no longer important.",
+                "Title": "神の目",
+                "Content": "リネットが神に選ばれて以来、果たすべき任務はますます難しく危険なものになっていった。<br>恐ろしい危険を伴う作戦やあまりにも過酷な隠密行動は神の目を持ったリネットにしか達成できず、次第に二人が別れて任務を遂行するケースも増えてきた。<br>リネがそれに順応できなかったのは、小さな頃からいつも二人で一緒に過ごしてきたからという理由だけではない。離れることに動揺しているのが、自分だけではないことを理解していたからだ。<br>これまでと同じように常にリネットの側にいて、できる限り助けてやりたい。それが彼の譲れない願いだった。<br>あるいは——心が純粋ではなくなったから、自分には神に見守られる資格が与えられないのだろうか…そうリネは考えた。二人の間にある大きな力の差は一向に埋まらない。ならば…<br>リネは慎重に「お父様」と対面し、リネットと作戦を共にするために奇怪で危険をはらむ「邪眼」の力を手にしたいと提案した。<br>「お父様」はしばらく黙り込んだのち、リネに対して珍しく怒りの表情を見せた。身をすくませる斜めの十字架は、今にもリネの魂を射抜いてしまいそうだ。<br>「リネットはそれを望んでいるのか？」<br>短くも力強い質問は、リネの心に張り詰めていた糸を断ち切った。目まいの中で、妹の言葉が再び頭の中を巡った。<br>——「エゴを満たすための思いやりを必要とする人なんていない。」<br>問うまでもなく、わかった。「邪眼」を使ってでも、妹と作戦を共にしたいという考えは許されることがないだろう。リネは、自分の考えがどれほどでたらめなものであったかを痛感した。<br>「お父様」は立ち去った。リネが力不足を感じたのはこれが初めてのことではなかったし、彼はもう答えを見つけていたのだと、「お父様」は気づかせてくれた。<br>リネは部屋に閉じこもって、「お父様」の言葉の意味を理解した——兄妹が街を放浪していた頃、リネが見つけた答えは「マジック」だった。ならば、今出せる答えは何だろう？<br>リネは、リネットの最近の任務リストを見つけ出すと、各任務の計画フローを細かく分析して妹の取りうる行動を脳内でシミュレートした。<br>ターゲットに接近する時に、そこまで危険な谷を通る必要があるだろうか？<br>現場から離脱する時に、そこまで流れが急な川に飛び込む必要があるだろうか？<br>——否。神の目の光に覆われて、リネット自身が見えなくなっているだけだ。<br>リネは、リネットの行動について綿密な計画を組み立てた。妹に対する理解に基づいて最適なルートを決めるとともに、極めて実用的な道具を作り、最も適切な合流ポイントを定めた。<br>兄妹の信頼関係は変わらず、任務に行く時のリネットの目には、以前のような張り詰めた様子がなくなった。そして指定のポイントで合流できた時には、幸せそうに抱きしめ合った。<br>家族を守りたいという純粋な願いは、神に選ばれるかどうかによって変わるものではなかったのだ。<br>しかし完璧な計画だったとしても、想定外の状況をすべて予測するのは難しい。何十回も順調に任務をこなした頃、館の子供たちはある裏切りに巻き込まれ、リネットの足跡も露呈してしまった。<br>兄妹の目の前にあるのは、切り立った崖。すべてはリネットが神の目を手に入れたあの夜の再演のようだった——しかし今回は、リネが眼前の危機を逆転させる番だった。<br>緊急用のパラグライダーを開いて、リネットを抱えて飛び降りる。その瞬間、追っ手がやってきて続けざまに発砲した。<br>リネは懸命に方向をコントロールし、幾度も銃弾を避けたが、いくつかがパラグライダーに命中した。ついにパラグライダーはバランスを失い、二人は地面に向かって墜落していった…<br>それでもリネは歯を食いしばり、諦めようとはしなかった。たとえ運命がやっと見つけた「家族を守る」という答えを否定したとしても、最後まで抗ってみせる。<br>この速度で落ちれば決して助からないことを知っていた追っ手たちは余裕の表情を浮かべた。しかしその時、突然上空で炎が燃え上がり、パラグライダーは近くにある流れが急な川のほうへと向かっていった。<br>炎の力は墜落方向を大きく変え、風の力が二人を衝撃から守った。月夜の下で絡み合って広がった二つの光は、フィナーレで沸き起こる拍手のように、ゆっくりと消えていった。<br>リネは手の平の中で輝く神の目を見つめていたが、その意味を推し測ろうとはしなかった。すでに彼にとって、それは重要なことではなかったからだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"As Light Rain Falls Without Reason\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「ゆえなく煙る霧雨のように」をクリア"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "This is no mere illusion, tis I, Lyney! The greatest magician in all Teyvat! How are we feeling today? Excited? Surprised? Oh, you're curious how I appeared in front of you like this? Well... Hmm, your eyes are like topaz, precious, pure, and lovely. I like them! I've decided — I'm going to put on a show just for you. Watch carefully now. Blink, and you might miss it!",
+                "Title": "初めまして…",
+                "Content": "やあ、僕はテイワットでもっとも卓越した大魔術師——リネ。驚いた？意外だった？どうして僕が君の前に現れたのか知りたい？それはね——君のそのトパーズのように透き通った目…それがとっても気に入ったからさ！ぜひとも君のために、もう一度ショーをやらせてよ。今度は絶対に、瞬きしちゃダメだからね。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Distraction",
-                "Content": "This is no time for distractions! Seriously, you have a great magician standing right here... You don't want to miss the best part, do you!?",
+                "Title": "世間話 · よそ見",
+                "Content": "大魔術師を前にして、まだよそ見する余裕なんてあるのかい？そんなんじゃ、最高の瞬間を逃しちゃうよ！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sister",
-                "Content": "I wonder what my dear sister Lynette is doing right now? Missing me to death, I'm sure!",
+                "Title": "世間話 · 妹",
+                "Content": "親愛なる妹——リネット…今ごろ何してるのかな？きっと、僕のことが恋しくてしょうがないだろうね！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Seeing is Believing",
-                "Content": "So long as the audience thinks that \"seeing is believing,\" there's no limit to the number of tricks I can pull off!",
+                "Title": "世間話 · 目に映るものが真実",
+                "Content": "「目に映るものが真実」——この道理を、観客たちが信じてくれてるといいんだけどね。そうすれば、僕も数え切れないほどのトリックを生み出せるから。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "There's no way we'll be able to see the stars tonight in this weather. Unless... I try making the stars appear anyway!",
+                "Title": "雨の日…",
+                "Content": "うーん、こんな天気じゃ、お星さまも見れないや。そうだね…僕がお星さまを出してあげよっか？",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "Great, the weather's clearing up! I wonder if there's someone up there performing magic too...",
+                "Title": "雨上がり…",
+                "Content": "ラッキー、晴れた晴れた。もしかして、誰かが空の上でマジックでもやってるのかな？",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Achoo! Phew... I've heard some say that when you sneeze, it means that someone's thinking about you. Is it Lynette, I wonder? Or... is it you?",
+                "Title": "雪の日…",
+                "Content": "ハクションッ…ふぅ…一説では、誰かが自分のことを噂してたり、想ってたりするとくしゃみが出るらしいけど…もしかしてリネットかな？それとも——君？",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Whoa, that was close! If this wind blows my hat off, all the props I keep inside it would come tumbling down onto my head.",
+                "Title": "風の日…",
+                "Content": "ふぅ、危なかった。ハットが風に飛ばされたら、この中の道具が頭上に落ちてきちゃうからね。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "The wind is really picking up... Ah, all my magic cards! Wait! No, no, not that way, come back! Come to Lyney!!!",
+                "Title": "暴風の日…",
+                "Content": "風が強すぎて、カードが——おーい、待ってくれよ、どこに行くんだ！君たちの主はここだよ！",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "...C'mon, just five more minutes... Huh? Oh! It's you! I thought it was the radiance of the sunlight on my skin that I felt — turns out it was your radiance all along!",
+                "Title": "おはよう…",
+                "Content": "…うぅ～ん、もう少し寝かせて…ん？君だったんだ——うん、どうりでこんなに天気がいいわけだ。なんたって、君が来たんだから。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I'm going to check out some products used for magic tricks later this afternoon. Perhaps they'll spark some inspiration for some new tricks. Want to come along? Come on, don't be shy, you know you want to! You can feed some of my animal assistants I use in my shows — I'm sure you'll get along great!",
+                "Title": "こんにちは…",
+                "Content": "午後はマジック道具をチェックして、それから新しいマジックの構想を練らなきゃ。君も一緒にどう？ねっ、いいでしょ！ついでに僕の助手を務める動物たちにも餌をやってあげてよ。きっと気が合うはずだからさ。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. The Great Magician Lyney will be performing later tonight... but I'm sure you didn't need me to tell you that!",
+                "Title": "こんばんは…",
+                "Content": "こんばんは。今夜は大魔術師のショーがあるんだ。まさか、忘れてないよね？",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Good night. If you have trouble falling asleep, I have a few little props used for hypnosis that might help... Or maybe not. Either way, sweet dreams!",
+                "Title": "おやすみ…",
+                "Content": "おやすみ。眠れないなら、催眠用の道具があるけど…あっ、やっぱりやめとこう。ゆっくり休んで。美しい夢が、夜明けまで君に付き添ってくれますように。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney: Sweet Talker",
-                "Content": "I should probably emphasize again that I'm rarely so open with anyone — I guess it's because you're not just anyone.",
+                "Title": "リネ自身について · 口上手",
+                "Content": "そうだ、一つ言っておかなきゃいけないことがあるんだけど…別にみんなに対してこんな風に喋ってるわけじゃないからね。相手が君だからだよ。",
                 "Tips": []
             },
             {
-                "Title": "About Lyney: Partnership",
-                "Content": "*sigh* I'm afraid I'd find myself going into standby mode without Lynette by my side. I mean, I can handle my own business just fine, but it takes some getting used to. I'm sure you can understand. You also have... I mean... always have Paimon with you, after all.",
+                "Title": "リネ自身について · 相棒",
+                "Content": "あーあ——リネットがいないから、待機モードに入る…身の回りのことは一人でこなせるけど、やっぱり慣れないや。君なら分かってくれるでしょ？だって…君にはいつもパイモンがついてるから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Withholding the Truth",
-                "Content": "Wow, you're not beating around the bush! ...Let me put it this way — delicious berries must often grow in areas thick with thorns, otherwise they would be devoured by greedy foxes. This is what we call self-defense! I mean, sure, I don't mind telling some small lies to others at times, but between the two of us, I've never done anything worse than omitting a minor detail here and there, right?",
+                "Title": "隠し事について…",
+                "Content": "あ～、これはまた切り込んだ話題だね…うーんと、甘い果実って、いつも棘だらけの場所に実るんだ。じゃないと、食いしん坊の狐に食べられちゃうからね…これもすべて、自分を守るためってわけ！まあ、確かに僕はちょっとした嘘をたま～につくことがあるし、それに抵抗もないよ。でも僕たちの間柄なら、そんなの些細な隠し事に過ぎないでしょ？そうだと思わないかい？",
                 "Tips": []
             },
             {
-                "Title": "About Us: Principles",
-                "Content": "Magicians generally do not reveal the core secrets behind their tricks, but if you don't mind becoming my apprentice and calling me \"Master Lyney,\" then that would be different. I'm curious how much of it you'd understand, and how long you'd last, hehe.",
+                "Title": "原則について…",
+                "Content": "マジシャンがマジックのタネを明かすなんて、普通はしないことさ…でも、もし僕のことを「リネ先生」って呼ぶ生徒になってくれるなら、その「原則」も変わらなくはない。君の理解力と忍耐力は、どれくらいかな？本当に楽しみだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "If a magician were to go onstage with their Vision in hand, people might suspect the authenticity of their tricks, so I habitually take it off before performing. But since you're interested, why don't you help me hold on to it while I perform? Just be sure to keep an eye on it, though — or it might just sneak its way back to me!",
+                "Title": "「神の目」について…",
+                "Content": "魔術師が神の目を持って舞台に上がると、疑われちゃうんだ。だから、事前に外すようにしてる。僕の神の目に興味があるのなら、今度のショーでは君が代わりに保管しててくれないかい？ちゃんと見張っててよ、気がついたら僕の手元に戻ってる、なんてことがないようにね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Magic isn't just a performance art, it's also a way of thinking. Many things in this world seem simple at first glance but play host to all sorts of secrets if you look deeper.",
+                "Title": "シェアしたいこと…",
+                "Content": "マジックは一種のパフォーマンスであるだけでなく、物の考え方の一つでもある。世の中には一見普通であっても、多くの謎を秘めたものがたくさんあるんだよ。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Cats can use their ears to express their feelings. If they flatten them backwards, it indicates fear or caution, and if their ears are perked up and occasionally face forward, that usually means they're happy. Constant swiveling indicates that they are vigilantly assessing their surroundings... How do I know this? Experience and observation!",
+                "Title": "興味のあること…",
+                "Content": "猫の耳は感情を表現できるんだ。後ろに折れてたら恐怖や警戒を表す。ピンと立ってたり、たまに外のほうを向いてたりしたら、おおかた機嫌がいいってことだよ。あと、もし耳を素早くピクピクさせてたら、周囲の状況を警戒して探ってるってこと…よく観察を重ねていけば、君にも分かるようになるよ。",
                 "Tips": []
             },
             {
-                "Title": "About \"Father\": Family",
-                "Content": "\"Father\" gave us a family, raised us, and told each of us what we should work towards. In turn, what I can do is very simple... Remain loyal, and protect our home.",
+                "Title": "「お父様」について · 家",
+                "Content": "「お父様」は僕たちに家を与えてくれた。僕たちの成長を導き、みんなが努力すべき方向を教えてくれた。僕がすべきことは簡単さ。忠誠心を維持し、そして…僕たちの家を守ることだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About \"Father\": King",
-                "Content": "Ours is a kingdom consisting only of children, and \"Father\" is our king. No king rules forever, of course, and I know that one day I will be chosen as \"Father's\" successor... But that also terrifies me... Please don't mention this to anyone, especially my sister and Freminet.",
+                "Title": "「お父様」について · 王",
+                "Content": "子供だけで作られた王国…僕たちの王は「お父様」。僕は知っている——国王がいつか後継者を選ぶことも、その後継者が僕になることも…でも同時に、僕はそれに対して恐怖を抱くんだ…ふぅ…誰にも言わないでね、特に…妹とフレミネには。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Lynette: Modes",
-                "Content": "You think my sister doesn't talk much? Oh, she's probably just not in the right mode. Next time, start by saying \"Activate Chat Mode\" to her. If you're lucky, she might have a great deal of things to say to you. Hmm, and if you're not lucky...? Well, she'll just stare for a while, but hey, at least you'll get to see a different side of her!",
+                "Title": "リネットについて · モード",
+                "Content": "リネットの口数が少ないって？それはね、モードが違うからだよ。今度、まず最初に「会話モード、オン」って言ってごらん。運が良ければ、会話が長く続くだろうから。運が悪かったらどうなるかって？安心して、たとえリネットに睨まれても、それはそれで普段とは違うリネットを見られたことになるでしょ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lynette: Twins",
-                "Content": "My sister and I have always been inseparable. There's no hardship we can't overcome as long as we're together, and similarly, we share all our joys with each other. There's nothing in the world I treasure more than my family, so I know what it must be like for you... And if I find out anything at all that might help you, I'll be sure to let you know.",
+                "Title": "リネットについて · 双子",
+                "Content": "僕とリネットは小さい頃から一緒にいた。苦しい時も、二人一緒なら耐えられたし、楽しいことは互いに分かち合ってきた。家族、それは僕たちにとって一番大切なものなんだ。だから、家族と別れた君の苦しみを、僕たちは理解できる…もし何か手がかりを見つけたら、絶対に教えるね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Freminet",
-                "Content": "My naive little brother still believes in fairy tales. I envy him, really. Uh, just to be clear though, he didn't actually tell me that. I just happened to see what he keeps in his secret drawer once... Really, it was an accident! So please don't tell him, or he'll get mad at me for sure.",
+                "Title": "フレミネについて…",
+                "Content": "僕のウブな弟は、未だに童話を信じてる。まったく、羨ましい限りさ。あっ、これは彼から聞いたんじゃないよ。ある日、彼がこっそり引き出しにしまってるものをうっかり見ちゃってね…本当にうっかりだから！絶対内緒にしてよ、じゃないと、怒らせちゃうだろうから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Neuvillette",
-                "Content": "Monsieur Neuvillette rarely appears in public, almost as if he's intentionally trying to put some distance between himself and the people. At first, I thought it might be just me, but my ever-observant sister noticed it too, so I suppose that must really be the case.",
+                "Title": "ヌヴィレットについて…",
+                "Content": "ヌヴィレットさんは公の場に姿を現すことが滅多にない。それに、わざと人と距離を置いてるみたいなんだ。最初は僕の気のせいかと思ったけど、観察に長けたリネットでさえそう思ってるようだから、きっとそうなんだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "The Hydro Archon, Lady Furina, is very unpredictable, and her manner of speech can be quite provocative, almost as if she sees talking itself like some sort of performance. The people of Fontaine have a particular soft spot for excitement and drama, which is why many hold her in high esteem.",
+                "Title": "フリーナについて…",
+                "Content": "水神フリーナ様は行動が独特な方でね。簡単に言うと、普段の話し方も一種のパフォーマンスなんだ。フォンテーヌ人は卓越した舞台演出を何よりも愛してるからね、フリーナ様を崇敬してる人も少なくないのさ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chiori",
-                "Content": "Flattery won't get you anywhere with her. She'll only give those who can truly appreciate her art a second look. How does she see me, you ask? Come on now, that hurts! Not only am I a connoisseur of the arts, but honest about it too, as I am in all my dealings!",
+                "Title": "千織について…",
+                "Content": "お世辞は彼女に通用しない。真に見る目のある者だけが、彼女に認められるんだ。彼女が僕のことをどう見てるかって？その質問はちょっと傷つくなぁ。僕は見る目があるうえに、みんなに対して真摯に向き合ってるじゃないか。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Navia",
-                "Content": "I didn't think that she'd be willing to help strangers like us. If it hadn't been for all of you, Lynette and I wouldn't have been acquitted... Thank you so much. I'll have to wait for a lovely, sunny day to invite everyone to Café Lutece for the most wonderful afternoon tea!",
+                "Title": "ナヴィアについて…",
+                "Content": "まさか僕のことを知らないのに、手を差し伸べてくれるなんてね。君たちがいなかったら、僕とリネットはきっと冤罪から逃れることができなかっただろう…とにかく、君たちには感謝してるよ。今度、天気のいい日にみんなを招待して、カフェ · リュテスで一番美味しいお菓子をごちそうしよう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "Charlotte has been trying to get me to agree to an interview ever since we met... Ugh, it feels like she's already asked twenty times now. She has a good nose for finding news, and she's the persistent type, too. But to be honest, I have no desire to find myself in the spotlight of one of her breaking news stories, and so I've found all sorts of reasons to decline each time.",
+                "Title": "シャルロットについて…",
+                "Content": "あれ以来、シャルロットさんから何度もインタビューのお誘いが来てね…えーっと、かれこれもう二十回ぐらいかな。彼女はスクープに対して生まれ持った嗅覚を持ってるみたいで、その性格も異様なほど執着するタイプなんだ。正直、彼女の「ビッグニュース」の中心人物にはなりたくないよ。だから、毎回違う理由を見つけては断るようにしてるんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"As Light Rain Falls Without Reason\""
                 ]
             },
             {
-                "Title": "About Clorinde",
-                "Content": "Clorinde's quite famous as a Champion Duelist. But from what I've read in the papers, she seems to have gotten into a bit of a pickle. The media's been all over her story, and she's... Well, she's the type that definitely doesn't enjoy that kind of attention.",
+                "Title": "クロリンデについて…",
+                "Content": "決闘代理人として、クロリンデさんはかなり有名なんだ。でも最近新聞で読んだんだけど、何やら面倒事を抱えてるらしいよ…マスコミは彼女の話を掘り下げるのが大好きなんだけど、彼女はきっと…そういった行為が大嫌いだと思う。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Emilie",
-                "Content": "Have you ever gotten a whiff of the perfumes she makes? I quite liked them and was thinking to buy myself a bottle... But Lynette's tail indicated that she didn't share my opinion, so that was the end of that!",
+                "Title": "エミリエについて…",
+                "Content": "彼女のデザインした香水を嗅いだことある？僕は結構好きでね、一つ買おうとしたんだけど…リネットのしっぽが違う意見を持ってたもんだから、仕方なくあきらめたんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Lyney: I",
-                "Content": "It seems we're both keenly interested in each other. Well, know that the honor is mine! Haha, relax. I couldn't ever tell lies to your mesmerizing eyes — not even if I tried!",
+                "Title": "リネを知る · 1",
+                "Content": "どうやら、僕たちはお互いに興味を持ってるみたいだね、とても光栄だよ！ははっ、安心して。その魅力的な瞳を見ると、君に嘘をつくなんてこと心が傷んでできないから。",
                 "Tips": []
             },
             {
-                "Title": "More about Lyney: II",
-                "Content": "Of course, there's no way to ensure that you'll never slip up when performing magic tricks. The way I see it, the point is not to perform perfectly, but to stay calm at all times and adapt as needed. Even if some small flaws occur, you just need to make the audience believe that it's all part of the show, and you'll still deliver an entertaining and unforgettable performance!",
+                "Title": "リネを知る · 2",
+                "Content": "マジックが永遠に失敗しないなんて、そんな保証は到底できない。僕にとってパフォーマンスで重要なのは、種を見破られるのを避けることじゃなく、いつ何時も冷静を保ち、臨機応変に対処すること。たとえ小さなミスをしても、それがパフォーマンスの一環だと観客に信じ込ませれば、依然として忘れられないステージにできるんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More about Lyney: III",
-                "Content": "As orphans without parents to shelter us, Lynette and I were forced to roam the streets since childhood, so we've been through a lot. But those experiences have also made us who we are today. We're doing alright these days. I have a hat full of hopes and dreams... Heh, and a family, and audience, hoping that I don't let them down!",
+                "Title": "リネを知る · 3",
+                "Content": "風や雨から守ってくれる両親を持たず、幼い頃から路頭を彷徨ってきた孤児。それは普通の人より多くの苦しみを経験することを意味する。でも、そういった経験があったからこそ、今の僕とリネットがいるんだ。それに今は、そこそこ悪くない暮らしを送れてるしね…「家族」、観客…僕のハットにはたくさんの人の期待が込められてるんだよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Lyney: IV",
-                "Content": "Haha, so even now you still don't completely trust me, huh? You're a vigilant one — not that that's a bad thing. I'll never need to worry about you getting duped by someone else. But on the other hand, since you've taken it upon yourself to watch my every move, you'd better be careful when you blink... Who knows, I might just tell a huge, terrible lie while you're not paying attention! You'd be in a real pickle then, wouldn't you?",
+                "Title": "リネを知る · 4",
+                "Content": "ははっ、今になっても僕の言葉を完全には信じ切れないのかい？どうやら君は、警戒心がすごく強いんだね。まあ、人に騙される心配がなくなるからいいことだけど。あっ、それと…ちゃんと僕を見張っててね。瞬きするタイミングも、慎重に選んだほうがいい…じゃないと、君がよそ見してるうちに、とんでもない大嘘をばらまきに行っちゃうから！その時は、君も責任を問われるだろうね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More about Lyney: V",
-                "Content": "Actually, the real me is nowhere near as outgoing or chatty as I appear. More often than not, I only work my verbal \"magic\" as a means of getting closer to people. Sometimes I think people would feel sorry for the real me. Do you? *sigh* Or do you find my little games absurd?",
+                "Title": "リネを知る · 5",
+                "Content": "「本当」の僕は、普段みたいに外向的でも話しやすいわけでもない。大半の場合、みんなと親しくなろうと言葉の「マジック」を使ってるだけなんだ…本来の僕に、君は同情するかい？それともこういうやり方は…バカだって思うかな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Lyney's Hobbies",
-                "Content": "Hey, what do we have here? Ah, a cute, little white rabbit — you like it? Curious about when it got here? You should be! Hehe, the look of amazement on our audience's face is what we magicians love the most.",
+                "Title": "リネの趣味…",
+                "Content": "ねえねえ、見て——ほら、かわいいウサギさんだよ、君は好きかい？えっ、この子がどうやってハットから出てきたのか気になる？うんうん！観客の驚いた顔は、すべての魔術師が愛してやまないものなんだよ。",
                 "Tips": []
             },
             {
-                "Title": "Lyney's Troubles: It's All a Disguise",
-                "Content": "Ah, what to do, what to do? The thing that troubles me is... the fact that you can even think of troubling things when you have such a great magician like myself standing right in front of you.",
+                "Title": "リネの悩み · 誤魔化す",
+                "Content": "どうしよう？僕の最大の悩みは——大魔術師であるこの僕を前にしても、君が悩みについて考えちゃうことさ。",
                 "Tips": []
             },
             {
-                "Title": "Lyney's Troubles: Doves",
-                "Content": "In the past, I would let the doves I raised fly freely, and they would always return to me. But there was once when a few didn't return, and by the time we tracked them down, they'd been turned into dove pie. Even now I still don't know how to give them both freedom and safety.",
+                "Title": "リネの悩み · ハト",
+                "Content": "昔はいつもハトを放し飼いにしてたんだ。ハトたちはいつも、自分で僕のところまで戻ってきてくれたよ。でもある時、戻ってきたハトが数羽減ってたことがあってね。痕跡を辿って見つけると、その子たちはもうピジョンパイになってた。今でも、どうやったらハトたちに「自由」と「安全」を同時に与えられるのか、僕には分からないんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "See this fishbowl? Come, put your hand inside it. Filled with just ordinary water, right? Are you sure? Then let's begin! See this cloth? I'm going to cover the bowl with it and... Well, what do you know? There's a fish in there now! How was that? Maybe this fun little performance could earn me one of your very own fish dishes?",
+                "Title": "好きな食べ物…",
+                "Content": "この水槽を見て。さっ、手を入れてごらん、水しか入ってないでしょ？確認できた？それじゃ、いくよ！この布で覆ったら…ほら、魚が現れた！どう？このマジックを、君のお手製の魚料理と交換しない？",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Our performances require that Lynette and I have matching physiques, so we have to avoid eating any oily food. Now, that's not a huge problem for me, but it can be tough for my sister — the fried fish they sell on the streets smells amazing, after all...",
+                "Title": "嫌いな食べ物…",
+                "Content": "ショーのために、僕とリネットは似たような体型を維持する必要がある。だから、揚げ物はなるべく避けてるんだ。僕は大丈夫だけど、リネットが大変でね——街中にあるフィッシュフライが本当にいい香りなんだ！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "It's quite an honor to enjoy such wonderful food made by you.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "君が直々に作った美味しい料理を食べられるなんて、これ以上に光栄なことはないね。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "My, this is delicious! You're quite the cook. Thanks for the treat.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "いい腕だね、すごく美味しいよ！ごちそうさま～",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Would you like to see a magic trick? Now, let me place this ordinary cloth on top of the dish. Count down with me — three, two, one! Tada! Where'd the food go?",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "マジックを見せてあげるよ。この布をかぶせたら、僕と一緒にカウントダウンをしてね——スリー、ツー、ワン！はい、消えちゃった！",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "I have a feather here, just an ordinary feather... Go ahead, you can hold it and see for yourself. Ready? And... boom! It was a party popper all along. Happy Birthday! See this? I caught one of the paper streamers floating down. Now, make a wish and picture a birthday gift in your mind's eye as I light it. Three... two... one... Great! Verrry good, I know exactly what you were thinking now. The last step, put your hand inside my hat... Well? Is it the gift you wanted?",
+                "Title": "誕生日…",
+                "Content": "ここに羽根が一枚ある。ごくごく普通の羽根だよ、触って確かめてごらん。確認は終わった？パンッ——実は…お祝いのクラッカーでした。お誕生日おめでとう！ほら、これ見て。クラッカーから飛び出てきた紙切れを捕まえたよ。次はこれを燃やすから、君は願い事をしてね。それと同時に、誕生日プレゼントを想像するんだ。スリー、ツー、ワン——へぇ、なるほどね～君の考えが分かったよ。さあ、僕のハットに手を入れて——どう？君の欲しかったプレゼントで合ってるかい？",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Oho, and here I thought you'd ask me to perform some magic with these materials!",
+                "Title": "突破した感想 · 起",
+                "Content": "あれ、これらの素材で僕にマジックをさせるのかと思ったよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Would you be more shocked if nothing changed about me at all?",
+                "Title": "突破した感想 · 承",
+                "Content": "何も変化がなかったら、逆に君をもっと驚かせられるかな？",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Nothing could make me happier than having your trust.",
+                "Title": "突破した感想 · 転",
+                "Content": "君が僕を信じてくれる。これ以上嬉しいことはないよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Doing all this for me... Are you trying to steal this magician's heart, by any chance? Well, in that case, congratulations, my dear apprentice — or should I say, \"companion.\" For you have succeeded!",
+                "Title": "突破した感想 · 結",
+                "Content": "こんなに尽くしてくれるなんて、僕の心を盗もうとしてるのかい？そうだとしたら…おめでとう！我が親愛なる弟子、もしくは仲間というべきかな——君はもう、見事にそれを成し遂げてるよ！",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Step right up!",
+                "Title": "元素スキル · 1",
+                "Content": "ちょっとしたトリックさ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "And... voila!",
+                "Title": "元素スキル · 2",
+                "Content": "注目！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Now, disappear!",
+                "Title": "元素スキル · 3",
+                "Content": "サプライズだよ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Here comes the finale!",
+                "Title": "元素爆発 · 1",
+                "Content": "フィナーレといこうか！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Let's get this show on the road!",
+                "Title": "元素爆発 · 2",
+                "Content": "イッツ · ショータイム！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "A round of applause!",
+                "Title": "元素爆発 · 3",
+                "Content": "拍手のご用意を！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "And now I'll make it all disappear... Hehe, just kidding~",
+                "Title": "宝箱を開ける · 1",
+                "Content": "この道具でこれらを全部消してみせよう…な～んてね、冗談さ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Guess this'll go into my magic pocket!",
+                "Title": "宝箱を開ける · 2",
+                "Content": "マジックポケットに入れよう。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I wonder if this chest is some kind of trick...",
+                "Title": "宝箱を開ける · 3",
+                "Content": "これも宝箱マジックの一種かい？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Magic can't cheat death, you know!",
+                "Title": "HP低下 · 1",
+                "Content": "偽装死トリックでもやらせるつもりかい？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Clever trick...",
+                "Title": "HP低下 · 2",
+                "Content": "悪くないトリックだ…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "It'll be alright.",
+                "Title": "HP低下 · 3",
+                "Content": "大丈夫だよ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Why don't you let me take the stage!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "まだ僕がいるのを忘れないで！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Your timing's off!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "ペースが乱れてきてるよ？",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Lynette...",
+                "Title": "戦闘不能 · 1",
+                "Content": "リネット…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "My show... mustn't fail...",
+                "Title": "戦闘不能 · 2",
+                "Content": "僕のパフォーマンスに、失敗はない…！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Quick... drop the curtains...",
+                "Title": "戦闘不能 · 3",
+                "Content": "早く幕を…下ろして…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "I'm fine.",
+                "Title": "ダメージを受ける · 1",
+                "Content": "平気さ。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Stay calm, stay calm...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "落ち着こう…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Ah, we'll be a traveling magic troupe.",
+                "Title": "チーム加入 · 1",
+                "Content": "へへっ！「巡業する魔術団」だね。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Prepare to be amazed.",
+                "Title": "チーム加入 · 2",
+                "Content": "喜んで手を貸すよ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "It's an honor to be here.",
+                "Title": "チーム加入 · 3",
+                "Content": "君に誘ってもらえるなんて光栄だよ。",
                 "Tips": []
             }
         ]
@@ -484,8 +484,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Fantasticat",
-                "Desc": "Lyney's outfit. Cats only stretch in front of those they trust completely. Otherwise, they merely hide their claws behind a smile — intimate yet reserved, just like the sweet words of this magician.",
+                "Name": "幻影の戯猫",
+                "Desc": "リネの衣装。猫が伸びをするのは完全に信頼している人の前でだけ。そういった人の前以外では爪を隠して微笑む。まるで魔術師の甘言のように、親しみ深くも、ある程度の距離を保っている。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -493,9 +493,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108564,
             "JD": 108559,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' CRIT Rate by 20% and CRIT DMG by 20% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Lyney's specialty. He covered the fruit you picked with velvet and then uncovered it — voila! You were greeted by a colorful assortment of gummies. You sampled one and your mood immediately changed. Did the great magician cast some incredible enchantment spell to bewitch the heart while no one was watching?",
+            "Name": "<b>キューブトリック</b>",
+            "Eff": "チーム全員の会心率+20%、会心ダメージ+20%、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "リネのオリジナル料理。彼はあなたが採ってきたばかりの果物の上にビロードをかざしてからまた外した。すると目の前に現れたのは色とりどりのグミ。一粒口に入れた途端、心にある変化が起きたようだ。もしかして、これもまた大魔術師が人に気づかれないようにこっそりと施した、人の心を虜にする魔術なのだろうか？",
             "Recipe": {
                 "101230": 1,
                 "110008": 1,
@@ -503,8 +503,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>One major type of magic revolves around making things \"vanish.\" Lyney has an arsenal of tricks up his sleeve. As his accomplice, as long as you are willing to turn a blind eye, all your problems may vanish as well.",
+            "Name": "<b>リネ·幻像</b>",
+            "Desc": "名刺の飾り紋。<br>マジックの大きなカテゴリーのひとつである「消失マジック」。リネのトリックのほとんどは「偽り」を見せている。共犯者であるあなたが目を瞑ってくれるなら、すべての問題は消失するだろう。",
             "Pic": "UI_NameCardPic_Liney_P"
         }
     }

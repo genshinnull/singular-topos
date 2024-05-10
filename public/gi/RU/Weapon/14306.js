@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Попадания обычной атакой дают <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7,5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10,5%</color> / <color style='color:#99FFFFFF'>12%</color>  бонус элементального урона на 6 сек. Может складываться до 2 раз."
                 ]
             }
         }

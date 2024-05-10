@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Tengu Bowmanship",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, crackling lightning will accumulate on the arrowhead. An arrow fully charged with the storm's might will deal <color style='color:#FFACFF;'>Electro DMG</color>.<br>When in the Crowfeather Cover state, a fully-charged arrow will leave a Crowfeather behind after it hits.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 天狗伝弓術",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大5段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、雷霆の力が矢先に凝集する。雷霆の力に満ちた矢は、敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>「烏羽護持」状態の時、フルチャージを終えた矢は命中時に「烏羽」を残す。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "36.894%",
                                     "39.897%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "38.7%",
                                     "41.85%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "48.504%",
                                     "52.452%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "50.396%",
                                     "54.498%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "58.05%",
                                     "62.775%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Tengu Stormcall",
-                        "Desc": "Retreats rapidly with the speed of a tengu, summoning the protection of the Crowfeather.<br>Gains Crowfeather Cover for 18s, and when Kujou Sara fires a fully-charged Aimed Shot, Crowfeather Cover will be consumed, and will leave a Crowfeather at the target location.<br>Crowfeathers will trigger Tengu Juurai: Ambush after a short time, dealing <color style='color:#FFACFF;'>Electro DMG</color> and granting the active character within its AoE an ATK Bonus based on Kujou Sara's Base ATK.<br><br>The ATK Bonuses from different Tengu Juurai will not stack, and their effects and duration will be determined by the last Tengu Juurai to take effect.<br><br><i>The tengu race have never lacked for exceptional talents who have received an Electro Vision. It's just that they often habitually chant praises to the Electro Archon while manipulating Electro. The chants go something like this</i><br><i>\"Show forth your might, O praiseworthy Narukami, and grant this supplicant your thunderous might! Sowaka!\"</i>",
+                        "Name": "烏天狗雷霆召呪",
+                        "Desc": "天狗の神速で後方へ移動し、烏羽の加護を呼びかける。<br>18秒間続く「烏羽護持」を獲得する。九条裟羅がフルチャージを終えた矢を放つと、「烏羽護持」を消費し、命中した位置に「烏羽」を残す。<br>「烏羽」は短時間後に天狗呪雷 · 伏を引き起こし、範囲内の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与え、範囲内のフィールド上キャラクターの攻撃力を、九条裟羅の基礎攻撃力を基準にアップさせる。<br><br>各種天狗呪雷による攻撃力アップ効果は重ね掛けできず、効果と継続時間は最後に発動したものを基準とする。<br><br><i>天狗一族の中には、雷元素の神の目を獲得できる者は少なくない。それでも、彼らは雷元素を操る時、呪文を唱えて雷神に敬意を表す習慣がある。呪文はこのようなものだ、</i><br><i>「尊い鳴神大権現様よ、人々にご加護を、雷霆の力を。娑婆訶！」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Sara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tengu Juurai: Ambush DMG",
+                                "Desc": "天狗呪雷 · 伏 ダメージ",
                                 "ParamLevelList": [
                                     "125.76%",
                                     "135.192%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ATK Bonus Ratio",
+                                "Desc": "攻撃力上昇率",
                                 "ParamLevelList": [
                                     "42.96%",
                                     "46.182%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ATK Bonus Duration",
+                                "Desc": "攻撃力上昇継続時間",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Subjugation: Koukou Sendou",
-                        "Desc": "Casts down Tengu Juurai: Titanbreaker, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>. Afterwards, Tengu Juurai: Titanbreaker spreads out into 4 consecutive bouts of Tengu Juurai: Stormcluster, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br>Tengu Juurai: Titanbreaker and Tengu Juurai: Stormcluster can provide the active character within their AoE with the same ATK Bonus as given by the Elemental Skill, Tengu Stormcall.<br><br>The ATK Bonus provided by various kinds of Tengu Juurai will not stack, and their effects and duration will be determined by the last Tengu Juurai to take effect.<br><br><i>Sara departed from her people, the tengu, and also temporarily lost her faith in the Tenryou Commission. But once the clouds over her heart cleared, she found her own lightning anew.</i>",
+                        "Name": "煌煌千道鎮式",
+                        "Desc": "目標位置に天狗呪雷 · 金剛破を下し、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。その後、天狗呪雷 · 金剛破は4つの連続する天狗呪雷 · 雷礫に分裂し、<color style='color:#FFACFF;'>雷元素範囲ダメージ</color>を与える。<br>天狗呪雷 · 金剛破と天狗呪雷 · 雷礫は、範囲内のフィールド上キャラクターに、元素スキル「烏天狗雷霆召呪」に相当する攻撃力アップ効果を与える。<br><br>各種天狗呪雷による攻撃力アップ効果は重ね掛けできず、効果と継続時間は最後に発動したものを基準とする。<br><br><i>九条裟羅は天狗に背を向け、天領奉行への信仰を一時的に失っていた。戸惑いを打ち破った彼女にとって、これこそが彼女が新たに見つけた、自分自身の雷光であった。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tengu Juurai: Titanbreaker DMG",
+                                "Desc": "天狗呪雷 · 金剛破 ダメージ",
                                 "ParamLevelList": [
                                     "409.6%",
                                     "440.32%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Tengu Juurai: Stormcluster DMG",
+                                "Desc": "天狗呪雷 · 雷礫 ダメージ",
                                 "ParamLevelList": [
                                     "34.12%",
                                     "36.679%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Immovable Will",
-                        "Desc": "While in the Crowfeather Cover state provided by <color style='color:#FFD780;'>Tengu Stormcall</color>, Aimed Shot charge times are decreased by 60%.",
+                        "Name": "不動心",
+                        "Desc": "<color style='color:#FFD780;'>烏天狗雷霆召呪</color>による「烏羽護持」の時、狙い撃ちのチャージ時間-60%。",
                         "Icon": "UI_Talent_S_Sara_01"
                     },
                     {
-                        "Name": "Decorum",
-                        "Desc": "When Tengu Juurai: Ambush hits opponents, Kujou Sara will restore 1.2 Energy to all party members for every 100% Energy Recharge she has. This effect can be triggered once every 3s.",
+                        "Name": "御公儀",
+                        "Desc": "天狗呪雷 · 伏は敵に命中すると、九条裟羅の元素チャージ効率を基準にし、その100%の元素チャージ効率毎に、チーム全員の元素エネルギーを1.2回復する。この効果は3秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Sara_06"
                     },
                     {
-                        "Name": "Land Survey",
-                        "Desc": "When dispatched on an expedition in Inazuma, time consumed is reduced by 25%.",
+                        "Name": "検地",
+                        "Desc": "稲妻の探索任務の所要時間-25%。",
                         "Icon": "UI_Talent_S_Sara_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Crow's Eye",
-                        "Desc": "When Tengu Juurai grant characters ATK Bonuses or hits opponents, the CD of <color style='color:#FFD780;'>Tengu Stormcall</color> is decreased by 1s.<br>This effect can be triggered once every 3s.",
+                        "Name": "烏目",
+                        "Desc": "天狗呪雷がキャラクターに攻撃力アップ効果を付与、または敵に命中すると、<color style='color:#FFD780;'>烏天狗雷霆召呪</color>のクールタイム-1秒。<br>この効果は3秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Sara_05"
                     },
                     {
                         "Level": 2,
-                        "Name": "Dark Wings",
-                        "Desc": "Unleashing <color style='color:#FFD780;'>Tengu Stormcall</color> will leave a weaker Crowfeather at Kujou Sara's original position that will deal 30% of its original DMG.",
+                        "Name": "鴉の羽",
+                        "Desc": "<color style='color:#FFD780;'>烏天狗雷霆召呪</color>を発動した時、九条裟羅が元々いた位置に微弱な天狗呪雷 · 伏の「烏羽」を発動し、本来の30%のダメージを与える。",
                         "Icon": "UI_Talent_S_Sara_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The War Within",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Subjugation: Koukou Sendou</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "心魔",
+                        "Desc": "<color style='color:#FFD780;'>煌煌千道鎮式</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sara_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Conclusive Proof",
-                        "Desc": "The number of Tengu Juurai: Stormcluster released by <color style='color:#FFD780;'>Subjugation: Koukou Sendou</color> is increased to 6.",
+                        "Name": "徹証",
+                        "Desc": "<color style='color:#FFD780;'>煌煌千道鎮式</color>による天狗呪雷 · 雷礫の数が6つに増加する。",
                         "Icon": "UI_Talent_S_Sara_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Spellsinger",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Tengu Stormcall</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "呪詠",
+                        "Desc": "<color style='color:#FFD780;'>烏天狗雷霆召呪</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Sara_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Sin of Pride",
-                        "Desc": "The <color style='color:#FFACFF;'>Electro DMG</color> of characters who have had their ATK increased by Tengu Juurai has its Crit DMG increased by 60%.",
+                        "Name": "我界",
+                        "Desc": "天狗呪雷による攻撃力アップ状態のキャラクターは、<color style='color:#FFACFF;'>雷元素ダメージ</color>の会心ダメージ+60%。",
                         "Icon": "UI_Talent_S_Sara_04"
                     }
                 ]

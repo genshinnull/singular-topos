@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "강공격이 적에게 명중 후, 해당 적에게 태양의 화살을 내려 공격력의 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>75%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>105%</color> / <color style='color:#99FFFFFF'>120%</color> 만큼 피해를 준다. 또한 태양의 화살 피해를 받은 적에게 10초 동안 일광 화상 효과를 부여한다. 장착 캐릭터의 강공격이 일광 화상 상태의 적에게 주는 피해가 <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color>  증가한다. 태양의 화살은 10초마다 최대 1회 발동된다"
                 ]
             }
         }

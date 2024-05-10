@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "장착한 캐릭터 원소 마스터리의 <color style='color:#99FFFFFF'>52%</color> / <color style='color:#99FFFFFF'>65%</color> / <color style='color:#99FFFFFF'>78%</color> / <color style='color:#99FFFFFF'>91%</color> / <color style='color:#99FFFFFF'>104%</color> 에 해당하는 공격력 보너스를 획득한다. 원소전투 스킬이 적을 명중하면 10초 동안 「적색 사막의 꿈」 효과를 획득한다: 장착한 캐릭터 원소 마스터리의 <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>42%</color> / <color style='color:#99FFFFFF'>49%</color> / <color style='color:#99FFFFFF'>56%</color> 만큼 공격력 보너스를 획득한다. 해당 효과 최대 중첩수: 3스택"
                 ]
             }
         }

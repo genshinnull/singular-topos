@@ -4,437 +4,437 @@ var _AvatarFetterConfig_ = {
     "78": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "A capable person who keeps a low profile for too long is often perceived as someone with a mysterious identity and ulterior purposes. Alhaitham himself is a powerful rebuttal to all these cliché views: He is a brilliant man, but he is only an ordinary employee of the Akademiya, with a stable job and a cushy house in Sumeru, leading a carefree and comfortable life.<br>Sometimes, people find it next to impossible to catch the current scribe in his office. Little do they know about the scribe, other than his name, \"Alhaitham,\" and that he is supposed to be present during work hours. The fact is, no one knows his whereabouts, and all they can do is leave documents and files on his desk.<br>Alhaitham couldn't be more satisfied with how things are. The man might be at home or in the library, but he'll never appear where people wish him to be.<br>Having an entirely unpredictable schedule affords undisturbed freedom.",
+                "Title": "キャラクター詳細",
+                "Content": "才能ある者があまりに控えめでいると、何か底知れぬ身分や目的があるのではないかと疑ってしまう——アルハイゼンはこのつまらない考えに対する、有力な反論である。彼は十分優秀ではあるが、ただの教令院の一般的な職員に過ぎない。スメールに安定した仕事とよき住まいを持っており、悠々自適の生活を送っている。<br>執務室にこの教令院現書記官の姿を一切見つけられないことがあるが、人々は現書記官の名がアルハイゼンで、執務中は出勤しているべきだということくらいしか知り得ない。実際、書記官の居場所を知る者はないため、みな資料や文書を彼の机に置いておくことしかできないのである。<br>しかし、アルハイゼンはこの現状に大変満足している。彼は家にいることもあれば、図書館にいることもあるが、とにかく人々が彼にいて欲しいと願う場所には決していない。<br>他人に己が「いつどこで何をするのか」を判断させないようにすることで、初めて自由に己のやりたいことができるのだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The title of a \"scribe\" may sound impressive to most Akademiya students, but this fancy name is just a product of the Akademiya's culture to use unnecessarily high-flown titles.<br>In truth, the scribe does not have to be present at all major meetings, nor does he participate in core decision-making. The scribe is simply responsible for classifying and archiving important documents. However, in Sumeru, where books and manuscript documents were once managed as a resource, the scribe is one of the most \"in-the-know\" people in the entire Akademiya. One can say that this position is rather similar to that of the Grand Conservator — after all, the person who manages texts will have privileged access to profound wisdom.<br>As the current scribe of the Sumeru Akademiya, Alhaitham acts in perfect compliance with his role: He does not attend any non-essential meetings, and when he is required to be present, he only records key points, jotting down other minute details based on his mood. If the meeting does not affect his personal interests or fails to pique his curiosity, he will not be bothered to give any comments. He does make comments, however, when someone has come up with something offensively foolish — and one should expect these comments to be more blunt than necessary.<br>Such is Alhaitham's life philosophy: Whenever the need for his judgment arises, one must be ready to accept any means and privileges he might require to make that judgment. Fortunately for everyone, Alhaitham notes that he is too lazy to possess too many ambitions.<br>All scholars seek knowledge and the truth. Some do so for fame, while others, for ambition. And some others enjoy conquering knowledge and the truth, transcending them, and savoring the sense of superiority in the process. Alhaitham isn't any one of them. He is only driven by what intrigues him. He believes that many scholars have already become lost in their pursuits, taking the truth as a tool or even a shortcut to self-realization.<br>However, whether one seeks it or not, the truth is always there, hanging high above the sky like an illuminating star. It is not the end of a trip or the destination of a match. It is and shall remain constant, regardless of human existence. Also, human pursuits will not simply end after certain knowledge has been acquired — though people never doubt that they can claim the fruit with joy and are prepared to sacrifice everything for it, their desire for knowledge will keep them going.<br>Those who fail to see through the truth set themselves on an endless path, while those with clear minds will say: The truth did not come into being to serve anyone, and whoever is unable to harness their desire for knowledge will be destroyed by it. Such is the rule of the Nation of Wisdom. Of course, if you want to blend in, you are welcome to fake such a posture.",
+                "Title": "キャラクターストーリー1",
+                "Content": "「書記官」というと、教令院にいる大半の一般学生に「何だかすごそう」と思われる肩書きであるが、現実は違っている。この職位が何やら迫力ある響きの名を持っているのは、単に職名を付ける際に面子を気にする、院内の風潮のおかげである。<br>実のところ書記官は用がなければ重要な会議にも滅多に顔を見せず、核心となる決断にも参与しない。加えて、担当する業務は重要な資料の整理と保存のみなのだ。しかし、紙の書籍と書類がかつて管理されていたスメールにおいては、書記官はむしろ教令院で最も多くの情報を知ることのできる職位の一つであり、グランドキュレーターの位置づけに近いと言えるだろう。書籍の管理人であるグランドキュレーターが、最上位の知恵を記録した書籍に触れる可能性が最も高いことを否定する者はいない。<br>スメール教令院の現書記官に、アルハイゼンはぴったりである。必要のない会議には出席しないし、例え出席するようにと言われても記録するのは必要事項のみで、他の内容の記録はすべて気分任せ。もし会議の内容が彼の利益に影響しないものか、あるいはまったく彼の関心を引かないものであれば、意見すら出したがらないのだ。そして、愚かな観点を提示する者がいれば、心の赴くままに直球で胸を突き刺すような評価をすることもある。<br>アルハイゼンのポリシーはこうだ——判断してもいいというなら、判断に利用する手段も権利も、すべて任せるということだ。彼の言葉を引用すると…「俺が大きな野心を持つのを面倒に思う人間でよかったな。」とのことである。<br>学者は皆、知識と真理を追い求めるもの。名誉や理想のためだという者もいれば、知識と真理を征服して踏みつける過程から生まれる優越感を楽しむ者もいる。しかし、アルハイゼンはそのいずれにも属さない。彼の成すことすべては、いわば趣味なのである。彼からしてみれば、多くの学者は知を追い求める最中で自我を見失い、誤って真理を自己実現の道具、ないしは近道と見ている。<br>しかし人々の追求があろうがなかろうが、真理は常に空で光り輝く天体のように、高い場所に在り続けるものだ。真理は旅の目的地でも競走や試合の終着点でもないし、人々がいようがいまいが、揺らぐことはないだろう。また、人々の探求心とは、絶対にある知識を得たからと言って容易く終わりを告げるものではない。たとえ、「自分は収穫の喜びを享受できるし、そのためにすべてを犠牲にする準備もできている」と認識していたとしても、知識に対する欲求は依然として彼らを鞭打つ。<br>真実を見抜けぬ者にとって、この道は終わりがない。そして見抜けた者はこう述べる——真理は誰かのために誕生したわけじゃない。己の知識に対する欲求を制御できない者は、いずれ知識によって滅ぼされる…それこそが学問の国のルールだ。もちろん、学問の国に馴染みたいというのなら、そのフリをしても全く問題はないが。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "To the people of Sumeru, those who played a part in the operation to save Lesser Lord Kusanali are deemed to be heroes. However, a great many who make such compliments don't really know the full story. They simply repeat a fragment of a tale that they find inspiring. As one of the protagonists in their stories, Alhaitham has no opinion whatsoever about being a \"hero,\" nor does he believe that these stories are worth talking about.<br>Meanwhile, Alhaitham has declined the Akademiya's offer to become the Grand Sage multiple times. But given the chaos in Sumeru, Alhaitham eventually agreed to serve as Acting Grand Sage temporarily.<br>It already defied common logic for someone to refuse the titles of Sage and Grand Sage, and yet Alhaitham went further still, resigning and returning to his humble role as Scribe at the agreed-upon time instead of clinging to power.<br>If he did manage to gain anything from it at all, it was the financial benefits: His salary stayed the same after his resignation, not to mention the several high-quality research projects that he was able to complete on his own. There is no doubt, then, that he will lead a well-off life. In addition, his interpersonal relationships have also improved, as he has more or less befriended the other participants in the archon-saving operation — they have gotten close to the point where Alhaitham might greet these people with a nod or two when he sees them.<br>Sometimes, Lesser Lord Kusanali will also invite Alhaitham to the Sanctuary of Surasthana to discuss various matters. He has met many people there: the General Mahamatra Cyno, the mercenary Dehya, and Nilou, star of the Zubayr Theater. Nilou even once asked him: \"How did you manage to come up with such a bold plan? When I think back on it, we were all quite lucky to not get hurt...\"<br>Nilou hesitated before she continued, and Alhaitham understood her confusion, for anyone would have wondered how he could have stayed unscathed despite the influence of the Divine Knowledge Capsule. But in Alhaitham's eyes, he was never in danger, for he had never used any capsules.<br>As for how he had managed to do that, it was all thanks to his role as the scribe. As a scholar lucky enough to have read the Akasha's system manual, he had studied the headset and Canned Knowledge, such that he knew how to alter the status signal of the Akasha. He had even once thought of reversing the holographic shield of the Akasha Terminal and projecting it to the back of his head to offer protection from attacks on that front.<br>It has been proven that a plan lays the foundation for everything, and that prior research lays the foundation for a plan. Alhaitham, who had no interest in boasting about how he remained unscathed, answered Nilou's question with another: \"As far as I know, Cyno and Dehya are also curious about this, yet you are the only one who has raised this question. Were they just too shy to ask me themselves?\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "スメール人はクラクサナリデビの救出に参加した一同を英雄と呼ぶ。しかし、これを言い伝える者は事件の全貌を知らない人間がかなりの割合を占めており、ただちょっとした話を耳にしただけで、それを美談として口にしている。参加者の一人であるアルハイゼン本人は、その英雄という言葉に特にこれといった感想もなく、それを口にするべきことだとも思っていない。<br>また、彼は大賢者の位に就いてくれという教令院からの勧誘を、幾度となく断った。しかし、ちょうど情勢が安定しないときであったため、最終的に代理賢者の兼任を承諾した。<br>賢者や大賢者になることを断るというだけでも十分不思議なのだが、それ以上に、すでに代理賢者を担った者がそのままその座に居座ることなく予定通り辞任し、大して重要ではない書記官の職に就いたことのほうが、人々を驚かせた。<br>収穫といえば、一つは経済面だ。アルハイゼンは書記官の職務をこなしながらも賢者の福利厚生を受けている。その上、彼の手には自身で完成させた優れた研究もあるため、生活に不自由することは一切ない。もう一つの収穫は、人間関係である。例の一戦を経たアルハイゼンは、他の計画参加者を戦友として見てもいいと感じており、出かけた際にたまに出会うと、挨拶代わりに会釈したりもする。<br>また、クラクサナリデビは時たま、今は同じ教令院にいるアルハイゼンをスラサタンナ聖処へと招き、各事項について話し合うのだが、そこで彼は結構な人数を目にする…大マハマトラのセノ、傭兵のディシア、ズバイルシアターのスター · ニィロウ…「アルハイゼンさんはどうやってあんなにすごい計画を思いついたんですか？後になって思い返してみたら、お互い怪我しなくて本当によかったなって思って…」そうニィロウから話しかけられることもあった。<br>ニィロウは言葉を続けることを少し躊躇った。アルハイゼンには彼女の疑問が理解できた。神の缶詰知識の罠からうまく逃げられたことには誰だって驚くだろう。しかしアルハイゼンからしてみれば、彼は本当の意味で危機に陥る事など全くなかった。なぜなら彼は、最初からあの缶詰知識を使ってはいなかったのだから。<br>そんなことができたのも、書記官という職務がもたらしてくれた知識のおかげだ。幸運にもアーカーシャシステムの関連説明書を読んだことのある学者として、頭部に取り付けるアーカーシャのパーツと缶詰知識を研究したのは確かだ。その経験から、どうやってアーカーシャの見せるものを改竄するかということから、アーカーシャ自身の持つ投影バリアを逆転させれば、後頭部への一撃があった場合にも防げるだろうということまで思いついた。<br>計画がすべての基礎であり、また事前の研究こそが計画の基礎となることを、事実こそが証明してくれている。しかし、アルハイゼンは自分が無傷であったことをひけらかすことに興味もなかったため、ただニィロウに「俺の知っている限り、この件についてはセノやディシアも疑問に思っているようだ。しかしこうやって聞いてきたのは君だけだった。あいつらは、俺に聞くのがそんなに恥ずかしいのか？」と問い返しただけだった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3",
-                    "Complete \"The Illusions of the Mob\""
+                    "好感度Lv.3後に解放",
+                    "シナリオ「烏合の虚像」をクリアする"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Alhaitham seldom discusses personalities or dispositions with others. He believes that the prevalent theories about them are wrong. Suppose someone insists that one's character has nothing to do with their abilities and opinions, the person with such a view will find themselves unable to judge any aspect of another person. A smart person will often hold different attitudes towards a foolish person and another smart person, and the foolish often think differently when facing success and failure. People's views on Alhaitham are proof of this point — given his superb talents and egocentric personality, no one wants to get too close to him, but still, they see him as an outstanding scholar.<br>This is exactly the public image Alhaitham desires. Many scholars are rigid and inflexible, but Alhaitham is not one of them. As a matter of fact, his occasional sarcasm in part reflects his philosophy. Society (or the collective) relies on rules to regulate individuals, and language is one of these regulative tools. Turning language against its original design serves to challenge unreasonable rules, and one can thus stay out of trouble.<br>The word \"talented\" is abused within the Akademiya, and so are \"born differently,\" \"touched by the archon,\" and such... In Sumeru, one's talents are a trial. Outstanding talent is not necessarily seen as a perfect gift, but it also divides people. For instance, to compliment someone with unimaginable achievements, ordinary folk often call them a \"genius,\" or \"superhuman,\" or a \"prodigy\"... But upon reflection, one will soon notice another layer of meaning that even the speakers themselves have not realized: That the talented and the ordinary are categorically different.<br>If someone is capable of things that others aren't, they must have been endowed with some special abilities and gifts. Excessive compliments for and wild imagination regarding outstanding people only serve to alienate them. \"They are successful because they are different\" — such is the typical excuse favored by underachievers. These ignorant notions mean nothing to Alhaitham. Though he does know his way around people, he will not waste his time on such trivial matters.<br>Rules define borders and set limits. Yet these rules should not be judged solely on the number of people they limit. Therefore, Alhaitham has come up with his own set of rules with which he perceives everything and challenges the world. It is the crystallization of his philosophy. To maintain these rules of his own fashioning, Alhaitham acts on his own will and deals with anything that appears harmful in his eyes.<br>Only with objective judgment can one see the truth. By acknowledging the differences between individuals and recognizing differing levels of capabilities and mental capacities, one will discover the answer right away: Judgment from others is inconsequential, but to leave the right of judgment in others' hands is equal to denying oneself. To be \"different\" should not simply be a label given to you by others. Rather, the talented should have long understood that their uniqueness is also a gift.<br>To put it another way, when a talented person truly understands that they are different and that they are indisputably ingenious, only then can they truly understand the value of their abilities. And as for cowards who remain blinded by perspectives advocated by the great majority, they have not yet found their true selves.",
+                "Title": "キャラクターストーリー3",
+                "Content": "アルハイゼンは人と個性や性格について軽々しく議論しない。彼は主流派の提唱する見解には誤りがあると考えているのだ。仮に人の個性は能力や考えと全く関係ないとするならば、そのような説を固く主張する者は他人をどの面からも判断できない事となる。聡明な者が愚かな者に向ける態度と聡明な者に向ける態度はふつう異なるものであるし、愚かな者は成功したときと失敗したときとで、異なる考え方をするだろう。アルハイゼンに対する他人の評価も、この理論を裏付けている——その優れた才能と自己中心的な性格から、人々はあまりアルハイゼンに近づきたがらず、ただ彼を客観的で優秀な人材だとしか見ていない。<br>これこそ、彼自身が望んでいた通りの立ち位置である。学問一筋な石頭の学者は少なくないが、彼はそうではない。実際、時に鋭い言葉遣いも、アルハイゼンの考え方を示す一つだ。社会（あるいは集団）は、しばしば規則で個人を縛ろうとする。そして言葉はまさにその規制の一つだ。文章や単語を逆手に取って操ることは不合理な規則に対する反撃であり、その力を借りれば人は面倒事から遠ざかることができる。<br>「天才」などといった言葉は教令院に溢れているし、奇才、鬼才も例外ではない——スメールでの生活においては、才能自体がある種の試練だ。群を抜きすぎた能力は、必ずしも完璧な授かりものとして見なされるわけではない。それは目に見えぬところで、人を区別するのだ。一般人は想像を絶する輝かしい実績を目にすると、すぐに天才、超人、人とは違うなどの賛美の言葉を口にする。しかしよくよく考えてみれば、そこからは話し手自身すら気が付いていない深意を読み取れる。天才の本質とは、常人と異なる集団である、と。<br>ある人が他の人にはできないことができるとすれば、その人は絶対に特別な能力か身分を持っている。優秀な者に対する度の過ぎた煽てや想像の根源を辿れば、それはある種の疎外に他ならない。私と違って素晴らしい…これは凡庸な人々がよく使う言い訳だ。このような愚昧な規則は、アルハイゼンにとってまったく意味がない。彼はたとえ人との付き合い方を理解していても、己の労力を無駄な事に費やしたくないのだ。<br>「規則」というものは境界であると同時に、束縛でもある。その束縛を受ける者の数が、規則の優劣を推し測るための唯一の拠り所となるべきではない。故に彼は、自分なりの規則を打ち出した。それは彼が万物を見て、世界と対抗する力であり、彼のすべての考え方を究極的に表現したものである。己の規則を守るため、アルハイゼンは自身の意志に従って行動し、自分から見て有害なものに対処する。<br>真実を見ることができるのは、客観的な者だけだ。個人の違いをはっきり認識し、能力と知恵の差をはかることができれば、答えはもう目の前だ。他人から区別されることなど彩りに過ぎず、評価権を他人に委ねることは自身に対する否定である。人と違うということは、単なる他人に貼られたレッテルであるべきではないし、天才たちも特別さはある種の富であると早く認識するべきである。<br>また、こうも言えるだろう——天才は、自身が他人とは違う正真正銘の天才であることをはっきりと認識できて初めて、本当の意味で才能の価値を意識できるのだ。あれこれ心配して、いまだに主流の観点に麻痺している者は、未だ完全には自分を見つけられていない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "To live a peaceful and comfortable life, one must meet a few requirements first: Congruous personality and logic, adequate fighting prowess, a slow-paced job, and a cushy house in the vicinity of one's office.<br>Alhaitham has checked all the boxes above. He would never deny that no place suits him better than the Nation of Wisdom, where social capital is linked to one's academic abilities.<br>His current house, which is located near the Akademiya, is one of the academic resources that he gained through promising research projects. This house's story dates back to Alhaitham's student years. If his classmates still remember him, they will recall that he was not one to mingle with the crowd. As a result, he has only participated in one joint research project. Despite its eventual success, the project resulted in a huge quarrel and a parting of ways. Little do people know about Alhaitham's part in this story, though they might be acquainted with the other protagonist: The Kshahrewar architect Kaveh.<br>This academic incident is not very widely-known — and in truth, the tale of two geniuses falling out due to differing perspectives is an all-too-familiar one in the Akademiya. But even though their collaboration did fall through, neither of them will deny the other party's exceptional brilliance. As for their research, the Akademiya would later transfer the relevant assets to the researchers involved as per regulation.<br>Although the two did not continue that research, its great success in the early stage still serves as compelling proof of Alhaitham's academic ability. Later, the Akademiya even used this project, which they had forgotten to cancel, as a reference for allocating housing resources, and as such, Alhaitham was given a very decent house befitting his participation in this ingenious project. But the other contributor, Kaveh, had never approached Alhaitham regarding that allocation. It wasn't until later that Kaveh had someone inform Alhaitham and the Akademiya that he was not in want of a house and thus had no use of this property.<br>When next they met, Kaveh had gone bankrupt. According to Alhaitham, this former friend of his possesses a personality and values that are not congruous with his abilities. The two differ on too many things and cannot reach a consensus even today.<br>Allowing Kaveh to stay in this house provides Alhaitham with an interesting research topic: Legally and socially speaking, since Kaveh has previously forfeited the right to his half of this house, he should pay the landlord during his stay. However, paying rent would, to some extent, deny his contribution to the research, which contradicts the academic spirit.<br>An intriguing matter to consider, but Alhaitham has no interest in the answer. Thus, he has taken his broke former colleague in, collects rent as the rightful landlord, and gives his colleague some household chores. He is well aware of the dissatisfaction Kaveh might have, but it matters not to him. As far as Alhaitham is concerned, Kaveh is a familiar face, similarly lacks familial attachments, and is the polar opposite of himself as a scholar — that is to say, an excellent mirror. Human vision is limited, but it can be perfected through the presence of another genius. Taking this opportunity, Alhaitham will be able to observe other aspects of this world and thus understand more things that may have otherwise been unfathomable.",
+                "Title": "キャラクターストーリー4",
+                "Content": "平穏で安定した生活を送るには、いくつかの条件を満たさねばならない。一貫した性格とロジック、適切な戦闘能力、のんびりとした仕事、そして職場に近く住みやすい家。<br>これらのすべてに、アルハイゼンはもう満足できている。学術能力によって社会資源が決まる学者の国での生活に己が向いていることを、彼はまったく否定しない。<br>今のアルハイゼンの住処は教令院の近辺に位置しており、これも優れた研究によって獲得できた学術資源の一つである。この家について語るならば、学生時代に携わったその研究課題の話は避けられない。当時の同窓たちがもしアルハイゼンのことを未だに覚えているのであれば、彼が集団行動を好まない人間であったことを知っているはずだ。唯一誰かと共にこなした研究といえば、課題自体はかなりの成功を収めたのだが、大喧嘩をした末に別れるという結末に終わった。人々はアルハイゼンがこの物語の主人公だとはっきり認識しているわけではないが、彼と大喧嘩した協力者が、妙論派の建築デザイナーであるカーヴェであったことなら知っているかもしれない。<br>この学術事件はさほど広まっていない。結局、教令院のような場所で二人の天才が性格や理念の違いから協力を続けられない事例は、そう珍しいことではないからだ。しかし、たとえ協力関係が破綻しても、双方は互いに相手が類まれなる聡明な頭脳を有していることを否定はしない。その時、保留となってしまった共同研究も、その後関連規定に従ってこれを提唱した者の資産とされたのであった。<br>解散した後は、二人ともこの研究課題に対して精力を注ぐ事はなかったが、その初期段階はそれほど成功したわけであり、アルハイゼンの学術能力の強力な証明となった。それは最後に教令院が資源である物件を分配する際に、この取り消された研究課題を参考から外すのを忘れる程で、アルハイゼンとその課題はかなりの好物件を受け取ることになった。そして研究課題のもう一人のメンバーであるカーヴェは当初、彼と資源の所属問題について一切話し合わず、後になってこれを知る事となった。カーヴェは担当者に、自分はもう住所があるのだからこの資産は必要ないと言って、教令院とアルハイゼンへの伝言を頼んだ。<br>アルハイゼンが長く疎遠となっていた彼と久しぶりに出会ったとき、カーヴェは既に破産していた。能力にそぐわない観念と性格を有する、これがアルハイゼンがこの昔の友人に下した評価だった。彼らは多くの物事に対して真逆の観点を持ち、未だに折り合いを付けられずにいた。<br>そんな彼がカーヴェを家にしばらく居候させているのも相当面白い議題となっている。資産の一部を有していたにも関わらず、自ら放棄したのだから、法律及び社会的な面から見て、彼は家賃を払うべきである。しかし学術の面から見れば、家賃を払うという事は多かれ少なかれ彼の研究中にあったすべての努力を否定することとなり、学術精神には適さない。<br>この件について考えるのは面白いのだが、アルハイゼンはその答えに関心がなかった。破産した元課題協力者を受け入れ、当たり前のように家賃を受け取って、日常のこまごました事を任せる。もちろん、カーヴェがこの件に対して文句があることは十分承知している。だが、それでもいい。アルハイゼンからしてみれば、自分と同じく家族をほぼ持たず、しかしながら互いをよく知る自分と真逆な学者と接触することは鏡の他の面を見るようなもの。人間の視覚はいつだって完璧なものではないが、もう一人の天才がいれば、完璧にできる可能性がある。これを切り口に、彼は世界の他の面を観察でき、本来は見透かすことのできなかった物事を理解できるようになるのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The Nation of Wisdom places academics and knowledge above everything else. As such, a scholar acknowledged by others within the Akademiya usually possesses a higher social status. Alhaitham was born to just such a family of well-received scholars. His parents died very early in an accident, and he was raised by his grandmother, a Kshahrewar scholar.<br>Alhaitham doesn't have many recollections of his parents. He learned from his grandmother that they were both employed by the Akademiya, with his father being a mentor in Haravatat and his mother, a renowned scholar in Vahumana.<br>Alhaitham has inherited his parents' intelligence, and he was always the sharp kid amongst his peers, so much so that he started reading abstruse academic journals at around the age of seven. Having noticed his exceptional talents, Alhaitham's grandmother suggested that he attend school early. However, it only took half a day in the Akademiya for little Alhaitham to report this back to his grandmother: Everyone he met there was boring and he preferred reading alone to listening to their meaningless courses. Alhaitham's grandmother saw his parents' talents and personalities in him, and agreed to let him stay home to be self-taught.<br>To Alhaitham, \"to be self-taught\" means to read, break down, reorganize, and question. Due to his family background, he was lucky to be exposed to books made of paper. Interestingly enough, he takes more pleasure in reading his grandmother's hard-copy collections than obtaining knowledge from the Akasha directly.<br>As opposed to the Akasha, books are inflexible and rigid, and there is no guarantee that their contents are error-free either. To use such a medium of knowledge is to dance with potential misinformation. The majority of people in Sumeru hate this, but Alhaitham derives great enjoyment from it. It was from reading that he acquired the ability to learn, analyze, and even rectify, and ultimately, he has learned to question. If the rustic and primitive method known as reading is ever any trouble, it is trouble that Alhaitham appreciates.<br>Alhaitham's grandmother told him: \"You and your father both like reading. Now, I can't say if the two of you have been given too much share of wisdom or not, but always remember that being different is a gift.\"<br>Knowledge is to be recognized, pursued, and trusted, but one should never forget to question it. Perhaps only those who come to such an understanding will not be easily moved by Canned Knowledge and other convenient knowledge media. And only someone who had already met these prerequisites would have casually read the Akasha manual sealed deep within the House of Daena.<br>As Alhaitham's grandmother had said, books contain useless information, and sometimes in large amounts, but his sharp mind will sift through them — and if a book he has read lingers in his memory, it will come in handy one day.<br>After his grandmother's passing, Alhaitham managed her funeral on his own, inheriting her properties and her small library. Before she passed away, Alhaitham's grandmother gave him this earnest blessing: \"You are such a smart child. Many such people have large egos and a propensity to act on their own. You are outstanding and possess a broader horizon than ordinary people. This is not a bad thing, but you must take care to have a clearer mind than others. You must understand that vain pursuits are but dust, and that you must discern your path with the greatest of wisdom.\"<br>Later, Alhaitham applied for the Akademiya and was immediately admitted, scoring high marks in the Haravatat entrance exam. He was informed that his grandmother had also applied for him to be able to attend classes in other Darshans. Following his late grandmother's advice, Alhaitham has always kept a low profile and a clear mind, and always makes decisions for himself.<br>Years later, when Alhaitham moved into his new house, he brought all those books over. While sorting through them, he flipped through a few that he had read long ago. The journals that had well-wishes written on their title pages were from his mother's collection, and the ones with reference materials inserted between pages and notes on the margins had once belonged to his father. On top of them, there was a thick book with an exquisite, emerald-colored cover. On the title page, his grandmother had written thus: May my child Alhaitham lead a peaceful life.",
+                "Title": "キャラクターストーリー5",
+                "Content": "学者の国スメールでは、学術と知識がすべてである。言い換えてみれば、スメールで教令院からある程度認められた学者は往々にして高い地位に就く。アルハイゼンはそんな学者家系の生まれであった。両親が事故により若くして亡くなったため、彼は妙論派出身の祖母によって育てられた。<br>アルハイゼンには、両親についての印象があまりない。後に祖母の口から、両親はともに教令院で職についていたことを知った。父はかつて知論派で指導教員を担当しており、母親は因論派で有名な学者だったのだ、と。<br>アルハイゼンの優秀な頭脳は、そんな両親からの遺伝によるものだ。彼は幼少期から非常に聡明で、七歳か八歳のころには既に同世代の子が触れたがらない難解な学術書籍を読んでいた。祖母はそんな彼の優れた素質に気づき、教令院へ早めに入学することを勧めた。…しかし、アルハイゼンはたった半日授業を受けただけで、家に帰ってきてしまった。——この半日、教令院で関わったのはみんなつまらない人たちだった。あの人たちの、まったく価値のない授業を聞いているよりも、自分で読書している方が好きだ——彼はそう祖母に伝えた。祖母はアルハイゼンの中に彼の両親が持っていた才能や性格を見て取り、家で独学することに同意した。<br>アルハイゼンの独学とは、閲覧と分解、そして再築と懐疑である。学者家系の一員である彼は、幸運にも紙媒体の本に触れることができた。面白い事に、アーカーシャから情報を取得するよりも、彼は祖母のコレクションである紙の書籍を読む方が好きだった。<br>アーカーシャと比べて、紙の書籍は不便で、古臭く、内容の正しさすら保証されない。このような知識の媒体を利用するということは、間違っている可能性のある情報とも闘争せねばならないことを意味しており、大半のスメール人はそのような闘争を避けたがる。しかしアルハイゼンはそんな闘争を楽しんでいた。彼はそこから、学習し、分析し、訂正する能力をものにし、さらに懐疑という概念を身に着けた。もし質素で原始的な読書が「面倒事」だとすれば、それはアルハイゼンの最も気に入っている面倒事と言えよう。<br>祖母はアルハイゼンにこう告げた。「あなたもあなたの父親と同じで本を読むのが好きねぇ。あなたたちのような人が聡明さを与えられすぎたのかどうかは分からないけれど、特別だということはいつだって富なのよ。絶対に覚えておいてね。」<br>知識を認め、追求して信じ、さらに疑うことも絶対に忘れないように。恐らくこれをできた人間だけが、缶詰知識といった便利な媒体にも簡単に心を動かされずに済むのだろう。そして、その条件に適う人材しか知恵の殿堂の奥に保管されているアーカーシャの説明書にまで手を伸ばすこともないだろう。<br>祖母の言った通り、本には無用な情報が数多く存在している。しかし優れた頭脳はアルハイゼンのために選別をしてくれる。彼が読んだ後もなお記憶に残る本があれば、それはいつの日か彼の助けになり得るかもしれない。<br>祖母が亡くなった後、アルハイゼンは一人で彼女の葬儀を手配した。そして、彼女が残した財産と、家にあった小さな書庫を受け継いだ。亡くなる前、祖母は心を込めて彼にある言葉を贈った。「あなたは聡明すぎる人間よ。天才の大半は自分勝手で独りよがりな行動を取る。優秀なことも、一般の人々よりも高い視野を持つことも、悪い事じゃないわ。でも必ず用心深く、人より冷静でありなさい。虚栄心から追求し続けることはすべて塵よ。あなたの最大の知恵をもってして、自分の道を識別して選びなさい。」<br>アルハイゼンが教令院に提出した申請書はすぐに許可され、入学試験を高い点数でパスした彼は知論派に入ることとなった。学院側はアルハイゼンに、彼の祖母が生前、他の学院の傍聴資格を申請していたことを告げ、暇があれば他の授業を聞いてみるのもいいと伝えた。アルハイゼンは祖母の教えに従って、終始、自我と理性、そして控えめな態度を保ち続けた。<br>数年の後、アルハイゼンは新しい家へと引っ越した。彼は書庫にあった紙の書籍をすべて新居に運んだ。整理する際、彼はかなり昔に読んだ本を何冊か見つけた。本の扉に祝福の言葉が書かれている文化関連の書籍はほとんど母親のコレクションで、本に資料が挟まれており、ページにメモがぎっしりと書かれているのは、基本的に父親の物。それからもう一冊、上質な装丁で作られた翡翠色の分厚い本の扉には、祖母の筆跡が残されていた。「私の孫、アルハイゼンが平和な生活を送れますように。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "The Doer's Belt Pouch",
-                "Content": "A sturdy and durable green belt pouch.<br>People often mistake it for a wide belt, an impression perhaps reinforced by its color being in perfect harmony with Alhaitham's outfit.<br>There are only a few things in this pouch: Keys, some recent read of Alhaitham's, and a portable music player that goes with his headphones.<br>Alhaitham personally made the music player when he first became the scribe, and it is connected to the headphones via cables of the same color. He sometimes uses the gadget to play music, and other times, to block noise.",
+                "Title": "実行家の腰掛けカバン",
+                "Content": "丈夫で耐久性のある、青緑色の布カバン。<br>その腰掛けカバンの色があまりにもアルハイゼンの衣裳の色に近いせいか、それが実際はただの幅が広いベルトではないことに、人々はなかなか気づかない。<br>カバンの中に入っているものはそう多くない。鍵と、最近読んでいる本、そしてヘッドホンとセットになっているポータブルオーディオプレーヤーが一台…これで全てだ。<br>このオーディオプレーヤーは書記官になったばかりの頃、彼が自分の手で作ったものであり、同色のコードを使ってセットのヘッドホンが繋げられる。音楽を流していることもあれば、ノイズキャンセリングの機能のみを使うこともある。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "\"The value of language is not limited to words. A unified language helps to govern thoughts. Language is the bottom line, rules, weapons, and violence. By making our language unique, we can open up a special path to the relative completion of minds.<br>Governing thoughts may appear meaningless to some, but to others, it has a very significant meaning. Individuals' pursuit of uniqueness gives rise to various languages and media. People are controlled by language under many circumstances.\"<br>As Alhaitham flipped through these pages, reaching the end of the book and its back cover, he realized that an intricate ornament had been underneath the tome this whole time.<br>Of course, he knew what it was — a Vision, the proof of one's power. However, this item did not mean much to him.<br>A believer might have perceived this divine item to be a thing most lofty, but to him, it was no more than a useful tool.<br>Alhaitham was out on a research trip when he was given the Vision.<br>He didn't plan to dwell too much on it. It belonged to him, after all, so what difference would it make if he checked on it tomorrow, as opposed to today?<br>And just like the knowledge he has acquired, what he has obtained shall always remain in his possession.",
+                "Title": "神の目",
+                "Content": "「言葉の価値は、その文面の意味に留まってはならない。言葉の一貫性を借りて、人々は思考を支配する。言葉とは、即ち最低条件であり、規則であり、武器であり、暴力である。言葉を唯一無二のものにすることで、我々はやっと新たに道を切り開いて思想上の相対的な完全に辿りつけるのだ。<br>ただし、思考を統御することは一部の人にとっては無意味な事だが、ほとんどの人にとっては大切な意味を有する。個々の独自性の追求は、我々に様々な言語を習得させ、異なる媒体を利用させることに繋がった。多くの場合、人は言葉によって統制される。」<br>アルハイゼンは文章が刷られたページをめくる。それは既に最後のページで、さらにめくれば裏表紙のようだ。彼は本の下に、光る精巧な装飾品があることに気づいた。<br>もちろん彼には分かっていた——その正体は、力を証明する「神の目」であると。しかし彼にとって、それはさほど崇高な意味を持つものではなかった。<br>奇蹟というものは信仰者の身に起こってこそより神々しく見えるものだが、彼にとってこれは、ただ少し使いどころがあるというだけのサポートの品でしかない。<br>神の目を獲得したその瞬間、アルハイゼンはちょうど研究課題のために外出しているところであった。<br>彼は長い時間をかけて神の目を眺めるつもりはなかった。自分のものなんだから、いつ見ても同じだろう。<br>既に身についた知識と同じで、手にしたものは逃げられやしない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm Alhaitham, the Akademiya's scribe. If you wish to access an archived file, please submit an application according to the prescribed format.<br>Oh, your form isn't ready? Not to worry. You can come again on the next working day. My work hours are posted outside the office.",
+                "Title": "初めまして…",
+                "Content": "俺は教令院の書記官、アルハイゼンだ。資料を閲覧したいのなら、規定の書式に則って申請書を記入してくれ。<br>なに、まだ整理し終わっていない？ならいい。俺の勤務時間は執務室の外に貼り出してある、次に出勤している日にまた来るといい。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Work",
-                "Content": "The scribe's work is simple, which is exactly why I took the position.",
+                "Title": "世間話 · 仕事",
+                "Content": "書記官の仕事はとても簡単だ。だからこそ、この職位にいる。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Reading",
-                "Content": "Book learning alone is not enough to cultivate intelligence. All those scholars in the Akademiya are prime examples.",
+                "Title": "世間話 · 勉学",
+                "Content": "勉学に励んでも、頭が良くなるとは限らない。教令院にいる者たちを見れば分かることだが。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Thinking",
-                "Content": "Hmm, there have been many poorly written applications lately. I guess I'll just have to reject them all.",
+                "Title": "世間話 · 思考",
+                "Content": "ふむ…近頃はごちゃごちゃした申請が多いな。すべて却下しておくとしよう。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Going out on a rainy day is the worst.",
+                "Title": "雨の日…",
+                "Content": "雨の日の外出ほど面倒なものはない。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "It's just a natural phenomenon, so there's nothing to be afraid of... unless you're beneath a tree.",
+                "Title": "雷の日…",
+                "Content": "恐れずとも、ただの自然現象に過ぎない。大きな木の下に隠れなければ問題ない。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "It's getting cold, you say? I feel fine.",
+                "Title": "雪の日…",
+                "Content": "寒いのか？俺は大丈夫だが。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "This weather is perfect for doing nothing at all.",
+                "Title": "晴れの日…",
+                "Content": "これほど天気のいい日には、何もしないに限る。",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Curses, there's sand in my shoes.",
+                "Title": "砂漠にいる時…",
+                "Content": "はぁ、靴の中に砂が入った…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "It's a little early for me... Let me get a cup of coffee first.",
+                "Title": "おはよう…",
+                "Content": "まだ早いな、コーヒーを飲んでこよう。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "If there's nothing to do, then I'll just put on my soundproof earpieces and nap for a while.",
+                "Title": "こんにちは…",
+                "Content": "何も用がないのなら、俺は遮音ヘッドホンをつけて仮眠をとる。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "I'll be taking some time for myself now. Goodbye.",
+                "Title": "こんばんは…",
+                "Content": "ここからはプライベートの時間だ。それでは。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "I hope my roommate won't be hammering away on another one of his projects in the dead of night... Actually, I'd prefer if he wasn't home at all. I really don't want to wear my soundproof earpieces to bed.",
+                "Title": "おやすみ…",
+                "Content": "ルームメイトが夜な夜な模型を叩き回さないことを願おう…いや、違うな。そもそもあいつが家にいないことがベストなんだ。自分の家で眠る時まで、ヘッドホンをつけていたくはない。",
                 "Tips": []
             },
             {
-                "Title": "About Alhaitham: Facts",
-                "Content": "Rather than lacing my words with rhetoric, I prefer speaking factually.",
+                "Title": "アルハイゼン自身について · 事実",
+                "Content": "飾り立てた言葉で取り繕うより、俺は包み隠さず事実を言うほうが好きだ。",
                 "Tips": []
             },
             {
-                "Title": "About Alhaitham: Rumors",
-                "Content": "Oh? You're concerned about all the rumors you've heard about me?<br>Don't bother, because I don't care whether you believe those rumors. Just don't throw extra trouble my way, and we'll be fine.",
+                "Title": "アルハイゼン自身について · 噂",
+                "Content": "ほう、俺の品性について様々な噂を聞いたことがある？そんなに気になるか？<br>ふむ、気にする必要はない。なぜなら、余計な問題を起こさない限り、君がそれらを信じようが信じまいが、どうでもいいからだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Greetings",
-                "Content": "Don't be offended if you try to greet me on the street and I don't respond. It's simply because I'm wearing my soundproof earpieces, that's all.",
+                "Title": "声掛けについて…",
+                "Content": "街中で俺に声を掛けても反応がない時があると思うが、気にすることはない。ヘッドホンの遮音機能をオンにしているだけだからな。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Helping Each Other",
-                "Content": "It seems you're perfectly capable of taking care of yourself, so much so that you even look after that little companion of yours. I don't have any suggestions to offer you, and frankly, you probably don't need my help.",
+                "Title": "助け合いについて…",
+                "Content": "君は極めて自立した人間だ、身の回りにいる仲間の面倒も見られる程にな。故に、特に君へアドバイスすることはない。君も俺からの助けなどいらないはずだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "To be completely honest, this Dendro Vision isn't of much help to my research... However, there's no denying the effectiveness of elemental powers when settling a physical dispute, so it still proves useful at times.",
+                "Title": "「神の目」について…",
+                "Content": "正直、草元素の「神の目」は俺の研究にあまり役に立たない。だが元素力を手に入れたことで、より相手を叩きのめしやすくなったのは確かだ。まあまあ使えると言ったところだな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Truth serves no master. Humankind is not a vehicle for knowledge, nor is knowledge the aim of humankind.",
+                "Title": "シェアしたいこと…",
+                "Content": "真理は誰かに仕えるために生まれたわけじゃない。人間は知識の担い手ではないし、知識も人間の目的ではないんだ。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "There are many things in this world that may catch our eye, but don't always believe what you see. If what we see in the world were all there was to it, then there'd be no need to think, would there?",
+                "Title": "興味のあること…",
+                "Content": "この世には人の目を引くものが数多くある。だが自分の目を過度に信じるべきじゃない。見えるものが真実だと言うのなら、人は考える必要すらなくなるはずだからな。",
                 "Tips": []
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "One should neither dismiss nor overly revere the divine. Gods require followers, and they are also part of a biological hierarchy. That's why I don't take any pride in the fact that I helped rescue a god. I hope Lesser Lord Kusanali doesn't take offense.",
+                "Title": "クラクサナリデビについて…",
+                "Content": "過度なまでに神を見下したり、崇めたりすることは得策じゃない。神には信徒が必要だが、神もまた生態系の一環だ。だから俺は、神を救ったことを誇りになど思っていないし、クラクサナリデビ様がそのことを気にする必要もない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Kaveh: Overly Sensitive",
-                "Content": "Kaveh tends to be overly sensitive about everyone and everything he crosses paths with, and he's constantly making a fuss about nothing. Maybe it's because he's too emotionally fragile...",
+                "Title": "カーヴェについて · 思いやり",
+                "Content": "あいつはすべての人や物事に対して、行き過ぎた思いやりの心を持っているんだ。彼自身があまりにひ弱なせいか、朝から晩まで、何でもないことで大騒ぎする日々を送っている。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaveh: Getting Duped",
-                "Content": "Someone set up a stand on the street saying that for each handmade keychain they sold, a child in poverty would be given a meal. Kaveh bought at least a dozen.<br>...This is Sumeru, where even healthcare is free. I needn't say more.",
+                "Title": "カーヴェについて · 詐欺",
+                "Content": "道端の出店で、主人が言った。手作りのキーホルダーが一つ売れるたびに、貧しい子供が一人、満足のゆくまで食事ができると。…カーヴェはそれを十個以上買ってきた。<br>スメールでは、医療や福祉ですら無償で提供されるんだが…はぁ、これ以上は言わなくても分かるな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Tighnari",
-                "Content": "Apparently, a lot of people think he has a bad temperament, but I don't think they're giving him a fair chance. When Kaveh built a house right over a Withering Zone and created a huge mess, it ended up being a real headache for the Forest Rangers. Even so, this Forest Ranger didn't hold it against Kaveh. He even invited Kaveh to his house for a meal. Hmm, maybe it's good people like him who allow people like Kaveh to survive.",
+                "Title": "ティナリについて…",
+                "Content": "彼のことを気性が荒いと思う者も多くいるようだが、それは偏見だ。昔、カーヴェが死域に建物を造り、収拾のつけられない面倒を引き起こしたことがある。レンジャー隊は多大な迷惑を被ったにも関わらず、あのレンジャー長はカーヴェを恨むどころか、家まで食事に招待したそうだ…彼のような善人が世にいるからこそ、カーヴェは生存していられるのかもしれない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "She's sharp and always keeps an eye out for herself. She knows how to take life by the reins and make her dreams a reality. I'm not condoning her actions, but just because we stand on different sides doesn't mean that I can't appreciate her attitude towards life.",
+                "Title": "ドリーについて…",
+                "Content": "彼女は聡明で抜け目なく、どうすれば自分の夢を実現できるかを知っている。実に強かだ。彼女のやり方を肯定するつもりはないし、俺たちの立場は明確に違う、それでも彼女のたくましさは認めざるを得ない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "The hivemind case certainly added to the matra's workload, but my conscience is clear. The root cause of what ultimately transpired actually has nothing to do with me at all. I'm sure Cyno appreciates that, as he hasn't once approached me about the incident.",
+                "Title": "セノについて…",
+                "Content": "「ハイブマインド」の一件以来、マハマトラたちの仕事は増えた。だが、俺はそのことに負い目は感じていない。結局のところ、あの事件の根本的な原因は俺ではなかったんだからな。セノは物分かりのいいやつだから、あれからあの一件のために俺を訪ねてくることもなかった。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Illusions of the Mob\""
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "The strengths and weaknesses of a performing artist are quite clear. Nilou knows how to play to her strengths, which enables her to live a happy and simple life.",
+                "Title": "ニィロウについて…",
+                "Content": "芸術家の長所と短所は目に見えるほど明白なものだ。ニィロウは長所を伸ばすことで、短所をカバーできている。だからこそ、素朴で幸福な暮らしが送れるのだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Dehya",
-                "Content": "It's a waste for such a capable person to remain among the Eremites. If only she'd consider my suggestion to join the Akademiya... Our work would become a lot easier with someone like her around, but a predictable life isn't exactly her cup of tea — I can understand that. *sigh* What a pity.",
+                "Title": "ディシアについて…",
+                "Content": "極めて有能で、エルマイト旅団に置いておくには惜しい人物だ。彼女が俺の申し出を受け入れてくれたらよかったんだが。教令院に彼女のような助っ人がいれば、俺たちの仕事はもっと楽になる。だが、彼女は安穏とした生活には興味がないらしい。それは俺も理解できる、とはいえ残念だ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "More About Alhaitham: I",
-                "Content": "Most people are wary of interacting with me. Perhaps they're afraid, or maybe they think I'm difficult to get along with. I hope to keep things this way.",
+                "Title": "アルハイゼンを知る · 1",
+                "Content": "ほとんどの者は、自ら進んで俺と接点を持とうとはしない。おおかた畏縮しているか、性格が合わないんだろう。俺もそんな現状に満足している。",
                 "Tips": []
             },
             {
-                "Title": "More About Alhaitham: II",
-                "Content": "I've never been interested in social interactions, and as you can see, my life is more comfortable than most. I'd say this is proof enough that being social is not one of life's necessities.",
+                "Title": "アルハイゼンを知る · 2",
+                "Content": "俺は人付き合いに興味がない。見ての通り、俺は大半の者より楽しく暮らしている。これは、人付き合いが生活の必需品でないことの何よりの証左だ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Alhaitham: III",
-                "Content": "Every person should have something that they believe in and hold on to from beginning to end. Otherwise, it's easy to succumb to the vicissitudes of life and find yourself being led astray.",
+                "Title": "アルハイゼンを知る · 3",
+                "Content": "誰しも常に自分の主張を持ち、はっきりとした信念に基づいて行動するべきだ。さもなければ、突発的なトラブルに見舞われたり、容易に道を踏み外したりしてしまいかねない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Alhaitham: IV",
-                "Content": "Once order is disrupted, the consequences spread like wildfire. I'd like to avoid such a scenario, so I can keep my life intact and uninterrupted.",
+                "Title": "アルハイゼンを知る · 4",
+                "Content": "ひとたび秩序が破られれば、その影響は瞬く間に広がる。そうなるのは好ましいことじゃない。今の暮らしの妨げになるからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Alhaitham: V",
-                "Content": "I'll occasionally go to the tavern for a drink after work.<br>That's not what you needed to know about? Huh, I was under the impression that sharing what you do in your free time is more personal than telling someone your thoughts or opinions. After all, you can get those from anybody on the Message Board.",
+                "Title": "アルハイゼンを知る · 5",
+                "Content": "仕事終わりに、酒場に一杯飲みに行くことがある。<br>うん？それを知りたいわけじゃなかった？ふむ、余暇の使い方を共有するのは、個人的な意見を共有するより、遙かにプライベートなことだと思っていたんだが。何せ、ただの意見交換など、皆掲示板でもやっていることだからな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Alhaitham's Hobbies",
-                "Content": "I like reading difficult and abstruse books, and seeing others scratch their heads in confusion.<br>I'm only joking. I don't delight in others' misery, and rarely do I encounter a book that's difficult for me.",
+                "Title": "アルハイゼンの趣味…",
+                "Content": "奥深く難解な本を読むことと、同じ本を他人が読んで、頭を抱えている姿を見ることくらいだ。<br>…冗談だ。他人の苦しみから愉悦を得ることはないし、理解できない本に出会うこともめったにない。",
                 "Tips": []
             },
             {
-                "Title": "Alhaitham's Troubles",
-                "Content": "Based on my observations, many people inflict trouble upon themselves. Life already has enough hardships — no need to add to them.",
+                "Title": "アルハイゼンの悩み…",
+                "Content": "俺の観察によると、悩める者のほとんどは自らそれを生み出してしまっているケースが多い。ただでさえ生きていくのは大変なんだ、これ以上悩みを増やしてどうする。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Taste supersedes presentation, else you risk overcomplicating the purpose of food. I think this is simple enough to understand.",
+                "Title": "好きな食べ物…",
+                "Content": "見た目の美しさより、味だ。簡単だろう？でないと、本末転倒だからな。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "It's difficult to eat soup-like dishes while reading.",
+                "Title": "嫌いな食べ物…",
+                "Content": "スープや汁気のある料理だ。本を読みながら食べるのに適していないからな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm, I can taste your mastery of the seasonings.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "ふむ、調味料の配合を正確に把握しているようだな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Hmm, a contemporary flavor. Not bad.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "流行りの味だ、嫌いじゃない。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Let's not eat here. Mind if I... take it home?",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "今ここでは食べないでおく。持ち帰っていいか？",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday. I've always thought people are a little too enthusiastic about celebrating the day they were born. Wouldn't it be better to apply all that enthusiasm towards their daily lives and improve their standards of living? But you seem to have done well for yourself. I didn't know what kind of gift to get, so I'll just set up a special application channel, reserved for your submissions alone.",
+                "Title": "誕生日…",
+                "Content": "誕生日おめでとう。俺は常々、人々は生まれた日を祝うことに不必要な情熱を注ぎすぎだと考えている。それに費やすエネルギーを、日々の生活をよりよくするために使う方が現実的だと思うんだ。君はその点、まあまあよくやっている。<br>どんなプレゼントが適切か分からなかったから、特別ルートで申請書を通すチャンスを一回あげるよ。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Thank you.",
+                "Title": "突破した感想 · 起",
+                "Content": "感謝する。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Ah, so it wasn't a one-time-only thing.",
+                "Title": "突破した感想 · 承",
+                "Content": "こんなことは、一度限りだと思っていた。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I think you're more excited than me about this progress.",
+                "Title": "突破した感想 · 転",
+                "Content": "精進することにおいて、君は俺よりも熱心らしい。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "We mustn't let those lazy Akademiya scholars know about the progress I'm making. If they catch wind of this, they'll stop at nothing to make my life even more of a hassle. I'll reject anything they send my way, of course, but the communication required to do so is a huge waste of my time.",
+                "Title": "突破した感想 · 結",
+                "Content": "俺がこうして日々進歩していることを、怠惰な教令院の連中に知られるわけにはいかない。もし彼らの耳に入れば、何としても俺に面倒を押しつけようとしてくるだろう。もちろん引き受けはしないが、話し合いというのは往々にして時間がかかる。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Here you are.",
+                "Title": "元素スキル · 1",
+                "Content": "もらった。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Flicker.",
+                "Title": "元素スキル · 2",
+                "Content": "鏡閃。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Hmph.",
+                "Title": "元素スキル · 3",
+                "Content": "ふんっ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Scatter.",
+                "Title": "元素爆発 · 1",
+                "Content": "散乱。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Diffract.",
+                "Title": "元素爆発 · 2",
+                "Content": "分光。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "A process of elimination.",
+                "Title": "元素爆発 · 3",
+                "Content": "理論の演繹。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Here you go.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "君が受け取れ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Don't let any of it roll away now.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "早く拾うといい。遠くに転がったら面倒だ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Huh.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "ほう。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "What a drag.",
+                "Title": "HP低下 · 1",
+                "Content": "面倒だ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "The plan's changed.",
+                "Title": "HP低下 · 2",
+                "Content": "計画が変わった。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I need more time.",
+                "Title": "HP低下 · 3",
+                "Content": "手間がかかる。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Allow me.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "俺がやろう。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "As expected.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "想定内だ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "I didn't... foresee this...",
+                "Title": "戦闘不能 · 1",
+                "Content": "想定外だ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I... miscalculated...",
+                "Title": "戦闘不能 · 2",
+                "Content": "失策だ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "A grave... oversight...",
+                "Title": "戦闘不能 · 3",
+                "Content": "誤算だったか。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Tch, how bold.",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "チッ、誰だ。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Well now...",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "ぐっ…いいだろう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Yes?",
+                "Title": "チーム加入 · 1",
+                "Content": "何か用か？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Let's get down to business.",
+                "Title": "チーム加入 · 2",
+                "Content": "公務に私情は挟まない。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "How long will this require, exactly?",
+                "Title": "チーム加入 · 3",
+                "Content": "時間のかかることじゃないだろうな？",
                 "Tips": []
             }
         ]
@@ -446,8 +446,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "The Rational",
-                "Desc": "Alhaitham's outfit. \"Don't bother the Scribe with trivialities... What do you think those soundproofers of his are for, anyway?\"<br>So observed an experienced staff member at the Temple of Silence.",
+                "Name": "理を崇める者",
+                "Desc": "アルハイゼンの衣装。「つまらない雑用で書記官様の手を煩わせないでくれ。ヘッドホンを付けているのは、そのような状況を避けるためだ。」<br>——沈黙の殿にいる従業員の経験談。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -455,9 +455,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108486,
             "JD": 108482,
-            "Name": "<b></b>",
-            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
-            "Desc": "Alhaitham's specialty. A dish created through the fusion of vegetables and meat prepared in a patterned frying pan. Improvements were made to the recipe, making it taste quite different from the original dish. The words on the food mean \"contemplation.\" In the words of the creator: \"Ideally, everyone should be capable of contemplation, but practically, it doesn't seem very possible.\"",
+            "Name": "<b>「理想的状況」</b>",
+            "Eff": "選択したキャラのHP上限の40%を回復し、さらにHPを2350回復する。",
+            "Desc": "アルハイゼンのオリジナル料理。模様付きの平鍋に野菜や肉を入れて作った料理。作った人がレシピを変更したのだろう、本来の料理とはかなり違っている。料理に書かれた文字は「思考」の意味であり、作者の言葉を借りれば——「理想的なのは誰でもこれが出来ることだが、そんな状況を作り出すのは不可能だ。」",
             "Recipe": {
                 "100061": 2,
                 "100015": 2,
@@ -466,8 +466,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"The only things researchers should abide by are debates and dialectics. Only by questioning everything at all times can one avoid falling into prejudice.\"",
+            "Name": "<b>アルハイゼン·叡誨</b>",
+            "Desc": "名刺の飾り紋。<br>「学者が従うべきは、知論と弁証だけだ。常にあらゆるものに対して疑問を持つことでのみ、バイアスから逃れられる。」",
             "Pic": "UI_NameCardPic_Alhatham_P"
         }
     }

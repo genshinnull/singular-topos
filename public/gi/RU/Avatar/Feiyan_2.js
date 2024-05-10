@@ -4,440 +4,440 @@ var _AvatarFetterConfig_ = {
     "48": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Liyue is a port that prizes contracts and trade, and it is a place where wealth accumulates.<br>Merchants from various nations are active here, which has contributed to Liyue's abundance, but has also brought up many disagreements. The Tianquan, Ningguang, has written a very comprehensive compendium of laws to deal with this, but not everyone has the patience to study them.<br>Thus was born the role of the legal adviser in Liyue society. Highly familiar with Liyue's laws, they help those in need to navigate any contradictions, earning recompense for their efforts.<br>Yanfei is the premier legal adviser in Liyue Harbor.<br>She is always able to obtain the most benefits for her clients, insofar as the law will allow. Some even call her \"the law that walks.\"<br>But in truth, what Yanfei — one of the few half-illuminated-beasts who have yet to sign a contract with Rex Lapis — really wants to do is live a free and happy life.<br>As for the copy of \"The General Law of Liyue\" that she carries around on her person, Yanfei has this to say:<br>\"If you don't wish to be bound by the rules, you have to first understand them all.\"",
+                "Title": "О персонаже",
+                "Content": "В Ли Юэ больше всего ценят контракты и торговлю, это место, где накапливают и приумножают богатство.<br>Торговцы из разных стран ведут здесь активную коммерческую деятельность, и, конечно, не обходится без споров. Чтобы регулировать разногласия, Воля небес Нин Гуан создала подробные законодательные акты, но не у всех хватает терпения их изучать.<br>Это послужило зарождению такой профессии, как консультант по юридическим вопросам. Эти люди хорошо разбираются в законе и за вознаграждение улаживают конфликты от имени своих поручителей.<br>Янь Фэй - самый известный консультант по юридическим вопросам в Ли Юэ.<br>Для своих клиентов она всегда добивается наилучшего исхода в рамках закона. Многие называют её «ходячим законом» Ли Юэ.<br>Хотя в её жилах течёт кровь Божественного зверя, она не заключала контракт с Властелином Камня и больше всего на свете хочет свободной и счастливой жизни.<br>Что касается того, что у неё при себе всегда есть экземпляр «Законодательных актов Ли Юэ», Янь Фэй объясняет это очень просто:<br>«Чтобы не быть связанной законами, нужно сначала полностью в них разобраться».",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "As the most sought-after legal adviser in Liyue Harbor, Yanfei's rates are also top-of-the-line.<br>Even so, she never lacks for people coming to seek appointments. After all, merchants are not stingy about mediation fees, but are very picky indeed about the mediator.<br>\"Money is no object — we must have Yanfei come and settle this matter for us.\"<br>Many rate Yanfei in this fashion, not only for her quick-thinking or her masterful oratory, but also because she very greatly emphasizes the cornerstone of the law — \"fairness.\"<br>Her mediations often end in win-win situations, and even merchants with daggers drawn will temporarily set their prejudices aside.<br>Though she is unbound by a contract, Yanfei has made her own contribution to the peace and prosperity of Liyue.",
+                "Title": "История персонажа 1",
+                "Content": "Янь Фэй - самый востребованный консультант по юридическим вопросам в Ли Юэ, и за свои услуги она берёт дорого. И всё равно от желающих получить её консультацию нет отбоя, ведь торговцы так придирчивы к своему представителю, а вот на гонорар они вовсе не скупятся. «Я готов заплатить любые деньги, лишь бы мои интересы представляла Янь Фэй - только тогда я буду спокоен». Многие ценят Янь Фэй не только за сообразительность и красноречие, но и за то, что она заботится о краеугольном камне закона - справедливости. Споры, в которых она выступает посредником, часто заканчиваются примирением сторон, а повздорившие торговцы - пусть хотя бы и на время - отбрасывают свои предубеждения против друг друга. Несмотря на то, что Янь Фэй не заключала контракт с Властелином Камня, она вносит свой вклад в благополучие и стабильность Ли Юэ.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "As a legal adviser, Yanfei does have her fair share of weaknesses. An example is the mediation of civil disputes that involve emotions and relationships.<br>Divorces, inheritances, custody disputes, senior care, severances... The list continues.<br>It is said that upright officials are hapless in household affairs, and so it also is with Yanfei, who grew up surrounded by love — these matters fall right into her blind corner.<br>Sometimes, she will find that both sides have reason on their side, and other times she will find them to both be unreasonable. Child custody disputes are the absolute worst, as no matter how she settles them, the settlement will have a great psychological impact on the innocent children. Even if Yanfei chooses to soldier on, she will only tire herself out.<br>\"Hopefully, everyone can meet the right person and be spared this particular grief.\"",
+                "Title": "История персонажа 2",
+                "Content": "Как у консультанта по юридическим вопросам, у Янь Фэй есть несколько слабостей. Например, она не очень сильна в гражданских спорах, связанных с чувствами и семейными отношениями.<br>Раздел имущества при разводе, опека над детьми, поддержка пожилых людей, расторжение брака и тому подобное.<br>Правду говорят, что и самому справедливому чиновнику трудно понять, кто в семейном споре прав. Янь Фэй росла в любви, поэтому ей очень трудно справляться с такими вопросами и её знания в этой области весьма ограничены.<br>Иногда ей кажется, что обе стороны правы, а иногда, что обе стороны ошибаются. Хуже всего, когда речь идёт об опеке над детьми, ведь вне зависимости от исхода, эта ситуация травмирует невинного ребёнка. После участия в таких спорах она чувствует себя очень уставшей.<br>«Я надеюсь, что каждый сможет встретить подходящего человека, и тогда эти страдания обойдут его стороной».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "As a result of her greatly tolerant nature, Yanfei has a wide variety of personal relationships throughout Liyue.<br>There is no need to worry about rubbing a sore spot, and you'll be able to get along with her whether you're an avid conversationalist or not.<br>Of course, this is true as long as you don't attempt to debate with her or start a conversation about the legal profession... Yanfei in work mode is a completely different beast to deal with.<br>Additionally, Yanfei has cultivated the habit of being overly rigorous from her long years of studying the law. When chatting, Yanfei will vigorously eliminate any ambiguity or loopholes present in the discourse and can seem like a bit of a chatterbox. When she realizes this, Yanfei is wont to knock herself on the head with a book in irritation.<br>However, so long as she constantly bathes in a sea of legal literature, this habit will probably be quite hard to break.",
+                "Title": "История персонажа 3",
+                "Content": "Благодаря своему уживчивому характеру, у Янь Фэй очень широкий круг общения в Ли Юэ.<br>С ней не нужно беспокоиться о том, что вы можете затронуть неудобную тему. Неважно разговорчивы вы или нет - с Янь Фэй очень легко поладить.<br>Конечно, при условии, что вы не будете пытаться спорить с ней о юридических вопросах. Янь Фэй вызывает у людей совершенно другие чувства, когда входит в «рабочий режим».<br>За годы изучения законов она выработала привычку к «чрезмерной скрупулёзности». В разговоре она всегда старается устранить двусмысленность, поэтому её речь часто слишком многословна. Когда Янь Фэй замечает, что это вызывает недовольство у собеседника, то начинает с досады постукивать себе по голове уголком книги.<br>Но пока она продолжает проводить большую часть своего времени в пучинах юриспруденции, вряд ли у неё получится избавиться от этой привычки.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "When investigating the law, Yanfei's habit is to look past the cold letters of the law to perceive their point of origin.<br>As such, she is also something of a master of \"reading comprehension\" in her relationships.<br>Once, the Traveler met Yanfei by chance and said, \"Huh. Didn't expect to see you here.\"<br>This should have been a line that one might hear just about anywhere, but it wound up holding a completely different meaning for Yanfei.<br>\"Didn't expect to meet you here\" implied that the Traveler had at least thought about a scenario in which they would meet. Then why the use of \"didn't expect\"? One could only postulate that the Traveler had some expectation of where she might appear, and that her current location was not such a place. But whence came the expectation? Could it be that the Traveler had always been paying attention to her in secret?<br>\"Does this mean that the Traveler...?\"<br>Yanfei tossed and turned in bed that night, unable to sleep.",
+                "Title": "История персонажа 4",
+                "Content": "Исследуя законы, Янь Фэй привыкла смотреть сквозь холодные буквы и видеть саму их суть.<br>Поэтому и в общении с людьми она мастер «толкования прочитанного».<br>Например, при первой встрече путешественни{M#к}{F#ца} сказал{F#а} Янь Фэй: «Вот уж не думал{F#а}, что встречу тебя здесь».<br>Это самое обычное повсеместное приветствие с точки зрения Янь Фэй приобрело особый смысл.<br>«Вот уж не думал{F#а}, что встречу тебя здесь» означает, что путешественни{F#ца}{M#к}, по крайней мере, «думал{F#а}» о встрече с Янь Фэй. Но почему не здесь? Видимо, у путешественни{F#цы}{M#ка} было «приблизительное ожидание» того, где появится Янь Фэй, а место, где они сейчас находятся, нарушает это ожидание. Но как возникло это «ожидание»? Возможно ли, что путешественни{F#ца}{M#к} тайно следил{F#а} за ней?<br>«Неужели путешественни{F#ца}{M#к} так пристально наблюдает за мной?..»<br>В ту ночь Янь Фэй безуспешно пыталась уснуть.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Yanfei's most prized possession is the steelyard balance that her father gave her.<br>It is said that this balance was a treasure given by Rex Lapis that can be used to measure the value of all things. For convenience, Yanfei tends to use Mora to balance the scales, which is to say that she uses Mora to evaluate objects.<br>The prices of many objects have slowly changed over the years, but weighing an object with this balance only gives its value at the time Mora was created, leaving the rest to Yanfei to exercise her own wisdom and judgment.<br>Across the measurements of countless objects, Yanfei is able to see the changes in Liyue. Some objects that were once common have become vanishingly rare, and some exotic objects of the past have been rendered pedestrian today.<br>This steelyard balance reminds her that many things cannot be valued by the standards of the world.<br>Yanfei once tried to weigh the value of a Vision, but no matter how much Mora she added, the scales would not be balanced.<br>In frustration, she placed on the scale the box at her waist, which contained her heavy, handwritten legal notations. Only then did the weights at last even out.",
+                "Title": "История персонажа 5",
+                "Content": "Самая ценная вещь Янь Фэй - это весы, которые ей подарил отец.<br>Говорят, что это дар самого Гео Архонта, и они могут измерить ценность любой вещи. Для удобства Янь Фэй обычно использует мору, чтобы уравновесить чаши, то есть, другими словами, измеряет ценность предмета морой.<br>С течением времени стоимость многих вещей изменилась, а весы способны определить цену только на момент чеканки моры, о стоимости всего остального Янь Фэй нужно судить самостоятельно.<br>Постоянное взвешивание помогает Янь Фэй почувствовать изменения Ли Юэ. Многие вещи, которые были обычными тысячи лет назад, теперь стоят больших денег. В свою очередь многие вещи, которые сейчас встречаются повсеместно, раньше были большой редкостью.<br>Весы напоминают Янь Фэй, что не всё можно оценить с точки зрения мирских ценностей.<br>Янь Фэй пыталась определить ценность Глаза Бога, но сколько моры она ни клала, всё равно не могла уравновесить чаши.<br>Лишь после того, как она с досады положила на весы футляр с тяжёлой рукописной копией свода законов, который она обычно носит на поясе, весы выровнялись.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Codex Finalem",
-                "Content": "This is the most special of the many legal treatises that Yanfei collects.<br>As opposed to the codices that grow heavier and more complicated with time, this book is unbelievably light and thin.<br>After opening it and getting past the prologue, one will find naught but the most basic few principles of the law inscribed.<br>As Yanfei sees it, this is the final form of the law. In the far future, the law will have entered into the people's hearts. All people will be amiable, modest, and live happily in this world. The halls of judgment will lie empty and the mountains of legalese shall be caked in years of dust.<br>Though this may sound like something very far off, for someone like Yanfei, in whom flows the blood of an illuminated beast, living till that day is hardly a great accomplishment.<br>\"Hmm, but if I think about it more deeply, I'd be out of a job then, wouldn't I?\"<br>After encountering one of Xinyan's performances by chance, Yanfei was quite taken by this new wave of performance art.<br>That said, learning an instrument from scratch proved to be a bit difficult, so after consulting a great many resources, Yanfei came to what she considered to be a decent backup plan.<br>If such a day were to arrive, she would just become a rapper.<br>For someone who can recite tens of thousands of words' worth of Liyue law from front to back within an hour, speed at least should be no challenge.",
+                "Title": "Последний кодекс",
+                "Content": "Это особенный кодекс в коллекции Янь Фэй.<br>Он невероятно лёгкий и тонкий по сравнению с другими юридическими фолиантами, которые со временем становятся всё сложнее и толще.<br>Открыв его, вы обнаружите, что помимо предисловия там записано только несколько основных юридических теорий.<br>По мнению Янь Фэй, только такой может быть высшая форма закона. В далёком будущем закон глубоко укоренится в сердцах людей и все станут доброжелательными, скромными и счастливыми. Суды опустеют, а кодексы покроются вековой пылью.<br>Хотя Янь Фэй говорит о далёком будущем, она - в ком течёт кровь Божественного зверя - непременно доживёт до этих дней.<br>«Но если подумать, то тогда я останусь без работы...»<br>Чем же она будет тогда заниматься?<br>Случайно увидев рок-шоу Синь Янь, Янь Фэй сразу же заинтересовалась этой новой волной искусства.<br>Но оказалось, научиться играть на музыкальном инструменте с нуля очень сложно. Тогда она долго изучала литературу и наконец нашла выход.<br>Если этот день когда-нибудь наступит, Янь Фэй станет рэпером.<br>Мало кто может состязаться в скорости речи с той, кто за час читает сотни страниц законов Ли Юэ.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Yanfei's father is an illuminated beast, while her mother is an ordinary mortal merchant. Born into peaceful times, Yanfei did not sign a contract with Rex Lapis, but instead has one with her parents to \"live happily.\"<br>As Liyue's leading legal exegete, she is no stranger to exploiting some existing loopholes in the law — at times for herself, and sometimes for others.<br>It has been made clear often enough that Yanfei is not a stickler for the rules and has no wish to be shackled by strictures.<br>Still, she contributes to the betterment of Liyue as she seeks her own pleasure, and will not use these loopholes for ill.<br>When making amendments to legal loopholes each year, Ningguang the Tianquan will often study Yanfei's doings, as if she were Liyue's unofficial legal troubleshooter.<br>In a sense, one could argue that Yanfei makes the laws better at the lowest possible price... This principle is also the reason why she has never been convicted of exploiting any such loopholes.<br>Yanfei believes in \"no structure without laws,\" and what she wishes for is to \"live as one pleases without overstepping.\"<br>Everyone in Liyue, adeptus or mortal, protects it in their own way.<br>That is why Yanfei possesses a Vision, one that is of equal weight to her principles.",
+                "Title": "Глаз Бога",
+                "Content": "Отец Янь Фэй - Божественный зверь, а мать - обычный торговец. Она родилась в мирное время и не заключала контракт «о служении» с Властелином Камня, а только заключила контракт «о счастливой жизни» со своими родителями.<br>Она эксперт в интерпретации основного Кодекса Ли Юэ и часто пользуется лазейками в Кодексе - иногда для себя, а иногда и для других.<br>Все указывает на то, что Янь Фэй не является приверженцем закона, и она не хочет быть связанной им.<br>В поисках собственного счастья она делает Ли Юэ лучше. Она использует лазейки в Кодексе, но не использует их во зло.<br>Когда Воля небес Нин Гуан каждый год проверяет Кодекс на наличие пробелов, она в значительной степени опирается на работу Янь Фэй, как будто Янь Фэй является инспектором по качеству Кодекса Ли Юэ.<br>В некоторой степени Янь Фэй делает законы более совершенными с наименьшими усилиями... Вот почему её никогда не обвиняли в использовании лазеек.<br>Янь Фэй верит, что «делая что-либо, необходимо строго следовать правилам и законам», но в то же время её самое любимое правило - «делай всё, что хочешь, не выходя за рамки закона».<br>Адепты и смертные Ли Юэ по-своему охраняют Ли Юэ.<br>Поэтому у Янь Фэй тоже есть Глаз Бога, и он равен законам, в которые она верит.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "My name is Yanfei, top legal expert in Liyue — and for the avoidance of doubt, no one else comes close! From commercial litigation, to civil mediation, to criminal lawsuits, I'm fully versed in every area of the law, and I guarantee you a swift and satisfactory conclusion to your case! My contact details... Where should I write this down? ...Hmm, paper will just get lost, and it'll only rub off if I write it on the back of your hand, so... Aha! I know, I'll just write it here, on the clothes of this... whatever this thing is that follows you around.",
+                "Title": "Привет...",
+                "Content": "Меня зовут Янь Фэй, и я единственный и неповторимый ведущий эксперт по правовым вопросам в Ли Юэ! Коммерческие споры, гражданское примирение, уголовные процессы... Я всё сделаю в лучшем виде! Моя контактная информация... Где же её лучше записать? Хм... Бумажка потеряется, а надпись на руке сотрётся... Придумала! Я просто напишу на одежде этой... вашего летающего компаньона.",
                 "Tips": []
             },
             {
-                "Title": "Chat: The Law",
-                "Content": "I'll remind you again: The law can be both a help and a hindrance.",
+                "Title": "Поболтаем: Закон",
+                "Content": "Закон - это и подспорье, и помеха. Запомните это!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Work",
-                "Content": "Sometimes the law is compatible with human nature, but sometimes the two conflict. Balancing the two is a discipline in its own right...",
+                "Title": "Поболтаем: Работа",
+                "Content": "Закон и чувства иногда противоречат друг другу, а иногда нет. Уравновесить их - целая наука.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Reading",
-                "Content": "The case before us... is a strange and unprecedented one indeed.",
+                "Title": "Поболтаем: Чтение",
+                "Content": "Хм... Кто бы мог подумать, что есть такие прецеденты... Мир полон сюрпризов.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rain! Oh, Lord of Geo, please, do us a favor and clear this up at your earliest convenience... I submit that we cannot afford for the codices to get damp...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Опять дождь! Прошу, Властелин Камня, разгони поскорее тучи! Нельзя, чтобы кодексы промокли!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "What the... What kind of injurious weather is this!? It's c—cold... Achoo...",
+                "Title": "Когда идёт снег...",
+                "Content": "Что... Что за мерзкая погода! Холодно как... Апчхи...",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, this weather's got me in the mood for reciting some laws. Let's see... \"Commercial Law of Liyue,\" Chapter 27, Section 6, Article 3 stipulates that— Wait, what was it...? Oh my goodness, I've completely forgotten! What is wrong with me today...?",
+                "Title": "Когда светит солнце...",
+                "Content": "Повторю-ка я законы, пока погода хорошая. Так... Что там в третьем пункте шестой статьи двадцать седьмой главы «Коммерческого кодекса Ли Юэ»... Как я могла забыть?.. Что же такое со мной сегодня...",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "I have to head out this morning to meet a client about a creditor dispute, but I also have to follow up on a consultation from last week by noon... Alright, time to get to work!",
+                "Title": "Доброе утро...",
+                "Content": "Утром выездное дело о долговом споре, к полудню надо ответить клиенту, который приходил за консультацией на прошлой неделе... Отлично! За работу!",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "*yawn* I'm a little sleepy... I know, a vigorous debate should wake me up! And I've got just the topic: \"The Northland Bank's presence in Liyue does more harm than good for our economy.\" ...So, are you for or against?",
+                "Title": "Добрый день...",
+                "Content": "Ох... Как же хочется спать... Знаю! Бурная дискуссия меня взбодрит! Тема дебатов: «Принесёт ли открытие Банка северного королевства экономике Ли Юэ больше вреда, чем пользы?» Вот. Ты за или против?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "The night market? Hmm... I was planning on organizing some files this evening, but if you're going, I can join you. Oh, I should mention — lots of vendors go for the hard sell in the evenings, because they want to be able to start with fresh produce the next day, but also don't want to lose profit on what they have left today.<br>So, leave the negotiating to me. And... If you have any leftovers, those can be my fee.",
+                "Title": "Добрый вечер...",
+                "Content": "Ночной рынок? Хм... Я хотела побыть дома и систематизировать свои записи, но если хочешь пойти по магазинам, пойдём вместе. О, некоторые магазины часто проводят ночные акции, потому что они хотят, чтобы товары были свежими каждый день, и они не хотят терять нераспроданные за день товары.<br>Доверь переговоры мне, а сдачу я заберу как плату за свои услуги.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Need a cure for insomnia? Let me read you the history of the development of Liyue's legal system! None of my friends have ever lasted longer than 20 minutes... Oh, you want something more fast-acting? Then I'll recite from the legal codices! Let me know in the morning which section I got to before you fell asleep! Okay, here I go...",
+                "Title": "Спокойной ночи...",
+                "Content": "Хочешь поскорее заснуть? Давай я расскажу тебе историю эволюции закона Ли Юэ. Никто из моих друзей не продержался больше двадцати минут... А, хочешь ещё быстрее? Тогда я почитаю тебе сами законы! Завтра не забудь сказать, до какой статьи дослушал{F#а}. Так... Ну я начинаю?",
                 "Tips": []
             },
             {
-                "Title": "About Yanfei: Atmosphere",
-                "Content": "You think I come across as quite imposing when I'm reading through case files? Huh. Well, that's only when I'm in work mode. It's like... I have an invisible switch, flick it one way and I'm in normal mode, flick it the other way and I switch to work mode. Surely you must have a switch like that, too?",
+                "Title": "О Янь Фэй: Обаяние",
+                "Content": "Когда читаю материалы дела, я выгляжу очень серьёзно? Хм... Это просто моё обычное рабочее состояние. У меня будто... есть невидимый выключатель. Щёлк - и я в нормальном режиме, щёлк ещё раз - в рабочем. У тебя, наверное, тоже такой есть?",
                 "Tips": []
             },
             {
-                "Title": "About Yanfei: Weakness",
-                "Content": "Civil cases are the ones I dread the most. Divorces, custody disputes... It's a thankless task trying to unpack these kinds of cases with logic and reason. You have to be kind, courteous, and patient with your clients, even though half the time they are completely incapable of participating in a constructive discussion. *sigh* I know I advertise myself as being fully versed in every area of the law, but honestly, if it were up to me, I'd rather everyone could just get along, so we wouldn't have so many of these cases.",
+                "Title": "О Янь Фэй: Слабость",
+                "Content": "Я больше всего боюсь гражданских споров, например разводы, право на опеку... Их трудно разрешить с точки зрения разума или логики. Хотя нужно быть мягкой и терпеливой со сторонами, даже если они не способны вести конструктивную дискуссию!.. Увы... Я знаю, что выставляю себя этакой всемогущей всезнайкой, но, честно говоря, будь моя воля, я бы хотела, чтобы все жили в мире и гармонии и чтобы таких случаев было меньше.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Rates",
-                "Content": "You want legal advice from me? Sure. For legal opinions, I charge a flat rate of 6,000 Mora, for advisory services, my hourly rate is 180,000 Mora, and for commercial law, I charge 710,000 Mora per case — final quote and commission rate depending on the details of your case. Not a bad deal, right?",
+                "Title": "О нас: Цена",
+                "Content": "Хочешь проконсультироваться у меня? Толкование закона - шесть тысяч моры за статью, консультация и сопровождение - сто восемьдесят тысяч моры в час, а коммерческие дела от семисот десяти тысяч моры. Конкретная цена и комиссия будут зависеть от ситуации. Доступные расценки, не так ли?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Relationships",
-                "Content": "If you're concerned about what kind of complicated issues you might get tied up in during your travels, your best bet is to bring someone with you who knows and understands the law. Someone like me, for example, whose expertise goes beyond just the law of Liyue... Well, actually, having said that, Fontaine's law is notoriously complicated... Though, with my level of intelligence, getting acquainted with it should be no problem! Anyway... My point is, you can always rely on me!",
+                "Title": "О нас: Отношения",
+                "Content": "Если боишься столкнуться с проблемой во время путешествия, лучший способ справиться с ней - это путешествовать со знатоком законов. Я, Янь Фэй, хорошо разбираюсь не только в законах родного Ли Юэ. Хотя законы Фонтейна довольно сложны... Но с моим умом я в них тоже могу разобраться! В общем... В общем! На меня определённо можно положиться!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Visions appear in response to strong desire, so as someone with ideals, it's only natural that I should have received one. Because, above all, I wish for all people to live honest lives and abide by the law. But some people will always insist on playing by their own rules and causing havoc for everyone else... Hah, those people can expect to be prosecuted so hard, they won't know what hit them!",
+                "Title": "Глаз Бога...",
+                "Content": "Глаз Бога порождается сильным желанием. Будучи человеком устремлённым, я получила его, потому что хочу, чтобы все были честными и подчинялись закону! Но некоторые играют по своим правилам, причиняя вред другим... Ха! Вот их-то и настигнет карающая длань закона!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Balance",
-                "Content": "This steelyard balance was a gift from my father. It weighs objects to determine their value. I usually use Mora for the weight, but it can only give the original price. For example, a thousand years ago, Liyue was covered in Glaze Lilies, and they weren't worth anything in monetary terms. Then, when they suddenly declined in number, the price shot up in response, but the value shown by this steelyard wasn't updated. It still shows them as their original value... in other words, dirt cheap.<br>So, most of the time, this isn't a very useful tool for work purposes... Hmm? You want to try weighing something? How about... We could weigh your little friend here, will that do?",
+                "Title": "Давай поделимся: Весы",
+                "Content": "Эти весы подарил мне отец. Они измеряют ценность вещей. В качестве гири я обычно использую мору, но так можно измерить только изначальную цену вещи. Например, тысячу лет назад в Ли Юэ было полно глазурных лилий и они ничего не стоили. Теперь, когда они стали такими редкими, цена сильно выросла. Но ценность, которую показывают весы, осталась такой же, как и в древности, то есть очень низкой. <br>Так что толку от этих весов в работе немного... Что? Хочешь что-нибудь взвесить? Хм... Давай взвесим твою летающую подружку?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: The Rule of Law",
-                "Content": "I have a self-defense method that I call \"Wrath of the Flame,\" based on a punishment called the \"Wrath of the Rock,\" which is detailed in the ancient work \"The Comprehensive Compendium of Liyue Law.\" The Lord of Geo is the God of Contracts, and contracts, too, can be seen as a way of restraining people. Haha, ergo, Liyue Harbor has been the City of Contracts since time immemorial.",
+                "Title": "Давай поделимся: Законность",
+                "Content": "Мой фирменный приём называется «Гнев огня». Я сделала его на основе «гнева Камня» из древнего трактата «Общее собрание законов Ли Юэ». Властелин Камня - бог контрактов, а контракты - это тоже в некотором роде способ принуждения. О чём это говорит? Хе-хе, это значит, что Ли Юэ с самой древности был городом контрактов.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "The Historia Naturalis Liyue has an entry about a waterborne plant called the Horsetail. It claims that \"The Horsetail is a medicinal herb that stands alone on the banks of Dihua Marsh. Its color is that of the clouds at sunset.\" Apparently, if you grind it into a powder and mix it into your ink, it makes your writing water-resistant. But it's a shame, I've been to Dihua Marsh at least a hundred times, and each time I end up with baskets and baskets of the common purple variety, but not a single one of the kind that the book describes.",
+                "Title": "Интересные вещи...",
+                "Content": "В «Истории флоры и фауны Ли Юэ» об одном из видов конского хвоста написано, что он «растёт одиноко на берегах Тростниковых островов, цвет красный, может входить в состав лекарств». Если его измельчить в порошок и смешать с чернилами, то они станут водостойкими. Но я была на Тростниковых островах много раз и обычные фиолетовые конские хвосты собирала корзинами. Того, о котором говорится в книге, я так и не нашла. Очень жаль...",
                 "Tips": []
             },
             {
-                "Title": "About Qiqi",
-                "Content": "I heard that little herb gatherer has written out a whole set of behavioral rules for herself. She may be small, but boy, has she got her head screwed on! She's definitely destined for greatness...<br>\"The young of today shall outperform us tomorrow,\" as they say. I must admit, she has my respect.",
+                "Title": "О Ци Ци...",
+                "Content": "Я слышала, что эта маленькая собирательница трав написала для себя целый кодекс поведения. Может, ростом она и не вышла, но сразу видно, что быть ей великим человеком.<br>Как говорится, молодёжь достойна уважения. Должна признать, я впечатлена!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Ganyu is kind and thoughtful, it's just a shame she's so busy all the time. Most of the time, she's buried in an endless pile of paperwork — the only exception being her nap at noon. Don't get me wrong, I have to put in some hours at work, too. But I'm happy with the job I've chosen, and it's certainly a lot less taxing than hers.",
+                "Title": "О Гань Юй...",
+                "Content": "Госпожа Гань Юй мягкая и заботливая, но такая занятая. Она проводит всё своё время за грудой бумаг, прерываясь только на сон. Мне, конечно, тоже приходится трудиться. Но моя работа доставляет мне радость, и она намного легче, чем у Гань Юй.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "The Feiyun Commerce Guild is one of my oldest clients. Their approach to business is meticulous and thorough, and every business meeting I've had with them has always been attended by the head of the house himself. Last time, though, I happened to meet their youngest, Xingqiu. To my complete surprise, the lad had no trouble whatsoever keeping up with my train of thought. He was very eloquent, too, and had excellent manners. Mm, definitely not a simpleton.",
+                "Title": "О Син Цю...",
+                "Content": "Торговая гильдия «Фэйюнь» - мои старые клиенты. Они всегда действуют благоразумно и осторожно. Глава гильдии, как правило, лично проводит со мной переговоры. Однако в прошлый раз я случайно встретила молодого хозяина Син Цю. Он так молод, что я бы никогда не подумала, что он сможет успеть за моим ходом мысли. Он красноречив и обладает прекрасными манерами... Явно не простак.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "I always hear people saying that the director of the Wangsheng Funeral Parlor has an unorthodox approach to business. They think she's gone a little non compos mentis after being in the funeral business so long... What are these people talking about? The Wangsheng Funeral Parlor provides a legitimate and necessary service, which is the cornerstone of any successful enterprise. Work is just work — there are no good and bad jobs, or lucky and unlucky jobs, just jobs that need doing.<br>If I had one gripe, it would be that the director rarely comes to me for legal advice, hmph...",
+                "Title": "О Ху Тао...",
+                "Content": "Я часто слышала, как люди говорят, что хозяйка ритуального бюро «Ваншэн» ведёт себя странно. Они полагают, что это на неё так повлияли особенности похоронной индустрии. Что это за разговоры? Ритуальное бюро «Ваншэн» - предоставляют законные и востребованные услуги, а это краеугольный камень любого предприятия. К тому же работа есть работа. Она не делится на грязную и благородную, хорошую и плохую.<br>Впрочем, хозяйка ни разу не пришла ко мне за юридической консультацией...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Mr. Zhongli has so much in-depth knowledge on so many topics, he's like a walking library, you know what I mean? He's a total savant, though he never flaunts it. I could tell just by looking at him. People like him rarely shy away from taking on complex problems alone, so in my estimation he's certainly not a potential client.<br>And yet, somehow, I can't help but think I know him from somewhere, it's hard to describe the feeling... I asked my father about it, and he just said something to the effect of he didn't know either, though he seemed a little evasive. It was so strange... Anyway, makes me wonder if my father is hiding something from me. Hmph, alright then — if he won't tell me what's going on, I'll just have to find out for myself...",
+                "Title": "О Чжун Ли...",
+                "Content": "Знания господина Чжун Ли настолько глубоки, что его можно назвать ходячей библиотекой. Знаете что? Я с уверенностью могу сказать, что у него есть тайны. Такие люди не боятся трудностей, и даже если что-то случится, то не придут ко мне за помощью. Не думаю, что он когда-нибудь станет моим клиентом.<br>Не знаю почему, но в нём есть что-то невероятно знакомое. Я спросила об этом отца, но он ушёл от ответа, что было странно... Меня не покидает ощущение, что он что-то от меня скрывает. Ну да ладно, если он не сознается, я сама это выясню...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "You must have heard of the Tianquan, Ningguang? She's the highest authority where the law is concerned, and often makes amendments to the legal codices. Every round of additions, retractions, and revisions generates mountains of material. Why, the latest edition of the legal codices contained three new laws, 121 revised legal annotations, and an array of new legal precedents. Archons know how long it's going to take me to commit them to memory...<br>Hmph... still, she's a businesswoman at heart, I'm not about to let her beat me when it comes to the law. Once I've finished memorizing these, I need to step up my productivity...",
+                "Title": "О Нин Гуан...",
+                "Content": "Вы знаете Волю небес госпожу Нин Гуан, верно? Она отвечает за закон и часто вносит изменения в Кодекс, каждый раз добавляя и удаляя большое количество законов. Буквально в прошлый раз к совершенно новому Кодексу было добавлено ещё три закона, исправлен сто двадцать один комментарий и добавлено множество прецедентов. Я не знаю, сколько времени у меня уйдёт на их запоминание...<br>Она всё-таки выходец из торговых кругов, и я ни за что не позволю ей переиграть меня в юриспруденции. Когда я всё выучу, то стану работать ещё усерднее...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "The Yuheng doesn't deal with matters of the law, and thank goodness... Knowing Keqing's attitude toward work and ruthless efficiency, I'd end up losing a lot of work. Although... No, surely it wouldn't come to that. She's a stickler for doing things the right way — no doubt she'd offend people... but if she had someone like me as her legal assistant... No way! Why should an eminent legal expert such as myself be relegated to the role of assistant!? If she needs legal counsel, she can come and find me.",
+                "Title": "О Кэ Цин...",
+                "Content": "Хорошо, что Нефритовое равновесие не занимается юриспруденцией профессионально. Ведь Кэ Цин работает так усердно и эффективно, что я могла бы потерять немало клиентов. Нет, не так. Госпожа Кэ Цин слишком прямолинейна и люди часто на неё обижаются, но если я буду её ассистентом... Ну нет! С какой стати я, выдающийся эксперт по праву, должна быть ассистентом? Если что-то случится, пусть она сама ко мне приходит за консультацией.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula saved me once, and we've kept up correspondence ever since. She's very familiar with the Knights of Favonius' legislation, but has never been one to be bound by convention. She uses cunning logic to deal with problems flexibly... Perhaps the reason we get along so easily is that I'm a similar type myself. Still, I'll never acquire that carefree spirit of hers. We are in very different professions, after all.",
+                "Title": "Об Эоле...",
+                "Content": "Однажды Эола спасла меня, и с тех пор мы переписываемся. Она прекрасно знает правила ордена, но никогда не придерживается их. Всегда находит хитроумный способ ловко разобраться с проблемой. Мы с ней очень похожи, наверное, именно поэтому мы поладили. Однако мне не понятен её беззаботный энтузиазм. Всё-таки, у нас разные профессии.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "Yelan is an employee of the Ministry of Civil Affairs — she once helped me crack a tough accounting fraud case. I treated her to dinner afterward. The only thing is... I feel like she's able to read my mind at any given moment when talking to her... Yes, in the future, I need to make absolutely sure I don't get on the wrong side of her.",
+                "Title": "О Е Лань...",
+                "Content": "Е Лань - сотрудница Департамента по делам граждан. Однажды она помогла мне раскрыть сложное дело о мошенничестве с бухгалтерией, и я угостила её ужином. Только вот... Мне кажется, будто она способна читать мои мысли. Да, лучше всегда быть с ней на одной стороне.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "Shinobu? I remember her, she's the Inazuman girl that came to Liyue as an exchange student to specialize in law. When she was doing her coursework, she used to meet with me to discuss some cases, and after we were done, she'd always bow and thank me, which would always make me a little embarrassed. I always felt like she was going to make an excellent lawyer in the future. Thinking about it, Inazuma went into lockdown right around the time she would have graduated. I wonder how she's been doing since she went back...",
+                "Title": "О Куки Синобу...",
+                "Content": "Синобу? Я помню её, это девушка из Инадзумы, которая приехала в Ли Юэ по обмену, чтобы учиться юриспруденции. Когда она писала свою курсовую работу, то обычно встречалась со мной, чтобы обсудить некоторые вопросы. После того, как мы заканчивали, она каждый раз кланялась и благодарила меня. Это всегда меня немного смущало. Я всегда чувствовала, что в будущем она станет отличным адвокатом. Если подумать, Инадзума закрылась как раз в то время, когда Синобу должна была закончить обучение. Интересно, как у неё сейчас дела...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yanfei: I",
-                "Content": "A client? Very pleased to meet you, here's my card. I'm afraid I can't leave my desk today, if it's a dispute we're dealing with then please bring the relevant parties here to see me. Let me just give you a breakdown of my fees — one moment...<br>Huh? You came just to chat? Uh... no fee necessary then. So just to clarify... you came to chat as friends with a legal expert that you've never met before... care to explain?",
+                "Title": "Узнать больше о Янь Фэй I",
+                "Content": "Клиент? Добро пожаловать! Вот моя визитка. Сегодня мне неудобно проводить выездные консультации. Если нужно разрешить спор, пожалуйста, приведите сюда обе стороны. Я покажу вам цены за услуги. Подождите минутку...<br>А? Просто поговорить? Эм... Ну тогда бесплатно. Хотя для «просто поговорить» можно было бы найти юриста попроще. Необычный человек...",
                 "Tips": []
             },
             {
-                "Title": "More About Yanfei: II",
-                "Content": "These antlers? Oh... well my father is an adeptus, so I have adeptus blood myself. Still, I was born during peacetime here in Liyue — I never signed a contract with Rex Lapis. Naturally, I don't have to concern myself with adeptal affairs — I'm free to focus on the life I want to live. Works for me! Hee-hee.",
+                "Title": "Узнать больше о Янь Фэй II",
+                "Content": "Рога на голове? Ну... Это потому, что мой отец - Адепт, и во мне течёт кровь Адептов. Я родилась после того, как в Ли Юэ воцарился мир, и не подписывала контракт с Властелином Камня. Мне не нужно выполнять никаких обязанностей Адептов, и я могу в полной мере прожить жизнь, какую только захочу. Я вполне довольна этим, хе-хе-хе.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yanfei: III",
-                "Content": "Contracts of that magnitude — lifelong commitments... I've only ever signed one with my father. Uh... it's about living happily, I suppose. That's the kind of person he is. I'm proud of him for that. If he'd wanted me to sign a different contract, say... one about working myself into the ground, or stepping on others to achieve success... I would've ran away by now!",
+                "Title": "Узнать больше о Янь Фэй III",
+                "Content": "Серьёзный пожизненный контракт я заключила только с отцом. Это контракт с обещанием «жить долго и счастливо». Вот какой у меня отец. Я горжусь им за это. Если бы он хотел заключить со мной какой-нибудь другой контракт... о том, что надо «работать до потери пульса» или «добиваться высокого положения»... Я бы сбежала.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yanfei: IV",
-                "Content": "Sometimes, the commercial disputes I handle don't end very pleasantly. The other party might win compensation way in excess of the damages, or pay damages far exceeding the costs... Such is the price of violating a contract. Some people say I'm pretty terrifying, others try to avoid me altogether, but I don't need to explain myself to anyone. Since the very beginning, the welfare of Liyue has been my primary concern!<br>Think about it — the origin of disputes can be traced back to the violation of contracts. People are a lot less likely to violate contracts when they see the fallout. Making sure that people realize the importance of contracts is a crucial part of my work!",
+                "Title": "Узнать больше о Янь Фэй IV",
+                "Content": "Иногда коммерческие споры, которыми я занимаюсь, заканчиваются не очень приятно, и другой стороне приходится платить значительную компенсацию... Это цена за нарушение контракта. Кто-то говорит, что я жестокая, некоторые люди меня вообще избегают. Я никому не говорила, но моя главная цель - благополучие Ли Юэ!<br>Все споры начинаются с нарушения контракта, но, увидев последствия, осмелятся ли другие пойти против своего обещания? Сделать так, чтобы все осознали важность контракта, - неотъемлемая часть моей работы.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Yanfei: V",
-                "Content": "Most of the time, I feel that I have a happy and laid back existence. I have a successful career, clothes on my back, and the freedom to go wherever I please. I've also got quite a way with words — nobody can beat me in a debate. And yet, there is no law or standard that can define a happy life.<br>For me... interesting people and engaging affairs, knowing where to go and which path to choose... these are all enough to bring me happiness. And on that note, you too are a source of happiness for me.<br>In any case, whatever the life you live, the most important thing is to respect and understand the law. After all, as soon as you stray from the law, the world begins to fall to ruin.",
+                "Title": "Узнать больше о Янь Фэй V",
+                "Content": "Мне часто кажется, что я живу разумной и лёгкой жизнью. У меня успешная карьера, я могу покупать всё, что захочу. Я могу свободно путешествовать, и мало кто может потягаться со мной в риторике. Но нет закона или нормы, которые могут определить критерии счастливой жизни.<br>Я счастлива, когда встречаюсь с интересными людьми, интересными вещами и знаю, чем хочу заняться дальше. Следовательно, ты тоже мой источник счастья.<br>Но опять же! Независимо от того, как ты живёшь, самое главное - соблюдать закон и знать его. Без закона этот мир разрушится.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Yanfei's Hobbies",
-                "Content": "My hobbies are reading and appraisal. Reading begets knowledge, appraisal improves judgment. As such, I read everything and appraise anything. If you don't believe me, bring something over sometime. If there's a market for it, my estimate won't be far off. Take this stone for example... must be... 600 Mora.",
+                "Title": "Хобби Янь Фэй...",
+                "Content": "Мои увлечения - это чтение и оценка. Чтение приумножает знания, а оценка - проницательность. Поэтому я читаю всевозможные книги и оцениваю всевозможные вещи. Если не верите, просто дайте мне любую вещь, которая есть на рынке, и я смогу её оценить с большой долей вероятности. Скажем, этот камень... Шестьсот моры, ошибки быть не может.",
                 "Tips": []
             },
             {
-                "Title": "Yanfei's Troubles",
-                "Content": "My friends from the Communications Office often get me to go fishing with them. They say it's to exchange angling tips, but deep down everyone's keen to show off. I've gotten the better of everyone a hundred different ways, but they continue to scrutinize my business... After so much success, it's gotten a little embarrassing... So every time, I end up taking advantage of my ingenious acting skills to make myself seem humble, you know? What's with the face — are you doubting me?",
+                "Title": "Беспокойство Янь Фэй...",
+                "Content": "Друзья из Палаты связей часто приглашают меня на рыбалку. Они говорят, что это для обмена опытом, но на самом деле все хотят похвастаться своим мастерством. Я знаю сотни способов победить их всех, но они часто обращаются ко мне за помощью, поэтому мне неловко побеждать слишком часто. Каждый раз я веду тонкую игру и притворяюсь, что проигрываю... Что ты так на меня смотришь?! Ты мне не веришь?!",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Oh! On that note, let me recommend my one true love. Tofu — tofu all the way! Light in flavor, tender in texture, not to mention smooth and nourishing. It goes well with all manner of soups and dishes, and more importantly — it's available throughout the seasons! Beauty over complexity... tofu dishes are my kind of flavor.",
+                "Title": "Любимая еда...",
+                "Content": "О! Раз уж мы заговорили об этом, я порекомендую мой горячо любимый тофу! Определённо, тофу! Он должен быть лёгким, нежным, тёплым и питательным. Тофу идеально сочетается со всеми видами супов. Лучшее в нём то, что он доступен круглый год, в любое время! Главное не сложность, а красота. Мой выбор - блюда из тофу.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I don't like cold dishes... maybe it's because I rarely eat them. When I would get home late, my father used to keep a lantern lit for me. He'd hear me coming and ask me if I was hungry. In his words: \"The best dishes are served hot.\"",
+                "Title": "Нелюбимая еда...",
+                "Content": "Я не люблю холодные блюда. Наверное, потому что я редко их ем. Раньше, если я приходила домой очень поздно, отец оставлял зажжённой лампу. Он слышал мои шаги и спрашивал, не голодна ли я. По его словам, еда всегда лучше, когда она горячая.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Tastes pretty great! Seems like you did your homework when it comes to the unwritten Law of Tofu.",
+                "Title": "Подарок I",
+                "Content": "Замечательный вкус! Кажется, ты хорошенько изучил{F#а} неписаные Законы тофу.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "There's a saying in Liyue: \"Food is life.\" I gotta admit, the supporting evidence is pretty compelling.",
+                "Title": "Подарок II",
+                "Content": "В Ли Юэ есть выражение: «Еда - это жизнь». Должна признать, доказательства этому вполне убедительные.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "...I got it! I'll put it back on the fire for a bit, that'll do the trick.",
+                "Title": "Подарок III",
+                "Content": "...Поняла! Нужно вернуть на огонь, и тогда всё получится.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Here, this is for you. I've collated legislation from all the nations — you're planning to go traveling, right? It will serve you well to familiarize yourself with the law of the different lands.<br>Don't study too hard mind you, or else... I won't be of any use to you.",
+                "Title": "День рождения...",
+                "Content": "С днём рождения! Это подарок тебе. Внутри информация о законах разных стран, которую я подготовила специально для тебя. Ты собираешься путешествовать, так что будет полезно заранее их изучить.<br>Но не учись слишком хорошо, иначе... Я не смогу тебе помочь.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "\"Do not seek to emulate the past, for there is no law that can suffice for all time\"... This is a lesson I must always bear in mind.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "«Не перенимай старые методы, нет вечных законов». Это урок, который я должна запомнить.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Only by adhering to the law can the people solve life's myriad of problems.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Только соблюдая закон, люди смогут решить все проблемы.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Studying the law allows one to have grounded conversations, whilst learning martial arts allows one to prevail against groundless violence. Hey, wait a minute... does this count as martial arts...?",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Изучать закон - чтобы вести обоснованные разговоры, практиковать боевые искусства - чтобы справляться с необоснованным насилием. Погоди-ка, а это считается за боевые искусства?",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Well, I guess I've mastered both the pen and the sword! I've been lucky to have you with me through to the end of my training. Compensation? Uhh... a twenty-four-hour specialist personal advisor? Sounds good... But no haggling!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Теперь меня можно считать «мастером кисти и меча»! Спасибо, что сопровождал{F#а} меня до самого конца. Вознаграждение... Как насчёт личных консультаций в любое время суток? Неплохо, да? Эй! Не надо торговаться!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Boom boom!",
+                "Title": "Элементальный навык I",
+                "Content": "Бум-бум!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Incinerate!",
+                "Title": "Элементальный навык II",
+                "Content": "Сжечь!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Motion to compel!",
+                "Title": "Элементальный навык III",
+                "Content": "Ходатайство о закрытии дела!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Time for your arraignment!",
+                "Title": "Взрыв стихии I",
+                "Content": "Огонь правосудия!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Wrath of the Flame!",
+                "Title": "Взрыв стихии II",
+                "Content": "Гнев огня!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Inadmissible evidence!",
+                "Title": "Взрыв стихии III",
+                "Content": "Недопустимое доказательство!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Ooh, we can definitely write this off as \"incidental gains.\"",
+                "Title": "Открытие сундука I",
+                "Content": "О, мы можем списать это на «непредвиденный доход».",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Remarkable condition!",
+                "Title": "Открытие сундука II",
+                "Content": "Замечательное состояние!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Huh, let's appraise the value on this...",
+                "Title": "Открытие сундука III",
+                "Content": "Хм, давай-ка определим ценность...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Objection!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Протестую!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Keep within the law...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Ты преступил закон...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "But my defense was watertight...",
+                "Title": "Низкий уровень HP III",
+                "Content": "Но ведь моя линия защиты была безупречна?",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Hey, leave it to me!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Эй, предоставь это мне!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "The verdict is... emergency measures!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Мой вердикт... экстренные меры!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "It's a... hung jury...",
+                "Title": "Без сознания I",
+                "Content": "Присяжные... не смогли договориться...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "The law... has loopholes...",
+                "Title": "Без сознания II",
+                "Content": "В законе... нашлись лазейки...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I... object...",
+                "Title": "Без сознания III",
+                "Content": "Я... протестую...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh...",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Ах ты ж...",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Next time, be sure to make a proper appointment.",
+                "Title": "Присоединяется к группе I",
+                "Content": "В следующий раз запишитесь на приём как подобает.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I charge a higher rate to meet outside the office.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Встречи за пределами конторы - по специальному тарифу.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Ready for trial.",
+                "Title": "Присоединяется к группе III",
+                "Content": "За дело!",
                 "Tips": []
             }
         ]
@@ -449,8 +449,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Golden Rule",
-                "Desc": "Yanfei's outfit. The dress that the legal adviser Yanfei wears when she heads out to visit clients.",
+                "Name": "Золотой закон",
+                "Desc": "Наряд Янь Фэй. Служебное платье консультанта по юридическим вопросам.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -458,17 +458,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108244,
             "JD": 108178,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Yanfei's specialty is Crab Roe Tofu done to an incredible degree of regularity. Its dimensions and flavor are all faithfully rendered according to the \"Crab Roe Tofu Laws\" in the recipe, with not a single letter omitted.",
+            "Name": "<b>«Особое мнение»</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 15% от макс. HP + 550 HP.",
+            "Desc": "Особое блюдо Янь Фэй. Необыкновенно аккуратная вариация крабового тофу. Всё, от размера кусочков до вкуса, выполнено в строгом соответствии с каждой буквой установленного рецептом «Закона о крабовом тофу».",
             "Recipe": {
                 "100074": 1,
                 "100088": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Justice, signed in scarlet.",
+            "Name": "<b>Справедливость</b>",
+            "Desc": "Именная карта.<br>Справедливость с киноварной печатью.",
             "Pic": "UI_NameCardPic_Feiyan_P"
         }
     }

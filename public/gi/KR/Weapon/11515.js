@@ -15,7 +15,7 @@ var _WeaponAffixPConfig_ = {
             },
             "3": {
                 "Affix": [
-                    " "
+                    "치명타 피해가 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  증가한다. 생명의 계약 수치 증가 시, 장착 캐릭터가 주는 피해가 <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color>  증가한다. 해당 효과 지속 시간: 6초, 최대 중첩수: 3회"
                 ]
             }
         }

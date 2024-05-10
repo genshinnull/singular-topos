@@ -4,441 +4,441 @@ var _AvatarFetterConfig_ = {
     "94": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "You push open the doors to the boutique. Situated on one of Fontaine's busiest thoroughfares, it is named for its designer.<br>The crisp ringing of a bell chimes from above as if wishing luck to all customers who step through the door. If the rumors swirling about have even a grain of truth to them, then perhaps such blessings will come in handy.<br>\"Welcome to the Chioriya Boutique, how may I help you?\" The greeting that reaches your ears, while perhaps lacking somewhat in enthusiasm, is filled with assurance.<br>The owner of the voice shoots you a glance from behind the counter. A striking foreigner with captivating eyes — just like they said.<br>\"A personalized, custom job? Or something off the shelf?\" Her second question. The tone fills you with a certain feeling — as though the second someone steps through the door, even the highest-ranking aristocrat becomes merely a guest in her kingdom, while she sits high upon her throne, allowing supplicants to choose from among the blessings she offers.<br>\"I'd like tailor-made formal attire.\" You say. Her expression softens a little. It appears that in this kingdom, customizing the cut of the cloth to the customer and designing a personalized outfit in the Kingdom's name is something worth a smile.<br>Perhaps this is the best possible outcome, you muse to yourself. After all, those who recommended the shop to you not only all praised the exquisite handiwork of this designer, but some nearly couldn't stop themselves from opening wide their wardrobes to show off the dazzling contents within, as though they wished nothing more than to shove you inside to bask in the clothes' glory for a day. They even say that the owner of the shop is rarely found within, and if she is on the premises, that means she is in a good mood.<br>But you quietly swallow all the same, for you know when fortune does not hold you in her fickle favor, then all manner of unimaginable and outrageous things may occur when the owner is in, such as...<br>Before you can even get a handle on your thoughts and feelings, the bell above the door screams a metallic protest. The boutique's door has been kicked wide open by a man swaying and rocking, foul breath reeking of alcohol and language yet more foul spilling out of his mouth.<br>\"I—I won! I won the bet, the Boss is in toda—\" Though you could not clearly see just what happened, before he even finished speaking, he suddenly flew out the window, drawing an elegant arc through the air.<br>Chiori brushes her hands and closes the window, before saying to you, as if nothing had happened, \"Apologies, the weather has been somewhat inclement of late. All kinds of trash have come blowing into my shop. It's been taken care of, so pay it no heed.\"<br>It appears this kingdom does not welcome all unconditionally.",
+                "Title": "캐릭터 상세정보",
+                "Content": "당신은 폰타인의 가장 번화한 거리에서 디자이너의 이름을 내걸고 영업하는 한 옷 가게의 문을 열고 들어갔다.<br>머리 위에서 경쾌하게 울려 퍼지는 방울 소리가 마치 가게에 방문한 손님의 행운을 빌어주는 것만 같다. 들려오는 소문대로라면, 이 행운은 당신에게 정말 필요한 것일지도 모른다.<br>「『치오리 부티크』에 오신 걸 환영합니다. 무엇을 도와드릴까요?」 썩 친절하진 않지만 자신감은 넘치는 인사말이 들려왔다.<br>작업대 뒤에서 당신을 바라보는 목소리의 주인은 소문대로 이국적인 자태와 사람을 사로잡는 눈동자를 가졌다.<br>「고급 맞춤 제작? 아니면 기성품?」 그녀가 재차 물어왔다. 그녀의 말투는 아무리 높은 지위를 가진 귀족이라도 이곳에선 그녀의 왕국에 발을 들인 손님에 불과하며, 자신은 높은 왕좌 위에 앉아 사람들에게 어떤 상을 원하는지 묻는 듯한 느낌을 준다.<br>「예복을 맞춤 제작하고 싶은데요…」 당신의 말을 들은 그녀의 표정이 살짝 부드러워진다. 이 왕국에선 국왕의 이름으로 손님을 위해 원단을 재단해 멋진 옷을 맞춤 제작하는 것이 즐거운 일인 것 같다.<br>당신은 지금이 가장 좋은 타이밍일지도 모른다고 생각했다. 이곳을 추천해준 사람들은 하나같이 디자이너의 정교한 솜씨를 칭찬했고 당신을 안에 온종일 가둬놓을 기세로 옷장까지 열어서 자랑한 사람도 있었다. 그리고 사장은 평소에 가게에 있을 때가 극히 드물어서 만약 가게에 있다면 그건 기분이 좋을 때라고 했다.<br>하지만 당신은 묵묵히 침을 삼켰다. 운이 나쁘면 사장이 가게에 있을 때 늘 이상한 사건사고가 생긴다고도 들었는데, 예를 들면…<br>미처 생각을 정리하기도 전에 누군가 옷 가게의 문을 뻥 차고 들어왔다. 방울은 고통스러운 비명을 내질렀고 휘청거리는 불청객은 입에서 막말을 내뱉으며 고약한 술냄새를 풍겼다.<br>「내… 내가 맞혔다! 오늘은 사장님이 가게에 계시네——」 무슨 일이 일어난 건지 제대로 파악하기도 전에, 그 불청객은 말을 끝맺지도 못한 채 우아한 포물선을 그리며 창문 밖으로 날아가 버렸다.<br>치오리 부티크의 사장은 손을 털고 창문을 닫더니 아무 일도 없었다는 듯이 말했다. 「미안해요. 요즘 날씨가 안 좋아서 그런지 거리의 쓰레기가 자꾸 가게 안으로 들어오네요. 이미 처리했으니 신경 쓰지 마세요」<br>보아하니 이 왕국은 아무나 무조건 환영하는 건 아닌 것 같다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "\"Ms. Chiori, what past experiences did you have that forged the success you now enjoy?\" — A reporter once asked her this question.<br>Chiori had hesitated as she searched for an appropriate response in her memories, but simply could not find a good answer. After all, in her own estimation, there was nothing special at all about her past.<br>Chiori was born into a family of merchants. Though not well-off by any means, she had lacked for nothing in her childhood. Busy with their business, her parents had not been overly strict with her. This, her parents joked, is what had created her carefree and unbridled nature.<br>At the age when many young girls began to study the art of tea or of flowers, Chiori was climbing trees and catching fish with other children... It wasn't that her parents never tried to get her to learn. But making Chiori sit quietly in front of a tea table for an entire day? Why, that would be the death of her (and of her teacher).<br>—Alright, then let's just have her study the art of the sword, said her father.<br>Before long, Chiori was carrying two swords with her to class. \"Two is obviously better,\" she declared, boldly and confidently, dual blades in hand.<br>Her teacher had never seen a student with — his words to her father were tactfully chosen — such personality. And thus a seething Chiori was sent back home.<br>Similar scenes played out many times, yet Chiori's parents were never too harsh with her, only believing \"That's just how she is.\"<br>Until one day, Chiori's mother came home to discover her sitting quietly before the table, staring entranced at a bolt of high-quality fabric. The Chiori that was normally bouncing off the walls was nowhere to be found.<br>\"Do you like it?\" Asked her mother. \"It feels so smooth,\" came little Chiori's blunt answer, \"And it's so pretty, how was it made?\"<br>And thus, in the days that followed, Chiori sent tailoring teacher after teacher storming off in frustration, just as before. But at the same time, she also learned many tailoring techniques.<br>Also, in all fairness, it should be mentioned that Chiori was already far more well-behaved with the tailors than she had been with all those other teachers.",
+                "Title": "캐릭터 스토리1",
+                "Content": "어떤 기자가 그녀에게 물었다. 「치오리 씨, 오늘날의 성과를 거두기까지 어떤 경험들이 당신을 단련시켰나요?」<br>치오리는 잠깐 멍해졌다. 과거의 기억에서 적당한 답을 찾으려고 했지만 내놓기 좋은 답이 없었다. 그녀가 보기에 자신의 과거에는 특별하다 할 것이 없었기 때문이다.<br>상인 집안에서 태어난 치오리는 부유한 형편은 아니었지만 부족함 없이 자랐다. 게다가 부모는 사업이 바빠서 치오리를 엄하게 관리하지 않았고, 덕분에——그녀의 부모는 종종 이런 우스갯소리로 치오리를 놀리곤 했다——치오리는 자유로운 성격의 아이로 자랐다.<br>여자아이들이 다도와 꽃꽂이를 배울 나이에 치오리는 다른 아이들과 나무를 타고 물고기를 잡았다…. 그녀의 부모도 똑같은 걸 시켜봤지만 치오리를 다탁 앞에 하루 동안 얌전히 앉혀놓는 건 치오리(와 그녀의 선생님)에게 정말 고역이 따로 없었다.<br>——그럼 차라리 검도를 배우게 하자. 치오리의 아버지가 말했다.<br>얼마 지나지 않아 치오리는 검 두 자루를 들고 수업에 가서 당당하게 「이게 더 대단해요」라고 말했다.<br>검도 선생님은 이토록——선생님이 치오리 아버지에게 완곡하게 한 말을 빌리자면——개성 넘치는 학생을 본 적이 없었다. 그렇게 치오리는 뾰로통하게 집으로 돌아갔다.<br>이와 비슷한 일이 여러 번 있었지만 치오리의 부모님은 한 번도 그녀를 책망한 적이 없었고, 「원래 이런 성격의 아이다」라고 여길 뿐이었다.<br>그러던 어느 날 집에 돌아온 치오리의 어머니는 조용히 책상 앞에 앉아 고급 원단에 정신이 팔려있는 치오리를 발견했다. 얌전하게 있지를 않던 어린 치오리는 온데간데없었다.<br>「마음에 드니?」 어머니가 물었다. 「촉감이 정말 부드러워요」 치오리가 솔직하게 대답했다. 「그리고 엄청 예뻐요. 이건 어떻게 만든 거예요?」<br>비록 이런 일이 있은 후에도 치오리를 가르치던 여러 재봉 선생님들은 더는 못 가르치겠다며 떠났지만, 치오리는 옷 만드는 기술을 꽤 배웠다.<br>게다가 한마디 첨언컨대, 다른 선생님들이 봐온 치오리에 비하면 재봉 선생님들 앞의 치오리는 훨씬 얌전한 편이었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "When the news of Inazuma's Sakoku policy reached Fontaine, the topics of tea-table discussions centered around the \"Raiden Shogun\" over there, that \"Vision Hunt Decree,\" and those ceaseless thunderstorms on the islands, as though discussing some sort of fantastical anecdotes.<br>After all, even the loudest thunderclap cannot be heard across the vastness of the sea to the dome of the sky above their heads.<br>But the people of Fontaine could never have imagined that a storm that would imminently engulf Fontaine had at that time already left the shores of Inazuma, and was quietly heading for them. And the name of that storm was \"Chiori.\"<br>The storm took shape on the journey out of Inazuma. From the very beginning, it had decided to let loose its thunder upon the streets of Fontaine — the capital of fashion and the City of the Arts.<br>At first, it was only a few rumblings from the diverse firmament of the fashion world that nobody paid much heed to.<br>\"It's just a fad, that's all,\" \"It'll be forgotten in a few days\"... That's what they all said at first, as though they were discussing nothing more than a cat of unusual coloration that had appeared on the streets.<br>Yet after this storm named \"Chiori\" struck that year's Fontaine Fashion Week, nearly all could hear the echoes of its thunderous fury reverberating throughout Fontaine.<br>In a flash, the headlines of Fontaine's papers were completely occupied with a foreign name.<br>Some critics have opined that quality clothes are not just for looking at, but can also be \"heard.\" In this aspect, Chiori had succeeded. Every stitch and thread of her clothes told a story: the echoes of waves, the breathing of a forest, a sweet spring gushing forth in the desert...<br>Naturally, the \"old guard\" of the fashion world could not tolerate this foreign interloper encroaching upon their territory, and thus raised their banners and declared war upon this \"invader,\" using various methods.<br>Yet everyone can see how it ended. Not only did they taste the bitterness of defeat, but some of them — for the first time in their lives — tasted the feeling of falling butt-first into the gutter.",
+                "Title": "캐릭터 스토리2",
+                "Content": "이나즈마의 쇄국 소식이 폰타인까지 전해졌을 때, 사람들은 모두 그곳의 「라이덴 쇼군」과 「안수령」, 그리고 섬에 끊임없이 몰아치는 「뇌폭」을 티타임의 신기한 화젯거리로 삼았다.<br>아무리 크게 울려 퍼지는 낙뢰라도 넓은 바다를 건너 그들의 머리 위까지 도달할 리가 없으니 말이다.<br>하지만 폰타인 사람들은 곧 폰타인을 강타할 뇌폭이 이미 이나즈마를 떠나 조용히 이쪽으로 오고 있다는 것을 전혀 알지 못했고, 그 뇌폭의 이름은 바로 「치오리」였다.<br>이나즈마를 떠난 이 여정에서 형체를 갖춘 뇌폭은 처음부터 자신의 번개를 폰타인의 거리——패션과 예술의 도시에 내리치게 하기로 결심했다.<br>시작은 패션계의 화려한 하늘에 「콰르릉」 소리가 들리는 것뿐이었고 아무도 신경 쓰지 않았다.<br>「잠깐의 신선함에 불과해」, 「며칠 안 지나 사라질걸」… 사람들은 특별한 무늬를 가진 길고양이를 얘기하듯이 입을 모아 말했다.<br>그러나 「치오리」라는 이름의 뇌폭은 폰타인 패션 위크에 놀라운 벽력을 내리쳤고, 폰타인 전역에 울려 퍼진 그 메아리를 못 들은 사람이 없었다.<br>폰타인의 신문은 삽시간에 한 외국인의 이름으로 도배됐다.<br>어떤 평론가가 말하길 좋은 옷은 「보여」주기도 하고 「들려」주기도 한다는데, 치오리가 그걸 해냈다. 그녀의 옷 한 땀 한 땀에선 파도의 메아리, 숲의 숨결, 사막의 오아시스 같은 이야기가 들렸다.<br>당연하게도, 패션계의 일부 「구세력」은 자신의 영역이 외부인에게 점령당하는 걸 참을 수 없었기에, 깃발을 치켜들고 갖가지 방법을 동원해 「침입자」에게 전쟁을 선포했다.<br>하지만 그 결과 또한 모두의 눈을 통해 목도됐다. 그들은 패배의 쓴맛을 봐야 했고, 심지어 그중 일부는 난생처음으로 시궁창에 엉덩방아를 찧는 경험을 해야만 했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "It is unclear when the Chioriya Boutique gained the nickname of \"intelligence boutique.\" Even Chiori herself is at a bit of a loss as to how this occurred. It's almost as if all she needs to do is share some of the information she has overheard in her shop with her friends, and it will have a tremendous impact on certain matters.<br>Later, she came to understand that rather than the Chioriya Boutique being the source of reams of intelligence, it was better to say that rivers of intelligence flowed of their own accord through her doors.<br>Those impeccably dressed merchants and government dignitaries were a kaleidoscopic flock of butterflies, each scattering the pollen known as \"intelligence\" from their fluttering wings onto that gorgeous flower called the Chioriya Boutique. Their actual intention was not to pollinate this flower, but rather to flaunt just how much pollen they had to the other butterflies. They consider the amount of information one had on them to be far more worthy of taking pride in than the quantity of gems sewn into one's garments.<br>—Have you heard? So-and-so has yet another new flame!<br>—Oh, and that one, they seem to have sealed a huge deal with the one from the Maison Gardiennage!<br>—You mean the one in charge of transportation? Now I've heard that what he's really transporting is...<br>—Shh! You can't say that out loud!<br>...<br>If she really had to choose, Chiori would rather not listen to all this. She feels allergic to this sort of pollen, with the primary symptom being difficulty in quietly and wholeheartedly focusing on clothing. Thus, when designing new styles and products, she generally does not show up in her shop.<br>But after realizing the value of such intelligence, she began to take a certain amount of notice on behalf of others. Should the interests of friends or the safety of Fontaine be involved, she would kindly send a letter to give a friendly reminder, or do so to their face. For her, this is no different from tailoring clothes — sewing each element into its proper place.<br>In accordance with a businessperson's principles, Chiori naturally collects some small tokens of \"repayment.\" After all, as she is wont to say: It's only business if there's an exchange.",
+                "Title": "캐릭터 스토리3",
+                "Content": "언제부턴가 「정보상」은 치오리 부티크의 또 다른 이름이 되었다. 이 이름에 대해서는 치오리도 영문을 몰랐다. 마치 그녀가 가게에서 들은 정보를 친구들에게 공유하기만 하면 어떤 일에 큰 영향을 끼칠 수 있을 것만 같은 칭호였다.<br>그 이유는 나중에 알게 되었는데, 치오리 부티크에서 정보가 생긴다기보단 정보가 알아서 치오리 부티크로 몰리는 것에 가까웠다.<br>화려하게 치장한 거상과 정계의 요인들은 알록달록한 나비처럼 「정보」라는 이름의 꽃가루를 품고 치오리 부티크라는 아름다운 꽃에 모여들었지만, 본의는 치오리 부티크에 정보를 흘리는 것이 아니라 다른 나비들에게 자신이 가진 꽃가루를 자랑하기 위해서였다. 그들은 자신의 옷에 달린 보석보다 가진 정보를 더 자랑스럽게 여겼다.<br>——그거 아세요? 그 사람이 또 새로운 사람을 만났대요.<br>——그리고 그 사람은 법률 집행청의 그분과 거래에 성공했다고 하더군요!<br>——운송을 담당하는 그 사람 말인가요? 아유, 듣기로는 운송하려는 물건이…<br>——쉿! 그런 건 말하는 게 아니에요!<br>……<br>굳이 고르자면 치오리는 안 듣는 편을 택하고 싶었다. 이런 꽃가루에 알레르기가 있다고 느낀 그녀는 마음을 가라앉히고 옷을 만들 수 없는 증상을 보였다. 그래서 새로운 옷을 디자인할 때는 가게에 나타나지 않았다.<br>하지만 정보의 쓸모를 알게 된 치오리는 다른 사람을 위해 그 정보들을 신경 쓰기 시작했다. 어떤 친구의 이익이나 폰타인성의 안전 문제와 관련이 있을 때는 선의로 편지 한 통을 보내거나 만나서 알려주기도 했는데, 이건 치오리에게 있어 옷을 재단할 때 적절한 것을 있어야 할 곳에 꿰매는 것과 같은 원리였다.<br>물론 장사꾼의 원칙에 따라 치오리도 작은 「보답」을 받기도 한다. 그녀의 말대로 비즈니스는 주고받는 것이니까 말이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "If you truly wish to understand Chiori's designs, then you must witness Chiori fashioning clothes with your own eyes.<br>The first time people see said designs, it's as if they cannot comprehend what is before them. Does this designer not know what \"rules\" are? How can women's clothes be tailored like men's? How can men's formalwear use women's fabrics?<br>Yet there is some quality within that attracts them, and halts them in their tracks. It's as if all of this rejection and resistance to the \"rules\" is so eminently reasonable that it is plainly saying: You are the ones who are wrong.<br>It is the same for Chiori as she tailors the clothes. From the way she treats the fabric, it is as if she has never seen the material before. Her cuts come from unexpected angles, ignoring the direction of the thread, and sometimes suddenly seizing upon adding a completely new structure halfway through, before upending her own work once again...<br>Sometimes, she will even draw her sword and swiftly cut the first-rate fabric before her with a clean slash, as though she were not making clothes, but rather dueling — as though she were fighting with the fabric in her hands, vying for authority, with her emerging as the ultimate victor.<br>No one makes clothes as she does, much less converses so with the fabric. Her workstation becomes an operating table, and she knows just what the perfect form of the fabric is, with each stroke of her blade excising lesions and sores from her patient...<br>An employee once complained to Chiori that it was too difficult to cut the style she requested.<br>—\"Why? Are your scissors not sharp enough?\"<br>—\"No, that's not it... It's just...\"<br>—\"Then you can cut it.\"<br>She will make you feel that if you cannot cut and trim clothes exactly as you please, then that is because you're simply too foolish to do so. Yet when you see the clothes she tailors, you will feel that if you cannot live exactly as you please, then that is yet more foolish still.<br>\"Ms. Chiori, I would like to ask, just how do you design your clothes?\" —Came the reporter's question.<br>—\"However I want.\"",
+                "Title": "캐릭터 스토리4",
+                "Content": "치오리의 디자인을 진정으로 이해하려면 그녀가 옷을 디자인하는 모습을 직접 봐야 한다.<br>치오리의 작품을 처음 본 대다수 사람들은 눈앞에 놓인 것이 무엇인지 알지 못하며, 그녀를 「규칙」을 모르는 디자이너라고 여긴다. 어떻게 여성복에 남성복의 재단 방식을 사용할 수 있단 말인가? 남성 예복에는 또 어떻게 여성복의 원단을 사용할 수 있단 말인가?<br>하지만 그 작품들이 품은 모종의 분위기는 사람들을 매료시키고 발걸음을 멈추게 만들었다. 마치 「규칙」에 대한 이 모든 반항과 부정은 합리적인 것이며 틀린 건 그들이라고 말하는 것 같았다.<br>치오리는 옷을 재단할 때도 이러한데, 원단을 처음 보는 물건처럼 취급한다. 예상치 못한 각도에서 원단을 자르고 재봉선을 무시하며, 심지어는 도중에 갑자기 새로운 구조를 추가하기로 결정했다가 다시 뒤엎기도 한다….<br>가끔 치오리는 자신의 검을 꺼내서 고급 원단을 깔끔하게 자르기도 하는데, 옷을 만든다기보다는 원단과 발언권을 쟁탈하기 위해 결투하는 것 같았으며 최후의 승자는 늘 치오리였다.<br>치오리처럼 옷을 만드는 사람은 없고, 치오리처럼 원단과 대화하는 사람은 더더욱 없다. 작업대는 수술대로 변하고, 그녀는 원단의 가장 완벽한 모습을 알고 있다. 그녀의 칼날은 원단에 닿을 때마다 마치 고질병과 병폐를 하나하나 잘라내는 듯했다….<br>전에 한 직원이 치오리에게 디자인이 재단하기 너무 어렵다며 하소연한 적이 있다.<br>——「왜? 네가 가진 날이 무뎌서 그래?」<br>——「그건 아니지만… 단지…」<br>——「그럼 재단할 수 있겠네」<br>치오리를 보면 옷을 마음대로 재단할 수 없는 자신은 정말 바보 같다고 느끼게 된다. 그러나 치오리 부티크의 옷을 보면 마음 가는 대로 살지 못하는 건 더더욱 아둔한 것이라는 걸 깨닫게 된다.<br>「치오리 씨는 대체 어떤 방법으로 옷을 디자인하시는 건가요?」 어떤 기자가 질문을 던졌다.<br>——「하고 싶은 대로 하는 거죠」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Dreams. Such an ephemeral word, far flimsier than even the thinnest silks Chiori has laid hands on. Yet when worn, they can be heavier and more suffocating than the thickest fabric.<br>She chased her dream all the way to Fontaine, and yet when she finally managed to catch up to it, she discovered that it had once more run even farther away of its own accord.<br>So, what next? Take up the burden of her dream and forge ahead, or just be content with what she had?<br>—No. Chiori firmly told herself. I choose neither.<br>She enjoyed the sweet aftertaste dreams left, the satisfaction that filled her. Yet she hated using dreams of the future to urge herself onward. That was itself a kind of shackle.<br>She chooses to live in the present.<br>She will work tirelessly day and night on a piece of clothing, just so that it might grace the stage of Fashion Week. She will also disappear for weeks on a whim, enjoying every sight along the way, the starry sky overhead every night, until finally setting off on the road back home once tired. It all depends on her mood.<br>None can dictate any aspect of her life to her, no one can tell her what she \"should\" do; not even her own dreams. It is almost as if she would toss life itself out the window without a moment's hesitation, should it prove an obstacle to her.<br>\"Never give up\" is Chiori's true brand. She has said so herself.<br>Strangely, it's as though it is in fact her \"dream\" that has begun actively trying to draw close to her out of fright. As opposed to her chasing it, her dream is attempting to curry favor with her, like a once-wild tamed beast attempting to cozy up to its new master's side.<br>—Ms. Chiori, you've said that you want your brand to become fashionable across Teyvat. May I ask when you expect to achieve this goal?<br>—Hard to say. Perhaps when I feel like it.",
+                "Title": "캐릭터 스토리5",
+                "Content": "꿈. 까마득한 단어지만 치오리가 만져봤던 어떤 비단보다 얇은 그것은 몸에 두르면 세상에서 가장 무거운 비단으로 변해 숨통이 턱 막히게 만들었다.<br>치오리가 자신의 꿈의 그림자를 쫓아 폰타인에 도착해 겨우 따라잡았을 때, 꿈은 더 먼 곳으로 훌쩍 떠나버렸다.<br>그럼 이제 어떻게 해야 할까? 무거운 짐을 짊어지고 계속 전진해야 할까? 아니면 지금에 만족해야 할까?<br>——아니야. 치오리는 스스로에게 말했다. 셋 중 아무것도 아니야.<br>그녀는 꿈이 가져다준 여운이 자신의 마음을 가득 채워주는 그 만족감이 좋았다. 하지만 미래의 꿈으로 지금의 자신을 재촉하는 건 일종의 족쇄였고, 치오리는 그게 싫었다.<br>그녀는 오늘을 살기로 했다.<br>치오리는 패션 위크의 무대에 서기 위해 옷 한 벌의 디자인에 밤낮으로 매달리는가 하면, 보름 동안 멋대로 사라지더니 여행의 풍경과 별하늘을 만끽하다가 지치면 돌아오기도 했다. 이런 행동들은 전부 그때그때 그녀의 기분에 따라 결정됐다.<br>누구도 그녀의 삶에 이래라저래라 할 수 없고, 무얼 「해야 한다」고 가르칠 수 없다. 그 누구가 그녀의 꿈일지라도 말이다. 삶이 자신의 앞길을 가로막는다면, 치오리는 한 치의 망설임도 없이 그것을 창밖으로 던져버릴 것이다.<br>——절대 굴복하지 않는다, 그녀는 이게 바로 「치오리」라는 브랜드라고 말한 적이 있다.<br>하지만 이상하게도 치오리의 「꿈」은 오히려 겁을 먹고 그녀에게 적극적으로 다가가는 것처럼 느껴진다. 마치 길들여진 맹수가 주인의 곁으로 돌아가려는 것처럼, 치오리가 꿈을 좇는 게 아니라 꿈이 치오리에게 잘 보이려는 듯이 말이다.<br>——치오리 씨, 전에 자신의 브랜드로 온 티바트를 휩쓸겠다고 말씀하셨는데, 그 목표는 언제쯤 이루실 생각이신가요?<br>——확답을 드리기 어렵네요. 언제 제가 기분이 좋을 때 이룰지도 모르죠",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Chiori's Drafts",
-                "Content": "When a Snow-Winged Goose chasing the reflection of the moon leapt into the lake, Chiori awoke. She blinked and yawned, gazing at the black evening dress glittering like the star-studded heavens. The shadows of her dream were melting in her mind, leaving inky traces of sadness.<br>\"Scissors, please.\" She pushed herself into a sitting position as her loyal assistant appeared by her side, handing Chiori the tool in her hand.<br>\"And a pencil.\" She added, and \"Tamoto\" pulled out a pencil that seemed to have seen quite some use from who knows where.<br>When seeking inspiration, Chiori prefers solitude to company, and often sets off on her own with little more than the clothes on her back, disliking burdening herself with this and that.<br>A notebook is something that nags at her, as though begging her to write something down. A map is too confining, as though seeking to draw lines and boundaries through her empire of fashion without her say-so.<br>Her drafts are harder to understand than those of any other designer in the business, for they are often drawn on menus, leaves, or even her own clothing...<br>Yet her finished products are also more breathtaking than those of any other designer, as they are the distillation of the scenery she has seen, the characters she has met, and even those melted remnants of dreams...<br>\"Done.\" She looked at the newspaper before her — or more precisely, the tattered remnants thereof — and nodded in satisfaction. She didn't even remember how she had picked it up today, but that was irrelevant.<br>Her drafts are born with such spontaneity, and completed with the same free and easy spirit: They are brought back to the Chioriya Boutique, copied out onto the toile, and then turned into tea-stained taiyaki wrapping paper before finally being laid to rest in the garbage.<br>And as for the essence of the drafts... They are for customers to admire and acclaim, and for being enshrined on the front page of fashion magazines.",
+                "Title": "치오리의 원고",
+                "Content": "흰기러기 한 마리가 달의 그림자를 쫓아 호수 속에 뛰어들었을 때, 치오리는 잠에서 깼다. 그녀는 눈을 깜박이며 하품을 하고 검은 드레스처럼 반짝이는 별하늘을 바라보았다. 머릿속에서 녹아내린 꿈의 그림자가 감상적인 먹빛 흔적을 남겼다.<br>「가위 좀 줘」 치오리는 몸을 일으켰고, 충직한 조수가 그녀의 옆에 나타나 손에 들린 도구를 건넸다.<br>「그리고 펜도」 치오리가 덧붙이자 「타모토」는 사용한 지 꽤 오래되어 보이는 연필 한 자루를 어디선가 꺼냈다.<br>영감을 찾을 때 타인과 함께하는 것보다 혼자 있는 것을 선호하고, 이것저것 챙기는 걸 싫어하는 치오리는 종종 빈손으로 여정에 오른다.<br>치오리에게 노트는 뭐라도 적어야 한다는 일종의 재촉이고, 지도는 허락 없이 패션 왕국의 영토를 구획하는 일종의 제약이다.<br>종종 메뉴판이나 나뭇잎, 심지어는 본인 옷에 그려지는 치오리의 원고는 다른 어떤 디자이너의 원고보다 알아보기 힘들다….<br>하지만 완성품은 그 어떤 디자이너의 작품보다 아름답고 멋지다. 치오리의 작품에는 그녀가 본 풍경과 만난 사람, 그리고 녹아내린 꿈이 담겨있기 때문이다….<br>「이제 됐다」 치오리는 눈앞의 신문——정확히는 신문의 잔해인 것——을 바라보며 만족스럽게 고개를 끄덕였다. 오늘 이 신문을 어떻게 주웠는지도 기억나지 않지만 그건 중요하지 않았다.<br>이렇게 즉흥적으로 탄생한 치오리의 원고는 갑작스럽게 끝을 맞이하게 된다. 「치오리 부티크」에 도착한 원고는 샘플 원단 위로 옮겨진 다음, 찻물 묻은 붕어빵 봉지가 되어 쓰레기통에 버려진다.<br>그리고 원고의 정수는 치오리 부티크의 손님의 찬사를 받고 패션 잡지의 메인을 장식하는 데 쓰인다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "No way forward. Nothing left to do.<br>Chiori lay prone before the table, eyebrows knitting at her first work. \"Tamoto\" said nothing, as though sleeping — or perhaps it was that she had simply never awoken. Chiori's habit was to use a small amount of cloth to try out her designs on Tamoto before making an outfit. Should the result prove satisfactory, she would then copy the design onto a full-size model. Yet none of her designs had been able to gain the approval of her teacher.<br>Not long before, yet another teacher had expelled her. She had gradually come to understand that sometimes, it wasn't that her teachers disliked her designs, but that they simply didn't dare to be the first to adopt such designs. The judgmental gaze of others were threads far harder to snip than the stitches of any clothes.<br>\"And what do you think?\" She asked the puppet in front of her. \"Tamoto\" had never complained about her designs, and would happily try on any clothes without protest. But if she could open her mouth, would she say those three words, \"I like it\"?<br>Not long before, Ogura Textiles & Kimonos had extended an invitation to Chiori, asking her to work in the shop. Chiori appreciated Ogura Mio's intentions, for among the children studying tailoring, she was one who seemed to admire Chiori's designs.<br>But no. Chiori shook her head, rejecting the idea.<br>When all was said and done, that was someone's else shop, someone else's name. She didn't like the feeling of dwelling within the home of another.<br>\"Fontaine...\" She whispered softly. The word had been bubbling to the surface of her mind of late, as a hummed tune overheard may linger forever in the ear, unforgettable.<br>The books said that was the capital of fashion, a city of the arts. The merchants said it was a place that revered entertainment, and that anything interesting would be liked by everyone there.<br>Then, Chiori had thought it too far away. It would take months of travel just to get there. Now, she felt that Inazuma was too far away. Her designs would reach few here.<br>\"Fontaine... Fontaine...\" She murmured the name several more times, as though doing so could pull that faraway country closer to her.<br>As she thought of \"Ogura Textiles & Kimonos,\" she found herself speaking another name — \"Chioriya Boutique.\"<br>—It was as though her heartstrings had suddenly been plucked and were now humming. The sounds of \"Fontaine\" and \"Chioriya Boutique\" were two notes that seemed to form a perfect harmonious chord.<br>\"Fontaine's 'Chioriya Boutique'...\" She closed her eyes and imagined a sign emblazoned with her name appearing on Fontaine's vibrant avenues, and how the people there would sound speaking the strange name. It suddenly all seemed so real to her, as though, at that moment, the real her was already in Fontaine, and the \"her\" left here was merely a shadow she had carelessly left behind in Inazuma.<br>She swiftly sat up and left the house without so much as a word to her parents. They were shocked, and looked at each other in dismay, guessing that perhaps she was going out for a walk to unwind. Yet when she next returned, she had already said her goodbyes to some, and left a few others with no doubt as to what she really thought of them. Either way, the name \"Chiori\" would certainly return to Inazuma's shores long before she did. That was the oath she swore.<br>\"I'm leaving tomorrow,\" She said to her parents. That melody humming internally was urging her forward, and she had to go chase the her that was in Fontaine.<br>Her mother looked at her father reproachfully, as if to say \"Of all the traits she inherited, it had to have been your personality.\"<br>Naturally, her parents didn't try to stop her, as they knew very well that once this child said something, it was already set in stone.<br>As Chiori returned to her room to pack her things, the items on her table suddenly shifted, startling her.<br>\"Tamoto\" slowly turned in circles, as though showing off the clothes Chiori had made for her, before happily floating over to Chiori— and in the puppet's outstretched hands was a brilliant Vision.",
+                "Title": "신의 눈",
+                "Content": "더 이상 갈 곳이 없다.<br>치오리는 찌푸린 얼굴로 자신의 첫 번째 작품을 바라보았다. 말 없는 「타모토」는 잠든 것처럼 보였다. 아니, 아예 깨어난 적이 없었다고 할 수도 있겠다. 치오리는 옷을 만들기 전에 소량의 천으로 「타모토」에게 미리 시험 삼아 입혀보는데, 효과가 만족스러우면 그제야 모델에게 디자인을 입혀주는 습관이 있다. 하지만 이 디자인들은 한 번도 그녀의 선생님에게 인정받지 못했다.<br>바로 방금, 또 한 명의 선생님이 그녀를 내쫓았다. 치오리는 선생님들이 때로는 그녀의 디자인을 싫어하는 게 아니라 그녀의 디자인을 처음으로 채택한 사람이 될 엄두를 못 냈다는 사실을 서서히 깨닫기 시작했다. 타인의 시선은 끈질긴 실밥보다 더 잘라내기 힘들었다.<br>「넌 어떻게 생각하니?」 치오리는 눈앞의 인형에게 물었다. 어떤 옷을 주든 「타모토」는 늘 불평 없이 얌전히 입었다. 하지만 만약 말할 수 있는 기회가 주어진다면 「마음에 든다」라고 말할까?<br>얼마 전에 오구라의 가게에서 치오리에게 일자리를 제안했다. 치오리는 그 마음이 고마웠는데, 오구라 미오는 같이 재봉일을 배운 아이들 중에서 치오리의 디자인을 마음에 들어한 것 같았다.<br>하지만 안 돼. 치오리는 고개를 저으며 제안을 거절했다.<br>어찌 됐든 그곳은 다른 사람의 이름을 내건 다른 사람의 가게였다. 그녀는 다른 사람의 집에 들어가서 사는 느낌이 싫었다.<br>「폰타인…」 치오리가 중얼거렸다. 최근 이 단어가 다른 사람이 흥얼거린 잊지 못할 멜로디처럼 그녀의 머릿속을 맴돌았다.<br>책에서 묘사한 그곳은 패션과 예술의 도시였다. 오락에 진심인 그곳에선 재미있는 것이라면 모두가 좋아한다고 상인이 말했다.<br>가는 데만 몇 달이 걸리는 먼 곳이라고 생각했는데, 지금은 오히려 이나즈마가 영원히 자신의 디자인을 받아들이지 못하는 머나먼 곳으로 느껴졌다.<br>「폰타인… 폰타인…」 치오리는 되뇌었다. 이렇게 하면 먼 나라와의 거리를 조금이라도 좁힐 수 있을 것만 같았다.<br>치오리는 「오구라의 가게」를 떠올리며 「치오리 부티크」라는 이름을 내뱉었다.<br>그 순간, 마음속 현이 튕긴 것처럼 「폰타인」과 「치오리 부티크」라는 음표가 완벽한 화음을 이루었다.<br>「폰타인의 『치오리 부티크』…」 치오리는 눈을 감고 번화한 거리 속 자신의 이름을 내건 간판이 걸린 광경과 사람들이 그 단어를 말할 때 입에서 울리는 음을 상상했다. 갑자기 생생해진 상상에 진짜 자신은 폰타인에 있으며 이곳에 있는 자신은 실수로 이나즈마에 떨구고 간 그림자처럼 느껴졌다.<br>치오리는 돌연 몸을 일으켜 아무 말 없이 집을 나섰다. 깜짝 놀란 그녀의 부모님은 놀란 얼굴로 서로를 바라보며 딸이 기분 전환을 하러 갔다고 추측했다. 그러나 치오리가 다시 집으로 돌아왔을 때는 이미 일부 사람들에게 작별 인사를 마치고, 어떤 사람들에겐 「치오리」라는 이름이 자기보다 일찍 이나즈마로 돌아올 거라고 으름장을 놓으며 맹세한 뒤였다.<br>「내일 바로 떠날 거예요」 치오리가 부모에게 말했다. 머릿속을 맴도는 멜로디가 그녀를 재촉했고 치오리는 폰타인에 있는 자신을 쫓아가기로 했다.<br>어머니는 원망스러운 듯이 옆에 있는 아버지를 바라보며 하고많은 것중에 하필 당신 성격을 닮았다고 말하는 듯한 표정을 지었다.<br>치오리의 부모는 당연히 막아서지 않았다. 치오리가 입 밖에 낸 이상 그건 이미 결정된 일이었기 때문이다.<br>짐 정리를 하기 위해 자신의 방으로 돌아온 치오리는 책상 위에서 갑자기 움직인 무언가에 깜짝 놀랐다.<br>「타모토」는 치오리가 만들어준 옷을 뽐내듯 천천히 돌더니, 신난 모습으로 반짝이는 신의 눈을 들고 날아왔다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Chiori, the owner of Chioriya Boutique. Feel free to find me if you'd like to commission any tailor-made outfits. As for any other requests, it all depends on whether you have enough to offer in exchange. Just the rules of the \"business\" — you scratch my back, and I'll scratch yours. Also, smoking, drinking, and causing a ruckus are all strictly prohibited within the Boutique. That whole \"the customer is king\" concept doesn't fly here... And even when royalty does come into the shop, if they don't adhere to the rules, they'll find themselves being tossed out and kissing the pavement just like anyone else.",
+                "Title": "첫 만남…",
+                "Content": "난 치오리야. 「치오리 부티크」의 사장이지. 맞춤 제작이 필요하면 언제든 찾아줘. 그 외의 요구 사항은… 네가 충분한 대가를 치를 수 있는지에 달렸지. 「비즈니스」는 주고받는 거니까. 아, 그리고 「치오리 부티크」에서는 흡연과 음주, 일체의 소란 행위를 엄격히 금지하고 있어. 「손님은 왕이다」 같은 말은 여기서 통하지 않아. 가게의 규칙을 지키지 않으면 설령 진짜 신이더라도 꼴사납게 쫓겨날 거야",
                 "Tips": []
             },
             {
-                "Title": "Chat: Criticism",
-                "Content": "It's up to me to decide who I want to be and to cut my own path. No one can tell me what to do.",
+                "Title": "잡담 · 평가",
+                "Content": "내 길은 내가 정해. 누구도 나한테 이래라저래라 할 수 없어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Tailor's Cutters",
-                "Content": "Who says you have to use scissors to cut clothes? Leave those rigid rules behind. I much prefer using my own cutting tools.",
+                "Title": "잡담 · 재봉칼",
+                "Content": "옷을 재단할 때 꼭 가위를 써야 한다고 누가 그래? 그런 고리타분한 규칙은 너나 지켜. 난 칼이 더 편해",
                 "Tips": []
             },
             {
-                "Title": "Chat: Modeling",
-                "Content": "If you really like standing around like this, then why don't you just model for me? I'll design some wonderful clothes for you.",
+                "Title": "잡담 · 모델",
+                "Content": "멀뚱멀뚱 서 있을 거면 차라리 내 모델이나 해. 옷 한 벌 예쁘게 만들어 줄게",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "It's not so much the rain that bothers me, but the mud. It's always such a pain to wash it out of my clothes.",
+                "Title": "비가 올 때…",
+                "Content": "난 비보다 흙탕물이 더 싫어. 옷에 묻으면 얼룩이 잘 안 지워지거든",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "...This reminds me of home.",
+                "Title": "번개가 칠 때…",
+                "Content": "…고향의 예전 풍경이 떠오르네",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "The way it comes floating from on high makes you want to reach out for it... But the moment it lands on your hand, its beauty dissipates... Hmm, I suppose there are more similarities between snowflakes and fashion than I thought...",
+                "Title": "눈이 올 때…",
+                "Content": "고결하지만 동경하게 만들고… 아름답지만 손에 닿는 순간 사라져 버리지…. 눈꽃은 정말 「패션」과 닮았어…",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Hmm, just how can I market high fashion here...",
+                "Title": "사막에 있을 때…",
+                "Content": "이런 곳에선 대체 어떻게 패션을 홍보해야 할지 모르겠네",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. Don't expect me to make breakfast for you. But if you're going to the café, be a darling and bring me a cup of coffee. Black. No cream, no sugar.",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침, 내가 아침을 준비해 줄 거란 기대는 하지 말고. 아, 혹시 카페에 갈 거면 커피 한 잔 부탁해. 우유랑 설탕은 빼고",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Is it lunch time already? I'm not even hungry yet... I don't plan on taking a break now. You go ahead.",
+                "Title": "점심 인사…",
+                "Content": "벌써 시간이 이렇게 됐네? 배는 안 고픈데… 난 하던 일 계속할 테니까, 점심은 너 알아서 먹어",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "It's so noisy out there. Has everyone in the entire Court of Fontaine decided to go out this evening?",
+                "Title": "저녁 인사…",
+                "Content": "밖이 왜 이렇게 시끄럽니? 폰타인성 사람들이 전부 놀러 나왔나?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "I'm going to go relax by taking a nice, long bath. Well, I'll see you tomorrow.",
+                "Title": "굿나잇…",
+                "Content": "난 샤워하고 푹 쉬어야겠어. 먼저 간다, 내일 봐",
                 "Tips": []
             },
             {
-                "Title": "About Chiori: Directness",
-                "Content": "Many have expressed displeasure both publicly and privately about my personality, and have complained that my words can be hurtful. But, if you ask me, all those showy pleasantries, greetings, and compliments are far more of a waste of everyone's time. If simply stating the facts seems hurtful, then perhaps they are too insecure.",
+                "Title": "자신에 대해 · 직설적인 성격",
+                "Content": "사람들은 내가 성격도 안 좋고, 말투도 공격적이고, 쉽게 상처를 준다더라. 근데 말이야, 뻔한 인사치레나 가식적인 칭찬 따위로 시간을 낭비해야 할 이유가 뭐야? 사실을 말해서 상처받는다면 그건 그 사람이 너무 연약한 거지",
                 "Tips": []
             },
             {
-                "Title": "About Chiori: Brand Vision",
-                "Content": "When I first started conceptualizing the idea of my brand, I reflected on many of my past experiences, and came up with a lot of phrases for the brand's slogan. It's difficult to pick only one phrase for the brand, especially when you realize that every word reflects on a deeply treasured part of yourself... but you can only choose that which best represents you.<br>\"Never admit defeat.\" That's me. That's my brand.",
+                "Title": "자신에 대해 · 이념",
+                "Content": "처음 브랜드의 이념을 구상할 때, 난 지금까지 내가 겪었던 수많은 경험 속에서 여러 키워드를 도출했어. 어려운 건 선택이었지. 네 생각과 닮은 보석이 수없이 많은데, 그중에서 널 가장 잘 표현할 수 있는 단 하나의 보석만 골라야 한다면 그게 얼마나 어렵겠어?<br>「절대 굴복하지 않는다」 그게 바로 나야, 그게 내 브랜드고",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Fitting",
-                "Content": "Take it from me — this one looks good on you. Hmm? You've never seen a style like this before? Aw, that's because you've never met a designer with taste before.",
+                "Title": "우리에 대해 · 의상 피팅",
+                "Content": "내 말 들어, 넌 이게 어울려. 뭐? 이런 스타일은 처음 본다고? 하, 그건 네가 지금까지 형편없는 디자이너만 만나서 그래",
                 "Tips": []
             },
             {
-                "Title": "About Us: Exchange",
-                "Content": "I know you probably already know this, but I always just say what's on my mind. Maybe you've already grown accustomed to it, but that's just how I express myself, and I'm not going to change. You should also always act like yourself around me — there's no need to hide anything. I promise I'll never criticize you for who you are. Hmm? Don't believe me? After all this time together, have you ever seen me not keep my word?",
+                "Title": "우리에 대해 · 교환",
+                "Content": "이제 와서 말하기엔 좀 늦은 감이 있지만, 난 하고 싶은 말은 하는 성격이야. 너도 이미 익숙하지? 난 내 직설적인 성격을 바꿀 생각이 없어. 그러니까 너도 가장 진실한 모습을 숨김없이 드러내 줘. 널 지적하지 않겠다고 약속할게. 못 믿겠다고? 너 지금까지 내가 못 지킬 말 뱉는 거 봤어?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Because I was born in Inazuma, the people of Fontaine have dubbed me \"The Thundering Seamstress.\" If that's what they want to call me, then that's what they can call me. I have no lingering affection for my homeland. After all, everything, including my Vision, only came to me after I decided to leave Inazuma.<br>Oh, but that's not to say that I actively dislike those islands where fabric never fully dries. It's just that I haven't found any reason to go back.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "폰타인 사람들은 내 출신 때문에 나를 「뇌명의 재단사」라고 불러. 사실 어떻게 부르든 상관없어, 난 고향에 별 미련이 없거든. 심지어 내 「신의 눈」도 이나즈마를 떠나기로 결심했을 때 생긴 거야.<br>물론 그렇다고 해서 원단이 잘 마르지도 않는 그 지역이 싫다는 건 아니야. 그냥 딱히 돌아갈 필요가 없을 뿐이지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "When I was a kid, my parents would send me to a variety of activities to help expend my energy. One such activity was learning the art of the sword. But after some time, I suddenly felt that a dual wielding technique was really strong and impressive. It wasn't long before the instructor approached me and told me to stop practicing using that technique. When I asked him why, all he said was that it wasn't the standard sword technique, and that it was \"improper.\" After that, I never attended his class again. Now that I think about it, it's fortunate that I insisted on following the way I preferred. Perhaps I'm just the sort who needs to keep both my hands busy.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "난 어렸을 때 조금 산만한 편이어서, 그걸 고치려고 부모님이 이것저것 많이 배우게 해주셨어. 「검도」도 그중 하나였지. 그러다 어느 날 문득 쌍검이 더 강해 보이고 마음에 들었는데, 검도 선생님이 못하게 하더라? 이유를 물었더니 그게 주류가 아닌 「어중간한」 검술이라 그렇다는 거야. 그 후로 난 두 번 다시 그 사람 수업에 가지 않았어. 지금 생각해 보면 내가 좋아하는 검술을 고집하길 잘한 거 같아. 아무래도 난 양손을 다 가만두질 못하는 성격으로 태어났나 봐",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Tamoto is my first masterpiece. At the time, I was just thinking to stitch together a puppet girl who looked like me to be my model and assistant. Huh? What about a companion? No, I have no need for that.",
+                "Title": "흥미있는 일…",
+                "Content": "「타모토」는 내 첫 작품이야. 나랑 닮은 여자아이를 만들어서 모델이나 조수로 쓰고 싶었거든. 뭐? 친구가 필요했던 거 아니냐고? 그럴 리가",
                 "Tips": []
             },
             {
-                "Title": "About Navia",
-                "Content": "She used to beg me to help her design all kinds of strange things. For example, little crowns for every handle on a ship's helm... I couldn't help but roll my eyes at her request, and tell her that the most I would do is design her hat like a boat.<br>Those who say I'm ahead of my time have clearly never spoken to her.",
+                "Title": "나비아에 대해…",
+                "Content": "나비아는 별 이상한 물건을 디자인해 달라고 엄청 진지하게 「부탁」할 때가 있어. 한번은 배의 방향키 손잡이를 전부 다른 모양의 왕관으로 디자인해 달라는 거야. 그래서 난 눈을 치켜뜨고 모자를 배 모양으로 만들어 주는 정도가 최선이라고 했지.<br>나보고 시대를 앞서간다고 말하는 사람은 아마 나비아를 겪어보지 않은 사람일 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lyney",
-                "Content": "I can't make a hat that could hide secrets, but it seems Lyney can enchant his hat to do just that... I'm a little curious about how it feels to wear a hat full of so many tricks and secrets like his. As for me, I don't need the burden of all that, it's easiest to just say what's on my mind.",
+                "Title": "리니에 대해…",
+                "Content": "나도 비밀을 감추는 모자를 만드는 건 불가능해. 하지만 리니는 마술로 그걸 해내지. 가끔은 수많은 비밀이 감춰진 모자를 쓰면 어떤 기분일까 궁금해. 물론 난 그냥 생각나는 대로 말하는 게 편하지만",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lynette",
-                "Content": "The magician's assistant sure doesn't say much, but I know she trusts me. You know, I sure get a lot of love from cats...",
+                "Title": "리넷에 대해…",
+                "Content": "그 조수는 말수는 적지만 나를 무척 신뢰한다는 게 느껴져. 아무래도 난 고양이한테 인기가 많은가 봐…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "One time, Charlotte came into the shop, hoping to do an interview with me. I told her there was no point, because there was nothing new to talk about. But just as she was leaving, a drunkard came stumbling into the shop and started causing trouble. She recorded the whole thing... What a fiasco. I've heard of journalists chasing leads, but now it seems news chases the journalists.",
+                "Title": "샤를로트에 대해…",
+                "Content": "예전에 샤를로트가 가게로 찾아와서 인터뷰를 요청했는데, 내가 특별한 이야깃거리가 없다고 거절한 적이 있어. 근데 샤를로트가 가게를 나가자마자 웬 주정뱅이가 들어와서 난동을 피우는 거야. 샤를로트는 그걸 놓치지 않고 기록했고…. 기가 차서 원, 기자가 특종을 쫓는다는 얘긴 들어봤어도 특종이 기자를 쫓아오는 건 대체 무슨 경우야?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chevreuse",
-                "Content": "Working with Chevreuse and talking with her are a cinch. So easy, in fact, that whenever I say goodbye to her and return to tending to my customers again, it takes me a moment to shift gears mentally.",
+                "Title": "슈브르즈에 대해…",
+                "Content": "슈브르즈는 같이 일할 때도 이야기할 때도 참 편해. 그래서 그런지 걔랑 헤어지고 돌아와서 손님을 맞이할 땐 뭔가 적응이 잘 안되더라",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Emilie",
-                "Content": "Emilie's perfumes are very popular. We have a business agreement where I ask her to deliver small quantities of perfume she's working on to Chioriya Boutique. I let Eloffe secretly spray the perfume in the fitting room, and then I'll let her know any feedback I get from the customers. Even after all this time, I've never once had a customer ever say that my fitting room smelled strange. In fact, they usually come one after another to ask where they can buy the fragrance. Out of curiosity, I always buy a bottle when she brings them to sell in her shop. I have to say that such fragrances which can always bring a sense of refreshment are truly works of art.",
+                "Title": "에밀리에 대해…",
+                "Content": "에밀리의 향수는 인기가 아주 많아. 비즈니스 협력 차원에서 난 에밀리가 테스트 중인 향수 샘플을 「치오리 부티크」에 보내 달라고 해. 그리고 엘로프를 시켜서 고객들이 사용하는 피팅룸에 슬쩍 뿌려 둔 뒤, 고객들의 반응을 에밀리한테 전해주지. 여태까지 피팅룸의 냄새가 이상하다고 말한 고객은 한 명도 없었어. 가게에서 쓰는 향수를 어디서 구할 수 있냐고 물어보는 사람만 있었지. 나도 호기심에 에밀리가 새로운 향수를 출시할 때마다 한 병 사서 냄새를 맡아보는데… 매번 새로움이 느껴지는 향이더라. 그야말로 천재의 작품이었어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Wriothesley",
-                "Content": "Yes. Some of my friends and partners have mentioned him to me before. I admire his skills at management and diplomacy, but I certainly have no intention of changing my way of doing things.",
+                "Title": "라이오슬리에 대해…",
+                "Content": "몇몇 친구들과 파트너한테 들었는데, 그 사람은 수완이 참 대단하더라. 그렇다고 해서 내 방식을 바꿀 생각은 없지만",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "While I was still in Inazuma, there was a cat with green eyes that always liked to follow me whenever I went out into the wild in search of inspiration. The kitty seemed to be very interested in the colors and patterns of the fabric I was carrying. She would even come up and rub her head against my legs when she was in a good mood.<br>Later, I recognized those green eyes again, but on a girl with two tails. The way she gazed at new and intriguing things still had not changed after so many years.",
+                "Title": "키라라에 대해…",
+                "Content": "이나즈마에 있을 때 디자인의 영감을 얻으려고 야외에 나가면 꼭 초록색 눈동자의 고양이가 따라오곤 했어. 내가 들고 있던 원단의 색상과 무늬가 마음에 들었던 것 같은데, 기분이 좋을 땐 내 종아리에 몸을 비비기도 했지.<br>나중에 그 초록색 눈동자를 다시 본 건 꼬리가 두 개인 소녀에게서였어. 난 단번에 알아봤지. 신기한 물건을 바라보는 그 눈빛은 여전히 그대로였으니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "If I wasn't always slipping away to go play when I was a child, I probably would never have had the chance to meet the young lady of the Kamisato Clan. There was one time when I climbed my way into the Kamisato Clan's courtyard, and her Temari just happened to roll over towards the wall. I could tell that she was both surprised and happy to see me. We played together and chatted for quite some time, but I was discovered in the end. And so, our brief friendship came to an end as I was kicked off the premises.",
+                "Title": "카미사토 아야카에 대해…",
+                "Content": "내가 어릴 때 장난꾸러기가 아니었으면 아마 카미사토 가문의 아가씨를 알게 될 기회는 없었을 거야. 한번은 내가 카미사토 가문의 담장을 넘어서 마당으로 들어갔는데, 마침 아야카가 갖고 놀던 테마리도 벽 쪽에 굴러온 거야. 아야카는 날 발견하곤 깜짝 놀라면서도 흥미로워했지. 그렇게 우린 한참을 같이 놀고 수다를 떨었어…. 결국은 들켜서 쫓겨나는 바람에 짧은 우정도 그대로 끝나버렸지만",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Chiori: I",
-                "Content": "I don't think my temper is as bad as people make it out to be. I just don't like wasting my time on trivial matters, that's all. But for some reason, it's always those trivial things that come back to haunt me. So, over time, I've ended up with a bad reputation. I would say that's completely unjust!",
+                "Title": "치오리에 대해 알기 · 첫 번째",
+                "Content": "난 내 성격이 사람들 말처럼 나쁘다고 생각하지 않아. 단지 쓸데없는 일에 시간 낭비하는 걸 싫어할 뿐이지. 근데 그런 「쓸데없는 일」이 왜 자꾸 달라붙는지 모르겠어. 계속 그러다 보니까 평판도 나빠지고, 난 진짜 억울해",
                 "Tips": []
             },
             {
-                "Title": "More about Chiori: II",
-                "Content": "Ever since I was a kid, I've always had a problem with authority. There was a period when I hated the rules, and would always insist on going against the grain. Thanks to this headstrong character of mine, I've had to go through a lot of suffering. But eventually, I came to understand that rules aren't completely a bad thing. What I really can't stand is the feeling that I can't make decisions based on what I truly think.",
+                "Title": "치오리에 대해 알기 · 두 번째",
+                "Content": "난 어릴 때부터 누가 참견하는 걸 싫어했고, 「규칙」이 싫어서 반대로 행동한 시절도 있었어. 그 성질 때문에 꽤 고생하기도 했지. 하지만 나중에 깨달았어, 모든 「규칙」이 나쁘진 않다는 걸. 내가 정말 싫어했던 건 자유롭게 결정하지 못하는 느낌이었던 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More about Chiori: III",
-                "Content": "When I was little, I used to always look forward to the summer festival in my hometown. Every year, people would take out the most vibrant and beautiful clothes, and carefully put them on before joining the crowd...<br>Every time the festival came around, there'd be all of these brightly colored spheres hanging from people's belts, goldfish that you couldn't scoop up from the bowl no matter how hard you tried, apple candy so sweet that even the children couldn't finish them all, and fireworks so beautiful that they could have only come from the Naganohara house... I always had a lot of fun at such festivals, but even then, I would always feel like something was \"missing\" when I went home at the end of the night. It was only after I got much older that I realized I must have wanted to become more than just a spectator at such a wonderful event.<br>...It's just like how people will always associate the house of \"Naganohara\" with fireworks. I hope that one day, people will also associate festivals with Chioriya clothes.<br>Hehe, just thinking about the prospect of that gets me really fired up. Alright, time to go back to the shop and churn out a few more designs.",
+                "Title": "치오리에 대해 알기 · 세 번째",
+                "Content": "어릴 땐 고향의 여름 축제를 제일 기대하곤 했어. 그때가 되면 사람들은 가장 예쁜 옷을 입고 거리로 나왔지….<br>허리춤에 찬 형형색색의 물풍선, 도저히 잡히질 않는 금붕어, 달콤한 사과 사탕과 나가노하라의 폭죽… 정말 재밌었지만 다 끝나고 집에 돌아오면 뭔가 항상 허전했어. 지금은 알아. 그때의 나는 그저 「구경꾼」으로 남고 싶지 않았던 거야….<br>사람들이 폭죽 하면 「나가노하라」를 떠올리는 것처럼, 언젠가는 축제에 오는 모든 사람들이 「치오리 부티크」의 옷을 입길 바란 거지.<br>…하, 생각만 해도 가슴이 뜨거워지네. 난 이만 가게로 돌아갈게. 옷을 더 만들어야겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More about Chiori: IV",
-                "Content": "Although I can get quite immersed in my work, I also enjoy living in the moment. When I have some free time, I would often pack some food and find a lovely place in nature to take a cozy midday nap, before returning home, relaxing some more, and then finally falling asleep to my favorite music. Oh, and other times, I like to go out for food with my friends, talk about everything that's happening in the world, and party until everyone's completely hammered. Honestly, it all just depends on what I feel like doing in the moment. Just as fashion only exists in the moment, I also love living in the moment. So, what do you think? Want to go out with me tonight and enjoy a whole night of fun?",
+                "Title": "치오리에 대해 알기 · 네 번째",
+                "Content": "난 일에 몰두하는 성격이지만, 그렇다고 여유를 즐길 줄 모르는 건 아니야. 한가할 땐 혼자서 먹을 걸 싸 들고 경치 좋은 곳에서 조용히 낮잠을 자곤 해. 밤에는 좋아하는 노래를 들으며 편안하게 잠들기도 하고… 가끔은 친구들과 식사하며 함께 이런저런 이야기를 나누거나 취할 때까지 마시는 파티를 열기도 하지. 뭘 할지는 그때의 기분에 달렸어. 「패션」이 「지금」만 존재하듯 나도 지금을 사는 게 좋아. 넌 어때? 아니면 오늘 같이 나가서 스트레스나 풀고 올까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More about Chiori: V",
-                "Content": "I love Inazuma's petite desserts, as well as all culinary dishes subtle and light. Similarly, I also like the feel of my homeland's fabrics, as well as the practice of taking a bath after a long working day. But on the flip side, I also adore the soft waves of Fontaine's seas, as well as the beautiful scenery underneath the waters.<br>Sometimes, I wonder if everything is in fact predestined, and if I'm still living in the shadow of my past. But then, another question always follows — would the answer to that really change anything? In any case, I'm still me, living in my present. Even if I'm only the way I am due to what has happened in my past, my future is still in my own hands, and no one in this world can really change that.",
+                "Title": "치오리에 대해 알기 · 다섯 번째",
+                "Content": "난 이나즈마의 디저트랑 담백한 음식이 좋아. 고향의 원단 촉감과 일과 후의 목욕도 좋아하고…. 폰타인의 잔잔한 물결과 숨 막히게 아름다운 바닷속 풍경도 참 좋아해.<br>종종 이런 생각을 해. 혹시 난 「과거」의 그림자에서 벗어나지 못하고 있는 건 아닐까, 오늘의 모든 건 운명이 정해놓은 게 아닐까 하고 말이야….<br>근데 그럼 뭐 어때? 지금 이 순간을 살아가는 건 결국 나잖아? 과거의 모든 게 오늘의 나를 만들었다 해도, 미래는 여전히 내가 선택하는 거야. 이 사실은 그 누구도 바꿀 수 없지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Chiori's Hobbies",
-                "Content": "I'm pursuing my dream through my work, and exploring the meaning of freedom through my art. What's the point of spending years and years of your life over something that's not near and dear to your heart?",
+                "Title": "치오리의 취미…",
+                "Content": "난 일 속에서 꿈을 좇고, 취미 속에서 자유를 추구해. 내가 매일 하는 일이 좋아하는 일이 아니라면 거기에 무슨 의미가 있겠어?",
                 "Tips": []
             },
             {
-                "Title": "Chiori's Troubles",
-                "Content": "Sometimes, I worry that I haven't made as much progress as I'd hoped, and thus, it'd be hard to know when I would actually realize my dream of making Chioriya renowned throughout the world. Still, that's no reason to question or abandon the dream. Rather than worrying or doubting myself, my time would be better spent creating a few more designs.",
+                "Title": "치오리의 고민…",
+                "Content": "가끔은 답답해. 꿈에 다가가는 속도가 기대보다 더딘 것 같기도 하고, 이러다가 대체 언제쯤 내 브랜드가 세계를 휩쓸 수 있을지 막연하기도 해. 하지만 난 현실과 타협하지 않아. 답답해한다고 뭐가 달라지겠어? 그럴 시간에 옷이나 몇 벌 더 만들고 말지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I can never forget the Inazuman desserts I used to indulge in as a child. But rather than the joy of tasting them, I've always been more interested in the process of making them. Had I been less drawn to the fascinating world of fabrics and color, the world would have gained another dessert chef.",
+                "Title": "좋아하는 음식…",
+                "Content": "어렸을 때 먹은 이나즈마 디저트의 맛이 잊혀지지 않아. 난 그걸 맛볼 때의 희열보다 만드는 과정을 더 좋아했어. 만약 원단의 색채와 변화가 디저트보다 풍부하지 않았더라면, 이 세상에 또 한 명의 디저트 마스터가 등장했을 거야",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I can't handle food with particularly strong flavors, like Haggis, for example. The experience of eating it is kind of like... suddenly getting hit with a faceful of Geo Specter out of nowhere. Does that make sense to you?",
+                "Title": "싫어하는 음식…",
+                "Content": "해기스를 예로 들게. 난 맛이 진한 요리를 별로 좋아하지 않아. 마치 길을 걷다가 떠도는 바위의 정령에게 갑자기 얼굴을 얻어맞은 느낌이랄까…. 어떤 느낌인지 이해가 돼?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mm, I do love this dish. Why don't you bring me some more next time. Don't worry, I'll also bring a gift for you in return.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "음, 마음에 드는 맛이야. 다음에 또 가져다줘. 안심해, 답례는 할 테니까",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Not bad. I think this would be most enjoyable after a hard day's work in the shop.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "나쁘지 않은 솜씨네. 일하다 지칠 때 가게에서 천천히 먹기 좋겠어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ugh, I'm not fond of this flavor. Bring me something lighter on the palette next time.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "이건 별로야. 다음엔 담백한 걸로 가져다줘",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Yeah, yeah... Happy birthday, or whatever. Just tell me if there's a gift you like — I can't be bothered to try and guess what you want. Hm? Too direct? Alright then, why don't you grab Navia, Kirara, and the others, and maybe a few of your friends as well. We can have a party tonight at my place. I'll take some notes on the gifts that the others have prepared for you, and make you an accessory right then and there. Ten thousand mora that you'd like it. Haha, call it the confidence of the owner of Chioriya Boutique.",
+                "Title": "생일…",
+                "Content": "생일 축하해. 괜히 고민하는 건 귀찮으니까 그냥 받고 싶은 선물을 말해줘. 응? 너무 직설적이라고? 알겠어, 그럼 저녁에 나비아랑 키라라랑 네 친구 몇 명 불러서 「치오리 부티크」에서 파티나 하자. 걔네가 뭘 선물하는지 참고해서 제일 어울릴 장신구를 그 자리에서 만들어 줄게. 분명 네 마음에 들 거야. 난 자신 있어",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "...No good. Still feels too ordinary.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "…아니야, 아직도 너무 평범해",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "...Not bad, but it's still lacking the \"wow\" factor that makes it really stand out.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "…괜찮긴 한데, 아직 매력 포인트가 조금 모자라",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Oho... That's more like it. I think I've got it.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "…좋아, 내가 원하는 포인트를 잡은 거 같아",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Of course, as a master of my craft, my hands will never shake while cutting fabric, but I'll admit, the excitement and anticipation has my heart really beating right now. Thank you for staying with me the whole time I worked on this piece. It is extremely important to me. I now have far more confidence in myself as I embark on the next step of my journey.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "난 전문가니까 손을 떨고 그러진 않지만… 지금 심장이 좀 크게 뛰는 건 인정할게. 내 작품을 완성할 수 있게 도와줘서 고마워. 내게는 무엇보다 의미 있는 일이거든. 덕분에 앞으로의 길에 더 확신이 생겼어",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Let's go, Tamoto!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "타모토",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Next customer!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "다음 손님?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Lend me a hand.",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "손 좀 빌려줘",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "I am the cutting edge of fashion.",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "유행은, 내가 정해",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Delicate as silk.",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "실크처럼 연약하구나",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Scraps of color, scatter!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "조각나 흩어져라",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "The handiwork is alright... though I've made much better myself.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "나쁘지 않은 솜씨네. 내가 더 잘 만들지만",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Ah, so this is what you like?",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "너 이런 거 좋아했니?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hmm... Let me take note of this.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "음… 참고할게",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "My clothes are ruined...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "옷이 다 상했잖아…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Are you done?",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "적당히 하지…?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Time to teach you a lesson.",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "혼 좀 내줘야겠네…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Hey, who're you trying to impress?",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "이봐, 무리하지 마",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I don't make burial shrouds, you know.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "난 수의는 안 만들어",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "I wasn't cut out... for this...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "이렇게 자르려던 게… 아닌데…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'll never... accept defeat...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "난 지지 않아…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "But what about... my brand...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "내 브랜드는… 아직…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Is that all?",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "이게 다니?",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "How tacky...",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "품위 없긴…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "You've picked the wrong fight.",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "상대를 잘못 골랐어…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Welcome to Chioriya Boutique.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "「치오리 부티크」에 온 걸 환영해",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Let me guess... Need something tailor-made?",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "맞춤 제작 서비스가 필요해?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's get out and find some inspiration.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "영감을 받으러 가보자",
                 "Tips": []
             }
         ]
@@ -450,8 +450,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Plucked Yamabuki Splendor",
-                "Desc": "Chiori's outfit. An elegant dress ensemble personally designed by Chiori herself, the exquisite craftsmanship has a distinctive Inazuman flair. She once wore this outfit when she graced the front page of a Fontainian fashion review magazine, and her unique aesthetics immediately catapulted her to the forefront of Fontaine's fashion world.",
+                "Name": "알록달록 수놓인 황매화",
+                "Desc": "치오리의 코스튬. 치오리 본인이 직접 디자인해 제작한 우아한 옷으로 품질이 우수하고 이나즈마의 특색이 명확하게 드러난다. 치오리는 이 옷을 입고 패션 평론 잡지의 표지를 장식한 적이 있는데, 독특한 미적 감각으로 폰타인 패션계를 이끄는 인물이 되었다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -459,9 +459,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108668,
             "JD": 108332,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Chiori's specialty. At the ministrations of her nimble fingers, even the common taiyaki is transformed, garbed in glorious fillings that serenade the senses, regaling your taste buds and eyes with such a grand feast that it threatens to overwhelm them. It would be no overstatement to call this a masterpiece of culinary artistry.",
+            "Name": "<b>「패션쇼」</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 34%를 즉시 회복하고 30초 동안 5초마다 HP를 980pt씩 회복한다",
+            "Desc": "치오리의 특제 요리. 흔한 붕어빵이 치오리의 날렵한 손끝에서 재탄생했다. 각종 의상에 싸인 속 재료가 시각과 미각의 성대한 축제를 열어서 보는 이로 하여금 헤어 나올 수 없게 만든다. 이 정도로 대단한 요리는 디저트 장인의 걸작이라고 해도 과언이 아닐 것이다",
             "Recipe": {
                 "100002": 3,
                 "100078": 3,
@@ -470,8 +470,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The doll known as \"Tamoto-chan\" was one of Chiori's earliest works, and is also the model that requires the least fabric and tailoring.",
+            "Name": "<b>치오리·펼친 소매</b>",
+            "Desc": "명함 스킨.<br>「타모토」라고 불리는 인형은 치오리가 만든 최초의 작품이자 재단 과정과 원단이 가장 적게 든 모델이다",
             "Pic": "UI_NameCardPic_Chiori_P"
         }
     }

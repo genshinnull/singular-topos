@@ -4,474 +4,474 @@ var _AvatarFetterConfig_ = {
     "57": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "While walking through Hanamizaka, it is hard not to notice a young man of the oni race named Arataki Itto.<br>Never mind his horns or piercing voice sticking out like sore thumbs — the sight of him enthusiastically joining in to play childrens' games is enough to set him apart from the crowd.<br>In any case, his obvious lack of things to do stands in stark contrast to Hanamizaka itself, where craftspeople gather in droves and busy themselves all day long.<br>Itto claims to be the \"first and greatest head of the Arataki Gang,\" the responsibilities and duties of which he tried to explain to some Tenryou Commission officials when they came to him to investigate a rather harmless street brawl. Unfortunately, they interrupted him not two minutes into the explanation before marking him down as \"unemployed.\"<br>That designation is not exactly accurate, of course: other than the Gang's activities, which the Shogunate does not acknowledge, Itto does also do some odd jobs to stay solvent, usually working one day before taking three days off.<br>As such, a more accurate designation should have been \"three-quarters unemployed.\"",
+                "Title": "キャラクター詳細",
+                "Content": "花見坂を歩いていると、「荒瀧一斗」という鬼族の青年が必ず目に留まるはずだ。<br>目立つ鬼の角とよく通る大音声。だが、それら特徴を抜きにしても、子供たちと夢中で遊ぶ荒瀧一斗の姿は人の目を引くことだろう。<br>花見坂には大勢の職人が集い、忙しない日々が流れている。しかし、彼という存在は暇を持て余しているようだ。<br>自称「荒瀧派の初代親分」一斗は、かつて町内での些細な喧嘩が原因で天領奉行に職務質問をされたことがある。しかし、二分と経たずに彼の言葉は打ち切られ、「無職」と記録された。<br>ただ「無職」というのは些か妥当ではない。幕府の認可を得ていない荒瀧派だが、その雑務以外にも生計を立てるため彼は臨時の仕事をしているのだ。その頻度は一日働いたら三日休む、という非常にゆったりとしたもの。<br>ゆえに「四分の三は無職」と記録したほうが妥当だろう。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Objectively speaking, Itto's reputation leaves much to be desired within Inazuma City.<br>Even though he is not considered a villain, he is certainly no law-abiding citizen either. If one really had to assign some sort of hazard level to him, then perhaps the level of being used by parents to keep naughty children in line (\"If you don't behave, Arataki Itto will come and snatch your snacks away!\" for example) might suffice.<br>That said, unlike threats of \"the Great Mujina Youkai grabbing you and taking you deep into the mountains,\" or \"being inlaid upon the Shogun's statue,\" the scenario threatened here can actually occur.<br>Still, \"snatching\" is, again, not accurate, for the fate of these snacks is decided fair and square by ritual combat!<br>In the eyes of many, winning snacks off kids in competitions is exceedingly shameless, but Itto believes that every battle must be taken seriously, whether one's foe is a 5-year old child or the Almighty Shogun herself.<br>It is also due to this conviction that Itto can lose to a child without any reservations at all.<br>And while the adults have much to say about his behavior, the children find Itto the big oni to be a rather good playmate.<br>He is knowledgeable about all manner of street games and plays them all with great gusto. He also stands up for any who are being bullied.<br>Lately, the children have been very into Onikabuto battles against Itto.<br>The rules of this game are simple and the fighting is both fierce and very watchable. Most importantly of all, they actually have a pretty decent chance of winning this one, unlike with other games.",
+                "Title": "キャラクターストーリー1",
+                "Content": "客観的に見て、稲妻城での一斗の評判は決して良くはない。<br>悪人とまではいかないものの、善良な町民でないことは確かだ。<br>ただ、彼の恐ろしさを言葉で表すのなら、稲妻の家庭で子供を言い聞かせる際、「父ちゃんと母ちゃんの言うことを聞かないと、荒瀧一斗にお菓子を奪われちゃうよ！」と脅される程度のもの。<br>無論、荒瀧一斗に菓子を奪われる可能性は十分にあり得ることだ。そのため、「袋貉に山へ連れて行かれる」や「将軍様に神像にはめ込まれる」よりも効果はてきめんである。<br>しかし、「奪われる」という言葉には少々語弊があるだろう。一斗は真っ向から勝負を挑むことで、子供から菓子を手に入れているのだ。<br>子供に勝って菓子を奪うなど、卑劣な行為だと思う人もいるかもしれない。だが、相手が五歳児であろうと、尊き雷電将軍であろうと、一斗は勝負に対して真剣であるべきだと考えている。<br>たとえ子供相手でも一斗が素直に負けを認められるのは、この純粋な信条を持っているからなのだろう。<br>大人たちは一斗に不満を抱いている。しかし、一方で子供たちは、この鬼族のお兄ちゃんを良い遊び相手だと思っているようだ。<br>荒瀧一斗は巷の様々な遊びに精通しており、どのような遊びであろうと楽しみながら挑む。それだけではない、もしいじめられている子がいれば、必ずその子の味方をするのが荒瀧一斗なのだ。<br>ここ最近、子供たちが夢中なのは一斗との「虫相撲」である。<br>この昔ながらの遊びは単純ながらも、非常に苛烈なぶつかり合いによって、見ていて飽きることがない。そして何より重要なのが、他の遊びに比べて一斗の勝率が悪くないという点だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "For the longest time, the Tenryou Commission has regarded the Arataki Gang as a group of only occasional troublemakers who do not require that much attention.<br>This group only has less than 10 regular members and there are many internal disagreements concerning the date of its founding.<br>Akira believes that it all began when Itto saved him from a few two-bit ruffians. That day, Itto persisted even after having been knocked to the ground 7 times, ultimately causing the punks to back off in annoyance. Helping Akira up from the ground, Itto declared: \"Well, guess you're with the Arataki Gang now!\"<br>Genta and Mamoru believe that the Gang was truly founded at the end of a certain year when they all squatted on the outskirts of Inazuma City and roasted Lavender Melons.<br>That day, not one of them had a single Mora to their name, and they were all very hungry indeed. While gorging himself on a melon, Itto said with a sigh, \"We should roast Lavender Melons like this every year!\"<br>That said, neither Genta nor Mamoru thinks that these experiences need much memorializing.<br>For Kuki Shinobu, the Gang was officially formed the first time she had to drag Itto's sorry behind out of Shogunate gaol, for this was the first time any official records had ever made mention of the Arataki Gang.<br>As for Itto, he believes that the Arataki Gang existed from the first moment those words entered his mind.<br>Unfortunately, he no longer remembers when that was.<br>And as for Granny Oni, who has taken care of Itto since he was young, she believes that the Gang was never formed.<br>To her, these children are just \"Itto and his friends.\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "長いこと、天領奉行は「荒瀧派」をたまに騒ぎを起こすだけの、さほど注意の払う必要がない集団だと認識していた。<br>この一派の構成員は十人にも満たず、結成日でさえ人によって意見が分かれている。<br>晃の場合、数人のゴロツキに絡まれていたところを一斗に助けられたことがあり、その日を結成日だと考えているようだ。ゴロツキ相手に一斗は七回も膝を突かされたのだが、まったく負けを認めず、ついには呆れ果てた相手が去って行ったという。そして、一斗は倒れていた晃に手を差し伸べ、こう言った——「お前も今日から荒瀧派の一員だ！」<br>元太と守の場合、ある年の暮れ、稲妻の郊外で一緒にうずくまりながらスミレウリを焼いた日を荒瀧派の始まりだと思っている。<br>その日、彼らは無一文で腹を空かせていた。すると、焼いたスミレウリを食べながら、一斗は感慨深げにこう言ったのだ——「荒瀧派の野郎ども、これからは毎年こうやってスミレウリを焼いて、一緒に食おうぜ！」と。<br>ただ残念なのは、元太も守も、そのような出来事は懐かしむべきものではないと考えている点であろう。<br>久岐忍の場合、初めて一斗を牢屋から救い出したときこそ、荒瀧派が結成された日だと考えている。なぜなら、そのとき初めて公文書に「荒瀧派」という名が記録されたからだ。<br>そして一斗の場合、「荒瀧派」の三文字が頭に浮かんだ瞬間から存在していると思っている。<br>残念ながら、この考えがいつ生じたのか、もうほとんど覚えていない。<br>しかし、幼い頃から一斗の面倒を見てきた鬼婆婆は、荒瀧派が結成されたことなどないと考えている。<br>彼女にとって、それはただ一斗と仲間たちが集まっているだけに過ぎないのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The land of Inazuma has been home to the oni race since antiquity.<br>They existed here alongside the lordly Hakushin kitsune bloodline and the tengu.<br>Such youkai often have supernatural abilities that humans could only look upon in envy, but the oni lack many special traits in that regard.<br>Other than the horns on their heads, they are mostly remembered for their explosive tempers and penchant for making trouble.<br>As for their legendary fear of beans, it has a scientific basis.<br>As it turns out, oni are allergic to beans. However, because the oni bloodline has thinned out greatly over time, most people display only very minor allergic reactions.<br>Unfortunately for Itto, his allergies are still pretty severe. Forget eating beans, so long as he makes skin contact with them, Itto will get itchy all over and even find it hard to breathe.<br>This thus makes beans the only thing that the usually carefree Itto is particularly wary of in his daily life.<br>For their part, the Arataki Gang members do not order any dishes made with beans, not even in private, as a mark of respect for him.<br>Of all products made with beans, Itto fears Fried Tofu the most — indeed, he even says that the very sight of it leaves him feeling queasy for three days straight.",
+                "Title": "キャラクターストーリー3",
+                "Content": "稲妻には、古くから妖怪の一族が住んでいる。<br>「白辰狐王一脈」や「天狗党」に加え、「鬼人衆」もこの地で活躍をしてきた。<br>これら妖怪の大半は、人間が羨むような特殊能力を備えている。だが鬼族の場合、特別な力をほとんど持っていない。<br>頭に生えている鬼の角を除き、特徴と言えるのはその気性の荒さと厄介事をよく招いてしまう点のみ。<br>また鬼族が豆を恐れるという言い伝えがあるが、これはすでに学術的に証明がされている。<br>実は、鬼族の大多数は豆にアレルギーを持っているのだ。ただ鬼族の血は時の流れとともに次第に薄まり、そのほどんどは軽いアレルギー反応を起こすだけとなっている。<br>しかし、悲しいことに非常に深刻な豆アレルギーを持っている者がいる、それが荒瀧一斗だ。豆を食べるのはもちろんのこと、肌に触れれば全身にかゆみが走り、呼吸もままならなくなってしまう。<br>そのため、普段は大雑把で周りを気にしない一斗も、「豆」にだけはいつも警戒しているようだ。<br>荒瀧派の一員は親分への忠誠心から、一斗と飲みに行っても決して枝豆を注文しないという。<br>なお、豆を使った食べ物の中でも、一斗がもっとも恐れているのは「油揚げ」である。本人曰く、見ただけで三日は吐き気が続くそうだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "And when one mentions Fried Tofu, a certain pyrrhic victory immediately comes to mind.<br>The battle that caused that incident began as a rather pedestrian conflict: a fox-eared lady had happened to sit in the chair that Itto would customarily sit on while eating at his favorite food stand... and on his payday, no less.<br>The two began a contest of words over whom the chair belonged to, culminating in a straight-up (unnecessary) battle.<br>Itto, hungry from a hard day's work, chose an eating contest, while the fox-eared lady chose a theme of \"kitsune ramen.\"<br>Itto was momentarily at a loss when he realized that said ramen contained Fried Tofu, but with the oni race's pride on the line, he soldiered on gamely en route to victory nonetheless.<br>And as for that innocent chair, it was ultimately given to Itto as a trophy by the rather mortified owner of the food stand.<br>Regarding the various contests he has been in, there are two that still weigh on Itto's mind quite heavily.<br>One of them is the rematch that he demanded of Kujou Sara, who defeated him and took his Vision as part of her duties in the Tenryou Commission.<br>To this day, the Kujou has not agreed to the street corner sumo match, something that frustrates Itto to no end.<br>The other incident happened many years ago when Itto was young. Then, he had gotten into an argument with a young tengu, the result of which was a sumo match in the Byakko Plain. Unexpectedly, the ensuing furor sent them both rolling down a mountain.<br>In the end, it was the tengu who carried Itto, who could not walk after spraining his ankle, all the way home. Of course, the match went unsettled.<br>Just his luck, Itto often thinks, that both such incidents had to do with tengu!<br>Also, how on earth were these tengu all so strong despite looking so skinny?",
+                "Title": "キャラクターストーリー4",
+                "Content": "「油揚げ」で真っ先に思い浮かぶのが、ある勇ましくも悲壮に満ちた勝負のことだ。<br>その勝負の始まりは、日常の小さな揉め事であった。一斗が給料を貰った日、行きつけの屋台へ行くと、一つしかない店の席に狐耳の女性が座っていた。<br>その席を奪おうとする一斗であったが、次第に狐耳の女性と口論となる。そして、その席を賭けて真剣勝負（必要のない）をすることとなった。<br>話し合いの結果、勝負の形式は一斗が決め、その具体的な内容を狐耳の女性が決めることになった。<br>働いた後で腹を空かせていた一斗は大食い勝負を選び、狐耳の女性は食べる料理を選んだ——それが「きつねラーメン」である。<br>ラーメンの中に油揚げが入っていることを想定していなかったのは、一斗にとって致命的なものであった。しかし、持ち前の根性で勝負を乗り切り、なんとか鬼としての威厳を保つ。<br>そんな一斗の迫力に腰を抜かした店主は、その争いの火種となった席を彼に渡したそうだ。<br>それら数々の勝負をくぐり抜けてきた一斗であるが、その中でも心残りが二つある。<br>一つは天領奉行によって神の目を奪われた際、自分を打ち負かした相手である九条裟羅との再戦が果たされていないことだ。<br>今なお、九条裟羅は町中での相撲を拒否しており、一斗は不満を抱いている。<br>そして、もう一つが幼い頃にあったある出来事だ。ある日、天狗の子供と口喧嘩となり、白狐の野で相撲を取ることになった一斗。しかし、その最中に二人とも山から転げ落ちてしまうということがあった。<br>結局、足を挫いて歩けなくなった一斗を、天狗は家まで運んであげたそうだ。もちろん、勝敗は決まらないまま終わっている。<br>両方とも天狗が絡んでくるとは、なんともツイてねぇ！<br>天狗っつうのは痩せてやがんのに、どうしてあんな力が強いんだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Every oni child has probably heard the story of the Crimson Oni and the Blue Oni:<br>The gentle, helpful Crimson Oni defeated the wicked Blue Oni, thus winning the respect of the humans.<br>This was Itto's favorite story when he was young, and he was proud of his red oni horns and his Crimson Oni lineage.<br>However, this simple pride was shaken by a certain incident.<br>When incidents of robbery occurred in the village in which Itto lived, the Arataki family fell under suspicion on account of their oni heritage.<br>Itto no longer remembers the details of that incident, but he remembers the wary, disgusted stares the villagers gave him and his parents as they left, and the parting words they said, which Itto has heard countless times since:<br>\"Once an oni, always an oni.\"<br>No matter the time period, all oni are the same as far as humans are concerned. In that case, would it not be better to become the Blue Oni, whom people feared? Surely that was preferable to being like his parents, who were driven out despite having done nothing wrong.<br>After his parents died of illness, the young Itto was turned out onto the streets, where he would lay into anyone who spoke ill of the oni race.<br>Well, Itto was mostly the one getting laid into. But he proved quite the pain in the neck, never giving up no matter how many times they knocked him down.<br>Still, he was only a child and eventually collapsed on the street due to exhaustion and hunger after a terrible round of beatings at the hands of some ruffians who had banded together against him.<br>At this moment of crisis, Itto was saved by an old human woman.<br>\"Why did you save me? Can't you see that I'm an oni?\" \"You must be hungry. Come, I've made some porridge.\"<br>\"I told you, I'm an oni! Can't you see them horns?\" \"Oh, I can see them. Do you want some of that porridge, by the way?\"<br>\"Agh, you know what, you're not listening to me at all. Oh, alright... One bowl of porridge, please.\" \"Coming right up.\"",
+                "Title": "キャラクターストーリー5",
+                "Content": "赤鬼と青鬼の話は、どの鬼も子供の頃に聞いたことがあるだろう。<br>優しくてお人好しの赤鬼が、悪事を働く青鬼を倒し、人々から鬼族の尊重を勝ち取る物語。<br>これは一斗が幼い頃に一番好きだったお話だ。赤い鬼の角を持つ一斗は、赤鬼の血筋を誇りに思っている。<br>しかし、そんな子供の純粋な思いは、ある事件をきっかけに揺れ動いた。<br>一斗の住む村で、凶悪な強盗や暴行事件が相次いだのだ。人々の疑惑の目は、鬼族である荒瀧の家に向けられた。<br>一斗は、当時のことをもうほとんど覚えていない。しかし両親に連れられて村を出るとき、村人たちから向けられた嫌悪感と警戒心に満ちた視線、そしていずれ幾度も耳にすることになる言葉を、彼はいまだに覚えている。<br>「やはり鬼はどう足掻こうと鬼のままなんだ。」<br>いつの時代においても、人間から見れば鬼は鬼でしかないのだ。何も悪いことをしていないのに故郷を追われた両親と比べたら、人々に恐れられている青鬼のほうが幾分かマシなのかもしれない。<br>両親が病死した後、幼い一斗は町中を彷徨い、鬼の悪口を言う者がいれば喧嘩を吹っかけていた。<br>しかし、殴られるのはいつも一斗のほうである。彼は地面に何度倒れようとも諦めず、厄介な相手だったことだろう。<br>だが、このときの一斗はまだ子供。ゴロツキどもに痛い目に遭わされ、飢えと疲れで体は悲鳴を上げ、やがて路上に倒れてしまう。<br>そんな満身創痍な状態の中、一斗はある人間の老婆に助けられた。<br>「おい、俺様は鬼だぞ！どうして助けた？」「お腹が空いとるんじゃろう？今ちょうどおかゆが出来たところじゃ。」<br>「聞いてんのか、俺は鬼族だ！俺の頭に生えてる角が見えないのか？」「もちろん見えとるとも…それより、おかゆはどうだい？」<br>「あああッ！もう、話を聞けってんだ——ゴホッ…ちっ、婆さん…じゃあ、おかゆを一杯頼む…」「ああ、少し待っとれ。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Rise Up, Golden Soul\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「赤金魂」をクリアする"
                 ]
             },
             {
-                "Title": "The Great Singalong",
-                "Content": "As the year was drawing to a close, the Arataki Gang met to discuss how they might celebrate the turnover of the year.<br>As opposed to more reputable organizations, the Arataki Gang did not have any fixed venues to hold their activities, which posed some... logistical issues.<br>The Lavender Melon suggestion was quickly eliminated. While roasting melons itself was certainly not an issue, eating only that to celebrate the new year certainly was.<br>An Onikabuto festival was considered, but the year's end was not mating season, and so the contestants would not be half as motivated as they usually were.<br>Ultimately, lots were drawn, and the \"Great Singalong\" was selected.<br>This activity was suggested by Itto himself, and it entailed everyone standing on a cliff and singing against the ocean wind to express their innermost feelings and well-wishes for the future.<br>The various gang members actually rejected this in their hearts when they found out about it. After all, screaming into the wind was nowhere near as fun as eating melons. Kuki Shinobu even indicated that she would like to take leave to return home on that day.<br>However, the event went through nonetheless. The yelling and hollering were indeed quite soothing for the soul — and as things unexpectedly turned out, Itto was quite the good singer as well.",
+                "Title": "「豪歌会」",
+                "Content": "年の瀬を目前にして、荒瀧派はどう年を越そうかと話し合っていた。<br>一般的な組織と異なり、荒瀧派は決まった活動拠点を持たず、モラの蓄えもない。きちんとした場を設けるのは些か難しいことだろう。<br>案の一つである「スミレウリの会」は却下された。スミレウリ自体を焼いて食べるのは問題ないが、食料がスミレウリだけなのはあまりにも惨めだからである。<br>「虫相撲の会」も悪くない案であったが、年の瀬はオニカブトムシの繁殖期ではないため、いまいち闘志に欠けている。<br>結局、くじ引きにより「豪歌会」なるものが選ばれた。<br>これは一斗が提案したもので、崖の上に立ち、潮風に吹かれながら熱き想いと未来への希望を歌にするというものだ。<br>それを知った面々は心の内で拒絶したという。海に向かって熱唱するくらいなら、スミレウリを食べているほうがマシだと。久岐忍はその場で休暇を取って実家に帰りたいと言い出した。<br>しかし、豪歌会は予定通り開催されることとなる。大声で熱唱するのは実に気持ちのいいこと。そして、意外にも一斗の歌唱力は見事なものであったという。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Itto's Vision was something he found under his hip after waking up one morning. By that point, he had already been in Hanamizaka for many a year, and his livelihood was at least somewhat stable.<br>\"Well I never! Dad, Mom, Gramps, Granny, and Granny Oni, this... Now isn't this something?\"<br>These were Itto's real thoughts as he first looked upon his Vision.<br>That day, he would excitedly show his Vision to every person he met, even showing people where it had made an indentation on his back until everyone was thoroughly sick of hearing the story.<br>A few days later, however, the story would change a little:<br>\"Now as you know, I wasn't surprised at all when I first saw that Vision. I mean, you'd expect as much out of the first and greatest head of the Arataki Gang, after all!\"<br>\"More importantly, a person's worth isn't something that can be determined by a mere Vision, oh no, sir!\"<br>The keen-eyed, however, would notice that Itto had bought a very soft spectacle cloth.<br>Also, a certain question showed up in the advice column of the \"That's Life\" magazine that went like this:<br>\"Ms. Hina, how should I best take care of my Vision and make it shinier? And when I say 'shinier,' I mean shinier than everyone else's, of course!\"<br>When gang members read this and excitedly showed the magazine to Itto, they were surprised to see the long-time fan of Ms. Hina just look at the mag casually before laying it aside.",
+                "Title": "神の目",
+                "Content": "ある朝、眠りから覚めた一斗が腰の下に手をやると、そこには神の目があった。これは一斗が花見坂に来てもう何年も経ち、生活がある程度安定していた頃の出来事である。<br>「父ちゃん、母ちゃん、爺ちゃん、婆ちゃん。それに鬼婆婆…とんでもねぇことが起きちまった！」<br>神の目を見た瞬間、一斗の頭にはそのような言葉が浮かんだという。<br>その日、彼は人に会うたび神の目を見せびらかしては鼻息を荒くし、神の目を下敷きにしてできた腰のくぼみを見せつけた。皆、耳にたこができるほど聞いたことだろう。<br>しかし数日後、荒瀧一斗の話す内容は一変していた。<br>「神の目を見た瞬間、俺様の心は一寸たりとも動かなかった。なぜなら俺様は荒瀧派の初代親分だからな、神の目を手にするのも当然と言える。<br>そもそも、人の価値なんざぁ、神の目で量れるもんじゃねぇ。そうだろ？」<br>だが目敏い人であれば、一斗が非常に柔らかな眼鏡拭きを買ったことに気づいていることだろう。<br>つい先日、『月刊閑事』の質問欄にある投稿が寄せられていた。<br>「ヒナさん、神の目をより輝かせるためには、どうしたらいいんだ？他のやつらよりもピカピカにしたいんだが…」<br>それを読んだ荒瀧派の面々は、興奮しながら一斗にその本を見せた。しかし、長年ヒナさんに絶大な信頼を寄せてきた一斗が、一瞥しただけで本を手放したのは想定外だっただろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I'm the head honcho of the Arataki Gang, and everyone knows my name...s. Names, I have many. Arataki \"The One and Oni\" Itto, Arataki \"The Oni Sumo King\" Itto, Arataki \"The Pride of Oni\" Itto, Arataki \"Beetle Gladiator\" Itto, Arataki \"The Ultimate TCG Champion\" Itto, Arataki \"He Might Lose but He'll Never Admit Defeatto\"... Anyway, these are some of the ones I usually go by, so go ahead, take your pick. I'll respond to whichever one you choose, I promise. Hehe, you're welcome.",
+                "Title": "初めまして…",
+                "Content": "荒瀧派の親分として、俺様の名はすでに四方に知れ渡ってる。「荒瀧 · 唯我独尊 · 一斗」、「荒瀧 · 土俵鬼王 · 一斗」、「荒瀧 · 鬼族の誇り · 一斗」、「荒瀧 · オニカブトムシ剣闘士 · 一斗」、「荒瀧 · 札遊びの王 · 一斗」、「荒瀧 · 負けてもいいが負けを認めぬ漢の中の漢 · 一斗」…これらはすべて俺様の通り名だ。どれか好きなのを選んで呼んでくれて構わねぇぜ。遠慮すんな、ハッハッハッハッ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Itto's Here",
-                "Content": "Arataki \"Numero Uno\" Itto, here in the flesh! Hahaha... *cough*",
+                "Title": "世間話 · 登場",
+                "Content": "荒瀧 · 天下第一 · 一斗、ここに参上！ガーッハッハッハッ…ゴホッゴホゴホッ…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Snacks",
-                "Content": "Best flavor in the world? The sweet, sweet taste of victory. And that's why I've never spent a single Mora on any of my snacks — I've won 'em all fair and square... That's right.",
+                "Title": "世間話 · 菓子",
+                "Content": "簡単に手にできるものに、意味なんざねぇ！俺様は菓子一つでさえモラを使わず、正々堂々と勝ち取ってくるのさ！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Beetle Fighting",
-                "Content": "Don't underestimate the beetle — they can be some of the toughest little guys around! Yes you can, yes you can— Wanna know what's on this beetle's diet? Sweat and tears, that's what! That's how it gets stronger... I think we can all learn somethin' from that!",
+                "Title": "世間話 · 虫相撲",
+                "Content": "虫相撲をなめるんじゃねぇ！汗と涙の一騎打ちを乗り越え、自らを強くする…これぞ人生ってもんよ！",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Pff, real men don't carry umbrellas... Oh boy, wow, it's really starting to pick up. Uh quick, c'mon, get yours out! C'mon, quick, quick, quick!",
+                "Title": "雨の日…",
+                "Content": "漢は傘なんかささねぇ…って、こりゃ大降りすぎんだろ！はやく、早く傘させ傘ッ！",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Hey! Raiden Shogun, is that you? Well guess what — you're not the boss of me. Uh-huh, that's right, you heard me! Go ahead, strike me down!",
+                "Title": "雷の日…",
+                "Content": "おい！雷電将軍だな？聞け！俺様は屈服しねぇ！当てられるもんなら、当ててみろってんだ！",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Alright, it's time for a snowball fight! You're never gonna win, though, I... Ha, ah... Ah-choo!!! Whew.",
+                "Title": "雪の日…",
+                "Content": "うっひょーい…雪転がしで遊ぼうぜ！お前じゃ俺様には勝てねぇけどな！ハ…ハクションッ！…ううっ…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The sky is clear and the sun is shining... Time to get the Onikabuto out for some training! C'mon little guy, let's go!",
+                "Title": "晴れの日…",
+                "Content": "良い天気だ！こんな日は、秘蔵のオニカブトムシを特訓させねぇとな！",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Bottom line: Never let the wind get to you. Especially when you've got a killer hairstyle like mine. Oh yeah!",
+                "Title": "暴風の日…",
+                "Content": "どんなに風が強かろうと、髪型は乱れちゃならねぇ。これが漢の美学ってもんよ。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning, sunshine! Hey, uh... So listen, I'm fresh out of Mora... again. But hey, who needs some lousy job when we can just go find somewhere fun to hang out! Haha, whaddya say?",
+                "Title": "おはよう…",
+                "Content": "よぉ！もうモラが尽きたんだが、今日は働きたくねぇんだ。どっか遊びに行かねぇか？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Now that we've had some grub, why don't we go find somewhere to kick it for a while? Hanamizaka? Nah, boring. Tenryou Commission... No, no, no... Ah, forget it, let's go hang around Ritou!",
+                "Title": "こんにちは…",
+                "Content": "メシを食い終わったらどこ行くんだ？花見坂はもう飽きたし…天領奉行に行くのも、あんまよくねぇな…だったら、離島に行ってみっか！",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Shh! You hear that? *gasp* Oh no... it's a ghost, RUN!!! ... Haha, psyche! Ah, I got you good there! ... I got you, didn't I?",
+                "Title": "こんばんは…",
+                "Content": "シーッ！どこからか声が…？鬼だ！ガハハッ…驚いたか？",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "If you're tired, go ahead and call it a night. Hmm? Me? Oh, don't worry... I sleep with my eyes open... Haha... Literally.",
+                "Title": "おやすみ…",
+                "Content": "疲れたんなら寝ろ、無理はするな。俺様か？俺様は目を開けてても寝れるんだ、へへへへッ。",
                 "Tips": []
             },
             {
-                "Title": "About Itto: Getting a Real Job",
-                "Content": "Oh, so they're saying I can't hold down a real job, huh? Well! Hahaha! Sorry to break it to ya, but I'm a delinquent. That means it's my job to not have a real job, and if anyone's got a problem with that... Who's got a problem with that, huh? You got a problem with that!? You got a problem with— *coughing* Sorry. Got a little worked up there. Where was I? Ah yeah, so work isn't really my thing, but don't worry — I don't rob or steal or anything like that. When I'm really runnin' low on funds, I just take the odd job here and there to make ends meet. You know, like transporting stuff, delivering documents, helping businesses attract customers... Just enough to keep the wolf from the door. Hehe!",
+                "Title": "荒瀧一斗自身について · まともな事",
+                "Content": "俺様がまともな事をやってねぇって、あいつらが言ってたのか？ガッハハハッ！何言ってんだ！俺様は傾奇者だぜ、まともな事をやらねぇのが傾奇者の真髄、何か問題でもあんのか？コホンッ、悪い、少し高ぶっちまった…安心しろ、俺様は盗みも強盗もやらねぇ、生きていけなくなったら、臨時の仕事でもやってモラを稼ぐさ。荷運び、手紙配達、開業直後の客寄せ、日雇いでモラをくれるってんならなんでもいいぜ、ヘヘッ！",
                 "Tips": []
             },
             {
-                "Title": "About Itto: Oni",
-                "Content": "The oni have been through a lot to get to where we are today, and look at us now — living peacefully alongside the humans. Unfortunately, there's still plenty of people out there who've got a bone to pick with us. Hmm? Change? Oh yeah, things are gonna change, alright! You can count on that! But I'll tell you what, it won't involve any sucking up to the humans on my part, nuh-uh! I'm gonna let my actions do the talkin'. They'll come to respect me eventually.",
+                "Title": "荒瀧一斗自身について · 鬼族",
+                "Content": "人間と共に暮らせるこの良き時代を迎えるため、鬼族は数々のことを経験してきた。だが惜しいことに、今でも多くの人間が鬼族に対してわだかまりを抱えてる…ん？じゃあどうするかって？もちろん変えるんだよ！だが俺様は、わざとあいつらを喜ばせるようなことは絶対にしねぇ。俺様は俺様のやり方で、人間から尊重を勝ち取る！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Cooperation",
-                "Content": "Hey, so I always see you running around everywhere doing this and that for other people, but you're not in it for the Mora, are you? No, you're just straight-up lookin' out for your fellow man. I know a true homie when I see one, and no one appreciates a homies' homie more than yours truly. Put it here, partner! You and I are gonna make a great team, I just know it!",
+                "Title": "息が合うことについて…",
+                "Content": "おい、お前はいつも誰かのためにあっちこっち走り回ってるが、モラのためだけってわけじゃねぇんだろ？なら、お前もきっと義理堅いやつだ！ちょうどよかった、俺様は義理堅いやつと付き合うのが好きなんだ、俺たちは間違いなく息の合った兄弟になれるぜ！",
                 "Tips": []
             },
             {
-                "Title": "About Us: Response",
-                "Content": "You know what, I gotta admit — I respect you, always have. I could really see you as a member of the gang, you know — I mean, you really have what it takes... Whaddya say? I've even come up with a catchy title to tag on after your name, get this: \"The Traveler, 'Second to One'\"! Get it? 'Cause y'know, I'm numero uno, you're my number two, and together we're the most powerful duo in the whole friggin' world, baby! Hahaha! Ah... But, uh, all jokes aside, I know you're on some important journey or whatever. So, go ahead! Get out there and do whatcha wanna do! Just remember, the Arataki Gang will always answer your call.",
+                "Title": "評価について…",
+                "Content": "実のところ、俺様はずっとお前のことを高く評価してる。だから当然、お前が荒瀧派に残るのを願ってるぜ！お前の称号だって考えておいたんだ、お前の名前に「天下第二」と付ければ、俺たちは「一、二と数えられる」双璧になる！ハハハッ！まあ…冗談はこれぐらいにして、お前にもっと重要な使命があるのは知ってる。だから…行けっ！お前のやりたい事を全うしろ！だが、これだけは覚えとけよ、荒瀧派はいつでも無条件でお前に応えるぜ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Ugh, don't even ask. Just the thought of it makes my blood boil! First, the Shogun's Army goes out and steals everyone's precious Visions — which, already a heinous crime, right? But then... then they go and stick them all over that statue with absolutely no sense of organization whatsoever. I mean, think about it... the more powerful the Vision, the higher up on the statue it should go, that would make sense, right? But nooo, some class-A jerk in the Tenryou Commission thought it'd be funny to put my Vision right at the very bottom! Ugh... Come on!",
+                "Title": "「神の目」について…",
+                "Content": "それは聞くな。そのことを話すとまた怒りがこみ上げてくる！人々が大切にしているものを奪い、挙句の果てに神の目を雑に飾るとは！幕府軍めぇ、なんて極悪非道なヤツらなんだ！普通、神の目の持ち主が強ければ強いほど、上の方にはめ込むはずだろ。だけど…いったい誰だ！俺様の神の目を一番下にはめ込んだのは！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Hina",
-                "Content": "If you ever have something on your mind, you can always try writing in to \"That's Life\" magazine's advice column. Ms. Hina always manages to come up with an encouraging and heartwarming response for all her readers. Just look at me — I used to be a lost soul, but not anymore, and it's all thanks to her. Oh, that reminds me, I managed to sign up for one of her upcoming meet-and-greets! I've been counting down the days — wish it would go faster...",
+                "Title": "シェアしたいこと · ヒナさん",
+                "Content": "何か悩みがあるなら、『月刊閑事』の質問欄に投稿してみるといい。きっとヒナさんからの心温まる答えがもらえるはずだぜ！ああ…彼女のおかげで、俺様の魂はもう迷わずに済んでる…そうだ、俺様はヒナさんとの交流会にも申し込んでてな！本当に待ち遠しい。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Horns",
-                "Content": "Question for ya! Do my horns look boring once you get used to them? 'Cause, uh, I was thinking of switching up the style, going for a total overhaul, you know? I'm thinking paint them in rainbow stripes and then strap a few Fireflies on for good measure! Eh, eh? I bet that would turn some heads on the streets... like \"Dude, you're rockin' those sweet rainbow horns, man!\" ...Ah, man, this is totally genius! I'm gonna round up the gang and get them working on it ASAP.",
+                "Title": "シェアしたいこと · 角",
+                "Content": "俺様の頭にある角、ずっと見てると単調すぎやしねぇか？いっそ塗料で虹色にしてみよう。それからホタルを結びつけて、通りを華やかに歩く。くぅ～考えただけで、カッコよさがにじみ出てくるぜ！俺様はやっぱ天才だな、今すぐ野郎どもに準備させよう！",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Wanna know the real secret to catching Onikabuto? It's all in the eyeballs. You gotta keep those bad boys squeaky clean at all times, make sure your eyesight's as sharp as a hawk. Trust me, when you're in the middle of a thunderstorm, and the rain's coming down, and the wind's blowing in your face, you gotta watch out, because Lavender Melons and Onikabuto? Well, they can really start to look the same... believe me, I know.",
+                "Title": "興味のあること…",
+                "Content": "オニカブトムシを捕まえる唯一の秘訣はな——目ん玉かっぴらいてよく見ることだ。特に雨風吹き荒れる日は、よく見ねぇとスミレウリをオニカブトムシと間違えちまうぜ！",
                 "Tips": []
             },
             {
-                "Title": "About Thoma",
-                "Content": "Some of the boys have been telling me that he was the star of the show at the Vision Hunt Ceremony. I'm like — are you kidding me??? How come he gets his own special ceremony!? Was the hundredth Vision supposed to be, like, stronger than the other ninety-nine, or something? Pff, nah, it can't have been that, 'cause, uh, hello! They would've chosen me if that's what they were going for.",
+                "Title": "トーマについて…",
+                "Content": "野郎どもから聞いたんだが、百個目の神の眼をはめ込む目狩り儀式の主役はあいつらしいな？なんであいつには専用の儀式があるんだ？まさか、百個目の神の目は、それ以外の九十九個よりも凄いのか？いや待てよ、だったら百個目は俺様のはずだろ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "Haha, I only wish I could have met my bro Ayato sooner. He really taught me something. \"You can kindle the warrior spirit in even the weakest of bugs\"... Yep, I really took that one to heart. If it weren't for those words of wisdom, I'm pretty sure I would have given up beetle fighting after losing for the 780th time... Heh, I guess sometimes it takes a warrior to understand a warrior. When we're playing trading card games or battling beetles, we're always totally on the same wavelength.",
+                "Title": "神里綾人について…",
+                "Content": "ハッハッハッ、綾人の兄貴とは、もっと早くに会えてたらよかったと思ってるぜ！綾人の兄貴に「温厚な虫の闘志を再び燃やしてやる」ことが、俺様の生涯通すべき覚悟だと教えてもらった。もしそれがなかったら、俺様はたぶん七百八十回目の敗北時に、虫相撲をやめてたかもしれねぇ…フフッ、やっぱ男を理解できるのは男だけだぜ。俺様と綾人の兄貴の間に余計な言葉はいらねぇ、札遊びや虫相撲の時も、心が完全に通じ合ってたしな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Hmph, she's always showing off her fancy fireworks and toys to the kids. Well, I'm sick of it! Nobody steals my thunder! I'm the one that's supposed to be adored by the kids! Me! That goes for you too, you're siding with me on this, okay... Huh? Whaddya mean, you're not a kid? Eh, details. If you're shorter than me, you're a kid as far as I'm concerned.",
+                "Title": "宵宮について…",
+                "Content": "あいつ、自分が花火とおもちゃを作れるからって、色んな手段で子供たちの機嫌を取りやがって…ダメだ！あいつにだけ脚光を浴びせるわけにはいかねぇ！「ガキ大将」は俺様って決まってるんだ！お前も絶対俺様の味方に…なに？お前は子供じゃない？けっ、俺様に言わせりゃ、俺様より背が低いやつはみんな子供だっつうの！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "Word on the street is that he blocked the Musou no Hitotachi after you escaped from Tenshukaku. Seriously? 'Cause I mean, that is awesome! Who knows how he pulled it off. Hey, now that I think about it, he's from a fallen clan, and I'm from a fallen clan... That kinda makes us equals, haha! Yeah, so next time someone attacks you, it's my turn to block the blade!",
+                "Title": "楓原万葉について…",
+                "Content": "聞いた話だが、お前が天守閣から逃げた時、あいつが「無想の一太刀」を受け止めたんだよな？カッコイイぜ！いったいどうやってやったんだろうな。考えてもみろよ、あいつは没落した武家、俺様は没落した鬼族…ある意味、俺様はあいつと同じだ！ガハハッ、だったら、次の一太刀は、俺様がお前の代わりに受け止めてやる！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "During the Vision Hunt Decree, the Shogun had to send her top tengu in person to get my Vision off me. Heh, means she must have found me to be quite the pain in the neck. But, y'know, she's abolished the Vision Hunt Decree now, so no hard feelings, I guess. As long as she's learned her lesson, of course. 'Cause if she pulls something like that again, this old pain in the neck will be back with a vengeance.",
+                "Title": "雷電将軍について…",
+                "Content": "将軍が目狩り令を行ってた時、俺様を制圧するためにご自慢の天狗まで動員させてた。つまり、俺様は将軍が頭を抱えるほどの相手だってことだろ？だが、目狩り令を廃止するって決めたんなら、まだ救いようがないわけじゃねぇ。今回の教訓を活かして、もうこんなこと二度としなければそれでいい。じゃねぇと、もっと頭を抱えさせてやるぜ、へへっ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Lady with Fox Ears",
-                "Content": "I crushed that Kitsune Ramen eating contest we had. Even all that Fried Tofu couldn't stand in my way — she didn't come close to beating me! ... I was, uh, bedridden for more than a month after that, but you know what? I'd rather lie in bed a winner than walk away a loser! So... Anyway, I had the last laugh, 'cause she had to foot the bill for 32 bowls of noodles! Haha!",
+                "Title": "狐耳の女性について…",
+                "Content": "あのきつねラーメンの勝負は俺様が勝った！たとえ油揚げが入ってても、この俺様に勝てると思うなよ！まあ、あの後…一ヶ月ぐらい寝込んじまったが、勝者の栄誉は守れた！だがあいつはどうだ、三十二杯のラーメン代を支払うという屈辱を背負うはめになった！ハーッハッハッハッハッ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "You know what, yeah, she beat me during the Vision Hunt Decree. I'm not ashamed to admit it. When you lose, you admit defeat, and when you screw up, you take it on the chin, like a man! And anyway, let's not forget which one of us won't agree to a rematch — her, the tengu warrior! It's just a sumo street fight, I mean, what's she so afraid of? If she keeps snubbing me, I'm gonna have to stop calling her Kujou Tengu and start calling her Kujou Chicken! Heh, we'll see what she thinks of that.",
+                "Title": "九条裟羅について…",
+                "Content": "目狩り令の時、確かにあいつに負けた。けっ、別に恥ずかしくはねぇ、負けたら正々堂々と投降する、間違ったことをやったらおとなしく責められる、それでこそ真の漢ってもんだ！逆にあいつはどうだ、天狗のくせに俺様の復讐の申し出に応じねぇ！十字路で相撲をやるのがそんなに怖いのか？これ以上応じる気がなけりゃ、「九条天狗」じゃなく「九条亀」って呼んでやる！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Immovable God and the Eternal Euthymia\""
                 ]
             },
             {
-                "Title": "About Gorou",
-                "Content": "Oh yeah, the doggy general in the resistance... Hey, I've gotta hand it to him, he may be on the small side, but he's got quite the fighting spirit. Also, he gives off this vibe that makes me feel all warm and fuzzy inside, almost as if he understands my innermost feelings... I mean, I've barely met the guy, so that's kinda weird.",
+                "Title": "ゴローについて…",
+                "Content": "おお、抵抗軍のわんこ大将か、体付きは小せぇが肝が据わってて悪くねぇ！それに、あいつの体からは心温まる親しみを感じる…おかしいな、会ったことはほとんどないんだが…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "Nobody questions my leadership in the gang, what I say goes — except when it comes to Shinobu. She's always challenging everything I say. And not only that — all the hard-earned loot I bring back and share with everyone? She goes and returns it! But also, she gets me out of jail, and out of every mess we get ourselves into, so I'll let it slide. Besides, I don't wanna get on her bad side... An angry Shinobu would make my life a nightmare.",
+                "Title": "久岐忍について…",
+                "Content": "荒瀧派の仲間たちはみんな俺様の意志に従うが、唯一この忍ってやつはいつも俺様の真逆をいくんだ！俺様が一生懸命勝ち取ってきた戦利品も、一個ずつ元の場所に返しに行く…まあいい、毎回俺様を牢獄から出してくれるし、俺たちの後片付けもしてくれる。このことは忘れよう！あいつを怒らせちまったら、いい暮らしもできなくなるからな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "All I did was give her a little pat on the head this one time when she wasn't looking, and now, she pounces to attack every time she lays eyes on me. Haha, what can I say? Tanuki are adorable! What am I supposed to do — not pat one on the head? ...Oh yeah, and that's the other thing — she beats you up for calling her a tanuki, too! What's up with that? I mean, a tanuki's what she's going for, right? Sheesh, talk about getting your fur all ruffled over nothing...",
+                "Title": "早柚について…",
+                "Content": "気付いてない時に頭を撫でただけなのに、あれから会う度に俺様に飛びかかって殴ってきやがる。ガッハハ、まったく仕方のないやつだ。あんなに可愛い狸、誰だって頭を撫でたくなるだろう？あっ、そうだった…狸って呼んでも殴られるんだったな！でも、なんでだ…狸だろあれ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Itto: I",
-                "Content": "I know what you're thinking: \"I don't see it — how did this guy get to become the boss of the Arataki Gang on the back of beetle fighting and trading card games?\" Well, you're right, those are just child's play. Wanna know the hard skills that really got me where I am? Eating ramen standing upside down, sleeping with my eyes open, playing the harmonica with my nose, and swatting houseflies with my hair. Yeah, I know. Betcha see it now, huh?",
+                "Title": "荒瀧一斗を知る · 1",
+                "Content": "お前はきっと、なんで俺様が虫相撲と札遊びしかできないのに、荒瀧派の親分の座につけてるか気になるんだろ？フフフフッ、確かに、それしきのことだけじゃあ人の上に立つのは無理だ。いい機会だ、お前に教えてやろう！俺様は、逆立ちでラーメンが食えて、鼻で口琴が吹けて、髪でハエが叩けるんだ。どうだ、これで疑問は吹っ飛んだだろ？",
                 "Tips": []
             },
             {
-                "Title": "More About Itto: II",
-                "Content": "People in Inazuma have this ritual every time there's a holiday, or they move, or get sick, or whatever, where they throw beans around and chant: \"Fortune beans are falling down, send the oni out of town. Fortune in, oni out. Fortune in, oni out!\" ...Ugh, the chant gets worse every time I hear it, but the streets full of beans, with my allergies? Total disaster. I've gotta fix this, for every oni out there! We're innocent, people! Quit trying to ward us off and drive us out every time there's a minor life event!",
+                "Title": "荒瀧一斗を知る · 2",
+                "Content": "稲妻人は毎度、祭りや引っ越し、病気になった時に豆を撒く。「鬼は外、福は内」って言いながらな…もう耳にたこができるほど聞いたぜ。しかも豆がしょっちゅう外に飛んでくるもんだから、俺様のアレルギーが…クソッ！俺様は必ず鬼族のために、鬼が何もやってないことを証明してやる！何かにつけて鬼退治とか魔退治なんて…そんなのやるもんじゃねぇ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Itto: III",
-                "Content": "In a... \"attempt\"... to end human prejudice toward the oni, I had the gang use a Kamera to take a picture of me showing my softer side and stick it to the Message Board in Inazuma City. Next thing we know, some jerks have graffitied all over it! Tsk! Then, some ashigaru blockheads from the Tenryou Commission accused me of disrupting the peace, next it was the Yashiro Commission, complaining it ruined the atmosphere in the area, and finally, even the Kanjou Commission got involved — they sent some lackeys over demanding advertising tax! Ugh, they have no idea who the bad guys are here!",
+                "Title": "荒瀧一斗を知る · 3",
+                "Content": "人間の鬼族に対する偏見をなくすため、仲間たちに俺様の優しそうな姿を写真機で撮ってもらって、稲妻城の掲示板に貼ったんだ。そしたら誰かが写真に落書きしやがった！しかも天領奉行のバカども、民衆の混乱を引き起こすから治安に悪いとか言いやがる。社奉行からも風紀を乱すと言われ、勘定奉行の犬には広告営業税を取られるとかなんとか…チクショー…分からず屋どもめ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Itto: IV",
-                "Content": "In the Arataki Gang, we're proud to welcome people who've experienced adversity in their lives. Don't listen to the people who call us freaks, or weirdos. Every member of my gang is like family to me, and they all feel the same way. Whatever happens, the gang will face it together — both the highs and the lows.",
+                "Title": "荒瀧一斗を知る · 4",
+                "Content": "不幸な経験をした人を抱きとめ、理解する。これが俺たち荒瀧派の「誇り」だ。外のやつらはいつも怪人と言うが、そんなのは無視しろ。俺様からすりゃ、あいつらは一人一人俺様の大事な家族だ！ハハッ、あいつらもみんな俺様と同じ考えさ、どんなことがあっても荒瀧派と共に苦楽を共にしていくだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Itto: V",
-                "Content": "I gotta respect the Blue Oni for sacrificing themselves so that the Crimson Oni could live on... In principle, though, I'm absolutely against it. No one should have to sacrifice their own kind for the sake of a better tomorrow, period. It's only a better tomorrow if it's a better tomorrow for everyone. We need to work together, not have everyone just focused on themselves, making their own sacrifice, trying to look cool in the process... Eh, I guess there's no changing the past, what's done is done. But from this day forward, no more sacrificing, not on my watch! You go to sacrifice yourself, I'll stand right in your way!",
+                "Title": "荒瀧一斗を知る · 5",
+                "Content": "俺様は青鬼の「自己犠牲と引き換えに赤鬼を存続させる」行為を尊敬してる。だが、彼らの理念に賛同することはできねぇ！「より良く生きていく」ことは…決して同族の犠牲と引き換えに成り立つことなんかじゃねぇ、「共により良く生きていく」ことこそ大事なんだ！勝手に犠牲になって…勝手にかっこつけるなんて…くっ…まあ、過去はもう変えられねぇ。だが、今後この俺様、荒瀧一斗の目が届く限り、誰かが己を犠牲にすることなんざ許さねぇ！お前たちの前には、この俺様がいる！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Rise Up, Golden Soul\""
                 ]
             },
             {
-                "Title": "Itto's Hobbies",
-                "Content": "Beetle fighting, trading card games, spinning tops, kendama, hide-and-seek, you name it, I can play it! Whaddya say, pick one and we'll have a little contest? Just make sure you're ready to get thrashed! Hahaha!",
+                "Title": "荒瀧一斗の趣味…",
+                "Content": "虫相撲、札遊び、こま、けん玉、かくれんぼ…お前が知ってる遊びも知らない遊びも、俺様は全部できるぜ！どうだ？何で勝負する？全戦全敗の準備でもしておけよ！ガッハッハッハッ！",
                 "Tips": []
             },
             {
-                "Title": "Itto's Troubles",
-                "Content": "Granny Oni isn't an oni at all... In fact, she's the kindest human that has ever lived. She only got her nickname because she took me in. If people have got a problem with me, fine, I don't care what other people think anyway... *sigh* But I wish people wouldn't go after her because of me.",
+                "Title": "荒瀧一斗の悩み…",
+                "Content": "「鬼婆婆」は鬼じゃねぇ、あの人は世界で一番俺様によくしてくれる人間だ！ただ、俺様を引き取ってから鬼婆婆って呼ばれるようになっちまった。俺様は別に他人からどう見られようと気にしねぇ、だが…俺様のせいであの人が何か言われる姿は見たくねぇ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Lollipops are pretty much the best things ever. The candy tastes awesome, but also, it looks really cool just having a stick hanging out of your mouth. It gives me, like... a real punk kind of vibe. Here, you try it!",
+                "Title": "好きな食べ物…",
+                "Content": "棒付き飴は上から下までぜんぶお宝だぜ。飴の美味しさはもちろん、棒を口に咥えてもカッコイイ。自由奔放な気質が出るからな。ほら、お前も試してみろよ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Uh, well I am an oni! So there's nothing I hate more than beans. Soybeans, Mung Beans, whatever, I hate 'em all. Just touching one is enough to set off my allergies, let alone eating them. We have to get people to resist this constant urge to throw beans everywhere!",
+                "Title": "嫌いな食べ物…",
+                "Content": "俺様は鬼だぞ鬼！嫌いなもんはもちろん豆だ！黄色いのも緑色のも全部だめだ。食べるどころか、触れただけでアレルギー反応が出る！だから、豆を撒く悪いしきたりは早く根絶してくれ！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Hahahahahahahaha! Mm, mm, mm! I haven't eaten somethin' this good in three whole years!",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "がーっはっはっはっ——こんな美味いメシ食ったのは、実に三年ぶりだぜ！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Fine! I'll let you treat me to a meal today, but know that the Arataki Gang always pays its debts.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "ふぅ～！この俺様のためにお前が尽くしてくれたこと、ちゃんと覚えとくぜ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hey, are you sure you ain't trying to poison me!? Ah!",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "おい、お前…まさか…この俺様に…ど、毒を！？ぅぐ…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Today's an important day. I had to send the gang away, otherwise they'd be accusing me of favoritism. Here, take a look at this. I got you the greatest birthday gift combo ever! One top-grade Onikabuto — I'll have you know it took me three whole days and nights to catch this bad boy — one out-of-print collectible trading card that took me 300 rounds to get my hands on, and finally, a birthday song performance performed personally by yours truly! Happy Birthday to you, Happy Birthday to you, Happy Biiiirthday dear Traveler, Happy Birthday to youuuu!",
+                "Title": "誕生日…",
+                "Content": "今日は重要な日だ、このためにわざわざ仲間たちには外に出てもらったんだ、じゃないと贔屓してるって言われちまう。ほら、見ろよ！俺様がお前のために用意した誕生日の贈りもんだ、どれも上等なものだぜ！三日三晩かけてやっと捕まえた特級のオニカブトムシ、三百回の勝負を経て勝ち取った限定の札、それから俺様直々の誕生日の歌だ——コホンッ…ハッピーバースデートゥーユー…ハッピーバースデートゥーユー…",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Now that's what I'm talking about, baby! Woo-haha! Better look out, I'm way stronger now!",
+                "Title": "突破した感想 · 起",
+                "Content": "おお…これだこれ！力がより強くなった！",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Ah yeah, this is gonna do wonders for my win ratio!",
+                "Title": "突破した感想 · 承",
+                "Content": "すげぇー力が湧いてくる…これで勝率も上がるってもんだ！",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Feel the power, baby! Wanna see me smash a boulder?",
+                "Title": "突破した感想 · 転",
+                "Content": "この力、パンチ一つで岩を砕けるんじゃねぇか？",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I think \"Numero Uno\" just went from nickname to reality, boom! Haha! Hey, but just because I made it to the top doesn't mean I'm gonna forget all the things you've done for me, okay? I've still got your back, anytime, anywhere.",
+                "Title": "突破した感想 · 結",
+                "Content": "これで、俺様は名実ともに「荒瀧 · 天下第一 · 一斗」になったわけだ！お前がしてくれたこと、俺様は忘れねぇぜ。今後は、俺様がお前を守ってやる。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Let's roll!",
+                "Title": "元素スキル · 1",
+                "Content": "岩闘牛！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Haha! Bam!",
+                "Title": "元素スキル · 2",
+                "Content": "砕きやがれ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Attaboy!",
+                "Title": "元素スキル · 3",
+                "Content": "お前の出番だぜ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Oni, comin' through!",
+                "Title": "元素爆発 · 1",
+                "Content": "鬼王のお通りだ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Who wants some of this!",
+                "Title": "元素爆発 · 2",
+                "Content": "鬼の狂喜乱舞！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "It's SHOWTIME!!!",
+                "Title": "元素爆発 · 3",
+                "Content": "俺様に任せろ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Alriiiight! New toys for the boys!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "何か新しいもんでもあったか？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "I'm on a roll, haha!",
+                "Title": "宝箱を開ける · 2",
+                "Content": "やっぱ俺様は運がいいぜ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hello, free money, goodbye working for a living.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "これで3日は働かずに済むんじゃねぇか？",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Can't catch me!",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "追いつけまい！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Never underestimate an oni!",
+                "Title": "HP低下 · 1",
+                "Content": "鬼族をなめるなよ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I'm not losing! It's all... part of the plan...",
+                "Title": "HP低下 · 2",
+                "Content": "俺様が負けを認めるとでも？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "It's just a scratch, I swear!",
+                "Title": "HP低下 · 3",
+                "Content": "これしきの傷、放っておけ！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Lemme at 'em!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "俺様の後ろにいな！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Tag me in! I got this!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "お前が倒れるなんざ許さねぇ！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "See you at the... rematch...",
+                "Title": "戦闘不能 · 1",
+                "Content": "復讐の闘争は、まだ終わってねぇぞ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "At least I'm going down... with style...",
+                "Title": "戦闘不能 · 2",
+                "Content": "倒れる時は…かっこよくねぇと…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "My boys... I've let you down...",
+                "Title": "戦闘不能 · 3",
+                "Content": "野郎どもの期待を…裏切っちまった…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "You want some of this!?",
+                "Title": "ダメージを受ける · 1",
+                "Content": "やるじゃねぇか！",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: II",
-                "Content": "Hah! Is that all you got!?",
+                "Title": "ダメージを受ける · 2",
+                "Content": "もっと力を入れてみろ！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Okay, that one hurt!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "おい、力入れすぎだろ！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Hey! I wasn't ready!",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "奇襲なんざかっこわりぃぞ！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Step aside! Itto's back in town!",
+                "Title": "チーム加入 · 1",
+                "Content": "俺様のために道を空けな！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I am the MAN!",
+                "Title": "チーム加入 · 2",
+                "Content": "救世主様が来てやったぜ！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "And the crowd goes wild!!!",
+                "Title": "チーム加入 · 3",
+                "Content": "これしきのこと、俺様が解決してやる！",
                 "Tips": []
             }
         ]
@@ -483,8 +483,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Eccentric Oni",
-                "Desc": "Itto's outfit. It has an uncommon air of awesomeness about it, and the oni mask worn at the hip is quite imposing indeed — certainly enough to reduce even the naughtiest child of Hanamizaka to terrified tears.",
+                "Name": "傾奇の狂鬼",
+                "Desc": "荒瀧一斗の衣装。立派で大きな外衣と、帯革についた威厳に満ちた鬼面が目立つ。花見坂にいる一番わんぱくな子供も泣き出してしまうほどだ。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -492,9 +492,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108364,
             "JD": 108293,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Arataki Itto's specialty. He insists that this is a \"heretofore unmatched dish\" hand-made by \"Arataki 'Number One Gourmet' Itto.\" Whether standing, sitting, or lying down, this'll fill your tummy in one shot and send you well on your way to becoming the second-mightiest being in the world. What a swell guy.",
+            "Name": "<b>強者の道のり</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の15%を回復し、さらにHPを550回復する。",
+            "Desc": "荒瀧一斗のオリジナル料理。本人によると、これは「荒瀧·美食マスター·一斗」が直々に作った「古今東西激ウマ料理」らしい。立っていても、座っていても、横になっていても、口に入れればとにかく腹を満たすことができ、さらには、世界を制覇する強者になれるらしい…わざわざどうも。",
             "Recipe": {
                 "110001": 3,
                 "100018": 2,

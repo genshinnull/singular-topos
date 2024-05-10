@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "元素爆発を発動、またはシールドを生成した後の3秒間、「定土玉圭」効果を獲得する。2.5秒毎に元素エネルギーを <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5.5</color> / <color style='color:#99FFFFFF'>6</color> / <color style='color:#99FFFFFF'>6.5</color> 回復し、さらに装備者のHP上限に基づき、1000ごとに自身元素タイプの元素ダメージ+ <color style='color:#99FFFFFF'>0.3%</color> / <color style='color:#99FFFFFF'>0.5%</color> / <color style='color:#99FFFFFF'>0.7%</color> / <color style='color:#99FFFFFF'>0.9%</color> / <color style='color:#99FFFFFF'>1.1%</color> 、最大+ <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>44%</color> まで。装備したキャラクターが待機している場合にも、「定土玉圭」効果を発動できる。"
                 ]
             }
         }

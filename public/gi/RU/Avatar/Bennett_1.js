@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Strike of Fortune",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Счастливый меч",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех противников на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "44.548%",
                                     "48.174%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "42.742%",
                                     "46.221%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "54.61%",
                                     "59.055%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "59.684%",
                                     "64.542%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "71.896%",
                                     "77.748%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "55.9%+60.716%",
                                     "60.45%+65.658%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Passion Overload",
-                        "Desc": "Bennett puts all his fire and passion for adventuring into his sword. Results may vary based on how fired up he is...<br><br><color style='color:#FFD780;'>Press</color><br>A single, swift flame strike that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Hold (Short)</color><br>Charges up, resulting in different effects when unleashed based on the Charge Level.<br> · Level 1: Strikes twice, dealing <color style='color:#FF9999;'>Pyro DMG</color> and launching opponents.<br> · Level 2: Unleashes 3 consecutive attacks that deal impressive <color style='color:#FF9999;'>Pyro DMG</color>, but the last attack triggers an explosion that launches both Bennett and the enemy.<br>Bennett takes no damage from being launched.<br><br><i>An attack that combines Bennett's dreams and passion with Pyro. But passion is sometimes overblown, and Pyro sometimes blows over.</i>",
+                        "Name": "Чрезмерные стремления",
+                        "Desc": "Беннет концентрирует на своём клинке весь свой пыл и страсть к приключениям. Результат зависит от уровня его пылающей страсти...<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Быстрый взмах пылающим мечом, наносящий <color style='color:#FF9999;'>Пиро урон</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Эффект зависит от уровня заряда навыка.<br> ·  Уровень заряда 1: Совершает два удара пылающим мечом, которые наносят <color style='color:#FF9999;'>Пиро урон</color> и подбрасывают противников в воздух;<br> ·  Уровень заряда 2: Совершает три удара пылающим мечом, которые наносят внушительный <color style='color:#FF9999;'>Пиро урон</color>. Последний удар создаёт взрыв, который одновременно подбрасывает в воздух противников и самого Беннета.<br>Беннет не получает урон от взрыва.<br><br><i>Страсть и мечты Беннета смешиваются с огненной стихией. Но иногда страсти слишком много, а огонь слишком горяч.</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Bennett_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "Урон быстрого нажатия",
                                 "ParamLevelList": [
                                     "137.6%",
                                     "147.92%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charge Level 1 DMG",
+                                "Desc": "Урон заряда 1",
                                 "ParamLevelList": [
                                     "84.0%+92.0%",
                                     "90.3%+98.9%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charge Level 2 DMG",
+                                "Desc": "Урон заряда 2",
                                 "ParamLevelList": [
                                     "88.0%+96.0%",
                                     "94.6%+103.2%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Explosion DMG",
+                                "Desc": "Урон взрыва",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -291,36 +291,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s",
-                                    "5.0/7.5/10.0s"
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек.",
+                                    "5.0/7.5/10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Fantastic Voyage",
-                        "Desc": "Bennett performs a jumping attack that deals <color style='color:#FF9999;'>Pyro DMG</color>, creating an Inspiration Field.<br><br><color style='color:#FFD780;'>Inspiration Field</color><br> · If the health of a character within the AoE is equal to or falls below 70%, their health will continuously regenerate. The amount of HP restored scales off Bennett's Max HP.<br> · If the health of a character within the AoE is higher than 70%, they gain an ATK Bonus that is based on Bennett's Base ATK.<br> · Imbues characters within the AoE with <color style='color:#FF9999;'>Pyro</color>.<br><br><i>Benny's Adventure Team's adventures are always fraught with unexpected danger. However, Bennett is more inclined to call them \"journeys full of wonder, excitement, and beauty.\"</i>",
+                        "Name": "Волнительное приключение",
+                        "Desc": "Беннет проводит атаку в прыжке, которая наносит <color style='color:#FF9999;'>Пиро урон</color> и создаёт Круг вдохновения.<br><br><color style='color:#FFD780;'>Круг вдохновения:</color><br> ·  Восстанавливает персонажам в области, HP которых равно или ниже 70%, определённое количество HP, которое зависит от макс. HP Беннета;<br> ·  Если HP персонажа в области выше 70%, то он получает бонус атаки, который зависит от базовой атаки Беннета;<br> ·  Накладывает на персонажей в области <color style='color:#FF9999;'>эффект Пиро</color>.<br><br><i>Искать приключения с Беннетом - весьма опасное занятие, хоть Беннет и любит называть это «приключением, полным красот и волнительных сюрпризов».</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Bennett_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "232.8%",
                                     "250.26%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Continuous Regeneration Per Sec",
+                                "Desc": "Регенерация",
                                 "ParamLevelList": [
-                                    "6.0% Max HP+577.33881",
-                                    "6.45% Max HP+635.08069",
-                                    "6.9% Max HP+697.63446",
-                                    "7.5% Max HP+765.0",
-                                    "7.95% Max HP+837.17737",
-                                    "8.4% Max HP+914.16656",
-                                    "9.0% Max HP+995.96765",
-                                    "9.6% Max HP+1082.58044",
-                                    "10.2% Max HP+1174.00513",
-                                    "10.8% Max HP+1270.2417",
-                                    "11.4% Max HP+1371.29004",
-                                    "12.0% Max HP+1477.15015",
-                                    "12.75% Max HP+1587.82214",
-                                    "13.5% Max HP+1703.30591",
-                                    "14.25% Max HP+1823.60156"
+                                    "6.0% макс. HP +577.33881",
+                                    "6.45% макс. HP +635.08069",
+                                    "6.9% макс. HP +697.63446",
+                                    "7.5% макс. HP +765.0",
+                                    "7.95% макс. HP +837.17737",
+                                    "8.4% макс. HP +914.16656",
+                                    "9.0% макс. HP +995.96765",
+                                    "9.6% макс. HP +1082.58044",
+                                    "10.2% макс. HP +1174.00513",
+                                    "10.8% макс. HP +1270.2417",
+                                    "11.4% макс. HP +1371.29004",
+                                    "12.0% макс. HP +1477.15015",
+                                    "12.75% макс. HP +1587.82214",
+                                    "13.5% макс. HP +1703.30591",
+                                    "14.25% макс. HP +1823.60156"
                                 ]
                             },
                             {
-                                "Desc": "ATK Bonus Ratio",
+                                "Desc": "Отношение бонуса атаки",
                                 "ParamLevelList": [
                                     "56.0%",
                                     "60.2%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Rekindle",
-                        "Desc": "Decreases <color style='color:#FFD780;'>Passion Overload</color>'s CD by 20%.",
+                        "Name": "Вспышка страсти",
+                        "Desc": "Уменьшает время отката навыка <color style='color:#FFD780;'>Чрезмерные стремления</color> на 20%.",
                         "Icon": "UI_Talent_S_Bennett_05"
                     },
                     {
-                        "Name": "Fearnaught",
-                        "Desc": "Within the area created by <color style='color:#FFD780;'>Fantastic Voyage</color>, <color style='color:#FFD780;'>Passion Overload</color> takes on the following effects:<br> · CD is reduced by 50%.<br> · Bennett will not be launched by the effects of Charge Level 2.",
+                        "Name": "Храбрая кровь",
+                        "Desc": "Находясь в области навыка <color style='color:#FFD780;'>Волнительное приключение</color>, навык <color style='color:#FFD780;'>Чрезмерные стремления</color> получает следующие свойства:<br> ·  Уменьшается время отката навыка на 50%;<br> ·  Уровень заряда 2 не подбрасывает Беннета в воздух.",
                         "Icon": "UI_Talent_S_Bennett_06"
                     },
                     {
-                        "Name": "It Should Be Safe...",
-                        "Desc": "When dispatched on an expedition in Mondstadt, time consumed is reduced by 25%.",
+                        "Name": "Ступайте осторожно",
+                        "Desc": "Уменьшает длительность экспедиций в Мондштадте на 25%.",
                         "Icon": "UI_Talent_Expedition_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Grand Expectation",
-                        "Desc": "<color style='color:#FFD780;'>Fantastic Voyage</color>'s ATK increase no longer has an HP restriction, and gains an additional 20% of Bennett's Base ATK.",
+                        "Name": "Мечты о приключениях",
+                        "Desc": "Увеличение силы атаки навыка <color style='color:#FFD780;'>Волнительное приключение</color> больше не имеет ограничений по HP, также навык получает дополнительные 20% базовой атаки Беннета.",
                         "Icon": "UI_Talent_S_Bennett_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Impasse Conqueror",
-                        "Desc": "When Bennett's HP falls below 70%, his Energy Recharge is increased by 30%.",
+                        "Name": "Тупиковая ситуация",
+                        "Desc": "Увеличивает восстановление энергии Беннета на 30%, когда его HP падает ниже 70%.",
                         "Icon": "UI_Talent_S_Bennett_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Unstoppable Fervor",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Passion Overload</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Горячая страсть",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Чрезмерные стремления</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Bennett_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Unexpected Odyssey",
-                        "Desc": "Using a Normal Attack as the second attack of <color style='color:#FFD780;'>Passion Overload</color>'s Charge Level 1 will perform a follow-up attack.<br>This additional attack does 135% of the second attack's DMG.",
+                        "Name": "Несгораемая решительность",
+                        "Desc": "Использование обычной атаки во время второго удара уровня заряда 1 навыка <color style='color:#FFD780;'>Чрезмерные стремления</color> позволяет совершить дополнительную атаку.<br>Эта атака наносит урон, равный 135% урона второго удара.",
                         "Icon": "UI_Talent_S_Bennett_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "True Explorer",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Fantastic Voyage</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Душа первооткрывателя",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Волнительное приключение</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Bennett_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Fire Ventures With Me",
-                        "Desc": "Sword, Claymore, or Polearm-wielding characters inside <color style='color:#FFD780;'>Fantastic Voyage</color>'s radius gain a 15% <color style='color:#FF9999;'>Pyro DMG Bonus</color> and their weapons are infused with <color style='color:#FF9999;'>Pyro</color>.",
+                        "Name": "Пылкая храбрость",
+                        "Desc": "Активные члены отряда в области навыка <color style='color:#FFD780;'>Волнительное приключение</color>, экипированные одноручным мечом, двуручным мечом или древковым оружием, получают 15% <color style='color:#FF9999;'>бонус Пиро урона</color>, а их оружие наделяется <color style='color:#FF9999;'>инфузией Пиро</color>.",
                         "Icon": "UI_Talent_S_Bennett_04"
                     }
                 ]

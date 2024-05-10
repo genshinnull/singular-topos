@@ -4,453 +4,453 @@ var _AvatarFetterConfig_ = {
     "92": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Goods flow through Yilong Wharf round the clock, and the merchant convoys and their cargo have need of guards to escort them through the various regions of Liyue to other lands.<br>Since ancient times, such escort work has been no easy task. Even in an era of relative safety on the roads such as this, any one escort run could involve any number of variables.<br>Perhaps this employer might change the route on an ad hoc basis, or perhaps that customer will nitpick and refuse to accept the goods, never mind how the roads do not lack for all manner of petty crooks if one is fortunate, and big-time bandits if one is not.<br>Although the Sword and Strongbox Secure Transport Agency has no shortage of capable, skilled staff, were you to comb through all their roster, the only one among their ranks who can keep clients happy while beating any brigands down is Gaming.<br>The merchant guilds, for their part, are quite eager to have this young, competent guard to escort their cargo, and Gaming is no less popular on the streets outside of work than he is in his professional capacity. Indeed, any and all friends of this busy fellow will rate him two thumbs up.<br>\"It was a piece of cake! Come see our Wushou Dance when you're free! Don't worry, just enjoy the show, and we'll call it even. Thanks in advance, haha!\"<br>Whenever someone on the receiving end of his help wants to return the favor, this will be his jocular reply.",
+                "Title": "キャラクター詳細",
+                "Content": "遺瓏埠の埠頭で貨物が円滑に流通し、商隊と荷物が安全かつ効率的に璃月の各地や他の国へ辿り着けるのは、鏢師たちの護送のおかげである。<br>昔から、護送は決して簡単な仕事ではない。たとえ流通のルートが安定した今でも、道中には数多くの不確定要素が存在する。<br>雇い主が急にルートを変えることもあれば、顧客が受け取りを拒否することもあるだろう。また道中でコソ泥に遭遇したり、運悪く盗賊に遭遇したりもする。<br>剣鞘鏢局には有能な人材が揃っているが、顧客を怒らせることなく、賊にも問題なく対処できるのは鏢局を見渡しても一人しかいない——嘉明だ。<br>この能力に優れた少年鏢師を商会は当然指名し、自分の商品の輸送を任せる。鏢局の外でも、嘉明の人気は依然として衰えない。近所の人々が彼のことを話せば、皆が親指を立てながら奔走するこの親切な若者を褒めちぎる。<br>「こんくらいわけないさ！オレの獣舞劇を見に来てくれればそれでいい、時間があったらな。先に礼を言っとくぜ、ヘヘッ。」<br>助けてもらった人が礼を言ったり、お返しをしようとしたりすると、彼はいつもこのように冗談めかして言う。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Gaming was born in Qiaoying Village, a place famous for its tea, and his ancestors had been tea farmers for several generations, only switching to mainly selling tea leaves during his father Yip Tak's time. With his parents working together, their business was getting better by the day, and of course, any father would hope for his son to succeed him in the family business.<br>Thanks to his father's hard work, at least Gaming no longer had to experience the backbreaking daily grind of farm work, nor would he have to start a business from scratch. But as they say, \"like father, like son\" — Gaming turned out to have his own ideas about which road to tread, just as his father had chosen to diverge from Gaming's grandfather's decision to keep growing tea.<br>The two were at an impasse, with neither accepting the other's view. Only Gaming's eventual departure from their home put a stop to the arguments between father and son.<br>For his next haunt, Gaming chose the bustling Yilong Wharf, having planned out how he'd make his living a while back — through a passion of his that had burned since childhood, Wushou Dance, of course.<br>Filled with enthusiasm and confidence that created complacency, the young man blazed through creating all the relevant props, even printing flyers introducing himself and booking performance venues... He planned to plant his feet first in Yilong Wharf, then conquer Liyue Harbor, and finally, to introduce Wushou Dance to Teyvat at large...<br>Suffice it to say that the diligent youth's passionate pursuit of his dream sent all of the business startup funds he had saved up before leaving home up in smoke, leaving him quite broke in short order.<br>\"Making Wushou Dance your career? As if! Forget making a living, hah, you'd be lucky not to starve!\"<br>Hungry as he was, Gaming now understood his father's words.<br>With the mindset \"What's done is done, let's focus on getting a meal first,\" Gaming had little choice but to find a job that could put food on his table.<br>Fortunately, fate has a habit of giving right after taking. Lantern Rite was just around the corner at the time, and the good-hearted young man led a Fontainian merchant to the Sword and Strongbox Secure Transport Agency just as a lead guard was fretting over a manpower shortage. Gaming took the opportunity to recommend himself and was promptly taken on as a temp employee.<br>Thanks to his daily Wushou Dance training, he had a strong foundation in martial arts and tenacity in the face of hardship, and was promptly asked to stay on as an official guard for hire after finishing that escort run.<br>All in all, that definitely counted as feeding himself through Wushou Dance... right? That was how Gaming saw it, anyway.",
+                "Title": "キャラクターストーリー1",
+                "Content": "嘉明はお茶で有名な翹英荘の生まれだ。代々茶農家を営んでいたが、父 · 葉徳の代からは茶葉の売買を生業とするようになった。両親が力を合わせて経営したおかげで、葉家の商売は順調に繁盛していく。そして当然、父は息子に跡を継いでほしいと望んだ。<br>父と母が苦心したおかげで、嘉明は耕作に苦労することも、自ら起業する大変さも経験せずに済む。だが「この親にしてこの子あり」というように、かつて父が茶葉の栽培をする祖父の道を歩みたくなかったのと同じように、嘉明も心に決めた道を持っていた。<br>親子が譲ることなく対立した結果、嘉明は家を出ていき、その論争は一時的に中断されることになった。<br>家を出た後、人々が行き交う遺瓏埠へ行くことにした嘉明。生計を立てる手段は家を出る前から決めていた——小さい頃から大好きな獣舞劇だ。<br>意気揚々とした少年はまず急いで獣舞の道具を購入し、自己紹介のチラシを配って、劇をするための場所を予約した…遺瓏埠で足場を固めた後、璃月港に進出し、最終的には獣舞劇をテイワット全土に広めようと計画したのだ…<br>そんな懸命な努力の末、嘉明はそう経たないうちに、家を出る前から貯めていた夢の創業資金を使い果たしてしまった。<br>「獣舞劇を生業に？そんな簡単にできるわけがないだろう！？飢え死にしないだけで、ありがたいことなんだぞ！」<br>ちょうどお腹を空かせた嘉明の頭に父の言葉がよぎり、深く納得した。<br>「ここまで来たんだから、まずは飯の問題を解決しよう」と考えた嘉明は、まず自分を養うための仕事を探すことにした。<br>幸い、運命は鞭を振り下ろした後に飴をくれた。海灯祭が間近に迫っていたその時、あるフォンテーヌの商人を親切な嘉明は剣鞘鏢局まで案内した。すると、ちょうど鏢頭が人手不足に悩んでおり、嘉明は勢いで自分を売り込んで、臨時で雇ってもらったのだ。<br>毎日、獣舞劇の稽古をしている嘉明の身体は鍛えられており、そのおかげで疲れを知らない。結果、臨時の護送を終えた後、嘉明は鏢頭に誘われて正式な鏢師となった。<br>これも獣舞劇の腕で食べていけている…ということなのだろうか？とにかく、嘉明自身はそう思っているようだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Language is one of the most important tools for communication between people, and Gaming's distinctive way of using this \"tool\" is especially interesting.<br>\"C'mon, buddy, I really don't want you to end up in some kinda jam too sticky for dipping to be an option!\"<br>\"Hang on a sec. How would I ever get stuck in jam? And how would dipping even help in that situation?\"<br>And whenever the other party gets confused, Gaming will try supplementing his explanation through different methods, complete with various gesticulations to demonstrate his point.<br>This manner of speaking, he explains, he got from his mother, who married into Qiaoying Village from afar, and to whom he was quite attached after his birth. He would follow her just about everywhere, and in his doings and interactions with others, he would pick up many of her habits and interests.<br>Nothing to do? Get some dim sum. Feeling hot and woozy? Brew up some cooling tea. Eating a meal? Got to have some greens... and no, melons and fruits are not greens.<br>These habits are not ironclad, of course. If a friend came up with some new suggestion, he would be game to try it out. People from all lands were brethren, after all, and it is Gaming's way to treat all with sincerity.<br>He can easily shoot the breeze with just about anyone in Yilong Wharf, young or old. At first, most think his polite speech to just be pretty pleasantries, but after some time, they will find that he is being perfectly earnest. He will introduce the itinerant handyman Duqin to work opportunities, assist the ever-busy Zhigui, fetch medicinal wines from Liyue Harbor for his fellow guards, and even get Dip Yeuk to give a Suanni-themed toy to a child whom he himself has never met, all because Dip once mentioned that the boy liked watching Wushou Dance...<br>Priceless is the friend who knows your heart, and so everyone returns the favor to this big-hearted lad. They always invite him to come in and rest his feet when he comes by with a delivery, and there is always a seat for him at a dim sum table — well, on the condition that he doesn't say \"I'll foot the bill.\"<br>Gaming often claims that he'd never have gotten far in Yilong Wharf without everyone's help, but those familiar with the humble, earnest lad know that he would have been fine no matter where he was.",
+                "Title": "キャラクターストーリー2",
+                "Content": "言葉は人と人が交流するための重要な道具の一つだが、嘉明が持つその「道具」は、彼の人となりと同じように独特で興味深い。<br>「あのさ、ぶっちゃけ『三長両短』なことがあって、『冬瓜豆腐』を食べるはめになるって想像したら、オマエのことが心配になってきたんだ…」<br>「えっ？何だって？何が長くて何が短いんだ？冬瓜と豆腐なら大好物だが…」<br>相手が戸惑っていると、嘉明は別の言い回しで補足し、必要に応じて手振りや身振りを加える。<br>嘉明によると、その話し方は翹英荘に嫁いだ母親譲りのものらしい。嘉明は生まれてからずっと、いつも彼女のそばにくっついていた。母親と共に過ごしてきた子供の嘉明は、自然と話し方や人柄がうつり、また彼女と似た習慣や趣味をたくさん持つようになった。<br>暇があったら早茶をして、体調が優れなければ涼茶を煎じ、料理を作れば必ず野菜を入れる…ちなみに、瓜や果物は野菜に入らない。<br>それらの習慣は別に鉄則ではなく、もし新しい提案をしてくれる友人がいたら、彼も喜んでそれを試すだろう。「四海兄弟」、そして「真心を持って人と接する」というのが嘉明の信条だ。<br>遺瓏埠の住民たちは皆、子供からお年寄りまで、嘉明と共通の話題を持つ。この少年と知り合ったばかりの人の多くは、その口の達者ぶりをただの社交辞令だと思う。しかし付き合いが多くなるにつれ、嘉明の厚意が本心から来るものだと気づくのだ。彼は時々、雑用係の篤勤に仕事を紹介したり、忙しい知貴氏の手伝いをしたり、鏢局の仲間たちのために璃月港から薬をもらってきたりする。さらに、会ったことのない子供に猊獣のおもちゃを贈ったこともあった。贈った理由は、獣舞劇を見るのが好きだと迭躍が言っていたからだ…<br>清き水のような友情だが、真心が大切である。だから、皆もこの熱心な少年に対して、同じように友好的な態度で接するのだ。嘉明が荷物を届けに来るたび、彼を部屋に招いて休憩させる人もいれば、早茶の時にいつも嘉明を誘う人もいる——ただし、唯一の条件は嘉明に「奢る」ことを申し出ないこと。<br>遺瓏埠で自立できたのは皆のおかげだと、嘉明はよく笑いながら言う。しかし、彼をよく知る者なら誰もが知っている——彼のように謙虚で誠実な少年なら、どこに身を置いても立派な人間になれると。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Practice makes the professional. As such, no matter how busy work gets at the transport agency, Gaming will take time to train.<br>At meals, Gaming may be found tussling cheekily with his colleagues over dishes, wielding his chopsticks like a seasoned duelist, while under the table his knees are bent in a low horse stance, sturdy as a mountain. After the cargo is packed, he will rarely get a cart to move it to a warehouse but instead will lift it all himself, box by box, to train his arm strength.<br>The lead guard knew that their work was hard and laborious, and so from time to time would call for suggestions on items that might be added to the office for relaxation purposes.<br>Soft beds, comfortable pillows, Genius Invokation TCG decks...<br>At that moment, Gaming cleared his throat and said: \"If possible, could we have some Plum Blossom Poles installed in the front yard so we can train better? Bet if we firm up our fundamentals, it'll make our work a whole lot easier!\"<br>His words were met with silence. Everyone was just discussing where to go after work, and here was someone saying that overtime was the best break. Why, this was a crime most heinous, and \"punishment\" was in order! So they gathered about him like bees in a hive, some \"screeching,\" others \"pleading,\" still others pretending to \"advise\" him, laughing and cavorting.<br>\"Have mercy on me and accept my apologies, brothers, and thank you for giving me my minute of glory. How about this, then? How about I treat you all to some dim sum? Will that make amends?\"<br>This sort of horsing about happened every so often among the guards, of course. Everyone knew that Gaming wanted the Plum Blossom Pillars for Wushou Dance practice, and everyone was just playing along with him, wagging their tongues and fingers and feigning their reactions so his birthday surprise wouldn't be spoiled. In truth, they had already stacked those pillars up outside — all that remained was for them to put them up together.<br>During their downtime, Gaming also often invites his fellow guards to take up Wushou Dance, and everyone has indeed tried it at least once on account of it \"looking totally dope,\" though almost none have persevered for long, with one of them even joking that:<br>\"If we put suffering on a podium, we guards would get bronze, Wushou Dance masters silver, and Gaming would get gold, since he does both!\"<br>Not wrong, in truth.",
+                "Title": "キャラクターストーリー3",
+                "Content": "日々の練習が大事だと思う嘉明は、鏢局の仕事がどんなに忙しくとも、毎日必ず稽古の時間を作る。<br>ご飯を食べているとき、いつも食卓の上では仲間たちと箸で料理を取り合いながらふざけているが、その下ではしっかりと馬歩を構えている。荷物を梱包した後も、嘉明は荷車をほぼ使うことがなく、自分の手でそれらを一つひとつ持ち上げて倉庫との間を往復して腕力を鍛える。<br>鏢頭は皆の仕事が大変な上に退屈なことを知っているため、時々皆の意見を集めては、娯楽のために鏢局に様々な品を置くようにしていた。<br>これまでに柔らかな敷布団、ふわふわな枕、七聖召喚のデッキなどが置かれてきた…<br>だがある時、嘉明が立ち上がって咳払いをした。「コホン！できれば、練習に使える柱を置いてほしいんだ、前庭に。そうすればいつでも稽古できる。それにきちんと基礎を作っておけば、護衛の効率も上がるだろ？」<br>それを言い終えた途端、皆は口を揃えて不満の声を上げた。仕事が終わってどこで遊ぶか話しているときに、「残業こそが最高の休憩」だと言わんばかりのことを声を大にして言うのは、実に悪質な行為だ。「教訓」を受けるのは免れず、万死に値するだろう！そうして、皆は一斉に飛び掛かった。「叫ぶ」人もいれば、「許しを請う」人や「忠告」するフリをする人もいる…皆が笑いながら騒いでいた。<br>「みんな、もう勘弁してくれ。出しゃばった真似をして悪かった、許してくれてありがとな。代わりに、みんなに早茶を奢るってのはどうだ？お詫びとしてさ。」<br>鏢局の仲間同士でこういう茶番を演じるのはよくあることだ。嘉明が柱を設置したいのは獣舞を練習するためだと誰もが知っている。ただ、嘉明に誕生日のサプライズを渡そうと、皆で合わせてふざけただけだ。現に彼らはもうとっくに柱を用意して外に積んでいて、嘉明と一緒に設置するつもりでいた。<br>時間があると、嘉明はよく仲間たちを獣舞の練習に誘う。「格好いい」という理由で、基本的に全員試しはしたが、最後まで耐えられた者はほとんどいなかった。ある鏢局の仲間がこういう冗談を言ったことがある。<br>「大変さランキングの三位は鏢師、二位は獣舞をやる人、一位は嘉明だ。だって、あいつは両方をやってるだろ。」<br>よくよく考えてみると、確かにその通りだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "\"Our kid from another family.\" This is the highest of the glowing evaluations Gaming has received from the streets of Yilong Wharf. And little wonder. He's a mature and decent sort, and having left his home, he has earned his status and reputation without relying on anyone else.<br>Only those aunts and uncles who saw him grow up know that he was once the notorious \"demon king\" of Qiaoying Village.<br>If he wasn't climbing up the roof tiles, he was grabbing at the bird nests in trees, and he would go into the fields with the adults to harvest tea, to the point where his father paying damages to the neighbors for those incidents was practically routine.<br>In truth, however, he climbed up the house beams to help his father store a private stash of Mora, and he rummaged through bird nests to help his mother collect feathers for head ornaments, and he was thrashing in the fields trying to capture pests and harmful bugs...<br>As an oddball, Gaming's head is always full of strange, bright new ideas, leaving others quite dumbfounded, and so his parents only ever spoiled him more despite his mischievousness.<br>Having heard that a somewhat famous Wushou Dance troupe from Yilong Wharf would be performing in Qiaoying Village, his father had handed work over to his assistants long beforehand, preparing to get Gaming one of the best seats to the watch the spectacular show.<br>But on the day of the dance itself, he tarried too long at the tea table as he dined on dim sum with his friends, and by the time Gaming had pulled both parents before the stage, it had already been ringed by spectators thrice and thrice again. There would be no watching the Wushou Dance today, it seemed.<br>\"Daddy's a cheat and a fibber! You said we'd go see the big Suanni!\"<br>There was no comforting him by this point. Even attempts to placate him with promises of purchasing toys were drowned out by his cries.<br>\"Little kids who don't listen to their parents will get et by the Suanni! Check out how fierce it is!\"<br>So saying, Gaming's father lifted the boy atop his shoulders. At that moment, the Suanni onstage leapt onto a tall pillar, and it turned and looked, locking eyes with Gaming.<br>All at once the boy stopped crying, staring with wide eyes and open mouth at the dance taking place onstage. After the show had ended and the crowd dispersed, Gaming continued to gaze back in the direction of the stage the whole way home. Only then did his parents see that something was amiss. Could he have been frightened so by the words spoken previously?<br>\"Ah, Gaming, no need to be scared. That wasn't a real Suanni! There were people inside, and they don't eat children...\"<br>\"Daddy! I wanna watch the show again! I wanna be like that big Suanni. Raaaarr!\"<br>From that day forth, Gaming, once whimsical (some might say half-hearted) in all his fancies, became utterly consumed with Wushou Dance, often badgering his father to take him to see shows, and his indiscriminate mischief-making gradually turned to (what he thought was) meticulous and well-planned Wushou Dance training.<br>At least eight bamboo baskets became casualties of his road to mastery in lifting the beast's head, cruelly felled by kicks.<br>As for the various rice and soup spoons that went missing around the house, they were no doubt taken to be used for drum practice, dragging not a few basins and benches down with them.<br>Once, Gaming went with his father to purchase a batch of new tea from the farmers, when a bamboo basket was passed to him, he performed a \"Suanni's Salutation\" on reflex, raising the basket and beginning to dance. The tea leaves were scattered everywhere, and Gaming wound up being chased around the village with his father in hot pursuit. And when the father finally returned, pulling his son by the ear, their meal had already gone cold, and the mistress of the house had long been waiting expectantly at the door for their return, rattan rod in hand...<br>In spring, autumn, winter, and summer, his parents would sit at home, his father nursing some tea and his mother snacking on melon seeds, and watch their son jump up and down, beast-head in hand...<br>It is a pity that such days, so ordinary they could not be more ordinary, can now only return in dreams.",
+                "Title": "キャラクターストーリー4",
+                "Content": "「よその子」というのは、遺瓏埠の住民たちが嘉明を高く評価して与えたあだ名だ。彼は物分かりがいいため、そう評価されるのも当然だろう。世を渡り歩く中で得た評判は、すべて嘉明の力で勝ち取ったものだ。<br>しかし、嘉明の成長を見てきた親戚たちだけは知っている——その昔、彼は翹英荘で知らぬ者はいない「やんちゃ坊主」だったことを。<br>いつも屋根の瓦を外したり、木に登って鳥の巣を漁ったり、大人たちが茶葉を摘んでいるときに畑を荒らしたりしていたのだ。父が近所の人たちに謝罪する光景は、もはや日常茶飯事である。<br>だが本当は、屋根の瓦を外したのは父のへそくりを隠すためで、鳥の巣を漁ったのは母親の髪飾りの羽根を集めるため、そして茶畑を駆け回っていたのは、害虫を駆除するためであった…<br>茶目っ気のある嘉明の頭の中には、いつも奇抜なアイデアが詰まっている。それはいつも微笑ましいものであったため、いくら彼がやんちゃをしても、両親の愛情は衰えることなく増していく一方であった。<br>ある日、遺瓏埠の有名な獣舞隊が翹英荘で舞を披露すると嘉明の父は耳にした。そこで、その当日は従業員への仕事の手配を早々に済ませ、嘉明を連れて最前列で獣王の姿を拝もうと計画を立てた。<br>だがその日、父は早茶を共にした友人との会話で盛り上がり夢中になってしまう。結局、嘉明に引っ張られて会場に辿り着いた頃には、舞台の下がもう人で埋め尽くされており、獣舞劇を見るのは難しい状況になっていた…<br>「親父の嘘つき！デカい猊獣を見せてくれるって約束したくせに！」<br>両親のなだめる声は嘉明の泣き声にかき消され、おもちゃを買ってあげると言ってもその耳に届かない。<br>「言うことを聞かない子供は猊獣に食べられるぞ！ほら、すごく怖いだろう？」<br>父はそう言いながら嘉明を肩車した。ちょうどその時、舞台にいた猊獣が高い柱に跳び上がり、こちらを振り向いて嘉明と目を合わせた。<br>一瞬で泣き止む嘉明。目を見開いて、舞台上の獣舞劇に見入っていた。劇が終わった後の帰り道でも、その視線は舞台のほうに釘付けになっている。その姿を見て、両親はやっと嘉明の異変に気づいた。もしかして、さっきの言葉にショックを受けたのだろうか？<br>「嘉明、怖がらないでいい。あれは偽物なんだ！中には人が入ってる！子供を食べたりはしない…」<br>「親父！もっと観たい！オレもあのデカい猊獣みたいになりたい！ガオー！」<br>昔はどんな遊びも三日で飽きた嘉明だったが、獣舞劇を観てからというもの、彼は一つのことに専念するようになった。獣舞劇に連れて行ってとしょっちゅう父にねだるようになり、目的のない普段のいたずらも、次第に計画的（本人いわく）な獣舞の練習へと変わっていった。<br>獣頭を蹴って格好よくキャッチする動きを練習するために、家中の竹ざるは嘉明に何個も壊された。<br>厨房の行方不明になった「しゃもじ」や「おたま」は、考えるまでもなく、嘉明の太鼓の練習に使われたのだろう。そして、その道連れになったのは、家中の桶や椅子だ。<br>ある日、嘉明が父に連れられて、茶農の新茶を買いに行ったとき——嘉明は竹ざるを渡された途端、その場でそれを掲げて踊りだし、父に「金の猊獣の祝福」を演じて見せた。だが、その拍子に地面に落ちてしまう茶葉。嘉明は父に追い掛け回されることになった。父が息子の耳を引っ張って家に帰ると、料理はもう冷めていた。そして、そんな二人の帰りを玄関ではたきを持ちながら待っていたのが母だ…<br>季節が移り変わり、父が茶を飲み、母がひまわりの種を食べる傍ら、嘉明は庭で獣頭を掲げて踊る。その様子を父と母は、時に眉をひそめ、時に笑いながら眺めていた…<br>残念ながら、この平凡でありふれた光景も、今や夢の中でしか見られない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Children really do change as they grow up, and that little child engrossed in watching Wushou Dance grew to become a spirited youth. The one thing that did not change was his passion for Wushou Dance, and still he dreamed of making it big in Liyue Harbor one day. But compared to Yilong Wharf, things were different there. In Liyue Harbor, Wushou Dance was seen as a new-ish folk practice that originated in Chenyu Vale — it was appreciated, sure, but it was no money-maker, and certainly not ingrained in people's hearts in the same way Liyue opera was.<br>The more Gaming's father watched his son bustle about tirelessly, the more he worried about the youth's future, and not a few times did he speak seriously with the boy about the difficulties of starting a business. And each time, Gaming would retort that staying in business was harder yet, and declined to succeed his father in the tea leaf business. In earlier years, when his mother was still around, any impasse between the two could be broken up around the dinner table, but after she passed from illness, it was as if the glue from this father-son relationship had come unstuck, and they grew distant.<br>Gaming's father blamed her falling ill on the immense amount of labor she had put into starting the business with him, and by extension, himself. If something were to happen to their only son, how could he ever face her? And thus, when Gaming was once again injured when practicing Wushou Dance, he could take no more, and gave all of his son's equipment away, leaving only the beast head his wife had made. To his shock, Gaming left without a word the very next day, taking said head with him.<br>In truth, his son's departure did not only leave him angry, but also stewing in a melange of emotions and wavering reflection. He had in fact been constantly asking those close to him at the Communications Office to help take care of his son over the years, but whenever Gaming came up in conversation, his words could be brutal and blunt — nor would he put aside his pride to proactively mend relations.<br>Leong, an assistant to the business, would write to Gaming come every festival, discussing some awkward matters that were neither here nor there — and of course, even a witless twit could guess that he was doing so at the behest of Gaming's father. Even so, Gaming was not as headstrong and free-spirited as he often appeared, and he never exposed Leong, instead going along with the letters, even asking after matters at home, intentionally or otherwise...<br>To Gaming, reading Leong's letters was akin to defusing a bomb, and in truth, he sometimes hoped to receive nothing at all. Just as he once feared that the villagers might come and say \"Your father's on his way to give you a good whooping,\" he now feared that someone might say \"Your father was at home when he had a fall\"... Whether then or now, no news was good news.<br>Thus did father and son continue to be stubborn, each seemingly convinced that the other would understand them in time... Gladsome was it, then, that ever-ardent Ms. Xianyun would intercede before such reticence could turn to regret. With the bridge she built, and with the aid of able allies, Gaming's father was finally able to center himself and find calm, finishing watching his son's masterful, exciting Wushou Dance performance. From awkwardness to active dialog they went, and at last, they were again able to open up to each other, with Gaming's father accepting his son's career choice.<br>\"Well, remember to come watch next time I perform in Liyue Harbor.\"<br>\"I don't need you to tell me that.\"<br>\"In that case, don't chat too long over dim sum, or you might not be able to squeeze your way in when you come late...\"<br>\"You rascal!\"",
+                "Title": "キャラクターストーリー5",
+                "Content": "かつて鼻水を垂らしながら獣舞劇に見入っていた子供は、ひと皮むけて立派な少年に成長した。唯一変わっていないのは、少年の獣舞劇に対する情熱だ。彼は今でも璃月港で名を上げることを夢見ている。しかし遺瓏埠と違って、沈玉の谷を発祥の地とする民俗の獣舞劇は、璃月港で受けはよくとも稼ぎがよくなく、璃月劇のように人々の心に深く根付いていない。<br>父は嘉明の止まることを知らない勢いを見て、息子の将来を心配した。父は何度も嘉明に「起業は難しい」と言ってきたが、嘉明は「家業を守るほうがもっと難しい」と言って、父の茶葉の商売を継ぐことを断った。母がいた頃は、父と子がいくら揉めても食卓を囲めば和解できた。だが、そんな母は病気で亡くなった。それからというもの、二人の関係は接着剤がなくなったかのように、徐々に離れていってしまった。<br>父は母の病気を、若い頃に自分の起業に付き合わせて苦労させすぎたせいだと考え、自分を責め続けた。たった一人の息子にもしものことがあったら、愛する亡き妻に合わせる顔がない。嘉明が獣舞の練習でまた怪我をしたのを見て、ついに父の堪忍袋の緒が切れた。父は嘉明の獣舞の道具を——母が作った獣頭以外——すべて他人にあげてしまったのだ。その次の日、嘉明は一言も言わず、獣頭を持って家を出ていってしまった。<br>息子が家を出た後、父の胸には怒りだけでなく、動揺や反省もいくらか含まれていた。複雑な心境であったのは間違いない。ここ数年、父は密かに和記庁で働いている知り合いに息子のことを気にかけるよう頼んでいた。だが、息子のことを話すときはいつもキツいことばかり言い、和解しようとしなかった。<br>手伝いの小梁は佳節の日になると、他愛のない話を綴った手紙を嘉明に送った。十中八九、父の差し金だろう。嘉明も馬鹿正直にそれを指摘することなく、そうと分かりながら小梁の話に合わせて返事をし、それとなく家の状況を聞いた…<br>嘉明にとって、小梁の手紙を開封するのは、まるで爆弾を解除するかのように緊張するものだ。時に、彼からの手紙を受け取りたくないと思うことすらある。子供の頃、一番怖かったことは「父がゲンコツをお見舞いしにこっちに向かってる」だったが、今一番怖いのは「父が家で倒れた」と言われることだ…今も昔も、便りのないのは良い便りと言ったものだ。<br>とにかく、父と子は膠着状態にあり、時間が経てば相手が自分を理解してくれると互いに思っているようであった…幸い、後悔するような事態が起きる前に、親切で有名な閑雲が辛抱できずに裏で手を回してくれた。皆の協力の下、父は初めて心を落ち着けて、嘉明の華麗な獣舞劇を真剣に見た。最初、父と子の間には気まずい空気が流れたが、徐々に言葉を交わし、そして最終的に互いの心を打ち明けるようになった。父はようやく、嘉明が獣舞劇を生業にすることを受け入れた。<br>「今度オレが璃月港で獣舞劇をやるときは、絶対見に来てくれよ、親父！」<br>「言われなくても見に行く。」<br>「早茶の時に話し込んで遅れないようにな。オレが人気になって、入れず後悔して泣くなよ…」<br>「まったく、お前というやつは！」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "To My Boy, Gaming",
-                "Content": "Gaming doesn't like reading, but he has kept a book under his pillow for years. Tucked inside its pages is the only letter his mother ever wrote to him.<br>\"...The thing I'm most worried about after I'm gone is that you and your father will get into arguments every day. All this agitation is simply no good for anyone. Don't blame your dad, he's more bark than bite. He's just concerned that you'll have a tough time on your own in the future and doesn't want you to go through such hardships. Do you remember that time when you sprained your leg? Your father was so anxious that he ran frantically to the physician, with you on his back. He was worried sick, and he secretly cried under the blankets that night. You are a big boy now, do show some consideration for your dad and let him have his way sometimes. Don't quarrel with your dad if you can help it...\"<br>\"...Don't worry, I'm not against you learning Wushou Dance. In fact, I'm glad that you found something you like and enjoy doing while you were young. But you have to promise me to be careful and not force yourself so you don't get hurt! And please be careful not to eat anything too heaty, cold or raw, and don't be too picky about what you eat and drink... Remember to wear more layers when it's stormy and raining, don't neglect keeping yourself warm just because you want to look cool!\"<br>\"...As you step into society, you have to stay true to yourself. Don't let yourself or others down. The worst thing you can do is to make empty promises and be someone who is 'all talk, no action.'\"<br>\"There's no harm in knowing more people. If you find a friend who you can really connect with, you absolutely must treat them well with a sincere heart. It's not about the number of friends you have but the quality of your friendships. You should count yourself lucky if you find someone you can rely on. I know you won't want to talk to your dad about things that are bothering you, so just find a friend whom you can share your woes with. No matter what you do, don't bottle up your feelings, and definitely don't do anything silly, alright?\"<br>\"I'm feeling a little tired, so I'll take a rest now. I know I always say, 'You little rascal, I wish I'd given birth to a chunk of char siu instead of you,' and you always sulk when you hear it... But I want you to know that you're not a little rascal and that you're so, so much better than a piece of char siu... You will always be my little boy that I cherish and love most in the world...\"<br>Judging from the creases, the letter has been opened and put away again and again. Placing it between the pages of a book was indeed a clever way to preserve the letter.<br>The book in which he kept the letter had been used by his mother as a coaster for her teacup, and now that it had passed down to Gaming, he too had found a new purpose for it.<br>\"Mom actually told me I should read more. Please, has she ever opened the book herself? Oh, oops, pretend I didn't say anything! Otherwise, Mom will give me a good whacking in my dreams!\"<br>Gaming never cries when he talks about his mother in front of others. He knows she would have wanted him to be optimistic and happy and move on with his life. And that's exactly what he did.<br>It's just that the wind always blows sand into his eyes when he's alone and when he's thinking about his mother, even when he's in his bedroom, where there's neither wind nor sand.",
+                "Title": "「我が子、嘉明へ」",
+                "Content": "嘉明は読書家ではないが、枕の下にいつも一冊の本を置いており、その中には母からの唯一の手紙が挟まっている。<br>「…母ちゃんが一番心配なのは、あたしがいなくなった後、あんたと父ちゃんが毎日喧嘩することなんだ。頭に血が上ると体に響く。父ちゃんは口ではきついことばかり言うけど、とても優しいんだよ、実は。父ちゃんのことを責めないであげて。この先、あんたが一人で頑張らなくて済むよう、苦労を減らしてあげたいだけなんだから。覚えてる？あんたが足をくじいたとき、父ちゃんはすごく焦りながらあんたを負ぶって医者に行ったよね。あの夜、心配で布団の中で泣いちゃってたのよ、父ちゃん…。あんたはもう大人だし、色々と譲ってあげて。喧嘩はできるだけしないようにね…」<br>「…獣舞をやることを母ちゃんは反対しないから、安心してちょうだい。むしろ、小さい頃にもう自分の好きなやりたいことを見つけて、母ちゃんは嬉しく思ってたんだ。でも約束して、健康に気をつけて、無理して体を壊さないようにね！それと火邪を起こす食べ物とか、生ものは控えるように、好き嫌いもダメだから…雨や風の強い日なんかにはちゃんと着込んで、無理に格好つけるんじゃないよ…」<br>「世間を渡り歩くのに大事なのは、良心に恥じないようにすること。一番いけないのはできない約束をすることよ…」<br>「…友達をたくさん作るのは悪いことじゃない。気が合う友達ができたら、その人のことを大切になさい。知己は求め難し、一人でもいればとてもありがたいことだから。つらいことがあっても、あんたは父ちゃんに絶対言わないって知ってる。だから、そういう時は友達に相談するの。何でもかんでも心にしまわないで。思い込みはなおさらいけないことよ。分かった？」<br>「母ちゃんは疲れたから先に休むね…母ちゃんのことを恨まないでちょうだい。いつも『悪い子ね、あんたを産むより叉焼を産んだほうがよかった』って言ってたけど…あんたは悪い子なんかじゃない。叉焼なんかよりずっといい…嘉明はいつまでも、母ちゃんの一番大切で、一番愛しい子よ…」<br>折り目の感じからして、この手紙は何度も開いては畳まれたようだ。本に挟んで保存するのは、確かに賢い方法だろう。<br>手紙を挟むのに使っているこの本を、かつて母は湯呑の下敷きに使っていた。そして嘉明に受け継がれた後、その本は新たな使い道を持つようになった。<br>「本をたくさん読めって言ってたくせに、この本を読んだことあるのかよ？おっと、いけない！今のはナシだ。おふくろが夢枕に立って、オレのことをしばきそうで怖いからな！」<br>人前で母親のことを口にするとき、嘉明は一度も涙を見せたことがない。明るく生きてほしいと母が望んでいたことを、彼は知っているからだ。そして、彼にはその生き方ができた。<br>ただ、なぜか一人でいるとき、母のことを思い出すと目に砂が入るようなことがよくある、たとえ風や塵のない寝室にいてもだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "A certain question had always vexed Gaming — what does a Suanni look like, exactly? Having asked his seniors, he found out that they had never seen a real one either, and they had relied on their teachers to hand down the art of Wushou Dance to them. If he really wanted to find out, it was going to be an adventure unto itself.<br>Random chance allowed him to borrow a few old texts about the solitary Suanni hidden in the mountains from Xingqiu. Several nights did he do battle against the unfamiliar words that rushed his position like a relentless army of ants, only to be defeated at last, remembering only a few key phrases like \"fierce,\" \"majestic,\" and \"untamed.\"<br>A giant beast of most heroic bearing indeed! He was sure that if only he could lay eyes upon it, he would gain much inspiration for his Wushou Dance performances. It was with this belief that Gaming would often poke about the locations the books mentioned. And when he came to Mt. Lingmeng, he sensed an oppressive aura about, as if a pair of eyes hidden in the bushes were watching him. This was it, Gaming intuited.<br>Before dawn broke the next day, he made himself presentable, and brought his favorite beast head and a big bag of food offerings into the mountains. Suddenly, a strong gust blew by, and before he could react, a dark shadow had swooped about him, looping around him in circles. He immediately closed his eyes and clapped his hands together, stating his intent in a reverent and loud voice.<br>\"O Great Suanni, Gaming greets you! I came here simply to witness your majesty... and I brought lots of good food for your enjoyment, too! Now, ah, if you don't mind, could I open my eyes?\"<br>Hearing no more movement, he slowly re-opened his eyes, only to witness a large... difference between how he had imagined a Suanni to look and this cute little creature that sat proudly upon a giant stone.<br>\"Whoa, seriously!? You're so tiny! And cute! Who's a good Suanni? That's right, you are! C'mon, let me give you some headpats, and...\"<br>In his excitement, Gaming overstepped and displeased the Suanni, and though it was indeed very small, it had an extraordinary energy about it, and like a furious flame it jumped all around the young man until he grew dizzy, the items he had brought dropping from his hands. Almost unconsciously, Gaming grabbed at the beast head and began dueling the creature. What the Suanni would do, Gaming would imitate, and so they continued from daylight till dusk — to a bystander, they might even have seemed like playmates meeting again after a long separation. Finally, the Suanni seemed to acknowledge him, and as it shook its head about, a shiny stone popped out of its mane.<br>\"Really? A Vision, too? Is this what they mean by 'good things come in pairs'?\"<br>Carefully did Gaming approach that stone, finding it to be an absolutely real, positively genuine chunk of ore that had only shone under the glare of the setting sun.<br>Ah, a misunderstanding, then. It was a shame, of course, but it did not dampen his mood — indeed, it was from this moment that the \"Mighty Mythical Beasts\" troupe was formally founded.<br>From that day onward, Gaming and Man Chai were inseparable, and he quickly forgot about that whole Vision affair...<br>Some time later, Gaming was escorting a merchant caravan when he encountered a ruthless gang of bandits. The merchants advised him to retreat — lost cargo could be written off as a cost of business, but lost lives could not.<br>\"Hah! I've never been able to stand those who steal and rob for a living. Even if I wasn't on the job, I'd give them a piece of my mind, and as it happens, making them regret their life choices is my job and I'm on the clock. You go first, boss, and I'll hold the line here. I guarantee not one crate will be lost, nor will a single hair on your heads be harmed!\"<br>Thus did Gaming go one against ten, and though he sustained numerous injuries, he persevered until all the brigands were bound, and both the Millelith and his colleagues had arrived, before allowing himself to slump over.<br>The merchants would later inspect their goods, only to find that, indeed, not a single item was missing, and there was even something that had not been in the manifest — a Vision.<br>They wrapped the item carefully before having it delivered, alongside the thank-you plaque they gave Gaming, to the Sword and Strongbox Agency.<br>Gaming was caught completely off-guard by the gem, with only surprise and not gladness registering in his heart, which was instead overwhelmed with a series of questions.<br>\"What, really? Is this mine? I mean, I was just escorting some goods, nothing special. I mean, don't I do that every day?\"<br>\"Should I return it? But to whom? The caravan? No, wait, they said it wasn't theirs... Could it have been... that no-good low-down crook's?\"<br>\"No, no, what am I thinking! Well, in that case... I guess this Vision really maybe probably might be mine, then?\"<br>\"But I've heard that they have to do with strong wishes. I didn't get it back when I was dancing in front of Man Chai, and now I just... randomly got it on the job. Does that mean... that I was always meant to be a guard, but I was led astray by Wushou Dance?\"<br>\"Is this a hint that I should give up on it? In that case, I'd rather not have this Vision at all!\"<br>This lasted until he got the wrapping cloth off the plaque—<br>And then he saw it, shaped as it was: like a beast of good omen, ears and eyes on the alert, seeing and hearing all.<br>The defeat of these crooks, he realized, was a deed that made him akin in spirit to the monster-subjugating Suanni.<br>Only then did the doubt clouding over Gaming's heart clear, and in response, he cleaned his hands on his clothes before accepting this Vision with all due ceremony.",
+                "Title": "神の目",
+                "Content": "嘉明の心の中にはずっとこんな疑問があった——「猊獣って、一体どんな姿をしてるんだ？」…先輩たちも本物の猊獣は見たことがないという。獣舞劇も、すべて師匠たちから教わったものだ。どうにかして調べるにしても、きっと大変な労力が必要になる。<br>しかし偶然、嘉明は行秋からいくつか山隠れの猊獣のことが記された古書を手に入れた。それから数夜の奮闘を経るのだが、やはり蟻のように小っちゃく並んだ馴染みのない言葉に嘉明は屈してしまった。記憶に残ったのは、「猛々しい」「迫力ある」「手強い」といったいくつかの単語のみだ。<br>聞くからに、堂々として勇ましい巨獣であるのは間違いない！もし自分の目でそれを見ることができたなら、獣舞劇のパフォーマンスにもきっと大いに役立つだろう。そんな想いを胸に抱きながら、嘉明は古書の中によく登場した場所を巡った。霊濛山の近くに来たとき、どうにも妙な気迫に圧されるような感覚を覚えた。まるで物陰から自分をじっと見つめる両眼がどこかにあるかのようだ。ここに違いない、まさにこれがそうなんだ！嘉明は直感でそう思った。<br>翌日、まだ空が明るくなる前に嘉明は支度を整えて、最もお気に入りの獣頭とお供えの食べ物を入れた大きな袋を持って、霊濛山に踏み入った。すると突如、強い風が吹く。嘉明が反応するよりも早く、黒い影がその周りをぐるりと何度か回った。嘉明はすぐにぎゅっと目を閉じて両手を合わせ、敬意を込めながら大声でここに来た理由を告げた。<br>「猊獣様、こんにちは！オレは嘉明！猊獣様のお姿を拝見したくてここに来たんだ…お供え物をするために、美味しいもんもたくさん持ってきた！問題なければ、目を開けるぞ？」<br>辺りから物音がないのを確かめた後、嘉明はゆっくりと目を開けた。視界に映り込んだのは、まさしく大きな——いや、想像していた勇ましい姿とは異なる小さくて可愛い猊獣が、驕り高ぶった様子で巨石の上に座っていた。<br>「わあっ！こんなに小さくて、可愛いのかよ？こんにちは、猊獣ちゃん。ほらほら、頭を撫でさせ——」<br>あまりに興奮する嘉明に、猊獣は機嫌を損ねたようだ。身体は小さくとも、尋常ならざる気迫がある。電光石火のごとく周囲を跳び回る猊獣と、それに目を回してしまう嘉明。そして、持ち物が地面に散らばってしまった。しかし嘉明もすぐ獣頭を被って、無意識のうちに対抗していた。猊獣が見せた動きをそのまま真似て、人間一人と猊獣一匹、久しぶりに会えた友と一日中愉快に遊び回るかのように、日が暮れるまで互いにじゃれ合った。最後には、猊獣も嘉明を認めたのか嬉しそうに頭を振り回し、キラキラと光る石を体毛の中から一つ落とした。<br>「うわっ！？マジかよ！今日、他にもいいことがあるなんて！？『神の目』をくれんのか？」<br>嘉明が注意深くその石に近づくと気がついた、それが正真正銘——ただの鉱石であり、夕日に照らされて光っていただけだったことに。<br>「ハハッ、ちょっと早とちりしちまったな。」残念な気持ちも少しあるが、嘉明は相変わらず上機嫌だった。なぜなら、その日から「威水獣舞隊」が正式に発足したからだ。<br>それ以来、嘉明とウェンツァイは互いに離れたことがない。そして、神の目のことも次第に忘れていった…<br>ある日、嘉明が商人たちを護送していると、悪名高い盗賊に遭遇した。同行する商人たちは、荷物を捨てて命を優先しようと言い、嘉明にすぐさま逃げようと提案した。<br>「オレはな、こうやって盗みや略奪に頼って暮らしてるやつが大っ嫌いなんだ！相手がただ通りかかっただけだとしても、オレは決してやつらを見逃さない！それにオレは鏢師だ、なおさらだろ。みんなは先に行っててくれ。ここはオレがどうにかする。荷物は一つたりとも失くしはしない、髪の毛一本たりとも触れさせやしないさ！」<br>そうして、たった一人で十人もの相手に立ち向かった。最終的に傷だらけになりはしたものの、強盗たちを縛り、なんとかして千岩軍と鏢局の仲間たちのもとへと届けた後、安堵したのかそのまま倒れ込んだ。<br>その後、商人たちが荷物を点検すると、本当に一つも失くなっていないことに気がついた。しかも、リストには載っていなかった「神の目」まで一つある。<br>商人たちはその神の目を慎重に包み、嘉明への感謝状と共に剣鞘鏢局に送り届けた。<br>神の目を見た瞬間、嘉明は目をぱちくりさせ、喜びではなく驚きで頭がいっぱいになり、たくさんの疑問が湧き上がった。<br>「いや、そんなわけない…！？本当にオレのなのか？ちょっと護送しただけだってのに。オレは大したことしてないし、普段通り働いただけだ…」<br>「返すか？いや、でも返すって誰に…？商人にか？けど、商人たちも自分のじゃないって言ってた…もしかしたら、あの盗賊のもの？」<br>「はぁ！縁起でもない！何を考えてんだ、オレは！この状況からして…この神の目は、確かにオレのもの…なんだよな？」<br>「いや！神の目は何かしらの強い願いに関係があるって聞いた。けど、ウェンツァイの前で獣舞を披露したときには何もなかったし、護送をしてもらえたってことは…まさか、オレの天職は獣舞じゃなくて鏢師だったってことか！？」<br>「もしかして、獣舞を諦めろってことじゃないよな！？だったら、こんな神の目いらないぞ！」<br>感謝状を覆う布を取るまで、嘉明はそう思っていた——<br>六方に目を配り、八方に耳を澄ます彼は、まさしく瑞獣のように飛耳長目。<br>悪党や強盗を成敗する彼は、まさしく猊獣のように邪気を払い、吉瑞をもたらす。<br>嘉明の疑問はこうしてついに晴れる。服の裾でささっと手を綺麗にしてから、慎重にその神の目を受け取った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hey, Boss! The name's Gaming — I'm a guard from the Communications Office. So, all this needs shipping, right? No, no, you grab a seat and have some tea — I'll get these packed up for you, no problem. It'll only take me a minute, then we can get the delivery scheduled. Oh! And if you ever wanna book a Wushou Dance, me and my crew are available in a heartbeat! The troupe's called the Mighty Mythical Beasts, and I'm the head, hehe, not to brag or anything.",
+                "Title": "初めまして…",
+                "Content": "よう！和記庁の鏢師だ。オレのことは嘉明と呼んでくれ。あ、護送の依頼か？まずは座って、お茶を飲んでくれ。荷物はオレが包んどいてやるから、準備次第、計画通りに出発しよう！おっと、獣舞のことで来たのなら、今すぐいけるぜ！なんたって、「威水獣舞隊」の責任者はオレだからな。ハハッ、なんか悪い！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Wushou Dance",
-                "Content": "Boom-boom tsh, and eyes! And boom-boom tsh, and mouth! And... hmm... I need to tighten up that part.",
+                "Title": "世間話 · 獣舞",
+                "Content": "ドンチャン、まばたき！ドンドンチャンチャン、ひげ洗い！くぅ…ダメだ、もっと練習しないと。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Armed Escort",
-                "Content": "Whether it takes me uphill, downhill, or out to the sticks, I get the goods from A to B — I'll even take 'em across the sea if needed. So don't worry, you're in safe hands. They don't call me the Gold-Standard Guard for nothing!",
+                "Title": "世間話 · 護送",
+                "Content": "水上、山岳、陸地…護送でどんな道でも通ったことがあるぜ、オレは。安心しろ、金等級鏢師って名は伊達じゃないぞ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Dim Sum",
-                "Content": "A pot of tea with a couple of nibbles, some seasonal greens, and a piping-hot bowl of fresh congee... Ahh, that's a dope breakfast right there! The perfect way to start your day.",
+                "Title": "世間話 · 飲茶",
+                "Content": "一杯の茶に二つの点心…からの、旬野菜の湯引きと生滾粥があれば…くぅーっ！最高！",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rain! Oh man, I hope I brought the laundry in!",
+                "Title": "雨の日…",
+                "Content": "雨だぁ！洗濯物を中にしまえ！",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Hey, you hear that? Someone just got wrecked! If you're gonna swear on high heaven, don't make an oath you can't keep.",
+                "Title": "雷の日…",
+                "Content": "な、聞こえたか？雷が落ちたぞ。悪人が誓いを立てたんだ！",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Ahhh... Eh? Why can't I catch any in my mouth?",
+                "Title": "雪の日…",
+                "Content": "あーん…ん？なんでオレの口に落ちてこないんだ？",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Great, sun's out! 'Bout time we had some dry heat. It's been so muggy lately.",
+                "Title": "晴れの日…",
+                "Content": "日光を浴びるのは身体にいいぜ、「湿邪」を取り除けるからな。",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Dang, I bet water costs an arm and a leg around here? Good thing I brought my own.",
+                "Title": "砂漠にいる時…",
+                "Content": "高いんだろ？こういうとこで買う飲み水って。持って来といてよかったぜ。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Just finished my kung-fu practice. I'm about to go for dim sum, you wanna join?",
+                "Title": "おはよう…",
+                "Content": "稽古が終わったから、早茶に行くとこだ。一緒に行くか？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "You know my favorite thing to have for lunch? Breakfast. Join me for dim sum?",
+                "Title": "こんにちは…",
+                "Content": "「早茶」って呼ばれてるけど、実は昼でもぜーんぜんしていい。どうだ、行かないか？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "I managed to book this cool place for dinner! They only do evening service, and it's invite-only. Since you're here with me, wanna come with? Use it or snooze it. C'mon, let's go!",
+                "Title": "こんばんは…",
+                "Content": "飯屋を予約しといたぜ。夜だけやってるとこなんだけど、常連客しかもてなしてないんだってさ。せっかく来たんだから、食べなきゃ損だ！さっそく行くか？",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Hittin' the hay? No? ...You hungry? Wanna grab a bite?",
+                "Title": "おやすみ…",
+                "Content": "もう寝るのか？お腹減ってないか？夜食でも食べるか？",
                 "Tips": []
             },
             {
-                "Title": "About Gaming: Hometown",
-                "Content": "Ever been to Qiaoying Village? I grew up there. It's a big tea-growing region — Sunglo and Single-Origin Yauwan both come from there. You know what, no time like the present — I got a box of totally dope Single-Origin here, let's get to a teahouse and brew us a pot right now! I'll get some nibbles too, my treat!",
+                "Title": "嘉明自身について · 地元",
+                "Content": "翹英荘に行ったことあるか？オレの地元なんだ。茶葉がすごく有名でさ…「松蘿仙芽」とか、「游韻単叢」とか…そうだ！思い立ったが吉日、ちょうど単叢茶を一缶持ってるから、今すぐ茶楼に行こう。淹れてやるよ！さあさあ、オレの奢りだ！",
                 "Tips": []
             },
             {
-                "Title": "About Gaming: This Day and Age",
-                "Content": "The fact that I'm able to put food on my plate, and still have the time and energy to focus on my Wushou Dancing, in this day and age... it's all thanks to the folks who've supported me along the way. So I owe it to them to put a hundred and ten percent into this job. Of course, no one's complaining if I still manage to find time to do them the occasional favor and take them for dim sum, haha!",
+                "Title": "嘉明自身について · 今",
+                "Content": "オレが今、こうして飯を食いながら獣舞劇の追究に時間と活力を費やせるのは、周りのみんなの理解と協力のおかげだ。オレは必ず自分の力を十二分に発揮して、心からこの仕事に取り組んで見せるよ。余力があったら、もっと使いっぱしりをしたり、飲茶を振る舞ったりするかな。どうせ減るもんでもないし、ハハッ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Show of Support",
-                "Content": "When I'm not on a delivery run, I do wushou dancing on the streets of Liyue Harbor. Do you think you could come along and watch sometime to support me? No, no, it's completely free. As long as people are entertained, I'm a happy guy.",
+                "Title": "鑑賞について…",
+                "Content": "護送がない時は、よく璃月港の道端で獣舞劇を披露するんだけど、見に来ないか？モラなんかいらないさ、ダチや近所のみんなが喜んでくれれば、それでいい。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Dim Sum Time",
-                "Content": "Always remember that you can rely on your friends. When the going gets tough, don't soldier on alone — just get in touch and I'll be there! Oh — but hopefully it won't come to that, knock on wood! Here's hoping that next time you get in touch, everything's peaches and cream, and you just need a dim sum buddy!",
+                "Title": "飲茶の誘いについて…",
+                "Content": "覚えといてくれ、外ではダチに頼ることだ。困ったことがあったら一人で抱え込まず、いつでも呼んでくれ、オレをな！あ…縁起でもないことを言っちまったか。とにかく、困ってなけりゃそれでいいんだ。外にいる時は、平々穏々順風満帆が一番だぜ。それで、オマエに飲茶誘われたらもっと嬉しいんだけどな～",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Some martial arts novels say that the key to becoming a kung-fu master is tapping into the body's yin-yang energy reserves, hidden in the governor and conception vessels. Well, that's what getting a Vision felt like! ...Haha, just kidding. I'm no kung-fu master — just a good neighbor, thanks to the extra energy it gives me. But that's just me — now imagine if you had a Vision... I mean, looking at everything you can already do without one... Man, that'd be something.",
+                "Title": "「神の目」について…",
+                "Content": "任脈と督脈を活性化すると、武の達人になれるって武侠小説には書かれてる。神の目を手に入れた瞬間、まさしくその感覚がした…ハハッ、冗談だってば！オレは武の達人なんかじゃない。ただ活力が有り余っていて、ついでにご近所さんたちの手伝いをしているだけだ。そういえば、オマエは神の目を持ってなくても強いんだからさ…もし手に入れたら、もっとヤバくね！？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Man Chai's such a little rascal! I gave him the name 'cause it means \"well-behaved,\" hoping it would rub off on him. Heh... whole lot of good that did! But it's no biggie, all that hyperactive energy makes for a more exciting wushou dance. Also, I feel like watching Man Chai has helped me get a better handle on how suanni look in action. Soon as I put my Wushou head on, I'm right in the zone, roar!",
+                "Title": "シェアしたいこと…",
+                "Content": "ウェンツァイはやんちゃな子だ。当時はもっと知的に、大人しくなってほしいっていう願いを込めて、名前を「文仔」にしたんだけど…見ての通り、あんまり効果がなかったみたいだな。ハハッ！でもまあ、活力があるからこそ獣舞劇も上手くいく。ウェンツァイを見てると、オレも徐々に猊獣の表情と仕草を真似できるようになったんだ。獣頭をかぶった瞬間、その気持ちが湧いてくる…ガオオ！",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "With a lot of herbs, flowers, and even the twigs and bark of certain trees, if you dry them out then boil them in water, it makes a really refreshing drink with a ton of health benefits! Cools you down, calms the mind, and so on. Granny and Aunty tell me that drinking one of these herbal teas before and after eating fried foods helps clear your system and reduce heatiness.",
+                "Title": "興味のあること…",
+                "Content": "花、草、あとは木の皮や枝、それらを干した後、水に浸し、沸かしてから飲む。のどの渇きを潤して、熱や乾燥を和らげる。健康にすごく良いんだぞ！おばちゃんやおばあちゃんたちに教えて貰ったんだ。揚げ物を食べる前…それから食べた後も——必ずこういう「涼茶」を飲んで、体内に溜まった熱を取り除きなさいってな。",
                 "Tips": []
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Pretty much everything Chef Xiangling cooks is a winner, but my favorite has to be her Black-Back Perch Stew. I always try to rinse off the molten lava sauce before each bite, but I'm still like \"ss, ah, ss, ah\" trying to cool my mouth down, hahaha! Worth every bite though, and they do generous portions — you can see why it's Wanmin's signature dish. I'll be back for my next fix soon!",
+                "Title": "香菱について…",
+                "Content": "香菱料理長の得意料理は数多くあるが、一番好きなのはやっぱり「黒背スズキの唐辛子煮込み」だ。いつも二回くらいゆすいでから食べるんだけど、それでも辛くてさ！ひいひい言っちまう！ハハハッ！さすがは万民堂の看板料理、食材は申し分なく、火加減もいい！今度また注文するぜ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "The Feiyun Commerce Guild's a longtime client of the Secure Transport Agency. The older brother's the one who usually takes care of business with us, but there was one time when Xingqiu piped up with a question for me. So I start rambling away, giving him all the routes and delivery dates for all their recent orders... Turns out all he wanted to know was when the Wanwen Bookhouse is getting their next delivery in, hahaha...",
+                "Title": "行秋について…",
+                "Content": "飛雲商会は鏢局の常客だ。確か、いつも商売を取り仕切ってるのはそこの若旦那なのかな。だけどある日、珍しく行秋お坊ちゃまが貨物のことについて聞いてきたんだ。だから飛雲商会が最近取り扱ってる貨物の経路や集配日を全部教えてやったんだよ。なのに結局、お坊ちゃまが知りたかったのは、万文集舎の新商品の入荷時間だけだった、ハハハッ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chongyun",
-                "Content": "I heard that guy's got a \"pure-yang spirit\"? Where I'm from, we call that heatiness. Dude needs to drink more herbal teas, for real.",
+                "Title": "重雲について…",
+                "Content": "彼は「純陽の体」の持ち主だって聞いた。オレの地元では、それは陰虚火旺の可能性が高いんだって言われてる。もっと涼茶を飲むべきだな、あの兄ちゃんは。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "It's all thanks to the Yuheng that we don't get so many bandits on the road between Liyue Harbor and Yilong Wharf anymore. She's the one who spearheaded the crackdown on all that. ...You think my job's at risk, huh? Haha, they ain't gonna get rid of me that easily. Sure, maybe there's no more bandits to fight, but you're always gonna need a strong pair of arms to lug the cargo around.",
+                "Title": "刻晴について…",
+                "Content": "玉衡様が先頭に立って、遺瓏埠、璃月港間の輸送道路を取り締ってくれたおかげで、盗賊どもは鳴りを潜めたぜ。ん？オレが仕事を失わないかって？ハハッ、それはどうかな。盗賊とやり合う必要がなくなったとしても、力仕事や荷物持ちみたいな手荒な仕事は誰かがやらなきゃならない…だろ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baizhu",
-                "Content": "Working as a guard and doing Wushou Dancing means I have a pretty injury-prone lifestyle. Good thing is, Dr. Baizhu's medicine is always there to save the day. Seriously, it's like the one thing people should pack before going on a long journey or family vacation. My workmates at the Secure Transport Agency always get me to bring some back for them when I come to Liyue Harbor.",
+                "Title": "白朮について…",
+                "Content": "護送も獣舞も、打撲と怪我なんて日常茶飯事だ。白先生がいてくれてよかった。あの方が調合した薬は、家でも外でも、とくに長旅には欠かせない薬と言える。いつも鏢局のみんなから、璃月港に行くなら持って帰って来てくれと頼まれるほどだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Qiqi",
-                "Content": "Ah, Qiqi, the lovable munchkin. She's convinced that all my accidents are due to stiff joints, so whenever I'm at Bubu Pharmacy stocking up on medicine, she makes me do some stretches with her to limber me up, haha. It's easy, wanna try? Ok, after me: One, two three, four; two, two, three, four...",
+                "Title": "七七について…",
+                "Content": "七七ちゃんはとても熱心だ。オレが不卜廬に来るたびに沢山の薬を手にしてるのを見て、柔軟体操を教えてくれたんだ。多分…オレの身体が硬いせいで転んで怪我でもしたんだと思ったんだろうな。ハハッ！めちゃくちゃ簡単だからオマエも試してみるか？さあ、一、二、七、七…二、二、七、七…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "Yun Jin's a huge inspiration to me! Everyone agrees that she's a fantastic singer, from the experts to the casual listener. Incredible. If the Mighty Mythical Beasts ever get half as successful as the Yun-Han Opera Troupe... don't pinch me, 'cause I won't wanna wake up!",
+                "Title": "雲菫について…",
+                "Content": "雲菫宗匠はオレのお手本だ！玄人も素人も、彼女の曲を聞いた人はみんな口を揃えて讃えてる。マジパネェ！いつか「威水獣舞隊」も、「雲翰社」の半分でいい、それくらいの影響力を持てたら…オレ、夢の中でも嬉しくて笑っちまうかも！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xinyan",
-                "Content": "Xinyan's music is fire! No pun intended. Man Chai goes crazy for it — always gets him moshing away like a mad gremlin. I'd love to do a joint show together one day. \"Roaring Beasts: A Rock 'N' Roll Wushou Dance.\" Whaddya think, has it got legs?",
+                "Title": "辛炎について…",
+                "Content": "辛炎の演奏は本当に魅力的で、迫力があったぞ！ウェンツァイもすっごく気に入ったみたいで、聴いてた時は首を振ってばかりいた！機会があれば、ぜひ合同で「爆裂ロック獣舞ライブ」を開きたいくらいだ。オマエは見識が広いだろ、いけると思うか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xianyun",
-                "Content": "Aunty Xianyun always has my back. Once, she saw that my Wushou head was looking a little worse for wear, and instantly said she could make, like, ten more for me, all twice my size. She was pretty insistent — it took me forever to talk her down to just remodeling the one I already had... And boy, is this an improvement! It looks way more impressive, it's much lighter, and the lion blanket constantly rustles in the air like there's an adeptal wind making it dance. I couldn't be happier with it!",
+                "Title": "閑雲について…",
+                "Content": "閑雲おばちゃんにはいつも世話になってる。オレの獣頭がボロボロになってたのを見るなり、オレの背より高い獣頭を山ほど作ってやるって言い出したんだ。オレは口がカラカラになるまで説得して、なんとか元の獣頭を改良するってことで納得してもらった…今、オレが持ってるこの獣頭は威勢があって軽いし、それに衣はいつでもどこでも風になびくんだ。まるで仙の風に支えられてるみたいでさ、超好き！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Mr. Zhongli seems like the kind of guy who had an expensive education. Seems like whenever I make a delivery to a teahouse or opera house, he's always there drinking tea, listening to the storyteller, and looking like the smartest guy in the room. Dude, I once overheard him talking to someone about tea — I was like, man, if he ever got talking to my dad, that conversation would go on all night...",
+                "Title": "鍾離について…",
+                "Content": "鍾離先生はきっと裕福な生まれの文人だと思う。しかもかなり博識な方に違いない。茶館や戯台に荷物を届ける時、毎回あの方がお茶を飲んだり講談を聞いたりしてるのを見かけるんだけど…ある日、彼が誰かとお茶について話してるのが聞こえたんだ。そりゃあもう凄くってさ、うちの親父となら絶対一晩中話せるんだろうなって、その場で確信したよ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Charlotte",
-                "Content": "Oh, yeah, yeah, the journalist, I know who you mean! All the Fontainians in Yilong Wharf read The Steambird, and sometimes I take a peekski too. Seems like all the best articles have her name on them. Wait! And you were on the front page once! That was you, right?",
+                "Title": "シャルロットについて…",
+                "Content": "おお、あの記者の姉ちゃんだろ！知ってる知ってる！遺瓏埠に滞在してるフォンテーヌ人はみーんな、スチームバード新聞を読むのが好きでさ。オレもよく彼らから借りて読ませてもらってる。たくさんのとんでもない記事のほとんどは、彼女が書いたらしいぞ。そうだ！確か…オマエは新聞の一面を飾ったこともあったろ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Gaming: I",
-                "Content": "I'm the best wushou-dancer in the Secure Transport Agency, and the busiest guard in the wushou-dancing community, how 'bout that? That do anything for ya?",
+                "Title": "嘉明を知る · 1",
+                "Content": "鏢師の中では獣舞が一番得意で、獣舞師の中で護送を一番多くやり遂げた。どうだ、この自己紹介？覚えてもらえるかな？",
                 "Tips": []
             },
             {
-                "Title": "More About Gaming: II",
-                "Content": "You can tell if someone's a pushover just by looking at their basic kung fu skills: horse stance, kicks, splits, jumps, tumbling... If you can't even hack those, hoo boy. Best-case scenario, you might fall off a high pole during a wushou dance and be bedridden for a couple of weeks. Worst-case scenario, you run into bandits on a delivery run and you can't fight 'em off. Definitely lose the cargo, probably your life too... Scary thought, huh? Yeah, I thought so too — that's why I said it to the other guys in the agency to persuade them to train with me! Hahaha.",
+                "Title": "嘉明を知る · 2",
+                "Content": "その技量が本物かどうかは、基本となる動きを見れば分かる。馬歩、踢腿、開脚、跳躍、受け身…こういうのが中途半端なら、大変な目に遭っちまう。運が良くても、柱から落ちて半月以上は横になりっぱになるし、運が悪ければ、護送の役目を果たせず命を落としてしまう…どうだ？怖いだろ？当時はこう言って鏢局のみんなを説得して、毎日の稽古に付き合ってもらったんだ、ハハハッ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Gaming: III",
-                "Content": "They're delicate y'know — the wushou head and blanket, the drums, the cymbals — and I practice a lot, so they deteriorate pretty quickly. You gotta be diligent about maintaining that stuff, and it costs a lot of Mora. Then there's the meals out with friends, gift-shopping for birthdays and festivals, spotting my buddies a few Mora when they're strapped for cash... It all adds up. And that's how I blow through pretty much my whole salary every month.",
+                "Title": "嘉明を知る · 3",
+                "Content": "獣頭や衣、さらには銅鑼に太鼓…あと銅鈸…練習が多いと消耗も激しくなるから、手入れを怠けちゃいけない…結構モラがかかるんだぞ。しかも、普段はみんなに飯を奢ったり、祝日には贈り物を贈ったり、首が回らなくなったダチにモラを貸したり…あれこれ合わせたら、護送で稼いだ一ヶ月分のモラなんてほとんど残らないんだよな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Gaming: IV",
-                "Content": "My dad keeps hoping I'll come 'round to the idea of him teaching me how to do business one day. He doesn't seem to realize that the whole reason I left my hometown in the first place is 'cause I've already figured out what's best for me. Firstly, I wanna show him that my wushou dancing isn't just a phase — I'm gonna make a name for myself or die trying! Secondly... I'm done clashing with him all the time. I don't hate the guy, I mean, he's still my dad and everything, it's just... every time he opens his mouth, it's a verbal assault, and I'd rather stay out of his line of fire!",
+                "Title": "嘉明を知る · 4",
+                "Content": "親父はずっとオレに学ばせようとしてた…商売をさ。その道を考えなかったわけじゃないけど、真剣に考えたからこそ家を出たんだ。第一に、証明する！オレの獣舞に対する熱意は、三日坊主じゃないってことを！第二に、親父との口論を避けられる…親子だから翌日になったら和解するもんだけどさ。オレは親父を恨んでるわけじゃないんだ。ただ、いっつも親父が喧嘩を売ってくるような話し方をするから、避けたいだけなんだよな～",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Gaming: V",
-                "Content": "This bruise here's a fresh one, got it when I was practicing my kicks the other day... And this bump showed up after I took a knock during a somersault. That was last month, and it's almost healed now. This scar right here, though, that was a doozie and a half. I had a bad fall the first time I was practicing on the high pole — cut myself up pretty bad. There was so much blood, I thought my wushou dancing career was over before it began... I've had some near misses since then, but thankfully nothing serious. I'm still up to it... Just gotta keep at it...",
+                "Title": "嘉明を知る · 5",
+                "Content": "ほらここ…この前、踢腿の練習をしたらアザができててさ…このこぶも、先月にのたうちの動作を練習してる時にぶつかってできたもの、もうすぐ治るけど。この傷跡は凄いぞ！初めて柱に登った時、上から落ちてできたものだ。当時は出血がひどくてさぁ、オレの獣舞道は始まったばかりなのに、もうお終いかよって思った…でも幸い、何年も無事に乗り越えられた。オレはまだ続けられる…ああ、続けてやるんだ…絶対に…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Gaming's Hobbies",
-                "Content": "When you go for tea but stay for the dim sum, we call that \"yum cha.\" What you wanna do is get some sweet dim sum and some savory dim sum — gotta make it a balanced meal — and order a mix of ready-made dim sum and made-to-order dim sum, so that you can snack on dim sum while you're waiting on your other dim sum... Funnily enough, I never need lunch on a dim sum day. Lemme know when you're free, I'll take you some time! And don't be afraid to order a bit of everything, you can always pack up the leftovers and take them home.",
+                "Title": "嘉明の趣味…",
+                "Content": "早茶と言っても、実はお茶だけじゃないんだ。甘い物としょっぱい物、注文したらすぐに出てくる物と注文が入ってから作る物、何でもある！早茶をした日、オレは昼飯抜きでもいけるぜ～！もし暇があったら呼んでくれよな、飲茶を奢るから！食べたいものは何でも注文して、食べきれなかったら持ち帰ればいいさ。",
                 "Tips": []
             },
             {
-                "Title": "Gaming's Troubles",
-                "Content": "How much!? ...Alright fine, I'll bite the bullet on the service charge, but I'm not paying extra for a few wet wipes, okay? Matter of fact, I brought my own, so you can keep 'em!",
+                "Title": "嘉明の悩み…",
+                "Content": "なんだと！？席代はまだ理解できるが、お手拭きまで別料金だって！？持ち歩いててよかったぜ、さっさと返却しよう。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I was a little monster when I was a kid. I'd get into trouble, then refuse to apologize, and my exasperated mom would say \"I wish I'd given birth to a chunk of char siu instead of you!\" Now every time I eat char siu, it makes me think of her...",
+                "Title": "好きな食べ物…",
+                "Content": "ちっちゃい頃、もうめちゃくちゃやんちゃだった、ハハッ。オレが何かをやらかしたり、言うことを聞かなかったりすると、おふくろはいつも怒ってこう言ったんだ——「あんたを産むより叉焼を産んだ方がいい」ってな。今は叉焼を食べるたびに、おふくろのことを思い出すんだ…",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Everyone says I have weird taste... Call me crazy, but all I want is for my fowl to taste like fowl, and my fish to taste like fish.",
+                "Title": "嫌いな食べ物…",
+                "Content": "舌が肥えてるってよく他の人に言われるが、オレの要求はすごく簡単だぜ——鳥肉なら鳥肉本来の味、魚肉なら魚肉本来の味を残してくれ。オレの地元ではこう言うんだけど…難しいか？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Dang, are you secretly a god? Because this tastes like heaven! No joke. I'm calling you \"kitchen god\" from now on.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "この味…まさかオマエの真の正体は「神」！？そうだろ、「料理の神様」？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "You made this yourself? Wow. You're too good to me! Seriously, you are an amazing cook.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "手作りか？サンキューサンキュー！この料理の腕前、達人級だな！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I'm a big believer in owning your mistakes and taking criticism on the chin... So next time I upset you, there's no need to go to all this trouble — you can just smack me in the face instead!",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "素直にミスを認め、潔く責任を取る！——もしオレが何かやらかしちまってたんなら、ぶん殴ってくれ！",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "So a little birdie told me that it's your birthday today... When were you planning on telling me? Tsk... Anyway, I went ahead and made a reservation at Xinyue Kiosk. Eight dishes, a soup, and as much rice as you can eat, with Longevity Buns and Tong Sui for dessert. Plus I invited all your friends along. Uh, and I also put together a little birthday wushou dance for you — nothing extravagant, just a bit of fun really — but yeah, I hope you like it!",
+                "Title": "誕生日…",
+                "Content": "マジかよ…誕生日っつーめでたい日を、どうして事前に教えてくれないんだよ～！幸い、新月軒でテーブルいっぱいの料理を注文してたんだ。八品のおかずに汁物料理一つ、白米は食べ放題、さらには桃まんと糖水。いっぱいダチを呼んで祝おうぜ。あと、ちょっとだけど誕生祝いの獣舞劇を用意したんだ。ささやかなもんだけど、気に入ってくれたら嬉しいぜ。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Whoa, is this all for me? Dang, how much did this put you out? You shouldn't have...",
+                "Title": "突破した感想 · 起",
+                "Content": "すっげぇ！これを全部オレに？太っ腹だ…なんか悪いな、ハハッ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Oh man, you're trusting me with a lot of power here. But I promise you, it's in good hands. I'm gonna ramp up my kung fu training and hustle hard, watch me!",
+                "Title": "突破した感想 · 承",
+                "Content": "ハハッ！オレのことを買ってくれてるみたいだな。ならこの拳を強く鍛えないと、申し訳が立たないぜ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "If I can guard shipments, I can guard people. Since you seem to trust me, how 'bout I be your bodyguard from now on?",
+                "Title": "突破した感想 · 転",
+                "Content": "護送も護衛も、似たようなもんだ。オレを信頼してくれてるなら、これからはオレがオマエの護衛になってやろうか？",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thanks for doing the lion's share of the work to get me this far. I know better than to promise I can guarantee your safety in your future travels, but you'd better believe I'll bust a gut trying to help you achieve your dreams!",
+                "Title": "突破した感想 · 結",
+                "Content": "獣頭の点睛開眼、ありがとな！これからの旅が順風満帆だとは保証できないけど、必ず力を振り絞って、採青してやるよ！オマエのためにな！",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Sorry, pal.",
+                "Title": "元素スキル · 1",
+                "Content": "なんかごめんな～？",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Alley-oop!",
+                "Title": "元素スキル · 2",
+                "Content": "採青！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Congratulations!",
+                "Title": "元素スキル · 3",
+                "Content": "大当たりだぜ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Many happy returns.",
+                "Title": "元素爆発 · 1",
+                "Content": "開運招福～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Hop to it, Man Chai!",
+                "Title": "元素爆発 · 2",
+                "Content": "ウェンツァイ、出番だ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Mighty mythical beast!",
+                "Title": "元素爆発 · 3",
+                "Content": "威水獣舞！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Oh, cool! This stuff looks dope!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "すっげえいい品だ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Where do you want this stuff delivered to, Boss?",
+                "Title": "宝箱を開ける · 2",
+                "Content": "今回はどこまで行くんだ？老板？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Good things come to those who wait!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "冷静沈着、金銀ザクザク～っと！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "No pain, no gain...",
+                "Title": "HP低下 · 1",
+                "Content": "小さな痛みは、強い励みとなる…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "The feeling is mutual...",
+                "Title": "HP低下 · 2",
+                "Content": "どうってことない…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Still breathing!",
+                "Title": "HP低下 · 3",
+                "Content": "まだ耐えられる！続けろ！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take five, I got it!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "休んでいいぞ。あとは任せろ！このオレにな！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hey, don't push yourself!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "こら！無茶すんなって！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "I gotta... run...",
+                "Title": "戦闘不能 · 1",
+                "Content": "くそ、失礼するぜ、お先に…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Show's over, folks...",
+                "Title": "戦闘不能 · 2",
+                "Content": "「採青」は…まだ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Forget about me, just go...",
+                "Title": "戦闘不能 · 3",
+                "Content": "早く行け…構うな、オレに…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Hey, what gives!?",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "マジかよ！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Stop it now!",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "やめろ！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Ready to rumble!",
+                "Title": "チーム加入 · 1",
+                "Content": "護送開始～",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Got it! I'll start my warm-up routine!",
+                "Title": "チーム加入 · 2",
+                "Content": "おう！始めよう！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Is there time to sneak in some dim sum first?",
+                "Title": "チーム加入 · 3",
+                "Content": "急ぎか？そうじゃないなら、飲茶してからにしようぜ？",
                 "Tips": []
             }
         ]
@@ -462,8 +462,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Ranging Rainbow",
-                "Desc": "Gaming's outfit. There's no need for a fancy getup when going out. A few plain layers, comfortable shoes, and voila, you're on solid footing!",
+                "Name": "万里の虹",
+                "Desc": "嘉明の衣装。外出時に凝った服は必要ない。シンプルな無地の服に重ね着をする。そして、履き心地のいい布製の靴は軽くて安定性バツグン！",
                 "Icon": "",
                 "Quality": 0
             }
@@ -471,17 +471,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108664,
             "JD": 108647,
-            "Name": "<b></b>",
-            "Eff": "Restores 14% of Max HP to the selected character and regenerates 350 HP every 5s for 30s.",
-            "Desc": "Gaming's specialty. Row upon row of lifelike suanni buns sit pretty within the steamer, bringing the formidable, clever youth leaping amidst the Plum Blossom Pole... \"What's with that dumbfounded expression? Have a cup of tea first, eh?\" With that, the cheerfully smiling fellow passes you another cup.",
+            "Name": "<b>飲茶しようぜ！</b>",
+            "Eff": "選択したキャラのHP上限の14%を回復し、その後30秒間、5秒毎にHPを350回復する。",
+            "Desc": "嘉明のオリジナル料理。蒸籠の中で行儀よく並んでいるのは、生き生きとした猊獣まん。これを見ると、杭の上で舞の稽古をする勇ましい少年をふと思い出す…「何ぼーっとしてんだ？お茶でも飲もうぜ、ほら。」そう言って、爽やかな笑顔を見せる少年が湯呑を手渡してくれた。",
             "Recipe": {
                 "100061": 1,
                 "110006": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"Don't stop believing, Man Chai. One day, we'll soar high, with nary a patched hole in our trousers.\"",
+            "Name": "<b>嘉明·ウェンツァイ</b>",
+            "Desc": "名刺の飾り紋。<br>「いいか、ウェンツァイ。いつか成功したら、一生貧乏しないで済むぞ。」",
             "Pic": "UI_NameCardPic_Gaming_P"
         }
     }

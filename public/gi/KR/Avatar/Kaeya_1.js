@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Ceremonial Bladework",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 의전 검술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "53.75%",
                                     "58.125%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "51.686%",
                                     "55.893%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "65.274%",
                                     "70.587%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "70.864%",
                                     "76.632%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "88.236%",
                                     "95.418%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "55.04%+73.1%",
                                     "59.52%+79.05%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Frostgnaw",
-                        "Desc": "Unleashes a frigid blast, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in front of Kaeya.<br><br><i>Kaeya seems affable, but his nature is that of unyielding ice.</i>",
+                        "Name": "서리 엄습",
+                        "Desc": "얼어붙는 듯한 냉기를 방출해 전방의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>보기에는 친절한 케이아지만 그 누구도 녹일 수 없는 단단하고 두꺼운 얼음이기도 하다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Kaeya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "191.2%",
                                     "205.54%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Glacial Waltz",
-                        "Desc": "Coalescing the frost in the air, Kaeya summons 3 icicles that revolve around him.<br>These icicles will follow the character around and deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents in their path for the ability's duration.<br><br><i>A winsome smile, genial words, and the merciless hoarfrost that lies beneath... These are all Kaeya's weapons.</i>",
+                        "Name": "살을 에는 윤무",
+                        "Desc": "공기 중의 서리를 모아 자신의 주위를 도는 3개의 얼음 기둥을 소환한다.<br>얼음 기둥이 존재하는 동안 캐릭터를 따라 이동하고 경로상의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>친절한 미소와 상냥한 말, 그리고 그 아래에 잠재되어 있는 가차없는 차가움. 이 모든 것들이 케이아의 무기이다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kaeya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "77.6%",
                                     "83.42%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Cold-Blooded Strike",
-                        "Desc": "Every hit with <color style='color:#FFD780;'>Frostgnaw</color> regenerates HP for Kaeya equal to 15% of his ATK.",
+                        "Name": "냉혈의 검",
+                        "Desc": "<color style='color:#FFD780;'>서리 엄습</color>이 적 1기에 명중할 때마다 케이아의 HP를 공격력의 15%만큼 회복한다",
                         "Icon": "UI_Talent_S_Kaeya_05"
                     },
                     {
-                        "Name": "Glacial Heart",
-                        "Desc": "Opponents <color style='color:#99FFFF;'>Frozen</color> by <color style='color:#FFD780;'>Frostgnaw</color> will drop additional Elemental Particles.<br>Frostgnaw may only produce a maximum of 2 additional Elemental Particles per use.",
+                        "Name": "빙연의 마음",
+                        "Desc": "<color style='color:#FFD780;'>서리 엄습</color>이 적을 <color style='color:#99FFFF;'>빙결</color>시키면 얼어붙은 적은 원소 입자를 추가로 드랍한다.<br>서리 엄습 1회로 최대 2개의 원소 입자가 추가로 드랍된다",
                         "Icon": "UI_Talent_S_Kaeya_06"
                     },
                     {
-                        "Name": "Hidden Strength",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "숨겨진 실력",
+                        "Desc": "파티 내 자신의 캐릭터의 대시 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Excellent Blood",
-                        "Desc": "The CRIT Rate of Kaeya's Normal and Charge Attacks against opponents affected by <color style='color:#99FFFF;'>Cryo</color> is increased by 15%.",
+                        "Name": "걸출한 혈통",
+                        "Desc": "<color style='color:#99FFFF;'>얼음 원소</color>의 영향을 받은 적을 공격 시 일반 공격과 강공격의 치명타 확률이 15% 증가한다",
                         "Icon": "UI_Talent_S_Kaeya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Never-Ending Performance",
-                        "Desc": "While <color style='color:#FFD780;'>Glacial Waltz</color> is in effect, for each opponent defeated, its duration is increased by 2.5s, up to a maximum of 15s.",
+                        "Name": "끝없는 서리춤",
+                        "Desc": "<color style='color:#FFD780;'>살을 에는 윤무</color>의 지속 시간 내에 적을 처치할 시 지속 시간이 2.5초 연장된다. 최대 지속 시간: 15초",
                         "Icon": "UI_Talent_S_Kaeya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Dance of Frost",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Frostgnaw</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "살을 에는 얼음놀이",
+                        "Desc": "<color style='color:#FFD780;'>서리 엄습</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Kaeya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Frozen Kiss",
-                        "Desc": "Triggers automatically when Kaeya's HP falls below 20%:<br>Creates a shield that absorbs damage equal to 30% of Kaeya's Max HP. Lasts for 20s.<br>This shield absorbs <color style='color:#99FFFF;'>Cryo DMG</color> with 250% efficiency.<br>Can only occur once every 60s.",
+                        "Name": "차가운 키스",
+                        "Desc": "케이아의 HP가 20% 미만일 때 자동으로 발동한다:<br>HP 최대치의 30%에 해당하는 피해를 흡수하는 보호막을 생성한다. 지속 시간: 20초.<br>이 보호막은 <color style='color:#99FFFF;'>얼음 원소 피해</color>에 대해 250%의 흡수 효과가 있다.<br>해당 효과는 60초마다 1회만 발동한다",
                         "Icon": "UI_Talent_S_Kaeya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Frostbiting Embrace",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Glacial Waltz</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "차가운 포옹",
+                        "Desc": "<color style='color:#FFD780;'>살을 에는 윤무</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Kaeya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Glacial Whirlwind",
-                        "Desc": "<color style='color:#FFD780;'>Glacial Waltz</color> will generate 1 additional icicle, and will regenerate 15 Energy when cast.",
+                        "Name": "회전하는 얼음",
+                        "Desc": "<color style='color:#FFD780;'>살을 에는 윤무</color>의 얼음 기둥 1개가 추가로 생성되고 발동 시 원소 에너지를 15pt 반환한다",
                         "Icon": "UI_Talent_S_Kaeya_04"
                     }
                 ]

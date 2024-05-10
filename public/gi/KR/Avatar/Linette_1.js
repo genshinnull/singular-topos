@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Rapid Ritesword",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 신속한 예식 검술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "43.082%",
                                     "46.588%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "37.612%",
                                     "40.674%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "27.864%+21.593%",
                                     "30.132%+23.35%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "63.154%",
                                     "68.295%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "44.204%+61.404%",
                                     "47.802%+66.402%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Enigmatic Feint",
-                        "Desc": "Flicks her mantle and executes an Enigma Thrust, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br>When the Enigma Thrust hits an opponent, it will restore Lynette's HP based on her Max HP, and in the 4s afterward, she will lose a certain amount of HP per second.<br>Based on whether you press or hold this ability, she will use Enigma Thrust differently.<br><br><color style='color:#FFD780;'>Press</color><br>She swiftly uses an Enigma Thrust.<br><br><color style='color:#FFD780;'>Hold</color><br>Lynette will enter a high-speed Pilfering Shadow state and apply Shadowsign to a nearby opponent. You can control her movement direction during this state, and you can end it prematurely by using this skill again.<br>When this high-speed state ends, Lynette will unleash her Enigma Thrust. If there is an opponent with Shadowsign applied to them nearby, Lynette will approach them in a flash before using Enigma Thrust.<br><br>A maximum of 1 opponent can have Shadowsign at any one time. When this opponent gets too far from Lynette, the Shadowsign will be canceled.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>At specific intervals, Lynette will unleash a Surging Blade when she uses Enigma Thrust, dealing Ousia-aligned <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><i>\"Now then, turn your eyes to the stage and continue to enjoy the performance. When I next appear, I'll be where you least expect.\"</i>",
+                        "Name": "그림자 은신술",
+                        "Desc": "망토를 휘날리며 그림자 찌르기로 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br>그림자 찌르기가 적에게 명중 시 리넷은 자신의 HP 최대치를 기반으로 HP를 회복하고, 그 후 4초 동안 1초마다 일정량의 HP를 소모한다.<br>짧은 터치 또는 홀드 시 각각 다른 방식으로 그림자 찌르기를 발동한다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>신속하게 그림자 찌르기를 펼친다.<br><br><color style='color:#FFD780;'>홀드</color><br>리넷이 「그림자 괴도」 자세로 질주하며 주변의 적에게 「그림자 표식」을 부여한다. 질주 방향은 제어할 수 있고, 스킬을 재발동해 질주 상태를 사전에 종료할 수 있다.<br>질주 종료 시 리넷은 그림자 찌르기를 펼친다. 이때 주변에 그림자 표식을 보유한 적이 있을 경우, 리넷은 그림자 찌르기를 펼치기 전에 해당 적에게 빠르게 접근한다.<br><br>동시에 최대 1명의 적에게만 리넷 자신이 부여한 그림자 표식이 존재할 수 있다. 그림자 표식이 부여된 적과 너무 멀리 떨어질 경우, 해당 표식은 사라진다.<br><br><color style='color:#FFD780;'>아르케의 힘: 우시아</color><br>일정 시간마다 리넷이 그림자 찌르기를 발동 시, 솟구치는 칼날을 소환해 우시아 성질의 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><i>「이제 무대로 시선을 돌려 공연을 계속 감상해 봐. 난 네가 상상치도 못한 곳에서 다시 등장할 테니까」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Linette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Enigma Thrust DMG",
+                                "Desc": "그림자 찌르기 피해",
                                 "ParamLevelList": [
                                     "268.0%",
                                     "288.1%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "솟구치는 칼날 피해",
                                 "ParamLevelList": [
                                     "31.2%",
                                     "33.54%",
@@ -231,116 +231,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "솟구치는 칼날 간격",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration",
+                                "Desc": "명중 치유량",
                                 "ParamLevelList": [
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP"
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%",
+                                    "HP 최대치의 25.0%"
                                 ]
                             },
                             {
-                                "Desc": "HP Cost",
+                                "Desc": "HP 소모",
                                 "ParamLevelList": [
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s"
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초",
+                                    "현재 HP의 6.0%/초"
                                 ]
                             },
                             {
-                                "Desc": "Hold Max Duration",
+                                "Desc": "홀드 최대 지속 시간",
                                 "ParamLevelList": [
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s"
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초",
+                                    "2.5초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Magic Trick: Astonishing Shift",
-                        "Desc": "Lynette raises her mantle high, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>, using skillful sleight of hand to make a giant Bogglecat Box appear!<br><br><color style='color:#FFD780;'>Bogglecat Box</color><br> · Taunts nearby opponents, attracting their attacks.<br> · Deals <color style='color:#80FFD7;'>Anemo DMG</color> to nearby opponents at intervals.<br> · When the Bogglecat Box comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will gain the corresponding element and additionally fire Vivid Shots that will deal DMG from that element at intervals.<br>Elemental Absorption of this kind will only occur once during this ability's duration.<br><br><i>\"Look this way, and look closely. This is a time for miracles, just for us.\"</i>",
+                        "Name": "마술 · 놀라운 변화",
+                        "Desc": "리넷이 망토를 높이 들어 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 주고 놀라운 솜씨로 거대한 깜짝 고양이 모자를 소환한다!<br><br><color style='color:#FFD780;'>깜짝 고양이 모자</color><br> · 지속적으로 주변 적을 도발해 적의 공격을 유도한다.<br> · 주기적으로 주변 적에게 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br> · 깜짝 고양이 모자가 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>와 접촉할 경우, 상응하는 원소 속성을 획득하고 주기적으로 주변 적에게 리본탄을 추가로 발사하여 해당 원소 타입의 피해를 준다.<br>원소 전환은 스킬 지속 기간 동안 1번만 발생한다.<br><br><i>「이쪽을 자세히 봐, 이건 우리만 볼 수 있는 기적의 순간이야」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Linette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "83.2%",
                                     "89.44%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bogglecat Box DMG",
+                                "Desc": "깜짝 고양이 모자 피해",
                                 "ParamLevelList": [
                                     "51.2%",
                                     "55.04%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Vivid Shot DMG",
+                                "Desc": "리본탄 피해",
                                 "ParamLevelList": [
                                     "45.6%",
                                     "49.02%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bogglecat Box Duration",
+                                "Desc": "깜짝 고양이 모자 지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Sophisticated Synergy",
-                        "Desc": "Within 10s after using <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color>, when there are 1/2/3/4 Elemental Types in the party, all party members' ATK will be increased by 8%/12%/16%/20% respectively.",
+                        "Name": "협동 시너지",
+                        "Desc": "<color style='color:#FFD780;'>마술 · 놀라운 변화</color> 발동 후 10초 동안 파티 내에 1/2/3/4가지 원소 타입의 캐릭터가 존재 시, 파티 내 모든 캐릭터의 공격력이 8%/12%/16%/20% 증가한다",
                         "Icon": "UI_Talent_S_Linette_05"
                     },
                     {
-                        "Name": "Props Positively Prepped",
-                        "Desc": "After the Bogglecat Box summoned by <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> performs Elemental Conversion, Lynette's Elemental Burst will deal 15% more DMG. This effect will persist until the Bogglecat Box's duration ends.",
+                        "Name": "완벽 구비",
+                        "Desc": "<color style='color:#FFD780;'>마술 · 놀라운 변화</color>로 소환한 깜짝 고양이 모자가 원소 전환을 일으킨 후, 리넷이 원소폭발로 주는 피해가 15% 증가한다. 이 효과는 해당 깜짝 고양이 모자의 지속 시간이 종료될 때까지 지속된다",
                         "Icon": "UI_Talent_S_Linette_06"
                     },
                     {
-                        "Name": "Loci-Based Mnemonics",
-                        "Desc": "Shows the location of nearby <color style='color:#FFD780;'>Recovery Orbs</color> on the minimap. The Aquatic Stamina and HP gained from touching Orbs will be increased by 25%.",
+                        "Name": "기억의 궁전",
+                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>소생의 물 덩어리</color> 위치가 나타난다. 또한 소생의 물 덩어리와 접촉 시, 회복되는 수중 스태미나와 HP가 25% 증가한다",
                         "Icon": "UI_Talent_S_Linette_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Cold Blade Like a Shadow",
-                        "Desc": "When <color style='color:#FFD780;'>Enigmatic Feint</color>'s Enigma Thrust hits an opponent with Shadowsign, a vortex will be created at that opponent's position that will pull nearby opponents in.",
+                        "Name": "서늘한 그림자 검",
+                        "Desc": "<color style='color:#FFD780;'>그림자 은신술</color>의 그림자 찌르기가 그림자 표식이 새겨진 적에게 명중 시, 적의 위치에 바람 소용돌이를 생성해 주변의 적을 끌어당긴다",
                         "Icon": "UI_Talent_S_Linette_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Endless Mysteries",
-                        "Desc": "Whenever the Bogglecat Box summoned by <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> fires a Vivid Shot, it will fire an extra Vivid Shot.",
+                        "Name": "겹겹의 수수께끼",
+                        "Desc": "<color style='color:#FFD780;'>마술 · 놀라운 변화</color>로 소환한 깜짝 고양이 모자가 리본탄을 발사 시, 추가로 리본탄을 1개 더 발사한다",
                         "Icon": "UI_Talent_S_Linette_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Cognition-Inverting Gaze",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "인지 반전의 시야각",
+                        "Desc": "<color style='color:#FFD780;'>마술 · 놀라운 변화</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Linette_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Tacit Coordination",
-                        "Desc": "Increases <color style='color:#FFD780;'>Enigmatic Feint</color>'s charges by 1.",
+                        "Name": "눈빛으로 통하는 콤비",
+                        "Desc": "<color style='color:#FFD780;'>그림자 은신술</color>의 사용 가능 횟수가 1회 증가한다",
                         "Icon": "UI_Talent_S_Linette_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Obscuring Ambiguity",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Enigmatic Feint</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "눈을 가리는 속임수",
+                        "Desc": "<color style='color:#FFD780;'>그림자 은신술</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Linette_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Watchful Eye",
-                        "Desc": "When Lynette uses <color style='color:#FFD780;'>Enigmatic Feint</color>'s Enigma Thrust, she will gain an <color style='color:#80FFD7;'>Anemo Infusion</color> and 20% <color style='color:#80FFD7;'>Anemo DMG Bonus</color> for 6s.",
+                        "Name": "진심을 꿰뚫는 눈",
+                        "Desc": "리넷이 <color style='color:#FFD780;'>그림자 은신술</color>의 그림자 찌르기 발동 시 <color style='color:#80FFD7;'>바람 원소 부여</color> 효과를 획득하고, <color style='color:#80FFD7;'>바람 원소 피해 보너스</color>가 20% 증가한다. 지속 시간: 6초",
                         "Icon": "UI_Talent_S_Linette_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "会心攻撃をした時、 <color style='color:#99FFFFFF'>60%</color> / <color style='color:#99FFFFFF'>70%</color> / <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>90%</color> / <color style='color:#99FFFFFF'>100%</color> の確率で少量の元素粒子を生成し、元素エネルギーを6回復する。 <color style='color:#99FFFFFF'>12</color> / <color style='color:#99FFFFFF'>10.5</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>7.5</color> / <color style='color:#99FFFFFF'>6</color> 秒毎に1回のみ発動可能。"
                 ]
             }
         }

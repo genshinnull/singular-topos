@@ -12,49 +12,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
@@ -418,8 +418,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sword of Honor",
-                "Desc": "Clorinde's outfit. Without the strength to enforce its authority, the dignity of the law and the order of justice start to seem fragile indeed. And Clorinde in her work uniform is the ultimate guarantor.",
+                "Name": "영광의 검",
+                "Desc": "클로린드의 코스튬. 힘이 받쳐주지 않는다면 법률의 존엄성과 정의를 기반으로 한 질서는 유지되기 어렵다. 그리고 제복을 입은 클로린드는 그 무엇보다도 강력한 억지력으로 작용한다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -427,16 +427,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108678,
             "JD": 108677,
-            "Name": "<b></b>",
-            "Eff": "Restores 80 Stamina.",
-            "Desc": "Clorinde's specialty. It consists of freshly caught Fowl that has been but only very slightly roasted. Your initial apprehension quickly vanishes after experiencing its tender texture and refreshing aftertaste for yourself. Anyway, Clorinde already took a bite herself. Surely your digestive system is as robust as a seasoned hunter's is... right?",
+            "Name": "<b>「사냥감」</b>",
+            "Eff": "스태미나를 80pt 회복한다",
+            "Desc": "클로린드의 특제 요리, 막 사냥한 새고기가 주재료이며 아주 살짝 구웠다. 입에서 살살 녹는 부드러운 식감과 신선한 감칠맛이 입안을 맴돌며 모든 의문을 해소시킨다. 어쨌든 클로린드가 먼저 먹어봤으니, 당신도… 사냥꾼과 같은 강인한 위장을 가지고 있겠지?",
             "Recipe": {
                 "101230": 2,
                 "100064": 2
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
+            "Name": "<b>???</b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Clorinde_P"
         }

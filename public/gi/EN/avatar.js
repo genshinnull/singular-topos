@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "Lee Bo-hee"
         },
         "NA": [
-            "Sethos",
+            "Clorinde",
             "Sigewinne",
-            "Clorinde"
+            "Sethos"
         ],
         "NW": [
             15513,

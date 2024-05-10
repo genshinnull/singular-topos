@@ -4,469 +4,469 @@ var _AvatarFetterConfig_ = {
     "3": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The Knights of Favonius are the protectors of Mondstadt, the swords and shields of the city.<br>In addition to keeping the city and the surrounding travel routes safe from the threat of wild monsters, the Knights' most important responsibility is maintaining order among Mondstadt's inhabitants.<br>Mondstadt is the City of Freedom, but unchecked freedom without any kind of rules only invites chaos and anxiety.<br>Jean's understanding of this is the reason she remains diligent at all times, holding herself to impeccable standards.<br>However, she often finds that she exhausts her monthly quota of coffee within the first few days of the month as a result.",
+                "Title": "캐릭터 상세정보",
+                "Content": "페보니우스 기사단은 몬드를 수호하는 검이자 방패다.<br>페보니우스 기사단은 황야의 마물을 소탕하고 도시와 길의 안전을 수호하는 것 외에도 몬드의 질서를 유지하는 중요한 임무를 수행한다.<br>몬드가 자유의 도시이긴 하지만 무분별한 산만함은 혼돈과 방황만을 가져올 뿐이다.<br>진은 이를 아주 잘 알고 있기에 자신에 대한 요구치를 가혹하리만큼 엄격하게 잡는다.<br>——자칫 한눈팔다간 매달 할당되는 커피를 월초에 다 마시기도 한다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The Gunnhildr Clan is the oldest family of knights in Mondstadt, dating back to even before the very first epic was written.<br>However, this long and proud lineage can also be a burden. Jean was raised by her mother to be the successor to the Gunnhildr Clan.<br>She was trained in all the things a knight must know and all the qualities they must exhibit, from discipline, etiquette and conduct, to knowledge of history and ballads, as well as maintaining peak swordsmanship and physical fitness. Only by upholding this standard can Jean carry the mantle of the Gunnhildr Clan, whose motto is: \"For Mondstadt, as always.\"<br>Some time ago, there was a joke commonly told in Mondstadt's taverns: A Gunnhildr learns to say \"For Mondstadt, as always\" before learning to say \"Mommy.\"<br>As a child, Jean once lifted her head up from the book she was reading, \"Breeze Amidst the Forest - Ballad Selection,\" and saw the other children her age happily playing with pinwheels outside the window. The young Jean knew in that moment what her family motto meant to her.<br>Now, when she lifts her head up from her piles of paperwork and sees the next generation of children doing the same thing, Acting Grand Master Jean has no regrets about her years of service to that motto.<br>\"You have to give your all to do the right thing. Always.\"",
+                "Title": "캐릭터 스토리1",
+                "Content": "군힐드 가문은 오래된 기사 가문이다. 들리는 말에 의하면 첫 번째 서사시가 쓰이던 날부터 몬드를 수호해왔다고 한다.<br>하지만, 유구한 역사를 지닌 혈통엔 막중한 책임감도 함께한다. 진은 어릴 때부터 어머니에게 기사도를 계승할 재목으로 교육받아왔다.<br>「평생 몬드를 수호하라」라는 군힐드 가문의 가훈을 실천하기 위해 진은 기사단의 풍모를 상징하는 신체와 예절, 그리고 기사의 영혼을 만드는 역사와 노래, 검술, 체력 등등… 이 모두를 훈련해야 했다.<br>오래전 술집에서 '군힐드 가문의 장남 장녀는 「엄마」보다 「평생 몬드를 수호하라」는 가훈을 먼저 말을 했을걸?'이란 농담이 떠돌아다녔을 정도다.<br>어린 진은 《숲속의 바람 · 이야기 발췌》를 읽다가 또래의 아이들이 바람개비를 손에 들고 웃으며 뛰어노는 걸 봤고 자연히 그 뜻을 이해하게 되었다.<br>하지만 지금은 공무 서류를 읽다가 고개를 들어 바람개비를 들고 웃으며 거리를 누비는 몬드의 희망을 본다. 단장 대행은 그때 그 시절을 전혀 후회하지 않는다.<br>「이건 올바른 일이야. 아무리 힘들어도 올바른 일이라면 전력을 다해야 해」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "\"Master Jean is so reliable.\"<br>\"If you ever run into trouble, seek Jean. She'll know what to do.\"<br>The denizens of Mondstadt, civilians and knights alike, all rely on Jean.<br>If someone needs help for the right reasons, Jean does not hesitate to render assistance.<br>Be it a quarrel down at the market, a relationship issue...<br>No matter how unrelated it may be to a knight's job... Jean gladly lends a hand whenever she can.<br>\"The chance to help someone in need is reason enough for a knight.\"<br>To her, her knightly duty takes priority over her role as Acting Grand Master. She believes helping others herself is the best way to assist.<br>She holds her fellow knights to the same standard.<br>Lisa the Librarian once suggested that Jean take a break and \"enjoy some afternoon tea, as is befitting of a lady.\"<br>However, to Jean, doing that which is befitting of a knight takes priority over doing that which is befitting of a lady.<br>\"Jean is so reliable.\"<br>Such is the reputation Jean enjoys in Mondstadt.<br>Her only gripe is that there are not enough hours in the day. She could never help all of those in need, even by forgoing sleep.<br>The dedication and commitment required to become someone so reliable is unimaginable.",
+                "Title": "캐릭터 스토리2",
+                "Content": "「진 단장은 아주 믿음직스러워」<br>「난관에 봉착했을 때 그녀를 찾아가면 도움을 받을 수 있을 거야」<br>몬드에서는 기사든 민간인이든 모두 진을 의지한다.<br>만약 누군가가 도움이 필요하고 그 일이 도리에 맞는다면 그녀는 반드시 이를 돕는다.<br>거리에서의 말다툼이든 연애를 하며 생긴 조그마한 고민이든…<br>기사단의 업무와 무관하더라도 누군가 진에게 말하면 그녀는 그들을 돕는다.<br>「왜냐고 묻는다면——곤경에 처한 사람을 돕는 게 바로 기사의 의무 아닌가요?」<br>그녀에게 있어 기사의 의무가 「단장 대행」 업무보다 우선이다. 그녀에겐 도움이 필요한 사람을 직접 돕는 게 가장 중요하다. 이것이 바로 그녀가 휘하 기사들에게 요구하는 바이기도 하다.<br>예전에 도서관 사서 리사가 진에게 휴식을 권하기도 했다. 「숙녀의 티타임을 즐겨야 하지 않겠어?」<br>하지만 진에게 있어 기사의 의무는 숙녀의 신분보다 우선이다.<br>「진 단장은 아주 믿음직스러워」<br>사람들을 그녀를 늘 이렇게 평가한다.<br>하루의 시간은 정해져 있어서 수면 시간을 줄이더라도 모든 사람을 도울 수 없다는 점이 바로 그녀의 고민이다.<br>다른 사람이 기댈 수 있는 사람이 되려면 얼마나 많은 노력이 필요한 것인지 상상조차 안 된다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Given everything Jean has brought to her role as Acting Grand Master, people sometimes forget that there is, in fact, a Grand Master who is her superior.<br>This does not bother her in any way, though. Her role and title within the Knights of Favonius do not affect her work ethic in the slightest.<br>Her passion, honesty, and meticulousness come from two things.<br>One is her education and training, which instilled in her a chivalrous spirit from a young age.<br>The other is the devoted teachings of Varka, the free-spirited Knight of Boreas and Grand Master of the Knights of Favonius, currently dispatched on a crusade.<br>The effect the relaxed and unruly Knight of Boreas Varka has had on Jean's growth has been great.<br>\"Grand Master, please take your job seriously. All of Mondstadt looks up to you.\"<br>\"Well, you are my second-in-command, so helping me out is part of your job description. This way, I can focus on the really important things, wouldn't you agree?\"<br>\"...\"<br>He is the knight of new frontiers and legendary conquests, while she is the knight of maintaining peace and freedom.<br>Jean does not resent Varka; perhaps there is wisdom in his conduct. However, what Varka leaves undone falls on her shoulders, and it is then down to her to do the right thing.<br>Half a year ago, Varka led the elite knights of Favonius on yet another expedition away from Mondstadt.<br>An expedition — how typical of Varka's character.<br>\"I'll leave things here to you. I mean, you've basically been doing my job for years now, anyway.\"<br>\"Leave it to me, Grand Master.\"<br>After seeing the Grand Master off, Jean sat by the window and thought to herself:<br>Upon your return, I will show you a kinder, more prosperous, and more peaceful Mondstadt.",
+                "Title": "캐릭터 스토리3",
+                "Content": "진이 단장 대행으로 완벽하게 일을 수행하면서 몇몇 사람들은 그녀의 위에 「대단장」이 있다는 것도 잊어버렸다.<br>그녀 또한 이를 의식하지 않는다. 기사단 내의 지위와 호칭은 그녀가 일을 하는 원칙에 조금도 영향을 주지 않는다.<br>진이 지닌 열정과 정직함, 그리고 완벽함이라는 뛰어난 자질은 두 가지로부터 온다.<br>하나는 그녀가 어린 시절부터 받아온 교육과 훈련이 기사도 정신을 그녀의 영혼 깊숙한 곳에 자리 잡게 했기 때문이다.<br>다른 하나는 현재 자리를 비운 페보니우스 기사단 단장 바르카의 가르침 때문이다.<br>소탈하고 자유분방한 단장 바르카는 진에게 아주 큰 영향을 끼쳤다.<br>「대단장님, 최선을 다해 단장님의 일을 수행하시면서 몬드가 거는 기대를 받아들이셔야 합니다.」<br>「귀하는 내 부관으로서 내 업무를 분담하는 게 당연한 게 아닐까? 그래야만 대단장인 내가 더 중요한 일을 할 수 있으니까 말이야.」<br>「……」<br>그가 정복과 전설을 만드는 기사라면 그녀는 평화와 자유를 지키는 기사다.<br>진은 바르카의 업무 방식이 독특하다고 생각할 뿐 그를 싫어하지는 않는다. 그리고 진은 대단장이 끝내지 않은 올바른 일을 완수해야 한다.<br>6개월전, 바르카는 페보니우스 기사단의 정예들을 데리고 다시 한번 몬드를 떠나 원정에 나섰다.<br>원정——대단장 스타일에 맞는 모험이라 할 수 있다.<br>「기사단은 부관에게 맡긴다. 어차피 최근 몇 년 동안 부관이 단장 업무를 수행해 왔으니까 말이야.」<br>「대단장님, 걱정하지 않으셔도 됩니다.」<br>그녀는 창밖으로 떠나가는 대단장을 바라보며 이렇게 생각한다:<br>돌아오시면 따뜻하고, 번영된, 평화로운 몬드성을 보실 수 있을 거예요",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The great tree at Windrise is where the first Dandelion Knight came to the end of her journey.<br>She was Vennessa, the founder of the Knights of Favonius and the restorer of Mondstadt.<br>She bade farewell to the city she had vowed to protect, leaving behind her legend and a single sapling.<br>After centuries of basking in the bliss of the thousand winds, this sapling grew into a towering tree.<br>Jean was conferred the title of \"Dandelion Knight\" at the age of fifteen.<br>The Dandelion Knight is also known as Lionfang Knight. Passed down through generations of knights, the title is bestowed upon only the most distinguished.<br>On the day she received the title, Jean excused herself from the celebrations that followed the conferment ceremony. As if following in the footsteps of her childhood hero, she went and stood before the great tree.<br>The title of Dandelion Knight symbolizes Vennessa's legacy of resistance and benevolence. So how, Jean thought, could one such as herself be worthy of this honorable title?<br>More than a millennium had passed since Mondstadt's restoration. Did she really have what it would take to continue to protect this ancient and proud land of freedom?<br>Beneath her outwardly mature visage lay the heart of a young girl, who had only just received the title and remained wholly unprepared for the task that lay before her.<br>The wind blew from far away, and she felt it flow within her as it gently whisked away her doubts and worries, leaving her with an unwavering determination:<br>For Mondstadt, as always.<br>To become a warrior as kind and as determined as Vennessa, and to fight for her people and for freedom... Yes, this was the true meaning of her simple family motto.<br>To this day, whenever Jean feels weary or feels herself beginning to waver, she comes and stands before this tree and lets the wind console her once more. It carries away her fatigue, so that she may once more have the strength to carry on.<br>The great tree at Windrise marked the end of the first Lionfang Knight's journey.<br>So too does it symbolize the beginning of Jean's.",
+                "Title": "캐릭터 스토리4",
+                "Content": "바람이 시작되는 곳의 신의 나무는 초대 「민들레 기사」의 종착점이다.<br>기록에 따르면 페보니우스 기사단을 만들고 몬드를 재건한 초대 민들레 기사, 바네사는 생명이 다하기 전에 여기에 왔다고 한다.<br>그녀는 그녀가 지킨 나라와 작별하며 전설과 묘목 한 그루를 남겼다.<br>이 묘목은 천풍의 보살핌과 따사로운 햇살 아래 거목으로 자랐다.<br>진은 15살 때 「민들레 기사」라는 이름을 이어받았다.<br>「민들레 기사」는 「라이언 기사」라고도 불린다. 이 칭호는 기사단 제도와 함께 지금까지 대대로 전해져 온 것으로 가장 뛰어난 기사만 받을 수 있는 명예다.<br>임관식이 끝난 후, 그녀는 축하 파티 도중 동경해온 영웅 기사의 발자취를 따라 거대한 나무 앞에 멈춰 섰다.<br>「민들레 기사」라는 이름은 바네사의 항쟁과 자애로움을 상징한다. 어떻게 하면 자격을 가지고 이 위대한 칭호를 계승할 수 있을까?<br>몬드성이 재건된 후 벌써 천년이란 세월이 지났다. 이 유구하고 자유로우며 자랑스러운 도시를 수호하려면 어떻게 해야 할까?<br>조숙한 겉모습 아래의 그녀는 그저 갓 기사 의례를 마친 준비가 덜 된 소녀일 뿐이다.<br>멀리서 불어온 바람이 기사를 품에 안고 그녀의 걱정과 불안함을 부드럽게 털어내니 그녀에겐 황금같이 단단한 결심 하나만이 남는다:<br>「평생 몬드를 수호하라」<br>——바네사 같이 따뜻하면서도 강인한 전사가 되어 형제들을 위해 싸우고 자유를 위해 항쟁할 것이다. 이게 바로 간단하지만 엄격한 가훈에 숨겨진 뜻 아니겠는가.<br>지금도 피곤하거나 동요될 때마다 진은 이 나무 아래로 와서 바람의 세례를 받는다. 바람은 그녀의 피로와 걱정을 모두 씻겨주며 그녀에게 다시 한번 앞으로 나아갈 수 있는 힘을 준다.<br>바람이 시작되는 곳의 신의 나무는 초대 「라이언 기사」의 종착점이자,<br>「민들레 기사」 진의 출발점이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Master Jean has a secret.<br>The Gunnhildr Clan is a venerable knightly house. This prideful blood comes from Jean's mother, Frederica.<br>Jean's father on the other hand is Seamus Pegg, an adventurer famed throughout the continent. When he came to Mondstadt, he dusted off his past self and started anew with the Church of Favonius, and ascended to high office within it, becoming known as the Cardinal of Daybreak.<br>The two lovers eventually parted ways. Young Jean, holding her mother's hand, would watch the silhouettes of her father and her sister, Barbara, grow ever more distant.<br>Later, Barbara would follow in her father's footsteps and join the Church of Favonius, becoming a deaconess much beloved by the people.<br>Jean has always wanted to get closer to her younger sister by blood, but cannot bring herself to say anything when faced with Barbara's evasive eyes.<br>Perhaps this all-too-similar awkwardness is a sign that the sentiment is shared.<br>Master Jean has yet another secret.<br>No matter how many times she has read the historical classics, despite her title of Dandelion Knight, and though she has become the Acting Grand Master whom everyone relies on...<br>Jean still loves romance novels.<br>This is not for the years as a young girl that she missed amid her training and duties, or due to the rift that formed in her parents' marriage.<br>Jean simply yearns for the mutual attraction spoken of in such stories, for those emotions as subtle and fragile as spider-silk.<br>As a knight, she must put Mondstadt and the Knights of Favonius first.<br>But...<br>\"If I too could...\"<br>In her office, deep at night, Jean once again finishes reading \"Vera's Melancholy.\"<br>\"If I have the time, it should be fine to go to Cape Oath, just before daybreak... right?\"<br>Lowering her head, Jean peeks out her window at the glittering stars above.",
+                "Title": "캐릭터 스토리5",
+                "Content": "진 단장에겐 비밀이 하나 있다.<br>군힐트 가문은 오래된 기사 가문이다. 이 자랑스러운 혈통은 진의 어머니 프레데리카로부터 이어진 것이다.<br>진의 아버지는 대륙에 이름을 떨친 모험가——시무스 · 페그다. 그는 몬드에 온 후 몸에 붙은 모래바람을 털고 새로운 자세로 페보니우스 성당에 들어가 페보니우스 성당 총책임자 자리까지 올라 「여명의 추기경」이라 불리게 됐다.<br>지난날의 연인은 결국 갈라서게 된다. 어린 진은 어머니의 손을 잡고 아버지와 여동생 바바라가 멀리 떠나는 뒷모습을 바라봤다.<br>후에 바바라도 아버지처럼 페보니우스 성당에 들어가 몬드 사람들이 가장 좋아하는 부제가 된다.<br>진은 이 친동생과 친해지길 원했지만 바바라의 피하는 듯한 눈길 앞에 어떻게 말을 꺼내야 할지 몰랐다.<br>어쩌면 서툰 것도 비슷한 게 바로 자매가 여전히 통한다는 의미 아닐까?<br>진 단장은 한 가지 비밀이 더 있다.<br>역사 책을 정독하고 「민들레 기사」라는 이름으로 불리며, 신뢰를 받는 단장 대행이 됐음에도…<br>진은 여전히 연애소설을 아주 좋아한다.<br>훈련과 일에 치여 소녀 시절을 허송세월 보내서도 아니고 부모의 이혼 때문에도 아니다.<br>진은 그저 두 사람이 서로 사랑하는 이야기를 동경하고 거미줄처럼 정교하고도 취약한 감정을 동경하는 것뿐이다.<br>기사로서 몬드성과 페보니우스 기사단이 최우선이다.<br>하지만…<br>「만약, 나도 할 수 있다면…」<br>진은 야심한 밤에 사무실에서 《소녀 베라의 우울》을 다시 한번 읽었다.<br>「시간만 된다면, 해가 뜨기 전의 맹세의 갑각에 가봐도 괜찮겠지. 괜찮을 거야….」<br>진은 고개를 숙이고 별빛으로 가득한 창밖을 바라보며 남몰래 생각했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Jean's Daily Schedule - Ver. XVII",
-                "Content": "This schedule is accurate down to the minute.<br>From a morning run with Amber followed a breakfast trip with Lisa on the way, to doing her own laundry by hand and settling her own change of clothes at night — all things great and small pack Jean's schedule rather tightly.<br>Every completed item is ticked off, while ones delayed due to external factors list the detailed whys and wherefores.<br>Next to the item \"Mondstadt Public Facilities Review\" — delayed due to a bout of illness — is written the following \"completed at 3 am, end-of-month book purchase award is canceled.\"<br>Jean sometimes thinks that inspiration for this schedule may have been the training program her mother drew up for her ten years ago.",
+                "Title": "진 단장의 생활 일정표 · 제17판",
+                "Content": "이건 분까지 나눠져있는 매우 정밀한 일과표이다.<br>아침에 엠버와 함께 조깅을 하고 가는 길에 리사의 아침밥을 사주는 것부터 밤에 손수 빨래를 하고 너는 것까지 크고 작은 일들이 모두 조목조목 하게 적혀 있다. 시간 분배가 빈틈없이 짜여 있다.<br>끝낸 일에는 모두 체크 표시가 되어 있고 외적인 이유로 인해 놓친 일에는 이유가 상세히 적혀 있다.<br>몸이 안 좋아서 제때 하지 못한 「몬드성 공공시설 심사 보고서」 항목 뒤에는 「새벽 3시에 완료함. 이번 달 말의 서적 구매 보상 취소」라고 적혀 있다.<br>진은 가끔 이 일과표는 어쩌면 10년 전 어머니가 짜준 훈련표에서 영감을 얻은 것일지도 모르겠다는 생각을 한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "If one were to go by skill alone, Jean has long become one of the best swordsmen in Mondstadt.<br>But in Jean's heart, she would rather be a shield that defends freedom and song than a sword that cuts through corruption and darkness.<br>\"Protecting\" has always been a tougher task than \"destroying.\"<br>Around the time when she was promoted from Captain of her squad to Master of the Knights, a huge challenge stood before her. From without, the Fatui exerted diplomatic pressure, and from within, there were traitors — comrades of the former Inspector. Regrouping and finding a way to break through was no easy task.<br>But Jean was able to fend off the external pressure with one hand, and lead the Knights to smash the many plots of the Abyss Order with the other, re-establishing the authority of the Knights of Favonius.<br>Jean will never forget the moment she received her Vision. At that moment, all seemed to grow quiet as she felt the breeze flow through her hand. The world seemed to fade away, save for the time-honored motto of the house of Gunnhildr:<br>\"For Mondstadt, as always.\"",
+                "Title": "신의 눈",
+                "Content": "실력만 따지면 진은 오래전에 이미 몬드성에서 손가락에 꼽히는 검사가 됐다. 하지만 진은 타락과 어둠을 꿰뚫는 날카로운 검이 되는 것보다 노랫소리와 자유를 수호하는 견고한 방패가 되길 더 원한다.<br>「지키는 것」은 원래부터 「파괴하는 것」보다 더 어렵다.<br>소대 대장에서 부단장으로 승진할 때 진 앞에는 거대한 도전이 나타나게 된다. 외부적으로는 우인단이 외교적으로 압박을 가하고 내적으로는 전임 감찰장과 같은 당파 출신이 배반하게 된다. 이런 상태에서 전열을 새롭게 가다듬고 국면을 개척하는 건 쉬운 일이 아니다.<br>하지만 진은 홀로 외부의 압력을 견디며 기사들을 이끌고 심연 교단의 수많은 음모들을 분쇄하여 페보니우스 기사단의 명성을 다시 한번 드높였다.<br>진은 「신의 눈」을 얻던 순간을 평생 기억할 것이다. 손바닥에서 피어나는 미풍을 느끼자 순식간에 주변이 고요해지면서 공간이 흑백으로 변하게 될 때 오직 군힐트 가문의 오래되고 엄격한 가훈만이 그녀의 뇌리를 스쳐 지나갔다.<br>「평생 몬드를 수호하라」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Jean, the Dandelion Knight, requesting approval to join your party. From this day onwards, my honor and loyalty lie with you.",
+                "Title": "첫 만남…",
+                "Content": "「민들레 기사」 진, 가입을 신청합니다. 앞으로 제 명예와 충성심은 당신과 함께할 것입니다!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Operation",
-                "Content": "It's time to move on, we shouldn't stay here.",
+                "Title": "잡담 · 작전",
+                "Content": "어서 움직여, 계속 이곳에 머물 순 없어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Knights of Favonius",
-                "Content": "I do hope the Knights of Favonius are all working hard...",
+                "Title": "잡담 · 기사단",
+                "Content": "기사단의 모두들… 열심히 일하고 있으려나",
                 "Tips": []
             },
             {
-                "Title": "Chat: Target",
-                "Content": "Onwards! We have work to do.",
+                "Title": "잡담 · 목표",
+                "Content": "가자, 다음 목표로!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "The rain won't slow me down.",
+                "Title": "비가 올 때…",
+                "Content": "비도 나의 걸음을 막을 순 없어",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "This weather is perfect, we should move out.",
+                "Title": "비가 그친 후…",
+                "Content": "이런 날씨는 움직이기 딱이지",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Huh, snow. Remember — tend to your boots when we return.",
+                "Title": "눈이 올 때…",
+                "Content": "눈이 오네. 부츠 관리에 신경 써야겠어",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Such fine weather.",
+                "Title": "바람이 불 때…",
+                "Content": "정말 상쾌한 날씨네",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Legend has it the wind was unusually strong on that day, too...",
+                "Title": "강풍이 불 때…",
+                "Content": "듣자하니, 그날도 드물게 바람이 엄청나게 불었다던데…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "A successful day starts from the morning. Let's give it our all today.",
+                "Title": "아침 인사…",
+                "Content": "「하루의 계획은 아침에」라는 말이 있잖아. 오늘도 파이팅!",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "We've still got work to do. Let's keep going.",
+                "Title": "점심 인사…",
+                "Content": "좋아, 그럼 지금부터 임무를 처리하자고",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Huh, it seems I'm immune to coffee now. Perhaps I need to ask Lisa for something... a little stronger...",
+                "Title": "저녁 인사…",
+                "Content": "커피에 면역이 생긴 듯하네. 대체할 만한 게 있는지… 리사에게 물어봐야겠어",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Training is finished for today. Great work, you've earned a good rest.",
+                "Title": "굿나잇…",
+                "Content": "오늘의 수련은 여기까지. 멋지던데, 수고했어",
                 "Tips": []
             },
             {
-                "Title": "About Jean",
-                "Content": "Today I had no choice but to cut down five Ruin Guards to protect the people of our city... Ugh, I must continue to work harder. Though hostile, destroying such precious artifacts is still a loss to us all. I must find a less destructive way to bring them down next time...",
+                "Title": "진 자신에 대해…",
+                "Content": "오늘 사람들을 지키려다 보니, 유적 가디언을 5기나 산산조각 내버렸어. 휴, 난 아직 멀었나 봐…그 귀한 문화유산을…다음엔 맨손으로 쓰러뜨려 봐야겠어",
                 "Tips": []
             },
             {
-                "Title": "About Us: Creed",
-                "Content": "You have my complete and full support. Of course, if your path ever deviates from justice, I will not hesitate to point it out.",
+                "Title": "우리에 대해 · 신조",
+                "Content": "전력으로 도울게, 물론 정의에 어긋나는 방향으로 간다면 쓴소리를 아끼지 않을 거야",
                 "Tips": []
             },
             {
-                "Title": "About Us: Oath",
-                "Content": "I swear by this sword, victory shall be yours.",
+                "Title": "우리에 대해 · 맹세",
+                "Content": "이 검을 걸고 맹세하지, 반드시 당신에게 승리를 바치겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Quest",
-                "Content": "Our work will not handle itself... But, I suppose the occasional short break is warranted. Let us rest for a couple of minutes.",
+                "Title": "우리에 대해 · 임무",
+                "Content": "임무는 자동으로 완료되지 않아. 하지만 적당히 쉬는 것도 괜찮겠지, 오늘 점심은 특별히 단 몇 분이라도 쉬어야겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "For Mondstadt, as always is the Gunnhildr family motto. Every time I use my Vision, I am reminded of my mother and the hopes of the people of Mondstadt. For Mondstadt, for freedom — that is what I fight for.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "「평생 몬드를 수호하라」 군힐드 가문의 가훈이야. 「신의 눈」을 사용할 때마다 어머니, 그리고 몬드 시민들의 기대감이 떠올라. 난 몬드를 위해, 그리고 자유를 위해 싸우는 걸 마다하지 않을 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "On behalf of the Knights of Favonius, I would like to extend my gratitude to you for all you have done for Mondstadt. Please remember to rest from time to ti... Did I miss something? What are you laughing at? Did I say something odd?",
+                "Title": "하고 싶은 이야기…",
+                "Content": "페보니우스 기사단을 대표해 몬드를 구해준 당신에게 감사 인사를 할게, 그리고 적당히 휴식을 취해서 힘을… 왜그래? 왜 갑자기 웃는 거지? 내가 뭐 이상한 말이라도 했어?",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "\"Dandelion, Dandelion, ride the wind to a faraway land.\" Who knows, the wind might take it all the way to Celestia.",
+                "Title": "흥미있는 일…",
+                "Content": "「민들레야, 민들레야 바람과 함께 먼 곳으로 떠나가렴」…민들레는 바람을 타고 셀레스티아까지 갈지도 모르겠군",
                 "Tips": []
             },
             {
-                "Title": "About Barbara",
-                "Content": "Barbara is a hard worker, but I feel she's too hard on herself sometimes... What? You ask me how I know all of this? It's because the order also manages the Church.",
+                "Title": "바바라에 대해…",
+                "Content": "바바라는 노력파지만 때론 너무 자신을 몰아붙여…응? 왜 그렇게 잘 아냐고? 페보니우스 성당도 기사단 관할이거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "When Lisa is around, I always have peace of mind.",
+                "Title": "리사에 대해…",
+                "Content": "리사가 있다면 많이 안심 되지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Amber",
-                "Content": "I must say that Amber's development has impressed me recently. I hope that one day, her deeds will become the words of a bard's tale.",
+                "Title": "엠버에 대해…",
+                "Content": "엠버는 요새 확실히 성장했어. 언젠가 그녀의 무용담도 음유시인의 시로 널리 퍼지면 좋겠네",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya",
-                "Content": "Is that right...? Kaeya also gave you some suggestions. He is an excellent knight after all — this is a fact no one can deny.",
+                "Title": "케이아에 대해…",
+                "Content": "그래…? 케이아도 당신에게 건의했나 보군, 케이아는 훌륭한 페보니우스 기사야. 그건 확실해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Though it may be said that it is in a child's nature to play, the things Klee plays with are far from toys. I can never take my eye off her.",
+                "Title": "클레에 대해…",
+                "Content": "노는 게 아이의 천성이라고 생각하지만 클레가 마음에 들어 하는 장난감들은 모두 위험한 것들이어서 안심이 안 돼",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "Sometimes I feel that terms like \"genius\" were originally created for Albedo.",
+                "Title": "알베도에 대해…",
+                "Content": "「천재」라는 말은 알베도 같은 사람을 위해 만들어진 것이 아닐까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "Grand Master Varka is the legend of his generation. On the day of his triumphant return, I shall be sure to personally introduce you to him. I'm sure you too will be in awe of his greatness.",
+                "Title": "바르카에 대해…",
+                "Content": "바르카 대단장님은 페보니우스 기사단의 전설이야. 대단장님이 승리하여 돌아오는 날 직접 이야기를 나눠봐. 수확이 많을 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle",
-                "Content": "Noelle... She puts enormous effort into trying to become a Knight of Favonius. However, I fear she is not quite ready for the dangers that lie beyond Mondstadt's walls.",
+                "Title": "노엘에 대해…",
+                "Content": "노엘, 음… 페보니우스 기사단의 기사가 되려고 애쓰는 소녀. 그녀의 내면은 여전히 나약해. 지금 이 단계에서는 험악한 바깥세상과 접촉하지 않는 게 좋을지도 몰라",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Rosaria",
-                "Content": "Some may see Sister Rosaria as one who complains about how bothersome her work is, but she does her job well. Last time I saw her I told her she could come find me should she ever need help, to which she simply replied that doing so would be even more bothersome. I need to work harder to become of more assistance to the people of Mondstadt.",
+                "Title": "로자리아에 대해…",
+                "Content": "로자리아 수녀는 늘 귀찮다는 말을 입에 달고 살지만, 업무에 충실해. 지난번에 내가 귀찮으면 내게 도움을 청하라 라고 하자 그게 더 귀찮다고 대답했어. 음… 역시 난 아직 부족해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc: Disillusion",
-                "Content": "Master Diluc has his reasons for being so critical of the Knights of Favonius. I am not proud of the way things went, but I cannot change the past. All I can do is keep working hard, in the hope he may one day see us in a better light... This is my duty.",
+                "Title": "다이루크에 대해 · 마음의 빚",
+                "Content": "다이루크 선배가 기사단을 비판하는 데엔 다 이유가 있어. 죄책감이 들어도 이미 정해진 결과를 바꾼 순 없지…. 난 나의 노력으로 기사단에 대한 선배의 관점을 바꾸고 싶어…. 응, 이건 내 책임이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc: Respect",
-                "Content": "Master Diluc is my senior, and I have the utmost respect for him. Though we have gone separate ways, I can sense we share the same strong commitment to protecting Mondstadt at all costs.",
+                "Title": "다이루크에 대해 · 존중",
+                "Content": "다이루크는… 정말 존경스러운 선배야. 우린 서로 다른 길을 선택했지만, 몬드를 지키고자 하는 목표만큼은 같아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sucrose",
-                "Content": "Sucrose is also a rare talent in the field of alchemy. Under Albedo's mentorship, she is sure to flourish. I am sure her future will be bright. The only thing is... Ahem, I was momentarily lost in thought. It is nothing. Nothing bad, anyway.",
+                "Title": "설탕에 대해…",
+                "Content": "그녀는 연금술사로서도 매우 남다른 재능이 있어. 게다가 곁에 있는 알베도의 지도를 받을 수 있으니 그녀의 미래는 걱정할 것 없겠지. 다만… 아, 아니야, 자기만의 세계에 잠겨있는 것도, 나쁜 것만은 아니겠지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula? Um... Please, do not hold her unfortunate background against her. The Knights of Favonius evaluate each person impartially. Eula has a clear sense of right and wrong and is more talented than most. The controversial statements that she makes from time to time are just a product of her personality. For instance, she always mentions wanting to challenge me, but I don't mind.",
+                "Title": "유라에 대해…",
+                "Content": "유라? 흠… 그녀의 신분을 너무 마음에 두지 마. 페보니우스 기사는 모든 사람을 공평하게 평가하니까. 유라는 사리 분별을 잘하고 뛰어난 재능이 있어. 가끔 위험한 발언을 하지만, 그건 그녀의 성격 때문이야. 그녀가 늘 내게 도전하겠다고 해도 난 개의치 않아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Mika",
-                "Content": "The Grand Master placed Mika on the front line of the expedition team not simply because he met the requirements of the mission — more importantly, he was impressed by Mika's hardworking and grounded nature. From my own perspective, I feel very honored to work with someone like him.",
+                "Title": "미카에 대해…",
+                "Content": "대단장께서 미카를 원정대 사전 정찰의 핵심 대원으로 뽑으신 이유는 임무에 필요해서 그런 것도 있지만, 근면 성실한 그의 성격을 좋게 보셨기 때문이지. 개인적으로 나도 그런 동료와 함께 일할 수 있어서 영광이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Jean: I",
-                "Content": "I shoulder the knights' trust and the people's hope. It is for this reason, I must stay vigilant.",
+                "Title": "진에 대해 알기 · 첫 번째",
+                "Content": "난 페보니우스 기사단의 신임과 몬드 사람들의 기대를 한 몸에 받고 있어. 그러니 해이해질 수 없어",
                 "Tips": []
             },
             {
-                "Title": "More About Jean: II",
-                "Content": "Vennessa's title — \"Dandelion Knight\" — has been passed down from generation to generation. Countless great knights were awarded with this honor and I will not bring shame to this name. Thus, I must keep going. I must become the sword and aegis of the people.",
+                "Title": "진에 대해 알기 · 두 번째",
+                "Content": "바네사의 「민들레 기사」 호칭은 지금까지 계승되고 있어. 예전에 수많은 위대한 기사들이 이 영예를 누렸지. 이 호칭에 걸맞게 난 절대 해이해질 수 없어. 난 모두를 지키는 수호의 방패와 검이 되어야 해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Jean: III",
-                "Content": "Only glorious victories are recorded in legends and history books. Surely even the great knights of old must have had their struggles?<br>Wind, please show me the path.",
+                "Title": "진에 대해 알기 · 세 번째",
+                "Content": "전설이나 사서에는 기사의 위대한 공적만 기록되어 있지. 설마 그들은 한 번도 방황한 적이 없었던 건가…?<br>바람아, 내게 나아가야 할 길을 인도해줘",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Jean: IV",
-                "Content": "When I'm wholeheartedly devoted to my work, all of my troubles and even my sense of time seem to just slip away. Hmm, Grand Master Varka did say to me: \"Jean, there is no better candidate for this task\"...",
+                "Title": "진에 대해 알기 · 네 번째",
+                "Content": "일에 몰두하면 고민은 잊히고 시간은 빨리 가지. 「네가 이 일의 적임자야」…. 이게 그때 바르카 대단장님께서 내게 하신 말씀이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Jean: V",
-                "Content": "As I walk with you, the path ahead becomes clearer. It's almost as if I have finally found someone I can trust. I wonder if...<br>No, this must mean that I am still lacking in strength... I must not give up, I will not — I cannot fail the Knights and the people of Mondstadt. Still... thank you.",
+                "Title": "진에 대해 알기 · 다섯 번째",
+                "Content": "너와 함께 있으면 길이 분명히 보여. 마치 의지할 수 있는 사람이 생긴 것처럼, 이건 대체…<br>아니, 내 노력이 부족해서 그래, 절대 해이해질 수 없어. 페보니우스 기사단과 몬드를 실망시킬 수 없지…. 그래도 고마워",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Jean's Hobbies",
-                "Content": "Maybe we can discuss the tales of legendary heroes. Have you heard the story of the heroic king of Khaenri'ah?",
+                "Title": "진의 취미…",
+                "Content": "책 속의 영웅들 이야기를 같이 나눠도 될까? 음, 「켄리아의 영웅왕」의 이야기를 들어본 적이 있나?",
                 "Tips": []
             },
             {
-                "Title": "Jean's Troubles",
-                "Content": "If only there was some kind of mysterious potion that could keep me awake forever... I need to have a talk with Lisa tomorrow.",
+                "Title": "진의 고민…",
+                "Content": "만약 잠을 안 자도 되는 신기한 포션이 있다면…. 음, 내일 리사에게 물어볼까?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "It's been ages since I had pizza at Cat's Tail. If only they delivered...",
+                "Title": "좋아하는 음식…",
+                "Content": "캣테일 술집의 피자…. 먹은 지 한참됐어, 사무실로 배달되면 좋을 텐데",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "A true knight can't afford to be a picky eater.",
+                "Title": "싫어하는 음식…",
+                "Content": "우수한 기사는 편식하면 안 돼",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Not only is the taste magnificent, but you've also made sure it was healthy. You have my gratitude.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "맛도 괜찮고 몸에도 좋을 것 같아. 고생 많았어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Hmm yes, I feel a lot more energetic now, thanks to you.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "응, 먹으니까 훨씬 힘이 나네. 고마워",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ahem... all in all, I appreciate the effort.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "후… 어쨌든 수고 많았어",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Today is a day worth celebrating. If you must ask why, well, let me remind you that today is when you, the one who is blessed by the wind, came into the world. Since this is your birthday, I'll allow you to take it easy.<br>Ahem... ♪Happy birthday to you...♪<br>Uh... Please forgive my presumptuousness. I hope this gift is to your liking.",
+                "Title": "생일…",
+                "Content": "오늘은 경축할 날이야. 왜냐하면 바람의 수호를 받는 네가 태어난 날이니까, 생일이니 오늘은 푹 쉬어.<br>흠흠… 생일 축하합니다….<br>아, 묻지도 않고 선물을 준비했네. 마음에 들어?",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Good. On to our next objective.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "좋아, 내친김에 다음 목표까지 나가지",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "As the wind continues to blow, so too shall I continue to fight.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "바람이 그치치 않는다면 나도 절대 멈추지 않아",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Although we have peace, we must not become complacent. As the Acting Grand Master, I must remain vigilant.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "잠깐 평온해졌다고 안심하긴 일러. 난 단장 대행이니까 미리미리 준비해 둬야 해",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I am still not good enough. Ever since I met you, I have been indebted to you for your assistance. My gratitude...<br>Wind, please forgive my selfishness. Not as the Acting Grand Master, but as Jean — I hereby swear that my sword shall always go with you.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "난 아직 멀었어. 너와 만나고부터 줄곧 보살핌만 받았네….<br>바람아, 내 마음을 허락해줘.<br>단장 대행이 아닌 진으로서 이 자리에서 맹세할게. 내 검은 언제나 너와 함께 할 거야",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Go as one!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "단판 승부!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Hah!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "…핫!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Huh!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "…흩어져!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Wind, hear me!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "바람아, 대답해줘",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "I swear by my sword!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "검의 이름으로",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Barbatos, guide us.",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "바람의 신이여, 우릴 인도하소서",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "What a pleasant surprise.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "놀라운 수확이야",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Hmm, things are going a little too smoothly today...",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "음, 오늘은 운이 좋아",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I hope the others find some.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "다들 보물을 찾았으면 좋겠네",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I'm... I'm fine...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "난, 괜찮아…!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "My companions... need me...",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "동료를… 지켜야 해…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I can not give up...",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "아직 포기할 수 없어…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "You're injured... get to safety!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "…잠시 후퇴하는 게 좋겠어!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I'll take over.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "나한테 맡겨",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Mondstadt...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "몬드…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Everyone has their limits...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "개인의 힘에는 한계가 있어…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I have failed...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "난… 아직 너무 부족해",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh! Barely a scratch!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "이 정도 상처는!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "We may leave at any time.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "언제든지 출발할 수 있어",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Ready for anything.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "모든 준비는 끝났어",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let the wind lead.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "바람의 인도에 따라",
                 "Tips": []
             }
         ]
@@ -478,22 +478,22 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340001,
-                "Name": "Sea Breeze Dandelion",
-                "Desc": "Jean's summer wear. Light and cool, but no less elegant for it. The perfect choice for a trip to the seaside.",
+                "Name": "바닷바람의 꿈",
+                "Desc": "진의 여름 코스튬. 시원하면서도 우아하며 해변과 잘 어울린다",
                 "Icon": "UI_AvatarIcon_QinCostumeSea",
                 "Quality": 4
             },
             {
                 "ID": 340006,
-                "Name": "Gunnhildr's Legacy",
-                "Desc": "Jean's outfit. This classic knight's ceremonial outfit is suited to all manner of occasions.",
+                "Name": "군힐드의 전승",
+                "Desc": "진의 코스튬. 단아하고 깔끔한 제복으로 다양한 장소에 어울린다",
                 "Icon": "UI_AvatarIcon_QinCostumeWic",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Favonian Devotion",
-                "Desc": "Jean's outfit. Neat and smart clothing that emphasizes her chivalry.",
+                "Name": "바람의 경건한 가호",
+                "Desc": "진의 코스튬. 기사의 품격을 잘 살린 깔끔한 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108044,
             "JD": 108043,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Jean's specialty. This pizza almost seems more art than food. Just one slice is enough to have you raring to go. Is this what keeps Jean working so hard?",
+            "Name": "<b>정신번쩍 피자</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 34%를 즉시 회복하고 30초 동안 5초마다 HP를 980pt씩 회복한다",
+            "Desc": "진의 특제 요리. 예술품 같은 씬 피자다. 한 조각만 먹어도 정신이 번쩍 든다. 이게 바로 몇 날 며칠 동안 야근할 수 있게 해준 비밀 병기인가?",
             "Recipe": {
                 "100011": 4,
                 "110001": 3,
@@ -512,8 +512,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The dandelion, also called \"lion's fang\" by some, is the flower most sensitive to the direction of the wind.",
+            "Name": "<b>진·풍향</b>",
+            "Desc": "명함 스킨.<br>민들레는 「사자의 이빨」이라고도 불리는, 풍향에 가장 민감한 꽃이다",
             "Pic": "UI_NameCardPic_Qin_P"
         }
     }

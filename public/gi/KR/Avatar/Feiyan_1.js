@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Seal of Approval",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Shoots fireballs that deal up to three counts of <color style='color:#FF9999;'>Pyro DMG</color>.<br>When Yanfei's Normal Attacks hit enemies, they will grant her a single Scarlet Seal. Yanfei may possess a maximum of 3 Scarlet Seals, and each time this effect is triggered, the duration of currently possessed Scarlet Seals will refresh.<br>Each Scarlet Seal will decrease Yanfei's Stamina consumption and will disappear when she leaves the field.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes Stamina and all Scarlet Seals before dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> to opponents after a short casting time.<br>This Charged Attack's AoE and DMG will increase according to the amount of Scarlet Seals consumed.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the power of Pyro, Yanfei plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FF9999;'>AoE Pyro DMG</color> upon impact with the ground.",
+                        "Name": "일반 공격 · 봉랍 인장",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>연속으로 불덩이를 발사하여 최대 3단의 <color style='color:#FF9999;'>불 원소 피해</color>를 준다.<br>일반 공격이 적에게 명중 시 연비에게 단화인 1개가 부여된다. 단화인은 처음에 최대 3개까지 보유할 수 있으며, 효과가 발동될 때마다 기존의 단화인 지속 시간이 리셋된다.<br>각각의 단화인은 연비의 스태미나 소모를 감소시키고, 연비가 퇴장할 때 사라진다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 소모해 짧은 영창 후, 모든 단화인을 소모해 전방에 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>소모된 단화인의 개수에 따라 이번 강공격의 범위와 피해가 강화된다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>불 원소의 힘을 모아 공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "58.342%",
                                     "62.717%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "52.126%",
                                     "56.035%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "76.013%",
                                     "81.714%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "98.229%/115.564%/132.899%/150.233%/167.568%",
                                     "104.111%/122.484%/140.857%/159.229%/177.602%",
@@ -102,67 +102,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Scarlet Seal Stamina Consumption Decrease",
+                                "Desc": "단화인에 의한 스태미나 소모 감소",
                                 "ParamLevelList": [
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal",
-                                    "15.0% Per Seal"
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%",
+                                    "개당 15.0%"
                                 ]
                             },
                             {
-                                "Desc": "Scarlet Seal Duration",
+                                "Desc": "단화인 지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Signed Edict",
-                        "Desc": "Summons blistering flames that deal <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>Opponents hit by the flames will grant Yanfei the maximum number of Scarlet Seals.<br><br><i>Apart from their legal uses, Yanfei's seals also come with her customized additional terms and conditions. Well, it's not as if the Ministry of Civil Affairs can change the laws of nature.</i>",
+                        "Name": "단홍의 계약",
+                        "Desc": "화염을 소환해 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다.<br>적을 명중하면 연비에게 최대 수량의 단화인이 부여된다.<br><br><i>불에 그을린 인장엔 법적 효력 외에 연비 자신만의 부가 조항도 덧붙여져 있다. 왜냐하면 자연의 법칙은 총무부의 힘만으론 바뀔 수 없기 때문이다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Feiyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "169.6%",
                                     "182.32%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Done Deal",
-                        "Desc": "Triggers a spray of intense flames that rush at nearby opponents, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>, granting Yanfei the maximum number of Scarlet Seals, and applying Brilliance to her.<br><br><color style='color:#FFD780;'>Brilliance</color><br>Has the following effects:<br> · Grants Yanfei a Scarlet Seal at fixed intervals.<br> · Increases the DMG dealt by her Charged Attacks.<br>The effects of Brilliance will end if Yanfei leaves the field or falls in battle.<br><br><i>\"Here are the full terms for this matter of life and death — by which I mean my life and your death!\"</i>",
+                        "Name": "계약 성립",
+                        "Desc": "사나운 불길을 폭발시켜 주변의 적에게 충격을 가해 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 주고, 연비에게 최대 수량의 단화인과 이글이글 효과를 부여한다.<br><br><color style='color:#FFD780;'>이글이글</color><br>이글이글 효과:<br> · 일정 시간마다 연비에게 단화인 1개를 부여한다.<br> · 강공격으로 주는 피해가 증가한다.<br>이글이글 효과는 연비가 퇴장하거나 전투 불능 상태가 되었을 때 사라진다.<br><br><i>「생사의 계약에 필요한 조항은 모두 갖춰졌어. 물론 죽는 건 너고 사는 건 나야!」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Feiyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "182.4%",
                                     "196.08%",
@@ -280,27 +280,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Scarlet Seal Grant Interval",
+                                "Desc": "단화인 부여 간격",
                                 "ParamLevelList": [
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s",
-                                    "1.0s"
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초",
+                                    "1.0초"
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG Bonus",
+                                "Desc": "강공격 피해 증가",
                                 "ParamLevelList": [
                                     "33.4%",
                                     "35.4%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Proviso",
-                        "Desc": "When Yanfei consumes Scarlet Seals by using a Charged Attack, each Scarlet Seal will increase Yanfei's <color style='color:#FF9999;'>Pyro DMG Bonus</color> by 5%. This effect lasts for 6s. When a Charged Attack is used again during the effect's duration, it will dispel the previous effect.",
+                        "Name": "관련 조항",
+                        "Desc": "연비가 강공격으로 단화인을 소모할 때 단화인 1개당 연비의 <color style='color:#FF9999;'>불 원소 피해 보너스</color>를 5% 증가시킨다. 지속 시간: 6초. 해당 효과의 지속 시간 내에 다시 강공격을 발동하면 기존의 효과는 사라진다",
                         "Icon": "UI_Talent_S_Feiyan_05"
                     },
                     {
-                        "Name": "Blazing Eye",
-                        "Desc": "When Yanfei's Charged Attack deals a CRIT Hit to opponents, she will deal an additional instance of <color style='color:#FF9999;'>AoE Pyro DMG</color> equal to 80% of her ATK. This DMG counts as Charged Attack DMG.",
+                        "Name": "법수의 눈",
+                        "Desc": "연비가 발동한 강공격으로 적에게 치명타 발생 시, 추가로 공격력의 80%에 해당하는 <color style='color:#FF9999;'>불 원소 범위 피해</color>를 준다. 해당 피해는 강공격 피해로 간주한다",
                         "Icon": "UI_Talent_S_Feiyan_06"
                     },
                     {
-                        "Name": "Encyclopedic Expertise",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Liyue</color> on the mini-map.",
+                        "Name": "박문강기",
+                        "Desc": "미니맵에 주위의 <color style='color:#FFD780;'>리월 지역 특산물</color> 위치가 나타난다",
                         "Icon": "UI_Talent_Collect_Local_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "The Law Knows No Kindness",
-                        "Desc": "When Yanfei uses her Charged Attack, each existing Scarlet Seal additionally reduces the stamina cost of this Charged Attack by 10% and increases resistance against interruption during its release.",
+                        "Name": "법의 심판자",
+                        "Desc": "연비가 강공격 시 단화인을 1개 보유할 때마다 영창 기간 동안 연비의 경직 저항력이 증가하고, 이번 강공격의 스태미나 소모가 추가로 10% 감소한다",
                         "Icon": "UI_Talent_S_Feiyan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Right of Final Interpretation",
-                        "Desc": "Increases Yanfei's Charged Attack CRIT Rate by 20% against enemies below 50% HP.",
+                        "Name": "최종 해석권",
+                        "Desc": "연비가 강공격으로 HP 50% 미만의 적을 공격 시 치명타 확률이 20% 증가한다",
                         "Icon": "UI_Talent_S_Feiyan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Samadhi Fire-Forged",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Signed Edict</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "진리의 화염 인장",
+                        "Desc": "<color style='color:#FFD780;'>단홍의 계약</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Feiyan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Supreme Amnesty",
-                        "Desc": "When <color style='color:#FFD780;'>Done Deal</color> is used:<br>Creates a shield that absorbs up to 45% of Yanfei's Max HP for 15s.<br>This shield absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.",
+                        "Name": "단서금철권",
+                        "Desc": "<color style='color:#FFD780;'>계약 성립</color> 발동 시:<br>HP 최대치의 45%에 해당하는 피해를 흡수하는 보호막을 생성한다. 지속 시간: 15초.<br>이 보호막은 <color style='color:#FF9999;'>불 원소 피해</color>에 대해 250%의 흡수 효과가 있다",
                         "Icon": "UI_Talent_S_Feiyan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Abiding Affidavit",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Done Deal</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "준법 서약서",
+                        "Desc": "<color style='color:#FFD780;'>계약 성립</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Feiyan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Extra Clause",
-                        "Desc": "Increases the maximum number of Scarlet Seals by 1.",
+                        "Name": "추가 조항",
+                        "Desc": "연비가 가질 수 있는 단화인의 최대 수량이 1개 증가한다",
                         "Icon": "UI_Talent_S_Feiyan_04"
                     }
                 ]

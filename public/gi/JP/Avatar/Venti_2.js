@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "22": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "An unknown bard that came from nowhere. He sometimes sings outdated songs, other times he hums new ones that none have ever heard of.<br>He likes apples and lively atmospheres, but hates cheese and anything that is slimy.<br>When channeling Anemo, it appears in the form of feathers, because he likes things that look light.",
+                "Title": "キャラクター詳細",
+                "Content": "正体不明の吟遊詩人。古い詩を歌う時もあれば、誰も聞いたことのない新しい歌を口ずさむ時もある。<br>リンゴと賑やかな雰囲気が大好きで、チーズとべたべたするものが大嫌い。<br>「風」元素を導く時、元素が羽根の形になることが多いのは、彼がふわふわしたものを気に入っているから。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Back when traveling bard Venti had only been in Mondstadt for a few months, his income was far less than the other more established bards in town. But once he had a few Mora in the pot from his performance, you could be sure he would hurry off to spend it at the same place every time — one of the city's taverns.<br>Unfortunately for Venti, his childlike appearance meant that his attempts to acquire alcohol failed at every turn.<br>The first time he was refused service, he was heard grumbling: \"I'm sure there were no such preposterous regulations last time I was here...\" Once he realized that the same rule applied to all taverns in town, he decided he would have to change his approach...<br>The strategy he developed was drinking on the job — that is to say, playing the lyre while holding a wine cup in his mouth, urging his audience to buy him a drink from the bar if they liked his performances instead of giving him Mora.<br>The novelty of this made him quite popular in Mondstadt.<br>There was just one snag — he couldn't help but sneeze if a cat came close...<br>And if he happened to be holding a wine cup in his mouth when it happened... needless to say, it would spell disaster.<br>Venti, therefore, has one golden rule when selecting a spot to perform, and that is that there must be no cats in the vicinity.<br>Easier said than done — the stray cats of Mondstadt seem to be quite drawn to him.",
+                "Title": "キャラクターストーリー1",
+                "Content": "モンドに来てからまだ数ヶ月しか経っていない吟遊詩人ウェンティの収入は、同業者と比べて少ないほうだった。「仕事」の後、地面に置いた帽子の中のモラが十分に溜まると、彼は慌ただしくその場を離れる。そして、その目的地はモンドの酒場である。<br>しかし、ウェンティは見た目のせいでいつも未成年だと間違えられてしまい、ほぼ毎回酒を売ってもらえなかった。<br>初めて断られた時は、「前回モンドに来た時は、そういうルールはなかった」と文句を言ったが、モンドの全酒場が自分に、ノンアルコールの飲み物しか出してくれないことに気付いた時、このままではいけないと彼は思った。<br>そして、ウェンティはライアーを弾きながら、コップをくわえて酒を飲むというパフォーマンスを思いついた。吟遊詩人の「仕事」をしている時、彼は観客に金を酒に替えてほしいとお願いする。彼の曲を気に入ったなら、酒場でいい酒を買って奢ってほしいと。<br>このパフォーマンスを始めてからは、ウェンティはモンドで水を得た魚のように、素敵な暮らしができるようになった。<br>唯一彼を悩ませたのは、猫が近くにいると、くしゃみが止まらなくなることだ。それがコップをくわえている時ともなれば、現場の状況は最悪だ。<br>そのため、ウェンティは、いつも猫のいない場所を「仕事」場に選ぶ。<br>しかし、なぜか彼は、猫にかなり好かれているようだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "There is a towering oak tree at the center of Windrise, said to have sprouted when Vennessa ascended to the heavens a millennium ago.<br>In the past few months, travelers resting in the shade of the great oak sometimes hear a young boy singing the tales of Barbatos, the Anemo Archon.<br>Unlike the ruling deities of the other nations, Barbatos has long left Mondstadt. In fact, the only visible proof of his connection with Mondstadt is the Statues of The Seven that appear across the land — even then, the resemblance is vague at best. Fortunately, Barbatos's past deeds are recorded in books and epics, sung and passed on by the bards.<br>In contrast to these more canonical works, Venti's ballads tend to include bizarre adventures and acts of mischief, such as the time that Barbatos pinched the Cryo Archon's scepter and replaced it with a hilichurl's wooden club...<br>Worshippers of Barbatos are quick to decry these frivolous tales as blasphemous fabrications. But whenever someone confronts Venti about this, his response suggests that he has not an ounce of remorse.<br>\"How can you know that they're fabrications?\"<br>He has a point — even the most devoted sister could not possibly know the details of all of Barbatos's deeds from a millennium ago.<br>Only Venti knows the truth behind his song lyrics, and it is a truth he hides behind an enigmatic smile.<br>Reason being, yes — Venti's tall tales of Barbatos's unorthodox exploits are entirely fabricated.<br>Hey, Venti finds that a few drinks really gets his muse going. Can you really blame him?",
+                "Title": "キャラクターストーリー2",
+                "Content": "風立ちの地の中心にある巨大なオークの木は、千年前にモンドを解放した英雄ヴァネッサが、高天に上った時に芽生えたものだそうだ。<br>ここ数ヶ月、木の下で休む人々は時折、風神バルバトスの物語を紡ぐ少年の歌声を聴くようになった。<br>神がまだいる他の国とは違い、モンドはバルバトスが去ってからかなりの時が経ち、残っているのは「七天神像」の姿だけだ。それでも、神の歴史は史書や聖典に書かれ、吟遊詩人たちに歌われる。<br>しかし、ウェンティが歌う「バルバトス」は、なぜか変わった冒険ばかりしていた。たとえば、氷の神の杖を盗み、代わりにヒルチャールの棒をその場に置くなど。<br>当然、風神を信奉する聖職者たちは、その詩に不満を抱くわけだが、問い詰められたウェンティの答えには、反省の色が少しも感じられない。<br>「どうしてそれが嘘だと分かるんだい？」<br>確かに、一番敬虔なシスターでも、バルバトスの千年前の出来事を全て知っているわけではない。不敵な笑みを見せたウェンティだけが、その歌の真偽を知っている——<br>うん、嘘だよ。酔っぱらって適当に歌っただけさ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Around 2,600 years ago, the Archon War had yet to end, and the world had yet to fall under the dominion of The Seven.<br>In those days, the city called \"Mondstadt\" was surrounded on all sides by gales impenetrable even to the birds of the air. The wind's ceaseless howling ground the soil and the rock of that city into smooth, flowing dust.<br>The Lord of Wind who lived in his high tower was Decarabian, God of Storms. He squinted from on high at his subjects, who bowed before him in the unceasing wind, and, believing them submissive, thought this good.<br>In those days, Venti was but a single thread of the thousand winds that roared through the northern lands.<br>He who would in latter days be known as \"Barbatos\" was but a tiny elemental spirit, without a shred of divine dignity, a breeze that brought subtle changes for the better, or tiny seeds of hope.<br>In Mondstadt of old, Venti met a young boy. This lad knew how to play the lyre, and longed to write the greatest poem of all.<br>\"I do so wish to see the birds in flight.\"<br>So said the boy who had never seen the blue sky, eagles, or the green grass, his voice almost utterly drowned by the wind.<br>\"Friend, will you not come along?\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "今から約2600年前、魔神戦争はまだ続いており、世界は七神の統治下に置かれていなかった。<br>当時の「モンド」と呼ばれた都市は暴風に包まれ、鳥一羽も通さなかった。狂風は鳴り止まず、城内の土地と岩を水のように粉々にした。<br>高塔の上に君臨する風の君王は「竜巻の魔神」デカラビアン。狂風に吹かれ跪いている臣民を睥睨し、その光景を従順と捉えた彼は、満足していた。<br>当時のウェンティは、北境の大地で咆哮する千風のうちの一つであった。<br>後世に「バルバトス」と称される彼は、その時は魔でも神でもなく、風の中に流れる微小な元素精霊で、「小さな転機と希望をもたらす風」であった。<br>かつてのモンドで、ウェンティはある少年と出会った。少年はライアーが得意で、一番美しい詩を書くことを目標としていた。<br>「僕は、鳥が自由に空を飛ぶ姿が見たいな」<br>風の壁の中に生まれ、青空と鷹、緑の草原を見たことのない少年は言った。狂風の音は彼の声をほとんど覆い隠した。<br>「友よ、一緒に見に行かない？」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Should You Be Trapped in a Windless Land\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「無風の地に閉じ込められたら」をクリアする"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The elemental being Venti obtained the feather of an eagle for the lad living in that storm-shrouded city, who had never seen a bird in his life.<br>Then, war broke out in Mondstadt, in the name of freedom.<br>With the feather tucked away in his breast pocket, Venti watched the fall of the eccentric ruler amid the wrack and ruin of revolt together with his friend.<br>The ruler had believed that he had given his subjects a city free from the bitter cold, and to the end, he believed that they had loved him as he loved them.<br>Yet, despite the victory, Venti was never able to give that feather to the lad, for that lad had fallen in the battle for the sake of song, sky, and birds, and for the people who, like him, had dwelled within the storm-wall.<br>With the crumbling of an ancient seat of divinity, a new god was born. The Anemo Archon Barbatos felt power flowing at his fingertips.<br>His first use of this power was to reconstitute himself in the likeness of that young lad.<br>For only if he wore human shape could he play the lyre that the lad so loved.<br>Plucking its strings, he scattered the ice and snow and split the mountains with a divine wind.<br>He bade Mondstadt become a city of freedom, a nation without a king.<br>In future, he believed, it would become a better, more romantic city.<br>\"Surely, he too would have wanted to live in such a place.\"<br>Thus, a new age began for Mondstadt.",
+                "Title": "キャラクターストーリー4",
+                "Content": "風の城に生まれ、空を飛ぶ鳥を見たことがない少年のために、元素精霊ウェンティは鷹の羽根を集めた。<br>その後、モンドでは「自由」を追い求める戦争が勃発した。<br>ウェンティが持っていた羽根は、彼と共に反抗の戦いで孤高なる君王が死没するのを見届けた。<br>かつて、君王は臣民に苦しみのない温かい住処を提供した。死の直前までに、自分が臣民を愛するように、自分は臣民に愛されていると君王は思っていた。<br>勝利を手に入れたが、ウェンティがこの羽根を少年に渡せる日は来なかった。少年は抗争の中で、詩歌と青空、空を飛ぶ鳥、そして同じ風の壁の中に生まれた同士とのために、戦死してしまったから。<br>古い神の座が崩れ、新たな神が誕生した。風神バルバトスは、指先に流れる力を感じた。<br>この力の最初の使い道は、少年の身体を姿を借り、自分の形を作ることだった。<br>——人の身体がないと、少年が大好きだったライアーをきちんと演奏できないからだ。<br>ライアーを奏で、神の風で氷雪を吹き散らし、山を一刀両断する。<br>新たなモンドを、自由の地にしよう、王のいない国にしよう。<br>そしていつか、とても素敵でロマン溢れる国になるはず…<br>「彼もきっとそんな場所で暮らしたいよね」<br>こうして、「新モンド」の幕が上がった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Should You Be Trapped in a Windless Land\""
+                    "好感度Lv.5後に解放",
+                    "シナリオ「無風の地に閉じ込められたら」をクリアする"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The Anemo Archon cannot take credit for everything in Mondstadt.<br>Credit should be given where credit is due, I shall sing now the praises of things beauteous and true:<br>We thank the West Wind, whose enduring caress<br>Brings the blossoms of Spring, by whose scent we are blessed.<br><br>Finches, ducks, rabbits and boars,<br>Mondstadt's revival bid them thrive evermore.<br>In summer the lion walks the plains,<br>No words one finds to praise it but these:<br>Do you sweat out your water to make way for wine?<br>Comes the heat of the summer from your mane of sunshine?<br><br>The mountain mouths and gorges low like drunkards wayward lie...<br>But the East Wind cares not, for it doesn't walk — it flies!<br>Over the fruit trees it brushes low,<br>And its wings bring the harvest of things that grow.<br><br>The North Wind in the silent forest slumbers,<br>And around it pace the wolves in their numbers.<br>Though most have never a glimpse of them seen, for the Wind knows that none is of winter too keen,<br>Yet the Anemo Archon glimpses and sees, that it dreams each night of warm reverie.<br><br>—As the four seasons in turn shall say their piece, so the four winds too shall never cease.<br>Of course, to look at it differently, I am the one who should be credited here, and not they.<br>Credits should be given where credits belong — if not for the bard who pens the song, then who shall ensure that these tales are passed on?",
+                "Title": "キャラクターストーリー5",
+                "Content": "モンドの全てが、風神のお陰であるわけではない。<br>君のために、今ここで万物を讃える歌を奏でよう——<br>西風に感謝を、<br>春の花がこんなに美しく咲いている。<br><br>ヤマガラ、アヒル、ウサギ、それとイノシシ、<br>モンドが蘇り、万物が育つ。<br>夏はライオンが野原を歩み、<br>僕は褒めたいけど、歌詞が思いつかないな。<br>もっと汗を流して、冷えたお酒を飲んだ方がよくない？<br>こんなに暑いのは、ライオンの鬣が太陽に見えるから？<br><br>山の狭い道や峡谷は、歩いている酔っ払いのように見える、<br>どうせ東風は歩かずに飛ぶから問題ないさ。<br>果樹と同じぐらいの高さで飛び、<br>翼は収穫と果物の香りがついている。<br><br>北風は森で静かに眠っている。<br>本来なら、彼のそばには狼の群れがついているはずだ。<br>だが、彼らを見た者は誰もいない。何故かというと、狼の群れは冬が苦手だと北風は知ってるからだ。<br>自分の夢の中には、きっと温かい思いがあると風神も分かっている。<br><br>——四季が移ろっても、四風は吹き止まない。<br>まあ、当然だけどこれは彼らのお陰じゃなくて、ほとんどこのボクのお陰だよ。<br>だって吟遊詩人がいなかったら、誰がそれを唄ってくれるって言うんだい？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Should You Be Trapped in a Windless Land\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「無風の地に閉じ込められたら」をクリアする"
                 ]
             },
             {
-                "Title": "Where the Wind Doth Not Blow",
-                "Content": "After 1,600 years of history, Mondstadt's \"freedom\" had sunk to a heretofore unseen low.<br>Barbatos, unwilling to become a tyrant, had departed. But he had never imagined that those to whom he had gifted freedom would make for themselves a tyrant.<br>The aristocracy ruled Mondstadt with a cruel hand, bringing slaves into this land and ignoring the cries of the oppressed.<br>Thus the Anemo Archon returned after these 1,600 years to what was once the City of Freedom. He heard the cry of the slave girl Vennessa, and together with her raised a rebellion that overthrew the aristocracy.<br>—Now, the above is what all know to be the official history of Mondstadt.<br>The story has an interesting, little-known twist, however.<br>The one who united the people of Mondstadt in this conflict was indeed the hero Vennessa — but that which caused many of the aristocracy's troops to turn coat was a \"treachery against the wind.\"<br>A secret treaty was found, a betrayal of the city — the aristocrats had forsaken the wind, and sold everything in Mondstadt to the Geo Archon of the neighboring land.<br>At the treaty's end was carved an insignia inimitable by all save the deity so named: Rex Lapis.<br>How the soldiers that had once oppressed the slaves shuddered when they saw that they too would become slaves in a foreign land.<br>The news, and the conflict, spread like wildfire, consuming the aristocracy. It was only many years later that historians would discover that this treaty was fake.<br>As it turned out, Venti had once practiced the art of forgery in order to play pranks on the Geo Archon, but could never deceive the god of wealth and transactions. Even so, his adeptness would come into play after several hundred years.<br>What a happy coincidence.",
+                "Title": "「風上の密約」",
+                "Content": "モンドができてから1600年後、今から1000年前、モンドの「自由」はかつてないほどのどん底までに落ちていた。<br>バルバトスは己が暴君にならないよう、モンドを去った。彼は想像もしなかった。自由を授かった人の中から「人」の暴君が生まれるとは。<br>貴族による残虐統治がモンドに蔓延り、貴族は民の声を無視し奴隷制度を導入した。<br>1600年後、風神は再び「自由の都」に戻った。神は奴隷の少女ヴァネッサの願いに応えた。神と少女は共に貴族による統治を転覆させた。<br>——以上のことは、現在の人なら皆知っているモンドの歴史である。<br>実は、この歴史の中に面白いエピソードがある。<br>闘争の中でモンドの民をまとめたのはヴァネッサであった。そして、貴族の兵士たちを寝返らせたのは「風上の密約」であった。<br>密約の内容は、売国の取引であった。上層部の貴族は風を裏切り、モンドの全てを隣国の岩神に売り込んだ。<br>この密約の最後の部分に、神々にのみ印す事ができる神聖なる印があり、その名は「岩王帝君」とあった。<br>奴隷を虐げてきた兵士たちは、自分が異国の奴隷になることを想像するだけで恐れた。<br>戦火が貴族を呑み込むことは、当時の誰もが想像できなかった。数年後、歴史学者はあの密約は偽物であったことを発見する。<br>——実は、岩神にイタズラをしかけるために、ウェンティは密かに彼のサインを練習していたが、あの富と取引の神を欺くことはついにできなかった。使い道がなかったとっておきの技を、数百年後にやっと披露できたのだ。<br>めでたしめでたし。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Song of the Dragon and Freedom\""
+                    "好感度Lv.4後に解放",
+                    "シナリオ「龍と自由の歌」をクリアする"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The Seven Archons do not need Visions, for they already have great power.<br>Yet Barbatos was fond of the mortal world, and wanted to roam Mondstadt more freely as \"Venti.\" As such, he constructed a glass ornament very much like the Visions worn by those chosen by the gods.<br>The imitation has no special abilities, nor does Venti rely on it to channel elemental power.<br>However, since Venti does not keep the Holy Lyre der Himmel by his side, and since he is too lazy to bring a normal lyre, he gave his fake Vision the ability to turn into the wooden lyre \"Der Frühling.\"",
+                "Title": "神の目",
+                "Content": "「俗世の七執政」は「神の目」に期待していない。彼らはすでに偉力を持っている。<br>だが、バルバトスは人間の世界が好きで、「ウェンティ」の姿でモンドを気ままに歩くのが好きだった。彼は神に選ばれた者に倣って「神の目」に似ているガラスの珠を作った。<br>模造品の珠に特別な力はなく、元素力を導き出すこともできない。<br>だが、天空のライアーはそばになく、またウェンティはわざわざ普通のライアーを腰につけたくないから、ガラスの珠を「フリューリング」に変化する能力を追加した。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Song of the Dragon and Freedom\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「龍と自由の歌」をクリアする"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "*Yawn* That was a refreshing sleep. Ah, Traveler, we meet again! What? You don't remember me? Ahaha, well, allow me to join you on your quest once again. I must see to it that the bards of the world tell the Traveler's tales!",
+                "Title": "初めまして…",
+                "Content": "ファ…よく寝た。あっ、こんにちは、旅人さん、ボクたちまた会ったね。ん？覚えてない？エヘヘ、それじゃあボクをまた君の旅に加えておくれ。君の実績は、世界最高の吟遊詩人であるボクが歌うにもってこいなんだよ～",
                 "Tips": []
             },
             {
-                "Title": "Chat: Playing the Lyre",
-                "Content": "Sure, I'll play you another tune, but it'll cost you an apple.",
+                "Title": "世間話 · 演奏",
+                "Content": "もっと聞きたいなら、リンゴをちょうだいよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Apple Cider",
-                "Content": "Right now I wish I was sitting at the top of a tree, looking out over a meadow, cider in hand...",
+                "Title": "世間話 · リンゴ酒",
+                "Content": "大きな木の上に腰かけて、飲みきれないほどのリンゴ酒を片手にもつんだ。ほら～",
                 "Tips": []
             },
             {
-                "Title": "Chat: Ballads",
-                "Content": "Come on Traveler, let's go! The world is full of lost ballads just waiting to be rediscovered.",
+                "Title": "世間話 · 詩篇",
+                "Content": "行動するんだ、旅人よ。失われた詩篇が、ボクたちを待っている。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Let's go jumping in puddles and see who can make the biggest splash!",
+                "Title": "雨の日…",
+                "Content": "水たまりを踏んでみよう！どっちが大きな水しぶきを飛ばせるかな！",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "It's stopped raining already? A shame, I wanted to play some more.",
+                "Title": "雨上がり…",
+                "Content": "あれ～晴れちゃったの？もう少し遊べるかと思ったのに。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Let's wait till the snow gets heavier and have a snowball fight!",
+                "Title": "雪の日…",
+                "Content": "雪が積もったら…雪合戦しよう！",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "The wind has returned! Quick, let's go gliding!",
+                "Title": "暴風の日…",
+                "Content": "せっかくだし、飛んでみない？",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! Ah... what's in store for today?",
+                "Title": "おはよう…",
+                "Content": "おはよう。新しい冒険を始めるの？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "My tummy is rumbling, but I can't get caught pilfering food from the Dawn Winery again... Oh, it's you! Where are you heading? May I join?",
+                "Title": "こんにちは…",
+                "Content": "グー…お腹空いた。またアカツキワイナリーでタダ飯食べるのも気が引けるしな…君だったのか！ヤッホー、出かけるの？ボクも連れて行ってよ。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Hmm, I'm still not sleepy. Fancy an evening stroll?",
+                "Title": "こんばんは…",
+                "Content": "ボクはまだ眠くないよ。もう少し付き合ってよ？",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Off to the land of nod? Haha, farewell, my friend!",
+                "Title": "おやすみ…",
+                "Content": "寝るのかい？ヘヘ、お休み。",
                 "Tips": []
             },
             {
-                "Title": "About Venti",
-                "Content": "Practice? Me? There's no need — I already know every song in Teyvat!",
+                "Title": "ウェンティ自身について…",
+                "Content": "練習？フフン、もちろん必要ないさ。ここテイワットではボクに歌えない歌はないんだよ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: New Songs",
-                "Content": "I have decided to write a song about you! What are you giving me that look for? Can't afford it? Don't be preposterous, the price for you, my friend, is precisely zero Mora! Although... one thing you could do is tell me a few more of your stories!",
+                "Title": "新しい歌について…",
+                "Content": "君をボクの新しい歌に書き加えたいんだ！あれ、どうしてそんな顔するの？原稿料を払えるかが心配？アハハ、そんなのいらないよ。それより…また君の物語を話してよ！",
                 "Tips": []
             },
             {
-                "Title": "About Us: Heroes",
-                "Content": "Haha, once the {M#hero}{F#heroine} in the song has actually rescued the {M#princess}{F#prince}, I will ensure this song spreads to every corner of the continent!",
+                "Title": "勇者について…",
+                "Content": "うん…うん…なるほど！エヘヘ、勇者が{M#お姫}{F#王子}様を救い出したら、真っ先に大陸中にこの歌を広めるんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Apostles",
-                "Content": "Ahh... an evening breeze really sets the mood for becoming my disciple, don't you think? We can do it right now... you just need to make me a small offering...",
+                "Title": "使徒について…",
+                "Content": "夜風が涼しくて、神の使徒になるのにピッタリの気候だよ！じゃあ善は急げって言うし、早速ボクに貢物を捧げてよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "About Us: Requests",
-                "Content": "What's that? You think I should try harder to be a good Anemo Archon? Well, you could be a better devotee too... you could be more pious, more passionate, or... um...",
+                "Title": "請求について…",
+                "Content": "あれ、風の神のボクにもっと頑張れって？それなら君も誠意を見せなくちゃ。例えば、敬虔さ、情熱、または……",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Song of the Dragon and Freedom\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Hmm? You want to know about my Vision? Oh, go on then, take a look for yourself. I can make you a matching one if you like! Hehehe.",
+                "Title": "「神の目」について…",
+                "Content": "えっ？ボクの「神の目」が気になるの？うん…はい、どうぞ。気に入ったなら、同じやつを作ってあげようか？エヘヘッ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Olah! Haha, that's how the Hilichurls say \"hello.\" Why, I learned it to aid with my songwriting, of course! Vast knowledge makes for a richer composition... That said, I haven't actually written any songs in Hilichurlian so far...",
+                "Title": "シェアしたいこと…",
+                "Content": "Olah！エヘヘ、これはヒルチャールの挨拶の言葉なんだよ。そんなの覚えて何するのかって？もう、創作のためだよ。当然ながら知識は多いに越したことがないからね。あっ、そう言えばボク、まだヒルチャール語の歌は書いたことがない気がするな…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Traveler, have you ever seen a Cecilia? It's a magnificent white wildflower that only grows on the most remote mountains and clifftops. To me, at least, it is the most beautiful flower in all of Teyvat.",
+                "Title": "興味のあること…",
+                "Content": "旅人さん、セシリアを見たことある？静かな山岳の頂上に黙々と咲く白い花だよ。ボクはセシリアこそがテイワットで一番美しい花だと思うんだ。",
                 "Tips": []
             },
             {
-                "Title": "About Jean",
-                "Content": "Acting Grand Master Jean... Well, what do you think of her? Yes, I couldn't agree more: conscientious, courageous... kind and considerate too. Reminds me of another good friend...",
+                "Title": "ジンについて…",
+                "Content": "騎士団の代理団長…君は彼女をどんな人物だと思う？エヘヘ、ボクと同じこと考えているね。真面目、勇敢、優しさに溢れている。ボクのある友人と少し似ているんだ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc",
-                "Content": "I'm not surprised you want to befriend Master Diluc. Just think of all the vintage wine he must have stored away... Mwuhahaha... Huh? He doesn't let you sample it? Not even the slightest drop? Huh... Well, I guess you can still appreciate the aroma. That's still better than no wine at all, right? No?",
+                "Title": "ディルックについて…",
+                "Content": "ディルックのところに行って仲良くしておくのはどう？考えてごらんよ。彼の家には秘蔵のお酒が、たっくさんあるんだよ！エヘヘ、エヘへへへ…あれ、何でお酒を飲みたがらないの？その…ちょっと香りを嗅ぐだけなら？香りだけ！香りを嗅ぐだけなら君も大丈夫だよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "The darling Deaconess with the sweet singing voice — do you know her? You do? Idol, huh? Meet and greets? Concerts? Wow... That's the power of music for you...",
+                "Title": "バーバラについて…",
+                "Content": "歌の上手な牧師の少女を知ってる？…えっ、アイドル？…んと、握手会？…えーっと、単独ライブ？…そうなんだ。音楽ってやっぱり奥が深いね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Razor",
-                "Content": "Ah yes, the white-haired fellow from Wolvendom? Raised by wolves? Really? ... No wonder his scent is so familiar...",
+                "Title": "レザーについて…",
+                "Content": "あの奔狼領の白髪の少年は、へえ、そうなんだ。狼に育てられたのか…道理で、彼の匂いを懐かしく感じるわけだ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Mona",
-                "Content": "Oh, that astrologer? How should I put it? Fortune-telling and my singing are the same: Both lead to you being so poor you can't even cough up the money for a drink! ...You think that astrology is a cultural tradition, so at least still has some value? Hmph, so rude. In that case, so too is singing, so it still has its value too!",
+                "Title": "モナについて…",
+                "Content": "あっ、あの占星術師のことかい？そうだね、占いもボクの詩と同じで、酒代すら稼げないほど役立たない技術だね！…星占いは伝統文化だから、役立たずじゃないって？うっ、失礼だよ、それなら詩だって役立つよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diona",
-                "Content": "There's a special drink known far and wide at Cat's Tail. But it ah... ahh... ACHOO! *sniffs* How about you go and fetch one for me? I'll be truly thankful, I promise.",
+                "Title": "ディオナについて…",
+                "Content": "キャッツテールの人気特製カクテル！でも…うっ、くしゃみが。ボクの代わりにもらってきてくれないかい？感謝するよ。約束だよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "How do you explain white chalk in black soil, or the earth's dense crust amidst the emptiness of space? Same reason the purest soil gave birth to human life... It's an ancient power with unmistakable properties. Trying to harness it is dangerous indeed, I can't imagine what would happen if someone lost control of it in the city... Ah, never mind! What goes on within Mondstadt's walls is up to Mondstadt's people to deal with!",
+                "Title": "アルベドについて…",
+                "Content": "黒土と白亜、宇宙と地層、無垢なる土から原初の人間を創る…こんなあまりにも行き過ぎた能力は看過できないよね。もし危険な古の技術が城内で暴走でもしたら——まっ、いっか、モンドの問題はモンドの人に解決してもらおう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Morax",
-                "Content": "Have you seen that gentleman around? Huh? He's just a normal man by the name of Zhongli now? That must be quite the change for that old block-head. Come with me to see him, will you? I have a vintage I dug up from Windrise that I can take as a condolence gift. Oh, ahh... did he still seem strong when you saw him? How strong? Am I likely to get blown away?",
+                "Title": "モラクスについて…",
+                "Content": "あのじいさんに会ったのかい？彼は元気だった？えっ、「鍾離」という名前の一般人になってた？あの頑固頭からしたら、これは大きな変化だろうね。ボクと一緒に彼に会いに行こうよ、この風立ちの地に埋められた酒も持ってさ。あっ、そうだ、彼はまだ強いのかい？力はあとどれくらい残ってる？ボクが会いに行ったら、吹き飛ばされたりしないよね？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula has good taste when it comes to beverages of the alcoholic variety. Come summer or winter, she always likes them ice-cold. That's rare among Mondstadters these days! She and I would make great drinking buddies. Huh? My songs about the Lawrence Clan... She's heard them already? Eh, no harm done. Maybe she and I can do a duet sometime!",
+                "Title": "エウルアについて…",
+                "Content": "エウルアのお酒の趣味はなかなか面白いものだよ。夏でも冬でも氷を入れた冷たいのを飲むんだ。彼女みたいなのは、今のモンドにそういないだろうね。彼女とはいい飲み友達になれそうだよ。ん？ボクの作ったローレンス家の歌が…彼女の耳にも？あははっ、それがどうしたの？もしかしたら僕たち、一緒に歌えるかもしれないね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baal",
-                "Content": "So, I hear you defeated the mighty Raiden Shogun? Ah, I recall the days when she was a kagemusha, seeking to perfect her martial prowess. Hehe, she now no doubt employs a wide range of reasoning to get you to train with her. Oh but yes, come close and I shall let you in on her weakness — desserts!",
+                "Title": "バアルについて…",
+                "Content": "あの偉そうにしている雷電将軍を倒したんだって？うーん…彼女は影武者をやっていた頃から究極の武道を追い求めていた。だから今、きっと色んな理由を駆使して君を稽古に誘うだろうね。よし、じゃあこっそり君に彼女の弱点を教えてあげよう。ちょっと耳貸して——それはね～「スイーツ」だよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Buer",
-                "Content": "The first thing you think of when you hear \"Dendro Archon\" is her power over dreams. Her dreams are akin to my ballads: full of emotion and imagination. It goes without saying that we get along really well.",
+                "Title": "ブエルについて…",
+                "Content": "草神のこと？草神と言ったら、真っ先に彼女の「夢境」に関する権能を思いつくでしょ？ボクの作る詩歌と同じように、彼女の創造する夢境も浪漫と想像力に満ち溢れているんだ。ボクたち、すっごく気が合うんだよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Furina",
-                "Content": "A bard must be versed in both music and song, but a stage performer requires far more skills than just these... Hey, don't you think we should invite her over to put on a show at the next Windblume Festival? ...Huh? You want me to talk about how she saved Fontaine? Well, I mean, she's such a talented artiste, it's no wonder. I wouldn't be surprised even if she'd saved the entire world.",
+                "Title": "フリーナについて…",
+                "Content": "吟遊詩人が得意とするのは演奏や歌だけど、劇の演者となると、それ以上の能力が必要になってくるんだ…いっそ次の風花祭は、フリーナも連れてきて一緒に公演するのはどうかな？——ん？彼女がフォンテーヌを救ったことについてもっと聞きたいって？うーん、あれほどの芸術的才能を持った人が世界を丸ごと救うなんて、まったくもって不思議な話じゃないでしょ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Masquerade of the Guilty\""
                 ]
             },
             {
-                "Title": "More About Venti: I",
-                "Content": "Perfect timing, Traveler! I was about to ask you — what is your greatest wish?",
+                "Title": "ウェンティを知る · 1",
+                "Content": "ちょうどいいところに来たね、旅人さん。君の願いが何か聞かせてほしいんだ。",
                 "Tips": []
             },
             {
-                "Title": "More About Venti: II",
-                "Content": "There's never a dull moment traveling with you! The only minor inconvenience is that pesky little pixie thing that follows you everywhere... She never stops eating — I can't begin to imagine how much you spend on food!",
+                "Title": "ウェンティを知る · 2",
+                "Content": "君と一緒に旅をするのは面白いよ。気がかりな点を挙げるとすれば、君の傍にいるあのチビかな。あんなによく食べるんじゃ、君たちの食費もバカにならないだろう？アハハ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Venti: III",
-                "Content": "The Pyro Archon is a wayward, warmongering wretch, and the Geo Archon is a brutish, blundering buffoon! How do I know? Because, this is written in the epic poems of days gone by!",
+                "Title": "ウェンティを知る · 3",
+                "Content": "火の神は横暴で戦い好き、岩の神は人の心が分からない頑固者だよ。どうしてこんなことを知っているのかって？エヘヘ、叙事詩の中にはっきりと書いてあるからね。彼らの物語、あの時代の物語が。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Venti: IV",
-                "Content": "Celestia... I'm not sure even I could fly that far. In any case, the water there tastes foul, and the fruit is bland. You know what that means? No cider! Haha, in that case, I wouldn't go there even if I was invited.",
+                "Title": "ウェンティを知る · 4",
+                "Content": "天空の島か。ボクでもあそこまで飛べるか分からないよ。それにあそこには美味しい水も、木の実もないんだ。美味しいお酒なんてもってのほかだよ？ヘヘッ、あそこには頼まれたって行きたくないね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Venti: V",
-                "Content": "My greatest wish? It has always been to roam free and experience the whole world. Now, I would add that wherever I go, it simply must be with you! Each day with you is an adventure, and where adventurers go, storytellers must follow!",
+                "Title": "ウェンティを知る · 5",
+                "Content": "ボクの願い事？うん、昔はこの世界全体を巡りたいと思っていたよ。今も同じさ。ただ、条件が一つ増えただけ。それは君と一緒にってことさ。君がいてこそ完璧なんだ。やっぱり語り手は冒険者と一緒にいないと、エヘへへ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Venti's Hobbies",
-                "Content": "I like to drink! And I like the wind! If only there were such a thing as wind-brewed cider...",
+                "Title": "ウェンティの趣味…",
+                "Content": "ボクはお酒が好きなんだ！あと風もね！うーん、風でできたお酒があったらいいのに。",
                 "Tips": []
             },
             {
-                "Title": "Venti's Troubles",
-                "Content": "I'm actually highly allergic to cats. I start sneezing as soon as they enter the vicinity, and... Aah... Aa-choo! Ugh, apparently I can't even THINK about cats without sneezing. Do you think there is a cure for this monstrous affliction?",
+                "Title": "ウェンティの悩み…",
+                "Content": "実は、猫が近くにいるだけでくしゃみが止まらなくなるんだ…ハ、ハハ、ハクションッ！うーん…想像するだけでもダメだ…もう、これってどうすれば治るか知らない？",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Here, have an apple. I just picked it. Look how ripe and juicy it is... *munching* ... Truly the fruit of the gods.",
+                "Title": "好きな食べ物…",
+                "Content": "君も一つリンゴをどう？もぎたてだよ。ガブッ、あぁ…シャクシャクしていて甘い。リンゴこそが神からの贈りものだよね！",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Hmm, what's that tasty morsel you've got there...? Eww! A melted cheese pancake? A smelly, sticky, slimy, disgusting mess!",
+                "Title": "嫌いな食べ物…",
+                "Content": "何か美味しいものを作っているのかい？おや～？チーズパンケーキ！これは…これはダメ。熱くてベタベタしていて。うー…ボクにはクドすぎるんだよ…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Ahh, quite delightful! So... could I get the same again tomorrow? ...And maybe the day after that?",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "ふぅ、満足、満足！明日もあるんだよね？それから明後日も！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Oof, I'm so full... I'll have to pass on the post-meal fruits this time...",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "ふぅ、お腹いっぱい。食後のフルーツも食べられそうにないや…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I can't believe it, but I don't think I can stomach this... Oh boy... What a predicament.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "このボクですら苦手な料理だなんて。うぅ…困っちゃったな。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Someone once told me you're supposed to eat a cake on your birthday... Tada! Here's your birthday cake — it's apple-flavored! And here's a spoon. The cake didn't rise properly in the oven... That's why it looks more akin to an apple pie... Ugh, baking is really quite complicated!",
+                "Title": "誕生日…",
+                "Content": "以前、友達から誕生日はケーキを食べるって聞いたんだ…ほら、リンゴケーキだよ。はい、スプーン。焼き上げる時に少し崩れちゃったからアップルパイみたいだけどね。エヘ、スイーツって本当に難しいね。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Woah! What was that?",
+                "Title": "突破した感想 · 起",
+                "Content": "えっ、今なにかあったの！？",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Good work. Shall we repose for a moment with a tune? Shall it be a capriccio or a serenade?",
+                "Title": "突破した感想 · 承",
+                "Content": "お疲れ～音楽を聴いてリラックスしようか？カプリチオがいい？それともセレナーデ？",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Come, sit with me. I've written a new poem. I call it \"Wind of the Traveler.\"",
+                "Title": "突破した感想 · 転",
+                "Content": "さあ、こっちにおいで～新しい詩を作ったよ、タイトルは『旅人の風』にしようか。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Hmm... Though I've long since viewed this scenery a great many times, there is something different about seeing it again with you. Surely you're not still concealing some other wondrous abilities? Hmm, even if you were, it would simply further prove that my intuition is correct.",
+                "Title": "突破した感想 · 結",
+                "Content": "うーん…この景色は何度も目にしてきたのに、君が隣りにいるとまるで新しいものに見えるんだ。まさか君…不思議な力を隠し持ってたりしないよね？…あっ、それでもいいや、ボクの人を見る目が確かだってことだもんね、エヘヘッ！",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Yoo-Hoo!",
+                "Title": "元素スキル · 1",
+                "Content": "ふぅ～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Here we go!",
+                "Title": "元素スキル · 2",
+                "Content": "ここだよ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Brace yourselves!",
+                "Title": "元素スキル · 3",
+                "Content": "足下に気をつけて～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Let's play!",
+                "Title": "元素スキル · 4",
+                "Content": "一緒に遊ぼうよ～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Think you can get away?",
+                "Title": "元素爆発 · 1",
+                "Content": "逃げようなんて思わないでよね？",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Time for takeoff!",
+                "Title": "元素爆発 · 2",
+                "Content": "風だ～",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Wouldn't gliding be faster?",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "走るより飛ぶほうが速いよ？",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "Yahoo!",
+                "Title": "風の翼を広げる · 1",
+                "Content": "ヤッホ～",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "*clears throat* Have you heard The Ballad of the Treasure Chest?",
+                "Title": "宝箱を開ける · 1",
+                "Content": "コホンッ、ここで一曲、「宝箱の歌」！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Thank Barbatos! Wait a minute...",
+                "Title": "宝箱を開ける · 2",
+                "Content": "てへっ、「風神のご加護」ってやつ？",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "What a find! I wonder how many bottles this'll be worth...",
+                "Title": "宝箱を開ける · 3",
+                "Content": "お酒が何本も買えるね～",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Ugh, I'm not in the mood for this!",
+                "Title": "HP低下 · 1",
+                "Content": "待って、これじゃ面白くないよ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Oh, dear!",
+                "Title": "HP低下 · 2",
+                "Content": "うわぁ、ボクばかり攻撃しないでよ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "That was uncalled for.",
+                "Title": "HP低下 · 3",
+                "Content": "ひどいよ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Let me try!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "ボクに任せて～",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Don't give up!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "まだ諦めちゃダメだよ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Let me sleep a while...",
+                "Title": "戦闘不能 · 1",
+                "Content": "少し寝よう…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Oh no, my lyre is broken...",
+                "Title": "戦闘不能 · 2",
+                "Content": "ありゃ、弦が切れちゃった…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Ah... Ugh...",
+                "Title": "戦闘不能 · 3",
+                "Content": "バタンキュ～",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ah!",
+                "Title": "ダメージを受ける · 1",
+                "Content": "アチャ～",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "How rude!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "乱暴だな。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Give me a moment to compose myself.",
+                "Title": "チーム加入 · 1",
+                "Content": "音階調整お～わり！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Didn't keep you waiting, did I?",
+                "Title": "チーム加入 · 2",
+                "Content": "待たせちゃった？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Ready for a rehearsal?",
+                "Title": "チーム加入 · 3",
+                "Content": "ウォーミングアップしよっか。",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Breezy Ode",
-                "Desc": "Venti's outfit. The clothes of a carefree bard.",
+                "Name": "緑風に結ばれた詩",
+                "Desc": "ウェンティの衣装。自由気ままな吟遊詩人の服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,9 +501,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108113,
             "JD": 108112,
-            "Name": "<b></b>",
-            "Eff": "Decreases all party members' gliding and sprinting Stamina consumption by 25% for 1800s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Venti's specialty. Other than the Cecilia flowers used for decoration, the ingredients are no different from normal. But if you taste it carefully, you can taste the flavor of \"a wind that brings hope and tiny twists of fate.\" Perhaps... this is exactly what he wants.",
+            "Name": "<b>真·風神ヒュッツポット</b>",
+            "Eff": "チーム全員が滑翔とダッシュに消費するスタミナ-25%、継続時間1800秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "ウェンティのオリジナル料理。装飾用のセシリアの花を除けば、普通の風神ヒュッツポットと何の変りもないように見えるが、ゆっくり食べてみると、「些細な転機と希望の風」の味がする。もしかして…これがウェンティの気持ち？",
             "Recipe": {
                 "100013": 4,
                 "100080": 4,
@@ -511,8 +511,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The bright blue of a cloudless sky and the melodious tone of Der Frühling complement each other perfectly.",
+            "Name": "<b>ウェンティ·青空</b>",
+            "Desc": "名刺の飾り紋。<br>天空の青色は「フリューリング」の音色と似合うはずだよね。",
             "Pic": "UI_NameCardPic_Venti_P"
         }
     }

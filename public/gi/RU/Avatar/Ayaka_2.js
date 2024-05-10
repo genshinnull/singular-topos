@@ -4,466 +4,466 @@ var _AvatarFetterConfig_ = {
     "2": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "A pair of siblings have inherited the Kamisato Clan, one of the three most respected and prestigious clans in Inazuma City.<br>The elder brother, Ayato, is the head of the clan and is in charge of government affairs. While his younger sister, Ayaka, known by all as the Princess, takes care of the clan's internal and external affairs.<br>Ayaka often appears at social occasions and has more interactions with the common folk. As such, she is better known by the people and has gained a higher reputation than her elder brother. This has earned her the elegant title of Shirasagi Himegimi.<br>As is known to all, Ayaka, the daughter of the Kamisato family, is a figure greatly admired by the people for her beauty, dignified demeanor, and noble character.",
+                "Title": "О персонаже",
+                "Content": "Брат и сестра унаследовали власть в клане Камисато, одном из трёх самых влиятельных и уважаемых кланов Инадзумы.<br>Старший брат, Аято, стал главой клана и взял на себя все государственные дела. А его младшая сестра, принцесса Аяка, занимается внутренними делами и внешними связями клана.<br>Аяка часто появляется на различных мероприятиях и больше общается с простыми людьми. И благодаря тому, что народ её знает лучше, она заработала себе более высокую репутацию, чем её старший брат, и получила элегантный титул «Сирасаги Химэгими».<br>Всем известно, что Аяка, дочь клана Камисато, вызывает всеобщее восхищение у народа за свою красоту, чувство собственного достоинства и благородный характер.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Across Inazuma, all affairs of state that do not go up to the Raiden Shogun are largely handled by the Triarchal Council.<br>The Council's executive powers are, in turn, divided amongst three groups known as the Tri-Commission: the Yashiro Commission, the Tenryou Commission, and the Kanjou Commission.<br>The three clans that hold power over these Commissions are as follows: Kamisato, Kujou, and Hiiragi. These three great clans are known throughout Inazuma.<br>Kamisato Ayaka is the young lady of the Yashiro Commission's Kamisato Clan, known far and wide as the Shirasagi Himegimi.<br>When asked the whys and wherefores of such a nickname, many Inazumans have their own explanations...<br>\"Lady Ayaka is as graceful and pure as an egret. And just look at her elegance, her clever yet proper speech — why should she not be named a Princess?\"<br>\"Lady Ayaka may be of noble birth, but she is gentle and polite to us. She is kind, loyal, and is willing to help others. She even went against the opinions of others and took in that commoner, Thoma.\"<br>There are as many opinions concerning this as there are people, but none can say where the \"Shirasagi Himegimi\" nickname actually originated.<br>Still, Ayaka's popularity amongst the people is quite plain to see.",
+                "Title": "История персонажа 1",
+                "Content": "Всеми государственными делами в Инадзуме, которые не передаются на рассмотрение сёгуну Райдэн, занимается Триединый Совет. А исполнительные полномочия Совета в свою очередь разделяются между тремя органами, известными как Трикомиссия: комиссия Ясиро, комиссия Тэнрё и комиссия Кандзё. Власть в комиссиях принадлежит трём кланам: Камисато, Кудзё и Хийраги. Эти три великих клана знамениты по всей Инадзуме. Камисато Аяка - молодая госпожа из клана Камисато, состоящего в комиссии Ясиро. Она широко известна как Сирасаги Химэгими. Когда у жителей Инадзумы спрашивают о происхождении этого титула, то объяснение у каждого своё... «Госпожа Аяка милостива и чиста, как белая цапля. Вы только посмотрите, как она элегантна, как умна и правильна её речь. Так почему бы ей не называться принцессой?»<br>«Возможно, госпожа Аяка и дворянского происхождения, но она ласкова и вежлива с нами. Она добра, верна и готова прийти на помощь. Она даже пошла против мнения остальных и приняла того простолюдина Тому».<br>Мнений по этому поводу столько же, сколько и людей, но никто не может сказать, откуда всё-таки взялся сам титул - Сирасаги Химэгими. Как бы то ни было, популярность Аяки в народе трудно не заметить.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "As the daughter of the Yashiro Commission's Kamisato Clan, Ayaka always has to remain alert to the jostling for power between noble families.<br>Being young, yet already famed throughout the land, she has been the inevitable target of provocation on the part of other noble scions who have grown jealous of the Kamisato siblings.<br>The creation and maintenance of a public image may be a formality, but for a house of standing like the Kamisato Clan, even meaningless routine has social significance.<br>Failing to take part in the tangled web of Inazuman political relations risks their position as head of the Yashiro Commission. As such, the two siblings came to an accord.<br>The elder brother, Ayato, preferring not to show his face too often, would busy himself with government affairs, while the act of maintaining the clan's image would be the responsibility of the elegant, socially-adroit younger sister, Ayaka.<br>Through her dignified, demure, and polite posture, Ayaka has very much secured a place for herself in the social arena. Whether she is negotiating with potential partners or dealing with difficult nobles, her actions are all well-founded and beyond reproach.<br>The internal clan affairs are also in her care. Indeed, their estates may have descended into chaos already, if not for her.",
+                "Title": "История персонажа 2",
+                "Content": "Как дочь клана Камисато, представляющая его в комиссии Ясиро, Аяка всегда должна быть в курсе всех перипетий борьбы благородных семей за власть.<br>Хоть Аяка и знаменита по всей стране, но она ещё очень молода и не может избежать провокаций со стороны отпрысков других благородных семейств, которые завидуют брату и сестре Камисато.<br>Формирование и поддержание общественного мнения - это, возможно, и чистая формальность, но для дома, занимающего такое высокое положение, как клан Камисато, даже малозначимые повседневные события могут иметь огромный резонанс в обществе. Если не разбираться в хитросплетениях политических интриг Инадзумы, можно легко потерять положение главы комиссии Ясиро.<br>По сути, брат и сестра пришли к соглашению. Старший брат Аято предпочитает не слишком часто показываться на людях и полностью окунулся в государственные дела, а вопросы поддержания имиджа клана взяла на себя элегантная и искушённая во взаимоотношениях с людьми младшая сестра Аяка.<br>Благодаря своему величавому, степенному и учтивому поведению Аяка заняла достойное место на общественной арене. Ведёт ли она переговоры с будущими партнёрами или увещевает несговорчивых дворян, она всегда убедительна и безупречна.<br>Внутренние дела клана также находятся всецело в её ведении. Если бы не она, владения клана давно бы уже погрузились в хаос.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "One autumn afternoon, Ayaka was on her way home from completing certain minor affairs when she happened to hear an old voice singing from within an old house.<br>Within was an old woman, blind in both eyes, whose stick-thin fingers produced music like flowing water as they plucked at her instrument's strings.<br>Perhaps it was due to her sharp ears, but the old lady heard Ayaka's footsteps and inquired as to who was outside. Not wishing to trouble the old lady, Ayaka replied that she was a nearby resident who had gotten lost and entered this place.<br>As a member of the Yashiro Commission, Ayaka was well-acquainted with the people's lives and quickly recognized this solitary old lady as the very same person who busked in the city streets when the weather was good.<br>The tune was outdated, and so was the song. As one who could not see, this lady had long fallen out of step with the times. Even in the nation that pursues eternity, some still endured such hard lives.<br>Out of the goodness of her heart, Ayaka, thusly incognito, spent a long time chatting with the old lady. Taking Ayaka for an ordinary maiden, the old lady spoke of the method of making and playing the koto, and even gave her some tea leaves that she had kept stored up.<br>Compared to the exquisite leaves that the Kamisato Clan had in stock, these rough leaves may as well have been grass, but Ayaka accepted them while profusely thanking her.<br>That day, she thought of her parents many times. Had they been around, would they not have grown this old someday?<br>Returning home, she spoke of her encounter with her brother, and the two siblings shared the rustic tea gifted to her by the old lady.<br>Afterward, Ayaka would come to see that old lady again every few days, each time posing as a person living nearby, and each time bringing with her some daily necessities that were well-loved by the common folk.<br>\"The sakura trees in the streets have bloomed again,\" Ayaka said to the old lady with a smile, \"and they are as lovely as your music.\"",
+                "Title": "История персонажа 3",
+                "Content": "Однажды осенним днём Аяка возвращалась домой, как вдруг из старого дома до неё донёсся голос пожилой женщины.<br>Женщина была совершенно слепа, а когда она перебирала струны своего инструмента тонкими, как прутики, пальцами, из него лилась музыка, напоминающая течение реки.<br>Благодаря своему острому слуху слепая женщина услышала шаги Аяки и спросила, кто это там на улице. Не желая смущать пожилую женщину, Аяка ответила, что она живёт неподалёку и что она забрела в эти места, потому что заблудилась.<br>Как член комиссии Ясиро, Аяка была прекрасно осведомлена о жизни людей и сразу узнала эту одинокую пожилую женщину - в хорошую погоду та любила выходить и петь на улицах города. Мелодия была старомодная, как и сама песня. Женщина была незрячей и поэтому давно отстала от времени. Увы, но даже среди народа, который стремится к вечности, встречаются люди, которым живётся очень непросто.<br>Добросердечная Аяка ненавязчиво разговаривала с пожилой женщиной. Приняв Аяку за обычную девушку, та поведала ей о способах игры на кото и даже подарила ей несколько чайных листьев. По сравнению с изысканными сортами чая, которые заваривали в клане Камисато, эти грубые листья могли показаться травянистыми, но Аяка все равно приняла их, рассыпаясь в благодарностях.<br>В тот день она много раз вспоминала о родителях. Если бы они были живы, достигли бы они такого преклонного возраста?<br>Вернувшись домой, она рассказала о встрече брату, и они вместе выпили простого чая, подаренного пожилой женщиной.<br>С тех пор Аяка раз в несколько дней навещала слепую. Всякий раз она говорила, что живёт по соседству, и приносила предметы первой необходимости, в которых так нуждаются простые люди.<br>«Деревья сакуры на улицах снова цветут, - с улыбкой сказала Аяка пожилой женщине, - они так же прекрасны, как ваша музыка».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "In people's imagination, the nobility's living expenses are orders of magnitude above the common folk. So for someone as noble as Kamisato Ayaka, surely she too must lead a life of wanton luxury.<br>This statement is only half right, however.<br>Ayaka does ostensibly live in a much more particular manner than the ordinary citizen.<br>The costs of studying flower arrangement and tea ceremony, sampling fine teas, and enjoying exotic flowers daily are also by no means small. However, these are all skills that she must master as a young lady of a noble house — such commitments can hardly be called \"wanton.\"<br>The things that can truly make Ayaka smile are, in fact, ordinary things that even the common folk can enjoy.<br>The making of snacks, fishing for goldfish by the ponds, squirreling herself away to read the latest novels from Yae Publishing House... Each one of these is but a tiny matter.<br>At such times, she is not the adored Shirasagi Himegimi, or Lady Ayaka, mistress of the great Kamisato estates. She is just \"Ayaka,\" an ordinary girl like any other.<br>Here, she sets her dignified externalized persona aside and sets her true, casual self free. Only as \"Ayaka\" can she lay down her heavy burdens and do the things that ordinary girls can do.<br>When hungry at night, she sneaks past the servants into the kitchen and makes herself some chazuke while humming a little tune. During tea ceremony classes, she might surreptitiously try to use the tea leaves to indulge in some romance-related astrology... The list of her little escapades goes on.<br>Though she has never told anyone this, Ayaka treasures her time as an ordinary girl above all else, for these moments of freedom are things she rarely ever has.",
+                "Title": "История персонажа 4",
+                "Content": "В представлении людей расходы дворян многократно превышают те суммы, которые тратит на жизнь простой люд. И девушка столь благородного происхождения, как Камисато Аяка, также должна тратить деньги расточительно и беспечно.<br>Однако это утверждение верно лишь отчасти. Внешне образ жизни Аяки сильно отличается от обычных граждан. Каждодневные расходы на изучение искусства икебаны и чайной церемонии, дегустацию изысканных сортов чая и покупку экзотических цветов вовсе не малы. Однако всё это навыки, которыми должна овладеть молодая женщина из благородного дома, и эти обязательства едва ли можно назвать «расточительством».<br>Но улыбку на лице Аяки вызывают вещи совершенно обычные - такие же, которым радуются простые люди. Приготовление закусок, ловля золотой рыбки в пруду, чтение последнего романа издательского дома Яэ в укромном уголке... Незначительные, казалось бы, вещи.<br>В такие моменты она не обожаемая Сирасаги Химэгими или госпожа Аяка, хозяйка огромных поместий Камисато. Она просто Аяка, обычная девушка, как все. Здесь она забывает о своём величественном образе, который создаёт в глазах других людей, и позволяет проявиться себе истинной, естественной и свободной.<br>Лишь будучи Аякой, она может снять с себя тяжкое бремя государственных дел и вести себя как обычная девушка. Проголодавшись среди ночи, она прокрадывается мимо слуг на кухню и, напевая какую-нибудь простенькую мелодию, готовит себе тядзукэ. Во время чайной церемонии она иногда тайком берёт листья и по ним гадает на любовь... И список её маленьких проделок можно продолжать и продолжать.<br>И хоть она об этом никому не говорит, Аяка ценит время, которое проводит как обычная девушка, превыше всего на свете. Ведь моменты свободы такая редкость в её жизни.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The tutors who guide Ayaka in her various arts once used to say: whether in tea ceremony, chess, the art of the sword, or all other affairs of elegance, Ayaka is already a master.<br>She is clearly already a noble lady of superb bearing, skilled with both the pen and the sword. To be able to teach such a pupil is a teacher's pride and joy.<br>Still, Ayaka thinks quietly to herself, does she truly have no regrets?<br>The essence of tea is peace and quiet.<br>The heart of the sword is the keenest edge.<br>The soul of chess is the wisdom to grasp the bigger picture.<br>These three she has grasped indeed, and the spirit of true friendship also.<br>And yet, Ayaka is still waiting for a friend to emerge who can walk alongside her on equal footing and stand by her side.<br>That person cannot see her as a member of the Yashiro Commission, or as the Shirasagi Himegimi, nor will their conduct towards her be bound by decorum or status. And if possible, they might also be well-versed in a great many fields of study, and have witnessed all manner of interesting things... and perhaps they might even be able to tell her a story in a pinch.<br>Only such a person might become Ayaka's bosom friend.<br>\"Surely, this is not too much to ask... But where might I find such a person?\"",
+                "Title": "История персонажа 5",
+                "Content": "Наставники, преподающие Аяке различные виды искусств, говорят, что, когда дело касается чайной церемонии, шахмат, искусства владения мечом или любого другого дела, в котором требуется элегантность, Аяка в них мастер.<br>Она благородная госпожа, её манера держаться превосходна. Она одинаково блестяще владеет и пером, и мечом. Наставлять такого ученика - истинная радость.<br>И всё же про себя Аяка часто задумывается, не сожалеет ли она о том, как проходит её жизнь?<br>Сущность чая - в мире и покое. Сердце меча - в его заточенном острие. Душа шахмат - это мудрость, заключающаяся в способности видеть общую картину. Этими тремя искусствами Аяка вполне овладела, но жаждет она духа настоящей дружбы.<br>Аяка надеется, что у неё появится друг, равный ей, с которым она сможет идти плечом к плечу. И чтобы такой человек не видел в ней члена комиссии Ясиро или Сирасаги Химэгими, не был бы связан этикетом или статусом. А если возможно, чтобы он также был сведущ в разнообразных областях знаний и повидал в жизни множество интересных вещей... И мог в трудную минуту рассказать ей ободряющую историю. Только такой человек мог бы стать близким другом Аяки.<br>«Я ведь прошу совсем немного... Но где же мне найти такого человека?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Moriwakamaru",
-                "Content": "\"Come, come, come,\"<br>\"Let's play Temari!\"<br>\"1, 2, 1, 2, 3,\"<br>\"The Temari goes up the Sacred Sakura Tree.\"<br>\"4, 5, 4, 5, 6,\"<br>\"Woosh, and over Mt. Yougou it flicks!\"<br>\"7, 8, 7, 8, 9,\"<br>\"The Temari returns into these hands of mine.\"<br>\"Yes, into little~ Ayaka's~ hands~!\"<br>This was Ayaka's favorite nursery rhyme back in the day.<br>Back then, she gave her favorite Temari the name \"Moriwakamaru,\" and she would dribble the multi-colored Moriwakamaru about while humming this very song.<br>Hearing her song, her parents and brother would be unable to stop themselves from smiling. Indeed, they would often join in the fun, tossing the Temari between them as a family.<br>But that was a long time ago, and Ayaka no longer plays games of Temari.<br>She has become an independent, powerful figure in her own right — and Moriwakamaru, the symbol of her childhood and the bearer of her precious memories, has also been stored away within Ayaka's cabinet.",
+                "Title": "Моривакамару",
+                "Content": "- Идём, идём, идём! Сыграем в тэмари! Раз, два, раз, два, три. Тэмари карабкается на Священную сакуру. Четыре, пять, четыре, пять, шесть. Вжик! И перелетает через Ёго! Семь, восемь, семь, восемь, девять. Тэмари снова у меня в руках. Да, в маленьких руках Аяки!<br>Это была любимая песенка Аяки, когда она была ещё совсем маленькой девочкой. Свой обожаемый мячик тэмари она назвала Моривакамару. Ловко ведя разноцветный Моривакамару, она напевала эту песенку. Услышав её мотивчик, родители и брат не могли сдержать улыбку и часто сами присоединялись к игре, кидая друг другу тэмари.<br>Но это было давно, и Аяка больше не играет в тэмари. Она стала важной и влиятельной фигурой, наделённой большой властью. А Моривакамару, напоминающий о детстве и хранящий столько бесценных воспоминаний, теперь лежит где-то в её кабинете.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Some years ago, the Clan underwent a huge change, and a heavy burden fell upon Ayato's shoulders. At that time, Ayaka was not yet the mature and capable person she is now.<br>She was originally a playful child, one who knew nothing of the clan's duties, and thus lacked the skill and experience needed for dealing with various kinds of people altogether.<br>But seeing her mother on her sickbed and her brother hard at work, Ayaka sensed that she too had to grow up.<br>So she decided to take up her long-disused sword arts and poetry, both staples of nobility. If she could master these two, she could at least pass for a decent lady of the Kamisato Clan, and thus help her brother show up at some festivals, alleviating his burden.<br>Truth be told, Ayaka was not preternaturally gifted and would spend much time being troubled by her inability to memorize poetry, write elegantly, or brandish her sword.<br>Yet she did not waver — a poem she failed to memorize once would be memorized fifty times, a poorly-written word would be written fifty times over, and a sword technique that failed would be swung fifty times more.<br>\"None may deflect a swing that has been practiced a thousand times.\" — This was something her mother told her.<br>When her mother left this world, Ayaka was no longer \"Little Ayaka.\" She was now Kamisato Ayaka, the young lady of the Kamisato Clan, one of the Shogun's three great clans.<br>Sword art training thus became part of her daily life and has remained so to this day without pause.<br>On one particular day, Ayaka, at last, defeated an opponent in a single strike. In that instant, as she stood in the middle of the dojo, icy flowers condensed all about her. And there, upon the tip of her sword, now hung a Vision, icy and bright.<br>\"None may deflect a swing that has been practiced a thousand times\" indeed — and even the gods may thus be moved.",
+                "Title": "Глаз Бога",
+                "Content": "Несколько лет назад клан пережил серьёзные перемены, и на плечи Аято легло тяжёлое бремя. В те времена Аяка ещё не была тем зрелым и ответственным человеком, которым стала сейчас. Поначалу она была игривым ребёнком, ничего не знающим об обязанностях клана. У неё совершенно не было ни навыков, ни опыта общения с разными людьми. Но, увидев, как мать из-за болезни прикована к постели, а брат тяжело работает, Аяка поняла, что ей пора вырасти.<br>Итак, она решила возобновить давно заброшенные занятия фехтованием и поэзией - неотъемлемые атрибуты дворянства. Если бы она сумела овладеть этими двумя искусствами, она по крайней мере стала бы благородной дамой клана Камисато и помогла бы брату, появляясь на различных праздниках и тем самым облегчая его ношу.<br>По правде говоря, особой одарённостью Аяка не отличалась. Ей приходилось тратить много времени, поскольку она никак не могла запомнить стих, каллиграфия хромала, а меч не хотел слушаться.<br>Но Аяка не сдавалась. Если она не могла запомнить стих за один раз, она повторяла его 50 раз. Неуклюже написанное слово она выводила ещё 50 раз. И если ей не удавался какой-то приём фехтования, она била воздух мечом ещё 50 раз.<br>«Никто не сумеет парировать выпад, который ты повторила на тренировке тысячу раз», - говорила ей мать.<br>Когда мать оставила этот мир, Аяка больше не была малышкой Аякой. Она стала Камисато Аякой, молодой госпожой из клана Камисато, одного из трёх величайших кланов сёгуна. Теперь искусство фехтования стало неотъемлемой частью её повседневной жизни, и так продолжается по сей день.<br>Однажды Аяке даже удалось победить соперника с одного удара. И в тот же миг вокруг неё, стоящей посреди додзё, возникли ледяные цветы. На кончике её меча появился Глаз Бога, ледяной и блистательный.<br>«Никто не сумеет парировать выпад, который ты повторила на тренировке тысячу раз». Это не оставит равнодушными даже богов.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Master of Inazuma Kamisato Art Tachi Jutsu — Kamisato Ayaka, present!<br>Delighted to make your acquaintance.",
+                "Title": "Привет...",
+                "Content": "Мастер инадзумского искусства Камисато Тати Дзюцу, Камисато Аяка к вашим услугам!<br>Рада познакомиться.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Stability",
-                "Content": "I only wish life could be as leisurely as this a little more often... How greedy of me.",
+                "Title": "Поболтаем: Стабильность",
+                "Content": "Я хочу одного, чтобы жизнь чаще бывала такой беззаботной, как сейчас... О, как я жажду этого...",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sword",
-                "Content": "A blade is like a tea-leaf. Only those who sample it many times can appreciate its true qualities.",
+                "Title": "Поболтаем: Меч",
+                "Content": "Клинок совсем как чайный лист. Лишь тот, кто вкусил его не единожды, способен оценить его истинное изящество.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Zoning Out",
-                "Content": "So this is a day in the life of the Traveler... Hehe, I'm learning more about you all the time.",
+                "Title": "Поболтаем: Отрешённость",
+                "Content": "Так вот он какой - день из жизни {F#путешественницы}{M#путешественника}... Я с каждым разом узнаю о тебе всё больше.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Famous Sword",
-                "Content": "A blade embraces its duty as a jeweler cherishes their gems.",
+                "Title": "Поболтаем: Знаменитый меч",
+                "Content": "Клинок предан своему долгу подобно тому, как ювелир верен своим самоцветам.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Come with me, let us find shelter from the rain.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Идём, найдём укрытие от дождя.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Her Excellency... What is she trying to communicate?",
+                "Title": "Когда гремит гром...",
+                "Content": "Её превосходительство... Что она пытается нам сказать?",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "\"Snow that once adorned the world in silver, thaws to reveal the gleam of the fruit upon frost-laden branches.\" *sigh* How picturesque! Only some tea would make this setting more complete.",
+                "Title": "Когда идёт снег...",
+                "Content": "«Снег, что некогда украсил мир серебром, тает, обнажая мерцание плодов на тронутых морозом ветвях»... Как живописно! Чтобы эта картина стала завершённой, не хватает лишь чая.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "There's a pleasant breeze and glorious sunshine... So, where shall we go for a walk?",
+                "Title": "Когда светит солнце...",
+                "Content": "Сегодня приятный ветерок и такое ласковое солнышко... Может быть, нам пойти прогуляться?",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Close your eyes and face the wind... It feels wonderful, doesn't it?",
+                "Title": "Когда дует ветер...",
+                "Content": "Закрой глаза и подставь лицо ветру... Чудесно, правда?",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Oh, good morning, Traveler. ...Whenever I see you in the morning, somehow, it makes me feel like... today is going to be a good day.",
+                "Title": "Доброе утро...",
+                "Content": "О, доброе утро, путешественни{F#ца}{M#к}. Всякий раз, когда встречаю тебя утром, мне почему-то кажется, что нас ждёт хороший день.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Good afternoon. It is normal to feel drowsy after lunch, might I interest you in a game of Go to stimulate the mind?",
+                "Title": "Добрый день...",
+                "Content": "Добрый день. Ощущать сонливость после обеда совершенно нормально. Может быть, сыграем в го, чтобы мозг скорее включился?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Greetings. An auspicious breeze blows this evening. Tonight will be peaceful.",
+                "Title": "Добрый вечер...",
+                "Content": "Приветствую! В этот вечер нас овевает такой приятный бриз. Ночь будет спокойной.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "\"Was it one's thoughts that drew him to my dreams? Had I known it a dream, one would not have awakened.\" Hehe, I love that poem.",
+                "Title": "Доброй ночи...",
+                "Content": "«Может быть, это его мысли привели его в мои сны? Знай я, что это сон, час пробуждения никогда не настал бы». Обожаю эти стихи.",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayaka: Yashiro Commission",
-                "Content": "\"Inazuma Shogunate, Yashiro Commission, Kamisato Clan.\" Widely known as one of the most distinguished clans in all of Inazuma, it is the branch of the Tri-Commission that manages ceremonial and cultural affairs. Since my parents passed, Brother and I assumed responsibility for all clan matters, big and small.",
+                "Title": "О Камисато Аяке: Комиссия Ясиро",
+                "Content": "Сёгунат Инадзума, комиссия Ясиро, клан Камисато. Широко известен как один из самых уважаемых кланов Инадзумы и представляет собой отделение Трикомиссии, занимающееся церемониальными и культурными вопросами. С тех пор как мои родители оставили нас, мы с братом взяли на себя ответственность за все дела клана, важные и не очень.",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayaka: Position",
-                "Content": "Many look up to me as the Shirasagi Himegimi and as the daughter of the Kamisato Clan. But the object of their respect has everything to do with my position, and nothing at all to do with me, Ayaka. It makes me think that... maybe, there is only one person I know who is truly able to get close to me...",
+                "Title": "О Камисато Аяке: Должность",
+                "Content": "Многие видят во мне Сирасаги Химэгими и дочь клана Камисато. Но объект их уважения связан исключительно с моей должностью и не имеет ничего общего со мной, Аякой. Напрашивается мысль о том, что... возможно, из всех знакомых мне людей только один человек действительно способен сблизиться со мной...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka: Aspiration",
-                "Content": "Today, as in the past, I aspire to be somebody whom everyone can trust. But what motivates me is no longer the responsibilities I shoulder, or the expectations of other people. Rather, it is the fact that you are this kind of person, too.",
+                "Title": "О Камисато Аяке: Чаяния",
+                "Content": "Сегодня, как и когда-то в прошлом, я стремлюсь стать человеком, которому может довериться любой. Но меня больше не мотивируют ни возложенная на меня ответственность, ни ожидания других людей. Скорее, тот факт, что тебе присущи те же качества, что и мне.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Teahouse",
-                "Content": "If you've got time, shall we take a walk to Komore Teahouse? To chat about the art of tea on a pleasant day like this seems like the sophisticated thing to do.",
+                "Title": "О нас: Чайный дом",
+                "Content": "Если у тебя есть время, может, заглянем в чайный дом «Коморэ»? Побеседовать об искусстве чаепития в столь приятный день - есть ли времяпрепровождение изысканнее?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Festivals",
-                "Content": "If I ever have the chance, I would very much like to experience the festivities of another nation with you one day. Though, I will need some guidance on local customs and etiquette, and advice on what gifts to bring... Could I trouble you to give me some guidance?",
+                "Title": "О нас: Праздники",
+                "Content": "Если выдастся шанс, когда-нибудь я с удовольствием познакомлюсь с праздничными традициями другого народа вместе с тобой. Правда, мне нужна будет информация о местных привычках и этикете, а также советы о том, какие подарки подготовить... Не затруднит ли тебя рассказать мне об этом?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Whispers of the Crane and the White Rabbit\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Visions are a seal of approval for those who are most ambitious. As for my own ambitions, they shall remain private for now. It is nothing more than an insignificant dream.",
+                "Title": "Глаз Бога...",
+                "Content": "Глаза Бога - знак одобрения для самых честолюбивых. Что касается моих целей и чаяний, пока я сохраню их в тайне. Это не более чем малозначимая мечта.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "It is said that \"the flavor of Zen is that of tea,\" and it is also said that \"the power of Zen is that of the blade.\" One might then ask: What does that say about the relationship between tea and the blade?",
+                "Title": "Давай поделимся...",
+                "Content": "Есть такое выражение «хочешь вдохнуть аромат дзэн - понюхай чай». Есть и другое «сила дзэн - в силе клинка». Напрашивается вопрос: что общего между чаем и клинком?",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Have you ever noticed the withering sakura tree in the city? For me, there is a beauty to the withering, it brings back fond memories of the spring. Most people don't agree — sakura trees that will never bloom again are removed. But when I look at a tree, all I want is to see it blossom again... just one more time...",
+                "Title": "Интересные вещи...",
+                "Content": "Тебе доводилось видеть в городе увядающие сакуры? Мне кажется, что в увядании есть определённая красота, ведь оно навевает воспоминания о весне. Многие люди не согласились бы со мной. Сакуры, которым не суждено уже зацвести, убирают с глаз долой. Но, глядя на дерево, всё, чего я хочу, - снова увидеть его цветущим... хотя бы один только раз...",
                 "Tips": []
             },
             {
-                "Title": "About Thoma",
-                "Content": "Thoma is a dear friend. He always lifts my spirits with his sunny disposition. In a sense, I think of him as another brother, and as a full member of the Kamisato Clan.",
+                "Title": "О Томе...",
+                "Content": "Тома - мой близкий друг. Он весь словно наполнен солнечным светом и всегда поднимает мне настроение. В некотором роде, я вижу в нём ещё одного брата и полноценного члена клана Камисато.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Kujou Sara of the Tenryou Commission is... not known to smile, and I have had my fair share of disputes with her. She is, however, a loyal servant to Inazuma, there is no question about that.",
+                "Title": "О Кудзё Саре...",
+                "Content": "Кудзё Сара из комиссии Тэнрё... Никто не видел её улыбающейся, а мне частенько доводилось спорить с ней о многих вопросах. Однако она верно служит Инадзуме, в этом нет никаких сомнений.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Mr. Shikanoin belongs to the Tenryou Commission, just like Miss Kujou. He is very... principled, sometimes even more determinedly so than Miss Kujou. The only thing is, when it comes to the question of which matters should be governed by his principles, I believe only Mr. Shikanoin himself knows the answer...",
+                "Title": "О Сиканоине Хэйдзо...",
+                "Content": "Господин Сиканоин, как и госпожа Кудзё, входит в комиссию Тэнрё. Он очень... принципиален, и зачастую действует гораздо решительнее госпожи Кудзё. Только вот ответ на вопрос о том, какие именно проблемы должны решаться с учётом его принципов, полагаю, знает один лишь господин Сиканоин...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Ah, little Sayu. She hasn't been causing you any trouble lately, has she? Hehe, if you ever notice her slacking off, please let me know.",
+                "Title": "О Саю...",
+                "Content": "А, малышка Саю. Надеюсь, она не доставляет тебе хлопот? Если вдруг заметишь, что она отлынивает от дел, дай знать.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Guesswork",
-                "Content": "The Almighty Shogun? It would be improper of me to comment, given that I am one of her subjects. All I will say is that... I think that Her Excellency must get lonely on the road to eternity.",
+                "Title": "О сёгуне Райдэн...",
+                "Content": "Всемогущий сёгун? Мне не должно высказывать своё мнение, ведь я принадлежу к числу её подданных. Так что я скажу лишь одно... Мне кажется, что её превосходительство очень одинока на своём пути к вечности.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Standpoint",
-                "Content": "To witness the Musou no Hitotachi and live to tell the tale is quite a remarkable feat. Even though I recognize her as our true deity with the power to change Inazuma's fate at will, if there is conflict between the two of you, then... I shall choose to side with you.",
+                "Title": "О сёгуне Райдэн: Положение",
+                "Content": "Быть свидетелем «Мусо но хитотати» и выжить - великий опыт, не так ли? Хотя для меня она - настоящее божество, которое может изменить судьбу Инадзумы в одно мгновение, если бы вы столкнулись, я была бы на твоей стороне.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "I have always greatly enjoyed working with Guuji Yae. Organizing festival affairs generally takes a lot of effort and doesn't generate much income, but Guuji Yae's events always come off both elegant and profitable.",
+                "Title": "О Яэ Мико...",
+                "Content": "Мне всегда очень нравилось работать с Гудзи Яэ. Организация праздников, как правило, отнимает массу сил и приносит не так много дохода, однако мероприятия Гудзи Яэ всегда оказываются не только изысканными, но и прибыльными.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "As the head of the Kamisato Clan, brother always has a full schedule of places he needs to be. I do try my best to share his load, but there is no changing the pressure he is subjected to all year round, and the toll it takes upon him. *sigh* If you see him, remind him to take care of himself, for his sister's sake...",
+                "Title": "О Камисато Аято...",
+                "Content": "Будучи главой клана Камисато, брат всегда держит под рукой длинный список мест, где ему надлежит быть. Я делаю всё возможное, чтобы как-то разгрузить его, однако мне не удаётся ослабить то напряжение, в котором он пребывает круглый год. Конечно, это сказывается на нём. Если увидишь его, напомни, чтобы не забывал заботиться о себе, хотя бы ради спокойствия сестры...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "The Yashiro Commission and the shrine maidens are responsible for festival affairs, and Yoimiya, as a fireworks expert, knows how to create an atmosphere. So we have become well acquainted with her over the years.<br>Hmm? Public order and fire prevention? We factor these concerns in well in advance during the planning stage. To deny people the chance to see fireworks simply for these reasons would leave them feeling very disappointed.",
+                "Title": "О Ёимии...",
+                "Content": "Комиссия Ясиро и жрицы храма занимаются вопросами праздника, а Ёимия, как специалист по фейерверкам, знает, как создать атмосферу. За все эти годы мы с ней хорошо узнали друг друга. М? Общественный порядок и меры пожарной безопасности? Мы взвешиваем все «за» и «против» задолго до праздника, ещё на этапе планирования. Если людей лишить возможности увидеть фейерверки исключительно из этих соображений, они будут чрезвычайно расстроены.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: I",
-                "Content": "Your request is quite unusual for me. Since I see you as a friend, it would only be fair to be open and honest with you, but if this means sharing secrets of the Kamisato Clan... I would ask that you keep anything I tell you in strict confidence.",
+                "Title": "Узнать больше о Камисато Аяке I",
+                "Content": "Твоя просьба кажется мне несколько необычной. Я воспринимаю тебя как друга, и было бы правильно обсудить с тобой всё открыто и честно. Но для этого мне придётся раскрыть секреты клана Камисато... Я прошу тебя сохранить всё, что я скажу, в строжайшей тайне.",
                 "Tips": [
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: II",
-                "Content": "The Kamisato Clan once suffered a major blow when we failed to protect a swordsmith of national significance. We were harassed by the Fatui, we lost many of our people, and we received a great deal of criticism. It all aged Father greatly, and severely damaged the Kamisato Clan's standing within the Shogunate. Brother has worked tirelessly to reverse the trend since he assumed leadership, but although our clan's position is now restored and the Yashiro Commission is unified once more, we still rely on Brother to make the decisions on all matters of any importance.",
+                "Title": "Узнать больше о Камисато Аяке II",
+                "Content": "Когда-то клан Камисато перенёс тяжёлый удар: нам не удалось защитить оружейника государственной важности. Фатуи не давали нам покоя, мы потеряли многих людей и подверглись жесточайшей критике. Отец сильно постарел от переживаний, а положение клана Камисато в сёгунате стало чрезвычайно шатким. Взяв бразды правления в свои руки, брат без устали работал над тем, чтобы повернуть ситуацию в нашу пользу. И пусть положение нашего клана восстановлено, а комиссия Ясиро снова объединилась, мы по-прежнему полагаемся на брата, ожидая от него решений по вопросам любой важности.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: III",
-                "Content": "The art of blade forging taught by the Shogun varies based on astrology, application, materials used, the furnace conditions, individual personalities, and elemental changes. These differences between smiths is what gave rise to the Raiden Gokaden. Swordsmiths capable of forging renowned blades are seen as spiritual personnel with sacred abilities, and as such they should be managed by the Yashiro Commission, which oversees all cultural, artistic, and ceremonial affairs. So naturally, the swordsmith's betrayal is the fault of ineffectual management by the Kamisato Clan.",
+                "Title": "Узнать больше о Камисато Аяке III",
+                "Content": "Основополагающие принципы искусства ковки клинков, которому учит сёгун, могут различаться в зависимости от положения звёзд, способа применения оружия, используемых материалов, состояния плавильной печи, личных качеств мастера и стихийных изменений. Все эти различия между оружейниками и породили такое явление как Райдэн Гокадэн. Мастеров, способных создавать прославленные клинки, воспринимают как посланников духов, наделённых священными способностями. Все они подчиняются комиссии Ясиро, занимающейся любыми культурными, художественными и церемониальными вопросами. И, конечно же, в предательстве оружейника винят клан Камисато и неэффективность его работы.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: IV",
-                "Content": "My mother was the most incredible person. She was always so dignified and elegant, always smiling, no matter what situation she might be facing. She had so much to deal with in the clan on so many levels, but she took it all in stride — it was like nothing could ever faze her. Everything about her was perfect, and I say that without exaggerating. *sigh* But the moment she passed away, I realized... I couldn't hide behind my mother any longer. I wasn't little Ayaka any more.",
+                "Title": "Узнать больше о Камисато Аяке IV",
+                "Content": "Моя мать была невероятным человеком. Всегда исполненная достоинства, элегантная... Неизменно улыбающаяся независимо от того, в какой ситуации оказалась... В клане она отвечала очень за многое, на очень разных уровнях, но относилась к этому спокойно, как к своему долгу. Казалось, ничто не может выбить её из колеи. Всё в ней было идеально, и я сейчас не преувеличиваю. Но в тот миг, когда она покинула нас, мне стало ясно... Что я больше не могу прятаться в тени своей матери. Я перестала быть малышкой Аякой.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kamisato Ayaka: V",
-                "Content": "What I want to say next is perhaps not befitting of a member of the Inazuma Shogunate, Yashiro Commission, Kamisato Clan, but... unless I am mistaken, I trust that you will not take issue with this slight departure from convention on my part...<br>That is to say... I'm a little tired, may I rest my head on your shoulder? Just for a moment.",
+                "Title": "Узнать больше о Камисато Аяке V",
+                "Content": "Наверное, не пристало представительнице дома Камисато из комиссии Ясиро Инадзумы говорить такие слова, но... Надеюсь, я не ошибаюсь в своём убеждении в том, что тебя не смутит это небольшое отступление от правил с моей стороны...<br>В общем... Я слегка утомилась, можно мне положить голову тебе на плечо? Всего на пару секунд.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "Kamisato Ayaka's Hobbies",
-                "Content": "I have great affection for the arts: music, song, poetry, shougi, and dancing. And you?",
+                "Title": "Хобби Камисато Аяки...",
+                "Content": "Я испытываю безграничную страсть к искусству: музыке, пению, поэзии, сёги и танцам. А ты?",
                 "Tips": []
             },
             {
-                "Title": "Kamisato Ayaka's Troubles: Concerns",
-                "Content": "Troubles? Well, I mean... that's life, isn't it? There will always be things that don't go one's way. But I do not wish to worry those around me on account of things that are my concern alone... so, it is best if I keep them to myself.",
+                "Title": "Трудности Камисато Аяки: Заботы",
+                "Content": "Трудности? Ну что тут скажешь... Это ведь жизнь, верно? Всегда будет что-то, что идёт не так, как хотелось бы. Но я не желаю нагружать тех, кто рядом, рассказами о том, что касается только меня... Я лучше сохраню всё в тайне.",
                 "Tips": []
             },
             {
-                "Title": "Kamisato Ayaka's Troubles: Desires",
-                "Content": "Openness is something I find very difficult. I constantly have to remind myself that as a lady of the Kamisato Clan, there are countless people watching and countless expectations to live up to. I must be a model of exemplary conduct at all times. But even so, shouldn't I still follow my dreams? Shouldn't I... share my true feelings with you?",
+                "Title": "Трудности Камисато Аяки: Желания",
+                "Content": "Открытость - то, что даётся мне с большим трудом. Я постоянно должна напоминать себе, что являюсь госпожой клана Камисато, что на меня устремлены сотни глаз, и мне следует оправдывать ожидания, коим нет числа. Каждую минуту своей жизни я должна служить образцом безупречного поведения. Но даже в этом случае, разве я не могу следовать за своими мечтами? Разве я не могу... открыть тебе свои истинные чувства?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I'm fascinated by food from overseas. Though I don't get to try it very often... So, if I had to choose something from Inazuma, then probably... Chazuke. But not when anybody else is watching... So I tell you that in confidence.",
+                "Title": "Любимая еда...",
+                "Content": "Заморские блюда приводят меня в восторг. Правда, мне нечасто удаётся отведать их... Если бы мне предложили выбрать что-то из Инадзумы, то мой выбор -... тядзукэ. Но только когда никто не видит... Так что это наш с тобой секрет.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Though I do not eschew animal fat and organs entirely, they are far from my first choice.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Я не стала бы утверждать, что полностью отказалась от жирного и ливера. И всё же это не самая моя любимая еда.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm... Yes, I am truly fortunate...",
+                "Title": "Подарок I",
+                "Content": "Мм... Я так счастлива...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Thank you for the opportunity to try this dish. I will always savor it.",
+                "Title": "Подарок II",
+                "Content": "Спасибо, что дал{F#а} мне попробовать это блюдо. Я никогда не забуду его вкус.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hmm... It's a bit greasy for my taste.",
+                "Title": "Подарок III",
+                "Content": "Ох... Это блюдо для меня тяжеловато.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Come with me! We're not going far away — I promise it won't delay you too much.<br>I managed to find out when your birthday was well in advance, so I could prepare in good time. Hopefully this wasn't assuming too much, but I guessed you might prefer this to an expensive gift.<br>In honor of your birthday, please allow me to perform a fan dance for you.",
+                "Title": "День рождения...",
+                "Content": "Идём! Тут недалеко. Обещаю, я не слишком тебя задержу. Мне удалось выяснить, когда у тебя день рождения, причём довольно давно, так что времени на подготовку было предостаточно. Может быть, это слишком самонадеянно с моей стороны, но мне почему-то кажется, что ты предпочтёшь это дорогому подарку. В честь твоего дня рождения позволь мне исполнить для тебя танец с веером.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Thank you very much. It has been richly rewarding to learn from you so far, and I believe my skills with the blade can go even further still.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Огромное тебе спасибо. Я нахожу бесценной эту возможность учиться у тебя. Надеюсь, мои навыки обращения с мечом станут ещё лучше.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Thank you for your guidance. With your assistance, I am gaining a more thorough understanding of my capabilities.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Спасибо тебе за твоё чуткое руководство. Благодаря твоей поддержке я всё лучше понимаю, в чём мои сильные стороны, и на что я способна.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I feel more competent now than ever before. I even have the time outside my work for the Yashiro Commission to try some new things. Would you like to try one of my home-made snacks? I just learned how to make them recently.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Сейчас я чувствую себя способнее, чем когда-либо. Мне даже удалось попробовать кое-что новое в свободное от работы в комиссии Ясиро время. Хочешь отведать домашних угощений? Теперь я умею готовить их.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "\"Though I cling to that which has given me the strength to hold on, the weight of letting go is ever-foreboding.\"<br>My apologies, it should be a happy occasion, and yet it is such a sad phrase that comes to mind. Our time together has been so pleasant that I am fearful of losing what I have gained. I'm sorry, I must compose myself.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "«Да, я цепляюсь за то, что всегда давало мне силы, чтобы продолжать жить, но необходимость отпустить то, что дорого, давит на меня». Прости, этот миг должен был быть наполнен счастьем, но так уж получилось, что мне вспомнилась эта грустная фраза. Время, что мы провели вместе, было таким приятным! И я очень боюсь потерять всё, что оно подарило мне. Извини, мне нужно взять себя в руки.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Take flight.",
+                "Title": "Элементальный навык I",
+                "Content": "Лети.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "My apologies.",
+                "Title": "Элементальный навык II",
+                "Content": "Прошу прощения.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Whirling snow.",
+                "Title": "Элементальный навык III",
+                "Content": "Снежный вихрь.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Embrace the ice.",
+                "Title": "Взрыв стихии I",
+                "Content": "Поддайся льду!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Sakura swirl.",
+                "Title": "Взрыв стихии II",
+                "Content": "Вихрь сакуры.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Kamisato Art: Soumetsu!",
+                "Title": "Взрыв стихии III",
+                "Content": "Искусство Камисато: Сомэцу!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Collecting rare and exquisite treasures... Yes, this seems suitably sophisticated.",
+                "Title": "Открытие сундука I",
+                "Content": "Коллекционирование редких и изысканных сокровищ... Да, для этого нужен тонкий вкус.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Hehe... Today is a lucky day.",
+                "Title": "Открытие сундука II",
+                "Content": "Ха-ха... Мне сегодня везёт.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "I shall treasure this good fortune.",
+                "Title": "Открытие сундука III",
+                "Content": "Я буду дорожить этой удачей.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I will not stand for this.",
+                "Title": "Низкий уровень HP I",
+                "Content": "Я этого не потерплю.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "A worthy opponent...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Достойный противник...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "We ought to end this!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Мы должны положить этому конец!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Do not overdo it.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Не переусердствуй.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Take care!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Будь осторожней!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Pardon my indiscretion...",
+                "Title": "Без сознания I",
+                "Content": "Простите меня за неосторожность...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Much remains... unfinished...",
+                "Title": "Без сознания II",
+                "Content": "Как много... незавершённых дел...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I have dishonored... our clan...",
+                "Title": "Без сознания III",
+                "Content": "Я позорю... наш клан...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "So rude!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Как грубо!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Unthinkable...",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Немыслимо...",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Kamisato Ayaka, present.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Камисато Аяка к вашим услугам!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I await your instruction.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Жду ваших распоряжений.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "A pleasure to be working with you.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Мне будет в радость поработать с вами.",
                 "Tips": []
             }
         ]
@@ -475,15 +475,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340010,
-                "Name": "Springbloom Missive",
-                "Desc": "Ayaka's travel outfit. Its design is based on the Fontaine dresses depicted in light novel illustrations and seems to serve as a window into the lifestyle of proper ladies who live in that nation.",
+                "Name": "Послание весеннего цветения",
+                "Desc": "Наряд Аяки для путешествий. Его фасон напоминает о нарядах фонтейнских дам на иллюстрациях в лёгких романах. Судя по всему, подобная мода отражает образ жизни женщин из той страны.",
                 "Icon": "UI_AvatarIcon_AyakaCostumeFruhling",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Flawless Radiance",
-                "Desc": "Kamisato Ayaka's outfit. This kimono features an armor-coated skirt, displaying the nobility and resilience of the Shirasagi Himegimi.",
+                "Name": "Сияющий цветок",
+                "Desc": "Наряд Камисато Аяки. Нижняя часть кимоно покрыта бронёй, что олицетворяет возвышенную чистоту и настойчивость Сирасаги Химэгими.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -491,9 +491,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108300,
             "JD": 108284,
-            "Name": "<b></b>",
-            "Eff": "Revives the selected character and restores 20% of Max HP, then restores an additional 1,500 HP.",
-            "Desc": "Kamisato Ayaka's specialty. This is almost like a small, lovely, and intricate artwork, with its pale red outer coat covering the feelings that the young maiden began to harbor from that moment on. If one had the honor of enjoying such a treat while having tea with a princess as graceful and noble as a white heron, one would surely yearn to have that moment stretch into eternity.",
+            "Name": "<b>«Снег на горне»</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 20% от макс. HP + 1500 HP.",
+            "Desc": "Особое блюдо Камисато Аяки. Оно словно маленькое, милое и филигранное произведение искусства в своём бледно-красном наряде, которое скрывает зарождающееся в молодой девушке чувство. Любой, кому бы выпала честь насладиться такой трапезой и чаем вместе с изящной и благородной, словно белая цапля, принцессой, всем сердцем бы пожелал, чтобы этот прекрасный момент длился вечно.",
             "Recipe": {
                 "100092": 4,
                 "110006": 2,
@@ -501,8 +501,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Ayaka does constantly change out the fans she carries with her, of course. If you're buying her some as gifts, remember not to send summer fans or throwing fans. Dancing fans or tea fans are good choices, though.",
+            "Name": "<b>Веер</b>",
+            "Desc": "Именная карта.<br>Аяку не увидеть с одним и тем же веером. Если вы хотите что-нибудь ей подарить, забудьте о летних и метательных веерах. Танцевальные и чайные веера могут стать неплохим выбором.",
             "Pic": "UI_NameCardPic_Ayaka_P"
         }
     }

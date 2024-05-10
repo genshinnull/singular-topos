@@ -4,487 +4,487 @@ var _AvatarFetterConfig_ = {
     "46": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The 77th Director of the Wangsheng Funeral Parlor, a young lady managing the parlor's operations. Despite her position, she's an amiable person who puts on no airs.<br>Her antics are as plentiful as the sand on Yaoguang Shoal. She never ceases to shock people with her countless bizarre ideas.<br>Hu Tao may seem like all play and no work, spending every free moment on leisure and being widely considered a laissez-faire business owner.<br>It is only during funeral ceremonies, when she personally leads her undertakers through lamp-lit alleys, that she shows her dignified and solemn side.",
+                "Title": "캐릭터 상세정보",
+                "Content": "왕생당의 77대 당주, 왕생당의 업무를 주관하는 소녀. 당주 신분이지만 전혀 거드름 피우지 않는다.<br>그녀의 잔꾀는 요광 해안의 모래알보다도 많다. 주변 사람들은 그녀의 머릿속에 가득한 기발한 생각 때문에 깜짝 놀라곤 한다.<br>평소에 호두는 노는 것을 좋아하는 평범한 아이다. 틈만 나면 여기저기 휘젓고 다녀 주변 이웃들에겐 아무 일도 하지 않고 날로 먹는 당주처럼 여겨지기도 한다.<br>그러나 호두는 장례에서 직접 행렬을 이끌며 등불이 켜진 거리를 걸을 때만큼은 엄숙하고 진지한 모습을 드러낸다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Funeral ceremonies allow mortals to leave this world with dignity.<br>And Liyue's Wangsheng Funeral Parlor is said to be painting the last strokes on the scrolls of people's lives in the most respectful way.<br>Traditional funerals include multiple steps such as holding a wake, burial, putting up a memorial plaque... All of which are subject to strict rules.<br>Regardless of their social standing and level of wealth, all who depart deserve a ceremony that would do them honor. This is the Wangsheng Funeral Parlor's client service philosophy.<br>One would think that such a reputable organization ought to be led only by an individual of utmost learning and sagacity.<br>Yet the heavy mantle of the 77th Director has fallen on the shoulders of a young lady like Hu Tao.<br>She has got quite a reputation in Liyue. Whenever someone mentions Hu Tao, their neighbors find it extremely hard to navigate the conversation.<br>Although she is widely praised for her wit and shrewdness, her eccentric notions are not as welcome, as she often lets her imagination run wild.<br>As a three-year-old, she would read through volumes of classic texts while doing handstands. At six, she would cut classes and fall asleep in coffins. When she was eight, she started living in the parlor and learning the etiquette of funeral ceremonies...<br>One would never use the word \"measured\" to describe her behavior.<br>During her teenage years, Hu Tao was tasked with conducting a funeral ceremony for the first time.<br>The parlor's undertakers and consultants were anticipating her debut with their stomachs in knots as if they were suspended over the peaks of Jueyun Karst.",
+                "Title": "캐릭터 스토리1",
+                "Content": "장례는 세상을 떠나기 전 그 사람의 마지막을 장식한다.<br>리월의 「왕생당」은 인생이라는 책의 마지막 집필자라고 할 수 있다.<br>전통 장례엔 수많은 형식이 있다——안치와 경야, 묻는 방법, 위패와 기구…. 이러한 절차들엔 모두 엄격한 규율이 있다.<br>고인의 출신이나 재산에 관계없이 그들에게 알맞은 장례를 치러주는 것이 바로 왕생당이 손님을 대접하는 방법이다.<br>이렇게 중요한 조직의 책임자는 당연히 박학다식하고 신중하게 행동해야 한다.<br>하지만 77대 당주라는 중책은 호두라는 소녀에게 돌아갔다.<br>호두는 리월에서 꽤 유명하다. 사람들은 그녀에 관해 이야기할 때 한 마디로 설명하지 못하곤 한다.<br>사람들은 그녀가 똑똑하다고 칭찬하면서도 그녀의 기상천외한 생각을 꺼린다.<br>호두는 세 살 때 물구나무선 채로 책을 외우고 고전 명작들을 통독했다. 여섯 살 때 학교를 빼먹고 관에 들어가 꿀잠을 잤고, 여덟 살 땐 왕생당에 상주하며 장례 예절을 연구했다….<br>호두는 아무리 봐도 「신중」이란 단어와는 어울리지 않았다.<br>10살 무렵 호두는 처음으로 직접 장례를 지휘했다.<br>왕생당의 다른 장의사들과 객경들의 마음은 마치 절운간의 절벽에 걸려 있는 것 같았다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Fortunately, Hu Tao treats the parlor's operations with the utmost importance and is always looking to grow her business.<br>\"At the Wangsheng Funeral Parlor, the living give us Mora to see the dead on their way. We have a responsibility to both parties, so we gotta make sure both sides are happy.\"<br>When it comes to the parlor's rules, Hu Tao knows them all like the back of her hand.<br>Each day when the parlor closes its doors, Hu Tao invites consultants from different walks of life to pass their teachings on to the undertakers.<br>\"The funeral tradition is like science. It cannot be performed based on impressions and personal habits.\"<br>Of all the lecturers, Zhongli is the most revered one. As such, his lessons have proven to be the most effective in cultivating the competence of Wangsheng Funeral Parlor's undertakers.<br>Despite often being teased by Hu Tao due to his old-fashioned style, he is also the person that she trusts the most.<br>Apart from that, Hu Tao always instructs her undertakers to respect their clients' wishes and not insist on any particular form of funeral.<br>\"Some clients want nothing more than a peaceful ceremony, some opt for a more lively style of event. There are also wealthier clients who would request a funeral arrangement of the most pompous kind. The services we provide have to be tailor-made according to the clients' needs.\"<br>Ever since Hu Tao took over, the parlor's operations have been solid and reliable, with ceremonies conducted so tactfully that quite a few superstitious people in Liyue have changed their attitudes towards funerals.<br>Even so, Hu Tao still has a tendency to wander off, disappearing as soon as her undertakers are busy listening to lectures.<br>The hobbies and interests of this young director are just as eccentric as her personality, and yet it is difficult to say with certainty if those activities are of a purely leisurely nature.<br>Hu Tao's shadow can be seen in the moonlit docks or at the highest, most precarious viewpoints in the mountains, where she's likely to take in the scenery and shape her thoughts into beautiful poetry.<br>She loves to roam freely at night, looking for inspiration. When it strikes her, no matter where she is, she cannot help but compose a poem on the spot.<br>If they are particularly lucky, the traveling merchants taking respite around the Huaguang Stone Forest can spot a mysterious girl keeping herself amused in solitude.<br>Hu Tao can play a four-player card game accompanied by no one for hours on end.<br>That said, the joys of engaging in such activities remain a mystery to all but Hu Tao herself.",
+                "Title": "캐릭터 스토리2",
+                "Content": "다행히도 호두는 사업을 중시해서 사업에 결코 소홀했던 적이 없다.<br>「우리 왕생당은 산 사람의 돈을 받고 죽은 사람을 배웅하기 때문에 두 배의 책임을 지고 이승과 저승 사람을 모두 만족시켜야 해요.」<br>왕생당의 규칙에 대해 호두보다 잘 아는 사람은 없다.<br>매일 낮 가게 문을 닫을 때가 되면 호두는 박식한 객경들을 불러 젊은 장의사들에게 강의를 듣게 해준다.<br>「장례는 크고 깊은 학문이니 기억과 습관에 의존해서는 안 됩니다.」<br>여러 강사 중 가장 존경받는 건 바로 종려 선생이다. 그의 강의는 왕생당 장의사들의 소양을 크게 높일 만큼 아주 효과적이었다.<br>호두는 종려의 고리타분함을 종종 놀리곤 하지만, 그는 호두가 가장 신뢰하는 사람이다.<br>또 호두는 장의사들에게 장례가 특정 형식에 얽매이지 않도록 손님들의 요구 사항을 중시해야 한다고 지시했다.<br>「손님들에겐 각자의 요구 사항이 있습니다. 어떤 사람은 고인을 조용히 보내드리고 싶어 하고, 어떤 사람은 떠들썩하게 보내드리고 싶어 합니다. 그리고 최대한 화려하게 해달라고하는 부잣집 손님들도 있죠. 저희가 하는 모든 것은 손님들이 원하는 것에 달렸어요.」<br>호두가 지휘를 맡은 뒤, 왕생당의 경영은 안정되고 의식도 순조롭고 알맞게 진행됐다. 심지어 장례를 꺼리던 리월 주민들도 장례에 대한 생각을 바꾸게 되었다.<br>이렇게 말은 했지만, 장의사들이 훈련받고 있을 때 호두는 다른 곳에 가봐야 한다며 쏜살같이 자리를 비우곤 한다.<br>이 당주의 취미는 그녀답다고 해야 할지 아니면 너무 한가하다고 해야 할지 알 수가 없다.<br>달빛이 부둣가로 쏟아질 때, 산 위 누각의 가장 높은 곳에서 뒷짐을 진 채 시를 짓고 있는 이가 있다면 분명 호두일 것이다.<br>그녀는 밤에 돌아다니는 것을 아주 좋아하고, 어디에 있든 '느낌'이 왔다 하면 참지 못하고 시 한 수를 짓는다.<br>화강림의 산을 거쳐 가며 잠깐 쉬어가는 상인은 운이 좋으면 탁상 옆에 앉아 혼자서도 잘 놀고 있는 신비로운 소녀를 만나게 될지도 모른다.<br>네 명이 모여야만 할 수 있는 게임도, 호두는 자기 혼자 즐길 수 있다.<br>그 재미는… 아마 호두 자신만 알고 있을 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "The Ministry of Civil Affairs is guarded by two life-like stone lions, a symbol of power and authority.<br>However, Hu Tao, who happened to be passing by the ministry building one day, saw them in a different light. At first, she examined the lions with a thoughtful look, but soon enough, her pensive face gave way to a wide smile, as she slapped them on the fore-paws.<br>From that moment on, Hu Tao often visited and petted the stone statues. Not only would she talk to them, but also give them pet names — Whiskers for the one on the left and Mittens for the one on the right.<br>On occasion, she would even bring a bucket of water and a big brush to bathe them, each move so careful and deliberate that one might think that they were her actual pets.<br>As it happened, another feline, a living and breathing calico cat, could be found enjoying the local delicacies in front of Xinyue Kiosk, not too far from the ministry building. One day, some city folk came to play with the restaurant's favorite, providing an interesting foil for Hu Tao's peculiarities. Met with befuddled gazes of the bystanders, Hu Tao showed unwavering confidence.<br>\"Sure, your kitty's cute, but the same can be said about my Whiskers and Mittens. Their fur might be harder, but they're still just as fluffy! Any animal that brings people joy may become a pet. And when it comes to majestic looks, your little fur-ball simply can't measure up to my lions!\"<br>Suffice to say that this explanation was met with even greater consternation from the onlookers.<br>Yet the group of people shocked the most and most often by Hu Tao's antics were the ministry guards. Soft footsteps could often be heard in front of the building at around midnight. Initially, the guards suspected that it had been a thief preparing to rob officials. To their unceasing surprise, it would turn out to just be a young lady playing with the stone lions.<br>The guards were faced with an even bigger conundrum when, once everyone had reluctantly got used to her presence, Hu Tao discontinued her visits.<br>That meant that the responsibility for cleaning the statues fell on the guards' shoulders once again.<br>Subsequently, they decided to keep guard by the lions for many days, anticipating Hu Tao's return. Once they finally had the opportunity to ask her why she would not visit anymore, they received the most absurd of answers.<br>\"Whiskers and Mittens are adults now and can take care of themselves! Excuse me, I'm running late for my heart-to-heart with a Statue of the Seven regarding the meaning of life!\"",
+                "Title": "캐릭터 스토리3",
+                "Content": "총무부 문 앞을 지키고 있는 살아있는 듯한 돌사자 두 마리는 위엄의 상징이다.<br>하지만 그 앞을 지나던 호두의 생각은 달랐다. 돌사자를 한참 살펴보던 호두는, 생각에 잠긴듯하더니 이내 크게 웃고는 돌사자의 앞발을 힘껏 내리쳤다.<br>그 후 호두는 종종 돌사자를 찾아와 그들의 머리를 쓰다듬으며 무언갈 중얼거렸다. 그녀는 그들과 수다를 떨 뿐만 아니라 이름을 지어주기도 했다. 왼쪽 돌사자는 호냥이, 오른쪽 돌사자는 두냥이다.<br>심지어 왼손엔 온수 한 통을, 오른손엔 큰 털 빗을 들고 와서 돌사자를 목욕시키기도 했다. 아주 꼼꼼하고 진지한 것을 보아 아무래도 돌사자를 애완동물로 착각한 게 분명했다.<br>신월헌 문 앞엔 삼색고양이 한 마리가 있는데, 리월 사람들이 항상 밥을 챙겨주곤 했다. 마침 이날 한 주민이 고양이와 놀아주러 왔는데, 가까이 있던 호두와 대비돼 재미를 더 했다.<br>주위 사람들의 곤혹스러운 눈빛에도 호두는 당당했다.<br>「당신네 얼룩 고양이가 귀여운 것처럼, 우리 호냥이랑 두냥이도 엄청 귀엽거든요? 얘네가 털은 조금 거칠어도 꽤 복슬복슬 하다구요! 사람들에게 힐링을 주면 다 애완동물인 거죠. 호냥이랑 두냥이보다 멋있는 고양이는 없을걸요?」<br>설명을 하면 할수록 사람들은 점점 더 이해할 수 없었다.<br>총무부의 경비병들 또한 호두 때문에 놀란 게 한두 번이 아니었다. 밤만 되면 문 앞에서 가벼운 발소리가 들려 도둑이 든 줄 알았지만, 놀랍게도 돌사자와 놀러 온 어린 소녀였다.<br>그리고 사람들이 이 이상한 일에 익숙해졌을 무렵, 호두는 오히려 더 이상 나타나지 않았다.<br>그리고 경비병들은 고민이 생겼다——호두가 없으면 그들이 돌사자를 청소해야 하기 때문이다.<br>이에 경비병들은 며칠 동안 호두가 지나가기를 기다렸다. 그리고 마침내 나타난 호두에게 왜 안 온 거냐고 묻자, 그녀의 대답은 상상을 초월했다.<br>「호냥이랑 두냥이는 다 커서 더 이상 제 도움은 필요 없어요! 전 이제 신상과 인생 상담하느라 바빠요!」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Not long after her initial meeting with the little zombie, Hu Tao decided that, as her self-proclaimed true friend, she should grant Qiqi eternal peace.<br>Hu Tao would go on to kidnap Qiqi several times following much deliberation in every instance, including calculating the most auspicious time for the ceremony, aiming to follow the standard procedure of cremation, after which she would place Qiqi in a tomb on the outskirts of the city.<br>In fact, she would have succeeded already if not for Baizhu's timely interventions.<br>Each time the Bubu Pharmacy's owner managed to catch up with them, Hu Tao had already had Qiqi packed in a bag, with only her head sticking out, staring in utter confusion as Hu Tao was vigorously digging a hole for the pyre.<br>Afterwards, Hu Tao sent Qiqi an apology letter, in which she expressed deep regret that she had not been able to lay Qiqi to rest fast enough.<br>In Hu Tao's eyes, Qiqi passed away a long time ago, but has been trapped in this world and cannot free herself of her eternal suffering.<br>Baizhu, for his part, had grown ever more relentless in his pursuit of eternal life after meeting Qiqi. This act of defiance against the cycle of life and death was unacceptable to Hu Tao.<br>She wanted to bury Qiqi not only out of consideration for her friend but also to restore the natural order.<br>But Qiqi could not disagree more, as she was afraid of death and disliked Hu Tao for her attempts.<br>Because the struggle between Hu Tao and her had been going on for so long, Qiqi has experienced a breakthrough. She has started to remember places where she might hide to avoid being captured by Hu Tao.<br>Perhaps it was due to those desperate survival efforts that Hu Tao decided to do something unusual and dig deeper into Qiqi's past.<br>The story of her accident and the mystery of the adepti... That series of coincidences filled Hu Tao's heart with hesitation.<br>Since Qiqi's will to live is so strong, she should not be forced to move on. Given the circumstances, she could only be treated as a rare exception that eludes the natural laws.<br>Ever since, Hu Tao's attitude towards Qiqi has changed drastically, to the point that she would pamper her.<br>Unfortunately, the damage has been done and Hu Tao has become Qiqi's bugbear. The little zombie may need several years more to let go of her grievances.",
+                "Title": "캐릭터 스토리4",
+                "Content": "치치와 알고 지낸 지 얼마 안 됐을 때, 일방적으로 치치를 단짝으로 여긴 호두는 치치를 직접 묻어주겠다고 다짐했다.<br>호두는 여러 차례 시도해봤다. 적당한 때에 맞춰 치치를 잡아 온 뒤 절차에 맞게 화장한 후 교외에 있는 무덤에 묻어버리려고 계획했다.<br>불복려의 백출이 때맞춰 저지하지 않았다면 호두는 정말 치치를 묻어버렸을 것이다.<br>백출이 도착했을 때마다 치치는 포대에 담겨 작은 머리통만 내놓은 채 의문 가득한 표정으로 호두가 열심히 파놓은 화장용 구덩이를 쳐다보고 있었다.<br>그 후 호두가 치치에게 쓴 사과 편지엔 자신의 손이 너무 느려서 치치를 땅에 편안히 묻어주지 못해 미안하다는 내용이 적혀 있었다.<br>호두의 눈에 치치는 이미 죽었지만 이승에 갇혀 고통 받는 것처럼 보였다.<br>게다가 백출은 치치를 만난 뒤부터 불로장생을 염원하는 마음이 강해졌다. 이는 생사의 계율을 어기는 일이었기에 호두는 이해할 수 없었다.<br>치치를 땅에 묻는 건 치치를 위해서만이 아닌, 음양의 질서를 지키기 위함이기도 했다.<br>그러나 죽음이 두렵고 호두가 싫었던 치치는 절대 허락하지 않았다.<br>쫓고 쫓기는 과정이 길어지자 기억력이 나쁜 치치는 심지어 언제 숨어야 호두에게서 도망칠 수 있는지를 기억해내는 경지에 이르렀다.<br>살기 위한 치치의 노력이 호두의 마음을 움직인 걸까? 그녀는 평소와 다르게 치치의 과거를 열심히 조사했다.<br>뜻밖의 사고, 선가의 비밀…. 각종 우연에 호두는 고민에 빠졌다.<br>치치가 이렇게 살고 싶어 한다면 당연히 억지로 묻을 수는 없다. 그렇다면 치치를 천 번에 한 번 생기는 예외로 치부할 수밖에 없었다.<br>그때부터 치치에 대한 호두의 태도가 크게 바뀌었다. 냅다 안아 들고 튀었던 호두는 이제 치치의 안부를 묻곤 했지만, 안타깝게도 치치의 마음속에서 호두는 이미 사신이 되어버려 치치가 이 모든 걸 잊으려면 아마 앞으로 몇 년은 더 걸릴 것 같다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Hu Tao is not, in fact, best known for her role as Director, but for her other great accomplishment: the creation of poetry.<br>She dubs herself the \"versemonger of the darkest alleys,\" and free verse flows forth untamed from her mouth whenever she has free time to be out on the streets.<br>The \"Hilitune\" is Hu Tao's most famous work, well-loved not only by the people of the harbor, but ever on the lips of children as far as Qingce Village as well.<br>Hobbyists and critics alike were greatly surprised by the simple but profound originality of the \"Hilitune\" and its creation, and went to Wanwen Bookhouse in droves to search for the works of this great poet. Unfortunately, Hu Tao's anthologies, named \"Fiddlesticks\" and \"Of Common Lives\" respectively, have yet to be published.<br>Xingqiu, ever immersed in books, also wanted to meet this strange person, and so chose an auspicious date to visit, bringing a gift with him.<br>The two hit it off immediately, and they exchanged pointers and impromptu poetry in Wangsheng's main hall — and when faced with the poetry of Xingqiu's traditional, artistic bent, Hu Tao could always return in kind with some strange and marvelous verse.<br>And there was meaning in the chaos, indeed, a rhythm to the bizarre that anyone could perceive, and it was catchy, too.<br>Thus did she \"beat the old master with untrained fists,\" leaving Xingqiu at a loss for words.<br>At length, the poetic spar ended amiably, and they have been friends ever since, reading and composing poetry with one another when they have the time to meet.<br>Over time, Chongyun, too, was pulled in to serve as an umpire, their laughter filling the streets.<br>The poems born from these sessions would also be recorded by bystanders.<br>If ever you should hear a pair of matched verses, one strict and the other playful, you are most likely to have heard one created jointly by Hu Tao and Xingqiu.",
+                "Title": "캐릭터 스토리5",
+                "Content": "호두는 당주라는 신분이 아닌 그녀의 또 다른 업적——시 짓기로 가장 유명하다.<br>그녀는 스스로를 「골목에 숨어있는 어둠의 시인」이라고 부르는데, 거리에서 산책을 할 때마다 해학시가 떠올라 입 밖으로 튀어나오곤 한다.<br>《츄츄가》는 호두의 가장 유명한 작품으로, 항구 주민들뿐만 아니라 경책 산장의 아이들까지 즐겨 부르는 노래다.<br>애호가들과 이야기꾼들은 《츄츄가》의 단순하면서도 심오한 창작 스타일에 놀라 만문집사로 달려가 이 대시인의 작품을 찾았지만, 안타깝게도 호두의 시집인 《리월 여담》과 《시미유염(柴米油鹽)》은 아직 발간되지 않았다.<br>서점에서 매일 살다시피 하는 행추도 이 기인을 만나고 싶어서 특별히 길일을 정해 선물을 들고 방문했다.<br>두 사람은 마음이 맞아 왕생당의 마당에서 즉석으로 시를 지으며 실력을 겨뤘다. 대구가 잘 짜인 행추의 전통 시구를, 호두는 기발한 아이디어와 괴상한 단어로 맞받아쳤다.<br>생각나는 대로 툭툭 뱉는 것 같지만 깊은 뜻이 있었다. 괴상하지만 나름 운율이 있고, 쉽게 이해할 수 있었으며 평범한 시보다 더 입에 잘 붙었다.<br>소가 뒷걸음질 치다 쥐 잡는 격이라, 행추는 울 수도 웃을 수도 없었다.<br>결국 둘의 시 짓기 대결은 우호적인 분위기에서 막을 내렸고, 그때부터 두 사람은 시우(詩友)가 되어 틈만 나면 시를 읊었다.<br>이런 일이 잦아지면서 중운까지 심사위원으로 끌어들이게 됐고, 세 사람의 웃음소리가 낙엽처럼 동네에 가득했다.<br>대결 도중 지은 시는 방청객들에게도 기록됐다고 한다.<br>만약 길거리에서 진지한 앞 구절 뒤에 익살스럽고 이상한 구절이 붙는다면, 아마 행추와 호두가 지어낸 시일 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Harmony Hexagram Hat",
-                "Content": "This hat is somewhat on the hard side, and the insignia of the Wangsheng Funeral Parlor adorns its front.<br>It is said that this hat was passed from the 75th Director to Hu Tao. However, that director was large, musclebound, and had a head at least two sizes larger than hers.<br>Ultimately, Hu Tao had to spend an entire day and night to modify the hat with her own hands such that its dimensions would fit hers. When she meets others, she tells them: this hat is magical, upholding good and repelling evil, and is a bringer of peace!<br>The undertakers laugh and leave it at that, but the 77th Director clearly does treasure that hat.<br>No matter the rain or storm, or if Hu Tao returns late covered in muck, that hat will remain spotless and clean.<br>The plum blossom that adorns the side of the hat is plucked from a plum tree that Hu Tao planted and grew herself.<br>Its creation process is as follows: pluck and air-dry, then paint, lacquer, and outline carefully before sun-drying for three days and voila — a beautiful accessory, soft to the touch and bearing a delicate fragrance.",
+                "Title": "건곤태괘모",
+                "Content": "조금 딱딱한 재질의 모자 정면에 왕생당 표식이 새겨져 있다.<br>이 모자는 75대 당주가 호두에게 물려준 것이라고 한다. 하지만 그 당주는 체격이 건장해 머리가 호두보다 두 배는 더 컸다.<br>결국 호두는 하루 종일 모자를 손질해 자기 크기에 맞게 고쳤다. 호두는 만나는 사람한테마다 \"이 모자엔 법력이 있어서 악한 것을 막아주고, 평안을 가져다줘요!\"라고 말했다.<br>장의사들은 그저 웃어넘겼지만, 77대 당주의 모자 사랑은 누구라도 알 수 있을 정도다.<br>비바람이 몰아치는 날, 밤늦게 돌아온 호두의 온몸이 더러워져도 모자는 먼지 한 톨 없이 깨끗하다.<br>모자 옆의 매화는 호두가 직접 심은 매화나무에서 따온 것이다.<br>만드는 방법은 이러하다: 신선한 꽃을 꺾어 바람에 말리고, 색을 칠해 기름에 살짝 담근 후, 붓으로 윤곽을 꼼꼼히 칠해 햇빛에 3일 동안 말리면 귀여운 장신구가 된다. 만지면 안개같이 부드럽고 그윽한 향기가 난다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "This tale should begin with the funeral of Hu Tao's grandfather.<br>Ten days before the funeral itself, Old Hu had passed away following a bout of illness. For its 75th Director, Wangsheng Funeral Parlor held a grand funeral, in accordance with the last wishes of the old man himself, to be conducted by Hu Tao.<br>Only thirteen at the time, Hu Tao, who would later go on to become the Director in turn, made all the arrangements herself to the highest standard, greatly impressing the undertakers.<br>After the funeral, the thirteen-year-old Hu Tao grabbed her traveler's bag and crept out alone in the dead of night. In her bag were only a few rations, some water, and a means to create some light. She was headed to a mysterious and seldom-seen frontier.<br>Heading straight from Wuwang Hill, one may arrive at the \"border.\" It is the line that separates life and death, the secrets of which have been managed by Wangsheng Funeral Parlor for generations. According to legend, it is a place where the souls of past relatives and the spirits of those with unfulfilled aspirations linger. For Hu Tao, this journey was a chance to see her grandfather once more before he departed forever.<br>For two days she journeyed unceasingly before finally arriving at her destination, yet was unable to locate her grandfather upon arrival. Between the innumerable spirits she walked, but not one of them resembled the old man.<br>She stayed there the whole day before falling asleep in exhaustion, awakening to a night sky and heavy dew. Around her were gathered a few lone spirits, clapping and laughing:<br>\"Silly girl, why would Old Hu be here of all places? What were you thinking, looking for your relatives here?\"<br>Not one to be swayed so easily, Hu Tao continued to wait, day after day. Her rations gradually disappeared and her water supplies drained away, but her grandfather did not appear. In the end, it was a little old woman who came to her.<br>She laid eyes on the exhausted Hu Tao and smiled as she spoke: \"Look at your stubbornness, you're exactly like Old Hu. It's a shame, but none of the Wangsheng Funeral Parlor Directors would ever linger here. You come from a family of plain speakers, so let me return the favor... Go back. Go back to where you came from.\"<br>The old woman bid farewell to Hu Tao, before passing over the border and into the distance. Hu Tao watched as the figure of the mysterious woman grew smaller and disappeared, as a sense of doubt tinged with relief manifested itself.<br>At last she came to the conclusion: her grandfather's absence was due to him having passed over the border as soon as he'd arrived, to the place where he was bound. He had been open and honest in life, leaving behind no regrets, so was it right for his departure to be framed in regretful terms?<br>With a smile, she set forth on the return journey.<br>The faraway moon had been casting a thin light on the way over but had now been replaced by the bright light of dawn. As she walked, Hu Tao thought of a saying that her grandfather had often quoted: \"Live in life, die in death. Follow your heart, do what you can.\"<br>It was noon when Hu Tao arrived home. She climbed over the wall into the rear courtyard, went straight to her room, and unpacked her travel bag.<br>With her food and water long gone, and the rest of her belongings unpacked, the bag she had taken for empty instead contained a colorful Vision. Just when had it arrived?<br>As one of the few living that had dared to visit the border, perhaps Hu Tao's actions had moved some unknown god.<br>Perhaps this then constituted a heavenly gift... the ultimate recognition of her strength.",
+                "Title": "신의 눈",
+                "Content": "모든 건 호두 할아버지의 장례식에서부터 시작된다.<br>장례 10일 전, 할아버지는 집에서 병으로 돌아가셨다. 왕생당은 75대 당주를 위해 성대한 장례를 준비했다. 그리고 모든 과정은 그의 유언에 따라 호두가 주관했다.<br>아직 당주가 아니었던 13살의 호두는 홀로 모든 일을 완벽하게 처리해내 장의사들을 만족시켰다.<br>장례식이 끝난 후, 13살의 호두는 가방을 메고 한밤중에 슬그머니 집을 빠져나왔다. 그녀는 혼자였고, 가방엔 비상식량과 물, 조명기구뿐이었지만 호두는 평소엔 볼 수 없는 아주 신비로운 곳으로 향했다.<br>무망의 언덕에서 쭉 앞으로 가다 보면 「경계」에 다다른다. 그것은 생과 사의 경계로, 왕생당이 대대로 관리해온 비밀의 땅이다. 전설에 따르면, 사람들은 그곳에서 죽은 가족이나 소망을 이루지 못한 망령들을 만난다고 한다. 호두가 이곳에 온 건, 할아버지가 먼 곳으로 완전히 떠나버리기 전에 한 번 더 보기 위해서였다.<br>이틀을 쉬지 않고 달려 경계에 도착했지만, 호두는 할아버지를 찾을 수 없었다. 오고 가는 수많은 영혼들 중엔 급한 행색을 하거나 원망과 증오로 가득 차 보이는 영혼들도 있었지만, 할아버지와 닮은 사람은 없었다.<br>호두는 그렇게 온종일 기다리다 너무 졸린 나머지 잠들어버렸다. 다시 눈을 떴을 땐 한밤중이었고, 주변엔 외로운 망령 몇 명만이 손뼉을 치며 그녀를 비웃고 있었다.<br>\"바보, 호 영감이 여기 있을 리 없잖아? 이런 곳에 와서 가족을 찾다니, 대체 무슨 생각이야?\"<br>호두는 포기하지 않고 기다리고 또 기다렸다. 시간은 하루하루 흘러갔고… 비상식량은 점점 줄어, 마실 물도 바닥을 보였지만, 할아버지는 끝내 나타나지 않았다. 대신 호두 앞에 나타난 건 한 번도 만난 적 없는 한 노부인이었다.<br>왜소한 노부인은 녹초가 된 호두를 보고 웃으며 말했다. \"이렇게 고집불통인 걸 보니 할아버지를 아주 똑 닮았구나. 근데 아쉽게도 왕생당의 역대 당주들은 이곳을 배회하지 않아. 네 조상들은 모두 떳떳하게 살다 후회없이 갔지. 그러니 돌아가거라——원래 있던 곳으로 돌아가.\"<br>의문의 노부인은 호두에게 인사하고 경계를 넘어 깊은 곳으로 걸어갔다. 호두는 그 마른 뒷모습이 점점 사라지는 걸 보고 의문이 생겼지만 어쩐지 후련한 기분도 들었다.<br>호두는 할아버지가 이미 경계를 넘어 가야 할 곳으로 갔기 때문에 나타나지 않은 거라고 믿게 되었다. 할아버지는 평생을 당당하게 사셨고 어떤 후회도 없었기에, 자신 또한 할아버지의 죽음을 아쉬워할 필요 없다고 그녀는 생각했다.<br>호두는 웃으며 귀로에 올랐다.<br>이곳에 올 땐 달빛이 아득히 빛났지만, 돌아가는 길엔 아침 햇빛이 찬란했다. 호두는 길을 걸으며 할아버지가 자주 하셨던 말을 떠올렸다. 「삶과 죽음엔 모두 때가 있는 법. 생사에 연연하지 말고 자신을 믿으며 주어진 일에 최선을 다해야 한다.」<br>집에 도착했을 땐 정오였고, 호두는 담을 넘어 안뜰로 들어가 침실에서 가방을 정리했다.<br>물과 식량이 바닥나 텅 비어버린 가방 속엔, 어느새 찬란한 「신의 눈」이 고요히 빛나고 있었다.<br>「경계」 근처에 발을 들인 몇 안 되는 인간으로서 호두는 어느 신의 마음을 움직였는지도 모른다.<br>그렇게 그녀는 막강한 힘을 증명하는… 하늘의 선물을 얻었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Yoh, now why might you be looking for me, hm? Oh, you didn't know? I'm the 77th Director of the Wangsheng Funeral Parlor, Hu Tao. Though by the looks of you... Radiant glow, healthy posture... Yes, you're definitely here for something other than that which falls within my regular line of work, aren't you?",
+                "Title": "첫 만남…",
+                "Content": "안녕, 이 당주님한텐 무슨 볼 일이야? 응? 몰랐어? 왕생당의 77대 당주가 바로 나 호두라고! 하지만 혈색도 좋고 건강한 걸 보니 왕생당 일로 온 건 아닌가 보네, 그렇지?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Wangsheng Funeral Parlor",
-                "Content": "Wanna come over for tea?",
+                "Title": "잡담 · 왕생당",
+                "Content": "차나 한잔 하러 갈래? 헤헤~",
                 "Tips": []
             },
             {
-                "Title": "Chat: Customers",
-                "Content": "One client, two clients, three clients!",
+                "Title": "잡담 · 고객",
+                "Content": "손님 하나, 손님 둘, 손님 셋…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Taking a Break",
-                "Content": "When the sun's out, bathe in sunlight. But when the moon's out, bathe in moonlight~",
+                "Title": "잡담 · 게으름",
+                "Content": "해가 뜨면 볕을 쬐고, 달이 뜨면 달을 쬐고~",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "*sigh* What a bummer...",
+                "Title": "비가 올 때…",
+                "Content": "에휴… 귀찮아라~",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Lightning! Let's bolt!",
+                "Title": "번개가 칠 때…",
+                "Content": "천둥이 쳤어, 일어나!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Snow!",
+                "Title": "눈이 올 때…",
+                "Content": "와아~ 눈이다!",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Ahhhh~ What a nice breeze~",
+                "Title": "바람이 불 때…",
+                "Content": "휴~ 산뜻해",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "My hat's gonna get blown away!",
+                "Title": "강풍이 불 때…",
+                "Content": "어? 모자가 날아가겠어",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Well are those who rise in the early morn, while those late to bed I shall forewarn~",
+                "Title": "아침 인사…",
+                "Content": "일찍 자고 일찍 일어나야 몸에 좋아~",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Yo! Afternoon! Had lunch?",
+                "Title": "점심 인사…",
+                "Content": "여어! 안녕, 점심은 먹었어?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Hee-hee, moon's out, and so am I!",
+                "Title": "저녁 인사…",
+                "Content": "히히, 달이 떴어~ 우리도 나가자!",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Oh, you sleepy? Get some rest, I'm gonna take a walk by myself...",
+                "Title": "굿나잇…",
+                "Content": "어, 졸려? 그럼 편히 쉬어. 난 혼자 돌아다녀 볼게",
                 "Tips": []
             },
             {
-                "Title": "About Hu Tao: Name",
-                "Content": "Hu as in \"Who put me in this coffin?\" and Tao as in \"I can't geT OUt!\" Hehe... No, not funny?",
+                "Title": "호두 자신에 대해 · 이름",
+                "Content": "호두의 '호'는 호의호식의 '호', '두'는 두루치기의 '두'! …안, 안 웃겨?",
                 "Tips": []
             },
             {
-                "Title": "About Hu Tao: Favorite Tricks",
-                "Content": "Lemme show you some fire tricks. First... Fire! And then... Whoosh! Fire butterfly! Be free!",
+                "Title": "호두 자신에 대해 · 장기",
+                "Content": "재밌는 거 보여줄게. 잘 봐…. 불! 그다음엔… 얍! 불나비! 호잇! 날아라——",
                 "Tips": []
             },
             {
-                "Title": "About Us: Curiosity",
-                "Content": "You've been all over, so you must've seen a lot. When you've got the time, tell me your story, yea?",
+                "Title": "우리에 대해 · 호기심",
+                "Content": "넌 이곳저곳 여행했으니 분명 아는 것도 많겠지? 시간 나면 나한테도 들려줘",
                 "Tips": []
             },
             {
-                "Title": "About Us: Night",
-                "Content": "Run around all you like during the day, but you should be careful during the night. When I'm not around, best keep your wits about you.",
+                "Title": "우리에 대해 · 밤",
+                "Content": "낮엔 마음껏 돌아다녀도 되지만, 밤엔 조심해. 내가 없을 땐 특히 더",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Helper",
-                "Content": "Need a hand, need a hand? I'm here! If you need some assistance, I'm here to give it my all to the very end!",
+                "Title": "우리에 대해 · 조수",
+                "Content": "혹시… 도움이 필요해…? 내가 있잖아! 네가 도와달라고 하면 언제든 최선을 다할게",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Battle",
-                "Content": "Fighting's a pain. For me, it's not an objective so much as a means to an end. Using the means to reach the end, to fight for that which I will not compromise on — it's in this way that you and I are the same.",
+                "Title": "우리에 대해 · 전투",
+                "Content": "싸우는 건 귀찮아. 나한테 전투는 목적이 아니라 수단이야. 전투라는 수단을 통해 포기할 수 없는 것들을 지키는 거지. 이런 점에서 우린 닮은 것 같아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Vision... Vision...? Oh, this thing? Yeah, whatever...",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "「신의 눈」… 「신의 눈」? 음, 그건 그냥 운명에 맡기면 돼",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "We are entrusted by the people to loyally see out their wishes. Wangsheng Funeral Parlor is special, in that it carries a dual responsibility, to those both of this realm, and the next.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "부탁을 받았으면 성의를 다 해야 하지. 우리 왕생당은 특별히 두 배의 책임을 짊어져. 이승과 저승 사람 모두를 만족시켜야 하거든",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Some plants only grow in gloomier spots with ample moonlight. You ever seen any? Oh, no? Well, I'll have to show you next time.",
+                "Title": "흥미있는 일…",
+                "Content": "어떤 화초는 음기 넘치고 달빛이 비치는 곳에서만 자라. 본 적 있어? 없다구? 그럼 다음에 한번 보여줄게",
                 "Tips": []
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Zhongli looks young, but his personality is a bit dusty. Knows everything, but doesn't fret over anything. Hmm... Couldn't be that he's a...<br>Hehe, forget it, whatever.",
+                "Title": "종려에 대해…",
+                "Content": "종려 씨는 생긴 건 젊은데 성격은 아재 같다니까. 아는 것도 많으면서 관심 있는 건 없나 봐…. 설마… 히히<br>뭐, 알아서 하겠지!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Qiqi",
-                "Content": "Have you seen Qiqi? Tell me where she is, quickly. I need to go seal her away, hee-hee!",
+                "Title": "치치에 대해…",
+                "Content": "혹시 치치 못 봤니? 빨리 어디 있는지 말해줘. 치치를 숨겨야 한단 말이야. 흐흐!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baizhu",
-                "Content": "Baizhu? Ugh, that guy...",
+                "Title": "백출에 대해…",
+                "Content": "백출? 흥, 귀찮은 사람이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "Tianquan Ningguang... Well-off, a radiant gaze, exquisite face, in the know and capable of anything!",
+                "Title": "응광에 대해…",
+                "Content": "천권 응광은 최고의 갑부야. 아름답고 매력적인 데다가, 똑똑하고 수완도 좋다니까!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Beidou is well-known in Liyue. She doesn't know me, but that's cool, me just knowing about her is enough. Aw man... I really do wanna make friends with her.",
+                "Title": "북두에 대해…",
+                "Content": "북두 언니는 리월의 유명 인사야. 언니는 날 모르지만 난 언니를 잘 안다고. 아~ 북두 언니랑 친구하고 싶다",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "I hear master Xingqiu is writing a book? Standard novella, or a ghost story? I think I should go tell him about all the things I run into — that'd make for a really good read!",
+                "Title": "행추에 대해…",
+                "Content": "행추 도령이 책을 쓰고 있다던데? 이야기책인가? 아니면 괴담? 내 시시콜콜한 경험담을 다 들려주고 싶네. 그걸 책으로 엮으면 재밌을 텐데",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chongyun",
-                "Content": "All yang and no yin? Huh, who knew such people existed in this world?",
+                "Title": "중운에 대해…",
+                "Content": "순수한 양의 체질로 음과 양이 하나가 되다니? 세상에 진짜 이런 체질이 있을 줄이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "What would I know of the adepti? Ai-yai-yai, that kind of stuff is top-secret! Don't come asking me about it!",
+                "Title": "소에 대해…",
+                "Content": "선인의 일을 내가 어떻게 알겠어? 어머머, 천기누설은 금물이라구! 나한테 묻지 마!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "The Yuheng, Keqing... she's quite hard to talk to. She's so uptight, hehe... Really makes me wanna mess with her. She wouldn't knock me in the head with her sword though, right? Or would she...?",
+                "Title": "각청에 대해…",
+                "Content": "「옥형」각청… 친해지기 힘든 사람이야. 헤헤, 그 진지한 모습은 진짜 놀리고 싶다니까~ 설마 검으로 내 머릴 내려치진 않겠지? …그치?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Xiangling's a riot! Only a little \"boo\" and she jumps, she's so easy to scare! Being in the industry that I am, I just love these kinds of people the most. Gotta keep it in check though, in case Guoba ends up toasting me instead.",
+                "Title": "향릉에 대해…",
+                "Content": "향릉은 정말 재밌어! 살짝 건드리기만 해도 깜짝깜짝 놀란다니까! 이쪽 사람들은 향릉 같은 애를 제일 좋아해~ 그래도 수위 조절은 필수야. 안 그럼 누룽지한테 혼나거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "Yun Jin always appears so graceful on formal occasions, but you'd be surprised how friendly she is in private! I made a bet with her once, and the loser had to sing lyrics of the winner's choice in their own singing style. My my, I wish you could have heard her operatic version of the Hilitune!",
+                "Title": "운근에 대해…",
+                "Content": "운근은 정식적인 자리에서 되게 우아한데, 사적인 자리에선 정말 쉽게 친해질 수 있어! 전에 그녀와 내기를 했는데, 진 사람이 자기만의 창법으로 상대방이 적은 가사를 부르는 거였어. 후후, 연극 톤의 츄츄가는 꼭 한번 들어봐야 한다니까!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "She is quite the fascinating individual, completely different from anyone else I've encountered. Do you think if I started eating divine herbs and drinking the dew of the mountains every single day, I'd be able to look as pure and pristine as she does? Oh~!",
+                "Title": "신학에 대해…",
+                "Content": "그녀는 참 재밌는 사람이야, 다른 사람들과는 다르지. 있지, 내가 지금부터 매일 선인초와 산 이슬을 먹고 마시면, 그녀처럼 속세에 물들지 않은 듯한 사람이 될 수 있을까? 헤헤…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Hu Tao: I",
-                "Content": "♪Silly-churl, billy-churl, silly-billy hilichurl. Frilly-churl, willy-churl, frilly-willy hilichurl♪ <br>Ah, hehe...",
+                "Title": "호두에 대해 알기 · 첫 번째",
+                "Content": "첫째 츄츄는 아프고, 둘째 츄츄는 병을 봐주네, 셋째 츄츄는 약초를 캐고, 넷째 츄츄는 달이네, 다섯째 츄츄는 죽고, 여섯째 츄츄는 들어 올렸네~<br>…헤헤",
                 "Tips": []
             },
             {
-                "Title": "More About Hu Tao: II",
-                "Content": "Versemonger of the darkest alleys — that's me!",
+                "Title": "호두에 대해 알기 · 두 번째",
+                "Content": "골목에 숨어있는 어둠의 시인, 그게 바로 나야!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Hu Tao: III",
-                "Content": "If you ask me, there's nothing hard or scary about working at Wangsheng Funeral Parlor, it's just a pain is all. It's a shame — others see us going out to work at night and just don't understand — and that's what scares them. *sigh* You all just don't understand!",
+                "Title": "호두에 대해 알기 · 세 번째",
+                "Content": "나한테 「왕생당」 일은 별로 어렵지도, 무섭지도 않아. 그냥 좀 번거로울 뿐이지. 근데 사람들은 밤에 우리가 일하는 것만 봐도 벌벌 떨어대니. 휴~ 그 사람들은 뭘 몰라!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Hu Tao: IV",
-                "Content": "I'm Wangsheng Funeral Parlor's 77th Funeral Director, my grandfather was the 75th. First thing I took over was funeral affairs. Haha, surprising huh? And just like that, it's already been a few years... Time really does go by so quickly.",
+                "Title": "호두에 대해 알기 · 네 번째",
+                "Content": "난 「왕생당」의 77대 당주고 우리 할아버지는 75대 당주셨어. 내 첫 업무는 바로 할아버지의 장례를 치르는 거였지. 하하, 의외지? 이 일을 한 지도 꽤 됐네…. 시간 참 빨라",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Hu Tao: V",
-                "Content": "Balance must be maintained, and yet destinies remain variable. Death has its own rules, and yet is still hard to predict. Remember — no matter where, no matter when, no matter what the reason — one should never poke fun at death. Only once you know and respect death can you truly understand the value of life.",
+                "Title": "호두에 대해 알기 · 다섯 번째",
+                "Content": "음양은 질서 정연하고 운명은 수시로 변하지. 죽음은 예측할 수 없지만, 나름의 규칙이 있어. 언제 어디서나, 어떤 이유에서든 인간은 「죽음」을 경시해선 안 된다는 거 잊지 마. 죽음을 이해하고 존중해야지만 삶의 가치를 깨달을 수 있어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Hu Tao's Hobbies",
-                "Content": "A bright moon aloft amid the vast, clear skies... Moments like these are just perfect for writing poetry.",
+                "Title": "호두의 취미…",
+                "Content": "맑은 하늘, 광활한 바다, 밝은 달이 떠 있는 이 경치엔 시 한 수 읊기 딱이지!",
                 "Tips": []
             },
             {
-                "Title": "Hu Tao's Troubles",
-                "Content": "*sigh* I gotta find something fun to do... Sitting around doing nothing is a fate worse than death.",
+                "Title": "호두의 고민…",
+                "Content": "휴, 뭐 재밌는 거 없나… 빈둥대는 건 죽는 것보다 더 끔찍해",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "♪La~la~la~ Steamed fish with a side of prawn dumplings~",
+                "Title": "좋아하는 음식…",
+                "Content": "♪라라라~ 생선전골이랑 새우만두지롱~",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Qingxin Slime Condensate... Bleugh... Surely this is Xiangling getting payback...",
+                "Title": "싫어하는 음식…",
+                "Content": "청심 슬라임 응축액 볶음… 우웩… 향릉이 나한테 복수하는 건가…?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Splendid, splendid! Now, allow me to compose a poem in loving memory of this dish.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "좋아 좋아. 이 당주님이 이 요리를 위해 시를 한 수 지어주지——",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Sure you don't want my help? C'mon, it's a great deal: cook twice the amount in the same time!",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "정말 내가 안 도와줘도 돼? 하나 만들면 하나를 더 준다고~",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ugh, I declare this dish dead, rest in peace.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "으익… 이게 뭐야?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Tonight the stars are dazzling and the moon majestic, it must be a special day... But just what day could it be... Haha, I know, I know! It's your birthday! It really is a great day.",
+                "Title": "생일…",
+                "Content": "오늘 밤은 하늘에 별도 총총하고 달도 아름다운 게 좋은 날이 될 것 같아. 어디 보자… 음~ 알아, 네 생일이잖아! 이야, 정말 좋은 날이야~",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "O-ya? O-ya-ya-ya?",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "어라? 어라라?",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Yeah, this is good, thanks!",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "응응, 좋아~ 고마워!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I never imagined that I, Hu Tao, could ever be like this. Energy like a rushing torrent, a heart soaring like a gliding eagle! I feel great!",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "이럴 수가! 호두 지금 힘이 막 샘솟는 것 같아. 자신감이 넘쳐!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "If I reach my full physical potential, then the next test is of the heart. It's largely thanks to you that I've been able to step foot into this uncharted territory. It is here that heart and soul are as one like clouds. Death is a constant for all among the multitudes that sit beneath the heavens.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "힘이 최고치에 달하면 그때부턴 마음에 대한 시련이 시작되지. 네 덕분에 여기까지 올 수 있었어. 여기선 마음과 영혼이 구름이 돼서… 삶과 죽음, 그리고 천지 만물이 전부 우리 손에 있는 것만 같아",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Huh!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "후우!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Chi!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "일어나!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Suh!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "흩어져!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Time to go!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "배도 채웠으니 편히 가렴!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Cross over!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "잘 가!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Pyre, pyre, pants on fire!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "접화요원!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Huyoh!",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "훗——!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Go~",
+                "Title": "대시 시작 · 두 번째",
+                "Content": "가자~",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: III",
-                "Content": "Hyu~",
+                "Title": "대시 시작 · 세 번째",
+                "Content": "야호~",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "With the wind~",
+                "Title": "바람의 날개 사용 · 첫 번째",
+                "Content": "바람 타고 슝~",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Jackpot!",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "럭키!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Oh, what a cute treasure coffin!",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "자자, 뭐가 있는지 한번 볼까",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "If we bury it, maybe it'll spring back to life!",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "땅에 묻으면 보물상자가 더 많이 자라날 거야!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Ayaya!",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "에구에구!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Eeeeeee!",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "으윽——!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "This isn't good!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "안 돼!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take it easy!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "살살해!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Lemme have a go!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "내가 할게!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Is it... my time?",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "내 차롄가…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'll remember that...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "복수… 할 거야…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Argh...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "으악——",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Quit it!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "뭐야!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Oh? Is it time for me to join you?",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "응? 내가 나설 차롄가?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Good eye!",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "너 안목 좋은걸!?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Send one, send 'em all!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "전부 한 번에 보내줄게",
                 "Tips": []
             }
         ]
@@ -496,8 +496,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Plum Blossom Bouquet",
-                "Desc": "Hu Tao's outfit. The daily work clothes of the Wangsheng Funeral Parlor's director.",
+                "Name": "매화의 잔향",
+                "Desc": "호두의 코스튬. 「왕생당」의 당주가 일할 때 입는 일상복이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -505,17 +505,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108200,
             "JD": 108190,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 15% of Max HP, then restores an additional 550 HP.",
-            "Desc": "Hu Tao's specialty. The round-faced ghouls seem quite cute, squeezed into a pile as they are. But if you were to fall to temptation and try but one of them, you may yet come to regret it for a long while... After all, this plate is full of top-quality, taste-bud-blasting— Actually, what on earth is this stuff, anyway?",
+            "Name": "<b>유령 대행군</b>",
+            "Eff": "선택한 캐릭터를 부활시키며 HP 최대치의 15%를 회복하고 추가로 HP를 550pt 회복한다",
+            "Desc": "호두의 특제 요리. 머리가 동그란 유령들이 한 곳에 찌부돼있는 모습이 우스꽝스럽고 귀엽다. 하지만 호기심에 못 이겨 그 중 「한 마리」를 먹어버린다면, 아마 오랫동안 후회할 것이다…. 왜냐하면 접시에 담겨 있는 건 미각을 완전히 마비시켜버릴 정도로 충격적인——「정체 모를 식자재」이기 때문이다",
             "Recipe": {
                 "100063": 2,
                 "100015": 2
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Director Hu Tao isn't scary at all. Probably.",
+            "Name": "<b>호두·정신 안정</b>",
+            "Desc": "명함 스킨.<br>호두 당주는 하나도 안 무섭다. 아마도",
             "Pic": "UI_NameCardPic_Hutao_P"
         }
     }

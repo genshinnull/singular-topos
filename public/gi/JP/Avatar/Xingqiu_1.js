@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Guhua Style",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 古華剣法",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "46.612%",
                                     "50.406%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "47.644%",
                                     "51.522%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "28.552%+28.552%",
                                     "30.876%+30.876%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "55.986%",
                                     "60.543%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "35.862%+35.862%",
                                     "38.781%+38.781%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "47.3%+56.158%",
                                     "51.15%+60.729%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Guhua Sword: Fatal Rainscreen",
-                        "Desc": "Xingqiu performs twin strikes with his sword, dealing <color style='color:#80C0FF;'>Hydro DMG</color>. At the same time, this ability creates the maximum number of Rain Swords, which will orbit your active character.<br>The Rain Swords have the following properties:<br> · When a character takes DMG, the Rain Sword will shatter, reducing the amount of DMG taken.<br> · Increases the character's resistance to interruption.<br><br>20% of Xingqiu's <color style='color:#80C0FF;'>Hydro DMG Bonus</color> will be converted to additional DMG Reduction for the Rain Swords.<br><br>The maximum amount of additional DMG Reduction that can be gained this way is 24%.<br>The initial maximum number of Rain Swords is 3.<br>Using this ability applies the <color style='color:#80C0FF;'>Wet</color> status onto the character.<br><br><i>\"Easier to slay a rain dragon than to sever the rain.\"</i>",
+                        "Name": "古華剣 · 画雨籠山",
+                        "Desc": "2段連続の攻撃を仕掛け、前方の敵に<color style='color:#80C0FF;'>水元素ダメージ</color>を与え、出場している自身のキャラクターの周りに最大本数の「雨すだれの剣」を生成する。<br>「雨すだれの剣」は以下の特性を持つ。<br> · キャラクターが攻撃を受ける時、「雨すだれの剣」が破壊される代わりに、キャラクターが受けるダメージを減少させる。<br> · キャラクターの中断耐性をアップする。<br>行秋の<color style='color:#80C0FF;'>水元素ダメージアップ</color>の20%分は「雨すだれの剣」のダメージ軽減効果に転換される。<br><br>最大24%のダメージ軽減効果を得られる。<br>「雨すだれの剣」の初期最大数は3本。<br>発動した瞬間、キャラクターに<color style='color:#80C0FF;'>湿潤</color>状態を付与する。<br><br><i>「蛟竜斬り易く、雨描き難し。」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Xingqiu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "168.0%+191.2%",
                                     "180.6%+205.54%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Damage Reduction Ratio",
+                                "Desc": "ダメージ軽減率",
                                 "ParamLevelList": [
                                     "20.0%",
                                     "21.0%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s"
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒",
+                                    "21.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Guhua Sword: Raincutter",
-                        "Desc": "Initiate Rainbow Bladework and fight using an illusory sword rain, while creating the maximum number of Rain Swords.<br><br><color style='color:#FFD780;'>Rainbow Bladework</color><br> · Your active character's Normal Attacks will trigger consecutive sword rain attacks, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br> · Rain Swords will remain at the maximum number throughout the ability's duration.<br><br><i>The \"Way of the Rain Cutter\" is one of the esoteric secret techniques of the Guhua Sect.</i>",
+                        "Name": "古華剣 · 裁雨留虹",
+                        "Desc": "虹剣勢を展開し、幻影の剣雨を使い、キャラクターに最大数の雨すだれの剣を付与する。<br><br><color style='color:#FFD780;'>虹剣勢</color><br> · 出場している自身のキャラクターの通常攻撃時に剣雨攻撃を発動し、<color style='color:#80C0FF;'>水元素ダメージ</color>を与える。<br> · 雨すだれの剣の数は終始最大数をキープする。<br><br><i>「裁雨の法」、古華派秘伝の秘技の一つである。</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Xingqiu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Sword Rain DMG",
+                                "Desc": "剣雨のダメージ",
                                 "ParamLevelList": [
                                     "54.272%",
                                     "58.342%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Hydropathic",
-                        "Desc": "When a Rain Sword is shattered or when its duration expires, it regenerates the current character's HP based on 6% of Xingqiu's Max HP.",
+                        "Name": "水生みの要訣",
+                        "Desc": "雨すだれの剣が破壊、または継続時間終了時に、キャラクターのHPを行秋のHP上限の6%分回復する。",
                         "Icon": "UI_Talent_S_Xingqiu_05"
                     },
                     {
-                        "Name": "Blades Amidst Raindrops",
-                        "Desc": "Xingqiu gains a 20% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>.",
+                        "Name": "虚実の筆",
+                        "Desc": "行秋の<color style='color:#80C0FF;'>水元素ダメージ</color>+20%。",
                         "Icon": "UI_Talent_S_Xingqiu_06"
                     },
                     {
-                        "Name": "Flash of Genius",
-                        "Desc": "When Xingqiu crafts Character Talent Materials, he has a 25% chance to refund a portion of the crafting materials used.",
+                        "Name": "靈光突如",
+                        "Desc": "キャラクター天賦素材を合成する時、25%の確率で一部の材料が返還される。",
                         "Icon": "UI_Talent_Combine_Talent"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "The Scent Remained",
-                        "Desc": "Increases the maximum number of Rain Swords by 1.",
+                        "Name": "すだれの残香",
+                        "Desc": "雨すだれの剣の最大本数+1。",
                         "Icon": "UI_Talent_S_Xingqiu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Rainbow Upon the Azure Sky",
-                        "Desc": "Extends the duration of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color> by 3s.<br>Decreases the <color style='color:#80C0FF;'>Hydro RES</color> of opponents hit by sword rain attacks by 15% for 4s.",
+                        "Name": "青空の虹",
+                        "Desc": "<color style='color:#FFD780;'>古華剣 · 裁雨留虹</color>の継続時間+3秒。<br>その他、剣雨攻撃を受けた敵の<color style='color:#80C0FF;'>水元素耐性</color>-15%、継続時間4秒。",
                         "Icon": "UI_Talent_S_Xingqiu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Weaver of Verses",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "詩の錦",
+                        "Desc": "<color style='color:#FFD780;'>古華剣 · 裁雨留虹</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Xingqiu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Evilsoother",
-                        "Desc": "Throughout the duration of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color>, the DMG dealt by <color style='color:#FFD780;'>Guhua Sword: Fatal Rainscreen</color> is increased by 50%.",
+                        "Name": "孤舟斬蛟",
+                        "Desc": "<color style='color:#FFD780;'>古華剣 · 裁雨留虹</color>継続中、<color style='color:#FFD780;'>古華剣 · 画雨籠山</color>の与えるダメージ+50%。",
                         "Icon": "UI_Talent_S_Xingqiu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Embrace of Rain",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guhua Sword: Fatal Rainscreen</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "雨深閉門",
+                        "Desc": "<color style='color:#FFD780;'>古華剣 · 画雨籠山</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Xingqiu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Hence, Call Them My Own Verses",
-                        "Desc": "Activating 2 of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color>'s sword rain attacks greatly enhances the third sword rain attack. On hit, the third sword rain attack also regenerates 3 Energy for Xingqiu.",
+                        "Name": "万文ここにあり",
+                        "Desc": "<color style='color:#FFD780;'>古華剣 · 裁雨留虹</color>が剣雨攻撃を2回発動する度に、次の剣雨攻撃が大幅に強化され、敵に命中する時行秋の元素エネルギーを3回復する。",
                         "Icon": "UI_Talent_S_Xingqiu_04"
                     }
                 ]

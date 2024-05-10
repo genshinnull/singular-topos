@@ -4,431 +4,431 @@ var _AvatarFetterConfig_ = {
     "76": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "If you were to open any Kshahrewar textbook, you will find Faruzan's record penned proudly upon the author page.<br>\"Faruzan, outstanding researcher of the Akademiya, winner of the Sumeru Puzzlers' League Lifetime Achievement Award, one of the seminal scholars of Ancient Mechanics.\"<br>But if you were to talk to Haravatat students about their choices, they frown as they speak of Faruzan's current state.<br>\"Oh, you mean her... Well, her research is... obsolete, and there's no way it'll pass review, so you might as well find another mentor.\"<br>Such reviews, as disparate as heaven and earth, arouse one's curiosity as a matter of course.<br>And when asked by her juniors, Madam Faruzan often wears an inscrutable look.<br>\"Hmm? You mean to ask what happened these past hundred years? And how things came to this pass? Ah, but this is a secret most great. Come closer, and I shall tell you. Yes, yes, closer...\"<br>—And then she gives them a good conk on the head.<br>\"First! That curiosity of yours is best served in your studies. And secondly! You shall remember to call me 'Madam'!\"",
+                "Title": "О персонаже",
+                "Content": "Если вы откроете любой учебник даршана Кшахревар, на первой же странице в сведениях об авторе непременно найдёте краткую биографию профессора Фарузан.<br>«Фарузан, выдающийся исследователь Академии, обладатель награды Ассоциации головоломок Сумеру за прижизненные достижения и вклад в развитие отрасли, одна из основоположников изучения древней механики».<br>Но если вы поговорите со студентами Хараватата о выборе специализации, имя профессора Фарузан заставит их нахмуриться. «А, вы спрашиваете про Фарузан... Ну, темы, которые она исследует... слишком устарели, такую работу никогда не защитить. Так что лучше найти другого наставника». Странные отзывы о столь уважаемом учёном сами по себе разжигают любопытство. Услышав очередной вопрос от любопытного студента, профессор Фарузан принимает загадочный вид.<br>«Хм? Ты хочешь узнать, что случилось за эти сто лет? И почему всё так обернулось? Ах, это величайшая тайна. Подойди поближе, и я всё расскажу. Да, да, ещё ближе...»<br>...А потом отвешивает бедняге звонкую оплеуху.<br>«Такое любопытство лучше обратить на пользу науке! И ещё! Ко мне надо обращаться “профессор Фарузан”!»",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "For many researchers at the Akademiya, Faruzan, who has been one of their number since a century prior, has always been a legendary figure.<br>In her brief academic career, she was able to analyze over half the ruins within Sumeru's borders, thereby greatly lowering the difficulty of various further analyses into them and their machinery.<br>The manuscripts and theses she left behind have laid firm foundations for all researchers who would come after, lighting the way for the countless Kshahrewar researchers' pursuit of knowledge.<br>Her \"end\" would also add several layers of mystique to her legendary life, for she would disappear under mysterious circumstances while exploring some ruins, and would never be heard from again.<br>Each retelling of her tale would grow ever more mysterious with regard to her disappearance.<br>Some claim that she came into contact with King Deshret's ancient knowledge and was secretly imprisoned within the Temple of Silence.<br>Others said that her intellect that had been acknowledged by the gods, and that she had been brought up to the heavens to dwell with them.<br>After all, people generally believed that a legendary figure should have an equally legendary end.<br>Thus did the tale drift further and further from the truth.<br>\"So I made a miscalculation while solving a puzzle, and got trapped in the ruins. What? Is there a rule that says that senior researchers aren't allowed to mess up?\"",
+                "Title": "История персонажа 1",
+                "Content": "Многие учёные Академии считают Фарузан, которая входила в их число столетие назад, легендарной фигурой. За свою недолгую академическую карьеру она успела проанализировать устройство большей части руин и механизмов в пределах Сумеру, тем самым значительно упростив задачу следующего поколения учёных. Рукописи и тезисы, которые она оставила после себя, заложили прочную основу для всех будущих исследований и осветили путь поиска знаний целой когорте учёных Кшахревара. «Конец» Фарузан только добавил мистического флёра её легендарной биографии: учёная исчезла при загадочных обстоятельствах, исследуя очередную группу руин, и с тех пор о ней не было никаких вестей. За сто лет история исчезновения Фарузан обросла всевозможными домыслами. Одни люди утверждали, что Фарузан соприкоснулась с древним знанием царя Дешрета и оказалась заточена в Храме Молчания. Другие говорили, что боги признали талант Фарузан и вознесли её к себе на небеса. Люди склонны считать, что всякая легендарная биография должна иметь не менее легендарный конец. Поэтому предания всегда так далеки от действительности.<br>«Я просто ошиблась, решая головоломку, и застряла в руинах. Что? Неужели устав Академии запрещает профессору допускать ошибки?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "What may come as a surprise to many younger researchers is that though Faruzan has made great contributions to the study of mechanics, she is in fact a member of Haravatat, which specializes in the study of languages.<br>Simply put, her field of study is \"the analysis of the structure of and solutions to various ruin devices via the study of stone carvings and other ancient texts.\"<br>A century ago, the Akademiya's studies into Ancient Mechanics were not yet mature. As such, Faruzan's ability to prejudge the operations of such machines was indeed of great benefit to the act of exploring ruins.<br>However, as the number of as-yet-unexplored ruins grew fewer and fewer, and the Kshahrewar's understanding of mechanics grew more advanced, this field of research would slowly lose the luster of yesteryear.<br>By the time Faruzan re-entered the Akademiya a century later, no student in Haravatat could even understand her essays, and the mentors could only look at each other in dismay at the topics she would submit for study.<br>On the other hand, there are many students in Kshahwerar who, having graduated on the back of manuscripts she had written and hearing of her present plight, have come to persuade her to join their Darshan instead, only to see little success in that matter.<br>A certain researcher even went a bridge too far in their persuasion, making such claims as \"in the future, Kshahrewar will be the only Darshan that can do research into machines!\" and \"the era of interpreting ancient texts is over!\" This person wound up being chastised by an irate Faruzan for as long as it would take to sit through two entire classes.<br>They say that that evening, this poor researcher would be nursing some alcohol in Lambad's Tavern, aghast and humbled in equal measure.<br>A friend of his from Haravatat spent the whole night consoling him, while plotting in his heart to debate this old fogey and show her what for.<br>Alas, Lambad's Tavern would have a new inconsolable drunk the very next day.",
+                "Title": "История персонажа 2",
+                "Content": "Многих молодых учёных удивляет, что Фарузан, которая внесла такой колоссальный вклад в исследования механики, при этом является членом даршана Хараватат, изучающего семиотику. Если упростить, её научные интересы сосредоточены на «анализе строения различных устройств в руинных механизмах путём расшифровки текста на каменных барельефах и других археологических находках». Столетие назад изучение древней механики в Академии находилось в зачаточном состоянии. И Фарузан внесла огромный вклад в исследование руин, расшифровав старинные тексты и с их помощью объяснив работу древних механизмов. Однако со временем неисследованных руин становилось всё меньше, а механическая теория, разработанная в даршане Кшахревар, только совершенствовалась, и область исследований, которой посвятила себя Фарузан, оказалась предана забвению. Прошло сто лет, и, когда Фарузан вернулась в Академию, ни один студент в Хараватате не мог понять смысла её научных работ, а наставники только тревожно переглядывались, услышав темы, которые она предлагала для изучения. При этом целые поколения учёных Кшахревара выросли на работах Фарузан. Узнав о тяжёлом положении, в котором оказалась легендарная исследовательница, учёные Кшахревара пытаются убедить её оставить Хараватат и присоединиться к их даршану, но раз за разом получают решительный отказ. Один учёный зашёл слишком далеко в своих уговорах, заявив, будто в дальнейшем Кшахревар станет единственным даршаном, способным проводить исследования механизмов, будто эпоха толкования древних текстов давно закончилась. Разгневанная Фарузан отчитывала беднягу так долго, что успела бы за это время провести целых две лекции. Говорят, тот вечер несчастный кшахреварец провёл в таверне Ламбада, пытаясь залить унижение вином. Его приятель из Харавата весь вечер утешал его, намереваясь завтра же устроить диспут с этой старухой и показать ей, что к чему. Увы, на следующий вечер кружок грустных пьяниц в таверне Ламбада пополнился ещё одним учёным, на этот раз - из Хараватата.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Apart from having her topics rejected during review, Faruzan's other major headache is finding a student after her own heart.<br>Each time she plans a lecture at Haravatat, the students in the audience either scratch their heads or struggle not to fall asleep as they are subjected to a veritable barrage of mechanics jargon.<br>In a fury, Faruzan will hurl her pointer and begin lambasting her old colleagues in Haravatat for failing in their duties as teachers and training such a generation of juniors.<br>Her fury only grows when she realizes that the students pay more attention to her criticisms of folk from the previous century than her explanations of the principles of mechanics.<br>And when students who have a mind to study mechanics hear that Madam Faruzan would like them to join her, they often express gratitude initially, only to waffle and claim that they must reconsider when they realize, conflict clear on their faces, that it is Haravatat to which they must go.<br>Of course, Faruzan never hears these \"considerations\" — the next time they meet, that student will have already joined Kshahrewar.<br>But there was once, when Faruzan had accepted Tighnari's invitation to investigate some rainforest ruins, when she happened upon the humblest of prayers as she walked: \"Oh, great Dendro Archon, please help me learn words faster!\"<br>Those words were spoken sadly yet earnestly, and even Faruzan was moved: To think that Sumeru still played host to people with such a passion for the written word!<br>That voice did not seem to belong to a child who had yet to read or write, nor did it sound like a researcher of Satyavada Life. And yet this must have been a person of some skill, for normal folk would not be able to delve this deep into the forest alone. Perhaps this person might even have some experience in dealing with machines in the forest.<br>Following a brief moment of consideration, Faruzan concluded that this was a student of suitable age, fitting direction, and excellent quality — someone worth taking on as a disciple for sure. So decided, she revealed her presence from behind a tree.<br>Having thought that there was no one about, Collei squeaked in surprise, the sound echoing through the woods.<br>Tighnari was quick to the rescue, however, and following a stammering explanation from Collei (supplemented with interjections from Tighnari), this most major of misunderstandings was cleared up.<br>With time, Faruzan would reacquaint herself with this young trainee Forest Ranger and get to know her better, even bringing her delicious food every time she visits Gandharva Ville.<br>However, Collei has realized, to her consternation, that the resolution of the misunderstanding has only made Madam Faruzan... more eager to take her on as a student.<br>Surely there must be lots of Akademiya students who \"respect their teachers and their teachings\" and \"devote themselves to diligence,\" no?<br>Perhaps even Faruzan has not realized that there is one other thing about Collei that has attracted her attention:<br>That despite having experienced inhuman suffering, she has nonetheless been able to gain the strength to face life.",
+                "Title": "История персонажа 3",
+                "Content": "Помимо отказов Академии утверждать темы её исследований, ещё Фарузан серьёзно заботит поиск верных учеников. Каждый раз, когда она встаёт за кафедру в Хараватате, чтобы прочитать пробную лекцию по своему предмету, студенты в аудитории, сбитые с толку нагромождением технической терминологии, только чешут в затылках или изо всех сил борются со сном. Разъярённая Фарузан швыряет свою указку на пол и принимается критиковать прежних коллег из Хараватата за то, что они не справились со своими обязанностями и не дали новому поколению студентов должной подготовки. Её ярость ещё больше разгорается, когда она понимает, что студентам куда больше нравится слушать критику учёных из прошлого века, чем объяснения законов механики. А когда студенты, питающие интерес к механике, слышат, что профессор Фарузан хочет взять их под своё крыло, их благодарности нет конца. Но позже, узнав, что им придётся перейти в Хараватат, бедняги смущённо бормочут, что должны как следует всё обдумать. Увы, Фарузан никогда не узнает, до чего же они додумались: во время их следующей встречи студенты уже будут заняты научной работой в Кшахреваре.<br>Однажды по приглашению Тигнари Фарузан отправилась исследовать некие руины в тропическом лесу. Она зашла в лес довольно далеко и в какой-то момент услышала: «О, великая Дендро Архонт, помоги мне выучить, как пишутся эти слова!» Молитва тронула Фарузан своей горечью и искренностью: подумать только, в Сумеру до сих пор находятся люди, которые питают такую страсть к письменному слову! Это явно не был голос ребёнка, который только учится читать и писать, или голос исследователя в стадии Сатьявады. И вряд ли обычной девушке под силу забраться одной в самые дебри тропического леса, чтобы произнести свою молитву. Возможно, у неё имеется и некоторый опыт обращения с лесными механизмами... Поразмыслив, Фарузан пришла к выводу, что девушка подходит ей по возрасту, устремлениям и качествам характера, поэтому её совершенно точно стоит взять в ученики. Приняв такое решение, она вышла из-за дерева. Уверенная, что вокруг никого нет, Коллеи громко закричала, и эхо её крика разнеслось по всему лесу. Тигнари быстро пришел на зов. С его помощью Коллеи, запинаясь, объяснила, кто она такая и что здесь делает, и недоразумение наконец прояснилось. Со временем Фарузан узнала Коллеи поближе и открыла её с другой стороны. Теперь, наведываясь в Гандхарву, она обязательно приносит Коллеи разные угощения. Но Коллеи с недоумением осознала, что даже после разрешения того недоразумения желание профессора Фарузан взять её себе в ученики отнюдь не ослабло. Но ведь в Академии должно быть полно студентов, которые «уважают своих наставников и науку» и «усердно занимаются»?<br>Возможно, Фарузан пока не поняла, что у Коллеи есть ещё одно качество, которое так её привлекает: несмотря на нечеловеческие страдания, терзавшие её в прошлом, Коллеи не утратила твёрдости духа, чтобы противостоять жизненным вызовам.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Even Faruzan herself cannot speak very articulately about the century in which she was trapped within the ruins, for her memories of it are very foggy.<br>The ruins' origin? Unknown. Its location? Unknown. All she remembers is that it was related to King Deshret's civilization and filled from wall to wall with mechanisms and secret inscriptions.<br>The mysterious power within the ruins had kept her body in a state of stasis, knowing neither hunger nor physical fatigue, yet not wholly able to shake off mental wear.<br>She expended all the writing material she had on hand, yet could not translate a single line of text; used up a lifetime's worth of knowledge, yet could not unlock a single device.<br>Lying amidst a mountain of manuscript paper, she stared blankly at the cipher-text on the ceiling.<br>They mocked her, these legacies of an ancient deity — scorned her ignorance and the pettiness of the modern person.<br>Did all she had studied and prided herself upon, did the painstaking research done by generations of scholars truly matter so little in the face of this ancient civilization?<br>Faruzan got up from the ground, picked up a piece of smashed stone, and continued carving upon the tiles.<br>As long as there was life, there was hope. What was unknown today could be learned tomorrow. Civilizations that existed could continue to evolve. Solutions unreached by the people of today would be uncovered by those who would come after.<br>Even if this was to be her grave, she would leave some deductions and trial-and-error records behind to grant the next unfortunate, trapped soul some chance of escape.<br>This was the spirit of scholarship — this was why researchers existed in the first place.<br>After who knows how long, the entire floor, as far as she could touch it, had been filled with the symbols of obscure deductions.<br>After that indeterminate time, her memories began to grow fuzzy and her consciousness faded, and she began to mutter words none could comprehend.<br>And at one point — she knew not when — she finally found a way to solve the enigma.<br>In her addled state, she did not yet realize that the true struggle still awaited her, beyond the walls of those ruins.",
+                "Title": "История персонажа 4",
+                "Content": "Даже сама Фарузан не может внятно рассказать о том столетии, что провела в заточении среди руин, ибо её воспоминания очень туманны. Происхождение тех руин неизвестно, равно как и их местоположение. Она помнит только, что руины имели отношение к цивилизации царя Дешрета и были заполнены механизмами и секретными шифрами. Таинственная сила руин сохраняла её тело в том же состоянии, в котором оно находилось при попадании в ловушку: Фарузан не чувствовала ни голода, ни жажды, ни физической усталости, только умственное утомление. Она истратила всю бумагу и чернила, которые у неё были с собой, но не смогла разгадать ни одного шифра. Она применила все знания, накопленные за целую жизнь, но не смогла разблокировать ни один механизм. Лёжа среди вороха исписанной бумаги, она безучастно смотрела на испещрённый шифрами купол. Безмолвная древняя сила молчаливо издевалась над ней, презирала её невежество, смеялась над убожеством современных людей. Неужели всё, что она изучала и чем гордилась, неужели огромный багаж знаний, накопленный поколениями ученых, так мало значит перед лицом этой древней цивилизации? Фарузан встала, подобрала с пола осколок камня и принялась чертить вычисления на каменных плитах. Пока есть жизнь, есть и надежда. То, что было неизвестно сегодня, станет известно завтра. Цивилизация будет развиваться до последнего дня своего существования, и сегодняшние загадки когда-нибудь обязательно окажутся разгаданы. Даже если эти руины станут её могилой, она оставит записи о своих пробах и ошибках, чтобы дать следующему несчастному шанс на побег из ловушки. Для этого учёные и существуют на свете.<br>Неизвестно, сколько прошло времени, но весь пол в руинах был заполнен малопонятными символами и вычислениями. Потом её воспоминания стали расплываться, а сознание - угасать, и она начала бормотать слова, которые никто не смог бы понять. И в какой-то момент - она не знала когда - Фарузан наконец нашла способ разгадать загадку. Но она даже не подозревала, что настоящие трудности ждут её впереди.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Faruzan would have to recuperate for quite some time after her escape to regain consciousness.<br>Seeing Sumeru vastly changed from what she remembered, Faruzan almost believed that she was still within the ruins, trapped in some kind of illusion-generated device.<br>It was not until someone from the Akademiya came to confirm her identity using past records within Akasha and explained the changes the world had undergone during this time that Faruzan began to slowly accept that time had indeed passed.<br>That researcher brought her a Kshahrewar book, and as she cracked it open, she found this written on the title page:<br>\"Much of the content in this book came from Madam Faruzan's treatises and manuscripts. We hope that her name will still be remembered by future generations of students when she returns.\"<br>As Faruzan read this text, organized by old friends of hers, she felt as if she could almost see her classmates again, talking and chatting about their futures. Yet this was already something from a century ago.<br>The people she knew, the people who knew her... they were all no longer here.<br>She had returned to Sumeru indeed, but it was as if she had drifted to some strange land instead.<br>Even wayfarers adrift may return to their home, but she had been left unmoored on time's ocean, and there was no returning to the past.<br>The poor researcher at her side was trying to pick and choose their words such that they might inquire as to what had happened to this senior from times past without touching any sore spots.<br>Faruzan closed her book in silence before speaking of those past events in an even tone.<br>\"—It was just a failed experiment. Such things happen to us researchers, don't they?\"<br>No matter the location, situation, or generation, time would never stop for Faruzan again.",
+                "Title": "История персонажа 5",
+                "Content": "После освобождения Фарузан долго восстанавливала силы, чтобы вернуться в сознание. Увидев, как сильно изменился Сумеру за то время, пока её не было, Фарузан почти поверила, что до сих пор находится в руинах, а перед её глазами - иллюзия, созданная неким механизмом. Только когда учёный из Академии подтвердил её личность с помощью записей в Акаше столетней давности и объяснил перемены, которые произошли в мире за последнее столетие, Фарузан начала медленно принимать тот факт, что провела в руинах целый век. Учёный принёс ей книгу из Кшахревара и попросил взглянуть. На титульном листе Фарузан увидела следующую надпись: «Большая часть содержания этой книги взята из тезисов и рукописей профессора Фарузан. Верим: когда профессор Фарузан вернётся, новые поколения студентов будут помнить её имя». Пока Фарузан листала книгу, составленную старыми друзьями, ей казалось, что она снова сидит среди своих сокурсников, которые рассуждают о высоких материях и строят планы на будущее. Совсем как сто лет назад. Люди, которых она знала, люди, которые знали её... никого из них не осталось. Она действительно вернулась, но всё вокруг было таким незнакомым, словно её прибило к чужим берегам. Даже скитальца, что плывёт в океане по воле ветров, рано или поздно может прибить к родному берегу. Но Фарузан дрейфовала по волнам времени, а они никогда не возвращают путников на родину. Учёный рядом с ней пытался подобрать слова, чтобы спросить, где была профессор Фарузан все эти сто лет, но боялся ранить её своим вопросом. Фарузан молча закрыла книгу и ровным голосом рассказала, что с ней случилось. «...Всего лишь неудачный эксперимент. Все учёные через это проходят, правда?» Где бы они ни оказалась, в какую бы эпоху её ни занесло, Фарузан всегда продолжает двигаться вперёд.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Vairambhaka Gear",
-                "Content": "This multi-purpose ruin exploration auxiliary support terminal, code-named \"Vairambhaka,\" is one of the few projects that Faruzan was able to successfully secure funding for from the Akademiya following her return.<br>This device can perform escort, monster dispersal, sand-clearing, and various other tasks. As per her usual preferences, it also contains various components that can be pressed interactively to relieve boredom.<br>Unexpectedly, this travel essential actually wound up attracting the attention of a group of matra. They barged into her workshop without explanation and began to look the Vairambhaka up and down.<br>Upon discovering its many seemingly useless components, their suspicions were aroused further, and ignoring Faruzan's protests that they \"were just for stress relief,\" they planned on taking her latest work apart to examine it carefully.<br>Fortunately, the General Mahamatra, Cyno, arrived in time to stop them.<br>As it turned out, they suspected that Faruzan had been reticent about her mysterious disappearance on account of some nefarious secret.<br>They also believed that she had refused to join Kshahrewar so that she could use Haravatat's lack of expertise in mechanics to build something dangerous.<br>After all, few are the researchers who have not been seduced by the ominous knowledge that King Deshret's civilization had gained access to. As such, they came flocking the moment they heard that Faruzan was making some machine, as if to fight some terrible foe.<br>Cyno, armed with records related with Faruzan, was able to dispel their doubts one by one, before apologizing to Faruzan for his subordinates' trespass, leaving one of them to help clear up the mess.<br>Faruzan, who was just suffering from a lack of manpower right at that moment, was quite satisfied indeed with that arrangement. Quite liking this General Mahamatra's style, she invited Cyno to give this new machine a name.<br>Cyno thought for a moment before saying that since it could stir up strong winds and had a connection with the matra, she could call it the \"Great Vayuvyastra.\"<br>Faruzan's puzzlement at that could easily rival that which she had shown in the ruins belonging to King Deshret.<br>Fortunately, one of the matra came to her rescue, mentioning that Kshahrewar already possessed a machine with the same name, thus saving them all what would come if she were to inquire about the \"deeper meaning\" behind such a name.<br>Later, having done her own independent study into how that name was formed, Faruzan would come up with her own name for her newest work — and thus, the Vairambhaka Gear was born.",
+                "Title": "Шестерёнки вихря",
+                "Content": "Многоцелевое вспомогательное устройство для исследования руин под кодовым названием «Вайрамбхака», что значит «шестерёнки вихря» - один из немногих проектов, на который Фарузан смогла получить финансирование Академии после своего возвращения. Это устройство можно использовать для сопровождения судов, ликвидации монстров, очистки территории от песка и решения множества других задач. Фарузан проектировала его, опираясь на собственные предпочтения, поэтому оно также оснащено различными кнопками и рычажками, которые помогают снять стресс. Но Фарузан никак не ожидала, что это устройство, необходимое каждому путешественнику, привлечёт внимание матр Академии. Ничего не желая слушать, они ворвались в её мастерскую и принялись осматривать Вайрамбхаку. Когда матры обнаружили множество на первый взгляд бесполезных компонентов, их подозрения только укрепились. Игнорируя объяснения Фарузан о том, что эти компоненты предназначены для снятия стресса, матры намеревались разобрать и тщательно изучить её последнюю работу. К счастью, генерал махаматра Сайно успел остановить их. Как оказалось, матры подозревали, что таинственное исчезновение Фарузан и её неспособность вспомнить, чем она занималась все эти сто лет, связаны с какой-то постыдной тайной. Ещё они считали, что Фарузан отказалась присоединиться к даршану Кшахревар, потому что работает над неким опасным механизмом, пользуясь тем, что учёные Хараватата ничего не смыслят в механике. Ведь Фарузан соприкоснулась с цивилизацией царя Дешрета - очень может быть, что её соблазнили таинственные знания, которое хранила в себе эта цивилизация. Поэтому, узнав, что Фарузан спроектировала некий механизм, матры сбежались в её мастерскую, словно собрались арестовать опасного преступника. Сайно, просмотрев все материалы, связанные с Фарузан, смог развеять их сомнения, после чего извинился перед Фарузан за поведение своих подчинённых, а одного из них оставил помочь навести порядок в мастерской. Фарузан, которая в тот момент как раз страдала от нехватки рабочей силы, это вполне устроило. Ей очень понравился стиль работы генерала махаматры, и она предложила Сайно дать имя её новому изобретению. Сайно на мгновение задумался, а затем выступил с предложением: поскольку устройство способно вызывать сильный ветер, а также некоторым образом связано с матрами, может, стоит назвать его «Великая Ваювьястра»? Лицо Фарузан при этом приняло такое же озадаченное выражение, как когда она оказалась заперта в руинах царя Дешрета. К счастью, кто-то из матр пришёл ей на помощь, напомнив Сайно, что в Кшахреваре уже есть механизм с таким же названием. Так что Фарузан немедленно отвергла предложение Сайно, не вдаваясь в подробности, что за «более глубокое значение» стоит за таким названием. Позже, поразмыслив, как объединить в названии «ветер» и «механизм», Фарузан решила назвать своё новое изобретение «Вайрамбхака», что означает «шестерёнки вихря».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Although she has forgotten how she solved that puzzle, Faruzan does have some vague impression about what happened to her as she left the ruins.<br>The first thing she felt was light, stinging her eyes till they shut and causing her to stagger back a little.<br>It was then followed by wind, whipping about her face and flowing across her shoulders like a searing, welcoming kiss.<br>Her eyes were closed, and yet she felt that she could see everything, and following the wind she took one step, and then another, toward newfound freedom after a century of being lost.<br>Such a long period of time would have changed the environment and eroded her memory, and she might have failed to find the way home.<br>Yet she followed the wind's guidance even in her semi-conscious state, and it led her swaying through the wilds, avoiding monsters and hazardous areas alike, until she was assaulted by a familiar yet foreign sensation.<br>As she collapsed, her stomach began to grumble.<br>\"Ah... Is that hunger? It's been a while, hasn't it...\"<br>She had solved the machine, escaped the ruins, but at the end, she had forgotten the most primal of needs!<br>The wind died down, and unable to continue on, Faruzan collapsed, falling into a deep sleep.\"<br>...<br>A sudden wind whipped about a merchant caravan traversing the lands at a leisurely pace, getting into one Sumpter Beast's eyes, causing it to turn away and stop advancing.<br>The merchant was about to pull it back into line, only to notice something glittering in the distance.<br>\"Hey, keep up with the group! What are you looking at, anyway? Treasure?\"<br>\"No, wait... That looks like a person over there, lying on the ground!\"<br>And in the distance, a Vision shone brightly at the side of an unconscious Faruzan.",
+                "Title": "Глаз Бога",
+                "Content": "Фарузан забыла, как решила головоломку в руинах, но у неё остались смутные воспоминания о том, что случилось, когда она вышла наружу. Сначала в глаза ударил свет - такой яркий, что ей пришлось зажмуриться и попятиться назад. А потом налетел ветер, он овевал ей щёки и струился по плечам, словно приветствуя её возвращение горячим поцелуем. Фарузан двигалась с закрытыми глазами, но они ей были не нужны - следуя за ветром, она шаг за шагом шла к вновь обретённой свободе. За сто лет всё вокруг переменилось, а воспоминания Фарузан поблёкли, сама она не нашла бы дорогу домой. Но ветер указывал ей путь, вёл через все опасности, укрывал от монстров, и нетвёрдой походкой ослабевшая Фарузан шла по пустыне, пока внутри не появилось знакомое, но при этом такое чужое ощущение. Она упала и услышала урчание в своём животе. «Ах... Это голод? Как давно я не чувствовала голода...» Она разгадала головоломку, сбежала из руин, но забыла, что у неё остались базовые человеческие потребности! Ветер утих, и, не в силах идти дальше, Фарузан упала, погрузившись в глубокий сон.<br>...<br>Через пустыню неспешно шёл торговый караван. Внезапный порыв ветра хлестнул по глазам вьючного яка, заставив его остановиться. Торговец собрался было вернуть яка в строй, но заметил какой-то блеск вдалеке. «Эй, не отставай! Что ты там увидел? Сокровище?» «Нет, подожди... Там вроде человек!» А вдалеке, рядом с лежащей без сознания Фарузан, ярко сиял Глаз Бога.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Here's the Akademiya's Distinguished Scholar Award, this is the Sumeru Puzzlers' League Lifetime Achievement Award, and there's something from the Synopsium on Ruin Mechanisms... What do you think? Got any interest in becoming my student? Ahem, just as a note, I am from the Haravatat Darshan. You'll get lost if you try to find me in the halls of Kshahrewar.",
+                "Title": "Привет...",
+                "Content": "Это премия «Выдающийся учёный Академии», это награда Ассоциации головоломок Сумеру за вклад в развитие отрасли, а это награда с Форума, посвящённого руинным механизмам... Ну как, не хочешь стать моим учеником? Кхм, к слову сказать, я принадлежу к школе семиотики, так что искать меня надо в даршане Хараватат. Не в Кшахреваре, не перепутай.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Rules",
-                "Content": "A hundred years have passed, yet there hasn't been any change to those dumb rules at the Akademiya...",
+                "Title": "Поболтаем: Правила",
+                "Content": "Сто лет прошло, а глупые правила Академии ни капли не изменились...",
                 "Tips": []
             },
             {
-                "Title": "Chat: Honorifics",
-                "Content": "Hm? What did you say? I'm old now, so every other phrase escapes my ears. Try calling me \"Madam Faruzan,\" and I'll see if I can pick that up.",
+                "Title": "Поболтаем: Профессор",
+                "Content": "А?.. Что говоришь? С возрастом я стала хуже слышать. Потрудись обращаться ко мне «Профессор Фарузан», так я слышу лучше.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Conducting Research",
-                "Content": "Academic research isn't some kind of fad. Topics don't just go in and out of fashion.",
+                "Title": "Поболтаем: Исследования",
+                "Content": "Научные исследования не должны зависеть от веяний времени. Темы не бывают «модными» или «устаревшими».",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "I haven't been a child for many, many years, so I don't see any reason to be excited about the rain.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Я давно вышла из детского возраста и не вижу причины радоваться дождю.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Whoa! W—What? There's nothing wrong with being afraid of thunder even at an older age!",
+                "Title": "Когда гремит гром...",
+                "Content": "Ой!.. Ч-что? Пожилым людям неприлично бояться грома?",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "How beautiful... How awe-inspiring... Achoo! *sniffle* Yes, and very cold-inducing as well...",
+                "Title": "Когда идёт снег...",
+                "Content": "Как красиво... Дух захватывает... Апчхи!.. Да, так и простудиться недолго...",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "How cozy... A breezy, open environment really is the best.",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Как приятно... Свежий воздух - это очень хорошо!",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Hey, how did we circle back here again...",
+                "Title": "В пустыне...",
+                "Content": "Почему мы снова вернулись на то же место...",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Youngster, there's nothing quite like an enthusiastic greeting to start your morning! Try to remember now: What are you supposed to say?",
+                "Title": "Доброе утро...",
+                "Content": "{M#Мой дорогой}{F#Моя дорогая}, утро надо начинать с энергичного приветствия! Ну-ка, вспоминай, что нужно сказать?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I'm starting to get hungry... How about we go get something from the Grand Bazaar? Anything goes as long as it's not overly \"innovative.\"",
+                "Title": "Добрый день...",
+                "Content": "Я проголодалась... Может, пообедаем на Большом базаре? В еде я не привередлива, разве что не люблю всякие новомодные блюда.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Don't act so surprised — scholars of every generation pull all-nighters for their research. After all, the night offers a precious opportunity to contemplate ideas and topics in peace.",
+                "Title": "Добрый вечер...",
+                "Content": "Не стоит удивляться - учёные во все времена работали по ночам. Ночь - драгоценное время, когда можно спокойно обдумать свои идеи.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "This ancient text is making my head spin... Let's call it a night here and get some rest. I'll be heading to bed as well, so good night.",
+                "Title": "Спокойной ночи...",
+                "Content": "От этого древнего текста у меня кружится голова... Так, на сегодня хватит, пора немного отдохнуть. Я тоже пойду спать, так что спокойной ночи.",
                 "Tips": []
             },
             {
-                "Title": "About Faruzan: Senior Scholar",
-                "Content": "What is it that you'd like to learn more about? Different forms of pressure-based puzzle mechanisms? The base layer design of Elemental Monuments? Huh, wait... Did you forget to call me \"Madam Faruzan\" just now when you asked your question?",
+                "Title": "О Фарузан: Профессор",
+                "Content": "О чём ты хочешь узнать? Какие бывают разновидности нажимных плит? Конструкция нижнего уровня элементальных монументов? Так, подожди... Задавая вопрос, обратись ко мне как полагается: «профессор Фарузан»!",
                 "Tips": []
             },
             {
-                "Title": "About Faruzan: A Mentor's Struggles",
-                "Content": "I want my students to truly enjoy the study of ancient texts. If I can't find anyone like that, then I just won't take on any students! Ah, right, about finding someone to help me with my work... It's pretty reasonable for students to help their mentors when they have some free time, right? I mean, even I did that back in the day...",
+                "Title": "О Фарузан: Профессор без учеников",
+                "Content": "Я хочу, чтобы мои ученики были по-настоящему увлечены изучением древних текстов. Равнодушные люди мне не нужны, лучше я вообще останусь без учеников! Что? Верно, если не будет учеников, кто поможет мне с моей работой... Помогать в свободное время своему наставнику - что в этом такого? Все так делают, и я когда-то помогала своему наставнику...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Student Recruitment",
-                "Content": "Serious question: why don't you become my student? I'll tailor research topics to your needs and thoroughly explain everything you need to know. We can focus on practical ways to unlock modern-age puzzle mechanisms, and build on that with some work on the deciphering of associated texts. I've walked the walk, so I can promise you that everything you'd learn would be a great boon for your future adventures. There's no reason not to trust me!",
+                "Title": "О нас: Вербовка учеников",
+                "Content": "Теперь серьёзный вопрос: почему бы тебе не стать мо{F#ей}{M#им} учени{F#цей}{M#ком}? Мы выберем тему исследования, максимально приближенную к практике, и я тебе подробно всё объясню. Мы можем сосредоточиться на способах решения современных механических головоломок, а расшифровка вспомогательных текстов будет хорошим подспорьем в разработке темы. Я человек опытный, уверяю тебя, что знания, которые мы получим, окажутся весьма полезны будущим поколениям искателей приключений. У тебя нет причин не доверять мне!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Solving Puzzles",
-                "Content": "When I was trapped, I spent so long solving puzzles that I became numb to even the flow of time. Now that I'm free again, I no longer have to face the puzzles of the world all on my own. Maybe we'll be able to spend some fun times together copying inscriptions, deciphering runes, and solving puzzles... Every minute should be savored.",
+                "Title": "О нас: Решение головоломок",
+                "Content": "Все эти сто лет я постоянно решала головоломки, так что даже не заметила, как прошло время... Теперь я на свободе, и мне больше не нужно в одиночку корпеть над трудными темами. Вместе с тобой мы сможем весело провести время, копируя надписи на древних стелах, расшифровывая руны и решая головоломки... Надо наслаждаться каждой минутой, которую посвящаешь науке.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Hmph. My illustrious resume aside, my intellectual capabilities have been acknowledged even by the Anemo Archon himself. As for why I still can't find any students... Well, it's not due to any faults on my part or that of my Darshan. Maybe it's a matter of timing? I also received my Vision at precisely an opportune moment, after all.",
+                "Title": "Глаз Бога...",
+                "Content": "Пф... Не буду говорить о своих заслугах перед учёным миром, но даже Анемо Архонт признал мою квалификацию! А почему у меня до сих пор нет учеников... Дело не во мне, и не в науке, просто нужно подождать... Ведь и Глаз Бога я получила не сразу.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Kshahrewar",
-                "Content": "\"Going forward, Kshahrewar will be the only Darshan dedicated to the study of mechanisms\"... Hmph, if you ask me, the Kshahrewar scholars have gotten way ahead of themselves. When I was cracking puzzles all over Sumeru, they were still playing with rudimentary building blocks.",
+                "Title": "Давай поделимся: Кшахревар",
+                "Content": "«В дальнейшем Кшахревар станет единственным даршаном, способным проводить исследования механизмов...» Хм, могу сказать, что учёные Кшахревара отличаются излишней самоуверенностью. Когда я вовсю решала сумерские головоломки, они ещё в кубики играли.",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Haravatat",
-                "Content": "Those geezers at Haravatat love to decline my funding requests with the excuse that my research's become too niche and impractical. By that logic, since we're still the Darshan with the lowest enrollment numbers, we might as well close our doors altogether.",
+                "Title": "Давай поделимся: Хараватат",
+                "Content": "Хараватат постоянно отклоняет мои запросы на финансирование. Дескать, темы, которые я исследую, вышли из моды, на них совсем нет спроса. Если следовать их логике, школу семиотики вообще пора упразднить, ведь Хараватат - даршан с наименьшим числом студентов.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I've visited numerous ruins of all shapes and sizes and interpreted what scant texts and symbols I could find. Ruin Drakes are indeed mechanisms of the highest order. Hmm... perhaps \"mechanism\" isn't the best word for them. You could argue that they're antiquated \"living organisms\" that have managed to survive until the present day...",
+                "Title": "Интересные вещи...",
+                "Content": "Я повидала на своём веку самые разные руины, расшифровала те немногочисленные символы, что сохранились с древности. И могу сказать, что драконы руин - невероятно сложные механизмы. Хм... Наверное, «механизмы» не самое подходящее слово. Лучше будет сказать, что это «живые организмы», созданные в древности и дошедшие до наших дней...",
                 "Tips": []
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "Knowledge is naturally something that cannot be limited or restrained. It's like how Kshahrewar can utilize Haravatat's research findings. All scholars will be grateful to Lesser Lord Kusanali for releasing the Akademiya— no, the entire City of Wisdom from the shackles of selfish desires. All who thirst for knowledge are now afforded the opportunity to search for treasures in the vast sea of knowledge.",
+                "Title": "О малой властительнице Кусанали...",
+                "Content": "Результаты исследований даршана Хараватат используются в трудах учёных из Кшахревара... Потому что знания невозможно ограничить. Учёные будут благодарны малой властительнице Кусанали, ведь она освободила Академию от оков эгоистичных страстей, а вместе с Академией освободила и весь город мудрости. Теперь жаждущие знаний могут свободно искать сокровища в бескрайнем море науки.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Tighnari",
-                "Content": "One of my favorite projects is researching rainforest ruins. Ah right, I should ask Tighnari to come with me next time. It's always fun to travel with the living copy of the Rainforest Survival Guide. I must say, even though I've been around for more than a hundred years, he's seen far more varieties of fungi than I've had the chance to taste...",
+                "Title": "О Тигнари...",
+                "Content": "Исследование руин тропического леса - один из моих любимых научных проектов. Да, в следующий раз нужно будет взять с собой Тигнари. Путешествовать с ходячим «Руководством по выживанию в тропическом лесу» всё-таки интереснее. Должна сказать, несмотря на мой почтенный возраст, он знает куда больше разновидностей грибов, чем мне довелось попробовать...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "Ah, Collei... She's respectful toward her elders, diligent, and has a hard-working attitude — truly the perfect student! Children like her deserve all the affection and praise. Tighnari really has no reason to be as strict as he has been. Hmph... I need to find a way to win her over... Ahem! What I meant to say was, as a senior scholar, I should find ways to improve the learning environment of younger students.",
+                "Title": "О Коллеи...",
+                "Content": "Коллеи... Она с уважением относится к старшим, прилежна и трудолюбива - идеальная ученица! Такие студенты заслуживают ласки и похвалы. Почему Тигнари с ней так строг? Хм... Нужно придумать, как её переманить... Кхм! Я хотела сказать... я всё-таки профессор... Надо придумать, как улучшить образовательную среду для подрастающего поколения...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "Cyno's jokes are composed using modern words and language patterns, but I still struggle to decipher any hidden meaning from his grammar and prose... Huh? It's all just literal meanings and homophones? Really...? Then, those jokes don't have any substance at all...",
+                "Title": "О Сайно...",
+                "Content": "В основе всех шуток Сайно лежат современные лексические и грамматические средства, но я всё равно не могу расшифровать их тайный смысл... А? Хочешь сказать, его шутки строятся на буквальных значениях слов и созвучиях? Правда?.. Но это же совсем не интересно...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Layla",
-                "Content": "Sometimes, she'll lower her head and keep her distance when she sees me. However, she's all smiles and greetings at night... I don't quite get her. Anyway, most kids in Rtawahist are geniuses. A quirk or two isn't anything to concern myself with.",
+                "Title": "О Лайле...",
+                "Content": "Днём, завидев меня, Лайла прячет глаза и отходит подальше, но когда мы встречаемся ночью, она радостно со мной здоровается... Не пойму. Как бы там ни было, большинство ребятишек в Ртавахисте - настоящие гении, а у гениев свои причуды. Так что можно простить ей эту мелочь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaveh",
-                "Content": "Kaveh's a good kid with great potential. I had a casual chat with him once about some principles of mechanism construction. Hmm, how should I put it... He's too much of an artsy romantic, but at least he has some original ideas, which is rare nowadays. I've heard that he's fallen on some hard times, so I'm planning to invite him out for a good meal once my funding gets approved. It'll happen soon, promise.",
+                "Title": "О Кавехе...",
+                "Content": "Хороший мальчик с большим потенциалом. Как-то раз мы с ним разговорились о некоторых принципах конструкции механизмов. Хм, как бы это сказать... Он большой романтик, но у него хотя бы есть оригинальные идеи, нынче такое редкость. Слышала, он сейчас на мели... Когда получу финансирование, первым делом приглашу его на обед и как следует накормлю... Скоро, уже скоро.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Nilou",
-                "Content": "I remember her; she's a courteous girl. I've only been to the Grand Bazaar a few times, but she's already remembered my name and face, and she's even tried to get the others to stop arguing with me. She really gets it! All youngsters should be more like her.",
+                "Title": "О Нилу...",
+                "Content": "Помню, учтивая девушка. Я была на Большом базаре всего несколько раз, но она меня запомнила. И убеждала людей не спорить со мной. Правильно. Нынешней молодёжи стоит поучиться у Нилу!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Faruzan: I",
-                "Content": "Interested in my story? Well, Madam Faruzan's life started more than a hundred years ago, and her story covers as much ground as some major academic publications. Still curious? Good, willingness to learn is an indispensable trait for scholars. You've got one foot in the door.",
+                "Title": "Узнать больше о Фарузан I",
+                "Content": "Хочешь послушать мою историю? Что ж, придётся отмотать время на сто лет назад, моя биография охватывает больше этапов, чем многие исторические труды. Ну что, желание не пропало? Хорошо, жажда знаний - важнейшее качество учёного. Так что с почином!",
                 "Tips": []
             },
             {
-                "Title": "More About Faruzan: II",
-                "Content": "Solving a truly ancient mechanical puzzle requires deciphering a deluge of ancient texts. I don't mean to boast, but they're probably on a completely different level from the ones you've solved on your adventures. Oh? Don't believe me? Then why don't you pick out some of the hardest ones you've done and show them to me? If I spend more than a half hour on any of them, it's your win.",
+                "Title": "Узнать больше о Фарузан II",
+                "Content": "Решение старинных механических головоломок требует расшифровки большого количества древних текстов. Я не хвастаюсь, но их даже сравнивать нельзя с теми головоломками, которые приходилось решать тебе, это совершенно другой уровень. Не веришь? Тогда покажи мне самые сложные из тех, что ты решил{F#а}. Если я потрачу на любую из них больше получаса, ты выиграл{F#а}.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Faruzan: III",
-                "Content": "If I didn't accidentally lose myself in that King Deshret ruin, I could have contributed even more to Sumeru... Thankfully, my manuscripts and treatises were still put to good use. Those freeloading Kshahrewar used them to establish the fundamentals of the study of mechanisms. Haha, I'm not called \"Madam Faruzan\" for nothing, you know.",
+                "Title": "Узнать больше о Фарузан III",
+                "Content": "Не окажись я в плену руин царя Дешрета, внесла бы куда больший вклад в науку Сумеру... К счастью, мои старые рукописи и комментарии кому-то пригодились. Кшахревар положил мои работы в основу школы изучения механизмов. Ха-ха, знаешь, всё-таки не зря меня называют профессором.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Faruzan: IV",
-                "Content": "As a scholar, I should have the courage to accept failure and shoulder all of its consequences. I never wanted anyone to pity me, whether it be back then or right now. Also, don't forget that I eventually managed to solve that final puzzle by my own power, and freed myself from that accursed place... Instead of pity, shouldn't people feel encouragement and inspiration from my story?",
+                "Title": "Узнать больше о Фарузан IV",
+                "Content": "Я посвятила себя науке, а настоящий учёный должен иметь мужество принимать неудачи и отвечать за их последствия... Я никогда не хотела, чтобы меня жалели. И не забудь, что последнюю головоломку я разгадала сама и наконец вышла из этого проклятого места... Моя история должна вдохновлять людей на подвиги, а не вызывать жалость!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Faruzan: V",
-                "Content": "My field of study is nowhere as esteemed as it used to be, and Haravatat has refused me funding more than once. Every now and then, Kshahrewar will try to invite me to teach under their banner, and the conditions they've offered me are truly out of this world. More students, a higher spending limit... I still turned them down, however. No matter what, someone has to keep studying niche topics, so we can expand the frontiers of humanity's knowledge.",
+                "Title": "Узнать больше о Фарузан V",
+                "Content": "Моя область исследований не пользуется таким уважением, как раньше, и Хараватат уже не раз отказывал мне в финансировании... Время от времени коллеги приглашают меня занять пост наставницы в Кшахреваре, предлагают прекрасные условия. Много учеников, щедрое финансирование... Но я им отказываю. Что бы ни случилось, кто-то должен продолжать работать над непопулярными темами, расширять пределы человеческих познаний.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Faruzan's Hobbies",
-                "Content": "Some greedy merchants and mercenaries try to hawk \"antiques\" of unknown origin in Port Ormos at exorbitant prices, but their goods are nothing more than secondhand trash. Hmph, I bust their scams whenever I catch sight of one. My skill in antiques appraisal is probably second only to the gods of the Seven.",
+                "Title": "Хобби Фарузан...",
+                "Content": "В Порт-Ормосе встречаются жадные торговцы и наёмники, которые под видом «антиквариата» пытаются продавать разный подержанный хлам. Ха, никогда не упускаю случая разоблачить таких аферистов. Пожалуй, умением оценивать антиквариат я уступаю только Архонтам.",
                 "Tips": []
             },
             {
-                "Title": "Faruzan's Troubles",
-                "Content": "A hundred years ago, my greatest source of frustration was my inability to decipher the information engraved on ruin monuments. Now, nothing irritates me more than the struggle to get funding. Ugh, it's making my head hurt again...",
+                "Title": "Беспокойство Фарузан...",
+                "Content": "Сто лет назад меня больше всего беспокоило, что я не могу расшифровать надписи на руинах. А теперь ничто не беспокоит меня так сильно, как отказы в финансировании. Что же делать...",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "You can improve the aroma of batter several times over if you bake it in the oven. Next time we're in the kitchen, I'll make some for you so you can get a taste of the flavors from my time. Since it'll be my super secret ancient recipe, I bet you won't find anything like it in the whole Grand Bazaar.",
+                "Title": "Любимая еда...",
+                "Content": "Выпечка на огне получается намного вкуснее! При случае испеку тебе что-нибудь, узнаешь, какими были блюда в наше время. Выпечка, приготовленная по старому секретному рецепту! На Большом базаре ничего подобного не найдёшь, я ручаюсь!",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "There's a new dessert that they call Padisarah Pudding. Who decided to create it? Shouldn't puddings be made with rice? These culinary innovations are really getting out of hand. Thank you, but there's really no need to share it with me, even if you made it yourself.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Как он там называется?.. Падисаровый пудинг, вот. Кто его вообще придумал? Пудинги готовят из риса! От этих кулинарных нововведений голова идёт кругом. Нет, избавь меня от такого удовольствия. Даже если ты сам{F#а} его приготовил{F#а}, я пробовать не буду.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "*munch* This is tastier than the food at most historic establishments. Could it be that the culinary arts haven't stopped improving?",
+                "Title": "Подарок I",
+                "Content": "Ох... Ох... Вкуснее любого блюда в ресторане с вековой историей. Неужели поварское искусство всё это время тоже неустанно развивалось?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "The appearance, smell, and taste of this dish are all excellent. Do you read a lot of professional cooking books?",
+                "Title": "Подарок II",
+                "Content": "Подача, запах и вкус - всё на высоте. Ты наверняка {F#прочла}{M#прочёл} немало трудов по кулинарии!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hm? This indescribable taste... Are you trying to get me to figure out what this is?",
+                "Title": "Подарок III",
+                "Content": "Гм? Странный вкус... Ты хочешь, чтобы я отгадала, что это такое?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! Here's a small toy for you. It's an assembly of a number of miniature puzzle mechanisms — you can find a button and lever here, as well as a roller to the side. Just play with it however you want, and I'll take care of it if it breaks. Hmph, and don't think I'm treating you like a child. Everyone, regardless of age, could use a moment of happiness and relaxation.",
+                "Title": "День рождения...",
+                "Content": "С днём рождения! Вот, я смастерила для тебя игрушку. Миниатюрный механизм, оснащённый кнопками и рычажком, а сбоку есть ещё и колёсико.... С ним можно играть, вертеть в руках, а если он сломается, я починю. Что? Я принимаю тебя за ребёнка? Даже смешно. Радость и отдых нужны каждому, независимо от возраста!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Ha, aren't you an energetic youngster? So enthusiastic, even about collecting materials.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "До чего {F#расторопная девушка}{M#расторопный молодой человек}! Ты всегда на высоте, даже когда дело касается сбора материалов.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Oh? Have you unlocked some kind of mechanism? A continuous current of power is streaming in.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Ты что, разблокировал{F#а} какой-то механизм? Я чувствую непрерывный поток энергии.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Huh, you're really putting a lot into this... Don't worry, it's my responsibility as your senior to guide and protect you. I won't let you go astray.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Вижу, ты очень стараешься... Не волнуйся, профессор Фарузан знает, как направить и защитить своих подопечных. Со мной не пропадёшь.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The past one hundred years have only afforded me the glimpse of a spindrift floating upon the endless sea of wisdom. As for the fields and puzzles that remain to be studied and explored... It'll be up to you and I to reveal their secrets.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Океан мудрости безграничен, ста лет не хватит, чтобы разглядеть даже пену на гребне его волн... Так что нам с тобой предстоит решить много нерешённых головоломок и открыть целый ряд областей, которых пока нет на карте знаний человечества.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Too late for regrets.",
+                "Title": "Элементальный навык I",
+                "Content": "Сожаления бесполезны.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Dare to mess with me?",
+                "Title": "Элементальный навык II",
+                "Content": "Ты хоть знаешь, кто я?",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "We'll see about that.",
+                "Title": "Элементальный навык III",
+                "Content": "Посмотрим.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Gears of the storm!",
+                "Title": "Взрыв стихии I",
+                "Content": "Шестерёнки вихря!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Have fun with this gift!",
+                "Title": "Взрыв стихии II",
+                "Content": "Дарю, наслаждайся!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Truth repeats its course.",
+                "Title": "Взрыв стихии III",
+                "Content": "Истина всегда возвращается.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "A historical artifact? Hmph... never mind.",
+                "Title": "Открытие сундука I",
+                "Content": "Там есть какие-нибудь артефакты?.. Гм... И всё?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "A find that was worth the trip.",
+                "Title": "Открытие сундука II",
+                "Content": "Не зря отправлялись в путь.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Here you go. \"Thank you, Madam Faruzan.\"",
+                "Title": "Открытие сундука III",
+                "Content": "Бери себе. И не забудь поблагодарить профессора Фарузан!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "This isn't new!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Мне такое не впервой!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "This setback is nothing...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Это... ерунда...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Don't underestimate me...",
+                "Title": "Низкий уровень HP III",
+                "Content": "Не стоит меня недооценивать...",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Careful, don't lose your life.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Берегись, не то распрощаешься с жизнью!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Watch and learn, youngster!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Не бойся, профессор Фарузан рядом!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "The puzzle... is still unsolved...",
+                "Title": "Без сознания I",
+                "Content": "Загадка... так и осталась неразгаданной...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "A scholar's journey... shouldn't end...",
+                "Title": "Без сознания II",
+                "Content": "Путь учёного... не имеет конца...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Time... didn't stop for me...",
+                "Title": "Без сознания III",
+                "Content": "Время... не остановилось...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Wretched dastard!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Подлый хулиган!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "No sense of respect!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Никакого уважения к старшим!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Need the help of an elder, huh?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Нужна помощь профессора?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Been a while since I've limbered up.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Мне давно пора хорошенько размяться.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Sure, I'll hang out with you youngsters.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Хорошо, надо бывать в компании молодёжи.",
                 "Tips": []
             }
         ]
@@ -440,8 +440,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Pristine Elegance",
-                "Desc": "Faruzan's outfit. The relatively plain yet elegant style represents her unfaltering purity. This style was very popular in the Akademiya a hundred years ago, but has now become an uncommon sight.",
+                "Name": "Безупречное изящество",
+                "Desc": "Наряд Фарузан. Скромный, но изысканный стиль символизирует непоколебимую чистоту. Он был популярен в Академии сто лет назад, но ныне стал большой редкостью.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -449,9 +449,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108478,
             "JD": 108450,
-            "Name": "<b></b>",
-            "Eff": "Revives the selected character and restores 20% of Max HP, then restores an additional 1500 HP.",
-            "Desc": "Faruzan's specialty. The dark and sweet cake, lying as it does atop a minty-green sauce bed, almost looks like some enigmatic mechanism. Your hesitation must have somehow reached Faruzan, for she then straightened up to assertively reassure you that this was a traditional dish in Sumeru and that its flavor is guaranteed. But you can't help wondering... Is it really a \"traditional\" dish that catered to the tastes of Sumeru people a hundred years ago?",
+            "Name": "<b>Угольная лепёшка аджиленах по старинному рецепту</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 20% от макс. HP + 1500 HP.",
+            "Desc": "Особое блюдо Фарузан. Сладкая чёрная лепёшка на подушке из мятно-зелёного соуса напоминает какой-то загадочный механизм. Должно быть, ваши сомнения не укрылись от Фарузан. Она гордо заявила, что перед вами традиционное блюдо Сумеру, приготовленное по рецепту, который был в ходу сто лет назад, и что оно просто не может быть невкусным. Но неужели сто лет назад у жителей Сумеру были такие своеобразные вкусы?",
             "Recipe": {
                 "101221": 2,
                 "110001": 1,
@@ -459,8 +459,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"A—Anyway! Next time, remember to refer to me as Madam Faruzan before you ask a question! Seriously...\"",
+            "Name": "<b>Запечатанный секрет</b>",
+            "Desc": "Именная карта.<br>«Ч-что бы там ни было! Прежде чем задать свой вопрос, обратись ко мне как полагается! Профессор Фарузан!»",
             "Pic": "UI_NameCardPic_Faruzan_P"
         }
     }

@@ -4,436 +4,436 @@ var _AvatarFetterConfig_ = {
     "70": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "\"Since you're in Sumeru, you must not miss Nilou's performances.\"<br>This is a fact that most people in Sumeru agree on.<br>There is no threshold for Nilou's dances, so everyone can come and enjoy a most fascinating and engrossing time there.<br>Nilou's audience comes from all walks of life. Be it a knowledgeable researcher or a mercenary who's seen true brutality — everyone is attracted here by Nilou's gorgeous, dancing form.<br>Every time Nilou takes the stage, a press of people crowds the Grand Bazaar until all are standing shoulder to shoulder.<br>Rational sense and wisdom are the mainstream in Sumeru, while art, which stands for sensibility, does not enjoy the same popularity and respect.<br>Yet if wisdom is meaning bestowed upon Sumeru by the goddess, then art stands for meaning that human beings seek for themselves.",
+                "Title": "キャラクター詳細",
+                "Content": "「スメールで暮らしているなら、ニィロウの公演を見逃すわけにはいかない。」<br>これは大勢のスメール人が認めている事実だ。<br>ニィロウの踊りには垣根など存在せず、誰もが楽しんで「夢中」になれる時間を与えてくれる。<br>ニィロウの観客たちはみな身分が異なり、物知りな学者から戦いに身を置く傭兵までいる。そして、誰もが彼女の優美なる踊りの姿に引き寄せられるのだ。<br>ニィロウが舞台に上がるたび、グランドバザールにはいつも人だかりができる。<br>理性と知恵を尊重するスメールにおいて、感性の象徴である芸術はあまり重要視されるものではない。<br>しかし、知恵は神がスメールに与えた意義だとするならば、芸術とは人間が自ら追い求める意義になるだろう。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Unlike other dancers across the continent who hail from artistic families, Nilou came from an ordinary family in Sumeru.<br>The life that the family of three once lived was no different from that of many who lived in downtown area.<br>The knowledge they gained from the Akasha was enough for their common day-to-day lives.<br>If there was anything special about Nilou's family, it was that Nilou's parents' loved and cared for her very much.<br>Although the pursuit of scholarship is prevalent in Sumeru, Nilou's parents never compared Nilou with other children, nor did they expect Nilou to become a researcher.<br>Growing up happily and living a stable life was all that they wanted for her.<br>Nilou thus grew up surrounded by love and respect.<br>Later, even when there were differences of opinion and occasional arguments between her parents, Nilou's thoughtful and considerate mediation would permit no harm or grudge to ever linger in their family.",
+                "Title": "キャラクターストーリー1",
+                "Content": "この大陸にいる芸術家の一族に生まれた典型的な踊り子とは異なり、ニィロウはごく普通のスメールの家庭で育てられた。<br>三人家族のかつての暮らしは、ダウンタウンで生活するその他の大勢のスメール人とあまり変わらないものだったという。<br>アーカーシャから得た知識は、平凡な毎日を送るのに十分であった。<br>もし、その中に特別なことがあるとするなら、両親が一人っ子であるニィロウを非常に可愛がっていた点だろう。<br>スメールには学識を重要視する雰囲気があったが、彼女の両親はニィロウをよその子と比べることもなく、他より優れた学者になることを望むこともしなかった。<br>彼女が楽しく成長し、穏やかな暮らしを送ることが両親の唯一の願いであった。<br>このような愛情と尊重に満ちた環境で育ってきたため、ニィロウは純粋で人の機微に敏感であり、他人を思いやることが得意な子に成長した。<br>両親の間で意見の食い違いが生じたり、時にケンカに発展したりしても、ニィロウの思いやりある仲裁のおかげですぐ元通りになれたという。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Every inch of the Grand Bazaar has been measured by Nilou's footprints, and she keeps everyone at Grand Bazaar in her heart.<br>Nilou can introduce anyone in the Grand Bazaar in detail, as if they were a family member.<br>Mr. Jut usually gets up early to make tahchin, so if you want the privilege of having the most delicious bite of freshly cooked tahchin, be sure to get up early!<br>Mr. Afshin's storytelling skills are simply divine. His wonderful ingenuity always makes people want to buy his merchandise.<br>Mr. Hushang, who sells toys, has very dexterous hands. With them, he fashions the most fascinating little toys, and they are very popular amongst children.<br>And, of course, everyone has long regarded this smart red-haired girl as a family member too.<br>Every time Nilou goes grocery shopping, she always ends up carrying more items than on her purchase list just by making a single trip through the streets, and the weight of the groceries shows exactly how much people like and take care of Nilou.<br>Of course, Nilou also takes care of them in return.<br>Hushang and Farhad may have a quarrel over a bet, about as long as Nilou shows up, the two will surely be reconciled.<br>If Afshin's Sumpter Beasts have stolen someone else's food, Nilou will come forward and help make amends.<br>If you ask Nilou why she is so enthusiastic, she will answer with a smile:<br>\"Because family is supposed to help each other, hehe.\"<br>For Nilou, her mom and dad are her small family, while everyone in the Grand Bazaar is her big family.",
+                "Title": "キャラクターストーリー2",
+                "Content": "グランドバザールのあらゆる場所に、ニィロウの足跡は残されている。グランドバザールのすべての人が、ニィロウの心にしっかりと刻まれている。<br>そして彼女はまるで家族を紹介するかのように、グランドバザールの人々を詳しく紹介できた。<br>ジュートさんはいつも早起きしてタフチーンを作る。もし出来たてを食べたいのなら寝坊は厳禁。<br>アフシンさんは昔話を語るのが得意で、その奇妙な構想によって人々はつい彼の商品を買ってしまう。<br>おもちゃ売りのフーシャングさんはすごく器用で、とても面白いおもちゃを作れるから子どもたちに大人気。<br>もちろん、人々もこの天真爛漫な赤髪の少女を家族のように思っている。<br>ニィロウが買い物にやってきてグランドバザールを歩くたび、彼女の手は買い物リストに書かれたもの以上の品で埋め尽くされる。その重さはまさに皆の気持ちを表しているかのようだ。<br>もちろん、ニィロウも皆に優しく接する。<br>フーシャングとファルハードが賭けごとで揉めている時、ニィロウが現れるだけで二人はすぐに仲直りできる。<br>アフシンの駄獣が人のものを盗み食いしてしまったら、ニィロウも一緒になって謝ってくれる。<br>彼女に「どうしてそんなに親切なのか」と聞くと、彼女は笑顔でこう答えるのだ。<br>「だって、助け合うのが家族でしょ？えへへ。」<br>ニィロウにとって両親との家は「小さな家」、グランドバザールのみんながいる家は「大きな家」を意味している。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Nilou remembers clearly that she met her teacher at the Sabzeruz Festival when she was eight years old.<br>Back then, the Knight of Flowers gave her a lot of Yalda Candies, and so little Nilou passed by the Zubayr Theater with candies in both hands.<br>The Sabzeruz Festival is a celebration that features dance, but before, only dance groups from abroad were invited to sing and dance at the festival — and on a temporary stage, to boot.<br>Now that the Grand Bazaar finally had its own theater, excited people were flocking to the new stage.<br>Little Nilou managed to squeeze through the crowd to the front of the stage and saw the teacher dance for the first time.<br>Even though there were no flowers on the stage, at that moment, Nilou felt as if she was watching thousands upon thousands of flowers blooming all at once.<br>The candies in her hands fell to the ground unnoticed, and she couldn't help but dance along.<br>It was only when the dance had ended that little Nilou realized what she had done, and hurriedly apologized to the people around her who had made room.<br>It was at this moment that her teacher also walked down from the stage in an elegant manner and helped her pick the Yalda Candies back up.<br>She reached out her hand to little Nilou, and asked gracefully—<br>\"Would you like to join me for a future dance?\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "先生と出会ったのは八歳の花神誕祭でのことだ。ニィロウは、その出来事を鮮明に覚えている。<br>当時、幼いニィロウは花の騎士からたくさんのヤルダーキャンディをもらい、両手いっぱいにそれを抱えながらズバイルシアターの前を通った。<br>花神誕祭を祝う時、舞いの披露は欠かせないもの。今ではグランドバザールが独自のシアターを構えるようになり、興奮して胸踊らせる観客たちが新しいステージへと群がっているが、以前はステージを仮設し、外部の劇団の人に歌や踊りを依頼していた。<br>幼いニィロウが苦労して人混みをかき分けて舞台の前まで行くと、そこには舞いを披露する先生がいた。それが先生との初めての出会いである。<br>ステージ上に花の装飾など存在しないのに、その瞬間、幾千もの花々がそこで咲き誇っているかのように見えた。<br>ニィロウは無意識に抱えていたキャンディをバラバラと落とし、ステージ上の先生と一緒に踊り始める。<br>踊りが終わると、幼いニィロウは自分がしたことにようやく気づき、自分のために場所を開けてくれた人たちに慌てて謝った。<br>それを見た先生は舞台から下りてくると、ニィロウと一緒にキャンディーを拾い始めた。<br>そして、彼女はニィロウに向かって手を伸ばし、優雅な立ち振る舞いでこう言った——<br>「どう？これからも私と一緒に踊らない？」と。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Although she has lived her entire life in Sumeru, the city of wisdom, Nilou has never shown any talent in the field of \"knowledge.\" However, she always knows how to soothe the emotions of others in her own way.<br>\"This is probably a generous gift to me from Lesser Lord Kusanali.\"<br>After learning to dance with her teacher, Nilou became deeply aware of the power of body language.<br>Combining her talents and knowledge of body language, she created her very own form of \"body movement therapy.\"<br>For example, when Mr. Zubayr is angry, everyone in the theater would be walking on eggshells.<br>But Nilou would keep a warm smile, drawing wonderful patterns one after another in the air with her arms and fingers.<br>\"Imagine that we are in the rainforest that has just rained, and that you are following me as we walk onward, saying hello to every animal that passes by, waving, leaving everything else behind...\"<br>Perhaps this may seem childish and funny to a bystander, but for those who are wrapped up in the moment, Nilou's gentle voice can cause the anger that clouds their minds to disappear before they even know it.<br>What's even more amazing is that, according to Mr. Afshin, this body movement therapy has been trending recently — and it even works on his two stubborn Sumpter Beasts...",
+                "Title": "キャラクターストーリー4",
+                "Content": "知恵の都スメールにずっと暮らしているが、ニィロウは「知識」方面で才能を見せることはなかった。しかし、彼女は独自の方法で他人の気持ちを慰めることができるようだ。<br>「きっとこれは、クラクサナリデビ様が贈ってくださったプレゼントね。」<br>先生のもとで踊りを習い始めると、ニィロウは「身体による表現」の力を確かに感じることができた。<br>彼女は自分の才能と表現を組み合わせて、身体の動きによる「癒し」を編み出した。<br>例えば、ズバイルさんが激昂すれば、シアター全体は戦々恐々とした緊張感に包まれる…<br>するとニィロウが優しく微笑みながら、腕と指で空中に不思議な模様を描くのだ。<br>「想像してみて。雨が降ったばかりの雨林の中で、あなたは私と一緒に前に進むの。通り過ぎる動物たちに手を振りながら挨拶をして、他のことは全部後ろに置き去りにする…」<br>他人からすれば幼稚で滑稽に見えるかもしれない。だが当事者からすると、ニィロウの優しい語り口が抱えている怒りをいつの間にか鎮めるのだ。<br>さらに不思議なのは、アフシンいわく彼女のこの「癒し」が最近さらに進化しているらしい。彼の頑固な二匹の駄獣にさえも効果が出始めたという…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Be it in day-to-day life or her performances on stage, Nilou has always maintained a simple attitude —<br>To melt everyone's worries away and let comfort and ease waltz in.<br>But when \"trouble\" comes to her, she is often distressed due to her inability to make the call.<br>Tahchin sure is delicious, but Pita Pocket is also good, and I also saw someone holding a Potato Boat that seemed really yummy. Which one should I eat tonight?<br>I've heard people talk about places outside Sumeru City... the pure white snowy mountain and windmills the size of giants... Should I also consider going out for a trip?<br>Nilou can often find good reasons to go with any of the options she is considering, and so they are like Forest Tree Frogs sitting across from one another with bellies out, not one able to win the others over.<br>But if there was a person who could make a decision at this time and tell her with confidence and calm:<br>\"Why not have half the amount of each and share them with me?\"<br>\"And as for those places you have never been to, I have already set foot there. I can assure you that they are safe.\"<br>...Nilou would dismiss her hesitation in an instant and raise her arms in a dance-like graceful gesture of thanks, before indulging in the joy of having solved a great problem for a long time indeed.",
+                "Title": "キャラクターストーリー5",
+                "Content": "日常生活でも舞台の公演でも、ニィロウが昔から考えていることはとてもシンプルである——<br>みんなの心配事を消し去り、楽しい気持ちになってほしいというものだ。<br>しかし、自分自身に「悩ましいこと」が降りかかると、彼女はいつも判断ができずに苦しんでしまう。<br>「タフチーン」は美味しいし、「ピタ」も外せない、路上には「ポテトボート」を手に取っている人もいる…うーん、今夜は何を食べよう？<br>聞いた話だと、スメールシティから離れたところには真っ白な雪山があったり…巨人のように大きな風車があったりするんだって。私も旅行に行ってみようかな？<br>どのような選択肢であろうと、ニィロウはぴったしの理由を見つけることができる。その理由はお腹を膨らませて互いに向かい合いながら座っているツリーカエルみたいなもので、誰も頷けないものであるが…<br>しかし、もしこのとき決断のできる人が現れて、自信を持って冷静に彼女にこう言ったら——<br>「それぞれ食べ物を半分ずつ用意して、食べたいものを一緒にシェアしよう。」<br>「見知らぬ場所でも危険なんかないよ。もうそこには行ってきたから。」<br>…ニィロウはきっとふいに何かを悟ったように、両腕を上げて優雅な踊りで感謝するはずだ。そして、大きな問題を解決できた喜びに長いこと浸るだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Letters from the Audience",
-                "Content": "Refusing to accept gifts on stage has been a long-standing rule in the Zubayr Theater.<br>Sometimes, the audiences do still get too excited and may insist on giving various kinds of gifts to Nilou. That said, such givers will definitely receive a gift in return the very next day, along with a note that has been left at their doors...<br>\"Thank you for your kindness. If you would like to express your love for Nilou's dance, you may write a letter to the Zubayr Theater instead of sending gifts.\"<br>And so it came to pass that like snow flakes dancing and falling in the air, letters filled with the audience members' passionate praise have been sent in batches and droves by the Dusk Birds to the theater's mailbox.<br>During her free time when there are no shows or rehearsals, Nilou will read every letter carefully, share this joy with the other members of the Zubayr Theater, and then carefully preserve these letters.<br>Every word and every expression of recognition and fondness in the letters is worth remembering and appreciating.<br>As Nilou bettered her dancing skills, more and more people came to watch her dance, and in time, the letters have added up to quite the stack indeed.<br>But if someone cracks a joke, saying that Nilou is the most valuable treasure in the Zubayr Theater, she will definitely shake her head with a sweet smile.<br>\"Our most valuable treasure is our audience's love, and it is all carefully stored in one mysterious box.\"",
+                "Title": "観客からの手紙",
+                "Content": "舞台では観客からプレゼントを受け取らないことが、ズバイルシアターの古くからのしきたりだ。<br>ただ、親切で熱烈な観客からやむを得ずプレゼントを受け取ることがある。そういった時には、翌日その相手の家の前に必ずメッセージ付きの返礼品が届いた——<br>「あなたのお気持ちに感謝します。ニィロウの公演を気に入っていただけたことをお伝えしたいのでしたら、次からは贈り物ではなく、ズバイルシアター宛てにお手紙をお送りください。」<br>すると雪花が舞うかのように、熱心な観客の手紙が暝彩鳥にくわえられてシアターのポストに届けられた。<br>公演やリハーサルのない空き時間、ニィロウはそれら手紙をじっくりと読み、ズバイルシアターのメンバーたちに共有して大切に保管した。<br>手紙に書かれた文字、込められた真摯な感想の数々は、感動的で深く心に刻むべきものだ。<br>ニィロウの踊りが日増しに成熟していくにつれ、その名を聞いてやってくる観客もどんどん増えていった。薄い紙切れに過ぎないそれら手紙は年月を重ね、やがて分厚いアルバムのようになる。<br>もし誰かが冗談で「ニィロウはズバイルシアターが持つ最大の財産だ」と言ったら、彼女は優しく微笑んで否定するだろう。<br>「私たちの財産は観客たちからの声援だよ。それはとっても不思議な箱の中に収められているの」と。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Nilou has heard her teacher talk about the meaning of dance more than once. From her teacher's perspective, dance is born from human life and has belonged to everyone from the very beginning.<br>\"As a dancer, you should convey emotions on stage, and your audience's smiles are their response to the emotions conveyed in your dance.\"<br>Nilou was well aware that she was nowhere near as good at thinking about the \"meaning\" behind things as Akademiya researchers. But still, she practiced diligently each day under the direction of her teacher and planned to continue following in her footsteps.<br>When she finally first took the stage, she quickly became completely immersed in the performance, holding nothing back.<br>She thought of the wind, the moon, the gentle sound of the rose blooming, the feeling of stroking the tail feathers of Dusk Birds, and a myriad of beautiful things that existed in this world.<br>She wanted to display the beauty she perceived in her heart to the entire audience through her dance.<br>Slowly, splashes of water ran together, converging into a lake on the stage. Like a Crystalfly dancing on a lake's surface, Nilou gently fluttered back and forth, and the lake-mirror rippled slightly in time to her steps.<br>Like a water lily, her body swirled in the middle of that lake. Amazed at such pure and flawless beauty, the audience almost forgot to breathe.<br>After the curtain fell, Nilou flopped down on the backstage chair and took deep breaths.<br>Like dewdrops on a lotus leaf, a Hydro Vision had appeared at her waist.<br>Nilou thought then that she had perhaps found the purpose of dance at last — <br>\"To become beauty, and then to convey the beauty and value of art.\"",
+                "Title": "神の目",
+                "Content": "ニィロウは、先生が踊りの意義について語るのを何度も聞いたことがある。踊りは人間の暮らしから生まれ、終始人間のものであると。<br>「感情を踊りで伝え、そして観客の笑顔はまさに彼らの感情から来る反応である。」<br>彼女は教令院の学者ではないし、物事の裏にある「意義」を考えるのも得意ではない。しかし、毎日先生のもとで練習を積んだニィロウは知らないうちに影響を受け、その道をひたすら歩むことになる。<br>初めて舞台に上がった時、ニィロウはますます踊りに夢中になり、余すことなくすべてを表現しようとした。<br>彼女は風や月、ローズが静かに咲く音、暝彩鳥の尾羽の感触、幾千もの美を想像する。<br>そして、その想像を身体の動きで表現し、自身の内にある美をすべての観客に見せたいと思った。<br>舞台は徐々に水しぶきを上げ、それが湖となり、ニィロウの軽やかなステップは晶蝶が水面に触れるかのように波紋を広げる。<br>彼女の姿はまるで湖に浮かぶ睡蓮であり、その場にいた観客全員が清らかで幻想的な美しさに息を飲んだ。<br>踊りが終わった後、ニィロウは舞台裏の椅子に座って深呼吸をした。<br>彼女の腰元には、蓮の花びらについた水晶の雫を思わせる水元素の神の目があったという。<br>ニィロウはその時、自分にとっての踊りの意義を見つけたのかもしれないと思った——<br>美を成すこと、そして芸術の美しさと価値を伝えることである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hello, I'm Nilou from Zubayr Theater. We have one dance scheduled for today, and it's about to start — keep your eyes peeled!",
+                "Title": "初めまして…",
+                "Content": "こんにちは、私はズバイルシアター所属のニィロウ。今日の演目はダンスだよ。見逃さないでね、さあ始まるよ！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Practice",
-                "Content": "First get into position like this, then move like that... Yep, that's it.",
+                "Title": "世間話 · 練習",
+                "Content": "まずはこうして…次の動きは…こうかな、うんうん。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sleepiness",
-                "Content": "Take a deep breath, as if you're about to blow up a huge balloon. Exhale all your sleepiness into it, and then, poof — it's now flying away!",
+                "Title": "世間話 · 眠気",
+                "Content": "深呼吸をして、大きな風船を膨らませながら、そこに眠気を閉じ込めるの、ふぅ——風船よ、飛んでけー！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Rest",
-                "Content": "Relaxing days like this are nice... Let's take it easy.",
+                "Title": "世間話 · 休み",
+                "Content": "こういう穏やかな日も悪くないよね…のんびりしよ～っと。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "The weather and our moods are the same — they can both get gloomy. It's all right, though, because the sky will become even brighter after the rain.",
+                "Title": "雨の日…",
+                "Content": "空も気持ちと同じで、時には暗くなってしまうの。でも、焦る必要はないよ、雨上がりの空はより澄み渡るものだから。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Thunder is kinda scary. Are you afraid of it? If so, I can share a nifty method to help with that.",
+                "Title": "雷の日…",
+                "Content": "雷の音ってちょっと怖いよね、あなたはどう？そうだ、怖くなくなる不思議な方法を教えてあげるね。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Huh? Wow, it's snowing. You can really hear the snow falling. Add in the swirling snowflakes, and it feels like the spirit of nature is dancing.",
+                "Title": "雪の日…",
+                "Content": "えっ？わわっ——雪だ。ほら聞こえる？ちらちらと雪の降る音がするよ。それに舞い散る雪の華は、まるで自然の精霊が踊ってるみたいだよね？",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Sunny days are so warm and cozy... *yawn* They make me sleepy...",
+                "Title": "晴れの日…",
+                "Content": "いい天気だね…日向ぼっこでぽかぽか、んん～、眠くなってきちゃった…",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Are you all right? Watch out for sandstorms.",
+                "Title": "暴風の日…",
+                "Content": "大丈夫？砂ぼこりに気をつけてね。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning! Huh, why are you staring at me? ...M—My hair's sticking up? Ahh, don't look! I'll go fix it right now.",
+                "Title": "おはよう…",
+                "Content": "おはよう。ん？じっとこっちを見て、どうしたの…もしかして髪の毛がハネてる？～～～～っ！み、見ないで。す、すぐ直すから。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Uhh... Mmm... Should I eat some baked goods, or should I get something with rice? Or maybe... I can have some hummus instead?",
+                "Title": "こんにちは…",
+                "Content": "う～ん、昼食はナンにしようかな、でもお米もいいよね。それともマッシュ豆にしよっかな？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening! I have a performance at Zubayr Theater tonight. Want some tickets?",
+                "Title": "こんばんは…",
+                "Content": "こんばんは。今夜、ズバイルシアターで踊るんだ。もし良かったら、二人分のチケットをあげよっか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Good Night",
-                "Content": "Remember, let out all your frustrations before bedtime for a better night's rest. If you want, I'm more than happy to be your audience.",
+                "Title": "おやすみ…",
+                "Content": "寝る前に悩みをすべて打ち明けると、ぐっすり眠れるよ。もしあなたが望むなら、喜んで私が聞き手になるから言ってね。",
                 "Tips": []
             },
             {
-                "Title": "About Nilou: Body Language",
-                "Content": "Sometimes, you can convey more with dance than words. If you don't know what to say, then just dance.",
+                "Title": "ニィロウ自身について · ボディーランゲージ",
+                "Content": "言葉より、ダンスのほうが上手く気持ちを伝えられる時もある。だから、何を言えばいいか迷った時は、踊ってみるといいよ。",
                 "Tips": []
             },
             {
-                "Title": "About Nilou: Dance and Wisdom",
-                "Content": "You need an extreme amount of talent to pursue knowledge and wisdom. Many people throw their entire lives into it, only to end up burned out and depressed... Dance isn't like that. You don't have to understand what you're seeing to enjoy watching it. If I can use my movements to demonstrate the beauty and meaning of dance, then I'm happy.",
+                "Title": "ニィロウ自身について · 踊りと知識",
+                "Content": "知識を追い求めるには優れた才能が必要で、一生懸命頑張った末に、疲れ切って心が折れてしまう人もたくさんいるの…でもダンスは違うよ。たとえそのコツを掴むことができなくても、ダンスは見るだけでその楽しさを味わえる。もしその動きの中から、芸術的な美しさと価値を見出してくれたら、なおのこと嬉しいな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Dealing with Anger",
-                "Content": "Are you sulking? That's no good — c'mon, follow my lead. First, use your right hand to draw a biiig circle in front of you. Then, use both hands to take all those negative feelings off your chest and into the circle. Next, push it away as hard as you can! So? Feeling better now?",
+                "Title": "怒りの緩和について…",
+                "Content": "あなたも「怒り」を心の中で抑え込んじゃうことってあるのかな？それはよくないよ。ほら、私の真似をしてみて。まず右手で体の前に大きく円を描く。そして、両手で嫌なことを胸元からすべて取り出して、円の中に入れるの。それを力強く押し出してみて——どう？スッキリした？",
                 "Tips": []
             },
             {
-                "Title": "About Us: Going on Adventures",
-                "Content": "I've never left Sumeru City, but... I want to go on adventures with you. Going to new places will be fine as long as I can adjust... Umm, quick question: Inazuma's beaches won't have huge Wenut that'll suddenly jump out at us, right?",
+                "Title": "冒険について…",
+                "Content": "今までスメールシティから出たことはないけど…あなたと一緒に冒険したいの。たとえ見知らぬ土地でも、私は慣れてみせるよ。ええと…稲妻の砂浜って、下からすっごく大きなサンドワームが突然出てきたりしないよね？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "I received my Vision when I debuted on stage. If even the goddess was willing to watch my performance, then that must mean she had acknowledged the beauty of human-made art.",
+                "Title": "「神の目」について…",
+                "Content": "私が神の目を授かったのは、初めて舞台で踊った時のことなの。神様が私の観客になってくれたってことは、きっと人間の芸術の美しさを認めてくれたってことだよね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "It's normal for hard work to produce no results. For example, no matter how hard I try, I can never understand the Rtawahists' teachings. When you're stuck, shake up your mind, flip your brain around, and change the direction you're going in.",
+                "Title": "シェアしたいこと…",
+                "Content": "努力が実らないのは、決して珍しいことじゃない。例えば、私がどれだけ頑張っても、明論派の知識を理解できないのと同じようにね。そういう時は頭を振って、脳を回転させるといいよ。そうすれば、考え方も切り替わるはずだから。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Dance of the Crystalflies",
-                "Content": "Crystalflies come in all sorts of colors. They're so pretty that you can't not be curious. When you quietly reach out to one, it instantly steps into an elegant and nimble dance, and flies away from you. Hehe, if I could fly, I'd take dance lessons from them.",
+                "Title": "興味のあること · 晶蝶の舞",
+                "Content": "晶蝶って色とりどりで、とってもきれいだよね。好奇心に駆られてそっと手を伸ばすと、蝶は優雅にひらりと舞って、遠く離れていくの。もし私が空を飛べたら、晶蝶の舞を覚えてたはずだよ。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Padisarahs",
-                "Content": "When the Goddess of Flowers danced, real Padisarahs would bloom underneath her feet. That sounds like such a beautiful scene. I'd love to see it.",
+                "Title": "興味のあること · パティサラ",
+                "Content": "花神様が踊ると、彼女が踏んだ芝生の上に本物のパティサラが咲くんだって。聞いただけで、うっとりするような光景だよね。一度見てみたいなぁ。",
                 "Tips": [
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "I don't really like interacting with people from the Akademiya because they don't view the arts too kindly. I often wonder what they do when they're bored... Huh, Cyno plays Genius Invokation TCG? I can't believe it...",
+                "Title": "セノについて…",
+                "Content": "教令院の人とは、あまり関わり合いたくないの。だって、彼らは歌や舞といった芸術にいい印象を持っていないから。どうやって退屈をしのいでるんだろうっていつも思うんだ。えっ…セノさんの場合は、「七聖召喚」をやってるの？なんだか変な感じがするね…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Tighnari",
-                "Content": "I hear he's a really talented botanist. He must be good at telling apart mushrooms. At least, he would never have to worry about eating a poisonous one... I'm so jealous.",
+                "Title": "ティナリについて…",
+                "Content": "彼はすごい植物学者なんだって。なら、キノコを見分けるのもきっと得意だよね。少なくとも、毒キノコを食べてしまうなんてことはないはず…羨ましいな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "She sometimes comes to watch my performances. She's a really hard-working Trainee Forest Ranger. One time, she warned me about getting lost. What did she mean by that? It's not like I've gotten lost before...",
+                "Title": "コレイについて…",
+                "Content": "彼女はたまに私の舞台を見に来てくれるんだ。とても熱心な見習いレンジャーだよ。それから、迷子にならないように注意してくれたこともあったな。でも、どうしてだろう？道に迷ったことなんてないのに…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaveh",
-                "Content": "I heard he was the one who built the magnificent Palace of Alcazarzaray. He must have had a wonderful time making such a masterpiece, like when I'm in the middle of dance practice. Just thinking about dancing for everyone gives me so much happiness and motivation.",
+                "Title": "カーヴェについて…",
+                "Content": "あの華やかなアルカサルザライパレスを建てたのは、彼だって聞いたよ。あんな作品を生み出せるなんて、作業中はきっと楽しくて夢中だったんだろうね。きっとみんなに披露したいという思いが、喜びやモチベーションに繋がってたんだと思うよ、まるで私がダンスを練習する時と同じみたいにね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dehya",
-                "Content": "It's hard to believe that so many things have happened recently... I wanted to pick out a good present for Dehya and Dunyarzad, but I just can't make up my mind. Everyone at the Grand Bazaar has given me many suggestions, but if I took them all, it'd be too much... What should I do...",
+                "Title": "ディシアについて…",
+                "Content": "最近は色々なことがあって、なんだか不思議な感じがするの…ディシアとドニアザードにプレゼントを贈りたいんだけど…何がいいか自分一人じゃ決められなくって。グランドバザールのみんながおすすめしてくれたものを全部贈ったら、さすがに多いよね。どうしたらいいんだろう…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "The big-spending merchant Dori has watched me dance before. I remember that she talked with Mr. Zubayr once, and then never came back. Did something happen? ...Huh? She wanted me to go on tour around Teyvat? No way, Mr. Zubayr definitely would've refused for me! ...Ahh, please tell me he has...",
+                "Title": "ドリーについて…",
+                "Content": "あの気前のいい大商人のドリーも私のダンスを見てくれたことがあるんだ。でも確か、ズバイルさんと何か話し合った後、来なくなっちゃったんだよね。一体何があったんだろう？…え？彼女は私を連れてテイワットでツアーを行いたかった？それはないと思うよ、ズバイルさんもきっと断ってくれてるだろうし…たぶん…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "The people of the Great Bazaar love Lesser Lord Kusanali. I'd love to hear her thoughts on my Dance of Sabzeruz... Oh, no, no, forget it... If she were in the audience, I'd get stage fright...",
+                "Title": "クラクサナリデビについて…",
+                "Content": "グランドバザールのみんなは、クラクサナリデビ様のことが大好きなんだ。あの方から私の「花神の舞」の評価を聞けたらなぁ…あっ！や、やっぱり大丈夫…もし本当に来てくださったら、きっとすごく緊張しちゃうから…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Morn a Thousand Roses Brings.\""
                 ]
             },
             {
-                "Title": "More About Nilou: I",
-                "Content": "Aaagh! Sorry, I'm trying to decide what to eat, and I got lost in thought. Hee-hee, do you need help with anything?",
+                "Title": "ニィロウを知る · 1",
+                "Content": "うーん——あっ！ごめんね、何を食べようか考えてて、少しボーっとしてたみたい…えへへ、何か手伝えることはあるかな？",
                 "Tips": []
             },
             {
-                "Title": "More About Nilou: II",
-                "Content": "My teacher taught me everything there is to know about dance, but she said that the most important thing is putting feeling into your movements. Only then can you move your audience and convey emotion. To express beauty, I must first become the embodiment of beauty.",
+                "Title": "ニィロウを知る · 2",
+                "Content": "先生からはダンスのコツをたくさん教えてもらったんだ。けど一番大切なのは感情を込めること、それこそが人の心をもっとも動かすものなんだって。何かを表すには、まず何かを感じる必要がある。美しさを伝えるには、美しさそのものにならなければならないの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Nilou: III",
-                "Content": "Sometimes, I receive letters from showgoers who say that my dancing has cheered them up. I always share this kind of happy news with everyone at Zubayr Theater. Even though I'm the one the audience sees on the stage, it's because of everyone's collective efforts that I can stand up there in the first place.",
+                "Title": "ニィロウを知る · 3",
+                "Content": "時々、観客から手紙をもらうことがあるんだ、私のダンスで元気をもらったってね。そういう時は、ズバイルシアターのみんなとその喜びを分かち合うの。観客から見たら、舞台上に立っているのは私一人だけだけど、私からしたらそれはみんなで成し遂げたものだからね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Nilou: IV",
-                "Content": "The Grand Bazaar occasionally hosts other kinds of performances, such as juggling showcases. I've tried juggling before, but I always end up catching the balls with my head... Mr. Zubayr and everyone else just laughed at me. They probably thought I had really good hand-eye coordination. Hee-hee, I've been exposed.",
+                "Title": "ニィロウを知る · 4",
+                "Content": "グランドバザールでは、時々ボールを投げたりキャッチしたりするジャグリングのパフォーマンスをやってる人がいるんだ。私も試しに真似してみたんだけど、どういうわけかボールをキャッチできず、全部頭で受け止めることになってね…しかも、それを見ていたズバイルさんたちに笑われちゃったの…私のこと、こういう協調運動が得意な人だと思ってたみたい。えへへ、弱点がバレちゃったよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Nilou: V",
-                "Content": "Someone once told me that I was like a shining oasis that restored life and happiness to others with its warmth. That was nice of them to say, and I was happy to hear it, but... what I want to show people is much more than that. After spending so much time with you, though, I finally understand how it feels to have someone care for and look after you. Now... Now, I feel like that comparison is a far better one for you.",
+                "Title": "ニィロウを知る · 5",
+                "Content": "以前ね、私のことを暖かな陽の下にあるオアシスみたいな、人々に癒しと温もりをもたらす存在だって言ってくれた人がいるの。それはそれで嬉しかったんだけど、私が追い求めていること…私がみんなに見せたいのは、それ以上に価値があるものなの。それに、あなたと長く一緒にいて分かったことがあるんだ——誰かに気を遣ってもらって、大切にしてもらうのってこんな感じなんだなって。い…今あらためて考えてみると、あなたのほうがあの喩えにピッタシだなって思うの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Nilou's Hobbies",
-                "Content": "\"My life is dance,\" or \"Dance is my life\"... Which phrase is the better way to describe it? Agh, I'm no good at logical things like this. Anyway, I'll just keep on dancing. I want to use my performances to show the beauty of art to more people.",
+                "Title": "ニィロウの趣味…",
+                "Content": "私の人生は踊ること、踊ることは私の人生…どっちのほうが合ってるかな？はぁ、やっぱりこういう論理的なことを考えるのって向いてないみたい。とにかく、これからも踊り続けるつもりだよ。私のパフォーマンスで、この芸術の美しさをより多くの人に見てもらいたいんだ。",
                 "Tips": []
             },
             {
-                "Title": "Nilou's Troubles",
-                "Content": "I still can't tell poisonous mushrooms apart from non-poisonous ones... Apparently, color doesn't mean much — poisonous mushrooms can be bright or dull. Mmm, I feel like I understand, but I also don't...",
+                "Title": "ニィロウの悩み…",
+                "Content": "どのキノコに毒があって、どのキノコなら大丈夫なのか、いまだに区別がつかないんだ…色鮮やかなキノコも、地味な見た目をしたキノコも、毒があるかもしれないんだって。はぁ、何か掴みかけても、結局は何も分かってないんだよね…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Sweets always make you feel better! Most people in Sumeru love them. Wanna try some? I'll get some for you!",
+                "Title": "好きな食べ物…",
+                "Content": "スイーツを食べると元気が出るんだ。スメール人の大半はスイーツが好きなんだよ！あなたも食べてみない？おすすめを教えてあげるよ！",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I have a hard time eating mushrooms, mostly because I'm scared... Not the type of scared that makes you want to run away, though! When I was little, I once ate a poisonous mushroom and was bedridden for days... If you want to eat any of Sumeru's mushroom dishes, please make sure to check that the ingredients are all edible!",
+                "Title": "嫌いな食べ物…",
+                "Content": "キノコはちょっと苦手なんだ、怖いから…あっ、別に見た目が怖くて逃げたくなるとか、そういうんじゃないよ。実は子供の頃に毒キノコを食べたせいで何日もベッドで横になってたことがあるの…もしスメールのキノコ料理を食べたいなら、まずは毒キノコじゃないかを忘れず確認してね！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This must be what it feels like to have flavors dancing on your tongue... How wonderful!",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "美味しいものが舌の上で踊るのって…こんな感じなんだね…不思議！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Thank you. You must have put a lot of love and effort into this dish, just like I put so much of me into my dance practice.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "ありがとう！私がダンスの練習を欠かさず続けているように、きっとこの料理を作れるようになるまで、あなたも努力してきたんだよね。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Sorry, my appetite's been a bit off lately. Please don't take offense.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "ごめん、最近あんまり食欲がないんだ、気にしないで。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Umm... Happy birthday! I learned a new dance, and I want to show it to you. Uh, am I nervous? *sigh* You saw right through me. It's because... I wanted to incorporate my feelings into the moves, but then the choreography just got more and more difficult... Anyway, I just wish that your life will always be full of wonder and happiness.",
+                "Title": "誕生日…",
+                "Content": "その…お誕生日おめでとう。最近、新しいダンスを覚えたの、あなたに披露するためにね。え？なんだか緊張しているみたい？ふぅ——気付かれちゃったみたいだね。えっと…この気持ちと私の技術を組み合わせようとしたら、振り付けがどんどん難しくなっちゃって…とにかく、いつまでも美と幸福があなたにあらんことを。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Huh? What's this feeling...?",
+                "Title": "突破した感想 · 起",
+                "Content": "あれ？この感じ、何だろう…",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "I'm done warming up. I can do even better now!",
+                "Title": "突破した感想 · 承",
+                "Content": "体がほぐれてきたみたい。今まで以上に活躍できる気がするよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I feel like I'm lying down on the back of a massive Anemo Slime. Ahh, it's so light and comfy~",
+                "Title": "突破した感想 · 転",
+                "Content": "大きな風スライムの上に横たわってるみたい！体がとっても軽く感じるよ！",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I really like being with you. I don't know why, but it feels like a butterfly is trying to burst out of my chest... Anyway, how about I show a new dance to you?",
+                "Title": "突破した感想 · 結",
+                "Content": "あなたと一緒にいるのが好きなんだ。自分でもよく分からないけど、まるで胸のところから蝶が舞い上がるような、そんな感じがするの…うん、やっぱりダンスでこの気持ちを表現するね。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Here!",
+                "Title": "元素スキル · 1",
+                "Content": "行くよ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Positions!",
+                "Title": "元素スキル · 2",
+                "Content": "さあ、踊るよ～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "With all my strength!",
+                "Title": "元素スキル · 3",
+                "Content": "頑張るよ～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Dance with the waves!",
+                "Title": "元素爆発 · 1",
+                "Content": "波の花と共に舞を。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "All eyes on me!",
+                "Title": "元素爆発 · 2",
+                "Content": "見逃さないでね。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "This dance is for you.",
+                "Title": "元素爆発 · 3",
+                "Content": "このダンスをあなたに。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "For you~",
+                "Title": "宝箱を開ける · 1",
+                "Content": "ふふっ、全部あなたにあげるね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Let me help you pack this up.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "一緒に拾ってあげるよ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Wow, what a lovely surprise!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "うわ～予想外の収穫だね。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Ah, don't worry about me...",
+                "Title": "HP低下 · 1",
+                "Content": "うぅ、心配しなくても大丈夫だよ…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "How troublesome...",
+                "Title": "HP低下 · 2",
+                "Content": "ちょっと困ったかも…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Deep breaths...",
+                "Title": "HP低下 · 3",
+                "Content": "早く息を整えないと——",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Don't worry, I'm here.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "慌てないで、私がいるよ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I'll stand in for you!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "私が援護するね！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "It's time for the curtain... to fall...",
+                "Title": "戦闘不能 · 1",
+                "Content": "カーテンコールは…まだなのに…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "The show... can't go on...",
+                "Title": "戦闘不能 · 2",
+                "Content": "もう…踊れないみたい…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Beauty... Don't leave me...",
+                "Title": "戦闘不能 · 3",
+                "Content": "美しきものよ、行かないで…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ah, I gotta keep my balance...",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "んっ、体勢を整えないと。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "That... hurt a little.",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "ちょっと…痛いな。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Where are we dancing today?",
+                "Title": "チーム加入 · 1",
+                "Content": "今日はどこに踊りに行くのかな？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Anything I can help you with?",
+                "Title": "チーム加入 · 2",
+                "Content": "何か私にできることはない？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "...Oh, you're calling for me? Coming!",
+                "Title": "チーム加入 · 3",
+                "Content": "ん…私を呼んでるの？今行くね。",
                 "Tips": []
             }
         ]
@@ -445,8 +445,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Neither Flower Nor Mist",
-                "Desc": "Nilou's outfit. It is neither flower nor mist, but when she begins to dance, both seem to bloom into being.",
+                "Name": "花や霧に非ず",
+                "Desc": "ニィロウの衣装。花でもなく、霧でもない。この踊りの衣装を身に纏って舞う時の彼女の姿は、まるで花が咲き、霧が立ち込めるかのようである。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -454,9 +454,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108466,
             "JD": 108459,
-            "Name": "<b></b>",
-            "Eff": "Decreases all party members' climbing and sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Nilou's specialty. The crystal-clear cup that reminds you of an ornate jewel case contains a soft, melt-in-your-mouth pudding. The reddish coloration, like a fleeting trance, reminds you ever so much of Nilou's radiant, dancing form. Ah, would that this dance might last forever.",
+            "Name": "<b>ひらめく踊り</b>",
+            "Eff": "チーム全員が登りとダッシュに消費するスタミナ-25%、継続時間1500秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "ニィロウのオリジナル料理。煌びやかな宝石箱のように透き通るグラスの中には、口溶けのよい柔らかなプリンが入っている。この赤みがかった鮮やかな色は…ニィロウが衣を美しくひるがえして踊り出す時の、あのまばゆい姿をうっすら連想させる。このダンスが終わりませんように——そう願わずにはいられない。",
             "Recipe": {
                 "101214": 2,
                 "101219": 1,
@@ -465,8 +465,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The lotus that blooms amidst the pure water is naught but a flash of light beneath her toes.",
+            "Name": "<b>ニィロウ·蓮舞</b>",
+            "Desc": "名刺の飾り紋。<br>清浄な水に咲く蓮でさえ、彼女の足元を流れる一刹那の光に過ぎない。",
             "Pic": "UI_NameCardPic_Nilou_P"
         }
     }

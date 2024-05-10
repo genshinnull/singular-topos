@@ -4,463 +4,463 @@ var _AvatarFetterConfig_ = {
     "23": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "\"Coming, coming! Here's your Stir-Fried Filet! And your Mora Meat. And Fried Radish Balls, as you ordered.\"<br>In Liyue, there's a place called Chihu Rock, and there stands a restaurant known as Wanmin Restaurant.<br>One must remain focused if they want to keep moving forward on the bustling streets of Liyue.<br>Unsuspecting newcomers to this place are often lured away by wonderful culinary aromas or lead to peek inside stores by curious sounds.<br>Xiangling, who is both chef and waitress at the restaurant, delivers steaming, delicious dishes to the tables.<br>\"Sit anywhere you'd like. I can make whatever you want, even if it's not on the menu!\"<br>The workers at Wanmin Restaurant can recognize a regular, if not by their face, then by the first sentence out of their mouths.<br>A customer that orders without needing a menu has been at least a few times before. However, if they ask \"Is Xiangling the chef today?\" then they're definitely a regular.",
+                "Title": "캐릭터 상세정보",
+                "Content": "「네~ 고기볶음 일 인분이요! 주문하신 『모라육』 나왔습니다. 그리고 특제 무완자 튀김 여기 있습니다.」<br>리월의 「흘호암」이라는 곳에 「만민당」이라는 식당이 있다.<br>사람들이 드나드는 이 거리에선 정신을 바짝 차려야만 원래의 목적지에 도달할 수 있다.<br>처음 온 여행객들은 자칫하면 음식 냄새에 이끌려 허기가 지거나 이 목소리에 대한 호기심을 참지 못하고 홀린 듯 식당으로 향하게 된다.<br>「만민당」의 홀 서빙 겸 주방장을 맡고 있는 향릉은 마침 손님 테이블에 갓 만들어진 따끈따끈한 요리를 나르고 있다.<br>「비어 있는 자리 아무 데나 앉으세요. 뭐 드시고 싶은 거 있나요? 메뉴판에 없는 것도 얼마든지 만들 수 있어요!」<br>「만민당」 점원은 손님의 얼굴을 알아보는 것 외에도 손님의 첫 마디를 통해 「만민당」의 단골인지 아닌지를 판단할 수 있다.<br>메뉴판을 보지 않고 바로 주문하는 사람은 분명 처음 온 손님이 아닐 테고, 「오늘 향릉이 주방장이야?」라고 묻는다면 100% 단골손님이다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Xiangling has destroyed many a wok in her time. Either the insides would become irreversibly charred from the heat of a Pyro Slime, or cracks would appear due to flash-freezing from a Mist Flower — or, at some step in Xiangling's unconventional cooking process, a small-scale explosion would reduce it to scrap metal. After some heavy consideration on the part of Xiangling's father, he ultimately decided not to banish his daughter from the kitchen, despite the destruction she caused.<br>As reckless, imaginative, and uninhibited as she may be, it was exactly these traits that led her to create her most successful dishes. \"Maybe this isn't so bad...\" He tried to convince himself.<br>Suffice to say that payment for a new wok is a regular feature of the restaurant's monthly ledger.",
+                "Title": "캐릭터 스토리1",
+                "Content": "향릉이 지금까지 부순 냄비의 수는 헤아릴 수 없을 만큼 많다. 화염 슬라임의 고온에 의해 바닥이 타버린 냄비가 있는가 하면, 서리꽃의 급속 냉동으로 균열이 생긴 냄비도 있다. 심지어 작은 폭발로 찌그러진 덩어리가 되어 버린 것도 있다. 이런 파괴력을 보며 향릉의 아버지는 심사숙고 끝에 마침내 그녀에게 「주방 출입금지령」을 내리지 않기로 했다.<br>「천성이 덤벙대고 상상력 또한 풍부한 아이라 『창작 요리』가 생각날 때마다 일단 만들고 보니 이런 결과가 발생하지만, 이게 꼭 나쁜 것만은 아니지….」<br>향릉의 아버지는 이렇게 스스로를 위로한다.<br>이런 이유 때문에 「만민당」 장부의 지출 항목에는 냄비를 산 기록이 자주 등장한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "\"There are many secrets to cooking; the most important of which is passion.\"<br>When Xiangling decided to learn to be a chef, her father handed her his own handwritten cooking journal, his life's work. That line was written on the title page.<br>If she was any other person, she would likely have regarded it as some cheesy inspirational quote. However, Xiangling regarded it as a priceless treasure.<br>To her, her father only secured his footing in the forever-ongoing war between the Li and Yue cuisines by upholding that principle.<br>However, at that time, the conflict between the two styles was white-hot, with many restaurants feeling the pressure that arose from it. Wanmin Restaurant was no exception.<br>\"Good food is good food, period!\"<br>The monopoly on luxurious ingredients such as matsutake and crabs infuriated Xiangling, her angry response to which was to take over in the kitchen.<br>It was time for her to build upon the foundation her father gave her and make some changes.<br>\"I'm gonna make super-delicious dishes out of any ingredient!\"",
+                "Title": "캐릭터 스토리2",
+                "Content": "「요리엔 수많은 비결이 있다. 하지만 가장 중요한 비결은 바로 요리에 대한 열정이다.」<br>향릉이 요리사가 되기로 결심한 후 아버지는 그가 심혈을 기울여 만든 「레시피 노트」를 그녀에게 건넸고 첫 장에 이런 말이 적혀있었다.<br>만약 다른 사람이었으면 이게 무슨 고리타분한 교훈이냐고 원망했겠지만, 향릉은 이를 보물처럼 여겼다.<br>그녀는 아버지가 이러한 신조를 계승했기에 「리 요리」와 「월 요리」라는 양대 산맥 사이에서 오늘까지 버틸 수 있었다는 것을 알기 때문이다.<br>하지만 그 당시엔 두 파벌 간의 다툼이 너무 심해 많은 식당이 탄압을 받았고 「만민당」도 그중 하나였다.<br>「요리에 귀천이 어딨어!」<br>송이버섯과 꽃게 같은 진귀한 식재료가 독점되는 걸 보며 향릉은 분개했다. 그리고 그녀가 이를 분출한 방법은 바로 「만민당」의 주방장 자리를 넘겨받는 것이었다.<br>드디어 아버지의 방법에 변화를 줄 때가 온 것이다.<br>「어떤 식자재를 사용하든 난 반드시 엄청 맛있는 요리를 만들고 말 거야!」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Xiangling's liveliness is disastrous for the hilichurls of Jueyun Karst. They one day awoke to find their fighting clubs gone.<br>Of course, the flora in Dihua Marsh did not fare any better.<br>After all the work she put in, she finally created some new recipes, such as Hilichurl Club BBQ Fish and Horsetail Sticky Rice and Meat...<br>She'd never create anything new if she just stuck to the recipes of her predecessors.<br>One must break with common conception if they are to carve their own path.<br>When Xiangling finally created her crowning achievement, the Chef's Special Cold-Dressed Fowl, her father paid the price, needing to resort to simple white congee for two days following.<br>\"Mint and Qingxin Flower seem to induce diarrhea...\"<br>She learned a valuable experience to add to her journal.<br>Strange. She ate her own dishes, but nothing ever happened to her. Xiangling did feel guilty though.<br>Maybe it was because she was young and healthy, or had somehow built up a resistance to certain toxins... One may never know.",
+                "Title": "캐릭터 스토리3",
+                "Content": "향릉의 활약은 절운간의 츄츄족에겐 재난과도 같다. 예를 들면 그들이 잠에서 깨어났을 때 자신들의 나무 방망이가 사라진 것을 발견한 것처럼 말이다.<br>물론 적화주에 있는 꽃과 풀들의 운명도 마찬가지다.<br>여러 노력 끝에 마침내 새로운 메뉴가 탄생했다: 「츄츄나무 생선구이」, 「말총찹쌀육」…<br>기존의 레시피만을 이용했다면 이런 새로운 요리는 만들지 못했을 것이다.<br>상식을 파괴해야만 자신만의 비법을 찾을 수 있다.<br>향릉이 마침내 자신이 만족할만한 「특제 냉채 새고기」를 개발해냈지만, 이를 먹은 아버지는 이틀 연속 죽만 먹었다.<br>「민트잎과 청심화를 같이 먹으면 설사를 유발한다….」<br>이후 향릉의 노트에 진귀한 정보가 한 줄 추가된다.<br>본인도 많이 먹었지만 왠지 모르게 멀쩡해 향릉은 조금 죄책감을 느낀다.<br>이는 향릉의 체질이 좋아서인지 아니면 오랫동안 자신이 만든 요리를 먹다 독소에 내성이 생긴 건지 알 길이 없다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Whenever a customer asks what exactly was the perplexing creature that follows Xiangling around is, she tells them the story:<br>There was a sudden downpour one day when Xiangling was on her way to fetch some Violetgrass. Halfway there, she was already tired and hungry. She stumbled into a cave, and came across a strange shrine.<br>So she sat down by the shrine, and took out two pieces of spicy cornbread.<br>She gobbled down one, but left the other one on the shrine, intending to eat a little later, but then promptly fell asleep.<br>When she woke up, the other spicy cornbread was gone and a mysterious creature was sitting in front of her, staring.<br>\"Was it good?\"<br>It nodded.<br>\"More?\" She took out some jerky from her backpack.<br>The mysterious creature nodded once again.<br>This was how Xiangling made a new friend. It seemed to be drawn to Xiangling's cooking, as the creature started following Xiangling around wherever she went.<br>Xiangling named it \"Guoba,\" after her favorite childhood snack.",
+                "Title": "캐릭터 스토리4",
+                "Content": "매번 손님들이 호기심 가득한 눈으로 향릉을 따라다니는 「수수께끼의 생물」이 대체 뭔지 물어보면, 향릉은 이 이야기를 들려준다.<br>갑자기 비가 쏟아지던 그 날, 비바람을 맞으며 「유리주머니」를 채집하러 갔던 향릉은 도중에 피로와 배고픔을 이기지 못하고 정신없이 한 동굴 안으로 들어갔다. 그리고 그곳에서 신을 모시는 감실(龕室)을 발견했다.<br>그녀는 감실 옆에 앉아 배낭에서 매운 고기가 들어 있는 옥수수 찐빵 2개를 꺼냈다.<br>하나는 그녀가 게 눈 감추듯 먹었고, 나머지 하나는 좀 쉬었다가 먹으려고 감실 앞에 놔뒀다가 자신도 모르게 잠이 들었다.<br>잠에서 깨고 보니 찐빵은 사라져 있었고 처음 보는 「생물」이 옆에서 그녀를 쳐다보고 있었다.<br>「맛있어?」<br>이 생물이 고개를 끄덕였다.<br>「더 줄까?」 향릉은 배낭에서 육포를 꺼냈다.<br>생물이 또다시 고개를 끄덕였다.<br>향릉은 이렇게 새로운 친구를 사귀게 되었다. 그는 향릉의 요리에 이끌린 건지 향릉이 어딜 가든 졸졸 따라다닌다.<br>향릉은 자신이 제일 좋아하는 간식의 이름을 따서 그를 「누룽지」라고 부른다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "After sampling every dish there was in Liyue, Xiangling's culinary skills drastically improved. Her specialty spicy dishes earned the praise of even her father, a veteran chef with over two decades of experience.<br>She created her unique and complex flavor profile through a generous helping of chili peppers mixed with fruits and herbs for increased aroma. She also created what became the signature dish of Wanmin Restaurant: Black-Back Perch Stew, which combines the richness, color and strong flavors of Li cuisine with the fresh aromas and nutritional content of Yue cuisine.<br>Some have tried to copy her recipes, but try as they might they can never quite reproduce the way her cooking tastes.<br>\"Braise fresh Violetgrass overnight. Dry, then grind to a fine powder. Sprinkle into any dish for an aromatic boost.\"<br>This is one of Xiangling's secret recipes, arrived at through a painstaking process of trial and error.<br>In Xiangling's case, that means countless bouts of diarrhea, countless bruised knees bashed on rocky cliffs, and countless wasted potfuls of food that didn't quite turn out as expected.",
+                "Title": "캐릭터 스토리5",
+                "Content": "리월의 수많은 요리를 맛본 뒤 향릉의 요리 솜씨는 비약적으로 늘었다. 그녀의 「마라 요리」는 요리 경력이 20년이 넘는 그녀의 아버지조차 감탄을 금치 못한다.<br>고추를 팍팍 넣고 과일과 풀잎으로 향을 더해 독특하고 복합적인 맛을 만들어냈다. 「리 요리」의 기름지고 빛깔이 짙은 스타일과 「월 요리」의 신선하고 영양가 넘치는 특색이 융합된 「삶은 검정 농어」는 「만민당」의 간판 요리가 되었다.<br>레시피를 훔치려던 이들도 있었지만 어떻게 해도 그 맛을 구현해내지 못했다.<br>「신선한 유리주머니를 꿀에 하룻밤 숙성시키고 다음 날 꺼내 물기를 없애 가루로 만든 뒤 요리에 넣으면 향이 배가 된다.」<br>이는 무수히 많은 배탈과 상처, 그리고 냄비의 희생으로 얻은——<br>향릉 자신만의 비법이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Xiangling's Map",
-                "Content": "This map of Teyvat is lined with dense notations in various colors, and if you read closely, you can find the places where Xiangling has been, and where she intends to go in future.<br>\"The shellfish of the shallows around Guyun Stone Forest are unmatched in their freshness. They say that 'here be sea monsters'?\"<br>\"Sea monster meat tastes great. Should look for Beidou to go fight another one. Will steaming them with eggs make them taste better?\"<br>\"There's a dragon in Mondstadt? Great! I just need three days of provisions to get there.\"<br>\"Valberries are sweet. Lots here. I'll bring a basket. Take some back. See if they'll grow.\"<br>\"This Mondstadt restaurant's Sautéed Matsutake is way too luxurious! They should just sell the matsutake. Ooh, what if I fry some with Jueyun Chili? Sounds good already. Might as well borrow a kitchen tomorrow and give it a go.\"<br>\"Haven't found the dragon yet. Am I in the right place?\"<br>...",
+                "Title": "향릉의 지도",
+                "Content": "이 티바트 대륙의 지도에는 형형색색의 작은 글자들이 빼곡하다. 자세히 보면 향릉의 발자취를 찾을 수 있다.<br>「고운각 연해, 조개류가 매우 신선하네. 바다 괴수가 있다는 소문이 돌던데?」<br>「바다 괴수 고기의 맛은 최고야! 다음에는 북두 언니와 함께 바다 괴수를 잡으러 가야겠어. 계란을 풀어 넣고 찌면 더 맛있을까?」<br>「몬드에 드래곤이 있다고? 좋았어! 건량 3일 치만 있으면 갈 수 있잖아」<br>「낙락베리, 달다! 여기 많네. 바구니에 몇 그루 따 와서 심어봐야겠어」<br>「이 몬드 식당에서 파는 버터 송이구이는 너무 오바야! 송이만 팔면 좋을 텐데. 절운고추와 송이를 함께 볶으면 생각만 해도 침이 고이잖아. 내일 주방을 빌려서 만들어봐야지」<br>「아직 드래곤 못 봤어. 제대로 찾아온 거겠지?」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "\"You can make something super delicious out of any kind of ingredient.\"<br>Xiangling earned the approval of a Vision by shouldering this ideal in a wholehearted and unreserved manner. Even when she would make dishes that could be called \"horrifying,\" her desire to keep trying to match ingredients would never waver.<br>\"Ugh... Qingxin Fried Lizard is actually kinda bad. I think lizards should just be stone-grilled in future.\"<br>\"Slime fried rice is also rather ordinary. Maybe we'll try putting mushrooms in a slime jus next time.\"<br>Though her friends fell around her during the epic battles with the taste of her dishes and advised her to turn back, Xiangling never stopped thinking about how to turn these \"special\" ingredients into delicious food.<br>In Xiangling's innocent and persistent heart, as long as they were not poisonous, there were no good or bad ingredients.<br>Her Vision, after all, proves that even the gods approve of such thinking.",
+                "Title": "신의 눈",
+                "Content": "「무슨 식재료를 사용하든 엄청 맛있는 요리를 만들어야 해」<br>이런 신념을 가진 향릉은 「신의 눈」의 인정을 받게 된다. 그녀는 이런 이상을 최선을 다해 고수한다. 「공포」라 불리는 요리를 만들어 내더라도 그녀의 시험 정신은 절대 흔들리지 않는다.<br>「음… 이 청심화 도마뱀 볶음은 확실히 맛없네. 도마뱀은 이제 석쇠구이로 만들어야겠어」<br>「슬라임 볶음밥도 평범하네. 다음엔 슬라임 응축액이랑 야생 버섯으로 시도해 봐야지」<br>주변의 친구들 모두가 이런 「마신 난투극」 같은 맛을 참지 못해 포기하라고 돌려 말해도 향릉은 어떻게 하면 이 「특별한 식재료」를 맛있게 만들 수 있을까만 고민한다.<br>단순하고 집착 가득한 향릉은 부작용만 없다면 모든 「식재료」는 동등하다는 생각을 가지고 있다.<br>그녀의 「신의 눈」이 이건 신에게도 인정받은 것이라는 걸 증명한다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hello, nice to meet you! My name is Xiangling, I'm a chef from Liyue! My favorite place is the chicken... I mean, the kitchen! Ugh, I practiced so hard, but I still get nervous when introducing myself... Heh.",
+                "Title": "첫 만남…",
+                "Content": "난 리월에서 온 요리사 향릉이야! 다양한… 다양한 요리가 내 특기지. 연습을 많이 했는데도 긴장되네, 헤헤",
                 "Tips": []
             },
             {
-                "Title": "Chat: Snacks",
-                "Content": "Is there time for a quick snack? I'll whip one up in no time!",
+                "Title": "잡담 · 간식",
+                "Content": "디저트 먹고 좀 쉴래? 한 소쿠리 준비했다구~",
                 "Tips": []
             },
             {
-                "Title": "Chat: Pyro Slime",
-                "Content": "I can't decide whether Pyro slimes taste better with salt and pepper or garlic and herbs...",
+                "Title": "잡담 · 화염 슬라임",
+                "Content": "매운맛이 좋을까… 갈릭맛이 좋을까?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Looking for Food",
-                "Content": "If there's nothing better to do, we could go foraging for ingredients...",
+                "Title": "잡담 · 식자재 찾기",
+                "Content": "심심하니 같이 식자재나 찾아보자!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Attitude",
-                "Content": "Oh... I don't like the rain.",
+                "Title": "비가 올 때 · 무드",
+                "Content": "흐음, 난 비오는 날 별로 안 좋아해",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Negligence",
-                "Content": "Wait... did I leave my apron outside to dry?",
+                "Title": "비가 올 때 · 부주의",
+                "Content": "가만… 널어놓은 옷이 있었나…",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "The rain has stopped! Come with me, let's pick some matsutake.",
+                "Title": "비가 그친 후…",
+                "Content": "가자 가자, 송이버섯 찾으러 가자",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Anemo Slimes always come out in this weather. If you catch some, I'll make you a Slime Slushie!",
+                "Title": "바람이 불 때…",
+                "Content": "슬라임은 이런 날씨를 가장 좋아해. 그러니 이 틈에 왕창 잡자! 내가 슬라임 빙수 해줄게!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Perfect timing! Wanna get a few cooking supplies?",
+                "Title": "아침 인사…",
+                "Content": "마침 잘 왔어! 같이 식자재나 찾으러 갈래?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Lunch is ready! Come and get it while it lasts! *munching*",
+                "Title": "점심 인사…",
+                "Content": "점심 식사 준비됐어. 어서 와! 늦으면 없다구",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "You're just in time for a midnight snack! I made some barbecued lizard skewers. Well, don't just stand there — dig in!",
+                "Title": "저녁 인사…",
+                "Content": "야식 먹게? 숯불 바위도마뱀구이를 만들고 있었어. 빤히 보지만 말고 어서 먹어봐!",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Hey! You're not sneaking off to get a midnight snack without me, are you? ...Bedtime? Oh. Well, good night then!",
+                "Title": "굿나잇…",
+                "Content": "너… 나 몰래 맛있는 음식 먹으려는 건 아니지? 아, 쉬고 있었구나…. 그럼 잘 자",
                 "Tips": []
             },
             {
-                "Title": "About Xiangling",
-                "Content": "You've seen the dragon in Mondstadt? How big was it? What!? No way! Imagine how big a steak a dragon that huge would make!",
+                "Title": "향릉 자신에 대해…",
+                "Content": "몬드성의 드래곤을 봤어? 얼마나 커? 와, 정말이야? 드래곤으로 스테이크를 만든다면——얼마나 근사할까!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Strengths",
-                "Content": "I'm much better at cooking than navigating... but if you do go out, definitely take me with you!",
+                "Title": "우리에 대해 · 장점",
+                "Content": "길 찾기보다 요리를 훨씬 잘하지만… 에라, 모르겠다. 외출할 때 날 부르면 분명 문제없어!",
                 "Tips": []
             },
             {
-                "Title": "About Us: New Knowledge",
-                "Content": "Meeting you has really opened my eyes to things other than cooking. Like what? Well, such as... um... for example... I can't think when you put me on the spot! Forget it, I'll stick to cooking from now on. I have a new recipe for you to try, actually...",
+                "Title": "우리에 대해 · 새로운 지식",
+                "Content": "널 알고 나서부터 요리 외의 지식을 많이 알게 된 것 같아. 응? 음… 예를 들면 어떤 게 있냐고? 으… 음… 갑자기 물어보니까 생각이 잘 안 나네. 됐어 됐어, 나 원래 그런 거 잘 못 해. 그냥 새로운 요리나 좀 해줄게!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Any time, night or day, I am always willing to make dishes everyone loves. I think the Archons agree with my passion, or else they wouldn't have given me this Vision, something even my master doesn't have... I know they want me to keep going!",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "어떤 때라도 난 모든 사람이 좋아하는 요리를 만들 수 있어. 신도 이게 정확한 일인 걸 알고 계셔서 대사부께도 없는 신의 눈을 내게 주셨잖아…. 뭐라고 해야 하나. 아, 그래! 격려의 차원으로!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "If you get a stomach ache, a cup of herbal tea with Silk Flowers will clear it up in no time! Huh? Of course you can trust my herbal remedies! We chefs are expected to know a thing or two about medicine as well, you know!",
+                "Title": "하고 싶은 이야기…",
+                "Content": "배탈이 났다면 예상꽃 차를 마시면 돼! 엥? 나도 이 정도는 알고 있다구!",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I love onions! I've tried cutting them dozens of ways, and they still make me cry... No matter, I still love them!",
+                "Title": "흥미있는 일…",
+                "Content": "나 양파 좋아해! …양파를 썰며 울지 않는 법을 수십 가지 시험해봤는데, 하나도 안 통하더라. 하지만 그래도 양파가 너무 좋아!",
                 "Tips": []
             },
             {
-                "Title": "About Baizhu",
-                "Content": "I can smell Mist Grass! It must be Dr. Baizhu! What is he doing here? *Shocked* Are you OK? Do you feel faint? Is your stomach sore? Or is it a sore throat? I've got it, you're fatigued from all that adventuring! No?... You're fine? Phew! Otherwise, he would've made you drink some traditional herbal medicine — it's so bitter!",
+                "Title": "백출에 대해…",
+                "Content": "안개꽃 향기가 나! 음~ 백 선생님 냄새, 백 선생님이 진찰하러 온 거야? 어디가 아픈 거야? 어지러워 아니면 위통? 목이 따끔거리니? 기력이 없어? 아… 아픈 게 아니구나, 다행이다. 아프면 백 선생님이 엄청나게 쓴 약을 지어주신다구",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "That was the Tianquan! Did you see? She just walked past. Come here... closer... Let me tell you, she knows everything that happens in Liyue, so... keep a low profile, don't attract her attention!",
+                "Title": "응광에 대해…",
+                "Content": "방금 그분 「천권」님이네…. 흠, 이리 가까이 와봐, 좀 더! 천권님은 아주 무시무시한 분이야. 항구에서 일어나는 일은 전부 다 아셔. 그러니까 그분의 눈에 띄지 않게 조심해…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "Is Hu Tao picking on you too? Ugh, that prankster always waits till I least expect it, creeps up on me from behind and then... Boo! ...then laughs herself silly. Hmph. But I can handle it, and she does bring me fermented plum blossoms once in a while so I can make flower cakes... so I don't hold a grudge.",
+                "Title": "호두에 대해…",
+                "Content": "음, 너도 호두한테 당했어? 그 애는 항상 방심한 틈에 뒤로 숨어서 이렇게 갑자기 등을 때리지, 헤헤헤 웃으면서! 흥, 난 너무 마음이 넓어. 매번 그 아이가 주는 매화떡에 홀랑 넘어가 다 받아준다니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diona",
-                "Content": "Diona, from Springvale! Ah, I heard she mixes a great drink, so I came specifically to see her! I thought perhaps I could use her secrets in my cooking, and bring out more flavors. But the tips that she gave me — like soaking lizard tails in beer, or putting bits of smoked fish in dandelion wine — all came out really awful. *sigh* Guess it's up to me to work it out myself, then.",
+                "Title": "디오나에 대해…",
+                "Content": "샘물 마을의 디오나! 아아, 디오나가 특별한 맛의 술을 만들 수 있다고 해서 일부러 찾아가 본 적이 있어! 술 만드는 비법을 요리에 접목할 수 있다면, 맛있는 요리를 만들어 낼 수 있을지도 몰라. 하지만, 그녀가 내게 준 맥주 중에 도마뱀 꼬리를 담그거나, 민들레술에 작은 훈제 생선을 넣거나한 비법으로 만든 술은… 맛이 별로였어. ㅠ ㅠ, 역시 믿을 건 자신뿐인 건가?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Oh, Beidou is the greatest! Every time I go out sailing with her, she always manages to fish up lots of fresh ingredients! Octopus tentacles go great in soup, and seaweed fries up great with some chilis. Not just Beidou, but everyone on board The Crux loves my cooking.",
+                "Title": "북두에 대해…",
+                "Content": "북두 언니는 사람이 정말 좋아! 언니를 따라 항해에 나가면 매번 신선한 식재료를 많이 잡을 수 있어! 문어발은 국을 끓일 때 가장 좋고, 해초는 데친 후 고추로 잘 무쳐야 해. 헤헤, 북두 언니뿐만 아니라 「남십자」 선원들도 내가 만든 요리를 아주 좋아한다구",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "I've come across a lot of fussy eaters, but Mr. Zhongli is very particular and has no problem getting straight to what he has to say. The first time I served him salt and pepper tofu, he took just one bite, and then proceeded to say: \"It would be better to try sea salt extracted from the shallow seas of Guyun Stone Forest, because it would bring a fresh sense of depth to the tofu.\" I tried it and the taste was just so different! He's just amazing, don't you think!?",
+                "Title": "종려에 대해…",
+                "Content": "까다로운 손님도 많았지만, 맛에 일가견이 있고 또 한 마디로 정곡을 찌를 수 있는 사람은 정말 종려 선생님밖에 없어! 그날 내가 올린 첫 번째 요리는 「소금 두부」였는데, 한 입 먹어보더니 무슨 소금을 썼냐고 물었어. 그리고 「고운각 근해에서 정제한 해염을 써봐. 그 식감으로 두부는 더욱 신선한 맛을 낼 거야.」 그렇게 해봤는데 맛이 정말 많이 달라졌어. 어때, 그는 정말 대단하지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chongyun",
-                "Content": "Chongyun? I always see him on his way to eat at Wanmin Restaurant with Xingqiu... Ah... or perhaps I should say I see him being dragged there by Xingqiu? Chongyun doesn't eat hot food. Every time the hot food arrives, Xingqiu politely apologizes and proceeds to try every dish. I just wanna dig in with him! The look on Chongyun's face is priceless. They're quite interesting, those two.",
+                "Title": "중운에 대해…",
+                "Content": "중운, 그는 항상 행추와 「만민당」에 밥 먹으러 오는데… 음, 아니, 행추에게 끌려온다고 할까? 하지만 중운은 뜨거운 음식을 먹지 않아. 뜨거운 음식이 상에 오를 때마다 행추는 공손하게 「잘 먹겠습니다」라고 말하고는 젓가락을 들어 요리의 맛에 대해 일일이 평가하기 시작하는데, 그의 칭찬을 듣고 나도 달려가서 먹어보고 싶을 정도라구! 네가 중운의 그 눈빛을 못 봐서 아쉽구나, 하하하. 꽤 재밌어, 그 둘은",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Ganyu? Oh... Oh yeah! I remember her — vegetarian, right? She doesn't come to the Wanmin Restaurant very often — but when she does, she sits alone in the corner and eats her meal in total silence. Poor girl, she seems kinda lonely... I always give her an extra-large portion because I feel sorry for her. Funniest thing is, she eats every last bite, every time! I wouldn't have guessed she had such an appetite just by looking at her.",
+                "Title": "감우에 대해…",
+                "Content": "감우? 음… 아아, 알겠다. 그 채식주의자 손님! 「만민당」에 왔던 적이 많진 않은데, 항상 구석에서 혼자 조용히 먹더라고. 혼자 외롭게 먹는 모습이 너무 불쌍해서 항상 음식을 좀 더 많이 퍼주는데, 그걸 전부 다 먹을 줄이야! 역시 사람은 외모로 판단하면 안 돼",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yaoyao",
-                "Content": "Hee-hee, I'm proud to call her my junior! She hasn't swung by the Wanmin Restaurant in ages, though. Maybe master is trying to protect her from me or something... Last time we hung out, I was about to dig into some fresh raw octopus from the Sea of Clouds, but not only did she stop me from eating it, she sent master to tell me off too! Ugh... Honestly, sometimes it feels like I'm the one who gets treated like the junior...",
+                "Title": "요요에 대해…",
+                "Content": "헤헤, 요요는 내 자랑스러운 후배야! 근데 요즘엔 「만민당」에 놀러 오지 않네. 큰 사부님이 걱정하시는 모양이야…. 흥, 운래 문어를 생으로 먹으면 얼마나 맛있는데, 요요는 먹지도 못하게 하고 큰 사부님까지 불러서 날 혼나게 했어. 으… 어쩔 땐 누가 선배인지 모르겠다니까",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xinyan",
-                "Content": "Xinyan always comes to the Wanmin Restaurant for a late-night snack! She gobbles up all the new dishes that the likes of Xingqiu and Chongyun don't go near... and nine times out of ten, she enjoys them too! She's great.",
+                "Title": "신염에 대해…",
+                "Content": "신염은 「만민당」에 야식을 먹으러 자주 와! 행추나 중운은 못 먹는 신제품을 신염은 주저하지 않고 먹어버린다니까…. 게다가 8할 이상의 확률로 맛있어해! 진짜 괜찮은 사람이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "Yelan? Of course, I remember her! When I first met her, I was certain she'd be the kind of gal who'd prefer lighter dishes... turned out that she can handle the most spice out of all my customers! Apparently, my dishes weren't spicy enough for her, because she started taking bites of raw Jueyun Chilis! Truly amazing.",
+                "Title": "야란에 대해…",
+                "Content": "야란 언니? 당연히 기억하지. 처음 만났을 때 담백한 요리를 좋아할 거라고 생각했는데, 지금까지 내가 본 손님 중에서 매운 걸 제일 잘 먹는 사람이었어! 요리의 매운맛이 부족하다면서 절운고추를 그냥 씹어먹더라니까! 진짜 대단해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gaming",
-                "Content": "Oh boy, once I know Gaming is coming, I make sure to prepare a huge pot of tea in advance. You know, so he can wash some of the spicy food down. I've offered to tone down the spice a bit for him, but he absolutely insists that he prefers the authentic flavor... And he's not even just saying that to be polite. Believe me, I know a true foodie when I see one! Anyway, if that's what he prefers, then who am I to disappoint, hehe!",
+                "Title": "가명에 대해…",
+                "Content": "난 가명이 온다는 소식을 들으면 매운 음식을 헹궈 먹을 수 있도록 찻물을 잔뜩 우려놓곤 해. 안 매운맛으로 만들어 주겠다고 제안한 적도 있는데, 오리지널이 좋다면서 거절하더라고…. 응, 물론 빈말은 아닐 거야. 진정한 식객의 눈빛은 딱 보면 알 수 있거든! 헤헤, 그렇다면 당연히 원하는 방식대로 먹게 해줘야지!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Xiangling: I",
-                "Content": "Roasted pigeon skewers, anyone? C'mon, it's my secret recipe, you'll love it!",
+                "Title": "향릉에 대해 알기 · 첫 번째",
+                "Content": "비둘기꼬치 좀 먹을래? 먹어봐~ 나만의 비법으로 만들어서 다른 집과는 완전히 달라!",
                 "Tips": []
             },
             {
-                "Title": "More About Xiangling: II",
-                "Content": "My master did a good job teaching me spear fighting, don't you think? If you want, I could teach you too. Although... I'd much rather teach you my cooking, if you're interested! I want my recipes to spread all around Teyvat!",
+                "Title": "향릉에 대해 알기 · 두 번째",
+                "Content": "사부님이 가르쳐주신 창법인데, 대단하지? 배우고 싶으면 알려줄게! 하지만 그것보다… 요리를 배운다면 좋을 텐데! 내 스킬과 레시피는 널리 전파할 가치가 있다고!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Xiangling: III",
-                "Content": "My heart's desire? To start my very own cooking tradition, of course! Li-style and Yue-style cooking are good, but they have a limited palate. The missing ingredient? Chili pepper! Come, let me fry up one of Guoba's chili peppers for you...",
+                "Title": "향릉에 대해 알기 · 세 번째",
+                "Content": "소원이 뭐냐고? 물론 새로운 요리 계보 개발이지! 리월 요리는 너무 제한적이야, 물론 매운맛이 가장 중요해! 지금 당장 누룽지 고추볶음을 만들어줄게!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Xiangling: IV",
-                "Content": "I think I've won you over with my cooking now, right? It's time to introduce you to my latest masterpiece — I call it the \"most marvelous multi-colored super pancake\"! Bright red squirrel ham, orange carrot, yellow sunfrog meat, green calla lily and blue butterfly wings, beautifully wrapped in a thin egg pancake— What? I thought you said you were starving! *sigh* Okay.",
+                "Title": "향릉에 대해 알기 · 네 번째",
+                "Content": "내 요리 솜씨에 껌뻑 죽겠지~? 내가 고심하여 개발한 새 요리——무지개크리스탈 파이를 맛볼 때야. 자, 이 얇은 계란피로 싼 붉은색 다람쥐햄, 주황색 당근, 노란색 태양개구리고기, 녹색 통통 연꽃, 파란색 나비 날개… 어라? 먹기 싫어?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Xiangling: V",
-                "Content": "I'm in a dilemma and I don't know how to solve it... It isn't like me to get so worked up over nothing... Ah! Well, here's the thing. I always love getting you to try my latest recipes, but... I'm worried that my food might not agree with your stomach and... I can't bear the thought of that happening. What should I do?",
+                "Title": "향릉에 대해 알기 · 다섯 번째",
+                "Content": "최근에 골치 아픈 일이 있어. 분명 예전에는 푹 자면 좋아졌는데, 이건 내 스타일이 아니야. 안 되겠어! 아무래도 머리가 좋은 네가 생각해봐! 음… 네게 새로 개발한 요리를 맛보여주려고 했는데, 네가 먹고 배탈이 나면 속상할 것 같다는 생각이 자꾸 들어. 이, 이걸 어쩌면 좋을까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Xiangling's Hobbies",
-                "Content": "Watch carefully! Heat the oil in a pan, then take a handful of crystalflies — wings removed — pop them in, and voila! Delicious deep-fried crystal— Hey! Where are you going?",
+                "Title": "향릉의 취미…",
+                "Content": "잘 봐! 이렇게 기름을 달군 다음 수정 나비의 날개 비늘을 제거하고 솥에 넣어 튀겨…. 야, 가지 마, 진짜 맛있다구!",
                 "Tips": []
             },
             {
-                "Title": "Xiangling's Troubles",
-                "Content": "It's been a month and I still haven't sold a single bowl of Mushroom Slime Stew. Gee, is it just because it looks sticky and gooey? It's their loss if they don't have a spoonful...",
+                "Title": "향릉의 고민…",
+                "Content": "우, 슬라임 버섯찜이 하나도 안 팔렸어, 비주얼이 별로인가? 맛은 죽여주는데…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "My favorite thing to eat is... whatever exotic ingredient I haven't tried yet! No, I'm not dodging the question, that's my honest answer!",
+                "Title": "좋아하는 음식…",
+                "Content": "좋아하는 음식? 물론 아직 무슨 맛일지 모를 새 요리지! 엥, 이런 대답이 영악한가? 음, 진심인데",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I'll eat absolutely anything! There are no bad ingredients, only bad cooking!",
+                "Title": "싫어하는 음식…",
+                "Content": "난 음식에 편견을 갖지 않아! 요리법이 맞지 않았을 뿐이지 불합격 음식은 없어!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm... wow! I know this taste, it's... boom shaka-laka!",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "우와, 이게 바로… 「삐카」한 맛!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I gotta admit, you're really good at cooking. Next time, it's my turn to show you a thing or two.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "응응, 너 요리에 일가견 있네. 다음엔 내 실력도 보여줄게",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Are you sure you followed the recipe? Something is definitely off here...",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "조리 방법의 문제인가? 어딘가 좀 이상한 것 같아…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Ah, there you are! Come with me, I've prepared a birthday feast all for you! ... No really, I insist! Which dish is your favorite? It's okay, take your time, try them all first, then let me know!",
+                "Title": "생일…",
+                "Content": "아, 여기 있었구나! 어서 와, 널 위해 한 상 차렸다구! 헤헤, 칭찬은 나중에 듣기로 하고 우선 먹어봐!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Oh wow! This feels great! My whole body is bursting with energy!",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "후아~! 상쾌해! 온몸에 힘이 넘쳐!",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Hey! Ha! Hua! I can slay a beast with one punch, locking in that freshness!",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "헤이, 하! 좋아! 야생 동물을 일격에 기절시킬 수 있겠어…. 식자재의 신선도를 보장하지!",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Finally... with this power, I can cook... *giggle* ...Oh no, I've started salivating!",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "이런 힘이 있다면… 드디어… 안 돼. 벌써 침이 고이잖아!",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "As my father always says: \"To make a five-star dish, you need ten-star passion!\" I know, I know! To be able to come this far is definitely thanks to your ten-star passion when it comes to practicing with me, so I'll be sure to pay you back with two— no, three times the passion!",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "대사부께서 「100%의 요리를 만들려면 120%의 열정을 쏟아야 한다」고 하셨어. 난 알아! 오늘 여기까지 올 수 있었던 건 네가 120%의 열정으로 내 연습에 함께했기 때문이야. 응, 그럼 나도 더 큰… 더 큰 열정으로 네게 보답해야지!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Guoba, get them!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "누룽지야, 불을 뿜어라!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Nice and spicy!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "뜨끈뜨끈하지",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Out of the frying pan, into the fire!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "끓었네, 끓었어!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Hey... Yah!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "으음… 합!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "You're toast!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "말이 안 통하면 패버려~",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Eat this!",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "사부의 창술을 감상하라고!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Race you!",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "달리기 시합하자!",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: I",
-                "Content": "Now I've got stomach cramps...",
+                "Title": "대시 종료 · 첫 번째",
+                "Content": "하, 숨이 차네…",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Open sesame! Oh, now I'm hungry...",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "새로운 식자재다!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "What a bountiful harvest!",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "풍년이야! 풍년!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "None of this will go to waste!",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "알뜰살뜰하게 사용할게!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "No ingredients for me today...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "오늘 식자재 무시무시하네",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Ow! Oh...",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "아야, 아파아파…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Now I'm really in a pickle!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "내가 엄청난 녀석을 건드린 건가?",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take a snack break!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "서두르지 마, 잠시 쉬었다가 다시 붙을까?",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Scramble!",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "어서 돌아와!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Dinner's gonna burn...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "망했다…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Water...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "갑자기… 너무 목이 말라…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "No... Did I ruin everything?",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "네 발목을… 잡은 건 아니겠지…?",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Don't hit me...",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "때리지 마…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Help! My dinner is attacking me!",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "사람 살려, 식자재가 사람을 때리네!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "That really hurt!",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "진짜 아파…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I'll bring my seasonings!",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "조미료도 다 챙겼어!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Just sharpened my spear!",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "창은 갈아놨어!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "I can't wait any longer!",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "더는 못 기다려!",
                 "Tips": []
             }
         ]
@@ -472,8 +472,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Red Pepper and Turmeric",
-                "Desc": "Xiangling's outfit. Light and comfortable clothing brimming with fiery passion.",
+                "Name": "홍고추와 황생강",
+                "Desc": "향릉의 코스튬. 매콤한 열정이 넘쳐흐르는 가벼운 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -481,9 +481,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108135,
             "JD": 108076,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Xiangling's specialty. This is the signature dish of the Wanmin Restaurant, combining Xiangling's heartfelt passion for cuisine. Anyone who tastes it will gain a pure appreciation for gourmet food amid the hearty and addictive blend of flavors.",
+            "Name": "<b>만민당 생선전골</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 34%를 즉시 회복하고 30초 동안 5초마다 HP를 980pt씩 회복한다",
+            "Desc": "향릉의 특제 요리. 만민당의 간판 메뉴. 향릉의 요리에 대한 열정이 모여있다. 맛본 사람들은 모두 뇌리를 관통할 것 같은 향기에 맛있는 음식에 대한 가장 순수한 감동을 느꼈다",
             "Recipe": {
                 "100084": 3,
                 "100027": 1,
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Try saying this three times fast: \"Guoba sears sea snails by Liyue's sea shore.\"",
+            "Name": "<b>향릉·완성</b>",
+            "Desc": "명함 스킨.<br>아래 글을 빠르고 정확하게 읽어봐: 「앞집팥죽은 붉은팥풋팥죽이고, 뒷집콩죽은 햇콩단콩콩죽,우리집깨죽은 검은깨깨죽인데 사람들은 햇콩단콩콩죽깨죽죽먹기를 싫어하더라」",
             "Pic": "UI_NameCardPic_Xiangling_P"
         }
     }

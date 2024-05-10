@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "В течение 6 сек. после попадания обычной или заряженной атаки по противнику урон обычной атаки повысится на <color style='color:#99FFFFFF'>8%</color> / <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>16%</color> , а урон заряженной атаки - на <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7,5%</color> / <color style='color:#99FFFFFF'>9%</color> / <color style='color:#99FFFFFF'>10,5%</color> / <color style='color:#99FFFFFF'>12%</color> . Эффект может складываться до 3 раз и возникает один раз в 0,3 сек."
                 ]
             }
         }

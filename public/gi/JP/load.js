@@ -47,8 +47,8 @@ var _LoadTip = [
         "Data": [
             {
                 "_id": 1001,
-                "Name": "Mondstadt",
-                "Desc": "A free and joyous city under the jurisdiction of the Knights of Favonius. The city is famed for its wine and songs, which here go hand in hand.",
+                "Name": "モンド城",
+                "Desc": "西風騎士団が管理している自由の城。<br>酒と詩が有名である。",
                 "Stage": [
                     1,
                     2
@@ -57,8 +57,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1003,
-                "Name": "Mondstadt",
-                "Desc": "A city of freedom that lies in the northeast. From the mountains to the wide-open plains, the carefree breeze carries the scent of dandelions — a gift from the Anemo God — to an island in the middle of Cider Lake, on which sits the city of Mondstadt.",
+                "Name": "モンド",
+                "Desc": "テイワット大陸の北東に位置する自由の都。<br>山々と野原の間を吹き抜ける自由の風が、蒲公英の種と共にシードル湖を渡り、湖の中心にあるモンド城に風神バルバトスの祝福と恩恵をもたらす。",
                 "Stage": [
                     1,
                     2
@@ -67,8 +67,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1002,
-                "Name": "Liyue Harbor",
-                "Desc": "A harbor city built from the ground up by Rex Lapis, known all over as a wealthy trading hub. \"Where merchants flock and all ships dock, and over the oceans flows its stock.\"",
+                "Name": "璃月港",
+                "Desc": "「岩王帝君」自らが建てた港湾都市。貿易と富が有名である。<br>「万の商人が訪れ、千の船が往来し、百の品々が現れ、世の中の宝がここに集まる。」",
                 "Stage": [
                     3,
                     4
@@ -77,8 +77,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1004,
-                "Name": "Liyue",
-                "Desc": "A bountiful harbor that lies in the East. Mountains stand tall and proud alongside the stone forest, that together with the open plains and flowing rivers make up Liyue's breathtaking landscape.",
+                "Name": "璃月",
+                "Desc": "大陸の東にある豊かな港湾地域。<br>そびえ立つ山と石の林、広い平原と生き生きとした川など、豊富な地形を有する。",
                 "Stage": [
                     3,
                     4
@@ -87,8 +87,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1006,
-                "Name": "Forging",
-                "Desc": "Look after your weapon, and it will look after you. Blacksmiths can make new weapons, turn billets into battle-ready weapons, and make enhancement materials from raw ore.",
+                "Name": "鍛造",
+                "Desc": "旅の途中でも武器の手入れは忘れずに。<br>鍛冶屋で「原型」から強力な武器を作ったり、鉱石を強化素材にしたりすることができる。",
                 "Stage": [
                     1,
                     2,
@@ -134,8 +134,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1007,
-                "Name": "Forging",
-                "Desc": "Wagner might have a bad temper, but he's a master of his craft. Any billets or ore you find on your travels will be safe in his hands.",
+                "Name": "鍛造",
+                "Desc": "ワーグナーの気性は荒いが、鍛造の腕前は申し分ない。<br>旅で手に入れた鉱石と「原型」を彼に渡して、鍛造を依頼してみよう。",
                 "Stage": [
                     1
                 ],
@@ -143,8 +143,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1008,
-                "Name": "Forging",
-                "Desc": "Liyue is home to a time-honored smithy called Hanfeng's Ironmongers. The craft has been passed down for generations and quality is guaranteed. Your ore and billets will be safe in the hands of Master Zhang.",
+                "Name": "鍛造",
+                "Desc": "璃月港に「寒鋒鉄器」という老舗の鍛冶屋がある。<br>伝統の職人技は代々受け継がれ、腕前には自信がある。旅で手に入れた鉱石と「原型」を店主の章に渡して、鍛造を依頼してみよう。",
                 "Stage": [
                     3
                 ],
@@ -152,8 +152,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1009,
-                "Name": "Adventurers' Guild",
-                "Desc": "The Adventurers' Guild exists to distribute commissions and recruit adventurers, and it has branches all over Teyvat. Their motto is \"Ad astra abyssosque!\"",
+                "Name": "冒険者協会",
+                "Desc": "冒険者協会はテイワット大陸の各国に支部があり、各地の依頼を収集し、実力のある冒険者を募集している。<br>座右の銘は「星と深淵を目指せ」。",
                 "Stage": [
                     1,
                     2,
@@ -199,8 +199,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1010,
-                "Name": "Adventurers' Guild",
-                "Desc": "The Adventurers' Guild has a public booth in every city. Becoming a legendary adventurer starts with understanding the ins and outs of the services they offer.",
+                "Name": "冒険者協会",
+                "Desc": "冒険者協会は各地に窓口を設置している。<br>協会が提供するサービスを上手く活用することは、優秀な冒険者にとって必要不可欠な能力である。",
                 "Stage": [
                     1,
                     3,
@@ -210,8 +210,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1011,
-                "Name": "Crafting",
-                "Desc": "A mysterious ancient craft that harnesses the physical properties and fundamental principles of matter. Odds and ends you pick up on your journey can be transformed into more precious substances.",
+                "Name": "合成",
+                "Desc": "現代まで伝わっている古い秘法。最初は物質の原理と法則を探求する学問であった。<br>旅の中で手に入れた様々な物を融合し、より偉大な創造物にできる。",
                 "Stage": [
                     1,
                     2,
@@ -257,8 +257,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1012,
-                "Name": "Crafting",
-                "Desc": "With crafting, many materials can be used to create elemental Potions. Potions increase your elemental RES or increase Elemental DMG. A potion here and there might take the edge off when the going gets tough.",
+                "Name": "合成",
+                "Desc": "合成により、様々な材料を元素薬剤にできる。<br>この方法で、元素耐性または元素ダメージを増加することができる。これらの薬剤を使えば旅も少し楽になるだろう…",
                 "Stage": [
                     1,
                     2,
@@ -304,8 +304,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1013,
-                "Name": "Crafting",
-                "Desc": "As well as making Potions, you can also turn some materials into more precious ones through crafting.",
+                "Name": "合成",
+                "Desc": "合成は、薬剤の錬成に加えて、一部の材料をより貴重なアイテムに変えることもできる。",
                 "Stage": [
                     1,
                     2,
@@ -351,8 +351,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1014,
-                "Name": "Stamina",
-                "Desc": "Swimming and climbing deplete stamina. What happens when stamina runs out at the wrong time? Only one way to find out...",
+                "Name": "スタミナ",
+                "Desc": "泳ぎと登りはスタミナが大量に消費する。危ない時にスタミナが切れたら…",
                 "Stage": [
                     1,
                     2,
@@ -390,8 +390,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1015,
-                "Name": "Stamina",
-                "Desc": "Prudent adventurers know to keep an eye on their stamina level.",
+                "Name": "スタミナ",
+                "Desc": "優れた冒険者は、常に自分のスタミナに注意を払う。",
                 "Stage": [
                     1,
                     2,
@@ -429,8 +429,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1016,
-                "Name": "Stamina",
-                "Desc": "Stamina is crucial during combat, not just while exploring. Dodging and using charged attacks (melee/catalyst) both deplete stamina.",
+                "Name": "スタミナ",
+                "Desc": "スタミナ管理は探検に加え、戦闘中においても重要なポイントである。<br>ダッシュで敵の攻撃を避けたり、近接武器と遠距離武器の重撃を使用するのにスタミナを消費する。",
                 "Stage": [
                     1,
                     2,
@@ -477,8 +477,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1017,
-                "Name": "Teleport Waypoints",
-                "Desc": "Places you can teleport to. The easiest way to get around in Teyvat.",
+                "Name": "ワープポイント",
+                "Desc": "ワープポイントを利用すれば、テイワット大陸の旅はもっと楽になる。",
                 "Stage": [
                     1,
                     2,
@@ -524,8 +524,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1018,
-                "Name": "Cooking",
-                "Desc": "Each region of Teyvat has its own cuisine. All you need to sample them is the recipe, the right ingredients, and a little skill.",
+                "Name": "料理",
+                "Desc": "テイワットの七国にはそれぞれ独自の食文化がある。<br>調理方法と材料さえ分かれば、少しの工夫で美味しい料理が作れる…",
                 "Stage": [
                     1,
                     2,
@@ -571,8 +571,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1019,
-                "Name": "Cooking",
-                "Desc": "Different dishes have different effects, including healing, boosting strength, and replenishing stamina. Food connoisseurs know how to exploit the properties of what they eat.",
+                "Name": "料理",
+                "Desc": "異なる料理には異なる効果がある：痛みを癒す、力を上げる、スタミナを回復…<br>食べ物を完全に理解した者こそ、食べ物を有効に活用できる。",
                 "Stage": [
                     1,
                     2,
@@ -618,8 +618,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1020,
-                "Name": "Cooking",
-                "Desc": "Restaurants sell recipes — it's one way to keep their cuisine alive. Learn to cook new dishes by reading recipes in your Inventory.",
+                "Name": "料理",
+                "Desc": "料理屋では、自慢の食文化を広めるために、一部のレシピを販売している…<br>バッグにあるレシピを読めば、その料理の作り方を習得できる。",
                 "Stage": [
                     1,
                     2,
@@ -665,8 +665,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1021,
-                "Name": "Cooking",
-                "Desc": "You may discover some rare recipes during your adventures. Learn to cook new dishes by reading recipes in your Inventory.",
+                "Name": "料理",
+                "Desc": "冒険の中で珍しいレシピを取得することもあるかもしれない。<br>バッグにあるレシピを読めば、その料理の作り方を習得できる。",
                 "Stage": [
                     1,
                     2,
@@ -712,8 +712,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1022,
-                "Name": "Cooking",
-                "Desc": "Cooking is a key survival skill. Naturally, it must be done with care to obtain the most delicious dishes. But a little dexterity and a keen eye go a long way, too.",
+                "Name": "料理",
+                "Desc": "サバイバルにおいて料理は必要不可欠な能力である。<br>心を込めなければ美味しい料理は作れないと言うが…<br>器用な手先と集中力があれば、美味しい料理が作れる。",
                 "Stage": [
                     2,
                     4,
@@ -754,8 +754,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1023,
-                "Name": "Cooking",
-                "Desc": "Good Hunter offers a take-away service for adventurers who often have to eat on the go. They also sell cooking ingredients.",
+                "Name": "料理",
+                "Desc": "「鹿狩り」は、よく野宿する冒険者にテイクアウトを提供してくれる。<br>食材も購入することができる。",
                 "Stage": [
                     1
                 ],
@@ -763,8 +763,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1024,
-                "Name": "Cooking",
-                "Desc": "Wanmin Restaurant of Chihu Rock is a favorite of food lovers. They also offer food to take away and sell cooking ingredients, so travelers and adventurers love it too.",
+                "Name": "料理",
+                "Desc": "チ虎岩には「万民堂」という評判のいい料理屋がある。<br>持ち帰りに加え、食材も購入できるため、冒険者や旅人に大人気。",
                 "Stage": [
                     3
                 ],
@@ -772,8 +772,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1025,
-                "Name": "Elemental Sigils",
-                "Desc": "Elemental Sigils of every kind can be found all over Teyvat, where the seven elements flow and converge. They are said to be a sign of the gods' favor.",
+                "Name": "元素の印",
+                "Desc": "元素が交わるテイワット各地には、様々な元素の印が散らばっている。<br>これらの小さな印は大地の恩恵を象徴しているらしい。",
                 "Stage": [
                     1,
                     2,
@@ -819,8 +819,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1026,
-                "Name": "Elemental Sigils",
-                "Desc": "Anemo Sigils are found throughout Mondstadt. They are often obtained by completing challenges and discovering treasure. You might find someone in the city who offers rare treasures in return for them.",
+                "Name": "元素の印",
+                "Desc": "モンドの野外に散らばっている「風の印」。挑戦をクリアした時や、宝箱を発見した時に、この小さな印を手に入れることができる。<br>モンド城には、風の印をレアアイテムで交換してくれる人がいるらしい…",
                 "Stage": [
                     1,
                     2
@@ -829,8 +829,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1027,
-                "Name": "Elemental Sigils",
-                "Desc": "Geo Sigils are found throughout the vast land of Liyue as a reward for finding treasure and completing challenges. You might find someone in Liyue Harbor who offers rare treasures in return for them.",
+                "Name": "元素の印",
+                "Desc": "璃月の広大な大地に散らばっている「岩の印」。挑戦をクリアした人や、宝箱を発見した人への報酬。<br>璃月港には、岩の印をレアアイテムで交換してくれる人がいるらしい…",
                 "Stage": [
                     3,
                     4
@@ -839,15 +839,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1028,
-                "Name": "Paimon",
-                "Desc": "The best travel companion ever!",
+                "Name": "パイモン",
+                "Desc": "最高の仲間！",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1029,
-                "Name": "Doors of Resurrection",
-                "Desc": "Gateways to life found in Domains. Said to be formed from the root tips of a tree that permeates the entire world. By touching them, those blessed by the world will receive the gift of life anew should they stumble and fall.",
+                "Name": "蘇生の門",
+                "Desc": "秘境に点在する生命の門。世界を貫いた伝説の古樹の先端で構成されている。門とリンクした者は世界の恩恵を受け、冒険の途中で倒れても門によって蘇る。",
                 "Stage": [
                     5
                 ],
@@ -855,8 +855,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1030,
-                "Name": "Riding the Wind",
-                "Desc": "Upcurrents can help you reach high-up places.",
+                "Name": "風に乗る",
+                "Desc": "風域の上昇気流を利用し、高いところに辿り着く。",
                 "Stage": [
                     2,
                     4,
@@ -897,8 +897,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1031,
-                "Name": "Anemograna",
-                "Desc": "Sometimes in the wild you may see a mysterious kind of life form called an Anemogranum. These curious beings will follow travelers around. Gather several Anemograna together to form a wind current.",
+                "Name": "風の種",
+                "Desc": "野外では、「風の種」という小さくて不思議なものが時々見かけられる。<br>風の種は好奇心に満ち溢れ、旅人の後をついていく。複数の風の種が集まるとその力が風域になる。",
                 "Stage": [
                     1,
                     2,
@@ -908,8 +908,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1032,
-                "Name": "Treasure Hoarders",
-                "Desc": "An infamous transnational organization identifiable by their Ravenwing motif. Their members are a rag-tag bunch of ruffians with precious little in their heads beyond an obsession with treasure.",
+                "Name": "宝盗団",
+                "Desc": "大陸において有名な組織。シンボルは「鴉翼の宝箱」のマーク。<br>メンバーのほとんどは金に目が眩んでいて、しつけが必要な人間である。",
                 "Stage": [
                     1,
                     2,
@@ -953,15 +953,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1033,
-                "Name": "Constellations",
-                "Desc": "Wherever you go, whatever life throws at you... In Teyvat, the stars in the sky will always have a place for you.",
+                "Name": "命ノ星座",
+                "Desc": "今がどんな状況であろうと…<br>テイワットの星空はあなたのためにある。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1034,
-                "Name": "Statues' Lost Oculi",
-                "Desc": "Statues of The Seven once watched over the land with elemental oculi. They have since been pecked out and carried to far-flung corners of the world. Only the intrepid adventurer may retrieve them.",
+                "Name": "失われた神の瞳",
+                "Desc": "七国の間にはこんな伝説がある——「七天神像」の目は鳥に持っていかれ、大地の隅々まで散らばった。世界を旅する冒険者が取り戻してくれることを待っている。",
                 "Stage": [
                     2,
                     4,
@@ -1001,8 +1001,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1035,
-                "Name": "Statues' Lost Oculi",
-                "Desc": "The statues will bless those who return elemental oculi of the right type to them.",
+                "Name": "失われた神の瞳",
+                "Desc": "神の瞳を「七天神像」に捧げれば、神の恩恵を受けられるだろう…",
                 "Stage": [
                     2,
                     4,
@@ -1042,8 +1042,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1036,
-                "Name": "Seelie",
-                "Desc": "Now you see them, now you don't. Once a mighty race that lived to guide mankind, now the most Seelie offer is a little treasure to willing followers.",
+                "Name": "仙霊",
+                "Desc": "現れたり消えたりする神秘的な生物は「仙霊」と呼ばれ、追いかけてくる人に小さな宝物をあげる。<br>伝説によると、はるか昔、彼らは人類を導く偉大な種族であった。",
                 "Stage": [
                     2,
                     4,
@@ -1085,8 +1085,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1037,
-                "Name": "An Ancient Tree",
-                "Desc": "Legend tells of an ancient tree whose roots reach every corner of the world...",
+                "Name": "古樹",
+                "Desc": "伝説によると、かつて世界を貫いた巨大な古樹が存在していたらしい…",
                 "Stage": [
                     6,
                     12,
@@ -1097,8 +1097,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1038,
-                "Name": "Original Resin",
-                "Desc": "Revitalizes Petrified Trees (Domains) and Ley Line Blossoms (open world).",
+                "Name": "天然樹脂",
+                "Desc": "秘境中にある石化古樹と大地にある地脈の花を活性化させる物質である。",
                 "Stage": [
                     2,
                     4,
@@ -1140,8 +1140,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1039,
-                "Name": "Domains",
-                "Desc": "It is said that glorious civilizations once covered every corner of the land, above and below ground, in days of yore. Those once-glorious civilizations have long perished, and all that remains of them today is the cities and altars they built deep underground.",
+                "Name": "秘境",
+                "Desc": "はるか昔、地上と地下のあらゆるところに存在していた偉大な文明があった。その偉大な文明が滅亡した今、彼らの都市の廃墟と祭祀の秘境だけが大地深くに残っている。",
                 "Stage": [
                     6
                 ],
@@ -1149,8 +1149,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1040,
-                "Name": "Petrified Tree",
-                "Desc": "It is said that the roots of all the Petrified Trees in the world are intertwined at the deepest, most hidden place in the earth, and that the pattern the root system makes defines the ley lines of the world.",
+                "Name": "石化古樹",
+                "Desc": "伝説によると、全ての石化古樹の根は大地の深層で繋がっているらしい。そしてその繋がりの痕跡が地脈の軌跡になった…",
                 "Stage": [
                     6,
                     12,
@@ -1161,8 +1161,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1041,
-                "Name": "Original Resin",
-                "Desc": "Original Resin gradually replenishes by absorbing elemental energy from the natural environment. Alternatively, you can replenish it more quickly using a certain variety of highly precious gem.",
+                "Name": "天然樹脂",
+                "Desc": "天然樹脂は大気中の元素力を精錬し、ゆっくりとエネルギーを補充する。<br>極めて希少なとある結晶を使用することで、素早くエネルギーを補充することができる…",
                 "Stage": [
                     2,
                     4,
@@ -1205,8 +1205,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1042,
-                "Name": "Ley Line Blossom",
-                "Desc": "Blossoms formed from ley line deposits generated from the impeded flow of elemental energy. They appear when adventurers complete certain arduous challenges to rid the area of the source of the elemental malady. Use Original Resin to claim their hidden treasures.",
+                "Name": "地脈の花",
+                "Desc": "元素の循環が行き詰まり、地脈にエネルギーが積もっていることを象徴する花。<br>冒険者が困難な挑戦をクリアし、「病の根源」をなくすと、地脈の花が現れる。もし「天然樹脂」を持っていれば、その中の秘宝を取得することができる。",
                 "Stage": [
                     2,
                     4,
@@ -1247,15 +1247,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1043,
-                "Name": "Sourcing Items",
-                "Desc": "You can read up on an item's source so you know how to find more of it in the future. Knowledge is power!",
+                "Name": "アイテム",
+                "Desc": "アイテムの由来を元に、入手方法を知ることができる。<br>いわゆる「人に授けるに魚を以ってするは、漁を以ってするに如かず」…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1044,
-                "Name": "Time",
-                "Desc": "Time flies by when contemplating life, the universe, and everything...",
+                "Name": "時間",
+                "Desc": "星空を振り返ると、時間があっという間に過ぎていく…",
                 "Stage": [
                     1,
                     2,
@@ -1302,15 +1302,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1045,
-                "Name": "Ley Lines",
-                "Desc": "A mysterious network that links the whole world together, within which flow the elements. It's said the Ley Lines remember all things that happen in this world, from the surface down to the deepest depths...",
+                "Name": "地脈",
+                "Desc": "この世の全てを連結する概念的なネットワーク、異なる元素がその中に流れている。<br>地上と地下のあらゆることが地脈に記録されているらしい…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1046,
-                "Name": "Weather",
-                "Desc": "Experienced travelers know to prepare for any weather conditions. Weather conditions may impact your travel plans and combat strategy. An outstanding adventurer knows how to exploit or defy the weather conditions at every turn.",
+                "Name": "天気",
+                "Desc": "経験豊富な旅人は常に天候の変化に注意する。<br>異なる天候は旅と戦闘に様々な影響を与える。天候を利用することや、天候と対抗することは冒険者にとって必要不可欠なことである。",
                 "Stage": [
                     1,
                     2,
@@ -1356,15 +1356,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1047,
-                "Name": "Slimes",
-                "Desc": "Lowly life forms of minimal intelligence, made from condensed elemental energy. But ignore them for too long, and they just might become a bigger problem.",
+                "Name": "スライム",
+                "Desc": "どこにでもいるゼリー状の元素生物。知能は極めて低い。<br>しかし放っておくと小さな災害を引き起こすかもしれない…？",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1048,
-                "Name": "Elemental Monuments",
-                "Desc": "Strange devices left by a lost civilization. Anything could happen when you activate them with the right elemental energy.",
+                "Name": "元素石碑",
+                "Desc": "既に消滅した古代文明の変わった装置。<br>適切な元素に接触すると特殊な現象が起こる…",
                 "Stage": [
                     2,
                     4,
@@ -1409,8 +1409,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1049,
-                "Name": "Elemental Monuments",
-                "Desc": "Devices that respond to elemental energy. Some must be activated in a specific order, some may reset after a given time. If you can solve the puzzle, perhaps you will be rewarded...",
+                "Name": "元素石碑",
+                "Desc": "元素に反応する装置。順番に操作する必要があったり、一定時間で自動的にリセットしたりする元素石碑。正しく解ければ、いいことが起こるかもしれない…",
                 "Stage": [
                     2,
                     4,
@@ -1455,8 +1455,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1050,
-                "Name": "Exploration and Adventure",
-                "Desc": "The mini-map shows your current position and things in the surrounding area. Anemoculi and other elemental oculi will show up here.",
+                "Name": "探索と冒険",
+                "Desc": "ミニマップは現在の場所と周囲の物を表示する。<br>近くにある「失われた神の瞳」も表示される。",
                 "Stage": [
                     2,
                     4
@@ -1465,8 +1465,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1051,
-                "Name": "Exploration and Adventure",
-                "Desc": "Experienced adventurers plan their route before scaling a mountain or cliff face. Stopping at suitable points along the way lets you gather your wits and recover stamina.",
+                "Name": "探索と冒険",
+                "Desc": "冒険者は高山や岩に登る前に、進行ルートを決める。<br>途中で足を休める場所があれば、そこで休憩してスタミナを回復することができる。",
                 "Stage": [
                     2,
                     4,
@@ -1507,8 +1507,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1052,
-                "Name": "Exploration and Adventure",
-                "Desc": "Occasionally, you might find shrubs contain items dropped by a monster or traveler.",
+                "Name": "探索と冒険",
+                "Desc": "低木の中に旅人や動物が落としたものがあるかもしれない…",
                 "Stage": [
                     2,
                     4,
@@ -1549,8 +1549,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1053,
-                "Name": "Exploration and Adventure",
-                "Desc": "The whole world brims with elemental energy, including many plants and ore deposits. Perhaps you can gather them by using the right element.",
+                "Name": "探索と冒険",
+                "Desc": "元素に満ちたこの世界には、元素を含んだ植物や鉱物が存在している。<br>特定の元素で影響を与えれば採取できるだろう。",
                 "Stage": [
                     2,
                     4,
@@ -1591,8 +1591,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1054,
-                "Name": "Exploration and Adventure",
-                "Desc": "Adventurers are explorers at heart. If you spot a fragile-looking rock pile on your adventure, try breaking it open to see what treasure it might contain.",
+                "Name": "探索と冒険",
+                "Desc": "優秀な冒険者は探求心に満ち溢れている。<br>冒険の途中で脆い石を見つければ、躊躇なく壊す。中には宝物があるかもしれない…",
                 "Stage": [
                     2,
                     4,
@@ -1633,8 +1633,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1055,
-                "Name": "Exploration and Adventure",
-                "Desc": "Elemental Sight reveals the elemental composition of the things around you. Sometimes, it can even help you solve puzzles.",
+                "Name": "探索と冒険",
+                "Desc": "「元素視角」で元素タイプを確認することができる。<br>時にはこれで問題を解決できるかもしれない…",
                 "Stage": [
                     2,
                     4,
@@ -1675,8 +1675,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1056,
-                "Name": "Exploration and Adventure",
-                "Desc": "Butterflies are drawn to flowers, and fireflies are more easily visible at night. To catch insects, learn their habits. It is said there are even crystalflies attracted to elemental energy.",
+                "Name": "探索と冒険",
+                "Desc": "蝶は花を好み、ホタルは夜に輝く。昆虫を捕まえるには、まずその習性を理解する必要がある。<br>この世界には、元素を好む「晶蝶」が存在するらしい…",
                 "Stage": [
                     2,
                     4,
@@ -1717,8 +1717,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1057,
-                "Name": "Exploration and Adventure",
-                "Desc": "Countless treasures are scattered across the land, just waiting to see the light of day once more...",
+                "Name": "探索と冒険",
+                "Desc": "この世界に散らばっている無数の宝箱は、いつの日かまた空を見ることを夢見ている…",
                 "Stage": [
                     2,
                     4,
@@ -1761,8 +1761,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1058,
-                "Name": "Dandelions",
-                "Desc": "Dandelions are native to Mondstadt, the land blessed by the winds. Dandelions were brought here on the wind, and their seeds can be gathered using the power of Anemo.",
+                "Name": "蒲公英",
+                "Desc": "風の恵みを受けているモンドの大地には、風に舞う蒲公英が咲いている。<br>「風元素」で吹くと蒲公英の種が獲得できる。",
                 "Stage": [
                     2
                 ],
@@ -1770,8 +1770,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1059,
-                "Name": "If at First You Don't Succeed...",
-                "Desc": "If you fall in battle, get up and keep fighting. If you run out of energy, find ways to strengthen yourself. And when you fail, learn from the experience. Onwards and upwards — never give up.",
+                "Name": "絶対に諦めない",
+                "Desc": "倒れてしまったら、立ち上がって戦えばいい。無力と感じたら、自分を鍛えればいい。失敗したら、失敗から学べばいい。<br>諦めず、前に進み続けよう。",
                 "Stage": [
                     11
                 ],
@@ -1779,8 +1779,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1060,
-                "Name": "If at First You Don't Succeed...",
-                "Desc": "No matter what happens: never give up hope, and never lose courage.",
+                "Name": "絶対に諦めない",
+                "Desc": "勇気と希望だけは、絶対に捨てないように。",
                 "Stage": [
                     11
                 ],
@@ -1788,8 +1788,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1061,
-                "Name": "Domains and Elements",
-                "Desc": "Sometimes, Domains fill with harmful elemental energy that can only be dispelled with elemental reactions. For example, Smoldering Flames deals continuous DMG through Burning.",
+                "Name": "秘境と元素",
+                "Desc": "秘境の中には有害な元素が漂っていることがあり、これを除去するには元素反応を起こすしかない。例えば「陰燃の炎」を付与されたキャラクターは、持続的なダメージを受ける。",
                 "Stage": [
                     6
                 ],
@@ -1797,8 +1797,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1062,
-                "Name": "Domains and Elements",
-                "Desc": "Sometimes, Domains fill with harmful elemental energy that can only be dispelled with elemental reactions. For example, characters afflicted with Condensed Ice deplete stamina more quickly.",
+                "Name": "秘境と元素",
+                "Desc": "秘境の中には有害な元素が漂っていることがあり、これを除去するには元素反応を起こすしかない。例えば「凝結の氷」を付与されたキャラクターは、スタミナを余計に消費する。",
                 "Stage": [
                     6
                 ],
@@ -1806,8 +1806,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1063,
-                "Name": "Domains and Elements",
-                "Desc": "Sometimes, Domains fill with harmful elemental energy that can only be dispelled with elemental reactions. For example, characters assailed by Engulfing Storm continuously lose elemental energy.",
+                "Name": "秘境と元素",
+                "Desc": "秘境の中には有害な元素が漂っていることがあり、これを除去するには元素反応を起こすしかない。例えば、「嗜欲の雷」を付与されたキャラクターは、持続的に元素エネルギーを失う。",
                 "Stage": [
                     6
                 ],
@@ -1815,8 +1815,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1064,
-                "Name": "Domains and Elements",
-                "Desc": "Sometimes, Domains fill with harmful elemental energy that can only be dispelled with elemental reactions. For example, the Hydro effect Slowing Water increases the CD of characters' skills.",
+                "Name": "秘境と元素",
+                "Desc": "秘境の中には有害な元素が漂っていることがあり、これを除去するには元素反応を起こすしかない。例えば、「停滞の水」を付与されたキャラクターのスキルはクールタイムが増加する。",
                 "Stage": [
                     6
                 ],
@@ -1824,8 +1824,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1065,
-                "Name": "Ley Line Disorder",
-                "Desc": "All Domains are said to be constructed on ley lines. The energy surging through them can affect the Domains in unpredictable ways. These effects are known as ley line disorders.",
+                "Name": "地脈異常",
+                "Desc": "全ての秘境は元素地脈の上でできており、地脈に流れている元素は秘境に様々な影響を与える。<br>このような影響を「地脈異常」と呼ぶ。",
                 "Stage": [
                     6
                 ],
@@ -1833,8 +1833,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1066,
-                "Name": "Ley Line Disorder",
-                "Desc": "Assembling your Party strategically based on the effects of the ley line disorder makes tackling Domains much quicker and easier.",
+                "Name": "地脈異常",
+                "Desc": "「地脈異常」の効果を元に最適なチームを編成することで、秘境を効率よくクリアすることができる。",
                 "Stage": [
                     6
                 ],
@@ -1842,8 +1842,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1067,
-                "Name": "Shrines of Depths",
-                "Desc": "Precious offerings are sealed within these ancient shrines erected on Teyvat's surface. Keys to the Shrines of Depths can be found in some Domains.",
+                "Name": "地霊壇",
+                "Desc": "大地にそびえ立つ上古の地霊壇。中には貴重な貢ぎ物が封印されている。<br>噂によると、秘境の中で、地霊壇を開けるための鍵が獲得できるらしい。",
                 "Stage": [
                     1,
                     2,
@@ -1888,225 +1888,225 @@ var _LoadTip = [
             },
             {
                 "_id": 1068,
-                "Name": "Elements",
-                "Desc": "Seven elements are found in Teyvat: Hydro, Pyro, Cryo, Geo, Anemo, Electro, and Dendro. The interaction between elements produces some weird and wonderful results.",
+                "Name": "元素",
+                "Desc": "テイワット大陸には7種類の元素がある。水、炎、氷、岩、風、雷、草。<br>この7つの元素はお互いに影響し合い、様々な反応を起こす。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1069,
-                "Name": "Elements",
-                "Desc": "The building blocks of this world and the source of many miraculous things. All sorts of things happen when elements interact. Adventurers, travelers, and warriors all use elemental reactions to get things done at a fraction of the effort it might otherwise take.",
+                "Name": "元素",
+                "Desc": "この世界にある数多の不思議な現象を生み出した根源。<br>異なる元素が接触する時、様々なことが起こる。優れた冒険者、旅人、戦士はこの元素の反応を最大限に利用する…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1070,
-                "Name": "Elements",
-                "Desc": "Dealing elemental DMG generates energy-rich Elemental Particles and Orbs. Collect them to restore energy for characters in your Party.",
+                "Name": "元素",
+                "Desc": "元素ダメージを与えると、「元素粒子」と「元素オーブ」が生成される。<br>「元素粒子」と「元素オーブ」を集めると、チーム全員の元素エネルギーが回復する。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1071,
-                "Name": "Elemental Reaction",
-                "Desc": "Even the seemingly inert Geo has its elemental reaction. When it comes into contact with Hydro, Pyro, Cryo, or Electro, Crystallize occurs, producing DMG-absorbing elemental shards.",
+                "Name": "元素反応",
+                "Desc": "たとえ岩元素でも、他の元素と反応する。水、炎、氷、雷元素と接触した時に「結晶」反応が起こり、ダメージを吸収する「欠片」を生成する。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1072,
-                "Name": "Elemental Reaction",
-                "Desc": "When Cryo meets Hydro, the elemental reaction is Frozen. Frozen beings cannot move. Make effective use of this fact to conquer the most formidable of opponents with ease.",
+                "Name": "元素反応",
+                "Desc": "氷元素と水元素は凍結反応を起こす。<br>凍結された生き物は行動不能になる。有効に使えば、強敵にも簡単に勝てるかもしれない…？",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1073,
-                "Name": "Elemental Reaction",
-                "Desc": "Considering how Frozen works, it's important to be aware when you get Wet while adventuring or during combat. Getting Frozen is the last thing you want!",
+                "Name": "元素反応",
+                "Desc": "「凍結」反応の特性上、冒険や戦闘時に自らが湿潤状態でないことに注意しなければならない。<br>うっかり凍結されてしまったら…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1074,
-                "Name": "Elemental Reaction",
-                "Desc": "Heavy attacks can break the Frozen effect and unfreeze the affected being. The shattering ice deals DMG in the process, however.",
+                "Name": "元素反応",
+                "Desc": "凍結された生き物が猛烈な攻撃を受けると「凍結」状態が解除される。<br>ただし、氷砕きによる追加ダメージを受ける…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1075,
-                "Name": "Elemental Reaction",
-                "Desc": "When Hydro meets Pyro, Vaporize occurs. When a Pyro or Hydro attack causes this reaction, it deals increased DMG.",
+                "Name": "元素反応",
+                "Desc": "水元素と炎元素は「蒸発」反応を起こす。<br>水元素または炎元素の攻撃で蒸発反応を起こした時、攻撃によるダメージが大幅に上昇する。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1076,
-                "Name": "Elemental Reaction",
-                "Desc": "Vaporize amplifies the DMG of the attack that produces it. Hydro attacks receive a greater DMG boost than Pyro attacks.",
+                "Name": "元素反応",
+                "Desc": "「蒸発」反応を起こした時、ダメージが増加する。<br>水元素で蒸発反応を起こす方が、炎元素で起こすより多くのダメージを与えられる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1077,
-                "Name": "Elemental Reaction",
-                "Desc": "When Electro meets Hydro, the elemental reaction is Electro-Charged. This somewhat stupefying state deals continuous Electro DMG.",
+                "Name": "元素反応",
+                "Desc": "雷元素が水に触れると「感電」反応を起こす。<br>ビリビリと持続的に雷元素ダメージを与える。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1078,
-                "Name": "Elemental Reaction",
-                "Desc": "Considering how Electro-Charged works, it's important to be careful when using Electro attacks near bodies of water. That said, this same scenario offers great potential for defeating enemies with ease...",
+                "Name": "元素反応",
+                "Desc": "「感電」反応の特性上、水の中で雷元素攻撃を使用することに注意が必要。<br>しかし、有効に使えば、強敵にも簡単に勝てるかもしれない…？",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1079,
-                "Name": "Elemental Reaction",
-                "Desc": "When Electro meets Cold, Superconduct occurs. This elemental reaction deals AoE Cryo DMG and decreases Physical RES.",
+                "Name": "元素反応",
+                "Desc": "雷元素が冷気に触れると「超電導」反応を起こす。<br>氷元素範囲ダメージを与え、物理耐性を下げる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1080,
-                "Name": "Elemental Reaction",
-                "Desc": "When Electro meets Pyro, Overloaded occurs. The result is a powerful explosion.",
+                "Name": "元素反応",
+                "Desc": "雷元素が炎に触れると「過負荷」反応を起こす。<br>すなわち猛烈な爆発が起こる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1081,
-                "Name": "Elemental Reaction",
-                "Desc": "When Pyro meets Cryo, Melt occurs. When a Pyro or Cryo attack causes this reaction, it deals increased DMG.",
+                "Name": "元素反応",
+                "Desc": "炎元素と氷元素は「溶解」反応を起こす。<br>炎元素または氷元素の攻撃で溶解反応を起こした時、攻撃によるダメージが大幅に上昇する。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1082,
-                "Name": "Elemental Reaction",
-                "Desc": "Melt amplifies the DMG of the attack that produces it. Pyro attacks receive a greater DMG boost than Cryo attacks.",
+                "Name": "元素反応",
+                "Desc": "「溶解」反応を起こした時、ダメージが増加する。<br>炎元素で溶解反応を起こした方が、氷元素で起こすより多くのダメージを与えられる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1083,
-                "Name": "Elemental Reaction",
-                "Desc": "When Pyro meets Dendro, Burning occurs. Burning deals continuous Pyro DMG.",
+                "Name": "元素反応",
+                "Desc": "炎元素と草元素は「燃焼」反応を起こす。<br>燃焼状態にある時は持続的に炎元素ダメージを受ける。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1084,
-                "Name": "Elemental Reaction",
-                "Desc": "When Anemo meets Hydro, Pyro, Electro, or Cryo, it causes Swirl and spreads its effects over an increased area.",
+                "Name": "元素反応",
+                "Desc": "風元素は、水、炎、雷、氷元素の攻撃範囲を「拡散」することができる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1085,
-                "Name": "Elemental Reaction",
-                "Desc": "Using Swirl increases the range of other elements' effects, maximizing the effectiveness of adventurers' and warriors' attacks.",
+                "Name": "元素反応",
+                "Desc": "風元素の拡散の特性を利用すれば、冒険や戦闘の効率を大幅に上げられるかもしれない…？",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1086,
-                "Name": "Combat",
-                "Desc": "Some characters' Elemental Skills and Bursts apply the element in question to themselves. Be mindful of your surroundings when using these attacks, lest they cause an unwanted elemental reaction...",
+                "Name": "戦闘",
+                "Desc": "一部のキャラクターの元素スキルや元素爆発は、自身に元素を付着する。<br>不利な元素反応を起こさないように、周りの環境に注意が必要…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1087,
-                "Name": "Leveling Up",
-                "Desc": "When a character reaches a certain level, they must Ascend before they can level up further. Sometimes, Ascension confers new Talents.",
+                "Name": "キャラクター育成",
+                "Desc": "Lvが上限に到達した場合、「突破」することでLvを上げることができる。<br>突破時に、新たな天賦を獲得することもある。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1088,
-                "Name": "Leveling Up",
-                "Desc": "Elemental Skills, Elemental Bursts, and Normal Attacks can all be boosted with specific consumables.",
+                "Name": "キャラクター育成",
+                "Desc": "元素スキル、元素爆発、通常攻撃の効果は、特殊な素材を消費して強化することができる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1089,
-                "Name": "Artifacts",
-                "Desc": "Treasures endowed with great power. Equipping several connected artifacts simultaneously increases their power even further.",
+                "Name": "聖遺物",
+                "Desc": "強力な能力を持つ宝物。<br>繋がりのある複数の聖遺物が集まると強力な効果が発動できる…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1090,
-                "Name": "Artifacts",
-                "Desc": "Five categories of artifacts exist. Each set includes an item of headwear, a flower, a goblet or similar, a timepiece, and a bird's feather.",
+                "Name": "聖遺物",
+                "Desc": "主な形は全部で5種類ある。<br>冠、花、杯、時計、羽根となっている。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1091,
-                "Name": "Artifacts",
-                "Desc": "Artifacts derive power from their original bearers' ambitions and memories. It follows that they must consume other artifacts to increase their power.",
+                "Name": "聖遺物",
+                "Desc": "本質は意志と記憶の具現結晶。<br>そのため、聖遺物を強化するためには、他の聖遺物に秘められている思いを消費する必要がある…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1092,
-                "Name": "Weapons",
-                "Desc": "For adventurers and warriors, a weapon is one's most trusted companion. Enhance your weapon with refinement ore and it, like you, will go from strength to strength.",
+                "Name": "武器",
+                "Desc": "冒険者、戦士にとって、武器は共に生きていく仲間である。<br>大切に扱い、精錬鉱石で強化すれば、人間と同じように成長し、強くなる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1093,
-                "Name": "Weapons",
-                "Desc": "It is said that some weapons will even change shape after reaching certain developmental milestones...",
+                "Name": "武器",
+                "Desc": "武器は一定の度合いに成長すると、見た目も変わってくるらしい…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1094,
-                "Name": "Weapons",
-                "Desc": "When a weapon reaches a certain level, it must Ascend before it can be enhanced further. Ascension makes your weapon more powerful.",
+                "Name": "武器",
+                "Desc": "Lvが上限に到達した場合、「突破」することでLvを上げることができる。<br>突破後、武器はより強くなる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1095,
-                "Name": "Weapons",
-                "Desc": "Weapons of the same type can be combined using the Refine function. Refinement increases your weapon's strength.",
+                "Name": "武器",
+                "Desc": "同じ武器を「精錬」を通して融合することができる。<br>精錬は武器の効果を強化する。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1096,
-                "Name": "Weapons",
-                "Desc": "Some weapons in this world have turned back into billets over the course of their long existence. Only a skilled smith can restore them to their former glory.",
+                "Name": "武器",
+                "Desc": "この世界には、長い月日の流れで「原型」になった武器が存在する。<br>これらの「原型」は職人の加工によって本来の形に戻すことができる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1097,
-                "Name": "Mora",
-                "Desc": "The currency accepted worldwide in Teyvat. None dispute its value and status.",
+                "Name": "モラ",
+                "Desc": "大陸に流通する貴金属。誰もがその価値と重さを知っている。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1098,
-                "Name": "Mora",
-                "Desc": "It is a catalyst of sorts, in that it is a medium for physical transformation. That is why so many things can only be accomplished through the use of Mora.",
+                "Name": "モラ",
+                "Desc": "もともとは「触媒」で、物質転換の媒介の一つである。<br>そのため、モラでしか解決できないことがたくさん存在する。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1099,
-                "Name": "Spiral Abyss",
-                "Desc": "To conquer Divergence challenges, you must split your party into two groups. Legends say that ancient kings and priests worked together to climb a tower touching the sky. What could they have been seeking...?",
+                "Name": "深境螺旋",
+                "Desc": "「分かれ道」が存在する挑戦は、チームを分けて攻略する必要がある。<br>伝説によると、遥か昔、「王」と「司祭」が共に天空を指す尖塔に登り、とある導きを求めていたらしい…",
                 "Stage": [
                     7
                 ],
@@ -2114,8 +2114,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1101,
-                "Name": "Spiral Abyss",
-                "Desc": "Food and potions cannot be consumed within the Spiral Abyss. Those seeking to conquer the immense Abyssal Moon Spire and Abyss Corridor must rely on their strength and courage alone.",
+                "Name": "深境螺旋",
+                "Desc": "深境螺旋の挑戦中は、料理や薬剤が使用不可。<br>絶大な「深境回廊」と「淵月螺旋」を制覇する人が頼れるのは、自分自身の力と勇気のみ。",
                 "Stage": [
                     7
                 ],
@@ -2123,8 +2123,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1102,
-                "Name": "Spiral Abyss",
-                "Desc": "While you consecutively challenge three chambers on each floor, you cannot change your party configuration. As you venture deeper, the path gets more narrow and is filled with thorns.",
+                "Name": "深境螺旋",
+                "Desc": "それぞれの層の3間連続挑戦中、チームメンバーの調整は不能。<br>深邃への道は狭く、まさに茨の道である。",
                 "Stage": [
                     7
                 ],
@@ -2132,8 +2132,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1103,
-                "Name": "Spiral Abyss",
-                "Desc": "Elemental Nodes may appear during challenges and make monsters stronger. If you really want to conquer this dark inverted tower, you must be able to conquer the elements.",
+                "Name": "深境螺旋",
+                "Desc": "挑戦中、魔物を大幅に強化する「元素試練装置」が出現することがある。<br>全ての元素を支配した者のみ、この倒錯した尖塔を制覇できる。",
                 "Stage": [
                     7
                 ],
@@ -2141,8 +2141,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1104,
-                "Name": "Spiral Abyss",
-                "Desc": "Benediction of the Abyss is a wise choice. The Spiral Abyss contains two kinds of blessings, this one belonging to the ancient will carried within it.",
+                "Name": "深境螺旋",
+                "Desc": "「深秘の降福」の選択はよく考えて選ぶように。<br>深境螺旋の中には二種類の祝福が存在する。そのうちの1つは深境螺旋に秘められている上古の意志。",
                 "Stage": [
                     7
                 ],
@@ -2150,8 +2150,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1105,
-                "Name": "Spiral Abyss",
-                "Desc": "It's divided into the Abyss Corridor and the Abyssal Moon Spire. They say that the former connects to a crumbled palace of an ancient world, while the latter leads to a spiraling tower in the dark unknown, though no one can claim they've seen the end of either.",
+                "Name": "深境螺旋",
+                "Desc": "…「深境回廊」と「淵月螺旋」に分けられる。<br>噂によると、前者は消滅された宮殿であり、後者は未知への螺旋尖塔である。だがその全貌を知る者はいない。",
                 "Stage": [
                     7
                 ],
@@ -2159,8 +2159,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1106,
-                "Name": "Spiral Abyss",
-                "Desc": "The one constant in the world is that nothing is constant. The Abyssal Moon Spire may change its shape over time, revealing new challenges and treasure.",
+                "Name": "深境螺旋",
+                "Desc": "この世に変わらないものはない。<br>「淵月螺旋」は時間が経つにつれて姿が変わり、新たな挑戦と宝物が出現する。",
                 "Stage": [
                     7
                 ],
@@ -2168,8 +2168,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1108,
-                "Name": "Spiral Abyss",
-                "Desc": "When you don't have enough Abyssal Stars, the deeper floors of the abyss will not open their doors for you. Some people believe these dim 'stars' are eerily similar to a common symbol seen around Teyvat.",
+                "Name": "深境螺旋",
+                "Desc": "「淵星」が不足している時は、さらなる深い「層」への扉を開くことができない。<br>このような暗い概念的な星は、大地でよく見かけるあるシンボルに似ているという説がある…",
                 "Stage": [
                     7
                 ],
@@ -2177,8 +2177,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1109,
-                "Name": "Geograna",
-                "Desc": "In the wild, you may come across oddly-shaped crystals in which live Geograna. These curious Geo beings will follow you around. Take one near a certain lamp-shaped object and see what happens...",
+                "Name": "岩の種",
+                "Desc": "野外では、時に変わった見た目の岩石晶体があり、中には「岩の種」がある。<br>岩の種は旅人の後をついていく。もし岩の種を灯籠みたいな物の近くに連れて行くと、良いことが起きるかもしれない…",
                 "Stage": [
                     3,
                     4,
@@ -2189,8 +2189,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1110,
-                "Name": "Seelie",
-                "Desc": "Seelie all want to return to their Seelie Courts. If you see the remains of a small statue like this, you can use Elemental Sight to find traces of the Seelie...",
+                "Name": "仙霊",
+                "Desc": "仙霊の目標は「仙霊ノ庭」に戻ること。小さな遺跡の石像を見かけた時、元素視角で近くを確認することで、仙霊の居場所が分かるかもしれない…",
                 "Stage": [
                     2,
                     4,
@@ -2233,8 +2233,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1111,
-                "Name": "Ley Line Blossom",
-                "Desc": "Flowers that bloom at Ley Line openings. Defeat all opponents in the Ley Line opening challenge and consume Original Resin to obtain a rich bounty.",
+                "Name": "地脈の花",
+                "Desc": "地脈あふれ口に咲く花。地脈の挑戦をクリアし、「天然樹脂」を消費することにより、大地の贈り物を獲得することができる。",
                 "Stage": [
                     1,
                     2,
@@ -2280,8 +2280,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1113,
-                "Name": "Destroying Items",
-                "Desc": "A traveler's bag can only fit so much. If you have too many of any item, you can destroy items to make room. But once something is destroyed, you can't get it back...",
+                "Name": "アイテム処理",
+                "Desc": "旅人のバッグの容量には上限がある。同一アイテムが多すぎる時は、アイテムを「処理」して容量を空けることが可能。<br>ただし、処理されたアイテムは二度と帰ってこない…",
                 "Stage": [
                     1,
                     2,
@@ -2328,15 +2328,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1114,
-                "Name": "Combat Talent",
-                "Desc": "Certain materials can be used to level up a character's Elemental Skill, Elemental Burst, and even Normal Attack.",
+                "Name": "戦闘天賦",
+                "Desc": "一部の素材を消費し、キャラクターの元素スキルや元素爆発、さらに通常攻撃のレベルを上げることができる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1115,
-                "Name": "World Quests",
-                "Desc": "On your adventure, you will encounter people who seem to be in dire need of help. Talk to these people, and they'll often have something for you to assist with.",
+                "Name": "世界任務",
+                "Desc": "冒険の途中で、助けがほしい人に出会うことがある。<br>彼らの頭上には「！」がついている。<br>このような人から依頼を受けることが可能。",
                 "Stage": [
                     1,
                     2,
@@ -2382,8 +2382,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1116,
-                "Name": "World Quests",
-                "Desc": "The world is full of all sorts of big opportunities and daunting challenges, as well as small errands... Travelers eager to lend a helping hand to others may come across valuable rewards for their troubles.",
+                "Name": "世界任務",
+                "Desc": "この世界には様々なチャンスや挑戦があり、様々な悩みも存在する…<br>人々を助けることが、貴重な宝を見つけることに繋がるのかもしれない。",
                 "Stage": [
                     1,
                     2,
@@ -2429,8 +2429,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1117,
-                "Name": "Expeditions",
-                "Desc": "At the Adventurers' Guild, you can dispatch characters on expeditions to earn extra materials while you're off on adventures.",
+                "Name": "派遣",
+                "Desc": "冒険者協会では、キャラクターを探索任務に派遣することにより、素材を獲得することができる。",
                 "Stage": [
                     1,
                     2,
@@ -2476,8 +2476,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1118,
-                "Name": "Energy",
-                "Desc": "Hitting an opponent with a Normal or Charged Attack may replenish your character's Energy.",
+                "Name": "元素エネルギー",
+                "Desc": "通常攻撃または重撃が敵に命中する時、元素エネルギーが回復できるかもしれない。",
                 "Stage": [
                     1,
                     2,
@@ -2526,15 +2526,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1119,
-                "Name": "Equipment Enhancement",
-                "Desc": "Higher level weapons and artifacts can provide a lot of experience when used to enhance weapons.",
+                "Name": "装備強化",
+                "Desc": "武器や聖遺物のレベルが高いほど、強化素材としての経験値が高い。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1120,
-                "Name": "Ruins Torches",
-                "Desc": "They say the insignia on the platform sealing the chest hints at the direction of the ruins torch. Some adventurers utilize this clue when hunting for treasure.",
+                "Name": "遺跡の炬火",
+                "Desc": "噂によると、宝箱が封印されている遺跡の台座の紋様は、関連する他の遺跡の炬火を指している。<br>一部の冒険者はこの特徴を利用し、野外の宝箱を探している。",
                 "Stage": [
                     2,
                     4
@@ -2543,8 +2543,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1121,
-                "Name": "Infusion Stones",
-                "Desc": "There's legend of a strange stone in Liyue infused with incredible elemental energy that even affects nearby monsters with elemental affixes. If you wait too long to destroy these Infusion Stones, the monsters will become more and more dangerous...",
+                "Name": "突変石",
+                "Desc": "伝説によると、璃月には不思議で強力な元素エネルギーを秘めた岩がある。その岩は近くの魔物に元素効果を与える。<br>早くこの「突変石」を破壊しなければ、魔物が非常に危険な存在になる…",
                 "Stage": [
                     4
                 ],
@@ -2552,8 +2552,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1122,
-                "Name": "Elemental Nodes",
-                "Desc": "A trial item that can be found in domains. It provides nearby monsters with Elemental affixes. If you do not adeptly counter these Elemental affixes with Elemental attacks of your own, it can turn a once-easy battle quite a thorny challenge.",
+                "Name": "元素試練装置",
+                "Desc": "秘境の中で発見できる試練アイテム。<br>近くの魔物に強力な元素効果を与える。元素反応を利用してこれを早く破壊しなければ、簡単な戦いですら厄介になってしまう。",
                 "Stage": [
                     6
                 ],
@@ -2561,8 +2561,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1123,
-                "Name": "Time",
-                "Desc": "Just as the elements of the world count seven, so do the days of the week. Some large creatures of Teyvat will regain their strength every Monday at 4:00 AM, including the legendary guardian of Wolvendom...",
+                "Name": "時間",
+                "Desc": "元素が7種類あるように、時間も7日を1周期としている。<br>毎週の月曜日に、テイワット大陸に存在する強力な生物も力を取り戻す。例えば奔狼領を見守る伝説の王者…",
                 "Stage": [
                     1,
                     2,
@@ -2609,8 +2609,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1124,
-                "Name": "Co-Op Mode",
-                "Desc": "When challenging a domain, try using Co-Op Mode to find Travelers to fight alongside. Perhaps strength in numbers may help you conquer even the most unconquerable domains.",
+                "Name": "マルチプレイ",
+                "Desc": "「マルチプレイ」で共に戦う人を探して秘境に挑戦することができる。<br>こうして今までどうにもならなかった秘境を征服できるかもしれない…",
                 "Stage": [
                     1,
                     2,
@@ -2657,8 +2657,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1125,
-                "Name": "Co-Op Mode",
-                "Desc": "Be welcoming to Travelers from other worlds — you might make yourself some new friends.",
+                "Name": "マルチプレイ",
+                "Desc": "他の世界からの旅人への友好的な態度は、美しい絆の始まりになるかもしれない。",
                 "Stage": [
                     1,
                     2,
@@ -2705,8 +2705,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1126,
-                "Name": "Co-Op Mode",
-                "Desc": "When you get stuck on a difficult Daily Commission that you just can't handle alone, try calling in reinforcements in Co-Op Mode.",
+                "Name": "マルチプレイ",
+                "Desc": "難しくて一人ではクリアできないデイリー依頼がある時は、「マルチプレイ」を試してみるのも良い方法かもしれない。",
                 "Stage": [
                     1,
                     2,
@@ -2752,8 +2752,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1127,
-                "Name": "Settings",
-                "Desc": "You can adjust the camera sensitivity in Settings.",
+                "Name": "オプション",
+                "Desc": "「オプション」でカメラ感度が調整できる。",
                 "Stage": [
                     1,
                     2,
@@ -2799,8 +2799,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1128,
-                "Name": "Daily Commissions",
-                "Desc": "After you complete the 4 Daily Commissions of the day, don't forget to go to the Adventurers' Guild to claim an extra reward.",
+                "Name": "デイリー依頼",
+                "Desc": "毎日の4つのデイリー依頼を完了すると、冒険者協会で報酬を獲得することができる。",
                 "Stage": [
                     1,
                     2,
@@ -2847,8 +2847,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1129,
-                "Name": "Quests",
-                "Desc": "Use Navigate in the Quest Menu to help get your bearings and find your way to objectives.",
+                "Name": "任務",
+                "Desc": "「任務画面」の「目標追跡」から、目標の方向と場所を確認することができる。",
                 "Stage": [
                     1,
                     2,
@@ -2894,8 +2894,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1130,
-                "Name": "Taking Photos",
-                "Desc": "Keep mementos of the sights and experiences of your adventure. When taking a photo, you can change your character's pose.",
+                "Name": "写真撮影",
+                "Desc": "こういう方式で、記念すべき瞬間を保存しよう。<br>写真を撮る時、キャラクターのポーズを変更することもできる。",
                 "Stage": [
                     1,
                     2,
@@ -2941,8 +2941,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1131,
-                "Name": "Wind Gliders",
-                "Desc": "There are all sorts of wind gliders in the world. Try putting on a new pair of wings to take to the skies and soar across mountains, plains, and rivers — you might find the experience quite refreshing.",
+                "Name": "風の翼",
+                "Desc": "この世界には様々な風の翼がある。様々な翼で風に乗って、大地や山や川を駆け抜けるのもいい経験になるだろう…",
                 "Stage": [
                     1,
                     2,
@@ -2988,8 +2988,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1132,
-                "Name": "Quests",
-                "Desc": "When you are navigating to a quest objective, you can press the indicator below the mini-map to show a path that guides the way.",
+                "Name": "任務",
+                "Desc": "任務を追跡する時は、ミニマップの任務項目から目標の位置を確認することができる。",
                 "Stage": [
                     1,
                     2,
@@ -3035,8 +3035,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1133,
-                "Name": "Quests",
-                "Desc": "Sometimes in quests, characters will be busy with other matters. In the Quest Menu, you can view which characters are occupied during each quest.",
+                "Name": "任務",
+                "Desc": "偶に任務に関連する人物が不在の時があるかもしれない…<br>「任務画面」で、相手の状態を確認することができる。",
                 "Stage": [
                     1,
                     2,
@@ -3082,8 +3082,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1134,
-                "Name": "Quests",
-                "Desc": "In the Quest Menu, {LAYOUT_MOBILE#tap}{LAYOUT_PC#click}{LAYOUT_PS#press} the small button on the right side of a quest entry to toggle its pin on the map.",
+                "Name": "任務",
+                "Desc": "「任務画面」で、任務項目の右側のボタンを{LAYOUT_PC#押す}{LAYOUT_PS#押す}{LAYOUT_MOBILE#タップする}と、該当任務のマップ上の表示/非表示が選択できる。",
                 "Stage": [
                     1,
                     2,
@@ -3129,8 +3129,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1135,
-                "Name": "Character Archive",
-                "Desc": "You can view information on characters who have already joined the Traveler's party in the Character Archive.",
+                "Name": "キャラ図鑑",
+                "Desc": "「キャラ図鑑」では、チームに加入しているキャラクターの情報を確認できる。",
                 "Stage": [
                     1,
                     2,
@@ -3176,8 +3176,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1136,
-                "Name": "Character Archive",
-                "Desc": "You can use the Character Archive to view information on characters who have yet to join your team, yet are brimming with potential all the same...",
+                "Name": "キャラ図鑑",
+                "Desc": "チームに加入されていないキャラクターでも、「キャラ図鑑」から情報を確認できる…",
                 "Stage": [
                     1,
                     2,
@@ -3223,8 +3223,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1137,
-                "Name": "City Reputation: Requests",
-                "Desc": "Despite a manpower shortage, Hertha of the Knights of Favonius will still actively keep her ear to the ground, listening to the troubles of the people of Mondstadt and filing them away for resolution at a later date. Once your Reputation reaches a certain level, you can view Mondstadt's requests. Resolve the troubles of the people proactively, and you will surely win Hertha's respect.",
+                "Name": "都市評判·住民リクエスト",
+                "Desc": "人手不足の窮地に追い込まれている今も、西風騎士団のヘルターはモンドの人々の悩みに耳を傾け、処理待ちリストに記録している…評判Lvが一定レベルに達するとモンドの「住民リクエスト」を確認することができる。人々の悩みを解決するために率先して行動すれば、彼女の尊敬を得られるだろう。",
                 "Stage": [
                     1,
                     2
@@ -3233,8 +3233,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1138,
-                "Name": "City Reputation: Bounties",
-                "Desc": "Dangerous monsters will sometimes appear on the outskirts of Mondstadt. Despite the lack of able hands, the Knights still collect information on such creatures. Once your Reputation reaches a certain level, you can view the list of monster bounties.",
+                "Name": "都市評判·討伐懸賞",
+                "Desc": "街の周辺にはたまに魔物が出没する。人手不足とは言え、騎士団は積極的に情報収集をしている。評判Lvが一定レベルに達すると「討伐懸賞」の魔物リストを確認できる。",
                 "Stage": [
                     1,
                     2
@@ -3243,8 +3243,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1139,
-                "Name": "City Reputation",
-                "Desc": "Once you have gained enough Reputation, Hertha will be willing to share rare recipes with you that cannot be acquired anywhere else.",
+                "Name": "都市評判",
+                "Desc": "評判を十分に上げれば、ヘルターから他の場所では得られないレアな配合が獲得できるかもしれない。",
                 "Stage": [
                     1,
                     2
@@ -3253,8 +3253,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1140,
-                "Name": "City Reputation",
-                "Desc": "Once you have gained enough Reputation and won the trust of Mondstadt's people, some merchants may be willing to give you discounts.",
+                "Name": "都市評判",
+                "Desc": "評判を上げてモンド人の信頼を得ることができれば、一部のショップから割引サービスをしてくれるかもしれない。",
                 "Stage": [
                     1,
                     2
@@ -3263,8 +3263,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1141,
-                "Name": "Exploration and Adventure",
-                "Desc": "Exploration is the bread and butter of an adventurer. Solving unknown mysteries, discovering hidden treasures and collecting lost divine Oculi can increase a region's Exploration Progress.",
+                "Name": "探索と冒険",
+                "Desc": "探索は冒険者の責任である。未知の謎を解くことも、失われた神の瞳を集めることも、エリアの「探索度」の上昇に繋がる。",
                 "Stage": [
                     1,
                     2,
@@ -3309,8 +3309,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1142,
-                "Name": "City Reputation: Requests",
-                "Desc": "Meeting the needs of Liyue's people is the sworn duty of the Ministry of Civil Affairs. But there is a limit to just how much people can do, and tasks have been piling up at Ms. Yu's desk. Once your Reputation reaches a certain level, you will gain access to Liyue's requests. Solving people's problems will surely raise your standing with them, right?",
+                "Name": "都市評判·住民リクエスト",
+                "Desc": "璃月住民の要求を満たすのが総務司の責任である。しかし人手にも限界があり、大量の処理待ち案件が総務司のシャオユウのところに山積みにされている。評判Lvが一定レベルに達すると璃月の「住民リクエスト」を確認することができる。人々の悩みを解決すれば、地元の住民の尊敬を得られるだろう…？",
                 "Stage": [
                     3,
                     4
@@ -3319,8 +3319,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1143,
-                "Name": "City Reputation: Bounties",
-                "Desc": "Perilous creatures will sometimes emerge and menace the outskirts of Liyue. Ms. Yu from the Ministry of Civil Affairs pays attention to rumors of such monsters, recording and investigating each one with care. Once your Reputation reaches a certain level, you will be able to view these monster bounties.",
+                "Name": "都市評判·討伐懸賞",
+                "Desc": "野外には璃月の安全を脅かす危険な魔物が出没する。総務司のシャオユウが街の噂を収集し、情報を記録している。評判Lvが一定レベルに達すると、懸賞金がかけられている魔物を確認することができる。",
                 "Stage": [
                     3,
                     4
@@ -3329,8 +3329,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1144,
-                "Name": "City Reputation",
-                "Desc": "Liyue is the beating heart of commerce and mercantile activity. If you can earn Ms. Yu's trust, perhaps she might grant you access to priceless and otherwise unobtainable recipes...",
+                "Name": "都市評判",
+                "Desc": "璃月には、万の商人が訪れ、千の船が往来する。シャオユウの信頼を得ることができれば、彼女から世にも珍しい配合が獲得できるかもしれない…",
                 "Stage": [
                     3,
                     4
@@ -3339,8 +3339,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1145,
-                "Name": "City Reputation",
-                "Desc": "Once you have gained enough Reputation and won the trust of Liyue's people, some merchants may be willing to give you discounts.",
+                "Name": "都市評判",
+                "Desc": "璃月人の信頼を得ることができれば、一部のショップから割引サービスをしてくれるかもしれない。",
                 "Stage": [
                     3,
                     4
@@ -3349,8 +3349,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1146,
-                "Name": "Books",
-                "Desc": "When you come across tomes worth keeping, they will automatically enter your archive. Through this archive, you can read through the collection of books you've obtained throughout your journey at your leisure — the activity of choice for literary connoisseurs.",
+                "Name": "書籍",
+                "Desc": "集める価値のある書籍を入手した時は、自動的に図鑑に記録される。「図鑑」を通して世界中の書籍を気軽に読めるのは、読書好きにはたまらないだろう。",
                 "Stage": [
                     1,
                     2,
@@ -3396,8 +3396,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1147,
-                "Name": "Adventurers' Guild",
-                "Desc": "An exceptional adventurer will use the Guild-issued Adventurer Handbook to track the monsters and enemies they are hunting. As such, some hunters and warriors also join the Adventurers' Guild in order to obtain Adventurer Handbooks with the latest and greatest information inscribed...",
+                "Name": "冒険者協会",
+                "Desc": "優秀な冒険者は、協会から配布された「冒険の証」を利用して、討伐したい魔物や敵を追跡する。そのため、冒険者でない狩人や戦士も、情報収集に使える「冒険の証」を手に入れるために冒険者協会に入ることがある…",
                 "Stage": [
                     1,
                     2,
@@ -3443,8 +3443,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1148,
-                "Name": "Wolvendom",
-                "Desc": "A revered and ancient spirit holds court in this land. It is the realm of the wolves, and thus was its name derived.",
+                "Name": "奔狼領",
+                "Desc": "その中に崇高な古き魂が宿っている。<br>狼族の領土であることが名前の由来。",
                 "Stage": [
                     1,
                     2
@@ -3453,8 +3453,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1149,
-                "Name": "Lupical",
-                "Desc": "In some special circles, this word means \"a fated family.\"",
+                "Name": "「ルピカ」",
+                "Desc": "ある特殊な群れでは、「運命の家族」を意味する。",
                 "Stage": [
                     1,
                     2
@@ -3463,8 +3463,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1150,
-                "Name": "Dvalin",
-                "Desc": "The true name of the noble being known as Stormterror. It is the \"Dragon of the East\" of the Four Winds. Once defended Mondstadt from a great catastrophe.",
+                "Name": "トワリン",
+                "Desc": "「風魔龍」と呼ばれる高貴な生き物の真名、「四風守護」の中の「東風の龍」。かつてモンドを災いから守ったことがある。",
                 "Stage": [
                     1,
                     2
@@ -3473,8 +3473,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1151,
-                "Name": "Fatui",
-                "Desc": "A Snezhnayan organization that has spread out all over the continent. They seem to be actively plotting something...",
+                "Name": "ファデュイ",
+                "Desc": "大陸に分布するスネージナヤの組織。活発的にあることを企んでいるようす…",
                 "Stage": [
                     1,
                     2,
@@ -3520,8 +3520,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1152,
-                "Name": "Gliding License",
-                "Desc": "One actually has to go through a strict examination and obtain the relevant license before they can use a wind glider.",
+                "Name": "飛行免許",
+                "Desc": "風の翼を使うには、厳格な試験に合格して免許を獲得する必要がある。",
                 "Stage": [
                     1,
                     2,
@@ -3567,8 +3567,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1153,
-                "Name": "Millelith",
-                "Desc": "While the Millelith stands guard, evil shall never prevail! Their main duty is to keep the peace in Liyue.",
+                "Name": "千岩軍",
+                "Desc": "「千岩牢固、揺るぎない」<br>璃月の安全を守ることが主な役目である。",
                 "Stage": [
                     3,
                     4
@@ -3577,8 +3577,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1154,
-                "Name": "Fatui",
-                "Desc": "The Northland Bank hails from Snezhnaya, and has branches in many places. When the Fatui operate outside Snezhnaya, they will use funds provided by the Bank, and even use it as their base of operations...",
+                "Name": "ファデュイ",
+                "Desc": "北国銀行はスネージナヤからの銀行で、多くの場所に支店を設立している。ファデュイが外国で行動する時は、北国銀行から活動資金をもらっている。さらに、銀行を拠点として使うこともある…",
                 "Stage": [
                     1,
                     2,
@@ -3624,8 +3624,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1155,
-                "Name": "Abode",
-                "Desc": "A realm created by the adepti. Abodes have their own rules and logic, and are in some ways no different from pocket dimensions.",
+                "Name": "「洞天」",
+                "Desc": "仙人が創造した領域。洞天にはそれ自体の秩序とルールがあり、小さな世界とも言える。",
                 "Stage": [
                     3,
                     4
@@ -3634,8 +3634,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1156,
-                "Name": "Mare Jivari",
-                "Desc": "An endless plain of ash where the wind does not blow. The dreams of many an experienced adventurer has ended there, and many a traveler has ceased their sojourn on its account.",
+                "Name": "燼寂海",
+                "Desc": "風が吹くことなく、灰燼で構成された果てのない平野。多くのベテラン冒険者や旅人の夢に終わりを告げた。",
                 "Stage": [
                     1,
                     2,
@@ -3681,8 +3681,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1157,
-                "Name": "Dangerous Flora",
-                "Desc": "There are mutated plants in this world that have intelligence and can manipulate the elements. A Cryo Regisvine has been known to keep meat fresh for several centuries, so its strength should not be underestimated...",
+                "Name": "危険な植物",
+                "Desc": "この世界には、知能を持ち、元素力を操れる変異植物が存在している。「急凍樹の寒気が肉の鮮度を百年維持した」ことから、その力を侮ってはいけないのが分かる…",
                 "Stage": [
                     1,
                     2,
@@ -3729,8 +3729,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1158,
-                "Name": "Amber",
-                "Desc": "Organic, crystalline formations known as Amber can be found on Mt. Hulao in Jueyun Karst. Who knows what treasures may be found within them?",
+                "Name": "琥珀",
+                "Desc": "絶雲の間の琥牢山には「琥珀」と呼ばれる有機結晶体が存在している。もしかしたらその中に宝物があるかもしれない…？",
                 "Stage": [
                     3,
                     4
@@ -3739,8 +3739,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1159,
-                "Name": "Cocogoat",
-                "Desc": "The legendary adeptibeast.",
+                "Name": "ココナッツヒツジ",
+                "Desc": "伝説の半仙の獣。",
                 "Stage": [
                     3,
                     4
@@ -3749,8 +3749,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1160,
-                "Name": "Liyue",
-                "Desc": "Liyue is dotted with ancient ruins. One of these is the monumental Guizhong Ballista, which was constructed using highly advanced engineering skills.",
+                "Name": "璃月",
+                "Desc": "璃月の土地には古代の遺跡が点在している。そのうち、極めて高い技術で作られた巨大弩砲「帰終機」が存在する。",
                 "Stage": [
                     3,
                     4
@@ -3759,15 +3759,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1161,
-                "Name": "Combat",
-                "Desc": "A skilled warrior will use the terrain and vantage points against their enemy, plummeting down from the sky to ambush their foes.",
+                "Name": "戦闘",
+                "Desc": "手練れの戦士は地形の特徴と高低差を上手く使い、空中から落下攻撃を仕掛け、有利な状況を作る。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1162,
-                "Name": "Fatui",
-                "Desc": "A Snezhnayan organization. Though they often prefer using forceful diplomacy to get their way, they will not hesitate to use force itself either...",
+                "Name": "ファデュイ",
+                "Desc": "スネージナヤの組織。<br>目的を達成するために強引な外交手段を使い、武力行使が必要な時は躊躇なく実行する…",
                 "Stage": [
                     1,
                     2,
@@ -3813,8 +3813,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1163,
-                "Name": "Abyss Order",
-                "Desc": "An organization comprised of non-human monsters. They are the enemies of surface civilization, and thrive in many corners of the world.",
+                "Name": "アビス教団",
+                "Desc": "人ならざる者によって結成された団体、地表の文明を敵に回し、世界の各地に散在している。",
                 "Stage": [
                     1,
                     2,
@@ -3861,8 +3861,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1164,
-                "Name": "Abyss Order",
-                "Desc": "The Abyss Mages that run amok in many places are skilled in the language of the hilichurls, and are able to take control of them for their own uses. This makes them very dangerous indeed.",
+                "Name": "アビス教団",
+                "Desc": "世界の各地に散在しているアビスの魔術師、ヒルチャールの言語に精通し、彼らを操ることができる。非常に危険な魔物。",
                 "Stage": [
                     1,
                     2,
@@ -3908,8 +3908,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1165,
-                "Name": "Wangshu Inn",
-                "Desc": "An inn that overlooks the Dihua Marsh and the Guili Plains. You wouldn't miss it if you set out from Mondstadt and follow the main road to Liyue Harbor.",
+                "Name": "望舒旅館",
+                "Desc": "荻花洲と帰離原の中間にそびえ立っている旅館。モンドから大通りに沿って璃月港へ向かえば必ず見かける。",
                 "Stage": [
                     3,
                     4
@@ -3918,8 +3918,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1166,
-                "Name": "Mondstadt",
-                "Desc": "This land was once home to a god named Decarabian.",
+                "Name": "モンド",
+                "Desc": "かつて、この土地にはデカラビアンという名の魔神が存在していた。",
                 "Stage": [
                     1,
                     2
@@ -3928,8 +3928,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1167,
-                "Name": "Fatui",
-                "Desc": "An organization from Snezhnaya that is loyal to the Tsaritsa. Its Harbingers are on the hunt for the Gnoses.",
+                "Name": "ファデュイ",
+                "Desc": "スネージナヤの組織、「氷の女皇」に忠誠を尽くしている。<br>その執行官が今、「神の心」を集めている。",
                 "Stage": [
                     1,
                     2,
@@ -3974,8 +3974,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1168,
-                "Name": "Fatui",
-                "Desc": "A Snezhnayan organization. They seem to possess an incredible level of technology, and are even able to take apart and analyze Ruin Guards.",
+                "Name": "ファデュイ",
+                "Desc": "スネージナヤの組織。<br>「遺跡守衛」を分解して研究できるほどの高い科学技術を持っているらしい。",
                 "Stage": [
                     1,
                     2,
@@ -4020,8 +4020,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1169,
-                "Name": "Qixing",
-                "Desc": "The elite few who govern the land of Liyue.",
+                "Name": "「七星」",
+                "Desc": "璃月を統轄する尊貴なる者。",
                 "Stage": [
                     3,
                     4
@@ -4030,8 +4030,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1170,
-                "Name": "Dangerous Flora",
-                "Desc": "There are mutated plants in this world that have intelligence and can manipulate the elements. Whopperflowers are able to use their mimetic flowers to trick their prey...",
+                "Name": "危険な植物",
+                "Desc": "この世界には、知能を持ち、元素力を操れる変異植物が存在している。そのうち、人々から「トリックフラワー」と呼ばれる魔物は、花に擬態して獲物を欺く…",
                 "Stage": [
                     1,
                     2,
@@ -4078,8 +4078,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1171,
-                "Name": "Frostbearing Tree",
-                "Desc": "An ancient tree that seems to possess a will of its own. Its power is continually replenished by Crimson Agates. Once it has replenished a set amount of power, it will reveal Crimson Wish to anyone who chooses to listen...",
+                "Name": "冬忍びの樹",
+                "Desc": "ある意志が込められた古樹。<br>緋紅玉髄によって、力が回復する。一定まで回復した後、「緋紅の願い」をそばで聞いている人に告げる…",
                 "Stage": [
                     12
                 ],
@@ -4087,15 +4087,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1172,
-                "Name": "Shields",
-                "Desc": "Some shields have an Elemental Type. Most Elemental Shields can absorb more DMG from attacks of the same elemental type. However, Geo Shields are unique in that they have increased absorption against all Elemental and Physical DMG.",
+                "Name": "シールド",
+                "Desc": "時には、シールド自体が元素属性を持つことがある。<br>ほとんどの元素シールドは、同一元素の攻撃を受けた時、強いダメージ吸収効果を発揮する。岩元素シールドは特殊で、全ての元素攻撃及び物理攻撃に対して、強いダメージ吸収効果を発揮できる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1173,
-                "Name": "Adventurers' Guild",
-                "Desc": "Traces of the Adventurers' Guild can be found across all Teyvat, even amidst the most dangerous places...",
+                "Name": "冒険者協会",
+                "Desc": "冒険者協会は大陸各地に分布している。極めて危険な場所も…",
                 "Stage": [
                     1,
                     2,
@@ -4138,8 +4138,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1174,
-                "Name": "Seelie",
-                "Desc": "Dragonspine's unique climate has caused even the Seelie to mutate. The gentle warmth of a Warming Seelie can help alleviate effects of the bitter cold. Perhaps its warmth can also be used to trigger some ruin mechanisms...",
+                "Name": "仙霊",
+                "Desc": "ドラゴンスパインの環境により、仙霊にも変異が起きた。<br>「温暖仙霊」のそばにいる時、仙霊から発する熱で寒気が解消される。この熱量なら、遺跡の装置も解除できるかもしれない…",
                 "Stage": [
                     12
                 ],
@@ -4147,8 +4147,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1175,
-                "Name": "Subzero Climate",
-                "Desc": "Sheer Cold will quickly accumulate in the Subzero Climate, eventually dealing DMG to characters. Perhaps the ruins scattered across Dragonspine are remnants of a civilization destroyed in the bitter cold...",
+                "Name": "極寒環境",
+                "Desc": "極寒環境では、「極寒ゲージ」が蓄積され、ダメージを受けることになる。<br>ドラゴンスパインにある数々の遺跡は、この極寒のせいで滅びた文明が残したものだろう…",
                 "Stage": [
                     12
                 ],
@@ -4156,8 +4156,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1176,
-                "Name": "Scarlet Quartz",
-                "Desc": "Peculiar to the touch, this type of crystal seems as if it has a will of its own... Performing an attack with Scarlet Quartz releases its energy, which is capable of even melting Ancient Rime formed by unknown energy.",
+                "Name": "深紅の石",
+                "Desc": "特殊な質感の結晶。ある意志が込められている…<br>攻撃時、深紅の石の力が放出される。未知のエネルギーで形成された古代堅氷でも、この力によって溶解される…",
                 "Stage": [
                     12
                 ],
@@ -4165,8 +4165,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1177,
-                "Name": "Subzero Climate",
-                "Desc": "Having reliable heat sources is the key to surviving the Subzero Climate. Burning braziers and bonfires are essential to keeping yourself warm.",
+                "Name": "極寒環境",
+                "Desc": "極寒環境では、熱源が生存の鍵だ。<br>火がついた火鉢と篝火は、体温を保つことができる。",
                 "Stage": [
                     12
                 ],
@@ -4174,8 +4174,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1178,
-                "Name": "Dragonspine",
-                "Desc": "The black dragon fell upon Dragonspine long ago. Its blood seems to have seeped into the ground...",
+                "Name": "ドラゴンスパイン",
+                "Desc": "その昔、漆黒の巨龍がこのドラゴンスパインで力尽き、<br>龍の血はこの大地に染み込んだ…",
                 "Stage": [
                     12
                 ],
@@ -4183,8 +4183,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1179,
-                "Name": "Scarlet Quartz",
-                "Desc": "A type of crystal that feels like blood to the touch, almost as if it would attach to a certain person's body... The effects of being imbued with Scarlet Quartz can help one completely withstand the icy clenches of the bitter cold.",
+                "Name": "深紅の石",
+                "Desc": "血液のような質感がある結晶。特殊な人の身に宿るらしい…<br>深紅の石のバフがある時、寒さを完全に防ぐことができる。",
                 "Stage": [
                     12
                 ],
@@ -4192,8 +4192,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1180,
-                "Name": "The Fatui",
-                "Desc": "A Snezhnayan organization that seeks only power. They are all the more active in regions full of mystery and ruins such as Dragonspine.",
+                "Name": "ファデュイ",
+                "Desc": "スネージナヤの組織、貪欲に力を欲している。<br>神秘と遺跡が大量にある「ドラゴンスパイン」は、ファデュイにとって恰好の的だろう。",
                 "Stage": [
                     12
                 ],
@@ -4201,8 +4201,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1181,
-                "Name": "Adventurers' Guild",
-                "Desc": "The Adventurers' Guild is active all across Teyvat, exploring new lands filled with mystery and secrets. Even when faced with climates as extreme and dangerous as that of Dragonspine, its members remain all the more steadfast.",
+                "Name": "冒険者協会",
+                "Desc": "奇跡と秘密を探索するため、冒険者協会は全世界に分布している。<br>ドラゴンスパインのような危険な天候と大地にも臆さない。",
                 "Stage": [
                     12
                 ],
@@ -4210,8 +4210,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1182,
-                "Name": "Dragonspine",
-                "Desc": "A civilization once flourished in the lands of Dragonspine, only to be destroyed by a turbulent change in climate.",
+                "Name": "ドラゴンスパイン",
+                "Desc": "ドラゴンスパインには、かつて繁栄し、天候によって滅びた文明がある。",
                 "Stage": [
                     12
                 ],
@@ -4219,8 +4219,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1183,
-                "Name": "Subzero Climate",
-                "Desc": "Certain environments and activities will increase the accumulation of Sheer Cold. When adventuring in frigid environments, it's vital you monitor your body temperature...",
+                "Name": "極寒環境",
+                "Desc": "特殊な環境と行動は「極寒ゲージ」の蓄積を加速させる。<br>極寒の地を探索する時、必ず体温に注意しなければならない…",
                 "Stage": [
                     12
                 ],
@@ -4228,8 +4228,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1184,
-                "Name": "Scarlet Quartz",
-                "Desc": "A type of crystal that feels like blood to the touch, almost as if it would attach to a certain person's body... Performing an attack with Scarlet Quartz releases its energy, destroying enemies in its path...",
+                "Name": "深紅の石",
+                "Desc": "血液のような質感がある結晶。特殊な人の身に宿るらしい…<br>攻撃時、深紅の石の力が放出され、敵を倒す…",
                 "Stage": [
                     12
                 ],
@@ -4237,8 +4237,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1185,
-                "Name": "Anemograna",
-                "Desc": "The Anemograna normally found scattered about Mondstadt appear to have also mutated in response to Dragonspine's environment...",
+                "Name": "風の種",
+                "Desc": "モンドにある「風の種」、ドラゴンスパインの環境により変異した…",
                 "Stage": [
                     12
                 ],
@@ -4246,8 +4246,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1186,
-                "Name": "Frostbearing Tree",
-                "Desc": "It desires reddish crystals known as Crimson Agates.<br>Collecting and offering Crimson Agates to the Frostbearing Tree may result in rich rewards...",
+                "Name": "冬忍びの樹",
+                "Desc": "「緋紅玉髄」と呼ばれる赤いエネルギー結晶。<br>緋紅玉髄を収集し、冬忍びの樹に奉納すれば、何か見返りがあるかもしれない…",
                 "Stage": [
                     12
                 ],
@@ -4255,8 +4255,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1187,
-                "Name": "Subzero Climate",
-                "Desc": "Teleport Waypoints and Statues of The Seven seem to somehow keep the cold at bay. They serve as a source of comfort to adventurers in frigid conditions.",
+                "Name": "極寒環境",
+                "Desc": "「ワープポイント」と「七天神像」は寒気を排除する作用がある。<br>極寒環境で、冒険者に温かみをもたらすことができる。",
                 "Stage": [
                     12
                 ],
@@ -4264,8 +4264,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1188,
-                "Name": "Subzero Climate",
-                "Desc": "In such extreme cold, even the grass on the ground cannot be ignited.",
+                "Name": "極寒環境",
+                "Desc": "この極端な天候では、草が燃えることはない。",
                 "Stage": [
                     12
                 ],
@@ -4273,8 +4273,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1189,
-                "Name": "Exploration and Adventure",
-                "Desc": "The heavy snow banks sometimes conceal unexpected treasure...",
+                "Name": "探索と冒険",
+                "Desc": "雪の下に、小さな宝が隠されているかもしれない…",
                 "Stage": [
                     12
                 ],
@@ -4282,8 +4282,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1190,
-                "Name": "Exploration and Adventure",
-                "Desc": "Some caves may freeze over in the extreme conditions of Dragonspine, resulting in hanging icicles. Be sure to keep an eye on the cavern ceilings when exploring caves...",
+                "Name": "探索と冒険",
+                "Desc": "「ドラゴンスパイン」のような環境では、洞窟に氷柱ができる。<br>洞窟を探索する時は上方に注意を…",
                 "Stage": [
                     12
                 ],
@@ -4291,8 +4291,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1191,
-                "Name": "Dragonspine",
-                "Desc": "The ecological environment here had been devastated by drastic climate changes in the past. For this very reason, some things that are all but extinct in other regions still thrive in Dragonspine to this day...",
+                "Name": "ドラゴンスパイン",
+                "Desc": "過去に起きた気候の変化により、ここの生態環境は壊滅的なダメージを受けた。<br>しかし中には、他の地域で絶滅したものが、このドラゴンスパインに残っていることもある…",
                 "Stage": [
                     12
                 ],
@@ -4300,8 +4300,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1192,
-                "Name": "Dragonspine",
-                "Desc": "It seems that Mondstadt aristocrats had once dispatched an investigation team to Dragonspine long ago. However, the story and discoveries of the team were never documented in any historical records.",
+                "Name": "ドラゴンスパイン",
+                "Desc": "大昔、モンドの貴族がこのドラゴンスパインに考察隊を送った。<br>しかしこの考察隊の物語と記録は、後世に残ることはなかった。",
                 "Stage": [
                     12
                 ],
@@ -4309,8 +4309,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1193,
-                "Name": "Dragonspine",
-                "Desc": "A bright blue grass known as Starglow can be found growing from some special power in certain areas. Correspondingly, dark red growths can also be found in other areas...",
+                "Name": "ドラゴンスパイン",
+                "Desc": "ある特殊な力により、青色に生える「星蛍」と呼ばれる草。<br>対照的に、ある場所では赤いものが生えるという…",
                 "Stage": [
                     12
                 ],
@@ -4318,8 +4318,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1194,
-                "Name": "Dragonspine",
-                "Desc": "Skyfrost Nail refers to the mysterious structure suspended above Dragonspine with its energy now restored.",
+                "Name": "ドラゴンスパイン",
+                "Desc": "「寒天の釘」とは、エネルギーが回復し、ドラゴンスパイン上空に浮かぶ神秘的な構造体のことをいう。",
                 "Stage": [
                     12
                 ],
@@ -4327,8 +4327,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1195,
-                "Name": "Dragonspine",
-                "Desc": "Frescoes were by no means a common method of recording events in ancient times. These portraits of an ancient civilization left behind in the snow and ice may be an invaluable legacy for scholars.",
+                "Name": "ドラゴンスパイン",
+                "Desc": "古代では、壁画は記述の手段ではなかった。<br>氷雪の下に滅びた文明が残した絵画は、学者にとってこれ以上ないほど貴重な遺産だろう。",
                 "Stage": [
                     12
                 ],
@@ -4336,22 +4336,22 @@ var _LoadTip = [
             },
             {
                 "_id": 1196,
-                "Name": "Elemental Mastery",
-                "Desc": "Once you can harness the power of the elements, you may find yourself looking to increase the effectiveness of Elemental Reactions. Elemental Mastery increases the effects of Elemental Reactions triggered by your characters.",
+                "Name": "元素熟知",
+                "Desc": "「元素」の力を使えれば、より強大な元素反応を求めるようになるだろう。<br>「元素熟知」はキャラクターの元素反応効果を上げる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1197,
-                "Name": "Shields",
-                "Desc": "Shield Strength is required to make your shields more durable. Depending on characters' Shield Strength, the same shield may have different levels of durability when protecting different characters.",
+                "Name": "シールド",
+                "Desc": "強力なシールドが欲しい時は、「シールド強化」が必要になる。<br>キャラクターによってシールド強化が異なり、同じシールドでも、キャラクターによって強度が違う。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1198,
-                "Name": "Ancient Rime",
-                "Desc": "Ice composed of unknown energy that cannot be melted by conventional means. Only the energy released from Scarlet Quartz can melt this type of ice.",
+                "Name": "古代堅氷",
+                "Desc": "未知なる力が混ざり、通常の方法では溶解できない。<br>「深紅の石」のみ、この氷を溶かすことができる。",
                 "Stage": [
                     12
                 ],
@@ -4359,8 +4359,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1199,
-                "Name": "Frostbearing Tree",
-                "Desc": "Fragmented debris of the Skyfrost Nail, which fell from the sky and caused drastic climatic changes. Scarlet sprouts can be seen growing from it now.",
+                "Name": "冬忍びの樹",
+                "Desc": "空から降り、天候を大きく変えた「寒天の釘」の欠片に一度破壊されたが、<br>今は赤の新芽を芽吹かせた。",
                 "Stage": [
                     12
                 ],
@@ -4368,8 +4368,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1200,
-                "Name": "World",
-                "Desc": "Teyvat has its own \"laws.\"",
+                "Name": "ワールド",
+                "Desc": "テイワットにはテイワットの「法則」がある。",
                 "Stage": [
                     1,
                     2,
@@ -4417,15 +4417,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1201,
-                "Name": "Elements",
-                "Desc": "Certain Talents and Constellations can give some characters' weapons elemental infusions. Such infusions can cause the elemental attributes of attacks to be changed for a period of time...",
+                "Name": "元素",
+                "Desc": "一部の天賦と命ノ星座は、キャラクターに「元素付与」状態を与える。<br>元素付与の持続時間中、攻撃が元素攻撃に変わる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1202,
-                "Name": "Geovishap",
-                "Desc": "A vishap that dwells amidst the mountains and that has a rock-hard carapace. After many years have passed, Geovishap Hatchlings will shed the armor that originally protected them and become mature Geovishaps.",
+                "Name": "ヴィシャップ·岩",
+                "Desc": "山々に生息する、盤石のように固い体を持つヴィシャップ。<br>ベビーヴィシャップ·岩が長い年月を経験すると、自分を守る甲羅を脱ぎ、「ヴィシャップ·岩」に成長する。",
                 "Stage": [
                     3,
                     4
@@ -4434,8 +4434,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1203,
-                "Name": "Geovishap",
-                "Desc": "Geovishaps that have survived for many years and have accumulated vast amounts of power will become Primo Geovishaps.",
+                "Name": "ヴィシャップ·岩",
+                "Desc": "長い年月を経験し、膨大なパワーを蓄積したヴィシャップ·岩は、「エンシェントヴィシャップ·岩」に進化する。",
                 "Stage": [
                     3,
                     4
@@ -4444,8 +4444,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1204,
-                "Name": "Wangsheng Funeral Parlor",
-                "Desc": "Due to the unique nature of their line of work, they accept commissions via wooden tiles left at their front door. Allegedly, some of these tiles have \"Buy one get one free for the holder of this tile\" written on them...",
+                "Name": "「往生堂」",
+                "Desc": "特殊な業務であるため、門の前の広告から依頼を受けてください。<br>噂の「1個買ったら、もう1個おまけ」が書いている木札…",
                 "Stage": [
                     3
                 ],
@@ -4453,8 +4453,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1205,
-                "Name": "The Yakshas",
-                "Desc": "\"Yakshas are illuminated beasts of Liyue, mighty and fierce in battle, killing in defense of order.\"",
+                "Name": "「仙衆夜叉」",
+                "Desc": "「夜叉とは、璃月の仙獣なり。性格畏し、殺生す。」",
                 "Stage": [
                     4
                 ],
@@ -4462,8 +4462,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1206,
-                "Name": "The Yakshas",
-                "Desc": "\"Though they possessed great might, they could not escape the karma of their actions, becoming contaminated by lingering grudges.\"",
+                "Name": "「仙衆夜叉」",
+                "Desc": "「夜叉強大なれど、業障に囚われ、憎悪に染まらん。」",
                 "Stage": [
                     4
                 ],
@@ -4471,8 +4471,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1207,
-                "Name": "Abyss Order",
-                "Desc": "Driven on by the Abyss, they covet the lives of those who live on the surface, and dream of overturning the rule of the gods.",
+                "Name": "アビス教団",
+                "Desc": "「アビス」の唆しの下、世の生霊を狙い、神々の統治を覆そうとしている。",
                 "Stage": [
                     1,
                     2,
@@ -4518,22 +4518,22 @@ var _LoadTip = [
             },
             {
                 "_id": 1208,
-                "Name": "Combat",
-                "Desc": "When an effect confers one attribute as a certain percentage of another attribute, this effect will not then factor into calculations of other similar percentage-based effects.",
+                "Name": "戦闘",
+                "Desc": "「あるステータスの一定比率をもとに、他のステータスを得る」といった効果は、他の同類効果によってさらに変換されることはない。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1209,
-                "Name": "Combat",
-                "Desc": "Unless otherwise stated, effects that affect Sprints will not affect abilities that are named \"Alternate Sprint.\"",
+                "Name": "戦闘",
+                "Desc": "別途でお知らせする場合を除き、ダッシュに発動する効果は「ダッシュの代わりに発動する」能力に対して発動されない。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1210,
-                "Name": "Quest",
-                "Desc": "Sometimes, there are other things happening in places where you need to go to progress quests...<br>You can view the positions of these occurrences through the Quest Menu.",
+                "Name": "任務",
+                "Desc": "時に、任務目的地となる場所に他の何かが発生しているかもしれない…<br>「任務画面」で、進行状態を確認することができる。",
                 "Stage": [
                     1,
                     2,
@@ -4582,15 +4582,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1211,
-                "Name": "Combat",
-                "Desc": "Apart from absorbing damage, shields can also increase a character's resistance to interruption.",
+                "Name": "戦闘",
+                "Desc": "ダメージ吸収の効果を除き、シールドはキャラクターの中断耐性もアップできる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1212,
-                "Name": "Adventure Rank",
-                "Desc": "After you reach the maximum Adventure Rank, all Adventure EXP received will be converted to Mora.<br>They say that \"experience is the greatest wealth.\"",
+                "Name": "冒険ランク",
+                "Desc": "冒険ランクが上限に到達した後、超えた分の冒険経験はモラに変換される。<br>「経験こそが第一の富である」",
                 "Stage": [
                     1,
                     2,
@@ -4638,8 +4638,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1213,
-                "Name": "Realm Layout",
-                "Desc": "The realms within a Serenitea Pot can come in all shapes and forms.<br>But no matter how they change, they can never exceed the size of this teapot.",
+                "Name": "洞天形態",
+                "Desc": "「塵歌壺」内洞天の形態は、色んなスタイルに変更できる。<br>だがどんなに変えても、大きさはこの壺に敵わない。",
                 "Stage": [
                     13
                 ],
@@ -4647,8 +4647,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1214,
-                "Name": "Teapot Traveling Salesman",
-                "Desc": "A Teapot Traveling Salesman will sometimes drop by the Serenitea Pot with rare goods in tow.<br>If these wares are to your liking, purchase them decisively — spare no time second-guessing yourself.",
+                "Name": "周遊する壺の精霊",
+                "Desc": "「塵歌壺」には、各地を巡り歩き、貴重な商品を販売しに来る「周遊する壺の精霊」とたまに会える。<br>欲しい商品があったら、迷わず買っちゃおう。",
                 "Stage": [
                     13
                 ],
@@ -4656,8 +4656,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1215,
-                "Name": "Furnishings",
-                "Desc": "Placing furnishings within the Serenitea Pot will affect the adeptal energy of the realm.<br>Abundant adeptal energy may also lead to an increase in the various products within the realm.",
+                "Name": "調度品",
+                "Desc": "「塵歌壺」に調度品を配置すると、洞天内の仙力に影響を与えるらしい。<br>洞天内の仙力が高くなれば、各種生産も増えるかもしれない。",
                 "Stage": [
                     13
                 ],
@@ -4665,8 +4665,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1216,
-                "Name": "Wood",
-                "Desc": "Wood can be obtained from cutting various trees throughout Teyvat.",
+                "Name": "木材",
+                "Desc": "木材はテイワット大陸の樹木を伐採して獲得できる。",
                 "Stage": [
                     13
                 ],
@@ -4674,8 +4674,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1217,
-                "Name": "Serenitea Pot",
-                "Desc": "Adepti use Serenitea Pots as media through which they can channel their adeptal power and create realms and abodes.",
+                "Name": "塵歌壺",
+                "Desc": "仙人が「塵歌壺」を媒介とし、仙力で生み出した洞天。",
                 "Stage": [
                     13,
                     3,
@@ -4685,8 +4685,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1218,
-                "Name": "Azhdaha",
-                "Desc": "A great dragon of rock that once wreaked havoc in olden times is sealed within the depths of the earth at Nantianmen...",
+                "Name": "「若陀龍王」",
+                "Desc": "南天門の大地の深部に、昔騒乱を起こした岩の巨龍が鎮圧されている…",
                 "Stage": [
                     3,
                     4
@@ -4695,8 +4695,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1219,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The Dodo-King has left puzzles composed of various Rings and Elemental Targets behind. Use Wind-Blessed Harpasta to crack them one by one...",
+                "Name": "金リンゴ群島",
+                "Desc": "ドド大魔王が様々な「リング」と「元素標的」で作った謎解きを残した。「風護のバドルドー」を利用すれば謎を解けるはず…",
                 "Stage": [
                     14
                 ],
@@ -4704,8 +4704,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1220,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The Echoing Conches scattered throughout the Golden Apple Archipelago seal voices of the past within them. Collect these Echoing Conches to listen to all manner of unknown tales...",
+                "Name": "金リンゴ群島",
+                "Desc": "金リンゴ群島の各地に散らばっている「余韻のホラガイ」、過去の声が記録されてある。「余韻のホラガイ」を集め、知られていない物語に耳を傾けよう。",
                 "Stage": [
                     14
                 ],
@@ -4713,8 +4713,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1222,
-                "Name": "Map Tabs",
-                "Desc": "This world contains mysterious areas like adeptal abodes and the Golden Apple Archipelago, whose location relative to known regions is unclear.<br>Use the Map Tabs to switch between these regions and known ones quickly.",
+                "Name": "マップタブ",
+                "Desc": "この世界には「塵歌壺」や「金リンゴ群島」のような神秘的な地域が存在する。これらの地域と既知の地域の位置関係は未だ不明のままである。<br>「マップタブ」を使えば、これらの地域と既知地域の間を自由に行き来することができる。",
                 "Stage": [
                     14
                 ],
@@ -4722,8 +4722,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1223,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The Dodo-King's Painted Walls depict the artworks of the Dodo-King and have the power to reflect Wind-Blessed Harpasta. Use Wind-Blessed Harpasta to destroy the walls and obtain the corresponding rewards...",
+                "Name": "金リンゴ群島",
+                "Desc": "「大魔王のウォールアート」には「ドド大魔王」の画作が記録されており、「風護のバドルドー」をリターンさせる機能を持つ。「風護のバドルドー」を使えばそれらを破壊でき、宝も獲得できる…",
                 "Stage": [
                     14
                 ],
@@ -4731,8 +4731,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1224,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The Golden Apple Archipelago is situated within an unknown, fog-shrouded region of the ocean that cannot be accessed under normal circumstances...",
+                "Name": "金リンゴ群島",
+                "Desc": "金リンゴ群島は霧に覆われた未知の海域に位置し、普段は入ることができない…",
                 "Stage": [
                     14
                 ],
@@ -4740,8 +4740,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1225,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The Golden Apple Archipelago is home to an upside-down mountain. The ruins there are incredibly similar to those that may be found in Mondstadt. One wonders what the connection between the two might be...",
+                "Name": "金リンゴ群島",
+                "Desc": "金リンゴ群島には上下が逆さになった山があり、山々の廃墟はモンドにある遺跡とよく似ている。もしかすると何らかの関わりがあるかもしれない…",
                 "Stage": [
                     14
                 ],
@@ -4749,8 +4749,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1226,
-                "Name": "Serenitea Pot",
-                "Desc": "Companions invited to the Serenitea Pot will deepen their bonds with the Traveler. They will continuously gain Companionship EXP.",
+                "Name": "塵歌壺",
+                "Desc": "「塵歌壺」に招待された仲間は、旅人との関係も徐々に深まり、持続的に「好感度経験値」を獲得できるようになる。",
                 "Stage": [
                     13
                 ],
@@ -4758,8 +4758,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1227,
-                "Name": "Serenitea Pot",
-                "Desc": "Companions who remain in the Serenitea Pot for a long time may take a liking to certain furnishings and prepare gifts for the Traveler in return...",
+                "Name": "塵歌壺",
+                "Desc": "一定時間「塵歌壺」で生活した仲間は、気に入った調度品を観賞した後、旅人にお礼を用意してくるかもしれない…",
                 "Stage": [
                     13
                 ],
@@ -4767,8 +4767,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1228,
-                "Name": "Waverider",
-                "Desc": "The Waverider is a mysterious waterborne vehicle that can continuously travel across the ocean's surface. It is armed with two weapons, the Swiftstrike Cannon and the Heavy Cannon.<br>Use Waverider Waypoints to summon the Waverider to its owner's side.",
+                "Name": "ウェーブボート",
+                "Desc": "「ウェーブボート」と呼ばれる不思議な水上乗り物は持続的に海面を航行できる上、魔法武装「迅撃砲」と「重砲」が搭載されている。<br>「ボートポイント」を通して「ウェーブボート」を持ち主の元に召喚できる。",
                 "Stage": [
                     14
                 ],
@@ -4776,8 +4776,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1229,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "Dangerous whirlpools can appear near monster encampments. Waveriders that are sucked into these whirlpools will take continuous damage...",
+                "Name": "金リンゴ群島",
+                "Desc": "魔物の海上拠点付近に生じる危険な渦巻きには要注意。「ウェーブボート」が渦巻きの中心に吸われると、持続的にダメージを受けてしまう…",
                 "Stage": [
                     14
                 ],
@@ -4785,8 +4785,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1230,
-                "Name": "Wind-Blessed Harpasta",
-                "Desc": "Harpasta carry Mondstadt's traditions and with them, the wishes of the people. It is said that they can bring the Anemo Archon's protection...",
+                "Name": "風護のバドルドー",
+                "Desc": "「バドルドー」にはモンドの伝統と民衆の美しい願望がのせられていて、風神の加護をもたらすと言われている…",
                 "Stage": [
                     14
                 ],
@@ -4794,8 +4794,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1231,
-                "Name": "Dodo-King",
-                "Desc": "A mysterious figure who has sent Klee a letter. It claims to be the overlord of the Golden Apple Archipelago, and seems to have wild and marvelous modes of mechanism manipulation...",
+                "Name": "ドド大魔王",
+                "Desc": "クレーに手紙を送った謎の人物。金リンゴ群島を統治していると自称している。奇妙なからくりを製造する技術を持っているらしい…",
                 "Stage": [
                     14
                 ],
@@ -4803,8 +4803,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1236,
-                "Name": "Inazuma",
-                "Desc": "The Raiden Shogun is the deity who rules over Inazuma. She possesses power sufficient to call down the thunderstorm that has sealed Inazuma off...",
+                "Name": "稲妻",
+                "Desc": "「雷電将軍」は稲妻を統治している神である。雷を落とし、稲妻を封鎖するほどの強大な力を持っている…",
                 "Stage": [
                     1,
                     2,
@@ -4822,8 +4822,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1237,
-                "Name": "Vision Hunt Decree",
-                "Desc": "A major policy being pursued in Inazuma. Its final objective is to collect all the Visions within the nation.<br>The Raiden Shogun seems to believe that this method will allow the nation to attain \"eternity\"...",
+                "Name": "「目狩り令」",
+                "Desc": "稲妻で現在行われている重要な政策。国内すべての神の目を押収することが目的である。<br>この政策に頼れば、国を「永遠」の領域に導くことができると「雷電将軍」は考えているらしい…",
                 "Stage": [
                     1,
                     2,
@@ -4841,8 +4841,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1238,
-                "Name": "Inazuma",
-                "Desc": "Inazuma is presently closed to the outside world and cannot be accessed by normal methods. However, the Crux Fleet seems to have a unique way to get in and out...",
+                "Name": "稲妻",
+                "Desc": "稲妻は鎖国しており、普通の方法では入ることができない。しかし、「南十字」船隊には稲妻に入る方法があるらしい…",
                 "Stage": [
                     1,
                     2,
@@ -4860,8 +4860,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1239,
-                "Name": "Forge",
-                "Desc": "The Amenoma Art has a rich heritage of the forging art in Inazuma and remains active today in the city through Amenoma Smithy. Feel assured to offer ores collected in journey to Amenoma Tougo and his disciple Hajime.",
+                "Name": "鍛造",
+                "Desc": "「天目流」は稲妻で古くから続いている鍛冶流派で、現在は稲妻城で「天目鍛冶屋」の名で活躍している。<br>当代の天目十五と彼の弟子の創に、旅の中で集めた鉱石を安心に渡すといい。",
                 "Stage": [
                     15
                 ],
@@ -4869,8 +4869,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1240,
-                "Name": "Cook",
-                "Desc": "Shimura's, run by Shimura Kanbei, is one of Inazuma's most popular restaurants. Not only does it serve take-out orders, it also sells cooking ingredients.",
+                "Name": "料理",
+                "Desc": "志村勘兵衛が経営した「志村屋」は稲妻城内で人気のある飲食店だ。<br>料理のお持ち帰りも対応できるし、料理の材料も販売している。",
                 "Stage": [
                     15
                 ],
@@ -4878,8 +4878,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1241,
-                "Name": "Elemental Sigils",
-                "Desc": "Hidden all over the islands in Inazuma are a large amount of Electro Sigils, meant to reward those who have completed challenges and discovered treasures. When an Electro Sigil is offered to the Sacred Sakura at the Grand Narukami Shrine, you may receive its blessing...",
+                "Name": "元素の印",
+                "Desc": "稲妻の島で散らばっている「雷の印」。挑戦をクリアした人や、宝箱を発見した人への報酬。<br>「雷の印」を鳴神大社にある神櫻に渡すと、恩恵をもらえるかもしれない…",
                 "Stage": [
                     15,
                     16,
@@ -4893,8 +4893,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1242,
-                "Name": "Electrograna",
-                "Desc": "Fantastic creatures that spring out of the Thunder Sakura Bough that possess wonderful powers, which may come in handy for travelers or adventurers favored by Inazuma.",
+                "Name": "雷の種",
+                "Desc": "「雷櫻の枝」から湧いてきた奇妙な生命体、不思議な能力を持っている。稲妻の地に認められた旅人、冒険者に便利さを提供することができる。",
                 "Stage": [
                     15,
                     16,
@@ -4908,8 +4908,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1243,
-                "Name": "Electrograna",
-                "Desc": "Offer Electro Sigils collected in your journey to the Sacred Sakura tree at the Grand Narukami Shrine to receive its blessing. The Electrograna, connected to it in a mysterious way, will also unleash an even greater power.",
+                "Name": "雷の種",
+                "Desc": "鳴神大社で、旅の中で集めた「雷の印」を神櫻に渡すことで、恩恵をもらえる。<br>それと神秘な繋がりのある「雷の種」は、それにつれてより強い力を発揮できる。",
                 "Stage": [
                     15,
                     16,
@@ -4923,8 +4923,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1244,
-                "Name": "Electrograna",
-                "Desc": "By taking good care of the Electrograna, a bond could be formed with the Adventurer, allowing them to attack enemies together...",
+                "Name": "雷の種",
+                "Desc": "心を込めて育てると、「雷の種」は冒険者と心が通じ合って、一緒に敵を攻撃するようになる…",
                 "Stage": [
                     15,
                     16,
@@ -4938,8 +4938,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1245,
-                "Name": "Grand Narukami Shrine",
-                "Desc": "The largest shrine in Inazuma. Standing inside, the Sacred Sakura is happy to receive Electro Sigils offered by the Traveler and will reciprocate with all kinds of blessings.",
+                "Name": "鳴神大社",
+                "Desc": "稲妻で最大の神社。その中にそびえ立っている神櫻が旅人の提供した「雷の印」を受け入れることができる。それに、様々な報酬で旅人の気持ちに応える。",
                 "Stage": [
                     15,
                     16,
@@ -4952,8 +4952,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1246,
-                "Name": "City Reputation: Requests",
-                "Desc": "The Yashiro Commission's Madarame Hyakubei will listen to the problems of the Inazuma's locals and try to provide help. Once your Reputation reaches a certain level, you can view the requests of Inazuma's people. Resolving these problems is the best way to win his respect as well as increase your Reputation in Inazuma.",
+                "Name": "都市評判·住民リクエスト",
+                "Desc": "社奉行の斑目百兵衛は稲妻の住民たちの悩みに耳を傾け、彼らを助けようとしている。評判Lvが一定レベルに達すると稲妻の「住民リクエスト」を確認することができる。人々の悩みを解決すれば、彼の尊敬を得られるだろう。",
                 "Stage": [
                     15,
                     16,
@@ -4967,8 +4967,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1247,
-                "Name": "City Reputation: Bounties",
-                "Desc": "Dangerous monsters will sometimes appear in certain places in Inazuma. The Yashiro Commission's Madarame Hyakubei will collect information on such creatures and issue bounties on them. Once your Reputation reaches a certain level, you can view the list of monster bounties.",
+                "Name": "都市評判·討伐懸賞",
+                "Desc": "稲妻の一部のところで、時々危ない魔物が出没している。社奉行の斑目百兵衛はそれらの情報を調査して「討伐懸賞」に登録する。評判Lvが一定レベルに達すると「討伐懸賞」の魔物リストを確認できる。",
                 "Stage": [
                     15,
                     16,
@@ -4982,8 +4982,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1248,
-                "Name": "City Reputation",
-                "Desc": "Once you have gained enough Reputation, the Yashiro Commission's Madarame Hyakubei may be willing to share rare recipes with you.",
+                "Name": "都市評判",
+                "Desc": "評判を十分に上げれば、社奉行の斑目百兵衛からレアな配合が獲得できるかもしれない。",
                 "Stage": [
                     15,
                     16,
@@ -4997,8 +4997,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1249,
-                "Name": "City Reputation",
-                "Desc": "Once you have gained enough Reputation and won the trust of Inazumans, some merchants and restaurants may be willing to give you discounts.",
+                "Name": "都市評判",
+                "Desc": "評判を上げて稲妻の住民たちの信頼を得ることができれば、一部の商店や飲食店から割引サービスをしてくれるかもしれない。",
                 "Stage": [
                     15,
                     16,
@@ -5012,8 +5012,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1250,
-                "Name": "Inazuma City",
-                "Desc": "A city ruled over by the Raiden Shogun. Vitality is always unwaveringly emanating from it.",
+                "Name": "稲妻城",
+                "Desc": "「雷電将軍」に統治されている町。<br>いつも辛抱強く活気が溢れている。",
                 "Stage": [
                     15,
                     16,
@@ -5026,8 +5026,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1251,
-                "Name": "Inazuma",
-                "Desc": "An island nation in the ocean.<br>Formed by a group of islands including Narukami, Ritou, Kannazuka, Yashiori and Watatsumi. Each of them has unique landscapes as well as marks left behind by either the gods or mankind.",
+                "Name": "稲妻",
+                "Desc": "海上の群島の国。<br>鳴神島、離島、神無塚、ヤシオリ島、海祇島などの島によって構成されている。それぞれに独特な景色と、神や人によって残された痕跡がある。",
                 "Stage": [
                     15,
                     16,
@@ -5040,8 +5040,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1252,
-                "Name": "Inazuma",
-                "Desc": "A long time ago, a king of bake-danuki known as Ioroi once existed in Inazuma. Time passed and he was supposedly sealed up for wreaking havoc.",
+                "Name": "稲妻",
+                "Desc": "かつて、稲妻に「五百蔵」という妖狸大王がいた。<br>いたずらをしていたから、封印されたようだ。",
                 "Stage": [
                     16
                 ],
@@ -5049,8 +5049,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1253,
-                "Name": "Inazuma",
-                "Desc": "A long, long time ago, there was once a Kitsune Saiguu who guarded the Narukami Island...",
+                "Name": "稲妻",
+                "Desc": "むかしむかし、鳴神島を守る「狐斎宮」がいた…",
                 "Stage": [
                     16
                 ],
@@ -5058,8 +5058,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1254,
-                "Name": "Inazuma",
-                "Desc": "A ritual known as the Sacred Sakura Cleansing Ritual has been passed down to cleanse the miasma.",
+                "Name": "稲妻",
+                "Desc": "瘴気を浄化するための「神櫻大祓」という儀式が受け継がれている。",
                 "Stage": [
                     16
                 ],
@@ -5067,8 +5067,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1255,
-                "Name": "Kamera",
-                "Desc": "A machine that can record images.<br>Seems like someone is trying to use this device to create a new form of culture...",
+                "Name": "「写真機」",
+                "Desc": "映像を残せる機械。<br>誰かがこの機械を利用して、新たな文化の形式を作ろうとしているようだ…",
                 "Stage": [
                     16,
                     17,
@@ -5080,8 +5080,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1256,
-                "Name": "Special Temari",
-                "Desc": "While taking on adventures in Inazuma, you may run into the children of the Kujirai family. Their Temari Game has very special rules, and they are willing to lend the Temari to adults with a playful heart.",
+                "Name": "特製の「手まり」",
+                "Desc": "稲妻の各地で冒険している時、鯨井家の子供たちに出会うかもしれない。<br>彼らには特別なルールのある「手まり遊び」があって、「手まり」を遊び心の忘れていない大人に貸すことも好きだ。",
                 "Stage": [
                     16,
                     17,
@@ -5093,8 +5093,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1257,
-                "Name": "Tatarasuna",
-                "Desc": "The largest smelting facility in Inazuma. For various reasons, production has been suspended for the time being.",
+                "Name": "たたら砂",
+                "Desc": "稲妻で最大規模の製錬施設。<br>現在はある原因で、製造が止まっている。",
                 "Stage": [
                     17
                 ],
@@ -5102,8 +5102,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1258,
-                "Name": "Tatarasuna",
-                "Desc": "The largest smelting facility in Inazuma. The Mikage Furnace was built here to exploit the energy of Tatarigami.",
+                "Name": "たたら砂",
+                "Desc": "稲妻で最大規模の製錬施設。<br>前に「祟り神」のエネルギーによって駆動する「御影炉心」が作られた。",
                 "Stage": [
                     17
                 ],
@@ -5111,8 +5111,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1259,
-                "Name": "Fatui",
-                "Desc": "A organization from Snezhnaya. It seems to be planning something against Tatarasuna...",
+                "Name": "ファデュイ",
+                "Desc": "スネージナヤの組織。<br>「たたら砂」に対しても何かを企んでいるようだ…",
                 "Stage": [
                     17
                 ],
@@ -5120,8 +5120,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1260,
-                "Name": "Inazuma",
-                "Desc": "In Inazuma, there is a phenomenon called \"Tatarigami,\" which is capable of wreaking all kinds of havoc.",
+                "Name": "稲妻",
+                "Desc": "稲妻で混乱をもたらしている「祟り神」が存在し、様々な災いを引き起こすことができる。",
                 "Stage": [
                     15,
                     16,
@@ -5134,8 +5134,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1262,
-                "Name": "Grand Narukami Shrine",
-                "Desc": "You can find out about your fortune by drawing Fortune Slips at the Grand Narukami Shrine. But at the end of the day, your so-called destiny is still controlled by you...",
+                "Name": "鳴神大社",
+                "Desc": "鳴神大社で、「おみくじ」を引くことで運勢を占うことができる。<br>でも、運命というものは、自分の手で掴むだろう…",
                 "Stage": [
                     15,
                     16,
@@ -5148,8 +5148,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1263,
-                "Name": "Grand Narukami Shrine",
-                "Desc": "You can find out about your fortune by drawing Fortune Slips at the Grand Narukami Shrine. If you are unlucky enough to draw a bad fortune, you can tie it to the Fortune Slip Hanger to try to change your luck...",
+                "Name": "鳴神大社",
+                "Desc": "鳴神大社で、「おみくじ」を引くことで運勢を占うことができる。<br>よくないおみくじを引いてしまった場合、稲妻の習わしでは、それを「おみくじ掛け」に結ぶと、縁起直しができる…",
                 "Stage": [
                     15,
                     16,
@@ -5162,8 +5162,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1264,
-                "Name": "Grand Narukami Shrine",
-                "Desc": "Here's how to draw a Fortune Slip: shake the Fortune Slip Box and take out a Bamboo Slip. Then hand the Bamboo Slip to the shrine maiden to obtain the Fortune Slip.",
+                "Name": "鳴神大社",
+                "Desc": "鳴神大社でおみくじを引く流れは：「みくじ箱」を振って、みくじ竹を一本取り出し、それをおみくじを解く人に渡し、最後に「おみくじ」と交換する。",
                 "Stage": [
                     15,
                     16,
@@ -5176,8 +5176,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1265,
-                "Name": "Yashiro Commission",
-                "Desc": "The Kamisato Clan oversees one branch of the Inazuma Tri-Commission. Among the clan members is the highly reputable Shirasagi Himegimi.",
+                "Name": "社奉行",
+                "Desc": "稲妻三奉行の一つである神里家。<br>中に名の知られた「白鷺の姫君」がいる。",
                 "Stage": [
                     15,
                     16
@@ -5186,8 +5186,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1266,
-                "Name": "Inazuma",
-                "Desc": "The Nation of Eternity, ruled over by the Raiden Shogun.",
+                "Name": "稲妻",
+                "Desc": "「永遠」の国。<br>「雷電将軍」に統治されている。",
                 "Stage": [
                     15,
                     16,
@@ -5201,8 +5201,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1267,
-                "Name": "Vision",
-                "Desc": "Rumor has it that when someone's wishes are extremely powerful, the gods will peer down upon him, and a Vision will appear...",
+                "Name": "神の目",
+                "Desc": "噂によると、人の願いが一定の強さに達した時、神の視線がその者に降りそそぎ、「神の目」が現れる…",
                 "Stage": [
                     1,
                     2,
@@ -5246,8 +5246,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1268,
-                "Name": "Inazuma",
-                "Desc": "Those who opposed the Vision Hunt Decree that is currently in effect have formed the resistance.",
+                "Name": "稲妻",
+                "Desc": "「目狩り令」が実行されている今、それに抵抗する人たちは「抵抗軍」を組んだ。",
                 "Stage": [
                     15,
                     16,
@@ -5260,8 +5260,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1269,
-                "Name": "Inazuma",
-                "Desc": "In Hanamizaka, there is a shop called Naganohara Fireworks that specializes in making fireworks.",
+                "Name": "稲妻",
+                "Desc": "花見坂に花火を作る「長野原花火屋」がある。",
                 "Stage": [
                     15,
                     16,
@@ -5274,8 +5274,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1271,
-                "Name": "Inazuma",
-                "Desc": "Naganohara Fireworks supposedly has an interesting tradition. It will provide a special piece of paper to customers who order fireworks to commemorate certain events.",
+                "Name": "稲妻",
+                "Desc": "「長野原花火屋」に奇妙な伝統があるそうだ。何かを祝うために花火を注文したお客に、特別な「短冊」を提供している。",
                 "Stage": [
                     15
                 ],
@@ -5283,8 +5283,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1272,
-                "Name": "Inazuma",
-                "Desc": "Dangerous regions with high concentrations of Electro are known as Balethunder zones. Use the special traits of Electrograna to resist its damage.",
+                "Name": "稲妻",
+                "Desc": "濃密な雷元素が存在する危険なエリア、「雷禍」と呼ばれている。<br>「雷の種」の特性を利用することで、そのダメージを防ぐことができる。",
                 "Stage": [
                     16,
                     17,
@@ -5297,8 +5297,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1273,
-                "Name": "Kamuijima Cannon",
-                "Desc": "An extraordinary cannon that requires special ammunition for firing. You may be able to get around this restriction by using Electro.",
+                "Name": "「神居島崩砲」",
+                "Desc": "ある不思議な「大筒」で、発射するのに特殊な砲弾が必要だ。<br>雷元素を利用すれば、砲弾の制限を避けることができる。",
                 "Stage": [
                     17
                 ],
@@ -5306,8 +5306,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1274,
-                "Name": "Memento Lens",
-                "Desc": "A mysterious device that can bring back scenes from the past. Legend has it that it came from Kitsune Saiguu. As such, you can use it as a medium to observe small Earth Kitsune Statues to make things reappear...",
+                "Name": "「追憶のレンズ」",
+                "Desc": "過去のシーンを浮かび上がることができる神秘な装置。<br>「狐斎宮」と深い繋がりがあるそうだ。そのため、これを媒介とし、小さな「地狐」の像を観察し、物事を再現できる…",
                 "Stage": [
                     16
                 ],
@@ -5315,8 +5315,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1275,
-                "Name": "Adventure",
-                "Desc": "While traveling with Electrograna, you can use the Thunder Sphere to pass through dimensions in a flash.",
+                "Name": "冒険",
+                "Desc": "「雷の種」を持っている時、「雷極」を通して、いなずまのように素早く移動できる。",
                 "Stage": [
                     16,
                     17,
@@ -5329,8 +5329,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1276,
-                "Name": "Watatsumi Island",
-                "Desc": "According to legends told by Inazuman sailors, there was once a race of sea beasts that were fierce but surprisingly akin to humanity known as the Umibouzu.<br>Today, these sea beasts are very rare indeed.",
+                "Name": "海祇島",
+                "Desc": "稲妻の船員の言い伝えの中で、かつて、凶暴だが人の感情がわかる「海坊主」という名の海獣がいたそうだ。<br>今になってこのような海獣はあまり見かけなくなった。",
                 "Stage": [
                     19
                 ],
@@ -5338,8 +5338,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1277,
-                "Name": "Seirai Island",
-                "Desc": "There lives a cat named Neko at the Asase Shrine.<br>She claims to be the \"Provisional Head Priestess.\"",
+                "Name": "セイライ島",
+                "Desc": "「浅瀬神社」には、「寝子」という名の猫が居座っている。<br>「代理宮司様」と自称している。",
                 "Stage": [
                     20
                 ],
@@ -5347,8 +5347,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1278,
-                "Name": "Plane of Euthymia",
-                "Desc": "This is the Raiden Shogun's personal realm, conjured up from her own will.",
+                "Name": "「一心浄土」",
+                "Desc": "雷電将軍の意志の具現である「自我」の空間。",
                 "Stage": [
                     15,
                     16,
@@ -5361,8 +5361,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1279,
-                "Name": "Yashiori Island",
-                "Desc": "The Electro Archon once used her Musou no Hitotachi to leave a deep scar upon this island.",
+                "Name": "ヤシオリ島",
+                "Desc": "神は「無想の一太刀」で、この島に深い傷痕を残した。",
                 "Stage": [
                     18
                 ],
@@ -5370,8 +5370,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1280,
-                "Name": "Shuumatsuban",
-                "Desc": "A mysterious organization under the Yashiro Commission.",
+                "Name": "「終末番」",
+                "Desc": "「社奉行」に所属している謎の組織。",
                 "Stage": [
                     15,
                     16,
@@ -5384,8 +5384,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1281,
-                "Name": "Fatui",
-                "Desc": "They use Delusions that grant them power similar to that of Visions in combat.<br>But as they say, everything has its price.",
+                "Name": "ファデュイ",
+                "Desc": "「邪眼」を利用して戦い、「神の目」の力を再現する。<br>しかし、何かを得るためにはそれなりの代価が必要になる。",
                 "Stage": [
                     1,
                     2,
@@ -5428,8 +5428,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1282,
-                "Name": "Seirai Island",
-                "Desc": "This island used to be home to its own settlements and culture.<br>Later, they would all migrate to Narukami Island.",
+                "Name": "セイライ島",
+                "Desc": "かつて、この島には集落と文明があった。<br>その後、島の住民たちは鳴神島へ移住したようだ。",
                 "Stage": [
                     20
                 ],
@@ -5437,8 +5437,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1283,
-                "Name": "Seirai Island",
-                "Desc": "Neko of the Asase Shrine still waits for the return of \"Hibiki.\"",
+                "Name": "セイライ島",
+                "Desc": "浅瀬神社の寝子はずっと「響」の帰りを待っている。",
                 "Stage": [
                     20
                 ],
@@ -5446,8 +5446,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1284,
-                "Name": "Seirai Island",
-                "Desc": "The head priestess of the Asase Shrine is \"Hibiki.\"<br>Neko is just her proxy, taking care of the place while she is away.",
+                "Name": "セイライ島",
+                "Desc": "浅瀬神社の宮司の名は「響」。<br>寝子はただの「代理宮司」で、彼女がいない時に責務を代理で行うだけである。",
                 "Stage": [
                     20
                 ],
@@ -5455,8 +5455,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1285,
-                "Name": "Seirai Island",
-                "Desc": "Neko of the Asase Shrine will name kittens based off \"things\" that she believes are good.",
+                "Name": "セイライ島",
+                "Desc": "浅瀬神社の寝子はお気に入りの「もの」で子猫に名前を付ける。",
                 "Stage": [
                     20
                 ],
@@ -5464,8 +5464,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1286,
-                "Name": "Seirai Island",
-                "Desc": "This island is perennially shrouded in storms, with Amakumo Peak at its heart.<br>Only the Asase Shrine is not at the mercy of the thundering clouds.",
+                "Name": "セイライ島",
+                "Desc": "天雲峠を中心に、一年を通してずっと嵐が荒れている。<br>雷雲に覆われていないところは「浅瀬神社」のみである。",
                 "Stage": [
                     20
                 ],
@@ -5473,8 +5473,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1287,
-                "Name": "Watatsumi Island",
-                "Desc": "Legend has it that those who wish to reach Enkanomiya in the deep must first obtain a certain key in order to open the gateway.",
+                "Name": "海祇島",
+                "Desc": "伝説によると、深海へつなぐ「淵下宮」に入りたい人は、ある「鍵」を手に入れる必要がある。",
                 "Stage": [
                     19
                 ],
@@ -5482,8 +5482,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1288,
-                "Name": "Inazuma",
-                "Desc": "There is a publishing house and bookstore known as the Yae Publishing House in Inazuma City.<br>Its primary wares are known as \"light novels.\"",
+                "Name": "稲妻",
+                "Desc": "稲妻城内に、「八重堂」という出版社兼本屋がある。<br>主に「娯楽小説」を出版している。",
                 "Stage": [
                     15,
                     16,
@@ -5496,8 +5496,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1289,
-                "Name": "Watatsumi Island",
-                "Desc": "Sangonomiya is the shrine of Watatsumi's people.<br>Its honored Divine Priestesses have led Watatsumi and Sangonomiya for generations.",
+                "Name": "海祇島",
+                "Desc": "「珊瑚宮」は海祇人の神宮である。<br>「現人神の巫女」は代々伝わり、珊瑚宮を管理する尊い肩書きである。",
                 "Stage": [
                     19
                 ],
@@ -5505,8 +5505,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1291,
-                "Name": "Watatsumi Island",
-                "Desc": "It is said that the origin of the Watatsumi people is Enkanomiya, deep in the ocean depths beneath Watatsumi Island.",
+                "Name": "海祇島",
+                "Desc": "伝説によると、海祇人の起源は海祇島の底の海淵にある「淵下宮」だそうである。",
                 "Stage": [
                     19
                 ],
@@ -5514,8 +5514,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1292,
-                "Name": "Fishing",
-                "Desc": "Many members of the Fishing Association consider fish more attractive than Mora.<br>You can trade Fish with them for valuable rewards.",
+                "Name": "釣り",
+                "Desc": "釣り協会の多くのメンバーにとって、魚はモラより魅力的である。<br>魚で彼らから貴重なアイテムと交換できる。",
                 "Stage": [
                     1,
                     2,
@@ -5558,8 +5558,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1293,
-                "Name": "Fishing",
-                "Desc": "Grasping the living habits of different species of fish is a necessary skill for an angler.<br>There may even be some fish in Teyvat that do not show up until night time...",
+                "Name": "釣り",
+                "Desc": "異なる魚の習性を把握することは、漁師の必須スキルである。<br>テイワットの水域には、夜にしか出現しない魚も存在する…",
                 "Stage": [
                     1,
                     2,
@@ -5602,8 +5602,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1294,
-                "Name": "Fishing",
-                "Desc": "Nantuck can often be found fishing by Cider Lake. Although his thoughts are currently fixated on spinning a tale about a giant whale, he will be happy to serve those who share his passion for fishing.",
+                "Name": "釣り",
+                "Desc": "ナンタックはよくシードル湖の岸辺で釣りをしている。彼は今巨鯨の物語の創作に没頭しているが、釣りに熱中する仲間の手伝いもしている。",
                 "Stage": [
                     1,
                     2
@@ -5612,8 +5612,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1295,
-                "Name": "Fishing",
-                "Desc": "Jiawei of Liyue Harbor knows quite a lot about fishing and is happy to share some of his fishing supplies with people who share his interests.",
+                "Name": "釣り",
+                "Desc": "璃月港の嘉瑋は釣りが得意で、釣り仲間に釣り用の道具をシェアするのが好きなようである。",
                 "Stage": [
                     3,
                     4
@@ -5622,8 +5622,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1296,
-                "Name": "Fishing",
-                "Desc": "Kujirai Momiji claims to be a successor to the Kujirai Fishing Method, and is more taken than most with matters of fishing.<br>If you, too, share her passion, you might obtain some precious items from her.",
+                "Name": "釣り",
+                "Desc": "鯨井椛は「鯨井流釣り技法」の後継者と自称し、釣りに対して尋常じゃないほどの執着を持っているようだ。<br>釣りに熱中している者なら、魚で彼女から貴重なアイテムと交換できる。",
                 "Stage": [
                     15,
                     16,
@@ -5636,8 +5636,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1297,
-                "Name": "Tsurumi Island",
-                "Desc": "In the ancient past, Tsurumi Island once also played host to its own unique civilization.",
+                "Name": "鶴観",
+                "Desc": "遠い昔、鶴観にも独自の文明が存在した。",
                 "Stage": [
                     21
                 ],
@@ -5645,8 +5645,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1298,
-                "Name": "Tsurumi Island",
-                "Desc": "The people of Tsurumi Island believe that the souls of those who depart from the fog will be lost.",
+                "Name": "鶴観",
+                "Desc": "鶴観の人々は、謎の霧から離れれば自身の魂が迷うことになると信じていた。",
                 "Stage": [
                     21
                 ],
@@ -5654,8 +5654,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1299,
-                "Name": "Tsurumi Island",
-                "Desc": "The people of Tsurumi Island believe that the Thunderbird is their guardian.",
+                "Name": "鶴観",
+                "Desc": "鶴観の人々は、「雷鳥」を自身の守護者だと信じていた。",
                 "Stage": [
                     21
                 ],
@@ -5663,8 +5663,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1300,
-                "Name": "\"The Rule of Three\"",
-                "Desc": "\"Good omens must occur three times for good fortune to truly descend, and you must forge past obstacles three times to succeed on the fourth.\"",
+                "Name": "「三の法則」",
+                "Desc": "「幸運を招くには、吉兆が三回現れなければならない。困難に三回遭遇しても、四回目には成功できる。」",
                 "Stage": [
                     21
                 ],
@@ -5672,8 +5672,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1301,
-                "Name": "Tsurumi Island",
-                "Desc": "The civilization that once dwelt within the fog was ultimately wiped out by the Thunderbird.",
+                "Name": "鶴観",
+                "Desc": "謎の霧に覆われていた文明は、やがて「雷鳥」に滅ぼされた。",
                 "Stage": [
                     21
                 ],
@@ -5681,8 +5681,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1302,
-                "Name": "Thunderbird",
-                "Desc": "The Thunderbird that destroyed Tsurumi Island would itself be vanquished on Amakumo Peak.<br>Seirai Island's Asase Shrine was built to contain the remnants of its power.",
+                "Name": "「雷鳥」",
+                "Desc": "鶴観を滅ぼした雷鳥は、最後に天雲峠で消滅した。<br>セイライ島の浅瀬神社も、雷鳥の残された力を鎮めるため建てられたものである。",
                 "Stage": [
                     20,
                     21
@@ -5691,8 +5691,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1303,
-                "Name": "Tsurumi Island",
-                "Desc": "The enigmatic Ishine Script is passed down through the priestly line of Tsurumi.",
+                "Name": "鶴観",
+                "Desc": "鶴観の祭司一族には、神秘的な「イシネ文字」が受け継がれている。",
                 "Stage": [
                     21
                 ],
@@ -5700,8 +5700,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1304,
-                "Name": "Tsurumi Island",
-                "Desc": "The ancient people of Tsurumi Island would initiate some ceremonies based on their faith in the Thunderbird.",
+                "Name": "鶴観",
+                "Desc": "「雷鳥」への信仰から、古代の鶴観人は何らかの祭祀を行っていたようだ。",
                 "Stage": [
                     21
                 ],
@@ -5709,8 +5709,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1305,
-                "Name": "Tsurumi Island",
-                "Desc": "Though the island itself may have been destroyed, the bloodline of its people persists to this day.",
+                "Name": "鶴観",
+                "Desc": "鶴観の文明は滅ぼされたが、鶴観人の血筋は今も受け継がれているようだ。",
                 "Stage": [
                     21
                 ],
@@ -5718,8 +5718,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1306,
-                "Name": "Thunderbird",
-                "Desc": "The Thunderbird once had the name \"Kanna Kapatcir,\" which means \"Great Eagle of the Storm.\"",
+                "Name": "「雷鳥」",
+                "Desc": "かつて「カンナ·カパッチリ」という名をつけられた。<br>その意味は「雷霆のオオワシ」である。",
                 "Stage": [
                     20,
                     21
@@ -5728,8 +5728,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1307,
-                "Name": "Tsurumi Island",
-                "Desc": "The names of Tsurumi locals and their names for places can seem strange to the modern ear.<br>This is because their nomenclature was derived from Ishine Script, the knowledge of which was passed through their priestly line.",
+                "Name": "鶴観",
+                "Desc": "鶴観の人名と地名は、今思うとかなり妙である。<br>なぜなら、鶴観人は祭司一族に伝わる神秘的な「イシネ文字」で、物事に名前をつけていたのだ。",
                 "Stage": [
                     21
                 ],
@@ -5737,8 +5737,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1308,
-                "Name": "Tsurumi Island",
-                "Desc": "From the murals on this island, one can tell that this place must have played host to an even older civilization long before the one known to have existed on Tsurumi Island.",
+                "Name": "鶴観",
+                "Desc": "様々な壁画や遺跡を見たところ、鶴観の文明以前に、ここにはさらに古い文明が存在していたようである…",
                 "Stage": [
                     21
                 ],
@@ -5746,8 +5746,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1309,
-                "Name": "Onikabuto",
-                "Desc": "Even the gentlest Onikabuto won't let anything get in their way once they start fighting!",
+                "Name": "オニカブトムシ",
+                "Desc": "温厚で動きが鈍い彼らでも、退くわけにはいかない時がある。",
                 "Stage": [
                     15,
                     16,
@@ -5759,8 +5759,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1310,
-                "Name": "Omni-Ubiquity Net",
-                "Desc": "A handy gadget made using knowledge of ancient onmyoudou. It has the ability to recreate the essences of a large number of small creatures.<br>Its designer's eventual stated goal is to create a net that can even recreate a human.",
+                "Name": "「四方八方の網」",
+                "Desc": "古代陰陽術の知恵を活かして作られた便利な道具。ほぼ全ての動物の外形を具現化できる能力を持つ。<br>人間をも完璧に再現する「網」を開発することが、これを設計した者の最終目的らしい。",
                 "Stage": [
                     2,
                     4,
@@ -5802,8 +5802,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1311,
-                "Name": "Omni-Ubiquity Net",
-                "Desc": "Though it is a device created using ancient onmyoudou as its base, it can be used by ordinary people. Just aim it at a small animal you'd like to \"capture,\" and toss it right out there!",
+                "Name": "「四方八方の網」",
+                "Desc": "古代陰陽術によって作られた代物だが、一般人でも手軽に使うことができる。「捕獲」したい動物に狙いを定め、あとは投げ出すだけだ。",
                 "Stage": [
                     2,
                     4,
@@ -5845,8 +5845,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1312,
-                "Name": "Omni-Ubiquity Net",
-                "Desc": "This net is effective on a large number of small animals. You can keep animals whose essences you have recreated in your Serenitea Pot.",
+                "Name": "「四方八方の網」",
+                "Desc": "この「網」はほぼ全ての動物に有効だ。外形を捉えた動物は壺洞天で飼うことができる。",
                 "Stage": [
                     2,
                     4,
@@ -5888,15 +5888,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1313,
-                "Name": "Combat",
-                "Desc": "Effects that \"increase Attack Speed\" can increase the speed of Normal Attacks. Unless it is also stated elsewhere that they can increase Charged ATK SPD, these effects usually only affect Normal Attacks.",
+                "Name": "戦闘",
+                "Desc": "「攻撃速度アップ」効果は、通常攻撃の攻撃速度をアップできる。重撃の攻撃速度アップに関する記載が特にないものは、通常攻撃にのみ有効。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1314,
-                "Name": "Enkanomiya",
-                "Desc": "Once upon a time, Enkanomiya was known as \"Byakuyakoku.\"",
+                "Name": "淵下宮",
+                "Desc": "淵下宮のかつての名は「白夜国」である。",
                 "Stage": [
                     22
                 ],
@@ -5904,8 +5904,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1315,
-                "Name": "Enkanomiya",
-                "Desc": "Enkanomiya is cut off from the sun's light. As such, there is no distinction between day and night here.<br>Instead, they had the distinction between Whitenight and Evernight.",
+                "Name": "淵下宮",
+                "Desc": "淵下宮は太陽の光を浴びることができないため、昼と夜の違いがほぼ存在しない。<br>その代わりに、「白夜」と「常夜」で区別をつけている。",
                 "Stage": [
                     22
                 ],
@@ -5913,8 +5913,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1316,
-                "Name": "Bathysmal Vishap",
-                "Desc": "The Bathysmal Vishaps were once the overlords of this place, but they were ultimately chased into the darkness by the Dainichi Mikoshi.<br>Finally, they were utterly defeated by Watatsumi Omikami.",
+                "Name": "アビサルヴィシャップ",
+                "Desc": "かつて、アビサルヴィシャップはこの土地の王者だったが、大日御輿によって闇に追放された。<br>やがて海祇大御神に徹底的に倒された。",
                 "Stage": [
                     22
                 ],
@@ -5922,8 +5922,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1317,
-                "Name": "Enkanomiya",
-                "Desc": "Once Enkanomiya was connected to the surface world, they began to learn the culture of Narukami.<br>This was meant to whitewash and erase all traces of their own ancient civilization.",
+                "Name": "淵下宮",
+                "Desc": "海上と繋がった淵下宮は、鳴神の文化を学び始まった。",
                 "Stage": [
                     22
                 ],
@@ -5931,8 +5931,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1318,
-                "Name": "Sinshades",
-                "Desc": "A ley line phenomenon unique to Enkanomiya that only appears during Evernight.<br>Whenever the \"God of Moments\" looks upon someone at some point with favor, their feelings and memories will forever remain in this world.",
+                "Name": "罪影",
+                "Desc": "淵下宮の特殊な地脈現象は、常夜のみ出現する。<br>ある人はある瞬間、「時の神」に恵まれ、その感情と記憶が世に永遠に残ることができた。",
                 "Stage": [
                     22
                 ],
@@ -5940,8 +5940,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1319,
-                "Name": "Bloodbranch Coral",
-                "Desc": "An object that is vital to the conduct of the Watatsumi Goryou Matsuri in the Sangonomiya Shrine. It can only be found in Enkanomiya.<br>This is a crystallization of Watatsumi Omikami's power and can be used to awaken the Sangacorallia.",
+                "Name": "血枝珊瑚",
+                "Desc": "珊瑚宮の「海祇御霊祭」を行うために不可欠なもの。淵下宮でしか見つけることができない。<br>海祇大御神の生命力で凝縮されたものであり、珊瑚虫の群れを目覚めさせることができる。",
                 "Stage": [
                     22
                 ],
@@ -5949,8 +5949,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1320,
-                "Name": "Day and Night Cycles",
-                "Desc": "Although Enkanomiya only has Whitenight and Evernight, its people still speak of a day and night cycle.<br>If you should encounter any difficulties, perhaps a switch between these states might help light the way.",
+                "Name": "昼夜の切り替え",
+                "Desc": "「白夜」と「常夜」しか存在しないが、淵下宮の人々は今でも昼と夜の変化について語る。<br>理解できない現象に遭遇した時、昼夜を切り替えれば突然悟れるかもしれない。",
                 "Stage": [
                     22
                 ],
@@ -5958,8 +5958,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1321,
-                "Name": "Key Sigils",
-                "Desc": "Each Key Sigil has a keyhole it strictly corresponds to. You must make that the two match up!",
+                "Name": "鍵紋",
+                "Desc": "各鍵紋はそれぞれに対応する鍵穴がある。これら「鍵」を使う時は、きちんと計画する必要がある。",
                 "Stage": [
                     22
                 ],
@@ -5967,8 +5967,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1322,
-                "Name": "Key Sigils",
-                "Desc": "The old symbols of the Watatsumi people have been broken up to form different key symbols, also known as \"Key Sigils.\"<br>After returning to the surface, they would combine these images together once more to form the Sangonomiya clan emblem.",
+                "Name": "鍵紋",
+                "Desc": "かつての海祇の民の象徴は異なる鍵の記号に分解された。すなわち「鍵紋」である。<br>海上に戻った後、人々は鍵の図案を組み合わせ、今の珊瑚宮の家紋となった。",
                 "Stage": [
                     22
                 ],
@@ -5976,8 +5976,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1323,
-                "Name": "Sunfire Phantasms",
-                "Desc": "A disturbance in the air that can be seen whether it be night or day.<br>Generally speaking, you can discover hidden things by switching between day and night.",
+                "Name": "陽炎の幻",
+                "Desc": "昼夜問わず、空気が乱された現象が見られるかもしれない。<br>通常、昼夜を一度切り替えれば、隠されたものが見えるようになる。",
                 "Stage": [
                     22
                 ],
@@ -5985,8 +5985,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1324,
-                "Name": "The Encroaching Dark",
-                "Desc": "During the \"Three Realms Gateway Offering\" event, Enkanomiya will be covered in darkness.<br>This darkness has a corrupting influence, and if allowed to build up, it will cause battles to be abnormally difficult.<br>Upgrade your Bokuso Box to increase your resistance to darkness.",
+                "Name": "黒霧侵食",
+                "Desc": "「三界道饗祭」期間中、淵下宮は黒霧に覆われる。<br>黒霧には侵食効果があり、蓄積すると戦闘の難度が上がる。<br>睦疎の箱をレベルアップすることで、侵食耐性を上げることができる。",
                 "Stage": [
                     23
                 ],
@@ -5994,8 +5994,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1325,
-                "Name": "Bokuso Box",
-                "Desc": "\"Draw near to good and shun evil.\"<br>This is a secret treasure of Byakuyakoku, able to store light and disperse darkness.",
+                "Name": "睦疎の箱",
+                "Desc": "「善きものとの親睦を深め、悪しきものを阻外せよ」<br>この白夜国の秘宝は、明光を蓄え、黒霧を消散させることができる。",
                 "Stage": [
                     23
                 ],
@@ -6003,8 +6003,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1326,
-                "Name": "Statue of the Vassals",
-                "Desc": "A statue of the Vassals of Watatsumi at the Daninichi Mikoshi.<br>Rest at the statue to clear the Corrosion caused by the darkness and replenish the energy within the Bokuso Box.",
+                "Name": "御使いの彫像",
+                "Desc": "大日御輿にある海祇の御使いの彫像。<br>彫像に触れて回復すると、黒霧による侵食が取り除かれ、睦疎の箱のエネルギーを補充できる。",
                 "Stage": [
                     23
                 ],
@@ -6012,8 +6012,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1327,
-                "Name": "Tokoyo Legume",
-                "Desc": "A plant that appears within Enkanomiya during the \"Three Realms Gateway Offering\" event. It was originally only to be used as fertilizer.<br>It will only appear when you approach it with a Bokuso Box containing energy.",
+                "Name": "常世の莢",
+                "Desc": "「三界道饗祭」期間中に現れる植物。本来は肥料として利用されていた。<br>エネルギー残量のある睦疎の箱を近づけると姿を現す。",
                 "Stage": [
                     23
                 ],
@@ -6021,8 +6021,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1328,
-                "Name": "Corrupted Waypoints",
-                "Desc": "Waypoints shrouded in darkness lose their original functionality.<br>You can consume specialized materials to use secret arts that can push the darkness back and restore their functions.",
+                "Name": "汚染されたワープポイント",
+                "Desc": "黒霧に覆われたワープポイント。本来の機能を失っている。<br>特定の素材を消費する秘術によって黒霧を払えば、再び機能させることができる。",
                 "Stage": [
                     23
                 ],
@@ -6030,15 +6030,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1329,
-                "Name": "A Reach Too Far",
-                "Desc": "When opponents are defeated too far away, they might not produce any drops.<br>By this same logic, this may sometimes happen when opponents fall down a bottomless pit as well.",
+                "Name": "手が届かない",
+                "Desc": "敵を倒した時、距離が離れすぎているとドロップしないことがある。<br>これと同じように、敵が底なし沼に落ちた時も、同様のことが起こるかもしれない。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1330,
-                "Name": "Gateway Offering",
-                "Desc": "Byakuyakoku once made offerings at the three corners of their realm in an effort to hold all things in balance and stave off misfortune and calamity.",
+                "Name": "道饗祭",
+                "Desc": "かつて、白夜国では万物の均衡および厄払いのための儀式として、三つの境に奉納していた。",
                 "Stage": [
                     23
                 ],
@@ -6046,8 +6046,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1331,
-                "Name": "Light Realm",
-                "Desc": "Also known as the realm of the elements.<br>Though, much like mother nature, this realm has fallen under the dominion of humanity, it will still land humans its aid against the encroaching void.",
+                "Name": "光界",
+                "Desc": "すなわち元素の世界。<br>自然同様、かつて人間に支配されていたものの、虚空の侵略を前にして、人間に救いの手を差し伸べた。",
                 "Stage": [
                     23
                 ],
@@ -6055,8 +6055,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1332,
-                "Name": "Vassals of Watatsumi",
-                "Desc": "They were once Watatsumi Omikami's servants, and are said to have had half-human, half-snake appearances.",
+                "Name": "海祇の御使い",
+                "Desc": "海祇大御神のかつての眷属。伝説によると、半人半蛇だったそうだ。",
                 "Stage": [
                     23
                 ],
@@ -6064,8 +6064,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1333,
-                "Name": "Reptilians",
-                "Desc": "This was once a common folk legend in Teyvat.<br>\"The ancient dragons did not go extinct — they merely hid under the earth and have evolved to look like humans. They've even infiltrated various organizations throughout the world!\"",
+                "Name": "リザードマン",
+                "Desc": "かつてテイワットに広まっていた民間伝説。<br>「古代の龍は絶滅したのではなく、地中に潜み、人間の姿に進化したのだ。そして、世の中の様々な組織に介入している。」",
                 "Stage": [
                     23
                 ],
@@ -6073,8 +6073,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1334,
-                "Name": "The Chasm",
-                "Desc": "The people of Liyue believe that a Yaksha now sleeps eternally beneath The Chasm due to a battle against the dark calamity that occurred five hundred years ago...",
+                "Name": "層岩巨淵",
+                "Desc": "璃月の人々は、五百年前に起きた漆黒の災いに抗う戦いで、ある夜叉が層岩巨淵の底で眠りについたと信じている…",
                 "Stage": [
                     24,
                     25
@@ -6083,8 +6083,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1335,
-                "Name": "Dark Mud",
-                "Desc": "A mysterious poisonous substance bursts forth from rifts underground. It has a lethal effect on any life it touches.<br>But when some monsters are within this sludge, they become stronger and more powerful...",
+                "Name": "「黒泥」",
+                "Desc": "地底の亀裂から湧き出る、謎の有毒物質。近づいた生物に致命的なダメージを与える。<br>しかし一部の魔物は、黒泥の中にいるとより凶暴になるようだ…",
                 "Stage": [
                     25
                 ],
@@ -6092,8 +6092,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1336,
-                "Name": "Lumenstone",
-                "Desc": "A mysterious ore that can only be found underground in The Chasm.",
+                "Name": "「流明石」",
+                "Desc": "層岩巨淵の地下でしか採れない謎の鉱物。",
                 "Stage": [
                     24,
                     25
@@ -6102,8 +6102,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1337,
-                "Name": "Lumenstone Adjuvant",
-                "Desc": "An object with catalytic properties created from Lumenstone Ore.<br>When in the Underground Mines, this Adjuvant can produce light, bringing a small amount of comfort to an otherwise dreary trek.",
+                "Name": "「流明石の触媒」",
+                "Desc": "流明石の原鉱から精製された「触媒」。<br>層岩巨淵の地下鉱区ではこの触媒が光を発し、暗い地下にかすかな安らぎを与えてくれる。",
                 "Stage": [
                     25
                 ],
@@ -6111,8 +6111,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1338,
-                "Name": "Lumenstone",
-                "Desc": "A marvelous ore found specifically within The Chasm. It only exists within the dark underground tunnels. It has the wondrous power to store energy and release light.",
+                "Name": "「流明石」",
+                "Desc": "層岩巨淵の特産である奇妙な鉱石。真っ暗な地下の坑道でしか見られない。エネルギーを蓄え、光を放つ不思議な能力を持っている。",
                 "Stage": [
                     25
                 ],
@@ -6120,8 +6120,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1339,
-                "Name": "Lumenstone",
-                "Desc": "A marvelous ore found specifically within The Chasm. However, it can only glow underground within The Chasm, possibly due to its reliance on The Chasm's unique Ley Line conditions.",
+                "Name": "「流明石」",
+                "Desc": "層岩巨淵の特産である奇妙な鉱石。その特性が層岩巨淵の異常な地脈環境からなるものであるためか、流明石は層岩巨淵の地下でしか光らない。",
                 "Stage": [
                     25
                 ],
@@ -6129,8 +6129,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1340,
-                "Name": "The Chasm",
-                "Desc": "As Liyue's main mine, The Chasm has actually never completely ceased to be used.<br>Although most of the miners were indeed dispersed, a small number of specially-authorized professional miners are still working here in case of any emergencies.",
+                "Name": "層岩巨淵",
+                "Desc": "璃月で最も重要な鉱区である層岩巨淵は、実は完全な生産停止には至っていない。<br>ほとんどの鉱夫は避難を終えているが、いざという時のため、特殊な資格を持つ数人のベテラン鉱夫が鉱区の拠点に駐在し、未だ働いている。",
                 "Stage": [
                     3,
                     4,
@@ -6141,8 +6141,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1341,
-                "Name": "The Chasm Exploration Team",
-                "Desc": "A team of people with various skillsets invited by Muning, with funding from Khedive.<br>Their main purpose is to delve into The Chasm and collect data on the Ley Line movements there.",
+                "Name": "「層岩巨淵探検隊」",
+                "Desc": "ヘディーヴが出資し、沐寧が各所から人員を募って結成した地質探検隊。<br>その主な目的は、層岩巨淵の奥に入って、地脈活動のデータを収集することである。",
                 "Stage": [
                     24,
                     25
@@ -6151,8 +6151,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1342,
-                "Name": "The Chasm",
-                "Desc": "The bizarre crystals within The Chasm have many names, one of which is \"Wishstone.\"<br>Some superstitious miners believe that through certain strange methods, they can help make otherwise impossible wishes come true.",
+                "Name": "層岩巨淵",
+                "Desc": "層岩巨淵の地下にある変わった晶石たちには様々な名がある。その中の一つは「願望石」だ。<br>迷信を信じる一部の鉱夫の間には、その石が不思議な方法で、叶えられない願いを叶えてくれるという伝説がある。",
                 "Stage": [
                     25
                 ],
@@ -6160,8 +6160,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1343,
-                "Name": "Fatui",
-                "Desc": "The Fatui are also at work here within The Chasm.<br>Due to their contact with the surface having been cut off, they don't seem to be aware of what happened outside at all...",
+                "Name": "ファデュイ",
+                "Desc": "層岩巨淵の奥深くでもファデュイが活動しているようだ。<br>地上との通信が遮断されたため、彼らは地上で何が起こったのか全然知らないらしい…",
                 "Stage": [
                     25
                 ],
@@ -6169,8 +6169,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1344,
-                "Name": "The Chasm",
-                "Desc": "Many bandits and adventurers have dug all manner of secret paths through the mines.",
+                "Name": "層岩巨淵",
+                "Desc": "多くの盗鉱者と冒険者が、鉱区の中に四方に広がる秘密の通路を掘った。",
                 "Stage": [
                     24,
                     25
@@ -6179,8 +6179,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1345,
-                "Name": "The Chasm",
-                "Desc": "It is said that an inverted city is situated somewhere deep within The Chasm...",
+                "Name": "層岩巨淵",
+                "Desc": "伝説によると、層岩巨淵の奥深くには、逆さまの古代都市があると言う…",
                 "Stage": [
                     25
                 ],
@@ -6188,8 +6188,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1346,
-                "Name": "The Chasm",
-                "Desc": "The stony halls of The Chasm's depths are the battleground for two powers that surpass this world...",
+                "Name": "層岩巨淵",
+                "Desc": "層岩巨淵の底にある岩堂は、世界を超えた二つの勢力がせめぎ合う場所である…",
                 "Stage": [
                     25
                 ],
@@ -6197,8 +6197,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1347,
-                "Name": "Shroom-Kin",
-                "Desc": "It is said that Xamaran was a name it took up from an old friend in Sumeru.",
+                "Name": "キノコ類",
+                "Desc": "「ザマラン」という名は、とあるスメールの旧友の話にちなんで付けたもののようだ。",
                 "Stage": [
                     25
                 ],
@@ -6206,8 +6206,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1348,
-                "Name": "Shroom-Kin",
-                "Desc": "A giant mushroom guided by a mysterious light at the bottom of The Chasm to gain intelligence. It believes itself to have a great sense of humor.",
+                "Name": "キノコ類",
+                "Desc": "層岩巨淵の底にある謎の光によって知恵を手に入れた巨大キノコ。自分にユーモアのセンスがあると信じている。",
                 "Stage": [
                     25
                 ],
@@ -6215,8 +6215,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1349,
-                "Name": "Adventurers' Guild",
-                "Desc": "The Adventurers' Guild is active all across Teyvat, exploring lands full of mystery and secrets. Even a great cavern filled with unknown perils like The Chasm will not daunt them.<br>Even if they will pay a heavy price for their deeds, they will press onward. This is the spirit of the adventurer!",
+                "Name": "冒険者協会",
+                "Desc": "奇跡と秘密を探索するため、冒険者協会は全世界に分布している。層岩巨淵のような未知に溢れた巨大な洞窟に立ち向かっても臆すことはない。<br>たとえ手痛い代償を払っても前へ進み続ける、これこそが冒険者の心意気というものだ。",
                 "Stage": [
                     25
                 ],
@@ -6224,8 +6224,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1350,
-                "Name": "Dark Mud",
-                "Desc": "A mysterious substance that can contaminate the ground and have ill-effects on humans. Of these, the Oozing Concretions can only be destroyed via the application of Blooming Light from a Lumenstone Adjuvant.",
+                "Name": "「黒泥」",
+                "Desc": "地面を汚染し、人体に悪影響を与える謎の物質。中の「沈泥の湧き出し口」は「流明石の触媒」の「純光放射」でしか破壊できない。",
                 "Stage": [
                     25
                 ],
@@ -6233,8 +6233,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1351,
-                "Name": "Dark Mud",
-                "Desc": "The Oozing Concretions are the core of the dark mud. Destroying them is thus key to dispelling the threat of the mud.<br>However, Concretions resistant to such attempts also exist.",
+                "Name": "「黒泥」",
+                "Desc": "黒泥のコアは「沈泥の湧き出し口」であり、黒泥を取り除く鍵はそれを破壊することだ。<br>しかし、より強い耐性を持つ「沈泥の湧き出し口」が存在している。",
                 "Stage": [
                     25
                 ],
@@ -6242,8 +6242,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1352,
-                "Name": "Lumenstone Adjuvant",
-                "Desc": "An adjuvant made from refined Lumenstone ore.<br>It can store energy and emit light. Some of its energy can also be used to activate some mysterious devices.",
+                "Name": "「流明石の触媒」",
+                "Desc": "流明石の原鉱から精製された「触媒」。<br>エネルギーを蓄え、光を放つことができる。その中のエネルギーは一部の不思議な装置を起動させることもできる。",
                 "Stage": [
                     25
                 ],
@@ -6251,8 +6251,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1353,
-                "Name": "Lumenstone Adjuvant",
-                "Desc": "An adjuvant made from processed Lumenstone ore.<br>When refined and enhanced up to a certain point, it can release its stored energy and destroy nearby Oozing Concretions.",
+                "Name": "「流明石の触媒」",
+                "Desc": "流明石の原鉱から精製された「触媒」。<br>ある程度まで精製して強化すると、中に蓄積されたエネルギーを解き放ち、周囲の「沈泥の湧き出し口」を破壊することができる。",
                 "Stage": [
                     25
                 ],
@@ -6260,8 +6260,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1354,
-                "Name": "The Chasm",
-                "Desc": "Poisonous gases sometimes leak within underground mines. This is why the miners bring finches underground with them.",
+                "Name": "層岩巨淵",
+                "Desc": "地下鉱坑には有害ガスが漏れていることがある。そのため、鉱夫はヤマガラを連れて鉱区に入る。",
                 "Stage": [
                     24,
                     25
@@ -6270,8 +6270,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1355,
-                "Name": "The Chasm",
-                "Desc": "Some poisonous gases that leak out within underground mines will explode when they make contact with fire. This is why no one lights fires within mines and use crystal lamps instead.",
+                "Name": "層岩巨淵",
+                "Desc": "地下鉱坑に有害ガスが漏れていると、火の気に触れて爆発する。そのため鉱区にいる間は通常、火ではなく晶石灯を照明に使う。",
                 "Stage": [
                     25
                 ],
@@ -6279,8 +6279,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1356,
-                "Name": "Spoutrock",
-                "Desc": "A rock with strange physical properties that can store high-pressure air. Be wary when walking above them, as they might release a gout of pressurized air at any moment.",
+                "Name": "噴気岩",
+                "Desc": "高圧空気を蓄える不思議な特性を持つ岩石。高圧空気が突然噴き出して空中に飛ばされてしまうかもしれないので、上を歩く時は注意を払おう。",
                 "Stage": [
                     24,
                     25
@@ -6289,8 +6289,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1357,
-                "Name": "The Chasm",
-                "Desc": "There are some devices within The Chasm's depths that yearn for light. Some can be lit up by the Lumenstone Adjuvant, and some require the consumption of the energy stored within it.",
+                "Name": "層岩巨淵",
+                "Desc": "層岩巨淵の地下には光を必要としている装置がある。「流明石の触媒」の光で活性化させられるものもあれば、触媒に蓄積したエネルギーを消費しなければならないものもある。",
                 "Stage": [
                     25
                 ],
@@ -6298,8 +6298,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1358,
-                "Name": "Lumenstone Adjuvant",
-                "Desc": "An adjuvant made from refined Lumenstone ore.<br>It can store energy and emit light. The amount of energy it can store is intimately related to its enhancement level.",
+                "Name": "「流明石の触媒」",
+                "Desc": "流明石の原鉱から精製された「触媒」。<br>エネルギーを蓄え、光を放つことができる。中に蓄積したエネルギーの数量はその強化レベルと関係がある。",
                 "Stage": [
                     25
                 ],
@@ -6307,8 +6307,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1359,
-                "Name": "The Chasm",
-                "Desc": "The surface of this area is dotted with some strangely-shaped rock pillars. The miners say that these are holy relics left behind by an ancient battle the Lord of Geo fought there.<br>They will resonate when they receive significant impact. Whether this resonance will trigger any other interesting phenomena or not remains to be seen.",
+                "Name": "層岩巨淵",
+                "Desc": "地上には変わった形をした岩柱がある。鉱夫たちの伝説によると、それは岩王帝君がかつて戦った時に残した聖跡らしい。<br>強い衝撃を受けると「共鳴」が起こるようだが、その共鳴が更なる不思議な現象を引き起こすかどうかは誰にも分からない。",
                 "Stage": [
                     24
                 ],
@@ -6316,8 +6316,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1360,
-                "Name": "The Chasm",
-                "Desc": "The surface of this area is dotted with some strangely-shaped rock pillars. They will resonate when they are hit hard. Whether this resonance will trigger any other interesting phenomena or not remains to be seen.<br>Regardless, such behavior seems inappropriate insofar as mine safety measures or Liyue's folk beliefs are concerned.",
+                "Name": "層岩巨淵",
+                "Desc": "地上には変わった形をした岩柱がある。強い衝撃を受けると「共鳴」が起こるようだが、その共鳴が更なる不思議な現象を引き起こすかどうかは誰にも分からない。<br>だが、鉱区の安全性から見ても、璃月の民間信仰から見ても、試してみるのはお勧めできない。",
                 "Stage": [
                     24
                 ],
@@ -6325,8 +6325,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1361,
-                "Name": "Seelie",
-                "Desc": "The Chasm's unique climate has caused even the Seelie to mutate. Being close to a Luminous Seelie will gradually recharge the Lumenstone Adjuvant's energy. The light from such a Seelie can also activate some devices.",
+                "Name": "仙霊",
+                "Desc": "層岩巨淵の特殊な環境の中、仙霊にも異変が起きた。<br>「光彩仙霊」に近づくと、「流明石の触媒」にエネルギーを補充できる。この仙霊が放った光も、一部の装置を起動できる…",
                 "Stage": [
                     25
                 ],
@@ -6334,8 +6334,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1362,
-                "Name": "Seven-Star Array",
-                "Desc": "As the name suggests, this arcane formation was laid down by the Liyue Qixing. This authority may not be gainsaid, nor are its Bedrock Keys anything if not unbreakable.",
+                "Name": "「七星陣法」",
+                "Desc": "名前の通り、「璃月七星」が自ら設置した法陣。その権威は揺るぐことなく、「磐鍵」も限りなく安全である。",
                 "Stage": [
                     24
                 ],
@@ -6343,8 +6343,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1363,
-                "Name": "Adventurers' Guild",
-                "Desc": "The Ministry of Civil Affairs will sometimes hire some adventurers to perform exploratory and cartographic work for Liyue.",
+                "Name": "冒険者協会",
+                "Desc": "総務司は時々冒険者を雇い、璃月のために探検や製図などの仕事をしてもらう。",
                 "Stage": [
                     24
                 ],
@@ -6352,8 +6352,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1364,
-                "Name": "Ministry of Civil Affairs Specialist",
-                "Desc": "The Ministry of Civil Affairs has specifically sent this person to The Chasm.<br>Their main duties are to maintain the sealed state of The Chasm and to make sure that supplies reach those staffing the area.",
+                "Name": "「総務司専門員」",
+                "Desc": "璃月総務司から層岩巨淵に派遣された特別な行政人員。<br>主な仕事は、層岩巨淵が封鎖している間の秩序維持と、駐在人員の物資確保である。",
                 "Stage": [
                     24
                 ],
@@ -6361,8 +6361,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1365,
-                "Name": "The Chasm",
-                "Desc": "As Liyue's major mining site, the situation at The Chasm is constantly under Yujing Terrace's scrutiny.<br>Smuggling and theft will be swiftly dealt with by the Millelith.",
+                "Name": "層岩巨淵",
+                "Desc": "層岩巨淵は璃月の重要な鉱区であるため、その状況は常に玉京台の監視下にある。<br>そのおかげで、密輸や盗難などの犯罪は千岩軍により取り扱われる。",
                 "Stage": [
                     24
                 ],
@@ -6370,8 +6370,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1366,
-                "Name": "Weasel Thief",
-                "Desc": "Small creatures captured and trained by the Treasure Hoarders, perhaps to help steal more treasure. But from the contents of their bags, it seems like they have nicked some loose change, at best.",
+                "Name": "宝盗イタチ",
+                "Desc": "宝盗団に捕らえられ、しつけられた動物。宝を盗むのが目的だろう。しかし、そのバッグの中身を見る限り、せいぜい小銭を盗める程度らしい。",
                 "Stage": [
                     4,
                     24,
@@ -6381,8 +6381,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1367,
-                "Name": "Mirage Exploration",
-                "Desc": "Get close to a Door of Resurrection while within a Mirage to adjust your party setup.",
+                "Name": "幻境の探索",
+                "Desc": "幻境の中では、蘇生の門に近づくとチーム編成を変えることができる。",
                 "Stage": [
                     28
                 ],
@@ -6390,8 +6390,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1368,
-                "Name": "Cloudleisure Steps",
-                "Desc": "These platforms emit light when stepped on and have the curious texture of clouds.<br>Some Cloudleisure Steps can increase characters' jumping power.",
+                "Name": "悠々たる雲階",
+                "Desc": "踏むと光る足場。雲のような奇妙な質感を持つ。<br>一部「悠々たる雲階」は、キャラクターのジャンプ能力を大幅にアップする。",
                 "Stage": [
                     28
                 ],
@@ -6399,8 +6399,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1369,
-                "Name": "Miitoboru",
-                "Desc": "A new friend you made in the Golden Apple Archipelago who is also a mysterious old boat.<br>\"Miitoboru\" is a nickname that Paimon made up for it.",
+                "Name": "「御肉丸」",
+                "Desc": "金リンゴ群島で出来た新しい友達。不思議な古い船である。<br>「御肉丸」はパイモンが付けた名前だ。",
                 "Stage": [
                     28
                 ],
@@ -6408,8 +6408,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1370,
-                "Name": "Mysterious Pool",
-                "Desc": "A pool that you were directed to via astrology. It is the gate to a certain Mirage...",
+                "Name": "不思議な池",
+                "Desc": "占星術の導きにより見つけた池。ある幻境の入り口になっている。",
                 "Stage": [
                     28
                 ],
@@ -6417,8 +6417,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1371,
-                "Name": "Night Ravens",
-                "Desc": "According to Oz, the night ravens were the citizens of the Immernachtreich.",
+                "Name": "夜鴉",
+                "Desc": "オズによると、夜鴉は幽夜浄土に住んでいる国民だそうだ。",
                 "Stage": [
                     28
                 ],
@@ -6426,8 +6426,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1372,
-                "Name": "Gaze of the Deep",
-                "Desc": "A very special device in a Mirage. You can use this device to discover hidden mystical devices and even change the environment.",
+                "Name": "幽邃な鴉の目",
+                "Desc": "幻境にある奇妙な装置。これを通して周囲を観察すると、隠された秘密を発見したり、周りの環境を変えたりできる。",
                 "Stage": [
                     28
                 ],
@@ -6435,8 +6435,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1373,
-                "Name": "Night Ravens",
-                "Desc": "Talk to the night ravens often. You might receive some interesting news or find important clues.",
+                "Name": "夜鴉",
+                "Desc": "夜鴉たちともっと話してみよう。面白い情報を聞けたり、重要な手がかりを手に入ったりするかもしれない。",
                 "Stage": [
                     28
                 ],
@@ -6444,8 +6444,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1374,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "You can use drums made of plants to seemingly change the height of certain mountains.",
+                "Name": "金リンゴ群島",
+                "Desc": "植物と一体化した鼓を利用すると、ある山の高さを変えることができるようだ。",
                 "Stage": [
                     28
                 ],
@@ -6453,8 +6453,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1375,
-                "Name": "Mirage Exploration",
-                "Desc": "Use the mysterious doors within Mirages to go to different locations.",
+                "Name": "幻境の探索",
+                "Desc": "幻境にある奇妙な扉を利用すると、別の場所に行けるようだ。",
                 "Stage": [
                     28
                 ],
@@ -6462,8 +6462,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1376,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The bonsai that appears in the Golden Apple Archipelago is an heirloom of the Kaedehara Clan.<br>For some reason, it possesses the power to change the make-up of certain mountains...",
+                "Name": "金リンゴ群島",
+                "Desc": "金リンゴ群島に現れる盆栽は、楓原家に代々伝わるものだ。<br>しかし、なぜかこの盆栽には、ある山の構造を変えられる底知れぬ力が備わっている。",
                 "Stage": [
                     28
                 ],
@@ -6471,8 +6471,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1377,
-                "Name": "Mirage Exploration",
-                "Desc": "What may ostensibly be the same device may yet serve different functions in different places within a Mirage...",
+                "Name": "幻境の探索",
+                "Desc": "同じ見た目をした装置でも、幻境の中では場所によって機能が異なるかもしれない…",
                 "Stage": [
                     28
                 ],
@@ -6480,8 +6480,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1378,
-                "Name": "Prismatic Rampart",
-                "Desc": "After unlocking the corresponding color using the Prismatic Gem, the Prismatic Rampart can be used to fire arrows of different coloration.",
+                "Name": "色彩の矢台",
+                "Desc": "「色彩の晶石」で対応する色を開放すると、「色彩の矢台」は異なるの色の矢を放つことができる。",
                 "Stage": [
                     28
                 ],
@@ -6489,8 +6489,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1379,
-                "Name": "Melodic Omamori",
-                "Desc": "Collect Melodic Omamori and place them in a special altar to cause changes in the surrounding area.",
+                "Name": "流韻の御守り",
+                "Desc": "「流韻の御守り」を集めて特殊な祠に置くと、周りの環境に変化が起きるかもしれない…",
                 "Stage": [
                     28
                 ],
@@ -6498,8 +6498,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1380,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The Phantasmal Conches scattered throughout the Golden Apple Archipelago have recorded voices and images of the past within them. Collect these conches to bear witness to all manner of stories...",
+                "Name": "金リンゴ群島",
+                "Desc": "金リンゴ群島の各地に散らばっている「幻境のホラガイ」、過去の声と映像が記録されている。「幻境のホラガイ」を集めて、様々な物語を手に入れよう。",
                 "Stage": [
                     28
                 ],
@@ -6507,8 +6507,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1381,
-                "Name": "Golden Apple Archipelago",
-                "Desc": "The Golden Apple Archipelago is situated within an unknown, fog-shrouded region of the ocean that cannot be accessed under normal circumstances...",
+                "Name": "金リンゴ群島",
+                "Desc": "金リンゴ群島は霧に覆われた未知の海域に位置しており、通常は立ち入ることができない…",
                 "Stage": [
                     28
                 ],
@@ -6516,8 +6516,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1382,
-                "Name": "Mirage Exploration",
-                "Desc": "As-yet unseen puzzles and treasures may still be discovered within Mirages, which can be revisited in order to solve and collect them all respectively.",
+                "Name": "幻境の探索",
+                "Desc": "幻境にはまだ発見されていない謎や宝箱があるかもしれない。再び幻境を訪れ、謎を解き、すべての宝箱を集めてみよう。",
                 "Stage": [
                     28
                 ],
@@ -6525,64 +6525,64 @@ var _LoadTip = [
             },
             {
                 "_id": 1383,
-                "Name": "Elemental Reactions",
-                "Desc": "When Dendro meets Hydro, the resulting Bloom reaction will generate Dendro Cores.<br>Only a certain number of such Dendro Cores may exist at any one time. Perhaps that is just a core principle of the elements.",
+                "Name": "元素反応",
+                "Desc": "草元素が水に触れた時、開花反応が起こり「草原核」を生成する。<br>同時に存在できる草原核の数には限りがある。これが元素の法則というものなのかもしれない。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1384,
-                "Name": "Elemental Reactions",
-                "Desc": "When Dendro Cores created by Dendro and Hydro reacting with one another encounter Pyro, they will explode violently.<br>This is a derivative of the Bloom reaction that has been named \"Burgeon.\"",
+                "Name": "元素反応",
+                "Desc": "草元素と水元素の反応によって生成される「草原核」が炎元素に触れた時、激しく爆発する。<br>この反応は「開花」の派生であるため、人々は「烈開花」と呼んでいる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1385,
-                "Name": "Elemental Reactions",
-                "Desc": "When Dendro Cores created by Dendro and Hydro reacting with one another encounter Electro, they will create Sprawling Shots. This reaction is known as \"Hyperbloom.\"",
+                "Name": "元素反応",
+                "Desc": "草元素と水元素の反応によって生成される「草原核」が雷元素に触れた時、ヴァインショットに変化する。この反応は「超開花」という。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1386,
-                "Name": "Elemental Reactions",
-                "Desc": "Dendro has some special properties.<br>When Bloom and Quicken are triggered, they can trigger another layer of reactions respectively...",
+                "Name": "元素反応",
+                "Desc": "草元素には不思議な特性がある。<br>「開花」反応と「原激化」反応が発生した後、それぞれ更なる元素反応を起こすことができる…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1387,
-                "Name": "Elemental Reactions",
-                "Desc": "When a creature is under the effect of Dendro and Electro at the same time, the mysterious Quicken reaction will take place.<br>When creatures affected by this status are attacked by Dendro or Electro again, another reaction will then be triggered...",
+                "Name": "元素反応",
+                "Desc": "生物が同時に草元素と雷元素の影響下にある時、不思議な「原激化」反応が発生する。<br>この状態の生物が草元素または雷元素の攻撃を受けると、更なる効果を引き起こす…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1388,
-                "Name": "Elemental Reactions",
-                "Desc": "When a Quickened entity is attacked by Dendro or Electro, they will trigger Spread or Aggravate respectively, which will cause additional DMG.",
+                "Name": "元素反応",
+                "Desc": "「原激化」反応を受けている生物が草元素または雷元素の攻撃を受けた時、それぞれ「草激化」または「超激化」反応を引き起こし、追加のダメージを発生させる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1389,
-                "Name": "Elemental Reactions",
-                "Desc": "When Dendro meets Hydro, the resulting reaction will generate Dendro Cores. These mysterious Dendro crystallizations will undergo another layer of reactions when they come into contact with fire or electricity...",
+                "Name": "元素反応",
+                "Desc": "草元素が水に触れた時、「草原核」を生成する。この不思議な草元素結晶が烈火または電気に触れると、更なる反応を引き起こす…",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1390,
-                "Name": "Elemental Reactions",
-                "Desc": "Use the special properties of the Quicken reaction to grant greater power to Electro or Dendro attacks.",
+                "Name": "元素反応",
+                "Desc": "「原激化」反応の特性を利用し、雷元素または草元素による攻撃威力を最大まで発揮できる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1391,
-                "Name": "Sumeru",
-                "Desc": "In Sumeru, there are creatures that can transform in response to external elemental stimuli. These unique plants and mushrooms are known as \"Tri-Lakshana Creatures.\"",
+                "Name": "スメール",
+                "Desc": "スメールには、外界の元素に刺激されることで状態変化を起こす種が存在する。これらの不思議な植物や菌類は「トライステート生物」と呼ばれている。",
                 "Stage": [
                     29,
                     30,
@@ -6600,8 +6600,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1392,
-                "Name": "Sumeru",
-                "Desc": "Tri-Lakshana Creatures will change their state when they encounter Electro, Dendro, or Pyro.<br>Perhaps this trait of theirs will be of aid to you in your adventures.",
+                "Name": "スメール",
+                "Desc": "「トライステート生物」が雷元素、草元素、または炎元素に触れた時、状態変化を起こすことがある。<br>もしかしたら、冒険に役立つかもしれない。",
                 "Stage": [
                     29,
                     30,
@@ -6619,8 +6619,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1393,
-                "Name": "Sumeru",
-                "Desc": "When Tri-Lakshana Creatures encounter Electro, they will sometimes unleash a Truesense Pulse that may be able to reveal certain hidden things...",
+                "Name": "スメール",
+                "Desc": "「トライステート生物」が雷元素に触れた時、「トゥルーパルス」を放つことがある。もしかしたら、隠された物が見えるようになるかもしれない…",
                 "Stage": [
                     29,
                     30,
@@ -6636,8 +6636,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1394,
-                "Name": "Dendrograna",
-                "Desc": "You will sometimes encounter special branches in Sumeru that can summon Dendrograna.<br>These Dendrograna will aid those whom they favor.",
+                "Name": "草の種",
+                "Desc": "スメールでは、時おり草の種を召喚する不思議な枝に遭遇することがある。<br>草の種は、自らが気にいった人を手助けする。",
                 "Stage": [
                     29,
                     30,
@@ -6656,8 +6656,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1395,
-                "Name": "Dendrograna",
-                "Desc": "The Dendrograna will help characters attack.<br>In Sumeru, the Ley Lines, elements, and other unique principles have resulted in puzzles that can only be solved using Dendrograna.",
+                "Name": "草の種",
+                "Desc": "草の種はキャラクターと共に攻撃をする。<br>スメールには、地脈と元素などの不思議な原理によって、草の種を使うことでしか解けない難題が存在する。",
                 "Stage": [
                     29,
                     30,
@@ -6676,8 +6676,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1396,
-                "Name": "The Withering",
-                "Desc": "A phenomenon that sometimes appears on the ground surface, threatening all forms of life.",
+                "Name": "死域",
+                "Desc": "時おり地上に現れ、すべての生命を脅かす現象。",
                 "Stage": [
                     29,
                     30,
@@ -6693,8 +6693,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1397,
-                "Name": "The Withering",
-                "Desc": "The Withering is not a fixed location. Instead, it refers to areas that have been corroded by some sort of mysterious and ominous power.",
+                "Name": "死域",
+                "Desc": "特定の場所だけに存在するものではなく、この神秘的で不吉な力によって侵蝕された場所を指す。",
                 "Stage": [
                     29,
                     30,
@@ -6710,8 +6710,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1398,
-                "Name": "The Withering",
-                "Desc": "This phenomenon will corrupt life within it.<br>When within the Withering, you will accumulate Decay, resulting in a decrease of Max HP and various RES. Once you have accumulated enough Decay, there will be even harsher consequences...",
+                "Name": "死域",
+                "Desc": "生命を侵蝕する区域。<br>死域の中にいる時、「零落」が蓄積され、HP上限と各耐性を失う。上限まで蓄積された時、更に深刻な事態を招くかもしれない…",
                 "Stage": [
                     29,
                     30,
@@ -6727,8 +6727,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1399,
-                "Name": "Dendrograna",
-                "Desc": "The key to dispelling the Withering.",
+                "Name": "草の種",
+                "Desc": "「死域」を排除する鍵。",
                 "Stage": [
                     29,
                     30,
@@ -6744,8 +6744,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1400,
-                "Name": "The Withering",
-                "Desc": "This phenomenon is also comprised of Branches and Tumors. Use the power of Dendrograna to destroy the branches in order to access and destroy the Tumor in turn.",
+                "Name": "死域",
+                "Desc": "死域には「枝」と「腫瘍」が存在する。草の種の力ですべての枝を壊した後、死域の存在を維持している腫瘍を破壊することができる。",
                 "Stage": [
                     29,
                     30,
@@ -6761,8 +6761,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1401,
-                "Name": "The Withering",
-                "Desc": "When removing the Withering, you may come under attack from beings that would defend it from harm...",
+                "Name": "死域",
+                "Desc": "死域を排除する時、死域を守るものによる攻撃を受ける可能性がある…",
                 "Stage": [
                     29,
                     30,
@@ -6778,8 +6778,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1402,
-                "Name": "Aranara",
-                "Desc": "Greater Lord Rukkhadevata's creations. Like Nara, they are the people of the forest.",
+                "Name": "アランナラ",
+                "Desc": "マハールッカデヴァータが創造した生物。「ナラ」と同じように、森の民である。",
                 "Stage": [
                     29,
                     30,
@@ -6793,8 +6793,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1403,
-                "Name": "The Varuna Contraption",
-                "Desc": "Aramuhukunda and Greater Lord Rukkhadevata created this device many moons ago.<br>It has brought much life to the forest.",
+                "Name": "「ヴァルナ神器」",
+                "Desc": "アランムフクンダとマハールッカデヴァータがいくつもの月よりも前に創造した。<br>数々の誕生を森にもたらした。",
                 "Stage": [
                     32
                 ],
@@ -6802,8 +6802,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1404,
-                "Name": "Vamadha",
-                "Desc": "Aranara use barriers made of vines that will spin when they hear the songs of the forest.",
+                "Name": "「ヴァマッダ」",
+                "Desc": "アランナラがツル草で作った障壁。森の歌を聴くと回転し出す。",
                 "Stage": [
                     29,
                     30,
@@ -6816,8 +6816,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1405,
-                "Name": "Ruin Golem",
-                "Desc": "An ancient war machine that is as tall as a mountain. They say that it was once piloted by humans known as the Schwanenritter.",
+                "Name": "「遺跡巨像」",
+                "Desc": "山岳のように高い古代戦争兵器。かつて「白鵠騎士」と呼ばれていた人間によって操縦されていたという。",
                 "Stage": [
                     30
                 ],
@@ -6825,8 +6825,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1406,
-                "Name": "Sumeru",
-                "Desc": "It is said that in ancient times, the monsters from the dark Abyss lurked on Devantaka Mountain.<br>It was only after a long battle that they were finally subdued by the sages and the heroes of Dahri.",
+                "Name": "スメール",
+                "Desc": "伝説によると、古代では黒淵から来た魔物がデーヴァーンタカ山に巣くっていたという。<br>長きにわたる戦いの末、賢者とダーリの勇士たちによって征服された。",
                 "Stage": [
                     30
                 ],
@@ -6834,8 +6834,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1407,
-                "Name": "Aranara",
-                "Desc": "It is said that a Nara who helps many Aranara fulfill their wishes can gain rich rewards from the owner of the \"treasure chest\"...",
+                "Name": "アランナラ",
+                "Desc": "噂では、数多のアランナラの願いを叶えた「ナラ」は、「宝箱」のオーナーから「豊富な報酬」を獲得できるらしい…",
                 "Stage": [
                     29,
                     30,
@@ -6848,8 +6848,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1408,
-                "Name": "Aranara",
-                "Desc": "You can meet Aranara anywhere in the forest.<br>Some of them will need a little help, and others are just waiting for an opportunity to play with someone.",
+                "Name": "アランナラ",
+                "Desc": "アランナラは森の中であればどこででも出会うことができる。<br>中には小さな手助けを必要としているものや、人と遊ぶ機会を待っているものもいる。",
                 "Stage": [
                     29,
                     30,
@@ -6862,8 +6862,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1409,
-                "Name": "Aranara",
-                "Desc": "Somewhere in Vanarana, you can pick up a picture that appears like a postcard.<br>Well, don't places depicted in pictures usually contain treasure...?",
+                "Name": "アランナラ",
+                "Desc": "ヴァナラーナの某所では、「はがき」のような画像を受け取ることができる。<br>画像に描かれた場所には、お宝が存在するのか…？",
                 "Stage": [
                     29,
                     30,
@@ -6876,8 +6876,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1410,
-                "Name": "Sumeru",
-                "Desc": "Aranara can use their songs to control the weather in the Apam Woods.",
+                "Name": "スメール",
+                "Desc": "アランナラは歌の力を利用して、アパーム叢林の気候を操ることができる。",
                 "Stage": [
                     29,
                     30,
@@ -6890,8 +6890,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1411,
-                "Name": "Aranara",
-                "Desc": "Vana will not forget, but it may not be so with Nara...<br>That is why Aranara leave \"memories that can be seen\" behind for Nara.",
+                "Name": "アランナラ",
+                "Desc": "ヴァーナは忘れない、しかしナラはそうとは限らない…<br>そのため、アランナラはナラのために「目に見える記憶」を残した。",
                 "Stage": [
                     32
                 ],
@@ -6899,8 +6899,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1412,
-                "Name": "Sumeru",
-                "Desc": "The dark beasts from beneath the earth were once referred to as \"Dev\" by the people of Sumeru.",
+                "Name": "スメール",
+                "Desc": "地底より来た漆黒の魔物、スメール人に「ディフ」と呼ばれている。",
                 "Stage": [
                     30
                 ],
@@ -6908,8 +6908,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1413,
-                "Name": "Nara Varuna",
-                "Desc": "A mysterious person who has a place within the memories of many Aranara.",
+                "Name": "「ナラヴァルナ」",
+                "Desc": "多くのアランナラの記憶に存在する謎の人物。",
                 "Stage": [
                     29,
                     30,
@@ -6923,8 +6923,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1414,
-                "Name": "Viparyas",
-                "Desc": "A flower that only grows within the dream Vanarana.<br>Somewhere in Vanarana, there is a nursery patch tended to by Aranara. Perhaps you might find especially \"happy\" Viparyas there?",
+                "Name": "「ヴィパリャス」",
+                "Desc": "夢の中のヴァナラーナにしか生えない花。<br>ヴァナラーナの某所では、アランナラが世話をしている苗畑がある。その場所で、ひときわ「嬉しそうな」ヴィパリャスの姿を見ることができる…？",
                 "Stage": [
                     29,
                     30,
@@ -6937,8 +6937,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1415,
-                "Name": "Sumeru",
-                "Desc": "There are nurseries within the forests of Sumeru that seemingly have no one to tend to them.<br>If you touch every field tile consecutively without repeating yourself, perhaps something interesting might happen.",
+                "Name": "スメール",
+                "Desc": "スメールの森には、一見すると主のいない苗畑を見かけることがある。<br>重複せず、途切れることなくすべての「畑」を巡れば、なにか良いことが起きるかもしれない。",
                 "Stage": [
                     29,
                     30,
@@ -6951,8 +6951,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1416,
-                "Name": "Aranara",
-                "Desc": "The forest dwellers of Sumeru's folktales, the guardian spirits of the woods.<br>Perhaps they are nothing but fiction.",
+                "Name": "アランナラ",
+                "Desc": "民間説話に登場する森の住民、樹木の守護霊。<br>あるいはフィクションなのかもしれない。",
                 "Stage": [
                     29,
                     30,
@@ -6966,8 +6966,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1417,
-                "Name": "Aranara",
-                "Desc": "Not merely the forest dwellers of Sumeru's folktales or the guardian spirits of the woods.",
+                "Name": "アランナラ",
+                "Desc": "民間説話に登場する森の住民なだけでなく、樹木の守護霊でもある。",
                 "Stage": [
                     29,
                     30,
@@ -6981,8 +6981,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1418,
-                "Name": "Aranara",
-                "Desc": "A mysterious race who calls Vanarana home. They look quite a bit like vegetables.",
+                "Name": "アランナラ",
+                "Desc": "「ヴァナラーナ」を家としている不思議な種族。外見は野菜に見える。",
                 "Stage": [
                     29,
                     30,
@@ -6995,8 +6995,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1419,
-                "Name": "Sumeru",
-                "Desc": "Curry is a popular dish in Sumeru.<br>\"♪ Curry, curry, in the air~ Hungry children it's time to come home~ ♪\"",
+                "Name": "スメール",
+                "Desc": "カレーはスメールで流行の食べ物だ。<br>「カレー～カレーの香りは～子供たちが帰るサイン～♪」",
                 "Stage": [
                     29,
                     30,
@@ -7010,8 +7010,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1420,
-                "Name": "Sumeru",
-                "Desc": "Curry is a popular dish in Sumeru.<br>It is said that every household has its own way of making this.",
+                "Name": "スメール",
+                "Desc": "カレーはスメールで流行の食べ物だ。<br>人によって作り方が全く異なるのだという。",
                 "Stage": [
                     29,
                     30,
@@ -7025,8 +7025,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1421,
-                "Name": "Aranara",
-                "Desc": "Nara seems to mean \"human.\"<br>Even if they know a human's name, the Aranara will append \"Nara\" as a prefix to it.",
+                "Name": "アランナラ",
+                "Desc": "「ナラ」は「人」という意味らしい。<br>たとえ人の名前を知っていても、アランナラはナラという二文字を先頭に付ける。",
                 "Stage": [
                     29,
                     30,
@@ -7040,8 +7040,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1422,
-                "Name": "Sumeru",
-                "Desc": "The Forest Watchers and Forest Rangers' duty is to protect the balance of natural life.",
+                "Name": "スメール",
+                "Desc": "自然の生態系のバランスを守ることは、レンジャー長とレンジャーの責務の一つである。",
                 "Stage": [
                     29,
                     30,
@@ -7054,8 +7054,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1423,
-                "Name": "Sumeru",
-                "Desc": "Aranara is said to mean \"forest people.\"",
+                "Name": "スメール",
+                "Desc": "「アランナラ」は「森の民」という意味らしい。",
                 "Stage": [
                     29,
                     30,
@@ -7069,8 +7069,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1424,
-                "Name": "Aranara",
-                "Desc": "The familiars of the Dendro Archon and defenders of the woodland. They are also the mediators between humans and trees, and they have powers that are related to dreams.<br>They may be fictional, however.",
+                "Name": "アランナラ",
+                "Desc": "草の神の眷属であり、森の守護者。樹と人の間にいる調停者でもあり、夢に関係する能力を持っている。<br>あるいはフィクションなのかもしれない。",
                 "Stage": [
                     29,
                     30,
@@ -7084,8 +7084,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1425,
-                "Name": "Aranara",
-                "Desc": "The familiars of the Dendro Archon and defenders of the woodland. They are also the mediators between humans and trees, and they have powers that are related to dreams.",
+                "Name": "アランナラ",
+                "Desc": "草の神の眷属であり、森の守護者。樹と人の間にいる調停者でもあり、夢に関係する能力を持っている。",
                 "Stage": [
                     29,
                     30,
@@ -7099,8 +7099,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1426,
-                "Name": "Sumeru",
-                "Desc": "You must obtain the Bija.",
+                "Name": "スメール",
+                "Desc": "「ビージャの実」を手に入れなければならない。",
                 "Stage": [
                     34,
                     36
@@ -7109,8 +7109,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1427,
-                "Name": "Sumeru",
-                "Desc": "The full name of Vanarana is \"Mahavanaranapna.\" Even the Aranara find it to be too long, however.",
+                "Name": "スメール",
+                "Desc": "ヴァナラーナの全称は「マハヴァナラーナパナ」である。しかしアランナラはこの名前を長いと思っている。",
                 "Stage": [
                     36
                 ],
@@ -7118,8 +7118,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1428,
-                "Name": "Sumeru",
-                "Desc": "The Vanarana that the Aranara now live in is in fact situated within a dream.<br>Vanarana was once utterly destroyed during a terrifying catastrophe in the past.",
+                "Name": "スメール",
+                "Desc": "アランナラが今住んでいるヴァナラーナは、実は夢の中である。<br>そのむかし恐ろしい厄災が起こり、ヴァナラーナはかつて破滅の危機に陥っていた。",
                 "Stage": [
                     34,
                     36
@@ -7128,8 +7128,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1429,
-                "Name": "Aranara",
-                "Desc": "Every Aranara has their own tune.<br>Every tune is unique.",
+                "Name": "アランナラ",
+                "Desc": "アランナラにはそれぞれ自分の歌がある。<br>その歌はどれもメロディーが異なっている。",
                 "Stage": [
                     29,
                     30,
@@ -7143,8 +7143,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1430,
-                "Name": "Sumeru",
-                "Desc": "The Vanarana in dreams is a shadow of the Vanarana outside.",
+                "Name": "スメール",
+                "Desc": "夢の中のヴァナラーナは、夢の外のヴァナラーナの影である。",
                 "Stage": [
                     34,
                     36
@@ -7153,8 +7153,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1431,
-                "Name": "Aranara",
-                "Desc": "Ararakalari refers to Aranara abilities, and they seem to have many mysterious powers.",
+                "Name": "アランナラ",
+                "Desc": "「アランラカラリ」はアランナラの力であり、それを使って数多くの不思議なことができるらしい。",
                 "Stage": [
                     29,
                     30,
@@ -7168,8 +7168,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1432,
-                "Name": "Aranara",
-                "Desc": "Ararakalari refers to Aranara abilities, and they seem to have many mysterious powers.<br>They are powered by Aranara \"memories.\"",
+                "Name": "アランナラ",
+                "Desc": "「アランラカラリ」はアランナラの力であり、それを使って数多くの不思議なことができるらしい。<br>アランナラの「記憶」によって駆動している。",
                 "Stage": [
                     29,
                     30,
@@ -7183,8 +7183,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1433,
-                "Name": "Festival Utsava",
-                "Desc": "A festival that Nara and Aranara celebrate together.<br>That said, it does not seem to be a time to just kick back and relax...",
+                "Name": "「ウツァヴ祭」",
+                "Desc": "アランナラとナラが一緒に過ごす祭り。<br>のんびり祭りを過ごしている場合じゃないような…",
                 "Stage": [
                     29,
                     30,
@@ -7197,8 +7197,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1434,
-                "Name": "Festival Utsava",
-                "Desc": "A festival that Nara and Aranara celebrate together.<br>This is one of the keys to obtaining the Bija.",
+                "Name": "「ウツァヴ祭」",
+                "Desc": "アランナラとナラが一緒に過ごす祭り。<br>「ビージャの実」を手に入れる鍵の一つと言えるだろう。",
                 "Stage": [
                     29,
                     30,
@@ -7211,8 +7211,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1435,
-                "Name": "Festival Utsava",
-                "Desc": "A festival that Nara and Aranara celebrate together.",
+                "Name": "「ウツァヴ祭」",
+                "Desc": "アランナラとナラが一緒に過ごす祭り。",
                 "Stage": [
                     29,
                     30,
@@ -7226,8 +7226,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1436,
-                "Name": "Aranara",
-                "Desc": "They will give small flowers to people.",
+                "Name": "アランナラ",
+                "Desc": "小さな花を人に贈ることがある。",
                 "Stage": [
                     29,
                     30,
@@ -7241,8 +7241,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1437,
-                "Name": "Aranara",
-                "Desc": "They will give small flowers to people.<br>These flowers are a sign of the Aranara's precious friendship.",
+                "Name": "アランナラ",
+                "Desc": "小さな花を人に贈ることがある。<br>この花はアランナラにとって、大切な友情の証である。",
                 "Stage": [
                     29,
                     30,
@@ -7256,8 +7256,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1438,
-                "Name": "Aranara",
-                "Desc": "They usually dwell within dreams, in which there is neither night nor day, and as such have a slightly foggy sense of time.",
+                "Name": "アランナラ",
+                "Desc": "主に昼夜のない夢の中で生活をしているため、時間概念に疎い。",
                 "Stage": [
                     34,
                     36
@@ -7266,8 +7266,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1439,
-                "Name": "Aranara",
-                "Desc": "They do not have genders or any concept of family in the normal sense.<br>However, some Aranara have gained this knowledge due to prior contact with humans.",
+                "Name": "アランナラ",
+                "Desc": "一般的な意味としての性別や親族の概念はない。<br>ただ、過去に人と接した経験から、一部のアランナラはこれについての知識を身につけている。",
                 "Stage": [
                     34,
                     36
@@ -7276,8 +7276,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1440,
-                "Name": "Aranara",
-                "Desc": "They do not need to eat in the way that other creatures usually need to.<br>However, their contact with humans has inspired some Aranara to pursue the culinary arts.",
+                "Name": "アランナラ",
+                "Desc": "一般的な生物における「食事」という行為をする必要がない。<br>ただ、過去に人と接した経験から、一部では料理の技術を磨き始めているアランナラもいる。",
                 "Stage": [
                     34,
                     36
@@ -7286,8 +7286,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1441,
-                "Name": "Sumeru",
-                "Desc": "The forest will remember.",
+                "Name": "スメール",
+                "Desc": "森はすべてを記憶する。",
                 "Stage": [
                     34,
                     36
@@ -7296,8 +7296,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1442,
-                "Name": "Vanarana",
-                "Desc": "\"May the new dreams never experience Marana's corruption.\"<br>\"And may the old stories be forgotten alongside it.\"",
+                "Name": "ヴァナラーナ",
+                "Desc": "「新しい夢が未来永劫マラーナに侵蝕されませんように。」<br>「古い物語がマラーナと共に忘れ去られますように。」",
                 "Stage": [
                     34
                 ],
@@ -7305,8 +7305,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1443,
-                "Name": "Vanarana",
-                "Desc": "\"May the green fields and mountains never wither.\"<br>\"May the streams stay clear and the flowers remain in bloom.\"",
+                "Name": "ヴァナラーナ",
+                "Desc": "「緑の原野や丘が永遠に枯れませんように。」<br>「小川がいつまでも澄み、花がいつまでも美しく咲き誇りますように。」",
                 "Stage": [
                     34
                 ],
@@ -7314,8 +7314,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1444,
-                "Name": "Vanarana",
-                "Desc": "\"Friends will stroll through the forest again.\"<br>\"That which is good will return, and the painful memories will vanish. Just like a stream purifying itself or a withered tree sprouting once more.\"",
+                "Name": "ヴァナラーナ",
+                "Desc": "「親友はまた生い茂る森を共に歩く。」<br>「あらゆる美が舞い戻り、辛い記憶は全て遠ざかる。小川が自身を浄化するように、枯れ木に新芽が出るように。」",
                 "Stage": [
                     34
                 ],
@@ -7323,8 +7323,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1445,
-                "Name": "Aranara",
-                "Desc": "The spread of a terrible calamity caused them to lose their home.",
+                "Name": "アランナラ",
+                "Desc": "かつて災害によって、家を失った。",
                 "Stage": [
                     34,
                     36
@@ -7333,8 +7333,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1446,
-                "Name": "Seelie",
-                "Desc": "A certain race, once all-mighty, has been cursed to degenerate into nothing but these empty husks.",
+                "Name": "「仙霊」",
+                "Desc": "ある偉大な種族が呪いの効力によって退化し、最後に残した抜け殻。",
                 "Stage": [
                     2,
                     4,
@@ -7376,8 +7376,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1447,
-                "Name": "A Message for \"You\"",
-                "Desc": "We will meet again.",
+                "Name": "「あなた」へのメッセージ",
+                "Desc": "いつか必ず再会する。",
                 "Stage": [
                     34
                 ],
@@ -7385,8 +7385,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1448,
-                "Name": "A Message for \"You\"",
-                "Desc": "As dark as night is, the stars still shine and the sun will still rise. Death longs to dominate all, but life will not fade.",
+                "Name": "「あなた」へのメッセージ",
+                "Desc": "たとえ夜がどんなに暗くても、そこに星は瞬き、太陽はまた昇る。死が全てを支配したいとどれだけ望んでも、生命が消えることはない。",
                 "Stage": [
                     34
                 ],
@@ -7394,8 +7394,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1449,
-                "Name": "A Message for \"You\"",
-                "Desc": "No matter how dark the sky and land may get, as long as your spirit emits warmth like a golden sun, there will always be hope.",
+                "Name": "「あなた」へのメッセージ",
+                "Desc": "空と大地がどんなに暗くとも、心が暖かい太陽のような黄金色に輝いている限り、希望はきっとついてくる。",
                 "Stage": [
                     34
                 ],
@@ -7403,8 +7403,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1450,
-                "Name": "Sumeru",
-                "Desc": "Starshrooms are said to be the reflections of the stars in the sky.",
+                "Name": "スメール",
+                "Desc": "伝説によると、星茸はお星さまが地上に映った倒影だという。",
                 "Stage": [
                     29,
                     30,
@@ -7418,8 +7418,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1451,
-                "Name": "Sumeru",
-                "Desc": "Legend has it that seeing the Nilotpala Lotus bloom will grant you luck until the next moon rises.",
+                "Name": "スメール",
+                "Desc": "伝説によると、サウマラタ蓮が咲くのを見たら、次に月が昇るまで幸運が続くという。",
                 "Stage": [
                     29,
                     30,
@@ -7433,8 +7433,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1452,
-                "Name": "The Withering",
-                "Desc": "The Aranara call this \"Marana.\"",
+                "Name": "死域",
+                "Desc": "アランナラの間では「マラーナ」と呼ばれている。",
                 "Stage": [
                     29,
                     30,
@@ -7448,8 +7448,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1453,
-                "Name": "The Eremites",
-                "Desc": "They may be known as a single \"caravan,\" but they do in truth have many different individual organizations, such as the Farrokhzadan, whose employer is most obsessed with finding and capturing Aranara.",
+                "Name": "エルマイト旅団",
+                "Desc": "「旅団」と呼ばれているが、その中には「ファッロフの子」を含む様々な独立勢力がある。その雇い主は、「アランナラ」の捜索と捕獲に執着している。",
                 "Stage": [
                     29,
                     30,
@@ -7462,8 +7462,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1454,
-                "Name": "Kusava",
-                "Desc": "Both seed and fruit.<br>The memories and power of Aranara are contained within, and can be released by dint of unbreakable friendship.",
+                "Name": "「クサヴァ」",
+                "Desc": "「種」であり、「実」でもある。<br>その中にはアランナラたちの記憶と力が凝結しており、固く壊れることのない友情によって実る。",
                 "Stage": [
                     29,
                     30,
@@ -7476,8 +7476,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1455,
-                "Name": "Mawtiyima",
-                "Desc": "An energy form created by the ancient dreams and memories of the forest. It maintains the survival of the forest and counteracts the corruption of The Withering. It seems to be able to communicate with the Aranara.",
+                "Name": "「マウティイェマ」",
+                "Desc": "そのむかし森の夢と記憶が凝集してできたエネルギー体、雨林の生存を維持し、死域の侵入を防いでいる。アランナラと交流ができるようだ。",
                 "Stage": [
                     29
                 ],
@@ -7485,8 +7485,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1456,
-                "Name": "Mawtiyima",
-                "Desc": "In the ancient tongue, this once meant \"human death.\"",
+                "Name": "「マウティイェマ」",
+                "Desc": "いにしえの言語において、かつて「人の死」という意味が含まれていた。",
                 "Stage": [
                     29
                 ],
@@ -7494,8 +7494,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1457,
-                "Name": "Aranara",
-                "Desc": "One day, all people must grow up and tread different paths.<br>Still, friendship and the blessings of youth should not be forsaken lightly.",
+                "Name": "アランナラ",
+                "Desc": "いつの日か成長し、異なる道を歩んだとしても…<br>友情と祝福を軽々しく捨てることは決してない。",
                 "Stage": [
                     29
                 ],
@@ -7503,8 +7503,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1458,
-                "Name": "Sumeru City",
-                "Desc": "A lush green city that lies deep within the forest. It is known far and wide as Teyvat's City of Wisdom.",
+                "Name": "スメールシティ",
+                "Desc": "雨林の奥深くにある緑豊かな都。テイワットでも名高い「知恵の都」である。",
                 "Stage": [
                     29,
                     30,
@@ -7520,8 +7520,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1459,
-                "Name": "Port Ormos",
-                "Desc": "The thriving port in Sumeru's south. They say that people who walk paths both light and dark meet here, and that it teems with all manner of information...",
+                "Name": "オルモス港",
+                "Desc": "スメールの南側で栄えている商業港。多種多様な人々がいるため、色々な情報が入り混じっているという…",
                 "Stage": [
                     29,
                     30,
@@ -7533,8 +7533,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1460,
-                "Name": "Gandharva Ville",
-                "Desc": "This place was originally built by scholars from Sumeru as a place to rest in the rainforest. It would eventually be developed into a small village that is mainly used by the Forest Rangers as a base of operations.",
+                "Name": "ガンダルヴァー村",
+                "Desc": "最初は学者たちが雨林の中で建てた休憩所。その後は小さな村に発展し、主にレンジャーたちが駐在している。",
                 "Stage": [
                     29,
                     30,
@@ -7546,8 +7546,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1461,
-                "Name": "Sumeru",
-                "Desc": "A nation to the south of the continent.<br>It is comprised of dense forests and vast deserts.",
+                "Name": "スメール",
+                "Desc": "大陸の南に位置する国。<br>鬱然とした森林と広大な砂漠で構成されている。",
                 "Stage": [
                     29,
                     30,
@@ -7566,8 +7566,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1462,
-                "Name": "Sumeru",
-                "Desc": "The main task of the Forest Watchers and Forest Rangers is to observe the state of the rainforest and protect travelers.",
+                "Name": "スメール",
+                "Desc": "レンジャー長とレンジャーの主な責務は、雨林の生態系を観測し、旅客の安全を確保することである。",
                 "Stage": [
                     29,
                     30,
@@ -7583,8 +7583,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1463,
-                "Name": "Sabzeruz Festival",
-                "Desc": "A festival celebrating the birth of the Dendro Archon. It was originally derived from the legend of \"the Goddess of Flowers dancing to honor the Dendro Archon's advent.\"",
+                "Name": "「花神誕日」",
+                "Desc": "草神の誕生日を祝う祭り。その起源は、「花神が草神の誕生を祝って踊った」という伝説によるもの。",
                 "Stage": [
                     35
                 ],
@@ -7592,8 +7592,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1464,
-                "Name": "Sabzeruz Festival",
-                "Desc": "In its earliest form, this festival celebrated the birth of Greater Lord Rukkhadevata. Nowadays, however, it marks the birthday of Lesser Lord Kusanali.",
+                "Name": "「花神誕日」",
+                "Desc": "最初はマハールッカデヴァータの誕生日を祝う祭りだった。しかし現在では、クラクサナリデビの誕生日に日付が変更された。",
                 "Stage": [
                     35
                 ],
@@ -7601,8 +7601,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1465,
-                "Name": "The Eremites",
-                "Desc": "A mercenary organization active in Sumeru. They take all kinds of commissions across both forest and desert.",
+                "Name": "エルマイト旅団",
+                "Desc": "スメールで活動する傭兵組織。様々な依頼を引き受け、雨林と砂漠を行き来している。",
                 "Stage": [
                     29,
                     30,
@@ -7621,8 +7621,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1466,
-                "Name": "Corps of Thirty",
-                "Desc": "One of the oldest Eremite factions, this group is named for its 30 founders.<br>At this time, the Corps of Thirty is employed by the Akademiya and is largely in charge of Sumeru City's defense.",
+                "Name": "「三十人団」",
+                "Desc": "最も古いエルマイト旅団の勢力の一つ。設立時の人数が三十人だったことが名前の由来。<br>現在では、三十人団は教令院に雇われており、主にスメールシティの防衛を担っている。",
                 "Stage": [
                     29,
                     30,
@@ -7635,8 +7635,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1467,
-                "Name": "Corps of Thirty",
-                "Desc": "As the most prestigious Eremite force in Sumeru, the Corps of Thirty also often mediates between different Eremite caravans, resolving various conflicts between them.",
+                "Name": "「三十人団」",
+                "Desc": "スメールで最も人望のあるエルマイト旅団の勢力。普段は各旅団間における関係の調和や、紛争の調停などを担っている。",
                 "Stage": [
                     29,
                     30,
@@ -7649,8 +7649,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1468,
-                "Name": "Akasha",
-                "Desc": "The legacy of Greater Lord Rukkhadevata. Thanks to the efforts of the Akademiya, it has now become a vault in which knowledge may be collected.",
+                "Name": "「アーカーシャ」",
+                "Desc": "マハールッカデヴァータが残した「遺産」。教令院の努力により、今は知識の宝庫となっている。",
                 "Stage": [
                     29,
                     30,
@@ -7663,8 +7663,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1469,
-                "Name": "Akasha",
-                "Desc": "The Akasha Terminal is a device that was developed and spread by the Akademiya. Anyone can use it to access the Akasha and search for the knowledge they might need.<br>However, the Akasha will not unconditionally answer all of one's questions...",
+                "Name": "「アーカーシャ」",
+                "Desc": "アーカーシャ端末は、教令院が開発と普及を進めている装置。これを通じて誰でもアーカーシャに接続することができ、必要とする知識を探すことができる。<br>ただ、アーカーシャは無条件ですべての問いに答えてくれるわけではないようだ…",
                 "Stage": [
                     29,
                     30,
@@ -7677,8 +7677,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1470,
-                "Name": "Canned Knowledge",
-                "Desc": "The vessel that Sumeru uses for knowledge and information.<br>An Akasha Terminal can be used to extract its contents.",
+                "Name": "「缶詰知識」",
+                "Desc": "スメールにある知識と情報の「容器」<br>「アーカーシャ端末」を通してその中の内容を取り出すことができる。",
                 "Stage": [
                     29,
                     30,
@@ -7691,8 +7691,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1471,
-                "Name": "Canned Knowledge",
-                "Desc": "The Akademiya has forbidden the private ownership or exchange of Canned Knowledge, but it seems that some items of this sort have entered the black market anyway...",
+                "Name": "「缶詰知識」",
+                "Desc": "教令院は缶詰知識の個人所有と取引を禁じているが、それでも一部の缶詰知識が闇市場に出回っているようだ…",
                 "Stage": [
                     29,
                     30,
@@ -7705,8 +7705,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1472,
-                "Name": "Sumeru",
-                "Desc": "The Akademiya has Six Darshans: Amurta, Spantamad, Rtawahist, Kshahrewar, Haravatat, and Vahumana.",
+                "Name": "スメール",
+                "Desc": "教令院には六大学派がある。それぞれの名称は、生論派、素論派、明論派、妙論派、知論派、因論派である。",
                 "Stage": [
                     29,
                     30,
@@ -7719,8 +7719,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1473,
-                "Name": "Sumeru",
-                "Desc": "The highest height that all researchers in Sumeru aspire to is that of a \"Sage.\"<br>Not only are these sages the finest mind in their respective Darshan, but they also lead it.",
+                "Name": "スメール",
+                "Desc": "「賢者」とは、教令院の研究者が人生をかけてまで追い求めている肩書きである。<br>賢者は各学派における学術エリートというだけでなく、各学院の支配者でもある。",
                 "Stage": [
                     29,
                     30,
@@ -7733,8 +7733,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1474,
-                "Name": "Sumeru",
-                "Desc": "A Grand Sage will be chosen from among the six sages of the six Darshans, and this person will serve as the apex of the Akademiya.",
+                "Name": "スメール",
+                "Desc": "六大学派における六大賢者の中から一人、教令院を統轄する「大賢者」が選ばれる。",
                 "Stage": [
                     29,
                     30,
@@ -7747,8 +7747,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1475,
-                "Name": "Irminsul",
-                "Desc": "Irminsul lies deep within the bowels of Teyvat, and stores all the \"knowledge\" and \"memories\" in the world.<br>It is said that the Dendro Archon's wisdom, too, comes from Irminsul.",
+                "Name": "「世界樹」",
+                "Desc": "テイワットの地底奥深くに位置し、世界のすべての「知識」と「記憶」を保存している。<br>伝説では、草神の知恵も世界樹から生まれたものだという。",
                 "Stage": [
                     29,
                     30,
@@ -7761,8 +7761,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1476,
-                "Name": "Irminsul",
-                "Desc": "Although this is not a tree in the biological sense, the Ley Lines do indeed function like Irminsul's roots, constantly absorbing the memories of this world...",
+                "Name": "「世界樹」",
+                "Desc": "生物学的な意味での樹ではないが、「地脈」はたしかに世界樹の根のように機能しており、この世界の記憶を大地から吸収し続けている…",
                 "Stage": [
                     29,
                     30,
@@ -7775,8 +7775,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1477,
-                "Name": "Eleazar",
-                "Desc": "An ancient affliction singular to Sumeru.<br>It is named for the dark, hardened scales that form on the bodies of those suffering from its effects.",
+                "Name": "「魔鱗病」",
+                "Desc": "スメールにだけ存在する古い病。<br>患者の体に現れる灰黒色の鱗状構造が名前の由来。",
                 "Stage": [
                     29,
                     30,
@@ -7792,8 +7792,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1478,
-                "Name": "Forging",
-                "Desc": "Ahangar's skills have earned him an excellent reputation amongst the Eremite mercenaries.<br>Any billets or ore you find on your travels are in safe hands with him.",
+                "Name": "鍛造",
+                "Desc": "アハンガルの腕は「エルマイト旅団」の傭兵たちの間で高く評価されている。<br>旅で手に入れた鉱石と「原型」を彼に渡して、鍛造を依頼してみよう。",
                 "Stage": [
                     35
                 ],
@@ -7801,8 +7801,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1479,
-                "Name": "Cooking",
-                "Desc": "Lambad offers take-out services due to his usual clientele being sailors and sellswords.<br>He also sells food ingredients.",
+                "Name": "料理",
+                "Desc": "顧客に船乗りと傭兵が多いため、ランバドはテイクアウトサービスを提供している。<br>食材も購入することができる。",
                 "Stage": [
                     35
                 ],
@@ -7810,22 +7810,22 @@ var _LoadTip = [
             },
             {
                 "_id": 1480,
-                "Name": "Elemental Reactions",
-                "Desc": "Unless otherwise stated, the target of mechanics and effects triggered by Elemental Reactions are monsters.",
+                "Name": "元素反応",
+                "Desc": "特に説明がない限り、元素反応によって発動するギミックにおいて、元素反応が発動する対象は魔物でなければならない。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1481,
-                "Name": "Elemental Reactions",
-                "Desc": "The number of times that a Dendro Core can deal damage to the same target within a certain period of time is limited. This limit also applies to damage dealt by Burgeon and Hyperbloom.",
+                "Name": "元素反応",
+                "Desc": "草原核による同一ターゲットへ与えるダメージには、一定時間内に制限がある。この制限は、烈開花、超開花によるダメージにも適用される。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1482,
-                "Name": "Elemental Reactions",
-                "Desc": "The number of times that a Dendro Core can deal damage to the same target within a certain period of time is limited. This limit also applies to damage dealt by Burgeon and Hyperbloom.",
+                "Name": "元素反応",
+                "Desc": "草原核による同一ターゲットへ与えるダメージには、一定時間内に制限がある。この制限は、烈開花、超開花によるダメージにも適用される。",
                 "Stage": [
                     7
                 ],
@@ -7833,8 +7833,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1483,
-                "Name": "Aaru Village",
-                "Desc": "The small village to the west of the Wall of Samiel is the only way to get to the deep part of the Great Red Sand. The people of the desert have been living in harsh conditions for many years.",
+                "Name": "アアル村",
+                "Desc": "防砂壁の西にある小さな村。大赤砂海の奥へ入るうえで必ず通る場所でもある。砂漠の民は幾年もの歳月に渡って、ここで劣悪な環境と力ずくで共存してきた。",
                 "Stage": [
                     37
                 ],
@@ -7842,8 +7842,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1484,
-                "Name": "Great Red Sand",
-                "Desc": "The vast desert in the western part of Sumeru is known as the Great Red Sand.",
+                "Name": "大赤砂海",
+                "Desc": "スメールの西に広がる広大な砂漠、大赤砂海と呼ばれている。",
                 "Stage": [
                     37,
                     38,
@@ -7853,8 +7853,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1485,
-                "Name": "Great Red Sand",
-                "Desc": "The Great Red Sand is named for the color of the desert in the sunset, according to some researchers. They claim that it came from ancient beliefs that will soon be forgotten.",
+                "Name": "大赤砂海",
+                "Desc": "大赤砂海の名前の由来について、夕日が砂漠を照らす時の色から来たと主張する学者もいれば、忘れられようとしている古き信仰からだという学者もいる。",
                 "Stage": [
                     37,
                     38,
@@ -7864,8 +7864,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1486,
-                "Name": "Great Red Sand",
-                "Desc": "The desert is dotted with oases that provide fresh water and shelter for those who go deep into the desert.",
+                "Name": "大赤砂海",
+                "Desc": "砂漠にはオアシスが点在しており、砂漠に深入りした人たちのために真水の補給と、少しばかりの憩いを提供してくれる。",
                 "Stage": [
                     37,
                     38,
@@ -7875,8 +7875,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1487,
-                "Name": "Great Red Sand",
-                "Desc": "Beneath the clouds of yellow sand, the vast remains of a god lay hidden.",
+                "Name": "大赤砂海",
+                "Desc": "空を舞う砂塵の下には、とある神が残した巨大な遺跡が隠されている。",
                 "Stage": [
                     37,
                     38,
@@ -7886,8 +7886,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1488,
-                "Name": "Great Red Sand",
-                "Desc": "Beneath the clouds of yellow sand, the vast ruins of King Deshret lay hidden. Many researchers are fascinated by the remnant records from the ruins...",
+                "Name": "大赤砂海",
+                "Desc": "空を舞う砂塵の下には、キングデシェレトが残した巨大な遺跡が隠されている。そこに残された記録に憧れる学者は多い。",
                 "Stage": [
                     37,
                     38,
@@ -7897,8 +7897,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1489,
-                "Name": "The Mausoleum of King Deshret",
-                "Desc": "Legend has it that the Mausoleum of King Deshret is the tomb of the ancient and sinister gods, hiding innumberable secrets.",
+                "Name": "キングデシェレトの霊廟",
+                "Desc": "伝説によれば、キングデシェレトの霊廟は古の邪悪な神の陵墓であり、無数の秘密を隠しているという。",
                 "Stage": [
                     38,
                     39
@@ -7907,8 +7907,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1490,
-                "Name": "The Mausoleum of King Deshret",
-                "Desc": "There were no divine remains in the huge sarcophagus, and the long-held theory was disproven. The deeper the exploration, the greater the mystery...",
+                "Name": "キングデシェレトの霊廟",
+                "Desc": "巨大な棺に神の遺骸はなく、長く言い伝えられてきた仮説も嘘であると証明された。探索が深まるにつれ、謎は増えていくばかりだ…",
                 "Stage": [
                     38,
                     39
@@ -7917,8 +7917,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1491,
-                "Name": "The Mausoleum of King Deshret",
-                "Desc": "There is a great cyclone at the top of the Mausoleum of King Deshret. The cause of cyclone has been studied for a long time, but nothing definitive has been found.",
+                "Name": "キングデシェレトの霊廟",
+                "Desc": "キングデシェレトの霊廟の頂には巨大な嵐があり、学者たちはその嵐の要因について長く研究してきたが、未だに定説はない。",
                 "Stage": [
                     38,
                     39
@@ -7927,8 +7927,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1492,
-                "Name": "Eye of the Sands",
-                "Desc": "The great sinkhole deep in the desert seems to have some power preventing the curious from going deeper.",
+                "Name": "砂ノ目",
+                "Desc": "砂漠の奥深くにある巨大な窪み。好奇心に駆られた人々が奥へと進むのを阻む力があるようだ。",
                 "Stage": [
                     37,
                     38,
@@ -7938,8 +7938,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1493,
-                "Name": "Khaj-Nisut",
-                "Desc": "It is said that the wisdom of King Deshret can be obtained from his throne.",
+                "Name": "聖顕殿",
+                "Desc": "キングデシェレトの玉座の在り処、ここでは「キングデシェレトの叡智」が手に入るという。",
                 "Stage": [
                     37,
                     38,
@@ -7949,8 +7949,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1494,
-                "Name": "Khaj-Nisut",
-                "Desc": "\"Sleep, close your eyes. Yon golden slumber summons thee, wandering sand. Drink not that bitter salt water, for the sorrows of tomorrow have gone away.\"",
+                "Name": "聖顕殿",
+                "Desc": "「眠りなさい、眠りなさい。黄金の眠りが彷徨う砂を呼んでいる。あの苦い塩水を、ここで飲む必要はない。明日の憂悲も、ここには存在しない。」",
                 "Stage": [
                     37,
                     38,
@@ -7960,8 +7960,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1495,
-                "Name": "Great Red Sand",
-                "Desc": "The desert is littered with the remains of a lost civilization, like scattered columns.",
+                "Name": "大赤砂海",
+                "Desc": "失われた文明の遺跡が砂漠に点在するさまは、さながら入り混じる列柱のようだ。",
                 "Stage": [
                     37,
                     38,
@@ -7971,8 +7971,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1496,
-                "Name": "Great Red Sand",
-                "Desc": "The rocks on the eastern edge of the Great Red Sand have been eroded into strange shapes by sandstorms, so it is called the Windward Erosion.",
+                "Name": "大赤砂海",
+                "Desc": "大赤砂海の東側にある山石は、砂嵐の侵蝕によって歪な姿となってしまい、ゆえに風蝕地と呼ばれるようになった。",
                 "Stage": [
                     37,
                     38,
@@ -7982,8 +7982,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1497,
-                "Name": "Great Red Sand",
-                "Desc": "The people of the desert worship the sun. Thus, the land in the direction of the sun at noon is called Land of Upper Setekh.",
+                "Name": "大赤砂海",
+                "Desc": "砂漠の民は太陽を崇拝しているため、太陽が正午にある方向の土地を上風蝕地と呼ぶ。",
                 "Stage": [
                     37,
                     38,
@@ -7993,8 +7993,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1498,
-                "Name": "The Eremites",
-                "Desc": "Hidden deep in the desert, a secret group of Eremites called Thutmose lurk for what remains of King Deshret's power.",
+                "Name": "エルマイト旅団",
+                "Desc": "トトメスという名の隠れエルマイト旅団は砂漠の奥に潜み、キングデシェレトの力の残滓を狙っている。",
                 "Stage": [
                     37,
                     38,
@@ -8004,8 +8004,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1499,
-                "Name": "Sumpter Beast Caravan",
-                "Desc": "Rotund beasts of burden, who are adapted to extreme heat, carry the goods and hopes of researchers and adventurers into the desert time and again.",
+                "Name": "駄獣キャラバン",
+                "Desc": "丸っこいラクラク駄獣は極めて暑い気候に適応しており、学者と冒険者の物資と夢を乗せ、一歩また一歩と砂漠の奥へと進む。",
                 "Stage": [
                     37,
                     38,
@@ -8018,8 +8018,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1500,
-                "Name": "The Wisdom of King Deshret",
-                "Desc": "It is said that, hidden in the deepest of dunes beyond counting, lies the boundless wisdom of King Deshret.",
+                "Name": "キングデシェレトの叡智",
+                "Desc": "噂では、幾万もの砂丘の最奥に、キングデシェレトの無限なる英知が隠されているという。",
                 "Stage": [
                     37,
                     38,
@@ -8029,8 +8029,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1501,
-                "Name": "The Wisdom of King Deshret",
-                "Desc": "It is said that, hidden in the deepest of dunes beyond counting, lies the boundless wisdom of King Deshret. But no one can truly fathom what that boundless wisdom really is.",
+                "Name": "キングデシェレトの叡智",
+                "Desc": "噂では、幾万もの砂丘の最奥に、キングデシェレトの無限なる英知が隠されているという。しかし、その無限なる英知の何たるかを知る者はいなかった。",
                 "Stage": [
                     37,
                     38,
@@ -8040,8 +8040,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1502,
-                "Name": "The Wisdom of King Deshret",
-                "Desc": "As the sands return to the desert, to enter the golden slumber promised by Al-Ahmar is to slumber forever in his wisdom and power.",
+                "Name": "キングデシェレトの叡智",
+                "Desc": "砂が砂漠に戻るのと同じように、アフマルが承諾した黄金の眠りに入ることは、アフマルの知恵と力とともに永遠の眠りにつくことを意味する。",
                 "Stage": [
                     37,
                     38,
@@ -8051,8 +8051,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1503,
-                "Name": "Scarlet Sand Slate",
-                "Desc": "The subject of Vahumana researcher Tirzad Hindi's research seems to be the key to accessing the various ruins in the desert.",
+                "Name": "赤砂の石板",
+                "Desc": "因論派学者ティルザード·ヒンディの研究対象で、砂漠にある各種遺跡に入るための鍵のようだ。",
                 "Stage": [
                     37,
                     38,
@@ -8062,8 +8062,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1504,
-                "Name": "Scarlet Sand Slate",
-                "Desc": "The mysterious stone slate kept by Vahumana researcher Tirzad has the \"power\" to control the mechanisms of the ruins.",
+                "Name": "赤砂の石板",
+                "Desc": "因論派学者ティルザード·ヒンディの代わりに保管している神秘的な石板。遺跡の中にある様々な装置を操る「権能」があるようだ。",
                 "Stage": [
                     37,
                     38,
@@ -8073,8 +8073,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1505,
-                "Name": "Fatui",
-                "Desc": "The power of King Deshret has also attracted the interest of the Fatui, and they can be found within desert ruins.",
+                "Name": "ファデュイ",
+                "Desc": "キングデシェレトの力はファデュイの関心をも惹いたようで、砂漠の遺跡の至るところで彼らの姿を確認できる。",
                 "Stage": [
                     37,
                     38,
@@ -8084,8 +8084,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1506,
-                "Name": "Primal Construct",
-                "Desc": "King Deshret's Guardians performed long-forgotten duties day and night to drive away uninvited guests from entering the ruins.",
+                "Name": "プライマル構造体",
+                "Desc": "キングデシェレト遺跡の守護者。昼夜を顧みず忘れ去られた責務を全うし、遺跡へ侵入する招かれざる客を追い払う。",
                 "Stage": [
                     37,
                     38,
@@ -8095,8 +8095,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1507,
-                "Name": "Primal Construct",
-                "Desc": "According to researcher, the Primal Constructs operate on a principle and source of energy similar to various mysterious mechanisms in the desert.",
+                "Name": "プライマル構造体",
+                "Desc": "学者の研究によれば、プライマル構造体の動作原理とそのエネルギー源は、砂漠にある様々な不思議な装置と似ているのだとか。",
                 "Stage": [
                     37,
                     38,
@@ -8106,8 +8106,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1508,
-                "Name": "Plinth of the Secret Rites",
-                "Desc": "The mechanisms in the ruins of King Deshret, are able to identify if the visitor has enough \"clearance.\"",
+                "Name": "秘儀台座",
+                "Desc": "キングデシェレト遺跡にある装置。来訪者が十分な「権能」を持っているかどうかを識別できる。",
                 "Stage": [
                     37,
                     38,
@@ -8117,8 +8117,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1509,
-                "Name": "Transparency and Revelations",
-                "Desc": "There are mechanisms in the ruins of King Deshret that can hide and show nearby things, impeding the progress of adventurers.",
+                "Name": "透明と具現化",
+                "Desc": "キングデシェレト遺跡には、近くのものを透明にしたり、具現化したりすることのできる装置があり、冒険者の足を止めようとする。",
                 "Stage": [
                     37,
                     38,
@@ -8128,8 +8128,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1510,
-                "Name": "Replicator Keystone",
-                "Desc": "On the floor where the illusions of various mechanisms are projected, there may be a way to reveal the illusions.",
+                "Name": "擬造基石",
+                "Desc": "様々な装置の幻象を投影する床。もしかすると、幻象を具現化する方法が存在するかもしれない。",
                 "Stage": [
                     37,
                     38,
@@ -8139,8 +8139,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1511,
-                "Name": "Primal Ember",
-                "Desc": "There are energy aggregates scattered in the ruins of King Deshret, that when channeled into a Primal Torch, the Primal Ember provides a source of energy for the dormant mechanisms.",
+                "Name": "プライマル火種",
+                "Desc": "キングデシェレト遺跡に散在しているエネルギーブロック。プライマル火種が「プライマル炬火」まで誘導されると、停止している装置のためにエネルギーを供給する。",
                 "Stage": [
                     37,
                     38,
@@ -8150,8 +8150,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1512,
-                "Name": "Primal Obelisk",
-                "Desc": "A landmark of King Deshret's civilization, researchers speculate that the stone tablets were originally made to chronicle important historical events.",
+                "Name": "プライマルオベリスク",
+                "Desc": "キングデシェレト文明のシンボルともいえる建物。学者たちの推測によれば、このオベリスクが建てられた当初の目的は、歴史的に重要な事件を記念するためであったとか。",
                 "Stage": [
                     37,
                     38,
@@ -8161,8 +8161,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1513,
-                "Name": "Benben",
-                "Desc": "It appears to be a special type of Primal Construct, unable to speak, but nevertheless capable of expressing emotions.",
+                "Name": "「ブンブン」",
+                "Desc": "特殊な型番のプライマル構造体、言葉は発せないが、おおよその感情は伝えられる。",
                 "Stage": [
                     37,
                     38,
@@ -8172,8 +8172,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1514,
-                "Name": "Great Red Sand",
-                "Desc": "Many researchers' desert expeditions have been fruitless because they have been unable to get the ruin machinery to work again.",
+                "Name": "大赤砂海",
+                "Desc": "多くの学者が砂漠視察から手ぶらで帰らざるをえなかったのは、遺跡にある装置を再起動させられなかったためだ。",
                 "Stage": [
                     37,
                     38,
@@ -8183,8 +8183,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1515,
-                "Name": "Great Red Sand",
-                "Desc": "Many researchers' desert expeditions have been fruitless because they have been unable to get the ruin machinery to work again. It seems to require a special kind of power to work the system.",
+                "Name": "大赤砂海",
+                "Desc": "多くの学者が砂漠視察から手ぶらで帰らざるをえなかったのは、遺跡にある装置を再起動させられなかったためだ。装置を操作するには、特殊な「権能」が必要らしい。",
                 "Stage": [
                     37,
                     38,
@@ -8194,8 +8194,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1516,
-                "Name": "Illusions",
-                "Desc": "A mirage that dissipates when approached... Murals that only show their face at night... The seemingly transparent but impenetrable wall... <br>In the desert, appearances can be deceiving.",
+                "Name": "幻覚",
+                "Desc": "近づくと消える幻…夜にしか現れない壁画…透明のようですり抜けられない壁…<br>砂漠では、目に見えるものが真実とは限らない。",
                 "Stage": [
                     37,
                     38,
@@ -8205,8 +8205,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1517,
-                "Name": "Ruin Golem",
-                "Desc": "During an ancient war, there was a weapon as tall as a mountain. Today, its system can still be used as normal, and its attack is powerful enough to break apart mountains.",
+                "Name": "「遺跡巨像」",
+                "Desc": "山岳の如く巨大な古代の戦争兵器。武器システムは依然として正常に稼働し、その攻撃は山石を粉砕するほど強力。",
                 "Stage": [
                     39
                 ],
@@ -8214,8 +8214,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1518,
-                "Name": "Golden Rose",
-                "Desc": "Affan carefully cultivates seeds, but they look like stones.",
+                "Name": "「ゴールデンローズ」",
+                "Desc": "アファンお爺さんが心を込めて育てた種。しかし外見は石ころと大差がない。",
                 "Stage": [
                     37
                 ],
@@ -8223,8 +8223,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1519,
-                "Name": "Golden Rose",
-                "Desc": "\"Songs shall defy my fate, overcome my destiny.\" <br> \"They will surpass me, surpass time. They will surpass the ever-lasting withering of life.\"",
+                "Name": "「ゴールデンローズ」",
+                "Desc": "「歌は牙を剥く運命に勝ち、私の結末に勝ち——」<br>「私に勝ち、私の時間に勝ち、永遠に止まぬ消失に勝つだろう。」",
                 "Stage": [
                     37
                 ],
@@ -8232,8 +8232,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1520,
-                "Name": "Eleazar",
-                "Desc": "An ancient affliction singular to Sumeru.<br>It is named for the dark, hardened scales that form on the bodies of those suffering from its effects. <br>It is said that Dar al-Shifa was founded for the treatment of patients unfortunate enough to have the disease.",
+                "Name": "「魔鱗病」",
+                "Desc": "スメールにだけ存在する古い病。<br>患者の体に現れる灰黒色の鱗状組織が名前の由来。<br>ダールアルシファは不幸な魔鱗病患者を治療するために建てられたのだという。",
                 "Stage": [
                     37,
                     38,
@@ -8243,8 +8243,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1521,
-                "Name": "The Withering",
-                "Desc": "This used to be a phenomenon that sometimes appeared above ground, threatening all forms of life. Now, its source has been eradicated.",
+                "Name": "死域",
+                "Desc": "時おり地上に現れ、すべての生命を脅かす現象であったが、<br>死域を生む根源は既に取り除かれた。",
                 "Stage": [
                     29,
                     30,
@@ -8260,8 +8260,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1522,
-                "Name": "The Withering",
-                "Desc": "The name \"Withering Zone\" did not refer to fixed locations. Instead, it referred to areas that had been corroded by some sort of mysterious and ominous power.<br>For now, it is just a matter of cleaning up the existing Withering Zones.",
+                "Name": "死域",
+                "Desc": "特定の場所ではなく、この奇妙で不吉な力によって侵蝕された場所のことを指す。<br>今はもう既存の死域を取り除くだけでいい。",
                 "Stage": [
                     29,
                     30,
@@ -8277,8 +8277,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1523,
-                "Name": "Aranara",
-                "Desc": "The Dendro Archon's creations. Like Nara, they are the people of the forest.",
+                "Name": "アランナラ",
+                "Desc": "草神が創造した生物。「ナラ」と同じように、森の民である。",
                 "Stage": [
                     29,
                     30,
@@ -8292,8 +8292,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1524,
-                "Name": "The Varuna Contraption",
-                "Desc": "Aramuhukunda and the Dendro Archon created this device many moons ago.<br>It has brought much life to the forest.",
+                "Name": "「ヴァルナ神器」",
+                "Desc": "アランムフクンダと草神が数多の日月よりも前に創造したもの。<br>数々の生誕を森にもたらした。",
                 "Stage": [
                     32
                 ],
@@ -8301,8 +8301,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1525,
-                "Name": "The Withering",
-                "Desc": "The Aranara call this \"Marana.\"<br>Now its source has been eradicated.",
+                "Name": "死域",
+                "Desc": "アランナラの間では「マラーナ」と呼ばれている。<br>今はもう死域を生む根源は取り除かれた。",
                 "Stage": [
                     29,
                     30,
@@ -8316,8 +8316,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1526,
-                "Name": "Sabzeruz Festival",
-                "Desc": "A festival established to celebrate the birth of Lesser Lord Kusanali.",
+                "Name": "「花神誕日」",
+                "Desc": "クラクサナリデビの誕生を祝うために設けられたお祭り。",
                 "Stage": [
                     35
                 ],
@@ -8325,8 +8325,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1527,
-                "Name": "Genius Invokation TCG",
-                "Desc": "You can challenge registered players to a duel at The Cat's Tail using the duel invitation board by the counter.",
+                "Name": "七聖召喚",
+                "Desc": "キャッツテールのカウンター横にある招待ボードを使えば、プレイヤー名簿にいるキャラクターをキャッツテールに招いて対戦ができる。",
                 "Stage": [
                     40,
                     41,
@@ -8337,8 +8337,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1528,
-                "Name": "Genius Invokation TCG",
-                "Desc": "You can change the Card Back through Edit Deck.",
+                "Name": "七聖召喚",
+                "Desc": "使用するデッキのカードの裏面は、デッキ編集より変更できる。",
                 "Stage": [
                     40,
                     41,
@@ -8349,8 +8349,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1529,
-                "Name": "Genius Invokation TCG",
-                "Desc": "You can locate card players who are up for a challenge in the open world through the Casket of Tomes' sensor mechanism devised by a Sumeru researcher.",
+                "Name": "七聖召喚",
+                "Desc": "「秘典の箱」には、スメールの学者が作った感知システムが搭載されている。これにより世界探索中、各地で挑戦可能なプレイヤーを見つけることが可能だ。",
                 "Stage": [
                     40,
                     41,
@@ -8361,8 +8361,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1530,
-                "Name": "Genius Invokation TCG",
-                "Desc": "Different TCG players visit The Cat's Tail every week. You can invite them for a duel at any time.",
+                "Name": "七聖召喚",
+                "Desc": "毎週、様々なプレイヤーが酒場に訪れ、いつでも彼らと「七聖召喚」をプレイすることができる。",
                 "Stage": [
                     40,
                     41,
@@ -8373,8 +8373,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1531,
-                "Name": "Genius Invokation TCG",
-                "Desc": "At the start of every Round, 8 Elemental Dice are rolled to determine your resource allotment for this round.",
+                "Name": "七聖召喚",
+                "Desc": "各ラウンド開始時のロールフェーズでは、8個の元素サイコロを振って、そのラウンドのアクションコストを決める。",
                 "Stage": [
                     40,
                     41,
@@ -8388,8 +8388,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1532,
-                "Name": "Genius Invokation TCG",
-                "Desc": "Elemental Attacks will apply the corresponding Character Card with the relevant Element.",
+                "Name": "七聖召喚",
+                "Desc": "元素力を帯びた攻撃は、相手のキャラカードにその元素を付着させられる。",
                 "Stage": [
                     40,
                     41,
@@ -8405,8 +8405,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1533,
-                "Name": "Genius Invokation TCG",
-                "Desc": "When different Elements that can trigger an Elemental Reaction are applied to the same Character Card, an Elemental Reaction will occur.",
+                "Name": "七聖召喚",
+                "Desc": "元素反応は、それぞれ反応可能な元素が同じキャラカードに付着することで起こる。",
                 "Stage": [
                     40,
                     41,
@@ -8422,8 +8422,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1534,
-                "Name": "Genius Invokation TCG",
-                "Desc": "Switching Active Character is a Combat Action. After switching, your opponent will start their Round.",
+                "Name": "七聖召喚",
+                "Desc": "出撃キャラのチェンジは戦闘アクションのひとつである。チェンジした後、相手の戦闘アクションに移る。",
                 "Stage": [
                     40,
                     41,
@@ -8437,8 +8437,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1535,
-                "Name": "Genius Invokation TCG",
-                "Desc": "In the Adventure Challenges of Genius Invokation TCG, you can view the opponent's arrangement of character actions through the Intent System.",
+                "Name": "七聖召喚",
+                "Desc": "「七聖召喚」の冒険挑戦モードでは、意図システムにより敵の行動意図を読むことができる。",
                 "Stage": [
                     40,
                     41,
@@ -8449,8 +8449,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1536,
-                "Name": "Genius Invokation TCG",
-                "Desc": "In the Adventure Challenges of Genius Invokation TCG, you need to pay attention to the number of your opponent's remaining Character Cards. Sometimes, there is more than meets the eye on the battlefield...",
+                "Name": "七聖召喚",
+                "Desc": "「七聖召喚」の冒険挑戦モードでは、相手の残りキャラカードの数に注意しよう。時折、キャラカードはフィールドにいるものだけとは限らないことがある…",
                 "Stage": [
                     40,
                     41,
@@ -8461,8 +8461,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1537,
-                "Name": "Genius Invokation TCG",
-                "Desc": "Switch active characters to avoid upcoming damage from the opponent.",
+                "Name": "七聖召喚",
+                "Desc": "相手の攻撃を避けるために、出撃キャラのチェンジを活用しよう。",
                 "Stage": [
                     40,
                     41,
@@ -8478,8 +8478,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1538,
-                "Name": "Genius Invokation TCG",
-                "Desc": "The Frozen reaction will disable the affected character from making any actions in the current round.",
+                "Name": "七聖召喚",
+                "Desc": "凍結反応によって凍結したキャラは、本ラウンドで行動不能になる。",
                 "Stage": [
                     40,
                     41,
@@ -8495,8 +8495,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1539,
-                "Name": "Genius Invokation TCG",
-                "Desc": "An active character will be knocked away when affected by an Overloaded reaction. The next character on standby will be forced to become the active character.",
+                "Name": "七聖召喚",
+                "Desc": "出撃キャラが過負荷反応を受けるとノックバックが発生し、強制的に次の待機キャラと交代する。",
                 "Stage": [
                     40,
                     41,
@@ -8512,8 +8512,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1540,
-                "Name": "Genius Invokation TCG",
-                "Desc": "Some Skills and Event Cards turn Switching Active Character into Fast Actions. This will allow you to continue your Round after switching characters.",
+                "Name": "七聖召喚",
+                "Desc": "一部のスキルおよびイベントカードによる出撃キャラのチェンジは、クイックアクションと見なされる。そのようなチェンジの場合、アクションを続けることができる。",
                 "Stage": [
                     40,
                     41,
@@ -8529,8 +8529,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1541,
-                "Name": "Heated Battle Mode: Omnipotent Guide",
-                "Desc": "In \"Heated Battle Mode: Omnipotent Guide\" matches, card duelists no longer have to roll Elemental Dice during the Roll Phase.<br>Instead, both sides will obtain 8 Omni Dice directly!",
+                "Name": "熱闘モード：万能ガイド",
+                "Desc": "「熱闘モード：万能ガイド」の対戦において、プレイヤーはロールフェーズで元素サイコロをロールせず、<br>そのまま「万能元素」サイコロを8個獲得！",
                 "Stage": [
                     44
                 ],
@@ -8538,8 +8538,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1542,
-                "Name": "Heated Battle Mode: The Profound Purpose of Practice",
-                "Desc": "During matches played in Heated Battle Mode: The Profound Purpose of Practice, the first Skill or Equipped Talent for every character each Round will cost 1 fewer die.<br>The first Action Card played each Round will cost 2 fewer dice.",
+                "Name": "熱闘モード：修行の奥義",
+                "Desc": "「熱闘モード：修行の奥義」の対戦において、それぞれのキャラカードの、各ラウンドにおける初回のスキル発動または「天賦カード」の装備に必要なコスト-1。<br>各ラウンドで初めて使用するアクションカードのコスト-2。",
                 "Stage": [
                     45
                 ],
@@ -8547,8 +8547,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1543,
-                "Name": "Heated Battle Mode: Reinforcements",
-                "Desc": "In Heated Battle Mode: Reinforcements, all character switches will be considered Fast Actions.<br>Additionally, every time you defeat an opposing character, the turn-initiative remains with you.",
+                "Name": "熱闘モード：全方位サポート",
+                "Desc": "「熱闘モード：全方位サポート」の対戦において、すべての「キャラチェンジ」は「クイックアクション」と見なされる。<br>また、自分のターンで相手のキャラを倒した後、続けてアクションできる。",
                 "Stage": [
                     46
                 ],
@@ -8556,8 +8556,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1544,
-                "Name": "Desert of Hadramaveth",
-                "Desc": "The desert area located in the north of Sumeru. Surrounding the towering Mt. Damavand, there are countless complex and crumbling gullies and canyons spreading in all directions.",
+                "Name": "千尋の砂漠",
+                "Desc": "スメールの北部に位置する砂漠エリア。高くそびえるダマーヴァンド山の周りには、複雑かつ崩れた無数の谷間と峡谷が四方に広がっている。",
                 "Stage": [
                     47
                 ],
@@ -8565,8 +8565,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1545,
-                "Name": "Desert of Hadramaveth",
-                "Desc": "Between canyons of the Desert of Hadramaveth, there are often camps of wandering tribes and desert bandits.<br>They tend to emerge and vanish with sandstorms, so few caravans are willing to visit this desert.",
+                "Name": "千尋の砂漠",
+                "Desc": "千尋の砂漠にある峡谷の間には、流浪の一族や砂漠の賊の宿営地がよく潜んでいる。<br>彼らは砂嵐と共に神出鬼没なため、この砂漠を訪れようとするキャラバンはほとんどいない。",
                 "Stage": [
                     47
                 ],
@@ -8574,8 +8574,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1546,
-                "Name": "Desert of Hadramaveth",
-                "Desc": "According to the legends of some wandering tribes, the huge city Gurabad that was destroyed overnight is hiding somewhere in this exact desert...",
+                "Name": "千尋の砂漠",
+                "Desc": "いくつかの流浪の一族の伝説によると、一夜にして滅びた巨大都市「ジュラバド」は、この砂漠のどこかに隠されているという…",
                 "Stage": [
                     47
                 ],
@@ -8583,8 +8583,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1547,
-                "Name": "Desert of Hadramaveth",
-                "Desc": "Many location names in this desert, such as \"Panjvahe\" and \"Moonblue Canals,\" all come from the distant verdant memories of desert refugees...",
+                "Name": "千尋の砂漠",
+                "Desc": "「五大オアシス」、「ムーンブルー運河」など、この砂漠にある多くの地名は、砂漠を流浪する民たちの遥か昔の青々とした記憶に由来している…",
                 "Stage": [
                     47
                 ],
@@ -8592,8 +8592,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1548,
-                "Name": "Mt. Damavand",
-                "Desc": "In the lost language of the desert dwellers, \"Mt. Damavand\" means \"the mountain from which smoke and ash arise.\"",
+                "Name": "ダマーヴァンド山",
+                "Desc": "砂漠の民の失われた言葉によると、「ダマーヴァンド山」は「煙と塵が舞い上がる山」という意味である。",
                 "Stage": [
                     47
                 ],
@@ -8601,8 +8601,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1549,
-                "Name": "Mt. Damavand",
-                "Desc": "There is a never-ending sandstorm hovering over the hollow mountain of Mt. Damavand, and the wandering tribes in the desert believe that the Eternal Oasis is hiding right within it.",
+                "Name": "ダマーヴァンド山",
+                "Desc": "ダマーヴァンド山の空っぽの山体の上には、永遠に止むことのない砂嵐が渦巻いている。砂漠にある流浪の一族は、「永遠のオアシス」がその中に隠されていると信じているそうだ。",
                 "Stage": [
                     47
                 ],
@@ -8610,8 +8610,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1550,
-                "Name": "Mt. Damavand",
-                "Desc": "Beneath Mt. Damavand are ancient palaces and intricate pipelines... And among them are buried the age-old dreams of the gods and their servants.",
+                "Name": "ダマーヴァンド山",
+                "Desc": "ダマーヴァンド山の下には、古い殿堂と複雑に絡み合うパイプがある…その間には、神とその従者たちの悠久なる夢が埋もれている。",
                 "Stage": [
                     47
                 ],
@@ -8619,8 +8619,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1551,
-                "Name": "The Temples Forsaken",
-                "Desc": "The lost city protruding from the precipice is regarded as \"forsaken\" and an ominous place by the wandering tribes. Desert dwellers grazing Sumpter Beasts always avoid getting close.",
+                "Name": "神に捨てられた殿閣",
+                "Desc": "山壁から突き出た滅んだ都、流浪の一族からは「神に捨てられた」と呼ばれる不吉な地。駄獣を放牧している砂漠の民はいつも、この地を遠く避けるようにしている。",
                 "Stage": [
                     47
                 ],
@@ -8628,8 +8628,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1552,
-                "Name": "The Temples Forsaken",
-                "Desc": "It is said that this once verdant place was ruled by a group of giants, who were finally annihilated in a sandstorm in accordance with the judgment from the heavens...<br>This legend may be older than the ruins themselves.",
+                "Name": "神に捨てられた殿閣",
+                "Desc": "かつて緑豊かだったこの地は、巨人の群れにより統治されていたそうだ。だが、彼らは天の裁きにより、砂嵐の中へと消えてしまった…<br>この伝説は、遺跡自体よりも古いものかもしれない。",
                 "Stage": [
                     47
                 ],
@@ -8637,8 +8637,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1553,
-                "Name": "Safhe Shatranj",
-                "Desc": "This square was named Safhe Shatranj by the ancient residents of this land, but this once-august place was not the strategic chessboard of some reclusive god, but home to an arrogant mortal king's schemes.",
+                "Name": "「神の碁盤」",
+                "Desc": "この広場は、かつて古代の住民に「神の碁盤」と呼ばれていた。だが、そこで計略を巡らすのは引退した神ではなく、傲慢な人間の王だった。",
                 "Stage": [
                     47
                 ],
@@ -8646,8 +8646,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1554,
-                "Name": "Safhe Shatranj",
-                "Desc": "The Chess Pieces on the chessboard all have the function of guiding and teleporting. But they can only be triggered by those with Jinn fragments or powers.",
+                "Name": "「神の碁盤」",
+                "Desc": "「碁盤」にある「駒」は、どれも導きとワープの機能を持っている。だが、それを発動できるのは、ジンニーの欠片や力を持つ人のみだ。",
                 "Stage": [
                     47
                 ],
@@ -8655,8 +8655,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1555,
-                "Name": "The Sands of Three Canals",
-                "Desc": "A beautiful river as navy as a moonlit night once flowed here. That era of glory belonged to songsters and flowers, marble colonnades and glazed domes...",
+                "Name": "「三運河の地」",
+                "Desc": "かつて、ここには月夜のように青く美しい川が流れていた。あの失われた時代は歌女と芳花、大理石の柱廊と琉璃のドームに属していた…",
                 "Stage": [
                     47
                 ],
@@ -8664,8 +8664,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1556,
-                "Name": "The Sands of Three Canals",
-                "Desc": "The people of the desert still cherish the verdant and azure memories of the past, and never forget the name of \"Three Canals.\" <br>The only thing flowing in the river now is the gravel that grinds everything.",
+                "Name": "「三運河の地」",
+                "Desc": "砂の民は今でも昔の青緑色と濃い青の記憶を大切にし、「三運河」の名を忘れない。<br>今や川の中を流れているのは、すべてをすり潰した砂利だ。",
                 "Stage": [
                     47
                 ],
@@ -8673,8 +8673,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1557,
-                "Name": "Debris of Panjvahe",
-                "Desc": "The oases once vast and prosperous thousands of years ago have degenerated into a rugged desert and a barren valley. This place is now a refuge for many birds and animals, and occasionally, some merchants or bandits will come here to rest as well.",
+                "Name": "「五大オアシス」の遺構",
+                "Desc": "幾千年も前に繁栄していた広大なオアシスは、険しい砂漠とひとつの哀れな渓谷に退化した。ここは多くの鳥や獣の避難所であり、貿易商や賊の一味もたまにここへ休憩しに来る。",
                 "Stage": [
                     47
                 ],
@@ -8682,8 +8682,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1558,
-                "Name": "Wenut",
-                "Desc": "In some legends, they were once close relatives and descendants of dragons, and possessed extraordinary power.<br>But that will not prevent the desert dwellers from hunting them for valuable spices.",
+                "Name": "ウェネト",
+                "Desc": "伝説によると、かつてウェネトは龍族の親族と末裔であり、並外れた力を持っていたそうだ。<br>それでも、砂漠の民は貴重な香料を得るために、ウェネトを捕獲するのを止めなかった。",
                 "Stage": [
                     47
                 ],
@@ -8691,8 +8691,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1559,
-                "Name": "Wenut",
-                "Desc": "Legend has it that in the ancient past before even the concept of time was created, these creatures thrived with their progenitors and offspring in a land of verdant grass and colossal trees, traversing through slick soil like fishes diving through the wet.",
+                "Name": "ウェネト",
+                "Desc": "時間の概念が生まれるよりも昔のこと、彼らは大地を覆った芳草や巨木を統制していた。そして、彼らの主宰はその子孫たちと共に、湿った土の中を行き来していた——まるで魚が水の中を泳ぐかのように。",
                 "Stage": [
                     47
                 ],
@@ -8700,8 +8700,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1560,
-                "Name": "Jinn",
-                "Desc": "The master does not choose the Jinn.<br>The Jinn chooses its master.",
+                "Name": "ジンニー",
+                "Desc": "主がジンニーを選ぶのではない。<br>ジンニーが主を選ぶのだ。",
                 "Stage": [
                     47
                 ],
@@ -8709,8 +8709,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1561,
-                "Name": "Jinn",
-                "Desc": "They used to be family to the Lord of Flowers.<br>After the death of their mistress, they were sealed into a silver vase by King Deshret for committing the crime of arrogance. But a few were pardoned and became messengers between King Deshret and the mortals.",
+                "Name": "ジンニー",
+                "Desc": "ジンニーは「花の女王」の眷属だった。<br>女主人が亡くなった後、彼女たちは傲慢の罪でキングデシェレトに銀の瓶へと封印された…だが、一部の者は赦され、キングデシェレトと常人の間の使者となった。",
                 "Stage": [
                     47
                 ],
@@ -8718,8 +8718,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1562,
-                "Name": "Jinn",
-                "Desc": "After King Deshret retired, many Jinn were active in the history of the mortals...",
+                "Name": "ジンニー",
+                "Desc": "キングデシェレトが退位した後、多くのジンニーが常人の歴史の中で活躍した…",
                 "Stage": [
                     47
                 ],
@@ -8727,8 +8727,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1563,
-                "Name": "Jinn",
-                "Desc": "If there are no restrictive facilities made with special materials, the energy radiated by a Jinni will change the surrounding environment and drastically promote the growth of plants.",
+                "Name": "ジンニー",
+                "Desc": "特殊な素材で作られた制限施設がなければ、ジンニーが放射するエネルギーは周囲の環境を変え、植物の異変と成長を促進する。",
                 "Stage": [
                     47
                 ],
@@ -8736,8 +8736,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1564,
-                "Name": "Tanit Tribe",
-                "Desc": "It is said that some wandering tribes will adopt or plunder young children and raise them into Falcons who are devoted to the elders.<br>Only a handful of them can eventually be favored by the tribal leaders.",
+                "Name": "タニット部族",
+                "Desc": "いくつかの流浪の一族は子供を引き取ったり、奪ったりして、彼らを長老に忠実な「猟鷹」に育て上げるそうだ。<br>その中のごく一部の者は、最後に部落の首領の寵児になれる。",
                 "Stage": [
                     47
                 ],
@@ -8745,8 +8745,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1565,
-                "Name": "Tanit Tribe",
-                "Desc": "The Tanit tribe is a matrilineal clan that believes in the Goddess of Flowers, and the Nine Elders share the highest power of the tribe. But recently, things seem to have changed...",
+                "Name": "タニット部族",
+                "Desc": "タニット部族は花神を信仰する母系氏族であり、「九長老」が部族の最高権力を分け合っている。だが最近、状況に変化が生じたようだ…",
                 "Stage": [
                     47
                 ],
@@ -8754,8 +8754,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1566,
-                "Name": "Tanit Tribe",
-                "Desc": "The Tanit tribe rejects outsiders, but they are in no way complacent or conservative.<br>In fact, most of them are wiser than those \"civilized\" from the city.",
+                "Name": "タニット部族",
+                "Desc": "タニット部族はよそ者を拒んでいるが、彼らは決して頑固で保守的な者ではない…<br>実際、彼らの中の多くは街にいる「文明人」よりも賢い。",
                 "Stage": [
                     47
                 ],
@@ -8763,8 +8763,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1567,
-                "Name": "Tanit Tribe",
-                "Desc": "The wandering tribes in the desert have no unified law, nor written rules.<br>The only things that can restrain them are what has been rooted in their blood and habits.",
+                "Name": "タニット部族",
+                "Desc": "砂漠にいる流浪の一族には統一された法律もなければ、書き記された規則もない…<br>彼らを制約できるのは、血統と慣習に根ざしたルールだけだ。",
                 "Stage": [
                     47
                 ],
@@ -8772,8 +8772,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1568,
-                "Name": "Tanit Tribe",
-                "Desc": "After Babel took over the position of Matriarch, she has been pursuing the great cause of revitalizing the oasis.<br>To realize this purpose, she has already made up her mind to sacrifice whatever it takes...",
+                "Name": "タニット部族",
+                "Desc": "バベルは主母の座に就いた後、オアシスを再建するという大業をずっと目指してきた…<br>その目的を果たすために、彼女はとうにすべてを犠牲にする覚悟をしていた…",
                 "Stage": [
                     47
                 ],
@@ -8781,8 +8781,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1569,
-                "Name": "Tanit Tribe",
-                "Desc": "In addition to the plunder known as \"hunting,\" trading is also one of the main sources of income for the Tanit tribe.<br>Their crocodile skin products, spices, and essential oils are extremely popular in Sumeru's markets.",
+                "Name": "タニット部族",
+                "Desc": "「狩猟」と呼ばれる略奪のほかに、取引もタニット部族の主な収入源だ。<br>彼らのワニ革の製品や香料オイルは、スメールの市場で非常に人気がある。",
                 "Stage": [
                     47
                 ],
@@ -8790,8 +8790,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1570,
-                "Name": "Tanit Tribe",
-                "Desc": "\"Only those who master the past can create the future.\"<br>With this idea in mind, the Tanit tribe and its branches have been persevering in exploring the past buried in the desert...",
+                "Name": "タニット部族",
+                "Desc": "「過去を握る者こそが、未来を創ることができるかもしれない。」<br>このような考えを抱え、タニット部族とその支族は砂漠に埋もれた過去を粘り強く探し続けている…",
                 "Stage": [
                     47
                 ],
@@ -8799,8 +8799,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1571,
-                "Name": "Tanit Tribe",
-                "Desc": "Unlike other desert tribes, the Tanit value the power of words and knowledge, but they do not seem to trust the Akasha.",
+                "Name": "タニット部族",
+                "Desc": "他の砂漠の部族とは違い、タニットの人間は文字と知識の力を重んじる。しかし、彼らは「アーカーシャ」を信じていないようだ。",
                 "Stage": [
                     47
                 ],
@@ -8808,8 +8808,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1572,
-                "Name": "Tanit Tribe",
-                "Desc": "There are countless tribes wandering in Deshret Desert, and the Tanit tribe is one of the oldest.",
+                "Name": "タニット部族",
+                "Desc": "キングデシェレト砂漠には、無数の部族が彷徨っている。タニット部族はその中でもっとも古い部族の一つである。",
                 "Stage": [
                     47
                 ],
@@ -8817,8 +8817,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1573,
-                "Name": "Tanit Tribe",
-                "Desc": "For a wandering tribe, the most hated enemy is often not an outsider, but a traitor from within.",
+                "Name": "タニット部族",
+                "Desc": "流浪の一族にとって、もっとも憎むべき敵はよそ者ではなく、内部の裏切り者のほうだ。",
                 "Stage": [
                     47
                 ],
@@ -8826,8 +8826,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1574,
-                "Name": "Tanit Tribe",
-                "Desc": "As a large-scale desert tribe, the Tanit tribe also has many branches.",
+                "Name": "タニット部族",
+                "Desc": "大きな規模を持つ砂漠の部族として、タニット部族にもたくさんの支族がある。",
                 "Stage": [
                     47
                 ],
@@ -8835,8 +8835,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1575,
-                "Name": "Tanit Tribe",
-                "Desc": "From an age long past, in the Desert of Hadramaveth, there used to be an ancient desert tribe named \"Tanit.\"",
+                "Name": "タニット部族",
+                "Desc": "かつて千尋の砂漠には、「タニット」という古い砂漠の部族があった。",
                 "Stage": [
                     47
                 ],
@@ -8844,8 +8844,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1576,
-                "Name": "Scarlet Sand Slate",
-                "Desc": "The mysterious slate left by the civilization that believed in King Deshret has the Clearance to operate many mechanisms in the ruins.",
+                "Name": "赤砂の石板",
+                "Desc": "キングデシェレトを信仰する文明が残した謎の石板。遺跡の中にある様々な装置を操る「権能」があるようだ。",
                 "Stage": [
                     47
                 ],
@@ -8853,8 +8853,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1577,
-                "Name": "Mechanism Guards",
-                "Desc": "These Primal Constructs have been modified by the civilization of Gurabad, with their cores implanted with mindless Jinn fragments to better obey orders from the mortals.",
+                "Name": "装置守衛",
+                "Desc": "ジュラバド文明によって改造されたプライマル構造体。コアにはジンニーの知性を失った欠片が埋め込まれている…そのため、常人の指揮に従うのに向いている。",
                 "Stage": [
                     47
                 ],
@@ -8862,8 +8862,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1578,
-                "Name": "Jinn",
-                "Desc": "It is believed that the great Jinni Ferigees, who voluntarily destroyed herself to protect the city of Gurabad in ancient legends, is still slumbering in the depths of Mt. Damavand...",
+                "Name": "ジンニー",
+                "Desc": "古代の伝説の中で、ジュラバドを守るために自ら身を滅ぼしたという大ジンニーのフェリギスは、今もダマーヴァンド山の奥で眠っているそうだ…",
                 "Stage": [
                     47
                 ],
@@ -8871,8 +8871,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1579,
-                "Name": "Jinn",
-                "Desc": "The great Jinni Ferigees, who voluntarily destroyed herself to protect the city of Gurabad in ancient legends, has now fully dissipated, like the inevitable ending of the Orchard of Pairidaeza.",
+                "Name": "ジンニー",
+                "Desc": "古代の伝説の中で、ジュラバドを守るために自ら身を滅ぼしたという大ジンニーのフェリギスは、今や完全に滅びたそうだ——「永遠のオアシス」の必然的な結末のように。",
                 "Stage": [
                     47
                 ],
@@ -8880,8 +8880,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1580,
-                "Name": "The Eternal Oasis",
-                "Desc": "Sleep, close your eyes, the eternal oasis welcomes the lonely wanderer...<br>Lay upon the pure and flowing streams, for here, memories are forever sweet and pure.",
+                "Name": "「永遠のオアシス」",
+                "Desc": "眠りなさい、眠りなさい。永遠のオアシスは孤独の遊子を迎える…<br>ここでは清らかな泉が流れ、ここでの記憶は永遠に甘美である…",
                 "Stage": [
                     47
                 ],
@@ -8889,8 +8889,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1581,
-                "Name": "Ruin Golem",
-                "Desc": "An ancient war machine that is as steady as a boulder. They say that it was once piloted by humans known as the Schwanenritter.",
+                "Name": "「遺跡巨像」",
+                "Desc": "巨岩のように安定して横たわる古代の戦争兵器。かつて「白鵠騎士」と呼ばれる人間が操縦していたそうだ。",
                 "Stage": [
                     30,
                     39,
@@ -8900,8 +8900,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1582,
-                "Name": "Heated Battle Mode: Tactical Formation",
-                "Desc": "During Heated Battle Mode: Tactical Formation, you and your opponent will use Character Cards selected on the spot and randomly generated Action Cards to battle!",
+                "Name": "熱闘モード：妙策！陣形バトル",
+                "Desc": "「熱闘モード：妙策！陣形バトル」の対戦において、両者はその場で選んだキャラカードを用い、ランダムに生成されたアクションカードを使って対戦する！",
                 "Stage": [
                     50
                 ],
@@ -8909,8 +8909,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1583,
-                "Name": "Pari",
-                "Desc": "The Pari stand charged with the duty to purify the Abyssal defilement infesting the land.",
+                "Name": "花霊",
+                "Desc": "花霊は、大地を侵蝕するアビスの穢れを浄化する責務を担う。",
                 "Stage": [
                     48,
                     49
@@ -8919,8 +8919,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1584,
-                "Name": "Pari",
-                "Desc": "So long as the Khvarena and the Amrita continue to flow, the Pari shall last endlessly through the cycles of life.",
+                "Name": "花霊",
+                "Desc": "霊光と甘露の力が保たれる限り、花霊の生命は絶えず循環する。",
                 "Stage": [
                     48,
                     49
@@ -8929,8 +8929,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1585,
-                "Name": "Pari",
-                "Desc": "According to the legends of the Pari, they are born to three mothers: Amrita, verdure, and flora.",
+                "Name": "花霊",
+                "Desc": "花霊の伝説によれば、彼女たちには草木、甘露、花の三人の母がいる。",
                 "Stage": [
                     48,
                     49
@@ -8939,8 +8939,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1586,
-                "Name": "Pari",
-                "Desc": "The Pari can direct the power of Khvarena and activate mechanisms that contain special energies.",
+                "Name": "花霊",
+                "Desc": "花霊は霊光の力を導き、特殊なエネルギーを秘めた仕掛けを動かすことができる。",
                 "Stage": [
                     48,
                     49
@@ -8949,8 +8949,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1587,
-                "Name": "\"The Sign of Apaosha\"",
-                "Desc": "A mysterious celestial phenomenon that manifests in the desert. It seems to have something to do with the Abyssal catastrophe.",
+                "Name": "「焚真の天象」",
+                "Desc": "砂漠の奥深くに現れる不思議な天象。アビスの災厄と関係があるようだ。",
                 "Stage": [
                     48,
                     49
@@ -8959,8 +8959,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1588,
-                "Name": "\"The Sign of Apaosha\"",
-                "Desc": "A mysterious celestial phenomenon that manifests in the desert. It seems to have something to do with the Abyssal catastrophe.<br>The Khaenri'ahns called this the Sign of Truth in their records and claimed that it represented a yearning for the truth.",
+                "Name": "「焚真の天象」",
+                "Desc": "砂漠の奥深くに現れる不思議な天象。アビスの災厄と関係があるようだ。<br>カーンルイア人の記録では「渇真の天象」と呼ばれているが、これは「真実を渇望する」という意味である。",
                 "Stage": [
                     48,
                     49
@@ -8969,8 +8969,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1589,
-                "Name": "Yasnapati",
-                "Desc": "A term the Pari use to reference bonded comrades in arms.<br>In the human tongue, this seems to mean an \"offerer\" of some kind.",
+                "Name": "謁賛主",
+                "Desc": "花霊が繋がりを築き、共に肩を並べて戦う勇士を指して言う呼称。<br>人間の言葉で言えば、祭主を意味するようだ。",
                 "Stage": [
                     48,
                     49
@@ -8979,8 +8979,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1590,
-                "Name": "Khvarena",
-                "Desc": "The Khvarena that protects the land has the power to purify the defilement.",
+                "Name": "霊光",
+                "Desc": "大地を守る霊光は、穢れを浄化する力を持っている。",
                 "Stage": [
                     48,
                     49
@@ -8989,8 +8989,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1591,
-                "Name": "Harvisptokhm",
-                "Desc": "An ancient tree infested with defilement from the Sign. One can find within the tree the remnants of a long deceased god.",
+                "Name": "万種母樹",
+                "Desc": "穢れた天象に侵蝕された古樹。その中には亡くなった神の残魂が宿っているようだ。",
                 "Stage": [
                     49
                 ],
@@ -8998,8 +8998,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1592,
-                "Name": "Harvisptokhm",
-                "Desc": "A great tree that calls upon timely rains to purify all defilement across the land. One can find within the tree the remnants of a long deceased god.",
+                "Name": "万種母樹",
+                "Desc": "穢れを浄化する恵みの雨を大地に撒き散らす古樹。その中には亡くなった神の残魂が宿っているようだ。",
                 "Stage": [
                     49
                 ],
@@ -9007,8 +9007,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1593,
-                "Name": "Gray Crystals",
-                "Desc": "A crystal formed from residue of Abyssal defilement.<br>It will dissolve upon contact with Khvarena.",
+                "Name": "灰残晶",
+                "Desc": "アビスの穢れの残滓から形成された結晶。<br>霊光の力の影響を受けると溶けて消える。",
                 "Stage": [
                     48,
                     49
@@ -9017,8 +9017,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1594,
-                "Name": "Scions of the Khvarena",
-                "Desc": "Thanks to the nourishment of the Amrita, the Khvarena split apart to manifest countless forms. Some can find themselves dwelling within individual humans, while others might develop an awareness of their own...",
+                "Name": "霊光百種",
+                "Desc": "甘露の滋養のもと、霊光は様々な形に分かれる。中には人に憑依できるものもあれば、己の意識を持つものもある…",
                 "Stage": [
                     49
                 ],
@@ -9026,8 +9026,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1595,
-                "Name": "Nirodha Fruit",
-                "Desc": "The juices of this magical fruit are infused with the power of Amrita.<br>If you can gather this fruit and use it in a throw, you may utilize the power contained within it.",
+                "Name": "ニローダの実",
+                "Desc": "汁に甘露の力が宿る不思議な果実。<br>集めて投げれば、その中の力を利用できるだろう。",
                 "Stage": [
                     48,
                     49
@@ -9036,8 +9036,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1596,
-                "Name": "Tunigi Hollow",
-                "Desc": "This once was a great breach carved out by the Abyss.<br>Its pathway stands blocked at present.",
+                "Name": "トゥニギの黒淵",
+                "Desc": "かつてはアビスに浸食された巨大な裂け目だった。<br>今は道が塞がれている。",
                 "Stage": [
                     48
                 ],
@@ -9045,8 +9045,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1597,
-                "Name": "Vourukasha Oasis",
-                "Desc": "An oasis nourished by the Amrita and the Pari's homeland.",
+                "Name": "甘露花海",
+                "Desc": "甘露で育まれたオアシスで、花霊たちの故郷。",
                 "Stage": [
                     49
                 ],
@@ -9054,8 +9054,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1598,
-                "Name": "Vourukasha Oasis",
-                "Desc": "An oasis nourished by the Amrita and the Pari's homeland.<br>This used to be a fortress made to hold the Abyss's encroachment back.",
+                "Name": "甘露花海",
+                "Desc": "甘露で育まれたオアシスで、花霊たちの故郷。<br>かつてはアビスの侵入を防ぐ要塞だった。",
                 "Stage": [
                     49
                 ],
@@ -9063,8 +9063,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1599,
-                "Name": "Amrita",
-                "Desc": "The remains of an ancient water god engendered the nourishment of life instead of ruination.",
+                "Name": "甘露活水",
+                "Desc": "亡くなった水に棲む魔神が残した残骸は、滅びをもたらすのではなく、生命を育んだのである。",
                 "Stage": [
                     49
                 ],
@@ -9072,8 +9072,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1600,
-                "Name": "Temir Mountains",
-                "Desc": "A legendary mountain range said to be formed from molten metal.<br>The desertfolk view this place as the border of the red desert.",
+                "Name": "鉄和山",
+                "Desc": "伝説によれば鋼鉄が溶けてできたという山。<br>砂漠の民は、赤砂の国の境界としてこれを見る。",
                 "Stage": [
                     48
                 ],
@@ -9081,8 +9081,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1601,
-                "Name": "Order of Skeptics",
-                "Desc": "A mysterious order that dwells in the depths of the desert.<br>The Akademiya calls them the Nagarjunites.",
+                "Name": "スケプティック団",
+                "Desc": "砂漠の奥深くに駐在する謎の教団。<br>教令院は彼らを「ナガルジュナ団」と呼んでいる。",
                 "Stage": [
                     48
                 ],
@@ -9090,8 +9090,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1602,
-                "Name": "Order of Skeptics",
-                "Desc": "A mysterious order that dwells in the depths of the desert. Inheritors of an ancient heroic order.<br>The Akademiya calls them the Nagarjunites.",
+                "Name": "スケプティック団",
+                "Desc": "砂漠の奥深くに駐在する、古代英雄の遺志を継いだ教団。<br>教令院は彼らを「ナガルジュナ団」と呼んでいる。",
                 "Stage": [
                     48
                 ],
@@ -9099,8 +9099,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1603,
-                "Name": "Korybantes",
-                "Desc": "Mysterious drums. According to legends, these instruments were meant to symbolize the union between the Order of Skeptics and the Pari.",
+                "Name": "「コリュバンテス」",
+                "Desc": "不思議な太鼓。スケプティック団と花霊の繋がりを象徴する、重要な道具だと言われている。",
                 "Stage": [
                     48,
                     49
@@ -9109,8 +9109,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1604,
-                "Name": "Korybantes",
-                "Desc": "Mysterious drums. According to legends, these instruments were meant to symbolize the union between the Order of Skeptics and the Pari.<br>However, it seems that the Order might have gotten something wrong.",
+                "Name": "「コリュバンテス」",
+                "Desc": "不思議な太鼓。スケプティック団と花霊の繋がりを象徴する、重要な道具だと言われている。<br>しかし、スケプティック団は何か勘違いをしているようだ…",
                 "Stage": [
                     48,
                     49
@@ -9119,8 +9119,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1605,
-                "Name": "Nasuraia",
-                "Desc": "A title granted to the leader of the Order of the Skeptics. It means something akin to \"one who has epiphanies.\"",
+                "Name": "「ナスライア」",
+                "Desc": "スケプティック団の首領の称号。覚悟の人という意味らしい。",
                 "Stage": [
                     48,
                     49
@@ -9129,8 +9129,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1606,
-                "Name": "Great Songs of Khvarena",
-                "Desc": "Contain the might of the Khvarena.<br>However, they don't seem to possess any self-awareness...",
+                "Name": "霊光絶唱",
+                "Desc": "強力な霊光の力を秘めた存在。<br>しかし、知性は持ち合わせていないようだ…",
                 "Stage": [
                     48,
                     49
@@ -9139,8 +9139,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1607,
-                "Name": "Rite of Chinvat",
-                "Desc": "For reasons unknown, the Tunigi Hollow and the Sign in the sky are joined. A pathway can be opened through a special rite.",
+                "Name": "チンワトの儀",
+                "Desc": "未知の因果によって、トゥニギの黒淵は穢れた天象と繫がっている。特殊な儀式を行えば、通路を開くことができる。",
                 "Stage": [
                     48,
                     49
@@ -9149,8 +9149,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1608,
-                "Name": "The Rite of Ab-Zohr",
-                "Desc": "A rite performed to cleanse the Harvisptokhm of the defilement. It used to be performed by the Order of Skeptics.",
+                "Name": "アブゾーアの儀",
+                "Desc": "「万種母樹」の穢れを払うための儀式。かつてはスケプティック団が行っていた。",
                 "Stage": [
                     48,
                     49
@@ -9159,8 +9159,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1609,
-                "Name": "Twin-Horned Chaplet",
-                "Desc": "The chaplet represents the Khvarena's approval.<br>The bearer of the chaplet can gain power comparable to the divine bird itself.",
+                "Name": "二本角の花冠",
+                "Desc": "花冠は霊光に認められた象徴。<br>これを被る者は、霊光の主に匹敵する権能を得られるという。",
                 "Stage": [
                     48,
                     49
@@ -9169,8 +9169,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1610,
-                "Name": "Twin-Horned Chaplet",
-                "Desc": "The chaplet represents the Khvarena's approval and contains ancient memories.<br>The bearer of the chaplet can gain power comparable to the divine bird itself.",
+                "Name": "二本角の花冠",
+                "Desc": "花冠は霊光に認められた象徴であり、古き記憶と繋がっている。<br>これを被る者は、霊光の主に匹敵する権能を得られるという。",
                 "Stage": [
                     48,
                     49
@@ -9179,8 +9179,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1611,
-                "Name": "Cleansing Pilgrimage",
-                "Desc": "Instead of cleansing the defilement, it may be more accurate to say the filth has just been passed onto the Lord of Amrita.",
+                "Name": "浄罪の巡礼の道",
+                "Desc": "穢れを払ったというより、甘露の主が肩代わりしてくれた、というほうが正しい。",
                 "Stage": [
                     48,
                     49
@@ -9189,8 +9189,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1612,
-                "Name": "Hangeh Afrasiyab",
-                "Desc": "A ruined Khaenri'ahn workshop.<br>One imagines that it might have other titles in their language.",
+                "Name": "アフラシアブ洞窟",
+                "Desc": "かつてカーンルイア人に属していた工房の遺跡。<br>彼らの言葉では別の名前があったはずだろう。",
                 "Stage": [
                     48,
                     49
@@ -9199,8 +9199,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1613,
-                "Name": "Azosite",
-                "Desc": "A mysterious energy-emitting substance that the Khaenri'ahns refined from Ley Lines.<br>It can even activate and power mountain-sized mechanisms.",
+                "Name": "「アゾス物質」",
+                "Desc": "カーンルイア人が地脈から抽出した謎のエネルギー物質。<br>その力は、山のように巨大な機械をも動かせる。",
                 "Stage": [
                     48,
                     49
@@ -9209,8 +9209,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1614,
-                "Name": "Defiled Chamber",
-                "Desc": "A mind-space created from a dead god's awareness. Here, Spenta Hearts are bound in the same realm as the defilement.",
+                "Name": "「染境」",
+                "Desc": "亡くなった神の神識によって創られた意識空間。中には「慈心」が、汚染された穢れと共に封印されている。",
                 "Stage": [
                     48,
                     49
@@ -9219,15 +9219,15 @@ var _LoadTip = [
             },
             {
                 "_id": 1615,
-                "Name": "Elemental Reactions",
-                "Desc": "The character who creates the Elemental Shards through the Crystallize reaction is the one who has triggered the reaction, not the character who picks the shards up to form a shield around themselves.",
+                "Name": "元素反応",
+                "Desc": "結晶反応の「結晶の欠片」によるシールドの創造者は、結晶反応を起こしたキャラクターであり、結晶の欠片を獲得したキャラクターではない。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1616,
-                "Name": "Magic Invite",
-                "Desc": "An invitation letter that can teleport the one who uses it to a specific place. It was found in the letter Alice sent to Klee, and its workings are something of a mystery...",
+                "Name": "「不思議な招待状」",
+                "Desc": "使用者を特定の場所にワープさせることができる招待状。アリスがクレーに送った手紙に同封されていたものだが、その原理は未だ謎のまま…",
                 "Stage": [
                     51
                 ],
@@ -9235,8 +9235,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1617,
-                "Name": "Veluriyam Mirage",
-                "Desc": "A Domain hidden within a wondrous bottle. It is a beautiful and quiet place, and various special Hydro life-forms dwell within it...",
+                "Name": "「ヴェルーリヤ·ミラージュ」",
+                "Desc": "奇妙な瓶の中に隠された秘境。静謐で美しく、中には特別な水元素の生命が宿っている…",
                 "Stage": [
                     51
                 ],
@@ -9244,8 +9244,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1618,
-                "Name": "Hydro Eidolons",
-                "Desc": "Life-forms that live within the Veluriyam Mirage. Klee calls them \"Water Droplets,\" and they appear to have the power to transform into various forms...",
+                "Name": "「水形幻霊」",
+                "Desc": "「ヴェルーリヤ·ミラージュ」の中に棲む奇妙な生命体。クレーはそれを「シズクちゃん」と呼んでいる。様々なものに幻化する能力を持っているようだ…",
                 "Stage": [
                     51
                 ],
@@ -9253,8 +9253,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1619,
-                "Name": "Streaming Projectors",
-                "Desc": "One of the most important mechanisms in the Veluriyam Mirage, it can create various objects based on the shapes of items and the imagination of its user.<br>You can use a Streaming Projector to enter a Preprint's world...",
+                "Name": "「集流映写灯」",
+                "Desc": "「ヴェルーリヤ·ミラージュ」の極めて重要な装置の一つ。アイテムの形状や使用者の想像に基づいて、様々なものを創造できる…<br>「集流映写灯」を通して「先成図」の世界に入ることができる…",
                 "Stage": [
                     51
                 ],
@@ -9262,8 +9262,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1620,
-                "Name": "Choo-Choo Cart",
-                "Desc": "A vehicle created by Klee out of Jumpy Dumpty components, it can travel speedily on several tracks that are already present in the Veluriyam Mirage.",
+                "Name": "「びゅんびゅん爆速車」",
+                "Desc": "クレーが「ボンボン爆弾」の部品を利用して造った乗り物。「ヴェルーリヤ·ミラージュ」の各地に元から存在するレールの上を高速で移動できる。",
                 "Stage": [
                     51
                 ],
@@ -9271,8 +9271,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1621,
-                "Name": "Special Hide-and-Seek",
-                "Desc": "The friendly Hydro Eidolons enjoy changing into various shapes and playing Hide-and-Seek with guests. If you can beat them at this game, you can get the presents they have prepared...",
+                "Name": "特別な「かくれんぼ」",
+                "Desc": "情熱的な水形幻霊は様々なものに幻化して、お客さんと「かくれんぼ」するのが好きなようだ。ゲームに勝つことができれば、水形幻霊たちが用意したプレゼントを獲得できる…",
                 "Stage": [
                     51
                 ],
@@ -9280,8 +9280,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1622,
-                "Name": "Fairgrounds",
-                "Desc": "An important part of the Veluriyam Mirage in which many colorful tents and beautiful lights have been placed. It can be used to organize large celebrations...",
+                "Name": "「遊園フェア」",
+                "Desc": "「ヴェルーリヤ·ミラージュ」における重要なエリア。色とりどりのテントと辺りを埋め尽くす華やかなライトは、大切なお祭りを開催する際に使われる…",
                 "Stage": [
                     51
                 ],
@@ -9289,8 +9289,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1623,
-                "Name": "Hydro Creatures",
-                "Desc": "Hydro life-forms that live in the Veluriyam Mirage. They appear like normal animals and will not attack anyone of their own accord due to their gentle nature.",
+                "Name": "水形動物",
+                "Desc": "「ヴェルーリヤ·ミラージュ」の中に棲む水元素の生命体。普通の動物と似た外見をしており、性格は温順。自発的に相手を襲うことはない。",
                 "Stage": [
                     51
                 ],
@@ -9298,8 +9298,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1624,
-                "Name": "Daiya's Three-Day Reverie",
-                "Desc": "One of the various attractions in the Veluriyam Mirage. Search for these special Announcement Speakers and follow their instructions to experience this unique game mode...",
+                "Name": "「ダイアの三日空想」",
+                "Desc": "「ヴェルーリヤ·ミラージュ」の中の大型アトラクションの一つ。奇妙なお知らせスピーカーを見つけて案内に従えば、このアトラクションのユニークな遊び方を体験できる…",
                 "Stage": [
                     51
                 ],
@@ -9307,8 +9307,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1625,
-                "Name": "Announcement Speakers",
-                "Desc": "A voice-carrying device that can be found in the Veluriyam Mirage. It can send information to guests in a quick and convenient fashion. Perhaps these devices use the Mirage's unique energies, because they can only operate within its bounds...",
+                "Name": "お知らせスピーカー",
+                "Desc": "「ヴェルーリヤ·ミラージュ」の各地で見られるスピーカー。観光客に手間をかけずにお知らせをお届けできる。「ヴェルーリヤ·ミラージュ」の中の特殊な力が施されているのか、この神秘的な秘境でしか動作しない装置…",
                 "Stage": [
                     51
                 ],
@@ -9316,8 +9316,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1626,
-                "Name": "Source of All Waters",
-                "Desc": "With the blessings of Transoceanic Sourcewater, you can explore the Great Terrestrial Lake of Fontaine unobstructed.",
+                "Name": "万水の源",
+                "Desc": "異海源水の祝福により、フォンテーヌの地上大湖の水中を自由に行き来できる。",
                 "Stage": [
                     52,
                     53,
@@ -9331,8 +9331,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1627,
-                "Name": "Source of All Waters",
-                "Desc": "With the blessings of Transoceanic Sourcewater, your movements underwater will not consume stamina, but \"Aquatic Stamina.\"",
+                "Name": "万水の源",
+                "Desc": "異海源水の祝福の力により、水中で行動する際はスタミナの代わりに、「水中スタミナ」を消費する。",
                 "Stage": [
                     52,
                     53,
@@ -9346,8 +9346,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1628,
-                "Name": "Source of All Waters",
-                "Desc": "With the blessings of Transoceanic Sourcewater, you can temporarily absorb the powers of Xenochromatic Fontemer Aberrants, claiming them for your own.",
+                "Name": "万水の源",
+                "Desc": "異海源水の祝福により、一時的に原海アベラント「亜種」の力を利用することができる。",
                 "Stage": [
                     52,
                     53,
@@ -9361,8 +9361,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1629,
-                "Name": "Source of All Waters",
-                "Desc": "In the embrace of the ancient waters,<br>may you find enlightenment.",
+                "Name": "万水の源",
+                "Desc": "古の水に包まれ、<br>啓示が得られますように。",
                 "Stage": [
                     52,
                     53,
@@ -9376,8 +9376,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1630,
-                "Name": "Great Terrestrial Lake",
-                "Desc": "Those with Visions, and perhaps a few very special individuals, can breathe and speak in the waters of the Great Terrestrial Lake of Fontaine.",
+                "Name": "地上大湖",
+                "Desc": "「神の目」を持つ者、或いはそれよりも特殊な者は、フォンテーヌの地上大湖の水中でも息をしたり、喋ったりできる。",
                 "Stage": [
                     52,
                     53,
@@ -9392,8 +9392,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1631,
-                "Name": "Fontaine",
-                "Desc": "Sometimes, the weakpoints of Fontemer Seagrass will flash with a special light. These nodes will regenerate quickly.",
+                "Name": "フォンテーヌ",
+                "Desc": "時に、原海海草の脆い節は、特殊な光を放つ。それらの節は、すぐに再生する。",
                 "Stage": [
                     52,
                     53,
@@ -9407,36 +9407,36 @@ var _LoadTip = [
             },
             {
                 "_id": 1632,
-                "Name": "Combat",
-                "Desc": "When changes to Max HP cause changes to current HP, effects triggered by increases or decreases in \"current HP\" will not be triggered.",
+                "Name": "戦闘",
+                "Desc": "HP上限の変化により現在HPが変わったとき、「現在HP」のアップまたはダウンによる効果は発動されない。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1633,
-                "Name": "Combat",
-                "Desc": "When under the effects of \"Bond of Life,\" the healing the character receives will instead be absorbed by the Bond of Life. After the character is healed for an amount equivalent to the Bond of Life, the Bond of Life will be cleared.",
+                "Name": "戦闘",
+                "Desc": "「命の契約」状態中、キャラクターの受ける治療効果は、命の契約に吸収される。命の契約と同等の回復量を吸収した後、命の契約はクリアされる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1634,
-                "Name": "Combat",
-                "Desc": "The Bond of Life effect can stack. The amount of healing required to clear the Bond of Life will increase with the total amount of the Bonds of Life.",
+                "Name": "戦闘",
+                "Desc": "「命の契約」は再度付与することができる。再度付与されると、それをクリアするための回復量も上乗せされる。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1635,
-                "Name": "Combat",
-                "Desc": "If not cleared by actively healing or removed by using a Statue of The Seven, the duration of Bond of Life will be very long indeed.",
+                "Name": "戦闘",
+                "Desc": "自分からクリアする、または七天神像などを通してクリアしないと、「命の契約」は長時間持続する。",
                 "Stage": [],
                 "Ver": ""
             },
             {
                 "_id": 1636,
-                "Name": "Pneuma and Ousia",
-                "Desc": "Fontaine's atmosphere, Water Veins, and land all contain the special energies known as \"Pneuma\" and \"Ousia.\"",
+                "Name": "プネウマとウーシア",
+                "Desc": "フォンテーヌの大気、水脈、土壌には、「プネウマ」と「ウーシア」と呼ばれるエネルギーの性質が存在する。",
                 "Stage": [
                     52,
                     53,
@@ -9451,8 +9451,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1637,
-                "Name": "Pneuma and Ousia",
-                "Desc": "Pneuma and Ousia themselves do not provide energy, but when these two different properties come into contact, an annihilation reaction occurs, creating a large amount of energy.",
+                "Name": "プネウマとウーシア",
+                "Desc": "「プネウマ」と「ウーシア」自体にエネルギーはないが、この二つの性質が交わると、対消滅が発生し、大量のエネルギーが生まれる。",
                 "Stage": [
                     52,
                     53,
@@ -9467,8 +9467,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1638,
-                "Name": "Fontaine",
-                "Desc": "Ever since Alain Guillotin invented energy blocks over 400 years ago, the operations of most of Fontaine's clockwork meka have been powered via controlled pneuma-ousia annihilation reactions provided by those energy blocks.",
+                "Name": "フォンテーヌ",
+                "Desc": "アラン·ギヨタンは四百年以上前、今でも流行しているエネルギーモジュールを発明した。フォンテーヌのほとんどのクロックワーク·マシナリーは、それによって提供される制御可能なプネウムシア対消滅エネルギーに依存している。",
                 "Stage": [
                     52,
                     53,
@@ -9483,8 +9483,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1639,
-                "Name": "Fontaine",
-                "Desc": "Energy blocks providing power via controlled pneuma-ousia annihilation reactions are naturally unstable. When producing large amounts of power, they may exhibit the characteristics of pneuma or ousia. At this time, external inputs can cause the energy block to overload.",
+                "Name": "フォンテーヌ",
+                "Desc": "制御可能なプネウムシア対消滅エネルギーを提供するエネルギーモジュールは、先天的な不安定性を持つ。そのため大量のエネルギーが生成される際は、「プネウマ」か「ウーシア」のエネルギー特徴が表れる。この時に外部から力を加えれば、それをオーバーロードさせることができるかもしれない。",
                 "Stage": [
                     52,
                     53,
@@ -9499,8 +9499,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1640,
-                "Name": "Fontaine",
-                "Desc": "Due to their power sources being reliant on Fontaine's environment, despite the relative convenience different clockwork meka provide for work, life, adventuring, and less savory activities, they are rare in Fontaine's countryside.",
+                "Name": "フォンテーヌ",
+                "Desc": "エネルギー供給が環境に依存しているため、たとえ作業や日常生活、冒険、堂々と言えない活動などにおいて、様々なクロックワーク·マシナリーが相当な利便性を提供できたとしても、フォンテーヌ以外ではほとんど見かけることはない。",
                 "Stage": [
                     52,
                     53,
@@ -9515,8 +9515,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1641,
-                "Name": "Great Terrestrial Lake",
-                "Desc": "Fontemer Aberrants are a special kind of aquatic creature that has evolved within Fontaine's terrestrial lakes.",
+                "Name": "地上大湖",
+                "Desc": "「原海アベラント」はフォンテーヌの地上大湖で進化した水生動物である。",
                 "Stage": [
                     52,
                     53,
@@ -9530,8 +9530,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1642,
-                "Name": "Fontaine",
-                "Desc": "From a geographical perspective, the great lake lying atop Fontaine's terrestrial landmass is a \"lake.\" However, Fontainians themselves often refer to it as a \"sea.\"",
+                "Name": "フォンテーヌ",
+                "Desc": "地理の性質から言えば、フォンテーヌの地上大湖は「湖」であるが、フォンテーヌの人々はそれを「海」と呼んでいる。",
                 "Stage": [
                     52,
                     53,
@@ -9546,8 +9546,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1643,
-                "Name": "Great Terrestrial Lake",
-                "Desc": "Bullet Barnacles are technically a type of \"Fontemer Aberrant,\" and their natural enemy is the Armored Crab.",
+                "Name": "地上大湖",
+                "Desc": "厳密に言うと、弾丸フジツボも「原海アベラント」の一つである。その天敵は重甲ヤドカニのようだ。",
                 "Stage": [
                     52,
                     53,
@@ -9561,8 +9561,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1644,
-                "Name": "Great Terrestrial Lake",
-                "Desc": "Occasionally, massive underwater maelstroms can be found in Fontaine. These whirlpools are called \"ocean currents\" by underwater explorers. After entering an ocean current, the powerful current will sweep you along, and may take you someplace unexpected...",
+                "Name": "地上大湖",
+                "Desc": "フォンテーヌの水中では、時に大きな水元素の渦を見かけることがある。この渦は水中で冒険する者から「海流」と呼ばれている。海流に入ると、強い水の流れに巻き込まれる。この方法を使えば、時おり予想外の場所に辿り着けるかもしれない…",
                 "Stage": [
                     52,
                     53,
@@ -9576,8 +9576,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1645,
-                "Name": "Pneuma and Ousia",
-                "Desc": "Due to Fontaine's special geography, during your adventures, you may come across naturally occurring or artificial pneuma and ousia energy blocks. They can be used to obtain the associated pneuma or ousia properties.",
+                "Name": "プネウマとウーシア",
+                "Desc": "フォンテーヌの地理的特性により、冒険中、自然に生成された、或いは人によって作られた「プネウマ」や「ウーシア」のエネルギークラスターを稀に見かけることがある。それらを利用すると、一時的に相応の性質を得ることができる。",
                 "Stage": [
                     52,
                     53,
@@ -9591,8 +9591,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1646,
-                "Name": "Hydrogranum",
-                "Desc": "A wondrous hydro creature that appears only in places with abundant Hydro energy like the nation of Fontaine. When Hydrograna are concentrated together, they will become a Hydro Core.",
+                "Name": "水の種",
+                "Desc": "フォンテーヌのような、水元素が豊富な国にしか現れない不思議なもの。複数の水の種が集まると、より「水量」が豊富な「水の核」となる。",
                 "Stage": [
                     52,
                     53,
@@ -9606,8 +9606,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1647,
-                "Name": "Hydrogranum",
-                "Desc": "It is said that if you are traveling with a Hydrogranum, and are immersed in water, the number of Hydrogranum will increase...",
+                "Name": "水の種",
+                "Desc": "噂では、水の種を持っているときに水に浸かると、水の種の数が知らずに増えていくらしい…",
                 "Stage": [
                     52,
                     53,
@@ -9621,8 +9621,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1648,
-                "Name": "Great Terrestrial Lake",
-                "Desc": "Fontaine's waters contain the power of life, and sometimes this power is concentrated, precipitating out of the water and forming a \"Recovery Orb\" which can help people recover their vitality.",
+                "Name": "地上大湖",
+                "Desc": "フォンテーヌの水には命の力が秘められている。時にその力は凝縮し、活気を回復できる「リカバリーオーブ」になる。",
                 "Stage": [
                     52,
                     53,
@@ -9636,8 +9636,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1649,
-                "Name": "Fontaine",
-                "Desc": "The Great Terrestrial Lake atop the waterfall, the source of all the Water Veins on the continent.",
+                "Name": "フォンテーヌ",
+                "Desc": "滝の上にある地上大湖、大陸の水脈の源である。",
                 "Stage": [
                     52,
                     53,
@@ -9652,8 +9652,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1650,
-                "Name": "Court of Fontaine",
-                "Desc": "Amid the endless grinding of the gears of the law, the great lake atop the land embraces the steadily progressing City of Water.",
+                "Name": "フォンテーヌ廷",
+                "Desc": "法律の歯車が果てしなく噛み合う中、地上大湖に包まれて穏やかに前進する水の都。",
                 "Stage": [
                     52,
                     53,
@@ -9668,8 +9668,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1651,
-                "Name": "Forging",
-                "Desc": "Not only can the Beaumont Workshop's Auto-Smith create reliable equipment, its manager, Estelle, can also produce blueprints based on ancient weapons.<br>If you pick up extra materials during your travels, perhaps giving them to Estelle in return for those blueprints would be a good choice.",
+                "Name": "鍛造",
+                "Desc": "「ボーモント工房」は、自慢のオートスミスを使って頼もしい装備を作ることができる。それだけでなく、工房を管理するエスタブレは、古代の武器をモデルに図譜も作ったりしている。<br>旅で余分な素材を手に入れたら、エスタブレに渡して図譜と交換するのもいいかもしれない。",
                 "Stage": [
                     54
                 ],
@@ -9677,8 +9677,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1652,
-                "Name": "Cooking",
-                "Desc": "The strongest scent in Fontaine is the smell of coffee, and the smell of coffee comes from Café Lutece.<br>The café also provides an open kitchen free for public use, so that anyone who wishes to try cooking may do so freely.",
+                "Name": "料理",
+                "Desc": "フォンテーヌ廷で最も強い匂いはコーヒーの香りである。その香りは「カフェ·リュテス」から来ているらしい。<br>このカフェには調理設備が用意されていて、料理を試してみたい人は自由に使える。",
                 "Stage": [
                     54
                 ],
@@ -9686,8 +9686,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1653,
-                "Name": "Elemental Sigils",
-                "Desc": "Hydro Sigils are scattered throughout Fontaine, and are a small treasure often found while adventuring.<br>Toss them into the Fountain of Lucine on Erinnyes, and the fountain may provide rewards in return.",
+                "Name": "元素の印",
+                "Desc": "「水の印」はフォンテーヌの各地に散らばっており、冒険でよく見かける小さな宝物である。<br>それをエリニュス島のルキナの泉に投げ入れると、泉からの返礼がもらえるかもしれない。",
                 "Stage": [
                     52,
                     53,
@@ -9702,8 +9702,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1654,
-                "Name": "Elemental Sigils",
-                "Desc": "Few people know that the true origin of throwing coins into the fountain comes from tossing Hydro Sigils into the Fountain of Lucine, which is in fact the correct way of making a wish to the fountain.",
+                "Name": "元素の印",
+                "Desc": "あまり知られていないが、冒険で獲得した「水の印」をエリニュス島のルキナの泉に投げ入れることこそ、泉に願い事をする正しい方法であり、そして、この風習の本当の由来でもある。",
                 "Stage": [
                     52,
                     53,
@@ -9718,8 +9718,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1655,
-                "Name": "City Reputation",
-                "Desc": "Once you have gained enough Reputation and earned the praise of The Steambird, some merchants and shops may be willing to give you discounts. Is this the power of the press?",
+                "Name": "都市評判",
+                "Desc": "評判を上げて『スチームバード新聞』の賞賛を得ることができれば、一部のショップから割引サービスをしてくれるかもしれない。これが出版物の力というものだろうか？",
                 "Stage": [
                     52,
                     53,
@@ -9734,8 +9734,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1656,
-                "Name": "City Reputation",
-                "Desc": "After you have gained enough Reputation, The Steambird's Editor-in-Chief Euphrasie may be willing to share a few rare recipes with you.",
+                "Name": "都市評判",
+                "Desc": "評判を十分に上げれば、『スチームバード新聞』の編集長ユーフラシアからレアな配合が獲得できるかもしれない。",
                 "Stage": [
                     52,
                     53,
@@ -9750,8 +9750,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1657,
-                "Name": "City Reputation: Requests",
-                "Desc": "The Steambird's Editor-in-Chief Euphrasie uses the paper's reputation and reach to collect requests from all citizens of Fontaine, and help connect them with capable helpers to solve their issues.<br>After earning Euphrasie's trust, you too will be such a capable helper, and can use this method to increase your Reputation in Fontaine.",
+                "Name": "都市評判·住民リクエスト",
+                "Desc": "『スチームバード新聞』の編集長ユーフラシアは、新聞の人気と宣伝力を利用してフォンテーヌの住民リクエストを集め、彼らの問題を解決してくれる有能な人材を探している。<br>ユーフラシアの信頼を得られれば、「有能な人材」として、フォンテーヌでの評判を上げることができるだろう。",
                 "Stage": [
                     52,
                     53,
@@ -9766,8 +9766,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1658,
-                "Name": "City Reputation: Bounties",
-                "Desc": "The Steambird's Editor-in-Chief Euphrasie uses intelligence from Maison Gardiennage personnel and travelers to collect and collate information on dangerous monsters, out-of-control meka, and bandits, publishing the information along with bounties.<br>Earn her trust, and you will be able to read Fontaine's current Bounties, and use this method to increase your Reputation.",
+                "Name": "都市評判·討伐懸賞",
+                "Desc": "『スチームバード新聞』の編集長ユーフラシアは、執律庭メンバーや旅人からの情報を整理し、危険な魔物、暴走したマシナリー、盗賊などの情報をまとめ、懸賞を出している。<br>彼女の信頼を得られれば、フォンテーヌでの「討伐懸賞」のターゲットを確認でき、評判を上げることができるだろう。",
                 "Stage": [
                     52,
                     53,
@@ -9782,8 +9782,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1659,
-                "Name": "Fontaine",
-                "Desc": "Please subscribe to The Steambird!",
+                "Name": "フォンテーヌ",
+                "Desc": "『スチームバード新聞』をぜひご購読ください！",
                 "Stage": [
                     54
                 ],
@@ -9791,8 +9791,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1660,
-                "Name": "Fontaine",
-                "Desc": "Fontaine's law enforcement service is known as the Maison Gardiennage, and they are responsible for public order and safety in Fontaine. They have a special branch known as the Special Security and Surveillance Patrol.",
+                "Name": "フォンテーヌ",
+                "Desc": "フォンテーヌで法を執行する機関は「執律庭」と呼ばれ、フォンテーヌ全体の治安を維持する責任を担っている。その下には「特巡隊」と呼ばれる特殊な機関がある。",
                 "Stage": [
                     52,
                     53,
@@ -9807,8 +9807,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1661,
-                "Name": "Fontaine",
-                "Desc": "In Fontaine's public authority apparatus, the Melusine race is extremely active. Though they have few combat abilities, their investigative abilities are extremely reliable, and thus they are often employed by the Marechaussee Phantom.",
+                "Name": "フォンテーヌ",
+                "Desc": "フォンテーヌの国家権力体系において、メリュジーヌという種族は大いに活躍している。戦闘能力こそ弱いが、メリュジーヌは一般的に非常に頼りになる偵察能力を持っているため、「マレショーセ·ファントム」で働いている場合が多い。",
                 "Stage": [
                     52,
                     53,
@@ -9823,8 +9823,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1662,
-                "Name": "Fontaine",
-                "Desc": "Ordinary civilians often purchase combat meka for various purposes. Of course, such purchases are normally registered and recorded. Normally, at least.",
+                "Name": "フォンテーヌ",
+                "Desc": "様々な目的から、一般市民が戦闘用のクロックワーク·マシナリーを購入することはよくある。一般的に言って、このようなことは資料に記録する必要がある。あくまでも、「一般的」に。",
                 "Stage": [
                     52,
                     53,
@@ -9839,8 +9839,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1663,
-                "Name": "Fontaine",
-                "Desc": "The Maison Ordalie manages Fontaine's judicial system, and the Chief Justice of Fontaine, known as the Iudex, is Neuvillette.",
+                "Name": "フォンテーヌ",
+                "Desc": "「検律庭」はフォンテーヌの司法を管理している。そして、フォンテーヌの最高審判官の名はヌヴィレットである。",
                 "Stage": [
                     52,
                     53,
@@ -9855,8 +9855,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1664,
-                "Name": "Fontaine",
-                "Desc": "The Steambird, all the latest news in Fontaine, hot off the press!",
+                "Name": "フォンテーヌ",
+                "Desc": "『スチームバード新聞』はあなたに、フォンテーヌの最新情報をお届けいたします！",
                 "Stage": [
                     52,
                     53,
@@ -9871,8 +9871,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1665,
-                "Name": "Melusines",
-                "Desc": "A fantastical race that inhabits Fontaine.",
+                "Name": "メリュジーヌ",
+                "Desc": "フォンテーヌで活躍している不思議な種族。",
                 "Stage": [
                     52,
                     53,
@@ -9887,8 +9887,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1666,
-                "Name": "Melusines",
-                "Desc": "A fantastical race that inhabits Fontaine.<br>They seem to originate from Merusea Village, deep within Elynas.",
+                "Name": "メリュジーヌ",
+                "Desc": "フォンテーヌで活躍している不思議な種族。<br>エリナスの奥にあるメリュシー村から来たらしい。",
                 "Stage": [
                     52,
                     53,
@@ -9903,8 +9903,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1667,
-                "Name": "Fontaine",
-                "Desc": "Within Elynas' interior, strange prisms may sometimes be found, and they will release energy in response to external stimuli.<br>Sometimes unactivated prisms need energy from other prisms before they can be activated and release energy.",
+                "Name": "フォンテーヌ",
+                "Desc": "エリナスの内部では、たまに奇妙な「プリズム」を見かけることがある。プリズムは、外界からの刺激を受けるとエネルギーを放つ。<br>まだ活性化していない状態のプリズムは、他のプリズムから放たれるエネルギーを受けて初めて、活性化状態へと変わり、エネルギーを放つことができる。",
                 "Stage": [
                     53
                 ],
@@ -9912,8 +9912,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1668,
-                "Name": "Melusines",
-                "Desc": "Melusines are extremely young as a race.",
+                "Name": "メリュジーヌ",
+                "Desc": "メリュジーヌはとても若い種族である。",
                 "Stage": [
                     53
                 ],
@@ -9921,8 +9921,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1669,
-                "Name": "Melusines",
-                "Desc": "Melusines are extremely young as a race.<br>A tragic battle once occurred within Elynas, and the Melusines were only born after this battle.",
+                "Name": "メリュジーヌ",
+                "Desc": "メリュジーヌはとても若い種族である。<br>かつて、エリナスの内部で激しい戦いが起きた。メリュジーヌはその戦いの後に生まれた。",
                 "Stage": [
                     53
                 ],
@@ -9930,8 +9930,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1670,
-                "Name": "Fortress of Meropide",
-                "Desc": "An underwater stronghold that has a measure of autonomy and self-governance from Fontaine's legal systems.<br>This is where those who have stood trial and been sentenced are sent, and it is also the largest manufacturer of Fontaine's clockwork meka.",
+                "Name": "メロピデ要塞",
+                "Desc": "フォンテーヌの司法システムから独立し、自治という形で存在する水中要塞。<br>審判によって追放された囚人が収容される場所であり、フォンテーヌ最大のクロックワーク·マシナリー生産機関でもある。",
                 "Stage": [
                     52,
                     53,
@@ -9946,8 +9946,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1671,
-                "Name": "Fortress of Meropide",
-                "Desc": "The lower levels of the Geode Mine Shaft contain many unusual ores...",
+                "Name": "メロピデ要塞",
+                "Desc": "下層のジオード鉱坑道には非常に豊富な鉱物資源が眠っている…",
                 "Stage": [
                     56
                 ],
@@ -9955,8 +9955,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1672,
-                "Name": "Fortress of Meropide",
-                "Desc": "Different people of different backgrounds come here for all kinds of different reasons. Here, they can live peaceful, regimented lives, free from fear — no matter what they've gone through.",
+                "Name": "メロピデ要塞",
+                "Desc": "様々な身分の人が様々な理由でここにやってくる。しかし彼らのこれまでの境遇がどんなものでも、ここではみな規則正しく、雨風を凌いで、平等に生活できる。",
                 "Stage": [
                     56
                 ],
@@ -9964,8 +9964,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1673,
-                "Name": "Credit Coupons",
-                "Desc": "A currency only used in the Fortress of Meropide. It can make that which is unfair, fair.",
+                "Name": "特別許可券",
+                "Desc": "メロピデ要塞でのみ流通する通貨。不公平を公平に変えることができる。",
                 "Stage": [
                     56
                 ],
@@ -9973,8 +9973,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1674,
-                "Name": "Credit Coupons",
-                "Desc": "A currency only used in the Fortress of Meropide. It can be used to purchase anything except \"freedom\" and \"life\"...",
+                "Name": "特別許可券",
+                "Desc": "メロピデ要塞でのみ流通する通貨。「自由」と「命」以外、何でも買えるそうだ。",
                 "Stage": [
                     56
                 ],
@@ -9982,8 +9982,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1675,
-                "Name": "Welfare Meals",
-                "Desc": "A meal offered by the Fortress of Meropide's Coupon Cafeteria. Since it's free, it comes with a few risks and surprises.",
+                "Name": "サービス食",
+                "Desc": "メロピデ要塞の「特別許可食堂」で提供される食事。無料だからこそ、想定外のサプライズやちょっとしたリスクも。",
                 "Stage": [
                     56
                 ],
@@ -9991,8 +9991,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1676,
-                "Name": "Welfare Meals",
-                "Desc": "A fortune slip included with Welfare Meals. The words written on them have been collected from a variety of different sources, and reflect an equally great range of perspectives and aspirations.",
+                "Name": "サービス食",
+                "Desc": "サービス食で料理と共に配られるおみくじ。内容は公募されたものであり、様々な立場の願いと忠告が反映されているらしい。",
                 "Stage": [
                     56
                 ],
@@ -10000,8 +10000,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1677,
-                "Name": "Pankration",
-                "Desc": "The most popular form of entertainment in the Fortress of Meropide.<br>Though the rules state that it is \"Pankration,\" and thus is hand-to-hand combat, \"using other handheld weapons to fight others\" seems not to be considered a rule violation.",
+                "Name": "「鉄拳闘技」",
+                "Desc": "メロピデ要塞で人気を博している娯楽。<br>基本的には「拳闘」、すなわちボクシングだが、「武器を拳に握って戦う」のは違反行為に当たらないようだ。",
                 "Stage": [
                     56
                 ],
@@ -10009,8 +10009,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1678,
-                "Name": "Pankration",
-                "Desc": "The most popular form of entertainment in the Fortress of Meropide.<br>As long as special conditions are met, whether Sternshield Crab or a clockwork meka, all can stand on the stage of the Pankration Ring...",
+                "Name": "「鉄拳闘技」",
+                "Desc": "メロピデ要塞で人気を博している娯楽。<br>特定の条件を満たせば、堅盾重甲ヤドカニも、クロックワーク·マシナリーも、「鉄拳闘技場」のリングに立てるという…",
                 "Stage": [
                     56
                 ],
@@ -10018,8 +10018,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1679,
-                "Name": "Rag and Bone Shop",
-                "Desc": "The most well-stocked non-official merchandise store in the Fortress of Meropide.<br>As long as you've got Credit Coupons, you'll be able to purchase all manner of items, whether it be Hydro Phantasm Taint-B-Gone or support items for use in the Pankration ring.",
+                "Name": "「ラグ＆ボーンショップ」",
+                "Desc": "メロピデ要塞で最も品揃えの豊富な非公認ショップ。<br>特別許可券さえあれば、「濁水幻霊イチコロリ」などの家庭用品から鉄拳闘技場で使えるサポートアイテムまで何でも手に入る。",
                 "Stage": [
                     56
                 ],
@@ -10027,8 +10027,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1680,
-                "Name": "Welfare Meals",
-                "Desc": "Aside from Supervisor Wolsey, Bran, the clockwork meka who distributes the Welfare Meals, is the only official employee of the Coupon Cafeteria.",
+                "Name": "サービス食",
+                "Desc": "サービス食を配給するクロックワーク·マシナリーのブランは、「特別許可食堂」の部門長であるウォルジーを除けば唯一の正式なスタッフだ。",
                 "Stage": [
                     56
                 ],
@@ -10036,8 +10036,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1681,
-                "Name": "Fontaine Research Institute of Kinetic Energy Engineering",
-                "Desc": "The largest clockwork meka research organization in Fontaine. Its work seems to have been suspended after an accident...",
+                "Name": "フォンテーヌ運動エネルギー工学科学研究院",
+                "Desc": "フォンテーヌ最大のエネルギーおよびクロックワーク·マシナリー研究機関。ある事故があってからは、ほとんど活動していないようだ…",
                 "Stage": [
                     52,
                     53,
@@ -10052,8 +10052,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1682,
-                "Name": "Arkhium",
-                "Desc": "A mysterious yellow-green ore. It is said the potential hidden within has yet to be fully tapped...",
+                "Name": "アルケウム",
+                "Desc": "神秘的な黄緑色の鉱石。秘められた潜在的な力はまだ完全に引き出されていないという…",
                 "Stage": [
                     57
                 ],
@@ -10061,8 +10061,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1683,
-                "Name": "\"Lord-Artificer\"",
-                "Desc": "Alain Guillotin is the founder of the Fontaine Research Institute of Kinetic Energy Engineering, and is also the father of modern clockwork meka.<br>To this day, many clockwork meka are still based on his centuries-old designs.",
+                "Name": "「奇械公」",
+                "Desc": "アラン·ギヨタン。フォンテーヌ運動エネルギー工学科学研究院の創始者であり、現代のクロックワーク·マシナリー理論の基礎を築いた。<br>今日に至っても、依然として多くのクロックワーク·マシナリーが数百年前に彼の手で設計された構造を使用している。",
                 "Stage": [
                     57
                 ],
@@ -10070,8 +10070,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1684,
-                "Name": "Transformed \"Allogravity-Condensed Water Body\"",
-                "Desc": "An \"Allogravity-Condensed Water Body\" that has been transformed by energy flows. For safety reasons, it's best not to stay in contact with one for long periods...",
+                "Name": "変異した「異重力凝水体」",
+                "Desc": "エネルギーフローの影響を受けて変異した「異重力凝水体」。安全面を考慮して、長時間触れない方が良さそうだ…",
                 "Stage": [
                     57
                 ],
@@ -10079,8 +10079,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1685,
-                "Name": "Stabilizer",
-                "Desc": "A device that seems stable, but is in fact not. You must hit the device when the circle passes through the check zone to stabilize it.",
+                "Name": "安定器",
+                "Desc": "安定しているように見えて、実際は不安定な装置。検査区間にリングが来たタイミングで装置を叩いて安定させる必要がある。",
                 "Stage": [
                     56,
                     57
@@ -10089,8 +10089,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1686,
-                "Name": "Energy Storage Device",
-                "Desc": "Can power all kinds of devices, including research terminals and energy transfer terminals. Divided into fixed and portable types, with the latter being used widely for various needs due to the flexibility afforded by its convenience.",
+                "Name": "エネルギー蓄積装置",
+                "Desc": "リサーチ端末、トランスファー端末などの装置にエネルギーを供給できる。固定式と移動式の二種類があり、移動式はその携帯性によって様々な場面で広く用いられている。",
                 "Stage": [
                     56,
                     57
@@ -10099,8 +10099,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1687,
-                "Name": "Energy Transfer Terminal",
-                "Desc": "Can collect and transfer energy from energy storage devices by placing them within the terminal's field of vision.",
+                "Name": "トランスファー端末",
+                "Desc": "トランスファーポートの視野にアクセスすることによって、他のエネルギー蓄積装置内のエネルギーを収集、転送することができる。",
                 "Stage": [
                     56,
                     57
@@ -10109,8 +10109,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1688,
-                "Name": "Allogravity-Condensed Water Body",
-                "Desc": "A condensed water body that hovers in the air due to gravitational distortion. Pay special attention to its edges when diving in...",
+                "Name": "異重力凝水体",
+                "Desc": "重力の異変により空中に浮かんでいる凝水体。その中に入る時、特に水の端には注意が必要だ…",
                 "Stage": [
                     56,
                     57
@@ -10119,8 +10119,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1689,
-                "Name": "Fontaine",
-                "Desc": "Due to an abundance of nutrition, or perhaps human interference, Contaminated Bacterial Mats will sometimes appear.",
+                "Name": "フォンテーヌ",
+                "Desc": "過剰な栄養分あるいは人為的な介入により、一部のエリアに「汚染クリープ」が現れることがある。",
                 "Stage": [
                     58,
                     59
@@ -10129,8 +10129,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1690,
-                "Name": "Fontaine",
-                "Desc": "Some people once tried to research and reproduce the Fontemer Aberrants' mysterious abilities, and the equipment that remains from such experiments can still be found.",
+                "Name": "フォンテーヌ",
+                "Desc": "かつて、原海アベラントの不思議な能力を再現しようという研究が行われていた。今でも一部のエリアでは、その試みの名残である装置を見かけることができる。",
                 "Stage": [
                     58,
                     59
@@ -10139,8 +10139,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1691,
-                "Name": "Fontaine",
-                "Desc": "The Harmonious Reed Pipes that can be found scattered throughout Fontaine seem to be relics of a past far more ancient than modern Fontaine.",
+                "Name": "フォンテーヌ",
+                "Desc": "フォンテーヌ各地に散らばっている「共鳴ハーモニックパイプ」は、今のフォンテーヌの歴史よりも遥かに古い遺物のようだ。",
                 "Stage": [
                     58,
                     59
@@ -10149,8 +10149,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1692,
-                "Name": "Fontaine",
-                "Desc": "Strange giant bubbles known as Dew Bubbles will sometimes appear. After bursting, they will release ripples that will cause reactions in many objects, such as the Harmonious Reed Pipes.",
+                "Name": "フォンテーヌ",
+                "Desc": "稀に「デューバブル」と呼ばれる不思議で巨大な泡が現れることがある。このバブルは破裂すると波紋を放ち、またその波紋に反応するものが数多くあるようだ。例えば、共鳴ハーモニックパイプもその一つである。",
                 "Stage": [
                     58,
                     59
@@ -10159,8 +10159,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1693,
-                "Name": "Great Terrestrial Lake",
-                "Desc": "The Ball Octopus's abilities have very broad applications. Several centuries ago, there were those who tried to replicate this ability to no obvious success.",
+                "Name": "地上大湖",
+                "Desc": "マンマルタコの能力の使い道は多岐にわたる。数百年前、その能力を模倣しようという試みがあった。だが、これといった成果は得られなかったという。",
                 "Stage": [
                     58,
                     59
@@ -10169,8 +10169,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1694,
-                "Name": "Fontaine",
-                "Desc": "Most of the sunken ships present in Fontaine were once of the famous White Armada. Most of them were destroyed in the battle against the monstrous beasts several centuries ago. Even so, some of these ships possess automated cannonry that still works.",
+                "Name": "フォンテーヌ",
+                "Desc": "フォンテーヌで見かける沈没船は、そのほとんどが、かつてその名を轟かせた「白い艦隊」の戦艦である。数百年前の魔獣との戦いで、大半の戦艦は壊滅したが、それでも一部の戦艦の自律艦砲は今でも動作する。",
                 "Stage": [
                     58,
                     59
@@ -10179,8 +10179,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1695,
-                "Name": "Fontaine",
-                "Desc": "Research into energy and motion already existed even in the times when the Lord-Artificer's clockwork meka were in their infancy, or perhaps even earlier. The deserted Morte Region still hosts many machines and other traces related to this research.",
+                "Name": "フォンテーヌ",
+                "Desc": "「奇械公」のクロックワーク·マシナリーがまだ萌芽期、あるいはもっと早期の段階にあった時からエネルギーや運動に関する様々な研究がされていた。辺鄙で荒涼なモルテ地区には未だに、研究が残した装置や痕跡が数多くある。",
                 "Stage": [
                     58,
                     59
@@ -10189,8 +10189,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1696,
-                "Name": "Fontaine",
-                "Desc": "In research later to be abandoned, some once tried to power large machines using receiver nodes made from Condessence Crystal.<br>In their current state, in which their energy supply has lost effect, only the Ball Octopuses can power them.",
+                "Name": "フォンテーヌ",
+                "Desc": "廃れた研究の中に、萃凝晶で作られた「受信ノード」をコアとして、大型装置を動かそうとした試みがあった。<br>エネルギー供給装置が使えない今、それを動かすにはマンマルタコの能力に頼るしかないようだ。",
                 "Stage": [
                     58,
                     59
@@ -10199,8 +10199,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1697,
-                "Name": "Heated Battle Mode: Sprinting Stratagems",
-                "Desc": "During the Roll Phase: Receive 4 Omni Dice and 4 different random Elemental Dice.<br>The first Action Card played each Round will cost 2 fewer Elemental Dice.<br>Switching Character Cards is always a Fast Action.",
+                "Name": "熱闘モード：奇策！スピード勝負",
+                "Desc": "ロールフェーズ：そのまま「万能元素」サイコロを4個と、異なるランダム元素サイコロを4個獲得。<br>各ラウンドで初めて使用するアクションカードのコスト-2。<br>「キャラチェンジ」が常に「クイックアクション」と見なされる。",
                 "Stage": [
                     60
                 ],
@@ -10208,8 +10208,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1698,
-                "Name": "Golden Carp's Leap",
-                "Desc": "Once you're inside the water droplets in the form of a Golden Carp, you can go anywhere you please.",
+                "Name": "金鯉の飛舞",
+                "Desc": "金鯉と化す。空中の水珠にいるとき、飛ぶ方向を自由に選択できる。",
                 "Stage": [
                     61,
                     62
@@ -10218,8 +10218,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1699,
-                "Name": "Wrathful Simulacrum",
-                "Desc": "Adeptus statues left behind by the ancient people of Chenyu Vale.<br>Though always upset for reasons unknown, they seem willing to help you in your passage through the mountains.",
+                "Name": "「ぷんぷん仙像」",
+                "Desc": "沈玉の谷の先人が残した仙像。<br>なぜかいつも怒っているように見えるが、それでも山を自由に行き来するのを手伝ってくれるようだ。",
                 "Stage": [
                     61,
                     62
@@ -10228,8 +10228,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1700,
-                "Name": "Carefree Simulacrum",
-                "Desc": "Adeptus statues left behind by the ancient people of Chenyu Vale.<br>If you listen patiently to such statues and their words, you might make some unexpected discoveries...",
+                "Name": "「きままな仙像」",
+                "Desc": "沈玉の谷の先人が残した仙像。<br>辛抱強く彼らの話をじっくり聞けば、思いもしない発見があるかもしれない…",
                 "Stage": [
                     61,
                     62
@@ -10238,8 +10238,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1701,
-                "Name": "Flighty Simulacrum",
-                "Desc": "Adeptus statues left behind by the ancient people of Chenyu Vale.<br>Though but stone sculptures, they give off a floaty sort of feeling regardless.",
+                "Name": "「ふわふわ仙像」",
+                "Desc": "沈玉の谷の先人が残した仙像。<br>石像ではあるが、なぜかふわふわした感じがする…",
                 "Stage": [
                     61,
                     62
@@ -10248,8 +10248,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1702,
-                "Name": "Adeptal Energy",
-                "Desc": "A mysterious power bestowed by the adepti.<br>Use it to interact with the Ley Lines in Chenyu Vale to create a variety of incredible effects.",
+                "Name": "仙力",
+                "Desc": "仙人に与えられた不思議な力。<br>仙力を使って沈玉の谷の地脈と共鳴すると、様々な不思議な効果を発揮できる。",
                 "Stage": [
                     61,
                     62
@@ -10258,8 +10258,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1703,
-                "Name": "Adeptal Energy",
-                "Desc": "If you use your adeptal energy well, you might prove able to move some seemingly cumbersome objects...",
+                "Name": "仙力",
+                "Desc": "仙力をうまく使えば、重そうなものも動かせるかもしれない…",
                 "Stage": [
                     61,
                     62
@@ -10268,8 +10268,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1704,
-                "Name": "Miasma",
-                "Desc": "An anomalous phenomenon that has existed in the wilds of Chenyu Vale since ancient days. Beasts and monsters affected by this miasma will be all the fiercer for it.",
+                "Name": "濛気",
+                "Desc": "古来より沈玉の谷の山野に存在する異常現象。「濛気」の影響を受けた獣や魔物は、普段より凶暴になる。",
                 "Stage": [
                     61,
                     62
@@ -10278,8 +10278,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1705,
-                "Name": "Miasma",
-                "Desc": "Defeat monsters affected by the miasma to locate its source. Then, use your adeptal energy to purify it.",
+                "Name": "濛気",
+                "Desc": "濛気の影響を受けた魔物を倒すと、濛気の根源が見つかる。仙力を使うことでそれを浄化できる。",
                 "Stage": [
                     61,
                     62
@@ -10288,8 +10288,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1706,
-                "Name": "Sacred Simulacra",
-                "Desc": "Mysterious constructs left in the mountains by the ancestors of the people of Chenyu Vale. It is said that these statues take three different forms, each of which has its own unique power.",
+                "Name": "仙像",
+                "Desc": "沈玉の谷の先人たちが山野に遺した不思議な造物。言い伝えによると、全部で3種類の姿があり、それぞれ独特な不思議な力を持っているそうだ。",
                 "Stage": [
                     61,
                     62
@@ -10298,8 +10298,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1707,
-                "Name": "Qiaoying Village",
-                "Desc": "As far as Teyvat is concerned, Liyue is the homeland of tea. And as far as Liyue is concerned, Qiaoying Village is the hometown of tea.",
+                "Name": "翹英荘",
+                "Desc": "テイワットにとって、璃月はお茶の故郷。璃月にとっては、翹英荘がお茶の故郷。",
                 "Stage": [
                     61
                 ],
@@ -10307,8 +10307,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1708,
-                "Name": "Qiaoying Village",
-                "Desc": "A peaceful little village. A place that is indispensable to Liyue's tea production.<br>For reasons unknown, both the production and taste of tea have suffered greatly recently...",
+                "Name": "翹英荘",
+                "Desc": "穏やかで小さな村。璃月で最も重要な茶葉の産地の一つ。<br>なぜか最近、茶葉の産出量と口当たりが以前よりも大きく落ちているようだ…",
                 "Stage": [
                     61
                 ],
@@ -10316,8 +10316,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1709,
-                "Name": "Qiaoying Village",
-                "Desc": "A peaceful little village. A place indispensable to Liyue's tea production.",
+                "Name": "翹英荘",
+                "Desc": "穏やかで小さな村。璃月で最も重要な茶葉の産地の一つ。",
                 "Stage": [
                     61
                 ],
@@ -10325,8 +10325,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1710,
-                "Name": "Qiaoying Village",
-                "Desc": "Just like tea leaves themselves, the scrumptious teacakes of Qiaoying are a local specialty.",
+                "Name": "翹英荘",
+                "Desc": "茶葉と同じく、美味しい茶葉のお菓子もまた翹英荘の名物である。",
                 "Stage": [
                     61
                 ],
@@ -10334,8 +10334,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1711,
-                "Name": "Qiaoying Village",
-                "Desc": "During an ancient festival known as the \"tea-serving ceremony,\" people offer up freshly brewed tea leaves to Adeptus Fujin in gratitude for the planting of the first tea tree.",
+                "Name": "翹英荘",
+                "Desc": "「奉茶儀式」と呼ばれる古い祭日では、人々は新たに摘んだ茶葉を浮錦仙人に献上する。それにより、最初の茶樹を植えてくれた恩に感謝を表している。",
                 "Stage": [
                     61
                 ],
@@ -10343,8 +10343,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1712,
-                "Name": "Yilong Wharf",
-                "Desc": "A prosperous commercial port across the sea from Fontaine. Business is booming as people and goods come and go.",
+                "Name": "遺瓏埠",
+                "Desc": "フォンテーヌと海を挟んで向かい合う、栄えた貿易港。人々や物資が多く集まり、かなり賑わっている。",
                 "Stage": [
                     61
                 ],
@@ -10352,8 +10352,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1713,
-                "Name": "Yilong Wharf",
-                "Desc": "The Sword and Strongbox Secure Transport Agency is there for anyone worried about the safety of their goods!",
+                "Name": "遺瓏埠",
+                "Desc": "貨物の安全が心配なら、剣鞘鏢局に依頼するといい。",
                 "Stage": [
                     61
                 ],
@@ -10361,8 +10361,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1714,
-                "Name": "Yilong Wharf",
-                "Desc": "Most believe that the \"Yilong\" here refers to \"the jade left behind,\" but some scholars also hold that \"Yilong\" was once a result of miscopying of the word \"dragon remnants,\" referring to the perilous nature of the mountains, something that has nothing to do with jade at all.",
+                "Name": "遺瓏埠",
+                "Desc": "一般的に「遺瓏」は「遺失した玉瓏」を意味すると言われているが、「遺龍」が誤って記載されたものであると考えている学者もいる。この地の曲がりくねった険しい山川を表しており、玉とは無関係であると考えているようだ。",
                 "Stage": [
                     61
                 ],
@@ -10370,8 +10370,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1715,
-                "Name": "Fujin",
-                "Desc": "An ancient, legendary adeptus of Chenyu Vale. This is the being who, it is said, once granted tea to the people of Chenyu Vale and defended the peace in the land.",
+                "Name": "「浮錦」",
+                "Desc": "沈玉の谷の伝説の古い仙人。かつて「茶」を沈玉の谷の人々に授け、この一帯の平和を守ったと言われている。",
                 "Stage": [
                     61,
                     62
@@ -10380,8 +10380,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1716,
-                "Name": "Fujin",
-                "Desc": "It is said that this adeptus could bring great fortune and protect people on their travels. Jade ornaments carved with this personage's figure are popular amongst merchants and sailors in Yilong Wharf.",
+                "Name": "「浮錦」",
+                "Desc": "幸運をもたらし、旅の安全を守ってくれるとされる仙人。その模様が刻まれた玉石の装飾品は、遺瓏埠の商人や船乗りの間で大人気。",
                 "Stage": [
                     61,
                     62
@@ -10390,8 +10390,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1717,
-                "Name": "Herblord",
-                "Desc": "An ancient adeptus spoken of in the legends of Chenyu Vale. It is said that this entity taught medical arts to the people of the vale, saved those in crisis, and spread remedies for their maladies.",
+                "Name": "「薬君」",
+                "Desc": "沈玉の谷の伝説の古い仙人。かつて沈玉の谷の人々に医術を教え、危機を救い、病を治す薬を広めたとされている。",
                 "Stage": [
                     61,
                     62
@@ -10400,8 +10400,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1718,
-                "Name": "The Mountain Lord",
-                "Desc": "The legendary lord of all beasts in Chenyu Vale. Some ancient manuscripts also portray this figure as an adeptus.",
+                "Name": "「山主」",
+                "Desc": "沈玉の谷で伝説とされる百獣の主。一部の古い書物の中では、仙人と見なされていることもある。",
                 "Stage": [
                     61,
                     62
@@ -10410,8 +10410,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1719,
-                "Name": "Adeptal Energy",
-                "Desc": "It may be that no one is born an adeptus, nor will any remain one forever. The definition of \"adeptus\" ultimately depends on people \"believing\" in such.",
+                "Name": "仙力",
+                "Desc": "生まれながらにしての仙人はいない。そして、永遠に仙人である者もいないだろう。「仙人」の定義とは、人々がそれを「信じる」かどうかよって決まる。",
                 "Stage": [
                     61,
                     62
@@ -10420,8 +10420,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1720,
-                "Name": "Suanni",
-                "Desc": "According to some ancient texts, the leader of these creatures is the adeptus known as the Mountain Lord.",
+                "Name": "「猊獣」",
+                "Desc": "一部の古書の記述によると、猊獣の頭領は「山主」と呼ばれる仙人らしい。",
                 "Stage": [
                     61,
                     62
@@ -10430,8 +10430,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1721,
-                "Name": "Suanni",
-                "Desc": "Luck-bringing beasts of legend. They are said to exorcise evil and bring people good luck.",
+                "Name": "「猊獣」",
+                "Desc": "伝説にうたわれる吉祥の獣。妖魔を退治し、人々に幸運をもたらすらしい。",
                 "Stage": [
                     61,
                     62
@@ -10440,8 +10440,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1722,
-                "Name": "Wushou Dance",
-                "Desc": "A performance art that imitates the actions and behavior of a Suanni. Symbolizes good fortune and jubilation.",
+                "Name": "「獣舞劇」",
+                "Desc": "「猊獣」の動きや表情を真似て行うパフォーマンス。祝福と吉祥の象徴である。",
                 "Stage": [
                     61,
                     62
@@ -10450,8 +10450,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1723,
-                "Name": "Chenyu Vale",
-                "Desc": "Located in Liyue's hilly northwestern region. Famed for its abundance of tea and jade production.",
+                "Name": "沈玉の谷",
+                "Desc": "璃月の北西に位置する山地。茶葉と玉石の産出として有名。",
                 "Stage": [
                     61,
                     62
@@ -10460,8 +10460,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1724,
-                "Name": "Chenyu Vale",
-                "Desc": "They say that this land once held allegiance to a different god, back in the distant past.",
+                "Name": "沈玉の谷",
+                "Desc": "伝説によると、遥か昔、沈玉の谷はもう一人の魔神の領地だった。",
                 "Stage": [
                     61,
                     62
@@ -10470,8 +10470,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1725,
-                "Name": "Chenyu Vale",
-                "Desc": "Due to the miasma, Chenyu Vale's mountains and forests have yet to be fully developed by humans, even to this day.",
+                "Name": "沈玉の谷",
+                "Desc": "濛気の影響により、沈玉の谷の山林は未だに人類の手によって完全には拓かれていない。",
                 "Stage": [
                     61,
                     62
@@ -10480,8 +10480,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1726,
-                "Name": "Votive Rainjade",
-                "Desc": "This spiritual object was once used by the ancestors to protect the region's water and soil in an ancient rite.",
+                "Name": "「祀瓏」",
+                "Desc": "先人たちの古い儀式であり、その地の水と土を守る仙人の霊物。",
                 "Stage": [
                     61,
                     62
@@ -10490,8 +10490,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1727,
-                "Name": "Spirit Carp",
-                "Desc": "A pale Carp formed from Fujin's dispersed adeptal energies. If you return it to the Votive Rainjade, you may receive the blessings of the land and soil.",
+                "Name": "蒼霊の鯉",
+                "Desc": "浮錦から散った仙力が変化した蒼色の鯉。それを祀瓏に戻すと、水と土の祝福を得られるかもしれない。",
                 "Stage": [
                     61,
                     62
@@ -10500,8 +10500,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1728,
-                "Name": "Guhua Clan",
-                "Desc": "This was once a flourishing martial arts school, once lauded as the \"masters of sword and spear.\"",
+                "Name": "古華派",
+                "Desc": "かつて隆盛を極めた武学門派。「槍剣双絶」と称されている。",
                 "Stage": [
                     61
                 ],
@@ -10509,8 +10509,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1729,
-                "Name": "Bishui River",
-                "Desc": "A river that connects Qiaoying Village and Yilong Wharf. Boasts beauteous natural scenery and well-developed waterborne transport infrastructure.",
+                "Name": "碧水川",
+                "Desc": "翹英荘と遺瓏埠を繋ぐ川。自然豊かな景色が美しく、水路も発達している。",
                 "Stage": [
                     61,
                     62
@@ -10519,8 +10519,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1730,
-                "Name": "Bishui River",
-                "Desc": "\"...Jade shall rise from sunken mouth...\"",
+                "Name": "碧水川",
+                "Desc": "「…宝玦が沈めば、玉瓏が出ずる…」",
                 "Stage": [
                     61,
                     62
@@ -10529,8 +10529,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1731,
-                "Name": "Bishui River",
-                "Desc": "\"...The spring's cries ripple through the vales, the shrines depart from northeast shores. The heights and shallows in the southwest hide, sun and earth from each other divide, the eternal whirlpool that never churns, the beautiful jade concealed within...\"",
+                "Name": "碧水川",
+                "Desc": "「…幽深なる谷に泉が広がり、霊壇はまず北東岸に現れん。幽深なる山の険しき崖は南西に隠れる。乾陽と臨坤は自ずと隔たりて、長き流れの渦は止まり、美玉はそこに潜む…」",
                 "Stage": [
                     61,
                     62
@@ -10539,8 +10539,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1732,
-                "Name": "Petrichor",
-                "Desc": "The purest water in all Teyvat may be found in Petrichor.",
+                "Name": "ペトリコール町",
+                "Desc": "ペトリコール町には、テイワットで最も純粋な水がある。",
                 "Stage": [
                     63
                 ],
@@ -10548,8 +10548,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1733,
-                "Name": "Petrichor",
-                "Desc": "A small Fontainian town located on an island beyond the Great Terrestrial Lake.<br>Recently, a shadow has fallen over this peaceful town for reasons unknown...",
+                "Name": "ペトリコール町",
+                "Desc": "地上大湖の外の島にあるフォンテーヌの町。芸術の雰囲気に包まれている。<br>最近、この穏やかな町に何やら暗い影が落ちているようだ…",
                 "Stage": [
                     63
                 ],
@@ -10557,8 +10557,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1734,
-                "Name": "Petrichor",
-                "Desc": "A small Fontainian town located on an island beyond the Great Terrestrial Lake. The spirit of the arts flows strongly here.",
+                "Name": "ペトリコール町",
+                "Desc": "地上大湖の外の島にあるフォンテーヌの町。芸術の雰囲気に包まれている。",
                 "Stage": [
                     63
                 ],
@@ -10566,8 +10566,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1735,
-                "Name": "The \"Symphony\"",
-                "Desc": "An enigmatic power left behind by an ancient realm that now lies beneath the waves.<br>Use the power of the \"Symphony\" adeptly to affect certain mechanisms and creatures that are powered by music.",
+                "Name": "「楽章」",
+                "Desc": "深海に沈んだ古代の国が残した謎の力。<br>「楽章」の力を巧みに利用すれば、音楽エネルギーで駆動するマシナリーや生物に影響を与えられる。",
                 "Stage": [
                     63,
                     64
@@ -10576,8 +10576,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1737,
-                "Name": "The \"Symphony\"",
-                "Desc": "This melody was initially developed by Remus, the God King who ruled Remuria in the past, due to certain reasons.",
+                "Name": "「楽章」",
+                "Desc": "とある事情から、かつてレムリアを統治した神王レムスが最初の「楽章」を書いた。",
                 "Stage": [
                     63,
                     64
@@ -10586,8 +10586,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1738,
-                "Name": "\"Fortuna\"",
-                "Desc": "This means \"fate\" in the language of an ancient civilization that once dominated Fontaine.",
+                "Name": "「フォルトゥナ」",
+                "Desc": "かつてフォンテーヌを統治していた古代文明の言葉。その意味は運命である。",
                 "Stage": [
                     63,
                     64
@@ -10596,8 +10596,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1739,
-                "Name": "\"Phobos\"",
-                "Desc": "The great symphony of symphonies — an overarching term for the \"Symphony\" that was a combination of all melodies.",
+                "Name": "「フォボス」",
+                "Desc": "すべての旋律をまとめた「楽章」の総称。あらゆる楽章を内包する大楽章である。",
                 "Stage": [
                     63,
                     64
@@ -10606,8 +10606,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1740,
-                "Name": "\"Phobos\"",
-                "Desc": "The great symphony of symphonies — an overarching term for the \"Symphony\" that was a combination of all melodies.<br>It once was the coalescence of mighty dreams, but would eventually bring doom to an ancient civilization.",
+                "Name": "「フォボス」",
+                "Desc": "すべての旋律をまとめた「楽章」の総称。あらゆる楽章を内包する大楽章である。<br>かつては偉大なる夢を凝縮していたが、やがて古代文明に災厄をもたらした。",
                 "Stage": [
                     63,
                     64
@@ -10616,8 +10616,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1741,
-                "Name": "Golem",
-                "Desc": "A strange stone statue that can move and attack autonomously. It appears to be a relic of some ancient civilization.",
+                "Name": "魔像",
+                "Desc": "自律行動能力と攻撃能力を持つ不思議な魔像。とある古い文明の遺物のようだ。",
                 "Stage": [
                     63,
                     64
@@ -10626,8 +10626,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1742,
-                "Name": "Golem",
-                "Desc": "Remus, attempting to defy fate, peeled spirits from humans and implanted them into golems.",
+                "Name": "魔像",
+                "Desc": "運命に抗うため、神王レムスはかつて人の精神を剥ぎ取り、魔像に注ぎ込んだ…",
                 "Stage": [
                     63,
                     64
@@ -10636,8 +10636,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1743,
-                "Name": "Harmosts",
-                "Desc": "In the Remurian era, these golem rulers governed the realm under their God King.<br>Boethius was one of these figures.",
+                "Name": "調律師",
+                "Desc": "レムリアの時代、神王レムスの下で国家をまとめることを役目とした魔像の統治者。<br>ボエティウスはその一人である。",
                 "Stage": [
                     64
                 ],
@@ -10645,8 +10645,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1745,
-                "Name": "Remuria",
-                "Desc": "For reasons unknown, this realm fell into the depths of the ocean.",
+                "Name": "レムリア",
+                "Desc": "深海に沈んでいる古代の国。沈んだ理由は不明である。",
                 "Stage": [
                     64
                 ],
@@ -10654,8 +10654,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1746,
-                "Name": "Remuria",
-                "Desc": "Under the rule of the God King Remus, Remuria once created a great and glorious civilization.",
+                "Name": "レムリア",
+                "Desc": "神王レムスの統治の下、レムリアはかつて偉大で輝かしい文明を築いていた。",
                 "Stage": [
                     64
                 ],
@@ -10663,8 +10663,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1747,
-                "Name": "Machimos",
-                "Desc": "The outer city of Remuria's capital, which fell into the ocean depths. Wrack and ruin are all that remain of the once-magnificent towers.",
+                "Name": "マキモス",
+                "Desc": "海底に沈んでいるレムリアの王城の外郭。かつては壮麗だった高塔と建物も、今や水中の残骸と化している。",
                 "Stage": [
                     64
                 ],
@@ -10672,8 +10672,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1748,
-                "Name": "Capitolium",
-                "Desc": "The center of the capital of Remuria, which sunk into the depths. This was where Domus Aurea where the God King once dwelled was situated.",
+                "Name": "カピトリウム",
+                "Desc": "海底に沈んでいるレムリアの王城の中心地。神王の住まいであった黄金の宮殿がここにある。",
                 "Stage": [
                     64
                 ],
@@ -10681,8 +10681,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1749,
-                "Name": "Sea of Bygone Eras",
-                "Desc": "This water body was once part of the Great Terrestrial Lake, but it collapsed and fell a long time ago.",
+                "Name": "往日の海",
+                "Desc": "この海域はかつて地上大湖の一部であったが、遥か昔に崩れ落ちた。",
                 "Stage": [
                     64
                 ],
@@ -10690,8 +10690,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1750,
-                "Name": "Sea of Bygone Eras",
-                "Desc": "The deep seas play host to creatures that, astonishingly, feed off the energies of the \"Symphony.\"",
+                "Name": "往日の海",
+                "Desc": "深海には「楽章」のエネルギーを餌とする生き物がいる。",
                 "Stage": [
                     64
                 ],
@@ -10699,8 +10699,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1751,
-                "Name": "Sea of Bygone Eras",
-                "Desc": "The deep seas brim with ancient melodies. As such, many flora and fauna can be affected by the power of the \"Symphony.\"",
+                "Name": "往日の海",
+                "Desc": "深海には往日の旋律が響き渡っている。そのため、多くの動植物は「楽章」の力の影響を受けるようになった。",
                 "Stage": [
                     64
                 ],
@@ -10708,8 +10708,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1752,
-                "Name": "Sea of Bygone Eras",
-                "Desc": "A once-glorious capital fell into the depths of this segment of the ocean.",
+                "Name": "往日の海",
+                "Desc": "かつて輝いていた王都は、この海域の底に沈んでいった。",
                 "Stage": [
                     64
                 ],
@@ -10717,8 +10717,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1753,
-                "Name": "Faded Castle",
-                "Desc": "This castle was built by an ancient order known as the Golden Troupe.",
+                "Name": "色褪せた城",
+                "Desc": "伝説によると、この城は「金色の劇団」と呼ばれた古代の教団が建造したとされている。",
                 "Stage": [
                     63
                 ],
@@ -10726,8 +10726,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1754,
-                "Name": "Faded Castle",
-                "Desc": "In the past, an order dwelled here, exploring the secrets of the spirit and fate.",
+                "Name": "色褪せた城",
+                "Desc": "かつて、ここには精神と運命の秘密を探求する教団がいた。",
                 "Stage": [
                     63
                 ],
@@ -10735,8 +10735,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1755,
-                "Name": "Osse",
-                "Desc": "A shining, talking cat that claims to be a spirit-keeper for an ancient realm.",
+                "Name": "ウッスー",
+                "Desc": "光を放つ、喋ることのできる猫。往日の国の魂の守り人を自称する。",
                 "Stage": [
                     63,
                     64
@@ -10745,8 +10745,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1756,
-                "Name": "Monsieur Os",
-                "Desc": "A shining, talking cat that claims to be a spirit-keeper for an ancient realm.<br>This is in fact Cassiodor, one who hails from ancient Remuria.",
+                "Name": "ウスさん",
+                "Desc": "光を放つ、喋ることのできる猫。往日の国の魂の守り人を自称する。<br>その正体は、古国レムリアのカッシオドルである。",
                 "Stage": [
                     63,
                     64
@@ -10755,8 +10755,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1757,
-                "Name": "\"Osse\"",
-                "Desc": "An ordinary cat.<br>It seems to be greatly loved by the townspeople of Petrichor.",
+                "Name": "「ウッスー」",
+                "Desc": "平凡な猫。<br>ペトリコール町の住民たちに愛されているらしい。",
                 "Stage": [
                     63,
                     64
@@ -10765,8 +10765,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1758,
-                "Name": "Ancient Autoharmonic Music Box",
-                "Desc": "An ancient music box that can automatically play music. It contains the mysterious power of the \"Symphony.\"",
+                "Name": "古いオルゴール",
+                "Desc": "音楽を自動で演奏できる古いオルゴール。その中には「楽章」の力が秘められている。",
                 "Stage": [
                     63,
                     64
@@ -10775,8 +10775,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1759,
-                "Name": "Scylla",
-                "Desc": "A prince who once ruled over countless Dragonborn.<br>Now, his spirit lies imprisoned within a stone gaol.",
+                "Name": "スキュラ",
+                "Desc": "無数の龍の子孫を統べていたプリンケプス。<br>今やその精神は巨石に封印されている。",
                 "Stage": [
                     64
                 ],
@@ -10784,8 +10784,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1760,
-                "Name": "Scylla",
-                "Desc": "A prince who once ruled over countless Dragonborn.<br>Awakened from a lengthy slumber after gaining a new body.",
+                "Name": "スキュラ",
+                "Desc": "無数の龍の子孫を統べていたプリンケプス。<br>新たに作られた身体を手に入れて、永き眠りから目覚めた。",
                 "Stage": [
                     64
                 ],
@@ -10793,8 +10793,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1761,
-                "Name": "Scylla",
-                "Desc": "Scylla can summon high-speed currents.<br>Use these currents to travel quickly to places in the deep sea where you'd like to go.",
+                "Name": "スキュラ",
+                "Desc": "スキュラは高速の激流を呼ぶことができる。<br>激流の力を借りると、深海の行きたい場所に素早く移動できる。",
                 "Stage": [
                     64
                 ],
@@ -10802,8 +10802,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1762,
-                "Name": "Washer Octopus",
-                "Desc": "A type of creature that has formed a marvelous symbiosis with the conches left behind by an ancient civilization.<br>They constantly play ancient music, and are sensitive to the melodies of the \"Symphony.\"",
+                "Name": "ホラガイタコ",
+                "Desc": "古代文明が残したホラガイと奇妙な共生関係を結んだ生物。<br>古代の音楽を奏で続けており、「楽章」の旋律に非常に敏感らしい。",
                 "Stage": [
                     64
                 ],
@@ -10811,8 +10811,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1763,
-                "Name": "Bayda Harbor",
-                "Desc": "A commercial port in northern Sumeru. Goods from Fontaine will be registered here before being transported onward to Sumeru City.",
+                "Name": "バイダ港",
+                "Desc": "スメールの北に位置する商港。フォンテーヌから運ばれてきた貨物はここで記録された後、スメールシティまで運送される。",
                 "Stage": [
                     29
                 ],
@@ -10820,8 +10820,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1764,
-                "Name": "Bond of Life",
-                "Desc": "Under normal circumstances, the value of a Bond of Life can stack to up to 200% of a character's Max HP.",
+                "Name": "命の契約",
+                "Desc": "通常、命の契約はキャラクターのHP上限の200%まで重ね掛けできる。",
                 "Stage": [
                     1,
                     2,
@@ -10867,8 +10867,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1765,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "During performances, you may sometimes receive external support from the audience...",
+                "Name": "「幻想シアター」",
+                "Desc": "上演中、観客から声援を送られることがある…JP0Z",
                 "Stage": [
                     66
                 ],
@@ -10876,8 +10876,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1766,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "During performances, complete bonus objectives to increase the overall performance rating...",
+                "Name": "「幻想シアター」",
+                "Desc": "上演中、追加挑戦をクリアすると公演に対する評価を上げることができる…JP0Z",
                 "Stage": [
                     66
                 ],
@@ -10885,8 +10885,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1767,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "During performances, you will sometimes encounter \"Stage Effects.\" Only by paying attention to the variables introduced by such effects can a masterful performance be put on...",
+                "Name": "「幻想シアター」",
+                "Desc": "上演中、特別な「舞台効果」が発揮されることがある。その効果がもたらす変数に留意してこそ華麗なるステージを完成できる…JP0Z",
                 "Stage": [
                     66
                 ],
@@ -10894,8 +10894,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1768,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "A challenge left behind by a witch from days past that requires a cast composed of many collaborating companions to complete.<br>Just as she wrote in her tale, friendship and the journey itself were the keys to guiding the heroes.",
+                "Name": "「幻想シアター」",
+                "Desc": "かつての魔女が残した試練は、大勢の仲間でチームを組んで突破する必要がある。<br>まさに彼女が書いた物語のように、旅と友情こそが英雄を導く鍵なのだ。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -10903,8 +10903,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1769,
-                "Name": "\"Wolfy\"",
-                "Desc": "A soft and cuddly stuffed toy that seems somewhat similar to a character in a certain fairytale...",
+                "Name": "「子オオカミ」",
+                "Desc": "ふわふわのぬいぐるみ。ある童話に出てくる登場人物に似ているような…JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10912,8 +10912,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1770,
-                "Name": "\"Wolfy\"",
-                "Desc": "A diligent and serious concierge.<br>Though he may be naught but a stuffed toy, he's still really hardworking.",
+                "Name": "「子オオカミ」",
+                "Desc": "努力家で真面目なドアボーイ。<br>ただのふわふわしたぬいぐるみだが、努力は欠かさない。JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10921,8 +10921,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1771,
-                "Name": "\"Wolfy\"",
-                "Desc": "Wolfy will exchange the Toy Medals you've accumulated through your performances for precious \"Thespian Tricks\"!",
+                "Name": "「子オオカミ」",
+                "Desc": "公演で「おもちゃの勲章」を十分に貯めると、子オオカミから貴重な「パフォーマンスのコツ」を交換できる。JP0B",
                 "Stage": [
                     65
                 ],
@@ -10930,8 +10930,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1772,
-                "Name": "Thespian Tricks",
-                "Desc": "\"All living things are actors upon fate's stage, rising and falling with the curtains, the applause, and flourishing blossoms.\"",
+                "Name": "パフォーマンスのコツ",
+                "Desc": "「衆生は運命の役者。幕と拍手と花と共に舞台へと上がり、やがて降りてゆく。」JP0B",
                 "Stage": [
                     65
                 ],
@@ -10939,8 +10939,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1773,
-                "Name": "Thespian Tricks",
-                "Desc": "As the theme of the Imaginarium Theater changes, Wolfy may think up new \"Thespian Tricks.\"",
+                "Name": "パフォーマンスのコツ",
+                "Desc": "「幻想シアター」のテーマが変化するにしたがって、子オオカミも新しい「パフォーマンスのコツ」を編み出すのかもしれない。JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10948,8 +10948,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1774,
-                "Name": "Theater Prep Room",
-                "Desc": "A mysterious room in the depths of the Knights of Favonius Library.<br>Just what is it used for...?",
+                "Name": "演劇準備室JP0Z",
+                "Desc": "西風騎士団の図書館の奥にある不思議な部屋。<br>いったい何に使われるのだろう…JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10957,8 +10957,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1775,
-                "Name": "Theater Prep Room",
-                "Desc": "A safe and comfortable place. Only guests who have received invitations may enter.<br>It is said to be located between \"the reality of fantasy\" and the \"fantasy of reality.\"",
+                "Name": "演劇準備室JP0Z",
+                "Desc": "安全で居心地のいい場所。招かれた客だけが中に入れる。<br>「幻想の真実」と「真実の幻想」との狭間に存在するらしい。JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10966,8 +10966,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1776,
-                "Name": "Theater Prep Room",
-                "Desc": "A safe and comfortable place. Only guests who have received invitations may enter.<br>Begin performances in the \"Imaginarium Theater\" through the \"Fantasia Tome\" in the Theater Prep Room.",
+                "Name": "演劇準備室JP0Z",
+                "Desc": "安全で居心地のいい場所。招かれた客だけが中に入れる。<br>演劇準備室にある「幻戯の本」を使って「幻想シアター」の公演を開始できる。JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10975,8 +10975,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1777,
-                "Name": "Theater Prep Room",
-                "Desc": "A safe and comfortable place. Only guests who have received invitations may enter.<br>You may also invite companions to share enjoy free time and delicious refreshments together.",
+                "Name": "演劇準備室JP0Z",
+                "Desc": "安全で居心地のいい場所。招かれた客だけが中に入れる。<br>友人を招待して共にのんびりとした時間、美味しい茶菓子を楽しむこともできる。JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10984,8 +10984,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1778,
-                "Name": "Theater Prep Room",
-                "Desc": "According to the official, public proclamations of the Knights of Favonius, the massive, sturdy poplar door in the basement of the Library leads to the Restricted Section.<br>Few know the true nature of the Restricted Section, which is said to hide secrets far more profound and inscrutable...",
+                "Name": "演劇準備室JP0Z",
+                "Desc": "西風騎士団はアテネウム地下室の固いポプラの門が禁書エリアに繋がっていることを公にしている。<br>だが「禁書エリア」の真の全貌を知る者は数少ない。そこには深遠なる秘密が隠されているとか…JP0Z",
                 "Stage": [
                     65
                 ],
@@ -10993,8 +10993,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1779,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "The only constant in this world is change, and the theater's theme is no exception.<br>The theme of the Imaginarium Theater changes over time, revealing new challenges and treasures. So, too, will the eligibility requirements also shift, as well as the Special Guest Stars.",
+                "Name": "「幻想シアター」",
+                "Desc": "この世に永久不変なるものが存在しないように、シアターのテーマも常に変化し続ける。<br>「幻想シアター」というテーマも時間と共に移り変わり、新たな挑戦と宝が用意され、出演条件と特別キャストもそれに伴い変わるのだ。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -11002,8 +11002,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1780,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "You can only form a team out of companions who meet the eligibility requirements for the current season.<br>However, there are also special guests who are not subject to these restrictions. They may freely participate.",
+                "Name": "「幻想シアター」",
+                "Desc": "今期の出演条件を満たす仲間でチームを編成するしかない。<br>ただし、一部の特別キャストは制限を受けない。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -11011,8 +11011,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1781,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "Select whatever performance difficulty you'd like.<br>The number of possible \"stories\" is infinite, as are the number of choices \"you\" can make.",
+                "Name": "「幻想シアター」",
+                "Desc": "異なる難易度の演劇を自由に選ぼう。<br>「物語」の数は無限であり、「あなた」の選択肢も無限にある。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -11020,8 +11020,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1782,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "The number of Acts your companions can perform in during a single show depends on \"Vigor.\"<br>Stories yearn for \"that which is new,\" much like the world itself.",
+                "Name": "「幻想シアター」",
+                "Desc": "一度の上演で仲間たちが出演できる幕数は「活力」によって決まる。<br>世界そのものがそうであるように、物語もまた「斬新さ」を切望するものだ。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -11029,8 +11029,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1783,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "During performances, you may encounter Wondrous Boons, which will provide your cast with various buffs in battle.<br>The twists and turns of the plot are unpredictable, but at least they are far gentler than the whims of the fate that governs the world.",
+                "Name": "「幻想シアター」",
+                "Desc": "上演中、「ワンダー援助」が発揮されることがあり、チームに様々な戦闘支援が提供される。<br>物語の展開は予測しがたいもの。ただしこの世の運命ほど荒々しくはない。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -11038,8 +11038,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1784,
-                "Name": "\"Imaginarium Theater\"",
-                "Desc": "During performances, you may encounter \"Mystery Caches.\"<br>Blessings are not the only favors bestowed by fate. \"Caches\" can sometimes appear as \"trials.\"",
+                "Name": "「幻想シアター」",
+                "Desc": "上演中、「ミステリー収穫」を得ることがある。<br>運命からの贈り物は祝福だけではない。「収穫」は時に「試練」の姿をして現れる。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -11047,8 +11047,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1785,
-                "Name": "Self-Serve Divination Machine",
-                "Desc": "A device most wondrous left behind by a certain witch. It can even be operated by those with no knowledge of divination.<br>It is said to be capable of reading the course of fate from the pages of books.",
+                "Name": "セルフ占いマシンJP0Z",
+                "Desc": "ある魔女が残した奇妙な装置。占いに無知な人でも操作できる。<br>書籍の言葉から運命の流れを読み取ることができるらしい。JP0Z",
                 "Stage": [
                     66
                 ],
@@ -11056,8 +11056,8 @@ var _LoadTip = [
             },
             {
                 "_id": 1786,
-                "Name": "Self-Serve Divination Machine",
-                "Desc": "A device most wondrous left behind by a certain witch. It can even be operated by those with no knowledge of divination.<br>Sometimes, the results it produces seem to be wholly unrelated to horoscopes...",
+                "Name": "セルフ占いマシンJP0Z",
+                "Desc": "ある魔女が残した奇妙な装置。占いに無知な人でも操作できる。<br>「運勢」とは関係のない結果が出ることもあるとか…JP0Z",
                 "Stage": [
                     66
                 ],

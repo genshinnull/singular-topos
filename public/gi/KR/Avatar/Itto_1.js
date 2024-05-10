@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Fight Club Legend",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br>When the 2nd and 4th strikes hit opponents, Itto will gain 1 and 2 stacks of Superlative Superstrength, respectively.<br>Max 5 stacks. Triggering this effect will refresh the current duration of any existing stacks.<br><br>Additionally, Itto's Normal Attack combo does not immediately reset after sprinting or using his Elemental Skill, \"Masatsu Zetsugi: Akaushi Burst!\"<br><br><color style='color:#FFD780;'>Charged Attack</color><br>When holding to perform a Charged Attack, Itto unleashes a series of Arataki Kesagiri slashes without consuming Stamina. Instead, each Arataki Kesagiri slash consumes 1 stack of Superlative Superstrength. When the final stack is consumed, Itto delivers a powerful final slash.<br>If no stacks of Superlative Superstrength are available, Itto will perform a single Saichimonji Slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 싸움꾼 전설",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br>2번째와 4번째 공격이 적에게 명중 시, 「난신의 괴력」 효과를 각각 1스택과 2스택 획득한다.<br>난신의 괴력은 최대 5스택 중첩 가능하고 발동할 때마다 난신의 괴력 지속 시간을 갱신한다.<br><br>또한 원소전투 스킬 「마살 절기 · 적우발파!」 발동 혹은 대시 후 짧은 시간 동안 일반 공격 콤보수가 초기화되지 않는다.<br><br><color style='color:#FFD780;'>강공격</color><br>홀드하여 강공격 발동 시, 난신의 괴력 효과가 있으면 스태미나를 소모하지 않는 「아라타키 케사기리」 참격을 가한다. 아라타키 케사기리로 공격할 때마다 난신의 괴력을 1스택 소모한다. 마지막 스택을 소모할 때 강력한 마지막 일격을 가한다.<br>난신의 괴력 효과가 존재하지 않으면 스태미나를 소모해 맹렬한 사이치몬지 참격을 가한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내리찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 7.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "79.232%",
                                     "85.681%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "76.368%",
                                     "82.584%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "91.642%",
                                     "99.101%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "117.225%",
                                     "126.766%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Arataki Kesagiri Combo Slash DMG",
+                                "Desc": "아라타키 케사기리 연속 참격 피해",
                                 "ParamLevelList": [
                                     "91.16%",
                                     "98.58%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Arataki Kesagiri Final Slash DMG",
+                                "Desc": "아라타키 케사기리 종결 피해",
                                 "ParamLevelList": [
                                     "190.92%",
                                     "206.46%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Superlative Superstrength Duration",
+                                "Desc": "난신의 괴력 지속 시간",
                                 "ParamLevelList": [
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s"
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초",
+                                    "60.0초"
                                 ]
                             },
                             {
-                                "Desc": "Saichimonji Slash DMG",
+                                "Desc": "사이치몬지 참격 피해",
                                 "ParamLevelList": [
                                     "90.472%",
                                     "97.836%",
@@ -182,27 +182,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Saichimonji Slash Stamina Cost",
+                                "Desc": "사이치몬지 참격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -244,14 +244,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Masatsu Zetsugi: Akaushi Burst!",
-                        "Desc": "Hurls Ushi, the young akaushi bull and auxiliary member of the Arataki Gang, dealing <color style='color:#FFE699;'>Geo DMG</color> to opponents on hit. When Ushi hits opponents, Arataki Itto gains 1 stack of Superlative Superstrength.<br><br>Ushi will remain on the field and provide support in the following ways:<br> ·  Taunts surrounding opponents and draws their attacks.<br> ·  Inherits HP based on a percentage of Arataki Itto's Max HP.<br> ·  When Ushi takes DMG, Arataki Itto gains 1 stack of Superlative Superstrength. Only 1 stack can be gained in this way every 2s.<br> ·  Ushi will flee when its HP reaches 0 or its duration ends. It will grant Arataki Itto 1 stack of Superlative Superstrength when it leaves.<br><br><color style='color:#FFD780;'>Hold</color><br>Adjust throwing angle.<br><br>Ushi is considered a <color style='color:#FFE699;'>Geo construct</color>. Arataki Itto can only deploy 1 Ushi on the field at any one time.<br><br><i>The name of this technique is derived from Onibudou (a light novel series written by Junkichi). However, calling it \"Onisatsu Zetsugi\" probably constitutes copyright infringement — not to mention how Itto himself is an oni and all...</i>",
+                        "Name": "마살 절기 · 적우발파!",
+                        "Desc": "아라타키파의 숨겨진 멤버 어린 붉은 소 「우시」를 던져 명중한 적에게 <color style='color:#FFE699;'>바위 원소 피해</color>를 준다! 「우시」가 적에게 명중 시, 아라타키 이토에게 「난신의 괴력」 효과를 1스택 제공한다.<br><br>「우시」는 필드에 남아 지원한다.<br> · 주변의 적을 도발하여 공격을 유도한다.<br> · 내구도는 아라타키 이토의 HP 최대치를 일정 비율 계승한다.<br> · 피해를 입을 때, 아라타키 이토 자신에게 「난신의 괴력」 효과를 1스택 제공한다. 2초마다 해당 방식으로 최대 1스택 획득할 수 있다.<br> · 내구도가 바닥나거나 지속 시간 종료 시 도망가며 아라타키 이토에게 「난신의 괴력」 효과를 1스택 제공한다.<br><br><color style='color:#FFD780;'>홀드</color><br>투척 방향을 조정한다.<br><br>「우시」는 <color style='color:#FFE699;'>바위 원소 속성 창조물</color>로 간주한다. 아라타키 이토가 소환한 「우시」는 동시에 1마리만 존재할 수 있다.<br><br><i>기술의 이름은 전부 《귀무도》(저자 · 쥰키치)라는 소설에서 따왔다. 하지만 원작의 「귀살 절기」를 그대로 가져다 쓰면 저작권 문제가 있을 수 있다. 게다가 이토 본인이 바로 「오니(귀신)」이니 말이다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Itto_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "307.2%",
                                     "330.24%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Inherited HP",
+                                "Desc": "HP 계승",
                                 "ParamLevelList": [
                                     "100.0%",
                                     "100.0%",
@@ -291,76 +291,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Royal Descent: Behold, Itto the Evil!",
-                        "Desc": "Time to show 'em the might of the Arataki Gang! For a time, Itto lets out his inner Raging Oni King, wielding his Oni King's Kanabou in battle.<br>This state has the following special properties:<br> ·  Converts Itto's Normal, Charged, and Plunging Attacks to <color style='color:#FFE699;'>Geo DMG</color>. This cannot be overridden.<br> ·  Increases Itto's Normal Attack SPD. Also increases his ATK based on his DEF.<br> ·  On hit, the 1st and 3rd strikes of his attack combo will each grant Arataki Itto 1 stack of Superlative Superstrength.<br> ·  Decreases Itto's Elemental and Physical RES by 20%.<br><br>The Raging Oni King state will be cleared when Itto leaves the field.<br><br><i>This is the pinnacle technique of the ultimate fighting style (according to Itto). It would be pointless for Arataki Itto to reference any other fighting styles to improve his own, for he, and no other, is the strongest, most terrible oni in the land.</i><br><i>Shouta thinks it looks really cool.</i>",
+                        "Name": "최흉의 귀왕 · 이토 강림!!",
+                        "Desc": "아라타키파의 이토의 위엄을 드러낼 시간이다! 일정 시간 동안 「분노의 귀왕」이 되어 귀왕의 금쇄봉을 사용하며 싸운다.<br> 아래의 특성을 가진다:<br> · 일반 공격, 강공격과 낙하 공격이 다른 원소 효과로 대체될 수 없는 <color style='color:#FFE699;'>바위 원소 피해</color>로 전환된다.<br> · 아라타키 이토의 일반 공격의 공격 속도가 증가하고 방어력에 기반해 공격력이 증가한다.<br> · 첫 번째와 세 번째 공격이 적 명중 시 아라타키 이토 자신에게 「난신의 괴력」 효과를 1스택 부여한다.<br> · 아라타키 이토의 모든 원소 내성과 물리 내성이 20% 감소한다.<br><br>「분노의 귀왕」 상태는 아라타키 이토가 퇴장하면 사라진다.<br><br><i>이토의 오의 중의 오의(자칭). 강해지기 위해 다른 누군가를 따라 하는 건 의미 없어. 왜냐하면 세계 최강, 최악의 오니 왕은 바로 나 「아라타키 이토」니까. 이토는 이토만 따라 하면 되는 거야!</i><br><i>쇼타는 이토가 멋있어 보인다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Itto_01",
                         "ParamDesc": [
                             {
-                                "Desc": "ATK Bonus",
+                                "Desc": "공격력 증가",
                                 "ParamLevelList": [
-                                    "57.6% DEF",
-                                    "61.92% DEF",
-                                    "66.24% DEF",
-                                    "72.0% DEF",
-                                    "76.32% DEF",
-                                    "80.64% DEF",
-                                    "86.4% DEF",
-                                    "92.16% DEF",
-                                    "97.92% DEF",
-                                    "103.68% DEF",
-                                    "109.44% DEF",
-                                    "115.2% DEF",
-                                    "122.4% DEF",
-                                    "129.6% DEF",
-                                    "136.8% DEF"
+                                    "방어력의 57.6%",
+                                    "방어력의 61.92%",
+                                    "방어력의 66.24%",
+                                    "방어력의 72.0%",
+                                    "방어력의 76.32%",
+                                    "방어력의 80.64%",
+                                    "방어력의 86.4%",
+                                    "방어력의 92.16%",
+                                    "방어력의 97.92%",
+                                    "방어력의 103.68%",
+                                    "방어력의 109.44%",
+                                    "방어력의 115.2%",
+                                    "방어력의 122.4%",
+                                    "방어력의 129.6%",
+                                    "방어력의 136.8%"
                                 ]
                             },
                             {
-                                "Desc": "ATK SPD Bonus",
+                                "Desc": "공격 속도 증가",
                                 "ParamLevelList": [
                                     "10.0%",
                                     "10.0%",
@@ -380,47 +380,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s",
-                                    "11.0s"
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초",
+                                    "11.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초",
+                                    "18.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Arataki Ichiban",
-                        "Desc": "When Arataki Itto uses consecutive Arataki Kesagiri, he obtains the following effects:<br> ·  Each slash increases the ATK SPD of the next slash by 10%. Max ATK SPD increase is 30%.<br> ·  Increases his resistance to interruption.<br><br>These effects will be cleared once he stops performing consecutive slashes.",
+                        "Name": "아라타키 제일",
+                        "Desc": "아라타키 이토가 「아라타키 케사기리」 연속 발동 시, 아래 효과를 얻는다.<br> · 참격을 가할 때마다 참격의 공격 속도가 10% 증가하고, 해당 방식으로 최대 30% 증가한다.<br> · 경직 저항력이 증가한다.<br><br>해당 효과들은 연속 참격 종료 시 사라진다",
                         "Icon": "UI_Talent_S_Itto_05"
                     },
                     {
-                        "Name": "Bloodline of the Crimson Oni",
-                        "Desc": "Arataki Kesagiri DMG is increased by 35% of Arataki Itto's DEF.",
+                        "Name": "붉은 오니의 피",
+                        "Desc": "「아라타키 케사기리」로 주는 피해가 아라타키 이토 방어력의 35%만큼 증가한다",
                         "Icon": "UI_Talent_S_Itto_06"
                     },
                     {
-                        "Name": "Woodchuck Chucked",
-                        "Desc": "When a party member uses attacks to obtain wood from a tree, they have a 25% chance to get an additional log of wood.",
+                        "Name": "갈라진 나뭇가지 부스러기",
+                        "Desc": "파티 내 자신의 캐릭터가 나무를 공격해 목재를 획득할 시, 25% 확률로 목재를 추가로 획득한다",
                         "Icon": "UI_Talent_S_Itto_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Stay a While and Listen Up",
-                        "Desc": "After using <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color>, Arataki Itto gains 2 stacks of Superlative Superstrength. After 1s, Itto will gain 1 stack of Superlative Superstrength every 0.5s for 1.5s.",
+                        "Name": "모른다면 내가 들려주지",
+                        "Desc": "<color style='color:#FFD780;'>최흉의 귀왕 · 이토 강림!!</color> 발동 후 아라타키 이토는 「난신의 괴력」 효과를 2스택 획득한다. 1초 후 아라타키 이토는 0.5초마다 「난신의 괴력」 효과를 1스택 획득한다. 지속 시간: 1.5초",
                         "Icon": "UI_Talent_S_Itto_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Gather 'Round, It's a Brawl!",
-                        "Desc": "After using <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color>, each party member whose Element is <color style='color:#FFE699;'>Geo</color> will decrease that skill's CD by 1.5s and restore 6 Energy to Arataki Itto.<br>CD can be decreased by up to 4.5s in this manner. Max 18 Energy can be restored in this manner.",
+                        "Name": "모두의 힘을 모아, 산을 무너뜨려라",
+                        "Desc": "<color style='color:#FFD780;'>최흉의 귀왕 · 이토 강림!!</color> 발동 후, 파티 내 원소 타입이 <color style='color:#FFE699;'>바위 원소</color>인 캐릭터가 1명 존재할 때마다 해당 스킬의 재사용 대기시간이 1.5초씩 감소하며, 아라타키 이토의 원소 에너지를 6pt씩 회복한다.<br>해당 방식으로 재사용 대기시간을 최대 4.5초 감소시킬 수 있고, 원소 에너지를 최대 18pt 회복할 수 있다",
                         "Icon": "UI_Talent_S_Itto_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Horns Lowered, Coming Through",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Masatsu Zetsugi: Akaushi Burst!</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "우왕과 함께라면 땅과 물에서도 자유롭다",
+                        "Desc": "<color style='color:#FFD780;'>마살 절기 · 적우발파!</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Itto_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Jailhouse Bread and Butter",
-                        "Desc": "When the Raging Oni King state caused by <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color> ends, all nearby party members gain 20% DEF and 20% ATK for 10s.",
+                        "Name": "봉행 감옥은 식사하는 곳",
+                        "Desc": "<color style='color:#FFD780;'>최흉의 귀왕 · 이토 강림!!</color>으로 부여된 「분노의 귀왕」 상태가 끝나면 주변의 파티 내 모든 캐릭터의 방어력이 20%, 공격력이 20% 증가한다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Itto_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "10 Years of Hanamizaka Fame",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Royal Descent: Behold, Itto the Evil!</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "하나미자카에서 10년, 모두가 내 이름을 알지",
+                        "Desc": "<color style='color:#FFD780;'>최흉의 귀왕 · 이토 강림!!</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Itto_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Arataki Itto, Present!",
-                        "Desc": "Arataki Itto's Charged Attacks deal +70% Crit DMG. Additionally, when he uses Arataki Kesagiri, he has a 50% chance to not consume stacks of Superlative Superstrength.",
+                        "Name": "이 몸이 바로 아라타키 이토다",
+                        "Desc": "아라타키 이토의 강공격 치명타 피해가 70% 증가한다. 또한, 「아라타키 케사기리」 발동 시 50% 확률로 「난신의 괴력」을 소모하지 않는다",
                         "Icon": "UI_Talent_S_Itto_04"
                     }
                 ]

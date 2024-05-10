@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Demonbane",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 악멸의 사식",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속해서 소모해 대검을 휘두르며 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "70.0%",
                                     "75.702%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "63.124%",
                                     "68.262%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "80.324%",
                                     "86.862%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "101.222%",
                                     "109.461%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "강공격 순환 피해",
                                 "ParamLevelList": [
                                     "56.285%",
                                     "60.867%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "강공격 종결 피해",
                                 "ParamLevelList": [
                                     "101.781%",
                                     "110.065%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "최대 지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Spirit Blade: Chonghua's Layered Frost",
-                        "Desc": "Chongyun strikes the ground with his greatsword, causing a Cryo explosion in a circular AoE in front of him that deals <color style='color:#99FFFF;'>Cryo DMG</color>.<br>After a short delay, the cold air created by the Cryo explosion will coalesce into a Chonghua Frost Field, within which all Sword, Claymore and Polearm-wielding characters' weapons will be infused with <color style='color:#99FFFF;'>Cryo</color>.<br><br><i>\"A crystal-clear ring, and all is silent. The rivers move not, and the clouds are heavy with frost. The altar gates open, and evil is banished.\"</i>",
+                        "Name": "영도 · 중첩의 서리",
+                        "Desc": "중운이 대검을 휘둘러 땅을 강하게 찍어 전방의 원형 범위 내에 얼음 폭발을 일으켜 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br>잠깐의 딜레이 후 얼음 폭발로 생긴 한기가 모여 중첩의 서리 영역이 생성된다. 영역 내의 한손검, 대검, 장병기를 사용하는 캐릭터는 <color style='color:#99FFFF;'>얼음 원소 부여 효과</color>를 얻는다.<br><br><i>「소리가 울려 퍼지니 사방이 침묵하고, 강과 하천이 멈추고 구름에 서리가 낀다. 주문을 외우니 악령들이여 물렀거라」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Chongyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "172.04%",
                                     "184.943%",
@@ -251,76 +251,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Infusion Duration",
+                                "Desc": "원소 부여 지속 시간",
                                 "ParamLevelList": [
-                                    "2.0s",
-                                    "2.1s",
-                                    "2.2s",
-                                    "2.3s",
-                                    "2.4s",
-                                    "2.5s",
-                                    "2.6s",
-                                    "2.7s",
-                                    "2.8s",
-                                    "2.9s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s"
+                                    "2.0초",
+                                    "2.1초",
+                                    "2.2초",
+                                    "2.3초",
+                                    "2.4초",
+                                    "2.5초",
+                                    "2.6초",
+                                    "2.7초",
+                                    "2.8초",
+                                    "2.9초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초",
+                                    "3.0초"
                                 ]
                             },
                             {
-                                "Desc": "Field Duration",
+                                "Desc": "영역 지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Spirit Blade: Cloud-Parting Star",
-                        "Desc": "Performing the secret hand seals, Chongyun summons 3 giant spirit blades in mid-air that fall to the earth one by one after a short delay, exploding as they hit the ground.<br>When the spirit blades explode, they will deal <color style='color:#99FFFF;'>AoE Cryo DMG</color> and launch opponents.<br><br><i>\"As ice doth give the biting frost birth, My transcendent blade shakes heaven and earth. Heed my summons and come hence!\"</i>",
+                        "Name": "영도 · 떨어지는 별",
+                        "Desc": "중운이 결인하니 전방의 허공에서 연속으로 소환된 3개의 거대한 영도가 순서대로 땅에 떨어지면서 폭발한다.<br>영도 폭렬 시 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 주고 적을 공중에 띄운다.<br><br><i>「검에 천지가 요동치고, 얼음에 서리가 피어난다. 여율령!」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Chongyun_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "142.4%",
                                     "153.08%",
@@ -340,27 +340,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Steady Breathing",
-                        "Desc": "Sword, Claymore, or Polearm-wielding characters within the field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> have their Normal ATK SPD increased by 8%.",
+                        "Name": "진기 토납",
+                        "Desc": "<color style='color:#FFD780;'>영도 · 중첩의 서리</color> 영역 내에 있는 한손검, 대검, 장병기 캐릭터의 일반 공격의 공격 속도가 8% 증가한다",
                         "Icon": "UI_Talent_S_Chongyun_05"
                     },
                     {
-                        "Name": "Rimechaser Blade",
-                        "Desc": "When the field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> disappears, another spirit blade will be summoned to strike nearby opponents, dealing 100% of Chonghua's Layered Frost's Skill DMG as <color style='color:#99FFFF;'>AoE Cryo DMG</color>. Opponents hit by this blade will have their <color style='color:#99FFFF;'>Cryo RES</color> decreased by 10% for 8s.",
+                        "Name": "빙검 추적의 주문",
+                        "Desc": "<color style='color:#FFD780;'>영도 · 중첩의 서리</color> 영역이 사라질 때 영도를 소환해 주변의 적을 자동으로 공격해 영도 · 중첩의 서리 스킬 피해 100%만큼의 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다. 피격된 적은 <color style='color:#99FFFF;'>얼음 원소 내성</color>이 10% 감소한다. 지속 시간: 8초",
                         "Icon": "UI_Talent_S_Chongyun_06"
                     },
                     {
-                        "Name": "Gallant Journey",
-                        "Desc": "When dispatched on an expedition in Liyue, time consumed is reduced by 25%.",
+                        "Name": "산과 바다로",
+                        "Desc": "리월에서 탐색 임무 수행 시 소모하는 시간이 25% 감소한다",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Ice Unleashed",
-                        "Desc": "The last attack of Chongyun's Normal Attack combo releases 3 ice blades. Each blade deals 50% of Chongyun's ATK as <color style='color:#99FFFF;'>Cryo DMG</color> to all opponents in its path.",
+                        "Name": "얼음의 노래",
+                        "Desc": "일반 공격의 마지막 일격은 전방을 향해 얼음 칼날을 3개 날리고 칼날마다 경로상의 적에게 중운 공격력 50%의 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다",
                         "Icon": "UI_Talent_S_Chongyun_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Atmospheric Revolution",
-                        "Desc": "Elemental Skills and Elemental Bursts cast within the Frost Field created by <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> have their CD time decreased by 15%.",
+                        "Name": "주천 운기",
+                        "Desc": "<color style='color:#FFD780;'>영도 · 중첩의 서리</color> 영역 내에서 발동된 원소전투 스킬과 원소폭발의 재사용 대기시간이 15% 감소한다",
                         "Icon": "UI_Talent_S_Chongyun_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Cloudburst",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Blade: Cloud-Parting Star</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "구름이 걷히고 빛이 든다",
+                        "Desc": "<color style='color:#FFD780;'>영도 · 떨어지는 별</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Chongyun_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Frozen Skies",
-                        "Desc": "Chongyun regenerates 1 Energy every time he hits an opponent affected by <color style='color:#99FFFF;'>Cryo</color>.<br>This effect can only occur once every 2s.",
+                        "Name": "구름이 떠다니는 서리 하늘",
+                        "Desc": "중운의 모든 공격이 <color style='color:#99FFFF;'>얼음 원소</color>의 영향을 받은 적에게 명중 시 자신의 원소 에너지를 1pt 회복한다.<br>해당 효과는 2초마다 1번 발동한다",
                         "Icon": "UI_Talent_S_Chongyun_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "The True Path",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spirit Blade: Chonghua's Layered Frost</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "참된 도리와 이치",
+                        "Desc": "<color style='color:#FFD780;'>영도 · 중첩의 서리</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Chongyun_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Rally of Four Blades",
-                        "Desc": "<color style='color:#FFD780;'>Spirit Blade: Cloud-Parting Star</color> deals 15% more DMG to opponents with a lower percentage of their Max HP remaining than Chongyun.<br>This skill will also summon 1 additional spirit blade.",
+                        "Name": "성인을 받드는 네 개의 령",
+                        "Desc": "<color style='color:#FFD780;'>영도 · 떨어지는 별</color>이 HP 백분율이 중운보다 낮은 적을 공격 시 주는 피해가 15% 증가한다.<br>또한 발동 시 영도를 추가로 1자루 소환한다",
                         "Icon": "UI_Talent_S_Chongyun_04"
                     }
                 ]

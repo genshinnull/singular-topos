@@ -41,14 +41,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Rapid Fire",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, biting frost will accumulate on the arrowhead. A fully charged frost arrow will deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 고속 사격",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 얼음 서리가 내뿜는 한기가 화살 촉에 모이고, 한기가 가득 찬 화살은 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "21.12%+23.76%",
                                     "22.56%+25.38%",
@@ -68,7 +68,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "43.12%",
                                     "46.06%",
@@ -88,7 +88,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "52.8%",
                                     "56.4%",
@@ -108,7 +108,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "65.648%",
                                     "70.124%",
@@ -128,7 +128,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "조준 사격",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -148,7 +148,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "풀차지 조준 사격",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -168,7 +168,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -188,7 +188,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -210,14 +210,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Frozen Wilds",
-                        "Desc": "Aloy throws a Freeze Bomb in the targeted direction that explodes on impact, dealing <color style='color:#99FFFF;'>Cryo DMG</color>. After it explodes, the Freeze Bomb will split up into many Chillwater Bomblets that explode on contact with opponents or after a short delay, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When a Freeze Bomb or Chillwater Bomblet hits an opponent, the opponent's ATK is decreased and Aloy receives 1 Coil stack.<br>Aloy can gain up to 1 Coil stack every 0.1s.<br><br><color style='color:#FFD780;'>Coil</color><br> · Each stack increases Aloy's Normal Attack DMG.<br> · When Aloy has 4 Coil stacks, all stacks of Coil are cleared. She then enters the Rushing Ice state, which further increases the DMG dealt by her Normal Attacks and converts her Normal Attack DMG to <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br>While in the Rushing Ice state, Aloy cannot obtain new Coil stacks.<br>Coil effects will be cleared 30s after Aloy leaves combat.<br><br><i>You think that's cold? Guess you've never been to The Cut.</i>",
+                        "Name": "빙결의 설야",
+                        "Desc": "목표를 향해 빙결탄을 1개 던진다. 명중 후 폭발하며 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다. 폭발 후 빙결탄은 수많은 냉각 폭탄으로 분열되어 적에게 닿거나 일정 시간이 지난 후 폭발해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br>빙결탄 또는 냉각 폭탄이 적에게 명중 시 적의 공격력이 감소하고 에일로이에게 「코일」 효과를 1스택 부여한다.<br>코일 효과는 0.1초마다 최대 1스택 획득할 수 있다.<br><br><color style='color:#FFD780;'>코일</color><br> · 스택에 따라 에일로이의 일반 공격 피해가 증가한다.<br> · 코일 4스택 보유 시, 에일로이는 코일 효과를 모두 지우고 「얼음 질주」 효과를 획득한다. 이때 일반 공격 피해가 한층 더 향상되며 일반 공격으로 주는 피해 역시 <color style='color:#99FFFF;'>얼음 원소 피해</color>로 전환된다.<br><br>얼음 질주 상태에서 에일로이는 코일 효과를 획득할 수 없다.<br>코일 효과는 전투 이탈 30초 후에 사라진다.<br><br><i>절개는 이곳보다 훨씬 추웠지</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Aloy_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Freeze Bomb DMG",
+                                "Desc": "빙결탄 피해",
                                 "ParamLevelList": [
                                     "177.6%",
                                     "190.92%",
@@ -237,7 +237,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Chillwater Bomblet DMG",
+                                "Desc": "냉각 폭탄 피해",
                                 "ParamLevelList": [
                                     "40.0%",
                                     "43.0%",
@@ -257,7 +257,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ATK Decrease",
+                                "Desc": "공격력 감소",
                                 "ParamLevelList": [
                                     "12.0%",
                                     "12.0%",
@@ -277,27 +277,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "ATK Decrease Duration",
+                                "Desc": "공격력 감소 지속 시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             },
                             {
-                                "Desc": "Coil Normal Attack DMG Bonus",
+                                "Desc": "코일 일반 공격 피해 증가",
                                 "ParamLevelList": [
                                     "5.845%/11.69%/17.535%",
                                     "6.195%/12.39%/18.585%",
@@ -317,7 +317,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Rushing Ice Normal Attack DMG Bonus",
+                                "Desc": "얼음 질주 일반 공격 피해 증가",
                                 "ParamLevelList": [
                                     "29.225%",
                                     "30.975%",
@@ -337,56 +337,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Rushing Ice Duration",
+                                "Desc": "얼음 질주 지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Prophecies of Dawn",
-                        "Desc": "Aloy throws a Power Cell filled with Cryo in the targeted direction, then detonates it with an arrow, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><i>Whether \"Zero Dawn\" referred to hope or extinction no longer matters. Aloy has already saved her world, and the fate of this one is still being forged by its own heroes.</i>",
+                        "Name": "서광의 예언",
+                        "Desc": "목표를 향해 얼음 원소가 가득 담긴 에너지 셀을 던진 후 화살을 사용해 폭발시켜 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><i>제로 던의 본질이 희망인지 파멸인지는 이제 중요하지 않다. 에일로이는 이미 그녀 자신의 세계를 구원했기 때문이다. 이 세계의 운명은 이 세계의 용자가 신경 쓸 것이다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Aloy_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "359.2%",
                                     "386.14%",
@@ -406,27 +406,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -450,56 +450,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Combat Override",
-                        "Desc": "When Aloy receives the Coil effect from <color style='color:#FFD780;'>Frozen Wilds</color>, her ATK is increased by 16%, while nearby party members' ATK is increased by 8%. This effect lasts 10s.",
+                        "Name": "전투 오버라이드",
+                        "Desc": "에일로이가 <color style='color:#FFD780;'>빙결의 설야</color>의 코일 효과를 획득하면 에일로이의 공격력이 16% 증가하고, 근처에 있는 파티 내 다른 캐릭터의 공격력이 8% 증가한다. 지속 시간: 10초",
                         "Icon": "UI_Talent_S_Aloy_05"
                     },
                     {
-                        "Name": "Strong Strike",
-                        "Desc": "When Aloy is in the Rushing Ice state conferred by <color style='color:#FFD780;'>Frozen Wilds</color>, her <color style='color:#99FFFF;'>Cryo DMG Bonus</color> increases by 3.5% every 1s. A maximum <color style='color:#99FFFF;'>Cryo DMG Bonus</color> increase of 35% can be gained in this way.",
+                        "Name": "강력한 공격",
+                        "Desc": "에일로이가 <color style='color:#FFD780;'>빙결의 설야</color>의 얼음 질주 상태일 때, 1초마다 <color style='color:#99FFFF;'>얼음 원소 피해 보너스</color>가 3.5% 증가한다. 해당 방식으로 <color style='color:#99FFFF;'>얼음 원소 피해 보너스</color>가 최대 35%까지 증가한다",
                         "Icon": "UI_Talent_S_Aloy_06"
                     },
                     {
-                        "Name": "Easy Does It",
-                        "Desc": "When Aloy is in the party, animals who produce Fowl, Raw Meat, or Chilled Meat will not be startled when party members approach them.",
+                        "Name": "황야의 사냥꾼",
+                        "Desc": "에일로이가 파티에 합류하면, 파티 내 자신의 캐릭터가 새고기, 짐승고기, 냉동 생고기를 드랍하는 동물에게 접근해도 동물들이 놀라지 않는다",
                         "Icon": "UI_Talent_S_Aloy_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Star of Another World",
-                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
+                        "Name": "이세계의 별",
+                        "Desc": "이 자의 밤하늘을 밝힐 순간은 아직 오지 않았다",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 2,
-                        "Name": "Star of Another World",
-                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
+                        "Name": "이세계의 별",
+                        "Desc": "이 자의 밤하늘을 밝힐 순간은 아직 오지 않았다",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 3,
-                        "Name": "Star of Another World",
-                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
+                        "Name": "이세계의 별",
+                        "Desc": "이 자의 밤하늘을 밝힐 순간은 아직 오지 않았다",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 4,
-                        "Name": "Star of Another World",
-                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
+                        "Name": "이세계의 별",
+                        "Desc": "이 자의 밤하늘을 밝힐 순간은 아직 오지 않았다",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 5,
-                        "Name": "Star of Another World",
-                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
+                        "Name": "이세계의 별",
+                        "Desc": "이 자의 밤하늘을 밝힐 순간은 아직 오지 않았다",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     },
                     {
                         "Level": 6,
-                        "Name": "Star of Another World",
-                        "Desc": "The time has not yet come for this person's corner of the night sky to light up.",
+                        "Name": "이세계의 별",
+                        "Desc": "이 자의 밤하늘을 밝힐 순간은 아직 오지 않았다",
                         "Icon": "UI_Talent_S_Aloy_Lock"
                     }
                 ]

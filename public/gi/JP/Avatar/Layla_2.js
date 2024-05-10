@@ -4,436 +4,436 @@ var _AvatarFetterConfig_ = {
     "74": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The Rtawahist Darshan of the six Darshans under the Sumeru Akademiya is dedicated to the study of Illuminationism.<br>Each of the Six Darshans focuses on a different field of study. Illuminationism, then, is centered around astrology and astronomy, learning of the cosmos that has clutched the world in its embrace since time immemorial.<br>It is among the researchers of Illuminationism that we find Layla.<br>Though she has only recently enrolled, she has already earned a great many nicknames for herself.<br>She has been called the Sleepwalking Eccentric, the Human Calculator, and even the Heaven-Sent Thesis by those who know her.<br>As the days go by, her titles only seem to grow in number.",
+                "Title": "キャラクター詳細",
+                "Content": "ルタワヒスト学院はスメール教令院の管轄にある六大学院のうちの一つであり、六大学派の明論派に属するものである。<br>六大学派の研究対象はそれぞれ違っており、明論派は主に、古くから万象を包み込む星空を研究している。<br>レイラは数多くの研究者の中で、勉強している一人の学生だ。<br>レイラが教令院に入って勉強し始めてから、そう長い時間が経ったわけではないが、すでに彼女は数々のおかしなあだ名を付けられていた。<br>「夢遊の怪人」、「人型自動計算機」、「天から降ってきた論文」…これらはすべて、レイラを知る者によって与えられたあだ名だ。<br>日を追うごとに、彼女のあだ名はどんどん増えていく。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "There are two kinds of people in the halls of Akademiya:<br>The first holds themselves with an air of calmness and mastery. Be it experimentation or dissertation, this type of person always makes whatever they're doing look easy.<br>The other kind of person wears their woes on their faces. Sighs spill from their lips as mournful notes while they clutch their tools, looking lost. Intermittently, they will jot something down before slashing it out, battling themselves all the way.<br>Layla belongs to the latter category.<br>Being poor of health and bereft of sleep is not uncommon among researchers, but Layla takes it to a whole other level. The bags of exhaustion hanging beneath her eyes and weariness burned across her features make it impossible for her to hide the stress gnawing at her.<br>Should someone approach her, they will often hear her whispering things like \"I don't understand,\" or \"why,\" and even whimpering \"I'm doomed.\" These lamentations often earn her looks of sympathy.<br>The halls of Akademiya exist not just as the altar of knowledge to dedicated students but also as the source of their nightmares. Countless among their number have suffered failed experiments and watched their dissertations get torn apart. Rumor has it that, unable to bear the rigors and pressures of school, many students each year choose to depart before they graduate, quitting before their journey is complete.<br>At first glance, Layla might seem like she hangs on the edge of departing herself, but in actuality, she has already outlasted several classmates who enrolled in the same year as her.<br>When seeking knowledge, talent is useful, but perseverance is essential.",
+                "Title": "キャラクターストーリー1",
+                "Content": "教令院においては、どの研修室にも二種類の人間がいる——<br>一方は慣れて落ち着いた様子で、実験も論文もいつでも余裕に見える者たち。<br>もう一方はいつも悩んでいるように見え、溜め息ばかりつく者たちだ。実験機材を抱きかかえて途方に暮れていることもあれば、紙に文字を書いては消し、書いては消しを繰り返していることもあり…とにかく苦しそうに見える。<br>研修室のレイラは、まさしく後者のタイプであった。<br>睡眠不足で、体調が悪い——これは一部の学者にとって常態化していることとも言えるが、レイラの場合、それが特に酷いらしい。その巨大な隈と疲れ切った顔は、彼女の抱えているプレッシャーがいかほどのものか、はっきりと証明している。<br>彼女の近くに寄ると、小さな声で「わからない」、「何でなの」、「やばいかも」…といった同情したくなるような言葉を呟いているのが聞こえてくる。<br>教令院は学者たちが知識を求め、最も憧れる聖地であるが、彼らの悪夢の由来でもある。ここでは数えきれないほどの学者たちが、実験の失敗や理論の否定に苦しめられている。プレッシャーに耐えきれず退学を選ぶ学生は、毎年少なくないという。<br>レイラも見るからに、諦め寸前かと思うほど切羽詰まっている。実際、同時期に入学した何名もの同級生がすでにここを離れたが、彼女は未だに頑張っている。<br>知識を求める道においては、素質も確かに重要だが、最後まで踏ん張り続ける根気が大切なのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The reasons behind Layla's poor physical health and insomnia can be traced back to a single factor: academic pressure.<br>All students of the Darshans are required to commit to their studies, complete their essays, and pass their examinations or dissertations. Though this task sounds simple, simple does not mean easy, and the investment demanded of students comes in the form of time and effort.<br>Unfortunately for Layla, she is always slower at finishing her papers than her peers.<br>She often spends a great deal of time contemplating, and worrying about the validity of her theses. Is the content overly simplistic compared to that written by her classmates? Are her calculations truly accurate? And if so, are they as concise as they can be?<br>She feels that, as a student of a most prestigious Darshan, she cannot slack in her studies. But at the same time, she dares not commit to her writings in haste.<br>Seized by hesitation, time often slips from between her fingers, and leaves her staring at the blank pages of her work without having written a word.<br>Because of this, she often finds herself working through the night, and leaving sleep for the day. Yet, with the breaking of dawn, she often finds herself assailed by new assignments, causing her to descend into a vicious spiral.<br>As such, her habits have afflicted her body with abnormal side effects.<br>Now, she often rises at night, wandering. Upon waking, she often finds herself unable to remember what she had done or where she had gone — the rumored symptoms of the phenomenon known as \"sleepwalking,\" described by her peers.<br>From how her classmates have described her sleepwalking, it is as if she suddenly manifests with neither hint nor reason in a certain place. Mysteriously, none of them have been able to fully explain where she goes after or what she does either.<br>Besides sleepwalking, she has also discovered another strange recurrence in her life.<br>Each time she awakes from sleepwalking, she finds her unwritten papers from the day before fully completed, meticulous and accurate calculations included! Even the handwriting appears to be hers.<br>Stranger still, the author of her papers also has a habit of viciously critiquing the arguments and experimental methods of others.<br>Layla simply could not fathom herself committing these acts, and found herself suspecting that someone was messing with her.<br>However, upon recalling her experiences leading from her home to the halls of the Darshan, she could think of no one with proper motive.<br>The term \"Heaven-Sent Thesis\" is often used in Sumeru to describe an impossible miracle... and if what Layla had been experiencing did not count as a \"Heaven-Sent Thesis,\" she didn't know what did.<br>Did a miracle truly grace her? Did the stars themselves, moved by her dedication to the study, repay her with a blessing?<br>Regardless, \"The Stars' Blessing\" has solved several of her woes. Now, the papers she needs to write for several classes can be handed in without additional worry on her end.<br>As for the other details, well, that is probably best left for when she had the energy to care. Presently, she has classes to prepare for.",
+                "Title": "キャラクターストーリー2",
+                "Content": "レイラの体調がここまで悪くなってしまったのは、長期に渡る不眠のせいである。そして、その不眠は学業というプレッシャーによるものだ。<br>教令院の学生はみな、必ず授業を履修し、論文を完成させ、試験や考査を通過しなければならない。聞くだけならばさほど複雑ではなさそうなことだが、どれも学生たちが長い時間と労力をかけなければならないものなのだ。<br>不幸なことに、レイラの論文はいつも他の人々より遅れ気味だ。<br>彼女はいつも長い時間考え込む。自分の論点は合理的か？学友たちのものと比べて易しすぎないか？——計算や効率性についても、毎回疑ってしまいがちだ。<br>教令院の学生である以上、学業においてだらしない一面を見せてはいけないとレイラは常々考えている。しかし、そう考えれば考えるほど、性急に筆を進める勇気はなくなってしまう。<br>そうして悩んでいるうちに、時間は指の隙間や眉間からどんどん滑り落ちていくのだ。終えなければならない課題はまだそこにあり、一文字も書かれていないのに…<br>彼女は仕方なく夜更かしすることにした。もう、睡眠を昼間に回すしかなかったのだ。しかし夜が明ければ、また新しい課題が彼女を待ち受けている。そうしてすっかり悪循環に陥ってしまった。<br>ついに、彼女の体に異変が起こり始めた。<br>熟睡している間に身を起こして辺りを周るが、目が覚めたときには自分が何をしていたかまったく覚えていない——それはまるで、噂の「夢遊」現象のようだった。<br>彼女が「夢遊」するところを目撃した同級生曰く、「夢遊」状態にある彼女は不規則に様々な場所へと姿を現し、彼女がどこへ行き、何をしていたのか、言える者はいないという。<br>また、彼女が「夢遊」状態になり始めると同時に、あるおかしな出来事が起こり始めた。<br>毎回、彼女が「夢遊」状態から目覚める度に、寝る前にまだ手を付けていない論文が全て終わっているのだ。その上それらの論文は厳密なロジックで書かれており、データも正確、そしてなんと紙の上の筆跡は、彼女本人のものだった。<br>もっと不思議なことに、作者は彼女の名義で、論文中においてずけずけと他人の論文と研究方法を批判していた。<br>これはどう考えてもレイラにできることではないのだが…いったい誰が自分をからかっているのだろう。<br>レイラは今まで進んできた道のりを振りかえってみた。しかし故郷から教令院に至るまで、どの知り合いにも、こんなことをする動機はなさそうだ。<br>スメールのことわざで、「天から降ってきた論文」というのは本来起こりえない奇跡を例えた言葉だが、彼女の遭遇している出来事はまさに「天から降ってきた論文」としか言えないものだった。<br>まさか本当に奇跡が起こったのだろうか？偉大なる星空はレイラが占星学の研究に向けるひたむきな精神に心動かされ、その思いに応えて、祝福してくれたのだろうか？<br>真相がどうであれ、「星空の祝福」は、彼女の差し迫った悩みを解決してくれた。これでいくつかの単位については、論文を提出できるだろう。<br>残りは、時間のあるときにでもまた自分で考えよう…もう、授業に行く時間だ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "After pushing through her heavy backlog of assignments, even Layla will find time to decompress.<br>In her spare time, she enjoys heading to Port Ormos by boat to wander its streets. There, traveling merchants and vagabonds place their stalls and practice their trades, offering all manner of interesting trinkets and showcasing amazing skills, infusing the perpetually exhausted Layla with a sense of refreshment.<br>She has witnessed the folk of the desert testing themselves in thrilling challenges of agility as they score bull's-eyes through distantly placed apples with thrown daggers.<br>She met a strange individual who claimed to be capable of flight; using a mere carpet, they managed to levitate off the ground.<br>Yet, the one who left the deepest impression on her was a stall owner that invited passersby to participate in a game of luck. Upon his stall, he separated colorful pages worth varying rewards into wooden boxes. In a display of astonishing speed and agility, the owner would shift these boxes about and shuttle them from position to position. Afterward, he would ask those participating in his lottery to pick a box.<br>Despite not managing to claim the grand prize during her first few attempts, after a few more tries, Layla began to notice a pattern.<br>Though the stall owner possessed blinding hand speed, she realized that his left thumb barely moved during the shuffling process.<br>Hence, she realized the box nearest to his left them would experience the least amount of deviations to its position.<br>After achieving such comprehension, Layla managed to repeatedly win the grand prize. When the curious stall owner discovered how Layla used her insight to peer beyond the mirage of his speed, he found himself overcome with admiration for the girl and offered her a generous bonus reward.<br>For Layla, the reward was a thing of secondary importance. The true pleasure she got was getting to behold the awesome skills that other people possessed.<br>Unlike the conservatives in the Akademiya, she did not look down upon the arts and trades of those who worked in the streets. Instead, she was thankful to all the vendors of Port Ormos for the happy memories they granted her.",
+                "Title": "キャラクターストーリー3",
+                "Content": "負担の大きい学業の傍ら、レイラも時間を作ってリラックスすることがある。<br>彼女は船に乗ってオルモス港へ行き、ぶらつくのが好きなのだ。あそこでは、各地からやってきた旅商人が新鮮で面白いものを色々と売っており、あっとするようなトリックを見せてくれることもある。いつも疲れ切っているレイラにとっては、目新しい体験だ。<br>ある時レイラはここで、不思議なナイフ投げを見た。ナイフの扱いに長けた砂漠の民が手を動かしたその瞬間、ナイフは飛んでいき、遠くのリンゴに的中した。<br>「自分は飛べる」と主張する奇人が、ありきたりな絨毯の上で、地面から離れることに成功するところを見たこともある。<br>一番印象深かったのは、何といっても、福引に誘ってくる店主だった。そこでは、色んな額の賞金を記入した紙切れが、それぞれ木箱へ入れられる。すると店主は、いくつもの木箱の位置を驚くようなスピードで入れ替えるのだ。そして最後は福引に興味を持ったお客さんに木箱を選んでもらう。<br>レイラは以前、何度か挑戦したことがあるのだが、いつも大賞を当てることはできなかった。しかし回数を重ねるごとに、彼女はなんと、コツが分かってきたのだ。<br>店主の手捌きはかなり素早く、確かに常人が見極めるのは難しいだろう。しかし、実は彼の左親指は、木箱を移動する際にほとんど動かないのだ。<br>そのため、彼の左親指に近い木箱ほど、大きな移動はしなくなる。<br>その後、鋭い観察力のおかげで、レイラは何度も大賞を当てた。不思議に思った店主はレイラが観察力のみに頼って彼の得意芸を見抜いたと知って感服し、喜んで多額の賞金をレイラに渡してくれた。<br>しかしレイラにとっては、賞金を獲得できるかどうかは二の次で、こんな珍しいテクニックを見られたことの方がよほど嬉しいことであった。<br>彼女は教令院の保守派のように曲芸や手品を蔑むことはなく、むしろオルモス港の露店商人たちのおかげでこのように素敵な体験が出来ることを、感謝している。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "As her first year in the Akademiya came to an end, Layla listed down her strengths and weaknesses, planning to write a personal assessment for herself.<br>She possessed good observation and estimation skills, and was consistently capable of tracking the shifting position of the cosmos via the star charts at twice the speed of her peers.<br>Additionally, she considered her skill in mathematics to be acceptable. When faced with simple questions, she could calculate the answers in a blink of an eye without even needing to do the equations in written form.<br>Before ever entering the halls of Akademiya, Layla had a chance encounter with her future mentor. Her mentor had complimented her then, stating that she was a child blessed by the stars with the thirst and capacity to seek true knowledge.<br>It was these virtues that gave her the courage and hope to seek education and wisdom in the Akademiya.<br>However, upon stepping foot into the Darshan, she found that her strengths were paltry when compared to her peers of a similar age.<br>Only the best of the best could make it into the Darshans, and as such, Layla couldn't help but feel a bit overshadowed.<br>As for shortcomings, Layla found them to be too many to count. For example, her habit of fixating on problems afflicted her with a great deal of indecisiveness.<br>Moreover, her ability to socialize was also lacking. When involved in discussions, she often struck others as aloof and arrogant due to her reluctance in expressing her views, which led to her having few friends in the Darshan.<br>What diminished her confidence even further was the fact that among the many papers she has submitted, few were actually written by her. Instead, they were byproducts of having \"The Stars' Blessing.\"<br>From Layla's perspective, she is an insignificant individual.<br>What she does not know is that her teachers and peers have an entirely different perspective of her.<br>\"Hey, being mysterious and eccentric comes with being a genius.\"<br>\"How does she draw her star charts so fast while we're doing in-field surveys? Are her eyes kameras? Wait, she's done with the stellar orbits as well?\"<br>\"I have reviewed her papers and calculations and found the work to be rigorous and thorough. Her logic is ironclad. And some of her ideas are so intricate that I, even as an educator, am surprised. We have a fantastic student on our hands.\"<br>Some people will always tread forward through life weighed down by their caution. Viewing themselves as lacking, they will nevertheless strive on despite the misgivings they have toward themselves.<br>Perhaps it is also this perpetual dissatisfaction that spurs them onward, allowing them to surpass their fellows without even noticing.",
+                "Title": "キャラクターストーリー4",
+                "Content": "教令院での一年目が終わる頃、レイラは自分の長所と短所を紙の上に書き、個人的にまとめようとした。<br>彼女の観察力や推論能力はかなり良い方であり、いつも星図をもとに素早く星体運行の軌跡を描き出せる上、スピードも人一倍速かった。<br>その他、彼女は数学に関してもまあまあ出来る方だった。簡単な問題であれば、筆すら必要とせず、瞬く間に答えを出せるのだ。<br>教令院に入る前、レイラは偶然にも将来彼女の担任となる先生と出会った。その時、先生はレイラのことを、「星空に祝福された子で知識を求める資質がある」と言って褒めた。<br>これらの長所が彼女に希望を与え、教令院へ知恵を求めに行くための勇気になった。<br>しかし、いざ教令院へ足を踏み入れてみた彼女は、同年代の者と比べると、それらの長所はまったく取るに足らないものだと気づいた。<br>教令院には強者が多く存在し、優れた者たちと並んでみれば、どうしても自分が非常に見劣りする存在だと感じてしまうのだ。<br>また、短所の方については、自分には沢山あるとレイラは考えている。例えば問題について考える時は優柔不断だし、かなり時間をかけないと、いつも考えがなかなかまとまらない。<br>それに、人とのコミュニケーションも得意ではない。周囲と問題について話し合う時、いつも己の観点を発表したがらないせいで、他人には「自分を孤高の存在だと思っている」とか、「討議を軽視している」などと思われてしまうこともある。このこともあってか、レイラは教令院に友達がそういない。<br>更に自信を失くしてしまうことは、提出した多くの論文も自分が書いたものではなく、「星空の祝福」からの恩恵であることだ。<br>レイラからしてみれば、自分など取るに足らない人間だ。<br>しかしレイラは、同級生や先生たちからは全くそのような印象では見られていないことを知らない。<br>「不思議ちゃんだし、変な癖もある。けど、まあ才能ある人ってそんなもんよね。」<br>「みんなで測量する時、どうして彼女はあんなに早く星図を描けるんだろう？彼女の目は写真機なのかな？おまけに星の軌跡まで描き終わってるし…」<br>「彼女の論文と算式は全て見た。厳密で周到なロジック…時々できすぎていると思うこともあるほどで、教師である私まで意表をつかれてしまう。この生徒は見込みがある。」<br>慎重すぎる性格のせいで、終始自分が優秀でないと思い込み、謙遜の気持ちを心に、没頭して前に進む者というのは存在する。<br>だが、このいつまでも自己に満足しないという思いこそが彼らを前へと進ませ、知らず知らずのうちに他人を後ろに置いてゆくのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "There was a girl who was determined, smart, and modest. Maybe even a little too modest.<br>She always felt that her meager gifts placed her leagues away from achieving true mastery.<br>Still, she yearned for excellence, wanting to stand side by side with the greatest of minds, to make her teachers and family proud.<br>Contradictory desires chained her: She was unwilling to let go and unveil her true self, but also did not want to suffer the drudgery of a mundane life.<br>With the passage of time, she felt overwhelmed by a barrage of emotions. Shame. Listlessness. Yearning. All these things weighed upon her psyche and exacted their toll. Eventually, her soul found itself in need of a small outlet. Something to give her some breathing room.<br>While her body and mind are awake and aware, she is too chained by woes to be free. So, it is when she slumbers that her deeper desires come alive to inhabit her vessel instead, indulging in bursts of short-lived freedom, gorging herself on all the expressions and indulgences that she denied herself while awake.<br>While sleepwalking, she is beyond the claws of self-doubt and depression, allowing her to easily overcome things like writing papers, drawing star charts, and making Starlogs. Matters that usually mire her in indecision and worry become simple, allowing her to pour out her innermost insights and challenge highly complex questions.<br>This is the release of her long-held desires. But all dreams must come to an end. As her body wakes, she again returns to being the insecure, introverted girl that she was before. Indeed, after awakening, she can't even fathom that the wittily written papers and intricately calculated equations were created by her own hands.<br>As she is determined and modest while conscious, so too is she sharp and smart while sleepwalking. Both sides belong to the same girl.<br>Like a sapling in growth, she is torn between self-doubt and the desire to break free. This imbalance was how her sleepwalking manifested in the first place. Yet, no matter which side of her is in control at the moment, the part that is Layla always remains.",
+                "Title": "キャラクターストーリー5",
+                "Content": "こんな少女がいた。彼女は忍耐強く聡明で、時には度が過ぎるほど謙虚である。<br>彼女は自分のように少しばかりの才知しか持ち合わせていない人間は、本物の天才と比べればまだまだだと常々思っていた。<br>しかし、優秀になりたい、本物の天才たちと肩を並べられるようになりたい、家族や先生たちに誇りに思ってもらえるような知恵ある者でありたいと、切に願ってもいる。<br>相反する気持ちが彼女を束縛し、自分の気持ちに従って思うまま振る舞うことを怖がらせた。しかし彼女は、平凡に生き続けることに甘んじることはなかった。<br>日が経つにつれ、恥ずかしさや失望、渇望…そういった強烈な感情たちは彼女の中でどんどん発酵していき、重い負担に耐えきれなくなった。そしてどうしようもなくなった結果、心はついに小さく口を切って、彼女の魂に一息つかせようとしたのだ。<br>体と精神が完全に冴えている時、様々な束縛にある彼女は自由に動けず、体が休眠状態に入った途端、彼女の心は短い自由を手にして、魂の中にある、鋭く洒脱な人柄を目覚めさせる。<br>夢遊状態にある時、彼女は自分を疑って抑え込むことをやめる。論文を書いたり、星図を描いたり、星位表を作ったり…普段彼女が頭を抱えてしまうことの全ては気楽で簡単なことになる。そこで彼女は思うがままに観点を指摘し、難題に挑戦するのだ。<br>これは彼女が心の底から長く望んでいた解放であった——しかし夢はやがて終わるもの。体が目覚める頃、彼女はまた、自信に欠けた、内気な女の子となってしまう。目覚めたレイラはあの才能あふれる文字や算式のすべてが、自分自身の手によって書かれたということも知らない。<br>忍耐強く謙虚なあの女の子は彼女であり、あのスマートで鋭い彼女もまた、紛れもなく彼女である。両者は元々表裏一体なのだ。<br>レイラはまだ成長途中の苗木であり、自己懐疑と突破を渇望する二つの心情で揺れ動いている。そのアンバランスさが、いわゆる「夢遊」を引き起こした。しかし、目覚めているのが彼女のどんな一面にせよ、それはすべてレイラなのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Layla's Photo Book",
-                "Content": "Besides the hills of notes, star charts, and journals, Layla's desk also has a thick book filled to the brim with photos.<br>No matter what else occupies the space on her desk, her photo book will always take the most visible spot.<br>The photos that fill the pages of this book were personally taken by Layla. It contains pictures of her home and parents, her friends, and even the mentor who inspired her to get into the Akademiya in the first place.<br>Each photo is a snapshot of significance to Layla. She uses these photos in place of a journal, detailing her experiences and trials that led her from her home to the Akademiya.<br>Each time she goes through her collage of photos, she finds herself still able to remember the burning determination from her past and uses it to pierce through encroaching bouts of doubt.<br>Recently, Layla added a new picture she had taken with a certain gold-haired Traveler. As the pictures accumulate one after another, who knows how thick the book might get by the time she finally graduates?",
+                "Title": "レイラの写真集",
+                "Content": "レイラの机の上には、山のように積み上げられたノートや星図と論文集以外に、一冊の分厚い写真集があった。<br>机の上にあるものがどんなに場所を変えようと、写真集はいつも、机の上で最も目立つ場所に置かれている。<br>写真集の中にあるのはすべて、レイラ自身が写真機を使って撮った写真たちだ。写されているのは故郷にいる両親や友人…それから教令院へ進むように勧めてくれた、担任の姿もあった。<br>どの写真にも、裏には印象深い出来事がある。レイラは日記の代わりに、この方法で故郷から教令院までの経歴を記してきた。彼女にはそんな習慣があるのだ。<br>写真集をめくるたびに、レイラは様々な決断をした時の気持ちを、はっきり思い出すことができる。そして、その気持ちを借りて、心の中にある迷いを払拭する。<br>最近、レイラはこの写真集に、金髪の旅人と一緒に写っている写真を追加した。写真が一枚、また一枚と増えていく中で…レイラが卒業する頃、この写真集はどれほど分厚いものになるのだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Layla, being a person of easy temperament, rarely gets into arguments with others. One time, however, she broke the norm and found herself engaged in a heated debate.<br>During a discussion for a class on Theoretical Astrology, an esteemed Herbad skimmed over Layla and her classmates' papers, and then began to harshly criticize some of Layla's arguments.<br>In the opinion of the Herbad, Theoretical Astrology is a sacred field of study with laws and theories that have been long crystallized by the expertise of countless researchers across the ages and cemented irrefutably by generations of testing and calculations. For Layla to question and even dare to correct some of these pre-accepted notions was tantamount to blasphemy.<br>Layla did not respond to the criticism in the heat of the moment, however. Instead, she listed her detailed arguments in a report after the seminar and submitted it to the Herbad.<br>Not long after, the Herbad attached his refutation to Layla's report and returned it to her.<br>By this point, most students would choose to accept the status quo. In one respect, failing to get a passing score for their seminar report will result in major negative effects on their finals.<br>Furthermore, it was most presumptuous for a student to argue matters of academic validity with a Herbad, for any Herbad was far more refined than a mere student, whether it be in terms of knowledge and seniority, after all.<br>Perhaps the arguments Layla made questioning long-accepted doctrine were simply results of a miscalculation on her part, and she might have been humiliated in the end on account of being mistaken.<br>Even so, she did not give up. She continued her discourse with the Herbad using her reports. Then, with the passing of half a year, the Herbad went to find Layla once more. He admitted then that after consulting more researchers, he had discovered a point of non-acceptability in the long-accepted doctrines that had been left unexamined by the broader community.<br>As he concluded his explanations, he told Layla with pride and emotion that the students who dared challenge him for the sake of knowledge have grown fewer by the year.<br>The inception of education, for student or Herbad alike, is to seek knowledge in its purest form. Layla, in her persistence, had reminded him, at length, of this pursuit of enlightenment.<br>After the conclusion of the seminars, as Layla was going through the bag that held the documents she had accrued during her exchanges with the Herbad, she spontaneously discovered a gleaming Vision in the bag's depths.<br>It lay there upon a thick stack of notes, like a fallen star pressed into the pages.",
+                "Title": "神の目",
+                "Content": "レイラはそう簡単に人と争わない。これは彼女の性格によるものだ。ただ、一度だけ、今までにないほど他人と「争った」ことがある。<br>あれは理論占星学の授業の研究討論会だった。徳望高いハーバッドがレイラや他の何名かの生徒の論文を読んだ後、重点的にレイラのとある観点を批判したのだ。<br>そのハーバッド曰く、理論占星学は歴代の研究者の知恵による神聖なる結晶であり、そのどの法則も、大勢の学者が数えきれないほどの計算による検証を重ねた結果で、正確さは疑いようがない。しかし、レイラは論文の中でとある法則を疑った。その上それを補正しようとするなどというのは、冒涜である…ということだった。<br>批判を受けたレイラは面と向かっては反論しなかったが、討論会の後、レポートとこの件に関する考えの詳細を、併せてそのハーバッドへ提出した。<br>暫くのち、そのハーバッドは彼の反論をレポートに添付してレイラへ戻してきた。<br>事がこうなれば、多くの学生は手を引くだろう。研究討論会でレポートが通らないことは学生の最終考査にかなりネガティブな影響を与えるからだ。<br>それに、どのハーバッドも学識や年功において、勉強中の学生に勝っているものであり、彼らと学術問題について討論することは僭越なことだ。<br>もしかすると、レイラが提出したものは彼女自身によるただの計算ミスかもしれないのに、最後まで弁論して、もし己の間違いだとわかれば、大恥をかくことになる。<br>しかし、それでもレイラは最後まで諦めなかった。そしてこの方法で、ハーバッドと「弁論」し続けた。——半年が過ぎた頃、このハーバッドは再びレイラを探し出すと、「より多くの学者と交流した結果、確かにこの法則には考慮されていなかった、適用されない状況が存在すると分かった」ことを認めた。<br>説明し終わった後、彼は感慨深げに、レイラのようにハーバッドにチャレンジし続ける学生は年々少なくなって来ている、と告げた。<br>本来、学を求めるうえで一番重要なことは真の知識に対する純粋さと執着であり、彼は久々に、レイラを通してその純粋さと執着を見ることができたという。<br>討論会が終わった後、レイラが再びハーバッドと「弁論」を重ねた過程を残したファイルを開いたとき——その中から思いがけず、キラキラとした「神の目」を見つけた。<br>分厚い手書きレポートの上に転がったその姿は、まるで地に落ちた星のようだった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "*yawn* ...Hi, I'm Layla, a Rtawahist student... Hmm? Sorry, I didn't sleep well last night, so I'm a bit out of it today — what did you say, again? ...You wanna team up with me? No, no, it's not that I don't want to, I'm just not sure my crazy sleep schedule will really work for you... But uh, I guess... I look forward to working with you!",
+                "Title": "初めまして…",
+                "Content": "あっ…こんにちは。私はルタワヒスト学院で勉強している、レイラです。ん？ごめんね、昨日はよく眠れなくて…今、私とチームを組みたいって言った？<br>いや、組みたくないわけじゃないよ！ただ…私の規則正しくない生活に付き合わせて大丈夫かどうか心配で…そ、その…よろしくお願いします！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Gaze",
-                "Content": "Even when we're not looking up at the stars, they're always there, watching over us.",
+                "Title": "世間話 · 見つめる",
+                "Content": "たとえ見上げなくても…星空は永遠に私たちを見つめている。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sleepwalking",
-                "Content": "My legs are so sore... *sigh* Guess I must have been sleepwalking last night... again.",
+                "Title": "世間話 · 夢遊",
+                "Content": "足が棒みたい…はぁ、昨日の夜、また夢遊してたんだろうな。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Woe Is Me",
-                "Content": "*groan* ...Why do I have to write so many papers, whyyy...",
+                "Title": "世間話 · 嘆き",
+                "Content": "ううぅ…どうしてレポートと論文の先がこんなに見えないの？おかしいよ…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Oh, the weather's terrible. Shoot, if I can't see the sky tonight... Ugh, I really can't put off my star mapping homework any longer...",
+                "Title": "雨の日…",
+                "Content": "天気が良くないね。今夜、星空を観測できないとなると…はぁ、私の星図の宿題はもうこれ以上伸ばせないんだけどなぁ…",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "The snow is sparkling. Just like the stars in the night sky.",
+                "Title": "雪の日…",
+                "Content": "雪の積もった所が、まるで満天の星のように明るく輝いて見えるね。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Mm, this sun's making me so... *yawn* sleepy... Mkay, lemme grab a pillow and rest my eyes before this wears off... It's been two, two days since I last, last... Zzz...",
+                "Title": "晴れの日…",
+                "Content": "ふぁあ、太陽の光を浴びると…眠くなる…はぁ、眠気が覚めないうちに枕を探して眠らなくちゃ…もう二日、二日も寝てないんだよ…",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Scorching hot days and freezing cold nights... I—I don't think I'm gonna make it...",
+                "Title": "砂漠にいる時…",
+                "Content": "昼は暑くて、夜は寒い…私、もうダメかも。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Did you get enough sleep? If you're still tired, you should go back to sleep for a bit... Me? *sigh* I'm... used to it...",
+                "Title": "おはよう…",
+                "Content": "よく眠れた？まだ眠いなら、もうちょっと寝たほうがいいよ…私？私はもう…慣れたから…",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I'm in the middle of a stellar kinematics calculation right now, just go to lunch without me... Wait, th—this angle isn't right... No, no, no... Shoot, how far in was I when this mistake crept in...",
+                "Title": "こんにちは…",
+                "Content": "星の軌跡を計算してるの。まだ半分しかできていないから、お昼ごはんはお先にどうぞ…ん？ここの角度、ちょっと変だな…ま、まさか…うぅ、いつから間違えてたんだろう？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "I'm going to turn in early tonight, hope I can actually get to sleep... Dear Mighty God of Wisdom, please bless my slumber, I pray. Okay. Closing my eyes now.",
+                "Title": "こんばんは…",
+                "Content": "今日は早く眠れるよう、早めにベッドで横になろうかな。偉大なる知恵の神よ、どうか私の睡眠を守ってください…よし、目を閉じよう。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "*yawn* ...Right, let's see what's stumped Daylight Layla this time. Hmm... she hasn't touched the third year of old Starlogs yet, they definitely need working through. And there's a few charts to be appended to the mid-term report, which... yep, she hasn't even started drawing up yet. Alright, time to get to work. ...Huh? What're you doing up? You should be asleep right now. Me? Sleepwalking, of course.",
+                "Title": "おやすみ…",
+                "Content": "…えっと、どれどれ？この子は何につまづいてるのかしら。えっと…三年分の古い星位表の整理と、中期レポートの星図があと何枚か残っているのね…じゃあ、この部分から始めようかしら？<br>ん？どうして君がここに？今は一番重要な睡眠時間なんだけど。あたし？もちろん、夢遊中なの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Layla: Theoretical Astrology",
-                "Content": "According to my textbook, \"Using theoretical astrology to solve specific problems in our daily lives should not be our primary goal.\" But whether we should or not, the real reason nobody does it is that... well, it's just... it's not worth the effort. When we do a prediction, we usually have to use multiple celestial globes and consult at least one whole year's worth of Star Charts to get any... precise answers. To go through all that just to find out whether the price of spices will go up tomorrow... I mean, it's just not worth it...",
+                "Title": "レイラ自身について · 理論占星学",
+                "Content": "教科書の論点によると——「理論的な占星学の知識を用いて生活中の具体的なトラブルを解決することは、私たちが関心を持つべきことではない」とあるの。だけど、そこにはもう一つ重要な理由があるって、私は思ってる…つまり…コストがかかり過ぎるということ。私たちが測定を行うとき、何台ものプラネタリウムを使って、その上、少なくとも一年分の星図を参考にして、やっと…厳密な答えを導き出せる。それを明日の香料の価格予測に使うのは、どう考えてもコストパフォーマンスが悪いでしょう…？",
                 "Tips": []
             },
             {
-                "Title": "About Layla: Reasoning",
-                "Content": "Since I found something I like and that I'm good at, I think I should try and stick with it. Even if the journey is difficult, even if the competition is fierce, even if there's no guarantee I'll graduate, and even if I have to return all my scholarships if I fail my final exams... Huh, maybe I should just drop out and go back home.",
+                "Title": "レイラ自身について · 理由",
+                "Content": "自分が好きで頑張れることがあるなら、根気よく続けたほうがいいと思う。たとえどんなに厳しい道でも、競争がどんなに激しくても、必ずしも卒業できるわけじゃなくても…うぅ、卒業できなかったら、奨学金を全額返済しないと…はぁ、やっぱり帰ったほうがいいかも。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Companionship",
-                "Content": "I agree. I don't like having to pull an all-nighter to catch up on schoolwork either, but they just keep piling on the assignments, don't they? That's how things go here, so obviously I have to help her out... Wanna keep me company?",
+                "Title": "手助けについて…",
+                "Content": "ふん、あたしだって徹夜してまで宿題をやりたいわけじゃないわ。でも、「私」はいつも終わらないことを抱えてるんだもん、「私」を助けてあげないといけないでしょ？…ふふっ、あたしに付き合うつもり？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Traveling the World",
-                "Content": "If I don't end up staying at the Akademiya after graduation, I think I'll come travel the world with you. What do you think?",
+                "Title": "世界を回ることについて…",
+                "Content": "もし卒業後、教令院に残ることにならなかったら、あなたと一緒に世界を回ろうかな。どう思う？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "*yawn*... Where's that glowing coming from? I coulda sworn I turned the lights off before I fell asleep... Huh, it's just my Vision. No wonder... Wait, but... didn't I leave this on my nightstand?",
+                "Title": "「神の目」について…",
+                "Content": "ふぁあ…ん？何か光ってる？寝る時、灯を消すのを忘れたのかな…ああ、なんだ、神の目か…えっ、待って。寝る前…ベッドの横に置いたっけ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "The chief editor of our Darshan keeps Starlogs that show the fates of all living beings. They are, without a shadow of a doubt, the apex of astronomical knowledge. The first time I saw one, I was scared speechless! Huh? Are you interested? If you just want to take a quick look... lemme put in an application for you, I think it should be fine... I think...?",
+                "Title": "シェアしたいこと…",
+                "Content": "私たちの学院が編集した星位表には、万物の運命が書かれているの。これは紛れもなく占星知識の頂点であり、最初に見た時は感動しちゃって、声も出せなかった！えっ？興味あるって？うーん、ただ見るなら…申請してあげる、多分許可が下りるはずだから、多分だけど…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Are there any plants that can catch bugs, because if so, I need their help. I don't fall asleep easily to begin with, but now there's this little flying bug somewhere in my room... The buzzing is so loud, and it never stops... but I—I've tried, but I just can't find it... *groan*",
+                "Title": "興味のあること…",
+                "Content": "うぅ、助けて！虫を捕獲する植物とか、ないのかなぁ？小さな虫が部屋を飛び回りながらずっと鳴いてるんだけど、私、どう探してもその場所を突き止められなくて…ううぅ…",
                 "Tips": []
             },
             {
-                "Title": "About Mona",
-                "Content": "Mona Megistus, the Astrologist... Her astrology column in The Steambird is well-known among Rtawahist scholars. Her articles always cover super specialized topics, but can still be appreciated by non-academics. That's no easy feat... Huh? Her name seems to just roll off my tongue? Uh, that's just because... I have a lot of respect for... amazing people.",
+                "Title": "モナについて…",
+                "Content": "明論派学者の間では、アストローギスト · モナ · メギストスが『スチームバード新聞』に発表した占星術の文章がよく討論されているの。専門性の高い文章を、学外の人にも楽しんでもらえるように書くなんて、なかなか簡単にできることじゃない…えっ？どうして名前を流暢に言えたかって？だって…すごい人だから…尊敬すべきでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Oh, I know who you're talking about. Lisa Minci — the legendary Spantamad prodigy who graduated in just two years. If only I had her brains... Huh? You met her in person when you were in Mondstadt? R—Really? So... what's her studying process like? What books does she read, and what kind of work does she do? Where... Where should I start if I want to learn from her?",
+                "Title": "リサについて…",
+                "Content": "あっ、誰のことか分かったよ。たった二年で卒業した素論派の天才、リサ · ミンツでしょう。私も彼女くらい頭がよければ…えっ？モンドで会ったって？ほ、本当に？彼女は普段、どのように勉強しているの？どんな本を読んで、どんな仕事をしてるんだろう？わ…私、どこから学べばいいのかな？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "Oh... D—Dori... ahem... I took the plunge and bought something from her once. She looked euphoric as I was settling the bill — I think she assumed I was some sort of mega-rich person. Kept relentlessly sending product ads to me in the mail afterwards. Ugh... biggest mistake of my life! I paid such a huge price for it... 'cause not only did I spend all of my scholarship money in one go, but for most of the next year, I had to survive mainly on cheap vegetables, and I couldn't buy textbooks unless they were on sale...",
+                "Title": "ドリーについて…",
+                "Content": "ど、ドリー、か…歯を食いしばって拳を握りしめて、彼女のところから一回買い物をしたことがあるんだ…私が迷わず買ったのを見て、お金持ちだと勘違いしたみたいで。その後も商品のチラシを送り続けてきたよ…うーん…とんでもない誤解を招いちゃったみたい。その買い物の対価に…奨学金を全部使いこんじゃって。半年くらい、ごはんにお肉を追加することも怖くなって、本を買いたくても割引を待つことしかできなかった…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "The General Mahamatra is really good at Genius Invokation TCG? Ooh, I wonder if... I mean, if I ever got the chance, maybe I could play a game with him. Card games like Genius Invokation TCG are always easier when you're good at mental math, so actually, I... I dunno, but... I might not necessarily lose to him.",
+                "Title": "セノについて…",
+                "Content": "「大マハマトラ」様って、「七聖召喚」が得意なんだ…あっいや、もし機会があれば、対戦できるかなって思っただけ。「七聖召喚」みたいなカードゲームは、計算の得意な方が勝ちやすいから、むしろ…負けないかも…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Candace",
-                "Content": "...Huh, I saw someone who matches that description when I woke up after sleepwalking for the first time. \"Candace,\" huh? Now I know. I still remember the moment I woke up... All of my reports and essays were done. At the time, it felt like... like after pleading to the stars for days and days, now they'd finally heard me, and sent a messenger to help me... I felt so touched!",
+                "Title": "キャンディスについて…",
+                "Content": "初めて夢遊状態から目覚めた時、あなたの言うその方に会ったんだよ…なるほど、キャンディスってお名前だったんだね。目が覚めた瞬間…レポートも文章も全部終わっていたのを覚えてる。なんだか…毎日星に唱えていたら、やっと聞き届けてくれて、使者を送ってくれたみたいな感じだった…うぅ…あの時は感動したなぁ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham",
-                "Content": "I bet someone who's good enough to get a job like Scribe never has to worry about whether their projects will get approved or be successful. Wait... Oh shoot, if he's a Scribe, he probably doesn't have to do any projects in the first place. So lucky...",
+                "Title": "アルハイゼンについて…",
+                "Content": "書記官のような高みにたどり着いた人は、プロジェクトを立ち上げられるかどうか、成功するかどうかなんて心配する必要もないはず。ううん、書記官になったんだから、プロジェクトに取り組む必要すらなくなったはずだよね。羨ましいな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "Dear Mighty God of Wisdom, I've been studying late into the night for days on end, please let me pass this exam! Please, please... Zzz...",
+                "Title": "クラクサナリデビについて…",
+                "Content": "偉大なる知恵の神よ、私はここ最近、毎晩徹夜で復習してきました。なので、テストに合格させてください！お願いですから…！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Faruzan",
-                "Content": "Has Professor Faruzan managed to get any students? People from the Haravatat Darshan say that she always has difficulty getting funding for her projects, so it's hard for her to attract students, too. *sigh*...",
+                "Title": "ファルザンについて…",
+                "Content": "ファルザン先生は学生を募集できたのかな？知論派の人の話によると、彼女のプロジェクトには経費がなかなか降りないらしくて、学生が寄って来ないのも当然かも。はぁ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Layla: I",
-                "Content": "I'm not naturally talented, nor am I a fast learner... I only got into the Akademiya by studying like crazy for the entrance exam... Oh shoot, I—I'm sorry, I can't chat right now. Mentioning the Akademiya reminds me that my academic progress report is due soon... and I still haven't got any progress to write about yet.",
+                "Title": "レイラを知る · 1",
+                "Content": "私は別に才能があるわけでもないし、理解力だって足りない…一生懸命勉強して試験に合格したから教令院に入れただけなの。ごめんね、私…あ、雑談はここまでにしておこう。教令院といえば、私の課題の進捗報告…まだ少しも進んでないって思い出しちゃった。",
                 "Tips": []
             },
             {
-                "Title": "More About Layla: II",
-                "Content": "My relationship with my adviser? Um... how should I put it... Oh, don't get me wrong, she's been good to me. She even gave me a recommendation when I started at the school. And every time I feel like I just can't go on, she's there to give me s—some much-needed encouragement... and then to assign me another essay right after...",
+                "Title": "レイラを知る · 2",
+                "Content": "担任の先生との関係？うーん…何と言うか…あっ、誤解しないでね。担任の先生にはすごくお世話になっていて、入学時に推薦状ももらったの。私がくじけそうになるたびに、励ましてくださって…その後論文を追加で一本要求されたけど…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Layla: III",
-                "Content": "Almost all of Sumeru's best and brightest have attended the Akademiya, and there are a ton of scarily intelligent international students, too... so you can imagine how competitive it is here! Studying alongside some of these people, sometimes it makes me wonder... am I really cut out for this?",
+                "Title": "レイラを知る · 3",
+                "Content": "スメールにいる才能溢れる人はほとんど、教令院までやってきてる。それに、ここはびっくりするほど賢い外国の学者さんもいて、どれだけ競争が激しいか…考えても見て！そんな人たちと一緒に勉強するなんて…私、本当にその資格を持ってるのかな…？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Layla: IV",
-                "Content": "Shh, be quiet... Don't wake her up, just let her sleep peacefully. ...Who's \"her\"? Ah, well, a very weary Layla who's constantly stressed about her schoolwork, of course. ...And me? Hehe, I'm Layla too.",
+                "Title": "レイラを知る · 4",
+                "Content": "しー、静かに。この子を起こさないでよ。このままゆっくり寝かせてあげましょう。あたしの言うこの子が誰かって？そりゃあもちろん、毎日課題に追われるレイラよ。で、あたし？ふふ、あたしもレイラ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Layla: V",
-                "Content": "I've heard people say she thinks a \"blessing from the stars\" is the reason why all of her outstanding schoolwork gets magically finished while she's asleep. Ah, she has absolutely no idea. ...Oh, but seriously, don't tell her, okay?",
+                "Title": "レイラを知る · 5",
+                "Content": "聞いた話だけど、この子は終わりなき宿題がいつも夢の後にいつの間にか完成していることを——「星空の祝福」だって思い込んでいるらしいわね。はぁ…完全な勘違いなんだけど。おっと、君…この子には内緒よ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Layla's Hobbies",
-                "Content": "Drawing Star Charts is really tiring work... I really don't think I'd be able to keep at it if it wasn't something I'm interested in. You have to use a ruler, then do some calculations on paper, then check past Starlogs... Before you know it, the whole day is gone. But then when I look at the finished product, a huge, neatly drawn, accurate map of the stars... it always gives me a huge sense of accomplishment.",
+                "Title": "レイラの趣味…",
+                "Content": "星図を描くのは本当に疲れるし、好きでもなければ続けられないと思う。定規を使ったり、紙で計算したり、昔の星象を調べたり…気がついたら一日が終わってしまうなんてこと、ざらだもの。でも、自分がきちんと描いた巨大な星図を見る時に味わえる達成感は…やっぱり半端ないかも。",
                 "Tips": []
             },
             {
-                "Title": "Layla's Troubles",
-                "Content": "I slept okay-ish before I came to the Akademiya, but since I started my studies... there's so much pressure... I just want to be able to sleep the whole night throo-hoo-hoough...",
+                "Title": "レイラの悩み…",
+                "Content": "まだ教令院で勉強していなかった頃、睡眠の質はまあまあだった。でも、ここで勉強することになってからは…はぁ、プレッシャーが重すぎて…本当は毎日明け方までゆっくり寝たかったのに、ううぅ…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Every night before I go to bed, I make myself a glass of warm milk, in the hope I'll sleep well tonight, hope I'll sleep well tonight, hope I'll sleep well tonight... Zzz...",
+                "Title": "好きな食べ物…",
+                "Content": "毎晩ベッドで横になる前に、牛乳を温めて飲むの。夜にぐっすり眠れますようにって祈りながらね。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Someone once told me about a mysterious merchant who was selling really effective Sleep Gummies. It cost all my scholarship money, plus all the other Mora I'd saved up, but I bought some. They worked great, and for a while I slept like a baby. But... they're 200 thousand Mora a box... I can't afford that... I—I can't let myself buy them ever again, nope, no way. Not even if they were buy one, get one free, or... well, buy one, get two free, hmm... actually... maybe I'd consider that.",
+                "Title": "嫌いな食べ物…",
+                "Content": "いつだったか、不思議な商人が売っている「睡眠グミ」が効果的だって聞いたことがあって。奨学金と小遣いを全部使って試してみたら、確かに効果があって、しばらくはよく眠れたの。だけど、ひと箱で二十万モラ…いくら何でも高すぎるよ。私、もう絶対買わない。一個買ったら一個無料でも買わない…一個買って二個無料なら…また考えてみるかも。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This is amazing! I'm so jealous, you're good at everything.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "すごい、羨ましいなぁ。本当に何でも作れるんだ…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Mmm... it's really good.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "…うん、悪くない味だと思う。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Um... maybe we should just grab some takeout.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "えっと…テイクアウト頼まない…？",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday. I got you this pocket astrolabe... The same stars witness the fate of the human race today as did yesterday, and as will forever. May they cast their gaze upon you, and may they stay with you always, through the desert and across the ocean, until you reach your destination.",
+                "Title": "誕生日…",
+                "Content": "ハッピーバースデー！このポケット星盤をあなたにあげる。過去から未来まで、人類の運命を見つめてきた星々がまなざしをあなたに分かち合い、共に砂漠や海を越え、追い求める遥か彼方の終着点まで同行してくれますように。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Get it together, Layla... You've gotta work harder.",
+                "Title": "突破した感想 · 起",
+                "Content": "レイラ、ほら。もう一息頑張ろう。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Get it together, Layla... You're doing well so far, but you've still got a lot to learn.",
+                "Title": "突破した感想 · 承",
+                "Content": "レイラ、すごく頑張ってたけど、まだ全面的な知識を得たわけじゃないよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Get it together, Layla... You've been studying hard and reading everything you could get your hands on. Well done. But you can't afford to slack off now. The moment you get lazy, you'll fall behind and end up having to postpone your graduation. Spare yourself the humiliation.",
+                "Title": "突破した感想 · 転",
+                "Content": "レイラ、あなたは勤勉で博識——それで良い。でも、怠けちゃだめ。一瞬でも怠けると、遅れをとって留年って言う悲惨な結末を迎えることになるんだから。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Get it together, Layla! Believe in yourself, and in the person who's helped you come this far. The two of you together can solve any problem that comes your way!<br>Whew... Alright! Time to leave my worries behind. Let's go!",
+                "Title": "突破した感想 · 結",
+                "Content": "レイラ、自分を信じよう。沢山助けてくれた人を信じよう。あなたたちなら、きっと何でも解決できるわ！<br>ふぅ…さて、悩みも忘れたことだし、出発しましょう！",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "The night is cold.",
+                "Title": "元素スキル · 1",
+                "Content": "寒星！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Not now!",
+                "Title": "元素スキル · 2",
+                "Content": "邪魔しないで！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "My guiding stars.",
+                "Title": "元素スキル · 3",
+                "Content": "星のご加護を。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Stars, shine for me.",
+                "Title": "元素爆発 · 1",
+                "Content": "呼びかけに応える星たちよ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Cold, mine to command.",
+                "Title": "元素爆発 · 2",
+                "Content": "極寒…私の意のままに。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Don't be scared.",
+                "Title": "元素爆発 · 3",
+                "Content": "怖がらないで。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "A little goes a long way.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "コストパフォーマンスがよさそう。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Huh, glad I saw this. I almost didn't even notice it.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "やっぱりあなたは鋭い目を持ってるんだね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Wow! Suddenly, I don't feel so tired.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "わぁ！眠気が一気に飛んでいっちゃった。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "So sleepy...",
+                "Title": "HP低下 · 1",
+                "Content": "眠い…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "No no no no...",
+                "Title": "HP低下 · 2",
+                "Content": "まずいまずいまずい…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Is it too late for an extension?",
+                "Title": "HP低下 · 3",
+                "Content": "今から逃げても遅いかな…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Wake up! You look half asleep!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "起きて！気絶しちゃダメだからね！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Oh no! Y—You're hurt!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "どどどうしよう！け、怪我してるじゃない！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Sweet sleep... at last...",
+                "Title": "戦闘不能 · 1",
+                "Content": "永遠の眠りに…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'm sorry, Professor...",
+                "Title": "戦闘不能 · 2",
+                "Content": "先生、ごめんなさい…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "This is just a... bad dream...",
+                "Title": "戦闘不能 · 3",
+                "Content": "お願い…夢であって…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Come on, that's not fair!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "こんなの理不尽だよ！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "That's against the rules!",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "それ、ルール違反だからね！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Can't sleep? Let's go for a walk then.",
+                "Title": "チーム加入 · 1",
+                "Content": "どうせ眠れないから、お散歩しようっと。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I applied for vacation... You remembered too, right?",
+                "Title": "チーム加入 · 2",
+                "Content": "お休みをとったけど…何か忘れてないよね？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "*sigh* My mind is completely blank... I need to get out and unwind.",
+                "Title": "チーム加入 · 3",
+                "Content": "はぁ、頭が空っぽ…気分転換しに行こうかな。",
                 "Tips": []
             }
         ]
@@ -445,8 +445,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Dreaming Star",
-                "Desc": "Layla's outfit. In the depths of quiet nights, the stars that dot the sky wrap her like a cloak, guiding her into sweet dreams — well, or so she dearly wishes might happen.",
+                "Name": "夢にある星",
+                "Desc": "レイラの衣装。暗く安寧な夜更けに、微かな星光が彼女を包み込み、もっとも甘い夢へと落ちていく——というのは、レイラの切なる願いである。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -454,9 +454,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108473,
             "JD": 108472,
-            "Name": "<b></b>",
-            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
-            "Desc": "Layla's specialty. The scattered nuts are like stars dotted in the deep and quiet night sky. After just one bite, your body and mind after a day's work suddenly felt relaxed and peaceful. When you told Layla about that feeling, she showed a mixed expression of joy and regret — \"Th—That's great! Ah, if only it could work for me too.\"",
+            "Name": "<b>安眠へのデザイア</b>",
+            "Eff": "選択したキャラのHP上限の26%を回復し、その後30秒間、5秒毎にHPを570回復する。",
+            "Desc": "レイラのオリジナル料理。バラバラにまぶされたナッツは、静かな深い夜を飾る星々のよう。一口味わってみると…丸一日駆け回っていた体と心が、突として安らかさに満ちる。これをレイラに伝えると、彼女は嬉しさと残念さの入り混じった複雑な表情になった——「よ、よかった！うぅ…私にも効力があったら良かったんだけど。」",
             "Recipe": {
                 "100078": 2,
                 "101219": 2,
@@ -464,8 +464,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"The starry sky in your dreams will illuminate your way forward, on the premise that the crystal in your heart reflects clear lights.\"",
+            "Name": "<b>レイラ·白昼夢</b>",
+            "Desc": "名刺の飾り紋。<br>「夢にある星空は君の進む道を照らすだろう。そしてきっと、その心の中の水晶も、透き通る光を映し出す。」",
             "Pic": "UI_NameCardPic_Layla_P"
         }
     }

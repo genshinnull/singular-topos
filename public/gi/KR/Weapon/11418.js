@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "10초마다 아래의 효과가 발생한다: 장착한 캐릭터의 원소 마스터리 1pt당 해당 캐릭터의 원소 충전 효율이 <color style='color:#99FFFFFF'>0.036%</color> / <color style='color:#99FFFFFF'>0.045%</color> / <color style='color:#99FFFFFF'>0.054%</color> / <color style='color:#99FFFFFF'>0.063%</color> / <color style='color:#99FFFFFF'>0.072%</color> 만큼 증가하고, 해당 증가량의 30%만큼 근처 파티 내 다른 캐릭터의 원소 충전 효율이 증가한다. 지속 시간: 12초. 동명의 무기를 여러 개 장착 시 해당 효과는 중첩이 가능하다. 캐릭터가 대기 상태일 때도 발동된다"
                 ]
             }
         }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Spear of the Church",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Копьё церкви",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "52.46%",
                                     "56.73%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "51.6%",
                                     "55.8%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
-                                    "31.82%×2",
-                                    "34.41%×2",
-                                    "37.0%×2",
-                                    "40.7%×2",
-                                    "43.29%×2",
-                                    "46.25%×2",
-                                    "50.32%×2",
-                                    "54.39%×2",
-                                    "58.46%×2",
-                                    "62.9%×2",
-                                    "67.34%×2",
-                                    "71.78%×2",
-                                    "76.22%×2",
-                                    "80.66%×2",
-                                    "85.1%×2"
+                                    "31.82% ×2",
+                                    "34.41% ×2",
+                                    "37.0% ×2",
+                                    "40.7% ×2",
+                                    "43.29% ×2",
+                                    "46.25% ×2",
+                                    "50.32% ×2",
+                                    "54.39% ×2",
+                                    "58.46% ×2",
+                                    "62.9% ×2",
+                                    "67.34% ×2",
+                                    "71.78% ×2",
+                                    "76.22% ×2",
+                                    "80.66% ×2",
+                                    "85.1% ×2"
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "69.66%",
                                     "75.33%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "41.624%+43.0%",
                                     "45.012%+46.5%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "136.74%",
                                     "147.87%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ravaging Confession",
-                        "Desc": "Rosaria swiftly shifts her position to appear behind her opponent, then stabs and slashes them with her polearm, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>This ability cannot be used to travel behind opponents of a larger build.<br><br><i>Those who confess to Sister Rosaria will be granted no absolution. All sinners shall be met with the piercing cold of punishment proportionate to the weight of their sins.</i>",
+                        "Name": "Казнящая исповедь",
+                        "Desc": "Розария стремительно передвигается за противника и пронзает его своим копьём, нанося <color style='color:#99FFFF;'>Крио урон</color>.<br>Эта способность не позволяет переместиться за противников крупного телосложения.<br><br><i>Исповедующиеся сестре Розарии не получат отпущения грехов. Любой грех, малый и тяжкий, встретит свою холодную кару.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Rosaria_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "58.4%+136.0%",
                                     "62.78%+146.2%",
@@ -231,36 +231,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Rites of Termination",
-                        "Desc": "Rosaria's unique take on this prayer ritual: First, she swings her weapon to slash surrounding opponents; then, she summons a frigid Ice Lance that strikes the ground. Both actions deal <color style='color:#99FFFF;'>Cryo DMG</color>.<br>While active, the Ice Lance periodically releases a blast of cold air, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to surrounding opponents.<br><br><i>Judgment is such a tedious ordeal — much easier to skip that phase and get straight to the last rites. Rosaria was never very devoted to the Anemo God anyway, which makes performing them all too easy.</i>",
+                        "Name": "Обряд кончины",
+                        "Desc": "Авторская молитва Розарии. После кругового взмаха своим оружием она вонзает Ледяное копьё в землю. Обе этих атаки наносят <color style='color:#99FFFF;'>Крио урон</color>.<br>Пока активно, Ледяное копьё периодически выпускает холодный воздух, который наносит <color style='color:#99FFFF;'>Крио урон</color> окружающим врагам.<br><br><i>Суждение так утомляет. Предлагаю пропустить его и перейти непосредственно к заключительному обряду. Мне провести этот обряд необычайно легко, потому что я не верю в Анемо Архонта.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Rosaria_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "104.0%+152.0%",
                                     "111.8%+163.4%",
@@ -280,7 +280,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Ice Lance DoT",
+                                "Desc": "Период. урон Ледяного копья",
                                 "ParamLevelList": [
                                     "132.0%",
                                     "141.9%",
@@ -300,47 +300,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Regina Probationum",
-                        "Desc": "When Rosaria strikes an opponent from behind using <color style='color:#FFD780;'>Ravaging Confession</color>, Rosaria's CRIT Rate increases by 12% for 5s.",
+                        "Name": "Покаяние призрака",
+                        "Desc": "Атаки со спины навыка <color style='color:#FFD780;'>Казнящая исповедь</color> увеличивают шанс крит. попадания Розарии на 12% в течение 5 сек.",
                         "Icon": "UI_Talent_S_Rosaria_05"
                     },
                     {
-                        "Name": "Shadow Samaritan",
-                        "Desc": "Casting <color style='color:#FFD780;'>Rites of Termination</color> increases CRIT Rate of all nearby party members (except Rosaria herself) by 15% of Rosaria's CRIT Rate for 10s.<br>CRIT Rate Bonus gained this way cannot exceed 15%.",
+                        "Name": "Поддерживающая тьма",
+                        "Desc": "Активация навыка <color style='color:#FFD780;'>Обряд кончины</color> увеличивает шанс крит. попадания всех членов отряда (кроме самой Розарии) на 15% от шанса крит. попадания Розарии в течение 10 сек.<br>Добавленный таким образом шанс крит. попадания не может превышать 15%.",
                         "Icon": "UI_Talent_S_Rosaria_06"
                     },
                     {
-                        "Name": "Night Walk",
-                        "Desc": "At night (18:00 – 06:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "Путь в ночи",
+                        "Desc": "В ночное время (18:00 - 06:00) персонажи обретают эффект Стремительного шага, который увеличивает их скорость передвижения на 10%.<br>В подземельях, Витой Бездне и Подземельях наказания он не действует. Стремительный шаг не суммируется.",
                         "Icon": "UI_Talent_Rosaria_NightRunner"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Unholy Revelation",
-                        "Desc": "When Rosaria deals a CRIT Hit, her ATK SPD increases by 10% and her Normal Attack DMG increases by 10% for 4s.",
+                        "Name": "Откровения грешника",
+                        "Desc": "При критическом попадании скорость и урон обычной атаки Розарии повышается на 10% в течение 4 сек.",
                         "Icon": "UI_Talent_S_Rosaria_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Land Without Promise",
-                        "Desc": "The duration of the Ice Lance created by <color style='color:#FFD780;'>Rites of Termination</color> is increased by 4s.",
+                        "Name": "Несчастная земля",
+                        "Desc": "Увеличивает длительность существования Ледяного копья навыка <color style='color:#FFD780;'>Обряд кончины</color> на 4 сек.",
                         "Icon": "UI_Talent_S_Rosaria_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "The Wages of Sin",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ravaging Confession</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Таинство покаяния",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Казнящая исповедь</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Rosaria_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Painful Grace",
-                        "Desc": "<color style='color:#FFD780;'>Ravaging Confession</color>'s CRIT Hits regenerate 5 Energy for Rosaria.<br>Can only be triggered once each time Ravaging Confession is cast.",
+                        "Name": "Благодатные муки",
+                        "Desc": "Крит. попадания навыка <color style='color:#FFD780;'>Казнящая исповедь</color> восстанавливают 5 ед. энергии Розарии.<br>Может возникнуть не более 1 раза за каждое использование навыка Казнящая исповедь.",
                         "Icon": "UI_Talent_S_Rosaria_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Last Rites",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Rites of Termination</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Предсмертная молитва",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Обряд кончины</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Rosaria_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Divine Retribution",
-                        "Desc": "<color style='color:#FFD780;'>Rites of Termination</color>'s attack decreases opponents' Physical RES by 20% for 10s.",
+                        "Name": "Божественный суд",
+                        "Desc": "Атаки навыка <color style='color:#FFD780;'>Обряд кончины</color> понижают физ. сопротивление врагов на 20% в течение 10 сек.",
                         "Icon": "UI_Talent_S_Rosaria_04"
                     }
                 ]

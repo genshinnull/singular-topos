@@ -4,436 +4,436 @@ var _AvatarFetterConfig_ = {
     "74": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The Rtawahist Darshan of the six Darshans under the Sumeru Akademiya is dedicated to the study of Illuminationism.<br>Each of the Six Darshans focuses on a different field of study. Illuminationism, then, is centered around astrology and astronomy, learning of the cosmos that has clutched the world in its embrace since time immemorial.<br>It is among the researchers of Illuminationism that we find Layla.<br>Though she has only recently enrolled, she has already earned a great many nicknames for herself.<br>She has been called the Sleepwalking Eccentric, the Human Calculator, and even the Heaven-Sent Thesis by those who know her.<br>As the days go by, her titles only seem to grow in number.",
+                "Title": "О персонаже",
+                "Content": "Ртавахист - один из шести даршанов, входящих в состав Академии Сумеру. Каждый даршан фокусируется на отдельной области знаний. Ртавахист, таким образом, изучает космос, который с незапамятных времён держит мир в своих объятиях. Лайла - одна из многих, кто решил посвятить себя этой области исследований. Она совсем недавно поступила в даршан, но уже успела заработать себе несколько прозвищ. Чудаковатая полуночница, Ходячий калькулятор, Упавшая с неба научная работа... С каждым днём прозвищ становится всё больше.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "There are two kinds of people in the halls of Akademiya:<br>The first holds themselves with an air of calmness and mastery. Be it experimentation or dissertation, this type of person always makes whatever they're doing look easy.<br>The other kind of person wears their woes on their faces. Sighs spill from their lips as mournful notes while they clutch their tools, looking lost. Intermittently, they will jot something down before slashing it out, battling themselves all the way.<br>Layla belongs to the latter category.<br>Being poor of health and bereft of sleep is not uncommon among researchers, but Layla takes it to a whole other level. The bags of exhaustion hanging beneath her eyes and weariness burned across her features make it impossible for her to hide the stress gnawing at her.<br>Should someone approach her, they will often hear her whispering things like \"I don't understand,\" or \"why,\" and even whimpering \"I'm doomed.\" These lamentations often earn her looks of sympathy.<br>The halls of Akademiya exist not just as the altar of knowledge to dedicated students but also as the source of their nightmares. Countless among their number have suffered failed experiments and watched their dissertations get torn apart. Rumor has it that, unable to bear the rigors and pressures of school, many students each year choose to depart before they graduate, quitting before their journey is complete.<br>At first glance, Layla might seem like she hangs on the edge of departing herself, but in actuality, she has already outlasted several classmates who enrolled in the same year as her.<br>When seeking knowledge, talent is useful, but perseverance is essential.",
+                "Title": "История персонажа 1",
+                "Content": "В Академии можно встретить два типа людей. Первые держат себя с невозмутимым спокойствием и достоинством. Проводят они эксперимент или пишут диссертацию, вокруг них всегда царит атмосфера непринуждённости. Другие ходят с грустными лицами и издают скорбные вздохи. Вот они беспомощно сжимают лабораторное оборудование, а через секунду делают записи и тут же вычёркивают написанное с очень расстроенным выражением лица. В лаборатории Лайла, безусловно, относится ко второму типу. Плохое самочувствие и недосыпание не редкость среди исследователей, но у Лайлы они вышли на совершенно другой уровень. Огромные круги под глазами и усталое лицо свидетельствуют о сильнейшем стрессе. Если вы подойдёте к ней, то зачастую можете услышать, как она шепчет что-то вроде «я не понимаю», «почему», «я обречена»... и другие вызывающие сочувствие причитания. Академии - это не только алтарь знаний для преданных студентов, но и источник их кошмаров. Именно здесь они проходят пытку неудачными экспериментами и опровергнутыми теориями. Говорят, что каждый год многие студенты бросают учёбу, потому что не могут справиться с нагрузкой. Иногда кажется, Лайла стоит в одном шаге от того, чтобы сдаться. Но на самом деле несколько её однокурсников, уже покинули Академию, а она всё ещё держится. В поисках знаний талант полезен, но настойчивость жизненно необходима.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The reasons behind Layla's poor physical health and insomnia can be traced back to a single factor: academic pressure.<br>All students of the Darshans are required to commit to their studies, complete their essays, and pass their examinations or dissertations. Though this task sounds simple, simple does not mean easy, and the investment demanded of students comes in the form of time and effort.<br>Unfortunately for Layla, she is always slower at finishing her papers than her peers.<br>She often spends a great deal of time contemplating, and worrying about the validity of her theses. Is the content overly simplistic compared to that written by her classmates? Are her calculations truly accurate? And if so, are they as concise as they can be?<br>She feels that, as a student of a most prestigious Darshan, she cannot slack in her studies. But at the same time, she dares not commit to her writings in haste.<br>Seized by hesitation, time often slips from between her fingers, and leaves her staring at the blank pages of her work without having written a word.<br>Because of this, she often finds herself working through the night, and leaving sleep for the day. Yet, with the breaking of dawn, she often finds herself assailed by new assignments, causing her to descend into a vicious spiral.<br>As such, her habits have afflicted her body with abnormal side effects.<br>Now, she often rises at night, wandering. Upon waking, she often finds herself unable to remember what she had done or where she had gone — the rumored symptoms of the phenomenon known as \"sleepwalking,\" described by her peers.<br>From how her classmates have described her sleepwalking, it is as if she suddenly manifests with neither hint nor reason in a certain place. Mysteriously, none of them have been able to fully explain where she goes after or what she does either.<br>Besides sleepwalking, she has also discovered another strange recurrence in her life.<br>Each time she awakes from sleepwalking, she finds her unwritten papers from the day before fully completed, meticulous and accurate calculations included! Even the handwriting appears to be hers.<br>Stranger still, the author of her papers also has a habit of viciously critiquing the arguments and experimental methods of others.<br>Layla simply could not fathom herself committing these acts, and found herself suspecting that someone was messing with her.<br>However, upon recalling her experiences leading from her home to the halls of the Darshan, she could think of no one with proper motive.<br>The term \"Heaven-Sent Thesis\" is often used in Sumeru to describe an impossible miracle... and if what Layla had been experiencing did not count as a \"Heaven-Sent Thesis,\" she didn't know what did.<br>Did a miracle truly grace her? Did the stars themselves, moved by her dedication to the study, repay her with a blessing?<br>Regardless, \"The Stars' Blessing\" has solved several of her woes. Now, the papers she needs to write for several classes can be handed in without additional worry on her end.<br>As for the other details, well, that is probably best left for when she had the energy to care. Presently, she has classes to prepare for.",
+                "Title": "История персонажа 2",
+                "Content": "Причина слабого здоровья Лайлы кроется в недосыпании, которое возникло вследствие тяжёлой учёбы. Все студенты даршана должны пройти курс обучения, написать диссертацию и сдать экзамен или пройти аккредитацию. Звучит просто, но всё это требует много времени и сил. К несчастью для Лайлы, она всегда медленнее заканчивает свои работы, чем её сверстники. Она часто тратит много времени на размышления и переживания по поводу обоснованности своих тезисов, простоты содержания её работы по сравнению с работами её однокурсников, точности и эффективности расчётов. Она чувствует, что, будучи студенткой самого престижного даршана, не может небрежно относиться к учёбе и не смеет торопиться с написанием работ. Охваченная нерешительностью, она порой не может написать и слова, наблюдая за тем, как время утекает сквозь пальцы. Из-за этого она часто работает по ночам в надежде поспать днём. Однако с наступлением рассвета её часто ждут новые задания, и это превращается в порочный круг. В результате в её организме стали появляться отклонения. Она часто ходит по ночам. Проснувшись, она не всегда может вспомнить, где была и что делала. Это очень похоже на симптомы лунатизма, о которых она узнала от сверстников. Студенты, которые видели её ночные блуждания, говорят, что она появляется в разных случайных местах, и никто не может точно сказать, куда она идёт и что делает. Наряду с лунатизмом в её жизни произошло ещё одно необъяснимое событие. Каждый раз, когда она просыпается после лунатизма, она находит свои недописанные накануне работы полностью законченными, включая точные расчёты! Даже почерк похож на её. Ещё более странным является то, что автор её работ также имеет привычку беспощадно критиковать аргументы и экспериментальные методы оппонентов. Лайла просто не могла представить, что она способна сделать что-то подобное, и подозревала, что кто-то подшучивает над ней. Однако, вспоминая свой опыт на протяжении всего пути от дверей родного дома до даршана, она не могла вспомнить никого, кто мог бы сделать такое. В Сумеру есть термин «Упавшая с неба научная работа», который используют для описания чуда. Если это нельзя считать чудом, то Лайла не знает, что тогда можно считать таковым. Неужели произошло чудо? Неужели сами звёзды были тронуты её упорством и благословили её? Как бы то ни было, эта «Упавшая с неба научная работа» решила её насущную проблему, и теперь она сможет сдать работы сразу по нескольким предметам. Что касается остального, то это лучше оставить на потом, когда у неё будет достаточно сил. А сейчас ей нужно готовиться к занятиям.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "After pushing through her heavy backlog of assignments, even Layla will find time to decompress.<br>In her spare time, she enjoys heading to Port Ormos by boat to wander its streets. There, traveling merchants and vagabonds place their stalls and practice their trades, offering all manner of interesting trinkets and showcasing amazing skills, infusing the perpetually exhausted Layla with a sense of refreshment.<br>She has witnessed the folk of the desert testing themselves in thrilling challenges of agility as they score bull's-eyes through distantly placed apples with thrown daggers.<br>She met a strange individual who claimed to be capable of flight; using a mere carpet, they managed to levitate off the ground.<br>Yet, the one who left the deepest impression on her was a stall owner that invited passersby to participate in a game of luck. Upon his stall, he separated colorful pages worth varying rewards into wooden boxes. In a display of astonishing speed and agility, the owner would shift these boxes about and shuttle them from position to position. Afterward, he would ask those participating in his lottery to pick a box.<br>Despite not managing to claim the grand prize during her first few attempts, after a few more tries, Layla began to notice a pattern.<br>Though the stall owner possessed blinding hand speed, she realized that his left thumb barely moved during the shuffling process.<br>Hence, she realized the box nearest to his left them would experience the least amount of deviations to its position.<br>After achieving such comprehension, Layla managed to repeatedly win the grand prize. When the curious stall owner discovered how Layla used her insight to peer beyond the mirage of his speed, he found himself overcome with admiration for the girl and offered her a generous bonus reward.<br>For Layla, the reward was a thing of secondary importance. The true pleasure she got was getting to behold the awesome skills that other people possessed.<br>Unlike the conservatives in the Akademiya, she did not look down upon the arts and trades of those who worked in the streets. Instead, she was thankful to all the vendors of Port Ormos for the happy memories they granted her.",
+                "Title": "История персонажа 3",
+                "Content": "Даже в условиях тяжёлой нагрузки Лайла находит время для отдыха. Ей нравится сесть на корабль и отправиться в Порт-Ормос. Там торговцы со всего мира устанавливают свои прилавки, продавая всевозможные диковинные вещи и демонстрируя умопомрачительные трюки, которые всегда наполняют уставшую Лайлу энергией. Она видела, как жители пустыни испытывали себя в захватывающих испытаниях на ловкость, метая кинжалы в расположенные на расстоянии яблоки. Она встретила странного человека, который утверждал, что способен летать. Используя один только ковёр, он смог оторваться от земли. Но самое сильное впечатление на неё произвёл хозяин прилавка, который приглашал прохожих поучаствовать в игре и испытать удачу. Он разложил по деревянным коробкам разноцветные листы с вознаграждениями. Проявляя удивительную скорость и ловкость, он перекладывал эти коробки и перебрасывал их с места на место. После этого он предлагал участникам выбрать одну коробку. В первые несколько попыток ей не удалось получить главный приз, но после нескольких попыток Лайла начала замечать закономерность. Владелец прилавка обладал невероятно быстрыми руками, но Лайла поняла, что его большой палец левой руки почти не двигался во время перетасовки. Следовательно, коробка, которая была ближе всего к его левой руке, практически не меняла своё положение. Поняв это, Лайла сумела много раз выиграть главный приз. Когда любопытный владелец прилавка обнаружил, что Лайла своей проницательностью заглянула за мираж скорости, его охватило восхищение, и он предложил ей щедрое бонусное вознаграждение. Для Лайлы вознаграждение было делом второстепенным. Истинное удовольствие она получала, созерцая потрясающие способности, которыми обладали другие люди. В отличие от консерваторов в Академии, она не смотрела свысока на искусства и ремёсла тех, кто работал на улицах. Наоборот, она была благодарна всем торговцам Порт-Ормоса за счастливые воспоминания, которые они ей дарили.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "As her first year in the Akademiya came to an end, Layla listed down her strengths and weaknesses, planning to write a personal assessment for herself.<br>She possessed good observation and estimation skills, and was consistently capable of tracking the shifting position of the cosmos via the star charts at twice the speed of her peers.<br>Additionally, she considered her skill in mathematics to be acceptable. When faced with simple questions, she could calculate the answers in a blink of an eye without even needing to do the equations in written form.<br>Before ever entering the halls of Akademiya, Layla had a chance encounter with her future mentor. Her mentor had complimented her then, stating that she was a child blessed by the stars with the thirst and capacity to seek true knowledge.<br>It was these virtues that gave her the courage and hope to seek education and wisdom in the Akademiya.<br>However, upon stepping foot into the Darshan, she found that her strengths were paltry when compared to her peers of a similar age.<br>Only the best of the best could make it into the Darshans, and as such, Layla couldn't help but feel a bit overshadowed.<br>As for shortcomings, Layla found them to be too many to count. For example, her habit of fixating on problems afflicted her with a great deal of indecisiveness.<br>Moreover, her ability to socialize was also lacking. When involved in discussions, she often struck others as aloof and arrogant due to her reluctance in expressing her views, which led to her having few friends in the Darshan.<br>What diminished her confidence even further was the fact that among the many papers she has submitted, few were actually written by her. Instead, they were byproducts of having \"The Stars' Blessing.\"<br>From Layla's perspective, she is an insignificant individual.<br>What she does not know is that her teachers and peers have an entirely different perspective of her.<br>\"Hey, being mysterious and eccentric comes with being a genius.\"<br>\"How does she draw her star charts so fast while we're doing in-field surveys? Are her eyes kameras? Wait, she's done with the stellar orbits as well?\"<br>\"I have reviewed her papers and calculations and found the work to be rigorous and thorough. Her logic is ironclad. And some of her ideas are so intricate that I, even as an educator, am surprised. We have a fantastic student on our hands.\"<br>Some people will always tread forward through life weighed down by their caution. Viewing themselves as lacking, they will nevertheless strive on despite the misgivings they have toward themselves.<br>Perhaps it is also this perpetual dissatisfaction that spurs them onward, allowing them to surpass their fellows without even noticing.",
+                "Title": "История персонажа 4",
+                "Content": "Когда первый год обучения в Академии подходил к концу, Лайла перечислила свои сильные и слабые стороны, планируя написать личную оценку для самой себя. Она обладает хорошими навыками наблюдения и оценки, и способна в два раза быстрее своих сверстников построить траекторию движения звёзд по звёздным картам. Кроме того, она считает приемлемыми свои математические навыки. Она может быстро сделать простые вычисления в уме, не прибегая к решению уравнений на бумаге. Перед тем, как поступить в Академию, Лайла случайно встретила своего будущего наставника. Он похвалил её тогда, сказав, что она - благословлённое звёздами дитя со способностью искать истинные знания. Именно это дало ей смелость и надежду искать образования и мудрости в Академии. Однако, ступив на порог даршана, она обнаружила, что её силы ничтожны по сравнению со сверстниками. Только лучшие из лучших могли попасть в даршан, и поэтому Лайла чувствовала, что блекнет на фоне остальных. Что касается слабых сторон, то Лайла нашла их несчётное количество. К примеру, привычка зацикливаться на решении проблем вызывает у неё нерешительность. Кроме того, она плохо социализирована. Когда она участвует в дискуссиях, то часто кажется окружающим отстранённой и высокомерной из-за нежелания высказывать свою точку зрения. По этой же причине у неё мало друзей в даршане. Ещё больше её уверенность в себе снижает тот факт, что среди множества представленных ею работ лишь немногие были написаны ею самой. Они были побочным продуктом «благословения небес». С точки зрения Лайлы, она состоит исключительно из недостатков. Она не знает, что у преподавателей и сверстников совершенно другое мнение о ней. «Загадочность и эксцентричность - признаки гениальности». «Как ей удаётся так быстро рисовать звёздные карты, когда мы проводим полевые исследования? У неё что, вместо глаз камеры? Подожди, она что, и звёздные орбиты уже нарисовала?» «Я просмотрел её работы и расчёты и нахожу их продуманными и скрупулёзными. У неё железная логика. А ход мыслей настолько стройный, что удивляет даже меня как преподавателя. Я очень высокого мнения о ней». Некоторые люди всегда идут по жизни, отягощённые осторожностью. Считая себя неполноценными, они тем не менее стремятся вперёд, несмотря на все претензии к себе. Возможно, именно эта вечная неудовлетворённость и подстёгивает их, позволяя превосходить своих товарищей, даже не замечая этого.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "There was a girl who was determined, smart, and modest. Maybe even a little too modest.<br>She always felt that her meager gifts placed her leagues away from achieving true mastery.<br>Still, she yearned for excellence, wanting to stand side by side with the greatest of minds, to make her teachers and family proud.<br>Contradictory desires chained her: She was unwilling to let go and unveil her true self, but also did not want to suffer the drudgery of a mundane life.<br>With the passage of time, she felt overwhelmed by a barrage of emotions. Shame. Listlessness. Yearning. All these things weighed upon her psyche and exacted their toll. Eventually, her soul found itself in need of a small outlet. Something to give her some breathing room.<br>While her body and mind are awake and aware, she is too chained by woes to be free. So, it is when she slumbers that her deeper desires come alive to inhabit her vessel instead, indulging in bursts of short-lived freedom, gorging herself on all the expressions and indulgences that she denied herself while awake.<br>While sleepwalking, she is beyond the claws of self-doubt and depression, allowing her to easily overcome things like writing papers, drawing star charts, and making Starlogs. Matters that usually mire her in indecision and worry become simple, allowing her to pour out her innermost insights and challenge highly complex questions.<br>This is the release of her long-held desires. But all dreams must come to an end. As her body wakes, she again returns to being the insecure, introverted girl that she was before. Indeed, after awakening, she can't even fathom that the wittily written papers and intricately calculated equations were created by her own hands.<br>As she is determined and modest while conscious, so too is she sharp and smart while sleepwalking. Both sides belong to the same girl.<br>Like a sapling in growth, she is torn between self-doubt and the desire to break free. This imbalance was how her sleepwalking manifested in the first place. Yet, no matter which side of her is in control at the moment, the part that is Layla always remains.",
+                "Title": "История персонажа 5",
+                "Content": "Жила-была девушка, решительная, умная и скромная. Может, даже слишком скромная. Она всегда чувствовала, что её посредственные умственные способности даже близко не стоят с умениями настоящего гения. Тем не менее она стремилась к совершенству, хотела встать в один ряд с величайшими умами, чтобы ею гордились учителя и семья. Противоречивые желания сковывали её: она не хотела отпускать и раскрывать свою истинную сущность, но и не хотела страдать от рутины обыденной жизни. Со временем её захлестнул шквал эмоций: стыд, разочарование, нетерпение. Все это тяготило её и накладывало свой отпечаток на психику. В конце концов, её душе потребовалась отдушина. Что-то, что даст ей возможность вздохнуть свободно. Пока её тело и разум бодрствуют, они осознают, что она слишком скована несчастьями, чтобы быть свободной. Поэтому, когда она спит, её глубинные желания обретают свободу, проявляясь и позволяя себе то, в чём она отказывала себе во время бодрствования. Во время лунатизма она не подвержена сомнениям в себе и депрессии, что позволяет ей легко справляться с такими вещами, как написание работ, составление звёздных карт и звёздных таблиц. Вопросы, которые обычно загоняют её в ловушку нерешительности и беспокойства, становятся простыми, позволяют ей излить свои сокровенные мысли и ответить на очень сложные вопросы. Это освобождение её давних желаний. Но все сны рано или поздно заканчиваются. Когда тело просыпается, она снова становится неуверенной в себе, замкнутой девушкой. Она даже не может осознать, что остроумно написанные статьи и хитроумно рассчитанные уравнения были созданы её собственными руками. Она также умна и сообразительна во сне, как сдержана и скромна во время бодрствования. Всё это разные грани одной девушки. Как саженец в процессе роста, она разрывается между неуверенностью в себе и желанием вырваться на свободу. Этот дисбаланс и стал проявлением её сомнамбулизма. И всё же, независимо от того, какая из её сторон контролирует ситуацию в данный момент, Лайла всегда остаётся собой.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Layla's Photo Book",
-                "Content": "Besides the hills of notes, star charts, and journals, Layla's desk also has a thick book filled to the brim with photos.<br>No matter what else occupies the space on her desk, her photo book will always take the most visible spot.<br>The photos that fill the pages of this book were personally taken by Layla. It contains pictures of her home and parents, her friends, and even the mentor who inspired her to get into the Akademiya in the first place.<br>Each photo is a snapshot of significance to Layla. She uses these photos in place of a journal, detailing her experiences and trials that led her from her home to the Akademiya.<br>Each time she goes through her collage of photos, she finds herself still able to remember the burning determination from her past and uses it to pierce through encroaching bouts of doubt.<br>Recently, Layla added a new picture she had taken with a certain gold-haired Traveler. As the pictures accumulate one after another, who knows how thick the book might get by the time she finally graduates?",
+                "Title": "Фотоальбом Лайлы",
+                "Content": "Помимо заметок, звёздных карт и журналов, на столе Лайлы лежит толстая книга, до краёв заполненная фотографиями. Что бы ни лежало на столе, фотоальбом всегда будет на самом видном месте. Его страницы заполнены фотографиями, которые Лайла сделала сама. Здесь есть фотографии её дома и родителей, её друзей и наставника, который вдохновил её поступить в Академию. Каждая фотография имеет для неё большое значение. Она использует их вместо дневника, подробно описывая свой опыт и испытания на пути из родного дома в Академию. Каждый раз, просматривая фотографии, она находит в себе силы вспомнить свою прежнюю горячую решимость и с её помощью пробивается сквозь сомнения. Недавно Лайла добавила несколько новых фотографий с {F#некой золотоволосой путешественницей}{M#неким золотоволосым путешественником}. Фотографий становится всё больше, и кто знает, какой толщины будет фотоальбом к тому времени, когда она закончит учёбу?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Layla, being a person of easy temperament, rarely gets into arguments with others. One time, however, she broke the norm and found herself engaged in a heated debate.<br>During a discussion for a class on Theoretical Astrology, an esteemed Herbad skimmed over Layla and her classmates' papers, and then began to harshly criticize some of Layla's arguments.<br>In the opinion of the Herbad, Theoretical Astrology is a sacred field of study with laws and theories that have been long crystallized by the expertise of countless researchers across the ages and cemented irrefutably by generations of testing and calculations. For Layla to question and even dare to correct some of these pre-accepted notions was tantamount to blasphemy.<br>Layla did not respond to the criticism in the heat of the moment, however. Instead, she listed her detailed arguments in a report after the seminar and submitted it to the Herbad.<br>Not long after, the Herbad attached his refutation to Layla's report and returned it to her.<br>By this point, most students would choose to accept the status quo. In one respect, failing to get a passing score for their seminar report will result in major negative effects on their finals.<br>Furthermore, it was most presumptuous for a student to argue matters of academic validity with a Herbad, for any Herbad was far more refined than a mere student, whether it be in terms of knowledge and seniority, after all.<br>Perhaps the arguments Layla made questioning long-accepted doctrine were simply results of a miscalculation on her part, and she might have been humiliated in the end on account of being mistaken.<br>Even so, she did not give up. She continued her discourse with the Herbad using her reports. Then, with the passing of half a year, the Herbad went to find Layla once more. He admitted then that after consulting more researchers, he had discovered a point of non-acceptability in the long-accepted doctrines that had been left unexamined by the broader community.<br>As he concluded his explanations, he told Layla with pride and emotion that the students who dared challenge him for the sake of knowledge have grown fewer by the year.<br>The inception of education, for student or Herbad alike, is to seek knowledge in its purest form. Layla, in her persistence, had reminded him, at length, of this pursuit of enlightenment.<br>After the conclusion of the seminars, as Layla was going through the bag that held the documents she had accrued during her exchanges with the Herbad, she spontaneously discovered a gleaming Vision in the bag's depths.<br>It lay there upon a thick stack of notes, like a fallen star pressed into the pages.",
+                "Title": "Глаз Бога",
+                "Content": "Лайла никогда не вступает в споры. Такой у неё характер. И всё же однажды она оказалась вовлечённой в жаркие дебаты. Во время дискуссии на занятии по теоретической астрологии уважаемый хирбад бегло просмотрел работы Лайлы и её однокурсников, а затем начал резко критиковать один из аргументов Лайлы. По мнению хирбада, теоретическая астрология является священным продуктом мудрости поколений исследователей и что каждый из её законов проверен бесчисленными учёными и не может быть оспорен, тогда как Лайла позволяет себе подвергать сомнению эти законы и пытаться их исправить, что без сомнения является кощунством. Лайла не стала отвечать на критику сгоряча. Вместо этого она подробно изложила свои аргументы в отчёте после семинара и представила его хирбаду. Вскоре после этого хирбад приложил своё опровержение к отчёту Лайлы и вернул его ей. К этому моменту большинство студентов решили занять нейтральную позицию и прекратить борьбу. С одной стороны, неудачный доклад на семинаре приведёт к серьёзным негативным последствиям на выпускных экзаменах. С другой стороны, спорить с хирбадом в академических вопросах, независимо от знаний и квалификации, является серьёзным нарушением. В конце концов, любой хирбад гораздо более сведущ, чем простой студент. Возможно, аргументы Лайлы, ставящие под сомнение давно принятую доктрину, были просто результатом просчёта с её стороны, и она вступила в спор, боясь унижения. Несмотря на это, Лайла не сдавалась. Она продолжала диалог с хирбадом, полагаясь на свои отчёты. Затем, по прошествии полугода, хирбад отыскал Лайлу. Он признался, что после консультаций с другими исследователями обнаружил, что в законе действительно есть ошибка, которая не была принята во внимание. Завершая объяснение, он с гордостью и волнением сказал Лайле, что студентов, осмелившихся бросить ему вызов ради знаний, с каждым годом становится всё меньше. Смысл образования, как для студента, так и для хирбада, заключается в поиске знаний в их чистом виде. Лайла своей настойчивостью напомнила ему об этом давно забытом стремлении к просвещению. После окончания семинаров, когда Лайла рылась в сумке, где хранились бумаги, накопленные ею за время общения с хирбадом, она вдруг обнаружила в глубине сумки сияющий Глаз Бога. Он лежал на толстой стопке записей, словно упавшая звезда, прижавшаяся к страницам.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "*yawn* ...Hi, I'm Layla, a Rtawahist student... Hmm? Sorry, I didn't sleep well last night, so I'm a bit out of it today — what did you say, again? ...You wanna team up with me? No, no, it's not that I don't want to, I'm just not sure my crazy sleep schedule will really work for you... But uh, I guess... I look forward to working with you!",
+                "Title": "Привет...",
+                "Content": "*зевает* ...Привет, я Лайла, студентка Ртавахиста... Хм? Прости, я плохо спала сегодня и сейчас немного не в себе. Говоришь, хочешь взять меня в команду? Нет-нет, я не то, что бы не хочу, просто боюсь, что мой распорядок дня тебе не подойдёт... Но э-э... Рада присоединиться к команде!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Gaze",
-                "Content": "Even when we're not looking up at the stars, they're always there, watching over us.",
+                "Title": "Поболтаем: Взор",
+                "Content": "Даже когда мы не смотрим на звёзды, они всегда там, следят за нами.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sleepwalking",
-                "Content": "My legs are so sore... *sigh* Guess I must have been sleepwalking last night... again.",
+                "Title": "Поболтаем: Лунатизм",
+                "Content": "Ноги так устали... Эх, наверное, я опять ходила во сне.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Woe Is Me",
-                "Content": "*groan* ...Why do I have to write so many papers, whyyy...",
+                "Title": "Поболтаем: Горе",
+                "Content": "...Почему я должна писать так много бумаг? Почему?",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Oh, the weather's terrible. Shoot, if I can't see the sky tonight... Ugh, I really can't put off my star mapping homework any longer...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Ужасная погода. Если не увижу сегодня небо... Эх, домашнее задание по звёздной картографии больше откладывать нельзя.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "The snow is sparkling. Just like the stars in the night sky.",
+                "Title": "Когда идёт снег...",
+                "Content": "Снег сверкает. Прямо как звёзды в ночном небе.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Mm, this sun's making me so... *yawn* sleepy... Mkay, lemme grab a pillow and rest my eyes before this wears off... It's been two, two days since I last, last... Zzz...",
+                "Title": "Когда светит солнце...",
+                "Content": "Солнце светит... Спать хочется... Дай-ка я скорее подушку возьму, пока сон не пропал... Уже два дня, два дня не...",
                 "Tips": []
             },
             {
-                "Title": "In the Desert",
-                "Content": "Scorching hot days and freezing cold nights... I—I don't think I'm gonna make it...",
+                "Title": "В пустыне...",
+                "Content": "Днём жара, ночью холод. Я... Я так не могу...",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Did you get enough sleep? If you're still tired, you should go back to sleep for a bit... Me? *sigh* I'm... used to it...",
+                "Title": "Доброе утро...",
+                "Content": "{M#Выспался}{F#Выспалась}? Если нет, то ещё поспи... Я? Я... привыкла...",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I'm in the middle of a stellar kinematics calculation right now, just go to lunch without me... Wait, th—this angle isn't right... No, no, no... Shoot, how far in was I when this mistake crept in...",
+                "Title": "Добрый день...",
+                "Content": "Я посередине вычисления звёздных орбит, так что обедай без меня... Стой, этот угол не сходится... Нет-нет-нет... В какой момент я ошиблась?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "I'm going to turn in early tonight, hope I can actually get to sleep... Dear Mighty God of Wisdom, please bless my slumber, I pray. Okay. Closing my eyes now.",
+                "Title": "Добрый вечер...",
+                "Content": "Надо сегодня пораньше лечь спать. Надеюсь, получится уснуть... Великое божество мудрости, умоляю защитить мой сон. Ладно, закрываю глаза.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "*yawn* ...Right, let's see what's stumped Daylight Layla this time. Hmm... she hasn't touched the third year of old Starlogs yet, they definitely need working through. And there's a few charts to be appended to the mid-term report, which... yep, she hasn't even started drawing up yet. Alright, time to get to work. ...Huh? What're you doing up? You should be asleep right now. Me? Sleepwalking, of course.",
+                "Title": "Спокойной ночи...",
+                "Content": "...Так, посмотрим, что её поставило в тупик в этот раз. Хм... даже не прикасалась к третьему году звёздных таблиц, а над ними стоит поработать. И пару звёздных карт для промежуточного отчёта надо дорисовать... Ладно, с этого и начнём. А? А ты что встал{F#а}? Сейчас спать надо. Я? Лунатничаю, конечно.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Layla: Theoretical Astrology",
-                "Content": "According to my textbook, \"Using theoretical astrology to solve specific problems in our daily lives should not be our primary goal.\" But whether we should or not, the real reason nobody does it is that... well, it's just... it's not worth the effort. When we do a prediction, we usually have to use multiple celestial globes and consult at least one whole year's worth of Star Charts to get any... precise answers. To go through all that just to find out whether the price of spices will go up tomorrow... I mean, it's just not worth it...",
+                "Title": "О Лайле: Теоретическая астрология",
+                "Content": "Согласно моему учебнику, «использование теоретической астрологии для решения повседневных проблем не должно быть нашей целью». Должно или не должно, но причина, по которой никто этого не делает, в том, что оно просто того не стоит. Для точного предсказания нужно использовать несколько звёздных глобусов, проверить звёздные карты по меньшей мере за год. И всё это, чтобы сказать, поднимется ли завтра цена на специи или нет... Как ни крути, оно того не стоит...",
                 "Tips": []
             },
             {
-                "Title": "About Layla: Reasoning",
-                "Content": "Since I found something I like and that I'm good at, I think I should try and stick with it. Even if the journey is difficult, even if the competition is fierce, even if there's no guarantee I'll graduate, and even if I have to return all my scholarships if I fail my final exams... Huh, maybe I should just drop out and go back home.",
+                "Title": "О Лайле: Причины",
+                "Content": "Раз уж я нашла что-то, что мне нравится и что у меня получается, то лучше этого и придерживаться. Пусть путь труден, пусть конкуренция жестока, пусть нет гарантий, что я выпущусь. Пусть, если я не выпущусь, то мне придётся вернуть все стипендии... Эх, может, лучше домой вернуться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Companionship",
-                "Content": "I agree. I don't like having to pull an all-nighter to catch up on schoolwork either, but they just keep piling on the assignments, don't they? That's how things go here, so obviously I have to help her out... Wanna keep me company?",
+                "Title": "О нас: Дружба",
+                "Content": "Да, я тоже не хочу по ночам догонять учебную программу, но она вечно ничего не успевает. Ничего не поделать, придётся мне ей помочь... Составишь компанию?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Traveling the World",
-                "Content": "If I don't end up staying at the Akademiya after graduation, I think I'll come travel the world with you. What do you think?",
+                "Title": "О нас: Путешествия",
+                "Content": "Если после выпуска не останусь в Академии, то я хотела бы путешествовать с тобой по миру. Как думаешь?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "*yawn*... Where's that glowing coming from? I coulda sworn I turned the lights off before I fell asleep... Huh, it's just my Vision. No wonder... Wait, but... didn't I leave this on my nightstand?",
+                "Title": "Глаз Бога...",
+                "Content": "*зевает* ...Что это светится? Я вроде выключала свет перед сном... А, это Глаз Бога. Вот оно что... Нет, стой... Я его разве у изголовья положила?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "The chief editor of our Darshan keeps Starlogs that show the fates of all living beings. They are, without a shadow of a doubt, the apex of astronomical knowledge. The first time I saw one, I was scared speechless! Huh? Are you interested? If you just want to take a quick look... lemme put in an application for you, I think it should be fine... I think...?",
+                "Title": "Давай поделимся...",
+                "Content": "Главный редактор нашего даршана хранит звёздные таблицы, содержащие судьбы всех живых существ. Несомненно, это вершина астрологического знания. Когда я первый раз их увидела, слова сказать не могла от страха! А? Тебе интересно? Если просто посмотреть... Я помогу тебе подать заявку. Наверное, должны разрешить... Наверное...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Are there any plants that can catch bugs, because if so, I need their help. I don't fall asleep easily to begin with, but now there's this little flying bug somewhere in my room... The buzzing is so loud, and it never stops... but I—I've tried, but I just can't find it... *groan*",
+                "Title": "Интересные вещи...",
+                "Content": "Бывают растения, которые ловят жуков? Мне нужна их помощь. Я и так плохо засыпаю, а теперь у меня в комнате ещё какой-то жук маленький летает. Всё жужжит и жужжит. Я искала-искала, но так его и не нашла... Эх...",
                 "Tips": []
             },
             {
-                "Title": "About Mona",
-                "Content": "Mona Megistus, the Astrologist... Her astrology column in The Steambird is well-known among Rtawahist scholars. Her articles always cover super specialized topics, but can still be appreciated by non-academics. That's no easy feat... Huh? Her name seems to just roll off my tongue? Uh, that's just because... I have a lot of respect for... amazing people.",
+                "Title": "О Моне...",
+                "Content": "Астрологист Мона Мегистус... Среди учёных Ртавахиста её астрологическая колонка в «Паровой птице» хорошо известна. Её статьи очень узкоспециальны, но нравятся даже людям вне науки. Этого очень непросто достичь... А? Её имя у меня от зубов отскакивает? Ну просто... я очень уважаю... потрясающих людей.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Oh, I know who you're talking about. Lisa Minci — the legendary Spantamad prodigy who graduated in just two years. If only I had her brains... Huh? You met her in person when you were in Mondstadt? R—Really? So... what's her studying process like? What books does she read, and what kind of work does she do? Where... Where should I start if I want to learn from her?",
+                "Title": "О Лизе...",
+                "Content": "А, знаю о ком ты. Лиза Минчи, легендарный гений, который закончил Спантамад всего за два года. Мне бы её мозги... А? Ты её лично видел{F#а} в Мондштадте? П-правда? Как она обычно учится? Какие книги читает? Какой работой занимается? С чего... С чего начать, чтобы стать как она?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Dori",
-                "Content": "Oh... D—Dori... ahem... I took the plunge and bought something from her once. She looked euphoric as I was settling the bill — I think she assumed I was some sort of mega-rich person. Kept relentlessly sending product ads to me in the mail afterwards. Ugh... biggest mistake of my life! I paid such a huge price for it... 'cause not only did I spend all of my scholarship money in one go, but for most of the next year, I had to survive mainly on cheap vegetables, and I couldn't buy textbooks unless they were on sale...",
+                "Title": "О Дори...",
+                "Content": "А, До-ори... Я как-то, скрипя зубами, купила у неё кое-что. Она такая радостная была, когда я оплачивала; подумала, наверное, что я какая-то богачка - постоянно присылала мне рекламу товаров. Вот уж великое недоразумение... А я не только в стипендию свою залезла, но и большую часть года потом на одних овощах сидела и книги только дождавшись скидок покупала...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Cyno",
-                "Content": "The General Mahamatra is really good at Genius Invokation TCG? Ooh, I wonder if... I mean, if I ever got the chance, maybe I could play a game with him. Card games like Genius Invokation TCG are always easier when you're good at mental math, so actually, I... I dunno, but... I might not necessarily lose to him.",
+                "Title": "О Сайно...",
+                "Content": "Генерал махаматра хорошо играет в «Священный призыв семерых»? Мм, интересно... Если будет возможность, хотелось бы попробовать сыграть с ним. В карточные игры типа «Священного призыва» проще играть, если владеешь техниками счёта, так что я... не знаю... может, и не проиграю ему.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Candace",
-                "Content": "...Huh, I saw someone who matches that description when I woke up after sleepwalking for the first time. \"Candace,\" huh? Now I know. I still remember the moment I woke up... All of my reports and essays were done. At the time, it felt like... like after pleading to the stars for days and days, now they'd finally heard me, and sent a messenger to help me... I felt so touched!",
+                "Title": "О Кандакии...",
+                "Content": "Я видела кого-то похожего на описание, когда проснулась после первого приступа лунатизма. Так это была Кандакия? Буду знать. Я хорошо помню, как тогда проснулась... Все доклады и статьи были готовы. Тогда я почувствовала... будто после ежедневного взывания к звёздам они наконец-то меня услышали и отправили свою посланницу, чтобы мне помочь... Я так была тронута!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Alhaitham",
-                "Content": "I bet someone who's good enough to get a job like Scribe never has to worry about whether their projects will get approved or be successful. Wait... Oh shoot, if he's a Scribe, he probably doesn't have to do any projects in the first place. So lucky...",
+                "Title": "Об аль-Хайтаме...",
+                "Content": "Наверняка, тому, кто смог достигнуть позиции секретаря не надо волноваться, одобрят ли его проект, будет ли он успешным. А, нет. Если он секретарь, то ему и проекты не надо делать никакие. Везёт же...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lesser Lord Kusanali",
-                "Content": "Dear Mighty God of Wisdom, I've been studying late into the night for days on end, please let me pass this exam! Please, please... Zzz...",
+                "Title": "Расскажи о малой властительнице Кусанали.",
+                "Content": "Великое божество мудрости, в эти дни я ночи напролёт училась. Прошу, сделай так, чтобы я сдала экзамен! Умоляю, умоляю...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Faruzan",
-                "Content": "Has Professor Faruzan managed to get any students? People from the Haravatat Darshan say that she always has difficulty getting funding for her projects, so it's hard for her to attract students, too. *sigh*...",
+                "Title": "О Фарузан...",
+                "Content": "Профессор Фарузан набрала студентов? В даршане Хараватат говорят, что у неё всегда трудности с заявками на финансирование своих проектов, так что и студентов сложно найти. Эх...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Layla: I",
-                "Content": "I'm not naturally talented, nor am I a fast learner... I only got into the Akademiya by studying like crazy for the entrance exam... Oh shoot, I—I'm sorry, I can't chat right now. Mentioning the Akademiya reminds me that my academic progress report is due soon... and I still haven't got any progress to write about yet.",
+                "Title": "Узнать больше о Лайле I",
+                "Content": "У меня нет природных талантов, да и сообразительностью я не отличаюсь... Я поступила в Академию только потому, что училась изо всех сил. Ой, извини... Некогда болтать сейчас. Сказала про Академию и вспомнила, что мне доклад об академическом прогрессе сдавать скоро... А прогресса-то и нет.",
                 "Tips": []
             },
             {
-                "Title": "More About Layla: II",
-                "Content": "My relationship with my adviser? Um... how should I put it... Oh, don't get me wrong, she's been good to me. She even gave me a recommendation when I started at the school. And every time I feel like I just can't go on, she's there to give me s—some much-needed encouragement... and then to assign me another essay right after...",
+                "Title": "Узнать больше о Лайле II",
+                "Content": "Отношения с наставницей? Хм... Как бы сказать... А, не пойми неправильно, она мне очень помогает. Она даже дала мне рекомендацию, когда я поступила в школу. Каждый раз, когда я понимаю, что больше не справляюсь, она меня подбадривает... а потом задаёт ещё одну работу...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Layla: III",
-                "Content": "Almost all of Sumeru's best and brightest have attended the Akademiya, and there are a ton of scarily intelligent international students, too... so you can imagine how competitive it is here! Studying alongside some of these people, sometimes it makes me wonder... am I really cut out for this?",
+                "Title": "Узнать больше о Лайле III",
+                "Content": "Способнейшие люди со всего Сумеру стремятся в Академию, да ещё куча умных до ужаса иностранных студентов... Можешь себе представить, насколько высока конкуренция! Учиться вместе с такими людьми... Справлюсь ли я?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Layla: IV",
-                "Content": "Shh, be quiet... Don't wake her up, just let her sleep peacefully. ...Who's \"her\"? Ah, well, a very weary Layla who's constantly stressed about her schoolwork, of course. ...And me? Hehe, I'm Layla too.",
+                "Title": "Узнать больше о Лайле IV",
+                "Content": "Тсс, потише... Не разбуди её - пусть поспит спокойно... Кого «её»? А, уставшую Лайлу, которая вечно беспокоится об уроках, конечно... Я кто? Хе-хе, я тоже Лайла.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Layla: V",
-                "Content": "I've heard people say she thinks a \"blessing from the stars\" is the reason why all of her outstanding schoolwork gets magically finished while she's asleep. Ah, she has absolutely no idea. ...Oh, but seriously, don't tell her, okay?",
+                "Title": "Узнать больше о Лайле V",
+                "Content": "Я слышала, она думает, что это благодаря «милости звёзд» все её недоделанные уроки волшебным образом оказываются законченными после сна. Она совсем не догадывается... Ты только ей не говори, ладно?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Layla's Hobbies",
-                "Content": "Drawing Star Charts is really tiring work... I really don't think I'd be able to keep at it if it wasn't something I'm interested in. You have to use a ruler, then do some calculations on paper, then check past Starlogs... Before you know it, the whole day is gone. But then when I look at the finished product, a huge, neatly drawn, accurate map of the stars... it always gives me a huge sense of accomplishment.",
+                "Title": "Хобби Лайлы...",
+                "Content": "Рисовать звёздные карты очень утомительно... Если бы мне это не нравилось, я бы, пожалуй, не справилась. То надо по линейке чертить, то расчёты делать, то положение звёзд прошлых лет смотреть... Раз - уже и день прошёл. Но глядя на законченную большую опрятную звёздную карту, меня наполняет чувство удовлетворения.",
                 "Tips": []
             },
             {
-                "Title": "Layla's Troubles",
-                "Content": "I slept okay-ish before I came to the Akademiya, but since I started my studies... there's so much pressure... I just want to be able to sleep the whole night throo-hoo-hoough...",
+                "Title": "Беспокойство Лайлы...",
+                "Content": "Я пока в Академию не поступила, нормально спала. Но как начала учёбу... Такой стресс постоянно... Я просто хочу спокойно проспать всю но-хо-хо-очь...",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Every night before I go to bed, I make myself a glass of warm milk, in the hope I'll sleep well tonight, hope I'll sleep well tonight, hope I'll sleep well tonight... Zzz...",
+                "Title": "Любимая еда...",
+                "Content": "Каждый раз перед сном я себе грею стакан молока и надеюсь, что хорошо посплю, надеюсь, что хорошо посплю, надеюсь, что хорошо посплю...",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Someone once told me about a mysterious merchant who was selling really effective Sleep Gummies. It cost all my scholarship money, plus all the other Mora I'd saved up, but I bought some. They worked great, and for a while I slept like a baby. But... they're 200 thousand Mora a box... I can't afford that... I—I can't let myself buy them ever again, nope, no way. Not even if they were buy one, get one free, or... well, buy one, get two free, hmm... actually... maybe I'd consider that.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Как-то мне рассказали, про загадочную торговку, которая продаёт очень эффективный «сонный мармелад». Я на него всю стипендию потратила и остальные деньги, что были... Он, конечно, эффективный - я спала как убитая. Но двести тысяч за коробочку... Это слишком дорого... Я ни за что не смогу себе это позволить, никогда-никогда. Даже если вторая коробка в подарок. Даже если две коробки в подарок... Хм... Тогда бы я подумала.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "This is amazing! I'm so jealous, you're good at everything.",
+                "Title": "Подарок I",
+                "Content": "Поразительно! Я так завидую, ты правда умеешь всё.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Mmm... it's really good.",
+                "Title": "Подарок II",
+                "Content": "Мм... Вкусно.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Um... maybe we should just grab some takeout.",
+                "Title": "Подарок III",
+                "Content": "Эм... Может, в магазине чего-нибудь готового купим?",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday. I got you this pocket astrolabe... The same stars witness the fate of the human race today as did yesterday, and as will forever. May they cast their gaze upon you, and may they stay with you always, through the desert and across the ocean, until you reach your destination.",
+                "Title": "День рождения...",
+                "Content": "С днём рождения. Это тебе карманная астролябия... Те же звёзды, что и в прошлом, сегодня следят за судьбами людей. Пусть они поделятся с тобой своим взглядом, сопровождают тебя и в пустыне, и в море, пока ты не достигнешь своей цели.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Get it together, Layla... You've gotta work harder.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Соберись, Лайла... Надо больше стараться.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Get it together, Layla... You're doing well so far, but you've still got a lot to learn.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Соберись, Лайла... Ты хорошо справляешься, но ещё надо многому научиться.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Get it together, Layla... You've been studying hard and reading everything you could get your hands on. Well done. But you can't afford to slack off now. The moment you get lazy, you'll fall behind and end up having to postpone your graduation. Spare yourself the humiliation.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Соберись, Лайла... Ты прилежно и много училась. Молодец. Но сейчас не время лениться: только расслабишься и сразу отстанешь, не сможешь выпуститься. Избавь себя от унижения.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Get it together, Layla! Believe in yourself, and in the person who's helped you come this far. The two of you together can solve any problem that comes your way!<br>Whew... Alright! Time to leave my worries behind. Let's go!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Соберись, Лайла... Верь в себя и в того, кто тебе помогал всё это время. Вместе мы можем решить любую проблему!<br>Фуф... Все заботы позади. Вперёд!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "The night is cold.",
+                "Title": "Элементальный навык I",
+                "Content": "Холод ночи!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Not now!",
+                "Title": "Элементальный навык II",
+                "Content": "Не сейчас!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "My guiding stars.",
+                "Title": "Элементальный навык III",
+                "Content": "Путеводные звёзды!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Stars, shine for me.",
+                "Title": "Взрыв стихии I",
+                "Content": "Сияйте, звёзды!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Cold, mine to command.",
+                "Title": "Взрыв стихии II",
+                "Content": "Холод, подчинись!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Don't be scared.",
+                "Title": "Взрыв стихии III",
+                "Content": "Не бойся.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "A little goes a long way.",
+                "Title": "Открытие сундука I",
+                "Content": "Всё пригодится.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Huh, glad I saw this. I almost didn't even notice it.",
+                "Title": "Открытие сундука II",
+                "Content": "Хорошо, что заметила. Чуть не пропустила.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Wow! Suddenly, I don't feel so tired.",
+                "Title": "Открытие сундука III",
+                "Content": "Ого! Даже спать расхотелось.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "So sleepy...",
+                "Title": "Низкий уровень HP I",
+                "Content": "Спать хочу...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "No no no no...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Нет, нет, нет...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Is it too late for an extension?",
+                "Title": "Низкий уровень HP III",
+                "Content": "Убежать ещё успеем?",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Wake up! You look half asleep!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Проснись! Не время спать!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Oh no! Y—You're hurt!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "О нет! Тебя ранили!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Sweet sleep... at last...",
+                "Title": "Без сознания I",
+                "Content": "Вечный сон... Наконец...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'm sorry, Professor...",
+                "Title": "Без сознания II",
+                "Content": "Простите, наставница...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "This is just a... bad dream...",
+                "Title": "Без сознания III",
+                "Content": "Это просто... сон...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Come on, that's not fair!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Это нечестно!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "That's against the rules!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Так не по правилам!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Can't sleep? Let's go for a walk then.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Не спится? Надо погулять.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "I applied for vacation... You remembered too, right?",
+                "Title": "Присоединяется к группе II",
+                "Content": "Я отпросилась... Не забыла же?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "*sigh* My mind is completely blank... I need to get out and unwind.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Эх, голова совсем не варит. Надо проветриться.",
                 "Tips": []
             }
         ]
@@ -445,8 +445,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Dreaming Star",
-                "Desc": "Layla's outfit. In the depths of quiet nights, the stars that dot the sky wrap her like a cloak, guiding her into sweet dreams — well, or so she dearly wishes might happen.",
+                "Name": "Дремлющая звезда",
+                "Desc": "Наряд Лайлы. В ночной тиши звёзды, освещающие небосклон, окутывают её, как плащ, навевая сладкие сны, - или она мечтает, чтобы так было.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -454,9 +454,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108473,
             "JD": 108472,
-            "Name": "<b></b>",
-            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
-            "Desc": "Layla's specialty. The scattered nuts are like stars dotted in the deep and quiet night sky. After just one bite, your body and mind after a day's work suddenly felt relaxed and peaceful. When you told Layla about that feeling, she showed a mixed expression of joy and regret — \"Th—That's great! Ah, if only it could work for me too.\"",
+            "Name": "<b>Удивительный сон</b>",
+            "Eff": "Восстанавливает 26% от макс. HP выбранному персонажу, затем каждые 5 сек. восстанавливает 570 HP в течение 30 сек.",
+            "Desc": "Фирменное блюдо Лайлы. Разбросанные орехи подобны звёздам, усеявшим бездонное и тихое ночное небо. Всего после одного укуса вы чувствуете расслабление и умиротворённость. После того как вы рассказали Лайле о своих чувствах, на её лице появилось смешанное выражение радости и сожаления: «Эт... это здорово! Ах, если бы и на меня это угощение так действовало».",
             "Recipe": {
                 "100078": 2,
                 "101219": 2,
@@ -464,8 +464,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"The starry sky in your dreams will illuminate your way forward, on the premise that the crystal in your heart reflects clear lights.\"",
+            "Name": "<b>Грёзы</b>",
+            "Desc": "Именная карта.<br>«Звёздное небо во снах осветит твой дальнейший путь, как кристалл в твоём сердце отражает ясный свет».",
             "Pic": "UI_NameCardPic_Layla_P"
         }
     }

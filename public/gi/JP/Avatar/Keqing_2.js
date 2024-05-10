@@ -4,544 +4,544 @@ var _AvatarFetterConfig_ = {
     "42": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Rex Lapis has brought prosperity and plenty to Liyue Harbor, and his rule and majesty have long passed into show and song, much to the delight of the people. But for someone in such proximity to a god, Keqing seems to lack the requisite respect the most.<br>\"Hmph. Let's be real here, but does Morax really know everything?\"<br>The Liyue Qixing deal with the day-to-day happenings in the Harbor, whether great or small, while Rex Lapis only descends once a year.<br>While history has shown that following Morax's lead has been the right call, Keqing believes that humans should have their pride and that their views deserve equal consideration.<br>As such, she often advocates different opinions from Rex Lapis, and is the first to put such views into practice.<br>Her radical actions have seen stellar results, but they have also attracted murmurings of opprobrium among those devoted to Rex Lapis.<br>As Keqing sees it, such opposition are the excuses of those who have grown complacent under the aegis of their deity, and who cannot consider the future of humanity of their own accord.<br>But someone must walk on the front line of the epoch and create a new path with their own hands — and the Yuheng star is determined to do her part in this endeavor.",
+                "Title": "キャラクター詳細",
+                "Content": "岩王帝君が璃月港に繁盛をもたらし、世を治めた彼の威名は演義として言い伝えられている。だが最も神に近い人間の一人——刻晴は最も敬畏の心を持っていない者だ。<br>「はあ、言い方が悪いかもしれないけど、彼って本当に何でも知ってるの？」<br>璃月七星が常に港での一切を見守っているのに対して、岩王帝君は年に一度しか顔を出さないのよ。<br>千年の歴史は帝君につくことが正しいと証明してくれたが、刻晴はそれは少し違うと思っている。「人」として生まれたのなら、「人」としての誇り、「人」としての考えも大事にすべきだ、というのが彼女の考えである。<br>よって、彼女はいつも帝君と違った意見を主張し、それを率先して行動に移す。<br>このような過激なやり方で、確かにたくさんの成果を出してきた一方、岩王帝君の信徒の反感を招いた。<br>このような反感は、刻晴から見れば、ただの怠け者の言い訳に過ぎない——神に甘えっぱなしで、自発的に人間の未来の考えない人。<br>新たな時代を切り拓いていくリーダーに自分はなるのだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Keqing is the daughter of an illustrious Liyue family with a proud lineage, and she is better acquainted than most with the influence that Rex Lapis has over the people of Liyue.<br>Once every few years, in an almost cyclical fashion, a major reshuffle hits Liyue's economy after the Rite of Descension. Once Rex Lapis' new policies are announced, some families celebrate while others grieve.<br>The poor hope it will offer them the chance to finally make their fortunes while the wealthy pray that theirs will not be swept away in the changing tides. Rather than carefully analyzing the economic climate, merchants are more prone to making investments based on belief.<br>And in present-day Liyue, this is a forgivable strategy: Rex Lapis is a powerful deity and he can be relied on for all things.<br>But Keqing has her reservations about all this: What if, one day, Rex Lapis stops fulfilling his duty? Then what would become of the people of Liyue?<br>Liyue's present prosperity is akin to a magnificent sandcastle on the beach — humanity does not have the luxury of deciding when the tide will come in.<br>However, Keqing has been unable to garner majority support for her views. From most people's perspective, life is but a brief, insignificant moment in Liyue's long history, and there is no point in working oneself up into an existential quandary.<br>This perspective, as far as Keqing is concerned, is a lazy and cowardly one that denies there is any value at all in the existence of the human race. \"If humans really have no value,\" Keqing retorts, \"then why should we expect the gods to care about us so much?\"<br>Unwilling to compromise on her beliefs, she cast her skepticism on everything — everything from Rex Lapis' loving-kindness, to the people's laziness, to the way that society runs.<br>Issues affecting humans' fate should be handled by humans, and humans are more than capable of handling them with finesse.<br>Finally, the day came of her now-famous speech at the Rite of Descension.<br>\"Rex Lapis has watched over Liyue for a millennium. But what about the next millennium? What about the next ten, or the next hundred millennia? How long are we expecting this status quo to last?\"<br>On hearing these words, Rex Lapis burst into hearty laughter. But as for what exactly he was laughing about, only Rex Lapis himself knows.",
+                "Title": "キャラクターストーリー1",
+                "Content": "名門出身の刻晴は多くの璃月人よりも、岩王帝君が璃月に与えた影響を深く理解している。<br>まるで輪廻は巡るように、数年ごとにある迎仙儀式の終了後、璃月の商業界には必ず大きな変化が訪れる。帝君が下した政策に、璃月の心が左右される。喜ぶ者がいれば悩む者もいる。<br>貧しい人はこれを機に大金を稼ごうとする。一方金持ちは自分の事業が影響されないように祈る。経済建設に力を入れるより、商人は信仰型の投資を気に入る。<br>現在の璃月がそういう風になってもおかしくはない。帝君の神権に頼っていれば、お金に困ることはない。<br>刻晴はずっとこれを問題視していた。もしいつか、帝君がこの責任を履行しなくなったら、璃月はどうなるか？<br>璃月の現在の繁栄は、砂浜に建てた壮大な砂の城のようだ。海の潮の流れを決めるのは人間ではない。<br>当然なことに、刻晴の考えを支持する人は少ない。他人からすれば、人間の一生など、璃月に比べると瞬きほどの刹那で、杞憂するに値しない。<br>だが刻晴は違うと考える。そのだらしなく弱い考えこそが、人類の存在意義を否定する。存在意義のない人間は、守る意味もなくなる。<br>人々にもっと進歩して欲しいと、彼女は勇敢に疑問を抱いた——帝君の愛は溺愛ではないか？なぜだらしない人がいるのか？社会の動き方は正しいのか？<br>人の運命に関することは人が行う。そして人はきっと上手くやっていけるはずだ。<br>そしてついに、彼女が迎仙儀式であの名言を生み出した。<br>「ここ千年、帝君がずっと璃月を守ってきました。しかし千年後、一万年後、十万年後も、私たちを守ってくれますか？」<br>この発言を聞いた帝君は意味ありげに笑った。その笑いにどんな意味があるのかは、帝君しか知らないだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Some may be able to keep up with Keqing's forward-thinking ideas, but none can keep up with her pace of work.<br>Perhaps in an effort to become a role model for her people, she demands of herself to work ten times harder than the average person, and she cannot abide any measure of laziness or inefficiency.<br>Humans' abilities and lifespans are more limited than the gods'. This means that one has no hope of living to see the day when humans replace the gods as masters of our own universe if one allows apathy and hesitation to slow themselves down.<br>Because of this same mindset, she is never able to synchronize her work rhythm with the people around her.<br>Whatever the task, she does not rest until the job is done, and when something should take half the month to resolve, she will pull out all the stops to try and get it turned around within the next 48 hours.<br>Additionally, Keqing's notion of 'completing' something is far more ambitious than simply getting it 'finished' — she will make sure that every relevant detail is tied up too. To the outside observer, she seems to be both highly efficient and a perfectionist.<br>But not everyone is as self-motivated as Keqing. No assistant she hires ever makes it past the three-month mark.<br>She has received countless remonstrations urging her to be less impatient, but she meets each one with a stern rejection.<br>Still, she has, to some extent, come around to the idea that a high staff turnover is itself a manifestation of inefficiency, and made some concessions accordingly.<br>Today, if you encounter an assistant of Keqing's dealing with some matter three, four, or even five years ahead of time, don't be alarmed, this is completely normal. Keqing gave them a bit of a head start, but she'll be catching up before long.",
+                "Title": "キャラクターストーリー2",
+                "Content": "刻晴の考えに追いつける人がいたとしても、彼女の行動に追いつける人はいない。<br>人々の手本になるため、刻晴はいつも他人の数倍の努力をしている。同時に彼女は全ての「怠惰」と「非効率」を嫌っていた。<br>人類の権力も寿命も神とは比べ物にならない。にも関わらず、怠惰と躊躇にかまけていては、神を統治者の座から引きずり降ろす日は永遠に来なくなる。<br>その考えのせいで、彼女の行動はいつになっても他人と同調できなかった。<br>仕事が終えるまで、彼女は決して休まない。例え、半月かかる仕事でも、彼女はなんとかして1、2日に完成する。<br>刻晴の「完成」はただ終わらせるのではなく、その業務に関するあらゆる細部まで、完成させることを意味する。他人からすれば、刻晴はいつも効率的で完璧だ。<br>しかし、刻晴のような行動力を持つ人はほとんどいない。彼女の仕事に協力した者は、皆三ヶ月以内に辞めていく。<br>「そんな急がなくてもいいじゃないですか」と刻晴は何度も訴えかけられたが、彼女は全て無視した。<br>しかし、頻繁に人員を変更するのも非効率的だと気付き、刻晴は一応譲歩した。<br>現在、刻晴の協力者たちが3年後や5年後の計画に着手してるところを見かけても、決して驚くことのないように——先に行かせてやっているだけで、刻晴は彼らにすぐ追いつくだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "\"Yesterday's experiences make me stronger today.\" This is one of the principles Keqing lives by.<br>Spending all of one's time at Yujing Terrace means seeing the same old things day after day. But to be able to think and act as swiftly as lightning, one needs a huge amount of experience to draw on.<br>So, if Keqing sees something that needs doing, why, she'll do it herself. For example, she once served for two months as a laborer to better decide how to refine a plan to improve their treatment.<br>It's hard to imagine that this young lady with so much authority vested in her has pulled carts at The Chasm, rammed earth at the south wharf, and waited tables at small diners.<br>In addition to working, she also once took the opportunity to gather evidence with which to report a powerful individual known for his abuses.<br>He was apprehended without any clue as to how he had been exposed, but when he was brought to the interrogation chamber by the Millelith, there he saw a striking young lady dressed in fine robes.<br>\"Hey! Haven't we... haven't we met somewhere before?\"<br>The words felt foolish the moment they rolled off his tongue, even to him.<br>Especially because the Millelith then introduced her as follows: \"This is the Yuheng of the Liyue Qixing. Know your place and keep your distance!\"<br>—Exactly, so what was he thinking!?",
+                "Title": "キャラクターストーリー3",
+                "Content": "「昨日の経験は明日の力になる」これが刻晴の人生の信条の一つである。<br>玉京台にいるだけでは、世界の変化を感じることはできない。雷霆の如き判断力と決断力を手に入れたいなら、大量の経験を積み重ねなければならない。<br>やりがいがあると思ったことを、刻晴は必ず自分でやる。昔、労働者の給与を改善する計画を作る際、彼女は現場に行き、作業員の生活を二ヶ月間、体験した。<br>身分も地位も高い少女が、層岩巨淵で車を引いたり、南埠頭で労働者の経験をしたり、飲食店でホールを担当していたとは想像しがたいことである。<br>また、仕事のついでに、労働者を圧搾した悪徳商人を通報することもあった。<br>悪徳商人は捕まった時、自分はなぜ逮捕されたかさえも分からなかった。彼が千岩軍に取調室に移動されると、そこには凛とした一人の少女がいた。<br>「俺…俺たちどっかで会ったことあるよな？」<br>その言葉は、彼自身も理解できなかった。<br>何故かというと、隣りの千岩軍は少女についてこう紹介したからだ。「この方が璃月七星の玉衡様です、なれなれしくするな！」<br>——そうだ、そんなはずはないよな？",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Rex Lapis' departure has put Liyue Harbor through a great deal of hardship. All the duties Rex once fulfilled have been taken up by the Qixing and the Eight Trades.<br>Now that divine rule is a thing of the past, the old strictures left behind can't simply be continued wholesale. But to establish new laws for Liyue, whose history spans several thousand years, is no mean feat.<br>At first, Keqing was incredibly enthusiastic about this task, having long prepared for this day when she might finally show her mettle. But several months in, and she was still stuck on a single task, land infrastructure — and it was driving her up the wall.<br>No matter how hard she struggled, the mountain of tasks was like a quagmire. She was making difference, yes, but not nearly with as much ease as Rex Lapis.<br>\"Why can I only do this much? Why... can't I do it better?\"<br>Of course, she had long understood the wherefores here.<br>Her lack of respect for gods had somehow received their recognition all the same, yes, but that didn't mean that she was ready to simply replace them.<br>But she was still Keqing, resolute and tenacious.<br>From that day on, she shut herself in, studying classics of various kinds to learn all that she needed. Placing herself lowest, she accepted all that she had hitherto not known with open arms.<br>During this period, she gained a certain calm, slowly discarding the \"opprobrium\" she had long held against Rex Lapis.<br>They were both working for the good of Liyue, after all — and two people who love the same thing need not be on opposing sides.<br>She also seemingly came to an understanding concerning the smile Rex Lapis had given her during that Rite of Descension. It was, Keqing now believes, an expression of acknowledgment and expectation.<br>She hasn't lost any of her forceful and decisive manner, no. But sometimes, when she feels lost, she will stop and think: \"What would Rex Lapis do at a moment such as this?\"",
+                "Title": "キャラクターストーリー4",
+                "Content": "岩王帝君が去ったことにより、璃月港は窮地に立たされた。帝君が仕切るべきだったことを、今は七星八門が担当している。<br>神による統治は、すでに歴史となり、昔の規則もそのまま引き継ぐわけにはいかない。しかし、千年の歴史を持つ璃月に、新たな規則を制定するのは大変難しいことだった。<br>始め、刻晴はわくわくしていた。この日のために、彼女はたくさん準備をしていた。だが数ヶ月経っても、彼女は土地建設の仕事だけで精一杯だった。<br>彼女がどう頑張っても泥沼のように積まれた仕事から抜け出せない。仮に何かを遂げたとしても、それは帝君にとっては朝飯前のことだった。<br>「なんでここまでしかできないの、なんで…もっとできないの？」<br>理由は簡単だ。そして、彼女にもすでに分かっている。<br>自分の「不敬」が神に認められたとは言え…今の自分は「神に取って代わる存在」になったわけではない。<br>しかし、刻晴の信念は強く、決して揺らがない。<br>あの日から彼女は家に引きこもり、様々な典籍を読み、必要な知識を再度学び直した。過去のプライドを捨て、新しい姿で未知なることと向き合う。<br>その時間は、彼女は謙虚にし、今まで岩王帝君への「対抗」意識を捨てさせた。<br>帝君と刻晴、二人とも千年の璃月のために奔走している——同じものを愛するものの間に、対立はないはず。<br>昔の迎仙儀式で、帝君が浮かべた謎の笑顔の意味が、今なら分かる気がする。あれはある意味認められ、期待されていた笑顔ではないのかと刻晴は思っている。<br>今も彼女はかつての行動力を維持している。しかし迷った時、彼女は一旦止まり「帝君ならどうするのかしら？」と考えるようになった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"A New Star Approaches\""
+                    "好感度Lv.5後に解放",
+                    "シナリオ「迫る客星」をクリアする"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Keqing, who has dedicated a large portion of her energies to Liyue Harbor, indulges in an unexpected pastime when she can spare a moment — shopping.<br>On her days off, she changes into ordinary clothes, contacts a few close friends, and enjoys a day of strolling around Feiyun Slope and Chihu Rock, just enjoying the act of buying things.<br>After Rex Lapis' departure, Keqing managed to maintain this method of decompression despite her busier schedule, though with one subtle difference.<br>On one of her shopping trips, she happened upon a small and unremarkable stall that sold cute Rex Lapis clay figurines with tiny bodies and big heads.<br>Persuading her friends to visit the silk store opposite, she approached the stall, took a figurine in her hand, and began to examine it.<br>She knew that she didn't have much time. So, after glancing around to make sure that no one was watching, she paid for, picked up, and packed away her prize in one swift single movement.<br>But no sooner had she placed the figurine into her bag and heaved a sigh of relief than one of her friends, silk bundles in tow, tapped her on the shoulder.<br>In the end, all was revealed. Her friends were quite curious: Wasn't Keqing a skeptic among skeptics? Why would she buy one of these?<br>\"For... For introspection, of course! There's nothing wrong with self-reflection, is there?\"<br>So she said, and it would be convincing, too — if Keqing didn't already have an entire shelf dedicated to Rex Lapis self-reflection memorabilia...",
+                "Title": "キャラクターストーリー5",
+                "Content": "自分のほとんどの時間を璃月に捧げた刻晴は、時間がある際は、意外な方法で暇つぶしをする—。買い物だ。<br>休みの日、彼女は素朴な服を着て、友達を2、3人誘い、緋雲の丘とチ虎岩で買い物をする。<br>帝君がいなくなって以来、忙しくなった刻晴は、今でもこうしてストレスを発散する。ただ、少し変化がある。<br>ある日、買い物中の彼女は、ある小さな店で岩王帝君の二頭身土偶を見かけた。<br>刻晴はすぐに適当な理由をつけて、友達を別の店に行かせた。そして彼女は店に入り、土偶をよく観察した。<br>こんなことに時間を多く使うわけにはいかない。周りで誰も見ていないことを確認した彼女は、購入、支払い、商品の受け取りを一気に済ませる。<br>かばんに土偶を入れた後、刻晴はほっと息を吐いた。思わず笑顔を浮かべた瞬間、肩を友達が叩いた。<br>結局、この件は皆に知られてしまう。一番神を敬っていなかった刻晴が、なぜ帝君の土偶を買ったのかと皆が驚いた。<br>「わ、私は自分を諫めるために買ったの！ダメなことじゃないよね！」<br>「自分を諫める」ことは、一応筋が通る。しかしこのような「自分を諫める」ためのグッズを、刻晴はすでに一棚分購入していた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"A New Star Approaches\""
+                    "好感度Lv.6後に解放",
+                    "シナリオ「迫る客星」をクリアする"
                 ]
             },
             {
-                "Title": "Survival Hairpin",
-                "Content": "Though she is of noble birth, Keqing tries to keep her luxuries to the bare minimum that would befit her position as one of the Liyue Qixing.<br>And when she is outside the borders of the prosperous city, she will often head deep into uninhabited areas to strengthen her knowledge and sharpen her will.<br>She has experienced countless challenges, but unlike backpackers and adventurers, she does not bring anything with but her hairpin and her sword.<br>As long as it is infused with Electro, a hairpin can become a knife of unmatched sharpness. Cutting grass, chopping firewood, skinning game, and carving bone are all well within its capabilities.<br>If faced with a drop of great height, she only needs to pin it into the ground, tie rattans to it, and rappel down.<br>It also serves as an incredibly sensitive security device when camping out. Any unusual movements nearby will cause it, when tipped over and placed perpendicular to the ground, to alert and awaken Keqing immediately.<br>It can even be used to fish: Keqing just hurls it into the water when she's feeling peckish, and there will always be a few fish that will get knocked out by the electric shock — and of course, finding a stick to grill the fish on is not a problem either.<br>Some narrow-minded folk have ridiculed Keqing's hairpin for being old and worn, but this does not anger her. Indeed, she considers it a point of pride.<br>\"Its weathered form is what gives it its charm.\"",
+                "Title": "九死一生のヘアピン",
+                "Content": "璃月七星という身分に相応しくあるため、貴族出身のお嬢様である刻晴は、最低限の贅沢な生活を送っている。<br>繁華街に出没する以外、彼女は荒野で修行し自分の意志を鍛える。<br>冒険経験が豊富な彼女は、普通の冒険者との間に少し違いがある。彼女の荷物はヘアピンと剣だけだ。<br>雷元素力を付着させたヘアピンは、切れ味が鋭いナイフになり、柴刈りや獲物の処理をする際に活躍できる。<br>高低差が激しい場所でも、ヘアピンを地面に差し込み、その上に藤をつければ、簡単に降りることができる。<br>野宿する時は、ヘアピンを逆さまにして地面に差し込めば、非常に精巧な警報装置となり、何かあればすぐ、刻晴を呼び起こすような仕込みになっている。<br>そして、お腹が空いた時は、水中にヘアピンを投げ込めば、運の悪かった魚が何匹浮いてくる——串を用意しなくても焼き魚を楽しめる。<br>物を見る目がない人に、ヘアピンがボロボロだよと突っ込まれても刻晴が怒ることはない。むしろ誇りに思っている。<br>「使い込まれているものの方が、魅力的に見えるのよ」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Keqing is likely a skeptic without equal when it comes to the value of Visions.<br>She knows that everything she has is the result of her own hard work, but that in the eyes of others, credit has been given instead to her Vision.<br>She once believed that this purple crystal had stolen the pride due originally to her, and that it was both a challenge and an insult from the gods.<br>In fact, she has tried to destroy her Vision countless times — she's left it in a huge fire for three days and three nights, run over it with a minecart full of rocks, and has even hurled it from the heights of the Jade Chamber.<br>Unfortunately, she has never been successful.<br>With no options left, and not wanting it to fall into the wrong hands, Keqing was forced to accept the Vision as part of her life.<br>Over time, Keqing came to appreciate her Vision. She realized that this item did not actually have any divine will imbued within it, and that it also had numerous practical uses. Thus, she decided to make use of it.<br>\"The source of power is far less important than the character of its user.\"<br>Regardless of how she may once have regarded it, Keqing's Vision and its powers have become a part of her.<br>Thank the Archons she hadn't destroyed it back then, or she'd have regretted it for sure — oh, the hardships of being a pragmatist.",
+                "Title": "神の目",
+                "Content": "「神の目」に敬意を払わない者のランキングがあれば、刻晴は恐らく一二を争う者だ。<br>それは、刻晴にも分かっている。自分の努力の成果は、他人からすれば全て「神の目」のお陰だと思われていることを。<br>そのため、彼女はこの紫色の結晶体を、自分の誇りを奪い去った、神からの挑発と侮辱だと考えていた。<br>「神の目」を破壊するために、彼女は無数の方法を試してきた。強火で丸3日間焼いてみたり、たくさんの石を載せた鉱車で轢いてみたり、または、群玉閣の窓から捨ててみたりもした。<br>しかし残念ながら、これらの方法は全て失敗に終わった。<br>成す術がなくなった刻晴は、悪人が持つより自分が保管するほうがまだマシだと、仕方なく「神の目」の存在を受け入れた。<br>だが時を経て、刻晴は次第に「神の目」を認めるようになった。神の目には、神の意識は存在しておらず、むしろ様々な場面で活躍できると気づいたのだ。彼女は、この力を活かしていくことを決めた。<br>「力の源よりも大切なのは、その所有者よ」<br>過去の「神の目」に対する意見がどうであれ、今では、この力はもはや刻晴の一部となっていた。<br>あの時、神の目が壊れなくてよかった。でないと、今頃きっと後悔しているだろう——彼女は実用主義者なのだから。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Keqing, Yuheng of the Liyue Qixing. We live in an era of change, as the old order that has existed for a thousand years is about to be rewritten. Join me. Let us bear witness to this historical moment together.",
+                "Title": "初めまして…",
+                "Content": "私は刻晴、璃月七星の「玉衡」よ。変革の時は来た、千年続いてきた秩序はついに終わる。この歴史的瞬間を、私と共に見届けるわよね？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Delays",
-                "Content": "Come on. Enough procrastinating. Let's go.",
+                "Title": "世間話 · 手遅れ",
+                "Content": "無駄な時間を過ごしてると、仕事が終わらないわよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Relax",
-                "Content": "I'm all for work-life balance, but I think this is pushing it.",
+                "Title": "世間話 · リラックス",
+                "Content": "休むことも大事だけど、気を抜きすぎてはダメよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Opportunity",
-                "Content": "In adventuring, as in business, you always have to seize the opportunity while it's there.",
+                "Title": "世間話 · 機会",
+                "Content": "冒険も商売も、チャンスは一瞬なの。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Quite a downpour... Nothing will get done until it clears. Let this be a lesson to those who yesterday said, \"I'll do it tomorrow.\"",
+                "Title": "雨の日…",
+                "Content": "すごい大雨…困ったわね。そもそも、昨日終わるはずだった仕事を、どうしてあの人たちは今日まで引き伸ばしたのかしら？",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Thunder and lightning can be quite frightening, but don't worry — Liyue's storm and fire defenses are second to none.",
+                "Title": "雷の日…",
+                "Content": "雷は怖いものだけど、璃月港の避雷と防火対策は一流だから心配無用よ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Don't worry, snowfall on this scale is no impediment. We can keep moving.",
+                "Title": "雪の日…",
+                "Content": "大丈夫、旅を続けましょう。この程度の雪、気にする必要ないわ。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, the sun is out. Our work's done for the day... shall we take a stroll?",
+                "Title": "晴れの日…",
+                "Content": "良い天気ね、仕事も一段落したし…買い物にでも行こうかしら？",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. Time to set the tone for the rest of the day, so if you're still feeling sleepy, shake it off!",
+                "Title": "おはよう…",
+                "Content": "おはよう、朝の状態は一日の良し悪しを左右するわ。だから眠くても元気出して起きるのよ！",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I'm not in the habit of napping at noon, but don't let that stop you if you're feeling tired. I'll give you a wake-up call in, say, three minutes' time.",
+                "Title": "こんにちは…",
+                "Content": "私にはお昼休みの習慣がないの。でも、もし疲れてるなら休んでもいいわよ。三分後に起こすから。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "The lights are coming on now that the night is setting in. *yawn* Another delightful day draws to a close.",
+                "Title": "こんばんは…",
+                "Content": "夜が訪れ、灯火がともる。うーん、今日も穏やかな一日だったわね。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Sleep well. ...Me? Uh... I still have a handful of things on my to-do list, but I'll call it a night once they're done.",
+                "Title": "おやすみ…",
+                "Content": "おやすみ、いい夢を。私？…えっと、あと10件仕事が終わったら休めるわね。",
                 "Tips": []
             },
             {
-                "Title": "About Keqing: Idealism",
-                "Content": "If you feel strongly about something, you should speak up and take action. That's the philosophy I live by.",
+                "Title": "刻晴自身について · 理念",
+                "Content": "自分が正しいと思ったことなら、声を大にして、思い切りやるの——これが私が今まで貫いてきた人生の理念よ。",
                 "Tips": []
             },
             {
-                "Title": "About Keqing: Work",
-                "Content": "My role is to manage real estate and construction in Liyue. Sure, Liyue is a vast place with abundant resources — but without proper planning, and if too much focus is placed on short-term profit, a great many things can go wrong.",
+                "Title": "刻晴自身について · 本職",
+                "Content": "私の本職は土地管理と建設よ。璃月は人が多くて、領土が広く資源も豊富だけど、計画性に欠いた事業で目先の利益に飛びついていたら、手痛いしっぺ返しをくらうことになるわ。",
                 "Tips": []
             },
             {
-                "Title": "About Keqing: Skepticism",
-                "Content": "What do you think has kept Liyue going over the last millennium? Rex Lapis? ...I disagree. We mortals have to fight for survival whatever happens. He just feels the need to come down here and poke his nose into everything that's going on for some reason... Hmph, people don't like to think about this, but should we really be trusting him to be an expert in everything?",
+                "Title": "刻晴自身について · 質問",
+                "Content": "千年の歴史がある璃月にとって、一番重要なのは何だと思う？<br>帝君？…いいえ、私はそう思わない。だって、我々人類は自分の力で今まで生きてきたのよ。なのに、彼は偉ぶって色んなことに口出しする。はあ、言い方が悪いかもしれないけど、彼って本当に何でも知ってるの？",
                 "Tips": []
             },
             {
-                "Title": "About Keqing: Self-Reflection",
-                "Content": "After I took on the management of so many of Liyue's affairs, I had a new-found respect for Rex Lapis and all his hard work over the last millennium. Recently, every time I come up against a difficult problem with no obvious solution, I find myself thinking: What would Rex Lapis do? Maybe he really IS an expert in everything, and I've got more left to learn than I realized...",
+                "Title": "刻晴自身について · 反省",
+                "Content": "璃月の様々な事務に携わってから、初めて帝君の苦労を痛感したわ。最近、問題にぶつかるたびに「帝君なら、どうするかな？」って考えるようになったの。もしかしたら、本当に彼は何でも知っているのかもしれない。ああ、私ったらまだまだ甘いわね…",
                 "Tips": [
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Us: Pursuing",
-                "Content": "You know why I like you? It's because you don't believe something just because it was said by a god. You make up your own mind. You ask the questions everyone else is too cowardly to ask, and when you don't get an answer, you keep looking till you find one. Oh don't worry — your way is definitely the right way. Who says gods don't make mistakes, anyway?",
+                "Title": "追求について…",
+                "Content": "君のことは気に入ってるわ。神のことを100%信じることなく、盲従もしない。自分なりの考えを持ち、問題を提起して、答えが出るまで模索し続ける姿勢が素敵よ。ふふっ、恥ずかしがることないわ、それこそ正しい生き様だもの。だって、神が過ちを犯さないなんてこと誰も証明できないでしょ？",
                 "Tips": []
             },
             {
-                "Title": "About Us: Trying",
-                "Content": "It's not difficult, you'll see. Just give it a try. What if you try and it doesn't work out? ...No, I don't believe that will happen. You've never let me down before. You don't seem the type.",
+                "Title": "試みについて…",
+                "Content": "そう難しくないから、試しにやってみれば分かるわよ。それでもダメな場合…？ううん、君は私の期待を裏切ったことないから絶対行けるはずよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Encouragement",
-                "Content": "I used to be so naive. I genuinely believed I was on a par with Rex Lapis... Seems I really overestimated myself. Hmm? Yes... You're right! I have plenty of self-confidence in other areas, so why not in this? ...I can catch up with him — I WILL catch up with him! I just need to keep my chin up, keep trying, and keep learning!",
+                "Title": "励みについて…",
+                "Content": "私が甘かったわ。帝君みたいになるなんて、私に…できるかしら？えっ？うん…確かにそうね…他のことには自信が持てるのに、こんなことで悩んでいられない。悩むよりも行動するのみ！努力し続ければ、いつか彼にだって追いつけるはずよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About the Vision: Skepticism",
-                "Content": "If a Vision means the approval of the gods, then I don't see why I should want one. In fact, I find it quite insulting... It's like trying to say everything I've ever achieved is all thanks to the gods looking out for me! Well, I got to where I am today through my own hard work. The gods had nothing to do with it.",
+                "Title": "「神の目」について · 質問",
+                "Content": "神の目は神に認められた証だってみんな言うけど、そんな物いらない。まるで今まで私がやってきた成果が神のおかげだって言われてるみたいじゃない。ああっ、もうムカつく！自分が努力した結果であって、神とは関係ないっていうのに！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Vision: Reflection",
-                "Content": "Oh, so... Rex Lapis wanted me to have power beyond the average mortal so that I can be a great leader? Huh... I like to think I'd do an admirable job even without his blessing! Yeah, I'll show him... I won't give him any reason to be disappointed with me...",
+                "Title": "「神の目」について · 反省",
+                "Content": "帝君は私に…常人を超えた力でみんなを導いて欲しかったのね。ふん、たとえ神に認められていなくても、私は仕事を全うできるのに！ま…待ってなさいよ！彼の期待に応えてみせるんだから！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Something to Share: Initiative",
-                "Content": "In addition to my work with the Liyue Qixing, I do a lot of work for the public, too. Mostly the feedback is positive, but whenever I propose something like adding an extra hour to the workday, I come up against very strong resistance... I'm too forward-thinking, I suppose. Maybe I should start with a half hour instead?",
+                "Title": "シェアしたいこと · 提案",
+                "Content": "「璃月七星」の仕事以外に私は公益活動もしてるの。ほとんどの活動でいい反響をもらったけど、「毎日の勤務時間を2時間増やす」っていう活動だけは大勢の人に反対されたわ。時代を追い越すような提案だったのかな…今度は1時間にしよう。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Souvenir",
-                "Content": "What do you mean, Geo Archon paraphernalia? ...You're not suggesting my bedroom is full of that stuff, surely? I'm not a child anymore! Although... Okay, I did buy a couple of Rex Lapis figurines recently, but — but, they're just to keep me on the straight and narrow. Look, just because I own an idol or two does not mean that I idolize him, okay!?",
+                "Title": "シェアしたいこと · グッズ",
+                "Content": "帝君のグッズ？私の部屋にそんなものがいっぱいあるとでも？私はもう子供じゃないのよ！た、確かに最近、新しい帝君の土偶を買ったけど、あれは自分自身を律するためであって、崇拝とか憧れとかじゃないんだから！",
                 "Tips": [
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "I once heard a Mondstadt fable about courage being what it takes for birds to learn to fly. But I think that you must first possess a yearning for the boundless skies before you would have any inclination, let alone the courage, to spread your wings and try to fly. For me, Liyue is that boundless sky.",
+                "Title": "興味のあること…",
+                "Content": "勇気があったから鳥が空を飛べるようになった、というモンドの物語を聞いたことあるわ。でも、果てしない空への憧憬があったからこそ、彼らの翼を羽ばたかせ、勇気が生まれたんだと思う。私にとって、璃月はその果てしない空と一緒なのよ。",
                 "Tips": []
             },
             {
-                "Title": "About Zhongli",
-                "Content": "The gentleman from the Wangsheng Funeral Parlor? Clearly, he's an extremely learned individual, and I do have a lot of respect for him. But his mindset is too traditional for me — he thinks in the same tired old terms as Rex Lapis did... If he were more of an original thinker, I'm sure he'd be a great asset to me in reaching my objectives.",
+                "Title": "鍾離について…",
+                "Content": "あの「往生堂」の先生、確かに博学多才で、尊敬に値するわ。それに彼の考え方は帝君に似ている気がするの…もし彼がもっと自分なりの見解を持ってくれたら、きっと私の力になるはず。そうなったら、彼をそばに置くのも悪くないわね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "That captain is always flouting the rules, and her personality really rubs people the wrong way. That said, The Crux Fleet is indispensable to Liyue Harbor. It's a bit of an art, knowing when to enforce the rules and when it's in everyone's interests to be more lenient. Thing is, the Tianquan is supposed to be the one enforcing the rules, but she always seems to be too busy...",
+                "Title": "北斗について…",
+                "Content": "あの船長はいつもルールを無視するし、豪快な性格にも頭を悩まされるわ。でも彼女の「南十字」武装船隊は璃月にとって欠かせない存在なの。ルールと利益、その均衡を保つすべは正に芸術ね。あっ、ただ法を担当する「天権」にとっては悩みの種でしょうけど。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang: Conflict",
-                "Content": "We do work together, but we couldn't be more opposite personality-wise. To her, Liyue Harbor is nothing more than a marketplace, and she'll do anything as long as it makes money for her. Doesn't she have any principles? Hmm, or maybe turning a profit IS her principle?",
+                "Title": "凝光について · 矛盾",
+                "Content": "彼女とは同僚よ、でも「そり」が合わないの。彼女にとって璃月は所詮ただの商売の場所。金儲けのためなら彼女は何でもするわ。本当に理念のない人よ。うん…それとも、それが彼女の理念なのかしら？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang: Cooperation",
-                "Content": "Since Rex Lapis left us, we've actually found some common ground. I was quite judgmental of her in the past, and we still fundamentally disagree on a number of issues, but in the current climate I have to say I count her as a comrade in arms.",
+                "Title": "凝光について · 協力",
+                "Content": "帝君がいなくなって以来、私たちは色々と共通の念を持つようになったわ、珍しくね。以前の私は、彼女を偏った目で見て評価していた。でも、この時世になって、根本的な理念が違っていても、彼女とは戦友になることができたわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Ningguang: Trifling Matters",
-                "Content": "Ugh, having said that... I ordered a Lucent Crescent from Mingxing Jewelry three months in advance, and when it was finally time to pick it up, they told me Ningguang had bought up the last few months' worth of Lucent Crescents for herself by paying double the price! *sigh* She can be such a pain!",
+                "Title": "凝光について · 些細な事",
+                "Content": "とは言え！明星斎の「琉璃新月」は私が3ヶ月も前に予約してたのに！実際にお店へ行ったら、彼女が二倍の値段でここ数ヶ月分の「琉璃新月」を買い占めてたの！やっぱり彼女とは「そり」が合わないわ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Xinyan",
-                "Content": "You know what, I think her music rocks. Too noisy by traditional standards, for sure, but I don't care. Good music is good music. And good music should reach the widest possible audience.",
+                "Title": "辛炎について…",
+                "Content": "私も彼女の「ロック」には興味があるの。伝統文化と比べたら確かにちょっとうるさいかもしれないけど、私は別に気にしてないわ。いい音楽はいい音楽だもの、もっと広まるべきよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baizhu",
-                "Content": "Everyone has faith in Dr. Baizhu's medical skills. He's the right guy to go to when you can't figure out what's wrong with you. Oh... the rumors, you say? The only one that I know for a fact is true is how disgusting his medicine tastes. It's not just the kids who find it bitter, it's left me with some horrible memories, too!",
+                "Title": "白朮について…",
+                "Content": "白朮先生の医術は住民から信頼されてるわ。もし難病に罹ったら、彼に診てもらえば間違いないわよ。うん？変な噂？一つだけ知ってるわね。白朮先生が処方する薬は本当に苦いの。子供に限らず、私にもその覚えがあるわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Yeah, the up-and-coming chef from Wanmin Restaurant... I get that she's gifted and everything, I just think her cooking can be a bit hit-or-miss. I was all ready to hire her for a small banquet once, and give her full control over the menu... but the amount of lizard and slime in her sample dishes quickly turned me off that idea!",
+                "Title": "香菱について…",
+                "Content": "「万民堂」の若いシェフね。彼女の才能は認めてるけど、腕前はまだ不安定よね。以前、彼女に宴会料理を作ってもらおうとしたんだけど、トカゲとスライムの料理を試食して私はその考えを捨てたわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "I've heard his story — he was born into a well-to-do family, but wasn't keen on the family business, so he now devotes his time to being an envoy of justice. I have huge respect for that! Not everyone has the guts to follow their dreams when it means breaking with a long-standing family tradition.",
+                "Title": "行秋について…",
+                "Content": "話には聞いたことがあるわ。名家の出なのに、彼は一族の事業よりも義侠を重んじるって。素敵な人だと思う。一族の縛りを捨てて、自分が正しいと思うことを貫く人は滅多にいないもの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "I feel like now that we live in the age of mankind's rule, it's time for the legendary boy-adeptus to be released from duty. We no longer need a defender of that kind, because we are capable of working through the challenges we face on our own strength.",
+                "Title": "魈について…",
+                "Content": "伝説の少年仙人ね、人が世を治めるようになって、彼も肩の荷が下りたことでしょう。人類はもう護ってもらう必要がない。たとえ厄介な事件が起きたとしても、私たち人類は自分たちの力でなんとかできるから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Ganyu: Skepticism",
-                "Content": "Who knows what Rex Lapis must have done to inspire such blind devotion from Ganyu... But her reluctance to be critical is not without its advantages. In the workplace, she'll carry out my instructions to the letter, even when I can tell she has her reservations. It's a good attitude to have as a career professional.",
+                "Title": "甘雨について · 質問",
+                "Content": "いったい帝君が何をしたのか知らないけど、甘雨があんなにも忠誠を尽くす理由が分からないわ。けど、自分の考えを持たない人にもいいところってあるのよ——例えば不満があったとしても、何も言わず指示に従うとことか。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu: Reflection",
-                "Content": "I find myself getting a second opinion from her a lot these days. Lots of things come up that I just have no idea about, and of everyone in Liyue, she's probably the most familiar with Rex Lapis. Heh... I feel a bit awkward, though, because I used to be openly disparaging of Rex Lapis in front of her... But she doesn't seem to mind, so I guess I've got nothing to worry about...",
+                "Title": "甘雨について · 反省",
+                "Content": "最近、私ひとりじゃ決断できないことがあったら、彼女の意見を聞きに行くの。彼女は璃月で最も帝君に詳しい人だからね。はぁ、昔、彼女の目の前で帝君の悪口を散々言ってしまったことを思うと何だか申し訳ないわ。幸い、彼女は特に気にしてないみたいだけど…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "When you're passing by Heyu Tea House and have to squeeze your way through the biggest crowd you've seen in your life, that's when you know Yun Jin's on stage performing. There's not a merchant in Liyue who wouldn't buy up the place if they had the chance, and Yun Jin is the reason it would be worth every Mora.",
+                "Title": "雲菫について…",
+                "Content": "もし和裕茶館の前を通るときに大勢の人が集まっていたら、それは雲菫が演出する舞台がやっている証拠よ。雲菫のためだけに茶館を買収しようと考える商人も少なくないの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Anemo Archon",
-                "Content": "Since Rex Lapis left us, the question of Liyue's future has been on my mind constantly. In addition to reviewing his own past deeds, I've been researching the other archons' modes of governance, too. Mondstadt's god is the one who baffles me the most though — how exactly do any of his actions contribute to the longevity of Mondstadt? It's completely beyond me.",
+                "Title": "風の神について…",
+                "Content": "帝君がいなくなって以来、璃月港の未来をどう描いていくべきかずっと考えてるの。帝君がこれまでにしてきたことや、別の神々の統治の手段も調べたわ。でも、隣国のモンドはちょっと変わってるわね…あの風神のやり方で、本当にモンドはこの先も繁栄できるのかしら？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Yanfei",
-                "Content": "The way I see it, the law is a summary of things done the right way in the past. However, it should also be continuously adapted and improved to match the needs of the present. Given that Liyue is about to undergo a radical transformation, legal talent is in great demand. With an assistant like Yanfei, I could spare myself a great deal of trouble.",
+                "Title": "煙緋について…",
+                "Content": "私にとって法律は、過去に起きた「正しい出来事」の要約ね。けど、時効という欠点も持ち合わせているから、まだまだ改善の余地があるわ。璃月が変革を遂げようとしている今、法律に詳しい人材はいくらいても足りない。もし煙緋が私の助手になってくれたら、厄介な案件をたくさん解決できると思うわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "Ms. Yelan's ancestors used to serve the Qixing. My grandfather and her family have had academic collaborations in the past. All in all, she's reliable, efficient, and provides important intel to the Ministry of Civil Affairs. I can't say for sure how Ms. Yelan actually gets her intel, however...",
+                "Title": "夜蘭について…",
+                "Content": "夜蘭の先祖は七星に仕えていたわ。私の祖父も、彼女の家族とは学術的な付き合いがあったの。彼女のことをまとめると、物事をそつなくこなし、堅実で頼れる人ってところかしら。あと、総務司に重要な情報を提供してくれることもあるわ。ただ、夜蘭が一体どこから情報を仕入れているのか、私にも分からないけど。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Keqing: I",
-                "Content": "You want to know more about me? Sure. Let's start with the principles that are central to the role of Yuheng. Once you've memorized the hundred or more contractual obligations of the position, you'll know my hopes and dreams like the back of your hand!",
+                "Title": "刻晴を知る · 1",
+                "Content": "私のことを知りたいの？いいわよ、じゃあまず「玉衡」の仕事に関する理念を教えるわね。この100以上に及ぶ重要項目を覚えたら、きっと私の理想を知り尽くすことができるわよ。",
                 "Tips": []
             },
             {
-                "Title": "More About Keqing: II",
-                "Content": "Nothing exists independently, and there's nothing you can do to change that. So, when you drag your heels on one thing, you're actually causing chaos for a whole bunch of other connected issues, too. That's why I firmly believe you should never put off until tomorrow what you can do today. ...I'm also a very impatient person and can't stand procrastinating, so that's also part of it.",
+                "Title": "刻晴を知る · 2",
+                "Content": "全ての物事は一つ一つ繋がっている。もし一つのことがダメになったら、それに関連する全てのことがダメになるわ。だから「今日のことは今日中に終わらす」っていうのは、私がせっかちだからじゃなくて、遅れることで物事が台無しになるからなの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Keqing: III",
-                "Content": "Never mince your words with me, okay? Yuheng's just a title. I'll not have you treading on eggshells around me just because of my status. Say what's on your mind, always — that's what makes you unique, and it's the thing I admire about you the most.",
+                "Title": "刻晴を知る · 3",
+                "Content": "礼儀に拘る必要はないわよ。「玉衡」と言ってもただの肩書きに過ぎないもの。私の身分なんて気にせず本音を言ってちょうだい——物事をはっきりと言うところが君の唯一無二のところで、そして私が一番気に入ってるところなんだから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Keqing: IV",
-                "Content": "We've been on our fair share of adventures together, haven't we? The more time we spend together, the more I think that you're the person of my dreams, and— Huh? Why so shocked? You're a crucial part of my dreams for the new Liyue.",
+                "Title": "刻晴を知る · 4",
+                "Content": "君と一緒に冒険して、結構な時間が経ったわね。君こそが私の理想の人だとますます思えるようになってきたわ——えっ？そんなに驚くこと？私が理想とする璃月を築くには、君は欠かせない存在よ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Keqing: V",
-                "Content": "\"The time has come for humanity to make its mark in the land of the Geo Archon\"... Turns out that was quite an ambitious statement after all. But I want you to make me a promise: come and visit when the new Liyue Harbor is born. I will show you around. After all the help and support you've given me along the way, you deserve to see Liyue reborn with your own eyes. I owe you that much.",
+                "Title": "刻晴を知る · 5",
+                "Content": "「帝君の土地に、人類が生きた証を残すこと」は…やっぱり簡単なことじゃない。でもね、君と約束したいの——新時代の璃月港が生まれた時、私に会いに来て。見せてあげたい。君との時間と君の支えがあったからこそできたことだろうから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Keqing's Hobbies",
-                "Content": "That indulgent feeling of being spoilt for choice between countless different varieties... That, to me, is the appeal of shopping.",
+                "Title": "刻晴の趣味…",
+                "Content": "デザインも生地も商品の種類も、多種多様…それが「買い物」よ。ん～この魅力はたまらないわね。",
                 "Tips": []
             },
             {
-                "Title": "Keqing's Troubles",
-                "Content": "It's great that the quality of life in Liyue is improving for everyone. But one downside is the growing number of people who are happy to reap the rewards without doing their fair share of the work. The Liyue Qixing did not put in all this effort to create a more prosperous society just so people like them can loaf around.",
+                "Title": "刻晴の悩み…",
+                "Content": "確かに、璃月の人の生活水準はどんどん良くなってるわ。でも怠け者も増えてるの。ああッ、もう「璃月七星」が頑張って暮らしを改善しているのは、この怠け者たちを養うためじゃないのに！",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "It makes no logical sense to be greedy with food, but for me, all rationality goes out the window when there's Golden Shrimp Balls involved... They're just irresistible. The taste of a single Golden Shrimp Ball brings me so much joy that all the stress of work just melts away.",
+                "Title": "好きな食べ物…",
+                "Content": "食べ物にはあまり執着しない方なんだけど、あのエビのポテト包み揚げだけは…忘れられないわ。たった一つ食べただけで、口の中が幸せで満たされて、溜まりに溜まったストレスが一気にふっ飛ぶの。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Everything has a certain way it should taste. I won't touch anything that tries to break the mold, so no salted Almond Tofu for me, and no sweetened Lotus Seed and Bird Egg Soup either. It's just a total waste of perfectly good ingredients.",
+                "Title": "嫌いな食べ物…",
+                "Content": "どんな料理にも理想的な味があると思うの。だからそれ以外の味を私は一切認めない。例えば塩味の杏仁豆腐とか、甘口のハスの実入り茶碗蒸しとか…食べ物を粗末にしないで欲しいわ！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Yep, that's right. My favorite.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "ええ、私の好物だわ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "The taste is fairly standard, but I can see you worked hard at it.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "味は普通だけど、君の努力は認めるわ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "It seems quite a ways off from how it's supposed to taste...",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "理想の味とは少し違うわね…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy birthday! I've got a very special gift for you. It might look like an ordinary old lantern, but this one runs on Electro energy and stays alight for a really long time. For those times when you need a little extra light in your life.",
+                "Title": "誕生日…",
+                "Content": "お誕生日おめでとう！君に特別なプレゼントを用意したわ。普通の灯りに見えるけど、雷元素をちょっと加えれば長時間光るのよ。明かりが必要な時に使ってね。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "When your heart is set on something, you get closer to your goal with each passing day.",
+                "Title": "突破した感想 · 起",
+                "Content": "目標を定めて日々努力を重ねれば、いずれ成長するのよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Great, having another trick up my sleeve gives me more flexibility in rapidly changing circumstances.",
+                "Title": "突破した感想 · 承",
+                "Content": "良かった、これで臨機応変な対応が必要になった時の選択肢が1つ増えたわ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Yesterday's experiences make me stronger today. And most of those experiences are ones that I share with you.",
+                "Title": "突破した感想 · 転",
+                "Content": "「昨日の経験は明日の力になる」、この全ては君と共に手に入れたものよ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I feel I have grown immensely from my travels with you. If, one day, I finally manage to make my dreams a reality... I wonder, will you still be there by my side?",
+                "Title": "突破した感想 · 結",
+                "Content": "君と共に旅をして、色々と勉強させてもらったわ。もしね、いつか私が理想の終着点に辿り着いた時…その時は、君も私の傍にいてくれるかな？",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Incoming!",
+                "Title": "元素スキル · 1",
+                "Content": "行けっ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Speed of light!",
+                "Title": "元素スキル · 2",
+                "Content": "迅影の如く！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Don't blink.",
+                "Title": "元素スキル · 3",
+                "Content": "瞬くまに。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Hah—!",
+                "Title": "元素スキル · 4",
+                "Content": "ほあっ——！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Hey!",
+                "Title": "元素スキル · 5",
+                "Content": "へいっ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Huh!",
+                "Title": "元素スキル · 6",
+                "Content": "はっ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Nowhere to hide!",
+                "Title": "元素爆発 · 1",
+                "Content": "逃さない！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "With sword comes shadow!",
+                "Title": "元素爆発 · 2",
+                "Content": "我が剣よ！影に従え——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Cut to the chase!",
+                "Title": "元素爆発 · 3",
+                "Content": "剣光よ、世の乱れを斬り尽くせ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "You give, you receive.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "努力に見合う収穫ね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Not bad, as far as treasure is concerned...",
+                "Title": "宝箱を開ける · 2",
+                "Content": "悪くないお宝だわ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "That's everything, on to the next.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "拾ったら、出発よ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "One step back, two forward...",
+                "Title": "HP低下 · 1",
+                "Content": "後退するのも作戦のひとつ…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Stronger than I thought.",
+                "Title": "HP低下 · 2",
+                "Content": "油断したっ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Change of plan.",
+                "Title": "HP低下 · 3",
+                "Content": "作戦を立て直す必要があるわ。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take five, I'll take over.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "下がって、ここは私が！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Watch yourself!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "ぼーっとしてたらダメ！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Right idea, wrong time...",
+                "Title": "戦闘不能 · 1",
+                "Content": "勝機を…間違えたわ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I will not go quietly...",
+                "Title": "戦闘不能 · 2",
+                "Content": "く…悔しい…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "What a let-down...",
+                "Title": "戦闘不能 · 3",
+                "Content": "期待に…応えられなかった。",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ugh.",
+                "Title": "ダメージを受ける · 1",
+                "Content": "くっ…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: II",
-                "Content": "I'll be fine.",
+                "Title": "ダメージを受ける · 2",
+                "Content": "大した傷じゃない。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Got lucky that time!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "たまたまよ…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Let's go, time is against us.",
+                "Title": "チーム加入 · 1",
+                "Content": "行こう、時間は有限よ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Something's come up?",
+                "Title": "チーム加入 · 2",
+                "Content": "急を要する案件？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's finish this quickly.",
+                "Title": "チーム加入 · 3",
+                "Content": "速戦即決！",
                 "Tips": []
             }
         ]
@@ -553,15 +553,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340003,
-                "Name": "Opulent Splendor",
-                "Desc": "Keqing's formal wear. Amidst the beautiful dawn of the Lantern Rite, the threads weaved by days of hard work intertwine into a light yet magnificent appearance.",
+                "Name": "霓裾の舞",
+                "Desc": "刻晴の礼服。海灯祭の佳景の中、過去の苦心により描かれた線には、今宵の軽やかで麗しい姿が織り込まれている。",
                 "Icon": "UI_AvatarIcon_KeqingCostumeFeather",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Piercing Thunderbolt",
-                "Desc": "Keqing's outfit. A formidable-looking dress made using luxurious materials.",
+                "Name": "天に轟く雷霆",
+                "Desc": "刻晴の衣装。良質な素材を使った豪華な服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -569,17 +569,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108145,
             "JD": 108109,
-            "Name": "<b></b>",
-            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
-            "Desc": "Keqing's specialty. This dish was not grilled. Instead, it was fried from within through the delicate application of Electro. A gentle bite reveals fragrant fish under the lightly charred skin, its taste perfectly balanced. So, is this how she survives in the wild? You really can't judge a book by its cover.",
+            "Name": "<b>九死一生の焼き魚</b>",
+            "Eff": "選択したキャラのHP上限の16%を回復し、さらにHPを1350回復する。",
+            "Desc": "刻晴のオリジナル料理。火で焼くのではなく、雷元素で魚を内部から加熱した料理。程よく焦げた皮が身を包み、一口で旨味が広がる。彼女にはこういうサバイバルスキルもあるのか？人は見かけによらぬものだ。",
             "Recipe": {
                 "100084": 1,
                 "100077": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>It was originally invented to just test out one's surroundings and climb to high places, really...",
+            "Name": "<b>刻晴·雷楔</b>",
+            "Desc": "名刺の飾り紋。<br>元々は土地の鑑定をする際に、より簡単に高所に行けるために作ったのよ。",
             "Pic": "UI_NameCardPic_Keqing_P"
         }
     }

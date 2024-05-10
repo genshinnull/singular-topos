@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Favonius Bladework - Edel",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 西風剣術 · 旧貴族",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、素早い連続攻撃を発動する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "89.732%",
                                     "97.036%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "93.551%",
                                     "101.165%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "56.799%+56.799%",
                                     "61.422%+61.422%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "112.643%",
                                     "121.811%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "71.834%+71.834%",
                                     "77.681%+77.681%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Spinning DMG",
+                                "Desc": "連続重撃ダメージ",
                                 "ParamLevelList": [
                                     "68.8%",
                                     "74.4%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "重撃終了ダメージ",
                                 "ParamLevelList": [
                                     "124.399%",
                                     "134.525%",
@@ -162,47 +162,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -244,14 +244,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Icetide Vortex",
-                        "Desc": "Sharp frost, swift blade.<br><br><color style='color:#FFD780;'>Press</color><br>Slashes swiftly, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When it hits an opponent, Eula gains a stack of Grimheart that stacks up to 2 times. These stacks can only be gained once every 0.3s.<br><br><color style='color:#FFD780;'>Grimheart</color><br>Increases Eula's resistance to interruption and DEF.<br><br><color style='color:#FFD780;'>Hold</color><br>Wielding her sword, Eula consumes all the stacks of Grimheart and lashes forward, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> to opponents in front of her.<br>If Grimheart stacks are consumed, surrounding opponents will have their Physical RES and <color style='color:#99FFFF;'>Cryo RES</color> decreased.<br>Each consumed stack of Grimheart will be converted into an Icewhirl Brand that deals <color style='color:#99FFFF;'>Cryo DMG</color> to nearby opponents.<br><br><i>\"So the waves roiled, swallowing the crown of the nobles. And ever after did each drop amidst the icy waves reflect a golden crown, each and every droplet of the spray shining with its light.\"</i>",
+                        "Name": "氷潮の渦",
+                        "Desc": "極寒の氷気、素早い剣舞。<br><br><color style='color:#FFD780;'>一回押し</color><br>素早く剣を振り、<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br>敵に命中すると、エウルアは冷酷な心を1つ獲得する。最大2つまで、0.3秒毎に1回のみ発動可能。<br><br><color style='color:#FFD780;'>冷酷な心</color><br>エウルアの防御力と中断耐性をアップさせる。<br><br><color style='color:#FFD780;'>長押し</color><br>冷酷な心を全て消費し、大剣を振り前方の敵に<color style='color:#99FFFF;'>氷元素範囲ダメージ</color>を与える。<br>冷酷な心を消費すると、周囲の敵の物理耐性および<color style='color:#99FFFF;'>氷元素耐性</color>をダウンさせる。<br>消費した冷酷な心1つにつき氷渦の剣1本に変化し、近くの敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与える。<br><br><i>「波花はこのように渦を巻き、高貴な冠を飲み込んだ。そして、冷たき波のしぶきに黄金の冠が映る。その一粒一粒が、光り輝いていた。」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Eula_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "一回押しダメージ",
                                 "ParamLevelList": [
                                     "146.4%",
                                     "157.38%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "長押しダメージ",
                                 "ParamLevelList": [
                                     "245.6%",
                                     "264.02%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Icewhirl Brand DMG",
+                                "Desc": "氷渦の剣ダメージ",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -311,47 +311,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DEF Bonus",
+                                "Desc": "防御力アップ",
                                 "ParamLevelList": [
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack"
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%",
+                                    "1層につき30.0%"
                                 ]
                             },
                             {
-                                "Desc": "Grimheart Duration",
+                                "Desc": "冷酷な心継続時間",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Physical RES Decrease",
+                                "Desc": "物理耐性ダウン",
                                 "ParamLevelList": [
                                     "16.0%",
                                     "17.0%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cryo RES Decrease",
+                                "Desc": "氷元素耐性ダウン",
                                 "ParamLevelList": [
                                     "16.0%",
                                     "17.0%",
@@ -391,76 +391,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "RES Decrease Duration",
+                                "Desc": "耐性ダウン時間",
                                 "ParamLevelList": [
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s"
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "一回押しクールタイム",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "長押しクールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Glacial Illumination",
-                        "Desc": "Brandishes her greatsword, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to nearby opponents and creating a Lightfall Sword that follows her around for a duration of up to 7s.<br>While present, the Lightfall Sword increases Eula's resistance to interruption. When Eula's own Normal Attack, Elemental Skill, and Elemental Burst deal DMG to opponents, they will charge the Lightfall Sword, which can gain an energy stack once every 0.1s.<br>Once its duration ends, the Lightfall Sword will descend and explode violently, dealing Physical DMG to nearby opponents.<br>This DMG scales on the number of energy stacks the Lightfall Sword has accumulated.<br>If Eula leaves the field, the Lightfall Sword will explode immediately.<br><br><i>It is easy to sink. But even so, she desires to freeze this oncoming tide.</i>",
+                        "Name": "氷浪の光剣",
+                        "Desc": "大剣を力強く振り、周囲の敵に<color style='color:#99FFFF;'>氷元素ダメージ</color>を与え、7秒間自身に付き従う光臨の剣を創造する。<br>光臨の剣の継続時間中、エウルアは中断耐性がアップする。また、通常攻撃、元素スキルまたは元素爆発が敵にダメージを与えた時、光臨の剣にエネルギーが蓄積される。エネルギーは0.1秒につき、1つのみ溜めることが可能。<br>継続時間終了後、光臨の剣は爆発し周囲の敵に物理ダメージを与える。<br>このダメージは光臨の剣に蓄積されたエネルギー量によって決まる。<br>エウルアが退場した時、光臨の剣は直ちに爆発する。<br><br><i>落ちぶれるのは簡単なこと。それでもなお、彼女はこの潮流を凍結させ、止めようとする。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Eula_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "245.6%",
                                     "264.02%",
@@ -480,7 +480,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Lightfall Sword Base DMG",
+                                "Desc": "光臨の剣基礎ダメージ",
                                 "ParamLevelList": [
                                     "367.048%",
                                     "396.924%",
@@ -500,7 +500,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DMG Per Stack",
+                                "Desc": "エネルギー1重ごとのダメージ",
                                 "ParamLevelList": [
                                     "74.992%",
                                     "81.096%",
@@ -520,7 +520,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Maximum Stacks",
+                                "Desc": "エネルギー数上限",
                                 "ParamLevelList": [
                                     "30.0",
                                     "30.0",
@@ -540,27 +540,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -584,56 +584,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Roiling Rime",
-                        "Desc": "If 2 stacks of Grimheart are consumed upon unleashing the Holding Mode of <color style='color:#FFD780;'>Icetide Vortex</color>, a Shattered Lightfall Sword will be created that will explode immediately, dealing 50% of the basic Physical DMG dealt by a Lightfall Sword created by <color style='color:#FFD780;'>Glacial Illumination</color>.",
+                        "Name": "氷の残剣",
+                        "Desc": "長押しで<color style='color:#FFD780;'>氷潮の渦</color>を発動した時、一度に冷酷な心を2つ消費すると、直ちに爆発する光臨の剣の欠片を創造する。光臨の剣の欠片は、<color style='color:#FFD780;'>氷浪の光剣</color>で創造される光臨の剣の基礎ダメージ50%分の物理ダメージを与える。",
                         "Icon": "UI_Talent_S_Eula_05"
                     },
                     {
-                        "Name": "Wellspring of War-Lust",
-                        "Desc": "When <color style='color:#FFD780;'>Glacial Illumination</color> is cast, the CD of <color style='color:#FFD780;'>Icetide Vortex</color> is reset and Eula gains 1 stack of Grimheart.",
+                        "Name": "戦意の表れ",
+                        "Desc": "<color style='color:#FFD780;'>氷浪の光剣</color>を発動した時、<color style='color:#FFD780;'>氷潮の渦</color>のクールタイムがリセットされ、冷酷な心を1つ獲得する。",
                         "Icon": "UI_Talent_S_Eula_06"
                     },
                     {
-                        "Name": "Aristocratic Introspection",
-                        "Desc": "When Eula crafts Character Talent Materials, she has a 10% chance to receive double the product.",
+                        "Name": "貴族の省察",
+                        "Desc": "キャラクター天賦素材を合成する時、10%の確率でアイテムを2倍獲得する。",
                         "Icon": "UI_Talent_Eula_Combine"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Tidal Illusion",
-                        "Desc": "Every time <color style='color:#FFD780;'>Icetide Vortex</color>'s Grimheart stacks are consumed, Eula's Physical DMG is increased by 30% for 6s.<br>Each stack consumed will increase the duration of this effect by 6s up to a maximum of 18s.",
+                        "Name": "潮の幻像",
+                        "Desc": "<color style='color:#FFD780;'>氷潮の渦</color>の冷酷な心を消費するとエウルアの物理ダメージ+30%、継続時間6秒。<br>冷酷な心を1つ消費するたびに、この効果の継続時間+6秒、最大18秒まで。",
                         "Icon": "UI_Talent_S_Eula_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Lady of Seafoam",
-                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Icetide Vortex</color>'s Holding Mode, rendering it identical to Press CD.",
+                        "Name": "波花の淑女",
+                        "Desc": "<color style='color:#FFD780;'>氷潮の渦</color>の長押しのクールタイムを短縮し、一回押しと同じクールタイムにする。",
                         "Icon": "UI_Talent_S_Eula_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Lawrence Pedigree",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Glacial Illumination</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "ローレンスの血統",
+                        "Desc": "<color style='color:#FFD780;'>氷浪の光剣</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Eula_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Obstinacy of One's Inferiors",
-                        "Desc": "Lightfall Swords deal 25% increased DMG against opponents with less than 50% HP.",
+                        "Name": "劣等感との戦い",
+                        "Desc": "HP50%未満の敵に対する光臨の剣のダメージ+25%。",
                         "Icon": "UI_Talent_S_Eula_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Chivalric Quality",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Icetide Vortex</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "騎士の素質",
+                        "Desc": "<color style='color:#FFD780;'>氷潮の渦</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Eula_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Noble Obligation",
-                        "Desc": "Lightfall Swords created by <color style='color:#FFD780;'>Glacial Illumination</color> start with 5 stacks of energy. Normal Attacks, Elemental Skills, and Elemental Bursts have a 50% chance to grant the Lightfall Sword an additional stack of energy.",
+                        "Name": "高貴なる者の義務",
+                        "Desc": "<color style='color:#FFD780;'>氷浪の光剣</color>で創造した光臨の剣は、直ちにエネルギーを5つ獲得する。通常攻撃、元素スキルまたは元素爆発によりエネルギーを獲得する際、50%の確率でさらに1つ獲得する。",
                         "Icon": "UI_Talent_S_Eula_04"
                     }
                 ]

@@ -4,501 +4,501 @@ var _AvatarFetterConfig_ = {
     "21": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Amber is an Outrider of the Knights of Favonius. In an age where Outriders are becoming obsolete, she continues on with her responsibilities.<br>It takes a newcomer only a few days to feel right at home with this passionate girl.<br>Whether it's before the Good Hunter's signboard, the banks of Cider Lake, or the tree tops at Windrise, one can find traces of this vigilant Outrider in red anywhere. <br>Once spotted by her, no suspicious individual can ever escape her interrogation.",
+                "Title": "О персонаже",
+                "Content": "Эмбер - лучший скаут Ордо Фавониус. В эпоху, когда скауты уже особо никому не нужны, она продолжает безупречно выполнять свои обязанности.<br>После нескольких часов общения с Эмбер вы чувствуете, что словно бы дружите с ней всю жизнь.<br>Вершины гор, глубины озёр или столик в «Хорошем охотнике» - везде можно обнаружить следы этого неугомонного исследователя в красном.<br>Ни одна подозрительная личность не останется незамеченной.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "From a young age, Amber has always had boundless energy and a positive outlook on life.<br>Each day, she burns with a fiery enthusiasm that sees her go about her life like a whirlwind, smashing through any obstacle that stands in her way.<br>At times, however, her excessive energy can make her quite the troublemaker.<br>Needless to say, she was quite a handful when she was young. Her infamous deeds include accidentally dropping a bird's nest on her grandpa's head while trying to steal the eggs from it and setting a Dendro Slime's leaves on fire, causing it to scurry about like a wild animal. These minor offenses gained her some notoriety among hunters' camps.<br>Somehow, Amber was always able to escape the scene of the crime whenever she caused an incident, and not even a veteran Outrider could catch up with her. Invariably, it was Amber's grandpa who ended up on damage control duty each time his granddaughter's misbehavior caused yet another incident.<br>To Amber, her grandpa's silent, unconditional love was like a warm breeze that wrapped around her like a blanket. She knew that it was because of this love that he accepted her and took responsibility for her deeds, and she embraced it silently.<br>But it was only on the day that her grandpa resigned from the Knights of Favonius that she finally understood the full extent of the responsibility he had borne all those years.",
+                "Title": "История персонажа 1",
+                "Content": "С самого детства Эмбер проявляла бесконечную активность и оптимизм.<br>В основном избыточная бойкость помогала ей быть ловкой как ветер и преодолевать все препятствия на своём пути.<br>Но иногда этот избыток энергии превращал её в настоящую нарушительницу спокойствия.<br>Всё детство от маленькой Эмбер были одни проблемы.<br>Как-то раз она уронила птичье гнездо на голову своего дедушки, пытаясь украсть яйца.<br>В другой раз она подожгла листья дендро слайма, который потом полдня метался по лагерю охотников, наводя там беспорядок.<br>Но каким-то чудом Эмбер всегда удавалось скрыться при первых признаках опасности. Даже первоклассные скауты Ордо Фавониус не могли догнать её.<br>После каждого «инцидента» дедушке Эмбер приходилось извиняться за поведение своей внучки.<br>И каждый раз Эмбер только высовывала язык.<br>Но ей пришлось узнать значение слова «ответственность», когда её дедушка покинул Ордо Фавониус.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Amber's grandpa was once the leader of a mercenary group. He came from Liyue Harbor and was tasked with protecting merchant caravans as they traversed Teyvat. One day, on a routine escort job, the caravan fell prey to a savage monster attack. he was the only survivor, saved by a doctor from the Knights of Favonius.<br>Too ashamed to return home and anxious to repay the debt, Amber's grandpa joined the Knights of Favonius.<br>Before long, he single-handedly founded the Outriders, trained each one of them personally, and began leading them on missions.<br>It also wasn't long before he found love in the foreign land of Mondstadt and started a family.<br>Years later, Amber was born into that family. During the day, she would crouch by the window and secretly watch him training the Outriders. At night, she would sneak into the yard and practice the moves he had taught that day.<br>Amber's grandpa was touched by her enthusiasm, and decided to teach her everything he knew.<br>\"When Mondstadt accepted me, it became my homeland. Then, I decided to watch over this new home of mine. Maybe one day, you will inherit this responsibility... Hah, but then, who knows what the future holds?\"<br>As the coarse skin of her grandpa's palm rubbed against her head, a bewildered but earnest Amber nodded energetically in response.",
+                "Title": "История персонажа 2",
+                "Content": "Дедушка Эмбер был командиром группы наёмников из Ли Юэ, которым было поручено охранять торговый караван, идущий через весь Тейват. Когда они проходили мимо Мондштадта, на конвой напали монстры. Дедушка Эмбер, спасённый лекарем Ордо Фавониус, оказался единственным выжившим.<br>Решив расплатиться за своё спасение и испугавшись возвращаться домой после проваленной миссии, он вступил в ряды ордена.<br>Именно он стал основателем отряда скаутов Ордо Фавониус и обучил лично каждого из них.<br>Вдали от дома в чужой стране он повстречал свою любовь и завёл семью.<br>Много лет спустя в этой семье родилась Эмбер. Он так же тренировал скаутов, пока Эмбер наблюдала за ними.<br>Она забиралась на верхушки деревьев, чтобы посмотреть, как тренируются скауты, и на заднем дворе ночью сама повторяла то, что видела.<br>Когда её дедушка узнал об этом, он решил научить любопытную и сообразительную Эмбер всему, что знал.<br>«Мондштадт принял меня, и я решил защищать свой новый дом. Может быть, однажды ты унаследуешь этот долг ответственности... Может быть».<br>Маленькая Эмбер не осознавала веса дедушкиных слов, но всё же внимательно его слушала.<br>Почувствовав грубую ладонь дедушки, поглаживающую её волосы, она энергично закивала.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Something happened one day four years ago that profoundly changed Amber.<br>That day, her grandpa left his coat of arms and sword in his office and simply disappeared, leaving no note and telling no one he was leaving.<br>He had been the beating heart and the backbone of the Outrider division, and without his leadership they rapidly became undisciplined and lost their edge.<br>A few failed operations later, the Outrider division was facing obsoletion. In the end, it was preserved as a part of the Knights' organization, but in name only. Experienced members either transferred to another detachment or resigned, and so few outriders stayed that they simply did not have enough people to fulfill their daily patrol duties.<br>On top of this, rumors that Amber's grandpa had defected made recovery even more difficult for the struggling Outrider division.<br>Amber personally experienced this entire episode, having just been admitted to the Outriders before it all began. With the decline of her squad, she experienced true loss and disappointment for the first time in her life. No longer her carefree former self, she was filled with a new determination: She was going to grow up and become a true outrider as quickly as possible, no matter what it took.<br>She had never made an actual plan before, and lacked the maturity to know where to start. But what she did have was confidence and courage — and lots of it.<br>She wanted to show she had inherited her grandpa's determination, and she wanted to find out where he had gone.<br>But more importantly, she wanted to inherit her grandpa's former role and become a loyal protector of her homeland.",
+                "Title": "История персонажа 3",
+                "Content": "Однажды 4 года назад Эмбер изменилась. Её дедушка оставил свой значок и меч в своём кабинете, и исчез, не оставив ни письма, ни записки.<br>С самого основания отряда скауты во всём полагались на его лидерство.<br>Без своего лидера, эффективность отряда сильно пострадала.<br>После нескольких безрезультатных операций отряд скаутов постепенно убрали в запас.<br>Скауты всё ещё существуют как отдельная часть Ордо Фавониус, но только номинально. Старшие члены отряда либо переводились в другие отряды, либо ушли в отставку. В конце концов, у скаутов не хватало людей даже для регулярных патрулей.<br>Кроме того, среди рыцарей начали ходить слухи о том, что её дедушка был предателем и дезертировал. Это тоже поспособствовало снижению популярности скаутов среди других рыцарей ордена.<br>Эмбер, совсем недавно ставшая скаутом, прошла через всё это лично. Распад её отряда заставил её почувствовать себя обиженной и потерянной. Эмбер уже не была той наивной и беззаботной девочкой, что с широко раскрытыми глазами слушала указы дедушки. Она приняла решение стать примерным скаутом для всех.<br>Скаутом, которым бы он гордился.<br>Хотя Эмбер и не обладала должной дисциплиной и зрелостью, ей вполне хватало мужества и уверенности в себе, чтобы достичь своей цели.<br>Но больше всего она хотела продолжить дело дедушки и стать верной защитницей своего родного города Мондштадта.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Life in the Knights of Favonius was not easy for Amber in the beginning.<br>Being as young as she was and having just lived through the trauma of losing her grandpa, the senior knights made a point of taking special care of her.<br>However, for a girl as desperate to excel as she was, being taken care of by others implied that she wasn't yet mature enough to stand on her own two feet.<br>Accordingly, she voraciously sought out extra responsibilities and made this as visible as possible to her seniors.<br>Finally, during an intense engagement with some monsters, the seniors noticed her bravery and resourcefulness in the heat of battle.<br>That was the moment when they realized that their little girl was growing up.<br>As she matured, she also became more at ease with herself. Whatever feedback she met with, be it praise, rebuke, silence, or taunting, her response was always the same.<br>\"For sure, I may still have a way to go before I catch up with my seniors. But one day, I'm gonna be the best Outrider ever!\"<br>Amber is not prone to too much deliberation, preferring instead to speak her mind, truthfully and frankly, at every occasion.<br>She firmly believes that she will not disappoint her grandpa.",
+                "Title": "История персонажа 4",
+                "Content": "Жизнь в Ордо Фавониус не была лёгкой для Эмбер.<br>Из-за её юного возраста и травмы от потери дедушки, другие рыцари пытались взять её под свою опеку.<br>Однако для девушки, отчаянно жаждущей быть признанной, забота означала, что она недостаточно взрослая, чтобы быть самостоятельной.<br>Поэтому она подвергала себя большему стрессу и брала на себя больше обязанностей, чем требовалось для выполнения работы скаута.<br>Наконец, после некоторой схватки с монстрами остальные рыцари ордена стали свидетелями храбрости и находчивости Эмбер.<br>В этот момент они поняли, что «озорная маленькая девочка» уже стала совсем взрослой, и может постоять за себя.<br>Со временем Эмбер стало проще принимать себя. Её ответ на комментарии других рыцарей, будь то молчание, забота или насмешки, всегда был одним и тем же:<br>«Мне всё ещё предстоит пройти долгий путь, но я обязательно стану лучшим скаутом Ордо Фавониус!»<br>Она всегда без колебаний говорит то, что думает.<br>И она искренне верит в то, что не разочарует своего дедушку.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Today, Amber is still the firecracker she always was, burning with endless passion and energy.<br>Now that she's all grown up, Amber holds firm to her grandpa's teachings as she spreads her Wind Glider's wings and watches over the City of Freedom with the eye of an eagle and the cautious cunning of rabbit.<br>The \"Crimson Knight\" is known throughout Mondstadt.<br>The people are delighted to see the mischievous little girl they remember growing up to be a guardian they can rely on.<br>\"Never fear, Outrider Amber is here!\"<br>Her self-confidence is simply unshakable:<br>\"I am Outrider Amber, the one and only Outrider — which makes me the best one out there!\"",
+                "Title": "История персонажа 5",
+                "Content": "Эмбер остаётся всё той же девушкой, пылающей бесконечной страстью и оптимизмом.<br>Предоставленная самой себе и обученная своим дедушкой, она оберегает Мондштадт своим зорким взглядом, ловкими руками и воздушным планером.<br>Все знают Алого рыцаря Мондштадта.<br>Люди счастливы видеть, как некогда озорная маленькая Эмбер стала оберегающим город стражем, на которого всегда можно положиться.<br>«Не беспокойтесь, ведь с вами я, скаут Эмбер!»<br>Её гордость не знает границ.<br>«Я - скаут Эмбер! Единственный и, следовательно, лучший скаут Ордо Фавониус!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Amber's Journal",
-                "Content": "Amber doesn't make writing a daily diary a habit, only electing to write special or memorable events down in her journal.<br>\"I finally caught that magical bird! It's called a Rami... something. I don't remember. But I've been chasing it for three days, and I've only been able to sit down for a proper meal today. That magical bird was a really cunning one, burrowing in the thick forest like that. Good thing I didn't give up! Best of all, Master Jean gave me special permission to pluck a feather plume from it as my reward. Hehe, I'll wear it at my side every single day!\"<br>\"I'm sure I followed the cookbook to the letter and grilled the meat for six minutes. But while the outside is charred, the inside isn't cooked yet... Did I not control the heat properly? But I really am hungry, so I'll just have to try again tomorrow. One day, I'll make the best steak, and I'll call it... the Outrider's Champion Steak!\"<br>\"I met a strange outlander today. I was suspicious at first, but as it turns out, this outlander is both reliable and capable. Ugh, come to think of it, what would I do if an enemy that strong showed up? ...I musn't fall behind. I must train harder!\"",
+                "Title": "Дневник приключений Эмбер",
+                "Content": "Эмбер не имеет привычки вести дневник каждый день, она записывает в него только самые яркие и запоминающиеся события.<br>«Я наконец-то поймала волшебную птицу! Её зовут Рами... что-то. Я уже забыла. Я гонялась за ней целых три дня! Только сегодня смогла спокойно сесть за стол. Эта волшебная птица очень хитрая, она находила самую густую листву в лесу и пряталась в ней. Но я не сдавалась! Командир Джинн даже разрешила мне оставить пёрышко на память. Хе-хе, я буду носить его с собой каждый день!»<br>«Я готовила по рецепту, слово в слово, жарила мясо ровно шесть минут! Почему оно подгорело снаружи, а внутри осталось сырым? Может, я огонь неправильно регулирую? Но мне всё равно очень хочется есть, поэтому я завтра попробую ещё раз. Когда-нибудь у меня получится приготовить самый вкусный стейк, и я назову его... «Стейк скаута-чемпиона»!<br>«Сегодня мне повстречались очень странные чужеземцы. Сначала я сочла их подозрительными, но оказалось, что они очень способные и надёжные. Подумать только... Что бы нас ждало, если бы они были на вражеской стороне? Я всё равно должна усерднее тренироваться и не отставать!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Amber once believed that if she took on her grandpa's post, she would understand why he left Mondstadt.<br>However, even when she officially became an Outrider, she was no closer to unraveling the mystery behind his wordless departure.<br>Her grandpa had left nothing for her to find either, indicating that she would have to forge her own path.<br>Amber floundered for a while, until she flipped through an old book of fables that she would eventually come to treasure.<br>\"What you lacked was not wind, but courage. It is courage that has allowed you to become the first flying birds of this world.\"<br>Amber realized that she shouldn't wait for directions from someone else, but that she should be like those courageous birds that spread their wings and flew into the blue skies.<br>\"There must be something that only I can do. There must be.\"<br>The moment she realized this, a Vision began to shine brightly at her hip.",
+                "Title": "Глаз Бога",
+                "Content": "Эмбер думала, что она поймёт, почему её дедушка покинул Мондштадт, если примет его пост.<br>Но даже официально приняв должность скаута Ордо Фавониус, она ни на шаг не приблизилась к разгадке тайны его безмолвного ухода.<br>Ничего ей не оставив, дедушка Эмбер указал на то, что ей придётся идти своим путём.<br>Она не знала, что делать, пока не нашла старую книгу со сказками, которой она впоследствии стала дорожить.<br>«Тебе нужен был не ветер, а смелость! Смелость позволила первой птице подняться в небо!»<br>Эмбер поняла, что ей не следует ждать указаний. Она должна быть как те смелые птицы, расправить свои крылья и взлететь в голубое небо.<br>«Должно быть что-то такое, что могу сделать только я. Должно быть...»<br>Как только она это осознала, на её поясе ярко засиял Глаз Бога.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Outrider Amber reporting for duty! Just say the word if you ever need my help!",
+                "Title": "Привет...",
+                "Content": "Скаут Эмбер готова к службе! Найдите меня, если вам понадобится помощь!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Hobbies",
-                "Content": "I feel like running.",
+                "Title": "Поболтаем: Увлечения",
+                "Content": "Хочется пробежаться.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Longings",
-                "Content": "Jean will be upset if she catches us lazing around like this.",
+                "Title": "Поболтаем: Волнения",
+                "Content": "Джинн расстроится, если увидит, что мы валяем дурака.",
                 "Tips": []
             },
             {
-                "Title": "Chat: New Discoveries",
-                "Content": "Hey, there's something strange over there... C'mon, let's take a look!",
+                "Title": "Поболтаем: Открытия",
+                "Content": "Смотри, что это там? Пойдём проверим!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Worries",
-                "Content": "Oh no, it's raining... now my uniform will get all wet...",
+                "Title": "Когда идёт дождь: Тревога",
+                "Content": "О нет, пошёл дождь... Теперь моя форма вся промокнет...",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Reminder",
-                "Content": "It's raining again... This will hinder our vision, we must remain vigilant!",
+                "Title": "Когда идёт дождь: Напоминание",
+                "Content": "Снова пошёл дождь... Наша видимость уменьшится, мы должны быть начеку.",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "Wow~ This weather is awesome!",
+                "Title": "После дождя...",
+                "Content": "Ого! Погода такая классная!",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "If only the wind was a little stronger...",
+                "Title": "Когда светит солнце...",
+                "Content": "Если бы только ветер был немного сильнее...",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy: Pleasant",
-                "Content": "This breeze... so refreshing!",
+                "Title": "Когда дует ветер: Удовлетворение",
+                "Content": "Ветерок такой приятный...",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy: Relax",
-                "Content": "I love this kind of weather, ahh... so relaxing~",
+                "Title": "Когда дует ветер: Отдых",
+                "Content": "Мне нравится такая погода. Ах... Так расслабляет!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! Want to go on a jog?",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро! Хочешь пойти на утреннюю пробежку вместе?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Can I get lunch with you?",
+                "Title": "Добрый день...",
+                "Content": "Можно пообедать вместе с тобой?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "It's getting late, should I light a torch?",
+                "Title": "Добрый вечер...",
+                "Content": "Темнеет... Мне зажечь факел?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Agreed, getting rest is essential! Let's meet here tomorrow then. See ya!",
+                "Title": "Спокойной ночи...",
+                "Content": "Правильно, отдых очень важен! Встретимся завтра здесь же, пока!",
                 "Tips": []
             },
             {
-                "Title": "About Amber",
-                "Content": "Mondstadt Gliding Champion, yep, that's me! Gliding Champion!",
+                "Title": "Об Эмбер...",
+                "Content": "Чемпион полётов Мондштадта. Да, это я!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Contests",
-                "Content": "Remember that I don't go easy on anyone, even you!",
+                "Title": "О нас: Соревнования",
+                "Content": "Запомни, что я не уступлю победу даже тебе!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Gliding",
-                "Content": "When I'm teaching you to glide, I feel like I can go even faster than usual... Huh? What are you laughing at? I'll prove it! We can race — right now!",
+                "Title": "О нас: Полёты",
+                "Content": "Когда я учу тебя летать, сама чувствую, что могу лететь ещё быстрее... Что? Почему ты смеёшься? Я докажу это! Давай наперегонки, прямо сейчас!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "My Vision... Is a sign that the Archons believe in me. Yes, I must become the best Outrider I can possibly be!",
+                "Title": "Глаз Бога...",
+                "Content": "Мой Глаз Бога - это знак того, что Архонты верят в меня. Да, я должна стать лучшим скаутом!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "The view from the Cathedral's clock tower is amazing! You should check it out.",
+                "Title": "Давай поделимся...",
+                "Content": "Вид с башен собора просто великолепный, тебе обязательно надо туда подняться!",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Look, there's a pigeon over there! *giggle* I wish I could fly alongside them.",
+                "Title": "Интересные вещи...",
+                "Content": "Смотри, это голуби! Эх... Я бы хотела летать вместе с ними.",
                 "Tips": []
             },
             {
-                "Title": "About Jean: Help",
-                "Content": "After the Grand Master left on his expedition, all the affairs of the Knights of Favonius, both big and small, have been left up to Jean. If only there was more I could do to help her...",
+                "Title": "О Джинн: Помощь",
+                "Content": "После того как магистр ордена отправился в экспедицию, все дела ордена, большие и маленькие, легли на плечи Джинн. Я так хочу ей помочь...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean: Care",
-                "Content": "Jean might still be working? We should invite her for coffee... Let's go.",
+                "Title": "О Джинн: Забота",
+                "Content": "Джинн всё ещё работает? Нам следует пригласить её на кофе... Пойдём!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa: Listening to Stories",
-                "Content": "When you have time, we should go see Lisa! Last time I saw her, she was telling me about a story involving a treasure in the Dragonspine area. But, we got cut off before she could finish. I can't wait to hear the rest of her story!",
+                "Title": "О Лизе: Истории",
+                "Content": "Мы должны заглянуть к Лизе, когда выдастся свободная минутка! Когда мы виделись в последний раз, она рассказывала историю о сокровище на Драконьем хребте, но тогда её отвлекли, и она не смогла закончить. Не могу дождаться услышать конец этой истории!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa: Admiration",
-                "Content": "If Lisa's not sleeping, she'll be reading! I don't know how she does it, I wouldn't be able to sit still for that long.",
+                "Title": "О Лизе: Восторг",
+                "Content": "Если Лиза не спит, то она читает! Не понимаю, как ей это удаётся, я бы не смогла сидеть так долго и не шевелиться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya: Concerns",
-                "Content": "...I'm feeling uneasy all of a sudden! Was that Kaeya with you earlier? Did he give you any trouble?",
+                "Title": "О Кэйе: Тревога",
+                "Content": "У меня странное предчувствие... Ты недавно общал{F#ась}{M#ся} с Кэйей? Он не досаждал тебе?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya: Culprit",
-                "Content": "There's something weird-looking about the dandelions in the garden... Hmm, I bet Kaeya had something to do with this!",
+                "Title": "О Кэйе: Смутьян",
+                "Content": "С одуванчиками в саду что-то не так... Я уверена, что Кэйа имеет к этому какое-то отношение!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Bennett",
-                "Content": "Hmm? Bennett... I feel like I've heard that name before... Oh! Yes, he's that hot-blooded guy from the Adventurers' Guild, right! I tend to come across him way out in the wild from time to time, he seems to really love treasure hunting.",
+                "Title": "О Беннете...",
+                "Content": "Кто? Беннет? Хм... Кажется, я уже слышала это имя. Ах, точно! Это тот непоседливый парень из Гильдии искателей приключений! Я иногда натыкаюсь на него в своих патрулях. Кажется, он очень любит искать сокровища.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Klee? She can be a bit cheeky sometimes, but everyone in the Knights of Favonius likes her. Although... I really ought to keep a closer eye on her if I wanna keep her from getting put in confinement by Jean again.",
+                "Title": "О Кли...",
+                "Content": "Кли? Иногда она бывает капризной, но все в Ордо Фавониус её обожают. Но всё же... мне нужно следить за ней, иначе Джинн снова посадит её под замок.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "Albedo spends most of his time in his workshop, tinkering away with all of his awesome stuff. But, when you see him in person, you can never quite tell what he is thinking, not a clue at all.",
+                "Title": "Об Альбедо...",
+                "Content": "Всё своё время Альбедо проводит в своей мастерской, копаясь в своём крутом оборудовании. Но при разговоре с ним никогда непонятно, о чём он думает... Кто знает, что творится у него в голове...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle",
-                "Content": "You wanna know about Noelle? She's super resilient. Still, since she's younger than us, we should look out for her.",
+                "Title": "О Ноэлль...",
+                "Content": "Хочешь спросить о Ноэлль? Она очень-очень сильная. Но всё же она младше нас, поэтому нам нужно заботиться о ней.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula is a great friend of mine! You just need to get used to her sense of humor and you'll get along fine! The only reason she's misunderstood by so many people is her family name. How can I get them to see her for who she really is?",
+                "Title": "Об Эоле...",
+                "Content": "Эола - моя лучшая подруга! Как только ты привыкнешь к её шуткам, ты увидишь, что она на самом деле очень милая. Тем не менее из-за её фамилии люди часто относятся к ней предвзято. Как можно заставить людей понять её?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "Collei wrote to me saying that her Eleazar has been completely cured... I'm so happy for her! I wish I could fly to her side right now and give her the biggest hug! She also said she misses everyone in Mondstadt, and that once she's ready, she'll come visit us in person and tell us all about her progress... Oh, it would be great if she could make it in time for the next Ludi Harpastum. Aaah I can't wait to see her again!",
+                "Title": "О Коллеи...",
+                "Content": "Коллеи мне написала, что её элеазар совсем прошёл... Я так за неё рада! Очень хотелось бы подлететь к ней и крепко-крепко обнять! Ещё она говорит, что очень по всем в Мондштадте соскучилась и, как будет готова, обязательно к нам приедет и всё расскажет... Ах, было бы здорово, если бы она успела к следующему Луди Гарпастуму. Скорее бы её увидеть!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Mika",
-                "Content": "Oh! Mika's a veteran of Eula's team. When he first arrived, it was always \"Yes, Commander!\" every time he spoke to me — I guess it must have been because he saw how close I was with Eula. But then, even after I told him I was actually an Outrider, he still called me \"Ma'am\"... It was so embarrassing. We have completely different responsibilities, after all. I definitely could never match his expertise in cartography.",
+                "Title": "О Мике...",
+                "Content": "О, Мика - ветеран отряда Эолы. Поначалу он всё время называл меня «командир» - наверное, потому что у меня неплохие отношения с Эолой. Потом я рассказала ему, что я скаут, но он всё равно обращается ко мне на «вы»... Мне очень неловко. У нас разные обязанности, он специалист по картографии, и в этом мне с ним никогда не сравниться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Amber: I",
-                "Content": "I'm a pro at hunting, you know! How about I show you some of my skills? Or even better... how about a little competition?",
+                "Title": "Узнать больше об Эмбер I",
+                "Content": "А я отличный охотник! Хочешь посмотреть, на что я способна? А хочешь устроить охотничье состязание?",
                 "Tips": []
             },
             {
-                "Title": "More About Amber: II",
-                "Content": "I'll share my ultimate Gliding Champion secret with you! The most important thing to remember, is to have courage!",
+                "Title": "Узнать больше об Эмбер II",
+                "Content": "А теперь я раскрою тебе самый главный секрет чемпиона полётов! Самое главное - это быть храбрым!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Amber: III",
-                "Content": "I'm really not that good with riddles. I always try to avoid the riddles stand during Ludi Harpastum... What about you?",
+                "Title": "Узнать больше об Эмбер III",
+                "Content": "У меня не получается решать загадки. Во время Луди Гарпастума я всегда обхожу сцену с загадками стороной... А ты любишь загадки?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Amber: IV",
-                "Content": "I joined the Knights because of my grandpa, I stayed because of Jean. And now, you're the one that showed me the world beyond Mondstadt. I couldn't be happier.",
+                "Title": "Узнать больше об Эмбер IV",
+                "Content": "Я присоединилась к рыцарям из-за дедушки, осталась из-за Джинн, а благодаря тебе увидела мир за стенами Мондштадта. Я так счастлива!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Amber: V",
-                "Content": "I would like to explore the other worlds beyond. I wanna see how deep the rabbit hole goes! You'll keep me company, right?",
+                "Title": "Узнать больше об Эмбер V",
+                "Content": "Я хочу увидеть другие миры, хочу знать, насколько велика вселенная! Ты же будешь со мной, да? Будешь?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Amber's Hobbies",
-                "Content": "Baron Bunny, today is another squeaky clean day!",
+                "Title": "Хобби Эмбер...",
+                "Content": "Барон Зайчик, смотрите, какой сегодня безупречный день!",
                 "Tips": []
             },
             {
-                "Title": "Amber's Troubles",
-                "Content": "Oh... Do you have any idea how to make a decent Moon Pie?",
+                "Title": "Беспокойство Эмбер...",
+                "Content": "А ты знаешь, как печь вкусные лунные пироги?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Jean makes the most amazing cup of coffee! You'll have to try it sometime.",
+                "Title": "Любимая еда...",
+                "Content": "Джинн готовит невероятно вкусный кофе! Тебе обязательно стоит его попробовать.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I can handle anything and everything! As long as it isn't cold Wolfhook juice... Ugh, yuck...",
+                "Title": "Нелюбимая еда...",
+                "Content": "Я могу вытерпеть всё что угодно, но только не холодный сок из волчьих крюков... Фу...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Wow! This is delicious, you're an amazing cook!",
+                "Title": "Подарок I",
+                "Content": "Ого! Как вкусно, да ты превосходный повар!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I wish I was as good at cooking as you...",
+                "Title": "Подарок II",
+                "Content": "Хотела бы я готовить так же хорошо...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Uh, I'm just not used to this taste, sorry! Nothing to do with you of course!",
+                "Title": "Подарок III",
+                "Content": "Эм, я просто не привыкла к такому вкусу, прости! Ты здесь совершенно ни при чём!",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Hey, happy birthday! Here, I have a gift for you: an exclusive, custom-made version of Baron Bunny that I sewed for you myself. Uh... don't worry, \"custom-made\" means that it won't explode!",
+                "Title": "День рождения...",
+                "Content": "С днём рождения тебя! Вот, держи, это мой подарок - Барон Зайчик, особый экземпляр. Я сама его сшила для тебя, а это значит, что он не взорвётся. Не бойся!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Yeah! As fast as riding the wind!",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Да! Быстра как ветер!",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "At this speed, no one can keep up with me!",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "На такой скорости никто не сможет меня обогнать!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The skies over Mondstadt seem to have gotten smaller... or is it that my sight reaches further than ever before?",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Небеса над Мондштадтом стали меньше... или это мой взгляд стал видеть дальше?",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "It seems that now... I've improved so much compared to when we first met! Hehe, thank you so much! Let me treat you to a Sticky Honey Roast! Let's go, let's go!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Кажется, что с нашей первой встречи я стала намного сильнее. Хи-хи, спасибо тебе большое! Можно, я угощу тебя медовым мясом с морковкой? Ну давай же, пойдём!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Get them!",
+                "Title": "Элементальный навык I",
+                "Content": "Взять!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Go go Baron Bunny!",
+                "Title": "Элементальный навык II",
+                "Content": "Вперёд, Барон Зайчик!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "♪Hmm~ hmm~ hmm~ hmm~ hmm~",
+                "Title": "Элементальный навык III",
+                "Content": "♪М-ммм-ммм-ммм... М-ммм-ммм-ммм...",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "No one escapes my sights!",
+                "Title": "Взрыв стихии I",
+                "Content": "От моего взгляда не ускользнуть!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Let it rain!",
+                "Title": "Взрыв стихии II",
+                "Content": "Град стрел!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "No escape!",
+                "Title": "Взрыв стихии III",
+                "Content": "Вам не сбежать!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "I'll race you there!",
+                "Title": "Начало спринта I",
+                "Content": "Встретимся там!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Betcha can't keep up with me!",
+                "Title": "Начало спринта II",
+                "Content": "Спорим, ты меня не догонишь!",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: I",
-                "Content": "Told you I'd win.",
+                "Title": "Конец спринта I",
+                "Content": "Говорю же - победа за мной!",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: II",
-                "Content": "That's more like it!",
+                "Title": "Конец спринта II",
+                "Content": "Так-то лучше!",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "Get ready for the Gliding Champion of Mondstadt!",
+                "Title": "Запуск планера I",
+                "Content": "Чемпион полётов Мондштадта. Да, это я!",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: II",
-                "Content": "I won't let you down!",
+                "Title": "Запуск планера II",
+                "Content": "Я не подведу!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Opening a chest is like unwrapping a gift!",
+                "Title": "Открытие сундука I",
+                "Content": "Открывать сундук - всё равно что разворачивать подарок!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Another target tracked down by Outrider Amber!",
+                "Title": "Открытие сундука II",
+                "Content": "Скаут Эмбер нашла ещё одну цель!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Wow, these will come in handy!",
+                "Title": "Открытие сундука III",
+                "Content": "Ого, это пригодится!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I'll never surrender!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Я никогда не сдамся!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Ouch! Meanie...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Ай! Злюка...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "*panting* Ugh... You'll... pay for that!",
+                "Title": "Низкий уровень HP III",
+                "Content": "*тяжело дышит* О... ты... заплатишь за это!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take cover!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Осторожно!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hey... Need some help?",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Эй... Нужна помощь?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Tired...",
+                "Title": "Без сознания I",
+                "Content": "Больше нет сил...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Must keep... training...",
+                "Title": "Без сознания II",
+                "Content": "Надо больше... тренировок...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "You got me...",
+                "Title": "Без сознания III",
+                "Content": "Победа за тобой...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Hey!",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Эй!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh, not so hard!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Эй, не так сильно!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "That's cheating!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Это жульничество!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Leave it to me!",
+                "Title": "Присоединяется к группе I",
+                "Content": "Предоставь это мне!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "At the ready!",
+                "Title": "Присоединяется к группе II",
+                "Content": "Приготовились!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Outrider Amber, reporting!",
+                "Title": "Присоединяется к группе III",
+                "Content": "Скаут Эмбер, докладываю!",
                 "Tips": []
             }
         ]
@@ -510,15 +510,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340007,
-                "Name": "100% Outrider",
-                "Desc": "Amber's outfit. This is a more formal — but no less cool — version of the Outrider's uniform!",
+                "Name": "Скаут на все сто",
+                "Desc": "Наряд Эмбер. Более формальный, но от того не менее крутой мундир скаута!",
                 "Icon": "UI_AvatarIcon_AmborCostumeWic",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "5-Star Outrider",
-                "Desc": "Amber's outfit. An Outrider's uniform made for maximum mobility.",
+                "Name": "Лучший скаут",
+                "Desc": "Наряд Эмбер. Костюм, призванный повысить подвижность рыцаря-скаута.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -526,16 +526,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108010,
             "JD": 108009,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Amber's specialty. One side is obviously uncooked. The other side gives off a subtle scent of something burnt. Close your eyes and have a big mouthful, just to keep Amber happy if nothing else.",
+            "Name": "<b>Стейк скаута-чемпиона!</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 10% от макс. HP + 150 HP.",
+            "Desc": "Особое блюдо Эмбер. Одна сторона явно сырая. Другая сторона имеет тонкий запах чего-то подгоревшего. Закройте глаза и откусите большой кусок... просто чтобы Эмбер была счастлива.",
             "Recipe": {
                 "100061": 2
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"It's Baron Bunny!\"",
+            "Name": "<b>Барон Зайчик</b>",
+            "Desc": "Именная карта.<br>Это же Барон Зайчик!",
             "Pic": "UI_NameCardPic_Ambor_P"
         }
     }

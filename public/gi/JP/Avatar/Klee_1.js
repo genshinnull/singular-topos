@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Kaboom!",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Throws things that go boom when they hit things! Performs up to 3 explosive attacks, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and deals <color style='color:#FF9999;'>AoE Pyro DMG</color> to opponents after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the power of Pyro, Klee plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#FF9999;'>AoE Pyro DMG</color> upon impact with the ground.",
+                        "Name": "通常攻撃 · バンバン",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>ぶつかると爆発するものを投げ出す！最大3段の爆弾攻撃を行い、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、短い詠唱をした後、敵に<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から烈焔の力を凝集しながら落下し、地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "72.16%",
                                     "77.572%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "62.4%",
                                     "67.08%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "89.92%",
                                     "96.664%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "157.36%",
                                     "169.162%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "50.0",
                                     "50.0",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -164,14 +164,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Jumpy Dumpty",
-                        "Desc": "Jumpy Dumpty is tons of boom-bang-fun! <br>When thrown, Jumpy Dumpty bounces thrice, igniting and dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> with every bounce.<br><br>On the third bounce, the bomb splits into many mines.<br>The mines will explode upon contact with opponents, or after a short period of time, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br>Starts with 2 charges.<br><br><i>Jumpy Dumpty is Klee's good friend! She can't help but introduce him to everyone.</i>",
+                        "Name": "ボンボン爆弾",
+                        "Desc": "巨大な威力を持つボンボン爆弾を投げ出す！<br>ボンボン爆弾は連続で3回跳ね、1回毎に爆発を起こし、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br><br>3回跳ねた後、爆弾は複数のブービートラップに分裂する。<br>ブービートラップは敵に触れる、または一定時間後に爆発し、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br><br>初期使用可能回数2回。<br><br><i>ボンボンはクレーの「友達」…クレーはいつも人々にそう紹介している。</i>",
                         "Num": 2,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Klee_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Jumpy Dumpty DMG",
+                                "Desc": "ボンボン爆弾ダメージ",
                                 "ParamLevelList": [
                                     "95.2%",
                                     "102.34%",
@@ -191,7 +191,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Mine DMG",
+                                "Desc": "ブービートラップダメージ",
                                 "ParamLevelList": [
                                     "32.8%",
                                     "35.26%",
@@ -211,56 +211,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Mine Duration",
+                                "Desc": "ブービートラップ継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Sparks 'n' Splash",
-                        "Desc": "Klee's Blazing Delight! For the duration of this ability, continuously summons Sparks 'n' Splash to attack nearby opponents, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br><br><i>The knights all believe that Klee must have a lucky star watching over her to have never been hurt by any of her own bombs...</i>",
+                        "Name": "ドッカン花火",
+                        "Desc": "クレー火力全開！スキル継続中、ドッカン花火を立て続けに召喚して周囲の敵を攻撃し、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br><br><i>クレーが自分の爆弾で怪我をしないのは、きっと幸運の神に恵まれているからだと、騎士団のみんなはそう信じている。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Klee_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Sparks 'n' Splash DMG",
+                                "Desc": "ドッカン花火ダメージ",
                                 "ParamLevelList": [
                                     "42.64%",
                                     "45.838%",
@@ -280,47 +280,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -344,56 +344,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Pounding Surprise",
-                        "Desc": "When <color style='color:#FFD780;'>Jumpy Dumpty</color> and Normal Attacks deal DMG, Klee has a 50% chance to obtain an Explosive Spark.<br>This Explosive Spark is consumed by the next Charged Attack, which costs no Stamina and deals 50% increased DMG.",
+                        "Name": "こんこんプレゼント",
+                        "Desc": "<color style='color:#FFD780;'>ボンボン爆弾</color>と通常攻撃が敵にダメージを与えた時、50%の確率でクレーは爆裂花火を獲得する。<br>重撃を発動する時、スタミナの代わりに爆裂花火を優先的に消費し、与えるダメージ+50%。",
                         "Icon": "UI_Talent_S_Klee_05"
                     },
                     {
-                        "Name": "Sparkling Burst",
-                        "Desc": "When Klee's Charged Attack results in a CRIT Hit, all party members gain 2 Elemental Energy.",
+                        "Name": "無限花火",
+                        "Desc": "クレーの重撃が会心を発生すると、チーム全員の元素エネルギーが2回復する。",
                         "Icon": "UI_Talent_S_Klee_06"
                     },
                     {
-                        "Name": "All Of My Treasures!",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Mondstadt</color> on the mini-map.",
+                        "Name": "宝物揃い",
+                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>モンド地域の特産</color>の位置を表示する。",
                         "Icon": "UI_Talent_Collect_Local_Mengde"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Chained Reactions",
-                        "Desc": "Attacks and Skills have a certain chance to summon sparks that bombard opponents, dealing DMG equal to 120% of <color style='color:#FFD780;'>Sparks 'n' Splash</color>'s DMG.",
+                        "Name": "ゴロゴロコンボ",
+                        "Desc": "攻撃やスキル発動時、一定の確率で花火を召喚して敵を攻撃し、<color style='color:#FFD780;'>ドッカン花火</color>の攻撃力120%分のダメージを与える。",
                         "Icon": "UI_Talent_S_Klee_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Explosive Frags",
-                        "Desc": "Being hit by <color style='color:#FFD780;'>Jumpy Dumpty</color>'s mines decreases opponents' DEF by 23% for 10s.",
+                        "Name": "弾丸の破片",
+                        "Desc": "<color style='color:#FFD780;'>ボンボン爆弾</color>のブービートラップのダメージを受けた敵の防御力-23%、継続時間10秒。",
                         "Icon": "UI_Talent_S_Klee_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Exquisite Compound",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Jumpy Dumpty</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "クレー特製",
+                        "Desc": "<color style='color:#FFD780;'>ボンボン爆弾</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Klee_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Sparkly Explosion",
-                        "Desc": "If Klee leaves the field during the duration of <color style='color:#FFD780;'>Sparks 'n' Splash</color>, her departure triggers an explosion that deals 555% of her ATK as <color style='color:#FF9999;'>AoE Pyro DMG</color>.",
+                        "Name": "一触即発",
+                        "Desc": "<color style='color:#FFD780;'>ドッカン花火</color>継続中にキャラクターを切り替えると、爆発が発生し、攻撃力555%分の<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。",
                         "Icon": "UI_Talent_S_Klee_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Nova Burst",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sparks 'n' Splash</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "轟撃の星",
+                        "Desc": "<color style='color:#FFD780;'>ドッカン花火</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Klee_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Blazing Delight",
-                        "Desc": "While under the effects of <color style='color:#FFD780;'>Sparks 'n' Splash</color>, Klee will regenerate 3 Energy for all members of the party (excluding Klee) every 3s.<br>When <color style='color:#FFD780;'>Sparks 'n' Splash</color> is used, all party members will gain a 10% <color style='color:#FF9999;'>Pyro DMG Bonus</color> for 25s.",
+                        "Name": "火力全開",
+                        "Desc": "<color style='color:#FFD780;'>ドッカン花火</color>状態中、クレーは3秒毎にチーム全員（クレー自身を除く）の元素エネルギーを3回復する。<br><color style='color:#FFD780;'>ドッカン花火</color>発動後25秒間、チーム全員の<color style='color:#FF9999;'>炎元素ダメージ</color>+10%。",
                         "Icon": "UI_Talent_S_Klee_04"
                     }
                 ]

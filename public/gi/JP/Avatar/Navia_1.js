@@ -2064,14 +2064,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Blunt Refusal",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · ごめんあそばせ",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、大剣を振り回して周囲の敵を攻撃する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "93.519%",
                                     "101.131%",
@@ -2091,7 +2091,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "86.506%",
                                     "93.548%",
@@ -2111,7 +2111,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "34.886%×3",
                                     "37.725%×3",
@@ -2131,7 +2131,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "133.432%",
                                     "144.292%",
@@ -2151,7 +2151,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "連続重撃ダメージ",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -2171,7 +2171,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "重撃終了ダメージ",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -2191,47 +2191,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -2251,7 +2251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -2273,14 +2273,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ceremonial Crystalshot",
-                        "Desc": "When a character in the party obtains an Elemental Shard created from the Crystallize reaction, Navia will gain 1 Crystal Shrapnel stack. Navia can have up to 6 stacks of Crystal Shrapnel at once. Each time Crystal Shrapnel gain is triggered, the duration of the Crystal Shrapnel stacks you already have will be reset.<br>When she fires, Navia will consume all Crystal Shrapnel stacks and open her elegant yet lethal Gunbrella, firing multiple Rosula Shardshots that can penetrate opponents, dealing <color style='color:#FFE699;'>Geo DMG</color> to opponents hit.<br>When 0/1/2/3 or more stacks of Crystal Shrapnel are consumed, 5/7/9/11 Rosula Shardshots will be fired respectively. The more Rosula Shardshots that strike a single opponent, the greater the DMG dealt to them. When all 11 Rosula Shardshots strike, 200% of the original amount of DMG is dealt.<br>In addition, when more than 3 stacks of Crystal Shrapnel are consumed, every stack consumed beyond those 3 will increase the DMG dealt by this Gunbrella attack by an additional 15%.<br><br><color style='color:#FFD780;'>Hold</color><br>Enter Aiming Mode, continually collecting nearby Elemental Shards created by Crystallize reactions. When released, fire Rosula Shardshots with the same effect as when the skill is Tapped.<br><br>Two initial charges.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>Periodically, when Navia fires her Gunbrella, a Surging Blade will be summoned, dealing Ousia-aligned <color style='color:#FFE699;'>Geo DMG</color>.<br><br><i>\"Maintaining the appropriate distance with those whom distance should be maintained is an essential part of etiquette. Naturally, there are also many ways to do this...\"</i>",
+                        "Name": "セレモニアル · クリスタルショット",
+                        "Desc": "チームにいるキャラクターが結晶反応による結晶の欠片を獲得した時、ナヴィアは「裂晶の欠片」を1個獲得する。「裂晶の欠片」は最大6個まで所持可能。獲得するたびに、所持している「裂晶の欠片」の継続時間を更新する。<br>スキル発動時、すべての「裂晶の欠片」を消費して優雅で致命的なガンブレラを展開する。そして敵を貫く「ロースラ晶弾」を多数発射して、命中した敵に<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br>0/1/2/3個以上の「裂晶の欠片」を消費した時、発射される「ロースラ晶弾」はそれぞれ5/7/9/11発となる。「ロースラ晶弾」が同じ敵に命中するほど、その敵に与えるダメージがアップする。11発の「ロースラ晶弾」がすべて命中した時、本来の200%分のダメージを与える。<br>また、消費した「裂晶の欠片」が3個を超えている場合、超過した「裂晶の欠片」1個につき、該当の射撃によるダメージがさらに+15%。<br><br><color style='color:#FFD780;'>長押し</color><br>照準モードに入り、一定範囲内にある結晶反応で生じた結晶の欠片を持続的に吸収する。長押し終了時、一回押しの時と同じ「ロースラ晶弾」を発射する。<br><br>初期使用可能回数2回。<br><br><color style='color:#FFD780;'>アルケー：ウーシア</color><br>ナヴィアがガンブレラで射撃を行う時、迸発の刃を召喚し、ウーシアを帯びた<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。一定時間ごとに発動が可能。<br><br><i>「距離を置くべき相手に、適切な距離を保つことも、社交儀礼の一部よ。ただ…まあ、やり方はいろいろあるけどね…」</i>",
                         "Num": 2,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Navia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Rosula Shardshot Base DMG",
+                                "Desc": "ロースラ晶弾の基礎ダメージ",
                                 "ParamLevelList": [
                                     "394.8%",
                                     "424.41%",
@@ -2300,27 +2300,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Crystal Shrapnel Duration",
+                                "Desc": "裂晶の欠片の継続時間",
                                 "ParamLevelList": [
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s",
-                                    "300.0s"
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒",
+                                    "300.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "迸発の刃のダメージ",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -2340,56 +2340,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "迸発の刃の間隔",
                                 "ParamLevelList": [
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s"
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒",
+                                    "7.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "As the Sunlit Sky's Singing Salute",
-                        "Desc": "On the orders of the President of the Spina di Rosula, call for a magnificent Rosula Dorata Salute. Unleashes a massive cannon bombardment on opponents in front of her, dealing <color style='color:#FFE699;'>AoE Geo DMG</color> and providing Cannon Fire Support for a duration afterward, periodically dealing <color style='color:#FFE699;'>Geo DMG</color> to nearby opponents.<br>When cannon attacks hit opponents, Navia will gain 1 stack of Crystal Shrapnel. This effect can be triggered up to once every 2.4s.<br><br><i>\"The Spina di Rosula's salute is a preemptive celebration of the successful conclusion of our negotiations and is fired just before talks begin. Don't misunderstand, it isn't in any way, shape, or form some kind of threat.\"</i>",
+                        "Name": "晴天を衝く霰弾のサルート",
+                        "Desc": "棘薔薇の会の会長命令をもって、華麗なる「金薔薇の礼砲」を召喚し、前方の敵を激しく砲撃して<color style='color:#FFE699;'>岩元素範囲ダメージ</color>を与える。さらにその後、一定時間持続する「火力支援」を行い、一定時間ごとに近くの敵に<color style='color:#FFE699;'>岩元素ダメージ</color>を与える。<br>砲撃が敵に命中した時、ナヴィアは「裂晶の欠片」を1個獲得する。この効果は2.4秒毎に1回のみ発動可能。<br><br><i>「棘薔薇の会の礼砲は、交渉の成立を事前に祝うために、交渉の前にちょっとだけ発砲するの。あ、勘違いしないでね、威嚇の意味はまったくないから。」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Navia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "75.2%",
                                     "80.84%",
@@ -2409,7 +2409,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cannon Fire Support DMG",
+                                "Desc": "火力支援のダメージ",
                                 "ParamLevelList": [
                                     "43.15%",
                                     "46.386%",
@@ -2429,47 +2429,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cannon Fire Support Duration",
+                                "Desc": "火力支援の継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2493,56 +2493,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Undisclosed Distribution Channels",
-                        "Desc": "For 4s after using <color style='color:#FFD780;'>Ceremonial Crystalshot</color>, the DMG dealt by Navia's Normal Attacks, Charged Attacks, and Plunging Attacks will be converted into <color style='color:#FFE699;'>Geo DMG</color> which cannot be overridden by other Elemental infusions, and the DMG dealt by Navia's Normal Attacks, Charged Attacks, and Plunging Attacks will be increased by 40%.",
+                        "Name": "未知の流通ルート",
+                        "Desc": "<color style='color:#FFD780;'>セレモニアル · クリスタルショット</color>を発動した後の4秒間、ナヴィアの通常攻撃、重撃、落下攻撃ダメージは、元素付与によって他の元素に変化しない<color style='color:#FFE699;'>岩元素ダメージ</color>へと変わる。この時、ナヴィアの通常攻撃、重撃、落下攻撃ダメージ+40%。",
                         "Icon": "UI_Talent_S_Navia_05"
                     },
                     {
-                        "Name": "Mutual Assistance Network",
-                        "Desc": "For each <color style='color:#FF9999;'>Pyro</color>/<color style='color:#FFACFF;'>Electro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#80C0FF;'>Hydro</color> party member, Navia gains 20% increased ATK. This effect can stack up to 2 times.",
+                        "Name": "相互連携ネットワーク",
+                        "Desc": "チーム内に<color style='color:#FF9999;'>炎元素</color>/<color style='color:#FFACFF;'>雷元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#80C0FF;'>水元素</color>のキャラクターが1名いる毎に、ナヴィアの攻撃力+20%。この効果は最大2層まで重ね掛け可能。",
                         "Icon": "UI_Talent_S_Navia_06"
                     },
                     {
-                        "Name": "Painstaking Transaction",
-                        "Desc": "Gains 25% more rewards when dispatched on a Fontaine Expedition for 20 hours.",
+                        "Name": "きめ細やかなビジネス",
+                        "Desc": "フォンテーヌで20時間かかる探索任務を完了した時、獲得する報酬+25%。",
                         "Icon": "UI_Talent_S_Navia_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Lady's Rules for Keeping a Courteous Distance",
-                        "Desc": "Each stack of Crystal Shrapnel consumed when Navia uses <color style='color:#FFD780;'>Ceremonial Crystalshot</color> will restore 3 Energy to her and decrease the CD of <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> by 1s. Up to 9 Energy can be gained this way, and the CD of \"As the Sunlit Sky's Singing Salute\" can be decreased by up to 3s.",
+                        "Name": "淑女の距離感",
+                        "Desc": "<color style='color:#FFD780;'>セレモニアル · クリスタルショット</color>発動時、「裂晶の欠片」を1個消費するごとに、ナヴィアは元素エネルギーを3ポイント回復し、<color style='color:#FFD780;'>晴天を衝く霰弾のサルート</color>のクールタイム-1秒。この方法による元素エネルギー回復は最大9ポイント、短縮できるクールタイムは最大3秒まで。",
                         "Icon": "UI_Talent_S_Navia_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "The President's Pursuit of Victory",
-                        "Desc": "Each stack of Crystal Shrapnel consumed will increase the CRIT Rate of this <color style='color:#FFD780;'>Ceremonial Crystalshot</color> instance by 12%. CRIT Rate can be increased by up to 36% in this way.<br>In addition, when Ceremonial Crystalshot hits an opponent, one Cannon Fire Support shot from <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> will strike near the location of the hit. Up to one instance of Cannon Fire Support can be triggered each time Ceremonial Crystalshot is used, and DMG dealt by said Cannon Fire Support this way is considered Elemental Burst DMG.",
+                        "Name": "司令塔の追撃",
+                        "Desc": "<color style='color:#FFD780;'>セレモニアル · クリスタルショット</color>発動時、「裂晶の欠片」を1個消費するごとに、今回のセレモニアル · クリスタルショットの会心率+12%。この方法でアップできる会心率は最大36%まで。<br>また、セレモニアル · クリスタルショットが敵に命中した時、命中した敵の付近に<color style='color:#FFD780;'>晴天を衝く霰弾のサルート</color>の「火力支援」を1回行う。セレモニアル · クリスタルショット1回につき、発動する「火力支援」は1回まで。この方法によって発動した「火力支援」のダメージは元素爆発ダメージと見なされる。",
                         "Icon": "UI_Talent_S_Navia_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Businesswoman's Broad Vision",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ceremonial Crystalshot</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "実業家の大局観",
+                        "Desc": "<color style='color:#FFD780;'>セレモニアル · クリスタルショット</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Navia_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Oathsworn Never Capitulate",
-                        "Desc": "When <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> hits an opponent, that opponent's <color style='color:#FFE699;'>Geo RES</color> will be decreased by 20% for 8s.",
+                        "Name": "誓約者の非妥協",
+                        "Desc": "<color style='color:#FFD780;'>晴天を衝く霰弾のサルート</color>が敵に命中した時、その敵の<color style='color:#FFE699;'>岩元素耐性</color>-20%、継続時間8秒。",
                         "Icon": "UI_Talent_S_Navia_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Negotiator's Resolute Negotiations",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>As the Sunlit Sky's Singing Salute</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "交渉人の毅然たる協議",
+                        "Desc": "<color style='color:#FFD780;'>晴天を衝く霰弾のサルート</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Navia_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "The Flexible Finesse of the Spina's President",
-                        "Desc": "If more than 3 stacks of Crystal Shrapnel are consumed when using <color style='color:#FFD780;'>Ceremonial Crystalshot</color>, each stack consumed beyond the first 3 increases the CRIT DMG of that Ceremonial Crystalshot by 45%, and any stacks consumed beyond the first 3 are returned to Navia.",
+                        "Name": "棘薔薇会長の巧妙なる手腕",
+                        "Desc": "<color style='color:#FFD780;'>セレモニアル · クリスタルショット</color>発動時、消費した「裂晶の欠片」が3個を超えている場合、超えた分1個につき、今回のセレモニアル · クリスタルショットの会心ダメージ+45%。さらに、超えた分の「裂晶の欠片」は発動後に返還される。",
                         "Icon": "UI_Talent_S_Navia_04"
                     }
                 ]

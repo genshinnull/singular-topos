@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Favonius Bladework - Edel",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous slashes.<br>At the end of the sequence, performs a more powerful slash.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Фехтовальный стиль Фавония: Знать",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Комбо-атака, на которую непрерывно тратится выносливость.<br>После комбо-атаки проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "89.732%",
                                     "97.036%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "93.551%",
                                     "101.165%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "56.799%+56.799%",
                                     "61.422%+61.422%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "112.643%",
                                     "121.811%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "71.834%+71.834%",
                                     "77.681%+77.681%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Spinning DMG",
+                                "Desc": "Урон вращающейся атаки",
                                 "ParamLevelList": [
                                     "68.8%",
                                     "74.4%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "Урон последней заряженной атаки",
                                 "ParamLevelList": [
                                     "124.399%",
                                     "134.525%",
@@ -162,47 +162,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "Макс. длительность",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -222,7 +222,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -244,14 +244,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Icetide Vortex",
-                        "Desc": "Sharp frost, swift blade.<br><br><color style='color:#FFD780;'>Press</color><br>Slashes swiftly, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br>When it hits an opponent, Eula gains a stack of Grimheart that stacks up to 2 times. These stacks can only be gained once every 0.3s.<br><br><color style='color:#FFD780;'>Grimheart</color><br>Increases Eula's resistance to interruption and DEF.<br><br><color style='color:#FFD780;'>Hold</color><br>Wielding her sword, Eula consumes all the stacks of Grimheart and lashes forward, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color> to opponents in front of her.<br>If Grimheart stacks are consumed, surrounding opponents will have their Physical RES and <color style='color:#99FFFF;'>Cryo RES</color> decreased.<br>Each consumed stack of Grimheart will be converted into an Icewhirl Brand that deals <color style='color:#99FFFF;'>Cryo DMG</color> to nearby opponents.<br><br><i>\"So the waves roiled, swallowing the crown of the nobles. And ever after did each drop amidst the icy waves reflect a golden crown, each and every droplet of the spray shining with its light.\"</i>",
+                        "Name": "Ледяной прибой",
+                        "Desc": "Ледяной воздух, стремительный меч.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Быстрый взмах, который наносит <color style='color:#99FFFF;'>Крио урон</color>.<br>При попадании по врагу Эола получает один уровень Холодного сердца. Складывается до 2 раз, может возникнуть 1 раз в 0,3 сек.<br><br><color style='color:#FFD780;'>Холодное сердце</color><br>Повышает сопротивление прерыванию и защиту Эолы.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Тратит все уровни Холодного сердца и совершает рубящий удар мечом, который наносит <color style='color:#99FFFF;'>Крио урон</color> врагам перед собой.<br>Если было потрачено Холодное сердце, то Эола снижает физическое сопротивление и <color style='color:#99FFFF;'>Крио сопротивление</color> врагов поблизости.<br>Каждый потраченный уровень Холодного сердца превращается в один Меч вихря, который наносит врагам поблизости <color style='color:#99FFFF;'>Крио урон</color>.<br><br><i>«Поглотила корону и кружится волна. Мерцает царским золотом ледяного прибоя вода. Каждая капля искрится на солнце».</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Eula_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press DMG",
+                                "Desc": "Урон быстрого нажатия",
                                 "ParamLevelList": [
                                     "146.4%",
                                     "157.38%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "Урон долгого нажатия",
                                 "ParamLevelList": [
                                     "245.6%",
                                     "264.02%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Icewhirl Brand DMG",
+                                "Desc": "Урон Меча вихря",
                                 "ParamLevelList": [
                                     "96.0%",
                                     "103.2%",
@@ -311,47 +311,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DEF Bonus",
+                                "Desc": "Повышение защиты",
                                 "ParamLevelList": [
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack",
-                                    "30.0% Per Stack"
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур.",
+                                    "30.0%/ур."
                                 ]
                             },
                             {
-                                "Desc": "Grimheart Duration",
+                                "Desc": "Длительность Холодного сердца",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Physical RES Decrease",
+                                "Desc": "Понижение физ. сопротивления",
                                 "ParamLevelList": [
                                     "16.0%",
                                     "17.0%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cryo RES Decrease",
+                                "Desc": "Понижение Крио сопротивления",
                                 "ParamLevelList": [
                                     "16.0%",
                                     "17.0%",
@@ -391,76 +391,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "RES Decrease Duration",
+                                "Desc": "Длительность понижения сопротивления",
                                 "ParamLevelList": [
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s",
-                                    "7.0s"
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек.",
+                                    "7.0сек."
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "Откат быстрого нажатия",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "Откат долгого нажатия",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Glacial Illumination",
-                        "Desc": "Brandishes her greatsword, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to nearby opponents and creating a Lightfall Sword that follows her around for a duration of up to 7s.<br>While present, the Lightfall Sword increases Eula's resistance to interruption. When Eula's own Normal Attack, Elemental Skill, and Elemental Burst deal DMG to opponents, they will charge the Lightfall Sword, which can gain an energy stack once every 0.1s.<br>Once its duration ends, the Lightfall Sword will descend and explode violently, dealing Physical DMG to nearby opponents.<br>This DMG scales on the number of energy stacks the Lightfall Sword has accumulated.<br>If Eula leaves the field, the Lightfall Sword will explode immediately.<br><br><i>It is easy to sink. But even so, she desires to freeze this oncoming tide.</i>",
+                        "Name": "Сумеречный меч",
+                        "Desc": "Эола яростно взмахивает мечом, нанося окружающим врагам <color style='color:#99FFFF;'>Крио урон</color> и создавая Меч света, который следует за ней до 7 сек.<br>Пока Меч света существует, он повышает сопротивление прерыванию Эолы. Когда обычные атаки, элементальные навыки и взрывы стихии Эолы наносят врагам урон, Меч света получает энергию. Он может получить максимум одну единицу каждые 0,1 сек.<br>Когда длительность Меча света заканчивается, он падает и взрывается, нанося врагам поблизости физический урон.<br>Наносимый урон зависит от количества накопленной Мечом света энергии.<br>Меч света взрывается сам при смене персонажа.<br><br><i>Утонуть - дело простое. Но она по-прежнему хочет заморозить прибой.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Eula_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "245.6%",
                                     "264.02%",
@@ -480,7 +480,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Lightfall Sword Base DMG",
+                                "Desc": "Базовый урон Меча света",
                                 "ParamLevelList": [
                                     "367.048%",
                                     "396.924%",
@@ -500,7 +500,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DMG Per Stack",
+                                "Desc": "Урон за единицу энергии Меча",
                                 "ParamLevelList": [
                                     "74.992%",
                                     "81.096%",
@@ -520,7 +520,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Maximum Stacks",
+                                "Desc": "Макс. единиц энергии Меча",
                                 "ParamLevelList": [
                                     "30.0",
                                     "30.0",
@@ -540,27 +540,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -584,56 +584,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Roiling Rime",
-                        "Desc": "If 2 stacks of Grimheart are consumed upon unleashing the Holding Mode of <color style='color:#FFD780;'>Icetide Vortex</color>, a Shattered Lightfall Sword will be created that will explode immediately, dealing 50% of the basic Physical DMG dealt by a Lightfall Sword created by <color style='color:#FFD780;'>Glacial Illumination</color>.",
+                        "Name": "Дрожащий иней",
+                        "Desc": "Если при долгом нажатии навыка <color style='color:#FFD780;'>Ледяной прибой</color> за раз тратится два уровня Холодного сердца, то появляется сломанный Меч света, который тут же взрывается и в виде физического урона наносит 50% от базового урона Меча света, создаваемого <color style='color:#FFD780;'>Сумеречным мечом</color>.",
                         "Icon": "UI_Talent_S_Eula_05"
                     },
                     {
-                        "Name": "Wellspring of War-Lust",
-                        "Desc": "When <color style='color:#FFD780;'>Glacial Illumination</color> is cast, the CD of <color style='color:#FFD780;'>Icetide Vortex</color> is reset and Eula gains 1 stack of Grimheart.",
+                        "Name": "Прилив войны",
+                        "Desc": "Использование <color style='color:#FFD780;'>Сумеречного меча</color> сбрасывает откат <color style='color:#FFD780;'>Ледяного прибоя</color> и даёт Эоле один уровень Холодного сердца.",
                         "Icon": "UI_Talent_S_Eula_06"
                     },
                     {
-                        "Name": "Aristocratic Introspection",
-                        "Desc": "When Eula crafts Character Talent Materials, she has a 10% chance to receive double the product.",
+                        "Name": "Рефлексия аристократа",
+                        "Desc": "При создании материалов повышения талантов персонажей есть 10% шанс создать дополнительный предмет.",
                         "Icon": "UI_Talent_Eula_Combine"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Tidal Illusion",
-                        "Desc": "Every time <color style='color:#FFD780;'>Icetide Vortex</color>'s Grimheart stacks are consumed, Eula's Physical DMG is increased by 30% for 6s.<br>Each stack consumed will increase the duration of this effect by 6s up to a maximum of 18s.",
+                        "Name": "Иллюзия прибоя",
+                        "Desc": "Когда Эола тратит Холодное сердце во время <color style='color:#FFD780;'>Ледяного прибоя</color> её бонус физического урона увеличивается на 30% в течение 6 сек.<br>Каждое потраченное Холодное сердце увеличивает длительность эффекта на 6 сек. Длительность не может превышать 18 сек.",
                         "Icon": "UI_Talent_S_Eula_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Lady of Seafoam",
-                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Icetide Vortex</color>'s Holding Mode, rendering it identical to Press CD.",
+                        "Name": "Дева морской пены",
+                        "Desc": "Уменьшает время отката заряженного режима <color style='color:#FFD780;'>Ледяного прибоя</color>, делая его равным времени отката незаряженного варианта.",
                         "Icon": "UI_Talent_S_Eula_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Lawrence Pedigree",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Glacial Illumination</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Кровь Лоуренсов",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Сумеречный меч</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Eula_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "The Obstinacy of One's Inferiors",
-                        "Desc": "Lightfall Swords deal 25% increased DMG against opponents with less than 50% HP.",
+                        "Name": "Упрямство толпы",
+                        "Desc": "Меч света наносит на 25% больше урона против врагов с HP ниже 50%.",
                         "Icon": "UI_Talent_S_Eula_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Chivalric Quality",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Icetide Vortex</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Рыцарская суть",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Ледяной прибой</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Eula_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Noble Obligation",
-                        "Desc": "Lightfall Swords created by <color style='color:#FFD780;'>Glacial Illumination</color> start with 5 stacks of energy. Normal Attacks, Elemental Skills, and Elemental Bursts have a 50% chance to grant the Lightfall Sword an additional stack of energy.",
+                        "Name": "Долг благородных",
+                        "Desc": "Меч света, который создаёт талант <color style='color:#FFD780;'>Сумеречный меч</color>, сразу получает 5 единиц энергии. Когда обычная атака, элементальный навык или взрыв стихии даёт Мечу света энергию, у него есть 50% шанс дополнительно получить ещё одну единицу энергии.",
                         "Icon": "UI_Talent_S_Eula_04"
                     }
                 ]

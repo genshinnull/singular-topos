@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "원소폭발 발동 또는 보호막 생성 후 3초 동안 「정토옥규」 효과를 생성한다: 2.5초마다 원소 에너지를 <color style='color:#99FFFFFF'>4.5</color> / <color style='color:#99FFFFFF'>5</color> / <color style='color:#99FFFFFF'>5.5</color> / <color style='color:#99FFFFFF'>6</color> / <color style='color:#99FFFFFF'>6.5</color> pt 회복한다. 또한 장착 캐릭터 HP 최대치에 기반하여 1000pt마다 해당 타입의 원소 피해 보너스가 <color style='color:#99FFFFFF'>0.3%</color> / <color style='color:#99FFFFFF'>0.5%</color> / <color style='color:#99FFFFFF'>0.7%</color> / <color style='color:#99FFFFFF'>0.9%</color> / <color style='color:#99FFFFFF'>1.1%</color> 씩 최대 <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>36%</color> / <color style='color:#99FFFFFF'>44%</color>  증가한다. 「정토옥규」 효과는 해당 무기를 장착한 캐릭터가 대기 상태 시에도 생성된다"
                 ]
             }
         }

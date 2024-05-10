@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Steel Fang",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Стальной клык",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх рубящих ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Вращающаяся атака по окружающим врагам, на которую непрерывно тратится выносливость.<br>После вращения проводит дополнительную мощную атаку мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "95.92%",
                                     "102.46%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "82.632%",
                                     "88.266%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "103.312%",
                                     "110.356%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "136.048%",
                                     "145.324%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "Урон вращающейся атаки",
                                 "ParamLevelList": [
                                     "62.539%",
                                     "67.63%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "Урон последней заряженной атаки",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек",
+                                    "40.0 ед/сек"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "Макс. длительность",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "82.047%",
                                     "88.725%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "164.058%/204.918%",
                                     "177.412%/221.597%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Claw and Thunder",
-                        "Desc": "Hunts his prey using the techniques taught to him by his master and his lupical.<br><br><color style='color:#FFD780;'>Press</color><br>Swings the Thunder Wolf Claw, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents in front of Razor.<br>Upon striking an opponent, Razor will gain an Electro Sigil, which increases his Energy Recharge rate.<br>Razor can have up to 3 Electro Sigils simultaneously, and gaining a new Electro Sigil refreshes their duration.<br><br><color style='color:#FFD780;'>Hold</color><br>Gathers Electro energy to unleash a lightning storm over a small AoE, causing massive <color style='color:#FFACFF;'>Electro DMG</color>, and clears all of Razor's Electro Sigils.<br>Each Electro Sigil cleared in this manner will be converted into Energy for Razor.<br><br><i>In the moment when lightning strikes, you can sometimes glimpse the look of a predator sizing up his prey deep within Razor's eyes.</i>",
+                        "Name": "Гром и когти",
+                        "Desc": "Выслеживает жертву, используя приёмы и методы, которые он узнал от своего учителя и своей стаи.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Удар когтями громового волка, наносящий <color style='color:#FFACFF;'>Электро урон</color> врагам впереди.<br>При попадании Рэйзор получает символ Электро, который увеличивает скорость восстановления его энергии.<br>Рэйзор может иметь до 3 символов Электро одновременно. Получение нового значка Электро обнуляет их длительность.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Собирает энергию Электро и на небольшой площади вызывает грозу, которая наносит огромный <color style='color:#FFACFF;'>Электро урон</color>, отнимая все накопленные символы Электро. Каждый отнятый символ конвертируется в энергию для Рэйзора.<br><br><i>Когда бьёт молния, глубоко в глазах Рэйзора вы можете увидеть, как хищник, живущий в нём, оценивает свою добычу.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Razor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press Skill DMG",
+                                "Desc": "Урон быстрого нажатия",
                                 "ParamLevelList": [
                                     "199.2%",
                                     "214.14%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold Skill DMG",
+                                "Desc": "Урон долгого нажатия",
                                 "ParamLevelList": [
                                     "295.2%",
                                     "317.34%",
@@ -271,116 +271,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Energy Recharge Bonus",
+                                "Desc": "Перезарядка эмблемой Электро",
                                 "ParamLevelList": [
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil"
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%",
+                                    "20.0%"
                                 ]
                             },
                             {
-                                "Desc": "Energy Regenerated",
+                                "Desc": "Восстановление энергии эмблемой Электро",
                                 "ParamLevelList": [
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed"
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0",
+                                    "5.0"
                                 ]
                             },
                             {
-                                "Desc": "Electro Sigil duration",
+                                "Desc": "Длительность эмблемы Электро",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "Откат быстрого нажатия",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "Откат долгого нажатия",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Lightning Fang",
-                        "Desc": "Summons the Wolf Within, which deals <color style='color:#FFACFF;'>Electro DMG</color> to all nearby opponents. This clears all of Razor's Electro Sigils, which will be converted into Elemental Energy for him.<br>The Wolf Within will fight alongside Razor for the skill's duration.<br><br><color style='color:#FFD780;'>The Wolf Within</color><br> · Strikes alongside Razor's normal attacks, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Raises Razor's ATK SPD and <color style='color:#FFACFF;'>Electro RES</color>.<br> · Causes Razor to be immune to DMG inflicted by the <color style='color:#FFACFF;'>Electro-Charged</color> status.<br> · Disables Razor's Charged Attacks.<br> · Increases Razor's resistance to interruption.<br><br>These effects end when Razor leaves the battlefield.<br>When Razor leaves the field, a maximum of 10 Energy will be returned to him based off the duration remaining on this skill.<br><br><i>The wolf has awoken. The hunt is on.</i>",
+                        "Name": "Громовой клык",
+                        "Desc": "Пробуждает внутреннего волка, который наносит <color style='color:#FFACFF;'>Электро урон</color> всем окружающим врагам. Активация навыка отнимает все накопленные символы Электро, конвертируя их в энергию для Рэйзора.<br>На время длительности навыка волк сражается вместе с Рэйзором.<br><br><color style='color:#FFD780;'>Внутренний волк:</color><br> ·  Атакует вместе с обычными атаками Рэйзора, нанося <color style='color:#FFACFF;'>Электро урон</color>;<br> ·  Увеличивает скорость атаки и <color style='color:#FFACFF;'>Электро сопротивление</color> Рэйзора;<br> ·  Даёт Рэйзору иммунитет от урона, вызванного статусом <color style='color:#FFACFF;'>Заряжен</color>;<br> ·  Заряженные атаки Рэйзора становятся недоступны;<br> ·  Повышает устойчивость к прерыванию атак Рэйзора.<br><br>Эти эффекты заканчиваются, когда Рэйзор покидает бой.<br>Когда Рэйзор покидает бой, оставшееся время длительности навыка возвращается к нему в виде энергии. Макс. 10 ед. энергии.<br><br><i>Волк пробудился. Охота продолжается.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Razor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Burst DMG",
+                                "Desc": "Урон от взрыва",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -400,27 +400,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Soul Companion DMG",
+                                "Desc": "Урон волчьего духа",
                                 "ParamLevelList": [
-                                    "24.0% Normal Attack DMG",
-                                    "25.8% Normal Attack DMG",
-                                    "27.6% Normal Attack DMG",
-                                    "30.0% Normal Attack DMG",
-                                    "31.8% Normal Attack DMG",
-                                    "33.6% Normal Attack DMG",
-                                    "36.0% Normal Attack DMG",
-                                    "38.4% Normal Attack DMG",
-                                    "40.8% Normal Attack DMG",
-                                    "43.2% Normal Attack DMG",
-                                    "45.6% Normal Attack DMG",
-                                    "48.0% Normal Attack DMG",
-                                    "51.0% Normal Attack DMG",
-                                    "54.0% Normal Attack DMG",
-                                    "57.0% Normal Attack DMG"
+                                    "24.0% от урона обычной атаки",
+                                    "25.8% от урона обычной атаки",
+                                    "27.6% от урона обычной атаки",
+                                    "30.0% от урона обычной атаки",
+                                    "31.8% от урона обычной атаки",
+                                    "33.6% от урона обычной атаки",
+                                    "36.0% от урона обычной атаки",
+                                    "38.4% от урона обычной атаки",
+                                    "40.8% от урона обычной атаки",
+                                    "43.2% от урона обычной атаки",
+                                    "45.6% от урона обычной атаки",
+                                    "48.0% от урона обычной атаки",
+                                    "51.0% от урона обычной атаки",
+                                    "54.0% от урона обычной атаки",
+                                    "57.0% от урона обычной атаки"
                                 ]
                             },
                             {
-                                "Desc": "Normal ATK SPD Bonus",
+                                "Desc": "Скорость обычной атаки",
                                 "ParamLevelList": [
                                     "26.0%",
                                     "28.0%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Electro RES Bonus",
+                                "Desc": "Электро сопротивление",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "80.0%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "Длительность",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Awakening",
-                        "Desc": "Decreases <color style='color:#FFD780;'>Claw and Thunder</color>'s CD by 18%.<br>Using <color style='color:#FFD780;'>Lightning Fang</color> resets the CD of <color style='color:#FFD780;'>Claw and Thunder</color>.",
+                        "Name": "Пробуждение",
+                        "Desc": "Уменьшает время отката навыка <color style='color:#FFD780;'>Гром и когти</color> на 18%, также использование навыка <color style='color:#FFD780;'>Громовой клык</color> полностью сбрасывает его время отката.",
                         "Icon": "UI_Talent_S_Razor_05"
                     },
                     {
-                        "Name": "Hunger",
-                        "Desc": "When Razor's Energy is below 50%, increases Energy Recharge by 30%.",
+                        "Name": "Голод",
+                        "Desc": "Восстановление энергии Рэйзора увеличивается на 30%, когда количество его энергии опускается ниже 50%.",
                         "Icon": "UI_Talent_S_Razor_06"
                     },
                     {
-                        "Name": "Wolvensprint",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "Вольфенспринт",
+                        "Desc": "Уменьшает потребление выносливости активного персонажа во время спринта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Wolf's Instinct",
-                        "Desc": "Picking up an Elemental Orb or Particle increases Razor's DMG by 10% for 8s.",
+                        "Name": "Волчья натура",
+                        "Desc": "Подобранные элементальные сферы или частицы увеличивают урон Рэйзора на 10% в течение 8 сек.",
                         "Icon": "UI_Talent_S_Razor_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Suppression",
-                        "Desc": "Increases CRIT Rate against opponents with less than 30% HP by 10%.",
+                        "Name": "Подавление",
+                        "Desc": "Увеличивает шанс крит. попадания Рэйзора против врагов с HP ниже 30% на 10%.",
                         "Icon": "UI_Talent_S_Razor_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Soul Companion",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lightning Fang</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Родственная душа",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Громовой клык</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Razor_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Bite",
-                        "Desc": "When casting <color style='color:#FFD780;'>Claw and Thunder</color> (Press), opponents hit will have their DEF decreased by 15% for 7s.",
+                        "Name": "Укус",
+                        "Desc": "При попадании быстрое нажатие навыка <color style='color:#FFD780;'>Гром и Когти</color> понижает защиту противника на 15% в течение 7 сек.",
                         "Icon": "UI_Talent_S_Razor_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Sharpened Claws",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Claw and Thunder</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Заточенные когти",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Гром и когти</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Razor_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Lupus Fulguris",
-                        "Desc": "Every 10s, Razor's sword charges up, causing the next Normal Attack to release lightning that deals 100% of Razor's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.<br>When Razor is not using <color style='color:#FFD780;'>Lightning Fang</color>, a lightning strike on an opponent will grant Razor an Electro Sigil for <color style='color:#FFD780;'>Claw and Thunder</color>.",
+                        "Name": "Звезда Сириус",
+                        "Desc": "Каждые 10 сек. меч Рэйзора заряжается молнией, которая высвобождается при следующей обычной атаке и наносит <color style='color:#FFACFF;'>Электро урон</color>, равный 100% от силы атаки Рэйзора.<br>Если Рэйзор не находится под действием навыка <color style='color:#FFD780;'>Громовой клык</color>, каждое попадание молнией по врагу даёт ему символ Электро навыка <color style='color:#FFD780;'>Гром и когти</color>.",
                         "Icon": "UI_Talent_S_Razor_04"
                     }
                 ]

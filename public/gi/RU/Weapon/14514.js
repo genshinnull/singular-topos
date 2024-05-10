@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Увеличивает HP на <color style='color:#99FFFFFF'>16%</color> / <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>24%</color> / <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>32%</color> . Когда текущее HP персонажа повышается или понижается, урон заряженной атаки увеличивается на <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>22%</color> / <color style='color:#99FFFFFF'>26%</color> / <color style='color:#99FFFFFF'>30%</color>  на 4 сек. Эффект складывается до 3 раз и возникает не чаще, чем 1 раз в 0,3 сек. При получении 3 уровней или обновлении времени длительности 3 уровня восстанавливается <color style='color:#99FFFFFF'>8</color> / <color style='color:#99FFFFFF'>9</color> / <color style='color:#99FFFFFF'>10</color> / <color style='color:#99FFFFFF'>11</color> / <color style='color:#99FFFFFF'>12</color>  ед. энергии. Восстанавливать энергию таким образом можно 1 раз в 12 сек."
                 ]
             }
         }

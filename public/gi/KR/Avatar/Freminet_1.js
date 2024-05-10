@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Flowing Eddies",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 소용돌이 검",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>대검으로 최대 4번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>스태미나를 지속적으로 소모해 대검을 휘둘러 주변의 적을 공격한다.<br>회전 종료 시 추가로 한 번 더 강력하게 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "84.238%",
                                     "91.094%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "80.676%",
                                     "87.242%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "101.904%",
                                     "110.198%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "123.805%",
                                     "133.882%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "강공격 순환 피해",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "강공격 종결 피해",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt",
+                                    "초당 40.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "최대 지속 시간",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초",
+                                    "5.0초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Pressurized Floe",
-                        "Desc": "Performs an upward thrust that deals <color style='color:#99FFFF;'>Cryo DMG</color> and causes Freminet to enter Pers Timer for 10s.<br>While Pers Timer is active, his Elemental Skill will turn into Shattering Pressure.<br><br><color style='color:#FFD780;'>Shattering Pressure</color><br>Executes different sorts of attacks based on the Pressure Level of Pers Timer, and then cancels Pers Timer.<br> · Level 0: Unleashes a vertical cut, dealing <color style='color:#99FFFF;'>Cryo DMG</color>.<br> · Levels 1 to 3: Unleashes a vertical cut alongside Pers, dealing <color style='color:#99FFFF;'>Cryo DMG</color> and Physical DMG. DMG dealt scales based on Pressure Level.<br> · Level 4: Borrows the power of a fully-pressurized Pers to deal Physical DMG. Meanwhile, Normal Attack: Flowing Eddies will be replaced by Shattering Pressure.<br><br><color style='color:#FFD780;'>Pers Timer</color><br>When Freminet uses Normal Attacks, he will also unleash waves of frost that deal <color style='color:#99FFFF;'>Cryo DMG</color> and increase Pers's Pressure Level.<br>The accompanying <color style='color:#99FFFF;'>Cryo DMG</color> dealt this way is considered Elemental Skill DMG.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, after using the upward thrust, a Spiritbreath Thorn in the form of another upward thrust will be created, dealing Pneuma-aligned <color style='color:#99FFFF;'>Cryo DMG</color>.<br><br><i>To immobilize one's opponent without taking their life can also be considered something of a \"survival\" strategy that one may choose.</i><br><i>\"Pers... I leave the rest to you.\"</i>",
+                        "Name": "얼음 가압",
+                        "Desc": "올려치기 공격으로 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 주고 10초 동안 지속되는 페어 카운트 상태에 진입한다.<br>페어 카운트 상태 시 원소전투 스킬은 고압 분쇄로 전환된다.<br><br><color style='color:#FFD780;'>고압 분쇄</color><br>페어 카운트의 압력 단계에 따라 각각 다른 공격을 펼치고 페어 카운트 상태를 제거한다:<br> · 0단: 세로 베기로 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br> · 1단~3단: 세로 베기로 페어와 협동해 <color style='color:#99FFFF;'>얼음 원소 피해</color>와 물리 피해를 준다. 피해는 압력 단계에 따라 달라진다.<br> · 4단: 압력으로 가득 찬 페어의 힘으로 물리 피해를 준다. 이때 「일반 공격 · 소용돌이 검」은 고압 분쇄로 변경된다.<br><br><color style='color:#FFD780;'>페어 카운트</color><br>프레미네가 일반 공격 시, 동시에 얼음서리를 발동해 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 주고 페어 카운트의 압력 단계를 증가시킨다.<br>동시에 준 <color style='color:#99FFFF;'>얼음 원소 피해</color>는 원소전투 스킬 피해로 간주한다.<br><br><color style='color:#FFD780;'>아르케의 힘: 프뉴마</color><br>일정 시간마다 올려치기 공격 후, 올려치기 공격을 하는 영혼의 쐐기를 형성해 프뉴마 성질의 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>상대를 죽이는 것이 아니라 행동을 방해하는 것은, 「생존」을 위해 선택한 일종의 전략이다.</i><br><i>「페어… 부탁할게」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Freminet_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Upward Thrust DMG",
+                                "Desc": "올려치기 공격 피해",
                                 "ParamLevelList": [
                                     "83.04%",
                                     "89.268%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Frost DMG",
+                                "Desc": "얼음서리 피해",
                                 "ParamLevelList": [
                                     "7.16%",
                                     "7.697%",
@@ -271,7 +271,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Level 0 Shattering Pressure DMG",
+                                "Desc": "0단 고압 분쇄 피해",
                                 "ParamLevelList": [
                                     "200.48%",
                                     "215.516%",
@@ -291,67 +291,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Level 1 Shattering Pressure DMG",
+                                "Desc": "1단 고압 분쇄 피해",
                                 "ParamLevelList": [
-                                    "100.24% Cryo + 48.688% Physical",
-                                    "107.758% Cryo + 52.34% Physical",
-                                    "115.276% Cryo + 55.991% Physical",
-                                    "125.3% Cryo + 60.86% Physical",
-                                    "132.818% Cryo + 64.512% Physical",
-                                    "140.336% Cryo + 68.163% Physical",
-                                    "150.36% Cryo + 73.032% Physical",
-                                    "160.384% Cryo + 77.901% Physical",
-                                    "170.408% Cryo + 82.77% Physical",
-                                    "180.432% Cryo + 87.638% Physical",
-                                    "190.456% Cryo + 92.507% Physical",
-                                    "200.48% Cryo + 97.376% Physical",
-                                    "213.01% Cryo + 103.462% Physical",
-                                    "225.54% Cryo + 109.548% Physical",
-                                    "238.07% Cryo + 115.634% Physical"
+                                    "100.24% 얼음 원소+48.688% 물리",
+                                    "107.758% 얼음 원소+52.34% 물리",
+                                    "115.276% 얼음 원소+55.991% 물리",
+                                    "125.3% 얼음 원소+60.86% 물리",
+                                    "132.818% 얼음 원소+64.512% 물리",
+                                    "140.336% 얼음 원소+68.163% 물리",
+                                    "150.36% 얼음 원소+73.032% 물리",
+                                    "160.384% 얼음 원소+77.901% 물리",
+                                    "170.408% 얼음 원소+82.77% 물리",
+                                    "180.432% 얼음 원소+87.638% 물리",
+                                    "190.456% 얼음 원소+92.507% 물리",
+                                    "200.48% 얼음 원소+97.376% 물리",
+                                    "213.01% 얼음 원소+103.462% 물리",
+                                    "225.54% 얼음 원소+109.548% 물리",
+                                    "238.07% 얼음 원소+115.634% 물리"
                                 ]
                             },
                             {
-                                "Desc": "Level 2 Shattering Pressure DMG",
+                                "Desc": "2단 고압 분쇄 피해",
                                 "ParamLevelList": [
-                                    "70.168% Cryo + 85.204% Physical",
-                                    "75.431% Cryo + 91.594% Physical",
-                                    "80.693% Cryo + 97.985% Physical",
-                                    "87.71% Cryo + 106.505% Physical",
-                                    "92.973% Cryo + 112.895% Physical",
-                                    "98.235% Cryo + 119.286% Physical",
-                                    "105.252% Cryo + 127.806% Physical",
-                                    "112.269% Cryo + 136.326% Physical",
-                                    "119.286% Cryo + 144.847% Physical",
-                                    "126.302% Cryo + 153.367% Physical",
-                                    "133.319% Cryo + 161.888% Physical",
-                                    "140.336% Cryo + 170.408% Physical",
-                                    "149.107% Cryo + 181.059% Physical",
-                                    "157.878% Cryo + 191.709% Physical",
-                                    "166.649% Cryo + 202.36% Physical"
+                                    "70.168% 얼음 원소+85.204% 물리",
+                                    "75.431% 얼음 원소+91.594% 물리",
+                                    "80.693% 얼음 원소+97.985% 물리",
+                                    "87.71% 얼음 원소+106.505% 물리",
+                                    "92.973% 얼음 원소+112.895% 물리",
+                                    "98.235% 얼음 원소+119.286% 물리",
+                                    "105.252% 얼음 원소+127.806% 물리",
+                                    "112.269% 얼음 원소+136.326% 물리",
+                                    "119.286% 얼음 원소+144.847% 물리",
+                                    "126.302% 얼음 원소+153.367% 물리",
+                                    "133.319% 얼음 원소+161.888% 물리",
+                                    "140.336% 얼음 원소+170.408% 물리",
+                                    "149.107% 얼음 원소+181.059% 물리",
+                                    "157.878% 얼음 원소+191.709% 물리",
+                                    "166.649% 얼음 원소+202.36% 물리"
                                 ]
                             },
                             {
-                                "Desc": "Level 3 Shattering Pressure DMG",
+                                "Desc": "3단 고압 분쇄 피해",
                                 "ParamLevelList": [
-                                    "40.096% Cryo + 121.72% Physical",
-                                    "43.103% Cryo + 130.849% Physical",
-                                    "46.11% Cryo + 139.978% Physical",
-                                    "50.12% Cryo + 152.15% Physical",
-                                    "53.127% Cryo + 161.279% Physical",
-                                    "56.134% Cryo + 170.408% Physical",
-                                    "60.144% Cryo + 182.58% Physical",
-                                    "64.154% Cryo + 194.752% Physical",
-                                    "68.163% Cryo + 206.924% Physical",
-                                    "72.173% Cryo + 219.096% Physical",
-                                    "76.182% Cryo + 231.268% Physical",
-                                    "80.192% Cryo + 243.44% Physical",
-                                    "85.204% Cryo + 258.655% Physical",
-                                    "90.216% Cryo + 273.87% Physical",
-                                    "95.228% Cryo + 289.085% Physical"
+                                    "40.096% 얼음 원소+121.72% 물리",
+                                    "43.103% 얼음 원소+130.849% 물리",
+                                    "46.11% 얼음 원소+139.978% 물리",
+                                    "50.12% 얼음 원소+152.15% 물리",
+                                    "53.127% 얼음 원소+161.279% 물리",
+                                    "56.134% 얼음 원소+170.408% 물리",
+                                    "60.144% 얼음 원소+182.58% 물리",
+                                    "64.154% 얼음 원소+194.752% 물리",
+                                    "68.163% 얼음 원소+206.924% 물리",
+                                    "72.173% 얼음 원소+219.096% 물리",
+                                    "76.182% 얼음 원소+231.268% 물리",
+                                    "80.192% 얼음 원소+243.44% 물리",
+                                    "85.204% 얼음 원소+258.655% 물리",
+                                    "90.216% 얼음 원소+273.87% 물리",
+                                    "95.228% 얼음 원소+289.085% 물리"
                                 ]
                             },
                             {
-                                "Desc": "Level 4 Shattering Pressure DMG",
+                                "Desc": "4단 고압 분쇄 피해",
                                 "ParamLevelList": [
                                     "243.44%",
                                     "261.698%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn DMG",
+                                "Desc": "영혼의 쐐기 피해",
                                 "ParamLevelList": [
                                     "14.4%",
                                     "15.48%",
@@ -391,56 +391,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn Interval",
+                                "Desc": "영혼의 쐐기 간격",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Shadowhunter's Ambush",
-                        "Desc": "Unleashes a wave of untouchable cold, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>, resetting the CD of the Elemental Skill \"Pressurized Floe,\" and causing Freminet to enter the Subnautical Hunter mode for 10s.<br><br>While in Subnautical Hunter mode, Freminet's resistance to interruption will increase, and his Elemental Skill \"Pressurized Floe\" will obtain the following buffs:<br> · CD is decreased by 70%.<br> · Normal Attacks will increase the Pers Timer by 1 additional Pressure Level, and the frost released by his Normal Attacks deal 200% of their original DMG.<br><br>These effects will be canceled when Freminet leaves the field.<br><br><i>\"Now... I have no need of any extraneous noise.\"</i>",
+                        "Name": "심해의 맹습",
+                        "Desc": "만질 수 없는 한기를 발동해 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 주고 원소전투 스킬 「얼음 가압」의 재사용 대기시간을 초기화한다. 또한 잠수 사냥 모드에 진입한다. 지속 시간: 10초.<br><br>잠수 사냥 모드 상태 시, 프레미네의 경직 저항력이 증가하고 원소전투 스킬 「얼음 가압」이 아래와 같이 강화된다:<br> · 재사용 대기시간이 70% 감소한다.<br> · 일반 공격 시 페어 카운트 압력 단계가 추가로 1단계 증가하고, 일반 공격으로 발동한 얼음서리가 기존의 200%만큼 피해를 준다.<br><br>해당 효과는 프레미네가 퇴장할 때 사라진다.<br><br><i>「이제… 잡음을 제거할 때야」</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Freminet_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "318.4%",
                                     "342.28%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Saturation Deep Dive",
-                        "Desc": "When Freminet unleashes <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color>, if Pers Timer has yet to reach Pressure Level 4, the CD of Pressurized Floe will be decreased by 1s.",
+                        "Name": "포화 잠수",
+                        "Desc": "<color style='color:#FFD780;'>얼음 가압 · 고압 분쇄</color> 발동 시, 페어 카운트의 압력 단계가 4단 미만일 경우, 얼음 가압의 재사용 대기시간이 1초 감소한다",
                         "Icon": "UI_Talent_S_Freminet_05"
                     },
                     {
-                        "Name": "Parallel Condensers",
-                        "Desc": "When Freminet triggers Shatter against opponents, the DMG dealt by <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color> will be increased by 40% for 5s.",
+                        "Name": "병류식 냉각 장치",
+                        "Desc": "프레미네가 적에게 쇄빙 반응을 발동한 후, <color style='color:#FFD780;'>얼음 가압 · 고압 분쇄</color>로 주는 피해가 40% 증가한다. 지속 시간: 5초",
                         "Icon": "UI_Talent_S_Freminet_06"
                     },
                     {
-                        "Name": "Deepwater Navigation",
-                        "Desc": "Decreases Aquatic Stamina consumption for your own party members by 35%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "심해 길잡이",
+                        "Desc": "파티 내 자신의 캐릭터가 소모하는 수중 스태미나가 35% 감소한다.<br>완전히 같은 효과의 고유 특성과 중첩되지 않는다",
                         "Icon": "UI_Talent_S_Freminet_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Dreams of the Foamy Deep",
-                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color> will be increased by 15%.",
+                        "Name": "심해와 거품의 꿈",
+                        "Desc": "<color style='color:#FFD780;'>얼음 가압 · 고압 분쇄</color>의 치명타 확률이 15% 증가한다",
                         "Icon": "UI_Talent_S_Freminet_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Penguins and the Land of Plenty",
-                        "Desc": "Unleashing <color style='color:#FFD780;'>Pressurized Floe: Shattering Pressure</color> will restore 2 Energy to Freminet. If a Pressure Level 4 Shattering Pressure is unleashed, this will restore 3 Energy.",
+                        "Name": "펭귄과 풍요의 나라",
+                        "Desc": "<color style='color:#FFD780;'>얼음 가압 · 고압 분쇄</color>를 발동하면 프레미네가 원소 에너지를 2pt 회복한다. 발동한 고압 분쇄가 4단인 경우 3pt를 회복한다",
                         "Icon": "UI_Talent_S_Freminet_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Song of the Eddies and Bleached Sands",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Flowing Eddies</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "소용돌이와 모래의 노래",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격 · 소용돌이 검</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Freminet_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Dance of the Snowy Moon and Flute",
-                        "Desc": "After Freminet triggers Frozen, Shatter, or Superconduct against opponents, his ATK will be increased by 9% for 6s. Max 2 stacks. This can be triggered once every 0.3s.",
+                        "Name": "달과 갈대 피리의 춤",
+                        "Desc": "프레미네가 적에게 빙결, 쇄빙, 초전도 반응 발동 후, 공격력이 9% 증가한다. 지속 시간: 6초. 최대 중첩수: 2스택. 0.3초마다 최대 1회 발동된다",
                         "Icon": "UI_Talent_S_Freminet_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Nights of Hearth and Happiness",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Pressurized Floe</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "난로와 웃음의 밤",
+                        "Desc": "<color style='color:#FFD780;'>얼음 가압</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Freminet_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Moment of Waking and Resolve",
-                        "Desc": "After Freminet triggers Frozen, Shatter, or Superconduct against opponents, his CRIT DMG will be increased by 12% for 6s. Max 3 stacks. This can be triggered once every 0.3s.",
+                        "Name": "각성과 결심의 순간",
+                        "Desc": "프레미네가 적에게 빙결, 쇄빙, 초전도 반응 발동 후, 치명타 피해가 12% 증가한다. 지속 시간: 6초. 최대 중첩수: 3스택. 0.3초마다 최대 1회 발동된다",
                         "Icon": "UI_Talent_S_Freminet_04"
                     }
                 ]

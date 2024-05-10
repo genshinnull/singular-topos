@@ -504,7 +504,7 @@ var _skills = {
     "11113": {
         "_id": 11113,
         "Name": "Darkgold Wolfbite",
-        "Desc": "Deals <b>3</b> <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Lingering Icicles</color>.<br><color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> This Skill costs 1 less Elemental Die (Max 2 less Cost).",
+        "Desc": "Deals <b>2</b> <b><color style='color:#99FFFF;'>[b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Lingering Icicles</color>.<br><color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> This Skill costs 1 less Elemental Die (Cost can be reduced by up to 2).",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -542,7 +542,7 @@ var _skills = {
     "11116": {
         "_id": 11116,
         "Name": "Darkgold Wolfbite",
-        "Desc": "<color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> Elemental Burst costs 1 less Elemental Die (Max 2 less Cost).",
+        "Desc": "<color style='color:#FFFFFFFF'>When this character takes DMG or is healed 2 times in total this Round:</color> Elemental Burst costs 1 less Elemental Die (Cost can be reduced by up to 2).",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -999,7 +999,7 @@ var _skills = {
     "12093": {
         "_id": 12093,
         "Name": "Depth-Clarion Dice",
-        "Desc": "Deals <b>1</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Exquisite Throw</color>.",
+        "Desc": "Deals <b>3</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Exquisite Throw</color>.",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -1109,7 +1109,7 @@ var _skills = {
     "12112": {
         "_id": 12112,
         "Name": "Salon Solitaire",
-        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Ousia state. Summons <color style='color:#FFFFFFFF'>Salon Members</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Pneuma state, she will summon <color style='color:#FFFFFFFF'>Singer of Many Waters</color> instead)",
+        "Desc": "<color style='color:#FFFFFFFF'>Furina</color> is currently in the [b]3504[a]Arkhe: Ousia state. Summons <color style='color:#FFFFFFFF'>Salon Members</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Pneuma state, she will summon <color style='color:#FFFFFFFF'>Singer of Many Waters</color> instead)",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -1125,12 +1125,12 @@ var _skills = {
     "12113": {
         "_id": 12113,
         "Name": "Let the People Rejoice",
-        "Desc": "Deals <b>3</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Universal Revelry</color>.",
+        "Desc": "Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>, creates 1 <color style='color:#FFFFFFFF'>Universal Revelry</color>.",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
         "Cost": {
-            "GCG_COST_DICE_HYDRO": 3,
+            "GCG_COST_DICE_HYDRO": 4,
             "GCG_COST_ENERGY": 2
         },
         "SP": 0,
@@ -1181,7 +1181,7 @@ var _skills = {
     "12122": {
         "_id": 12122,
         "Name": "Salon Solitaire",
-        "Desc": "Furina is currently in the [b]3504[a]Arkhe: Pneuma state. Summons <color style='color:#FFFFFFFF'>Singer of Many Waters</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Ousia state, she will summon <color style='color:#FFFFFFFF'>Salon Members</color> instead)",
+        "Desc": "<color style='color:#FFFFFFFF'>Furina</color> is currently in the [b]3504[a]Arkhe: Pneuma state. Summons <color style='color:#FFFFFFFF'>Singer of Many Waters</color>.<br>(When Furina is in the [b]3505[a]Arkhe: Ousia state, she will summon <color style='color:#FFFFFFFF'>Salon Members</color> instead)",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -1735,7 +1735,7 @@ var _skills = {
     "13122": {
         "_id": 13122,
         "Name": "Sweeping Fervor",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color></color></b>, randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card with the highest Elemental Dice Cost in your Hand, and creates 1 <color style='color:#FFFFFFFF'>Shield of Passion</color>.",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FF9999;'>[b]2103[a]<color style='color:#FF9999FF'>Pyro DMG</color></color></b>, randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card with the highest original Elemental Dice Cost in your Hand, and creates 1 <color style='color:#FFFFFFFF'>Shield of Passion</color>.",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3042,7 +3042,7 @@ var _skills = {
     "16074": {
         "_id": 16074,
         "Name": "Spear Flourish",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color></color></b>. If you have <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> at least 1 card this Round, this deals +1 DMG.",
+        "Desc": "Deals <b>2</b> <b><color style='color:#FFE699;'>[b]2106[a]<color style='color:#FFE699FF'>Geo DMG</color></color></b>. If you have <color style='color:#FFFFFFFF'>Discard</color>ed or used at least 1 card for <color style='color:#FFFFFFFF'>Tune</color> this Round, this deals +1 DMG.",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3934,7 +3934,7 @@ var _skills = {
     "22042": {
         "_id": 22042,
         "Name": "Starfall Shower",
-        "Desc": "Deals <b>2</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. This character deals +1 DMG for every 3 <color style='color:#FFFFFFFF'>Anomalous Anatomy</color> they have (Max +4.) After this, <color style='color:#FFFFFFFF'>Discard</color> the card with the highest Elemental Dice Cost in your Hand.",
+        "Desc": "Deals <b>1</b> <b><color style='color:#80C0FF;'>[b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color></color></b>. This character deals +1 DMG for every 3 additional max HP provided by <color style='color:#FFFFFFFF'>Insatiable Appetite</color> (Max +4.) After this, <color style='color:#FFFFFFFF'>Discard</color> 1 card with the highest original Elemental Dice Cost in your Hand.",
         "Tag": [
             "GCG_SKILL_TAG_E"
         ],
@@ -3942,9 +3942,7 @@ var _skills = {
             "GCG_COST_DICE_HYDRO": 3
         },
         "SP": 1,
-        "C": [
-            122042
-        ]
+        "C": []
     },
     "22043": {
         "_id": 22043,
@@ -5205,7 +5203,7 @@ var _skills = {
     "27024": {
         "_id": 27024,
         "Name": "Invokation of Propagation",
-        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> and randomly place them into your deck. After you summon 4 <color style='color:#FFFFFFFF'>Proliferated Organism</color>, this character gains <color style='color:#FFFFFFFF'>Reignited Heart of Oasis</color> and obtains 2 <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>Shield</color></color>.",
+        "Desc": "(Passive) When battle begins, create 6 <color style='color:#FFFFFFFF'>Awaken, My Kindred</color> and place them randomly into your deck. After you summon 4 <color style='color:#FFFFFFFF'>Proliferated Organism</color>, this character gains <color style='color:#FFFFFFFF'>Reignited Heart of Oasis</color> and obtains 2 <color style='color:#FFFFFFFF'>[b]4007[a]<color style='color:#FFFFFFFF'>Shield</color></color> points.",
         "Tag": [
             "GCG_SKILL_TAG_PASSIVE"
         ],
@@ -5733,7 +5731,7 @@ var _skills = {
     "30103": {
         "_id": 30103,
         "Name": "Energy Burst: Pneuma",
-        "Desc": "Deals <b>2</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
+        "Desc": "Deals <b>3</b> <b><color style='color:#FFFFFF;'>[b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color></color></b>. This character gains <color style='color:#FFFFFFFF'>Energy Boost: Pneuma</color>.",
         "Tag": [
             "GCG_SKILL_TAG_Q"
         ],
@@ -8596,7 +8594,7 @@ var _ref = {
     "111062": {
         "_id": 111062,
         "Name": "Lightfall Sword",
-        "Desc": "<color style='color:#FFFFFFFF'>When Eula uses a Normal Attack or Elemental Skill</color>, this card will accumulate 2 <color style='color:#FFFFFFFF'>Zeal stacks</color>, but Eula will not gain Energy.<br><color style='color:#FFFFFFFF'>End Phase:</color> Discard this card and deal 3 [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color>. Each Zeal stack adds 1 DMG to this damage instance.<br>(Effects on this card's <color style='color:#FFFFFFFF'>Usage(s)</color> will apply to <color style='color:#FFFFFFFF'>Zeal</color>.)",
+        "Desc": "<color style='color:#FFFFFFFF'>When Eula uses a Normal Attack or Elemental Skill:</color> This card will accumulate 2 <color style='color:#FFFFFFFF'>Zeal</color> stacks, but Eula will not gain Energy.<br><color style='color:#FFFFFFFF'>End Phase:</color> Discard this card and deal 3 [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color>. Each <color style='color:#FFFFFFFF'>Zeal</color> stack adds 1 DMG to this damage instance.<br>(Effects on this card's <color style='color:#FFFFFFFF'>Usage(s)</color> will apply to <color style='color:#FFFFFFFF'>Zeal</color> stacks.)",
         "Tag": [],
         "Cost": {}
     },
@@ -8668,7 +8666,7 @@ var _ref = {
     "111111": {
         "_id": 111111,
         "Name": "Chilling Penalty",
-        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> If this character has at least 6 HP remaining, this Skill costs 1 less [b]1101[a]<color style='color:#99FFFFFF'>Cryo Die</color>, deals +2 DMG, and deals 1 <color style='color:#FFFFFFFF'>Piercing DMG</color>.<br>If the character has no more than 5 HP, deals +1 DMG and heals the character once the Skill is finalized for 2 HP.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
+        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> If this character has at least 6 HP remaining, this Skill costs 1 less [b]1101[a]<color style='color:#99FFFFFF'>Cryo Die</color>, deals +2 DMG, and deals 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to themselves.<br>If the character has no more than 5 HP, deals +1 DMG and heals the character once the Skill is finalized for 2 HP.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 2</color>",
         "Tag": [],
         "Cost": {}
     },
@@ -8817,7 +8815,7 @@ var _ref = {
     "112101": {
         "_id": 112101,
         "Name": "Sourcewater Droplet",
-        "Desc": "<color style='color:#FFFFFFFF'>After Neuvillette uses a Normal Attack:</color> Heals the character for 2 HP. After this, <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Equitable Judgment</color></color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 3 stacks.)",
+        "Desc": "<color style='color:#FFFFFFFF'>After Neuvillette uses a Normal Attack:</color> Heals Neuvillette for 2 HP. If Neuvillette is your active character, then <color style='color:#FFFFFFFF'>Prepare Skill</color>: <color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Equitable Judgment</color></color>.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 3 stacks.)",
         "Tag": [],
         "Cost": {}
     },
@@ -9432,7 +9430,7 @@ var _ref = {
     "117082": {
         "_id": 117082,
         "Name": "Burst Scan",
-        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Core or Bountiful Core, -1 to their <color style='color:#FFFFFFFF'>Usage(s)</color>, and <color style='color:#FFFFFFFF'>Discard</color> 1 card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the Elemental Dice Cost of the card you <color style='color:#FFFFFFFF'>Discard</color> +1.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 3 stacks)",
+        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Core or Bountiful Core, -1 to their <color style='color:#FFFFFFFF'>Usage(s)</color>, and <color style='color:#FFFFFFFF'>Discard</color> the card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the original Elemental Dice Cost of the card you <color style='color:#FFFFFFFF'>Discard</color> +1.<br><color style='color:#FFFFFFFF'><color style='color:#FFFFFFFF'>Usage(s)</color>: 1</color> (Can stack. Max 3 stacks)",
         "Tag": [],
         "Cost": {}
     },
@@ -9560,21 +9558,14 @@ var _ref = {
     "122041": {
         "_id": 122041,
         "Name": "Deep Devourer's Domain",
-        "Desc": "Your <color style='color:#FFFFFFFF'>Discard</color> or <color style='color:#FFFFFFFF'>Tune</color> cards will be consumed.<br>For every 3 cards consumed, the All-Devouring Narwhal gains 1 extra Max HP. If there are any 2 Cards amongst these that have the same Cost, gain 1 extra Max HP. If any 3 Cards have the same Cost, gain 1 extra Max HP again.",
-        "Tag": [],
-        "Cost": {}
-    },
-    "122042": {
-        "_id": 122042,
-        "Name": "Anomalous Anatomy",
-        "Desc": "Each stack grants 1 Max HP to the <color style='color:#FFFFFFFF'>All-Devouring Narwhal</color>.",
+        "Desc": "Cards you have <color style='color:#FFFFFFFF'>Discard</color>ed or used for <color style='color:#FFFFFFFF'>Tune</color> will be consumed.<br><color style='color:#FFFFFFFF'>For every 3 cards consumed</color>, the All-Devouring Narwhal gains 1 extra Max HP. If there are any 2 Cards amongst these that have the same original Cost, gain 1 extra Max HP. If 3 Cards are the same, gain an additional 1 extra Max HP.",
         "Tag": [],
         "Cost": {}
     },
     "122043": {
         "_id": 122043,
         "Name": "Dark Shadow",
-        "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Gain \"Attack Power\" equal to the Cost of the devoured card with the highest Cost, and gain <color style='color:#FFFFFFFF'>Usage(s)</color> based on the number of devoured Cards with said Cost.<br><color style='color:#FFFFFFFF'>End Phase and when you declare the end of your Round:</color> Deals [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color> equal to \"Attack Power.\"<br><color style='color:#FFFFFFFF'>When your active character takes DMG:</color> If this card has at least 3 <color style='color:#FFFFFFFF'>Usage(s)</color> remaining, first consume 1 <color style='color:#FFFFFFFF'>Usage(s)</color> to reduce DMG taken by 1. Once the DMG has been finalized, this card's <color style='color:#FFFFFFFF'>Usage(s)</color> -1.",
+        "Desc": "<color style='color:#FFFFFFFF'>When played:</color> Gain \"Attack Power\" equal to the Elemental Dice Cost of the devoured card with the highest Cost, and gain <color style='color:#FFFFFFFF'>Usage(s)</color> based on the number of devoured Cards with said Cost.<br><color style='color:#FFFFFFFF'>End Phase and when you declare the end of your Round:</color> Deals [b]2104[a]<color style='color:#FFACFFFF'>Electro DMG</color> equal to \"Attack Power.\"<br><color style='color:#FFFFFFFF'>When your active character takes DMG:</color> If this card has at least 3 <color style='color:#FFFFFFFF'>Usage(s)</color> remaining, first consume 1 <color style='color:#FFFFFFFF'>Usage(s)</color> to reduce DMG taken by 1. Once the DMG has been finalized, this card's <color style='color:#FFFFFFFF'>Usage(s)</color> -1.",
         "Tag": [],
         "Cost": {}
     },
@@ -9739,7 +9730,7 @@ var _ref = {
     "124051": {
         "_id": 124051,
         "Name": "Bonecruncher's Energy Block",
-        "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 Card with the highest Cost in your Hand and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color> instead. (Can play 1 such card per Round)",
+        "Desc": "Randomly <color style='color:#FFFFFFFF'>Discard</color> 1 card from your Hand whose original Elemental Dice Cost is the highest and create 1 Elemental Die of the same Type as your active character. If your active character is a [b]3506[a]Consecrated Beast, then they gain 1 <color style='color:#FFFFFFFF'>[b]1110[a]Energy</color>. (Can play 1 such card per Round)",
         "Tag": [],
         "Cost": {},
         "Ref": 3,
@@ -9804,7 +9795,7 @@ var _ref = {
     "127011": {
         "_id": 127011,
         "Name": "Radical Vitality",
-        "Desc": "<color style='color:#FFFFFFFF'>After this character deals or takes Elemental DMG:</color> Gain 1 stack of <color style='color:#FFFFFFFF'>Radical Vitality</color>. (Max 3 stacks)<br><color style='color:#FFFFFFFF'>End Phase:</color> If <color style='color:#FFFFFFFF'>Radical Vitality</color> stacks reach maximum, they will be cleared and the character will lose all Energy.",
+        "Desc": "<color style='color:#FFFFFFFF'>After this character deals or takes Elemental DMG:</color> Gain 1 stack of <color style='color:#FFFFFFFF'>Radical Vitality</color>. (Max 3 stacks)<br><color style='color:#FFFFFFFF'>End Phase:</color> If <color style='color:#FFFFFFFF'>Radical Vitality</color> stacks reach the maximum limit, they will be cleared and the character will lose all Energy.",
         "Tag": [],
         "Cost": {}
     },
@@ -9836,7 +9827,7 @@ var _ref = {
     "127027": {
         "_id": 127027,
         "Name": "Reignited Heart of Oasis",
-        "Desc": "The attached character deals +3 DMG. <color style='color:#FFFFFFFF'>After the attached character uses a Skill:</color> Remove the <color style='color:#FFFFFFFF'>Oasis Nourishment</color> on your side. Each stack removed heals the attached character for 1 HP.",
+        "Desc": "The character to which this is attached deals +3 DMG. <color style='color:#FFFFFFFF'>After the character to which this is attached uses a Skill:</color> Remove the <color style='color:#FFFFFFFF'>Oasis Nourishment</color> on your side. Each stack removed heals the attached character for 1 HP.",
         "Tag": [],
         "Cost": {}
     },
@@ -9850,7 +9841,7 @@ var _ref = {
     "130091": {
         "_id": 130091,
         "Name": "Energy Boost: Ousia",
-        "Desc": "When the Frame Enhancement: Ousia attached to this character takes effect, they will deal +1 additional DMG.",
+        "Desc": "When the Frame Enhancement: Ousia attached to this character takes effect, all your characters will deal +1 additional DMG.",
         "Tag": [],
         "Cost": {}
     },
@@ -9961,7 +9952,7 @@ var _ref = {
     "132081": {
         "_id": 132081,
         "Name": "Area Alert Mek - Ousia",
-        "Desc": "<color style='color:#FFFFFFFF'>After your opponent plays 3 Action Cards</color>, deal 1 [b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color>.<br><color style='color:#FFFFFFFF'>When taking DMG from a character with [b]3505[a]Arkhe: Pneuma:</color> Cancel this effect.",
+        "Desc": "<color style='color:#FFFFFFFF'>After your opponent plays 3 Action Cards:</color> Deal 1 [b]2101[a]<color style='color:#99FFFFFF'>Cryo DMG</color>.<br><color style='color:#FFFFFFFF'>When taking DMG from a character with [b]3505[a]Arkhe: Pneuma:</color> Cancel this effect.",
         "Tag": [],
         "Cost": {}
     },
@@ -10669,11 +10660,11 @@ var _keyword = {
     },
     "1029": {
         "Name": "<color style='color:#FFFFFFFF'>Revelry</color>",
-        "Desc": "Your side deals +1 DMG.<br><color style='color:#FFFFFFFF'>Usages: 1</color> (Can stack. No stack limit)"
+        "Desc": "Your side deals +1 DMG. (Including Swirl DMG triggered by Characters)<br><color style='color:#FFFFFFFF'>Usages: 1</color> (Can stack. No stack limit)"
     },
     "1030": {
         "Name": "<color style='color:#FFFFFFFF'>Center of Attention</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> dealt by the character is converted to [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>.If the character is in the [b]3504[a]Ousia state, heal all of your characters on standby for 1 HP. If the character is in the [b]3505[a]Pneuma state, +2 DMG for this instance, but deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG.<br><color style='color:#FFFFFFFF'>Usage(s): 1</color>"
+        "Desc": "<color style='color:#FFFFFFFF'>When the character uses a Normal Attack:</color> [b]2100[a]<color style='color:#FFFFFFFF'>Physical DMG</color> dealt by the character is converted to [b]2102[a]<color style='color:#80C0FFFF'>Hydro DMG</color>. If the character is in the [b]3504[a]Ousia state, heal all of your characters on standby for 1 HP. If the character is in the [b]3505[a]Pneuma state, deal +2 DMG for this instance, but deal 1 <color style='color:#FFFFFFFF'>Piercing DMG</color> to your character who has taken the least DMG.<br><color style='color:#FFFFFFFF'>Usage(s): 1</color>"
     },
     "1031": {
         "Name": "<color style='color:#FFFFFFFF'>Salon Members</color>",
@@ -10685,7 +10676,7 @@ var _keyword = {
     },
     "1033": {
         "Name": "<color style='color:#FFFFFFFF'>Burst Scan</color>",
-        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Cores or Bountiful Cores, -1 to their <color style='color:#FFFFFFFF'>Usages</color>, and <color style='color:#FFFFFFFF'>Discard</color> 1 card at the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the Elemental Dice Cost of the destroyed card +1.<br><color style='color:#FFFFFFFF'>Usage: 1</color> (Can stack. Max 3 stacks)"
+        "Desc": "<color style='color:#FFFFFFFF'>Before either side chooses their action:</color> If your side has Dendro Cores or Bountiful Cores, their <color style='color:#FFFFFFFF'>Usages</color> are decreased by 1, and <color style='color:#FFFFFFFF'>Discard</color> 1 card from the top of your deck. After this, deal [b]2107[a]<color style='color:#7EC236FF'>Dendro DMG</color> equal to the Elemental Dice Cost of the destroyed card +1.<br><color style='color:#FFFFFFFF'>Usages: 1</color> (Can stack. Max 3 stacks)"
     },
     "2001": {
         "Name": "Taroumaru's Savings",

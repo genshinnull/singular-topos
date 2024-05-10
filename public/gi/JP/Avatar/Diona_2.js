@@ -4,505 +4,505 @@ var _AvatarFetterConfig_ = {
     "39": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Whenever a guest walks into the Cat's Tail, they will immediately glance in the direction of the bar.<br>Behind it often stands a girl with mildly-twitching cat ears, cocktail shaker in hand, and an unhappy look on her face.<br>This is the mixologist Diona, ascendant star of Mondstadt's wine industry, and the greatest challenger to its traditional powerhouses.<br>However, she does not make these wonderful cocktails on purpose — indeed, quite the opposite.<br>Her mixing methods can seem a little \"inscrutable\" to an outsider. To herself, Diona tries nothing less than her hardest to ruin that hateful grog.<br>But no matter the drink, it will turn out to be an unimaginably sumptuous brew so long as it passes through her hands.<br>This is a \"blessing\" she has received, though that blessing is a huge headache for her.<br>For this mixologist proclaims herself to be the \"Wine Industry Slayer,\" and her final objective is the utter destruction of Mondstadt's entire wine industry.",
+                "Title": "キャラクター詳細",
+                "Content": "客が毎回「キャッツテール」に入ると、必ず最初にカウンターの方に視線を向ける。<br>なぜなら、そこには必ず猫耳の少女が立っており、耳を小さく動かしながら、不機嫌そうな顔でシェイカーを振っているのだ。<br>彼女は、モンドの酒造業の期待の新星、伝統勢力に挑む者、バーテンダーのディオナだ。<br>美味しい酒を調合するのは、彼女の目的ではない。むしろ、正反対だ。<br>彼女が酒を調合するのは、他人が見れば「少し不思議」に見える。だが、本人からしたら「一生懸命この嫌な液体を破壊している」つもりだ。<br>だが、どんな酒でもディオナの手にかかると、たちまち想像もつかないほどの美酒となる。<br>これはある種の「祝福された体質」だが、ディオナにとっては最大の難題であった。<br>自称「酒造業の殺し屋」であるディオナにとって、モンドの酒造業を破壊するのが、彼女の目標なのだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Coming to the Cat's Tail to serve as its bartender was really a prank on Diona's part, the first step in her master plan.<br>When patrons came in, they would \"enjoy\" her look of disgust as they got ready for the \"Diona Special\"...<br>\"Hmph. Here, drink this Sea-Salt Lizard, and kiss your life as an alcoholic goodbye...\"<br>So she would say, thus ruining these boozehounds' appetites.<br>And yet...<br>\"*glug*... *glug*... Wow, I have never had such a wonderful drink! Can I get a refill, miss?\"<br>\"...You want a refill!?\"<br>To this day, Diona has struggled with her unbroken record of mixing fine drinks. Unable to accept defeat, she has yet to give up on her dream of producing something truly disgusting.<br>However, the results are always the same, and the Cat's Tail remains a popular watering hole, with its pleased patrons singing praises unending of her skill.<br>All poor Diona can do is puff up her cheeks, tears forming in her eyes as she grumbles:<br>\"Just you all wait!\"",
+                "Title": "キャラクターストーリー1",
+                "Content": "「キャッツテール」のバーテンダーになったのは、ディオナが計画した悪夢の一つである。この悪夢は、彼女の大きな計画の第一歩でもあった。<br>客がカウンターに腰かけ、バーテンダーである少女の嫌そうな目線を「堪能」しながら、「ディオナスペシャルドリンク」に期待していると…<br>「さぁ、このサソリとシーソルトのカクテルを飲み干して。あなたの酒飲みの人生に、終わりを告げるのよ…」<br>ディオナはこのように、いつも酒飲みの気分を台無しにしようと企んでいるのだ。<br>しかし…<br>「ゴク…ゴク…あぁ、こんな美味い酒は初めてだ！もう一杯もらえるか？」<br>「…も、もう一杯？」<br>今日に至るまで、ディオナはこの「百発百中で美味しい酒を調合できる」体質と戦っている。負けず嫌いの彼女は、真にまずい酒の配合を探す事をまだ諦めていない。<br>だが結果はいつも同じだった。「キャッツテール」には相変わらず人が集まり、客たちは口々にディオナを称賛する。<br>ディオナは目の奥に涙をため、怒りで顔をしかめるのだ。<br>「身の程をわきまえなさいよ！」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Diona's father, Draff, is the best hunter in Springvale.<br>With a resolute face, honed hunting techniques, and calm judgment calls, he fully deserves to be the leader of the huntsmen of Springvale, and is an example to them all.<br>In Diona's young mind, her father was her shining, perfect idol, the person she wanted to be.<br>And that was also why she cried her heart out the day the pedestal she had put her father upon abruptly shattered.<br>\"When he's drunk, he's like a wild boar rolling about in the mud!\" So she said, her eyes ringed red.<br>But Diona was not ready to blame this on her father's terrible drinking habits, for how could such a great father have such faults?<br>\"It's the wine's fault! It bewitches people and makes them stupid!\"<br>This is the source of Diona's hatred for alcohol, and the beginning of Cat's Tail's turn in fortunes.<br>That said, Margaret, the owner of Cat's Tail, had never expected any of this to happen at all. Rather, she had a much simpler reason for hiring Diona.<br>\"What choice did I have? She's just too cute.\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "ディオナの父親、ドゥラフは清泉町で最も優れた狩人である。<br>毅然とした姿や、飛びぬけた狩りの技術、冷静な判断力を持つ彼は、清泉町全ての狩人から一目置かれる頭領であり、手本であった。<br>ディオナにとって、幼い頃の記憶にいる父はいつも輝いており、彼女の憧れでもあった。<br>そのため、そんな父の印象がひっくり返った時、ディオナは悲しさの余りに泣きじゃくった。<br>「あの酔っ払った姿、お腹いっぱいになって泥の中で転げまわるイノシシみたい！」と、ディオナは赤い目を擦りながら言う。<br>ディオナは、全てを酒のせいにした。彼女にとって、父は間違いを犯さない、完璧で頼れる存在だったからだ。<br>「全部酒のせいだ！酒は人を惑わせて、人の頭をおかしくする悪いものだ！」<br>これが、ディオナが酒を嫌うようになった原因であり、「キャッツテール」の景気を上げた原因でもあった。<br>「キャッツテール」のオーナーであるマーガレットは、この事態を全く予想していなかった。彼女がディオナを雇った理由は非常に単純だった。<br>「だってあの子、可愛すぎるもの」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Many patrons believed that Diona's feline ears and tail were part of her uniform as a bartender.<br>This persisted until one day, when one particularly plastered fellow tugged her tail out of curiosity... only to find it unexpectedly warm and soft.<br>That day, Diona turned the tavern upside-down.<br>These feline features are the hallmarks of those with Kätzlein blood in their veins, and it is an exceedingly rare sight in Mondstadt.<br>Other than such aesthetic similarities, Diona and her father Draff also owe their prowess on the hunt to this ancient bloodline.<br>Infiltration, archery, climbing, and dodging... Diona required no teacher for such skills.<br>\"Ah, yes, and she also has a pair of eyes that can see well in the dark.\"<br>\"As for weaknesses... She bites when piqued, so please be careful.\"<br>Thus did Dr. Edith write of Diona in her notes for \"Studies Into Bloodlines Strange and Unfamiliar.\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "客のほとんどは、ディオナの猫耳と猫のしっぽを、バーテンダーの制服の一部であると思っていた。<br>あの日、ある酔っ払いの客が好奇心で、ディオナのしっぽに触り、暖かく柔らかな感触を知るまでは…<br>その後、「キャッツテール」はディオナが大暴れしたことにより、大変な騒ぎになった。<br>猫の外見は、「カッツェレイン一族」の血統の証であり、モンドでは珍しい存在である。<br>外見が猫に似ていることに加え、ディオナと彼女の父ドゥラフは狩りにおいても、卓越した素質を持っていた。これも古い血統がもたらしたもの。<br>そのため、追跡、射撃、俊敏に跳ねまわる…これらすべて、ディオナが得意とするものである。<br>「そうだ、彼女は暗闇でもよく目が効くんだ」<br>「悪い所はそうだな…怒ると人に噛み付く所だ。気を付けた方がいい」<br>イーディス博士は『奇異血統の調査研究』の中でそう記した。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Diona's appearance did indeed have an impact on Mondstadt's alcohol industry.<br>The Dawn Winery's long-held monopoly was broken overnight by this unexpected ambush from Cat's Tail, and the man put in charge of the winery's business, Elzer, found this unacceptable.<br>A calculating veteran of many industrial battles, Elzer considered poaching this key figure, never realizing that Diona considered the Dawn Winery a sort of \"final boss\" to be defeated in her quest.<br>\"This marvelous and bold method of preparation must be the secret of these flavors, yes?\"<br>Diona simply looked at the white-haired man who had just sat down in front of the bar, rank displeasure in her eyes.<br>\"Ah. Simply exquisite. I can just feel your incomparable passion and love for wine.\"<br>Diona's hand started to tremble as it held on to her cocktail shaker, and detecting the change at once with his sharp gaze, Elzer understood immediately.<br>\"If a brilliant bartender as yourself were to grace the Dawn Winery with your cooperation, we shall be able to bring Monsdtadt's alcohol industry to heretofore unseen heights!\"<br>...When Diluc questioned Elzer as to the story behind his bandaged hand later, he was uncharacteristically hesitant to say anything.<br>\"I... I was bitten by a cat.\"",
+                "Title": "キャラクターストーリー4",
+                "Content": "ディオナの出現は、確かにモンドの酒造業に影響を与えた。<br>アカツキワイナリーの市場は、突如現れたキャッツテールに打ち負かされそうになった。これは、ワイナリーの経営を担当していたエルザーにとって耐えられないことであった。<br>エルザーはこの「中心人物」について、あれこれ嗅ぎまわり始めた。ディオナが一番打ち負かしたい「ラスボス」がアカツキワイナリーである事も知らずに。<br>「この奇妙で大胆な調合方法が、美味しさの秘訣ですと？」<br>ディオナは顔を上げ、先ほどカウンターに座った白髪の男性を見た。<br>「うん、正に絶品。この中から、酒に対する熱情と愛が伝わってきます」<br>ディオナのシェイカーを振る手がわなわなと震え始める。鋭いエルザーはそれに気付き、直接交渉を仕掛けた——<br>「あなたのような優秀なバーテンダーが、我々アカツキワイナリーに協力してくれるなら、モンドの酒造業は前代未聞なまでに繁盛するでしょう！」<br>……<br>その後、ディルックがエルザーの手に巻かれた包帯について尋ねても、エルザーは珍しく口ごもりながら答えるのだ。「ね、猫に少し噛まれてしまって…」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "There is a legend about a \"spring fairy\" that circulates in Diona's hometown.<br>The fairy once saved a mother and son who had despaired beside a well, filling the barren hole with rushing waters that pooled and formed a spring. The child, deathly ill, was miraculously healed by those spring waters.<br>Many people came to catch a glimpse of these blessed waters, and built a settlement around it, and left it not thereafter. Over time, this gave rise to the small town known as Springvale.<br>Nowadays, few are left who believe that this is any more than a mere legend, and some even dismiss it as myth-making for tourism's sake.<br>Only little Diona believed in the existence of the spring fairy, and on nights when her father was in a deep stuporous sleep, she would speak to the moon reflected in the spring water's surface.<br>These were her earnest feelings, innocent and wonderful — feelings worth answering.<br>That was what the spring fairy believed.<br>So, Diona would make a curious friend, a companion whom she could bare her feelings to and sometimes assuage her loneliness.<br>On the night of Diona's seventh birthday, as the moonlight reflected off the spring and upon her face, she heard the soft voice of the spring fairy.<br>\"I will bless you, daughter of hunters, for your days ahead, and as a farewell. May your cup always run over with the sweet wine of celebration. May it always be refreshing as springs of ever-melting snow.\"<br>From that day on, the spring fairy would never appear before Diona again, and she left those memories behind, consigning them to her childhood dreams.<br>Till today, she has yet to realize that her troublesome constitution has anything at all to do with that dream.",
+                "Title": "キャラクターストーリー5",
+                "Content": "ディオナの故郷では、「泉の精霊」の伝説が伝わっていた。<br>精霊は井戸の側で絶望に打ちひしがれていた親子に、救いの手を伸べた。枯れ井戸の中から水を呼び起こし、泉に変えた。病に侵され虫の息だった子供は、奇跡のような泉の水によって回復した。<br>当時、人々は次々とこの祝福の泉を一目見ようと訪れ、やがて、泉を囲むようにして集落ができた。これが「清泉町」の誕生である。<br>今の清泉町では、ほとんどの人がその話をただの伝説だと思っている。「観光業界の陰謀」だと言う者までいた。<br>幼いディオナだけが泉の精霊の存在を固く信じ、父が深い眠りにつくと、いつも泉に映る月に向かって話しかけていた。<br>それは応えるに値する、純粋で、素直で美しい心…<br>きっと泉の精霊はそう思った。<br>だからディオナは奇妙な友情を手に入れた。それは全てを打ち明け、孤独を取り除いてくれる存在。<br>ディオナが7歳になった日の夜、泉に反射した月明りが彼女の顔を照らした。泉の精霊の囁きがディオナの耳元に響いた。<br>「狩人の娘を祝福し、成長の証と餞別の印に、この贈り物を授けましょう。あなたの杯が永久に喜びの美酒で溢れ、千年の雪をも溶かす甘美な清泉となるように」<br>その後、泉の精霊は二度とディオナの前に姿を現す事はなかった。その記憶は、幻想の影のように幼いディオナの中に残った。<br>今のディオナはまだ気づいていない。自分の厄介な体質は、「あの夢」が原因であると。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Cold Cocktail Shaker",
-                "Content": "Diona's father Draff is also interested in mixing the occasional drink.<br>Diona's tail would wag from side to side of its own accord as she watched her father rocking the shaker back at forth at night.<br>But young Diona also found that her father would wind up particularly drunk on such nights, becoming dead to the world before he could even finish her bed-time story.<br>Thus, when Draff went out to hunt one day, she hid the shaker, squirreling it away in the deepest place under her bed.<br>Unexpectedly, her father didn't bother looking for the lost shaker at all. He simply brought a new one back the very next day.<br>When Diona went to Cat's Tail to try out for the role of bartender, Margaret noticed how the cocktail shaker Diona had with her looked wholly unsuited for her style.<br>Ever skilled with handicraft, Margaret would give Diona a cocktail shaker equipped with a lovely cat's tail as an induction gift.<br>\"Now, this suits you far better,\" Margaret said with a satisfied nod.",
+                "Title": "クールシェイカー",
+                "Content": "ディオナの父であるドゥラフは偶に自分で酒を作る趣味を持っている。<br>夜になり、父がシェイカーを振り始めると、盗み見ていたディオナも知らないうちにしっぽを振っていた。<br>父がシェイカーを振る日はいつもより酷く酔っていて、眠る前のお話も語ってくれずにそのまま倒れて眠ってしまう。<br>そこである日、父が狩りに出かけた後、ディオナはこっそりとシェイカーをベッドの一番奥に隠した。<br>だが、父は探す事すらせず、翌日新しいものを持って帰ってきたのだ。<br>ディオナが「キャッツテール」のバーテンダーになるべく、面接に挑んだ日、マーガレットはディオナが持っている、やや彼女に似つかわしくないシェイカーに気づいた。<br>器用なオーナー、マーガレットの手により、可愛らしい猫のしっぽがついたシェイカーは「デビューのプレゼント」として、ディオナの元に返ってきた。<br>「これであなたにふさわしくなったわ」マーガレットは満足げに頷いた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Diona's antipathy towards alcohol is not \"hate\" per se. Instead, it can be considered a form of \"avarice.\"<br>She wishes for her father to always be the man that she admires, and she treasures every moment that she spends with her family, unwilling to \"share\" her happiness with the wine.<br>There was once a storm that lasted for three days, and for those three days, her father, who had been out hunting, did not return.<br>The awful weather prevented the search parties sent by the Knights of Favonius from making much headway, and soon the dread of \"loss\" began to hang over Diona like a shroud.<br>If she could not even stand to \"share,\" how could she bear having something utterly \"stolen\" from her?<br>She burst out the door and into the tempest, and the waters that stood in her path were frozen by some power she did not recognize.<br>Using her superlative tracking skills, she found her father under a broken gorge.<br>With the help of the other hunters, she returned home with her father, and only once she realized that he would be fine did she finally smile again.<br>\"Do you... want me to mix you a drink? It'll numb the pain a little...\"<br>That was probably the first time she ever mixed a drink in a normal fashion.<br>\"Ooh, it's so refreshing. It's wonderful! Hahaha—Ouch...\"<br>Getting to drink a cocktail that his daughter had made was probably a better anesthetic by far than the alcohol itself.<br>Still, Diona gaining power over Cryo did not help reconcile her to wine at all.",
+                "Title": "神の目",
+                "Content": "ディオナの酒に対する嫌悪は、「憎しみ」ではなく、「渇求」から来ているものであった。<br>彼女は父がずっと自分の憧れの姿でいてくれることを願っていた。常に家族に寄り添い、決して酒で幸福を「分かち合う」ことをしない。<br>ある時、大雨が三日間降り続いていた。そして、狩りに出かけていた父も、三日間帰ってこなかった。<br>劣悪な天候は、西風騎士団の救助隊の捜索を困難なものにした。この時、「失う」ことへの恐怖が、深くディオナに刻まれた。<br>「分かち合う」ことも許せないのなら、「全てを奪い去る」ことにどうして耐えられるのか。<br>ディオナは飛び出し、暴風雨の中をひたすら走った。未知の力が、彼女の前に立ちはだかる激流を氷へと変えた。<br>己の天賦の追跡能力を頼りに、ディオナは崖の下で父を見つけた。<br>他の狩人に助けられ家に戻り、父に大事がないことを確認したディオナは、泣きながら笑顔を浮かべた。「よかったら…お酒作ってあげようか？飲めば、少しは痛みも紛らわせられるよね？」<br>恐らく、それはディオナが唯一、真面目に酒を調合した時だった。<br>「冷たくて、本当に美味いなあ、ハハハハ…いたた…」<br>娘が調合した酒という事実は、アルコールよりも遥かに大きな鎮痛効果を発揮しただろう。<br>——この出来事はディオナに氷元素を操る力を獲得させたが、彼女を酒と和解させる事はできなかった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Diona, bartender of the Cat's Tail! I charge a hefty fee for private events. Huh? You didn't come here for a drink? Hmm... Then I accept your invitation... I suppose...",
+                "Title": "初めまして…",
+                "Content": "「キャッツテール」の看板バーテンダー、ディオナ。あたしのギャラはすっごく高いんだから…うん？あなた…お酒を飲みに来たわけじゃないの？んん…ど、どうしてもっていうなら…その誘い、受けてあげてもいいかな。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Relax",
-                "Content": "Ahhh... that stretch feels good.",
+                "Title": "世間話 · リラックス",
+                "Content": "ん～気持ちいい、体もほぐれてきた！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Thinking",
-                "Content": "Hmm. Lizard Tail, Pepper, Starconch, hmm... what else do I need to create the most dreadfully disgusting cocktail?",
+                "Title": "世間話 · 考え",
+                "Content": "トカゲのしっぽ、コショウ、星螺…「頭が炸裂しそうなまずいお酒」を作るにはまだ何かが足りない。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Waiting",
-                "Content": "I—I wasn't waiting for you. I just happened to be resting!",
+                "Title": "世間話 · 待ち合わせ",
+                "Content": "べ、別にあなたを待ってたわけじゃない。ちょうど休憩中だったの！",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rain! I hate rain! ...Let's go inside... I—I'm not scared of water, I just... hate it when my clothes get wet.",
+                "Title": "雨の日…",
+                "Content": "雨は嫌い…部屋に入ろう。え？服が濡れたら面倒でしょ！水が怖いとかじゃないにゃ！",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Ahh!!! Uhh, um... I'm not shaking, I'm not... Ohhhh...",
+                "Title": "雷の日…",
+                "Content": "えっ！？…震えてにゃい！ない！…うぅ～…",
                 "Tips": []
             },
             {
-                "Title": "When It Snows: Playtime",
-                "Content": "Ooh, it's so cold to touch. Wow, it's so much fun!",
+                "Title": "雪の日 · 雪遊び",
+                "Content": "この冷たい感触、にゃっ…すごい、面白い！",
                 "Tips": []
             },
             {
-                "Title": "When It Snows: Viewing",
-                "Content": "Ooooh, look at the little white snowflakes dancing in the wind, to and fro, and... whew, isn't it... beautiful! C'mon, c'mon c'mon, sit with me... Watch...",
+                "Title": "雪の日 · 雪見",
+                "Content": "真白な雪が風で舞ってる、きれい。隣、あたしの隣はまだ空いてるよ。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Come on, let's go bask in the sun a bit~ ...If you aren't coming, I'll just go by myself~ ...Last chance! Are you coming or not!?",
+                "Title": "晴れの日…",
+                "Content": "ほら、日光浴に行こう…あ、あれ、行かないの？じゃあ、あたし一人でいくから…うー、最後の確認！ほんとに行かないの！？",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning~ Can you hand me that can of salted loach from the cabinet? Time to destroy the wine industry!",
+                "Title": "おはよう…",
+                "Content": "おはよう、棚にあるドジョウの塩漬けを持ってきて——よーし、今からモンドの酒造業を破壊するにゃ！",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon: Strange Noises",
-                "Content": "Wha— Ugh, no! You heard nothing!",
+                "Title": "こんにちは · 奇妙な音",
+                "Content": "～～～～ッ！な、なにも！なにも聞こえてにゃいよね！",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon: Canned Food",
-                "Content": "Uh, I was saving this can of fish for when I was really hungry. Stop looking at it like that! ...Mmm, okay, I'll let you have a little taste, but nothing more!",
+                "Title": "こんにちは · 缶詰め",
+                "Content": "…このお魚の缶詰は、あたしが我慢してとっといたものなんだから。も、もう！こっち見ないで！ひ、一口…一口だけならあげる。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Aw, I failed... Ugh, again... Everyone loved my drinks! Gah... Don't try to comfort me. I—I don't need comforting!",
+                "Title": "こんばんは…",
+                "Content": "失敗…またやらかしちゃった…みんな楽しそうに飲んでた、ううー…気休めならやめて、そんなのいらないから…",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Without cat vision, will you be okay walking home in the dark? If you need me to escort you... What? Th—There's lights? Pff, well who said anything about escorting you? Go on now.",
+                "Title": "おやすみ…",
+                "Content": "あなた、猫の暗視能力を持ってないでしょ、夜道は大丈夫なの？なんなら家まで送ってあげてもいいけど…えっ？街灯がある？…お、送るだなんて誰も言ってにゃいよ、ほら早く帰った帰った。",
                 "Tips": []
             },
             {
-                "Title": "About Diona",
-                "Content": "My ears and tail are no prop, they're real. Proof of my Kätzlein bloodline. It's only weird to you cause you've never seen it before. Wh—Why are you looking at me like that? Fine. You can touch my ears for a second, but the tail is off limits!",
+                "Title": "ディオナ自身について…",
+                "Content": "耳と尻尾はアクセサリーなんかじゃなくて、「カッツェレイン一族」の血統の象徴よ、あなた田舎者なの？その手…何をするつもり？うぅ…仕方ないわね、耳なら少しくらい触らせてやっても…でも尻尾、尻尾は絶対ダメだからにゃ！",
                 "Tips": []
             },
             {
-                "Title": "About Us: Drinks",
-                "Content": "You want a non-alcoholic drink? No, that's not difficult, but it's meaningless! It doesn't have anything to do with my grand plan of destroying the wine industry of Mondstadt. I won't waste my time on such a drink, hmph!",
+                "Title": "飲み物について…",
+                "Content": "ノンアルコールドリンクが飲みたい？作るのは難しくないけど、意味が全くないでしょ。だって成功であれ失敗であれ、モンドの酒造業を破壊する目標とは関係ないもん。あたしは作らないよ。",
                 "Tips": []
             },
             {
-                "Title": "About Us: VIP Channels",
-                "Content": "Here! I call this Fantastic Summer-Serendipity Coral Sparkling Tea, I just made it one day when I was bored... Huh, you say it's popular? People are lining up to buy it? Don't be ridiculous.",
+                "Title": "VIPルートについて…",
+                "Content": "はい、これは「偉大なる夏日幻想憂鬱珊瑚気泡茶」だよ。暇つぶしに作ったの…人気商品？行列ができる一品？なに言ってるの、し、知らにゃい！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: The Need to Chat",
-                "Content": "Well, if you ever feel lonely, you can chat with me. I know lots of cool things~ I'm a good... what's that called... chatting partner! Yeah! A good chatting partner, come chat with me... lots... ...okay?",
+                "Title": "話し相手の需要について…",
+                "Content": "う～…えっと…もしあなたが寂しくなったら、あたしが相手してあげてもいいよ。あたし色んなこと知ってるよ！良い…なんだっけ、良い話し相手になれるんだから！うんうん、だから、もっとあたしと喋ってよ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Curiosity",
-                "Content": "What's that!? What's that!? Let me see! Maybe I can add it to my next cocktail to give it a dreadful taste... Huh? It's just a strange-looking mushroom, how boring...",
+                "Title": "好奇心について…",
+                "Content": "なになに、あなた何持ってるの？ちょっと見せて！もしかしてこれを入れたらすごーくまずいお酒が作れるかも…え？なーんだ、ちょっと変わったキノコか、つまんないの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision: Heirloom",
-                "Content": "How did I get my Vision? Simple — everyone in the Kätzlein lineage gets one. ...Huh? Then why doesn't Draff have a Vision? Uhh... Oh no, the cat's out of the bag! Eek!",
+                "Title": "「神の目」について · 遺伝",
+                "Content": "あたしの「神の目」の由来？フン、これはカッツェレイン一族の遺伝だよ…へ？ドゥラフさんは神の目を持ってないって？えっと——バレたにゃ！！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "About the Vision: Origin",
-                "Content": "Why should I tell you!? Hmph! ...*sigh* Since you won't stop asking... and since we are friends, I'll tell you: One time, my daddy went missing on a hunt in a big storm. All I could think of was finding him, saving him... That's it, are you happy now?",
+                "Title": "「神の目」について · 由来",
+                "Content": "なんで教えなきゃいけないのよ！ふん…まあいいわ、そんなにしつこく聞くなら…友達だし教えてあげる。あの日、狩猟に出たパパは危うく大変な目に遭うとこだった。大雨の中、あたしはパパを救い出すこと以外何も考えてなかった…はい！おわりっ！もういいでしょ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Hey, do you think there are any exotic plants on Dragonspine? Maybe something with a deadly bitterness, or something that numbs your mouth upon contact? I'm going to pick a lot! And then... hehehe-hee-hee...",
+                "Title": "シェアしたいこと…",
+                "Content": "ドラゴンスパインには珍しい品種の花が咲いてるかな。「致命的な苦味を持つ」花とか「少量だけでも唇が痺れる」花とか。いっぱい採って！それで、ククク…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "When it comes to butterflies, I'm the best at pouncing on— err, catching them. Hey, not in a fun way! I catch butterflies to add a nasty taste to my cocktails. I'm not a cat! Meow! *hiss*",
+                "Title": "興味のあること…",
+                "Content": "あたし…蝶々を捕まえる腕は一流だにゃ！ばっ、違うわよ！——お酒に入れてまずくするために捕まえるの！飼い猫なんかと一緒にしないでほしいにゃ！",
                 "Tips": []
             },
             {
-                "Title": "About Diluc",
-                "Content": "Diluc... I can't stand him! If there was no Diluc, there would be no Mondstadt wine industry; if there was no Mondstadt wine industry, Daddy wouldn't drink; and if Daddy didn't drink... he would keep me company. Ohhhh...",
+                "Title": "ディルックについて…",
+                "Content": "アイツ…ディルックはあたしが一番嫌いなやつ！ディルックさえいなくなればモンドの酒造業もなくなるのに。モンドの酒造業がなければ、パパもお酒を飲まなくなる…そしたら、もっとあたしと一緒にいてくれ…な、なんでもにゃい…！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya",
-                "Content": "How is it that even a captain is a disgusting boozehound! You know, that guy who's got that laugh! He downs drink after drink. Ugh!",
+                "Title": "ガイアについて…",
+                "Content": "あたしの「護衛隊長」のガイアまであたしの嫌いな酒が好きなの！そう、あのいつもニコニコしゃべる人だよ！一旦飲み始めたら止まらないんだから。ったく！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Venti? I'm not familiar with him... He's a bard? Oh, he must be that guy who sings tunes to entertain the drunkards. Well, then I don't like him, no no no...",
+                "Title": "ウェンティについて…",
+                "Content": "ウェンティ？よく知らない。でも吟遊詩人と言えば、酔っぱらいと歌ったり場を盛り上げたりする人たちだよね？じゃあ嫌い！嫌い嫌い大嫌い…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "How come all my fans are drunk middle-aged men, while Barbara's are all young people...? Hmph! So stupid. Forget it!",
+                "Title": "バーバラについて…",
+                "Content": "バーバラさんのファンは、みんな優しくて良い人だよ…羨ましいな…なんであたしのファンはおっさんだらけなの。う～やだ…もう、もぉ～いい！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "Acting Grand Master of the Knights of Favonius... A rare, mature adult who doesn't drink... But perhaps a little too earnest, cause is it just me, or are the Knights overdoing it a bit on protecting me?",
+                "Title": "ジンについて…",
+                "Content": "騎士団の代理団長、う～ん…お酒を飲まないちゃんとした大人だね…そういった人はめったにいないけど、でもなんか真面目過ぎる。っていうか、騎士団のみんなはあたしに過保護すぎない？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "Alchemy genius? Hmm... I wonder if he knows of a way to finally help me make a drink that people don't like?",
+                "Title": "アルベドについて…",
+                "Content": "首席錬金術師様？んん…どうやっても美味しいお酒を作っちゃうこのあたしの体質を…彼なら解明できないかな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Lisa is so nice and gentle! But... how can such a gentle person also be a regular drinker!? Ohhhh... Why!? ...There's really no hope for Mondstadt, is there?",
+                "Title": "リサについて…",
+                "Content": "リサ姉さんはすっごく良い人！すごく優しいよね！なのにお姉さんもお酒を飲むんだよ！ううう…なんでよ…モンドはもう救いようがないにゃ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Xiangling once gave me a \"so-awful-it-goes-with-nothing\" food combination she came up with, saying how it tasted absolutely terrible, blah blah blah... It didn't work, no use at all. All my little cat ears heard that night was \"One more cup of that good stuff!\" *sigh*",
+                "Title": "香菱について…",
+                "Content": "香菱に「口当たりが最悪な食べ物の組み合わせ」を教えてもらったことがあるの。作ったら絶対にまずいよって、彼女は太鼓判を押してたけど…全然、全然ダメだった。「おかわり」って単語をあたしは猫耳にたこができるくらい聞いたにゃ！もう…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Every time Klee wants to play with me, I take her somewhere far from the tavern. Alcohol and explosives... yeah, that's a dangerous combination! I mean, do I want to destroy the wine industry of Mondstadt? Yes, but not in that sense!",
+                "Title": "クレーについて…",
+                "Content": "クレーちゃんが遊びに来る時は、いつも店から離れたところに連れていくの。お酒と爆弾…本当に危ないにゃ！…モンドの酒造業を破壊するにしても、あたしは正々堂々とやるんだから！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Her Father",
-                "Content": "I adore my daddy more than anyone else! He's the greatest! But... Daddy after he drinks, ugh... Argh! I must bring an end to the wine industry of Mondstadt, and soon! No time for chit-chat!",
+                "Title": "父について…",
+                "Content": "パパはあたしが一番尊敬してる人！パパは一番すごい！でも…お酒を飲んだパパは、うう…ああ——やっぱり早くモンドの酒造業を終わらせないと！もうおしゃべりの時間はおわりにゃ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Diona: I",
-                "Content": "Life as a mixologist is very busy! When I'm not at the tavern, I'm out collecting ingredients for new recipes. So... So unless something is urgent, don't bother me.",
+                "Title": "ディオナを知る · 1",
+                "Content": "「バーテンダー」は忙しい身だから！たとえ勤務時間じゃなくてもレシピの研究をするの。だから用事がないなら邪魔しないで。",
                 "Tips": []
             },
             {
-                "Title": "More About Diona: II",
-                "Content": "You wouldn't ask me to meow like a cat, like those boozehounds at the tavern do, would you? I wouldn't do it, no way! I'm not some little house pet that just shakes my ears real cute and stretches my back! I'm... I'm Diona, Destroyer of the Wine Industry!",
+                "Title": "ディオナを知る · 2",
+                "Content": "あなたまで…あの嫌な酔っぱらいたちみたいに、あたしに猫のマネをしてほしいとか思ってないよね？やだ、絶対やだからね。あたしは耳をピクピクさせたり、伸びをしたりするペットじゃないの！あたしは…そう、あたしは…「酒造業キラー」にゃ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Diona: III",
-                "Content": "\"How did the Destroyer of the Wine Industry become the Cat's Tail's mascot...?\" Y—You're asking this just to make fun of me! Ohhh, you're awful! I won't be giving YOU any more drinks, not even water.",
+                "Title": "ディオナを知る · 3",
+                "Content": "なんであたしが「酒造業キラー」から「キャッツテール」の看板バーテンダーになったかって？あ、あなたわざと聞いてるでしょ！あたしをバカにしてるの？うう～…あなた嫌い！もうドリンク作ってやんない、水もあげない！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Diona: IV",
-                "Content": "Don't, don't make me angry. I'm pretty tolerant, but don't even try to mess with me. I'm warning you, I bite when I get angry! Meow!!! ...But maybe I'd let you off easy, no bites...",
+                "Title": "ディオナを知る · 4",
+                "Content": "も、もうあたしを怒らせないでよね。いくらあたしが寛容だからって、何をやってもいいわけじゃないんだから！警告しとく、あたしは怒ったら噛むから！にゃ！にゃ！あなたには噛まないかもしれないけど…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Diona: V",
-                "Content": "You and me... we're good friends now, right? I kind of remember having a friend like this before, but maybe it was a dream... Here, give me your hand. Ahh... Hmm, nice and warm... Very nice... please don't leave me, and become another dream.",
+                "Title": "ディオナを知る · 5",
+                "Content": "あたしとあなた…もう親友でしょ、ね？あたし少しだけ覚えてる…昔もこんな友達がいた。でもあれは夢だったのかもって…<br>ちょっと手を貸して、はむ、うん…暖かい。ペロペロ、これでよし、夢になって無くならないように…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Diona's Hobbies",
-                "Content": "I enjoy hunting. I'm especially good at tracking down prey! But Daddy says that the wild is dangerous. One should only go deep into the forest with a reliable adult. ...You're a reliable adult, right?",
+                "Title": "ディオナの趣味…",
+                "Content": "あたしは狩りが好き。獲物を追い詰めれるのがあたしの強みなの！でも外は危ないから、頼もしい大人が一緒にいないと森には入っちゃダメだってパパに言われた。あなた、頼もしい大人だよね？",
                 "Tips": []
             },
             {
-                "Title": "Diona's Troubles",
-                "Content": "How, oh how can I make awful-tasting drinks...? I had high hopes for the soy sauce, milk, Jueyun Chili, and Dandelion Seed cocktail — my most nightmarish combination to date! But even that was met with praise at the tavern. \"This is Little Diona's best drink yet...\" Grr! But I won't give up...",
+                "Title": "ディオナの悩み…",
+                "Content": "むぅ…どうすればまずいお酒を作れるのかな…期待してたあの悪夢のような配合——「醤油牛乳絶雲の唐辛子と蒲公英の種の特製ドリンク」でも「ディオナちゃんまた腕が上がったな」って褒められた。うう…でも負けない…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I like, no, LOVE to eat fish! The fish Daddy cooks is the best, a purrfect main course! ...But eating fish as drunk food, that's absolute blasphemy!",
+                "Title": "好きな食べ物…",
+                "Content": "お魚が好き！主食としてのお魚…パパがさばいたお魚！でも…おつまみとしてのお魚は嫌い、あれはお魚への冒涜にゃ！",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Carrots, potatoes, onions, tomatoes... I don't like the taste of any of those vegetables. ...In fact, I don't eat vegetables at all!",
+                "Title": "嫌いな食べ物…",
+                "Content": "ニンジン、ジャガイモ、タマネギ、トマト…ああいうのは味があんまり好きじゃない。だってあたし、野菜が嫌いなんだもん！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm! I just wanna ask you this... Will you bring more of it next time?",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "美味しい…その、ただ聞いてみるだけだけど、また作ってくれる？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I'll admit, that was pretty sweet... but that doesn't mean I haven't had sweeter.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "美味しいものを食べさせてくれたからって、あたしがすりすりするとか思ってないよね…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hey... What do you take me for, some sort of stray cat!?",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "もう…あたしは道端の野良猫じゃにゃいんだからね！",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Here you go — fried fish with my special sauce! ...Relax, I didn't add anything strange! My cooking is actually really good when I want it to be — stop talking and try it already! Hmph... that's better... Oh, and uh, happy birthday.",
+                "Title": "誕生日…",
+                "Content": "フライドフィッシュとあたしの特製ソースだよ、どーぞ。<br>…変なものなんか入れてないにゃ！あたしが本気を出せば美味しくできるんだから、一口食べたら感想をちょうだい！<br>あ、うっ…さ、最初に言うべきだったにゃ…えっと、その、お誕生日おめでとう。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "A cat's eyes can see even the most elusive prey in the dark.",
+                "Title": "突破した感想 · 起",
+                "Content": "猫の目は、暗闇の中でも全ての獲物を捉える！",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "A cat's ears can hear even the softest footsteps on the ground.",
+                "Title": "突破した感想 · 承",
+                "Content": "猫の耳は、どんなに小さな足音でも聞くことができる。",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "A cat's legs can climb even the tallest tree in all of Teyvat.",
+                "Title": "突破した感想 · 転",
+                "Content": "猫の四肢は、テイワットで最も高い木にも登れる！",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "A cat's nose can smell those people they are familiar with and like... Ahh!? You're mistaken, how could I say something like that... Ohh...",
+                "Title": "突破した感想 · 結",
+                "Content": "猫の鼻は、親しくて好きな人の匂いが分かる…えっ！？聞き間違いよ！あたしがそんなことを言うわけないにゃ…フン…",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Hey-yah!",
+                "Title": "元素スキル · 1",
+                "Content": "ほー…やっ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Pew-Pew~!",
+                "Title": "元素スキル · 2",
+                "Content": "よいしょ——",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "On the rocks!",
+                "Title": "元素スキル · 3",
+                "Content": "ターゲットロックオン。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Shaken and stirred!",
+                "Title": "元素スキル · 4",
+                "Content": "攻守兼備。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Scratched ya!",
+                "Title": "元素スキル · 5",
+                "Content": "捕まえたにゃ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Think you can bully me?!",
+                "Title": "元素スキル · 6",
+                "Content": "あたしを甘く見ないで！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Diona Special!",
+                "Title": "元素爆発 · 1",
+                "Content": "ディオナの特製ドリンクにゃ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Can't handle your drink? Hmph!",
+                "Title": "元素爆発 · 2",
+                "Content": "飲みすぎだよ…ふん！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Look at you, boozehound!",
+                "Title": "元素爆発 · 3",
+                "Content": "反省しなさい、酔っぱらいさん！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Ha, I'm here.",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "うー、すぐ行く。",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Let's go, let's go!",
+                "Title": "ダッシュ開始 · 2",
+                "Content": "出発、出発！",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: I",
-                "Content": "Phew.",
+                "Title": "ダッシュ終了 · 1",
+                "Content": "ふ～",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: II",
-                "Content": "Phew, hoo.",
+                "Title": "ダッシュ終了 · 2",
+                "Content": "ふぅああ…",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "I'm flying!",
+                "Title": "風の翼を広げる · 1",
+                "Content": "飛べたぁ。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "If it doesn't ruin a drink, it isn't treasure!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "お酒を不味くする材料出てきて！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "So glittery... Must... control... urge to pounce...",
+                "Title": "宝箱を開ける · 2",
+                "Content": "キラキラしてる…つかみたいにゃ！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Potential treasure... *sigh* Alright curiosity, you win again!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "宝箱に何が入ってるか気ににゃる！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I won't accept defeat!",
+                "Title": "HP低下 · 1",
+                "Content": "負けないにゃ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Meow...!",
+                "Title": "HP低下 · 2",
+                "Content": "シャァー…シャァー！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "It's not over yet!",
+                "Title": "HP低下 · 3",
+                "Content": "勝負はまだついてないから！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Be more careful!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "無茶しすぎだよ！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Take a breather!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "さっさと休む休む！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Bleugh... I smell wine.",
+                "Title": "戦闘不能 · 1",
+                "Content": "さけ…くさい…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Spring fairy... ugh... Don't leave me...",
+                "Title": "戦闘不能 · 2",
+                "Content": "泉の精霊…行かないで…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Can't keep my eyes... open...",
+                "Title": "戦闘不能 · 3",
+                "Content": "目が…開けられない…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Got me that time...",
+                "Title": "ダメージを受ける · 1",
+                "Content": "よけられなかった…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Where'd that come from!?",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "どこから？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "The hunt begins!",
+                "Title": "チーム加入 · 1",
+                "Content": "狩り開始！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Huh, need my help as usual?",
+                "Title": "チーム加入 · 2",
+                "Content": "やっぱりあたしがいなきゃだめだね！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Hehe, leave it to me!",
+                "Title": "チーム加入 · 3",
+                "Content": "フン、あたしに任せなさい。",
                 "Tips": []
             }
         ]
@@ -514,8 +514,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sugary Brew",
-                "Desc": "Diona's outfit. The work uniform of the Cat's Tail's star bartender.",
+                "Name": "シュガー醸造",
+                "Desc": "ディオナの衣装。キャッツテールの人気バーテンダーが仕事する時に身に着ける日常的な服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -523,17 +523,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108134,
             "JD": 108097,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Diona's specialty. The fish skin is crisp, and the meat is sumptuous. Only someone with a sufficiently great love for fish would be able to bring out such lovely flavors. Now, if only there were something to drink to go with it... Uh-oh, she's looking this way!",
+            "Name": "<b>絶対オツマミじゃない</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の10%を回復し、さらにHPを150回復する。",
+            "Desc": "ディオナのオリジナル料理。パリパリした魚の皮に、柔らかい魚肉、魚を愛する者だけが作れる美味しさ。もし何か酒とか…まずい、ディオナの視線を感じる！",
             "Recipe": {
                 "100084": 1,
                 "100077": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>All who have Kätzlein blood will have such feline features. An ancient prank played by a certain someone, perhaps?",
+            "Name": "<b>ディオナ·にゃん</b>",
+            "Desc": "名刺の飾り紋。<br>カッツェレイン一族にはこのような猫に似た特徴がある。昔の誰かの悪趣味なのだろう。",
             "Pic": "UI_NameCardPic_Diona_P"
         }
     }

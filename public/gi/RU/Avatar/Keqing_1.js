@@ -68,14 +68,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Yunlai Swordsmanship",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Грозовое фехтование",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Два быстрых взмаха мечом, на которые тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "41.022%",
                                     "44.361%",
@@ -95,7 +95,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "41.022%",
                                     "44.361%",
@@ -115,7 +115,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "54.438%",
                                     "58.869%",
@@ -135,7 +135,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "31.476%+34.4%",
                                     "34.038%+37.2%",
@@ -155,7 +155,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "66.994%",
                                     "72.447%",
@@ -175,7 +175,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "76.798%+86.0%",
                                     "83.049%+93.0%",
@@ -195,27 +195,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -235,7 +235,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -257,14 +257,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Stellar Restoration",
-                        "Desc": "Hurls a Lightning Stiletto that annihilates her opponents like the swift thunder.<br>When the Stiletto hits its target, it deals <color style='color:#FFACFF;'>Electro DMG</color> to opponents in a small AoE, and places a Stiletto Mark on the spot hit.<br><br><color style='color:#FFD780;'>Hold</color><br>Hold to adjust the direction in which the Stiletto shall be thrown.<br>Stilettos thrown by the Hold attack mode can be suspended in mid-air, allowing Keqing to jump to them when using Stellar Restoration a second time.<br><br><color style='color:#FFD780;'>Lightning Stiletto</color><br> If Keqing uses Stellar Restoration again or uses a Charged Attack while its duration lasts, it will clear the Stiletto Mark and produce different effects:<br> · If she uses Stellar Restoration again, she will blink to the location of the Mark and unleash one slashing attack that deals <color style='color:#FFACFF;'>AoE Electro DMG</color>. When blinking to a Stiletto that was thrown from a Holding attack, Keqing can leap across obstructing terrain.<br> · If Keqing uses a Charged Attack, she will ignite a series of thundering cuts at the Mark's location, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>\"Humans are like moths, endlessly chasing the flame we call gods and adepti. But this light that I have here is my own.\"</i>",
+                        "Name": "Возвращение звезды",
+                        "Desc": "Выпускает Громовой стилет, который поражает врагов словно внезапный удар молнии.<br>При попадании Громовой стилет наносит <color style='color:#FFACFF;'>Электро урон</color> врагам в небольшом радиусе и устанавливает Метку стилета в точке попадания.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Удерживайте, чтобы выбрать направление броска Громового стилета.<br>Стилеты, брошенные долгим нажатием, могут остаться в воздухе, что позволит Кэ Цин телепортироваться к ним при повторном использовании навыка Возвращение звезды.<br><br><color style='color:#FFD780;'>Громовой стилет:</color><br>Если Кэ Цин активирует навык второй раз или использует заряженную атаку в течение действия навыка, Метка стилета пропадает и эффекты навыка меняются:<br>При повторном использовании навыка Возвращение звезды, Кэ Цин телепортируется к Метке стилета и проводит атаку, наносящую <color style='color:#FFACFF;'>Электро урон по площади</color>. С помощью телепортации Кэ Цин может преодолевать ландшафтные препятствия.<br>Выполнение заряженной атаки активирует серию ударов молнии в точке Метки стилета, нанося множественный <color style='color:#FFACFF;'>Электро урон по площади</color>.<br><br><i>«Люди подобны мотылькам, они неустанно летят на свет, который называют Архонтами или Адептами. Но мой свет - только мой».</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Keqing_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Lightning Stiletto DMG",
+                                "Desc": "Урон стилета",
                                 "ParamLevelList": [
                                     "50.4%",
                                     "54.18%",
@@ -284,7 +284,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Slashing DMG",
+                                "Desc": "Рубящий урон",
                                 "ParamLevelList": [
                                     "168.0%",
                                     "180.6%",
@@ -304,7 +304,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Thunderclap Slash DMG",
+                                "Desc": "Урон громового комбо",
                                 "ParamLevelList": [
                                     "84.0%×2",
                                     "90.3%×2",
@@ -324,37 +324,37 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s",
-                                    "7.5s"
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек.",
+                                    "7.5 сек."
                                 ]
                             }
                         ],
                         "Icon2": "Skill_S_Keqing_02"
                     },
                     {
-                        "Name": "Starward Sword",
-                        "Desc": "Keqing unleashes the power of lightning, dealing <color style='color:#FFACFF;'>Electro DMG</color> in an AOE.<br>She then blends into the shadow of her blade, striking a series of thunderclap-blows to nearby opponents simultaneously that deal multiple instances of <color style='color:#FFACFF;'>Electro DMG</color>. The final attack deals massive <color style='color:#FFACFF;'>AoE Electro DMG</color>.<br><br><i>The swiftest technique in Keqing's personal arsenal is fast enough to bring stars crashing down.</i>",
+                        "Name": "Меч небесного тракта",
+                        "Desc": "Кэ Цин выпускает силу грома, нанося <color style='color:#FFACFF;'>Электро урон по площади</color>.<br>Затем она растворяется в тени своего меча и исполняет серию молниеносных атак по всем окружающим её врагам, нанося множественный <color style='color:#FFACFF;'>Электро урон</color>. Последний удар наносит <color style='color:#FFACFF;'>Электро урон по площади</color>.<br><br><i>Самая быстрая атака в арсенале Кэ Цин, способная сорвать звёзды с небес.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Keqing_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -374,27 +374,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Consecutive Slash DMG",
+                                "Desc": "Урон комбо атаки",
                                 "ParamLevelList": [
-                                    "24.0%×8",
-                                    "25.8%×8",
-                                    "27.6%×8",
-                                    "30.0%×8",
-                                    "31.8%×8",
-                                    "33.6%×8",
-                                    "36.0%×8",
-                                    "38.4%×8",
-                                    "40.8%×8",
-                                    "43.2%×8",
-                                    "45.6%×8",
-                                    "48.0%×8",
-                                    "51.0%×8",
-                                    "54.0%×8",
-                                    "57.0%×8"
+                                    "24.0%*8",
+                                    "25.8%*8",
+                                    "27.6%*8",
+                                    "30.0%*8",
+                                    "31.8%*8",
+                                    "33.6%*8",
+                                    "36.0%*8",
+                                    "38.4%*8",
+                                    "40.8%*8",
+                                    "43.2%*8",
+                                    "45.6%*8",
+                                    "48.0%*8",
+                                    "51.0%*8",
+                                    "54.0%*8",
+                                    "57.0%*8"
                                 ]
                             },
                             {
-                                "Desc": "Last Attack DMG",
+                                "Desc": "Урон последнего удара",
                                 "ParamLevelList": [
                                     "188.8%",
                                     "202.96%",
@@ -414,27 +414,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -458,56 +458,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Thundering Penance",
-                        "Desc": "After recasting <color style='color:#FFD780;'>Stellar Restoration</color> while a Lightning Stiletto is present, Keqing's weapon gains an <color style='color:#FFACFF;'>Electro Infusion</color> for 5s.",
+                        "Name": "Небесное покаяние",
+                        "Desc": "При повторной активации навыка <color style='color:#FFD780;'>Возвращение звезды</color>, когда на поле боя есть Громовой стилет, оружие Кэ Цин наделяется <color style='color:#FFACFF;'>инфузией Электро</color> на 5 сек.",
                         "Icon": "UI_Talent_S_Keqing_05"
                     },
                     {
-                        "Name": "Aristocratic Dignity",
-                        "Desc": "When casting <color style='color:#FFD780;'>Starward Sword</color>, Keqing's CRIT Rate is increased by 15%, and her Energy Recharge is increased by 15%. This effect lasts for 8s.",
+                        "Name": "Благородие аристократа",
+                        "Desc": "Активация навыка <color style='color:#FFD780;'>Меч небесного тракта</color> увеличивает шанс крит. попадания Кэ Цин и её восстановление энергии на 15%. Эффект длится 8 сек.",
                         "Icon": "UI_Talent_S_Keqing_06"
                     },
                     {
-                        "Name": "Land's Overseer",
-                        "Desc": "When dispatched on an expedition in Liyue, time consumed is reduced by 25%.",
+                        "Name": "Управляющий землями",
+                        "Desc": "Уменьшает длительность экспедиций в Ли Юэ на 25%.",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Thundering Might",
-                        "Desc": "Recasting <color style='color:#FFD780;'>Stellar Restoration</color> while a Lightning Stiletto is present causes Keqing to deal 50% of her ATK as <color style='color:#FFACFF;'>AoE Electro DMG</color> at the start point and terminus of her Blink.",
+                        "Name": "Громовая мощь",
+                        "Desc": "При повторной активации навыка <color style='color:#FFD780;'>Возвращение звезды</color>, когда на поле боя есть Громовой стилет, Кэ Цин в начальной и конечной точке своей телепортации наносит <color style='color:#FFACFF;'>Электро урон по площади</color>, равный 50% от её силы атаки.",
                         "Icon": "UI_Talent_S_Keqing_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Keen Extraction",
-                        "Desc": "When Keqing's Normal and Charged Attacks hit opponents affected by <color style='color:#FFACFF;'>Electro</color>, they have a 50% chance of producing an Elemental Particle.<br>This effect can only occur once every 5s.",
+                        "Name": "Тяжёлые налоги",
+                        "Desc": "Попадания Кэ Цин по врагу с эффектом <color style='color:#FFACFF;'>Электро</color> имеют 50% шанс создать элементальную частицу.<br>Может возникнуть раз в 5 сек.",
                         "Icon": "UI_Talent_S_Keqing_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Foreseen Reformation",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Starward Sword</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Верх иерархии",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Меч небесного тракта</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Keqing_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Attunement",
-                        "Desc": "For 10s after Keqing triggers an <color style='color:#FFACFF;'>Electro-related Elemental Reaction</color>, her ATK is increased by 25%.",
+                        "Name": "Настройка инструмента",
+                        "Desc": "При вызове <color style='color:#FFACFF;'>Электро реакций</color> Кэ Цин увеличивает силу атаки на 25% в течение 10 сек.",
                         "Icon": "UI_Talent_S_Keqing_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Beckoning Stars",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Stellar Restoration</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Мановение звёзд",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Возвращение звезды</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Keqing_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Tenacious Star",
-                        "Desc": "When initiating a Normal Attack, a Charged Attack, Elemental Skill or Elemental Burst, Keqing gains a 6% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 8s.<br>Effects triggered by Normal Attacks, Charged Attacks, Elemental Skills and Elemental Bursts are considered independent entities.",
+                        "Name": "Упорная звезда",
+                        "Desc": "При выполнении обычной или заряженной атаки, либо при активации элементального навыка или взрыва стихии Кэ Цин получает 6% <color style='color:#FFACFF;'>бонус Электро урона</color> на 8 сек.<br>Эффекты, вызванные обычной атакой, заряженной атакой, элементным навыком или взрывом стихии, существуют независимо друг от друга.",
                         "Icon": "UI_Talent_S_Keqing_04"
                     }
                 ]

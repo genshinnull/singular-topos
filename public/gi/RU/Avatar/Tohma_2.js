@@ -4,471 +4,471 @@ var _AvatarFetterConfig_ = {
     "50": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Thoma's official title in the Kamisato Clan is that of a \"housekeeper,\" and as such, he is responsible for matters such as cleaning and cooking.<br>Whenever he appears at the Yashiro Commission, Thoma is almost always busy with such work. He is able to get everything done well, and even Furuta, the butler of the Kamisato Clan, is full of praise for his housekeeping skills.<br>However, most of the time, Thoma does not stay in the Yashiro Commission, but goes elsewhere to deal with some special matters discreetly.<br>For example: solving the problems encountered by the Yashiro Commission, asking for information for the head of the Kamisato Clan, fulfilling Ayaka's wishes, etc.<br>In those unknown corners, Thoma has always used his own way to develop the influence of the Yashiro Commission.",
+                "Title": "О персонаже",
+                "Content": "Официальный титул Томы в клане Камисато - управляющий. Он отвечает за такие вопросы, как уборка и приготовление пищи. <br>Когда бы он не появлялся в комиссии Ясиро, Тома почти всегда занят такой работой. Он хорошо справляется, и даже Фурута, экономка клана Камисато, хвалит его навыки ведения домашнего хозяйства.<br>Однако большую часть времени Тома проводит не в комиссии Ясиро, а тайно решает некоторые особые вопросы в другом месте. <br>Например, решает проблемы, с которыми столкнулась комиссия Ясиро, добывает информацию для главы клана Камисато, выполняет пожелания Аяки и т.д. <br>Тома по-своему распространяет влияние комиссии Ясиро даже в самых отдалённых уголках.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Thoma seems to have been born with a good temper.<br>Regardless of whether he's dealing with a dignitary or a street vendor, Thoma can easily find an opening to join the conversation and have a good time with them.<br>Thoma, who is good at socializing, has a wide range of contacts in Inazuma. When he first arrived in Inazuma, he relied on his insight and communication skills to make friends with people in various industries. Later, many people would take the initiative to get to know Thoma.<br>The more people you know, the more resources you can get. Thoma would learn a lot of first-hand information from them, or quietly strike \"deals\" that are beneficial to the Yashiro Commission.<br>However, although Thoma has a vast network of contacts, he has never used it for personal gain, nor has he ever forced others to do things in the name of the Yashiro Commission.<br>Sociability, precise judgment, and just the right amount of tact. Perhaps this is the reason why Thoma can thrive as a \"fixer\" in Inazuma.",
+                "Title": "История персонажа 1",
+                "Content": "Кажется, у Томы от рождения хороший характер. <br>Будь то высокопоставленный чиновник или уличный торговец, Тома легко найдёт возможность присоединиться к разговору и весело поболтать. <br>У общительного Томы много связей по всей Инадзуме. Когда он впервые приехал туда, он использовал свою проницательность и навыки общения, чтобы подружиться с людьми из различных отраслей. Позже многие и сами начали проявлять инициативу, чтобы познакомиться с Томой. <br>Чем больше знакомых, тем больше выгоды можно получить. Тома узнаёт информацию из первых рук или незаметно совершает некоторые «сделки», полезные комиссии Ясиро. <br>Однако, несмотря на обширные связи Томы, он никогда не пользовался ими в личных целях и не заставлял других делать что-либо от имени комиссии Ясиро. <br>Общительность, точность суждений и достаточное количество такта. Возможно, именно благодаря этому Тома добился таких успехов в Инадзуме.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Surprisingly, the handsome and cheerful Thoma has no resistance when it comes to cute animals.<br>When Thoma's out, he always carries some small snacks for animals, and feeds stray cats and dogs when he sees them.<br>It never fails to make him smile seeing animals scarf food down.<br>To Thoma, these animals, like himself, are part of what makes up the world.<br>Even if they don't seem to be eye-catching, they are still trying to live.<br>As long as you live, good things will always happen... This is what Thoma has always believed in.<br>Even if these animals had not encountered good things before, he hoped that at least his presence would be a good thing worth celebrating for.",
+                "Title": "История персонажа 2",
+                "Content": "Некоторые удивляются, но красивый и жизнерадостный Тома всегда очень жалеет уличных животных. Выходя из дома, он непременно берёт с собой что-нибудь покушать и подкармливает по пути всех бродячих кошек и собак. Тома смотрит, как они едят, и не может сдержать улыбки. Он понимает, что эти зверюшки, хотя и выглядят неказисто, такая же часть природы, как и он сам. Выжить на улице нелегко, но Тома считает, что пока ты жив, всегда может случиться что-нибудь хорошее... И он надеется, что для животного, которое никогда даже доброго слова не слышало, встреча с ним станет одним из таких светлых моментов в жизни.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "As the housekeeper of the Kamisato Clan, Thoma is an \"all-rounder\" when it comes to housekeeping.<br>Whether it's cleaning, cooking, sewing, gardening, caregiving, or socializing, he can handle it all with ease.<br>For Thoma, housekeeping is not only a job and duty, but also his hobby.<br>He would clean the house like new, making sure that there was not a single grain of dust left on the railings. He would be in a very happy mood when faced with a clean and tidy Yashiro Commission.<br>Perhaps it's the sense of accomplishment that comes with cleaning. Whenever he has the chance, Thoma will pick up a broom or duster and sweep away any unsightly stains.<br>In addition, he also takes special care of the daily lives of his colleagues around him.<br>There was a winter when Inazuma's temperature suddenly dipped, and a guard of the Yashiro Commission accidentally caught a cold while out on patrol. A few days later, he unexpectedly received a sweater hand-knitted by Thoma.<br>The sweater that was just the right size made the guard think back to the clothes he received from his mother every winter. Now that his mother was old, she hadn't sent him clothes for many years.<br>With this in mind, the guard took a long leave of absence to visit his family. The day he came back, he brought Thoma a special souvenir from his hometown, and they became good friends.",
+                "Title": "История персонажа 3",
+                "Content": "Тому, управляющего клана Камисато, можно назвать всесторонне одарённым, когда дело доходит до ведения домашнего хозяйства. <br>Будь то уборка, приготовление пищи, шитьё, садоводство, уход за детьми или общение, он со всем справится с лёгкостью. <br>Для Томы ведение домашнего хозяйства - не только работа и обязанности, но и хобби. <br>После его уборки дом становится как новый, а на перилах нет ни единой пылинки. Когда в комиссии Ясиро чисто и опрятно, у Томы улучшается настроение. <br>Возможно, ему нравится чувство выполненного долга, которое появляется после завершения уборки. При любой возможности Тома берёт в руки метлу или тряпку и убирает все неприглядные пятна. <br>Кроме того, он также уделяет особое внимание своим коллегам. <br>Однажды одной особенно холодной зимой в Инадзуме охранник комиссии Ясиро простудился во время патрулирования. Несколько дней спустя он неожиданно получил от Томы свитер, связанный им вручную. <br>Свитер оказался как раз впору и заставил охранника вспомнить об одежде, которую ему присылала его мать каждую зиму. Теперь она уже состарилась и много лет ничего не присылала. <br>С мыслями об этом охранник взял отпуск и отправился навестить свою семью. Когда он вернулся, то подарил Томе особый сувенир из своего родного города, и они стали хорошими друзьями.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Thoma's father is an Inazuman and his mother is a Mondstadter.<br>Thoma grew up in Mondstadt and has been accustomed to its carefree and happy atmosphere since he was young. Influenced by this, he can easily mingle with anyone.<br>However, he has also been taught by his father since he was a child and places great importance on the word \"loyalty\".<br>After Thoma's father returned to Inazuma, he was worried that his old man would not be able to drink Mondstadt's wine there, so he sailed to Inazuma alone in a boat carrying Dandelion Wine.<br>On the way, a huge wave overturned the boat and Thoma fell into the water. Fortunately, he just drifted unconscious down the water until he got washed ashore on a beach in Inazuma.<br>At that time, Thoma had nothing and no family with him, but still started his life in Inazuma with optimism.<br>However, despite his best efforts, he was unable to find his father, who was supposed to be in Inazuma.<br>But at his most difficult moment, Thoma met someone in Inazuma who was worthy of his \"loyalty\" to the end.",
+                "Title": "История персонажа 4",
+                "Content": "Отец Томы из Инадзумы, а мать из Мондштадта. <br>Тома вырос в Мондштадте и с детства привык к его беззаботной и счастливой атмосфере. Благодаря этому он стал очень общительным. <br>Однако его также с самого детства учил отец, и благодаря этому Тома придаёт большое значение слову «верность». <br>После того как отец вернулся в Инадзуму, Тома забеспокоился, что там он не сможет пить мондштадтское вино, поэтому в одиночку отправился в Инадзуму на лодке, перевозящей вино из одуванчиков. <br>По пути туда огромная волна перевернула лодку, и Тома упал в воду. К счастью, он просто без сознания дрейфовал по воде, пока не добрался до пляжа в Инадзуме. <br>Тогда у него не было ничего, и с ним не было родственников, но он всё равно начал жизнь в Инадзуме с оптимизмом. <br>Несмотря на все усилия, он не смог разыскать своего отца, который должен был быть в Инадзуме. <br>Но в самый трудный момент Тома встретил человека, достойного его «верности».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Due to his hailing from Mondstadt, Thoma is often regarded as an \"outsider\" by the local residents of Inazuma.<br>Despite the strange looks and gossip directed towards him, Thoma never showed any dissatisfaction, and always smiled at all doubts.<br>Thoma is recognized as the most amiable person in the Yashiro Commission, but to outsiders, it is another story.<br>\"Don't offend Thoma! Otherwise, things will be difficult to handle.\"<br>No one is sure when it started, but this saying has gone around so much that many people are convinced of this when they hear it.<br>As for those who have had unpleasant run-ins with Thoma, the mention of him still instills fear:<br>\"Don't be fooled by that guy! He's always smiling kindly, but all I did was cheat the Yashiro Commission out of a small sum of money, and he...\"<br>That's right, if anyone dares to harm the interests of the Yashiro Commission or disrespect the Kamisato siblings, Thoma will make them pay.<br>He sees this as his duty and does his best, but does not like to boast about his achievements. Even if he is criticized for this, he will not defend himself too much.<br>\"Gee, who cares about such trivialities? And it doesn't matter what kind of person I am, as long as those who should know know it.\"",
+                "Title": "История персонажа 5",
+                "Content": "Будучи родом из Мондштадта, Тома часто считается «чужаком» среди местных жителей Инадзумы. <br>Несмотря на странные сплетни и взгляды, бросаемые на него, Тома никогда не выказывает недовольства и всегда улыбается. <br>Тома считается самым дружелюбным человеком в комиссии Ясиро, но в глазах посторонних он совсем иной. <br>«Не обижай Тому! Иначе можешь пожалеть». <br>Неизвестно, когда это выражение начало распространяться, но многие люди верят в него. <br>Те, у кого когда-либо были неприятные стычки с Томой, до сих пор испытывают страх: <br>«Не дайте ему себя обмануть! Он всегда доброжелательно улыбается, но я всего-то украл у комиссии Ясиро небольшую сумму, а он...» <br>Да, если кто-нибудь посмеет нанести ущерб интересам комиссии Ясиро или проявить неуважение к младшим Камисато, Тома заставит их заплатить. <br>Он считает это своим долгом и делает всё возможное, но не любит хвастаться своими достижениями. Даже если его критикуют, он не будет сильно защищаться. <br>«Ой, да кого волнуют такие мелочи? Неважно, что я за человек, главное, чтобы это знали те, кому следует знать».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Old Duster",
-                "Content": "Thoma's favorite duster has been with him in many \"conquests\".<br>As it has been used for too long, no matter how Thoma cleans and takes care of it now, it still looks old and gray. Despite this, Thoma is still reluctant to discard it.<br>This duster was given to Thoma when he was first assigned cleaning duties at Yashiro Commission. As soon as he sees it, he recalls those hard but happy times.<br>At that time, Thoma had yet to comprehend various cleaning techniques. Due to his lack of experience, he was often busy doing all kinds of cleaning and tidying work until late at night.<br>Accompanying him were the moonlight above his head, the chirping of insects in the summer night, and the sound of a duster tapping on the beams.<br>There are many different kinds of cleaning. From a simple cleaning to an all-out deep cleaning, Thoma has experienced it all.<br>At first, he found the work boring, but after he got used to it, he found that he could think more quietly when cleaning.<br>So to this day, Thoma often uses this duster to perform his work.<br>While brushing away the dust in front of him, he also brushed away the fog in his head in a quiet and steady state of mind.",
+                "Title": "Старая тряпка для пыли",
+                "Content": "Любимая тряпка для пыли Томы пережила с ним множество «битв». <br>Поскольку Тома пользуется ей слишком давно, как бы тщательно он её не очищал, она всё равно выглядит старой и серой. Несмотря на это, Тома всё ещё не готов отказаться от неё. <br>Эту тряпку подарили Томе, когда он впервые приступил к уборке в комиссии Ясиро. При взгляде на неё он вспоминает те тяжёлые, но счастливые времена. <br>Тогда Томе ещё только предстояло освоить различные методы уборки. Из-за отсутствия опыта он часто наводил порядок до поздней ночи. <br>Его сопровождал лунный свет над головой, стрекот насекомых и шелест тряпки. <br>Существует множество различных видов уборки. От простой очистки до глубокой очистки, и Тома освоил их все. <br>Поначалу эта работа казалась ему скучной, но когда он привык, то обнаружил, что во время уборки успокаивается и лучше думает. <br>До сих пор Тома пользуется этой тряпкой для уборки. <br>Смахивая ею пыль, он также смахивает туман в своей голове, успокаивая мысли.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "In his early years living in Mondstadt, Thoma did not have particularly strong aspirations.<br>Each day, he was awakened by the early morning sun and the fresh fragrance of flowers. After breakfast, he could choose to take a relaxing stroll through the city or explore the wilderness freely.<br>At that time, Thoma thought that people should have the happiness of living a leisurely life. Perhaps it would have been better to live a peaceful life.<br>This calm mood disappeared the moment when he was swept into a strange country by the waves, across the ocean in a small boat.<br>Here, he had to receive a favor to survive, and thus the thought of \"repayment\" arose.<br>Ten years ago, when the Yashiro Commission's Kamisato Clan was losing its power.<br>Kamisato Ayato, who was embroiled in the dispute over the succession rights of the clan due to the death of both parents, told Thoma:<br>\"Now that the situation in Inazuma is unclear, the trouble the Kamisato Clan faces will only increase. You are someone who can see what's at stake, so if you don't want to get involved, leave early.\"<br>Could Thoma, who had received so many favors from the Kamisato Clan, just leave like that? Choosing to leave would mean that he would have to return to his ordinary, stable life with regrets and guilt.<br>The storm was imminent, and Thoma was like a leaf drifting in the sea.<br>But after much deliberation, Thoma's answer was:<br>\"If I leave at this time, I will lose my loyalty and righteousness. Father has always taught me to be a loyal and righteous man... I would like to do my best to do my part for the young master and the young lady. You will certainly need me as a helper in the path you embark on in the future.\"<br>The will to burn for loyalty and righteousness forged a strong desire that drew the attention of the gods.<br>As if to respond to Thoma's choice — on this night of divergent destinies, a Vision, bright red like a blaze, appeared beside him.",
+                "Title": "Глаз Бога",
+                "Content": "В первые годы жизни в Мондштадте у Томы не было особо сильных стремлений. <br>Каждый день его будило утреннее солнце и свежий аромат цветов. После завтрака он отправлялся на расслабляющую прогулку по городу или свободно исследовал дикую природу. <br>Тогда Тома считал, что люди должны иметь счастье жить неторопливой жизнью. Возможно, жить так даже лучше. <br>Но это спокойствие исчезло, когда его лодку унесло волнами через океан в чужую страну. <br>Здесь ему пришлось пользоваться добротой людей, чтобы выжить, и потому он решил «отплатить» им. <br>Десять лет назад клан Камисато комиссии Ясиро терял свою власть. <br>Камисато Аято, который был втянут в спор о правах наследования клана из-за смерти обоих родителей, сказал Томе: <br>«Теперь, когда Инадзума в неясном положении, проблем, с которыми сталкивается клан Камисато, станет только больше. Ты из тех, кто видит, что поставлено на карту. Если не хочешь ввязываться, то лучше уходи». <br>Мог ли Тома, получивший столько добра от клана Камисато, просто уйти? Решение уйти означало бы, что ему придётся вернуться к своей обычной, стабильной жизни с сожалением и чувством вины. <br>Шторм приближался, и Тома был подобен листу, плывущему по волнам. <br>После долгих раздумий он ответил: <br>«Если я уйду сейчас, то потеряю свою верность и праведность. А отец учил меня всегда быть верным и праведным человеком... Я бы хотел сделать всё возможное для молодого господина и молодой госпожи. На пути, который вам предстоит пройти в будущем, вам определённо пригодится помощник». <br>Пламенная верность породила сильное желание, которое привлекло внимание богов.<br>Словно в ответ на решение Томы, той судьбоносной ночью перед ним появился ярко-алый, будто пламя, Глаз Бога.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "It's good to meet you at last, Traveler. I've been hearing about you for a long time now. I'm your new buddy, Thoma — as long as that's okay with you, of course!",
+                "Title": "Привет...",
+                "Content": "Рад наконец-то встретиться с тобой, {M#путешественник}{F#путешественница}. Я уже давно слышу о тебе. Я твой новый друг, Тома. Если ты, конечно, не против!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Thoma's Treat",
-                "Content": "Hey... how about we go for a nice meal some time? My treat, of course.",
+                "Title": "Поболтаем: Приглашение",
+                "Content": "Эй... Как насчёт того, чтобы как-нибудь вместе поужинать? Разумеется, я угощаю.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Concern",
-                "Content": "I feel like there's something I forgot to do... hmm, I tidied the courtyard, put the tea on... Eh, it's probably just my mind playing tricks on me.",
+                "Title": "Поболтаем: Беспокойство",
+                "Content": "Такое ощущение, будто я забыл что-то сделать... Я прибрался во дворе, поставил чай... Эх, наверно, мне просто кажется.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mora",
-                "Content": "I really did spend a lot recently, only 10 Mora left... Still, 10 Mora's better than no Mora!",
+                "Title": "Поболтаем: Мора",
+                "Content": "Последнее время я много тратил, и у меня осталось всего 10 моры... Ну, 10 моры лучше отсутствия моры!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Where'd this rain come from? Are you gonna be okay? Here, I'll lend you my coat...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Почему вдруг пошёл дождь? Ты в порядке? Вот, возьми мой плащ...",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "You don't wanna be out in open country in this kind of weather. You'll get struck by lightning for sure.",
+                "Title": "Когда гремит гром...",
+                "Content": "В такую погоду лучше не оставаться под открытым небом, иначе в тебя точно ударит молния.",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Don't run on the ice... 'cause if you fall down, I won't help you up, you gotta learn somehow.",
+                "Title": "Когда идёт снег...",
+                "Content": "Не бегай по льду... Если ты упадёшь, я не стану помогать, ведь тебе нужно же как-то учиться.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Lovely weather we're having! Will you join me for a walk?",
+                "Title": "Когда светит солнце...",
+                "Content": "Какая прекрасная погода! Может, прогуляемся?",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! If you're free, why not come with me to the market? The vegetables are freshest earlier in the day.",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро! Если ты {M#свободен}{F#свободна}, давай вместе сходим на рынок. С утра овощи самые свежие.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "On the lunch menu today, we have Sakura Tempura and Tricolor Dango! Here, there's some for you, some for Paimon, and I also put some aside for milady and the man of the clan himself. Ah, wait, I forgot someone... There's none for me...",
+                "Title": "Добрый день...",
+                "Content": "Сегодня на обед у нас тэмпура с сакурой и трёхцветное данго! Вот, это для тебя, это для Паймон, а ещё я немного отложил для госпожи Камисато и самого главы клана. Постой, я кое-кого забыл... Себя.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Come quick, we gotta get down to the market — they slash the prices on fish around this time of day. Oh, and if you find something that you just can't do without, I'll help you haggle the price down.",
+                "Title": "Добрый вечер...",
+                "Content": "Давай быстрее, нам нужно сходить на рынок, в это время дня цены на рыбу снижаются. О, и если ты найдёшь что-то, без чего не сможешь обойтись, я помогу тебе сбить цену.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Okay, good night. You had a busy day today, you should get some rest, too. Don't stay up too late.",
+                "Title": "Спокойной ночи...",
+                "Content": "Ладно, спокойной ночи. У тебя был напряжённый день, тебе тоже следует немного отдохнуть. Не засиживайся допоздна.",
                 "Tips": []
             },
             {
-                "Title": "About Thoma: Housekeeper",
-                "Content": "It was never Ayaka or Ayato's intention to make me the housekeeper, I volunteered. I like this kind of work. Putting everything in order gives me a great sense of achievement, and based on everyone's reactions... Yeah, I think I do a pretty good job.",
+                "Title": "О Томе: Управляющий",
+                "Content": "Ни Аяка, ни Аято не собирались делать меня управляющим, я вызвался сам. Мне нравится такая работа. Когда я привожу всё в порядок, то испытываю чувство выполненного долга. Да и посмотри на реакцию остальных... Да, думаю, я делаю хорошую работу.",
                 "Tips": []
             },
             {
-                "Title": "About Thoma: Meaning",
-                "Content": "For me, housework is about keeping a space clean and tidy, so that everyone who lives there has a smile on their face. And now... it looks like I'm responsible for another smile. I'll do my best to deliver!",
+                "Title": "О Томе: Значение",
+                "Content": "Для меня работа по дому - это поддержание чистоты, чтобы у всех, кто там живёт, была улыбка на лице. А теперь... Похоже, я ответственен за ещё одну улыбку. Буду стараться изо всех сил!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Eating Alone",
-                "Content": "Hey, how come you're eating here all alone? ...Uh, is it okay if I join you? Or did you just want some space?",
+                "Title": "О нас: Обед в одиночестве",
+                "Content": "Эй, как так получилось, что ты ешь здесь совсем {M#один}{F#одна}? ...Ничего, если я присоединюсь к тебе? Или ты предпочитаешь есть в одиночестве?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Oath",
-                "Content": "If you hadn't put yourself out there during the Vision Hunt Ceremony and taken on the Raiden Shogun all by yourself, I would've lost my Vision, and with it all my aspirations. I've been thinking about this a lot, and it seems like there's only one way I could ever properly repay you... <br>I, Thoma, give to you my weapon and my loyalty, and I promise to fight for you, no matter what.",
+                "Title": "О нас: Клятва",
+                "Content": "Если бы ты не проявил{F#а} храбрость и не выступил{F#а} в одиночку против сёгуна Райдэн на церемонии Охоты за Глазами Бога, я бы потерял свой Глаз Бога, а вместе с ним и все свои стремления. Я много об этом думал, и, кажется, есть только один способ, как я могу тебе отплатить... <br>Я, Тома, даю тебе своё оружие и свою преданность. Несмотря ни на что, я буду сражаться за тебя.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Those that receive Visions should look after them. I certainly don't plan on losing mine.",
+                "Title": "Глаз Бога...",
+                "Content": "Те, кому дарован Глаз Бога, должны дорожить им. Я точно не хочу потерять свой.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I've gotten to know all kinds of people over the years, and I'd say that Inazumans are more particular about etiquette than Mondstadters. If you make sure you're always polite to people, it's much easier to get things done.",
+                "Title": "Давай поделимся...",
+                "Content": "Я знаком со многими людьми и должен заметить, что инадзумцы уделяют больше внимания этикету, чем мондштадтцы. Если всегда будешь проявлять вежливость, всё станет намного проще.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Tanuki",
-                "Content": "I've always wanted to see a tanuki shapeshifting. They say it can change into all kinds of things, and that it likes to play pranks on passersby. It's a creature with a sense of humor, that's for sure.",
+                "Title": "Интересные вещи: Тануки",
+                "Content": "Мне всегда хотелось увидеть, как тануки меняет облик. Говорят, он может превратиться во что угодно, и что ему нравится разыгрывать прохожих. У него есть чувство юмора, это уж точно.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Animals",
-                "Content": "Are you an animal person, too? If you are, let me take you to the outskirts some time, it's great. I just need to give a whistle, and all these puppies and kittens will come out of nowhere and start strutting around your ankles, clamoring for your affection. Haha, just imagining it is already brightening my day.",
+                "Title": "Интересные вещи: Животные",
+                "Content": "Ты тоже любишь животных? Если да, позволь как-нибудь отвести тебя на прогулку по пригороду. Стоит только свистнуть, как отовсюду вылезут щенки и котята и начнут тереться об ноги, требуя ласки. Ха-ха, просто представляя это, я уже чувствую себя гораздо счастливее.",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Lady Miko? Wh—What about her? *sigh* Every time Miss Kamisato sends me out to deliver messages, my least-favorite destination is the Grand Narukami Shrine... Oh! N—Not because Lady Miko scares the bejeebers out of me, it's, uh... respect. Yes! She strikes respect deep into my heart, ahahahaha...",
+                "Title": "О Яэ Мико...",
+                "Content": "Госпожа Мико? А... а что с ней? Ах... Каждый раз, когда госпожа Камисато отправляет меня передать сообщения, меньше всего я хочу отправляться в Великий храм Наруками... Ох! Не потому, что госпожа Мико ужасно пугает меня, а... уважение! Она вызывает у меня уважение, ха-ха-ха...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Comparison",
-                "Content": "In my homeland of Mondstadt, almost everyone has great reverence for the Anemo Archon, Barbatos. But people in Inazuma feel a little differently toward the Shogun. How can I put this... They feel love, respect, gratitude... but also fear.",
+                "Title": "О сёгуне Райдэн: Сравнение",
+                "Content": "На моей родине, в Мондштадте, практически все с большим уважением относятся к Анемо Архонту, Барбатосу. Но люди в Инадзуме немного по-другому относятся к сёгуну. Как бы так выразиться... Они чувствуют любовь, уважение, благодарность... А ещё страх.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: The Unknown",
-                "Content": "Honestly, I don't harbor any resentment toward the Shogun. Yes, she almost took my Vision away, but ultimately that's just because of her unique perspective. Everyone has their own perspective, there's nothing strange about that.<br>The only thing I don't understand is her goal in doing so. What does she imagine eternity really looks like for Inazuma? And why is sacrificing her people's aspirations so necessary to achieve it? I can neither understand nor agree with her approach.",
+                "Title": "О сёгуне Райдэн: Неизвестность",
+                "Content": "Если честно, у меня нет никакой обиды на сёгуна. Да, она чуть не лишила меня Глаза Бога, но это всё из-за её особенной точки зрения. У всех своя точка зрения, и в этом нет ничего странного. <br>Единственное, чего я не понимаю, - это её цель. Как она представляет себе вечность для Инадзумы? И почему для этого необходимо пожертвовать стремлениями её народа? Я не могу ни понять, ни согласиться с её подходом.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "The captain of The Crux — a formidable woman indeed. She once promised to take me out onto the open ocean to get a look at the thunderstorm that seals off Inazuma from the outside world. It's a shame that to this day, I've never had the chance to take her up on the offer...",
+                "Title": "О Бэй Доу...",
+                "Content": "Капитан Южного Креста - действительно грозная женщина. Однажды она пообещала вывезти меня в открытый океан, чтобы взглянуть на грозу, отделяющую Инадзуму от внешнего мира. Жаль, что у меня пока не получилось принять её предложение...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "As head of the Kamisato Clan, he's in a tough position. With all the political upheaval, he has to contend with public disquiet on one hand and a bunch of self-serving, degenerate public officials on the other. It's best not to dwell on it. All I can do is make sure to look out for him when he's at home.",
+                "Title": "О Камисато Аято...",
+                "Content": "Как главе клана Камисато, ему приходится непросто. Из-за нестабильной политической ситуации ему приходится бороться с общественным беспокойством с одной стороны, и кучкой корыстных и подлых чиновников с другой стороны. Лучше не зацикливаться на этом. Всё, что я могу сделать, это присматривать за ним, когда он дома.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "Milady is in all respects a well-rounded person: erudite, compassionate, well-mannered, and elegant... The one thing she could do better is to speak her mind more. In fact, watch out for this the next time you're talking to her — sometimes, she looks like she's about to say something, but then she holds back. If that happens, keep asking her opinion, see if you can encourage her to open up a little.",
+                "Title": "О Камисато Аяке...",
+                "Content": "Госпожа - во всех отношениях всесторонне развитая личность. Она эрудированная, милосердная, хорошо воспитанная и элегантная... Единственное, чего ей не хватает, это откровенности. Иногда кажется, будто она собирается что-то сказать, но потом сдерживается. Если такое произойдёт, продолжай спрашивать её мнение, возможно, ты сможешь помочь ей немного открыться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Of Naganohara Fireworks fame? She's so easy to get along with. Super straightforward, just says whatever she thinks. Oh, and Naganohara fireworks are just incredible, you should take every chance you get to see them in action. Ah, on that note — here, have a coupon!",
+                "Title": "О Ёимии...",
+                "Content": "Знаменитая владелица «Фейерверков Наганохары»? С ней легко поладить. Она очень прямолинейная, говорит всё, что думает. О, фейерверки Наганохары - просто потрясающие, если выдастся шанс посмотреть на них, не упусти его. Кстати об этом, держи скидочный купон.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Ah Sayu, stubborn Sayu. I've asked her countless times to teach me ninjutsu, but she always refuses. She even goes out of her way to avoid me now... I'm just a student looking for a teacher, am I really that out of line?",
+                "Title": "О Саю...",
+                "Content": "Ах, Саю, упрямая Саю. Я бесчисленное количество раз просил её научить меня ниндзюцу, но она всегда отказывается. А теперь она меня даже избегает... Я просто ученик, ищущий учителя, неужели я и правда перегнул палку?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "The Tenryou Commission General... Mm... Make sure to be extra careful if you have any dealings with her. She has a lot of power in her hands, and she's not very open to persuasion. Smiling and batting your eyelids certainly won't get you anywhere with her.",
+                "Title": "О Кудзё Саре...",
+                "Content": "Генерал комиссии Тэнрё, хм... Столкнувшись с ней, веди себя осторожнее. Она обладает реальной властью и довольно упряма. Улыбка и невинный взгляд не окажут на неё влияния.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Hmm... Word on the street is that he's quite a character — apparently, he even has youkai heritage. Have you met him? If you two are close, maybe you could introduce me sometime. It's good to make friends from all walks of life... youkai included!",
+                "Title": "Об Аратаки Итто...",
+                "Content": "Ходят слухи, что он довольно интересный человек. Говорят, что в нём даже течёт кровь ёкаев. Вы с ним встречались? Если вы знакомы, может, представишь меня ему когда-нибудь? Лучше заводить самых разных друзей... В том числе ёкаев!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Ho, that guy is a detective for the Tenryou Commission. He seems to have his own way of doing things — not the easiest person to get along with. Also... Any situation that involves a detective is probably not one that's going to end well. I think I'll keep on giving him a wide berth.",
+                "Title": "О Сиканоине Хэйдзо...",
+                "Content": "Хо, это детектив из комиссии Тэнрё. Он делает всё по-своему, и с ним нелегко поладить. Кроме того... Если требуется детектив, то это дело вряд ли закончится хорошо. Думаю, лучше и дальше держаться от него подальше.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "Oh, so Jean from the Gunnhildr Clan is the Master of the Knights of Favonius now? She definitely deserves it, she's known all over for her impeccable conduct... Oh, just the \"Acting\" Grand Master? Haha, well, someone of her standing won't care about titles.",
+                "Title": "О Джинн...",
+                "Content": "Джинн из клана Гуннхильдр теперь магистр Ордо Фавониус? Она определённо это заслужила, ведь она известна своим безупречным поведением... А, просто «действующий» магистр? Ха-ха, ну, человеку с её положением плевать на титулы.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "You've had a run-in with Eula Lawrence before, huh? All I know is that their whole family are about the worst-tempered people you could ever meet. You're better off steering clear of them if you can help it. Ah, now I'm in a Mondstadt mood again... The memories.",
+                "Title": "Об Эоле...",
+                "Content": "Ты уже {M#встречался}{F#встречалась} с Эолой Лоуренс? Я знаю только, что её семья - самые вспыльчивые люди, которых ты когда-либо встретишь. Лучше держаться от них подальше. Ах, я снова думаю о Мондштадте... Столько хороших воспоминаний.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Thoma: I",
-                "Content": "Anything I can lend a hand with? If something needs doing around the house or you're having some interpersonal strife, just say the word. Hmm? A conversation... I see, I see. That's a little different from what I'm used to, but I'm all for it.",
+                "Title": "Узнать больше о Томе I",
+                "Content": "Я могу чем-нибудь помочь? Если нужно сделать что-то по дому, или у тебя возникли с кем-то разногласия, просто скажи. Хм? Разговор... Ясно. Это немного отличается от того, к чему я привык, но я буду стараться.",
                 "Tips": []
             },
             {
-                "Title": "More About Thoma: II",
-                "Content": "I'm not from Inazuma originally — I think I've told you that before, right? I took a boat all the way here from Mondstadt, found I liked the place, and was also lucky enough to meet the wonderful Kamisato siblings, so I just ended up staying.",
+                "Title": "Узнать больше о Томе II",
+                "Content": "Я родом не из Инадзумы...Кажется, я уже говорил об этом? Я добрался сюда на лодке из Мондштадта. Мне понравилось это место, а ещё мне посчастливилось познакомиться с замечательными братом и сестрой Камисато, поэтому я остался.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Thoma: III",
-                "Content": "I get homesick once in a while, too, so I completely relate to all the international merchants on Ritou. I try to look out for them as much as I can. The difference between us is that they see themselves as just passing by, and have no intention of trying to integrate here. And because that's how they think, it becomes their reality. The majority of Inazumans will never see them as anything more than outsiders.",
+                "Title": "Узнать больше о Томе III",
+                "Content": "Я тоже иногда скучаю по дому, поэтому могу понять иностранных торговцев на острове Рито. Я стараюсь присматривать за ними. Разница между нами в том, что они считают себя временными жителями и не пытаются влиться в жизнь Инадзумы. И поскольку они так думают, это становится реальностью. Большинство Инадзумцев всегда будет считать их чужаками.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Thoma: IV",
-                "Content": "For some of the more conservatively minded people in Inazuma, the idea of an outlander working as a retainer for one of the Commissions is unthinkable. So there was a time when I was not that welcome here. I'm pretty sure I'd have been deported a long time ago without a couple of Kamisatos fighting my corner. I couldn't let the clan down after they'd been so kind to me, so I put in a lot of honest work, and eventually, everyone was finally able to accept me.",
+                "Title": "Узнать больше о Томе IV",
+                "Content": "Для некоторых наиболее консервативных жителей Инадзумы идея того, что иностранец может работать на одну из комиссий, немыслима. Так что когда-то мне были здесь не очень рады. Уверен, меня бы давно выгнали, если бы Камисато не вступались за меня. Я не мог подвести клан после всего добра, что они мне оказали, поэтому проделал много работы, и наконец все смогли принять меня.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Thoma: V",
-                "Content": "I'm not sure if I should get into this, but... Ah, hopefully you won't mind. I went through a period where I really just wanted to go home — Mondstadt is my homeland, after all. But I was torn... It wouldn't be easy to leave Inazuma behind, either. I mean, just look how good the people here have been to me. The Kamisato Clan always has a room for me, and there are people I've met here that are like family. So, I went back and forth over it, and ultimately decided I'd stay in Inazuma. When I'm missing Mondstadt... I can just chat with you. You don't mind my rambling, do you?",
+                "Title": "Узнать больше о Томе V",
+                "Content": "Не уверен, стоит ли об этом рассказывать, но... Надеюсь, ты не против. Какое-то время мне очень хотелось вернуться домой. Мондштадт - моя родина, в конце концов. Но я разрывался... Я не мог оставить и Инадзуму. Просто посмотри, как хорошо ко мне относились местные. В клане Камисато всегда было для меня место, а люди, с которыми я здесь познакомился, стали мне словно родными. Я долго раздумывал об этом и в итоге решил остаться в Инадзуме. Когда я скучаю по Мондштадту... то могу просто поговорить с тобой. Ты ведь не возражаешь против моей болтовни, да?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Thoma's Hobbies",
-                "Content": "I've been really getting into stories about the unnatural recently. Especially ones about shapeshifting youkai — they're so fascinating. Before that, I was really into ninjutsu for a while, and before that... Hmm? You think I'm not dedicated enough? N—No! It's not like that, you got me all wrong!",
+                "Title": "Хобби Томы...",
+                "Content": "В последнее время я увлечён историями о сверхъестественном. Особенно мне нравятся истории о ёкаях, меняющих облик. Они такие увлекательные! До этого я какое-то время увлекался ниндзюцу, а ещё раньше... Хм? Ты считаешь, я недостаточно целеустремлённый? Нет! Ты всё неправильно понял{F#а}!",
                 "Tips": []
             },
             {
-                "Title": "Thoma's Troubles",
-                "Content": "I'm in a real pickle here. The chief is hosting a banquet for his friends tonight, and he says he wants me to splurge a little by cooking some Butter Crab. The only problem is that for the last two days, I haven't been able to buy crab anywhere! So, what, am I gonna have to dive into the ocean and grab them myself?",
+                "Title": "Беспокойство Томы...",
+                "Content": "Я расстроен. Господин устраивает званый ужин для гостей сегодня вечером и попросил меня приготовить крабов в масле. Но проблема в том, что за последние два дня я так и не смог нигде найти крабов! Мне что, придётся нырять в океан и ловить их самому?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Without a doubt, my favorite food is Rice Cake Soup. I like cooking up a big, delicious potful for everyone to share. It's a recipe for a good time.",
+                "Title": "Любимая еда...",
+                "Content": "Без сомнений, моя любимая еда - суп одзони. Мне нравится готовить одну большую кастрюлю на всех. Это рецепт хорошего времяпрепровождения.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "As far as food is concerned, I'm fine with anything. If we're counting beverages, though... I'm not very good with alcohol. Don't laugh, and before you say it — yes, I've wondered what this says about my identity as a Mondstadter. But, y'know... too much alcohol is bad for you, anyway. So not drinking is a good thing.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Что касается еды, то меня всё устраивает. Хотя, если считать напитки... Я не могу много пить. Не смейся! И, прежде чем ты спросишь, да, мне тоже интересно, какой я после этого мондштадтец. Но, знаешь... Чрезмерное употребление алкоголя вредно для здоровья, поэтому лучше не пить.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Delicious! Could I get another bowl of rice?",
+                "Title": "Подарок I",
+                "Content": "Вкусно! Можно мне ещё пиалу риса?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Um, are you free right now? Would you mind sharing some of your cooking tips with me?",
+                "Title": "Подарок II",
+                "Content": "У тебя есть минутка? Не поделишься со мной своими кулинарными секретами?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I don't think I've ever tasted anything like this... Oh, it's not too bad, though.",
+                "Title": "Подарок III",
+                "Content": "Не думаю, что когда-либо пробовал такое... Но всё не так уж и плохо.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Quick, come with me! I remembered it's your birthday, obviously, so I thought I'd throw you a proper party. There's food, there's drinks, and I invited a whole bunch of your friends, too. Hey, this is your birthday we're talking about! I wasn't about to let you spend it all alone!",
+                "Title": "День рождения...",
+                "Content": "Быстрее, пойдём со мной! Я вспомнил, что у тебя день рождения, и решил устроить настоящую вечеринку. Там есть еда, есть напитки, и я пригласил целую кучу твоих друзей. Эй, это же твой день рождения! Я не собирался позволить тебе провести его в одиночестве!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Really? This'll make me stronger? You'd better not be kidding, I have stacks of laundry to do.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Правда? Это сделает меня сильнее? Лучше не шути, мне ещё нужно постирать кучу белья.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "It feels like... a fire inside of me has just begun to burn.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Такое чувство, словно... внутри меня начал разгораться огонь.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I have all of this power, but how should I use it? I need to give this one some serious thought.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Как мне использовать всю эту силу? Нужно серьёзно над этим подумать.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thank you for placing your trust in me. Your kindness warms my heart more than the brightest flame ever could. But not to worry, I've figured out what I want to do now. My strength is your shield, and I will always be here to protect you.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Спасибо, что доверяешь мне. Твоя доброта согревает моё сердце сильнее, чем самое яркое пламя. Не волнуйся, я понял, чем хочу заниматься. Моя сила станет твоим щитом, и я всегда буду рядом, чтобы защитить тебя.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Fire it up!",
+                "Title": "Элементальный навык I",
+                "Content": "Зажжём!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Check this out~",
+                "Title": "Элементальный навык II",
+                "Content": "Посмотри!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Don't get too close!",
+                "Title": "Элементальный навык III",
+                "Content": "Не подходи близко!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Here's backup.",
+                "Title": "Взрыв стихии I",
+                "Content": "Вот и подкрепление.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Supporting fire!",
+                "Title": "Взрыв стихии II",
+                "Content": "Огневая поддержка!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "I got you covered.",
+                "Title": "Взрыв стихии III",
+                "Content": "Я тебя прикрою.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Ooh, what's in here?",
+                "Title": "Открытие сундука I",
+                "Content": "Что у нас здесь?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Mm! The fortune slip was right...",
+                "Title": "Открытие сундука II",
+                "Content": "Предсказание судьбы было верным...",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hehe, finders keepers.",
+                "Title": "Открытие сундука III",
+                "Content": "Хе-хе, было ничьё - стало моё.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Hey! What was that for?",
+                "Title": "Низкий уровень HP I",
+                "Content": "Эй! Зачем это?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I'm done for...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Мне конец...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "*grimace* Right where it hurts...",
+                "Title": "Низкий уровень HP III",
+                "Content": "Как же больно...",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Don't despair, I'm here to help.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Не отчаивайся. Я здесь, чтобы помочь.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "What a mess... go on, take a rest.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Ну и дела... иди, отдохни.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Time to go home...",
+                "Title": "Без сознания I",
+                "Content": "Пора вернуться домой...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Take care, everyone...",
+                "Title": "Без сознания II",
+                "Content": "Берегите себя...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I couldn't save everybody...",
+                "Title": "Без сознания III",
+                "Content": "Я не смог спасти всех...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ow ow ow...",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Ай-ай-ай.",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Stop it!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Хватит!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I guess the housework can wait.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Думаю, домашние дела подождут.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Let's get out there and make some friends.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Пойдём найдём новых друзей.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Where are we headed this time?",
+                "Title": "Присоединяется к группе III",
+                "Content": "Куда направимся в этот раз?",
                 "Tips": []
             }
         ]
@@ -480,8 +480,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Warrior of Flame",
-                "Desc": "Thoma's outfit. He cropped the pieces of this light suit of armor till only the thigh and arm guards were left, allowing him to comfortably attend to all matters in and out of combat.",
+                "Name": "Воин пламени",
+                "Desc": "Одежда Томы. Этот лёгкий доспех порезан так, что от него остались только щитки на бёдрах и руках, что позволяет комфортно двигаться как в бою, так и вне его.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -489,17 +489,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108354,
             "JD": 108278,
-            "Name": "<b></b>",
-            "Eff": "Restores 14% of Max HP to the selected character and regenerates 350 HP every 5s for 30s.",
-            "Desc": "Thoma's specialty. The intricate appearance of this dish belies the simple ingredients used. But take a sip, and Thoma's sunshine smile comes straight to mind. Perhaps this is his special ability: warming the hearts of others using the simplest of ingredients.",
+            "Name": "<b>«Теплота»</b>",
+            "Eff": "Восстанавливает 14% от макс. HP выбранному персонажу, затем каждые 5 сек. восстанавливает 350 HP в течение 30 сек.",
+            "Desc": "Фирменное блюдо Томы. Замысловатый вид этого блюда скрывает простые ингредиенты. Но стоит сделать глоток, и сразу вспоминается лучезарная улыбка на лице Томы. Возможно, это его особая способность - согревать сердца других людей с помощью самых простых ингредиентов.",
             "Recipe": {
                 "100088": 1,
                 "101210": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Blazing armor, flaming guards.",
+            "Name": "<b>Пламенный рукав</b>",
+            "Desc": "Именная карта.<br>Пылающие доспехи, пламенный нарукавник.",
             "Pic": "UI_NameCardPic_Tohma_P"
         }
     }

@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Boxcutter",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 3 rapid claw strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Нарезка коробок",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх быстрых ударов.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости на три быстрых удара когтями.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "47.902%",
                                     "51.801%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "46.354%",
                                     "50.127%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "25.422%+38.132%",
                                     "27.491%+41.236%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "73.272%",
                                     "79.236%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "22.377%+44.754%+44.754%",
                                     "24.199%+48.397%+48.397%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Meow-teor Kick",
-                        "Desc": "<color style='color:#FFD780;'>Press</color><br>Leaps into the air with all the agility of a cat passing through the bushes, and thwacks her foes with a flying kick that deals <color style='color:#99FF88;'>AoE Dendro DMG</color> while creating a Shield of Safe Transport. This will also briefly <color style='color:#99FF88;'>apply Dendro</color> to Kirara. The shield will absorb <color style='color:#99FF88;'>Dendro DMG</color> with 250% effectiveness. The shield's DMG absorption will be based on Kirara's Max HP and will not exceed a certain percentage of that Max HP. The remaining DMG absorption on a Shield of Safe Transport will stack on a new one when it is created, and its duration will reset.<br><br><color style='color:#FFD780;'>Hold</color><br>Out of her desire to \"deliver within half a day,\" Kirara deploys a Shield of Safe Transport identical to the one that can be created by pressing the skill. She will also curl up into a special express delivery box, entering the Urgent Neko Parcel state in order to move and fight more swiftly.<br><br><color style='color:#FFD780;'>Urgent Neko Parcel</color><br> ·  Deals <color style='color:#99FF88;'>Dendro DMG</color> to opponents she crashes into. This effect can be triggered once on each opponent every 0.5s.<br> ·  When in this state, Kirara's movement speed, climbing speed, and jumping power are all increased, and her Stamina Consumption from climbing is increased.<br> ·  When the duration ends or the skill is used again, a Flipclaw Strike more powerful than the attack in the Press Mode will be unleashed, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br> ·  The Urgent Neko Parcel state lasts a maximum of 10s. When the state ends, the skill will enter CD. The longer Kirara spends in this state, the longer the CD will be.<br> ·  Sprinting or actively canceling climbing will end this state early.<br><br><i>\"So you wanna know the secret to speedy deliveries? Well, it's all in the legs!\"</i>",
+                        "Name": "Мяутеоритный удар",
+                        "Desc": "<color style='color:#FFD780;'>Быстрое нажатие</color><br>Подпрыгивает в воздух с ловкостью мчащейся через кусты кошки и больно бьёт противников, нанося <color style='color:#99FF88;'>Дендро урон по площади</color>. Также развёртывает Щит безопасной перевозки и на короткое время получает <color style='color:#99FF88;'>эффект Дендро</color>. Щит безопасной перевозки поглощает <color style='color:#99FF88;'>Дендро урон</color> с 250% эффективностью. Поглощаемый щитом урон зависит от макс. HP Кирары и не превышает определённого процента от него. Оставшийся поглощаемый урон Щита безопасной перевозки при создании нового щита суммируется с ним, а его длительность обновляется.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Следуя рвению «доставить за полдня», создаёт такой же Щит безопасной перевозки, как и при коротком нажатии, сворачивается калачиком в специальном ящике для экспресс-доставки и переходит в состояние Срочной посылки нэко, чтобы передвигаться и сражаться ещё быстрее.<br><br><color style='color:#FFD780;'>Срочная посылка нэко</color><br> ·  Наносит <color style='color:#99FF88;'>Дендро урон</color> противникам, в которых врезается. Этот эффект может возникнуть один раз в 0,5 сек. для каждого врага.<br> ·  В этом состоянии скорость передвижения, скорость карабканья и сила прыжка Кирары увеличены, а при карабканье она тратит больше энергии.<br> ·  После истечения времени действия или повторной активации навыка выполняет Удар когтями, который наносит <color style='color:#99FF88;'>Дендро урон по площади</color>. Этот удар сильнее атаки при коротком нажатии навыка.<br> ·  Состояние Срочной посылки нэко длится до 10 сек., после чего переходит в режим отката. Чем дольше Кирара пребывает в этом состоянии, тем дольше откат.<br> ·  Спринт или произвольное завершение карабканья прерывает это состояние.<br><br><i>«Хотите знать, в чём секрет такой быстрой доставки? В силе ног, конечно же!»</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Momoka_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Tail-Flicking Flying Kick DMG",
+                                "Desc": "Урон удара в прыжке",
                                 "ParamLevelList": [
                                     "104.0%",
                                     "111.8%",
@@ -211,67 +211,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield DMG Absorption",
+                                "Desc": "Поглощение урона",
                                 "ParamLevelList": [
-                                    "10.0% Max HP+962.23132",
-                                    "10.75% Max HP+1058.4679",
-                                    "11.5% Max HP+1162.72412",
-                                    "12.5% Max HP+1275.0",
-                                    "13.25% Max HP+1395.29565",
-                                    "14.0% Max HP+1523.61096",
-                                    "15.0% Max HP+1659.94604",
-                                    "16.0% Max HP+1804.30078",
-                                    "17.0% Max HP+1956.67529",
-                                    "18.0% Max HP+2117.06934",
-                                    "19.0% Max HP+2285.4834",
-                                    "20.0% Max HP+2461.91699",
-                                    "21.25% Max HP+2646.37036",
-                                    "22.5% Max HP+2838.84326",
-                                    "23.75% Max HP+3039.33594"
+                                    "10.0% от макс. HP + 962.23132",
+                                    "10.75% от макс. HP + 1058.4679",
+                                    "11.5% от макс. HP + 1162.72412",
+                                    "12.5% от макс. HP + 1275.0",
+                                    "13.25% от макс. HP + 1395.29565",
+                                    "14.0% от макс. HP + 1523.61096",
+                                    "15.0% от макс. HP + 1659.94604",
+                                    "16.0% от макс. HP + 1804.30078",
+                                    "17.0% от макс. HP + 1956.67529",
+                                    "18.0% от макс. HP + 2117.06934",
+                                    "19.0% от макс. HP + 2285.4834",
+                                    "20.0% от макс. HP + 2461.91699",
+                                    "21.25% от макс. HP + 2646.37036",
+                                    "22.5% от макс. HP + 2838.84326",
+                                    "23.75% от макс. HP + 3039.33594"
                                 ]
                             },
                             {
-                                "Desc": "Max Shield DMG Absorption",
+                                "Desc": "Макс. поглощение урона",
                                 "ParamLevelList": [
-                                    "16.0% Max HP+1541.07959",
-                                    "17.2% Max HP+1695.20886",
-                                    "18.4% Max HP+1862.18237",
-                                    "20.0% Max HP+2042.0",
-                                    "21.2% Max HP+2234.66162",
-                                    "22.4% Max HP+2440.16748",
-                                    "24.0% Max HP+2658.51758",
-                                    "25.6% Max HP+2889.71167",
-                                    "27.2% Max HP+3133.74976",
-                                    "28.8% Max HP+3390.63208",
-                                    "30.4% Max HP+3660.3584",
-                                    "32.0% Max HP+3942.92896",
-                                    "34.0% Max HP+4238.34375",
-                                    "36.0% Max HP+4546.60254",
-                                    "38.0% Max HP+4867.70508"
+                                    "16.0% от макс. HP + 1541.07959",
+                                    "17.2% от макс. HP + 1695.20886",
+                                    "18.4% от макс. HP + 1862.18237",
+                                    "20.0% от макс. HP + 2042.0",
+                                    "21.2% от макс. HP + 2234.66162",
+                                    "22.4% от макс. HP + 2440.16748",
+                                    "24.0% от макс. HP + 2658.51758",
+                                    "25.6% от макс. HP + 2889.71167",
+                                    "27.2% от макс. HP + 3133.74976",
+                                    "28.8% от макс. HP + 3390.63208",
+                                    "30.4% от макс. HP + 3660.3584",
+                                    "32.0% от макс. HP + 3942.92896",
+                                    "34.0% от макс. HP + 4238.34375",
+                                    "36.0% от макс. HP + 4546.60254",
+                                    "38.0% от макс. HP + 4867.70508"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "Длительность щита",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Urgent Neko Parcel Hit DMG",
+                                "Desc": "Урон удара Срочной посылки нэко",
                                 "ParamLevelList": [
                                     "33.6%",
                                     "36.12%",
@@ -291,27 +291,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Max Urgent Neko Parcel Duration",
+                                "Desc": "Макс. длительность Срочной посылки нэко",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Flipclaw Strike DMG",
+                                "Desc": "Урон Удара когтями",
                                 "ParamLevelList": [
                                     "144.0%",
                                     "154.8%",
@@ -331,36 +331,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s",
-                                    "8.0s – 12.0s"
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек.",
+                                    "8.0-12.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Secret Art: Surprise Dispatch",
-                        "Desc": "Smash opponents with a Special Delivery Package used for punishing parcel thieves, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>. After the Special Delivery Package explodes, it will split up into many <color style='color:#FFD780;'>Cat Grass Cardamoms</color> that will explode either upon contact with opponents or after a period of time, dealing <color style='color:#99FF88;'>AoE Dendro DMG</color>.<br><br><i>\"Hehe, that's right, this stuff was made to deal with those parcel thieves! Remember to leave a 5-star rating once you've received yours!\"</i>",
+                        "Name": "Неожиданное отправление",
+                        "Desc": "Обрушивает Особый ящик для доставки на любителей красть посылки, нанося <color style='color:#99FF88;'>Дендро урон по площади</color>. Взрываясь, Особый ящик для доставки разделяется на множество <color style='color:#FFD780;'>Семян кошачьей мяты</color>. Семена кошачьей мяты взрываются при столкновении с врагом или спустя некоторое время, нанося <color style='color:#99FF88;'>Дендро урон по площади</color>.<br><br><i>«Хе-хе, это специально для тех, кто любит красть чужие посылки. По получении не забудьте оставить хороший отзыв, мерзавцы!»</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Momoka_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "570.24%",
                                     "613.008%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cat Grass Cardamom Explosion DMG",
+                                "Desc": "Урон взрыва Семян кошачьей мяты",
                                 "ParamLevelList": [
                                     "35.64%",
                                     "38.313%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Cat Grass Cardamom Duration",
+                                "Desc": "Длительность Семян кошачьей мяты",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0",
+                                    "12.0"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Bewitching, Betwitching Tails",
-                        "Desc": "When Kirara is in the Urgent Neko Parcel state of <color style='color:#FFD780;'>Meow-teor Kick</color>, each impact against an opponent will grant her a stack of <color style='color:#FFD780;'>Reinforced Packaging</color>. This effect can be triggered once for each opponent hit every 0.5s. Max 3 stacks. When the Urgent Neko Parcel state ends, each stack of Reinforced Packaging will create 1 Shield of Safe Transport for Kirara. The shields that are created this way will have 20% of the DMG absorption that the Shield of Safe Transport produced by <color style='color:#FFD780;'>Meow-teor Kick</color> would have. If Kirara is already protected by a Shield of Safe Transport created by Meow-teor Kick, its DMG absorption will stack with these shields and its duration will reset.",
+                        "Name": "Чарующие хвосты",
+                        "Desc": "Каждый раз, когда Кирара в состоянии Срочной посылки нэко <color style='color:#FFD780;'>Мяутеоритного удара</color> врезается во врага, она получает один уровень эффекта <color style='color:#FFD780;'>Усиленная упаковка</color>. Этот эффект может возникнуть один раз в 0,5 сек. для каждого врага и складывается до 3 раз. Когда состояние Срочной посылки нэко завершается, каждый уровень Усиленной упаковки даёт Кираре по одному Щиту безопасной перевозки. Поглощение урона щитов, созданных таким образом, равно 20% от поглощения урона Щита безопасной перевозки <color style='color:#FFD780;'>Мяутеоритного удара</color>. Если Кирара уже находится под защитой Щита безопасной перевозки Мяутеоритного удара, его оставшийся поглощаемый урон суммируется с ними, а его длительность обновляется.",
                         "Icon": "UI_Talent_S_Momoka_05"
                     },
                     {
-                        "Name": "Pupillary Variance",
-                        "Desc": "Every 1,000 Max HP Kirara possesses will increase the DMG dealt by <color style='color:#FFD780;'>Meow-teor Kick</color> by 0.4%, and the DMG dealt by <color style='color:#FFD780;'>Secret Art: Surprise Dispatch</color> by 0.3%.",
+                        "Name": "Своевременная путаница",
+                        "Desc": "За каждые 1000 ед. макс. HP Кирары урон, наносимый <color style='color:#FFD780;'>Мяутеоритным ударом</color>, увеличивается на 0,4%, а урон, наносимый <color style='color:#FFD780;'>Неожиданным отправлением</color>, - на 0,3%.",
                         "Icon": "UI_Talent_S_Momoka_06"
                     },
                     {
-                        "Name": "Cat's Creeping Carriage",
-                        "Desc": "When Kirara is in the party, animals who produce Fowl, Raw Meat, or Chilled Meat will not be startled when party members approach them.",
+                        "Name": "Крадущаяся походка",
+                        "Desc": "Когда Кирара в отряде, животные, у которых можно добыть мясо птицы, сырое мясо и цельномороженое мясо, больше вас не пугаются.",
                         "Icon": "UI_Talent_S_Aloy_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Material Circulation",
-                        "Desc": "Every 8,000 Max HP Kirara possesses will cause her to create 1 extra <color style='color:#FFD780;'>Cat Grass Cardamom</color> when she uses <color style='color:#FFD780;'>Secret Art: Surprise Dispatch</color>. A maximum of 4 extra can be created this way.",
+                        "Name": "Оборот материалов",
+                        "Desc": "При активации <color style='color:#FFD780;'>Неожиданного отправления</color> Кирара создаёт 1 дополнительное <color style='color:#FFD780;'>Семя кошачьей мяты</color> за каждые 8000 ед. своего макс. HP. Таким образом можно создать до 4 дополнительных семян.",
                         "Icon": "UI_Talent_S_Momoka_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Perfectly Packaged",
-                        "Desc": "When Kirara is in the Urgent Neko Parcel state of <color style='color:#FFD780;'>Meow-teor Kick</color>, she will grant other party members she crashes into Critical Transport Shields.<br>The DMG absorption of Critical Transport Shield is 40% of the maximum absorption <color style='color:#FFD780;'>Meow-teor Kick</color>'s normal Shields of Safe Transport are capable of, and will absorb <color style='color:#99FF88;'>Dendro DMG</color> with 250% effectiveness.<br>Critical Transport Shields last 12s and can be triggered once on each character every 10s.",
+                        "Name": "Высшее искусство упаковки",
+                        "Desc": "Когда Кирара в состоянии Срочной посылки нэко <color style='color:#FFD780;'>Мяутеоритного удара</color> врезается в другого члена отряда, она наделяет его Щитом важной перевозки.<br>Поглощение урона Щита важной перевозки равно 40% макс. поглощения урона Щита безопасной перевозки, созданного <color style='color:#FFD780;'>Мяутеоритным ударом</color>. Щит важной перевозки поглощает <color style='color:#99FF88;'>Дендро урон</color> с 250% эффективностью.<br>Щит важной перевозки длится 12 сек. и может возникнуть на каждом персонаже раз в 10 сек.",
                         "Icon": "UI_Talent_S_Momoka_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Universal Recognition",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Meow-teor Kick</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Знание всех адресов",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Мяутеоритный удар</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Momoka_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Steed of Skanda",
-                        "Desc": "After active character(s) protected by <color style='color:#FFD780;'>Shields of Safe Transport</color> or <color style='color:#FFD780;'>Critical Transport Shields</color> hit opponents with Normal, Charged, or Plunging Attacks, Kirara will perform a coordinated attack with them using <color style='color:#FFD780;'>Small Cat Grass Cardamoms</color>, dealing 200% of her ATK as <color style='color:#99FF88;'>Dendro DMG</color>. DMG dealt this way is considered Elemental Burst DMG. This effect can be triggered once every 3.8s. This CD is shared between all party members.",
+                        "Name": "Лошадь Сканды",
+                        "Desc": "Когда обычные атаки, заряженные атаки и атаки в падении активного персонажа со <color style='color:#FFD780;'>Щитом безопасной перевозки</color> или <color style='color:#FFD780;'>Щитом важной перевозки</color> попадают по противникам, Кирара совершает совместную атаку, используя <color style='color:#FFD780;'>малые Семена кошачьей мяты</color>, и наносит <color style='color:#99FF88;'>Дендро урон</color> в размере 200% от своей силы атаки. Наносимый таким образом урон считается уроном взрыва стихии. Эффект может возникнуть раз в 3,8 сек. Время отката общее для всех членов отряда.",
                         "Icon": "UI_Talent_S_Momoka_04"
                     },
                     {
                         "Level": 5,
-                        "Name": "A Thousand Miles in a Day",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Art: Surprise Dispatch</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Тысяча километров в день",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Неожиданное отправление</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Momoka_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Countless Sights to See",
-                        "Desc": "All nearby party members will gain 12% All Elemental DMG Bonus within 15s after Kirara uses her Elemental Skill or Burst.",
+                        "Name": "Сотни пейзажей",
+                        "Desc": "Когда Кирара активирует элементальный навык или взрыв стихии, все члены отряда поблизости на 15 сек. получают 12% бонус урона всеми элементами.",
                         "Icon": "UI_Talent_S_Momoka_03"
                     }
                 ]

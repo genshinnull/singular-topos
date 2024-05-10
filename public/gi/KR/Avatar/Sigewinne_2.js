@@ -12,49 +12,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
@@ -443,8 +443,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sweetness of the Sea",
-                "Desc": "Sigewinne's outfit. Its brilliant colors epitomize Nurse Sigewinne herself — a welcome ray of sunshine brightening life down in the gloomy depths.",
+                "Name": "달콤한 바닷빛",
+                "Desc": "시그윈의 코스튬. 밝은 컬러는 수간호사인 시그윈 본인을, 칠흑 같은 물 아래의 삶에 한 줄기 빛과도 같은 그녀를 나타낸다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -452,9 +452,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108673,
             "JD": 108672,
-            "Name": "<b></b>",
-            "Eff": "Restores 34% of Max HP to the selected character and regenerates 980 HP every 5s for 30s.",
-            "Desc": "Sigewinne's specialty. \"You'd better finish it quickly, or the souffle will collapse!\" Confronted with such a concerned tone and earnest gaze, you feel compelled to pick up your knife and fork. But then the sight of such familiar-looking chunks of mystery meat, combined with the still-fresh memory of her nutritious shakes... puts you at a loss for what to do next.",
+            "Name": "<b>균형 잡힌 영양식</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 34%를 즉시 회복하고 30초 동안 5초마다 HP를 980pt씩 회복한다.",
+            "Desc": "시그윈의 특제 요리, 「빨리 먹어. 아니면 수플레가 꺼져버리고 말 거야」 그녀의 사려 깊은 말과 사뭇 진지한 눈빛에 엉겁결에 칼과 포크를 들었지만, 어디서 본 듯한 이 기이한 살코기, 그리고 아직도 생생한 영양 셰이크의 기억… 이걸 입에 넣을 것인가 말 것인가 그것이 문제로다",
             "Recipe": {
                 "101230": 3,
                 "100062": 2,
@@ -463,7 +463,7 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
+            "Name": "<b>???</b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Sigewinne_P"
         }

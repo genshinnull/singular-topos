@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "공격력이 <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color>  증가하고, 「비뢰의 문장」의 위세를 획득한다. 비뢰의 문장: 1/2/3스택의 비뢰의 문장 보유 시, 일반 공격으로 주는 피해가 각각 <color style='color:#99FFFFFF'>12/24/40%</color> / <color style='color:#99FFFFFF'>15/30/50%</color> / <color style='color:#99FFFFFF'>18/36/60%</color> / <color style='color:#99FFFFFF'>21/42/70%</color> / <color style='color:#99FFFFFF'>24/48/80%</color>  증가한다. 캐릭터가 비뢰의 문장 1스택을 획득할 수 있는 상황: 일반 공격으로 피해를 주면 5초간 지속. 원소전투 스킬을 발동하면 10초간 지속. 이 외에 캐릭터의 원소 에너지가 100% 미만이면 비뢰의 문장을 1스택 획득한다. 해당 비뢰의 문장은 캐릭터의 원소 에너지가 가득 차면 사라지며, 비뢰의 문장의 각 스택 지속 시간은 따로 계산된다"
                 ]
             }
         }

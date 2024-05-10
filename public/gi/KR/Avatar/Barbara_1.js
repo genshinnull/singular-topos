@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Whisper of Water",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 water splash attacks that deal <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to deal <color style='color:#80C0FF;'>AoE Hydro DMG</color> after a short casting time.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Gathering the might of Hydro, Barbara plunges towards the ground from mid-air, damaging all opponents in her path. Deals <color style='color:#80C0FF;'>AoE Hydro DMG</color> upon impact with the ground.",
+                        "Name": "일반 공격 · 물의 노래",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>물보라로 최대 4번 공격해 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 짧은 영창 후 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 물의 힘을 모은 후 지면을 강타해 경로상의 적을 공격하고 착지 시 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "37.84%",
                                     "40.678%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "35.52%",
                                     "38.184%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "41.04%",
                                     "44.118%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "55.2%",
                                     "59.34%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "166.24%",
                                     "178.708%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0",
-                                    "50.0"
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt",
+                                    "50.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -184,54 +184,54 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Let the Show Begin♪",
-                        "Desc": "Summons water droplets resembling musical notes that form a Melody Loop, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents and applying the <color style='color:#80C0FF;'>Wet</color> status to them.<br><br><color style='color:#FFD780;'>Melody Loop</color><br> · On hit, Barbara's Normal Attacks heal your own party members and nearby teammates for a certain amount of HP, which scales with Barbara's Max HP.<br> · On hit, Barbara's Charged Attack generates 4 times the amount of healing.<br> · Periodically regenerates your own active character's HP.<br> · Applies the <color style='color:#80C0FF;'>Wet</color> status to the character and to opponents who come in contact with them.<br><br><i>Barbara's music is the magic that heals her companions.</i>",
+                        "Name": "공연, 시작♪",
+                        "Desc": "노랫소리처럼 통통 튀는 물방울을 소환해 노래의 고리를 생성하고 주변의 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 주고 <color style='color:#80C0FF;'>습기</color> 효과를 부여한다.<br><br><color style='color:#FFD780;'>노래의 고리</color><br> · 바바라의 일반 공격 명중 시 자신의 파티 내 모든 캐릭터 및 근처 아군 캐릭터의 HP를 회복한다. 회복량은 바바라 HP 최대치의 영향을 받는다.<br> · 강공격 명중 시 회복량이 4배가 된다.<br> · 일정 시간이 지날 때마다 현재 필드 위 자신의 캐릭터의 HP를 회복한다.<br> · 캐릭터 및 닿은 적에게 <color style='color:#80C0FF;'>습기</color> 효과를 부여한다.<br><br><i>바바라의 음악은 모두를 치유하는 마법이다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Barbara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "HP Regeneration Per Hit",
+                                "Desc": "명중 치유량",
                                 "ParamLevelList": [
-                                    "0.75% Max HP+72.2227",
-                                    "0.806% Max HP+79.44598",
-                                    "0.863% Max HP+87.27119",
-                                    "0.937% Max HP+95.69834",
-                                    "0.994% Max HP+104.72743",
-                                    "1.05% Max HP+114.35847",
-                                    "1.125% Max HP+124.59144",
-                                    "1.2% Max HP+135.42635",
-                                    "1.275% Max HP+146.8632",
-                                    "1.35% Max HP+158.90199",
-                                    "1.425% Max HP+171.54272",
-                                    "1.5% Max HP+184.78539",
-                                    "1.594% Max HP+198.63",
-                                    "1.688% Max HP+213.07655",
-                                    "1.781% Max HP+228.12503"
+                                    "HP 최대치의 0.75%+72.2227",
+                                    "HP 최대치의 0.806%+79.44598",
+                                    "HP 최대치의 0.863%+87.27119",
+                                    "HP 최대치의 0.937%+95.69834",
+                                    "HP 최대치의 0.994%+104.72743",
+                                    "HP 최대치의 1.05%+114.35847",
+                                    "HP 최대치의 1.125%+124.59144",
+                                    "HP 최대치의 1.2%+135.42635",
+                                    "HP 최대치의 1.275%+146.8632",
+                                    "HP 최대치의 1.35%+158.90199",
+                                    "HP 최대치의 1.425%+171.54272",
+                                    "HP 최대치의 1.5%+184.78539",
+                                    "HP 최대치의 1.594%+198.63",
+                                    "HP 최대치의 1.688%+213.07655",
+                                    "HP 최대치의 1.781%+228.12503"
                                 ]
                             },
                             {
-                                "Desc": "Continuous Regeneration",
+                                "Desc": "지속 치유량",
                                 "ParamLevelList": [
-                                    "4.0% Max HP+385.18774",
-                                    "4.3% Max HP+423.71188",
-                                    "4.6% Max HP+465.44635",
-                                    "5.0% Max HP+510.39117",
-                                    "5.3% Max HP+558.54633",
-                                    "5.6% Max HP+609.9118",
-                                    "6.0% Max HP+664.48767",
-                                    "6.4% Max HP+722.27386",
-                                    "6.8% Max HP+783.27039",
-                                    "7.2% Max HP+847.47729",
-                                    "7.6% Max HP+914.89453",
-                                    "8.0% Max HP+985.52209",
-                                    "8.5% Max HP+1059.35999",
-                                    "9.0% Max HP+1136.4082",
-                                    "9.5% Max HP+1216.66687"
+                                    "HP 최대치의 4.0%+385.18774",
+                                    "HP 최대치의 4.3%+423.71188",
+                                    "HP 최대치의 4.6%+465.44635",
+                                    "HP 최대치의 5.0%+510.39117",
+                                    "HP 최대치의 5.3%+558.54633",
+                                    "HP 최대치의 5.6%+609.9118",
+                                    "HP 최대치의 6.0%+664.48767",
+                                    "HP 최대치의 6.4%+722.27386",
+                                    "HP 최대치의 6.8%+783.27039",
+                                    "HP 최대치의 7.2%+847.47729",
+                                    "HP 최대치의 7.6%+914.89453",
+                                    "HP 최대치의 8.0%+985.52209",
+                                    "HP 최대치의 8.5%+1059.35999",
+                                    "HP 최대치의 9.0%+1136.4082",
+                                    "HP 최대치의 9.5%+1216.66687"
                                 ]
                             },
                             {
-                                "Desc": "Droplet DMG",
+                                "Desc": "물방울 피해",
                                 "ParamLevelList": [
                                     "58.4%",
                                     "62.78%",
@@ -251,96 +251,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s",
-                                    "32.0s"
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초",
+                                    "32.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Shining Miracle♪",
-                        "Desc": "Heals your own party members and nearby teammates for a large amount of HP that scales with Barbara's Max HP.<br><br><i>Barbara's desire to heal strengthens her will to fight and sing.</i>",
+                        "Name": "빛나는 기적♪",
+                        "Desc": "근처 아군 캐릭터와 자신의 파티 내 모든 캐릭터의 HP를 대량 회복한다. 회복량은 바바라 HP 최대치의 영향을 받는다.<br><br><i>모두를 치유하고자 하는 마음이 바바라의 전투와 노래의 힘이 되었다</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Barbara_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Regeneration",
+                                "Desc": "치유량",
                                 "ParamLevelList": [
-                                    "17.6% Max HP+1694.28186",
-                                    "18.92% Max HP+1863.73364",
-                                    "20.24% Max HP+2047.30627",
-                                    "22.0% Max HP+2245.0",
-                                    "23.32% Max HP+2456.8147",
-                                    "24.64% Max HP+2682.75024",
-                                    "26.4% Max HP+2922.80688",
-                                    "28.16% Max HP+3176.98462",
-                                    "29.92% Max HP+3445.2832",
-                                    "31.68% Max HP+3727.70264",
-                                    "33.44% Max HP+4024.24316",
-                                    "35.2% Max HP+4334.90479",
-                                    "37.4% Max HP+4659.68701",
-                                    "39.6% Max HP+4998.59082",
-                                    "41.8% Max HP+5351.61523"
+                                    "HP 최대치의 17.6%+1694.28186",
+                                    "HP 최대치의 18.92%+1863.73364",
+                                    "HP 최대치의 20.24%+2047.30627",
+                                    "HP 최대치의 22.0%+2245.0",
+                                    "HP 최대치의 23.32%+2456.8147",
+                                    "HP 최대치의 24.64%+2682.75024",
+                                    "HP 최대치의 26.4%+2922.80688",
+                                    "HP 최대치의 28.16%+3176.98462",
+                                    "HP 최대치의 29.92%+3445.2832",
+                                    "HP 최대치의 31.68%+3727.70264",
+                                    "HP 최대치의 33.44%+4024.24316",
+                                    "HP 최대치의 35.2%+4334.90479",
+                                    "HP 최대치의 37.4%+4659.68701",
+                                    "HP 최대치의 39.6%+4998.59082",
+                                    "HP 최대치의 41.8%+5351.61523"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -364,56 +364,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Glorious Season",
-                        "Desc": "The Stamina Consumption of characters within <color style='color:#FFD780;'>Let the Show Begin♪</color>'s Melody Loop is reduced by 12%.",
+                        "Name": "광휘의 계절",
+                        "Desc": "캐릭터가 <color style='color:#FFD780;'>공연, 시작♪</color>의 노래의 고리 안에 있으면 스태미나 소모량이 12% 감소한다",
                         "Icon": "UI_Talent_S_Barbara_05"
                     },
                     {
-                        "Name": "Encore",
-                        "Desc": "When your active character gains an Elemental Orb/Particle, the duration of the Melody Loop of <color style='color:#FFD780;'>Let the Show Begin♪</color> is extended by 1s.<br>The maximum extension is 5s.",
+                        "Name": "앵콜",
+                        "Desc": "현재 필드 위에 있는 자신의 캐릭터가 원소 구슬 혹은 원소 입자 획득 시 <color style='color:#FFD780;'>공연, 시작♪</color>의 노래의 고리 지속 시간이 1초 증가한다.<br>이러한 방식으로 최대 5초 증가할 수 있다",
                         "Icon": "UI_Talent_S_Barbara_06"
                     },
                     {
-                        "Name": "With My Whole Heart♪",
-                        "Desc": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
+                        "Name": "정성♪듬뿍",
+                        "Desc": "회복류 요리를 완벽 조리하면 12% 확률로 요리량의 2배를 획득한다",
                         "Icon": "UI_Talent_Cook_Heal"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Gleeful Songs",
-                        "Desc": "Barbara regenerates 1 Energy every 10s.",
+                        "Name": "무지개의 노래",
+                        "Desc": "바바라는 10초마다 원소 에너지를 1pt 회복한다",
                         "Icon": "UI_Talent_S_Barbara_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Vitality Burst",
-                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Let the Show Begin♪</color> by 15%.<br>During the ability's duration, your active character gains a 15% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>.",
+                        "Name": "원기 분출",
+                        "Desc": "<color style='color:#FFD780;'>공연, 시작♪</color>의 재사용 대기시간이 15% 감소한다.<br>스킬이 지속되는 동안 현재 필드 위에 있는 자신의 캐릭터는 <color style='color:#80C0FF;'>물 원소 피해 보너스</color>를 15% 획득한다",
                         "Icon": "UI_Talent_S_Barbara_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Star of Tomorrow",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Shining Miracle♪</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "내일의 스타",
+                        "Desc": "<color style='color:#FFD780;'>빛나는 기적♪</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Barbara_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Attentiveness Be My Power",
-                        "Desc": "Every opponent Barbara hits with her Charged Attack regenerates 1 Energy for her.<br>A maximum of 5 energy can be regenerated in this manner with any one Charged Attack.",
+                        "Name": "노력이 곧 마법",
+                        "Desc": "바바라가 강공격 사용 시 적을 1명 명중할 때마다 원소 에너지를 1pt 회복한다.<br>이러한 방식을 통해 한 번에 원소 에너지를 최대 5pt까지 회복할 수 있다",
                         "Icon": "UI_Talent_S_Barbara_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "The Purest Companionship",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Let the Show Begin♪</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "순수한 유대",
+                        "Desc": "<color style='color:#FFD780;'>공연, 시작♪</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Barbara_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Dedicating Everything to You",
-                        "Desc": "When Barbara is in the party but not on the field, and one of your own party members falls:<br> · Automatically revives the fallen character.<br> · Fully restores the revived character's HP to 100%.<br>This effect can only occur once every 15 mins.",
+                        "Name": "이 세상의 아름다움을 당신에게",
+                        "Desc": "바바라가 대기 상태일 때 파티 내 자신의 캐릭터가 전투 불능이 되면 즉시:<br> · 해당 캐릭터를 부활시킨다.<br> · 해당 캐릭터의 HP를 100% 회복시킨다.<br>해당 효과는 15분마다 1회만 발동한다",
                         "Icon": "UI_Talent_S_Barbara_04"
                     }
                 ]

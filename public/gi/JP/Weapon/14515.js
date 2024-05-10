@@ -38,7 +38,7 @@ var _WeaponAffixPConfig_ = {
             },
             "L": {
                 "Affix": [
-                    " "
+                    "装備者の落下攻撃が敵に命中すると、周囲のチーム全員の落下攻撃ダメージ+ <color style='color:#99FFFFFF'>28%</color> / <color style='color:#99FFFFFF'>41%</color> / <color style='color:#99FFFFFF'>54%</color> / <color style='color:#99FFFFFF'>67%</color> / <color style='color:#99FFFFFF'>80%</color> 、継続時間20秒。周囲のチーム全員の落下攻撃が敵に命中した時、装備者の元素エネルギーが <color style='color:#99FFFFFF'>2.5</color> / <color style='color:#99FFFFFF'>2.75</color> / <color style='color:#99FFFFFF'>3</color> / <color style='color:#99FFFFFF'>3.25</color> / <color style='color:#99FFFFFF'>3.5</color> ポイント回復する。この方法による元素エネルギーの回復は、0.7秒毎に1回のみ可能で、装備したキャラクターが待機している場合にも発動できる。"
                 ]
             }
         }

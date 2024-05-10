@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Cutting Torrent",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Hydro will accumulate on the arrowhead. An arrow fully charged with the torrent will deal <color style='color:#80C0FF;'>Hydro DMG</color> and apply the Riptide status.<br><br><color style='color:#FFD780;'>Riptide</color><br>Opponents affected by Riptide will suffer from <color style='color:#80C0FF;'>AoE Hydro DMG</color> effects when attacked by Tartaglia in various ways. DMG dealt in this way is considered Normal Attack DMG.<br> · Riptide Flash: A fully-charged Aimed Shot that hits an opponent affected by Riptide deals consecutive bouts of AoE DMG. Can occur once every 0.7s.<br> · Riptide Burst: Defeating an opponent affected by Riptide creates a Hydro burst that inflicts the Riptide status on nearby opponents hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.<br>When Tartaglia is in Foul Legacy: Raging Tide's Melee Stance, he cannot perform a plunging attack.",
+                        "Name": "일반 공격 · 단우",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>활로 최대 6번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>피해가 더 크고 정확한 <color style='color:#FFD780;'>조준 사격</color>을 한다.<br>조준 시 물 원소의 힘이 화살 끝에 계속해서 모인다. 격류의 힘이 가득 찬 화살이 적에게 명중 시 <color style='color:#80C0FF;'>물 원소 피해</color>를 주고 단류 효과를 부여한다.<br><br><color style='color:#FFD780;'>단류</color><br>단류 상태의 적이 타르탈리아의 각종 공격을 받으면 <color style='color:#80C0FF;'>물 원소 범위 피해</color> 효과가 발생한다. 해당 효과로 주는 피해는 일반 공격으로 간주한다.<br> · 단류 · 섬: 풀 차지 조준 사격이 단류 상태의 적에게 명중 시 연속 범위 피해를 준다. 단류 · 섬은 0.7초마다 1회만 발동한다.<br> · 단류 · 파: 단류 상태의 적 처치 시 물이 피어나 주변의 적에게 단류 효과를 부여한다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 착지 시 범위 피해를 준다.<br>마왕 무장 · 광란의 근접 상태에서는 낙하 공격을 발동할 수 없다",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "41.28%",
                                     "44.64%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "46.268%",
                                     "50.034%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "55.384%",
                                     "59.892%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "57.018%",
                                     "61.659%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "60.888%",
                                     "65.844%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6단 공격 피해",
                                 "ParamLevelList": [
                                     "72.756%",
                                     "78.678%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "조준 사격",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "풀차지 조준 사격",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,27 +182,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Flash DMG",
+                                "Desc": "단류 · 섬 피해",
                                 "ParamLevelList": [
-                                    "12.4%×3",
-                                    "13.33%×3",
-                                    "14.26%×3",
-                                    "15.5%×3",
-                                    "16.43%×3",
-                                    "17.36%×3",
-                                    "18.6%×3",
-                                    "19.84%×3",
-                                    "21.08%×3",
-                                    "22.32%×3",
-                                    "23.56%×3",
-                                    "24.8%×3",
-                                    "26.35%×3",
-                                    "27.9%×3",
-                                    "29.45%×3"
+                                    "12.4%*3",
+                                    "13.33%*3",
+                                    "14.26%*3",
+                                    "15.5%*3",
+                                    "16.43%*3",
+                                    "17.36%*3",
+                                    "18.6%*3",
+                                    "19.84%*3",
+                                    "21.08%*3",
+                                    "22.32%*3",
+                                    "23.56%*3",
+                                    "24.8%*3",
+                                    "26.35%*3",
+                                    "27.9%*3",
+                                    "29.45%*3"
                                 ]
                             },
                             {
-                                "Desc": "Riptide Burst DMG",
+                                "Desc": "단류 · 파 피해",
                                 "ParamLevelList": [
                                     "62.0%",
                                     "66.65%",
@@ -222,27 +222,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Duration",
+                                "Desc": "단류 지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -262,7 +262,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -284,14 +284,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Foul Legacy: Raging Tide",
-                        "Desc": "Unleashes a set of weaponry made of pure water, dealing <color style='color:#80C0FF;'>Hydro DMG</color> to surrounding opponents and entering Melee Stance.<br>In this Stance, Tartaglia's Normal and Charged Attacks are converted to <color style='color:#80C0FF;'>Hydro DMG</color> that cannot be overridden by any other elemental infusion and change as follows:<br><br><color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive <color style='color:#80C0FF;'>Hydro</color> strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash a cross slash, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br><br><color style='color:#FFD780;'>Riptide Slash</color><br>Hitting an opponent affected by Riptide with a melee attack unleashes a Riptide Slash that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color>. DMG dealt in this way is considered Elemental Skill DMG, and can only occur once every 1.5s.<br><br>After 30s, or when the ability is unleashed again, this skill will end. Tartaglia will return to his Ranged Stance and this ability will enter CD. The longer Tartaglia stays in his Melee Stance, the longer the CD.<br>If the return to a ranged stance occurs automatically after 30s, the CD is even longer.<br><br><i>He chose the bow as his weapon precisely to overcome his weakness with it. But a serious fight demands that he gets serious...</i>",
+                        "Name": "마왕 무장 · 광란",
+                        "Desc": "순수한 물로 구성된 무장을 발동해 주변의 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 주고 근접 상태에 진입한다.<br>이 상태에서 타르탈리아의 일반 공격과 강공격은 다른 원소 효과로 전환될 수 없는 <color style='color:#80C0FF;'>물 원소 피해</color>로 바뀌며 다음과 같은 변화가 일어난다.<br><br><color style='color:#FFD780;'>일반 공격</color><br>최대 6번 <color style='color:#80C0FF;'>물 원소</color> 참격을 가한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘둘러 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>단류 · 참</color><br>근접 공격이 단류 상태의 적에게 명중 시 단류 · 참을 1회 발동해 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다. 단류 · 참으로 주는 피해는 원소전투 스킬 피해로 취급하며 1.5초마다 최대 1회 발동된다.<br><br>30초 후 혹은 다시 발동하면 스킬 효과가 해제되고 원거리 상태로 돌아오게 되며, 스킬은 재사용 대기시간에 진입한다. 근접 상태의 유지 시간이 길수록 재사용 대기시간이 길어진다.<br>만약 30초 후 자동으로 원거리 상태로 돌아오면 스킬은 더욱 긴 재사용 대기시간에 진입한다.<br><br><i>그가 활을 무기로 사용하는 이유는 활을 잘 다루지 못하는 자신의 약점을 극복하기 위해서다. 하지만 전력을 다해야 하는 상황이 오면 진짜 실력을 보여줘야만 한다…</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Tartaglia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Stance Change DMG",
+                                "Desc": "상태 발동 피해",
                                 "ParamLevelList": [
                                     "72.0%",
                                     "77.4%",
@@ -311,7 +311,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "38.872%",
                                     "42.036%",
@@ -331,7 +331,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "41.624%",
                                     "45.012%",
@@ -351,7 +351,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "56.33%",
                                     "60.915%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "59.942%",
                                     "64.821%",
@@ -391,7 +391,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "55.298%",
                                     "59.799%",
@@ -411,7 +411,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "6단 공격 피해",
                                 "ParamLevelList": [
                                     "35.432%+37.668%",
                                     "38.316%+40.734%",
@@ -431,7 +431,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "60.2%+71.982%",
                                     "65.1%+77.841%",
@@ -451,27 +451,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Riptide Slash",
+                                "Desc": "단류 · 참 피해",
                                 "ParamLevelList": [
                                     "60.2%",
                                     "65.1%",
@@ -491,76 +491,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "최대 지속 시간",
                                 "ParamLevelList": [
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s",
-                                    "30.0s"
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초",
+                                    "30.0초"
                                 ]
                             },
                             {
-                                "Desc": "Preemptive CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s",
-                                    "6.0-36.0s"
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초",
+                                    "6.0~36.0초"
                                 ]
                             },
                             {
-                                "Desc": "Max CD",
+                                "Desc": "지속 시간 소진 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s",
-                                    "45.0s"
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초",
+                                    "45.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Havoc: Obliteration",
-                        "Desc": "Performs different attacks based on what stance Tartaglia is in when casting.<br><br><color style='color:#FFD780;'>Ranged Stance: Flash of Havoc</color><br>Swiftly fires a Hydro-imbued magic arrow, dealing <color style='color:#80C0FF;'>AoE Hydro DMG</color> and applying the Riptide status.<br>Returns a portion of its Energy Cost after use.<br><br><color style='color:#FFD780;'>Melee Stance: Light of Obliteration</color><br>Performs a slash with a large AoE, dealing massive <color style='color:#80C0FF;'>Hydro DMG</color> to all surrounding opponents, which triggers Riptide Blast.<br><br><color style='color:#FFD780;'>Riptide Blast</color><br>When the obliterating waters hit an opponent affected by Riptide, it clears their Riptide status and triggers a Hydro Explosion that deals <color style='color:#80C0FF;'>AoE Hydro DMG</color>.<br>DMG dealt in this way is considered Elemental Burst DMG.<br><br><i>Rushing waters are rarely seen in his snowy homeland. Perhaps his ability to command water is due to his understanding of just how precious it is.</i>",
+                        "Name": "극악기 · 진멸섬",
+                        "Desc": "타르탈리아의 현재 상태에 따라 공격 방식이 달라진다.<br><br><color style='color:#FFD780;'>원거리 상태 · 마탄 일섬</color><br>전방을 향해 빠르게 물 원소가 깃든 마법 화살을 쏴 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 주고 단류 효과를 부여한다.<br>발동 후, 일부 원소 에너지를 반환한다.<br><br><color style='color:#FFD780;'>근접 상태 · 진멸의 물빛</color><br>큰 범위의 참격을 가해 근처의 모든 적에게 대량의 <color style='color:#80C0FF;'>물 원소 피해</color>를 주고 단류 · 폭을 발동한다.<br><br><color style='color:#FFD780;'>단류 · 폭</color><br>진멸의 물빛이 단류 상태의 적에게 명중 시 단류 효과를 소모하며 물 폭발을 일으켜 <color style='color:#80C0FF;'>물 원소 범위 피해</color>를 준다. 단류 · 폭으로 주는 피해는 원소폭발 피해로 간주한다.<br><br><i>급하고 세차게 흐르는 물은 그의 고향인 설국에선 보기 힘들다. 흐르는 물의 진귀함을 알기 때문에 그는 그것을 손에 쥘 수 있는 걸지도 모른다</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Tartaglia_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG: Melee",
+                                "Desc": "스킬 피해 · 근접",
                                 "ParamLevelList": [
                                     "464.0%",
                                     "498.8%",
@@ -580,7 +580,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Skill DMG: Ranged",
+                                "Desc": "스킬 피해 · 원거리",
                                 "ParamLevelList": [
                                     "378.4%",
                                     "406.78%",
@@ -600,7 +600,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Riptide Blast DMG",
+                                "Desc": "단류 · 폭 피해",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -620,7 +620,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Energy Return (Ranged)",
+                                "Desc": "스킬 반환 원소 에너지(원거리)",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -640,27 +640,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -684,56 +684,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Never Ending",
-                        "Desc": "Extends Riptide duration by 8s.",
+                        "Name": "존재하지 않는 커튼콜",
+                        "Desc": "단류 효과의 지속 시간이 8초 증가한다",
                         "Icon": "UI_Talent_S_Tartaglia_03"
                     },
                     {
-                        "Name": "Sword of Torrents",
-                        "Desc": "When Tartaglia is in <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color>'s Melee Stance, on dealing a CRIT hit, Normal and Charged Attacks apply the Riptide status effect to opponents.",
+                        "Name": "수형검",
+                        "Desc": "<color style='color:#FFD780;'>마왕 무장 · 광란</color>의 근접 상태일 때 일반 공격과 강공격으로 치명타 발생 시, 명중된 적에게 단류 효과가 부여된다",
                         "Icon": "UI_Talent_S_Tartaglia_06"
                     },
                     {
-                        "Name": "Master of Weaponry",
-                        "Desc": "Increases your own party members' <color style='color:#FFD780;'>Normal Attack</color> Level by 1.",
+                        "Name": "무예 마스터리",
+                        "Desc": "파티 내 자신의 캐릭터 <color style='color:#FFD780;'>일반 공격</color> 스킬 레벨이 Lv.1 증가한다",
                         "Icon": "UI_Talent_S_Tartaglia_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Foul Legacy: Tide Withholder",
-                        "Desc": "Decreases the CD of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> by 20%",
+                        "Name": "마왕 무장 · 파도 억제",
+                        "Desc": "<color style='color:#FFD780;'>마왕 무장 · 광란</color>의 재사용 대기시간이 20% 감소한다",
                         "Icon": "UI_Talent_S_Tartaglia_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Foul Legacy: Understream",
-                        "Desc": "When opponents affected by Riptide are defeated, Tartaglia regenerates 4 Elemental Energy.",
+                        "Name": "마왕 무장 · 암류",
+                        "Desc": "단류 상태의 적 처치 시 타르탈리아는 원소 에너지를 4pt 회복한다",
                         "Icon": "UI_Talent_S_Tartaglia_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Abyssal Mayhem: Vortex of Turmoil",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "심연의 재앙 · 분쟁의 근원",
+                        "Desc": "<color style='color:#FFD780;'>마왕 무장 · 광란</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Tartaglia_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Abyssal Mayhem: Hydrospout",
-                        "Desc": "If Tartaglia is in <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color>'s Melee Stance, triggers Riptide Slash against opponents on the field affected by Riptide every 4s, otherwise, triggers Riptide Flash.<br>Riptide Slashes and Riptide Flashes triggered by this Constellation effect are not subject to the time intervals that would typically apply to these two Riptide effects, nor do they have any effect on those time intervals.",
+                        "Name": "심연의 재앙 · 차오르는 물",
+                        "Desc": "4초마다 타르탈리아 자신이 부여한 단류 효과가 필드 위에 있을 때, 타르탈리아가 현재 <color style='color:#FFD780;'>마왕 무장 · 광란</color>의 근접 상태라면 단류 · 참 혹은 단류 · 섬을 발동한다.<br>이 운명의 자리로 발동된 단류 · 참과 단류 · 섬은 각각의 발동 시간 간격에 제한을 받지 않고 영향도 주지 않는다",
                         "Icon": "UI_Talent_S_Tartaglia_05"
                     },
                     {
                         "Level": 5,
-                        "Name": "Havoc: Formless Blade",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Havoc: Obliteration</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "극악기 · 빗물 베기",
+                        "Desc": "<color style='color:#FFD780;'>극악기 · 진멸섬</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Tartaglia_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Havoc: Annihilation",
-                        "Desc": "When <color style='color:#FFD780;'>Havoc: Obliteration</color> is cast in Melee Stance, the CD of <color style='color:#FFD780;'>Foul Legacy: Raging Tide</color> is reset.<br>This effect will only take place once Tartaglia returns to his Ranged Stance.",
+                        "Name": "극악기 · 천사멸진",
+                        "Desc": "근접 상태에서 <color style='color:#FFD780;'>극악기 · 진멸섬</color> 발동 시 <color style='color:#FFD780;'>마왕 무장 · 광란</color>의 재사용 대기시간이 초기화된다.<br>해당 효과는 타르탈리아가 원거리 상태로 돌아간 후 발동한다",
                         "Icon": "UI_Talent_S_Tartaglia_04"
                     }
                 ]

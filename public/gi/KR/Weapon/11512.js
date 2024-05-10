@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "치명타 확률이 <color style='color:#99FFFFFF'>4%</color> / <color style='color:#99FFFFFF'>5%</color> / <color style='color:#99FFFFFF'>6%</color> / <color style='color:#99FFFFFF'>7%</color> / <color style='color:#99FFFFFF'>8%</color>  증가한다. 일반 공격으로 적에게 원소 피해를 준 후, 일반 공격과 원소전투 스킬로 주는 피해가 원소 마스터리의 <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>150%</color> / <color style='color:#99FFFFFF'>180%</color> / <color style='color:#99FFFFFF'>210%</color> / <color style='color:#99FFFFFF'>240%</color> 만큼 증가하는 「가지치기」 효과를 획득한다. 해당 효과는 28회 발동하거나 12초가 지나면 사라진다. 「가지치기」 효과는 12초마다 최대 1회 획득할 수 있다"
                 ]
             }
         }

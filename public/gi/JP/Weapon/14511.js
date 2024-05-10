@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "チーム内にいる他キャラクターの元素タイプと装備者自身の元素タイプに応じて、自身に異なる強化効果をもたらす。元素タイプが同じ場合：元素熟知+ <color style='color:#99FFFFFF'>32</color> / <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>48</color> / <color style='color:#99FFFFFF'>56</color> / <color style='color:#99FFFFFF'>64</color> 。元素タイプが異なる場合：自身元素タイプの元素ダメージ+ <color style='color:#99FFFFFF'>10%</color> / <color style='color:#99FFFFFF'>14%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>22%</color> / <color style='color:#99FFFFFF'>26%</color> 。上記の強化効果は1種類につき最大3層まで重ね掛け可能。また、装備者自身を除く、周囲のチーム全員の元素熟知+ <color style='color:#99FFFFFF'>40</color> / <color style='color:#99FFFFFF'>42</color> / <color style='color:#99FFFFFF'>44</color> / <color style='color:#99FFFFFF'>46</color> / <color style='color:#99FFFFFF'>48</color> 、同じ武器によるこの効果は複数重ねることができる。"
                 ]
             }
         }

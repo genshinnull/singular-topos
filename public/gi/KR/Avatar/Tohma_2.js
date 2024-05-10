@@ -4,471 +4,471 @@ var _AvatarFetterConfig_ = {
     "50": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Thoma's official title in the Kamisato Clan is that of a \"housekeeper,\" and as such, he is responsible for matters such as cleaning and cooking.<br>Whenever he appears at the Yashiro Commission, Thoma is almost always busy with such work. He is able to get everything done well, and even Furuta, the butler of the Kamisato Clan, is full of praise for his housekeeping skills.<br>However, most of the time, Thoma does not stay in the Yashiro Commission, but goes elsewhere to deal with some special matters discreetly.<br>For example: solving the problems encountered by the Yashiro Commission, asking for information for the head of the Kamisato Clan, fulfilling Ayaka's wishes, etc.<br>In those unknown corners, Thoma has always used his own way to develop the influence of the Yashiro Commission.",
+                "Title": "캐릭터 상세정보",
+                "Content": "토마는 카미사토의 정식 직위는 「가사 관리원」이며, 청소, 요리 등의 가사 업무를 담당하고 있다.<br>매번 봉행부에서 그를 만날 때마다, 토마는 언제나 가사 업무 처리에 바쁘다. 모든 일에 능숙해 카미사토 가문의 집사 후루타도 그의 업무 처리 능력을 높게 평가한다.<br>그러나 토마는 봉행부에 머무르지 않고 다른 곳에서 비밀 임무를 처리하고 있다.<br>예를 들자면, 봉행부에 닥친 귀찮은 일 처리, 가주님 대신해서 정보 수집 업무, 아가씨의 염원을 들어주기 등, 특별한 임무를 수행한다.<br>사람의 눈길이 닿지 않는 곳에서 토마는 줄곧 자신의 방식으로 봉행사의 영향력을 키우고 있다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Thoma seems to have been born with a good temper.<br>Regardless of whether he's dealing with a dignitary or a street vendor, Thoma can easily find an opening to join the conversation and have a good time with them.<br>Thoma, who is good at socializing, has a wide range of contacts in Inazuma. When he first arrived in Inazuma, he relied on his insight and communication skills to make friends with people in various industries. Later, many people would take the initiative to get to know Thoma.<br>The more people you know, the more resources you can get. Thoma would learn a lot of first-hand information from them, or quietly strike \"deals\" that are beneficial to the Yashiro Commission.<br>However, although Thoma has a vast network of contacts, he has never used it for personal gain, nor has he ever forced others to do things in the name of the Yashiro Commission.<br>Sociability, precise judgment, and just the right amount of tact. Perhaps this is the reason why Thoma can thrive as a \"fixer\" in Inazuma.",
+                "Title": "캐릭터 스토리1",
+                "Content": "토마는 온화한 성격이 타고난 것 같다.<br>토마는 대화에 낄 타이밍을 찾아내는 능력이 있어, 높으신 분이든, 거리의 잡상인이든 신분을 막론하고 즐겁게 대화를 나누곤 한다.<br>사회성이 좋은 토마는 이나즈마에서 넓은 인맥을 보유하고 있다. 처음 이나즈마에 왔을 때, 그는 자신만의 통찰력과 뛰어난 교제 능력으로 다양한 업계 종사자와 친구를 맺었다. 이후 소문을 퍼지면서 더 많은 사람이 토마를 만나러 찾아왔다.<br>많은 친구를 사귀며, 자연스럽게 얻는 자원도 더 많아졌다. 토마는 친구들에게서 다양한 정보를 수집하거나, 남몰래 봉행부에 유리한 「거래」를 진행한다.<br>하지만 토마는 자신의 거대한 인맥을 사리사욕에 이용한 적이 단 한 번도 없거니와 봉행사의 세력으로 불의를 행한 적도 없다.<br>넓은 인맥, 정확한 판단력과 적절한 수단까지…. 이게 바로 토마가 이나즈마에서 재물운이 따르는 이유일지도 모르겠다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Surprisingly, the handsome and cheerful Thoma has no resistance when it comes to cute animals.<br>When Thoma's out, he always carries some small snacks for animals, and feeds stray cats and dogs when he sees them.<br>It never fails to make him smile seeing animals scarf food down.<br>To Thoma, these animals, like himself, are part of what makes up the world.<br>Even if they don't seem to be eye-catching, they are still trying to live.<br>As long as you live, good things will always happen... This is what Thoma has always believed in.<br>Even if these animals had not encountered good things before, he hoped that at least his presence would be a good thing worth celebrating for.",
+                "Title": "캐릭터 스토리2",
+                "Content": "멋지고 성격 좋은 토마는 의외로 귀여운 동물에게 연약한 모습을 드러낸다.<br>평소 외출 시간에 그는 항상 동물에게 줄 간식을 몸에 지니고 나가 길고양이나 유기견들에게 나눠준다.<br>동물들이 맛있게 먹으며 고롱고롱하는 걸 듣다 보면 토마의 얼굴에 미소가 떠오른다.<br>토마에겐 이 동물들은 자신과 똑같이 세상의 일부분을 차지하고 있다고 생각한다.<br>눈에 잘 띄진 않지만 이들도 자기 나름대로 열심히 살고 있다는 사실을 간과해서는 안 된다.<br>숨이 붙어 있기만 한다면 언젠가 행복한 나날을 맞이하게 될 거야… 라고 토마는 믿어 의심치 않는다.<br>비록 과거에는 만난 적이 없다고 해도, 이들이 지금 자신과 만나 행복한 시간을 보내고 있기를 바란다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "As the housekeeper of the Kamisato Clan, Thoma is an \"all-rounder\" when it comes to housekeeping.<br>Whether it's cleaning, cooking, sewing, gardening, caregiving, or socializing, he can handle it all with ease.<br>For Thoma, housekeeping is not only a job and duty, but also his hobby.<br>He would clean the house like new, making sure that there was not a single grain of dust left on the railings. He would be in a very happy mood when faced with a clean and tidy Yashiro Commission.<br>Perhaps it's the sense of accomplishment that comes with cleaning. Whenever he has the chance, Thoma will pick up a broom or duster and sweep away any unsightly stains.<br>In addition, he also takes special care of the daily lives of his colleagues around him.<br>There was a winter when Inazuma's temperature suddenly dipped, and a guard of the Yashiro Commission accidentally caught a cold while out on patrol. A few days later, he unexpectedly received a sweater hand-knitted by Thoma.<br>The sweater that was just the right size made the guard think back to the clothes he received from his mother every winter. Now that his mother was old, she hadn't sent him clothes for many years.<br>With this in mind, the guard took a long leave of absence to visit his family. The day he came back, he brought Thoma a special souvenir from his hometown, and they became good friends.",
+                "Title": "캐릭터 스토리3",
+                "Content": "카미사토 가문의 가사 관리원으로서, 토마는 가사 부문에서 「만능」이라고 할 수 있다.<br>청소, 요리, 바느질, 원예, 간호 그리고 응대까지, 그는 모든 가사 일에 능숙하다.<br>토마에게 가사 업무란 일이기도 하지만 취미 생활이기도 하다.<br>그는 항상 건물을 아주 깨끗하게 청소하고 울타리에 빛이 날 정도로 깨끗이 닦아놓는다. 청소된 봉행부를 보면 그의 마음도 무척이나 상쾌해진다.<br>혹은 대청소의 성취감을 만끽하는 것일지도 모른다. 토마는 한가할 때면 빗자루나 먼지떨이를 들고 눈앞에 보이는 모든 얼룩을 청소해 버린다.<br>또한 그는 주변 동료들의 일상생활에 관심을 많이 기울이는 편이다.<br>어느 겨울, 이나즈마 지역의 기온이 갑작스럽게 뚝 떨어진 날, 봉행부의 한 호위병이 순찰을 나서다 감기에 걸려버렸다. 며칠 뒤, 그는 생각지도 못한, 토마가 직접 만든 스웨터를 선물 받았다.<br>몸에 딱 맞는 스웨터를 받으며 그의 어머니는 이미 나이가 지긋하셔서 옷을 뜰 여력은 없다는 걸 떠올렸다.<br>회상을 마친 그는 즉시 휴가를 받아 고향에 계신 어머니를 뵈러 갔다. 휴가를 마치고 돌아오며 그는 잊지 않고 고향의 특산물을 챙겨와 토마에게 선물했다. 이 계기로 둘은 친해졌다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Thoma's father is an Inazuman and his mother is a Mondstadter.<br>Thoma grew up in Mondstadt and has been accustomed to its carefree and happy atmosphere since he was young. Influenced by this, he can easily mingle with anyone.<br>However, he has also been taught by his father since he was a child and places great importance on the word \"loyalty\".<br>After Thoma's father returned to Inazuma, he was worried that his old man would not be able to drink Mondstadt's wine there, so he sailed to Inazuma alone in a boat carrying Dandelion Wine.<br>On the way, a huge wave overturned the boat and Thoma fell into the water. Fortunately, he just drifted unconscious down the water until he got washed ashore on a beach in Inazuma.<br>At that time, Thoma had nothing and no family with him, but still started his life in Inazuma with optimism.<br>However, despite his best efforts, he was unable to find his father, who was supposed to be in Inazuma.<br>But at his most difficult moment, Thoma met someone in Inazuma who was worthy of his \"loyalty\" to the end.",
+                "Title": "캐릭터 스토리4",
+                "Content": "토마의 아버지는 이나즈마 출신이며 어머니는 몬드 출신이다.<br>토마는 몬드에서 태어나 어릴 적부터 몬드 지역 특유의 자유분방한 분위기가 몸에 배어있다. 이런 그는 사람들과 쉽게 친구가 될 수 있다.<br>하지만 그는 어릴 적부터 아버지의 가르침을 따라 「충의」를 가장 중요시한다.<br>토마의 아버지가 이나즈마로 돌아간 후 토마는 몬드의 술을 그리워할 아버지를 위해, 민들레주를 챙겨 이나즈마로 가는 배에 홀로 몸을 맡겼다.<br>항해 도중 큰 파도를 만나 배가 뒤집혀 그만 물에 빠져버렸다. 불행 중 다행으로, 파도에 떠밀려 이나즈마의 해안가에 무사히 도착했다.<br>당시에 토마는 아무것도 지닌 게 없었고 아는 사람도 전무했지만 긍정적으로 이나즈마의 생활을 해나갔다.<br>그는 최선을 다했지만, 이나즈마에 있어야 할 자신의 아버지는 끝내 찾지 못했다.<br>그래도 가장 궁핍한 시기에 토마는, 외딴 이나즈마에서 평생 「충의」를 바칠 만한 귀인을 만나게 되었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Due to his hailing from Mondstadt, Thoma is often regarded as an \"outsider\" by the local residents of Inazuma.<br>Despite the strange looks and gossip directed towards him, Thoma never showed any dissatisfaction, and always smiled at all doubts.<br>Thoma is recognized as the most amiable person in the Yashiro Commission, but to outsiders, it is another story.<br>\"Don't offend Thoma! Otherwise, things will be difficult to handle.\"<br>No one is sure when it started, but this saying has gone around so much that many people are convinced of this when they hear it.<br>As for those who have had unpleasant run-ins with Thoma, the mention of him still instills fear:<br>\"Don't be fooled by that guy! He's always smiling kindly, but all I did was cheat the Yashiro Commission out of a small sum of money, and he...\"<br>That's right, if anyone dares to harm the interests of the Yashiro Commission or disrespect the Kamisato siblings, Thoma will make them pay.<br>He sees this as his duty and does his best, but does not like to boast about his achievements. Even if he is criticized for this, he will not defend himself too much.<br>\"Gee, who cares about such trivialities? And it doesn't matter what kind of person I am, as long as those who should know know it.\"",
+                "Title": "캐릭터 스토리5",
+                "Content": "이나즈마인 주민들은 외국의 피가 흐르는 토마를 「이방인」으로 대한다.<br>앞에선 이상한 눈초리, 뒤에선 몰래 유언비어가 난무하지만, 토마는 한 번도 불만을 표현하지 않고 웃으며 넘긴다.<br>토마는 봉행부에서 성격이 좋기로 손꼽히는 인물이지만 이방인의 입장에서 봤을 땐 또 다르다.<br>「그의 원한을 사선 절대 안 돼! 안 그러면 모든 일이 순탄치 않을 거야」<br>언제부턴가 시내에 이런 소문이 떠돌기 시작했고, 사람들도 믿어 의심치 않았다.<br>토마에게 쓴맛을 본 사람들은 더더욱 그에 대해 말하는 걸 꺼려한다.<br>「그 녀석 겉모습에 속지마! 평소엔 언제나 미소를 띠고 있지만, 내가 봉행부의 돈을 조금 손댔을 뿐인데 그 녀석이 나한테…」<br>그렇다, 누구든지 감히 봉행부의 이익을 노리거나, 카미사토 남매에게 불경한 짓을 한다면, 토마는 반드시 그에 상응한 대가를 받아낸다.<br>그는 이걸 자신의 사명이라고 생각해 온 힘을 다하지만, 겉으론 절대 드러내지 않는다. 이로 인해 비난이 쏟아져도 결코 변명의 말조차 내뱉지 않는다.<br>「흐음, 별것도 아닌 거에 누가 신경 쓰겠어? 내가 어떤 사람인지는 전혀 중요하지 않아, 그저 알만한 사람만 알아주면 돼」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Old Duster",
-                "Content": "Thoma's favorite duster has been with him in many \"conquests\".<br>As it has been used for too long, no matter how Thoma cleans and takes care of it now, it still looks old and gray. Despite this, Thoma is still reluctant to discard it.<br>This duster was given to Thoma when he was first assigned cleaning duties at Yashiro Commission. As soon as he sees it, he recalls those hard but happy times.<br>At that time, Thoma had yet to comprehend various cleaning techniques. Due to his lack of experience, he was often busy doing all kinds of cleaning and tidying work until late at night.<br>Accompanying him were the moonlight above his head, the chirping of insects in the summer night, and the sound of a duster tapping on the beams.<br>There are many different kinds of cleaning. From a simple cleaning to an all-out deep cleaning, Thoma has experienced it all.<br>At first, he found the work boring, but after he got used to it, he found that he could think more quietly when cleaning.<br>So to this day, Thoma often uses this duster to perform his work.<br>While brushing away the dust in front of him, he also brushed away the fog in his head in a quiet and steady state of mind.",
+                "Title": "낡은 먼지떨이",
+                "Content": "토마가 가장 아끼는 먼지떨이다. 이건 그와 함께 수많은 곳에서「분투」해 왔다.<br>너무 오랜 기간 동안 사용된 탓에 지금은 아무리 세탁해도 낡고 거무스름한 모습이다. 그럼에도 불구하고, 토마는 이 먼지떨이를 버리지 않고 계속 간직하고 있다.<br>이 먼지떨이는 토마가 처음 봉행부에서 청소 업무를 시작할 때 받을 것이다. 이걸 보고만 있으면 그는 과거 힘들지만 보람찼던 기억이 떠오른다.<br>그때 토마는 아직 청소에 익숙하지 않아서 오밤중까지 청소를 해야만 했다.<br>그는 머리 위에서 쏟아지는 달빛, 잔잔한 여름밤 벌레 울음소리와 먼지떨이로 먼지를 털어내는 소리와 외로운 밤을 함께했다.<br>청소도 종류가 있다. 간단한 청소부터 황무지를 개척하는 듯한 대청소까지. 토마는 모든 것을 겪어봤다.<br>처음 시작했을 때, 그는 청소가 매우 따분하다고 느껴졌지만, 하다 보니 청소 시간에 마음속이 차분해져 깊은 생각을 하는 데 도움이 된다는 사실을 깨달았다.<br>그래서 그는 지금까지도 이 먼지떨이로 청소한다.<br>눈 앞에 먼지를 털어냄으로써 짙은 안갯속에 있는 듯한 문제를 파헤쳐 나간다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "In his early years living in Mondstadt, Thoma did not have particularly strong aspirations.<br>Each day, he was awakened by the early morning sun and the fresh fragrance of flowers. After breakfast, he could choose to take a relaxing stroll through the city or explore the wilderness freely.<br>At that time, Thoma thought that people should have the happiness of living a leisurely life. Perhaps it would have been better to live a peaceful life.<br>This calm mood disappeared the moment when he was swept into a strange country by the waves, across the ocean in a small boat.<br>Here, he had to receive a favor to survive, and thus the thought of \"repayment\" arose.<br>Ten years ago, when the Yashiro Commission's Kamisato Clan was losing its power.<br>Kamisato Ayato, who was embroiled in the dispute over the succession rights of the clan due to the death of both parents, told Thoma:<br>\"Now that the situation in Inazuma is unclear, the trouble the Kamisato Clan faces will only increase. You are someone who can see what's at stake, so if you don't want to get involved, leave early.\"<br>Could Thoma, who had received so many favors from the Kamisato Clan, just leave like that? Choosing to leave would mean that he would have to return to his ordinary, stable life with regrets and guilt.<br>The storm was imminent, and Thoma was like a leaf drifting in the sea.<br>But after much deliberation, Thoma's answer was:<br>\"If I leave at this time, I will lose my loyalty and righteousness. Father has always taught me to be a loyal and righteous man... I would like to do my best to do my part for the young master and the young lady. You will certainly need me as a helper in the path you embark on in the future.\"<br>The will to burn for loyalty and righteousness forged a strong desire that drew the attention of the gods.<br>As if to respond to Thoma's choice — on this night of divergent destinies, a Vision, bright red like a blaze, appeared beside him.",
+                "Title": "신의 눈",
+                "Content": "몬드에서 생활할 때, 토마는 특별하게 뚜렷한 염원을 품고 있지 않았다.<br>매일 똑같이 새벽녘의 햇살과 향긋한 꽃향기를 느끼며 눈을 뜬다. 아침을 간단히 때우고 성안에서 산책을 하거나 야외로 나가 발길이 닿는 대로 탐색을 나섰다.<br>당시 토마는 인간은 원래 여유롭고 행복한 나날을 즐겨야 한다는 생각을 지니고 있었다. 어쩌면, 이렇게 삶을 마감하는 것도 나쁘지 않겠다고.<br>이런 느긋한 사상은 배를 타다 큰 파도를 만나 낯선 외국으로 표류하는 경험을 겪으면서 온데간데 사라져 버렸다.<br>그곳에서 어쩔 수 없이 다른 사람의 은혜를 입었고 자연스럽게 은혜를 「보답」하고 싶다는 생각이 마음속에 자리를 잡았다.<br>10년 전, 봉행부의 카미사토 가문이 세력을 잃고 하락세를 겪을 시기였다.<br>부모를 일찍 져버리고 가주 계승권 다툼에 휘말린 카미사토 아야토는 토마에게 이렇게 일러주었다.<br>「현재 이나즈마는 불안정한 형국을 맞이해 카미사토 가문 앞에 점점 더 많은 문제가 쌓일 것입니다. 당신은 현명하게 이해관계를 파악할 줄 아는 사람이니, 이런 문제에 휘말리고 싶지 않다면, 얼른 이곳을 떠나세요」<br>카미사토 가문에서 많은 은혜를 입은 토마가 과연 그렇게 훌훌 털어 버리고 떠날 수 있었을까? 떠난다는 건 바로 아쉬움과 수치심을 떠안고 과거 평범하고 평온하기 짝이 없는 시절로 돌아간다는 것을 의미한다.<br>폭풍을 마주하면서 토마도 결국 거친 파도위 힘없이 맴도는 잎사귀와 다름없었다.<br>깊은 고민 끝에, 토마의 답변은, 「지금 제가 떠나는 걸 선택한다면, 충의를 저버리는 짓이나 마찬가지입니다. 아버지께서 줄곧 제가 충의를 다하는 사람이 되길 원하셨죠… 전 도련님과 아가씨의 곁에서 최선을 다하겠습니다. 장차 겪어야 할 고난을 이겨내기 위해, 저의 힘도 필요하겠지요」<br>충의를 다해 타오르는 의지는 결국 강렬한 염원으로 거듭나 신의 주목을 이끌어냈다.<br>마치 토마의 선택에 응답하듯이——운명을 가르는 어두운 밤에 하나의 「신의 눈」이 화염같이 불타오르며 토마의 곁을 맴돌고 있었다.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "It's good to meet you at last, Traveler. I've been hearing about you for a long time now. I'm your new buddy, Thoma — as long as that's okay with you, of course!",
+                "Title": "첫 만남…",
+                "Content": "만나서 반가워, 이방에서 온 여행자. 네 이름은 익히 들어서 알고 있어. 너만 괜찮다면 나 토마는 오늘부터 네 친구야",
                 "Tips": []
             },
             {
-                "Title": "Chat: Thoma's Treat",
-                "Content": "Hey... how about we go for a nice meal some time? My treat, of course.",
+                "Title": "잡담 · 초대",
+                "Content": "음… 언제 한번 같이 좋은 거 먹으러 갈까? 내가 살게",
                 "Tips": []
             },
             {
-                "Title": "Chat: Concern",
-                "Content": "I feel like there's something I forgot to do... hmm, I tidied the courtyard, put the tea on... Eh, it's probably just my mind playing tricks on me.",
+                "Title": "잡담 · 걱정",
+                "Content": "뭔가 까먹은 거 같은데… 정원도 치웠고, 차도 달였고. 음… 내 착각인가 봐",
                 "Tips": []
             },
             {
-                "Title": "Chat: Mora",
-                "Content": "I really did spend a lot recently, only 10 Mora left... Still, 10 Mora's better than no Mora!",
+                "Title": "잡담 · 모라",
+                "Content": "요 며칠 돈을 너무 많이 써서 10모라밖에 안 남았어. 하지만 10모라라도 남아서 다행이야!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Where'd this rain come from? Are you gonna be okay? Here, I'll lend you my coat...",
+                "Title": "비가 올 때…",
+                "Content": "갑자기 비가 오잖아? 괜찮아? 내 외투로 좀 막아줄까?",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "You don't wanna be out in open country in this kind of weather. You'll get struck by lightning for sure.",
+                "Title": "번개가 칠 때…",
+                "Content": "이런 날씨엔 밖에서 돌아다니면 안 돼, 그러다 벼락 맞아",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Don't run on the ice... 'cause if you fall down, I won't help you up, you gotta learn somehow.",
+                "Title": "눈이 올 때…",
+                "Content": "눈 밭에서 뛰지 마. 넘어져도 안 도와줄 거야",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Lovely weather we're having! Will you join me for a walk?",
+                "Title": "햇살이 좋을 때…",
+                "Content": "날씨 진짜 좋다. 같이 산책할까",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! If you're free, why not come with me to the market? The vegetables are freshest earlier in the day.",
+                "Title": "아침 인사…",
+                "Content": "좋은 아침, 안 바쁘면 나랑 같이 장 보러 갈래? 아침 채소가 제일 신선하거든",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "On the lunch menu today, we have Sakura Tempura and Tricolor Dango! Here, there's some for you, some for Paimon, and I also put some aside for milady and the man of the clan himself. Ah, wait, I forgot someone... There's none for me...",
+                "Title": "점심 인사…",
+                "Content": "오늘 점심엔 벚꽃 모둠튀김 말고 삼색 경단도 있어! 자, 너랑 페이몬, 그리고 아야카 아가씨와 가주님 것도 있어… 어 잠깐, 내 걸 깜빡했네",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Come quick, we gotta get down to the market — they slash the prices on fish around this time of day. Oh, and if you find something that you just can't do without, I'll help you haggle the price down.",
+                "Title": "저녁 인사…",
+                "Content": "빨리빨리, 이 시간에 시장에 가면 생선을 훨씬 싸게 살 수 있어. 사고 싶은 거 있으면 말해, 내가 흥정해 줄게",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Okay, good night. You had a busy day today, you should get some rest, too. Don't stay up too late.",
+                "Title": "굿나잇…",
+                "Content": "응, 잘 자. 너도 오늘 고생했어. 밤샐 생각 말고 어서 가서 쉬어",
                 "Tips": []
             },
             {
-                "Title": "About Thoma: Housekeeper",
-                "Content": "It was never Ayaka or Ayato's intention to make me the housekeeper, I volunteered. I like this kind of work. Putting everything in order gives me a great sense of achievement, and based on everyone's reactions... Yeah, I think I do a pretty good job.",
+                "Title": "토마 자신에 대해 · 가사 관리원",
+                "Content": "아야카 아가씨랑 가주님 모두 처음엔 나에게 집안일을 시키실 생각이 없었어. 내가 자진해서 맡은 거지! 난 질서정연하게 정리하는 걸 좋아해. 되게 성취감 있거든! 사람들의 반응을 보면… 음, 내 실력이 꽤 괜찮은가 봐",
                 "Tips": []
             },
             {
-                "Title": "About Thoma: Meaning",
-                "Content": "For me, housework is about keeping a space clean and tidy, so that everyone who lives there has a smile on their face. And now... it looks like I'm responsible for another smile. I'll do my best to deliver!",
+                "Title": "토마 자신에 대해 · 의미",
+                "Content": "사는 곳을 깨끗이 청소하고 가지런히 정리해서 여기 사는 모든 사람들을 웃게 하는 게. 바로 집안일을 하는 의미지. 지금은… 네 몫까지 더 열심히 할 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Eating Alone",
-                "Content": "Hey, how come you're eating here all alone? ...Uh, is it okay if I join you? Or did you just want some space?",
+                "Title": "우리에 대해 · 혼밥",
+                "Content": "왜 여기서 혼자 조용히 밥 먹고 있어? …음, 나랑 같이 먹을래? 아니면 그냥 혼자 먹는 게 편해?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Oath",
-                "Content": "If you hadn't put yourself out there during the Vision Hunt Ceremony and taken on the Raiden Shogun all by yourself, I would've lost my Vision, and with it all my aspirations. I've been thinking about this a lot, and it seems like there's only one way I could ever properly repay you... <br>I, Thoma, give to you my weapon and my loyalty, and I promise to fight for you, no matter what.",
+                "Title": "우리에 대해 · 맹세",
+                "Content": "네가 「수안 의식」에서 홀로 쇼군과 맞서 싸우지 않았다면, 나는 신의 눈과 염원을 잃었을 거야. 계속 생각해 봤는데, 이렇게 해야만 네 각오에 부응할 수 있을 것 같아——<br>나, 토마는 내 무예와 충성을 바쳐 무슨 일이 있든 널 위해 싸우겠다고 맹세할게",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Those that receive Visions should look after them. I certainly don't plan on losing mine.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "신의 눈을 얻은 이상 소중히 여겨야지. 잃어버리고 싶지 않아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I've gotten to know all kinds of people over the years, and I'd say that Inazumans are more particular about etiquette than Mondstadters. If you make sure you're always polite to people, it's much easier to get things done.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "오랫동안 사람들과 교류한 경험에 의하면, 몬드에 비해 이나즈마에서 예를 더 중요시하는 것 같아. 충분한 예를 갖춘다면 일 처리가 한결 더 편해질 거야",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Tanuki",
-                "Content": "I've always wanted to see a tanuki shapeshifting. They say it can change into all kinds of things, and that it likes to play pranks on passersby. It's a creature with a sense of humor, that's for sure.",
+                "Title": "흥미있는 일 · 너구리",
+                "Content": "너구리의 변신 방법이 늘 궁금했어. 소문에 의하면 너구리는 다양한 모습으로 변해서 사람들이랑 장난치는 걸 좋아한대. 엄청 유머러스한 동물이야",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things: Animals",
-                "Content": "Are you an animal person, too? If you are, let me take you to the outskirts some time, it's great. I just need to give a whistle, and all these puppies and kittens will come out of nowhere and start strutting around your ankles, clamoring for your affection. Haha, just imagining it is already brightening my day.",
+                "Title": "흥미있는 일 · 동물",
+                "Content": "동물 좋아해? 좋아하면 다음에 같이 교외로 나가보자. 내가 휘파람을 불면 작은 강아지랑 고양이들이 뛰쳐나와서 너한테 애교를 부릴 거야. 하하, 상상만 해도 기분 좋아지네",
                 "Tips": []
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Lady Miko? Wh—What about her? *sigh* Every time Miss Kamisato sends me out to deliver messages, my least-favorite destination is the Grand Narukami Shrine... Oh! N—Not because Lady Miko scares the bejeebers out of me, it's, uh... respect. Yes! She strikes respect deep into my heart, ahahahaha...",
+                "Title": "야에 미코에 대해…",
+                "Content": "미코 님? 가, 갑자기 왜 그분은 왜? 아가씨가 전갈을 보내실 때마다 제일 가기 싫은 곳이 바로 나루카미 다이샤야. 아, 딱히 미코 님 기세에 눌려서 그러는 건 아니야. 음… 경외… 그래 경외심 때문이지! 아하하하…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Comparison",
-                "Content": "In my homeland of Mondstadt, almost everyone has great reverence for the Anemo Archon, Barbatos. But people in Inazuma feel a little differently toward the Shogun. How can I put this... They feel love, respect, gratitude... but also fear.",
+                "Title": "라이덴 쇼군에 대해 · 비교",
+                "Content": "내 고향 몬드에선 대부분 사람이 바람 신 바르바토스 님을 존경해. 하지만 쇼군에 대한 이나즈마 사람들의 태도는 좀 달라. 뭐랄까… 추대와 감사의 마음 말고 약간의 두려움도 있지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: The Unknown",
-                "Content": "Honestly, I don't harbor any resentment toward the Shogun. Yes, she almost took my Vision away, but ultimately that's just because of her unique perspective. Everyone has their own perspective, there's nothing strange about that.<br>The only thing I don't understand is her goal in doing so. What does she imagine eternity really looks like for Inazuma? And why is sacrificing her people's aspirations so necessary to achieve it? I can neither understand nor agree with her approach.",
+                "Title": "라이덴 쇼군에 대해 · 미지",
+                "Content": "사실 난 쇼군님을 그렇게 원망하지 않아. 그분이 내 신의 눈을 뺏어갈 뻔했지만, 워낙 특수한 입장이시니까. 입장이 다른 건 어쩔 수 없지.<br>내가 이해할 수 없는 건 그분의 목적이야. 그분이 생각하는 영원의 국가는 대체 어떤 모습이지? 그리고 왜 꼭 백성들의 염원을 희생해야 하는 건지. 난 이해할 수도, 인정할 수도 없어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "The captain of The Crux — a formidable woman indeed. She once promised to take me out onto the open ocean to get a look at the thunderstorm that seals off Inazuma from the outside world. It's a shame that to this day, I've never had the chance to take her up on the offer...",
+                "Title": "북두에 대해…",
+                "Content": "「남십자」 함대의 누님은 정말 시원시원한 사람이야. 예전에 날 데리고 먼 외해에 나가서 모든 걸 봉쇄해 버리는 뇌폭이 어떤 모습인지 보여주겠다고 약속했어. 아쉽게도 계속 보러 갈 기회가 없었지만…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "As head of the Kamisato Clan, he's in a tough position. With all the political upheaval, he has to contend with public disquiet on one hand and a bunch of self-serving, degenerate public officials on the other. It's best not to dwell on it. All I can do is make sure to look out for him when he's at home.",
+                "Title": "카미사토 아야토에 대해…",
+                "Content": "가주님도 쉽지만은 않으실 거야. 시국은 혼란스럽고 민심은 불안한데다가 동료들 중엔 탐관오리도 섞여 있으니 말이야, 생각만 해도 머리 아파. 내가 할 수 있는 건 그분이 좀 더 편하게 생활하실 수 있게 돕는 거지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "Milady is in all respects a well-rounded person: erudite, compassionate, well-mannered, and elegant... The one thing she could do better is to speak her mind more. In fact, watch out for this the next time you're talking to her — sometimes, she looks like she's about to say something, but then she holds back. If that happens, keep asking her opinion, see if you can encourage her to open up a little.",
+                "Title": "카미사토 아야카에 대해…",
+                "Content": "아야카 아가씨는 교양 있고 마음씨도 착하고 단아하시지만, 솔직하진 못하셔. 참, 나중에 아가씨가 또 하고 싶은 말을 참는 것 같으면, 네가 꼭 먼저 이것저것 많이 물어봐 줘",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Of Naganohara Fireworks fame? She's so easy to get along with. Super straightforward, just says whatever she thinks. Oh, and Naganohara fireworks are just incredible, you should take every chance you get to see them in action. Ah, on that note — here, have a coupon!",
+                "Title": "요이미야에 대해…",
+                "Content": "「나가노하라 폭죽가게」의 점장? 쉽게 친해질 수 있는 시원시원한 타입이야. 아 참, 그 가게에서 만든 폭죽도 아주 대단해. 기회 되면 많이 봐봐. 자, 여기 쿠폰",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "Ah Sayu, stubborn Sayu. I've asked her countless times to teach me ninjutsu, but she always refuses. She even goes out of her way to avoid me now... I'm just a student looking for a teacher, am I really that out of line?",
+                "Title": "사유에 대해…",
+                "Content": "휴, 사유는 고집이 너무 세. 몇 번이나 찾아갔는데도 인술을 안 알려주더라고. 심지어 요즘은 일부러 날 피하는 것 같아…. 스승님으로 모시려던 것뿐인데, 내가 너무 오버했나?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "The Tenryou Commission General... Mm... Make sure to be extra careful if you have any dealings with her. She has a lot of power in her hands, and she's not very open to persuasion. Smiling and batting your eyelids certainly won't get you anywhere with her.",
+                "Title": "쿠죠 사라에 대해…",
+                "Content": "그 텐료 봉행 휘하의 장교는, 음… 그녀와 교섭할 땐 매우 신중해야 해. 실권을 쥐고 있는 데다 좀 고집스러워서 장난스러운 태도로는 절대 안 통하거든",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Hmm... Word on the street is that he's quite a character — apparently, he even has youkai heritage. Have you met him? If you two are close, maybe you could introduce me sometime. It's good to make friends from all walks of life... youkai included!",
+                "Title": "아라타키 이토에 대해…",
+                "Content": "항간에 떠도는 소문 속의 괴상한 자야. 듣기론 요괴의 피가 섞였다던데, 본 적 있어? 친하면 나도 좀 소개해 줘. 친구를 많이 사귀는 건 좋은 일이잖아… 요괴 친구도 포함이지!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Ho, that guy is a detective for the Tenryou Commission. He seems to have his own way of doing things — not the easiest person to get along with. Also... Any situation that involves a detective is probably not one that's going to end well. I think I'll keep on giving him a wide berth.",
+                "Title": "시카노인 헤이조에 대해…",
+                "Content": "허, 그는 텐료 봉행 쪽의 「탐정」이야. 제멋대로인 인상을 줘서 친해지기 쉽지 않지. 게다가 탐정이 필요한 상황은 보통 좋은 일이 없잖아. 난 웬만하면 폭풍의 중심에서 좀 멀어지려고",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "Oh, so Jean from the Gunnhildr Clan is the Master of the Knights of Favonius now? She definitely deserves it, she's known all over for her impeccable conduct... Oh, just the \"Acting\" Grand Master? Haha, well, someone of her standing won't care about titles.",
+                "Title": "진에 대해…",
+                "Content": "군힐드 가문의 진 씨가 페보니우스 기사단 단장이 됐다고? 확실히 잘 어울려, 그녀의 능력과 정직함은 유명하니까… 아, 아직은 단장 대행이구나? 하하, 그런 명칭이 뭐가 중요하겠어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "You've had a run-in with Eula Lawrence before, huh? All I know is that their whole family are about the worst-tempered people you could ever meet. You're better off steering clear of them if you can help it. Ah, now I'm in a Mondstadt mood again... The memories.",
+                "Title": "유라에 대해…",
+                "Content": "유라 · 로렌스도 만나봤구나? 난 그 집 사람들의 성질이 더럽다는 것만 알아. 웬만하면 엮이지 않는 게 좋아. 아, 너랑 이런 얘길 하니까 몬드의 추억이 많이 생각나네… 정말 좋다",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Thoma: I",
-                "Content": "Anything I can lend a hand with? If something needs doing around the house or you're having some interpersonal strife, just say the word. Hmm? A conversation... I see, I see. That's a little different from what I'm used to, but I'm all for it.",
+                "Title": "토마에 대해 알기 · 첫 번째",
+                "Content": "내가 뭐 도울 거 없어? 집안의 잡무, 대인관계 뭐든 말만 해. 어? 수다 떨자고…? 그렇구나. 그럼 좀 더 신경 써야겠는걸",
                 "Tips": []
             },
             {
-                "Title": "More About Thoma: II",
-                "Content": "I'm not from Inazuma originally — I think I've told you that before, right? I took a boat all the way here from Mondstadt, found I liked the place, and was also lucky enough to meet the wonderful Kamisato siblings, so I just ended up staying.",
+                "Title": "토마에 대해 알기 · 두 번째",
+                "Content": "내가 얘기한 적 있지? 나는 이나즈마 본토 사람이 아니야. 몬드에서 배 타고 왔지. 여기 분위기가 맘에 들고, 가주님과 아야카 아가씨처럼 친절한 사람을 만나서 아예 여기 남기로 한 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Thoma: III",
-                "Content": "I get homesick once in a while, too, so I completely relate to all the international merchants on Ritou. I try to look out for them as much as I can. The difference between us is that they see themselves as just passing by, and have no intention of trying to integrate here. And because that's how they think, it becomes their reality. The majority of Inazumans will never see them as anything more than outsiders.",
+                "Title": "토마에 대해 알기 · 세 번째",
+                "Content": "사실 나도 고향 생각이 날 때가 많아. 그래서 이도에 있는 외국 상인들이 더 잘 이해되기도 하고, 많이 도와주고 싶어. 다른 점이라면 그들은 스스로를 잠깐 머물다 갈 손님이라고 생각해서 이나즈마에 섞이려 하지 않는다는 거야. 그러니 대다수의 이나즈마 사람들도 그들을 자기 사람으로 여기지 않지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Thoma: IV",
-                "Content": "For some of the more conservatively minded people in Inazuma, the idea of an outlander working as a retainer for one of the Commissions is unthinkable. So there was a time when I was not that welcome here. I'm pretty sure I'd have been deported a long time ago without a couple of Kamisatos fighting my corner. I couldn't let the clan down after they'd been so kind to me, so I put in a lot of honest work, and eventually, everyone was finally able to accept me.",
+                "Title": "토마에 대해 알기 · 네 번째",
+                "Content": "보수적인 이나즈마 사람에게 외국인이 봉행 가문의 가신이 된다는 건 상상도 하기 힘든 일이야. 그래서 좋지 않은 취급도 받았었지. 두 분이 애쓰지 않았다면, 나는 진작 쫓겨났을 거야. 그리고 카미사토 가문의 은혜에 보답하기 위해 노력했더니 사람들이 점점 날 받아들여줬어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Thoma: V",
-                "Content": "I'm not sure if I should get into this, but... Ah, hopefully you won't mind. I went through a period where I really just wanted to go home — Mondstadt is my homeland, after all. But I was torn... It wouldn't be easy to leave Inazuma behind, either. I mean, just look how good the people here have been to me. The Kamisato Clan always has a room for me, and there are people I've met here that are like family. So, I went back and forth over it, and ultimately decided I'd stay in Inazuma. When I'm missing Mondstadt... I can just chat with you. You don't mind my rambling, do you?",
+                "Title": "토마에 대해 알기 · 다섯 번째",
+                "Content": "너한텐… 이런 얘길 해도 괜찮겠지? 사실 한동안 고향으로 돌아가고 싶었어. 몬드가 내 진정한 고향이니까. 하지만 이나즈마를… 버리기도 힘들더라고. 봐, 난 이나즈마 사람들에게 큰 은혜를 입었어——카미사토 가문엔 나를 위한 방이 있고, 가족보다 더 가족 같은 사람도 있지. 힘든 부분도 있었지만, 날 도와준 사람들이 훨씬 많거든. 아무리 생각해 봐도 난 이나즈마에 남는 게 낫겠더라고. 그래도 계속 몬드가 생각난다면… 너랑 얘기하면 되지. 나 말 많다고 싫어하는 거 아니지?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Thoma's Hobbies",
-                "Content": "I've been really getting into stories about the unnatural recently. Especially ones about shapeshifting youkai — they're so fascinating. Before that, I was really into ninjutsu for a while, and before that... Hmm? You think I'm not dedicated enough? N—No! It's not like that, you got me all wrong!",
+                "Title": "토마의 취미…",
+                "Content": "최근엔 괴담에 빠져있어. 변화무쌍한 요괴들의 이야기가 너무 신기한 거 있지. 예전엔 인술 같은 거에도 관심 많았고. 응? 관심이 빨리 식는 거 같다고? …그, 그런 거 아냐!",
                 "Tips": []
             },
             {
-                "Title": "Thoma's Troubles",
-                "Content": "I'm in a real pickle here. The chief is hosting a banquet for his friends tonight, and he says he wants me to splurge a little by cooking some Butter Crab. The only problem is that for the last two days, I haven't been able to buy crab anywhere! So, what, am I gonna have to dive into the ocean and grab them myself?",
+                "Title": "토마의 고민…",
+                "Content": "진짜 고민이 하나 있는데, 가주님이 밤에 친구들을 초대하셔서 내 솜씨를 보여주겠다고 했거든. 원래 버터 크랩을 만들려고 했는데, 어디서도 꽃게를 못 샀지 뭐야! 물속에 들어가서 직접 잡는 수밖에 없는 걸까?",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Without a doubt, my favorite food is Rice Cake Soup. I like cooking up a big, delicious potful for everyone to share. It's a recipe for a good time.",
+                "Title": "좋아하는 음식…",
+                "Content": "내가 가장 좋아하는 음식은 모둠 어묵탕이야. 냄비 한가득 푹 끓여서 다 같이 나눠 먹으면 아주 즐겁지",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "As far as food is concerned, I'm fine with anything. If we're counting beverages, though... I'm not very good with alcohol. Don't laugh, and before you say it — yes, I've wondered what this says about my identity as a Mondstadter. But, y'know... too much alcohol is bad for you, anyway. So not drinking is a good thing.",
+                "Title": "싫어하는 음식…",
+                "Content": "음식은 딱히 없는데, 음료까지 포함이면… 난 술을 잘 못 마셔. 놀리지 마, 나도 내가 몬드 사람이 맞는 건지 의심해봤으니까. 어쨌든… 과음은 몸에 안 좋으니까, 오히려 잘 된 거 아닐까?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Delicious! Could I get another bowl of rice?",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "너무 맛있어! 밥 한 공기 더 먹을래!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Um, are you free right now? Would you mind sharing some of your cooking tips with me?",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "지금 시간 있어? 서로 요리에 대한 노하우를 공유하자!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I don't think I've ever tasted anything like this... Oh, it's not too bad, though.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "별로 안 먹어 본 맛이지만… 그렇게 나쁘진 않아",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Quick, come with me! I remembered it's your birthday, obviously, so I thought I'd throw you a proper party. There's food, there's drinks, and I invited a whole bunch of your friends, too. Hey, this is your birthday we're talking about! I wasn't about to let you spend it all alone!",
+                "Title": "생일…",
+                "Content": "날 따라와, 빨리! 네 생일인데 당연히 안 잊지. 봐, 널 위한 파티야. 먹을 거, 마실 거, 그리고 친구들도 있어. 헤, 네 탄생을 기념하는 날인데, 절대 혼자 외롭게 보내게 하지 않을 거야!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Really? This'll make me stronger? You'd better not be kidding, I have stacks of laundry to do.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "이렇게 하면 강해질 수 있는 거야? 농담 아니지? 아직 빨래도 안 끝났는데",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "It feels like... a fire inside of me has just begun to burn.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "마음속에… 불길 한줄기가 타오르고 있는 것 같아",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I have all of this power, but how should I use it? I need to give this one some serious thought.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "강력한 힘을 가지고 뭘 해야 할까? 잘 생각해 봐야겠어",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Thank you for placing your trust in me. Your kindness warms my heart more than the brightest flame ever could. But not to worry, I've figured out what I want to do now. My strength is your shield, and I will always be here to protect you.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "날 믿어줘서 고마워. 네가 베풀어준 은혜는 불길보다 따뜻해. 안심해, 내가 하고 싶은 일을 찾았거든. 이 힘은 견고한 방패가 되어 널 지킬 거야",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Fire it up!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "불의 방패!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Check this out~",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "여길 보라고",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Don't get too close!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "불조심해",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Here's backup.",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "지원군 등장",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Supporting fire!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "수호의 불!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "I got you covered.",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "내가 널 지켜줄게",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Ooh, what's in here?",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "안에 뭐가 있으려나?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Mm! The fortune slip was right...",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "오, 역시 오늘 운이 좋은걸",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hehe, finders keepers.",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "헤헤, 내 몫도 잊지 마",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Hey! What was that for?",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "이봐! 이럴 것까진 없잖아!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I'm done for...",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "아슬아슬한데…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "*grimace* Right where it hurts...",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "스읍, 조금 아픈걸…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Don't despair, I'm here to help.",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "걱정 마, 내가 널 지킬 테니까",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "What a mess... go on, take a rest.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "무리하긴, 빨리 가서 쉬어",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Time to go home...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "고향에 갈 때가 됐군…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Take care, everyone...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "다들… 잘 있어…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "I couldn't save everybody...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "수호의 책임을… 다하지 못했어…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ow ow ow...",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "진짜 아프네",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Stop it!",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "그만둬!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I guess the housework can wait.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "그래, 집안일은 나중에 하자",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Let's get out there and make some friends.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "새 친구를 찾으러 나가봐야겠어",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Where are we headed this time?",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "이번에는 어디를 가볼까?",
                 "Tips": []
             }
         ]
@@ -480,8 +480,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Warrior of Flame",
-                "Desc": "Thoma's outfit. He cropped the pieces of this light suit of armor till only the thigh and arm guards were left, allowing him to comfortably attend to all matters in and out of combat.",
+                "Name": "화염의 적무",
+                "Desc": "토마의 코스튬. 토마가 직접 재단하여 허벅지와 팔 부위만 남긴 간편한 보호구로, 전투 안팎의 각종 사물을 쉽게 처리할 수 있다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -489,17 +489,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108354,
             "JD": 108278,
-            "Name": "<b></b>",
-            "Eff": "Restores 14% of Max HP to the selected character and regenerates 350 HP every 5s for 30s.",
-            "Desc": "Thoma's specialty. The intricate appearance of this dish belies the simple ingredients used. But take a sip, and Thoma's sunshine smile comes straight to mind. Perhaps this is his special ability: warming the hearts of others using the simplest of ingredients.",
+            "Name": "<b>「온기」</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 14%를 즉시 회복하고 30초 동안 5초마다 HP를 350pt씩 회복한다",
+            "Desc": "토마의 이색 요리. 단순한 재료가 사용된 것이 믿기지 않을 정도로 세련된 스타일링에 한 모금 마시면 바로 햇살처럼 따듯한 토마의 웃음이 떠오른다. 가장 소박한 식재료로 몸과 마음을 따뜻하게 하는 맛. 이게 바로 토마의 실력인가?",
             "Recipe": {
                 "100088": 1,
                 "101210": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Blazing armor, flaming guards.",
+            "Name": "<b>토마·화염의 견갑</b>",
+            "Desc": "명함 스킨.<br>진홍빛의 열화의 오오요로이, 불꽃 갑옷",
             "Pic": "UI_NameCardPic_Tohma_P"
         }
     }

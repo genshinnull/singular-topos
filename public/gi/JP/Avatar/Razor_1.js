@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Steel Fang",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 鋼の脊",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、大剣を振り回して周囲の敵を攻撃する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "95.92%",
                                     "102.46%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "82.632%",
                                     "88.266%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "103.312%",
                                     "110.356%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "136.048%",
                                     "145.324%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "連続重撃ダメージ",
                                 "ParamLevelList": [
                                     "62.539%",
                                     "67.63%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "重撃終了ダメージ",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "82.047%",
                                     "88.725%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "164.058%/204.918%",
                                     "177.412%/221.597%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Claw and Thunder",
-                        "Desc": "Hunts his prey using the techniques taught to him by his master and his lupical.<br><br><color style='color:#FFD780;'>Press</color><br>Swings the Thunder Wolf Claw, dealing <color style='color:#FFACFF;'>Electro DMG</color> to opponents in front of Razor.<br>Upon striking an opponent, Razor will gain an Electro Sigil, which increases his Energy Recharge rate.<br>Razor can have up to 3 Electro Sigils simultaneously, and gaining a new Electro Sigil refreshes their duration.<br><br><color style='color:#FFD780;'>Hold</color><br>Gathers Electro energy to unleash a lightning storm over a small AoE, causing massive <color style='color:#FFACFF;'>Electro DMG</color>, and clears all of Razor's Electro Sigils.<br>Each Electro Sigil cleared in this manner will be converted into Energy for Razor.<br><br><i>In the moment when lightning strikes, you can sometimes glimpse the look of a predator sizing up his prey deep within Razor's eyes.</i>",
+                        "Name": "鋭い爪と蒼雷",
+                        "Desc": "師匠と「家族」に教わった方法で、獲物を片付ける。<br><br><color style='color:#FFD780;'>一回押し</color><br>雷狼の爪を振り、前方の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br>敵に命中すると、雷の印を1つ蓄積し、レザーの元素チャージ効率がアップする。<br>雷の印は同時に最大3つまで存在でき、新しい雷の印を獲得すると全ての雷の印の継続時間がリセットされる。<br><br><color style='color:#FFD780;'>長押し</color><br>雷の力を集めて狭範囲の雷爆発を起こし、大量の<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。同時に、レザーの雷の印を全て取り除く。<br>取り除かれた雷の印は全てレザーの元素エネルギーに変換される。<br><br><i>雷が落ちる瞬間、レザーの魂の奥に眠る獲物を狙う眼光が垣間見える。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Razor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press Skill DMG",
+                                "Desc": "一回押しスキルダメージ",
                                 "ParamLevelList": [
                                     "199.2%",
                                     "214.14%",
@@ -251,7 +251,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold Skill DMG",
+                                "Desc": "長押しスキルダメージ",
                                 "ParamLevelList": [
                                     "295.2%",
                                     "317.34%",
@@ -271,116 +271,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Energy Recharge Bonus",
+                                "Desc": "雷の印によるチャージ効率アップ",
                                 "ParamLevelList": [
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil",
-                                    "20.0% per Electro Sigil"
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%",
+                                    "1つにつき20.0%"
                                 ]
                             },
                             {
-                                "Desc": "Energy Regenerated",
+                                "Desc": "雷の印吸収によるエネルギー回復",
                                 "ParamLevelList": [
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed",
-                                    "5.0 per Electro Sigil Absorbed"
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0",
+                                    "1つにつき5.0"
                                 ]
                             },
                             {
-                                "Desc": "Electro Sigil duration",
+                                "Desc": "雷の印の継続時間",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "一回押しクールタイム",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "長押しクールタイム",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Lightning Fang",
-                        "Desc": "Summons the Wolf Within, which deals <color style='color:#FFACFF;'>Electro DMG</color> to all nearby opponents. This clears all of Razor's Electro Sigils, which will be converted into Elemental Energy for him.<br>The Wolf Within will fight alongside Razor for the skill's duration.<br><br><color style='color:#FFD780;'>The Wolf Within</color><br> · Strikes alongside Razor's normal attacks, dealing <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Raises Razor's ATK SPD and <color style='color:#FFACFF;'>Electro RES</color>.<br> · Causes Razor to be immune to DMG inflicted by the <color style='color:#FFACFF;'>Electro-Charged</color> status.<br> · Disables Razor's Charged Attacks.<br> · Increases Razor's resistance to interruption.<br><br>These effects end when Razor leaves the battlefield.<br>When Razor leaves the field, a maximum of 10 Energy will be returned to him based off the duration remaining on this skill.<br><br><i>The wolf has awoken. The hunt is on.</i>",
+                        "Name": "雷牙",
+                        "Desc": "無形の雷狼を召喚して自身を守り、周囲の敵に<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。同時に、雷の印を消耗して自身の元素エネルギーを回復する。<br>雷狼が存在している間、レザーと共に戦う。<br><br><color style='color:#FFD780;'>雷狼</color><br> · レザーの通常攻撃に協力し、<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br> · レザーの攻撃速度と<color style='color:#FFACFF;'>雷元素耐性</color>がアップする。<br> · <color style='color:#FFACFF;'>感電</color>反応によるダメージを無効化する。<br> · 重撃の発動が不可になる。<br> · レザーの中断耐性がアップする。<br><br>レザーが退場する時、効果が解除される。<br>退場時、残り時間を基準に、元素エネルギーを最大10まで回復する。<br><br><i>狼は目覚め、狩りの時間がやって来た。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Razor_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Burst DMG",
+                                "Desc": "爆発ダメージ",
                                 "ParamLevelList": [
                                     "160.0%",
                                     "172.0%",
@@ -400,27 +400,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Soul Companion DMG",
+                                "Desc": "狼の魂のダメージ",
                                 "ParamLevelList": [
-                                    "24.0% Normal Attack DMG",
-                                    "25.8% Normal Attack DMG",
-                                    "27.6% Normal Attack DMG",
-                                    "30.0% Normal Attack DMG",
-                                    "31.8% Normal Attack DMG",
-                                    "33.6% Normal Attack DMG",
-                                    "36.0% Normal Attack DMG",
-                                    "38.4% Normal Attack DMG",
-                                    "40.8% Normal Attack DMG",
-                                    "43.2% Normal Attack DMG",
-                                    "45.6% Normal Attack DMG",
-                                    "48.0% Normal Attack DMG",
-                                    "51.0% Normal Attack DMG",
-                                    "54.0% Normal Attack DMG",
-                                    "57.0% Normal Attack DMG"
+                                    "通常攻撃ダメージ24.0%",
+                                    "通常攻撃ダメージ25.8%",
+                                    "通常攻撃ダメージ27.6%",
+                                    "通常攻撃ダメージ30.0%",
+                                    "通常攻撃ダメージ31.8%",
+                                    "通常攻撃ダメージ33.6%",
+                                    "通常攻撃ダメージ36.0%",
+                                    "通常攻撃ダメージ38.4%",
+                                    "通常攻撃ダメージ40.8%",
+                                    "通常攻撃ダメージ43.2%",
+                                    "通常攻撃ダメージ45.6%",
+                                    "通常攻撃ダメージ48.0%",
+                                    "通常攻撃ダメージ51.0%",
+                                    "通常攻撃ダメージ54.0%",
+                                    "通常攻撃ダメージ57.0%"
                                 ]
                             },
                             {
-                                "Desc": "Normal ATK SPD Bonus",
+                                "Desc": "通常攻撃速度アップ",
                                 "ParamLevelList": [
                                     "26.0%",
                                     "28.0%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Electro RES Bonus",
+                                "Desc": "雷元素耐性アップ",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "80.0%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒",
+                                    "20.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Awakening",
-                        "Desc": "Decreases <color style='color:#FFD780;'>Claw and Thunder</color>'s CD by 18%.<br>Using <color style='color:#FFD780;'>Lightning Fang</color> resets the CD of <color style='color:#FFD780;'>Claw and Thunder</color>.",
+                        "Name": "覚醒",
+                        "Desc": "<color style='color:#FFD780;'>鋭い爪と蒼雷</color>のクールタイム-18%。<br><color style='color:#FFD780;'>雷牙</color>を放つ時、<color style='color:#FFD780;'>鋭い爪と蒼雷</color>のクールタイムをリセットする。",
                         "Icon": "UI_Talent_S_Razor_05"
                     },
                     {
-                        "Name": "Hunger",
-                        "Desc": "When Razor's Energy is below 50%, increases Energy Recharge by 30%.",
+                        "Name": "飢餓",
+                        "Desc": "レザーの元素エネルギーが50%以下になると、元素チャージ効率+30%。",
                         "Icon": "UI_Talent_S_Razor_06"
                     },
                     {
-                        "Name": "Wolvensprint",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "奔狼",
+                        "Desc": "チーム内の自身のキャラクター全員がダッシュに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Wolf's Instinct",
-                        "Desc": "Picking up an Elemental Orb or Particle increases Razor's DMG by 10% for 8s.",
+                        "Name": "狼の性",
+                        "Desc": "レザーが元素オーブまたは元素粒子を獲得した8秒間、与えるダメージ+10%。",
                         "Icon": "UI_Talent_S_Razor_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Suppression",
-                        "Desc": "Increases CRIT Rate against opponents with less than 30% HP by 10%.",
+                        "Name": "制圧",
+                        "Desc": "HPが30%以下の敵を攻撃する時、会心率+10%。",
                         "Icon": "UI_Talent_S_Razor_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Soul Companion",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Lightning Fang</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "獣の魂",
+                        "Desc": "<color style='color:#FFD780;'>雷牙</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Razor_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Bite",
-                        "Desc": "When casting <color style='color:#FFD780;'>Claw and Thunder</color> (Press), opponents hit will have their DEF decreased by 15% for 7s.",
+                        "Name": "噛みつく",
+                        "Desc": "<color style='color:#FFD780;'>鋭い爪と蒼雷</color>の一回押しで攻撃した時、命中した敵の防御力-15%、継続時間7秒。",
                         "Icon": "UI_Talent_S_Razor_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Sharpened Claws",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Claw and Thunder</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "鋭い爪",
+                        "Desc": "<color style='color:#FFD780;'>鋭い爪と蒼雷</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Razor_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Lupus Fulguris",
-                        "Desc": "Every 10s, Razor's sword charges up, causing the next Normal Attack to release lightning that deals 100% of Razor's ATK as <color style='color:#FFACFF;'>Electro DMG</color>.<br>When Razor is not using <color style='color:#FFD780;'>Lightning Fang</color>, a lightning strike on an opponent will grant Razor an Electro Sigil for <color style='color:#FFD780;'>Claw and Thunder</color>.",
+                        "Name": "天狼",
+                        "Desc": "10秒毎に、レザーの大剣が自動的にエネルギーを溜め、次の通常攻撃に落雷を引き起こし、攻撃力100%分の<color style='color:#FFACFF;'>雷元素ダメージ</color>を与える。<br><color style='color:#FFD780;'>雷牙</color>状態でない時、落雷が敵に命中すると、レザーに<color style='color:#FFD780;'>鋭い爪と蒼雷</color>の雷の印を1重付与する。",
                         "Icon": "UI_Talent_S_Razor_04"
                     }
                 ]

@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "Увеличивает HP на <color style='color:#99FFFFFF'>20%</color> / <color style='color:#99FFFFFF'>25%</color> / <color style='color:#99FFFFFF'>30%</color> / <color style='color:#99FFFFFF'>35%</color> / <color style='color:#99FFFFFF'>40%</color> . Также даёт бонус атаки, равный <color style='color:#99FFFFFF'>1,2%</color> / <color style='color:#99FFFFFF'>1,5%</color> / <color style='color:#99FFFFFF'>1,8%</color> / <color style='color:#99FFFFFF'>2,1%</color> / <color style='color:#99FFFFFF'>2,4%</color>  от макс. HP экипированного этим оружием персонажа."
                 ]
             }
         }

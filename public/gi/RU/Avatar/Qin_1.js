@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Favonius Bladework",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of stamina to launch an opponent using the power of wind.<br>Launched opponents will slowly fall to the ground.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Фехтовальный стиль Фавония",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти быстрых ударов мечом.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>С помощью силы ветра подкидывает противников в воздух, на что тратится определённое количество выносливости.<br>Подкинутые враги медленно падают на землю.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "48.332%",
                                     "52.266%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "45.58%",
                                     "49.29%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "60.286%",
                                     "65.193%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "65.876%",
                                     "71.238%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "79.206%",
                                     "85.653%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "162.024%",
                                     "175.212%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Gale Blade",
-                        "Desc": "Focusing the might of the formless wind around her blade, Jean releases a miniature storm, launching opponents in the direction she aims at, dealing massive <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>At the cost of continued stamina consumption, Jean can command the whirlwind to pull surrounding opponents and objects towards her front.<br>Direction can be adjusted.<br>Character is immobile during skill duration.<br><br><i>That which follows Jean, the wholehearted defender, is a guardian wind that can banish danger from her comrades' presence.</i>",
+                        "Name": "Клинок ветра",
+                        "Desc": "Джинн фокусирует всю мощь бесформенного ветра вокруг своего клинка и создаёт миниатюрный вихрь, который подбрасывает противников в направлении её взгляда, а также наносит им большой <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Продолжая затрачивать выносливость, Джинн может с помощью вихря притянуть врагов и предметы к себе. Также можно выбрать направление броска. Во время действия навыка Джинн не может двигаться.<br><br><i>Благородный защитник Джинн - ветер-хранитель, оберегающий её спутников от опасностей.</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Qin_02",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "292.0%",
                                     "313.9%",
@@ -231,76 +231,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Stamina Consumption",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s",
-                                    "20.0/s"
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек.",
+                                    "20.0/сек."
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "Макс. длительность",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек.",
+                                    "5.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек.",
+                                    "6.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Dandelion Breeze",
-                        "Desc": "Calling upon the wind's protection, Jean creates a swirling Dandelion Field, launching surrounding opponents and dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br>At the same time, she instantly regenerates a large amount of HP for all party members. The amount of HP restored scales off Jean's ATK.<br><br><color style='color:#FFD780;'>Dandelion Field</color><br> · Continuously regenerates HP of characters within the AoE and continuously imbues them with <color style='color:#80FFD7;'>Anemo</color>.<br> · Deals <color style='color:#80FFD7;'>Anemo DMG</color> to opponents entering or exiting the Dandelion Field.<br><br><i>Jean's magnanimity is as vast as the dandelion fields, and it is the root of her wish to protect others.</i>",
+                        "Name": "Одуванчиковый бриз",
+                        "Desc": "Джинн призывает защитный ветер и создаёт поле одуванчиков, которое отбрасывает окружающих врагов и наносит им <color style='color:#80FFD7;'>Анемо урон</color>.<br>В то же время Джинн восстанавливает всем членам отряда определённое количество HP, которое зависит от её силы атаки.<br><br><color style='color:#FFD780;'>Поле одуванчиков:</color><br> ·  Периодически восстанавливает HP членам отряда в поле одуванчиков;<br> ·  Наделяет членов отряда в поле одуванчиков <color style='color:#80FFD7;'>эффектом Анемо</color>;<br> ·  Наносит <color style='color:#80FFD7;'>Анемо урон</color> врагам, входящим или выходящим за границы поля одуванчиков.<br><br><i>Доброта Джинн - это бескрайнее поле одуванчиков, где посеяны семена её самоотверженности и героизма.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Qin_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Burst DMG",
+                                "Desc": "Урон от взрыва",
                                 "ParamLevelList": [
                                     "424.8%",
                                     "456.66%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Field Entering/Exiting DMG",
+                                "Desc": "Урон пересечения области",
                                 "ParamLevelList": [
                                     "78.4%",
                                     "84.28%",
@@ -340,67 +340,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Field Activation Healing",
+                                "Desc": "Лечение активации",
                                 "ParamLevelList": [
-                                    "251.2% ATK+1540.32483",
-                                    "270.04% ATK+1694.37878",
-                                    "288.88% ATK+1861.27051",
-                                    "314.0% ATK+2041.0",
-                                    "332.84% ATK+2233.56738",
-                                    "351.68% ATK+2438.97266",
-                                    "376.8% ATK+2657.21558",
-                                    "401.92% ATK+2888.29639",
-                                    "427.04% ATK+3132.21509",
-                                    "452.16% ATK+3388.97168",
-                                    "477.28% ATK+3658.56592",
-                                    "502.4% ATK+3940.99805",
-                                    "533.8% ATK+4236.26807",
-                                    "565.2% ATK+4544.37598",
-                                    "596.6% ATK+4865.32129"
+                                    "251.2% силы атаки + 1540.32483",
+                                    "270.04% силы атаки + 1694.37878",
+                                    "288.88% силы атаки + 1861.27051",
+                                    "314.0% силы атаки + 2041.0",
+                                    "332.84% силы атаки + 2233.56738",
+                                    "351.68% силы атаки + 2438.97266",
+                                    "376.8% силы атаки + 2657.21558",
+                                    "401.92% силы атаки + 2888.29639",
+                                    "427.04% силы атаки + 3132.21509",
+                                    "452.16% силы атаки + 3388.97168",
+                                    "477.28% силы атаки + 3658.56592",
+                                    "502.4% силы атаки + 3940.99805",
+                                    "533.8% силы атаки + 4236.26807",
+                                    "565.2% силы атаки + 4544.37598",
+                                    "596.6% силы атаки + 4865.32129"
                                 ]
                             },
                             {
-                                "Desc": "Continuous Regeneration",
+                                "Desc": "Периодичное лечение",
                                 "ParamLevelList": [
-                                    "25.12% ATK+154.03249/s",
-                                    "27.004% ATK+169.43788/s",
-                                    "28.888% ATK+186.12704/s",
-                                    "31.4% ATK+204.1/s",
-                                    "33.284% ATK+223.35674/s",
-                                    "35.168% ATK+243.89726/s",
-                                    "37.68% ATK+265.72156/s",
-                                    "40.192% ATK+288.82965/s",
-                                    "42.704% ATK+313.2215/s",
-                                    "45.216% ATK+338.89716/s",
-                                    "47.728% ATK+365.8566/s",
-                                    "50.24% ATK+394.09979/s",
-                                    "53.38% ATK+423.6268/s",
-                                    "56.52% ATK+454.43759/s",
-                                    "59.66% ATK+486.53214/s"
+                                    "25.12% силы атаки + 154.03249 в сек.",
+                                    "27.004% силы атаки + 169.43788 в сек.",
+                                    "28.888% силы атаки + 186.12704 в сек.",
+                                    "31.4% силы атаки + 204.1 в сек.",
+                                    "33.284% силы атаки + 223.35674 в сек.",
+                                    "35.168% силы атаки + 243.89726 в сек.",
+                                    "37.68% силы атаки + 265.72156 в сек.",
+                                    "40.192% силы атаки + 288.82965 в сек.",
+                                    "42.704% силы атаки + 313.2215 в сек.",
+                                    "45.216% силы атаки + 338.89716 в сек.",
+                                    "47.728% силы атаки + 365.8566 в сек.",
+                                    "50.24% силы атаки + 394.09979 в сек.",
+                                    "53.38% силы атаки + 423.6268 в сек.",
+                                    "56.52% силы атаки + 454.43759 в сек.",
+                                    "59.66% силы атаки + 486.53214 в сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -424,56 +424,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Wind Companion",
-                        "Desc": "On hit, Jean's Normal Attacks have a 50% chance to regenerate HP equal to 15% of Jean's ATK for all party members.",
+                        "Name": "Дружественный бриз",
+                        "Desc": "Попадания обычной атакой Джинн имеют 50% шанс вылечить всех членов отряда на количество HP, равное 15% от силы атаки Джинн.",
                         "Icon": "UI_Talent_S_Qin_05"
                     },
                     {
-                        "Name": "Let the Wind Lead",
-                        "Desc": "Using <color style='color:#FFD780;'>Dandelion Breeze</color> will regenerate 20% of its Energy.",
+                        "Name": "Да направит тебя ветер",
+                        "Desc": "Использование навыка <color style='color:#FFD780;'>Одуванчиковый бриз</color> восстанавливает 20% энергии.",
                         "Icon": "UI_Talent_S_Qin_06"
                     },
                     {
-                        "Name": "Guiding Breeze",
-                        "Desc": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
+                        "Name": "Направляющий ветер",
+                        "Desc": "При приготовлении идеального блюда с восстанавливающими свойствами имеет 12% шанс получить дополнительное блюдо.",
                         "Icon": "UI_Talent_Cook_Heal"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Spiraling Tempest",
-                        "Desc": "Increases the pulling speed of <color style='color:#FFD780;'>Gale Blade</color> after holding for more than 1s, and increases the DMG dealt by 40%.",
+                        "Name": "Растущий ураган",
+                        "Desc": "Увеличивает скорость притягивания навыка <color style='color:#FFD780;'>Клинок ветра</color> после его удерживания более 1 сек, а также увеличивает урон навыка на 40%.",
                         "Icon": "UI_Talent_S_Qin_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "People's Aegis",
-                        "Desc": "When Jean picks up an Elemental Orb/Particle, all party members have their Movement SPD and ATK SPD increased by 15% for 15s.",
+                        "Name": "Братский щит",
+                        "Desc": "Когда Джинн получает элементальную сферу или частицу, скорость передвижения и скорость атаки всех членов отряда увеличивается на 15% в течение 15 сек.",
                         "Icon": "UI_Talent_S_Qin_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "When the West Wind Arises",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dandelion Breeze</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Куда дует ветер",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Одуванчиковый бриз</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Qin_02"
                     },
                     {
                         "Level": 4,
-                        "Name": "Lands of Dandelion",
-                        "Desc": "Within the Field created by <color style='color:#FFD780;'>Dandelion Breeze</color>, all opponents have their <color style='color:#80FFD7;'>Anemo RES</color> decreased by 40%.",
+                        "Name": "Королевство Одуванчиков",
+                        "Desc": "Понижает <color style='color:#80FFD7;'>Анемо сопротивление</color> противников, находящихся в поле навыка <color style='color:#FFD780;'>Одуванчиковый бриз</color>, на 40%.",
                         "Icon": "UI_Talent_S_Qin_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Outbursting Gust",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Gale Blade</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Шквальный ветер",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Клинок ветра</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Qin_01"
                     },
                     {
                         "Level": 6,
-                        "Name": "Lion's Fang, Fair Protector of Mondstadt",
-                        "Desc": "Incoming DMG is decreased by 35% within the Field created by <color style='color:#FFD780;'>Dandelion Breeze</color>. Upon leaving the Dandelion Field, this effect lasts for 3 attacks or 10s.",
+                        "Name": "Рыцарь Львиный клык",
+                        "Desc": "Уменьшает получаемый в поле навыка <color style='color:#FFD780;'>Одуванчиковый бриз</color> урон на 35%.<br>После ухода из поля одуванчиков данный эффект длится ещё 3 атаки или 10 сек.",
                         "Icon": "UI_Talent_S_Qin_04"
                     }
                 ]

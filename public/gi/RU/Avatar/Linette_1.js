@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Rapid Ritesword",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Стремительная церемониальная рапира",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх быстрых ударов.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит определённое количество выносливости на два быстрых взмаха мечом.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "43.082%",
                                     "46.588%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "37.612%",
                                     "40.674%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "27.864%+21.593%",
                                     "30.132%+23.35%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "63.154%",
                                     "68.295%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "44.204%+61.404%",
                                     "47.802%+66.402%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед.",
+                                    "20.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Enigmatic Feint",
-                        "Desc": "Flicks her mantle and executes an Enigma Thrust, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br>When the Enigma Thrust hits an opponent, it will restore Lynette's HP based on her Max HP, and in the 4s afterward, she will lose a certain amount of HP per second.<br>Based on whether you press or hold this ability, she will use Enigma Thrust differently.<br><br><color style='color:#FFD780;'>Press</color><br>She swiftly uses an Enigma Thrust.<br><br><color style='color:#FFD780;'>Hold</color><br>Lynette will enter a high-speed Pilfering Shadow state and apply Shadowsign to a nearby opponent. You can control her movement direction during this state, and you can end it prematurely by using this skill again.<br>When this high-speed state ends, Lynette will unleash her Enigma Thrust. If there is an opponent with Shadowsign applied to them nearby, Lynette will approach them in a flash before using Enigma Thrust.<br><br>A maximum of 1 opponent can have Shadowsign at any one time. When this opponent gets too far from Lynette, the Shadowsign will be canceled.<br><br><color style='color:#FFD780;'>Arkhe: Ousia</color><br>At specific intervals, Lynette will unleash a Surging Blade when she uses Enigma Thrust, dealing Ousia-aligned <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><i>\"Now then, turn your eyes to the stage and continue to enjoy the performance. When I next appear, I'll be where you least expect.\"</i>",
+                        "Name": "Таинственный трюк с исчезновением",
+                        "Desc": "Взмахивает плащом и выполняет Выпад тени, который наносит <color style='color:#80FFD7;'>Анемо урон</color>.<br>При попадании во врага Выпад тени восстанавливает HP Линетт пропорционально её макс. HP, и в течение 4 сек. после этого отнимает определённое количество HP каждую секунду.<br>При долгом нажатии способ активации навыка меняется.<br><br><color style='color:#FFD780;'>Быстрое нажатие</color><br>Выполняет стремительный Выпад тени.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Линетт быстро движется в облике Бегущей тени и накладывает Знак тени на врага поблизости. В это время можно контролировать направление её движения. При повторном использовании навыка движение прекращается.<br>После окончания стремительного передвижения Линетт наносит Выпад тени. Если поблизости есть враг со Знаком тени, перед выполнением Выпада тени Линетт мгновенно приблизится к нему.<br><br>Линетт может наложить Знак тени на не более чем 1 врага. На слишком большом расстоянии персонажа от противника Знак тени исчезает.<br><br><color style='color:#FFD780;'>Архэ: Усия</color><br>С некоторым интервалом, выполняя Выпад тени, Линетт призывает Клинок бурных вод, который наносит <color style='color:#80FFD7;'>Анемо урон</color> усии.<br><br><i>«Переведите взгляд на сцену и продолжайте смотреть представление. Я появлюсь вновь, но не там, где вы ожидаете».</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_S_Linette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Enigma Thrust DMG",
+                                "Desc": "Урон Выпада тени",
                                 "ParamLevelList": [
                                     "268.0%",
                                     "288.1%",
@@ -211,7 +211,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade DMG",
+                                "Desc": "Урон Клинка бурных вод",
                                 "ParamLevelList": [
                                     "31.2%",
                                     "33.54%",
@@ -231,116 +231,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Surging Blade Interval",
+                                "Desc": "Интервал Клинка бурных вод",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration",
+                                "Desc": "Лечение/попадание",
                                 "ParamLevelList": [
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP",
-                                    "25.0% Max HP"
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP",
+                                    "25.0% макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "HP Cost",
+                                "Desc": "Потребление HP",
                                 "ParamLevelList": [
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s",
-                                    "6.0% Current HP/s"
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек.",
+                                    "6.0% текущего HP/сек."
                                 ]
                             },
                             {
-                                "Desc": "Hold Max Duration",
+                                "Desc": "Макс. длительность долгого нажатия",
                                 "ParamLevelList": [
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s",
-                                    "2.5s"
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек.",
+                                    "2.5 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Magic Trick: Astonishing Shift",
-                        "Desc": "Lynette raises her mantle high, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>, using skillful sleight of hand to make a giant Bogglecat Box appear!<br><br><color style='color:#FFD780;'>Bogglecat Box</color><br> · Taunts nearby opponents, attracting their attacks.<br> · Deals <color style='color:#80FFD7;'>Anemo DMG</color> to nearby opponents at intervals.<br> · When the Bogglecat Box comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will gain the corresponding element and additionally fire Vivid Shots that will deal DMG from that element at intervals.<br>Elemental Absorption of this kind will only occur once during this ability's duration.<br><br><i>\"Look this way, and look closely. This is a time for miracles, just for us.\"</i>",
+                        "Name": "Фокус: Удивительное превращение",
+                        "Desc": "Линетт высоко поднимает плащ и наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>, с поразительным мастерством являя зрителям Изумительную кошачью коробку!<br><br><color style='color:#FFD780;'>Изумительная кошачья коробка</color><br> ·  Дразнит врагов, отвлекая их атаки на себя.<br> ·  Периодически наносит <color style='color:#80FFD7;'>Анемо урон</color> врагам поблизости.<br> ·  При контакте с <color style='color:#80C0FF;'>Гидро</color>, <color style='color:#FF9999;'>Пиро</color>, <color style='color:#99FFFF;'>Крио</color> или <color style='color:#FFACFF;'>Электро</color> Изумительная кошачья коробка поглощает данный элемент и периодически производит во врагов дополнительные Яркие выстрелы, которые наносят урон этим элементом.<br>За каждое использование навыка поглощение элементов происходит только один раз.<br><br><i>«Смотри сюда. Смотри внимательно! Это мгновение чуда, которое принадлежит только нам!»</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Linette_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "83.2%",
                                     "89.44%",
@@ -360,7 +360,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bogglecat Box DMG",
+                                "Desc": "Урон Изумительной кошачьей коробки",
                                 "ParamLevelList": [
                                     "51.2%",
                                     "55.04%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Vivid Shot DMG",
+                                "Desc": "Урон Яркого выстрела",
                                 "ParamLevelList": [
                                     "45.6%",
                                     "49.02%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Bogglecat Box Duration",
+                                "Desc": "Длительность Изумительной кошачьей коробки",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек.",
+                                    "18.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "70.0",
                                     "70.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Sophisticated Synergy",
-                        "Desc": "Within 10s after using <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color>, when there are 1/2/3/4 Elemental Types in the party, all party members' ATK will be increased by 8%/12%/16%/20% respectively.",
+                        "Name": "Изощрённая синергия",
+                        "Desc": "Когда в отряде есть персонажи с 1/2/3/4 типами элементов, активация навыка <color style='color:#FFD780;'>Фокус: Удивительное превращение</color> соответственно увеличивает силу атаки всех персонажей отряда на 8%/12%/16%/20% на 10 сек.",
                         "Icon": "UI_Talent_S_Linette_05"
                     },
                     {
-                        "Name": "Props Positively Prepped",
-                        "Desc": "After the Bogglecat Box summoned by <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> performs Elemental Conversion, Lynette's Elemental Burst will deal 15% more DMG. This effect will persist until the Bogglecat Box's duration ends.",
+                        "Name": "Полный реквизит",
+                        "Desc": "Когда призванная навыком <color style='color:#FFD780;'>Фокус: Удивительное превращение</color> Изумительная кошачья коробка поглощает элемент, урон взрыва стихии Линетт увеличивается на 15%. Эффект действует до окончания длительности Изумительной кошачьей коробки.",
                         "Icon": "UI_Talent_S_Linette_06"
                     },
                     {
-                        "Name": "Loci-Based Mnemonics",
-                        "Desc": "Shows the location of nearby <color style='color:#FFD780;'>Recovery Orbs</color> on the minimap. The Aquatic Stamina and HP gained from touching Orbs will be increased by 25%.",
+                        "Name": "Точечная мнемоника",
+                        "Desc": "Расположение <color style='color:#FFD780;'>сфер восстановления</color> будет отображаться на вашей мини-карте. Прикосновение к сферам будет восстанавливать на 25% больше водной выносливости и HP.",
                         "Icon": "UI_Talent_S_Linette_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Cold Blade Like a Shadow",
-                        "Desc": "When <color style='color:#FFD780;'>Enigmatic Feint</color>'s Enigma Thrust hits an opponent with Shadowsign, a vortex will be created at that opponent's position that will pull nearby opponents in.",
+                        "Name": "Лезвие хладной тени",
+                        "Desc": "Попадание Выпада тени навыка <color style='color:#FFD780;'>Таинственный трюк с исчезновением</color> по врагу со Знаком тени создаёт на его позиции вихрь, который притягивает противников поблизости.",
                         "Icon": "UI_Talent_S_Linette_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Endless Mysteries",
-                        "Desc": "Whenever the Bogglecat Box summoned by <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> fires a Vivid Shot, it will fire an extra Vivid Shot.",
+                        "Name": "Бесконечные загадки",
+                        "Desc": "Когда призванная навыком <color style='color:#FFD780;'>Фокус: Удивительное превращение</color> Изумительная кошачья коробка совершает Яркий выстрел, будет дополнительно произведён ещё один Яркий выстрел.",
                         "Icon": "UI_Talent_S_Linette_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Cognition-Inverting Gaze",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Magic Trick: Astonishing Shift</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Зрение искажённого разума",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Фокус: Удивительное превращение</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Linette_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Tacit Coordination",
-                        "Desc": "Increases <color style='color:#FFD780;'>Enigmatic Feint</color>'s charges by 1.",
+                        "Name": "Безмолвное единомыслие",
+                        "Desc": "Увеличивает количество зарядов навыка <color style='color:#FFD780;'>Таинственный трюк с исчезновением</color> на 1.",
                         "Icon": "UI_Talent_S_Linette_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Obscuring Ambiguity",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Enigmatic Feint</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Покров заблуждений",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Таинственный трюк с исчезновением</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Linette_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Watchful Eye",
-                        "Desc": "When Lynette uses <color style='color:#FFD780;'>Enigmatic Feint</color>'s Enigma Thrust, she will gain an <color style='color:#80FFD7;'>Anemo Infusion</color> and 20% <color style='color:#80FFD7;'>Anemo DMG Bonus</color> for 6s.",
+                        "Name": "Око прозрения истины",
+                        "Desc": "Активируя Выпад тени навыка <color style='color:#FFD780;'>Таинственный трюк с исчезновением</color>, Линетт получает <color style='color:#80FFD7;'>инфузию Анемо</color>, а <color style='color:#80FFD7;'>бонус Анемо урона</color> увеличивается на 20% на 6 сек.",
                         "Icon": "UI_Talent_S_Linette_04"
                     }
                 ]

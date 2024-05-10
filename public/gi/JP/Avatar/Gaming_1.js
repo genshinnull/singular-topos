@@ -2280,14 +2280,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Stellar Rend",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 懸星の爪刃",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、大剣を振り回して周囲の敵を攻撃する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "83.856%",
                                     "90.681%",
@@ -2307,7 +2307,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "79.044%",
                                     "85.478%",
@@ -2327,7 +2327,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "106.646%",
                                     "115.326%",
@@ -2347,7 +2347,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "127.949%",
                                     "138.364%",
@@ -2367,7 +2367,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "連続重撃ダメージ",
                                 "ParamLevelList": [
                                     "62.522%",
                                     "67.611%",
@@ -2387,7 +2387,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "重撃終了ダメージ",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -2407,47 +2407,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "64.146%",
                                     "69.367%",
@@ -2467,7 +2467,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "128.264%/160.208%",
                                     "138.704%/173.249%",
@@ -2489,14 +2489,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Bestial Ascent",
-                        "Desc": "Pounces forward using the Wushou arts, leaping high into the air after coming into contact with a target or surface.<br>After Gaming has used Bestial Ascent to rise into the air, if he immediately uses a Plunging Attack, he will use the especially powerful Plunging Attack: Charmed Cloudstrider instead.<br><br><color style='color:#FFD780;'>Plunging Attack: Charmed Cloudstrider</color><br>The DMG from Plunging Attacks caused by Bestial Ascent is converted to <color style='color:#FF9999;'>Pyro DMG</color> that cannot be overridden by other elemental infusions. Upon landing, Gaming will consume a fixed amount of HP. Gaming's HP cannot be reduced below 10% by this method.<br>Charmed Cloudstrider DMG is considered Plunging Attack DMG.<br><br><i>\"Auspicious beasts leap high to pluck the greens — that symbolizes good fortune and knowing how to make some serious green, y'know — so may we all rise to new heights, one step at a time!\"</i>",
+                        "Name": "瑞獣登楼",
+                        "Desc": "獣舞の技を使って前方に跳躍し、目標または地形に接触すると、さらに空中へと高く跳び上がる。<br>嘉明が元素スキル · 瑞獣登楼で空中に舞い上がった直後に発動した落下攻撃は、より強力な落下攻撃 · 踏雲献瑞へと変わる。<br><br><color style='color:#FFD780;'>落下攻撃 · 踏雲献瑞</color><br>元素スキル · 瑞獣登楼後の落下攻撃のダメージは元素付与によって他の元素に変化しない<color style='color:#FF9999;'>炎元素ダメージ</color>へと変わり、着地時に嘉明は一定のHPを消費する。このHP消費によって、嘉明の残りHPが10%を下回ることはない。<br>踏雲献瑞によるダメージは落下攻撃ダメージとみなされる。<br><br><i>「高く登って採青する瑞獣には、幸運が訪れるように、お金の縁に恵まれるようにって意味が込められてるんだ。みんながさらなる高みへ登りつめられますように！」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Gaming_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Plunging Attack: Charmed Cloudstrider DMG",
+                                "Desc": "落下攻撃 · 踏雲献瑞ダメージ",
                                 "ParamLevelList": [
                                     "230.4%",
                                     "247.68%",
@@ -2516,56 +2516,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP Cost",
+                                "Desc": "HP消費",
                                 "ParamLevelList": [
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP",
-                                    "15.0% Max HP"
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限",
+                                    "15.0%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Suanni's Gilded Dance",
-                        "Desc": "Gaming enters Wushou Stance, briefly applying <color style='color:#FF9999;'>Pyro</color> to him, recovering a fixed amount of HP, and summons his companion, the Suanni Man Chai, to smash into his target, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>After bashing its target, Man Chai will roll to a nearby location before moving towards Gaming. When it links up with Gaming, Man Chai will leave the field and reset the CD for Gaming's Elemental Skill, Bestial Ascent.<br>While Wushou Stance is active, his resistance to interruption is increased, and when Gaming lands with Charmed Cloudstrider attack or completes the forward pounce attack from Bestial Ascent with over 50% HP, he will summon Man Chai again.<br>Each Gaming can only have 1 Man Chai on the field simultaneously.<br>This effect will be canceled once Gaming leaves the field.<br><br><i>\"The gilded Suanni spits out fortune like a fireworks show! Hey, now that's what's called prosperity, when business is really 'booming'!\"</i>",
+                        "Name": "燦炎金猊の舞",
+                        "Desc": "嘉明は獣舞の態勢に入り、短時間<color style='color:#FF9999;'>炎元素付着</color>状態となる。この時、一定のHPを回復すると共に、頼れる仲間の猊獣 · ウェンツァイを召喚して目標に投げつけ、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br>猊獣 · ウェンツァイは目標に当たった後、付近に転がり、その後嘉明の位置に戻ってくる。嘉明と合流すると猊獣 · ウェンツァイは退場し、嘉明の元素スキル「瑞獣登楼」のクールタイムをリセットする。<br>獣舞態勢の継続期間中、嘉明の中断耐性がアップし、落下攻撃 · 踏雲献瑞が着地したとき、または瑞獣登楼の前方跳躍を行ったとき、嘉明のHPが50%を超えていた場合、猊獣 · ウェンツァイが再び召喚される。<br>フィールド上に嘉明自身が召喚した猊獣 · ウェンツァイは同時に最大1体まで存在可能。<br>効果は嘉明退場時に解除される。<br><br><i>「吉をもたらす金猊に、色とりどりの輝く夜空。ほいっと商売大繁盛——間違いなしの丸儲け！」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Gaming_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Suanni Man Chai Smash DMG",
+                                "Desc": "猊獣 · ウェンツァイ投げつけダメージ",
                                 "ParamLevelList": [
                                     "370.4%",
                                     "398.18%",
@@ -2585,67 +2585,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Skill Healing",
+                                "Desc": "スキルによる回復量",
                                 "ParamLevelList": [
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP",
-                                    "30.0% Max HP"
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限",
+                                    "30.0%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Wushou Stance Duration",
+                                "Desc": "獣舞態勢継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -2669,56 +2669,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Dance of Amity",
-                        "Desc": "After <color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider hits an opponent, Gaming will regain 1.5% of his Max HP once every 0.2s for 0.8s.",
+                        "Name": "泰平の舞",
+                        "Desc": "<color style='color:#FFD780;'>瑞獣登楼</color>の落下攻撃 · 踏雲献瑞が敵に命中した後、嘉明は0.2秒毎に1回HPを回復する。回復量は嘉明のHP上限の1.5%に相当する。継続時間0.8秒。",
                         "Icon": "UI_Talent_S_Gaming_05"
                     },
                     {
-                        "Name": "Air of Prosperity",
-                        "Desc": "When Gaming has less than 50% HP, he will receive a 20% Incoming Healing Bonus. When Gaming has 50% HP or more, Plunging Attack: Charmed Cloudstrider will deal 20% more DMG.",
+                        "Name": "祥煙の瑞気",
+                        "Desc": "嘉明のHPが50%未満の時、受ける治療効果+20%。嘉明のHPが50%以上の時、落下攻撃 · 踏雲献瑞の与えるダメージ+20%。",
                         "Icon": "UI_Talent_S_Gaming_06"
                     },
                     {
-                        "Name": "The Striding Beast",
-                        "Desc": "During the day (06:00 – 18:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.<br>Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
+                        "Name": "猛る獣の健脚",
+                        "Desc": "日中（6時から18時まで）になると、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%。<br>この効果は秘境、征討領域、深境螺旋では発動されない。また、疾走効果は重ね掛け不可。",
                         "Icon": "UI_Talent_S_Dehya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Bringer of Blessing",
-                        "Desc": "When the Suanni Man Chai from <color style='color:#FFD780;'>Suanni's Gilded Dance</color> meets back up with Gaming, it will heal 15% of Gaming's HP.",
+                        "Name": "瑞獣庇護",
+                        "Desc": "<color style='color:#FFD780;'>燦炎金猊の舞</color>の猊獣 · ウェンツァイが嘉明と合流した時、嘉明のHPを15%回復する。",
                         "Icon": "UI_Talent_S_Gaming_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Plum Blossoms Underfoot",
-                        "Desc": "When Gaming receives healing and this instance of healing overflows, his ATK will be increased by 20% for 5s.",
+                        "Name": "梅花踏歩",
+                        "Desc": "嘉明が治療効果を受けた時、それがHP上限を超える回復だった場合、嘉明の攻撃力+20%、継続時間5秒。",
                         "Icon": "UI_Talent_S_Gaming_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Awakening Spirit",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Bestial Ascent</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "醒霊叩震",
+                        "Desc": "<color style='color:#FFD780;'>瑞獣登楼</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Gaming_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Soar Across Mountains",
-                        "Desc": "When <color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider hits an opponent, it will restore 2 Energy to Gaming. This effect can be triggered once every 0.2s.",
+                        "Name": "雲中越山",
+                        "Desc": "<color style='color:#FFD780;'>瑞獣登楼</color>の落下攻撃 · 踏雲献瑞が敵に命中した時、嘉明の元素エネルギーを2ポイント回復する。この効果は0.2秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Gaming_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Evil-Daunting Roar",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Suanni's Gilded Dance</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "退魔咆哮",
+                        "Desc": "<color style='color:#FFD780;'>燦炎金猊の舞</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Gaming_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "To Tame All Beasts",
-                        "Desc": "<color style='color:#FFD780;'>Bestial Ascent</color>'s Plunging Attack: Charmed Cloudstrider CRIT Rate increased by 20% and CRIT DMG increased by 40%, and its attack radius will be increased.",
+                        "Name": "百獣支配",
+                        "Desc": "<color style='color:#FFD780;'>瑞獣登楼</color>の落下攻撃 · 踏雲献瑞の会心率+20%、会心ダメージ+40%、攻撃範囲がアップする。",
                         "Icon": "UI_Talent_S_Gaming_04"
                     }
                 ]

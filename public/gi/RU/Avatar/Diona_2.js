@@ -4,505 +4,505 @@ var _AvatarFetterConfig_ = {
     "39": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Whenever a guest walks into the Cat's Tail, they will immediately glance in the direction of the bar.<br>Behind it often stands a girl with mildly-twitching cat ears, cocktail shaker in hand, and an unhappy look on her face.<br>This is the mixologist Diona, ascendant star of Mondstadt's wine industry, and the greatest challenger to its traditional powerhouses.<br>However, she does not make these wonderful cocktails on purpose — indeed, quite the opposite.<br>Her mixing methods can seem a little \"inscrutable\" to an outsider. To herself, Diona tries nothing less than her hardest to ruin that hateful grog.<br>But no matter the drink, it will turn out to be an unimaginably sumptuous brew so long as it passes through her hands.<br>This is a \"blessing\" she has received, though that blessing is a huge headache for her.<br>For this mixologist proclaims herself to be the \"Wine Industry Slayer,\" and her final objective is the utter destruction of Mondstadt's entire wine industry.",
+                "Title": "О персонаже",
+                "Content": "Всякий раз, когда любитель выпить заходит в таверну «Кошкин хвост», он первым делом смотрит в сторону барной стойки. <br>Ведь за ней часто стоит девушка с кошачьими ушами, абсолютно нерадостно смешивающая коктейли. <br>Это - бармен Диона, восходящая звезда мондштадтской винной индустрии и та, кто бросает вызов силе традиций. <br>Но смешивать прекрасные коктейли - отнюдь не её цель, даже наоборот. <br>Её способы смешивать алкоголь посторонним кажутся совершенно непостижимыми. Но, с точки зрения Дионы, она действительно старается испортить эту мерзкую жижу. <br>Тем не менее, какие бы сорта алкоголя она не смешивала, коктейли, сделанные её руками, всегда получаются восхитительно вкусными. <br>Это - её благословение, но именно оно мучит Диону сильнее всего. <br>Ведь истинная цель Дионы, называющей себя Конец винной индустрии, - во что бы то ни стало разрушить производство вина в Мондштадте.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Coming to the Cat's Tail to serve as its bartender was really a prank on Diona's part, the first step in her master plan.<br>When patrons came in, they would \"enjoy\" her look of disgust as they got ready for the \"Diona Special\"...<br>\"Hmph. Here, drink this Sea-Salt Lizard, and kiss your life as an alcoholic goodbye...\"<br>So she would say, thus ruining these boozehounds' appetites.<br>And yet...<br>\"*glug*... *glug*... Wow, I have never had such a wonderful drink! Can I get a refill, miss?\"<br>\"...You want a refill!?\"<br>To this day, Diona has struggled with her unbroken record of mixing fine drinks. Unable to accept defeat, she has yet to give up on her dream of producing something truly disgusting.<br>However, the results are always the same, and the Cat's Tail remains a popular watering hole, with its pleased patrons singing praises unending of her skill.<br>All poor Diona can do is puff up her cheeks, tears forming in her eyes as she grumbles:<br>\"Just you all wait!\"",
+                "Title": "История персонажа 1",
+                "Content": "На самом деле, работа барменом в таверне «Кошкин хвост» - это тщательно спланированная злая шутка Дионы, первый этап её грандиозного и коварного плана. <br>Но приходящие клиенты специально садятся перед барной стойкой, чтобы насладиться презрительным взором бармена и подождать своего бокальчика «фирменного от Дионы»... <br>«На, выпей-ка этот коктейль \"Ящерица с морской солью\" и распрощайся со своей жизнью пьяницы». <br>Так говорит Диона, прикидывая, как бы попортить этим пьянчугам аппетит. <br>И тем не менее...<br>«Бульк, бульк... Ах, никогда ещё не пробовал такого прекрасного коктейля! Мисс, можно повторить?» <br>«Ч-что... Повторить?» <br>Диона и поныне всеми силами борется со своим умением всегда делать идеальные коктейли. Она никак не может принять себя и бросить попытки найти тот самый действительно мерзкий рецепт. <br>Но итог всегда один, и «Кошкин хвост» по-прежнему популярен, а беззаботные пьяницы продолжают восхвалять коктейли Дионы. <br>А ей только и остаётся, что сердито надувать щёки и, сдерживая подступающие слёзы, приговаривать: <br>«Я вам ещё покажу!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Diona's father, Draff, is the best hunter in Springvale.<br>With a resolute face, honed hunting techniques, and calm judgment calls, he fully deserves to be the leader of the huntsmen of Springvale, and is an example to them all.<br>In Diona's young mind, her father was her shining, perfect idol, the person she wanted to be.<br>And that was also why she cried her heart out the day the pedestal she had put her father upon abruptly shattered.<br>\"When he's drunk, he's like a wild boar rolling about in the mud!\" So she said, her eyes ringed red.<br>But Diona was not ready to blame this on her father's terrible drinking habits, for how could such a great father have such faults?<br>\"It's the wine's fault! It bewitches people and makes them stupid!\"<br>This is the source of Diona's hatred for alcohol, and the beginning of Cat's Tail's turn in fortunes.<br>That said, Margaret, the owner of Cat's Tail, had never expected any of this to happen at all. Rather, she had a much simpler reason for hiring Diona.<br>\"What choice did I have? She's just too cute.\"",
+                "Title": "История персонажа 2",
+                "Content": "Драфф, отец Дионы, - лучший охотник в Спрингвейле. <br>У него решительный вид, отточенная техника охоты и холодный ясный ум. Драфф заслуженно считается главой охотников Спрингвейла и примером для них всех. <br>Для маленькой Дионы её отец был идеальным кумиром, светом жизни, тем, кем она хотела стать. <br>Именно поэтому Диона так рыдала и убивалась, когда идеальный образ её отца, который она нарисовала, вдруг рухнул. <br>«Когда он пьян, он похож на кабана, кувыркающегося в грязи!» - говорила маленькая Диона, краснея и отводя взгляд. <br>Но она не была готова обвинить отца в его скверном поведении. Ведь разве мог её идеальный отец что-то сделать не так? <br>«Это всё вино! Это оно соблазняет людей и делает их дураками!» <br>Вот почему Диона ненавидит алкоголь и вот почему таверна «Кошкин хвост» так успешна. <br>Хозяйка «Кошкиного хвоста», госпожа Маргарита, не ожидала ничего из того, что стало происходить после прихода Дионы, а нанимала её по очень простой причине: <br>«Ну она же такая милая, как я могла ей отказать?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Many patrons believed that Diona's feline ears and tail were part of her uniform as a bartender.<br>This persisted until one day, when one particularly plastered fellow tugged her tail out of curiosity... only to find it unexpectedly warm and soft.<br>That day, Diona turned the tavern upside-down.<br>These feline features are the hallmarks of those with Kätzlein blood in their veins, and it is an exceedingly rare sight in Mondstadt.<br>Other than such aesthetic similarities, Diona and her father Draff also owe their prowess on the hunt to this ancient bloodline.<br>Infiltration, archery, climbing, and dodging... Diona required no teacher for such skills.<br>\"Ah, yes, and she also has a pair of eyes that can see well in the dark.\"<br>\"As for weaknesses... She bites when piqued, so please be careful.\"<br>Thus did Dr. Edith write of Diona in her notes for \"Studies Into Bloodlines Strange and Unfamiliar.\"",
+                "Title": "История персонажа 3",
+                "Content": "Многие посетители считают, что кошачьи уши и хвост Дионы - это часть её униформы бармена. <br>По крайней мере, такое мнение бытовало до того момента, пока один пьяный посетитель не решил потрогать её хвост из любопытства... И тот оказался гибким и мягким наощупь. <br>В тот день Диона перевернула жизнь таверны с ног на голову. <br>Такие особенности - это проявление крови кецлайнов, что очень редко встречаются в Мондштадте. <br>Кроме особенного внешнего вида, древняя кровь даровала Дионе и её отцу Драффу превосходные охотничьи качества. <br>Поэтому красться, стрелять из лука, быстро карабкаться и уклоняться Диона научилась сама, без чьей-либо помощи. <br>«О-о, а ещё у неё глаза светятся в темноте!» <br>Недостатки?.. Ну, она кусается, когда злится, будьте осторожнее». <br>Так пишет доктор Эдит в своём труде «Исследование необычных кровей».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Diona's appearance did indeed have an impact on Mondstadt's alcohol industry.<br>The Dawn Winery's long-held monopoly was broken overnight by this unexpected ambush from Cat's Tail, and the man put in charge of the winery's business, Elzer, found this unacceptable.<br>A calculating veteran of many industrial battles, Elzer considered poaching this key figure, never realizing that Diona considered the Dawn Winery a sort of \"final boss\" to be defeated in her quest.<br>\"This marvelous and bold method of preparation must be the secret of these flavors, yes?\"<br>Diona simply looked at the white-haired man who had just sat down in front of the bar, rank displeasure in her eyes.<br>\"Ah. Simply exquisite. I can just feel your incomparable passion and love for wine.\"<br>Diona's hand started to tremble as it held on to her cocktail shaker, and detecting the change at once with his sharp gaze, Elzer understood immediately.<br>\"If a brilliant bartender as yourself were to grace the Dawn Winery with your cooperation, we shall be able to bring Monsdtadt's alcohol industry to heretofore unseen heights!\"<br>...When Diluc questioned Elzer as to the story behind his bandaged hand later, he was uncharacteristically hesitant to say anything.<br>\"I... I was bitten by a cat.\"",
+                "Title": "История персонажа 4",
+                "Content": "Появление Дионы действительно повлияло на виноделие в Мондштадте. <br>Монополия винокурни «Рассвет» была нарушена таверной «Кошкин хвост», и Эльзер, заведующий делами винокурни, счёл это неприемлемым для бизнеса. <br>Опытный и хитрый Эльзер решил привлечь на свою сторону этот «уникальный кадр», но кто бы мог подумать, что Диона рассматривала винокурню «Рассвет» как «финального босса»? <br>«В этом странном и смелом способе смешивания коктейлей и есть секрет вкуса, так?» <br>Диона вскинула голову, пристально глядя на седого мужчину, подсевшего за барную стойку. <br>«Ну конечно вы восхищены. Я вижу ваше горячее пристрастие и любовь к алкоголю». <br>Диона как раз смешивала очередной коктейль, и руки её стали едва заметно трястись. Это не ускользнуло от острого взгляда Эльзера, и он прямо озвучил ей цель своего визита: <br>«Если бы такой талантливый бармен почтил своим присутствием винокурню \"Рассвет\", мондштадтская винная индустрия достигла бы небывалых высот!» <br>... <br>После этого, когда Дилюк спросил, откуда у Эльзера бинты на руках, тот лишь пространно ответил: <br>«Ах, это... меня покусала кошка».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "There is a legend about a \"spring fairy\" that circulates in Diona's hometown.<br>The fairy once saved a mother and son who had despaired beside a well, filling the barren hole with rushing waters that pooled and formed a spring. The child, deathly ill, was miraculously healed by those spring waters.<br>Many people came to catch a glimpse of these blessed waters, and built a settlement around it, and left it not thereafter. Over time, this gave rise to the small town known as Springvale.<br>Nowadays, few are left who believe that this is any more than a mere legend, and some even dismiss it as myth-making for tourism's sake.<br>Only little Diona believed in the existence of the spring fairy, and on nights when her father was in a deep stuporous sleep, she would speak to the moon reflected in the spring water's surface.<br>These were her earnest feelings, innocent and wonderful — feelings worth answering.<br>That was what the spring fairy believed.<br>So, Diona would make a curious friend, a companion whom she could bare her feelings to and sometimes assuage her loneliness.<br>On the night of Diona's seventh birthday, as the moonlight reflected off the spring and upon her face, she heard the soft voice of the spring fairy.<br>\"I will bless you, daughter of hunters, for your days ahead, and as a farewell. May your cup always run over with the sweet wine of celebration. May it always be refreshing as springs of ever-melting snow.\"<br>From that day on, the spring fairy would never appear before Diona again, and she left those memories behind, consigning them to her childhood dreams.<br>Till today, she has yet to realize that her troublesome constitution has anything at all to do with that dream.",
+                "Title": "История персонажа 5",
+                "Content": "На малой родине Дионы ходит легенда о родниковой фее.<br>Она некогда спасла отчаявшихся мать и сына, наполнив пересохший колодец родниковой водой. И тогда находившийся при смерти ребёнок чудесным образом исцелился благодаря той воде.<br>После того случая люди стали приезжать в это место, чтобы взглянуть на чудесный источник, дарующий исцеление, и даже основали вокруг него небольшое поселение, которое некоторые отказались покидать. Так через какое-то время появился посёлок под названием Спрингвейл.<br>Но большинство современных жителей Спрингвейла считают это лишь легендой, а некоторые и вовсе говорят, что история - трюк для привлечения туристов.<br>Только маленькая Диона твёрдо верила, что родниковая фея существует, и каждый раз, когда отец ночью забывался крепким сном, уходила разговаривать с ликом луны, отражённым в водах источника.<br>Чувства маленькой Дионы, искренние, непорочные и прекрасные, стоили того, чтобы откликнуться на них...<br>Так думала родниковая фея.<br>И у Дионы появился чудесный друг, с которым можно было поговорить по душам и избавиться от чувства одиночества.<br>Вечером, в день рождения Дионы, когда ей исполнилось семь лет, лунный свет отразился от родниковой воды и скользнул по её лицу. Диона услышала тихую речь родниковой феи:<br>«Я благословляю тебя, дочь охотника, и вот мой прощальный подарок. Да будет чаша твоя вечно полна праздничного вина, студёного и сладкого, как воды источника, берущего начало своё в вековых снегах».<br>С тех пор родниковая фея никогда больше не показывалась Дионе, и эти воспоминания остались для неё детской фантазией.<br>Но Диона до сих пор не осознала, что беспокоящий её навык связан именно с той «детской фантазией».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Cold Cocktail Shaker",
-                "Content": "Diona's father Draff is also interested in mixing the occasional drink.<br>Diona's tail would wag from side to side of its own accord as she watched her father rocking the shaker back at forth at night.<br>But young Diona also found that her father would wind up particularly drunk on such nights, becoming dead to the world before he could even finish her bed-time story.<br>Thus, when Draff went out to hunt one day, she hid the shaker, squirreling it away in the deepest place under her bed.<br>Unexpectedly, her father didn't bother looking for the lost shaker at all. He simply brought a new one back the very next day.<br>When Diona went to Cat's Tail to try out for the role of bartender, Margaret noticed how the cocktail shaker Diona had with her looked wholly unsuited for her style.<br>Ever skilled with handicraft, Margaret would give Diona a cocktail shaker equipped with a lovely cat's tail as an induction gift.<br>\"Now, this suits you far better,\" Margaret said with a satisfied nod.",
+                "Title": "Холодный шейкер",
+                "Content": "Отец Дионы, Драфф, тоже любит смешивать случайные напитки. <br>Ночами, когда отец тряс флягу, смешивая напиток, хвост подсматривавшей за ним Дионы тоже неосознанно вздрагивал. <br>Юная Диона заметила, что в такие ночи отец всегда напивается до беспамятства и засыпает ещё до того, как прочитает ей сказку на ночь. <br>Поэтому однажды, когда отец отправился на охоту, она спрятала флягу далеко под кровать. <br>Но отец почти не искал флягу. На второй день он вернулся домой с новой. <br>Когда Диона проходила собеседование в «Кошкином хвосте», Маргарита заметила, что фляжка для смешивания коктейлей совсем не идёт той. <br>Будучи мастерицей на все руки, Маргарита сделала и в первый день работы Дионы подарила ей фляжку для смешивания коктейлей с украшением в виде милого кошачьего хвоста. <br>«Вот эта тебе подходит», - сказала Маргарита и удовлетворённо кивнула.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Diona's antipathy towards alcohol is not \"hate\" per se. Instead, it can be considered a form of \"avarice.\"<br>She wishes for her father to always be the man that she admires, and she treasures every moment that she spends with her family, unwilling to \"share\" her happiness with the wine.<br>There was once a storm that lasted for three days, and for those three days, her father, who had been out hunting, did not return.<br>The awful weather prevented the search parties sent by the Knights of Favonius from making much headway, and soon the dread of \"loss\" began to hang over Diona like a shroud.<br>If she could not even stand to \"share,\" how could she bear having something utterly \"stolen\" from her?<br>She burst out the door and into the tempest, and the waters that stood in her path were frozen by some power she did not recognize.<br>Using her superlative tracking skills, she found her father under a broken gorge.<br>With the help of the other hunters, she returned home with her father, and only once she realized that he would be fine did she finally smile again.<br>\"Do you... want me to mix you a drink? It'll numb the pain a little...\"<br>That was probably the first time she ever mixed a drink in a normal fashion.<br>\"Ooh, it's so refreshing. It's wonderful! Hahaha—Ouch...\"<br>Getting to drink a cocktail that his daughter had made was probably a better anesthetic by far than the alcohol itself.<br>Still, Diona gaining power over Cryo did not help reconcile her to wine at all.",
+                "Title": "Глаз Бога",
+                "Content": "Отвращение Дионы к алкоголю появилось не из-за ненависти, а из-за желания. <br>Она хотела, чтобы отец всегда был таким, каким она нарисовала его в своих мечтах, таким, каким он был, когда старался провести с семьёй как можно больше времени. Диона не хотела «делить» счастье от общения с ним с вином. <br>Однажды случился шторм, и дождь не прекращался три дня. Все эти дни отец, который ушёл на охоту, не возвращался домой. <br>Рыцари Ордо Фавониус не могли развернуть поисковую кампанию из-за непогоды, и страх потерять отца накрыл Диону с головой. <br>Если она не хотела «делиться» им, то каково ей было целиком его потерять? <br>Диона распахнула двери и шагнула навстречу шторму. Вода, застилавшая ей путь, замёрзла, будто подчинившись неведомой силе. <br>Положившись на своё превосходное чутьё, Диона пошла по следу отца и наконец нашла его под обрывом. <br>Только после того, как Диона с помощью других охотников привела его домой и убедилась, что с ним всё в порядке, она смогла улыбнуться. <br>«Может быть... Мне смешать для тебя бокальчик коктейля? Он поможет унять боль». <br>Возможно, это был первый и единственный раз, когда Диона смешала коктейль по нормальному рецепту. <br>«Мм, как освежает! Замечательно, ха-ха-ха... Ауч». <br>Осознание того, что коктейль сделан дочерью, оказало больший болеутоляющий эффект, чем сам алкоголь. <br>...Но, хотя благодаря этому происшествию Диона и получила силу Крио элемента, с алкоголем это её не примирило.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Diona, bartender of the Cat's Tail! I charge a hefty fee for private events. Huh? You didn't come here for a drink? Hmm... Then I accept your invitation... I suppose...",
+                "Title": "Привет...",
+                "Content": "Диона, знаменитый бармен из «Кошкиного хвоста». Я дорого беру за участие в мероприятиях... А? Ты здесь не ради выпивки? Хм. Тогда я, возможно, приму твоё приглашение...",
                 "Tips": []
             },
             {
-                "Title": "Chat: Relax",
-                "Content": "Ahhh... that stretch feels good.",
+                "Title": "Поболтаем: Отдых",
+                "Content": "Ах... Приятно хорошо потянуться.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Thinking",
-                "Content": "Hmm. Lizard Tail, Pepper, Starconch, hmm... what else do I need to create the most dreadfully disgusting cocktail?",
+                "Title": "Поболтаем: Размышления",
+                "Content": "Хвост ящерицы, перец, звёздная ракушка... Что ещё нужно, чтобы сделать «супер мерзкий коктейль»?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Waiting",
-                "Content": "I—I wasn't waiting for you. I just happened to be resting!",
+                "Title": "Поболтаем: Ожидание",
+                "Content": "Я... Я вовсе тебя не ждала. Я просто отдыхала, вот и всё!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Rain! I hate rain! ...Let's go inside... I—I'm not scared of water, I just... hate it when my clothes get wet.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Ох уж этот мерзкий дождь... Пойдём внутрь. Нет, я не боюсь воды! Я просто не люблю сушить одежду!",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Ahh!!! Uhh, um... I'm not shaking, I'm not... Ohhhh...",
+                "Title": "Когда гремит гром...",
+                "Content": "А?! Я не дрожу, я не... Гр-р...",
                 "Tips": []
             },
             {
-                "Title": "When It Snows: Playtime",
-                "Content": "Ooh, it's so cold to touch. Wow, it's so much fun!",
+                "Title": "Когда идёт снег: Игры",
+                "Content": "Ой, какой холодный... Хм, забавно!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows: Viewing",
-                "Content": "Ooooh, look at the little white snowflakes dancing in the wind, to and fro, and... whew, isn't it... beautiful! C'mon, c'mon c'mon, sit with me... Watch...",
+                "Title": "Когда идёт снег: Любование",
+                "Content": "Смотри, как эти белые снежинки танцуют на ветру, красота! Садись со мной, полюбуйся.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Come on, let's go bask in the sun a bit~ ...If you aren't coming, I'll just go by myself~ ...Last chance! Are you coming or not!?",
+                "Title": "Когда светит солнце...",
+                "Content": "Пойдём, погреемся на солнце... Ну, если ты не хочешь, я пойду сама... Эй последний шанс! Идёшь или нет?!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning~ Can you hand me that can of salted loach from the cabinet? Time to destroy the wine industry!",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро. Передай мне, пожалуйста, банку с солёной рыбой, она вон там, в буфете... Ладно, пора разрушить винную индустрию Мондштадта!",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon: Strange Noises",
-                "Content": "Wha— Ugh, no! You heard nothing!",
+                "Title": "Добрый день: Странные звуки",
+                "Content": "Мя... А? Нет! Ты ничего не слышал{F#а}!",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon: Canned Food",
-                "Content": "Uh, I was saving this can of fish for when I was really hungry. Stop looking at it like that! ...Mmm, okay, I'll let you have a little taste, but nothing more!",
+                "Title": "Добрый день: Консервы",
+                "Content": "Я с большим трудом сберегла эти рыбные консервы, поэтому не смотри на меня так! Ну... Ну ладно, можешь попробовать кусочек.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Aw, I failed... Ugh, again... Everyone loved my drinks! Gah... Don't try to comfort me. I—I don't need comforting!",
+                "Title": "Добрый вечер...",
+                "Content": "Провал... Опять провал... Гр-р, все любят мои напитки... Не утешай меня, я в этом не нуждаюсь...",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Without cat vision, will you be okay walking home in the dark? If you need me to escort you... What? Th—There's lights? Pff, well who said anything about escorting you? Go on now.",
+                "Title": "Спокойной ночи...",
+                "Content": "Ты не заблудишься ночью без кошачьего зрения? Если хочешь, я могу тебя проводить... Что? Там горят фонари?.. Нет, никто тебя провожать не собирался, тебе послышалось. Иди уже, иди!",
                 "Tips": []
             },
             {
-                "Title": "About Diona",
-                "Content": "My ears and tail are no prop, they're real. Proof of my Kätzlein bloodline. It's only weird to you cause you've never seen it before. Wh—Why are you looking at me like that? Fine. You can touch my ears for a second, but the tail is off limits!",
+                "Title": "О Дионе...",
+                "Content": "Уши и хвост - это не украшение, они настоящие. Это проявление крови кецлайнов. Они кажутся тебе странными, только потому что ты раньше такого не видел{F#а}. Ты... Ты зачем это руки ко мне тянешь? Эм... Ну ладно, уши потрогать можно, но не хвост! Хвост нельзя!",
                 "Tips": []
             },
             {
-                "Title": "About Us: Drinks",
-                "Content": "You want a non-alcoholic drink? No, that's not difficult, but it's meaningless! It doesn't have anything to do with my grand plan of destroying the wine industry of Mondstadt. I won't waste my time on such a drink, hmph!",
+                "Title": "О нас: Напитки",
+                "Content": "Хочешь безалкогольный напиток? Нет, это не сложно, но бессмысленно! Это никак не поможет мне сокрушить винную индустрию Мондштадта, поэтому я не буду тратить на это время!",
                 "Tips": []
             },
             {
-                "Title": "About Us: VIP Channels",
-                "Content": "Here! I call this Fantastic Summer-Serendipity Coral Sparkling Tea, I just made it one day when I was bored... Huh, you say it's popular? People are lining up to buy it? Don't be ridiculous.",
+                "Title": "О нас: ВИП каналы",
+                "Content": "Это Необыкновенный Коралловый Чай Летних Грёз с пузырьками. Я сделала его, потому что мне было скучно. Что? Популярный напиток? Люди выстраиваются за ним в очереди? Не понимаю, о чём ты.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: The Need to Chat",
-                "Content": "Well, if you ever feel lonely, you can chat with me. I know lots of cool things~ I'm a good... what's that called... chatting partner! Yeah! A good chatting partner, come chat with me... lots... ...okay?",
+                "Title": "О нас: Жажда разговора",
+                "Content": "Эм... Если... Если тебе одиноко, мы можем поболтать. Я знаю много интересного! Я... Как его... Я интересный собеседник, вот! Мы можем поговорить... О чём угодно... Да?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Curiosity",
-                "Content": "What's that!? What's that!? Let me see! Maybe I can add it to my next cocktail to give it a dreadful taste... Huh? It's just a strange-looking mushroom, how boring...",
+                "Title": "О нас: Любопытство",
+                "Content": "Что это, что это? Что это у тебя в руках? Скорее, дай посмотреть! Этим точно можно испортить коктейль... Что? Это всего лишь странно выглядящий гриб? Какое разочарование...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision: Heirloom",
-                "Content": "How did I get my Vision? Simple — everyone in the Kätzlein lineage gets one. ...Huh? Then why doesn't Draff have a Vision? Uhh... Oh no, the cat's out of the bag! Eek!",
+                "Title": "О Глазе Бога: Наследство",
+                "Content": "Как я получила Глаз Бога? Хм... Ну... Все в роду кецлайнов получают Глаз Бога! А? Почему у Драффа нет Глаза Бога? Ой, кот вылез из мешка!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "About the Vision: Origin",
-                "Content": "Why should I tell you!? Hmph! ...*sigh* Since you won't stop asking... and since we are friends, I'll tell you: One time, my daddy went missing on a hunt in a big storm. All I could think of was finding him, saving him... That's it, are you happy now?",
+                "Title": "О Глазе Бога: Происхождение",
+                "Content": "Почему я должна тебе это рассказывать? Пфф... Ладно, раз ты так настойчиво спрашиваешь... Раз мы друзья, я скажу: как-то раз мой папа пошёл на охоту и пропал. Шёл сильный дождь, но я могла думать только о том, чтобы спасти его... Вот и всё! Надеюсь, теперь ты от меня отстанешь?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Hey, do you think there are any exotic plants on Dragonspine? Maybe something with a deadly bitterness, or something that numbs your mouth upon contact? I'm going to pick a lot! And then... hehehe-hee-hee...",
+                "Title": "Давай поделимся...",
+                "Content": "Как думаешь, на Драконьем хребте можно найти редкие травы? Какие-нибудь смертельно горькие или заставляющие язык неметь? Мне нужно очень много! А потом... Ха-ха... Муа-ха-ха-ха!",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "When it comes to butterflies, I'm the best at pouncing on— err, catching them. Hey, not in a fun way! I catch butterflies to add a nasty taste to my cocktails. I'm not a cat! Meow! *hiss*",
+                "Title": "Интересные вещи...",
+                "Content": "Я лучше всех бью... В смысле, ловлю бабочек. Эй, не смешно! Я ловлю бабочек, чтобы добавить моим коктейлям мерзкий привкус. Я вовсе не кошка! Мяу!",
                 "Tips": []
             },
             {
-                "Title": "About Diluc",
-                "Content": "Diluc... I can't stand him! If there was no Diluc, there would be no Mondstadt wine industry; if there was no Mondstadt wine industry, Daddy wouldn't drink; and if Daddy didn't drink... he would keep me company. Ohhhh...",
+                "Title": "О Дилюке...",
+                "Content": "Этот... Дилюк! Терпеть его не могу! Если бы не было Дилюка, не было бы и винной индустрии в Мондштадте, а если бы не было виноделия, папа бы не пил, а если бы папа не пил... Тогда бы мы проводили время вместе. Эх...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya",
-                "Content": "How is it that even a captain is a disgusting boozehound! You know, that guy who's got that laugh! He downs drink after drink. Ugh!",
+                "Title": "О Кэйе...",
+                "Content": "Да почему даже капитан - мерзкий пьяница?! Этот тип, который вечно улыбается, когда говорит! Он пьёт бокал за бокалом, фу!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Venti? I'm not familiar with him... He's a bard? Oh, he must be that guy who sings tunes to entertain the drunkards. Well, then I don't like him, no no no...",
+                "Title": "О Венти...",
+                "Content": "Венти? Я мало с ним знакома. Он бард? Значит, он из тех типов, которые подбадривают пьяниц песнями, а значит, он мне уже не нравится! Нет-нет-нет, совсем не нравится.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Barbara",
-                "Content": "How come all my fans are drunk middle-aged men, while Barbara's are all young people...? Hmph! So stupid. Forget it!",
+                "Title": "О Барбаре...",
+                "Content": "Почему это все фанаты Барбары - молодые люди, а мои фанаты - только пьяные мужчины старшего возраста? Гр-р, отвратительно!.. Забудь.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "Acting Grand Master of the Knights of Favonius... A rare, mature adult who doesn't drink... But perhaps a little too earnest, cause is it just me, or are the Knights overdoing it a bit on protecting me?",
+                "Title": "О Джинн...",
+                "Content": "Джинн, действующий магистр ордена... Редкий взрослый человек, не употребляющий алкоголь... Но она слишком серьёзная. Мне кажется, или рыцари из Ордо Фавониус слишком опекают меня?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "Alchemy genius? Hmm... I wonder if he knows of a way to finally help me make a drink that people don't like?",
+                "Title": "Об Альбедо...",
+                "Content": "Гений алхимик? Хм... Интересно, сможет ли он мне помочь сделать напиток, который никому не понравится?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "Lisa is so nice and gentle! But... how can such a gentle person also be a regular drinker!? Ohhhh... Why!? ...There's really no hope for Mondstadt, is there?",
+                "Title": "О Лизе...",
+                "Content": "Лиза такая дружелюбная и милая! Но как такой человек может пить вино?! Хны-ы, ну почему-у так?.. Мондштадт безнадёжен...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Xiangling once gave me a \"so-awful-it-goes-with-nothing\" food combination she came up with, saying how it tasted absolutely terrible, blah blah blah... It didn't work, no use at all. All my little cat ears heard that night was \"One more cup of that good stuff!\" *sigh*",
+                "Title": "О Сян Лин...",
+                "Content": "Я попросила Сян Лин поделиться со мной рецептом самой отвратительной смеси ингредиентов из тех, что у неё получались... И ничего. «Налей ещё!» - вот и всё, что слышат мои кошачьи ушки... Эх...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Every time Klee wants to play with me, I take her somewhere far from the tavern. Alcohol and explosives... yeah, that's a dangerous combination! I mean, do I want to destroy the wine industry of Mondstadt? Yes, but not in that sense!",
+                "Title": "О Кли...",
+                "Content": "Каждый раз, когда Кли хочет поиграть со мной, мне приходится уводить её подальше от таверны. Вино и взрывчатка... Это очень опасно! Конечно, я хочу разрушить винную индустрию в Мондштадте, но не таким же способом!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Her Father",
-                "Content": "I adore my daddy more than anyone else! He's the greatest! But... Daddy after he drinks, ugh... Argh! I must bring an end to the wine industry of Mondstadt, and soon! No time for chit-chat!",
+                "Title": "Об отце...",
+                "Content": "Папа - лучший! Я люблю его больше всех! Но... Папа, выпивший вина, он... Гр-р, я должна расправиться с виноделием в Мондштадте как можно скорее! У меня нет времени на болтовню!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Diona: I",
-                "Content": "Life as a mixologist is very busy! When I'm not at the tavern, I'm out collecting ingredients for new recipes. So... So unless something is urgent, don't bother me.",
+                "Title": "Узнать больше о Дионе I",
+                "Content": "Бармен всегда занят! Когда я не работаю в таверне, я подбираю рецепты. Поэтому... Поэтому, если у тебя нет ничего срочного, не мешай мне.",
                 "Tips": []
             },
             {
-                "Title": "More About Diona: II",
-                "Content": "You wouldn't ask me to meow like a cat, like those boozehounds at the tavern do, would you? I wouldn't do it, no way! I'm not some little house pet that just shakes my ears real cute and stretches my back! I'm... I'm Diona, Destroyer of the Wine Industry!",
+                "Title": "Узнать больше о Дионе II",
+                "Content": "Ты... Ты же не будешь просить меня мяукать, как эти мерзкие пьяницы? Я не буду это делать, ни за что! Я вам не домашний питомец, который шевелит ушками и потягивается! Я... Я... Я Диона, Конец винной индустрии!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Diona: III",
-                "Content": "\"How did the Destroyer of the Wine Industry become the Cat's Tail's mascot...?\" Y—You're asking this just to make fun of me! Ohhh, you're awful! I won't be giving YOU any more drinks, not even water.",
+                "Title": "Узнать больше о Дионе III",
+                "Content": "Ты спрашиваешь, как Конец винной индустрии превратилась в символ «Кошкиного хвоста»?.. Ты... Ты нарочно спрашиваешь, чтобы посмеяться, да?! Ах ты, негодяй{F#ка}! Не буду больше делать для тебя напитки, даже воды не дам! Пф-ф!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Diona: IV",
-                "Content": "Don't, don't make me angry. I'm pretty tolerant, but don't even try to mess with me. I'm warning you, I bite when I get angry! Meow!!! ...But maybe I'd let you off easy, no bites...",
+                "Title": "Узнать больше о Дионе IV",
+                "Content": "Не зли меня. Я добрая, но не вздумай провоцировать меня! Предупреждаю, когда я злюсь, я кусаюсь! Мяу! ..Но, может быть, тебя я кусать не буду.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Diona: V",
-                "Content": "You and me... we're good friends now, right? I kind of remember having a friend like this before, but maybe it was a dream... Here, give me your hand. Ahh... Hmm, nice and warm... Very nice... please don't leave me, and become another dream.",
+                "Title": "Узнать больше о Дионе V",
+                "Content": "Мы с тобой стали хорошими друзьями. Я смутно помню... Кажется, в детстве у меня был такой друг, но я не уверена, была ли это грёза или правда... Дай мне свою руку. Тёплая... Это хорошо. Не покидай меня, не превращайся в далёкий сон...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Diona's Hobbies",
-                "Content": "I enjoy hunting. I'm especially good at tracking down prey! But Daddy says that the wild is dangerous. One should only go deep into the forest with a reliable adult. ...You're a reliable adult, right?",
+                "Title": "Хобби Дионы...",
+                "Content": "Я люблю охотиться. Я отлично выслеживаю дичь! Но папа говорит, что в лесу может быть опасно, и туда следует ходить только с надёжным взрослым... Ты сойдёшь за надёжного взрослого?",
                 "Tips": []
             },
             {
-                "Title": "Diona's Troubles",
-                "Content": "How, oh how can I make awful-tasting drinks...? I had high hopes for the soy sauce, milk, Jueyun Chili, and Dandelion Seed cocktail — my most nightmarish combination to date! But even that was met with praise at the tavern. \"This is Little Diona's best drink yet...\" Grr! But I won't give up...",
+                "Title": "Беспокойство Дионы...",
+                "Content": "Ну... Как же мне испортить напиток? Мой кошмарный коктейль «специальный купаж из соевого соуса, молока, заоблачного перчика и семян одуванчика», на который я возлагала все надежды, назвали «шедевром маленькой Дионы»! Гр-р... Я не сдамся...",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I like, no, LOVE to eat fish! The fish Daddy cooks is the best, a purrfect main course! ...But eating fish as drunk food, that's absolute blasphemy!",
+                "Title": "Любимая еда...",
+                "Content": "Я обожаю рыбу! Папа лучше всех готовит рыбу! Но... Делать из рыбы закуску к алкоголю - это святотатство!",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Carrots, potatoes, onions, tomatoes... I don't like the taste of any of those vegetables. ...In fact, I don't eat vegetables at all!",
+                "Title": "Нелюбимая еда...",
+                "Content": "Морковь, картофель, лук, помидоры... Это всё я не люблю. Я... Я вообще овощи не ем!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm! I just wanna ask you this... Will you bring more of it next time?",
+                "Title": "Подарок I",
+                "Content": "Как вкусно! Я... я хотела спросить... А ты потом принесёшь ещё немного?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I'll admit, that was pretty sweet... but that doesn't mean I haven't had sweeter.",
+                "Title": "Подарок II",
+                "Content": "Признаю, было довольно вкусно... Но не жди от меня дифирамбов.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Hey... What do you take me for, some sort of stray cat!?",
+                "Title": "Подарок III",
+                "Content": "Эй... Ты за кого меня держишь, за уличную кошку?!",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Here you go — fried fish with my special sauce! ...Relax, I didn't add anything strange! My cooking is actually really good when I want it to be — stop talking and try it already! Hmph... that's better... Oh, and uh, happy birthday.",
+                "Title": "День рождения...",
+                "Content": "Это тебе! Жареная рыба с моим особым соусом! <br>Ничего необычного в составе! Я действительно хорошо готовлю, когда хочу, поэтому хватит болтать, пробуй уже! <br>Да, вот так... Это... С днём рождения тебя.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "A cat's eyes can see even the most elusive prey in the dark.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Кошачьи глаза видят дичь даже в непроглядной тьме!",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "A cat's ears can hear even the softest footsteps on the ground.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Кошачьи уши слышат даже самые тихие шаги.",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "A cat's legs can climb even the tallest tree in all of Teyvat.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Кошачьи лапы могут забраться даже на самое высокое дерево в Тейвате.",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "A cat's nose can smell those people they are familiar with and like... Ahh!? You're mistaken, how could I say something like that... Ohh...",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Кошачий нос чует знакомых людей и тех, кто ему нравится... Что?! Тебе послышалось! Как я могла такое сказать вслух... Ой...",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Hey-yah!",
+                "Title": "Элементальный навык I",
+                "Content": "Киии-я!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Pew-Pew~!",
+                "Title": "Элементальный навык II",
+                "Content": "Пиу-пиу!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "On the rocks!",
+                "Title": "Элементальный навык III",
+                "Content": "Пора выпустить когти!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Shaken and stirred!",
+                "Title": "Элементальный навык IV",
+                "Content": "Взболтать и смешивать!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Scratched ya!",
+                "Title": "Элементальный навык V",
+                "Content": "Поймала!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Think you can bully me?!",
+                "Title": "Элементальный навык VI",
+                "Content": "Не на того напали!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Diona Special!",
+                "Title": "Взрыв стихии I",
+                "Content": "Авторский коктейль Дионы!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Can't handle your drink? Hmph!",
+                "Title": "Взрыв стихии II",
+                "Content": "Что, не умеешь пить? Гм!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Look at you, boozehound!",
+                "Title": "Взрыв стихии III",
+                "Content": "Погляди на себя, выпивоха!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Ha, I'm here.",
+                "Title": "Начало спринта I",
+                "Content": "Я здесь.",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Let's go, let's go!",
+                "Title": "Начало спринта II",
+                "Content": "Вперёд, вперёд!",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: I",
-                "Content": "Phew.",
+                "Title": "Конец спринта I",
+                "Content": "Фуух.",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: II",
-                "Content": "Phew, hoo.",
+                "Title": "Конец спринта II",
+                "Content": "Ух... *выдыхает*",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "I'm flying!",
+                "Title": "Запуск планера I",
+                "Content": "Я лечу!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "If it doesn't ruin a drink, it isn't treasure!",
+                "Title": "Открытие сундука I",
+                "Content": "Если этим не испортить напиток, то это не сокровища!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "So glittery... Must... control... urge to pounce...",
+                "Title": "Открытие сундука II",
+                "Content": "Как блестит... Нужно... держать... себя... в руках...",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Potential treasure... *sigh* Alright curiosity, you win again!",
+                "Title": "Открытие сундука III",
+                "Content": "Сокровища... Эх, ладно, любопытство, ты снова победило!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I won't accept defeat!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Я не приму поражения!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Meow...!",
+                "Title": "Низкий уровень HP II",
+                "Content": "Мяу!..",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "It's not over yet!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Это ещё не конец!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Be more careful!",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Будь осторожней!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Take a breather!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Отдохни!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Bleugh... I smell wine.",
+                "Title": "Без сознания I",
+                "Content": "Фу... разит вином...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Spring fairy... ugh... Don't leave me...",
+                "Title": "Без сознания II",
+                "Content": "Родниковая фея... не оставляй меня...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Can't keep my eyes... open...",
+                "Title": "Без сознания III",
+                "Content": "Мои глаза... сами смыкаются...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Got me that time...",
+                "Title": "Получен лёгкий удар I",
+                "Content": "В этот раз тебе повезло...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Where'd that come from!?",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "А это откуда прилетело?!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "The hunt begins!",
+                "Title": "Присоединяется к группе I",
+                "Content": "Да начнётся охота!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Huh, need my help as usual?",
+                "Title": "Присоединяется к группе II",
+                "Content": "Как обычно нужна моя помощь?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Hehe, leave it to me!",
+                "Title": "Присоединяется к группе III",
+                "Content": "Хе-хе, предоставьте это мне!",
                 "Tips": []
             }
         ]
@@ -514,8 +514,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sugary Brew",
-                "Desc": "Diona's outfit. The work uniform of the Cat's Tail's star bartender.",
+                "Name": "Сахарный коктейль",
+                "Desc": "Наряд Дионы. Рабочая одежда знаменитого бармена таверны «Кошкин хвост».",
                 "Icon": "",
                 "Quality": 0
             }
@@ -523,17 +523,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108134,
             "JD": 108097,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Diona's specialty. The fish skin is crisp, and the meat is sumptuous. Only someone with a sufficiently great love for fish would be able to bring out such lovely flavors. Now, if only there were something to drink to go with it... Uh-oh, she's looking this way!",
+            "Name": "<b>Точно не закуска!</b>",
+            "Eff": "Воскрешает персонажа и восстанавливает ему 10% от макс. HP + 150 HP.",
+            "Desc": "Особое блюдо Дионы. Роскошное мясо и хрустящая корочка. Только тот, кто действительно любит рыбу, может приготовить её столь вкусно. Неужели, к этому блюду не подают никакой выпивки? ... О нет, Диона идёт!",
             "Recipe": {
                 "100084": 1,
                 "100077": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>All who have Kätzlein blood will have such feline features. An ancient prank played by a certain someone, perhaps?",
+            "Name": "<b>Мяу-мяу!</b>",
+            "Desc": "Именная карта.<br>У всех обладателей крови кецлайнов есть кошачьи черты. Возможно, во всём виноваты специфические вкусы древних?",
             "Pic": "UI_NameCardPic_Diona_P"
         }
     }

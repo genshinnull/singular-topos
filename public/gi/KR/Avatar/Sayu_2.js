@@ -4,477 +4,477 @@ var _AvatarFetterConfig_ = {
     "53": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Most Inazumans are unaware of the existence of the Shuumatsuban. In fact, the Shuumatsuban is a secret organization under the Yashiro Commission.<br>There is also a little ninja who goes by the name of Sayu in the Shuumatsuban, and this fact is even less known.<br>Sayu is a special existence in the Shuumatsuban. She has been raised in the Shuumatsuban since she was a child, and is extremely loyal to the organization.<br>That said, her most prominent trait is not \"loyalty,\" but \"laziness.\"<br>Lazing around is what Sayu does best. She has long mastered the various arts of ninjutsu, particularly those that help her to slack off or shirk her duties, such as escape techniques and aura concealment.<br>People who don't know about her habits will have to make a lot of effort to find her.<br>However, if you ask Sayu about her slacking, she will shrug and reply, \"It's not that I'm lazy, I just want to spend my time on more meaningful things.\"",
+                "Title": "캐릭터 상세정보",
+                "Content": "대부분의 이나즈마 사람들은 「종말번대」의 존재 자체를 알지 못한다. 사실 「종말번대」는 「야시로 봉행」 휘하의 비밀 조직이다.<br>「종말번대」에는 사유라는 이름의 작은 닌자가 있다는 사실을 아는 사람은 더 소수다.<br>사유는 「종말번대」의 특수한 존재로, 어린 시절부터 「종말번대」에서 자란 그녀는 매우 높은 충성심을 가지고 있다.<br>하지만 사유의 가장 큰 특징은 「충성심」이 아니라 「게으름」이다.<br>「게으름」은 사유가 가장 잘하는 일로, 도주, 기척 숨기기 등 게으름을 피울 수 있는 온갖 인술(忍术)을 익힌지 오래다.<br>그녀의 이런 특징을 모르는 사람이 그녀를 찾는 건 쉽지 않은 일이다.<br>하지만 사유는 자신이 게으른 것에 대해, 자신은 게으른 게 아니라, 더 의미 있는 일에 시간을 쓰고 싶을 뿐이라고 얘기하곤 한다.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Sayu is petite and can even be described as delicate.<br>This is also something that bothers her —<br>One by one, her peers are growing taller, but she still has the stature of a child, as her height has not changed at all.<br>Sayu is really anxious about this matter.<br>Day by day, the world seems to be sprouting skyward, and only she remains small as ever.<br>Growing taller has gradually become an obsession in Sayu's mind.<br>\"As long as I sleep long enough, I can definitely grow taller!\"<br>She came to believe this ever so firmly, seizing every opportunity to sleep as much as possible, creating every opportunity and circumstance, even when there were none.<br>People around little Sayu often let her be, as they don't have the heart to disturb her sleep.<br>So now, the situation has progressed such that Sayu is able to fall asleep, even whilst standing.",
+                "Title": "캐릭터 스토리1",
+                "Content": "사유는 키가 작고, 민첩한데<br>이 사실이 그녀를 괴롭혔다——<br>친구들의 키가 커져갈 때도, 사유는 어린아이의 모습을 유지한 채, 키가 전혀 자라지 않았고<br>그녀는 초조해질 수밖에 없었다.<br>시간이 지날수록 세상은 높아져만 가는데, 오직 자신만이 작았던 모습 그대로인 것 같았고<br>사유는 점점 키에 집착하기 시작했다.<br>「잠을 많이 자면, 무조건 키가 클 거야!」<br>사유는 굳게 믿었고, 잠을 잘 수 있는 모든 기회를 놓치지 않았다. 심지어 기회가 없으면 잠 잘 기회를 만들고, 환경이 안되면 잠잘 환경을 만들었다. <br>주변 사람들도 안쓰러운 마음에 사유를 방해하지 않았다.<br>그래서인지 사유는 지금 서서 잠을 잘 수 있는 경지에 도달했다.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The ninjutsu that Sayu has learned is not very powerful in combat, but it is quite useful in the matter of slacking off.<br>She is extremely skilled at hiding and covering her tracks, and is an expert in this area. Therefore, if she has the intention to hide, ordinary people absolutely cannot find her.<br>However, even the most ingenious puzzles have answers, and even the most elusive treasures have clues for people to find them. This also holds true for Sayu.<br>After spending enough time with Sayu, one will understand her habits and preferences. Trying to find her doesn't seem so difficult anymore.<br>For example, if you go to Sayu's room early in the morning and lift the covers, the odds are that you will find her in bed.<br>At noon, you can check out the trees near the shrine and who knows, you may find something unexpected.<br>It will be more challenging to find Sayu at night, but it's a good idea to go to her house and wait for her to emerge.<br>However, please remember not to disturb Sayu, who is busy growing taller, unless it is absolutely necessary.<br>Even gentle rabbits bite when provoked, let alone Sayu...",
+                "Title": "캐릭터 스토리2",
+                "Content": "사유의 인술(忍術)은 전투력은 떨어지지만 게으름을 피우기엔 아주 쓸 만하다.<br>그녀는 몸을 숨기고, 흔적 지우기의 전문가로, 그녀가 숨으려고 마음만 먹으면 일반인은 절대 사유를 찾아낼 수 없다.<br>하지만 아무리 어려운 수수께끼도 답은 있고, 철저하게 숨겨진 보물에도 단서는 있는 것처럼 사유도 그렇다.<br>사유와 친해져 그녀의 습관과 취향을 알게 된 후엔 그녀를 찾는 일도 그리 어렵지 않을 것이다.<br>예를 들어 이른 아침에 사유의 방에 가서 이불을 들추면, 늦잠 자고 있는 그녀를 찾을 수 있고,<br>점심시간엔 신사 근처 나무 위를 살펴보면 의외의 수확을 얻을 수도 있다.<br>밤엔 사유 찾기 난이도가 한층 더 올라가지만, 그녀의 집에 가서 기다리다 보면 기회를 잡을 수도 있다.<br>하지만, 정말 중요한 일이 아니라면 키 크느라 바쁜 사유를 방해하지 않도록 꼭 조심해야 한다.<br>토끼도 궁지에 물리면 사람을 물고, 사유도… 어쩌면 똑같을지도?",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "That said, finding Sayu doesn't mean that she can be put to work quietly.<br>Moreover, Sayu's work at the Shuumatsuban is not that of a fixed daily routine, but missions that pop up if and as needed.<br>And so, this happens:<br>When new missions are assigned, you won't see hide or tail of her.<br>By the time she has been found (and with much effort), a more suitable person has been assigned for the mission.<br>And in case there is no other suitable candidate other than Sayu, all the more she will try to slip away, so as not to be overwhelmed by the mission.<br>It's just that... If Sayu used her ninjutsu to work hard, she would have had great accomplishments in the Shuumatsuban.",
+                "Title": "캐릭터 스토리3",
+                "Content": "하지만 사유를 찾아냈다고 해서, 사유를 열심히 일하게 만들 수 있는 것은 아니다.<br>게다가 사유가 「종말번대」에서 하는 일은, 매일 고정된 형식과 내용으로 이루어진 일이 아니라 비교적 가변적이다.<br>때문에 종종 이런 일이 생기곤 한다.<br>새 임무를 발표할 때, 사유는 반드시 그 자리에 없다.<br>어렵게 그녀를 찾으면, 임무 현장에서도 이미 더 적합한 사람을 찾은 상태다.<br>만약 사유 말고 마땅한 사람이 없는 경우라면 그녀는 임무에 치이지 않기 위해서 더욱 열심히 도망간다.<br>만약… 이렇게 뛰어난 인술(忍術)을 근면 성실하게 일하는데 사용한다면 사유는 「종말번대」에서 반드시 큰 성과를 낼 수 있을 것이다.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Sayu is the last successor to the Ninjutsu Art — Yoohoo Art.<br>In this school of ninjutsu, which is known for teasing its enemies, Sayu has learned only ninjutsu such as escape and clone techniques.<br>These ninjutsu are of little use in actual combat, but have an undeniable aesthetic flair.<br>Amongst falling leaves, a silhouette vanishes in a flash, a gentle breeze blows, and a kite suddenly appears on the ground... The incredible scene is comparable to an artistic performance.<br>Thus, whenever there is a festival, Sayu will be invited by various parties to perform her mysterious ninjutsu.<br>If it's Yoimiya who's searching for her, Sayu can still find ways to hide.<br>But if the person in question is Lady Guuji Yae, resistance is futile for Sayu.<br>Clone techniques do nothing to fool the Lady Guuji's sharp eyes, and aura concealment doesn't help Sayu at all in escaping from the Lady Guuji's grasp.<br>Running for the hills is even less feasible, and might even risk angering the Lady Guuji...<br>Fortunately, there are very few circumstances that require Lady Guuji Yae to make a personal appearance.",
+                "Title": "캐릭터 스토리4",
+                "Content": "사유는 인술(忍術) 유파——「유후류」의 마지막 계승자다.<br>이 적을 놀리는데 도가 튼 유파에서 사유가 배운 것은 도주나 분실술 같은 인술뿐이었다.<br>이런 인술은 실제 전투에서는 효율이 좀 떨어지지만, 이 인술이 보는 재미가 있는 것은 사실이다.<br>낙엽이 스치는 순간에 사람의 그림자가 사라지고, 산들바람이 불면 땅 위에 갑자기 연이 하나 더 생긴다… 이런 진기한 장면은 예술 공연이라고 불릴 만하다.<br>그래서 사유는 축제 때마다 다양한 곳에서 초청을 받아 신비로운 인술을 선보인다.<br>만약 요이미야가 찾아온다면 숨을 방법이 있겠지만.<br>야에 궁사님이라면 사유도 감히 저항할 순 없다.<br>바꿔치기 인술로도 궁사님의 눈을 피할 수 없고, 숨참기 술법으로도 궁사님의 손아귀를 벗어날 순 없다.<br>그냥 도망갔다간 궁사님을 화나게 할 수도 있어서 더 불가능하고….<br>다행히도 야에 궁사님이 직접 나서는 일은 아주 드물어서<br>기쁘게도, 사유는 거의 대부분 도망 다닐 수 있었다.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "호감도 Lv.5 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "For as long as Sayu can remember, she has been studying ninjutsu with her sensei in the Shuumatsuban.<br>Although the Shuumatsuban is a clandestine organization, the elders are very kind and have taken good care of young Sayu.<br>\"Being overly reliant on others is never a good thing for a ninja.\"<br>After Sayu had reached a bottleneck in learning ninjutsu, her sensei observed her situation and thought thusly.<br>As the years passed, Sayu grew steadily. Once she was capable enough to defend herself, her sensei chose to leave quietly.<br>A young animal that leaves the protection of its parents will grow up rapidly. The same is true of the sensei's expectations for Sayu.<br>The young ninja did not disappoint her sensei. Soon after, Sayu obtained a Vision.<br>And then, she started working diligently in the Shuumatsuban... diligently shirking her duties.<br>Sayu is always busy sleeping and hiding from people, so in that sense, she also has a lot to do.<br>Occasionally, when Sayu is free and alone to enjoy the moonlight, she feels lost deep inside.<br>The people who have always been with you will one day leave...is this how life is meant to be?<br>But perhaps someday in the future, I will also meet the person who will always be with me.<br>Pondering the matter, the little ninja fell asleep again...",
+                "Title": "캐릭터 스토리5",
+                "Content": "기억이 시작됐던 순간부터 사유는 「종말번대」에서 선생님에게 인술(忍術)을 배웠다.<br>「종말번대」는 암흑 속에서 활동하는 조직이지만, 어른들은 상냥하게 어린 사유를 잘 돌봐줬다.<br>「타인에게 지나치게 의지하는 건, 닌자에게 좋은 일은 아니지」<br>사유가 인술을 배우다 난관에 부딪힌 순간 선생님은 그녀의 상황을 살피며 속으로 생각했다.<br>세월이 흘러, 사유는 안정적으로 성장했고, 선생님은 사유가 스스로를 보호할 수 있게 됐을 때, 그녀를 조용히 떠나기로 마음먹었다.<br>부모 곁을 떠난 어린 짐승은 빠른 속도로 성장한다. 선생님도 사유에게 그런 것을 기대했을 것이다.<br>젊은 닌자는 선생님의 기대를 저버리지 않았고, 얼마 지나지 않아 사유는「신의 눈」을 가지게 됐다.<br>하지만 사유는 여전히 「종말번대」에서 부지런히… 게으름을 피우고 있다.<br>사유는 수면을 위해 사람들을 피해 다니기 바쁜데, 이런 각도에서 보면 그녀가 해야 할 일도 꽤 많다.<br>가끔 한가해져, 혼자서 달빛을 보고 있노라면, 사유는 깊은 아득함을 느끼곤 했다.<br>늘 함께던 사람이지만 결국엔 자신 곁을 떠났다…. 이렇게 될 수밖에 없는 인생인 걸까?<br>그래도 언젠가는 나와 평생을 함께 해줄 사람을 만날지도 몰라.<br>생각에 잠긴 작은 닌자는 다시 잠에 들었다…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Mini Mujina",
-                "Content": "Sayu's outfit is said to be a gift from her sensei.<br>The style references the form of a small animal — the \"mujina,\" and Sayu's favorite colors were also specially chosen for it.<br>It is light and flexible, thus making it suitable for a ninja.<br>Sayu is especially fond of the huge hood, as it brings about a sense of security.<br>The long tail is designed for Sayu to maintain balance on the branches.<br>As for the only drawback... this outfit probably looks too much like a tanuki, and Sayu often gets misunderstood because of it.<br>Initially, she would seriously explain to the other party that:<br>\"I'm not a tanuki, I'm Sayu.\"<br>However, over time, similar incidents have occurred too many times, and Sayu now bears a grudge against tanuki.<br>Nowadays, if such a situation happens again, Sayu will pout in anger.<br>So, in order to get along well with Sayu, please memorize the following:<br>Sayu is not a tanuki, but Sayu.<br>Her outfit is also not that of a tanuki's, but a mini mujina.",
+                "Title": "너구리 옷",
+                "Content": "사유의 옷은 선생님이 주신 선물이다.<br>모양은 작은 동물——「너구리」를 참고했고, 사유가 좋아하는 색으로 만들었다.<br>가볍고 활동적이라 닌자에게 딱 맞는다.<br>옷에 달려있는 커다란 모자가 안정감을 줘서, 사유의 사랑을 듬뿍 받고있다.<br>긴 꼬리 모양이 사유가 나무 위에서 중심을 잘 잡을 수 있게 도와준다.<br>유일한 단점은… 이 옷이 너무 라쿤처럼 보여서 사유가 자주 오해를 받을 수밖에 없단 것이다.<br>사유는 처음엔 진지하게 상대방에게 설명했다.<br>「나는 라쿤이 아니라 사유야」<br>하지만 시간이 지나면서 이런 일이 너무 자주 생기자, 사유는 라쿤이 싫어져 버렸다.<br>그래서 지금은 비슷한 일이 생기면 사유는 화를 낸다.<br>그래서 사유와 친하게 지내기 위해서는 이 내용을 꼭 알아야 한다.<br>사유는 라쿤이 아니라 사유다.<br>사유의 옷도 라쿤 옷이 아니라, 너구리 옷이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "This is the story of Sayu when she just started being on her own.<br>Fragile beings walking alone in this world inevitably find themselves in scary situations. The only way to understand what it's like is to have experienced it.<br>This is exactly what happened to Sayu. Adept at observation and evasion, she has always understood that she is not suitable for combat.<br>Her overly petite stature gives her no advantage in terms of strength to speak of, and her ninjutsu will not be of much use in actual combat.<br>Yet missions do not wait for ninjas to grow fully before descending upon them. In an era of turmoil, Sayu would also find herself in trouble because of not-so-important work.<br>Surrounded by strong foes, she had to do her best and barely managed to escape. It cost her almost everything to bring the information back safely.<br>Exhausted and wounded, Sayu was about to faint, but only one thing lingered in her mind:<br>\"It's not only strong brute force that can overpower everything, the weak have their own way of surviving. It's because you're weak that you can notice those unseen moments that change your fate... The chances of escaping from here are slim, but that's what my ninjutsu is for.\"<br>The moment the leaves fell, she disappeared. All her pursuers were incredulous. The tiny ninja disappeared as if she were dust in the wind.<br>The next morning, Sayu struggled to get up, and found that the ninja pack strapped to her leg had long since disappeared.<br>However, a surprising object appeared in the same place instead — a Vision gleaming in the sunrise.<br>Now, with the power of the Vision, Sayu can wield a claymore taller than herself. She no longer has to fear the omnipresent strife of a chaotic world.<br>Unfortunately, Sayu's most immediate worries have not yet been resolved.<br>Regarding her growing taller, it seems that even a Vision is unable to do anything about it.",
+                "Title": "신의 눈",
+                "Content": "이건 사유가 막 혼자 살게 됐을 때의 이야기이다.<br>작고 어린 생명들이 이 세상에서 홀로 서는 것은 걱정되는 일이 아닐 수 없지만, 그 경험의 맛은 겪어봐야만 알 수 있다.<br>사유 역시 그랬다. 관찰과 도망에 소질이 있고, 머리가 똑똑한 사유는 자신이 전투에 적합한 스타일이 아니라는 것을 이미 알고 있었다.<br>지나치게 작은 체구는, 힘에서 강점을 보이지 못했을뿐더러, 실제 전투에서 그녀의 인술(忍術) 역시 별 쓸모가 없었다.<br>임무는 닌자가 성장하기를 기다려주지 않고, 바로 찾아온다. 이 난세 속에서, 사유도 원래 별로 중요하지 않은 임무 때문에 위기에 빠지게 됐다.<br>강한 적이 그녀를 포위했고. 그녀는 온 힘을 다하고 나서야, 겨우 빠져나올 수 있었다. 안전하게 정보를 가지고 돌아오기 위해, 그녀는 거의 모든 것을 바쳐야 했다.<br>탈진하고 상처를 입은 그녀는 기절할 것 같았지만, 오직 한 가지 생각뿐이었다.<br>「강한 힘이 있다고 해서 모든 상황에서 승리할 수 있는 건 아냐, 약자도 약자의 생존 방식이 있어. 약하기 때문에 알아차리기 힘든, 운명을 바꿀 수 있는 순간들을 깨달을 수 있어…. 여기서 탈출할 수 있는 기회는 아주 작겠지만, 내 인술은 이런 순간을 위해서 생긴 거야.」<br>나뭇잎이 떨어지는 순간, 그녀는 사라졌다. 모든 추격병들은 이 작은 닌자가 바람 속의 먼지처럼 한순간에 사라져버린 것을 믿을 수가 없었다.<br>다음날 아침, 사유는 깨어나기 위해서 몸부림 쳤고, 그녀의 다리를 묶고 있던 닌자 가방은 순식간에 사라졌다.<br>그리고 그 자리엔 그녀를 놀라게 할 만한 선물이 놓여있었다——태양을 맞으며 반짝이는 「신의 눈」<br>현재 사유는 「신의 눈」의 힘으로 자신의 키보다 훨씬 큰 양손검을 휘두를 수 있게 됐고, 난세에서의 어떤 싸움도 두려워할 필요가 없어졌다.<br>다만 그녀의 가장 절박한 고민은 아직 해결되지 않았다.<br>키에 대한 고민은 「신의 눈」도 해결해 줄 수 없는 것 같다.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Bye!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "간다…",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Gotta dash~!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "튀자…",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Poof!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "꼬륵, 읏챠! …흐앗",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "I'm outta here.",
+                "Title": "원소전투 스킬 · 네 번째",
+                "Content": "열심히 도망쳐",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "Can't catch me~!",
+                "Title": "원소전투 스킬 · 다섯 번째",
+                "Content": "날 못 잡을걸~",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "And away I go.",
+                "Title": "원소전투 스킬 · 여섯 번째",
+                "Content": "바람 타고 달아나자!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Twinjutsu!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "분신술",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Come on out!",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "나와랏!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Hah! ...Phew...",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "읏챠!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Make my escape.",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "질풍둔술",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Looks kinda cozy in here... Nap time!",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "이 상자… 안에서 잘 수 있겠어",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Mission accomplished! Can I go back and sleep now?",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "수확이 좋은데! 이제 자도 돼?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Ooh, what's in here? Maybe a growth serum?",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "키 크는 데 도움 되는 건 없어?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "What was that escape method again...?",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "도망치려면, 아마…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I feel kinda woozy.",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "어지러워",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Whew, so tired.",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "하아, 피곤해",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "I'll protect you.",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "내가 엄호할게",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Take 5. Or maybe 10.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "일단 물러가서 쉬어",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Almost. Got. Away...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "도망치지… 못했어…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Uh, sw—sweet dreams...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "…자, 잘 자…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "My fault for being so lazy...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "게으름 피우지 말걸…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ow.",
+                "Title": "일반 피격 · 첫 번째",
+                "Content": "아파",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Almost dodged that.",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "못 피했네",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "I'm about to pass out over here.",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "윽, 쓰러지겠어",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "So sleepy.",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "졸려",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Can I go catch up on my sleep?",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "자도 돼?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Drat, you caught me.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "으, 잡혀버리다니",
                 "Tips": []
             },
             {
-                "Title": "Hello",
-                "Content": "Sayu, Shuumatsuban, at your disposal! Whew, but if you don't need me right now, I'm gonna grab some sleep. Nope, no need to tuck me in — I need the extra room to grow into.",
+                "Title": "첫 만남…",
+                "Content": "「종말번대」 사유, 참전.<br>후——별일 없으면 난 가서 잘래. 참, 나 잘 때 몰래 머리 만지면 안 돼",
                 "Tips": []
             },
             {
-                "Title": "Chat: Asleep",
-                "Content": "*yawns* *snoring*",
+                "Title": "잡담 · 꿈나라",
+                "Content": "하암——쿠울쿠울…",
                 "Tips": []
             },
             {
-                "Title": "Chat: Work",
-                "Content": "Seems like I should have just stayed in bed today.",
+                "Title": "잡담 · 일",
+                "Content": "일하느니 자겠어",
                 "Tips": []
             },
             {
-                "Title": "Chat: Height",
-                "Content": "Surely I should be due a growth spurt by now?",
+                "Title": "잡담 · 키",
+                "Content": "언제쯤 키가 클까?",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Eek, let's find shelter, quick! Watering works on plants, but not people...",
+                "Title": "비가 올 때…",
+                "Content": "비를 피해야 해. 비 맞으면 키 안 커!",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Phew, this weather is wild! Best thing to do is dive under the covers where it's dark and snug and warm and nyam nyam nyam~ *sleeps*",
+                "Title": "번개가 칠 때…",
+                "Content": "엄청 시끄럽네. 그래도 이불 푹 쓰면 편히 잘 수 있어~",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "It's really easy to hide in weather like this. There's this ninjutsu technique called Cloak of Snow where you can pretty much make yourself invisible — all other people see when they look at you is the snowflakes dancing in the air. Wait, it's confidential though! Don't tell any of this to the shrine maiden...",
+                "Title": "눈이 올 때…",
+                "Content": "눈이 올 땐 숨기 좋아. 「눈 속의 은신술」 같은 술법은 눈보라에 몸을 숨길 수 있거든. 상대가 눈치챘을 때 눈앞엔 흩날리는 눈꽃뿐이지. 아, 무녀 언니한텐 비밀이야!",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Loooove it when the weather's like this, just makes you wanna... *yawn* doze off for a while.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "쾌적한 날씨야, 후암——졸려 죽겠네",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "A windy day is a good day for a getaway.",
+                "Title": "바람이 불 때…",
+                "Content": "바람이 불어올 땐 도망치기 딱이지",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "I always know it's time to get some shut-eye when the wind's so strong that I can't open my eyes anyway.",
+                "Title": "강풍이 불 때…",
+                "Content": "바람 때문에 눈도 잘 안 떠지네. 차라리 눈 감고 한숨 자자고",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "...Morning? Already? Okay, I'm just gonna snooze for, like, 10 more minutes... Please, just 10 minutes... No? Okay, 5 minutes then? *snores*",
+                "Title": "아침 인사…",
+                "Content": "아… 벌써 아침이야? 10분만… 10분만 더 자게 해줘…. 그, 그럼 5분만… 쿠울…",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Is it noon yet? Finally, I'm so ready for my nap.",
+                "Title": "점심 인사…",
+                "Content": "졸려, 아직 낮잠 시간 안 됐나?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Recon confirms, no sign of the shrine maiden within a 3-mile radius. Moving to the next phase: sleepy time!",
+                "Title": "저녁 인사…",
+                "Content": "확인 완료, 주위 10리 안에 무녀 언니의 흔적 무. 오늘 밤은 편히 잘 수 있겠어~",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "At long last... bed time... G'night...",
+                "Title": "굿나잇…",
+                "Content": "드디어… 잘 수 있어…. 잘… 잘 자…",
                 "Tips": []
             },
             {
-                "Title": "About Sayu: Shuumatsuban",
-                "Content": "Yeah, I'm in the Shuumatsuban, but they only ever get me to do stuff like... *yawn* information gathering and stealing. So, y'know... it's not really a big deal if the work doesn't get done.",
+                "Title": "사유 자신에 대해 · 종말번대",
+                "Content": "내가 「종말번대」 소속이긴 하지만, 나한테 오는 일은 정보를 수집하거나 물건을 훔치는 자질구레한 일들뿐이야. 그래서… 농땡이 쳐도 돼",
                 "Tips": []
             },
             {
-                "Title": "About Sayu: Skiving",
-                "Content": "So I don't do any important work at the Shuumatsuban, and anything that gets put off for long enough ends up getting done by someone who's more suited to it anyway. Sleep, on the other hand — that is of the utmost importance. Because I need to get enough sleep to make sure I get my growth spurt.",
+                "Title": "사유 자신에 대해 · 땡땡이",
+                "Content": "「종말번대」 업무는 원래 별 의미 없어. 계속 미루다 보면 나 말고도 적임자가 나타나겠지. 근데 잠자는 건 달라. 푹 자면 키가 커질 수 있거든. 엄청 중요한 거지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Favor",
-                "Content": "Hey, will you do me a favor and let me know if you see the shrine maiden coming? I'm just gonna, um... rest my eyes for a moment.",
+                "Title": "우리에 대해 · 도움",
+                "Content": "무녀 언니가 오면 꼭 말해줘야 돼. 난 좀 잘… 아, 아니, 좀 쉴게",
                 "Tips": []
             },
             {
-                "Title": "About Us: Headpats",
-                "Content": "I'm not a pet, y'know! Hmm, but since it's you... Okay, you can pat my head and I promise not to bite your hand. Just a little, though! If you pat someone's head too much, it stunts their growth.",
+                "Title": "우리에 대해 · 쓰담쓰담",
+                "Content": "머리를 만져 봐도 되냐고? 음, 너라면 안 물게. 대신 키 안 크니까 오래 만지진 마…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "My sword is crazy heavy, even with my ninjutsu training there's no way I could lift it without the help of my Vision. So yeah, having a Vision is a huge help for me.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "양손검은 엄청 무거워서 인술(忍術)만으로는 들 수 없어. 하지만 「신의 눈」이 있다면 얘긴 다르지. 그러니까 「신의 눈」은 무척 도움이 된다고",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Sensei says I'll be the last ninja ever in our line. I guess it can't be helped, because this style of ninjutsu wouldn't be much help in a fight anyway — all I've been taught is how to escape and how to cover your tracks.",
+                "Title": "하고 싶은 이야기…",
+                "Content": "선생님은 내가 우리 유파(流派)의 마지막 계승자라고 하셨어. 전투에 적합한 유파도 아니고, 내가 배운 것도 도망치거나 기척을 감출 때 쓰는 인술(忍術)이니까. 이것도 어쩔 수 없는 일이지…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Do you know the mujina? It looks similar to a tanuki, but it's way cuter. I'll take you to see one next time!",
+                "Title": "흥미있는 일…",
+                "Content": "너 너구리가 뭔지 알아? 라쿤보다 훨씬 귀여운 동물이야. 다음에 같이 보러 가자~",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "As the eldest daughter of the Kamisato Clan, she always looks very graceful and elegant. But she got one of the shrine maidens to keep tabs on me and make sure I don't slack off... Why would she do that?",
+                "Title": "카미사토 아야카에 대해…",
+                "Content": "카미사토가의 장녀는 우아하고 단정하지만, 내가 게으름 피우지 못하게 감시하려고 무녀 언니를 보냈어…. 이건 너무하잖아…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayato",
-                "Content": "Sometimes, when I'm taking a rest up in a tree, I overhear the shrine maidens talking about him. Sounds like he's pretty important and super busy most of the time. I don't get it, though — it's only work, or whatever, so why doesn't he just... not do it?",
+                "Title": "카미사토 아야토에 대해…",
+                "Content": "나무에서 쉴 때면 무녀 언니들이 그에 대해 얘기하는 걸 종종 듣게 돼. 되게 바쁜 나리 같은데, 진짜 이상하다니까. 일 같은 건 땡땡이치면 될 텐데…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Thoma",
-                "Content": "He's got a Vision, and yet for some reason he pesters me about learning ninjutsu every time I run into him. I don't know what his deal is. It's not like I'd have the time to teach him anyway, I barely get enough sleep as it is.",
+                "Title": "토마에 대해…",
+                "Content": "신의 눈이 있으면서 매번 나한테 인술(忍術)을 가르쳐달라고 귀찮게 군다니까. 진짜 이해 안 돼. 잠잘 시간도 부족한데 그럴 시간이 어디 있어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Every time she sees me she says, \"Hey, little tanuki! Let's go hang out at the festival.\" Firstly, I'm not a tanuki. Secondly, I don't wanna go to a festival. Thirdly, she says she wants to hang out — but really, she just wants me to do a ninjutsu performance during the fireworks show. That's not even related to my work for the Shuumatsuban!",
+                "Title": "요이미야에 대해…",
+                "Content": "날 볼 때마다 '너구리야, 축제에 같이 가자'라고 해. 난 너구리도 아니고 축제에 가고 싶지도 않다고. 같이 놀자고 하지만 사실 내 인술(忍術)로 축제에서 선보일 불꽃 공연을 도와달라는 거지. 그게 「종말번대」의 일과 무슨 상관인데!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "Her Excellency? Definitely not someone I'd ever get to meet. If you've got questions, maybe Miss Ayaka's the person to ask.",
+                "Title": "라이덴 쇼군에 대해…",
+                "Content": "그분은… 내가 만날 수 있는 사람이 아니야. 그분에 대해 알고 싶으면 아야카 아가씨한테 물어봐",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "She's always patting me on the head... I've never bitten her, though, or even said anything, because I'm frightened of how she'd react if I stood up to her. But what am I gonna do? Because if she keeps on patting my head, I'm gonna get stuck at this height forever!",
+                "Title": "야에 미코에 대해…",
+                "Content": "그녀는 내 머리 만지는 걸 좋아해. 근데 물거나 반항할 수 없어. 그녀의 부탁을 거절하면 무시무시한 일이 벌어질 것 같거든. 하지만, 이렇게 계속 만졌다간 키 안 크는 거 아니야? 어쩌지…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Why does he have to make such a racket? And how did he get so tall!?",
+                "Title": "아라타키 이토에 대해…",
+                "Content": "이렇게 시끄러운 사람이 있다니. 게다가 키는 또 왜 그렇게 큰 거야!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "Doesn't ring a bell, umm... What? Arataki Itto's little sidekick? Ugh, well she's definitely gotta be a sleep disturbance then. Birds of a feather flock together...",
+                "Title": "쿠키 시노부에 대해…",
+                "Content": "기억에 없는 이름인데. 어디 보자… 엥? 아라타키 이토의 부하라고? 그렇다면 분명 내가 잠자는 걸 방해할 텐데. 검정개 한패란 말도 있잖아. 아니지, 검정 너구리는 한패가 맞겠네!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "One time, when I woke up from an afternoon nap, I felt something warm against my back. I turned around and saw a cat curled up fast asleep. You wouldn't believe this — it had not only one, but two fluffy tails! I almost fell from the tree in surprise. I—Is this some form of ninjutsu too?",
+                "Title": "키라라에 대해…",
+                "Content": "어느 날 낮잠을 자다 등 뒤가 따듯해서 고개를 돌려보니까 고양이 한 마리가 몸을 둥그렇게 말고 자고 있었어. 꼬리가 엄청 복슬했지! 깜짝 놀라서 나무에서 떨어질 뻔했어. 근데… 그것도 변신술일까?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Sayu: I",
-                "Content": "Zzzz...",
+                "Title": "사유에 대해 알기 · 첫 번째",
+                "Content": "쿨쿨——",
                 "Tips": []
             },
             {
-                "Title": "More About Sayu: II",
-                "Content": "Huh? You wanna know the name of my style of ninjutsu? Uhh... Y'know what, I can't think straight right now, I'm still half asleep here. Lemme snooze a while longer, maybe my mind'll be clearer when I wake up.",
+                "Title": "사유에 대해 알기 · 두 번째",
+                "Content": "음, 내 인술(忍術) 유파의 이름이 뭐냐고? 그게… 기억이 안 나. 잠이 덜 깼나 봐. 좀 더 자고 일어나면 생각날지도 몰라",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Sayu: III",
-                "Content": "Alright, fine... I'll tell you. But you'd better not laugh, or I'm never talking to you again. Uh so, my style of ninjutsu is called... um... Yoohoo Art.<br>The reason is supposedly that our style focuses on making fun of the enemy, but still... I mean... *sigh*",
+                "Title": "사유에 대해 알기 · 세 번째",
+                "Content": "좋아, 말해줄게. 대신 웃지 않겠다고 약속해 줘. 안 그러면 앞으로 너랑 안 놀아. 우리 유파의 이름은… 유후류야.<br>주로 적을 약 올리는 인술(忍術)이라서 이름을 그렇게 지었대… 하지만, 휴…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Sayu: IV",
-                "Content": "Do you know how to climb trees? I'm an expert, I can teach you. There's this tree down at the shrine — it's the perfect place, you could just literally sleep there all day if you wanted and no one would ever find you... Uh, I just mean, it's a great place for a power nap. Next time you wanna take a nap, let me know, I'll take you there.",
+                "Title": "사유에 대해 알기 · 네 번째",
+                "Content": "너 나무 탈 줄 알아? 난 거의 원숭이급이라서 가르쳐줄 수 있어. 그리고 신사 쪽에 있는 나무는 졸기… 아, 아니지, 쉬기 딱 좋아. 다음에 낮잠 자고 싶으면 날 찾아와. 나무에 올라가서 같이 자자",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Sayu: V",
-                "Content": "It was actually Sensei who gave me this outfit. They said it was modeled after the mujina, and it could help with escapes, or something... and then Sensei said that I was all grown up and ready to go it alone, but that I should still be careful to protect myself... then they left me. Am I really ready to go it alone, at my height?<br>Um... Hmm? Y—You'll keep my company? Really? Promise you won't leave me?",
+                "Title": "사유에 대해 알기 · 다섯 번째",
+                "Content": "사실 이 옷은 선생님이 주신 거야. 너구리 모습을 본따 만들었고, 도망치는 데 도움이 될 거라고 하셨지…. 그러고는 나보고 이제 홀로 설 수 있을 정도로 다 컸지만, 늘 스스로를 잘 지키라고 말씀하시곤 떠나셨어. 하지만 내 키로 정말 홀로 설 수 있을까…?<br>흑… 응? 내 곁에 있어 주겠다고? 정말 내 곁에서 안 떠날 거야?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Sayu's Hobbies",
-                "Content": "When I put my hood on, I can snooze away to my heart's content without having to worry about the shrine maiden finding me. *sigh* I think it must be one of the best feelings in the whole world.",
+                "Title": "사유의 취미…",
+                "Content": "옷에 달린 모자를 쓰면 무녀 언니에게 걸릴 염려 없이 늘어지게 잘 수 있어. 아마 그게 세상에서 제일 행복한 일일 거야",
                 "Tips": []
             },
             {
-                "Title": "Sayu's Troubles: Misunderstanding",
-                "Content": "For some reason, when people meet me for the first time, they always call me tanuki, or teddy-bear, or kitty-cat... But Sayu is just Sayu — and definitely not a tanuki.",
+                "Title": "사유의 고민 · 오해",
+                "Content": "다들 날 처음 보면 호들갑 떨면서 날 너구리 취급해. 하지만 사유는 사유지, 너구리가 아니라구",
                 "Tips": []
             },
             {
-                "Title": "Sayu's Troubles: Height",
-                "Content": "When is my growth spurt gonna come? Everyone my age practically twice my height, and I'm still... Ugh, enough, I need sleep, sleep is the answer. Good night!",
+                "Title": "사유의 고민 · 키",
+                "Content": "언제쯤 키가 클 수 있을까? 내 또래들은 벌써 나보다 두 배는 큰데, 난 아직… 안 되겠어. 잠을 더 자야 크지! 난 잘게, 잘 자",
                 "Tips": []
             },
             {
-                "Title": "Sayu's Troubles: Feedback Loop",
-                "Content": "Recently someone told me that if you get annoyed too easily, that'll stunt your growth, too! ...Gah! I dunno what I can do about that...",
+                "Title": "사유의 고민 · 악순환",
+                "Content": "고민이 너무 많아도 키가 안 큰다고 했던 거 같은데…. 흑, 어쩌지…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "High-carb foods that give you instant energy, like rice balls. If you eat one the moment you wake up, it stops you feeling so groggy and bleary-eyed. Then, you can just relax and get straight back to sleep.",
+                "Title": "좋아하는 음식…",
+                "Content": "한 번에 많은 열량을 제공하는 음식, 주먹밥 같은 거. 자고 일어나서 하나 먹으면 어지럽지 않아. 먹고 나서 또 계속 잘 수 있지",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Can't be picky about food when you've still got growing to do! ...That said, I haven't gained any height recently — maybe I'm not eating enough vegetables? But salad isn't filling enough and sometimes it can be really bitter... *sigh*",
+                "Title": "싫어하는 음식…",
+                "Content": "키 크고 싶으면 편식은 절대 금지야! 그러고 보니 요새 키가 그대론데, 채소를 적게 먹었나? 하지만 샐러드로는 배가 안 찬단 말이야. 맛도 쓰고, 웩——",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "I'm soooo full, time for a nap...",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "배가 빵빵해. 이제 안심하고 잘 수 있겠어",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "If you eat enough of this... it makes you really sleepy.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "먹다 보니… 졸려",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Uh oh... Need an escape plan.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "도망갈 방법을… 생각해야겠어",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Wanna learn some ninja skills? I can teach you! Well, only the skills I know, of course. Hmm? Why aren't I asleep? ...Uhh, because I'm not sleepy... and also because today is a special day! I had to stay awake today so I'd have the chance to say it to you in person: Happy Birthday.",
+                "Title": "생일…",
+                "Content": "배우고 싶은 인술(忍術) 있어? 내가 가르쳐줄게! 물론 내가 할 수 있는 거에 한해서. 엥? 왜 안 자냐고? …아직 안 졸리거든. 게다가 오늘은 특별한 날이라서 잠들면 안 돼. 오늘은 너한테 직접——생일 축하해——라고 말해주고 싶거든",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Is it just me, or did I get a little taller!?",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "나 키 좀 큰 거 같아?",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Awesome, now I can slip away faster than ever. Hee-hee, they can't catch me now.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "야호, 더 빨리 튈 수 있겠다. 이제 잡히지 않겠지~",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Hey, thanks for going and gathering all those materials for me. I would've gone myself, but... I probably would've got about halfway before falling asleep.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "재료를 이렇게 많이 수집해줘서 고마워. 나 혼자였다면… 길에서 잠들었을 거야…",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I think I'm finally ready to go it alone now, just like Sensei said I should. And... maybe it's not such a big deal now if I can't grow any taller. Because what really matters... is that I have you to keep me company.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "선생님 말씀처럼 이제 혼자 설 수 있을 것 같아. 그럼 키에 그리 집착하지 않아도 되겠지. 왜냐면 중요한 건… 네가 옆에 있다는 거니까",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
@@ -488,8 +488,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Mini Mujina",
-                "Desc": "Sayu's outfit. Marvelous attire designed after the mysterious animal known as the Mujina.",
+                "Name": "너구리 옷",
+                "Desc": "사유의 코스튬. 신비로운 생물인——「너구리」에게 영감을 받아 디자인된 신비로운 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -497,9 +497,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108303,
             "JD": 108257,
-            "Name": "<b></b>",
-            "Eff": "Restores 26% of Max HP to the selected character and regenerates 570 HP every 5s for 30s.",
-            "Desc": "Sayu's specialty. The Onigiri has been kneaded by Sayu into a cutesy shape — but remember, it's a mujina, not a tanuki, got it? And now that you mention it, this must be how Sayu can sleep for a whole day after eating, right?",
+            "Name": "<b>어지러움 방지술·개조</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 26%를 즉시 회복하고 30초 동안 5초마다 HP를 570pt씩 회복한다",
+            "Desc": "사유의 특제 요리. 사유가 귀여운 모양으로 뭉친 주먹밥. 라쿤이 아니라 너구리 모양임을 꼭 기억하자. 그나저나, 사유가 한 끼만 먹어도 종일 잘 수 있는 비법이 이 주먹밥인가?",
             "Recipe": {
                 "100084": 2,
                 "101210": 2,
@@ -507,8 +507,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>It is even smaller than Sayu, sure, but it can help her do the things she doesn't want to do.",
+            "Name": "<b>사유·너구리 오뚝이</b>",
+            "Desc": "명함 스킨.<br>사유보다 키는 한참 작지만, 사유를 도와 그녀가 하고 싶지 않은 일을 대신해줄 수 있다",
             "Pic": "UI_NameCardPic_Sayu_P"
         }
     }

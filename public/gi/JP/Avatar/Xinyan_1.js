@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Dance on Fire",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Drains Stamina over time to perform continuous spinning attacks against all nearby opponents.<br>At the end of the sequence, performs a more powerful slash. <br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 炎舞",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>持続的にスタミナを消費し、大剣を振り回して周囲の敵を攻撃する。<br>重撃終了時、より強力な一撃を放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_04",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "76.54%",
                                     "82.77%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "73.96%",
                                     "79.98%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "95.46%",
                                     "103.23%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "115.842%",
                                     "125.271%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Cyclic DMG",
+                                "Desc": "連続重撃ダメージ",
                                 "ParamLevelList": [
                                     "62.546%",
                                     "67.636%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Final DMG",
+                                "Desc": "重撃終了ダメージ",
                                 "ParamLevelList": [
                                     "113.09%",
                                     "122.295%",
@@ -142,47 +142,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s",
-                                    "40.0/s"
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0",
+                                    "毎秒40.0"
                                 ]
                             },
                             {
-                                "Desc": "Max Duration",
+                                "Desc": "最大継続時間",
                                 "ParamLevelList": [
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s",
-                                    "5.0s"
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒",
+                                    "5.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "74.588%",
                                     "80.659%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "149.144%/186.289%",
                                     "161.284%/201.452%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Sweeping Fervor",
-                        "Desc": "Xinyan brandishes her instrument, dealing <color style='color:#FF9999;'>Pyro DMG</color> on nearby opponents, forming a shield made out of her audience's passion.<br>The shield's DMG Absorption scales based on Xinyan's DEF and on the number of opponents hit.<br> · Hitting 0–1 opponents grants Shield Level 1: Ad Lib.<br> · Hitting 2 opponents grants Shield Level 2: Lead-In.<br> · Hitting 3 or more opponents grants Shield Level 3: Rave, which will also deal intermittent <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br>The shield has the following special properties:<br> · When unleashed, it infuses Xinyan with <color style='color:#FF9999;'>Pyro</color>.<br> · It has 250% DMG Absorption effectiveness against <color style='color:#FF9999;'>Pyro DMG</color>.<br><br><i>Xinyan insists that these pyrotechnics are the apex of performative art, and that they are physical phenomena that have nothing to do with her Vision.</i>",
+                        "Name": "情熱の薙ぎ払い",
+                        "Desc": "楽器を振り回し、周囲の敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を与え、「観客」の「情熱」でシールドを生成する。<br>シールドのダメージ吸収量は辛炎の防御力によって決まり、シールドのレベルは命中した敵の数によって変わる。<br> · 敵に命中しなかった又は1体の敵に命中した場合：Lv.1シールド · イントロのリズム<br> · 2体の敵に命中した場合：Lv.2シールド · 指揮のリズム<br> · 3体またはそれ以上の敵に命中した場合：Lv.3シールド · 舞のリズムを生成する。シールドはダメージを吸収するほか、一定時間の間隔で周囲の敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br><br>シールドは以下の特性を持つ。<br> · 発動する時、辛炎に<color style='color:#FF9999;'>炎元素付着</color>を与える。<br> · <color style='color:#FF9999;'>炎元素ダメージ</color>に対して、250%の吸収効果がある。<br><br><i>これらの火花は演奏スキルを極めた結果であり、ただの物理現象で、神の目とは関係ないと辛炎は主張している。</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_S_Xinyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Swing DMG",
+                                "Desc": "振り回しダメージ",
                                 "ParamLevelList": [
                                     "169.6%",
                                     "182.32%",
@@ -251,67 +251,67 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield Level 1 DMG Absorption",
+                                "Desc": "Lv.1シールド吸収量",
                                 "ParamLevelList": [
-                                    "104.04% DEF+500.55273",
-                                    "111.843% DEF+550.61499",
-                                    "119.646% DEF+604.84906",
-                                    "130.05% DEF+663.255",
-                                    "137.853% DEF+725.83276",
-                                    "145.656% DEF+792.58246",
-                                    "156.06% DEF+863.50391",
-                                    "166.464% DEF+938.59729",
-                                    "176.868% DEF+1017.86249",
-                                    "187.272% DEF+1101.29956",
-                                    "197.676% DEF+1188.90845",
-                                    "208.08% DEF+1280.68921",
-                                    "221.085% DEF+1376.64185",
-                                    "234.09% DEF+1476.76624",
-                                    "247.095% DEF+1581.06262"
+                                    "104.04%防御力+500.55273",
+                                    "111.843%防御力+550.61499",
+                                    "119.646%防御力+604.84906",
+                                    "130.05%防御力+663.255",
+                                    "137.853%防御力+725.83276",
+                                    "145.656%防御力+792.58246",
+                                    "156.06%防御力+863.50391",
+                                    "166.464%防御力+938.59729",
+                                    "176.868%防御力+1017.86249",
+                                    "187.272%防御力+1101.29956",
+                                    "197.676%防御力+1188.90845",
+                                    "208.08%防御力+1280.68921",
+                                    "221.085%防御力+1376.64185",
+                                    "234.09%防御力+1476.76624",
+                                    "247.095%防御力+1581.06262"
                                 ]
                             },
                             {
-                                "Desc": "Shield Level 2 DMG Absorption",
+                                "Desc": "Lv.2シールド吸収量",
                                 "ParamLevelList": [
-                                    "122.4% DEF+588.88556",
-                                    "131.58% DEF+647.78235",
-                                    "140.76% DEF+711.58716",
-                                    "153.0% DEF+780.3",
-                                    "162.18% DEF+853.92096",
-                                    "171.36% DEF+932.44995",
-                                    "183.6% DEF+1015.88696",
-                                    "195.84% DEF+1104.23206",
-                                    "208.08% DEF+1197.48523",
-                                    "220.32% DEF+1295.64648",
-                                    "232.56% DEF+1398.71582",
-                                    "244.8% DEF+1506.69312",
-                                    "260.1% DEF+1619.57861",
-                                    "275.4% DEF+1737.37207",
-                                    "290.7% DEF+1860.07361"
+                                    "122.4%防御力+588.88556",
+                                    "131.58%防御力+647.78235",
+                                    "140.76%防御力+711.58716",
+                                    "153.0%防御力+780.3",
+                                    "162.18%防御力+853.92096",
+                                    "171.36%防御力+932.44995",
+                                    "183.6%防御力+1015.88696",
+                                    "195.84%防御力+1104.23206",
+                                    "208.08%防御力+1197.48523",
+                                    "220.32%防御力+1295.64648",
+                                    "232.56%防御力+1398.71582",
+                                    "244.8%防御力+1506.69312",
+                                    "260.1%防御力+1619.57861",
+                                    "275.4%防御力+1737.37207",
+                                    "290.7%防御力+1860.07361"
                                 ]
                             },
                             {
-                                "Desc": "Shield Level 3 DMG Absorption",
+                                "Desc": "Lv.3シールド吸収量",
                                 "ParamLevelList": [
-                                    "144.0% DEF+692.80658",
-                                    "154.8% DEF+762.09686",
-                                    "165.6% DEF+837.16132",
-                                    "180.0% DEF+918.0",
-                                    "190.8% DEF+1004.61285",
-                                    "201.6% DEF+1097.0",
-                                    "216.0% DEF+1195.16113",
-                                    "230.4% DEF+1299.09656",
-                                    "244.8% DEF+1408.80615",
-                                    "259.2% DEF+1524.29004",
-                                    "273.6% DEF+1645.54797",
-                                    "288.0% DEF+1772.5802",
-                                    "306.0% DEF+1905.3866",
-                                    "324.0% DEF+2043.96716",
-                                    "342.0% DEF+2188.32202"
+                                    "144.0%防御力+692.80658",
+                                    "154.8%防御力+762.09686",
+                                    "165.6%防御力+837.16132",
+                                    "180.0%防御力+918.0",
+                                    "190.8%防御力+1004.61285",
+                                    "201.6%防御力+1097.0",
+                                    "216.0%防御力+1195.16113",
+                                    "230.4%防御力+1299.09656",
+                                    "244.8%防御力+1408.80615",
+                                    "259.2%防御力+1524.29004",
+                                    "273.6%防御力+1645.54797",
+                                    "288.0%防御力+1772.5802",
+                                    "306.0%防御力+1905.3866",
+                                    "324.0%防御力+2043.96716",
+                                    "342.0%防御力+2188.32202"
                                 ]
                             },
                             {
-                                "Desc": "DoT",
+                                "Desc": "継続ダメージ",
                                 "ParamLevelList": [
                                     "33.6%",
                                     "36.12%",
@@ -331,56 +331,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "シールド継続時間",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒",
+                                    "12.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Riff Revolution",
-                        "Desc": "Strumming rapidly, Xinyan launches nearby opponents and deals Physical DMG to them, hyping up the crowd.<br>The sheer intensity of the atmosphere will cause explosions that deal <color style='color:#FF9999;'>Pyro DMG</color> to nearby opponents.<br><br><i>Xinyan used to end all her performances with this move. She didn't stop because it was dangerous, however, but because she didn't have a more epic finale in case someone shouted \"Encore!\"</i>",
+                        "Name": "反逆の弾き",
+                        "Desc": "弦を素早く弾き、音波を放出して敵をノックバックする。周囲の敵に物理ダメージを与え、「舞台」の雰囲気を盛り上げる。<br>雰囲気が熱さと烈焔を引き起こし、周囲の敵に<color style='color:#FF9999;'>炎元素ダメージ</color>を持続的に与える。<br><br><i>この演出はライブの終わりに必ずやる定番だったが、現在はもうやめている。その理由は安全面の考慮ではなく、もし「アンコール」をされたら、これ以上完璧なエンディングがないからである。</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Xinyan_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "340.8%",
                                     "366.36%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Pyro DoT",
+                                "Desc": "継続炎元素ダメージ",
                                 "ParamLevelList": [
                                     "40.0%",
                                     "43.0%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s",
-                                    "2.0s"
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒",
+                                    "2.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "\"The Show Goes On, Even Without an Audience...\"",
-                        "Desc": "Decreases the number of opponents <color style='color:#FFD780;'>Sweeping Fervor</color> must hit to trigger each level of shielding.<br> · Shield Level 2: Lead-In requirement reduced to 1 opponent hit.<br> · Shield Level 3: Rave requirement reduced to 2 opponents hit or more.",
+                        "Name": "「観客いなくても演奏するのだ…」",
+                        "Desc": "<color style='color:#FFD780;'>情熱の薙ぎ払い</color>のシールド発動に必要な命中数を減少する。<br> · Lv.2シールド · 指揮のリズム：1体の敵に命中する。<br> · Lv.3シールド · 舞のリズム：2体の敵に命中する。",
                         "Icon": "UI_Talent_S_Xinyan_05"
                     },
                     {
-                        "Name": "\"...Now That's Rock 'N' Roll!\"",
-                        "Desc": "Characters shielded by <color style='color:#FFD780;'>Sweeping Fervor</color> deal 15% increased Physical DMG.",
+                        "Name": "「…これこそがロックだ！」",
+                        "Desc": "<color style='color:#FFD780;'>情熱の薙ぎ払い</color>のシールドが存在する時、キャラクターが与える物理ダメージ+15%。",
                         "Icon": "UI_Talent_S_Xinyan_06"
                     },
                     {
-                        "Name": "A Rad Recipe",
-                        "Desc": "When a Perfect Cooking is achieved on a DEF-boosting dish, Xinyan has a 12% chance to obtain double the product.",
+                        "Name": "タフレシピ",
+                        "Desc": "防御系料理を完璧調理した時、12%の確率で料理を2倍獲得する。",
                         "Icon": "UI_Talent_Cook_Defense"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Fatal Acceleration",
-                        "Desc": "Upon scoring a CRIT Hit, increases ATK SPD of Xinyan's Normal and Charged Attacks by 12% for 5s.<br>Can only occur once every 5s.",
+                        "Name": "絶命の加速",
+                        "Desc": "会心攻撃が発生した5秒間、通常攻撃と重撃の攻撃速度+12%。<br>5秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Xinyan_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Impromptu Opening",
-                        "Desc": "<color style='color:#FFD780;'>Riff Revolution</color>'s Physical DMG has its CRIT Rate increased by 100%, and will form a shield at Shield Level 3: Rave when cast.",
+                        "Name": "オープニング演出",
+                        "Desc": "<color style='color:#FFD780;'>反逆の弾き</color>による物理ダメージの会心率+100%。さらに発動する時にLv.3シールド · 舞のリズムを生成する。",
                         "Icon": "UI_Talent_S_Xinyan_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Double-Stop",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Sweeping Fervor</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "摭分の運指",
+                        "Desc": "<color style='color:#FFD780;'>情熱の薙ぎ払い</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Xinyan_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Wildfire Rhythm",
-                        "Desc": "<color style='color:#FFD780;'>Sweeping Fervor</color>'s swing DMG decreases opponent's Physical RES by 15% for 12s.",
+                        "Name": "リズムの伝染",
+                        "Desc": "<color style='color:#FFD780;'>情熱の薙ぎ払い</color>の振り回しダメージを受けた敵の物理耐性-15%、継続時間12秒。",
                         "Icon": "UI_Talent_S_Xinyan_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Screamin' for an Encore",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Riff Revolution</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "アンコールの叫び",
+                        "Desc": "<color style='color:#FFD780;'>反逆の弾き</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Xinyan_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Rockin' in a Flaming World",
-                        "Desc": "Decreases the Stamina Consumption of Xinyan's Charged Attacks by 30%. Additionally, Xinyan's Charged Attacks gain an ATK Bonus equal to 50% of her DEF.",
+                        "Name": "地獄のシェーク",
+                        "Desc": "辛炎の重撃スタミナ消費-30%。重撃を発動する時、辛炎の防御力50%分の攻撃力が増加する。",
                         "Icon": "UI_Talent_S_Xinyan_04"
                     }
                 ]

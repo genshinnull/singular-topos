@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Rain of Stone",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 6 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, causing stone spears to fall along his path.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Каменный дождь",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До шести ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, вызывающий дождь из каменных копий, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "30.769%",
                                     "33.274%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "31.152%",
                                     "33.687%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "38.576%",
                                     "41.716%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "42.939%",
                                     "46.434%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "10.75%×4",
                                     "11.625%×4",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "6-Hit DMG",
+                                "Desc": "Урон атаки 6",
                                 "ParamLevelList": [
                                     "54.497%",
                                     "58.932%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "111.026%",
                                     "120.063%",
@@ -162,27 +162,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -224,14 +224,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Dominus Lapidis",
-                        "Desc": "Every mountain, rock and inch of land is filled with the power of Geo, but those who can wield such powers freely are few and far between.<br><br><color style='color:#FFD780;'>Press</color><br>Commands the power of earth to create a Stone Stele.<br><br><color style='color:#FFD780;'>Hold</color><br>Causes nearby Geo energy to explode, causing the following effects:<br> · If their maximum number hasn't been reached, creates a Stone Stele.<br> · Creates a shield of jade. The shield's DMG Absorption scales based on Zhongli's Max HP.<br> · Deals <color style='color:#FFE699;'>AoE Geo DMG</color>.<br> · If there are nearby targets with the <color style='color:#FFE699;'>Geo element</color>, it will drain a large amount of <color style='color:#FFE699;'>Geo element</color> from a maximum of 2 such targets. This effect does not cause DMG.<br><br><color style='color:#FFD780;'>Stone Stele</color><br>When created, deals <color style='color:#FFE699;'>AoE Geo DMG</color>.<br>Additionally, it will intermittently resonate with other nearby <color style='color:#FFE699;'>Geo constructs</color>, dealing <color style='color:#FFE699;'>Geo DMG</color> to nearby opponents.<br>The Stone Stele is considered a <color style='color:#FFE699;'>Geo construct</color> that can both be climbed and used to block attacks.<br>Only one Stele created by Zhongli himself may initially exist at any one time.<br><br><color style='color:#FFD780;'>Jade Shield</color><br>Possesses 150% DMG Absorption against all Elemental and Physical DMG.<br>Characters protected by the Jade Shield will decrease the Elemental RES and Physical RES of opponents in a small AoE by 20%. This effect cannot be stacked.<br><br><i>A true master of stone may carve jade and shape gold.</i>",
+                        "Name": "Власть над камнем",
+                        "Desc": "Каждая гора, каждый камень и вся земля пронизаны энергией Гео, но только единицы могут ею управлять.<br><br><color style='color:#FFD780;'>Быстрое нажатие:</color><br>Приказывает силам земли создать Каменную стелу.<br><br><color style='color:#FFD780;'>Долгое нажатие:</color><br>Заставляет окружающую Гео энергию взорваться, что вызывает следующие эффекты:<br> ·  Создаёт Каменную стелу, если не было достигнуто их максимально допустимое количество.<br> ·  Создаёт Яшмовый щит. Поглощение урона щита зависит от макс. HP Чжун Ли.<br> ·  Наносит <color style='color:#FFE699;'>Гео урон по площади</color>.<br> ·  Если поблизости есть цели с <color style='color:#FFE699;'>элементом Гео</color>, вытягивает большое количество <color style='color:#FFE699;'>Гео элемента</color> из максимум 2 таких целей. Этот эффект не наносит урона.<br><br><color style='color:#FFD780;'>Каменная стела:</color><br>При создании наносит <color style='color:#FFE699;'>Гео урон по площади</color>.<br>Также Каменная стела входит в резонанс с окружающими её другими <color style='color:#FFE699;'>Гео конструкциями</color>, нанося <color style='color:#FFE699;'>Гео урон</color> окружающим врагам.<br>Каменная стела считается <color style='color:#FFE699;'>Гео конструкцией</color>, на неё можно взобраться или использовать её для блокирования атак.<br>Первоначально может существовать только одна Каменная стела, созданная самим Чжун Ли.<br><br><color style='color:#FFD780;'>Яшмовый щит:</color><br>Весь элементальный и физический урон поглощается на 150% эффективнее.<br>Персонажи, защищённые Яшмовым щитом, будут понижать элементальное и физическое сопротивление врагов в небольшом радиусе на 20%. Этот эффект не может складываться.<br><br><i>Настоящий мастер может вырезать нефрит и придать форму золоту одной лишь мыслью.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Zhongli_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Stone Stele/Resonance DMG",
+                                "Desc": "Урон Каменной стелы / резонанса",
                                 "ParamLevelList": [
                                     "16.0%/32.0%",
                                     "17.2%/34.4%",
@@ -251,27 +251,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "Откат быстрого нажатия",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Hold DMG",
+                                "Desc": "Урон долгого нажатия",
                                 "ParamLevelList": [
                                     "80.0%",
                                     "86.0%",
@@ -291,7 +291,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield Base Absorption",
+                                "Desc": "Базовое поглощение щита",
                                 "ParamLevelList": [
                                     "1232.41077",
                                     "1355.66907",
@@ -311,76 +311,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Additional Shield Absorption",
+                                "Desc": "Доп. поглощение щита",
                                 "ParamLevelList": [
-                                    "12.8% Max HP",
-                                    "13.76% Max HP",
-                                    "14.72% Max HP",
-                                    "16.0% Max HP",
-                                    "16.96% Max HP",
-                                    "17.92% Max HP",
-                                    "19.2% Max HP",
-                                    "20.48% Max HP",
-                                    "21.76% Max HP",
-                                    "23.04% Max HP",
-                                    "24.32% Max HP",
-                                    "25.6% Max HP",
-                                    "27.2% Max HP",
-                                    "28.8% Max HP",
-                                    "30.4% Max HP"
+                                    "12.8% от макс. HP",
+                                    "13.76% от макс. HP",
+                                    "14.72% от макс. HP",
+                                    "16.0% от макс. HP",
+                                    "16.96% от макс. HP",
+                                    "17.92% от макс. HP",
+                                    "19.2% от макс. HP",
+                                    "20.48% от макс. HP",
+                                    "21.76% от макс. HP",
+                                    "23.04% от макс. HP",
+                                    "24.32% от макс. HP",
+                                    "25.6% от макс. HP",
+                                    "27.2% от макс. HP",
+                                    "28.8% от макс. HP",
+                                    "30.4% от макс. HP"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "Длительность щита",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "Откат долгого нажатия",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Planet Befall",
-                        "Desc": "Brings a falling meteor down to earth, dealing massive <color style='color:#FFE699;'>Geo DMG</color> to opponents caught in its AoE and applying the <color style='color:#FFE699;'>Petrification</color> status to them.<br><br><color style='color:#FFD780;'>Petrification</color><br>Opponents affected by the <color style='color:#FFE699;'>Petrification</color> status cannot move.<br><br><i>The falling meteor punishes the unjust.</i>",
+                        "Name": "Падение кометы",
+                        "Desc": "Призывает гигантский метеорит, который наносит огромный <color style='color:#FFE699;'>Гео урон</color> врагам в радиусе поражения, а также накладывает на них статус <color style='color:#FFE699;'>Окаменение</color>.<br><br><color style='color:#FFD780;'>Окаменение:</color><br>Враги со статусом <color style='color:#FFE699;'>Окаменение</color> не могут двигаться.<br><br><i>Падающая комета карает несправедливость.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Zhongli_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "401.08%",
                                     "444.44%",
@@ -400,47 +400,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Petrification Duration",
+                                "Desc": "Длительность окаменения",
                                 "ParamLevelList": [
-                                    "3.1s",
-                                    "3.2s",
-                                    "3.3s",
-                                    "3.4s",
-                                    "3.5s",
-                                    "3.6s",
-                                    "3.7s",
-                                    "3.8s",
-                                    "3.9s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "3.1 сек.",
+                                    "3.2 сек.",
+                                    "3.3 сек.",
+                                    "3.4 сек.",
+                                    "3.5 сек.",
+                                    "3.6 сек.",
+                                    "3.7 сек.",
+                                    "3.8 сек.",
+                                    "3.9 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек.",
+                                    "4.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -464,56 +464,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Resonant Waves",
-                        "Desc": "When the Jade Shield takes DMG, it will Fortify:<br> · Fortified characters have 5% increased Shield Strength.<br>Can stack up to 5 times, and lasts until the Jade Shield disappears.",
+                        "Name": "Каменная воля",
+                        "Desc": "Полученный при активном Яшмовом щите урон накладывает статус Укрепление:<br> ·  Увеличивает прочность щита персонажа, защищённого Яшмовым щитом, на 5%.<br> ·  Может складываться до 5 раз, и длится до тех пор, пока не исчезнет Яшмовый щит.",
                         "Icon": "UI_Talent_S_Zhongli_05"
                     },
                     {
-                        "Name": "Dominance of Earth",
-                        "Desc": "Zhongli deals bonus DMG based on his Max HP:<br> · Normal Attack, Charged Attack, and Plunging Attack DMG is increased by 1.39% of Max HP.<br> · <color style='color:#FFD780;'>Dominus Lapidis'</color> Stone Stele, resonance, and hold DMG is increased by 1.9% of Max HP.<br> · <color style='color:#FFD780;'>Planet Befall's</color> DMG is increased by 33% of Max HP.",
+                        "Name": "Господство земли",
+                        "Desc": "Чжун Ли наносит дополнительный урон, который зависит от его макс. HP:<br> ·  Урон обычной атаки, заряженной атаки и атаки в падении увеличен на 1,39% от макс. HP.<br> ·  Урон Каменной стелы навыка <color style='color:#FFD780;'>Власть над камнем</color>, её резонанса и долгого нажатия увеличен на 1,9% от макс. HP.<br> ·  Урон навыка <color style='color:#FFD780;'>Падение кометы</color> увеличен на 33% от макс. HP.",
                         "Icon": "UI_Talent_S_Zhongli_06"
                     },
                     {
-                        "Name": "Arcanum of Crystal",
-                        "Desc": "Refunds 15% of the ore used when crafting Polearm-type weapons.",
+                        "Name": "Кристальная судьба",
+                        "Desc": "При ковке древкового оружия возвращает 15% затраченной руды.",
                         "Icon": "UI_Talent_Forge_Pole"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Rock, the Backbone of Earth",
-                        "Desc": "Increases the maximum number of Stone Steles created by <color style='color:#FFD780;'>Dominus Lapidis</color> that may exist simultaneously to 2.",
+                        "Name": "На чём держится земля",
+                        "Desc": "Допускает одновременное существование двух Каменных стел навыка <color style='color:#FFD780;'>Власть над камнем</color>.",
                         "Icon": "UI_Talent_S_Zhongli_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Stone, the Cradle of Jade",
-                        "Desc": "<color style='color:#FFD780;'>Planet Befall</color> grants nearby characters on the field a Jade Shield when it descends.",
+                        "Name": "Колыбель нефрита",
+                        "Desc": "Навык <color style='color:#FFD780;'>Падение кометы</color> накладывает Яшмовый щит на окружающих персонажей.",
                         "Icon": "UI_Talent_S_Zhongli_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Jade, Shimmering through Darkness",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Dominus Lapidis</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Яшмовый блеск",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Власть над камнем</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Zhongli_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Topaz, Unbreakable and Fearless",
-                        "Desc": "Increases <color style='color:#FFD780;'>Planet Befall</color>'s AoE by 20% and increases the duration of Planet Befall's Petrification effect by 2s.",
+                        "Name": "Топаз, несломленный и бесстрашный",
+                        "Desc": "Увеличивает зону поражения навыка <color style='color:#FFD780;'>Падение кометы</color> на 20%, также увеличивает длительность окаменения на 2 сек.",
                         "Icon": "UI_Talent_S_Zhongli_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Lazuli, Herald of the Order",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Planet Befall</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Лазурит, вестник порядка",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Падение кометы</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Zhongli_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Chrysos, Bounty of Dominator",
-                        "Desc": "When the Jade Shield takes DMG, 40% of that incoming DMG is converted to HP for the current character.<br>A single instance of regeneration cannot exceed 8% of that character's Max HP.",
+                        "Name": "Кризос, награда деспота",
+                        "Desc": "Когда Яшмовый щит получает урон, 40% этого урона конвертируется в HP для активного персонажа.<br>Одно восстановление не может превышать 8% от макс. HP персонажа.",
                         "Icon": "UI_Talent_S_Zhongli_04"
                     }
                 ]

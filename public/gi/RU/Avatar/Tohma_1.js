@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Swiftshatter Spear",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "Копьё разрушения",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До четырёх ударов копьём.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Выпад, наносящий урон противникам на пути, на который тратится определённое количество выносливости.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит урон по площади.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "44.393%",
                                     "48.007%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "43.628%",
                                     "47.179%",
@@ -62,27 +62,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
-                                    "26.789%×2",
-                                    "28.969%×2",
-                                    "31.15%×2",
-                                    "34.265%×2",
-                                    "36.446%×2",
-                                    "38.938%×2",
-                                    "42.364%×2",
-                                    "45.79%×2",
-                                    "49.217%×2",
-                                    "52.955%×2",
-                                    "56.693%×2",
-                                    "60.431%×2",
-                                    "64.169%×2",
-                                    "67.907%×2",
-                                    "71.645%×2"
+                                    "26.789% ×2",
+                                    "28.969% ×2",
+                                    "31.15% ×2",
+                                    "34.265% ×2",
+                                    "36.446% ×2",
+                                    "38.938% ×2",
+                                    "42.364% ×2",
+                                    "45.79% ×2",
+                                    "49.217% ×2",
+                                    "52.955% ×2",
+                                    "56.693% ×2",
+                                    "60.431% ×2",
+                                    "64.169% ×2",
+                                    "67.907% ×2",
+                                    "71.645% ×2"
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "67.355%",
                                     "72.838%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "112.746%",
                                     "121.923%",
@@ -122,27 +122,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -184,14 +184,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Blazing Blessing",
-                        "Desc": "Thoma vaults forward with his polearm and delivers a flame-filled flying kick that deals <color style='color:#FF9999;'>AoE Pyro DMG</color>, while also summoning a defensive Blazing Barrier. At the moment of casting, Thoma's Elemental Skill applies <color style='color:#FF9999;'>Pyro</color> to himself.<br>The DMG Absorption of the Blazing Barrier scales off Thoma's Max HP.<br>The Blazing Barrier has the following traits:<br> · Absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.<br> · When a new Blazing Barrier is obtained, the remaining DMG Absorption of an existing Blazing Barrier will stack and its duration will be refreshed.<br><br>The maximum DMG Absorption of the Blazing Barrier will not exceed a certain percentage of Thoma's Max HP.<br><br><i>As a guest from afar, only the most burning passion would allow one to master the pure and precise spear arts of Inazuma. Thoma's mastery, indeed, is not limited to being the \"swiftest-studying student\" or \"a master of the spear,\" but he has imbued his will to protect others and fend off foes into his art as well.</i>",
+                        "Name": "Пылающий покров",
+                        "Desc": "Опираясь на воткнутое в землю копьё, Тома стремительно бьёт ногами перед собой и направляет силу пламени, нанося <color style='color:#FF9999;'>Пиро урон по площади</color>. Также Тома призывает Пылающий щит, который накладывает на него <color style='color:#FF9999;'>эффект Пиро</color>.<br>Поглощение урона щитом зависит от макс. HP Томы.<br>Пылающий щит обладает следующими свойствами:<br> ·  <color style='color:#FF9999;'>Пиро урон</color> поглощается с эффективностью 250%.<br> · Если во время действия одного Пылающего щита получен другой Пылающий щит, то оставшееся поглощение урона старого щита добавится новому щиту, время действия щита обновится.<br><br>Макс. поглощение урона щита не может превышать определённую часть от макс. HP Томы.<br><br><i>Чужеземец может овладеть простым и элегантным инадзумским искусством владения копьём, лишь если в нём ярко пылает огонь почтения. Главное достижение Томы не в том, что освоил это искусство быстрее других и стал настоящим мастером. Важнее, что, веря в важность роли «хранителя», он добавил в это искусство приёмы для сдерживания врага и использование брони.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Tohma_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "146.4%",
                                     "157.38%",
@@ -211,96 +211,96 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield DMG Absorption",
+                                "Desc": "Поглощение урона",
                                 "ParamLevelList": [
-                                    "7.2% Max HP+693.33484",
-                                    "7.74% Max HP+762.67798",
-                                    "8.28% Max HP+837.79968",
-                                    "9.0% Max HP+918.7",
-                                    "9.54% Max HP+1005.37891",
-                                    "10.08% Max HP+1097.83643",
-                                    "10.8% Max HP+1196.07251",
-                                    "11.52% Max HP+1300.08716",
-                                    "12.24% Max HP+1409.88049",
-                                    "12.96% Max HP+1525.45227",
-                                    "13.68% Max HP+1646.80273",
-                                    "14.4% Max HP+1773.93188",
-                                    "15.3% Max HP+1906.83948",
-                                    "16.2% Max HP+2045.52576",
-                                    "17.1% Max HP+2189.99048"
+                                    "7.2% от макс. HP + 693.33484",
+                                    "7.74% от макс. HP + 762.67798",
+                                    "8.28% от макс. HP + 837.79968",
+                                    "9.0% от макс. HP + 918.7",
+                                    "9.54% от макс. HP + 1005.37891",
+                                    "10.08% от макс. HP + 1097.83643",
+                                    "10.8% от макс. HP + 1196.07251",
+                                    "11.52% от макс. HP + 1300.08716",
+                                    "12.24% от макс. HP + 1409.88049",
+                                    "12.96% от макс. HP + 1525.45227",
+                                    "13.68% от макс. HP + 1646.80273",
+                                    "14.4% от макс. HP + 1773.93188",
+                                    "15.3% от макс. HP + 1906.83948",
+                                    "16.2% от макс. HP + 2045.52576",
+                                    "17.1% от макс. HP + 2189.99048"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "Длительность щита",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Max Shield DMG Absorption",
+                                "Desc": "Макс. поглощение урона",
                                 "ParamLevelList": [
-                                    "19.6% Max HP+1887.41992",
-                                    "21.07% Max HP+2076.18823",
-                                    "22.54% Max HP+2280.68701",
-                                    "24.5% Max HP+2500.91675",
-                                    "25.97% Max HP+2736.87695",
-                                    "27.44% Max HP+2988.56787",
-                                    "29.4% Max HP+3255.98975",
-                                    "31.36% Max HP+3539.14209",
-                                    "33.32% Max HP+3838.0249",
-                                    "35.28% Max HP+4152.63867",
-                                    "37.24% Max HP+4482.98291",
-                                    "39.2% Max HP+4829.05811",
-                                    "41.65% Max HP+5190.86426",
-                                    "44.1% Max HP+5568.40039",
-                                    "46.55% Max HP+5961.66748"
+                                    "19.6% от макс. HP + 1887.41992",
+                                    "21.07% от макс. HP + 2076.18823",
+                                    "22.54% от макс. HP + 2280.68701",
+                                    "24.5% от макс. HP + 2500.91675",
+                                    "25.97% от макс. HP + 2736.87695",
+                                    "27.44% от макс. HP + 2988.56787",
+                                    "29.4% от макс. HP + 3255.98975",
+                                    "31.36% от макс. HP + 3539.14209",
+                                    "33.32% от макс. HP + 3838.0249",
+                                    "35.28% от макс. HP + 4152.63867",
+                                    "37.24% от макс. HP + 4482.98291",
+                                    "39.2% от макс. HP + 4829.05811",
+                                    "41.65% от макс. HP + 5190.86426",
+                                    "44.1% от макс. HP + 5568.40039",
+                                    "46.55% от макс. HP + 5961.66748"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Crimson Ooyoroi",
-                        "Desc": "Thoma spins his polearm, slicing at his foes with roaring flames that deal <color style='color:#FF9999;'>AoE Pyro DMG</color> and weave themselves into a Scorching Ooyoroi.<br><br><color style='color:#FFD780;'>Scorching Ooyoroi</color><br>While Scorching Ooyoroi is in effect, the active character's Normal Attacks will trigger Fiery Collapse, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> and summoning a Blazing Barrier.<br>Fiery Collapse can be triggered once every 1s.<br><br>Except for the amount of DMG they can absorb, the Blazing Barriers created in this way are identical to those created by Thoma's Elemental Skill, Blazing Blessing:<br> · Absorbs <color style='color:#FF9999;'>Pyro DMG</color> 250% more effectively.<br> · When a new Blazing Barrier is obtained, the remaining DMG Absorption of an existing Blazing Barrier will stack and its duration will be refreshed.<br><br>The maximum DMG Absorption of the Blazing Barrier will not exceed a certain percentage of Thoma's Max HP.<br><br>If Thoma falls, the effects of Scorching Ooyoroi will be cleared.<br><br><i>\"I will not forget my initial promise. Let this burning flame protect those I cherish, and may it never be extinguished.\"</i>",
+                        "Name": "Багровый оёрой",
+                        "Desc": "Тома вращает копьём, обдавая врагов потоками жаркого пламени, которые наносят <color style='color:#FF9999;'>Пиро урон по площади</color> и создают Оёрой огня.<br><br><color style='color:#FFD780;'>Оёрой огня</color><br>Обычные атаки активного персонажа под действием Оёроя огня активируют Огненный разрыв, который наносит <color style='color:#FF9999;'>Пиро урон по площади</color>, и призывают Пылающий щит.<br>Огненный разрыв может возникнуть только раз в секунду.<br><br>Созданный щит идентичен Пылающему покрову, созданному элементальным навыком Томы, во всём, кроме поглощения урона.<br> ·  <color style='color:#FF9999;'>Пиро урон</color> поглощается с эффективностью 250%.<br> ·  Если во время действия одного Пылающего щита получен другой Пылающий щит, то оставшееся поглощение урона старого щита добавится новому щиту, время действия щита обновится.<br><br>Макс. поглощение урона щита не может превышать определённую часть от макс. HP Томы.<br><br>Если Тома погибает, то эффект Оёроя огня пропадает.<br><br><i>«Я никогда не забуду данное мной обещание. Пусть это пламя укроет дорогих мне людей, пусть оно вовек не погаснет».</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Tohma_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "88.0%",
                                     "94.6%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fiery Collapse DMG",
+                                "Desc": "Урон Огненного разрыва",
                                 "ParamLevelList": [
                                     "58.0%",
                                     "62.35%",
@@ -340,87 +340,87 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shield DMG Absorption",
+                                "Desc": "Поглощение щита",
                                 "ParamLevelList": [
-                                    "1.144% Max HP+110.03398",
-                                    "1.23% Max HP+121.03891",
-                                    "1.316% Max HP+132.96092",
-                                    "1.43% Max HP+145.8",
-                                    "1.516% Max HP+159.55617",
-                                    "1.602% Max HP+174.2294",
-                                    "1.716% Max HP+189.81972",
-                                    "1.83% Max HP+206.3271",
-                                    "1.945% Max HP+223.75157",
-                                    "2.059% Max HP+242.09312",
-                                    "2.174% Max HP+261.35175",
-                                    "2.288% Max HP+281.52744",
-                                    "2.431% Max HP+302.62021",
-                                    "2.574% Max HP+324.63007",
-                                    "2.717% Max HP+347.55701"
+                                    "1.144% от макс. HP + 110.03398",
+                                    "1.23% от макс. HP + 121.03891",
+                                    "1.316% от макс. HP + 132.96092",
+                                    "1.43% от макс. HP + 145.8",
+                                    "1.516% от макс. HP + 159.55617",
+                                    "1.602% от макс. HP + 174.2294",
+                                    "1.716% от макс. HP + 189.81972",
+                                    "1.83% от макс. HP + 206.3271",
+                                    "1.945% от макс. HP + 223.75157",
+                                    "2.059% от макс. HP + 242.09312",
+                                    "2.174% от макс. HP + 261.35175",
+                                    "2.288% от макс. HP + 281.52744",
+                                    "2.431% от макс. HP + 302.62021",
+                                    "2.574% от макс. HP + 324.63007",
+                                    "2.717% от макс. HP + 347.55701"
                                 ]
                             },
                             {
-                                "Desc": "Shield Duration",
+                                "Desc": "Длительность щита",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Scorching Ooyoroi Duration",
+                                "Desc": "Длительность Оёроя огня",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек.",
+                                    "20.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -444,56 +444,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Imbricated Armor",
-                        "Desc": "When your current active character obtains or refreshes a <color style='color:#FFD780;'>Blazing Barrier</color>, this character's Shield Strength will increase by 5% for 6s.<br>This effect can be triggered once every 0.3s seconds. Max 5 stacks.",
+                        "Name": "Перекрывающая броня",
+                        "Desc": "Когда ваш активный персонаж получает или обновляет <color style='color:#FFD780;'>Пылающий щит</color>, прочность щита этого персонажа повышается на 5% в течение 6 сек.<br>Этот эффект может возникнуть раз в 0,3 сек. и складывается до 5 раз.",
                         "Icon": "UI_Talent_S_Tohma_05"
                     },
                     {
-                        "Name": "Flaming Assault",
-                        "Desc": "DMG dealt by <color style='color:#FFD780;'>Crimson Ooyoroi</color>'s Fiery Collapse is increased by 2.2% of Thoma's Max HP.",
+                        "Name": "Пламенная атака",
+                        "Desc": "Урон, наносимый Огненным разрывом <color style='color:#FFD780;'>Багрового оёроя</color>, увеличивается на 2,2% от макс. HP Томы.",
                         "Icon": "UI_Talent_S_Tohma_06"
                     },
                     {
-                        "Name": "Snap and Swing",
-                        "Desc": "When you <color style='color:#FFD780;'>fish</color> successfully in Inazuma, Thoma's help grants a 20% chance of scoring a double catch.",
+                        "Name": "Замах и заброс",
+                        "Desc": "Тома помогает путешественни{F#це}{M#ку} с <color style='color:#FFD780;'>рыбалкой</color> в Инадзуме, давая {F#ей}{M#ему} 20% шанс получить двойной улов.",
                         "Icon": "UI_Talent_S_Tohma_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "A Comrade's Duty",
-                        "Desc": "When a character protected by Thoma's own <color style='color:#FFD780;'>Blazing Barrier</color> (Thoma excluded) is attacked, Thoma's own <color style='color:#FFD780;'>Blazing Blessing</color> CD is decreased by 3s, while his own <color style='color:#FFD780;'>Crimson Ooyoroi</color>'s CD is decreased by 3s.<br>This effect can be triggered once every 20s.",
+                        "Name": "Долг друга",
+                        "Desc": "Когда персонаж под защитой <color style='color:#FFD780;'>Пылающего щита</color> Томы, но кроме него самого, получает удар, время отката <color style='color:#FFD780;'>Пылающего покрова</color> и <color style='color:#FFD780;'>Багрового оёроя</color> Томы уменьшается на 3 сек.<br>Этот эффект может возникнуть раз в 20 сек.",
                         "Icon": "UI_Talent_S_Tohma_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "A Subordinate's Skills",
-                        "Desc": "<color style='color:#FFD780;'>Crimson Ooyoroi</color>'s duration is increased by 3s.",
+                        "Name": "Проницательность слуги",
+                        "Desc": "Длительность <color style='color:#FFD780;'>Багрового оёроя</color> увеличивается на 3 сек.",
                         "Icon": "UI_Talent_S_Tohma_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Fortified Resolve",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Blazing Blessing</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Твёрдая решимость",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Пылающий покров</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Tohma_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Long-Term Planning",
-                        "Desc": "After using <color style='color:#FFD780;'>Crimson Ooyoroi</color>, 15 Energy will be restored to Thoma.",
+                        "Name": "Долгосрочный план",
+                        "Desc": "Использование навыка <color style='color:#FFD780;'>Багровый оёрой</color> восстанавливает 15 ед. энергии Томы.",
                         "Icon": "UI_Talent_S_Tohma_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Raging Wildfire",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Crimson Ooyoroi</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Бушующий пожар",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Багровый оёрой</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Tohma_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Burning Heart",
-                        "Desc": "When a <color style='color:#FFD780;'>Blazing Barrier</color> is obtained or refreshed, the DMG dealt by all party members' Normal, Charged, and Plunging Attacks is increased by 15% for 6s.",
+                        "Name": "Горячее сердце",
+                        "Desc": "При получении или обновлении <color style='color:#FFD780;'>Пылающего щита</color> урон обычных атак, заряженных атак и атак в падении всех членов отряда на 6 сек. повышается на 15%.",
                         "Icon": "UI_Talent_S_Tohma_04"
                     }
                 ]

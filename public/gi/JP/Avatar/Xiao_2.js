@@ -4,463 +4,463 @@ var _AvatarFetterConfig_ = {
     "26": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Xiao may have the appearance of a young man, but his true age is something over two thousand years.<br>Fortunately, people do not tend to underestimate him on the basis of his appearance — one only needs to spend a short time with Xiao to clarify that he is not someone to be trifled with.<br>Xiao is a man of few words. He is highly dangerous, and has the most piercing gaze you've ever seen.<br>He enjoys a formidable reputation and high level of seniority among the adepti, but is relatively unknown in the mortal realm.<br>This is inevitable. Xiao is not one of those popular deities to whom people pray for wealth and protection, nor is he a mystical sage of Jueyun Karst to whom pilgrims flock in search of divine wisdom.<br>No... If any mortal witnesses Xiao unleashing his true power, it is certain to be under the direst of circumstances — and they will be extremely lucky if they survive the ordeal.<br>This is not because Xiao seeks to harm people. Rather, since Xiao wages a constant war against dark forces powerful enough to devour Liyue in its entirety, any bystanders who witness him in the heat of battle are likely to end up as collateral damage.<br>Not that this is a secret worth going around silencing witnesses for.",
+                "Title": "キャラクター詳細",
+                "Content": "見た目は少年ではあるが、魈の実年齢はすでに2000歳を超えている。<br>だが、見た目で彼を見下す者はいない。彼が只者ではないと、誰もが肌で感じ取れるからである。<br>——危険、無口、刃のような鋭い眼差し。<br>世代も声望も仙人の中では上位であるが、人間の間での名声はあまり高くないようだ。<br>なにせ、彼は幸福や金運をもたらすような仙人ではない上に、絶雲の間で暮らす仙道の秘密を象徴する衆仙でもない。<br>仙力を使う魈を見た人物がいるというのなら、おそらくその人は生と死の瀬戸際に立たされ、極めて危険な状態だったのだろう。<br>それは決して、魈が人に危害を加えているわけではなく——魈がいつも璃月の灯りを呑み込まんとする闇と戦っているからだ。一般人がその戦闘を目撃したのなら、多少の影響を受けるのは避けられないだろう。<br>もちろん、それは口封じを理由に殺されるような秘密ではない。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "What exactly is Xiao wrestling with?<br>The tactful answer would be old grudges, unfulfilled dreams, the lamentations of the vanquished...<br>The unmitigated truth is that Xiao fights against the remnants of the defeated gods from the Archon War, which took place prior to the rise of The Seven.<br>Morax defeated those gods and buried their remains beneath the rocks of the earth.<br>However, gods are immortal. Their consciousness may diminish, but their power and hatred will always remain and spread like poison, relentlessly stirring up chaos for the world and its inhabitants.<br>Liyue's rulers, who are aware of the truth regarding Xiao, refer to him in his millennia-long experience as the \"Bane of All Evil.\" <br>The war he fights can never be won, and will never come to an end.<br>It is also an invisible war that no one will ever witness or thank him for.",
+                "Title": "キャラクターストーリー1",
+                "Content": "魈は一体何と戦っているか？<br>真相を婉曲的に表現するのであれば、過去の憎しみ、実現できなかった願望、敗者の嘆きと言えるだろう。<br>直接的な言い方をすれば、七神制度が確立される前の「魔神戦争」の中で敗れた魔神の残滓だ。<br>それらはモラクスに敗れ、様々な盤石の下に鎮圧された。<br>しかし、魔神というのは不滅の体を持っている。その意識は消えども、力と憎しみは沈泥化し、その穢れが民の暮らしを徐々に侵すのだ。<br>「靖妖儺舞」——真実を知る璃月の実権者は、魈が経歴してきた幾千の戦いをそう呼ぶ。<br>それらの戦闘には勝者がいない、終わりもない。<br>魈の戦いに立ち会う人もいなければ、彼に感謝する人もいないのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Xiao is not this yaksha's true name, but a name given to him in the interests of his own protection.<br>Back in a younger, more naive time, a god had gotten a hold of Xiao's weakness and forced him to serve as their bloodhound, in which capacity he was forced to perform cruel and violent acts.<br>Many died at his hand, many hopes were crushed, and he was even forced into devouring his victims' dreams. As much as it pained him to do this, he was helpless to resist.<br>Finally, on the battlefield of the Archon War, Morax, the Geo Archon, had a fateful encounter with the yaksha's master.<br>The current state of the world has already revealed the results of that battle.<br>Rex Lapis liberated the yaksha and gave him the name \"Xiao.\" <br>\"In the fables of another land, the name Xiao is that of a spirit who encountered great suffering and hardship. He endured much suffering, as you have. Use this name from now on.\"",
+                "Title": "キャラクターストーリー2",
+                "Content": "「魈」というのはこの夜叉の真名ではなく、安全のためにと、とある人が付けた偽りの名である。<br>かつて、若く何も知らなかった彼は魔神に弱点を突かれ、その支配下に置かれた後、あらゆる残虐な行為を強要させられてきた。<br>彼は数多の人を殺め、理想を踏みにじった——敗者の「夢」を無理やり飲み込むことさえあった。彼は苦しんでいた。しかし、体が思いどおりにならない彼は逃げる術がなかった。<br>やがて魔神戦争の戦場で、岩神モラクスが夜叉を支配する魔神と出会った。<br>歴史にはこの戦争の勝敗が記されている。<br>「岩王帝君」は夜叉を解放し、彼に「魈」という名を与えた。<br>「異邦の伝説で、魈というのは数多の苦難や試練を経験した鬼怪という意味だ。お前はまさにそのようである。今後、その名を使うと良い。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "To repay his debt of gratitude to the Geo Archon, Xiao shouldered the burden of protecting Liyue in the millennia that followed.<br>His past of service under the evil god had rid Xiao of his innocence and gentleness. All that remained within him was the means to kill and the weight of his sins.<br>The only way he could be of service to mortals was in doing battle.<br>But what could people do for him in return?<br>No ordinary person would ever stop to ask such a question. The sight of Xiao, even far off in the distance, was intimidating enough to send people instantly running for their lives.<br>That said... if ever someone did want to show some appreciation for Xiao, there is perhaps one thing they could try.<br>There is a certain secret agent of the Qixing who is tasked with supporting Xiao in subduing demons. That secret agent runs a front organization called the Wangshu Inn.<br>Occasionally, Xiao stops by the inn for a bowl of Almond Tofu, and if you could see the look on his face when he eats it... there's no mistaking it — he clearly loves the stuff.<br>Nonetheless, it is not the sweet taste that Xiao hankers after. It's the texture he finds irresistible — apparently, it's very similar to that of the dreams he used to devour.",
+                "Title": "キャラクターストーリー3",
+                "Content": "岩神に恩返しするため、魈は璃月を守ることにした。<br>邪悪な魔神に支配された長い年月の中で、かつて持っていた無邪気さと優しさは消え失せ、今の彼には殺戮の腕と殺業しか残っていない。<br>戦うことは、唯一彼が璃月の人々のためにできることだ。<br>では、彼のために人々ができることはあるのだろうか？<br>普通の人間なら、こういった発想にはまず至らないだろう。なぜなら彼が放つ空気に怯えて逃げてしまうからだ。<br>しかし…彼に感謝を伝えたい人がいるのなら、ひとついい話がある。<br>魈の降魔を支援する七星の部下は、表では「望舒」という名の旅館を経営している。<br>魈はたまにそこで杏仁豆腐を食べているのだ。彼が杏仁豆腐を食べる時に浮かべる表情を見ると、本当に好きなのだろうと分かる。<br>ただ魈はこの甘さにハマっているわけではない、この「食感」がかつての「夢」と似ているのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "What exactly is Xiao wrestling with?<br>To those in Liyue's corridors of power, Xiao's battle is against the evil manifestations produced by the remnants of defeated gods.<br>However, if you asked Xiao the same question, he may well give you an entirely different answer.<br>Xiao was once enslaved by an evil god and suffered immensely under their rule until finally regaining his freedom thanks to Rex Lapis.<br>Xiao's powers were highly regarded by the adepti and he seemed to vanquish all manner of evil demons with consummate ease.<br>But the evil gods also held immense power, and their lust for revenge ran deeper than mere mortals could ever contemplate. Xiao relentlessly slaughtered the endless, impure manifestations of their vengeful souls, but in doing so, he caused them to fracture. Eventually, these fragments of their hatred were able to taint Xiao's own soul.<br>The only way to eradicate such hatred is to accept the karmic debt it brings. The magnitude of the bad karma Xiao has accumulated over the years is enough to consume flesh, bone, and soul alike.<br>And yet, Xiao does not feel any hatred. Having lived for over two thousand years, no single karmic debt constitutes anything more than a fleeting memory.<br>No grudge can last a thousand years, nor is any debt so great that it cannot be paid off in this time.<br>Xiao has spent many long years alone.<br>But his battles have never been in vain.<br>Because ultimately, the one with whom Xiao wrestles is himself.",
+                "Title": "キャラクターストーリー4",
+                "Content": "魈は一体何と戦っているのか？<br>彼は魔神の残滓が引き起こす現象と戦っていると、璃月の実権者はそう考えている。<br>しかし魈本人に聞くと、答えはそうでないかもしれない。<br>かつての魈は邪悪な魔神に使役され、嬲られていた。岩王帝君に出会い、救われ、ようやく自由を取り戻した。<br>魈の仙力は仙人の間でも上位であり、妖魔の退治は彼にとって難しいことではない。<br>ただ、魔神の執念は強力で、その残骸から生まれた不浄なるものを倒していくうちに、飛び散った穢れがどんどん魈の精神を侵していく。<br>それでも穢れを消すために、それらの「業障」を背負わなければならない。長年溜まり続けた業は心を焼き、骨を蝕むほど魈の肉体を苦しめた。<br>だが、魈は何かに憎しみを抱いてなどいない。2000年を超えた命にとって、全ては瞬く間に消えてしまうものなのである。<br>千年も晴れぬ憎しみはなく、千年かけて返しきれぬ恩もない。<br>長い命の旅で己と共にいるのは、己だけだ。<br>魈の戦いには意味がある。<br>彼はずっと、自分自身と戦っているのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "What does Xiao fight against?<br>The Traveler understands very well that Xiao fights against the darkness that threatens Liyue. He fights to defend Liyue.<br>But who will defend him?<br>There was once when most of Xiao's strength was spent fighting from dusk till dawn, with him emerging victorious by a mere hair.<br>The reeds in the fields had been sliced to ribbons in the fierce fighting. Plucking his spear from where it had been planted in the ground, Xiao began the trek home.<br>Well, one says \"home\" — yet, where did Xiao have to return to? He was merely leaving the battlefield.<br>Long exhausted, Xiao felt the divine hatred that tainted his body take effect.<br>Limitless hate flooded his senses, and he fell to the ground in agony.<br>But it was also at that moment that the pain vanished without warning.<br>This was not by Xiao's own strength, for he had been rescued by the sound of a flute.<br>The clear, lovely sound of the flute came over the mountains and rivers, carried on the wind to where he lay.<br>And clear it continued to ring till the first light of dawn brought with it the startled flight of distant birds.<br>It protected Xiao, massaging his wild senses, and giving him a moment's peace.<br>Who was playing this music? Xiao was curious but did not pursue the matter. For he already had something approaching an answer.<br>The last person who could help him was one of The Seven themselves. So this person, too, must be—",
+                "Title": "キャラクターストーリー5",
+                "Content": "魈は一体何と戦っているのか？<br>旅人はよく理解している、魈が璃月の人々を脅かす暗黒と戦い、璃月を守っている事を。<br>ならば、誰が魈を守ってあげるのだろうか？<br>かつて、一夜の戦いのうちに力を使い果たした魈は敗走寸前に陥ったことがあった。<br>激戦により荻花の海のほとんどが吹き飛ばされた後、魈は地に刺さる槍を抜いて帰ろうとする。<br>帰ると言えども、それといって帰るような場所などはなく、ただ戦場から去るだけ。<br>疲れ果てた魈は、その身を蝕む魔神の怨念により発作を起こす寸前であった。<br>奥底から無限に湧き上がる憎しみが魈を絡めとり、それに抵抗するたびに、さらに激烈な苦痛が彼に襲い掛かるのだ。やがて、魈は苦痛のあまり荻花の茂みに倒れた。<br>しかし、なぜか魈を苦しめる痛みが突如消える。<br>魈自身が邪念を抑えたのではない、謎の笛の音が彼を苦痛から解放し、救ったのだ。<br>澄んだ音色は、蜒々たる大地を撫で、磐岩に守られながら、そよ風に乗りここへやって来た。<br>夜明けの光と鳥の羽ばたきと共に、笛の音は段々とはっきりと聞こえるようになった。<br>笛に乗せた力は、魈の心を落ち着かせ、彼を守護し、しばしの安寧をもたらした。<br>助けてくれたのは誰なのか？魈は気になったが、深く追及することをやめた。何故なら、彼の心には漠然とした心当たりがあったからだ。<br>かつて、彼を助けた力を持った者、それは俗世に君臨した七柱の神の一人だった。そして、今回もおそらくーー",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Ode to Windborne Wraith",
-                "Content": "A scholar of the Sumeru Akademiya once did folklore studies in Liyue, the result of which was a book called \"Tour of the Land of Liyue,\" with separate editions being available in Sumeru and Liyue.<br>\"Hidden Diamond and Cloudy Moon: Wonders and Folklores of Liyue\" is the version available in Liyue, and has had many mystical and magical portions removed.<br>The \"Ode to Windborne Wraith\" is one of the mystical chapters that remain recorded within the complete version at the Akademiya.<br>The document mentions that though the yaksha were mighty and upright among the adepti, they were bound by their own karma to suffer great horrors and tribulations. As such, they wandered the land in a state of unending suffering.<br>The chapter lists many methods of comforting the yaksha, such as food offerings, holy chants, and the like. These would appease the yaksha and help them to continue defending the peace.<br>As noble warriors among adepti, the yaksha would often descend upon the battlefield in person. However, as conflicts grew over the millennia, they have almost been wiped out. Today, large statues of the yaksha subduing demons remain within Liyue's borders, but they have had their features destroyed.<br>By the by, the language used in that text was so meandering, and its contents so dense, that it sold far fewer copies than the Teyvat Travel Guide and the international cultural summaries written by El Musk.",
+                "Title": "『空遊餓鬼布施法』",
+                "Content": "スメール教令院の学者が璃月の民俗に関する研究を行った。研究の結果は『琉璃岩間国土紀行』というスメールと璃月で2種の版が存在する本にまとめられている。<br>その内、璃月版は『匣中琉璃雲間月』へと書名を変え、巫術と神秘的な内容が大量に削除されている。<br>『空遊餓鬼布施法』に関する内容は、スメール教令院が蔵する完全版にだけ保留されている。<br>本によると、「仙衆夜叉」は凄まじい仙力と威厳を持つが、「業障」を背負うゆえに多大な苦しみと恐怖を経験しており、それは幾千万年も消えぬ空遊餓鬼の苦しみである。<br>また本には夜叉仙人をなだめる方法——例えば食の奉納、妙音による布施などが書かれている。これらの仕来りをなすと、夜叉は喜色を浮かべ、人々の平安を守ってくれる。<br>仙人の貴族たる夜叉は戦いが得意で、常に戦将が如き姿で自ら戦場を駆ける。しかし、この千年近くは戦乱が多く、夜叉一族も滅亡寸前の危機に陥っている。璃月地域には未だに降魔の夜叉の巨像が残っているが、既にその顔は無惨にも破壊されている。<br>ちなみに、スメールの学者が書いた内容はとても難解であったため、『匣中琉璃雲間月』の人気は、『テイワット観光ガイド』とエル · マスクの書いた各国の風土記ガイドには全く及ばなかった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "All adepti are known as the \"mighty and illuminated\" adepti, and this \"illumination\" refers to the light of a third \"eye\" that they possess: a Vision.<br>But do adepti receive their Visions as a form of acknowledgment from Celestia, like humans do?<br>Xiao no longer remembers the moment he received his Vision. To humans, this would be an unforgettable event. But for him, this was just the beginning of his endless battle.<br>The thing that Xiao truly cannot forget is something different.<br>There are a great many human festivals, and few remember the stories behind them.<br>The greater part of these days coincide with occasions where man-eating monsters were defeated by the adepti host. People imitated their deeds and staged exorcism rituals to remember their ancient heroism, with these practices eventually evolving into celebratory festivals.<br>The hatred and residual might of many of the gods defeated by Morax throughout Liyue will sometimes erupt with abnormal force amid their half-awake, half-dreaming state. Among them, the eruption that takes place during the Lantern Rite is the most extreme in scale.<br>Xiao has his mission to perform the time-honored \"Nuo Dance of Evil Conquering,\" and so he fights night and day during the Lantern Rite. Thus, he has come to hate it.<br>Now, Xiao did not consider battle dangerous. It was due to his hard work that Liyue was kept safe. People lit their lanterns, and the blessed lights shone across the night sky and the nearshore.<br>At that moment, another special feeling blossomed in Xiao's heart. Loneliness? Peace? Or was it his fears for the future? The young-seeming adeptus searched his heart, only to find no answers.",
+                "Title": "神の目",
+                "Content": "仙人の全称は「三眼五顕仙人」である。「三眼」とは、生まれつきある両目とは別の「神の目」のことを指す。<br>仙人が神の目を授かることは、人間がそれを授かる時と同じ感覚なのだろうか？<br>その時のことについて、魈は既に忘れている。人間にとっては一生忘れられない特別な瞬間かもしれないが、魈にとっては無尽の戦いの前奏に過ぎないのだ。<br>魈が本当に忘れられないのは、別の瞬間だった。<br>世の祭りには喜ばしい物が多いが、その背景にある物語を覚えている者はほとんどいない。<br>祭りの大半は、人を喰らう怪物が仙人によって退治された日だ。人々は仙人を模倣し、英雄を記念して妖魔を払う儀式を行う、それが徐々に祝祭へと発展したのだ。<br>モラクスに鎮圧された璃月各地の魔神は、時に異様な怒りと憎しみを爆発させる。その中でも、海灯祭の夜は常軌を逸していた。<br>命令を受けた魈は「靖妖儺舞」を行い、海灯祭の夜に魑魅魍魎と殺し合う。魈が海灯祭を嫌っているのは、それが原因なのだろう。<br>だが、魈は決して戦いを恐れない。何故なら、彼の努力によって、璃月は平和を保つことが出来ているから。人々は海灯を町中に掛け、祝福の光は夜空と海を明るく映した。<br>この瞬間、魈の心の中にも特別な感情が湧き上がる。<br>寂しさ？安心？それとも、未来への恐怖？<br>少年の姿をした仙人は自分に問い掛けたが、答えは見つからなかった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "If you awake to a knife at your throat, if monsters dig their claws into you, if death comes knocking at your door... Call out my name. Adeptus Xiao. I will be here when you call.",
+                "Title": "初めまして…",
+                "Content": "王難、賊難、火難、水難、羅刹難、茶枳尼鬼難、毒薬難の際は我が名を呼びたまえ。<br>「三眼五顕仙人」——「魈」、召喚に応じ参上。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Idleness",
-                "Content": "Reduced to just standing around... How absurd.",
+                "Title": "世間話 · 暇",
+                "Content": "こんな風に暇を持て余すことになるとは…笑えるな。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Wandering Spirits",
-                "Content": "The damned will sooner die again than lay a hand on me.",
+                "Title": "世間話 · 彷徨う魂",
+                "Content": "荒野に彷徨う魂、我を傷つけられると思うな。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Corruption",
-                "Content": "Grrgh... Those memories, so dark...",
+                "Title": "世間話 · 侵食",
+                "Content": "グルルルッ——！フン、嫌なことを思い出してしまった。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Demons do not stop for the rain. Move.",
+                "Title": "雨の日…",
+                "Content": "魔物は雨だからって休んだりしない。行くぞ。",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "The rain stopped? I don't concern myself with the weather.",
+                "Title": "雨上がり…",
+                "Content": "晴れた？…我は天気など気にしないぞ。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Many mortals fear lightning... Incomprehensible. Fear of something so common.",
+                "Title": "雷の日…",
+                "Content": "雷を恐れる凡人は結構いる…我には理解できない。珍しくもなんともないことじゃないか。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Once the snow is thick enough, we can eat it...",
+                "Title": "雪の日…",
+                "Content": "雪が積もったら、それを握って食えるな…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "We're wasting time. Let's go.",
+                "Title": "おはよう…",
+                "Content": "そろそろ出発するぞ。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Lunch... We'll go back to Wangshu Inn.",
+                "Title": "こんにちは…",
+                "Content": "昼餉か…望舒旅館に戻るぞ。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Night... When the darkness comes to envelop you. Don't stay outside.",
+                "Title": "こんばんは…",
+                "Content": "夜とは…不吉なものが最も活発になる時間だ。出かけないほうがいいぞ。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Go. I'll be here.",
+                "Title": "おやすみ…",
+                "Content": "行ってくるといい、我はここでお前を待っている。",
                 "Tips": []
             },
             {
-                "Title": "About Xiao: Inhuman",
-                "Content": "I'm far from human. I can't make much of human emotions.",
+                "Title": "魈自身について · 人間ではない",
+                "Content": "我は人間ではない、人間の感情はあまり理解できない。",
                 "Tips": []
             },
             {
-                "Title": "About Xiao: Liyue",
-                "Content": "Liyue is changing. Rapidly... Forget it. It means nothing to me.",
+                "Title": "魈自身について · 璃月",
+                "Content": "近頃の璃月の変化はあまりにも早い…まぁいい、慣れるつもりもないからな。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Warnings",
-                "Content": "If a day comes where even you are taken by the darkness, it will be up to me...",
+                "Title": "警告について…",
+                "Content": "いつか、お前まで闇に墜ちる時が来たら、その時は我が——",
                 "Tips": []
             },
             {
-                "Title": "About Us: Trust",
-                "Content": "Do not fall prey to the darkness. I have no mercy.<br>Though, perhaps you can stand your ground alone.",
+                "Title": "信頼について…",
+                "Content": "穢されるな、その時我は手加減しないぞ。<br>…無論、「お前」なら、揺るぎはしないだろうが。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Drowsiness",
-                "Content": "Who's there? Oh... You think I sleep? You have no respect for the ways of the adepti.",
+                "Title": "眠たさについて…",
+                "Content": "っ！？誰だ！…ん？我が立ったまま寝てたと？仙人を愚弄するか！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Lantern Rite",
-                "Content": "The Lantern Rite? The time for humans to discard their glowing trash into the sea has returned... How childish...<br>Though, if you insist... I will go with you.",
+                "Title": "海灯祭について…",
+                "Content": "海灯祭？また凡人が光るゴミを海に流す時期か…なぜこうも稚拙なのか。<br>ただ、お前が退屈しているというのなら、付き合ってやらんこともないぞ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision: Desires",
-                "Content": "Visions? Desire? Ha. Do not judge adepti by your mortal ideals. I have no desire.",
+                "Title": "「神の目」について · 欲望",
+                "Content": "「神の目」、欲望？ふんっ、凡人の基準で仙人を測るな。我に欲望などない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "About the Vision: Reasons",
-                "Content": "Hiding? I'm hiding nothing. I just won't speak of desire to others.<br>Do you mortals not have a rule about spoken wishes never coming true? Hm? What do you mean that's not the same?",
+                "Title": "「神の目」について · 理由",
+                "Content": "隠すつもりはないが、欲望を他人に教えるべきではない。<br>人間も願い事を他人に教えたら叶わなくなるという習わしがあるじゃないか…ん？全然違う？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I deal in death. If you cannot bring yourself to kill — speak my name.",
+                "Title": "シェアしたいこと…",
+                "Content": "…殺戮は我の専門分野だ。お前が殺せない時、我を呼ぶといい。",
                 "Tips": []
             },
             {
-                "Title": "Interesting things",
-                "Content": "Dihua Islet was once deserted.<br>Though that was many decades... no, centuries ago...",
+                "Title": "興味のあること…",
+                "Content": "荻花洲、かつて一度荒れ果てた地だ。<br>それは数年前…いや、数百年前のことだがな。",
                 "Tips": []
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Can I ask... Zhongli — what does he do with his days? Huh? Birds, antiques, flowers...<br>Hmm... What deeper meaning do they hold?",
+                "Title": "鍾離について…",
+                "Content": "うむ…質問だが、鍾離様は普段何を…ん？鳥の散歩？花見？骨董鑑賞？<br>そんなことして、一体どんな深意が…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Beidou? I have nothing to do with her. Though there is such a thing as the leviathan. As a mere human, she has proven her power in defeating Haishan.",
+                "Title": "北斗について…",
+                "Content": "北斗か？彼女とは特に交流はないが、冥海の巨獣の件は事実だろう。「海山」を倒したその実力は認めている。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baizhu",
-                "Content": "You want... Baizhu to make a medicine to take away my pain? I understand your intentions, but mortal medicine has no effect on adepti.",
+                "Title": "白朮について…",
+                "Content": "…痛みを和らげる薬を白朮に頼んで作ってもらうと？ははっ…気持ちはありがたいが、凡人の薬は仙人には効かんのだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "Hu Tao? Her liveliness is irritating. Fortunately, she is also humorous, so you need not worry about her growing into a boring human.",
+                "Title": "胡桃について…",
+                "Content": "胡桃？あやつは困るほど元気だな。幸い、彼女は面白いから、つまらない人間になる心配はなさそうだが。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Venti? So that's the name he goes by. His tunes are... forget it.",
+                "Title": "ウェンティについて…",
+                "Content": "ウェンティ…？なるほど、ウェンティと言うのだな。彼の奏でる曲は…いや、なんでもない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Ganyu is neither mortal nor illuminated beast. Wandering both the mortal and adepti realms with duty as her sole guide, it was inevitable that she would become perplexed... What? Me? You believe a yaksha who knows nothing more than how to massacre countless souls and emerge unscathed is a suitable mentor for such an individual? ...Your mind occupies a very different world from that which your body inhabits.",
+                "Title": "甘雨について…",
+                "Content": "甘雨は仙獣でも凡人でもない、仙と人間の世界を渡り歩き、己が責務を頼りに自我を保っている、それ故迷うのも当然だ。…我？殺戮と生きることしか知らない夜叉が瑞獣を導けと？…馬鹿げた話だな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "It seems Shenhe places a great deal of trust in you. Well, how could she not. There are few people in the world as kind and good-natured as you.",
+                "Title": "申鶴について…",
+                "Content": "申鶴はかなりお前を信頼しているようだな。それもそのはず。何せお前のようにお人よしで温かい者はそういない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "I've heard that she once investigated The Chasm, following the trail of the Millelith. If she can investigate mysteries like that on her own, she must be someone of rare skill.",
+                "Title": "夜蘭について…",
+                "Content": "千岩軍が層岩巨淵に残した痕跡を、そいつは一人で調査したと聞いた。単独で真相を追い求めるとは、腕の立つ人物なのだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Xiao: I",
-                "Content": "I'm willing to protect you.<br>But don't think about getting close, and stay out of my way, or all that awaits you is regret.",
+                "Title": "魈を知る · 1",
+                "Content": "お前のことは我が守る。<br>が…我に近づくな。我の邪魔はするな。でないと、後悔するぞ。",
                 "Tips": []
             },
             {
-                "Title": "More About Xiao: II",
-                "Content": "In the thousands of years that have passed, I have taken countless wraiths. If you want no trouble, stay away from me. See me as a weapon, and nothing more.",
+                "Title": "魈を知る · 2",
+                "Content": "この千年もの間、我は幾万の魂を狩ってきた。面倒事に巻き込まれたくないなら、我から離れろ。我を「道具」のように扱うがよい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Xiao: III",
-                "Content": "Their voices... I can always hear them. Their screams, their cries, demanding more death...<br>This is my burden to carry. It has nothing to do with you.",
+                "Title": "魈を知る · 3",
+                "Content": "「それら」の声は…よく我の耳元で聞こえる。咆哮、号泣…殺せと叫んでいる…<br>…これは我の選択、そして報いだ。お前とは関係ない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Xiao: IV",
-                "Content": "Morax...? What do you know of this name!?<br>He gave me the name Xiao, and released me from the endless pain I endured.<br>I will not forgive those that dare to speak against him, even you.",
+                "Title": "魈を知る · 4",
+                "Content": "モラクス…？その名について、どれほど知っている？<br>彼は我に「魈」という名を与え、我を長い苦しみから解放した方だ。<br>彼に不敬なことをしたら、たとえお前でも許さない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Xiao: V",
-                "Content": "It's too late. The connection between us is too strong. Even if you wanted to, it's too late to sever it. Hm? You've never thought to sever it?<br>*sigh* This eternal dance of demon subjugation... My fight goes on.<br>But, I would like to know more about you.",
+                "Title": "魈を知る · 5",
+                "Content": "もう遅い。我らの繋がりは過密になりすぎた。お前が諦めたくとも、もう間に合わない。ん？考えたことがない？<br>…はぁ、「靖妖儺舞」、我の戦いは止まらん。<br>だが、お前のことはもっと知りたいと思っている。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Xiao's Hobbies",
-                "Content": "There's nothing timid about you, having the courage to ask about my hobbies.<br>So, fight me. How long do you think your body will last against my blows?",
+                "Title": "魈の趣味…",
+                "Content": "我に趣味を聞いてくるとは、なかなかの度胸だ。<br>戦ってみるといい。お前の体は、我の攻撃に耐えられるかな？",
                 "Tips": []
             },
             {
-                "Title": "Xiao's Troubles",
-                "Content": "Trouble? Ha. Trouble means nothing to adepti. There is no trouble that can last for a thousand years.",
+                "Title": "魈の悩み…",
+                "Content": "悩み？フン、その質問は仙人にとって何の意味もないぞ。千年も存在する悩みなどない。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food: Almond Tofu",
-                "Content": "I have no interest in mortal food. Cooking is tedious and the wait is long. The one thing I can manage to stomach is almond tofu.",
+                "Title": "好きな食べ物 · 杏仁豆腐",
+                "Content": "人間の食べ物に興味はない。料理の過程が複雑で、待つ時間が長いからだ。しかし、杏仁豆腐だけ、食えなくもない。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food: Memories",
-                "Content": "The taste of Almond Tofu feels like a fond dream...",
+                "Title": "好きな食べ物 · 思い出",
+                "Content": "杏仁豆腐の味は、かつての「夢」とよく似ている。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Wait. I am expected to place slices of meat in wrappings myself? And then... eat them? Together? Ugh, humans these days do not know what they are doing.",
+                "Title": "嫌いな食べ物…",
+                "Content": "小麦粉の生地に肉を入れてほしいと？…それから、一緒に食べると？ふんっ、面倒だ。今の人間はますます常識に欠けるのだな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mm... Not bad... Why are you staring at me?",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "うむ、悪くない…ん？なぜ我をじっと見ている。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "No need.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "もう充分だ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Try something else next time.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "次は別のものを作るといい。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "This mortal concept of commemorating the day of your birth really is redundant. Ahem. Wait. Uhh, have this. It's a butterfly I made from leaves.<br>Okay. Take it. It's an adepti amulet — it staves off evil.",
+                "Title": "誕生日…",
+                "Content": "誕生日…人間の記念日などくだらない。…コホン、待ってろ。アオギリの葉で蝶を作ってやる。<br>ああ、やる。これは仙法だから魔除けにも期待できるぞ。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "This is it? Nothing worth getting excited about.",
+                "Title": "突破した感想 · 起",
+                "Content": "この程度、驚くほどではない。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "New power? All it will be used for is death.",
+                "Title": "突破した感想 · 承",
+                "Content": "新たな力？この力も、殺すことにしか使えない。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The limit to one's power is self-destruction. Answer me. Why do you persist?",
+                "Title": "突破した感想 · 転",
+                "Content": "力の果ては自滅だ。答えろ、なぜそこまで執着するのか…",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Countless souls have fallen prey to these hands. I too have been swallowed by the darkness — and yet you dare to drive me on. You may think of me as... your companion. You seek to find me salvation? <br>...You... really are a difficult being to comprehend.",
+                "Title": "突破した感想 · 結",
+                "Content": "我の槍纓は、無数の魂を屠ってきた。我自身も、闇に飲まれてしまった。<br>——お前はそんな我を怖がらずに、我を…「仲間」だと思っている。<br>…お前は我を救いたいのか？…理解できぬ生き物だな。",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Hmph.",
+                "Title": "元素スキル · 1",
+                "Content": "フン。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Boring.",
+                "Title": "元素スキル · 2",
+                "Content": "くだらない。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Useless.",
+                "Title": "元素スキル · 3",
+                "Content": "無駄だ。",
                 "Tips": []
             },
             {
-                "Title": "Plunging Attacks: I",
-                "Content": "Here!",
+                "Title": "落下攻撃 · 1",
+                "Content": "ここだ！",
                 "Tips": []
             },
             {
-                "Title": "Plunging Attacks: II",
-                "Content": "Worthless!",
+                "Title": "落下攻撃 · 2",
+                "Content": "無能。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Disappear!",
+                "Title": "元素爆発 · 1",
+                "Content": "消えろ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Evil conquering!",
+                "Title": "元素爆発 · 2",
+                "Content": "靖妖儺舞。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Lament!",
+                "Title": "元素爆発 · 3",
+                "Content": "喚くがいい。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "If it's useful, I'll take it.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "役に立つならそれでいい。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Why would anyone want... *sigh* Forget it, it's not my concern.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "これらの使い道は…まあいい。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hmph... there's quality here.",
+                "Title": "宝箱を開ける · 3",
+                "Content": "ふむ…悪くない品だ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Shut it.",
+                "Title": "HP低下 · 1",
+                "Content": "黙れ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Prepare to die, fool!",
+                "Title": "HP低下 · 2",
+                "Content": "愚か者め。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "*grunts* Good.",
+                "Title": "HP低下 · 3",
+                "Content": "よかろう。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "...Weak.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "…弱い。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Get back if you wanna survive.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "死にたくないなら、後ろへ下がれ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Is this... retribution?",
+                "Title": "戦闘不能 · 1",
+                "Content": "これは…報いなのか。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "The day... has finally come.",
+                "Title": "戦闘不能 · 2",
+                "Content": "この日…ついぞ訪れたか。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Impossible...",
+                "Title": "戦闘不能 · 3",
+                "Content": "ありえない…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "That's it?",
+                "Title": "ダメージを受ける · 1",
+                "Content": "貴様の分際で。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh, get out of my way!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "邪魔するな。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "You called?",
+                "Title": "チーム加入 · 1",
+                "Content": "召喚に応じ参上する。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Evil shall be dispersed.",
+                "Title": "チーム加入 · 2",
+                "Content": "諸悪よ、散れ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Conquering demons is what I do.",
+                "Title": "チーム加入 · 3",
+                "Content": "降魔は我がすべき務めだ。",
                 "Tips": []
             }
         ]
@@ -472,8 +472,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Endurer of Eons",
-                "Desc": "Xiao's outfit. Classical battle-wear fit for a thousand years of evil-conquering.",
+                "Name": "千年の歳月",
+                "Desc": "魈の衣装。幾千年もの間、魔物を鎮めてきた戦闘服。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -481,9 +481,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108137,
             "JD": 108082,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' ATK by 114 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Xiao's specialty. His dream is very simple, and it is merely a lovely dream.",
+            "Name": "<b>「夢」</b>",
+            "Eff": "チーム全員の攻撃力+114、継続時間300秒。マルチプレイ中、自分のキャラクターにのみ有効。",
+            "Desc": "魈のオリジナル料理。彼の「夢」は、ただ良い夢を見たいだけ。",
             "Recipe": {
                 "100078": 3,
                 "110006": 1,
@@ -491,8 +491,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>He longs for a day to come when he will wear the mask and dance — not to conquer demons, but to the tune of that flute amid a sea of flowers.",
+            "Name": "<b>魈·儺面</b>",
+            "Desc": "名刺の飾り紋。<br>いつか、魔と戦うためにこの儺面を被るのではなく、祭りのように、花洲の笛の音に合わせ悠々と舞うために被る日がくるのだろうか。",
             "Pic": "UI_NameCardPic_Xiao_P"
         }
     }

@@ -4,501 +4,501 @@ var _AvatarFetterConfig_ = {
     "37": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Though many in Liyue are fascinated by life in Yujing Terrace, its day-to-day operations and rules are a mystery to them.<br>They are aware that the Liyue Qixing are the cream of the crop who hold the fate of the city in their hands, but the calculations and data behind the Qixing's every decision are far harder to grasp.<br>The people understand that the new policies announced each year will change the dynamics of the market, yet none can comprehend how policy is plucked from complex meeting minutes and compiled into something easier on the human eye.<br>As the secretary of Yuehai Pavilion, Ganyu undertakes many tasks that ordinary folk do not see.<br>For those that have witnessed her standing by the dock at daybreak, enjoying her breakfast in silence, it is difficult to imagine her in such a post.<br>Even still, by the time the sun has fully risen, she will have returned to Yuehai Pavilion overlooking Yujing Terrace, to continue to fulfill her contract.<br>A contract that she signed three thousand years ago with Rex Lapis.",
+                "Title": "キャラクター詳細",
+                "Content": "璃月、ここに住む人々の多くは「玉京台」の生活に憧れを抱くが、その規則を知る者はほとんどいない。<br>人々は「璃月七星」が才能に溢れた集団であり、璃月の命綱を握っていることを知っているが、全ての決断がどのようにして決定されているのかを容易には理解できない。<br>人々は新しい年に公布される条例が市場を大きく動かすことを知っているが、それがどのようにして繁雑な議事録の中から抜き出され、理解しやすい言葉に書き換えられているのか知らない。<br>甘雨は「月海亭」の秘書であり、世の人々の目に映らない仕事をいくつも担当している。<br>人々は甘雨の地位を知っているが、それでも「月海亭」の秘書と、夜明けに埠頭で黙々と朝食を楽しむ彼女を結びつけるのは困難であった。<br>朝日が昇りきる前に、彼女は再び玉京台にある月海亭へと戻り、引き続き「契約」を完遂するために働く。<br>——そう、それは三千年前に彼女と「岩王帝君」が結んだ契約なのだ。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Ganyu is not the secretary of any one leader in the Liyue Qixing but is instead the general secretary for the entire organization. Under her gentle exterior, Ganyu is as persevering as stone itself. This was something that Rex Lapis, the leader of the adepti, noticed very early on. Thus when the Liyue Qixing first emerged ages ago, Ganyu was their secretary. Through the years and the changes in the Qixing's roster, Ganyu has remained by their side as a constant. This has also meant that the mountainous piles of paperwork from the various departments and bureaus in Liyue have fallen upon Ganyu's shoulders. But though her workload has increased seven, a hundred, or even a thousandfold, her sense of responsibility has never wavered. Someone once queried as to the source of her motivation and received an answer that was not quite congruous with the question. \"What I've done... is nothing compared to what Rex Lapis has accomplished.\"",
+                "Title": "キャラクターストーリー1",
+                "Content": "甘雨は、七星のうち誰か一人の「専属秘書」というわけではなく、「璃月七星」全体の秘書である。<br>その温厚な見た目とは裏腹に、その内には盤石な意思が秘められている。<br>このことを、仙人たちを率いる岩王帝君はとうに見抜いていた。<br>遥か昔、「璃月七星」が初めて璃月に現れた時、甘雨は初代七星の秘書を務めることになった。<br>それから璃月七星は幾度となく世代交代を繰り返すも、そのそばにはいつも甘雨がいた。<br>それはその長い年月の間、璃月各所の膨大な書類の処理を全て甘雨が担ってきたことを意味する。<br>彼女は仕事量が七倍、百倍、千倍になったとしても、微塵も責任感を減らすことなく、あの最初の日から変わらずに働いてきた。<br>かつて、何が甘雨をそうまでして突き動かすのか理由を探ろうとした者がいたが、その答えは明らかになることがなかったそうだ。<br>「私がしたことは、帝君の功績と比べたら…足元にも及びません」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "\"I work for the well-being of all living things in Liyue.\"<br>Under almost all circumstances, Ganyu is a very trustworthy secretary.<br>It is hard to imagine anyone outperforming her in the face of such an enormous workload, especially given her unique and penetrating insights into all of Liyue's matters.<br>Nevertheless, her reliability can only be guaranteed under \"almost all circumstances.\"<br>The more important the matter, the more Ganyu strives for perfection, and the more nervous she becomes. Under pressure, her nervousness does result in the occasional error.<br>One such incident occurred during the Rite of Descension, without doubt the most important annual event in Liyue's calendar.<br>Ganyu was three minutes late for the Rite and had to squeeze through the crowd in full view of all.<br>Later on, with a face as red as a tomato, she stammered her way through an unconvincing explanation, all the while apologizing profusely to Rex Lapis in her heart.<br>Her colleagues guessed that there must be some reason for the mistake.<br>Those who did not know her well saw that Rex Lapis did not mind, and thus paid the incident no attention.<br>Those closer to her worried in private, and asked if she needed a workload adjustment or a short vacation, but Ganyu refused.<br>\"I spent two hours making sure that I wasn't wearing anything too similar to last year's Rite...\"<br>Needless to say, Ganyu was not about to admit to this being the real reason for her tardiness!",
+                "Title": "キャラクターストーリー2",
+                "Content": "「私の仕事は、璃月に存在する数多の命に、最大の幸福を与えることです」<br>ほとんどの状況下において、甘雨は信頼に値する秘書である。<br>膨大ともいえるその仕事の数々を、彼女以上に上手く処理する者はいないだろう。さらに、彼女は璃月のあらゆる物事に対して、独特で鋭い視点を持ち合わせている。<br>ただ、甘雨が頼りになるのは「ほとんどの状況下」でのことであり、一部はそうではない。<br>肝心な場面であればあるほど、少しの失敗も許されないと力み、彼女は余計な緊張をしてしまうのだ。そして、その緊張のせいで失敗を犯す。<br>例えば、璃月の1年の中で最も重要な儀式のひとつである「七星迎仙儀式」でのことだ。<br>甘雨はある年の「七星迎仙儀式」に3分遅刻し、群衆が見つめる中、人混みをかき分けてやっと儀式の場に到着したことがあった。<br>その後、甘雨は顔を赤面させながら口ごもり、言い訳もせず、ただ心の中で「岩王帝君」に何千回と謝罪した。<br>仲のいい同僚は、この失態には何か裏があると考えた。<br>顔見知り程度の同僚たちは、帝君が特に気にしていないのを見て、それに倣うことにした。<br>プライベートでも付き合いのある者は彼女を心配し、仕事量を調整するか、短期の休暇を取得するよう勧めたが甘雨は首を横に振った。<br>「今年の式典に着ていく衣装の飾りをどれにすべきか悩んでいたら、2時間も経っていました…」<br>——このような理由を、甘雨は絶対に誰にも言わないだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "How long is a thousand years?<br>Long enough for the Glaze Lilies that once teemed throughout Dihua Marsh to be wiped out by floodwaters, and long enough for the thriving settlement that sprung up upon Guili Plains to come to ruin in war.<br>How short is a thousand years?<br>To Ganyu, it has felt shorter than the blink of an eye.<br>Throughout a passage of time unimaginable to mortals, Ganyu has been working on all manner of things at Yujing Terrace.<br>She recorded the raising and demolishing of every building, and witnessed the rise to prosperity of every industry.<br>Ganyu's sense of objectivity towards the passage of time comes from the endless reams of data she must trawl through, and from the ever-increasing number of colors she finds that she needs to categorize it all.<br>All this time, her mindset has never changed — she constantly wavers between her human and adeptus halves.<br>On one hand, Ganyu the qilin finds it difficult to comprehend mortal squabbles.<br>But on the other hand, her human blood reminds her always to hold out hope that she might someday be able to fit in.",
+                "Title": "キャラクターストーリー3",
+                "Content": "千年はどれくらい長いのか？<br>それは荻花洲に咲き誇っていた琉璃百合が洪水により絶滅するほど長く、賑やかだった帰離原が戦後寂れて廃墟と化すほど長い。<br>千年はどれくらい短いのか？<br>甘雨にとって、それは瞬く間のこと。<br>凡人では想像もできない長い年月の中、甘雨は玉京台に座り続け、あらゆる書類を処理してきた。<br>全ての楼門の建設を記録し、全ての産業の繁栄を目にした。<br>甘雨は時間の流れを客観的に捉えていた。時間は白紙の上で絶え間なく更新される膨大な数字であり、あらゆる色を使って区分される必要のあるテーブルであると。<br>時間は、甘雨の心を変えることができなかった。彼女はずっと「人」と「仙獣」の間で揺れ動いている。<br>麒麟である彼女には、人間の世界で起こるたくさんの争いを理解できない。<br>一方、その身に流れる人の血が彼女に、人間社会に融け込む希望を囁くのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Outside the confines of her work, Ganyu very quickly shows how different she is from most other people.<br>She has a habit of taking afternoon naps and has a shockingly accurate internal clock. When lunch hour arrives, no matter where she is, she will simply curl up into a ball and fall asleep on the spot. Even the raucous dancing of hilichurls will fail to wake her.<br>These habits were at first just a running joke within the Liyue Qixing.<br>But once, after accompanying the then-Tianxuan to lunch outside the city, a well-fed Ganyu simply crawled into the nearest roadside haystack. She ended up being transported all the way to Dihua Marsh, awakening only after bumping her head during the unloading.<br>Unable to find Ganyu anywhere over the subsequent three hours, and knowing that she would not depart unannounced, the Tianxuan almost filed a missing person report.<br>After receiving a stern admonishment to \"only take afternoon naps where it's safe,\" Ganyu retorted:<br>\"Well... isn't everywhere in Liyue safe?\"<br>Perhaps, with the mixture of human and illuminated beast blood flowing through her veins, Ganyu's understanding of the world's affairs is a little different to that of most humans.",
+                "Title": "キャラクターストーリー4",
+                "Content": "ひとたび仕事から離れると、甘雨は普段とは違う一面を見せる。<br>彼女には昼寝の習慣があり、まるで体内に寸分の狂いもない時計が埋め込まれているかのように、時間になると場所や状況に関係なく、体を丸めてすぐに眠ってしまうのだ。たとえヒルチャールが彼女を囲みながら騒がしく踊っていても、彼女が目を覚ます事はない。<br>この習慣は最初「璃月七星」の身内同士の笑い話でしかなかった。<br>だが、ある日「天璇星」に同伴し昼食を外で済ませた後、満腹になった甘雨が道端に積まれた干し草の上で眠ってしまったことがあった。そして、そのまま荻花洲へと運ばれてしまい、荷下ろしの時に頭を地面にぶつけてようやく目を覚ましたという。<br>元の場所へ戻るまでの3時間、「天璇星」は甘雨が何も告げずに姿を消すやつではないと重々理解していたため、危うく失踪届けを出してしまう寸前だったそうだ。<br>その後、「今後、昼寝は安全な場所で行うこと」という訓戒を受けた甘雨は、落ち込みながらこう口にした。<br>「璃月は…どこも安全な場所ではないのですか」と。<br>甘雨の世間に対する認識が多くの人とズレているのは、彼女の中に仙獣の血が流れているからなのかもしれない。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Ganyu's qilin heritage is little-known in Liyue Harbor.<br>Whenever she is asked by someone walking along Feiyun Slope as to the obvious protrusions in her hair, she says that they are ornamental heirlooms.<br>\"If I told them the truth, they would distance themselves from me...\"<br>Despite never having been on particularly close terms with Liyue's citizens in the first place, Ganyu would still not consider distancing to be a good thing.<br>Her more important reason for hiding the truth is to prevent curious onlookers from touching her qilin horns.<br>After all, a qilin's horns are a sensitive part of their body, both physically and mentally speaking.<br>Another secret that Ganyu is anxious to keep hidden is the fact that she is watching her physique.<br>The qilin are strict vegetarians, but Liyue is a veritable powerhouse of gastronomical delights, one in which even vegetarians struggle to control their appetites.<br>Ganyu, who has grown accustomed to city life, is thus very vigilant in matters concerning her weight and physique.<br>Whenever she finds herself being drawn towards some delicious dish, she will attempt to reassert her self-control. For Ganyu, the difficulty of such a challenge is second only to finding a Flaming Flower atop Dragonspine.<br>But she is not one to give up half-way through the ascent.<br>During the Archon War, she once choked a giant monster to death with ease after getting lodged in its throat when it tried to eat her, said monster having fatally underestimated quite how wide her waistline was.<br>For Ganyu, avoiding any similarly embarrassing episodes in the future is an absolute must.",
+                "Title": "キャラクターストーリー5",
+                "Content": "甘雨に仙獣「麒麟」の血が流れていることは、璃月港であまり知られていない。<br>緋雲の丘を通る時、彼女を初めてみる者は毎回、その長い髪から伸びている物について聞く。それに対し、彼女はいつも家に伝わる髪飾りだと誤魔化すのである。<br>「もし、みんなに本当のことを知られてしまったら、もっと距離を取られてしまいます…」<br>今まで、一度も璃月の民と親しくなったことなどないが、甘雨にとって心の距離を置かれることは悲しいことなのだ。<br>また、それとは別にもう一つ重要な理由がある。これが「麒麟の角」であることを正直に話してしまえば、好奇心から角を触る人が現れるかもしれないからだ。<br>——心理的や生理的に関わらず、角にも感覚があるのだ。<br>また他にも、甘雨が用心深く隠している秘密がある、それが「体型の維持」だ。<br>麒麟は菜食主義者だが、璃月の料理はその名を天下に轟かせるほど美味であり、たとえ野菜料理であっても食欲を抑えるのは難しい。<br>そのため、町での生活に慣れた甘雨は、己の体型と体重を常に気にするようになった。<br>気付けば美味しいものに吸い寄せられていたなんてこともしばしあり、食欲をコントロールすることはドラゴンスパインで烈焔花を見つけるのに等しいくらい困難であると彼女は考えている。<br>だが、たとえ困難なことであっても、甘雨は努力を怠ったりはしない。<br>彼女は数千年前の魔神戦争中、毬のように丸々と太っており、その体型ゆえに巨獣の喉を詰まらせたことがあった。息の出来なくなった巨獣はいとも容易く降伏したという。<br>その恥ずべき過去を繰り返さぬよう、甘雨は何がなんでも体型を維持すると心に強く誓っているのである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "The Flora of Yujing Terrace",
-                "Content": "Handwritten notes detail the morphological features and behaviors of the plants in Yujing Terrace, with each beautiful stroke penned by Ganyu's own hand.<br>The notes are succinct, comprehensive, and well-categorized, and even offer some insights that one would be hard-pressed to find elsewhere on the market.<br>These include pointers on caring for Glaze Lilies and methods for grafting Silk Flowers.<br>In readability and scientific accessibility, they come close to the standard of official publications.<br>Or rather, this is the experience if one starts reading from the front.<br>Skip to near the end, however, and one may well be left dumbfounded.<br>The final few pages are a shocking rash of black ink and frantically scribbled-out text.<br>Reading patiently and painstakingly between the lines, one might just discover that these notes were, at one time, various methods for vegetable cultivation.<br>\"But if I learn to grow vegetables, I'll be even less able to control my appetite.\"<br>Her hands balling into fists, it was with much difficulty that Ganyu erased the results of her research.<br>Later, whilst watering the plants on an empty stomach, Ganyu found herself plunging her head into a thicket of Silk Flowers, fantasizing that they were Sweet Flowers in an effort to comfort herself.<br>Many more fantasy Sweet Flowers followed shortly afterward during her afternoon nap...",
+                "Title": "玉京台植物誌",
+                "Content": "玉京台でよく見られる植物の特徴や習性を記した手記、その秀麗な字は甘雨の手書きによるものである。<br>手記は明確に部類分けされており、内容は簡潔かつ的確で、小難しい内容は分かりやすく要約までされている。例えば、琉璃百合の保護の要点や霓裳花の移植についてなどだ。<br>読み物としても専門書としても、正式に出版しても良いレベルのものである。<br>——以上が、最初のページをいくつかめくった時の感想だ。<br>ページを後ろからめくった時、その内容に驚かされることだろう。<br>手記の後ろの数ページは、その大部分が黒く塗りつぶされているのだ。<br>じっと目を凝らすことで、そこに各種野菜の育て方が記されていることを辛うじて判別できる。<br>「自分で野菜を育てられるようになると、食欲をコントロールするのがもっと難しくなります」<br>甘雨は拳を強く握りしめながら己の欲望を抑え、苦労してまとめ上げた成果を全てなかったことにしたのである。<br>ある日の事、お腹を空かせた甘雨が花の水やりをしようとした時、霓裳花へと頭から突っ込んでしまった。その時、もしこれがスイートフラワーだったらと妄想することで、自分の食欲を紛らわせたという。<br>そして、そのまま昼寝の時間になり、彼女は山積みのスイートフラワーに包まれる夢を見るのであった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Qilin are paragons of benevolence among the adepti, drinking only freshwater and eating only plants. Flies they will not hurt, and a bruised reed they will not break. They do not travel abroad, do not gather in herds, and no trap will hold them. They are leisurely yet composed, active but reserved — a gentle and elegant race. Yet when a wicked beast from the sea arose and threatened the land beneath their feet, that peaceful life ceased to be an option. Three thousand years ago, Ganyu answered the call of Morax the God of Geo, aiding him in the Archon Wars. And when the war was over, she chose to stay in Liyue and help the humans build a better polity there. The first Liyue Qixing would need support, and she took this task up as a matter of course, becoming their secretary. The moment she made that decision, a Vision appeared at her hip, granting her power to resonate with the world to a degree beyond her natural abilities. Whether she would grow strong enough to no longer need it, or whether she would use it as a last resort in Liyue's defense... Regardless, she chose to serve as the bridge between adepti and humans. Her Vision, then, was proof and witness of her new duty.",
+                "Title": "神の目",
+                "Content": "麒麟は仙獣の中の仁獣であり、甘露を飲み、嘉禾を食す。<br>生きた虫を踏まず、生きた草を折らず、群れず、旅をせず、罠に入らず、穏やかで寛大で、温厚で優雅な一族だ。<br>過去に海の中で巨獣が暴れまわり、足元の大地が脅かされた時、平穏という言葉は日常の中から消え去った。<br>三千年前、甘雨は岩神モラクスの召喚に応え、魔神戦争において彼に助力した。<br>戦争が終結すると、彼女は璃月に残り、人々がより完璧な国を作り上げるための手伝いを始めた。<br>初代の璃月七星が補佐を必要とした時、彼女はこの任を引き受けて七星の秘書となる。<br>そして彼女がこの決断を下した瞬間、腰元に「神の目」が現れたそうだ。それは彼女に卓越した肉体と、世界と共鳴する力を与えた。<br>その時、甘雨の心は平和と安堵に満たされていた。<br>どんなに強くなろうとも、「神の目」を使うことはないだろう。これは璃月を守る最後の手段である。<br>仙獣と人間の混血として、彼女は二つの種族の架け橋となることを選択した。そして「神の目」は、その新しい責任への証人である。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Copy that! Here is a draft Service Agreement for your review and consideration. Effective immediately, if all is in order... Ah! Wait a sec, wait a sec, I forgot to sign it... Gan... Yu... There. Right. Now... What was it you needed me to do for you exactly?",
+                "Title": "初めまして…",
+                "Content": "分かりました、派遣の「契約」はできましたので、ご確認を。では今からあなたのために…えっ！？私のサインがないですか？確認しますね。えっと…名前は甘、甘雨です…これでいいですね。と、ところで、仕事内容は何でしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Chat: Relaxed",
-                "Content": "It's so nice to de-stress.",
+                "Title": "世間話 · 穏やか",
+                "Content": "穏やかな雰囲気…とても好きです。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Attentive",
-                "Content": "If you lie on the grass, you can feel the heartbeat of the world.",
+                "Title": "世間話 · 聞こえる",
+                "Content": "芝生に寝転がると、大地の鼓動が聞こえてきます。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Anxious",
-                "Content": "Should we really be off work this early? There is still a lot left to do...",
+                "Title": "世間話 · 配慮",
+                "Content": "仕事…仕事がまだ終わってません…休んでいいのでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Worries",
-                "Content": "Oh good! I was just thinking that the Silk Flowers at the Feiyun Commerce Guild needed watering. The transport co-ordinators will probably moan about the muddy mountain roads again, though...",
+                "Title": "雨の日 · 心配",
+                "Content": "飛雲商会が栽培した霓裳花には十分の露が必要ですが…和記交通の方たちは雨の後のぬかるんでいる山道が嫌い…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Listening to the Rain",
-                "Content": "It is something of a luxury, but I love listening to the rain from the courtyard.",
+                "Title": "雨の日 · 音",
+                "Content": "庭で雨の音を聞くのが好きですが、少し贅沢すぎますね。",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "Oh, the sun's out. When did that happen?",
+                "Title": "雨上がり…",
+                "Content": "ん？晴れましたか？いつの間に…",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Ah, the air is just right.",
+                "Title": "晴れの日…",
+                "Content": "うん、空気が綺麗ですね。",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Ah, I love the smell of Glaze Lilies.",
+                "Title": "風の日…",
+                "Content": "琉璃百合のにおい、いいですね…",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! What's wrong, is there something stuck in my hair? ...Oh. Please don't stare at my h—hairpiece.",
+                "Title": "おはよう…",
+                "Content": "おはようございます…ん？どこか変ですか？あまり…髪飾りをじっと見ないでください。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "*yawn* Ugh... I need a nap. If there aren't any urgent matters, I'll excuse myself.",
+                "Title": "こんにちは…",
+                "Content": "ふわぁ…お昼寝しないと。用件がなければ…失礼しますね。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Look how brightly lit the city is at night! Amazing. I wonder what it's like for all the people down there... Hmm? Umm... No thanks, I think I'll pass on the night market. Sorry...",
+                "Title": "こんばんは…",
+                "Content": "家々のともしびがすぐ目の前にある。人々の生活は一体どんなものなのでしょう…え？一緒に夜市に？あっ…ご、ごめんなさい、遠慮しますね。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "May Rex Lapis watch over you. May your dreams be peaceful and sweet.",
+                "Title": "おやすみ…",
+                "Content": "…帝君のご加護と、良い夢が訪れますように。",
                 "Tips": []
             },
             {
-                "Title": "About Ganyu",
-                "Content": "My job is to honor my contract with Rex Lapis by looking out for the interests of all living things in Liyue.",
+                "Title": "甘雨自身について…",
+                "Content": "私の仕事は帝君との「契約」に従い、璃月の数多くの命に最大限の幸せをもたらすことです。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Work",
-                "Content": "I finished all my assignments early today. ...O—Overtime? I understand. I'll get right on the case.",
+                "Title": "仕事について…",
+                "Content": "今日の仕事が予定より早く終わりました。…ざ、残業？…承知しました、頑張ります。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Requests",
-                "Content": "I want to understand more about humans... And I especially wish to hear what you think of them. Why, you ask? Because you're... you're a bit different from most people in Teyvat, just as I am... Please, tell me what you think.",
+                "Title": "請求について…",
+                "Content": "人間の話をもっと理解したい…特に人間に対するあなたの考え方と評価を知りたいです。えっと、だってあなたはテイワット大陸の普通の人間と違いますから。それに私も…ぜひ、私といろいろ交流してほしいです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Evaluation",
-                "Content": "Um, so, yeah, uh, I was, uh... I was wondering what your opinion is on my work so far? Would you say I'm... more of a Common Chest or more of a Luxurious Chest? I—It's fine. I—I can, uh... I can take it.",
+                "Title": "評価について…",
+                "Content": "えっと…あの…わ、私の仕事ぶりに関して、あなたの評価を知りたいです。ふ、普通の宝箱レベルか、それとも豪華な宝箱レベルか。だ、大丈夫です。私は…どんな評価でも耐えられます。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "\"With authority over a thousand comes responsibility to a thousand.\" Rex Lapis knows the meaning of hardship better than anyone else in Liyue — he has seen everything that has happened from ancient times to the present day, and yet he was forced to give up his entire life. Compared to him, I'm just an everyday Vision holder with everyday responsibilities. I can't complain about my workload.",
+                "Title": "「神の目」について…",
+                "Content": "「千の権力には千の責任が伴う。」古今を見渡す視野があるのに、自身の生活を諦めざるを得なかった帝君こそが、璃月で最も大変な方でしょう。帝君と比べて、普通の「神の目」を持ち、普通の責任を背負うことしかできない私は、かなり楽ですよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "\"Where merchants flock and all ships dock, and over the oceans flows its stock.\" People say this in praise of Liyue's prosperity. But a city only becomes this successful through everyone playing their part diligently. That's the attitude I take to my work — I want to be worthy of what we enjoy here.",
+                "Title": "シェアしたいこと…",
+                "Content": "「万の商人が訪れ、千の船が往来し、百の品々が現れ、世の中の宝がここに集まる。」と人々はそう璃月を称賛しましたが、この壮大な景色があるのは、人々の努力の賜物です。私もこの繁栄に恥じないように働かなければなりません。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Facts: Name",
-                "Content": "I've named every single doggie living in Liyue. But they're so funny. Some of them still respond even when you call them the completely wrong name. How fascinating is that? Like, if people were to call me \"Bantu,\" how am I supposed to know they're talking to me? No way would I respond.",
+                "Title": "興味のあること · 名前",
+                "Content": "璃月のワンちゃんたちには名前をつけました。でも一部のワンちゃんは違う名前で呼んでも反応するんです。私が誰かに違う名前で呼ばれても、きっと反応できません。ワンちゃんたちはすごいですね…",
                 "Tips": []
             },
             {
-                "Title": "Interesting Facts: Qingxin",
-                "Content": "Qingxin flower petals are pretty tasty. Incredibly tasty, actually. The only reason I don't plant any at Yujing Terrace is because they taste so good that I worry I wouldn't be able to control myself... Huh? Bitter? Yes, they are... Isn't that what they're supposed to taste like?",
+                "Title": "興味のあること · 清心",
+                "Content": "清心の花弁は美味しいです…格別に美味しいです。美味しすぎるからこそ玉京台で栽培したくないのです。いつか我慢できなくなってしまったら…ん？えっと…苦い？…でも、それが清心の味ですよ。",
                 "Tips": []
             },
             {
-                "Title": "About Morax: Trust",
-                "Content": "I have absolute faith in Rex Lapis. It was only through his leadership that we were able to repel the monsters and subdue the sea creatures, and thus protect the peace of Liyue. The sight of him protecting the masses, and the memory of our centuries of camaraderie... I shall never forget it.",
+                "Title": "モラクスについて · 信頼",
+                "Content": "帝君のことは絶対的に信頼しています。あの時、帝君の統率があったからこそ、私たちは魔物を撃退し、海獣を降伏させ、皆さんの安全を守ることができました。帝君が人々を守る姿、そして千年に及ぶ誠意、私は忘れたりしません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Morax: Follower",
-                "Content": "All of Rex Lapis' decisions prioritize the welfare of all life in Liyue. That's what I admire about him the most. I want to live up to the same standard... but it seems that the harder I try to follow in his footsteps, the more overwhelmed I get and the more mistakes I make...",
+                "Title": "モラクスについて · 追いかける",
+                "Content": "帝君の決定はいつだって璃月の数多の命に幸せをもたらします。それに私は敬服し、そしていつか帝君のようになりたいと思ったのです…でも帝君の歩みを追いかけようとすると、緊張でミスすることがたまにあります…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "Each Tianquan adds their own interpretation and amendments to the founding laws of Liyue. The current one, Ningguang, does it with unmatched efficiency, but that efficacious manner of hers draws a great deal of criticism. I suppose it is always simpler to criticize than to tolerate.",
+                "Title": "凝光について…",
+                "Content": "歴代の「天権」は璃月の古い法律に解釈と補充を行います。その中で、当代の「天権」、凝光の効率は最もいいです。ただ、あの効率と効果を求めるスタイルは非難されることがよくあります。欠点をとがめることは、受け入れることより簡単ですからね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing: Estrangement",
-                "Content": "I cannot stand her disrespectful attitude towards Rex Lapis! But he says to me, \"Ganyu, this is just the kind of person Liyue needs in this day and age.\" I guess I'm not smart enough, because I simply do not understand what he means by that. I think I need more life experience to become wise enough to comprehend his words.",
+                "Title": "刻晴について · わだかまり",
+                "Content": "帝君に対する彼女の態度に納得できません。でも…でも…「甘雨、これが今の璃月に必要な人材だ」って帝君が言いました。帝君の言葉を理解するためには、いろんなこととの接触をもっと頑張らないとですね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing: Changing Perspective",
-                "Content": "She came to me recently to discuss the reopening of the Bishui trade route. She even asked me what Rex Lapis would do if it were him. Admittedly, what we came up with was not quite on par with what he would have chosen. But... seeing the way she kept starting her plan from scratch over and over again, I think I started to understand her a little bit.",
+                "Title": "刻晴について · 考えを変える",
+                "Content": "最近彼女は碧水の貿易ルートを修復する案を自ら話してきて、帝君ならどうするかって聞いてきました。私たちが話した案は帝君と比べたらまだまだでした…でも彼女の帝君に対する思いが伝わってきて嬉しいです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "You mean the boy in the blue jacket from the Feiyun Commerce Guild? He's nothing like his father and brother, doesn't seem to care about the textile business at all. Seems it's because as far as he's concerned, there are more important things for him to be doing. Of course, I'm merely speculating...",
+                "Title": "行秋について…",
+                "Content": "飛雲商会のあの青い服の少年は、彼の父親や兄のように織物の経営に熱心ではないようです。たぶん、彼にとってもっと大事なことがあるからでしょう。もちろん、これはあくまで私の推測です…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Xiangling is a celebrity! Um, but... I try to avoid her restaurant. Just... because. No reason. ...Okay, fine. It's not a big secret anyway. It's because you can smell her cooking all the way from the other end of the street. And once you get a whiff, I mean, that's it. You're gone. Next thing you know, you're ordering your second, maybe third round... You just can't control it. Even though I only eat the vegetarian dishes, I don't know what it is. But that is not a road I want to go down again... Not after...",
+                "Title": "香菱について…",
+                "Content": "香菱はとても有名です！でも…「万民堂」あたりはあまり行かないことにしています。あそこには食事の香りが満ちていて、いざ釣られて注文したら、たとえ野菜だけでも…食欲を我慢できません。そんなことしたら…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "Recently, everyone in Yujing Terrace has been saying nasty things about The Crux Fleet. But in my personal opinion, Beidou's contribution to Liyue Harbor goes far beyond what those miserable, rumor-loving heathens could even contemplate! ...Oops! I'm sorry, I... I'm not quite sure how that one slipped out...",
+                "Title": "北斗について…",
+                "Content": "近頃、玉京台では南十字船隊へのクレームが止まりません。でも私が見た北斗船長の璃月に対する貢献は、でたらめな噂話を流す人々には想像もできないほどずっと多いです…あっ、すみません、失言でした。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yaoyao",
-                "Content": "Yaoyao... Someone I know at the Ministry of Civil Affairs tasked me with keeping an eye on her in the city, making sure she doesn't try and sneak aboard The Crux... Oh, you want to know what the Ministry of Civil Affairs does? ...Who knows, am I right!? Heh... Who knows what they do? ...Not me...",
+                "Title": "ヨォーヨについて…",
+                "Content": "ヨォーヨですか…総務司の知り合いに頼まれて、船上に行かないように彼女の世話をしています…総務司の業務範囲ですか？うーん…わ、分かりません。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "He seems like a bit of an outsider, socially. Probably just his personality... I can understand that, to be honest, but I'm not really about to try and get close to him. I mean... all the people he's ever agreed to team up with are no longer with us...",
+                "Title": "魈について…",
+                "Content": "彼は人間と距離を置いています、そういう性格だからでしょうか…理解はできますが、彼に「近づく」ことはできません。なにせ…彼と同じ「契約」を結んだ仲間はもういませんから…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yanfei",
-                "Content": "Ah, Yanfei... Even back when she was an innocent little girl, she would tell me that \"you have to keep your promises to live a happy life.\" Now, she's grown up to be a beautiful, graceful, and highly successful young woman.<br>Although the work of a legal adviser is complicated, she always seems so carefree. This puts my mind at ease.",
+                "Title": "煙緋について…",
+                "Content": "煙緋さんですか…彼女は子供の頃からすでに、契約を守ってこそ幸せな生活が送れるということを理解していました。その彼女も今は立派に育ち、璃月の有名人になられています。<br>法律家の仕事は煩雑なものが多いですが、それを容易くこなす彼女を見て、私もとても安心できました。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "I actually don't know her all that well — I've only heard bits and pieces from Cloud Retainer. From what I've heard, she can be quite ferocious. Whenever her temper gets the better of her, she is likely to start obliterating her surroundings. I wonder if maybe she's just... bored. Should... Should I recommend some work to keep her occupied?",
+                "Title": "申鶴について…",
+                "Content": "私は彼女のことをよく知っているわけではありません。ただ留雲真君から、彼女は気性が荒く、心を抑えられなければ周囲に大きな危害を与えてしまうと聞きました…普段、暇を持て余し過ぎているからかもしれませんね。私が…彼女に仕事をお勧めした方がいいのでしょうか…？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "Even though Ms. Yelan is absent from work for the majority of the year, I'm sure Lady Ningguang must have her reasons for making exceptions for her. Of course, it wouldn't be my place to ask, so I don't know the details of their arrangement. I remember seeing her one day on my way back to Yuehai Pavilion, she was having breakfast with a group of people — they were all talking and laughing, eating, drinking tea... I must admit, I found myself feeling a little envious in that moment.",
+                "Title": "夜蘭について…",
+                "Content": "夜蘭さんは、一年のうち七割近くを欠勤しています。ですが、凝光様が彼女にそのような特権を与えているのには、きっと何か理由があるのでしょう。もちろん、これは私が詮索すべきことではありませんので、詳しいことはよく分かりません。でもある日、月海亭へ帰る途中、あの方がたくさんの人と笑いながら、朝食とお茶をいただいているところを見ました。心の底から…少し羨ましいと思いました。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xianyun",
-                "Content": "Cloud Retainer... Oh, I mean, Ms. Xianyun — we went shopping together a while back, but we ended up stopping at every single stall, and she wanted to inspect every item they sold before we could leave. When we finally remembered to get something to eat, it was already dark out. It really reminded me of the time I used to spend training in the mountains with her... Back then, time also seemed to pass in the blink of an eye...",
+                "Title": "閑雲について…",
+                "Content": "留雲真君…コホン、閑雲さんから何日か前に買い物に誘われたのですが…屋台に着くたび足を止め、一つ一つ品物をすみずみまで見てからでないと、次に向かってくれなくて…まだ食事をしていないことにお互い気づいた時には、もう日が暮れていました。その瞬間、ふと山で修行をしていた遠い日々のことを思い出したんです——あの頃も、毎日があっという間に過ぎていたということを…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "More About Ganyu: I",
-                "Content": "You have a last-minute job for me? Okay, uh... Sorry, please don't try and explain it all verbally... Write it down, leave a note here. I'll get to it as soon as possible.",
+                "Title": "甘雨を知る · 1",
+                "Content": "臨時の仕事ですか？あっ、詳細は言わなくても大丈夫です。要求を書いて、ここに置いておいてください。",
                 "Tips": []
             },
             {
-                "Title": "More About Ganyu: II",
-                "Content": "Let's see... \"I want to understand Ganyu better...\" Wh—What sort of request is that!? I've never done this before... Um, um, um... Okay... I can, ah... run you through my annual review from last year? That should bring you up to speed on me... No good? Oh, okay then...",
+                "Title": "甘雨を知る · 2",
+                "Content": "「甘雨のことをもっと知りたい」…な、なにこの仕事？そ、そんなの対応したことありません…昨年末の仕事の報告の暗唱はどうですか？えっ、だめですか？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Ganyu: III",
-                "Content": "I've had a long, hard think, and I've realized that so long as it's for a work-related matter, there's really nothing for me to be embarrassed about. So if you really need to understand me more... This, uh, hairpiece... it's actually my horns. That's right. I'm part illuminated beast, qilin to be exact. Okay, so, now we've got that out the way... Please sign this non-disclosure agreement for me. And don't tell a soul.",
+                "Title": "甘雨を知る · 3",
+                "Content": "考えました…「仕事」ですから、「仕事」の対応するのに恥ずかしく感じる必要はありません。え？この…髪飾り？実は角です。私には仙獣「麒麟」の血が流れています。では、この秘密保持契約書にサインしてください、他言無用です…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Ganyu: IV",
-                "Content": "Even though I'm part qilin, I'm still part human, too. Still, all these years I've been asking myself the same question: Do I really belong in the human world? Maybe I'm just like a Dendro Slime hiding in the earth, burying myself in numbers and reports in order to escape reality.",
+                "Title": "甘雨を知る · 4",
+                "Content": "仙獣の末裔でありながら、私には人間の血も流れています。この数年間、璃月港の人間の暮らしにちゃんと溶け込んだかどうかわかりません…たぶん、私は地面に入る草スライムのように、自分をデータや報告表に埋めて逃げているのでしょう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Ganyu: V",
-                "Content": "Thank you for always making time to chat with me. I feel like I must have spoken more after meeting you than I have in the last ten years put together. If I keep going like this... Maybe one day I'll be able to move on to something other than secretarial work. Now that I've got a few hundred years of experience under my belt, I should be able to avoid any more major mistakes.",
+                "Title": "甘雨を知る · 5",
+                "Content": "話し相手になってくれて、ありがとうございます。十数年間口にしなかったことまで話したような気がします…こうして鍛え続けたら、いつか秘書以外の仕事もできるのでしょうか。百年以上の時間をかけたら、きっと重大なミスはしないはずです。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Ganyu's Hobbies",
-                "Content": "My hobby... I would say... my job. What? Why don't jobs count as hobbies? I thought hobbies are supposed to be things you look forward to doing, and that make you feel good when you've done them. That describes my job perfectly. So what's the issue?",
+                "Title": "甘雨の趣味…",
+                "Content": "趣味ですか？そうですね…仕事でしょうか。ん？仕事以外で？それはどうしてですか？趣味はしたいこと、すると嬉しくなることですよね。趣味が仕事のどこが問題ですか？",
                 "Tips": []
             },
             {
-                "Title": "Ganyu's Troubles",
-                "Content": "I don't understand why people insist on going all out to try and prove how their existence is more valuable than everyone else's. To exist in the first place is a beautiful thing, and that's enough... isn't it?",
+                "Title": "甘雨の悩み…",
+                "Content": "どうして人々は、自分の存在は他人より価値があると証明したがるのでしょう？存在していること自体、素晴らしいことなのに…そうですよね？",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "\"Drink only spring water, eat only whole grains,\" that's my motto. So I would be grateful if you could please remove that treacherously enticing-looking plate of delicacies from my field of view. Much obliged!",
+                "Title": "好きな食べ物…",
+                "Content": "「甘露を飲み、嘉禾を食す」、それが私のポリシーです。だから、あの美味しそうな仙跳牆を私の視界から消してください…",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Qilins are strict vegetarians, so please do not take offense when I decline meat dishes. Yes, that includes your vegetable fritters since they have been fried in animal fat. Thanks, but I can't. I'm afraid I really can't. I don't mean to argue, it's just I have a keen sense of smell, so I know how they've been cooked.",
+                "Title": "嫌いな食べ物…",
+                "Content": "私たち一族は厳しい菜食主義者です。肉料理は遠慮させていただきます。野菜団子に入れてもだめです…だめです、だめですから。においで分かります。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Such authentic delicacies... Oh no! I think I might have eaten too much...",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "本格的なご馳走ですね…あっ！私、食べ過ぎてしまいましたか？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I'm somewhat of a picky eater, sorry you went to all this trouble...",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "食事に関してはかなり気を遣っているため、あなたの手を煩わせてしまいましたね…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "I appreciate the thought, but... meat's not really my thing.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "お気持ちは受け取りますが、お肉は…遠慮しておきます。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Many happy returns! After all the times you've looked out for me, I didn't even remember to get you a gift — whoops! Silly me, I... What's that behind my back? Ah. You saw it then. It's a failed attempt at making a Qingxin flower cake... I wanted it to be perfect, but... Oh, you think it tastes good? Do you really?",
+                "Title": "誕生日…",
+                "Content": "お誕生日おめでとうございます。今までお世話になったのに、プレゼントも用意していないなんて…後ろにあるもの？えっ、見たんですか…失敗した清心のお菓子です…完璧に作りたいと思ったのに…お、美味しいですか？ほ、本当に？",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Power? ...Now there's a key performance indicator I haven't needed in a long time.",
+                "Title": "突破した感想 · 起",
+                "Content": "力？…久しぶりですね。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Could we maybe... find a peaceful resolution instead...? Never mind, doesn't matter...",
+                "Title": "突破した感想 · 承",
+                "Content": "もし…平和な形で解決できたら、いや、なんでもありません…",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I suppose this is the new way of life, then. I'm not going to complain. I'll try to embrace it.",
+                "Title": "突破した感想 · 転",
+                "Content": "これが新たな生活の道でしょうか…わかりました、文句は言いません。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I remember reading in an ancient text that \"Only when days be darker than the darkest night, may a qilin be compelled to fight.\" That's a massive exaggeration, but... should the time come for battle, and should you need me, then I will give it every ounce of my strength.",
+                "Title": "突破した感想 · 結",
+                "Content": "古書で「麒麟が戦えば、日の光なし」という文章を見ました。そんな大げさなことはありません。でも戦う必要がありましたら、私は全力を出してあなたのために戦います。",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "No touching!",
+                "Title": "元素スキル · 1",
+                "Content": "おさわり禁止。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Access denied.",
+                "Title": "元素スキル · 2",
+                "Content": "部外者禁止。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Born of ice and frost.",
+                "Title": "元素スキル · 3",
+                "Content": "霜寒化生。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "All hail!",
+                "Title": "元素爆発 · 1",
+                "Content": "風雪の縮図。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Glaze over!",
+                "Title": "元素爆発 · 2",
+                "Content": "琉璃のように落ちなさい。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "This is long overdue.",
+                "Title": "元素爆発 · 3",
+                "Content": "この仕事は排除するべきですね。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: IV",
-                "Content": "For Rex Lapis!",
+                "Title": "元素爆発 · 4",
+                "Content": "岩王帝君のために！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "We're way behind schedule...",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "次の仕事は…",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Next on the agenda...",
+                "Title": "ダッシュ開始 · 2",
+                "Content": "ついていきます…",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: I",
-                "Content": "Healthy body, healthy mind...",
+                "Title": "ダッシュ終了 · 1",
+                "Content": "運動は必要です…",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "There's nothing wrong with reaping a reward every now and then.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "収穫があるのはとてもいいことです。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Beautiful treasures are a cause for great happiness.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "美しい宝、嬉しいですね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Perhaps whoever left these behind was... also fulfilling a contract?",
+                "Title": "宝箱を開ける · 3",
+                "Content": "宝箱を残した人も、「契約」に従ったのでしょうか？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I'm just way out of practice.",
+                "Title": "HP低下 · 1",
+                "Content": "…私が戦場から離れたせいです。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Did I miscalculate?",
+                "Title": "HP低下 · 2",
+                "Content": "あれ？ミスした？",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I'm a little low on energy.",
+                "Title": "HP低下 · 3",
+                "Content": "エネルギー補充が…必要です。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Please step back!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "後ろに下がってください！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Uh...  \"Don't try to rush your enemy\"!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "えっと…「迂闊に攻めるな」です！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Rex Lapis... I am sorry!",
+                "Title": "戦闘不能 · 1",
+                "Content": "帝君…ごめんなさい…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "My contract goes... unfulfilled...",
+                "Title": "戦闘不能 · 2",
+                "Content": "「契約」は…まだ終わっていない…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Must... press... on...",
+                "Title": "戦闘不能 · 3",
+                "Content": "もう少し…頑張らないと…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ngh... Didn't see that coming.",
+                "Title": "ダメージを受ける · 1",
+                "Content": "油断しました…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "I can fix this!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "大丈夫です…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Time to begin work?",
+                "Title": "チーム加入 · 1",
+                "Content": "仕事の時間ですか？",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "What are my orders?",
+                "Title": "チーム加入 · 2",
+                "Content": "指令をお出しください。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "As per our contract.",
+                "Title": "チーム加入 · 3",
+                "Content": "あなたとの「契約」を守ります。",
                 "Tips": []
             }
         ]
@@ -510,15 +510,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340015,
-                "Name": "Twilight Blossom",
-                "Desc": "A light and graceful festive outfit accented mainly in black nightshade and cerulean blue. Its hair accessory is as radiant as the Qingxin — a pairing that Ganyu is most fond of.",
+                "Name": "玄玉瑶芳",
+                "Desc": "軽くて優雅な佳節の衣装。竜葵の紫黒色と玉の青色を基調とした衣服と、清心の如き明るく美しい髪飾によって構成されている。まさに甘雨が最も好む組み合わせと言えよう。",
                 "Icon": "UI_AvatarIcon_GanyuCostumeYu",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Frostdew Trail",
-                "Desc": "Ganyu's outfit. Elegant clothes blessed by the mighty and illuminated adepti.",
+                "Name": "霜麟聚露",
+                "Desc": "甘雨の衣装。「三眼五顕仙人」の祝福が込められた優雅な服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -526,9 +526,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108213,
             "JD": 108203,
-            "Name": "<b></b>",
-            "Eff": "Restores 40% of Max HP and an additional 2,350 HP to the selected character.",
-            "Desc": "Ganyu's specialty. The image of a resting qilin is by itself enough to calm a person down. Ganyu has put her well-wishes for all that is lovely in this world into this dish — and she's saved some of her favorite Qingxin Flowers just for you, too.",
+            "Name": "<b>盛世太平</b>",
+            "Eff": "選択したキャラのHP上限の40%を回復し、さらにHPを2350回復する。",
+            "Desc": "甘雨のオリジナル料理。麒麟が花畑で休んでいる光景は、見る者の心を穏やかにする。甘雨は世への願いをこの料理に込め、己が最も好んでいる清心の花びらを何も言わずにあなたに残した。",
             "Recipe": {
                 "100092": 4,
                 "100026": 2,
@@ -537,8 +537,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Do no harm to plant nor insect.",
+            "Name": "<b>甘雨·麒麟の跡</b>",
+            "Desc": "名刺の飾り紋。<br>草を折らず、虫を履まず。",
             "Pic": "UI_NameCardPic_Ganyu_P"
         }
     }

@@ -4,483 +4,483 @@ var _AvatarFetterConfig_ = {
     "56": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The blood of the tengu runs through Kujou Sara's veins, but she does not dwell in the forests and mountains as they do. She was fostered from a young age by the Kujou Clan and has served since then as part of the Tenryou Commission.<br>The Tenryou Commission is one arm of the Tri-Commission, and is in charge of the security of Inazuma. Today, Sara is a general of the Tenryou Commission, and hers is the vital task of maintaining order within Inazuma City itself.<br>She governs well and is ever determined to set a good example for her subordinates. No matter how tough the issue, if it falls under the Tenryou Commission's jurisdiction, Sara can solve it in good time.<br>Sara smiles little and is swift and resolute in the pursuit of her missions, and so many Inazumans consider her an inaccessible, stone-cold military person.<br>However, such an assessment might be too surface-level for someone like Sara, who seems cool on the outside but burns within.",
+                "Title": "キャラクター詳細",
+                "Content": "九条裟羅には天狗の血が流れているが、彼女は天狗のように森や山に住んでいるわけではない。彼女は幼い頃から九条家の養子として育てられ、それ以来、天領奉行の一員として活動してきた。<br>天領奉行は「三奉行」の一つで、稲妻の治安維持を担当している。現在、裟羅は天領奉行の将領として、稲妻城の安全確保という重要な任務を担っている。<br>彼女は仕事をきちんとこなし、部下に良い手本を示すことを常に意識している。どんなに困難な課題でも、天領奉行の管轄内であれば、裟羅はすぐに解決することができる。<br>普段の裟羅は笑顔が少なく、迅速かつ毅然とした態度で任務を遂行するため、多くの稲妻人は彼女を近寄りがたく、冷徹な軍官だと考えている。<br>しかし、対外的には冷たくとも、内には熱を秘めている裟羅のような人間には、その評価は表面的なものに過ぎないのかもしれない。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "In Inazuma, the Vision Hunt Decree is the manifestation of the Raiden Shogun's will to pursue Eternity, and Sara is the main enforcer of that decree.<br>Sara believes that Visions, in the hands of those with incorrectly-aligned minds, will destabilize the foundations of Inazuma, thus necessitating the Vision Hunt Decree.<br>However, this does not mean that Sara will stoop to any means necessary to enforce it.<br>When citizens are inevitably affected as the decree is carried out, she will expend the utmost patience and sincerity to attempt to explain the Almighty Shogun's long-term goals.<br>She has also given clear orders forbidding the harming or exploiting of civilians during the pursuit of the decree, as such evil deeds will only drag the great name of the Archon through the mud.<br>Unfortunately, the vast ideals of the Archon are too great for mortals to perceive, and resentment arises nonetheless, with some even uniting to resist those who enforce the decree.<br>In such circumstances, where she has no choice but to take action, Sara often sighs helplessly before facing the enemy.",
+                "Title": "キャラクターストーリー1",
+                "Content": "稲妻では、「永遠」を追求する雷電将軍の意志を表した「目狩り令」があり、裟羅はそれを執行している中心人物である。<br>裟羅は、「神の目」が邪な心を持つ者の手に渡れば、稲妻の基盤を揺るがすことになると考えている。そういった点から言えば、「目狩り令」は必要だと思っているのだ。<br>とはいえ、裟羅はどんな手段を使ってでも目狩り令を執行するわけではない。<br>それにより、必然的に稲妻の民が影響を受ける場合、彼女は最大限の忍耐と誠意をもって、将軍様の長きを見据えた考えを理解させようとする。<br>また、令状の執行という名目で一般市民を傷つけたり、弄んだりする行為も明確に禁止した。なぜなら、そのような悪しき行為は、神の威名に泥を塗ることだからだ。<br>残念ながら、神の崇高な理想は、人間には理解しがたいものだ。それ故、憤りが生じ、一致団結して抵抗の道を選択する。<br>このように、行動を起こさざるを得ない状況では、裟羅は武力を行使する前に、無力なため息をつくことが多い。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The Shogun's Army has Kujou Sara's leadership to thank in large part for the fearlessness and unity of its soldiery.<br>Surveying battle lines, setting up training plans, selecting weapons and armor... Unlike many generals who prefer to strategize and plan from the rear, Sara prefers to do such things herself.<br>Sara is very harsh on herself during training, with her personal regimen being over ten times tougher than that which the ordinary troops go through. Even when night has fallen and the world has gone to sleep, one can still hear the sounds of her bow being drawn echoing through the dojo.<br>On the battlefield, she has always been at the tip of the spear, leading the troops with absolute heroism and awe-inspiring fighting spirit.<br>When the dust has settled, she will also personally see to the wounded, and give reward and mete out punishment based on merit. Every step of the battle that passes through her hands is managed well, with missteps being very few and far between.<br>Sara's troops are all witnesses to her words and deeds. No one who has fought alongside her does not hold her in the highest regard.<br>The general is the soul of the army, and fine generals are hard to find. Small wonder, then, that Sara has always been the pride of the Shogun's Army.",
+                "Title": "キャラクターストーリー2",
+                "Content": "九条裟羅の統率力によって、幕府軍では、恐れを知らない兵士たちが一致団結している。<br>戦線の調査、訓練計画の立案、武器や防具の選定…裏方で戦略を練ることを好む多くの将とは異なり、裟羅は自ら実行する場合が多い。<br>裟羅は自分に厳しく、一般兵士の10倍以上の厳しい訓練を行っている。夜になって世間が寝静まっても、道場には裟羅が弓を引く音が響いている。<br>戦場では、常に槍の穂先に立ち、絶対的な英姿と闘志をもって部隊を率いてきた。<br>戦いが終われば、自ら負傷者を見舞い、功績に応じて褒美を与えたり、罰を与えたりする。彼女の手にかかる戦闘はすべてうまく管理されており、ミスはほとんど発生しない。<br>裟羅の部隊の兵士は、彼女の言動を毎日のように目の当たりにしている。彼女と共に戦い、高く評価しなかった者はいない。<br>大将は軍隊の魂である。しかし優秀な大将はなかなかいない。裟羅は常に、幕府軍の誇りであった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Even when she is not training, Sara brings her austere, strict nature into her daily life.<br>Her life seems to follow some sort of eternal, unchanging rule. She wakes up on the dot, trains on the dot, eats a fixed amount...<br>From things as large as training regimens to things as small as food consumption, Sara has her own perspective and pursues her self-created standards to the last letter.<br>\"Miscellaneous objects are to be sorted by category, and furnishings are to be arrayed in straight lines. There is to neither be dirt in any corner, nor on the ground.\"<br>These are the standards Sara holds her dwelling up to.<br>She views excellence in such matters to also be a part of her training, and handles them herself, not requiring the aid of any servants.<br>That said, how could her servants ever just stand idly by? Every time they meet Sara, they will implore her to put the cleaning cloth down and leave the matter to them.<br>Having repeatedly declined their offers to no avail, Sara eventually took to cleaning up behind closed doors, posting up this sign outside her room—<br>\"Training in Progress, Do Not Disturb.\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "訓練以外の時間でも、裟羅は自身の厳しさを日常生活に取り入れている。<br>彼女の人生は、ある種の永遠、不変の規則に従っているように見える。決まった時間に起き、決まった時間に訓練し、決まった量の食事を取る…<br>訓練から食事まで、裟羅は己の視点を持ち、己が作った基準をとことん追求する。<br>「細々とした日用品は分類し、家具は真っ直ぐに並べる。隅々までほこりがあってはならない。」<br>これは、自室に対する要求である。<br>彼女はこれらの雑務も訓練の一環と考えているため、使用人の助けをあまり求めていない。<br>とはいえ、使用人たちが黙って見ているわけがない。彼らは裟羅に会うたびに、掃除道具を置いて欲しい、自分たちに任せて欲しいと懇願した。<br>断ることを諦めた裟羅は、扉を閉めて掃除をするようになり、部屋の外に以下の文言を貼った。<br>「修行中だ、邪魔するな。」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Although she has grown up amongst humans, Sara still maintains the various habits of the tengu. When she leaves the Tenryou Commission Headquarters on occasion, it is mostly to go to the mountains.<br>She knows them like the back of her hand, and has witnessed many strange creatures not often told of in human tales.<br>Among them are many fierce and evil things, but there are also little creatures that mean no harm. To Sara, however, these are just differences in form.<br>There was a time when a sizable spate of thefts was reported to the police station in quick succession, and they could not find the culprit. Walking through the woods on higher alert than usual, Sara quickly espied the bake-danuki running along hurriedly while carrying their plunder.<br>Of course, bake-danuki are not evil by nature, but only steal food out of gluttony.<br>Capturing the creatures, Sara had only this to say as she reclaimed their ill-gotten gains:<br>\"Hiding in the mountains will not let you escape judgment. Listen closely, for this is your final warning. Do not make yourself a nuisance to civilians again, or else...\"<br>The bake-danuki were chilled to the bone, nodding as they balled up in a corner. After this, they would keep to that agreement and did not again do such ill.<br>As for the sharp-tongued Sara, she would bring various melons and fruits that could keep for a longer period up to the mountains while training there, making sure to deposit them in the bake-danuki's dwelling whenever she passed through.<br>She did not explain herself, and in any case, did not consider this any sort of gift. If she had to describe it... then perhaps a sort of consolation to those who had turned from an unrighteous path might be the best description for such things.",
+                "Title": "キャラクターストーリー4",
+                "Content": "人間と共に育ったとはいえ、裟羅は天狗の習性を持っている。たまに天領奉行所を離れるが、そのほとんどは山に行くためである。<br>彼女は山に詳しく、人間の物語ではあまり語られることのない、多くの妖魔を見てきた。<br>その中には、凶暴で邪悪なものも多いが、何の害もない小さな妖怪もいる。しかし、裟羅にとって、それらは形態上の違いに過ぎない。<br>奉行所に、犯人不明の強盗事件が頻発していた時期があった。裟羅が警戒しながら森の中を散歩していたとき、盗品を背負いながら焦る妖狸に気が付いた。<br>妖狸の本性は悪ではない。彼らはただ食いしん坊であったため、食べ物を盗んでいただけなのだ。<br>妖狸を捕らえ、窃盗品を取り返した裟羅は、このように言った。<br>「山に隠れていても、裁きからは逃れられないぞ。これは最後の警告だ、よく聞け。二度と民に迷惑をかけるな、さもなければ…」<br>怯え、骨の髄まで冷え切った妖狸たちは、うなだれて片隅に丸まってしまった。以後、この約束を守り、二度と悪事を行わぬようになった。<br>そして、恐ろしい警告を口にした裟羅は、あれから修行に出かけるときに、長期保存が可能な野菜や果物を持って行くようになった。道中、妖狸たちに食べ物を配るのだ。<br>彼女は何の説明もせず、これを贈り物だとも思っていなかった。強いて言えば、悪の道から更生した者への慰めのようなものなのだろう。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Sara has been training with the Shogun's Army ever since she was taken in by the Tenryou Commission. The soldiers actually thought that she was a boy at first due to her coming to train at an early age, and they took care of her very well.<br>Having been a little frightened of crowds at first, Sara became much more outgoing due to this warm reception, and would even play games with the other troops.<br>However, the soldiers she played alongside were severely punished by the Clan Head, while she was merely given a cold chastening.<br>\"Not following military law and neglecting your training... I did not take you in just to have you do such pointless things.\"<br>Since then, Sara would be conscientious in maintaining a certain distance from others. Rather than blending in with the crowd, she sought first to attain surpassing martial prowess, bearing in mind at all times that she would someday take command.<br>\"The Raiden Shogun's helper. An example to the Tenryou Commission. The pride of the Clan Head.\"<br>None of these three identities put her first in any way. But to Sara, this was her. She was a warrior whose being was calm and austerity.<br>No one ever told her that she should give herself more consideration, and Sara did not necessarily lack such concerns either.<br>Her chains as an adopted child and the solitude of a non-human had always accompanied her mission and status.<br>But to stop due to such obstacles is the dilemma of the weak, and being Kujou Sara, her path would not end here. She would be the Electro Archon's staunchest adherent and the most clear-headed of her generals.",
+                "Title": "キャラクターストーリー5",
+                "Content": "養子になってから、裟羅は幕府の兵士と一緒に訓練を受けていた。一時期、兵士たちは裟羅を若い男の子だと思い、世話を焼いていた。<br>人と接することを少し怖がっていた裟羅は、周りの面々が良く面倒を見てくれたおかげで段々と積極的になり、他の兵士と一緒に遊ぶようになった。<br>しかし、彼女と一緒に遊んでいた兵士たちは、家主から厳しい罰を受けた。裟羅自身は叱られただけだった。<br>「規則を守らず、訓練を怠る…そんな無意味なことをさせるために、お前を養子にしたのではない。」<br>それ以来、裟羅は他人と一定の距離を保つように意識した。周りに溶け込むのではなく、まずは卓越した武術を身に付け、いつの日か、指揮を執ることを常に念頭に置いていた。<br>「雷電将軍の力。天領奉行の手本。そして、当主様の誇りとなる。」<br>この三つの身分のすべてを、自分よりも優先していた。冷静、そして厳格を兼ね備えた戦士。それが彼女自身だった。<br>誰も彼女に「もっと自分のことを考えてあげなさい。」と言ってはくれなかったし、裟羅も、そのような心遣いを必要としていなかった。<br>彼女の使命と地位は、常に養子としての鎖や、異類としての孤独感を伴っていた。<br>しかし、そのようなことで立ち止まってしまうわけにはいかない。九条裟羅である以上、ここで止まることはできない。彼女は雷神の最も忠実な信奉者であり、最も頭脳明晰な大将である。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Statue of Her Excellency, the Almighty Narukami Ogosho, God of Thunder",
-                "Content": "Out of their worship and love for the Raiden Shogun, many merchants have created and sold artwork related to her.<br>The most popular product among them is the \"Statue of Her Excellency, the Almighty Narukami Ogosho, God of Thunder,\" a lacquerware doll made using the deity's image as its template.<br>Sara rose early the day it went on the market, easily becoming first in the queue to purchase the statue. This became something of a hot topic for a while.<br>Sara would make no retort concerning any such stories. From her perspective, she bought that item with pious respect in her heart.<br>In all matters related to the Shogun, she had never once committed a perfunctory or negligent act. Indeed, she went forth personally to select and purchase a statue and even personally prepared a shrine within which it might be kept upon her return.<br>She placed five such statues in specially-placed display cases, and would clean them whenever she returned home. If she could not be there, she would arrange for artisans to perform that maintenance instead...<br>To someone like Sara who lacks friends and who is too busy to have much of a private life, the Raiden Shogun is not merely a deity, but also a form of repose.<br>The Shogun is her will, her future, her strength... even the harbinger of her fate — the confluence of all that is noble. Sara's adherence is one born out of recognition and trust.<br>The intricately-made Archon statue makes Sara feel like the Almighty Shogun is not far off in her Tenshukaku, but is a wisdom, an ideal, a strength of heart that supports her every step of the way.<br>These moments of tranquility bring her indescribable enjoyment.",
+                "Title": "御建鳴神主尊大御所様像",
+                "Content": "雷電将軍への崇拝と忠誠心から、多くの商人は雷電将軍に関する工芸品を制作し、販売している。<br>その中で最も人気があるのは、ご尊顔を象った漆器の人形「御建鳴神主尊大御所様像」だ。<br>裟羅は発売日に早起きし、無事、購入列の先頭に立った。この件は一時期噂になった。<br>裟羅は、そのような噂に全く反論しなかった。何故なら、彼女の立場から考えれば、敬虔な気持ちでその品を購入したからだ。<br>将軍に関わる全てのことにおいて、彼女は一度たりとも怠慢な行為をしたことがない。実際、彼女は自ら彫像を購入し、それを安置するための祠も自ら用意した。<br>彼女はその像を五体安置し、家にいる時は常に掃除をしていた。忙しい時も、職人を手配し手入れをしてもらっていた…<br>忙し過ぎて友人が少ない裟羅にとって、雷電将軍は単なる神というだけではなく、憧れでもある。<br>全知全能の将軍は、遠く離れた天守閣の中にいるのではない。知恵、意志、強き心のように、常に彼女を支えている。緻密に作られた神像は、裟羅にそう感じさせた。<br>彼女はこのような、言葉では上手く表現できない静かな時間を、とても楽しんでいた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "When she obtained her Vision, she had not yet been given a name or surname.<br>She originally lived in a quiet mountain forest that had, from a time unknown, become plagued by great evils that robbed it of its former peace.<br>Though she had the strength of the tengu, she was still young and could not stand against the monsters alone, and was hurled from a cliff during the battle, her wings having been damaged prior.<br>Plummeting from the heights, and unable to unfurl her injured wings, she seemed fated to fall to her death.<br>\"No! It can't end like this! I... I always believed that I could protect this place forever with my strength...\"<br>When day dawned the next day, some passers-by discovered an unconscious girl by the roadside. She looked a little worse for the wear but seemed otherwise unharmed, adding to the mystery of how she had ended up here.<br>Astonished, the people brought her back to the city and reported the matter to the Tenryou Commission immediately.<br>That was when the Kujou Clan Head, Kujou Takayuki, noticed that the glowing item in her hand was a Vision — a thing that many desired but few ever gained.<br>Realizing that she this child had gained the attention of an Archon even at her young age, Takayuki believed that she was a destined child, sent to the Tenryou Commission by the heavens.<br>Taking her in, he named her \"Sara,\" and would train her to become an all-around warrior, asking that she serve the Shogun and fight for Inazuma.<br>Kujou Takayuki believed that in raising such an excellent general, the status and future of the Kujou Clan would become more secure. And indeed, all that he had hoped would steadily come to pass.<br>Sara, armed with her Vision, would swiftly distinguish herself, rising through the ranks to become a general of the Tenryou Commission at a young age, just as many had hoped.<br>Yet it was precisely because she possessed a Vision that Sara knew this better than anyone: her surviving that fall unscathed was due to the Archon looking upon her with favor in that instant.<br>In but a single glance, she had been given the power that sustained her life. Everything she had, therefore, could be described as existing by the Almighty Shogun's grace.<br>Fighting for the Shogun...<br>Sara believed that this was neither her duty nor a result of her foster father's schemes, but was instead her truest calling.",
+                "Title": "神の目",
+                "Content": "神の目を獲得した時、彼女はまだ名前を与えられていなかった。<br>彼女は元々、穏やかな山の森に住んでいた。いつの日か、悪霊が騒ぎ出し、かつての平和を失った。<br>天狗の力をもってしても、幼かった彼女は魔物に対抗できなかった。そして、戦いで羽を傷付けられ、崖から落とされた。<br>高所から落ちた彼女は、傷ついた翼を開くことができず、絶望しながら地面へと落下していった。<br>「そんなはずはない！私の力があれば、この山を永遠に守れると思っていたのに…」<br>翌朝、山の麓を通りかかった住民が、道端で倒れている少女を見つけた。その少女は、取り乱してはいたが、無傷のようであり、なぜそこに横たわっていたのかという謎が深まった。<br>人々はあまりにも驚きながら、彼女を町に連れて帰り、天領奉行に報告した。<br>その当時、九条家の当主であった九条孝行は、彼女が手にしていた光るもの、それが幻の「神の目」だということに気が付いた。<br>幼いながらも神に注目されたこの少女を、孝行は、天から天領奉行に賜った運命の子だと確信した。<br>彼はその子を養子として迎え、「裟羅」という名を与えた。そして万能の戦士として鍛え、彼女に、将軍に従い、稲妻のために戦うことを求めた。<br>九条孝行は、名将を育てることができれば、九条家の地位と民望はますます安泰になると考えていた。そしてすべてが思い通りに、着実に進んだ。<br>神の目を手に入れた裟羅は、すぐに頭角を現し、多くの人の期待通りに、若くして天領奉行の将領にまで登りついた。<br>あの時無傷でいられたのは、神の目のおかげだと裟羅は誰よりもよく理解していた。<br>神の目の注目を浴びた彼女は、自身の生涯を支える力を与えられたのだ。彼女の全ては、全能の将軍によって存在していると言っても過言ではない。<br>将軍様のために戦うのであれば…<br>それは命令ではなく、養父の策でもない。彼女が真に望んでいることなのだ。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Kujou Sara. You may forget my name, but this you must know: On my watch, Inazuma will always be defended, and the will of the Shogun will always be done. Deity or demon, if you make an enemy of me you will be struck down! Oh, ahem... Don't be so nervous. I have agreed to fight by your side, and I will honor that commitment. I may be uncompromising on matters of great importance, but on most other things, you will find me quite easygoing.",
+                "Title": "初めまして…",
+                "Content": "私の名は九条裟羅、別に覚えてもらわなくても構わない。私が稲妻を永遠に守護し、鳴神の意志を遂行する者だということだけを知っていればな。神であろうと鬼であろうと、敵であれば排除するのみ！ふぅ…そう緊張するな。お前と共に戦うことを約束したからには、きちんと責務を果たすつもりだ。大義以外のことはさほど気にしない。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Target",
-                "Content": "To strike your foe takes unity between mind, arrow, and bow.",
+                "Title": "世間話 · 正鵠",
+                "Content": "心、弓、矢の三位一体を維持してこそ、正鵠を射ることができる。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Eternity",
-                "Content": "To manifest Eternity per the Almighty Shogun's will — that is what I aspire to.",
+                "Title": "世間話 · 永遠",
+                "Content": "将軍様の「永遠」を実現する、それが私の「願い」だ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Duty",
-                "Content": "The duty of a tengu warrior is to watch over the mountains and forests, while that of the Kujou Clan is to guard Inazuma. These two are of the same ilk.",
+                "Title": "世間話 · 使命",
+                "Content": "天狗の責務は山林を保護すること、九条家の使命は稲妻を守護すること。両者に違いはない。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "The sound of rain masks the enemy's footsteps. Stay alert.",
+                "Title": "雨の日…",
+                "Content": "雨の音は足音をかき消してしまう。注意を払っておけ。",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Listen. Thunder speaks the will of the Almighty Shogun.",
+                "Title": "雷の日…",
+                "Content": "聞こえたか？雷鳴は将軍様の意志だ。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "I would like to catch a snowflake, but once you have them in the palm of your hand, they melt away all the more quickly.",
+                "Title": "雪の日…",
+                "Content": "雪の花を手のひらに留めておきたいが、溶けるのを早めてしまうだけだな。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "The skies are clear and the sun is bright. Fine weather for a showdown.",
+                "Title": "晴れの日…",
+                "Content": "こんなにも晴れ渡った日は、演武にぴったりだ。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning...? You mean you only just got out of bed? This is already quite late by my standards. I typically rise well before daybreak.",
+                "Title": "おはよう…",
+                "Content": "おはよう…なのか？私からすればもうおはようの時間ではない。なぜなら私は普段、まだ夜が明けていない頃に目覚めるからな。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "I am not in the habit of resting at noon. But if you wish to do so, I will wait for you.",
+                "Title": "こんにちは…",
+                "Content": "昼に休むという習慣はない。だがお前が休みたいと言うなら、待っていてやろう。",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. You know, in Hanamizaka, the sight of the Sakura by night is quite splendid. I never tire of it.",
+                "Title": "こんばんは…",
+                "Content": "悪くない晩だ。ついでに教えるが、花見坂の夜櫻は格別な風趣だぞ。",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Go and rest. I will stay here and keep watch.",
+                "Title": "おやすみ…",
+                "Content": "お前はもう休め、ここは私が見ていよう。",
                 "Tips": []
             },
             {
-                "Title": "About Kujou Sara: Tenryou Commission",
-                "Content": "I am grateful to Takayuki. The Tenryou Commission is all I've ever had to rely on, and I will do everything within my power to defend my family's honor. Hmm? You want to know about the Tenryou Commission's code of conduct? Loyalty to the Raiden Shogun, of course! That is also my life's creed.",
+                "Title": "九条裟羅自身について · 天領奉行",
+                "Content": "私は当主に恩がある。「天領奉行」は私の唯一の拠り所、だから私は全てを賭して一族の栄誉を守るつもりだ。ん？「天領奉行」の理念？それはもちろん、将軍様への忠義だ。それが私、九条裟羅の唯一の信条でもある。",
                 "Tips": []
             },
             {
-                "Title": "About Kujou Sara: Preparing for War",
-                "Content": "Am I ready to depart? Let me put it to you like this. If you were to make a habit of asking me this question every time before you move out, you would find that you only receive an answer from me one time out of 10. The other nine times, I would already be fighting fiercely on the front line. Not because I am foolhardy, nor because I lack courtesy, but because the battle never waits till you are ready.",
+                "Title": "九条裟羅自身について · 戦闘準備",
+                "Content": "もし出発する前に、「準備はできたか？」と確認を取る習慣がお前にあるとしよう。その場合、10回に1回しか私からの返事がないと思え。残り9回の私は、すでに鋭利な刃の如く前線に立っていることだろう。これは決して蛮勇や不忠などからではない。ただ…戦場とは息をつく暇もないところなのだ…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara: Aspiration",
-                "Content": "My aspirations? I thought you already knew: To assist the Almighty Shogun in manifesting Eternity. That is what I aspire to. Hmm? Personal aspirations? It's not something I have ever thought about before...",
+                "Title": "九条裟羅自身について · 願い",
+                "Content": "私の願い、お前ならとっくに知っていると思っていたが…将軍様を補佐し、「永遠」を実現することだ。ん？自分自身のための願いだと？そんなものは考えたことがない…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Observation",
-                "Content": "Though you present an unstable factor in the Almighty Shogun's Eternity, unstable does not have to mean a threat. So I am not your enemy — but I will be watching you at all times.",
+                "Title": "観察について…",
+                "Content": "お前は将軍様の「永遠」にとって「不安定」な要素だが、その「不安定」が必ずしも「障害」になるわけではない。だから、お前の敵になるつもりはない。が、お前のことは私がずっと見張っておこう。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Experiences",
-                "Content": "When I confiscated people's Visions, I trampled on their ambitions. Now that the Vision Hunt Decree has been repealed, I must atone for my actions. I am led to believe that you can hear those ambitions...The ones echoing within the Visions embedded on the Statue of the Omnipresent God? I'd like you to tell me more about them. Also... your own ambitions, I would like to hear about those as well.",
+                "Title": "心得について…",
+                "Content": "神の目を接収していた時、私は人々の願いを無下に扱った。目狩り令が終了した今、私はその償いをする義務がある。そういえば、お前は千手百目神像の神の目に込められた願いを聞くことができたそうだな？私にも教えてくれ。それと…お前の願いも話してくれないか。それも知りたい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Only if the gods cast their gaze upon you will you receive a Vision. Since my own Vision was granted by the Almighty Shogun, I shall return it to her in the end, without hesitation and with no regrets.",
+                "Title": "「神の目」について…",
+                "Content": "神の眼差しを受けてこそ、「神の目」を手に入れることができる。私の「神の目」は将軍様からいただいたものだ。最終的には、なんの迷いも悔いもなく将軍様に返すつもりでいる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Spinning Top",
-                "Content": "During a previous assignment, a vendor in Hanamizaka gifted me a kind of spinning top called the \"Solo.\" It's a toy that you can play with when you're by yourself. I was quite taken with it, so I kept it. ...You want to play with it together? But that would defy the principle on which the Solo is based... Respectfully, I must decline.",
+                "Title": "シェアしたいこと · 独楽",
+                "Content": "以前任務を執行していた時、花見坂の商人から「独楽」と呼ばれる物をもらった。「一人でも遊べる」おもちゃらしい。中々興味深かったため、とっておいたんだ。ん？一緒に遊ぶ…？それだと「独楽」の仕様に反するだろ、悪いが断る。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Local Specialty",
-                "Content": "Do you know what the most distinctively Inazuman item of all is? No, it is not a blade of any sort. It is a lacquerware carving of the Statue of Her Excellency, the Almighty Narukami Ogosho, God of Thunder. They are hand-made by old and skilled lacquerware craftspeople, and nearly every single home in the city has one. My house, you ask? I have five.",
+                "Title": "シェアしたいこと · 特産物",
+                "Content": "稲妻を最も代表する特産物が何か分かるか？違う、刀ではない。「御建鳴神主尊大御所様像」の形を模した漆器だ。手練れの漆器職人の手によって作られ、ほぼすべての世帯に1つずつ祀られている。私か？5つ家にあるぞ。",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Whenever something is bothering me inside, I stand beneath the Sacred Sakura, close my eyes, and try to calm my mind. When I open my eyes again, the falling blossoms will guide my path.",
+                "Title": "興味のあること…",
+                "Content": "私は困難に立ち向かった時、神櫻の下に立ち、目を閉じて心を休める。そして再び目を開けると、落ちてくる花びらが私の進むべき先を導いてくれるんだ。",
                 "Tips": []
             },
             {
-                "Title": "About Thoma",
-                "Content": "The Tenryou Commission's estate is very large. It would serve us well to have a fine housekeeper like Thoma who could keep all the numerous and disparate household affairs in order. If he ever tires of working for the Kamisato Clan, I would very much like for him to come to us... though I doubt that day will ever come.",
+                "Title": "トーマについて…",
+                "Content": "「天領奉行」の屋敷はとても大きい。トーマのように優秀な家司がいれば、屋敷内の煩わしい事務も上手く片付くんだがな。もし彼が神里家に仕えたくないと思う日が来れば、ここへ来て手伝ってもらいたいものだ…だが、そんな日が来ることはないだろうな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "In the Kujou household, normally the only sound to be heard is that of soldiers training in the dojo. But in the Kamisato household, there is the sound of music, dance, bickering, and laughter... I have heard that Miss Kamisato is skilled in the game of Go, and have always hoped for an occasion to pay her a visit, but... I also worry that someone of a serious demeanor like myself may not quite fit in there.",
+                "Title": "神里綾華について…",
+                "Content": "普段九条家にいる時は、兵士たちが道場で訓練する音しか聞こえないが、神里家の近くを通る度、踊りや雑談、笑い声などが聞こえてくる…神里家の令嬢は将棋の心得もあると聞いた。機会があればぜひ訪問してみたいものだが…懸念もある…私のような堅物が、あのような雰囲気に溶け込めるだろうか。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "As long as she is not setting off fireworks in my camp, I will cause her no trouble. Heh, yes, I know — all else aside, her fireworks are spectacular and brilliant, and she deserves all the praise she gets. The issue for me is that fireworks are fleeting in nature. After one brief moment of dazzling light, all that remains is the pitch-black night sky, the same as before. So I often have to caution myself not to become too captivated by this illusory spectacle. It is transient, but Inazuma is eternal, and my mission is to protect Inazuma.",
+                "Title": "宵宮について…",
+                "Content": "私の軍営で花火を打ち上げない限り、彼女をどうしようというつもりはない。だがまあ…ふんっ、私も別に知らないわけではない。彼女の作る花火は確かに色鮮やかで称賛に値するものだ…しかし花火とは、放った輝きが刹那の間に消え、夜空に残るは暗闇のみ。だからこそ、稲妻を守るという使命を貫こうとするのなら、そのような虚ろな光に浸っていてはならないと自分に言い聞かせているんだ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Shikanoin and I may be colleagues, but I have few positive words to say about him. He seems preoccupied with his personal schemes while official duties take second place. The only reason I have not sought to bring him into line so far is that his investigations deliver results... <br>*sigh* He is such a headache.",
+                "Title": "鹿野院平蔵について…",
+                "Content": "鹿野院…私の同僚だが、彼に対してあまり良い印象は持っていない。個人的な思案ばかりを巡らせ、組織を第一に考えないように感じる。捜査の功績がなければ、とっくに取り締まっていたところだ。<br>はぁ、まったく…困ったものだな。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Trust",
-                "Content": "As I'm sure you've heard many times before, the Almighty Shogun seeks Eternity — an existence beyond the dominion of thought and longing. \"Abandon mortal ties, strive for an unchanging Eternity\"... The Almighty Shogun's manner is always resolute, and I do not always fully grasp the meaning of her words. But this is her decision, and I trust her.",
+                "Title": "雷電将軍について · 信頼",
+                "Content": "きっと色々な場所ですでに聞いているのではないか？将軍様が求めているのは、無念無執の永遠。浮世の執念を捨て、不変の永遠に執着する…将軍様の言動をすべて理解することは私にもできない。しかし将軍様が決めたことである以上、私はそれを信じるのみ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun: Service",
-                "Content": "So, the Vision Hunt Decree was repealed... Yes, it seems that you were right. ...Ahem, but this is not to say that the Almighty Shogun made a mistake. She has simply chosen to pursue eternity by a different route. I do not know whether the Shogun has finally found inner peace after protecting Inazuma over all these millennia. All I know is that however perilous the road ahead may become, I will follow her as I have always done.",
+                "Title": "雷電将軍について · 追随",
+                "Content": "「目狩り令」の廃止…ふむ、どうやらお前が正しかったようだ。コホンッ…しかし、将軍様が間違っていたということではない。「永遠」という道の求め方が変わっただけだ。幾千年もの間、稲妻を守ってきた将軍様は今、安らかな気持ちであられるのだろうか。この先の道がどんなに危険であろうと、私は将軍様についていく！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Guuji Yae's actions often leave me with many questions... Nevertheless, the fact that she is the head shrine maiden of the Grand Narukami Shrine clearly shows the level of trust and approval that the Shogun places in her, and for this reason I also greatly respect her. But... if there ever comes a day when she disobeys the Shogun's will, then please accept my apologies in advance.",
+                "Title": "八重神子について…",
+                "Content": "八重宮司様の行動は私に誤解を生ませることが多かった…しかし、彼女は鳴神大社の大巫女であるため、将軍様の信頼や黙認を受けており、私も自ずと彼女に敬意を表している。が…もしいつか彼女が将軍様の意志に背くようなことをしようものなら、その時は容赦しない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi",
-                "Content": "She is more proficient as a military strategist than a priestess. The way she uses directives to wage war is almost unheard of. I wonder if I should adopt this technique for commanding the Shogun's Army? Hmm... but this could lead us to a situation whereby war is waged at the negotiation table, each side with their pack of strategy cards, playing them one by one until a victor emerges... Then again, perhaps not.",
+                "Title": "珊瑚宮心海について…",
+                "Content": "彼女は「巫女」よりも、「軍師」としての才能の方が高いだろう。虎の巻を使って戦争をするなど見たことがない。私もその方法を見習って幕府軍を指揮するべきだろうか。ふむ…しかしそれだと双方が虎の巻を机に置き、札遊びのように競い合うことに…やはり妥当ではないな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gorou",
-                "Content": "Gorou is to Sangonomiya Kokomi as I am to the Raiden Shogun. He is fiercely loyal, and I have great respect for this. It's a shame we're on opposing sides, so we'll never get to work together... Still, I am glad to have an admirable foe. Also... I hear he's a fifth-born son. That just makes it even better.",
+                "Title": "ゴローについて…",
+                "Content": "私が将軍様に仕えるように、彼は珊瑚宮心海に仕える者。同じく忠誠心を堅く守る者として、彼のことは評価している。しかし残念な事に、立場が違うため道を共にすることはできない…だが、このように認められる相手がいるのも悪くないだろう。それに…「ゴロー」…とてもいい名だ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Tsk... I can't help but get a little irate when his name comes up. He kicked up a big fuss when I confiscated his Vision, by far the noisiest person... no, the noisiest oni I've ever encountered. He showed he was enough of a man to admit defeat, but the rematch he insisted upon... Tsk... To this day, I still don't want to talk about it. If you really must know, you can go and ask him yourself.",
+                "Title": "荒瀧一斗について…",
+                "Content": "ああ、あの者について話すと、頭が痛くなってくるな。彼の神の目を接収した時は大層な騒ぎとなった。私が今まで見た中でも最も騒がしい者…いや、騒がしい鬼だな。堂々と負けを認めた点はまあ男らしいが、それでもあの復讐の誓いは…ふむ…ここまでにしよう、これ以上は話したくない。もし知りたいのなら、彼に直接聞いてみるといい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kuki Shinobu",
-                "Content": "With her talent and qualifications, it's a shame she decided to join the Arataki gang. I must concede, however, that at the very least, her presence has effectively prevented idlers from stirring up trouble and disturbing the public, reducing the burden on the Tenryou Commission.",
+                "Title": "久岐忍について…",
+                "Content": "彼女ほどの才能と素質を持ちながら、「荒瀧派」という組織に残っているのは実に惜しいことだ。だが、彼女がいるおかげで、自由気ままなどこぞの輩が騒ぎを起こしたり、民の生活を邪魔したりするようなことが減った。天領奉行の負担を軽減しているのは確かだろう。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kirara",
-                "Content": "Recently, I often feel a mysterious gaze from the shadows that disappears as soon as I turn to look. What an absurd prank... Huh? A nekomata, you say? Huh... She should've just come right up to me if she needed something.",
+                "Title": "綺良々について…",
+                "Content": "最近、なんだか物陰から妙な視線を感じる気がする。だが確認しようとすると、すぐに気配が消えるんだ。まったく、訳の分からない悪戯だ。ん？…おそらく猫又だと？ふむ…私に用があるのなら、堂々と来ればよいものを。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kujou Sara: I",
-                "Content": "You want to know more about me? ...Know what, exactly? I can't discuss Tenryou Commission business with you, that's strictly confidential, and I certainly can't divulge anything relating to the Almighty Shogun. What exactly are you trying to achieve? Hmm? Me on a personal level...? I suppose that's not out of the question, just... unprecedented.",
+                "Title": "九条裟羅を知る · 1",
+                "Content": "私を知る…何を？天領奉行の各事務は機密、将軍様のことなら尚更伝えるわけにはいかない。お前の意図が読めないな。ん？私自身を知る…？できなくはないが、ただ…今までこのような状況になったことがない。",
                 "Tips": []
             },
             {
-                "Title": "More About Kujou Sara: II",
-                "Content": "I lead a relatively simple life when I'm not leading an army into battle. I always get out of bed at 5:05 on the dot. Then I go to the courtyard where I take five deep breaths before walking five laps around it. For breakfast, I typically eat five mouthfuls... Five is my lucky number, so I do things in fives. Do you have some objection to that?",
+                "Title": "九条裟羅を知る · 2",
+                "Content": "私の生活は単純なものだ。軍を率いて戦闘する必要がない時は、朝の5時5分ぴったりに起床し、中庭で深呼吸を5回行ってから5周走る。朝食はご飯を5口食べるのが私の習慣だ…「5」は私に幸運と勝利をもたらす数字。だから私はこれからも「5」にこだわり続ける。何か異論でも？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kujou Sara: III",
-                "Content": "The thing that gave me the most trouble when enforcing the Vision Hunt Decree was those officers of the Shogun's Army who would abuse their authority to be heavy-handed with those we detained. The will of the Almighty Shogun must be executed, but I do not condone violence against innocent people! I have expressly forbidden such behavior on countless occasions but judging by the outcome, it seems difficult to root out. If you have any ideas on how to tackle it, please share them with me.",
+                "Title": "九条裟羅を知る · 3",
+                "Content": "目狩り令を執行する過程で私を一番悩ませたのが、幕府軍の肩書を利用して私刑を行う兵たちだ。将軍様の任務はもちろん遂行しなければならない。だが、彼らが無実の人々を傷つけることは、決して許されるものではない！そういった行為は禁ずると再三言ったはずだが、それでも…なくなることはなかった。もし何か良い方法があれば、教えてくれると助かる。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kujou Sara: IV",
-                "Content": "Although I was fully adopted by the Kujou Clan, I know that Takayuki does not look at me the same way he looks at Kamaji. I might be a little stone-faced sometimes, but even I get lonely... especially when I catch sight of one of my subordinates sharing an intimate moment with their family. ...<br>I'm sorry, I have nothing but gratitude for Takayuki. How could I be so disrespectful...",
+                "Title": "九条裟羅を知る · 4",
+                "Content": "名義上は九条家の養子だが、孝行様の私を見る眼差しは、鎌治の時とは違うものだ。感情を表すのが苦手な私でも、たまに寂しさを感じることがある。特に…部下が家族と触れ合う温かな場面を見た時などは…<br>すまない、当主には恩がある、こんな失敬なことを言うべきではないな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"Stillness, the Sublimation of Shadow\""
                 ]
             },
             {
-                "Title": "More About Kujou Sara: V",
-                "Content": "Now that I think about it, you and I are a good example of achieving concord through conflict. We were on opposite sides — diametrically opposed, you could say. I never imagined I would end up alongside you, either in battle or in long conversation... Fate has been kind to me, no, sorry, ignore that.",
+                "Title": "九条裟羅を知る · 5",
+                "Content": "いま振り返ると、私とお前は「雨降って地固まる」仲だと言えるだろう。一度は対立関係にあり、正反対の立場にいたと言っても過言ではない。それが今やこうして肩を並べ合い、共に話ができるとは…こうして見ると、私は運命に恵まれている…いや、なんでもない。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "Kujou Sara's Hobbies",
-                "Content": "To this day, not a day goes by without bow exercises and target practice. From adopting the stance, to aiming, to hearing the twang of the bowstring, none of this is dry and repetitive for me — it is about transcending the me of yesterday! I wouldn't call it a hobby so much as a lifelong discipline.",
+                "Title": "九条裟羅の趣味…",
+                "Content": "今となっても、素引きや的当ての練習は私にとって毎日欠かせない訓練項目だ。構えをとり、狙いを定め、弦の音を聞く。決して退屈な繰り返しなどではなく、昨日までの自分を超えるためのものだ。好きな事というより、生涯の修行という方が正しいだろう。",
                 "Tips": []
             },
             {
-                "Title": "Kujou Sara's Troubles",
-                "Content": "The existence of a tengu warrior's wings is an objective fact, as is the reality that they will take up a certain amount of space when standing side-by-side. So when you say \"come closer,\" I fail to see how exactly I am supposed to achieve that.",
+                "Title": "九条裟羅の悩み…",
+                "Content": "天狗の翼は確かに実在するものだ。並んで立てばある程度の場所を取るのも仕方のないこと。お前の言う「距離を縮める」というのを、どう実現すればいいのか分からない。",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I have always had a preference for easy-to-carry foods that provide quick and ample sustenance, such as Onigiri. The top choice for replenishing your stamina in the middle of a battle! But that's just a personal preference. I don't dictate what my subordinates have to eat.",
+                "Title": "好きな食べ物…",
+                "Content": "昔から、おにぎりのように持ち運びに優れ、すぐにお腹が膨れる食べ物を食すことに慣れてきた。戦場で体力を回復するにはもってこいの一品だ。だが、これはあくまでも個人的な習慣であるため、部下たちに強要したりはしない。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I generally avoid sweet foods, not that I have a strong aversion to them. Why? Well, sweet things put your mind and body at rest, so if I ever eat sweet things it's easy to... Ahem, essentially, I mustn't slack off and that's the end of it. No further questions on this topic!",
+                "Title": "嫌いな食べ物…",
+                "Content": "嫌いなものはないが、普段は甘味を避けるようにしている。理由？甘味は身も心も落ち着かせることができるんだ。一度食べてしまえば…とにかく、怠けてはいられない。この話はここまでだ、これ以上聞くな！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "So, there is a dish that tastes even better than Onigiri? Then I shall be sure to remember its name.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "おにぎりよりも美味な食べ物…その名を覚えておかなくては。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I have eaten my fill. Thank you for your hospitality.",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "満腹になった、馳走になったな。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "No need for dessert...",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "甘味は遠慮しておく…",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Excellent timing. I will dispense with the formalities and get straight to the point — do you have a birthday wish? Providing that it does not conflict with the Almighty Shogun's grand cause, I will make every effort to see it come to fruition. To show that I am being completely serious, I will allow you to make not one, but five birthday wishes.",
+                "Title": "誕生日…",
+                "Content": "いいところに来たな。では私も単刀直入に問うとしよう。誕生日に何か叶えたいことはあるか？将軍様の大義に反することでない限り、お前のために全力を尽くそう。誠意の証として、今日は願い事を5つしてもいいぞ。",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "My bow sounds in peak condition. One shot is all I need.",
+                "Title": "突破した感想 · 起",
+                "Content": "満足のいく弦の音だ、一撃で仕留めてやる。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Power duly assimilated. Ready to receive instruction.",
+                "Title": "突破した感想 · 承",
+                "Content": "力が体内にこみ上げてくる。いつでも準備万端だ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The Shogun's Army might as well just be me!",
+                "Title": "突破した感想 · 転",
+                "Content": "一騎当千、我こそは幕府軍一隊に匹敵する者なり！",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "The responsibility for honing my strength and advancing my martial abilities lies with me, and yet you have so diligently and willingly helped me... I will become worthy of this power by harnessing it for a higher cause! Also... the favor of the tengu will always be with you!",
+                "Title": "突破した感想 · 結",
+                "Content": "己を磨き、武道に精進する、それは私の責務だったはずだ…しかし、お前はそれでも全力で私に尽くしてくれた…この力は決して無駄にはしない、必ず大義のために使うと約束しよう！そして…天狗の情宜は、お前と共にある！",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Quiver!",
+                "Title": "元素スキル · 1",
+                "Content": "翼よ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Strike!",
+                "Title": "元素スキル · 2",
+                "Content": "散れ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Flash!",
+                "Title": "元素スキル · 3",
+                "Content": "雷閃！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Glory to the Shogun!",
+                "Title": "元素爆発 · 1",
+                "Content": "常道を恢弘せしは、永遠なる鳴神なり！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "No turning back!",
+                "Title": "元素爆発 · 2",
+                "Content": "雷に…捧ぐ！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Storm the front!",
+                "Title": "元素爆発 · 3",
+                "Content": "千なる雷光！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Excellent. These spoils will boost morale.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "悪くない宝だ、士気が上がるな。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Good. Leave nothing of value behind.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "よし、隅々まで回収したな。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Restock and press onward!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "補給が完了したら出発しよう。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "To the bitter end!",
+                "Title": "HP低下 · 1",
+                "Content": "最後まで耐え抜く…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I will overcome!",
+                "Title": "HP低下 · 2",
+                "Content": "突破口を見つけねば！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I'm at my limit...",
+                "Title": "HP低下 · 3",
+                "Content": "限界か…",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Regroup!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "無理するな！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Retreat!",
+                "Title": "仲間HP低下 · 2",
+                "Content": "下がれ！",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Life is not eternal.",
+                "Title": "戦闘不能 · 1",
+                "Content": "命は永遠ではない…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I willingly yield...",
+                "Title": "戦闘不能 · 2",
+                "Content": "一片の悔いなし…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Huh, I am defeated.",
+                "Title": "戦闘不能 · 3",
+                "Content": "ふっ…私の負けだ…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Again!",
+                "Title": "ダメージを受ける · 1",
+                "Content": "まだだ！",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: II",
-                "Content": "A worthy adversary...",
+                "Title": "ダメージを受ける · 2",
+                "Content": "悪くない…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Impossible!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "なんだと！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "They're gaining the upper hand...",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "油断ならぬ戦況だ…",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I will lead us to victory.",
+                "Title": "チーム加入 · 1",
+                "Content": "私がお前を勝利に導こう。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Hm. Let's do this.",
+                "Title": "チーム加入 · 2",
+                "Content": "ふん、ついて来い。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "With you all the way!",
+                "Title": "チーム加入 · 3",
+                "Content": "お前と共に戦おう！",
                 "Tips": []
             }
         ]
@@ -492,8 +492,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Solemn Purity",
-                "Desc": "Kujou Sara's outfit. Prim and proper, it is a garment worthy of an Archon's devout servant.",
+                "Name": "厳正浄衣",
+                "Desc": "九条裟羅の衣装。清らかで端正、神の敬虔な信奉者に相応しい服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -501,17 +501,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108341,
             "JD": 108266,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Kujou Sara's specialty. Forget calling it a dish, this is really more like a snack. The sweet, fluffy flavor really doesn't seem to suit Sara's own preferences. Wait a moment. That symbol on the snack — does this have to do with a certain other person's tastes instead?",
+            "Name": "<b>永遠なる信仰</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の10%を回復し、さらにHPを150回復する。",
+            "Desc": "九条裟羅のオリジナル料理。料理というより、甘味と言った方が正しい。甘くてふわとろな食感は裟羅本人の好みには合わないようだ。待て、この上の印はまさか、「あの方」と関係があるのか？",
             "Recipe": {
                 "100062": 1,
                 "110006": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>Kujou Sara may have forsaken the arrogant life of the tengu race, but she has never neglected their brilliance with the sword or their supernatural might.",
+            "Name": "<b>九条裟羅·天狗</b>",
+            "Desc": "名刺の飾り紋。<br>裟羅は天狗の一族の傲慢な生き方を捨てたが、剣技と神通を怠りはしない。",
             "Pic": "UI_NameCardPic_Sara_P"
         }
     }

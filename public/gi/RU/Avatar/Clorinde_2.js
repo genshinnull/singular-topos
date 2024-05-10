@@ -12,49 +12,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
@@ -418,8 +418,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Sword of Honor",
-                "Desc": "Clorinde's outfit. Without the strength to enforce its authority, the dignity of the law and the order of justice start to seem fragile indeed. And Clorinde in her work uniform is the ultimate guarantor.",
+                "Name": "Меч славы",
+                "Desc": "Наряд Клоринды. Без силы, которая способна обеспечить соблюдение закона, его достоинство и порядок правосудия кажутся хрупкими. И вот Клоринда в своей рабочей униформе - главный гарант.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -427,16 +427,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108678,
             "JD": 108677,
-            "Name": "<b></b>",
-            "Eff": "Restores 80 Stamina.",
-            "Desc": "Clorinde's specialty. It consists of freshly caught Fowl that has been but only very slightly roasted. Your initial apprehension quickly vanishes after experiencing its tender texture and refreshing aftertaste for yourself. Anyway, Clorinde already took a bite herself. Surely your digestive system is as robust as a seasoned hunter's is... right?",
+            "Name": "<b>«Промаркированно и упакованно»</b>",
+            "Eff": "Восстанавливает 80 ед. выносливости.",
+            "Desc": "Особое блюдо Клоринды. Не просто мясо птицы, а свежепойманный деликатес, едва коснувшийся сковороды. Ваше первоначальное недоверие исчезает так же быстро, как тает лёгкое, освежающее послевкусие. Как бы то ни было, Клоринда уже попробовала. Наверняка пищеварительная система у вас такая же крепкая, как у опытного охотника... не так ли?",
             "Recipe": {
                 "101230": 2,
                 "100064": 2
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
+            "Name": "<b>???</b>",
             "Desc": "???",
             "Pic": "UI_NameCardPic_Clorinde_P"
         }

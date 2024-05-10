@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "元素スキルを発動する時、攻撃力+ <color style='color:#99FFFFFF'>12%</color> / <color style='color:#99FFFFFF'>15%</color> / <color style='color:#99FFFFFF'>18%</color> / <color style='color:#99FFFFFF'>21%</color> / <color style='color:#99FFFFFF'>24%</color> 、継続時間15秒。さらに、HP上限の25%を基に命の契約を付与し、この効果は10秒毎に1回のみ発動可能。命の契約がクリアされた時、クリア時の数値の <color style='color:#99FFFFFF'>2.4%</color> / <color style='color:#99FFFFFF'>3%</color> / <color style='color:#99FFFFFF'>3.6%</color> / <color style='color:#99FFFFFF'>4.2%</color> / <color style='color:#99FFFFFF'>4.8%</color> を基に攻撃力がアップする。最大+ <color style='color:#99FFFFFF'>150</color> / <color style='color:#99FFFFFF'>187.5</color> / <color style='color:#99FFFFFF'>225</color> / <color style='color:#99FFFFFF'>262.5</color> / <color style='color:#99FFFFFF'>300</color> 、継続時間15秒。"
                 ]
             }
         }

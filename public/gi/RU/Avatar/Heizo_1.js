@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Fudou Style Martial Arts",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 fisticuffs empowered by a mighty wind, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina and performs a sweeping kick that deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Calling upon the surging wind, Heizou plunges towards the ground from mid-air, damaging all opponents in his path. Deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> upon impact with the ground.",
+                        "Name": "Боевой стиль Фудо",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До пяти усиленных могучим ветром ударов, которые наносят <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Тратит некоторое количество выносливости на стремительный удар, наносящий <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Накопив энергию сильного ветра, Хэйдзо стремительно падает на землю, атакуя всех врагов на пути. Приземлившись, наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_Catalyst_MD",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "37.474%",
                                     "40.284%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "36.852%",
                                     "39.616%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "51.06%",
                                     "54.89%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "Урон атаки 4",
                                 "ParamLevelList": [
                                     "14.782%+16.261%+19.218%",
                                     "15.891%+17.48%+20.659%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "Урон атаки 5",
                                 "ParamLevelList": [
                                     "61.45%",
                                     "66.058%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack",
+                                "Desc": "Урон заряженной атаки",
                                 "ParamLevelList": [
                                     "73.0%",
                                     "78.475%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "Потребление выносливости",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед.",
+                                    "25.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Heartstopper Strike",
-                        "Desc": "<color style='color:#FFD780;'>Tap</color><br>Wields the swift winds to launch a Heartstopper Strike that deals <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Hold</color><br>Charges energy to unleash an even stronger blow. He will obtain the Declension effect while charging, which will increase the power of the Heartstopper Strike. When the skill button is released or the skill finishes charging, he will strike forward, dealing <color style='color:#80FFD7;'>Anemo DMG</color>.<br><br><color style='color:#FFD780;'>Declension</color><br>Increases the power of the next Heartstopper Strike. Max 4 stacks.<br>When you possess 4 Declension stacks, the Conviction effect will be produced, which will cause the next Heartstopper Strike to be even stronger and have a larger AoE.<br><br><i>This seemingly ordinary strike contains Heizou's desire for criminals to honestly confess and repent.</i>",
+                        "Name": "Убиение сердца",
+                        "Desc": "<color style='color:#FFD780;'>Быстрое нажатие</color><br>Направляя порыв ветра, совершает удар Убиения сердца, который наносит <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Долгое нажатие</color><br>Заряжается и наносит ещё более сильный удар. Во время зарядки получает эффект Отклонения, который усиливает удар Убиения сердца. Когда кнопка навыка отпущена или закончена зарядка, совершает удар Убиения сердца вперёд, нанося <color style='color:#80FFD7;'>Анемо урон</color>.<br><br><color style='color:#FFD780;'>Отклонение</color><br>Увеличивает урон последующего удара Убиения сердца. Эффект может складываться до 4 раз.<br>На 4 уровне складывания Отклонения появится эффект Верного мнения, который делает урон последующего удара Убиения сердца ещё выше и увеличивает зону поражения.<br><br><i>Этот, казалось бы, незамысловатый прямой удар воплощает стремление Хэйдзо заставить преступников искренне признать свою вину и покаяться.</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Heizo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "227.52%",
                                     "244.584%",
@@ -231,27 +231,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Declension DMG Bonus",
+                                "Desc": "Бонус урона Отклонения",
                                 "ParamLevelList": [
-                                    "56.88%/stack",
-                                    "61.146%/stack",
-                                    "65.412%/stack",
-                                    "71.1%/stack",
-                                    "75.366%/stack",
-                                    "79.632%/stack",
-                                    "85.32%/stack",
-                                    "91.008%/stack",
-                                    "96.696%/stack",
-                                    "102.384%/stack",
-                                    "108.072%/stack",
-                                    "113.76%/stack",
-                                    "120.87%/stack",
-                                    "127.98%/stack",
-                                    "135.09%/stack"
+                                    "56.88%/уровень",
+                                    "61.146%/уровень",
+                                    "65.412%/уровень",
+                                    "71.1%/уровень",
+                                    "75.366%/уровень",
+                                    "79.632%/уровень",
+                                    "85.32%/уровень",
+                                    "91.008%/уровень",
+                                    "96.696%/уровень",
+                                    "102.384%/уровень",
+                                    "108.072%/уровень",
+                                    "113.76%/уровень",
+                                    "120.87%/уровень",
+                                    "127.98%/уровень",
+                                    "135.09%/уровень"
                                 ]
                             },
                             {
-                                "Desc": "Conviction DMG Bonus",
+                                "Desc": "Бонус урона Верного мнения",
                                 "ParamLevelList": [
                                     "113.76%",
                                     "122.292%",
@@ -271,56 +271,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Declension Duration",
+                                "Desc": "Длительность Отклонения",
                                 "ParamLevelList": [
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s",
-                                    "60.0s"
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек.",
+                                    "60.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек.",
+                                    "10.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Windmuster Kick",
-                        "Desc": "Leaps into the air and uses the Fudou Style Vacuum Slugger and kicks his opponent. The Vacuum Slugger will explode upon hit and create an Arresting Windtunnel that pulls in nearby objects and opponents, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>When Vacuum Slugger hits opponents affected by <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, these opponents will be afflicted with Windmuster Iris. This Windmuster Iris will explode after a moment and dissipate, dealing AoE DMG of the corresponding aforementioned elemental type.<br>Vacuum Slugger can afflict a maximum of 4 opponents with the Windmuster Iris. A single opponent cannot be under the effect of Windmuster Irises of different elements at the same time.<br><br><i>A unique technique that gathers Anemo in one place before unleashing it all in one kick. Is always there in a pinch to land on some criminal's fleeing back.</i>",
+                        "Name": "Ураганный удар",
+                        "Desc": "Взмывает в воздух и совершает взрывной удар Снаряда пустоты стиля Фудо. Снаряд пустоты при попадании взрывается и создаёт Ураганный туннель, притягивающий предметы и противников поблизости, а также наносит <color style='color:#80FFD7;'>Анемо урон по площади</color>.<br>При попадании по противникам под воздействием <color style='color:#80C0FF;'>Гидро</color>/<color style='color:#FF9999;'>Пиро</color>/<color style='color:#99FFFF;'>Крио</color>/<color style='color:#FFACFF;'>Электро</color> Снаряд пустоты стиля Фудо накладывает на них Око урагана, которое вскоре взрывается и наносит урон по площади соответствующей стихией.<br>Снаряд пустоты стиля Фудо может наложить Око урагана максимум на 4 поражённых им противников. Один и тот же противник не может одновременно находиться под воздействием Ока урагана разных стихий.<br><br><i>Уникальный приём, который собирает мощь Анемо в одном ударе. Он поражает преступников всякий раз, когда те после разоблачения всё ещё пытаются улизнуть.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Heizo_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Fudou Style Vacuum Slugger DMG",
+                                "Desc": "Урон Снаряда пустоты Фудо",
                                 "ParamLevelList": [
                                     "314.688%",
                                     "338.29%",
@@ -340,7 +340,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Windmuster Iris DMG",
+                                "Desc": "Урон Ока урагана",
                                 "ParamLevelList": [
                                     "21.456%",
                                     "23.065%",
@@ -360,27 +360,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек.",
+                                    "12.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "40.0",
                                     "40.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Paradoxical Practice",
-                        "Desc": "When Shikanoin Heizou activates a Swirl reaction while on the field, he will gain 1 Declension stack for <color style='color:#FFD780;'>Heartstopper Strike</color>. This effect can be triggered once every 0.1s.",
+                        "Name": "Парадоксальное учение",
+                        "Desc": "Когда Сиканоин Хэйдзо, будучи активным персонажем, вызывает реакцию Рассеивания, он получает 1 уровень эффекта Отклонения <color style='color:#FFD780;'>Убиения сердца</color>. Эффект может возникнуть один раз в 0,1 сек.",
                         "Icon": "UI_Talent_S_Heizo_05"
                     },
                     {
-                        "Name": "Penetrative Reasoning",
-                        "Desc": "After Shikanoin Heizou's <color style='color:#FFD780;'>Heartstopper Strike</color> hits an opponent, increases all party members' (excluding Shikanoin Heizou) Elemental Mastery by 80 for 10s.",
+                        "Name": "Пробивная аргументация",
+                        "Desc": "<color style='color:#FFD780;'>Убиение сердца</color> после попадания по противнику увеличивает мастерство стихий всех членов отряда (кроме самого Хэйдзо) на 80 ед. на 10 сек.",
                         "Icon": "UI_Talent_S_Heizo_06"
                     },
                     {
-                        "Name": "Pre-Existing Guilt",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "Предшествующая вина",
+                        "Desc": "Уменьшает потребление выносливости активного персонажа во время спринта на 20%.<br>Не суммируется с пассивными талантами, дающими точно такие же эффекты.",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Named Juvenile Casebook",
-                        "Desc": "For 5s after Shikanoin Heizou takes the field, his Normal Attack SPD is increased by 15%. He also gains 1 Declension stack for <color style='color:#FFD780;'>Heartstopper Strike</color>. This effect can be triggered once every 10s.",
+                        "Name": "Журнал дел молодого сыщика",
+                        "Desc": "На 5 сек. после вступления в бой скорость обычной атаки Сиканоина Хэйдзо увеличивается на 15%. Также он получает 1 уровень эффекта Отклонения <color style='color:#FFD780;'>Убиения сердца</color>. Эффект может возникнуть один раз в 10 сек.",
                         "Icon": "UI_Talent_S_Heizo_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Investigative Collection",
-                        "Desc": "The pull effect of the Arresting Windtunnel created by <color style='color:#FFD780;'>Windmuster Kick</color> is enhanced, and its duration is increased to 1s.",
+                        "Name": "Подборка расследований",
+                        "Desc": "Усиливается притяжение Ураганного туннеля, создаваемого <color style='color:#FFD780;'>Ураганным ударом</color>, длительность увеличивается до 1 сек.",
                         "Icon": "UI_Talent_S_Heizo_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Esoteric Puzzle Book",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Heartstopper Strike</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Книга таинственных загадок",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Убиение сердца</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Heizo_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Tome of Lies",
-                        "Desc": "The first Windmuster Iris explosion in each <color style='color:#FFD780;'>Windmuster Kick</color> will regenerate 9 Elemental Energy for Shikanoin Heizou. Every subsequent explosion in that Windmuster Kick will each regenerate an additional 1.5 Energy for Heizou.<br>One <color style='color:#FFD780;'>Windmuster Kick</color> can regenerate a total of 13.5 Energy for Heizou in this manner.",
+                        "Name": "Сборник пустословия",
+                        "Desc": "Первый взрыв Ока урагана в каждом <color style='color:#FFD780;'>Ураганном ударе</color> восстанавливает Сиканоину Хэйдзо 9 ед. элементальной энергии. Каждый последующий взрыв восстанавливает дополнительные 1,5 ед. энергии Хэйдзо.<br>Один <color style='color:#FFD780;'>Ураганный удар</color> может таким образом восстановить до 13,5 ед. энергии Хэйдзо.",
                         "Icon": "UI_Talent_S_Heizo_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Secret Archive",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Windmuster Kick</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Архив запретного зала",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Ураганный удар</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Heizo_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Curious Casefiles",
-                        "Desc": "Each Declension stack will increase the CRIT Rate of the <color style='color:#FFD780;'>Heartstopper Strike</color> unleashed by 4%. When Heizou possesses Conviction, this Heartstopper Strike's CRIT DMG is increased by 32%.",
+                        "Name": "Опись престранных улик",
+                        "Desc": "Каждый уровень Отклонения повышает шанс крит. попадания активируемого удара <color style='color:#FFD780;'>Убиения сердца</color> на 4%. Когда Хэйдзо обладает Верным мнением, крит. урон этого удара Убиения сердца увеличивается на 32%.",
                         "Icon": "UI_Talent_S_Heizo_04"
                     }
                 ]

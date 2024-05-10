@@ -4,482 +4,482 @@ var _AvatarFetterConfig_ = {
     "63": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Shenhe was originally from a branch family of exorcists, but due to a series of coincidences, she became the disciple of an adeptus.<br>She is a student solely of Cloud Retainer in name, but her impressive constitution and intelligence quickly won several other adepti over.<br>She would go on to learn from them all, eventually becoming a master of adeptal arts in her own right as a mortal.<br>She very much looks the part as well in her unique temperament and manner of carrying herself — indeed, it would be no understatement to name her a true adeptus upon meeting her for the first time.<br>However, it is precisely due to the long years of tutelage that she has lacked company save for the adepti and odd passing illuminated beast.<br>This isolation has caused her to grow distant and indifferent.",
+                "Title": "О персонаже",
+                "Content": "Шэнь Хэ родилась в клане экзорцистов, но волей случая стала ученицей Адептов. Её наставницей считалась Хранитель Облаков, но благодаря огромному потенциалу и интеллекту она завоевала расположение и других Адептов. Она обучалась у всех них и, будучи смертной, смогла овладеть их искусством. Возвышенную и элегантную Шэнь Хэ окружает неземная аура, поэтому её легко принять за одну из бессмертных. Но именно годы уединённой жизни лишь в компании Адептов и изредка чудесных животных сделали её бесстрастной и отчуждённой.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Sometimes, a few rumors will escape from Liyue's small community of pilgrims to make the rounds in the city's back streets.<br>These tales often depict someone being in a hopeless situation in some desperate place, when suddenly—<br>A wandering white-haired adeptus comes to their rescue in the nick of time...<br>Most such stories are a collection of lovely, intoxicating clichés, little different from the oft-told street-tales of fated marriages and the like.<br>But if one were to ask that white-haired adeptus to tell the story, it would take a vastly different shape:<br>\"Some annoying creatures worm their way into the mountains from time to time. I simply get rid of them to prevent them from disturbing my master's meditations.\"<br>\"If some people did wind up getting caught in the crossfire and injured... Well, it was their decision to come here. There isn't much I can do about that.\"",
+                "Title": "История персонажа 1",
+                "Content": "Среди паломников Ли Юэ ходят истории о встречах с Адептами, которые неизменно начинаются одним и тем же образом: в момент смертельной опасности, когда жизнь паломника висит на волоске, из ниоткуда появляется беловолосая девушка-Адепт и спасает его... Продолжаются они тем, что паломник влюбляется в прекрасную небожительницу, а весь дальнейший сюжет мало чем отличается от сотен невзрачных образцов уличной литературы. А вот версия самой беловолосой небожительницы совершенно иная: «В горах время от времени появляются разные надоедливые особы, и я их просто спроваживаю, чтобы они не вздумали докучать наставнице. А если они уходят с ранами или переломами... тут уж они сами виноваты».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Shenhe is in all likelihood the least accustomed to mortal life amongst those who take on an adeptal appearance.<br>Having been sequestered in the mountains since a young age, she lacks experience and common sense, which makes it difficult for her to relate to people normally.<br>To ordinary people, there are many solutions to any given problem. But to Shenhe, any solution that is not the simplest and most direct one may as well not exist.<br>For example, she almost never considers \"negotiation\" as a solution to being at cross-purposes with others, mostly resorting to \"threats\" instead. After all, it is simple and efficacious. A good solution, no?<br>She has also spent much time ruminating on problems that are truly esoteric.<br>For example: Why do we need to pay for food?<br>Is there any difference between intimidating civilians and intimidating bandits?<br>She even truly believes that her master, Cloud Retainer, is a most brilliant and eloquent conversationalist.<br>In a certain sense, she can be considered very pure.<br>Much like a child, she relies on her chaotic yet straightforward intuition and logic to get her through life.<br>Mountain Shaper once had this to say about her:<br>\"Little Shenhe is not only stronger than most — she also possesses a unique character.\"<br>\"She knows not the world, understands not common sense, distinguishes few cuisines, and acknowledges no hierarchies.\"<br>\"It may not be such an easy thing for Cloud Retainer to tutor her.\"",
+                "Title": "История персонажа 2",
+                "Content": "Из всех близких к Адептам людей у Шэнь Хэ, наверное, сама слабая связь с обществом смертных. Из-за уединения в горах с юных лет девушке не хватает опыта и здравого смысла, а потому ей трудно поддерживать человеческие отношения. Если обычные люди находят несколько путей решения проблемы, то Шэнь Хэ видит лишь один - самый простой и очевидный. Например, если её мнение расходится с чужим, она редко вспоминает о таком слове, как «переговоры», зато прекрасно помнит, что такое «угрозы». Если есть такое эффективное средство, так почему бы его не использовать? Немало времени она когда-то уделяла размышлениям над необычными проблемами: «Почему нужно платить за еду? Есть ли разница между запугиванием бандитов и обычных людей?». Ещё она искренне верит, что её наставница, Хранитель Облаков, красноречива и искусна в общении. В некотором отношении Шэнь Хэ подобна чистому листу. Она как дитя, которое идёт по жизненному пути, опираясь на свою хаотичную, но простую логику и восприятие. Однажды Хранитель Облаков сказала: «Шэнь Хэ не только поразительно талантлива, но и очень своеобразна. С миром она не знакома, здравый смысл ей непонятен, она не делает различий в пище и не признаёт иерархий. Учить её - дело нелёгкое».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Liyue has no lack of folktales about meetings with the adepti, and many of these concern relative nobodies whom an adeptus took under their wing, thus elevating them greatly.<br>However, the circumstances under which Shenhe's fate became tied to the adeptal abodes was no such glorious thing. If anything, it was an experience characterized by anguish.<br>When she was five, her mother passed away, and her father, having loved his wife dearly, found that agony hard to bear.<br>Over time, this agony turned into resentment, and this resentment birthed obsession, by which he was driven wandering throughout the land like a man gone mad.<br>He left for close to a year, never stopping, never able to sleep soundly, ever searching for some technique that might bring his wife back.<br>At last, when the year was almost out, he returned in joyous frenzy.<br>Her father had brought with him a secret art known as \"Fate Transference\"—<br>By making a ritual sacrifice to the seelie summoned by this art, a living person's body could be exchanged for a dead one's life.<br>At that time, Shenhe was yet utterly unaware of the disaster that would befall. She was only an ordinary child, overjoyed at her long-absent father's return.<br>He claimed that he had a surprise awaiting her in a cave in the mountains behind and that he would take her there immediately. She was ecstatic...<br>But the scene that followed would be burned into her mind forever.<br>Her father summoned that hideous, horrifying black \"seelie\" into that cave, its blood-red eyes craving her delectable life-force.<br>Stupefied, Shenhe knew not from whence it had come, nor what it wanted from this place.<br>Crises often paralyze people. One thought only, however, crept into the young Shenhe's mind.<br>This creature wanted to eat her, but she did not want to die. She wanted to live!<br>Gripping her mother's keepsake, an exorcism dagger, she faced that dark \"seelie,\" trembling yet resolute...<br>Several days later, an adeptus following the trail of great evil would investigate the cave, only to find the little girl collapsed inside — spent, famished, parched, her life hanging by a thread.<br>Taking pity on the lass' ruinous fate, and seeing that she possessed great talent, having repelled some terrifying force on her own, the adeptus would bring her back, heal her, and instruct her in the adeptal path.<br>If not for that, Shenhe would not be as she is today.",
+                "Title": "История персонажа 3",
+                "Content": "Истории о бессмертных пользуются в Ли Юэ большой популярностью. В большинстве из них повествуется о заурядном человеке, который приглянулся Адепту, стал его учеником и добился небывалых высот. История Шэнь Хэ сложилась иным образом, а начало её наполнено горечью. Когда Шэнь Хэ было пять лет, болезнь унесла жизнь её матери. Отец не смог вынести боли от утраты. В нём зародился гнев, который перерос в одержимость. Однажды он ушёл из дому и дни и ночи, словно живой мертвец, бродил в поисках способа воскресить жену. Через год он наконец вернулся, а на лице его играло буйное ликование. Он отыскал секретное магическое искусство «Перенесения судеб»: в обмен на жизнь умершего, в жертву призванной фее приносится тело живого. Шэнь Хэ, не подозревая о надвигающейся опасности, просто радовалась возвращению отца. Отец сказал ей, что в одной горной пещере её ожидает большой сюрприз, и сразу же повёл её туда. Шэнь Хэ была так счастлива... Что было дальше, ей не забыть никогда: отец призвал свирепую чёрную фею, кроваво-красные глаза которой жаждали жизни Шэнь Хэ... Шэнь Хэ сковал ледяной ужас. Она не понимала, откуда она появилась и что ей было здесь нужно. Перед лицом опасности многие не способны ничего предпринять. Но лишь одна мысль возникла в разуме маленькой Шэнь Хэ: чудовище жаждало поглотить её, но ей не хотелось умирать. Она хотела жить! Сжимая в руках память о матери, кинжал экзорциста, она с дрожью, но твёрдо шагнула навстречу чёрному страшилищу... Несколько дней спустя в пещеру по следу великого зла пришла одна из Адептов и обнаружила обессилевшую девочку, в которой едва теплилась жизнь. Пришедшая поняла, что невероятным усилием девочке удалось избежать страшной участи. Из жалости к её судьбе, но также из восхищения её дарованием, Адепт забрала девочку к себе в обитель, выходила её и начала обучать магическим искусствам. Так и появилась Шэнь Хэ, которую мы знаем сейчас.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"The Crane Returns on the Wind\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Ветер дует - журавли возвращаются»"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Even the most diffident heart, cooled from living and training in the mountains for over a decade, might sometimes experience strange surges.<br>So it was with Shenhe. On impulse, she came down from the mountains one night to return to what was once her home.<br>She did not know how she felt about her home or her family. She was merely driven by some nebulous desire:<br>To live in the house that was once hers, and to see what became of her father, lost in his obsession.<br>She learned from neighbors that he had passed away several years prior only when she got there.<br>Her childhood home had also been demolished by pawnbrokers — and thus had all the traces of her memory dissipated.<br>She did not care about the attention she was attracting, and did not answer a single one of the questions asked by those in the vicinity.<br>She simply stood there, listening to the howls that swept through the depths of her heart.<br>Was it hatred? Mania? Relief?<br>They were all there, and yet none tarried for even an instant. It was as if her heart were an old well without ripples.<br>No, like a barren well with no water upon which there might be ripples.<br>She stood there for a long time, before departing again before the astonished eyes of all.<br>Each step was slow indeed, but she never once turned back.",
+                "Title": "История персонажа 4",
+                "Content": "За десять лет в горах даже самому безразличному сердцу захочется человеческого тепла. Не обошло это и Шэнь Хэ. Однажды ночью она по наитию покинула тайком горы и отправилась в свою когда-то родную деревню. Тоскует она по дому или нет, Шэнь Хэ не понимала, а просто доверилась некоему смутному чувству. Ей захотелось взглянуть на дом, в котором она когда-то жила, и на утратившего рассудок отца. Но по приходу от соседей она узнала, что отец умер несколько лет назад. Дом её детства разобрали в счёт долгов, а от былых воспоминаний не осталось и следа. Ни до любопытных взглядов окружающих, ни до расспросов соседей дела Шэнь Хэ не было. Она лишь молча стояла, прислушиваясь к сердцу. Что это было? Ненависть? Одержимость? Освобождение? В одно мгновение все эти переполнявшие её сердце чувства исчезли, и остался высохший колодец, где нет воды для бегущей ряби. Она стояла ещё долго, пока наконец не ушла под удивлённые взгляды деревенских. Она ступала медленно, но так ни разу и не обернулась.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"The Crane Returns on the Wind\""
+                    "Уровень дружбы 5",
+                    "Завершите главу «Ветер дует - журавли возвращаются»"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Liyue has its own fortune-telling, destiny-reading methods, similar to astrology.<br>Of these, there are two fates that people seek to avoid at all costs.<br>One is that of the \"solitary star,\" which dictates that one will be separated from friends and family, living alone all one's days.<br>The other is \"disastrous evil,\" which means that one will face many hardships and perils.<br>When the adepti rescued Shenhe, Moon Carver did once read her fortune.<br>The signs showed that she was marked by both the \"solitary star\" and \"disastrous evil,\" and that she was also plagued by intense homicidal urges — she was thus a person of supremely ominous destiny, doomed to harm both herself and others.<br>To ensure that she could grow up safely and not harm any innocents, the adepti bound her soul using red ropes.<br>This binding had the effect of restraining both her evil fate and her violent tendencies, but also shackled many emotions that should have originally belonged to a human.<br>From then on, she became more and more disaffected by trivial matters, and even things most might consider important were but dust to her.<br>She became ever less human, and ever more like a lovely yet cold statue.<br>But surprisingly, she felt something stir within her when she encountered that Traveler from a distant land:<br>Long-dormant emotions, now strangers to her, came loose all at once from the depths of fate's tableau.<br>Perhaps it really was as Moon Carver once said: that heaven might dictate fates, but destiny's tale is written by mortals. The tale of Shenhe and the mortal world had not yet ended...",
+                "Title": "История персонажа 5",
+                "Content": "В Ли Юэ существуют собственные способы предсказывать судьбу, подобные астрологии. И есть две судьбы, которые все стараются избежать любой ценой. Первая - «одинокая звезда». Рождённые с этой судьбой обречены потерять всех родных и друзей и остаться до конца жизни одинокими. Вторая - «злой рок», которая приносит бесконечные бедствия и несчастья. Когда Адепты приняли Шэнь Хэ, Владыка Лун прочёл её судьбу. Гадальные образы указали, что Шэнь Хэ отмечена этими несчастливыми судьбами, кроме того, она склонна к убийствам, и ей предначертано наносить вред себе и окружающим. Такая судьба редка и встречается лишь раз в тысячу лет. Дабы Шэнь Хэ росла в безопасности и никому не могла навредить, Адепты связали её душу красными шнурами. Это не только обуздало её злую судьбу и жажду убийства, но и подавило многие человеческие чувства. С тех пор почти не осталось вещей, которые бы вызывали у неё хоть какие-либо эмоции, а ценности других стали для неё пылью. Всё человеческое в ней зачахло, а сама она начала походить на прекрасное, но холодное изваяние. Неожиданно во время встречи с {F#путешественницей}{M#путешественником} из чужих краёв она почувствовала... как ожили давно утерянные чувства, а путы судьбы начали слабеть. Как и говорил Владыка Лун, судьба предопределяется небом, но пишется людьми. История Шэнь Хэ и этого мира ещё не подошла к концу...",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"The Crane Returns on the Wind\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Ветер дует - журавли возвращаются»"
                 ]
             },
             {
-                "Title": "White Jade Comb",
-                "Content": "Once upon a time, Shenhe had a full head of black hair.<br>When she was first brought to Mt. Hulao, she would not say a word. The only thing she proved willing to do was to climb the mountain and watch the sea of clouds.<br>It was well, however, that she would sleep when tired, drink the dew of the mountains when thirsty, and would chew on a few stalks of Qingxin when hungry.<br>Cloud Retainer took this all in, but did not disturb the girl, instead making this comb of white jade from a sacred stone and giving it to her.<br>The adeptus said that if she ever wished to sever her ties with the mortal world and enter adeptal tutelage, she should brush her hair thrice with this comb, and it would be counted as a rite of apprenticeship.<br>Shenhe did exactly as the adeptus said without any hesitation. And something strange happened then — for as the jade comb brushed through Shenhe's hair once, a layer of her black locks turned a frosty silver from root to tip.<br>On the second brush, but half her hair remained dark.<br>When the process was complete, only a flowing curtain of snow remained.<br>...<br>Today, Shenhe still keeps this comb on her person as a symbol of her connection to the adepti.<br>Through her years of training, she has long since come to understand the meaning behind those three brush strokes:<br>The first to uproot useless anxiety, the second to forsake joy and sorrow, and the third to walk this path into old age without regret.",
+                "Title": "Гребень из белого нефрита",
+                "Content": "Волосы Шэнь Хэ прежде были чёрными. Когда её только привели на гору Хулао, она молчала и только карабкалась по скалам, задумчиво взирая на море облаков. Благо, она спала, когда уставала, утоляла жажду росой, а голод - цветками цинсинь. Хранитель Облаков отнеслась к ней с пониманием и не стала тревожить девочку. Вместо этого она сделала ей гребень из священного белого нефрита. Она сказала Шэнь Хэ, что если та хочет порвать со смертным миром и войти в царство Адептов, то пусть в качестве обряда посвящения в ученики проведёт этим гребнем по волосам три раза. Шэнь Хэ сделала это без малейших раздумий. И тут случилось нечто поразительное - с первым проходом гребня волосы её словно покрылись инеем, во второй проход они уже были как чёрный и белый шёлк, а в третий стали белоснежными... Шэнь Хэ до сих пор хранит этот гребень как знак связи с Адептами. Через годы тренировок и обучения ей открылась суть этого ритуала: первый проход избавляет от тревог, со вторым уходят радости и печали, а третий нужен для того, чтобы пройти по этому пути без сожалений до глубокой старости.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"The Crane Returns on the Wind\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Ветер дует - журавли возвращаются»"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Few people know how the young girl in the cave, intended as a sacrifice by her own father, had been able to stand against the monster for days and nights on end by herself.<br>Though Shenhe was born into an exorcist family, her maddened father had not taught her a single thing about exorcism.<br>And like many at that innocent age, she was also wholly unused to facing life's perils alone.<br>But in that aphotic cave, bereft of parental protection — indeed, betrayed by kin — Shenhe underwent a metamorphosis.<br>Just as Moon Carver's readings had shown, the sleeping calamitous fates, violent urges, and unyielding spirit within her burst their bonds all at once.<br>Those things served as an unseen shield and invisible blade, arming the girl's frail form.<br>They gave her strength, gave her claws and fangs, allowing her to attack that wretched creature before her, to swear to tear it to shreds — to prove that she, and not it, was the cruelest evil that stalked the darkness.<br>Their life-and-death battle across the next few days was one without end. Hunter and hunted switched places many times, the conflict locked in stalemate...<br>As the shadow of death loomed large, the gods looked upon the extraordinary girl with favor.<br>With the bright, crystalline object falling into Shenhe's hands, the balance tipped irrevocably in her favor and the victor was decided.<br>The vivid icy light pierced through the dark like skyglow, showing the path to the future.<br>In the past, it had guided Shenhe from her miserable fate. In the future, it would also lead her back to the mortal realm.",
+                "Title": "Глаз Бога",
+                "Content": "Немногим известно, как маленькой девочке, которую отец оставил в пещере для жертвоприношения, удалось так долго в одиночку противостоять чудовищу. Хоть Шэнь Хэ и родилась в клане экзорцистов, магическим заклинаниям у потерявшего рассудок отца она не научилась. Как и все невинные дети её возраста, она никогда не сталкивалась с опасностями одна. Но в той тёмной пещере, когда она лишилась защиты родителей и познала предательство собственного отца, Шэнь Хэ переродилась. Согласно гаданию Владыки Лун, дремавшие в Шэнь Хэ ярость, храбрость и непоколебимость в тот момент вырвались наружу. Силы эти были невидимыми щитами, которые оберегали хрупкую девочку. Они дали ей силу и смелость сразиться с подлым чудовищем, порвать его в клочья и доказать, что самый свирепый демон во тьме - это она. Несколько дней не утихал ожесточённый бой. Она становилась то охотником, то добычей, и никто из них долго не мог одержать верх. Но в решающий момент боги обратили на необыкновенную девочку свой взор, и в руки её упал светящийся предмет. Преимущество всецело оказалось на стороне Шэнь Хэ, и исход битвы был определён. Яркий ледяной свет пронзил тьму и осветил будущее. В прошлом он помог Шэнь Хэ уйти от полной страданий судьбы, а в будущем он вернёт её в мир смертных.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"The Crane Returns on the Wind\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Ветер дует - журавли возвращаются»"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "My name is Shenhe. I was born fated to bear the curse of calamity, so I am prone to bring harm to the people around me. The adepti urged me to bind my soul with red ropes to keep my homicidal nature at bay. If you are able to walk alongside me without fear... Hah, very well. Now, give me your hand.",
+                "Title": "Привет...",
+                "Content": "Меня зовут Шэнь Хэ. Я рождена, чтобы нести проклятие бедствий, поэтому я склонна причинять вред окружающим. Дабы держать мою смертоносную природу под контролем, Адепты велели мне связать душу красными шнурами. Если ты не боишься идти рядом со мной... Ха, хорошо. Дай мне руку.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Home",
-                "Content": "The assumption that every person has somewhere to call home is naive. I got used to living in the mountains alongside the birds and beasts a long time ago.",
+                "Title": "Поболтаем: Дом",
+                "Content": "Смертные наивно полагают, что у каждого обязано быть место, называемое «домом». Я уже давно привыкла жить в горах среди птиц и зверей.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Motto",
-                "Content": "Mind be purged, world be saved.",
+                "Title": "Поболтаем: Девиз",
+                "Content": "Очистить разум и уберечь жизнь...",
                 "Tips": []
             },
             {
-                "Title": "Chat: A Blind Polearm",
-                "Content": "My polearm doesn't distinguish friend from foe, and there is clearly a limit to the red ropes' power. That's why I loathe crowded areas.",
+                "Title": "Поболтаем: Слепое копьё",
+                "Content": "Моё копьё не отличит врага от друга, а сила красных шнуров ограничена, поэтому я терпеть не могу людные места.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "In the mortal world, at times like these, is it not customary to... use an umbrella?",
+                "Title": "Когда идёт дождь...",
+                "Content": "Смертные в таких случаях обычно используют... зонт?",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "The sky is clearing up, and so is my mood. I just hope no one shows up to bother me... If they do, I'll just make them disappear.",
+                "Title": "После дождя...",
+                "Content": "На небе разошлись тучи, как и у меня на душе. Надеюсь, никто не придёт и не станет беспокоить меня. В противном случае я заставлю их исчезнуть.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "In this weather, I can freeze monsters in place and simply let the lightning bolts take care of the rest. A good way to not get my clothes dirty.",
+                "Title": "Когда гремит гром...",
+                "Content": "В такую погоду чудовищ я могу просто замораживать, а остальное доделает молния. И одежда не запачкается.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Yes... This reminds me of Master. She loves to ride the swift winds of Qingyun Peak.",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Хм... Это напомнило мне о наставнице. Она обожает летать на порывистых ветрах пика Цинъюнь.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. The dew is very sweet today, would you like some?",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро. Утренняя роса так сладка. Хочешь, поделюсь с тобой?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "If you feel fatigued after lunch, you should try meditating. It's very effective.",
+                "Title": "Добрый день...",
+                "Content": "Если тебя после обеда одолевает усталость, попробуй помедитировать. Действует прекрасно.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Do you prefer the artificial light of the cities and towns, or the moonlight in the mountains?",
+                "Title": "Добрый вечер...",
+                "Content": "Тебе нравится искусственный свет фонарей или сияние луны в горах?",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Feel free to rest. I'm a light sleeper, if I hear anything in the vicinity, I'll investigate it for you.",
+                "Title": "Спокойной ночи...",
+                "Content": "Отдыхай и ни о чём не беспокойся. Я сплю очень чутко. При малейшем шорохе я выясню для тебя, в чём дело.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe: Instinct",
-                "Content": "For all the training I've had — honing my body and mind, learning the adepti arts — I've mostly been guided by my own instincts. It just comes down to self-preservation. I'm not trying to save the world, so if I wipe out some evil presence and it happens to benefit you, don't thank me. It's just a force of habit.",
+                "Title": "О Шэнь Хэ: Инстинкт",
+                "Content": "Во всей моей подготовке - совершенствовании тела и разума, изучении искусств Адептов - я всегда руководствовалась инстинктами. Главное - самосохранение. Я никогда не стремилась помогать людям, и если я по пути уничтожила какое-нибудь зло, благодарить меня не стоит.",
                 "Tips": []
             },
             {
-                "Title": "About Shenhe: Different",
-                "Content": "If I treat people kindly, they call me an adeptus, and if I put them in their place, they call me a witch. Heh... The one thing you'll never hear them call me is \"human.\" They all seem to agree that I'm fundamentally... different from them.",
+                "Title": "О Шэнь Хэ: Иная",
+                "Content": "Когда я проявляю милость, меня величают Адептом, а если кого-то ставлю на место - тут же становлюсь для них ведьмой. Хех... А вот простым человеком меня не считают никогда. В любом случае я всегда буду для них иной.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Manners",
-                "Content": "I rarely leave the mountains, so I was never taught proper manners. When a conflict arises, I just take care of it the way that comes naturally to me. But if you don't approve of my methods, please do let me know. Even if I don't fully understand your reasoning, I will always defer to you.",
+                "Title": "О нас: Взаимоотношения",
+                "Content": "Я почти не покидаю гор, поэтому я мало что знаю про общение с людьми. Когда возникает конфликт, я улаживаю его по-своему. Если тебе что-то покажется неподобающим, пожалуйста, скажи. Даже если я не пойму твоих доводов, то всё равно прислушаюсь к тебе.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Red Ropes",
-                "Content": "My master gave me these red ropes in order to restrain my impulses. But during our journey together, I feel I have finally grasped the key to all of this. Somehow, controlling my strength — knowing when to restrain myself, and when to unleash — it comes more naturally to me now. I think that what saves me from myself is not my red ropes... but you. If you understand what that means to me, please stay by my side.",
+                "Title": "О нас: Красные шнуры",
+                "Content": "Наставница дала мне эти красные шнуры, чтобы сдерживать мои порывы. Но во время нашего с тобой путешествия я постигла суть всего этого. Теперь я свободно управляю своей силой и знаю, когда дать ей волю, а когда сдержаться. Меня от самой себя спасают не красные шнуры, а ты. Если ты понимаешь, что это для меня значит, оставайся рядом.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "So this shiny gemstone is called a \"Vision\"? Heh... the gifts that fate brings, fate can just easily take away. If one day my connection to this Vision comes to an end, that'll be it, and the light inside of it will go out.",
+                "Title": "Глаз Бога...",
+                "Content": "Так этот блестящий камень называется «Глаз Бога»? Хех... Судьба легко отнимает свои подарки. Если однажды моя судьба развеется, погаснет и он.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "Driving evil spirits away comes easily to me. Getting rid of my inner demons, however... Unless you can find a way to let go, all the adepti arts and exorcism techniques in the world can't save you.",
+                "Title": "Давай поделимся...",
+                "Content": "Злых духов изгонять легко, но вот со внутренними демонами куда сложнее. Если ты сам не сможешь освободиться от них, то никакие искусства Адептов и техники экзорцизма не помогут.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Why do I always hear people say, \"The first snow of the season is a sight for sore eyes\"? We have snow every single day in the mountains. So which instance counts as the \"first snow\"? I don't understand what they mean. Please explain this to me.",
+                "Title": "Интересные вещи...",
+                "Content": "Почему все так радуются какому-то «первому снегу»? Если в горах снег каждый день, то какой из снегопадов считать первым? Ничего не понимаю. Пожалуйста, объясни мне.",
                 "Tips": []
             },
             {
-                "Title": "About Ningguang",
-                "Content": "I have no use for the wealth that ordinary people desire. But in the hands of Lady Ningguang, wealth becomes a means of solving complex issues of the kind that no weapons could ever hope to resolve. She understands the unwritten rules of human society, she knows what's in people's hearts... Master once told me that even the adepti aren't able to achieve this. I hold her and her work in high regard.",
+                "Title": "О Нин Гуан...",
+                "Content": "Богатства, которых желают люди, мне ни к чему. Но в руках Нин Гуан богатства становятся средством решения проблем, с которыми никакому оружию не справиться. Она понимает неписаные правила общества и ведает, что в сердцах у людей... Наставница говорила, что это не под силу даже Адептам. Я восхищаюсь ею.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou",
-                "Content": "I find I don't need to worry about etiquette with her, and unlike with some people, I don't need to rely on non-verbal cues to discern the true meaning of what she's saying. That makes me a lot more comfortable. The only problem is... Well, there are too many people around her all the time, and I heard there's also many crew members on her ship... I need you to go with me. It's the only way I can cope with so many people.",
+                "Title": "О Бэй Доу...",
+                "Content": "С ней не приходится церемониться и читать между строк, как с некоторыми, поэтому в её обществе мне куда комфортнее. Вот только... с ней постоянно кто-то есть, а ещё я слышала, что на корабле у неё много моряков... Мне нужно, чтобы ты {F#была}{M#был} рядом. Только так я смогу вытерпеть их всех.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "Yun Jin performs... It's called \"Liyue opera,\" isn't it? I like this particular type of social interaction. You can get to know about the other person's background without having to actually interact with them one on one. If she ever includes your story in one of her performances, I'm sure the result will end up being quite incredible. I'm looking forward to it.",
+                "Title": "О Юнь Цзинь...",
+                "Content": "Юнь Цзинь исполняет... «оперу Ли Юэ», правильно? Подобный вид общения мне нравится. Можно узнать о поступках других людей, не встречаясь с ними лично. Невероятное получится выступление, если однажды она споёт о тебе. Я бы с удовольствием сходила на него.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "I've heard many stories about her from my master. She's really quite different from how I originally imagined her... But don't worry, I'll be keeping this to myself. Speaking of Ganyu, her work in Liyue Harbor is unbelievably busy... It seems that there is a price to pay for those who want to integrate into the mortal world.",
+                "Title": "О Гань Юй...",
+                "Content": "Наставница много рассказывала о ней... Она оказалась совсем не такой, какой я её себе представляла. Не волнуйся, я об этом ничего не скажу. К слову, в Ли Юэ она так загружена работой... Похоже, за место в мире смертных приходится платить.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Chongyun",
-                "Content": "It's hard for me to believe that... I still have living relatives in this world. If he has any difficulties with his training, I am more than willing to help enlighten him. However, he will need to meet me alone in the mountains. Their family is too... sociable. I wouldn't know how to turn down their invitations without being impolite.",
+                "Title": "О Чун Юне...",
+                "Content": "Мне трудно поверить, что в этом мире... у меня ещё остались родственники. Если вдруг у него возникнут трудности в тренировках, я с радостью укажу ему путь. Вот только ему придётся подняться ко мне в горы. Семейство их слишком уж... общительное. Вряд ли я смогу отклонить их приглашения вежливо...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "I've seen him lean over to you and whisper things in your ear. If he dares threaten you, I will make sure he... Hmm? You mean it's just an in-joke between friends? Genuinely...?",
+                "Title": "О Син Цю...",
+                "Content": "Я видела, как он наклонился к тебе и о чём-то шептал. Если он посмеет угрожать тебе, я заставлю его... Хм? Просто дружеская шутка? В самом деле?..",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "That gentleman claims to be a mortal, yet is very familiar with my master, who is an adeptus. Master once said: \"If you see him drinking on a stone stool in front of my abode, do not disturb him. Let him sit quietly for a while.\" And that's precisely what I did.",
+                "Title": "О Чжун Ли...",
+                "Content": "Этот господин называет себя смертным, но он тесно знаком с моей наставницей, а она Адепт. Однажды наставница сказала: «Если увидишь, как он пьёт на каменной лавке перед моей обителью, не беспокой его». Я так и поступила.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Baizhu",
-                "Content": "The quality of his medicinal herbs is as good as it gets, he is also easy-going and considerate of others. By comparison, the little snake on his neck has no filter at all... Haha, don't worry, I didn't lift a finger against it, I won't go as far as getting into a quarrel with a snake.",
+                "Title": "О Бай Чжу...",
+                "Content": "Качество его трав превосходное, а ещё он уживчив и внимателен к другим. Но вот у змейки его язык без костей... Не переживай, я ей ничего не сделаю. Не хватало мне ещё со змеёй препираться.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Hu Tao",
-                "Content": "I often see her wandering in the woods singing strange songs. Actually, I must have heard all of her songs several times each by now. I'm used to her singing, but I still find it strange. That being said, I don't hate it either.",
+                "Title": "О Ху Тао...",
+                "Content": "Часто она бродит по лесам, напевая странные песенки. Думаю, я слышала их уже по нескольку раз. Я привыкла к её пению, но всё равно оно какое-то... странное. Но и против него я ничего не имею.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "My first impression of him was that he's not one to smile. After meeting him again more recently, however, he's still as reserved as ever, but... he seems a lot more relaxed now. Maybe he... met someone special.",
+                "Title": "О Сяо...",
+                "Content": "Он всегда казался мне угрюмым. Во время нашей недавней встречи он был всё так же молчалив, но... вёл себя уже не так скованно. Может, он повстречал кого-то особенного.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Xianyun",
-                "Content": "The last time Master and Shuyu came to dine at Wanmin Restaurant, I noticed that Shuyu seemed to have adopted a number of Master's mannerisms. It gave me pause for thought... I grew up under Master's care, too. Is it possible that I have subconsciously picked up a thing or two from her as well...?",
+                "Title": "О Сянь Юнь...",
+                "Content": "В прошлый раз, когда наставница и Шу Юй обедали в ресторане «Народный выбор», я заметила, что Шу Юй переняла некоторые манеры наставницы. Я ведь тоже выросла под её присмотром. Может быть, и я подсознательно взяла какие-то её черты...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "More About Shenhe: I",
-                "Content": "Please don't pay any heed to the way most people refer to me. I am not an adeptus, and don't possess any divine abilities. I was born in a branch family of a clan of exorcists, and grew up in the mountains far away from Liyue Harbor. I am but an adeptus' disciple, nothing more, nothing less.",
+                "Title": "Узнать больше о Шэнь Хэ I",
+                "Content": "Пожалуйста, не обращай внимания на то, как меня называет большинство людей. Я не Адепт, и никакими божественными способностями не обладаю. Я родилась в клане экзорцистов и росла в горах далеко от гавани Ли Юэ. Я лишь ученица Адепта, не более.",
                 "Tips": []
             },
             {
-                "Title": "More About Shenhe: II",
-                "Content": "When faced with delinquents who are just out to cause trouble, most people will try to reason with them. This course of action perplexes me. Removing the root of the problem and disposing of these ill-intentioned fools seems like the obvious course of action. Why do common folks prefer the labor-intensive route?",
+                "Title": "Узнать больше о Шэнь Хэ II",
+                "Content": "Столкнувшись с нарушителями, которые просто хотят доставить неприятности, все обычно пытаются их урезонить. Мне этого не понять. Если проблему можно пресечь на корню, избавившись от злобных глупцов, зачем выбирать трудный путь?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Shenhe: III",
-                "Content": "I am the apprentice of multiple adepti and have trained alongside them. After a certain point, however, they stopped teaching me new techniques and started focusing on how to control my intense homicidal urges. Oh, don't be nervous... Yes, craters have been left in the ground, and giant trees have been uprooted. But these things only ever happen in the mountains, far away from civilization, and certainly have never affected innocent lives. Besides, I can control myself now.",
+                "Title": "Узнать больше о Шэнь Хэ III",
+                "Content": "Я была ученицей нескольких Адептов и тренировалась вместе с ними. По достижении определённого уровня вместо новых техник они стали обучать меня, как сдерживать желание убивать. Что ты, не волнуйся... Да, в земле остались воронки, а местами деревья вырвало вместе с корнями. Но всё это произошло в горах, вдали от цивилизации, и невинные не пострадали. К тому же, теперь я держу себя в руках.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Shenhe: IV",
-                "Content": "My father's intent was to trade my flesh and blood for my mother's life. After he abandoned me in that cave, I still held out hope that he'd come back to rescue me. One day went by. Then two days, three days... I used every ounce of energy in my body to fight off that monster. But as I collapsed on the ground, I finally realized that the day I was waiting for would never come. To this day, I don't know which one it is... Was I was abandoned because I'm cursed, or is it the way I've been treated in life that has cursed me?",
+                "Title": "Узнать больше о Шэнь Хэ IV",
+                "Content": "Отец намеревался обменять мою плоть и кровь на жизнь матери. Когда он оставил меня в той пещере, я всё надеялась, что он вернётся и спасёт меня. Прошёл день, второй, третий... Я сражалась с этим демоном до последнего издыхания, но так и не дождалась. Я до сих пор не знаю... Меня бросили потому, что я проклята, или проклятье наложено на меня из-за такой участи?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "More About Shenhe: V",
-                "Content": "Once, I secretly left the mountain and returned to my childhood village without telling my master. But it was deserted, and my father had long since passed away. I suddenly realized that the bond between my relatives and I had been completely severed. And nothing that I'd ever cared about in the past could ever have a future. Ever since then, I have abandoned everything related to the mortal world... That is, until I met you.",
+                "Title": "Узнать больше о Шэнь Хэ V",
+                "Content": "Однажды я тайком покинула горы и вернулась в родную деревню, не сказав об этом наставнице. Деревня оказалась заброшенной, а отец давно скончался. Вдруг я поняла, что уз между мной и родными не осталось. А у прошлого, которое меня заботило, нет будущего. С тех пор я отказалась от всего, что было связано с миром смертных... Пока не повстречала тебя.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "Shenhe's Hobbies",
-                "Content": "The most important aspect of meditation is stillness. Let go of all agitation, and let the air around you flow into your body. This technique allows me to quickly focus in on myself. I heard from my master that after meditating beyond a certain point, there is no need to adopt the meditation posture anymore. Adepti can meditate even when standing up... I still have much more to improve on.",
+                "Title": "Хобби Шэнь Хэ...",
+                "Content": "Главное в медитации - покой. Избавься от мыслей и позволь воздуху наполнить твоё тело. Эта техника позволяет мне быстро сосредоточиться на себе. Наставница говорила, что после достижения определённого уровня принимать позу для медитации больше не нужно. Адепты могут медитировать даже стоя... Мне до этого ещё так далеко.",
                 "Tips": []
             },
             {
-                "Title": "Shenhe's Troubles",
-                "Content": "The fear of losing the people most important to me, and the desire to save them... This kind of feeling makes my heart ache, I've never experienced anything like it before. It's a burden, yes, but it's also... something to hold onto.",
+                "Title": "Беспокойство Шэнь Хэ...",
+                "Content": "Страх потерять близких и желание спасти их... Из-за этих чувств болит сердце. Я никогда не испытывала подобного. Это бремя, но... также это и опора.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I've sampled numerous dishes during my time away from the mountains, but the truth is that I don't really remember how they taste. The only dish I can never forget the flavor of is that bowl of noodles I ate at home, so long ago... I shouldn't have to remember that. Why do I have to remember that?",
+                "Title": "Любимая еда...",
+                "Content": "За время, проведённое вдали от гор, я попробовала немало блюд, но вкус их мне не запомнился. Никогда не забыть мне лишь лапшу, которую я давным-давно ела дома... Не нужно об этом вспоминать, не нужно...",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Chew medicinal herbs for long enough, and you can only taste the bitterness... In all the years I trained under the adepti, I had to abstain from all kinds of things, and to a point, I got used to it. But them... \"The common delights of the mortal realm pose no hindrance to the adepti, thus, we may indulge in all manner of dishes as we please\"... These are the exact words my master said.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Если жевать лечебные травы достаточно долго, во вкусе останется лишь терпкая горечь... За годы обучения у Адептов я привыкла к ограничениям и предписаниям. Но сами Адепты... «Мира смертных удовольствия причинить вред Адепту не способны, поэтому мы можем невозбранно наслаждаться любыми из яств», - вот что сказала наставница.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm, this taste... Is it really meant for me?",
+                "Title": "Подарок I",
+                "Content": "Этот вкус... Это правда для меня?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "The food you cook is indisputably delicious. I can't refuse it.",
+                "Title": "Подарок II",
+                "Content": "Твои блюда, бесспорно, вкусны. Не могу отрицать.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "No matter. I'm used to this kind of flavor, after all.",
+                "Title": "Подарок III",
+                "Content": "Неважно. В конце концов, я привыкла к такому вкусу.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "I've been told that birthdays are important occasions for most people. They give presents to celebrate the anniversary of the other person's birth. Material possessions aren't really my thing, but... The view of the starry night sky in the mountains is the most beautiful thing I've ever seen in my life. I've frozen this lake and turned it into a mirror, so you can appreciate the reflection of the fleeting clouds and distant stars right up close. This is my way of celebrating your birthday... Hope you like it.",
+                "Title": "День рождения...",
+                "Content": "Я слышала, что для людей день рождения - важное событие, а именинников поздравляют и одаривают подарками. Материальные блага мне чужды, но ничего прекраснее звёздной ночи в горах я не видела. Я заморозила озеро и превратила его в зеркало, чтобы облака плыли и звёзды сверкали прямо у тебя перед глазами. Так я праздную твой день рождения... надеюсь, тебе нравится.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "The power I harness... It grows stronger.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Сила, которой я управляю... она растёт.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "If my master were to learn about this, she'd probably have me add some more red ropes...",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Узнай об этом наставница, она бы наверняка добавила ещё красных шнуров...",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "I haven't been training as single-mindedly lately, and yet it's as if I'm growing stronger and stronger without making a conscious effort... I'm left to assume the only way for me to achieve this is by your side.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Последнее время я тренировалась не так упорно, но всё же я будто бы становлюсь сильнее, не прилагая сознательных усилий... Полагаю, что это возможно лишь рядом с тобой.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I once believed that freeing my mind from all agitation was the only way to overcome. But after everything I've experienced recently, I finally understand... Only when the right things weigh on your mind can the desire to protect awaken inside of you. And that turns your power into something... meaningful.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Раньше я думала, что единственный способ возвыситься - очистить разум от мыслей. Но только после всего пережитого я поняла... Желание защищать пробуждается, только если разум наполнен правильными вещами. Это наделяет силу... смыслом.",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Obey!",
+                "Title": "Элементальный навык I",
+                "Content": "Подчиняйся!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Manifest!",
+                "Title": "Элементальный навык II",
+                "Content": "Проявись!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Unleash!",
+                "Title": "Элементальный навык III",
+                "Content": "Освобождение!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Transfiguration!",
+                "Title": "Элементальный навык IV",
+                "Content": "Превращение!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "My will embodied!",
+                "Title": "Элементальный навык V",
+                "Content": "Моя воля во плоти!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "Take your true form!",
+                "Title": "Элементальный навык VI",
+                "Content": "Прими истинную форму!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "By ordinance divine!",
+                "Title": "Взрыв стихии I",
+                "Content": "По указу небес!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Cryo incarnate!",
+                "Title": "Взрыв стихии II",
+                "Content": "Воплощение Крио!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Do your master's bidding!",
+                "Title": "Взрыв стихии III",
+                "Content": "Следуй высшей воле!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "So this is what the world considers to be \"treasure\"?",
+                "Title": "Открытие сундука I",
+                "Content": "Так вот что смертные называют сокровищами?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Adepti treasures have special powers... Hmm, what about mortal ones?",
+                "Title": "Открытие сундука II",
+                "Content": "Сокровища Адептов обладают особыми силами. А сокровища смертных?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "These things... What are they used for?",
+                "Title": "Открытие сундука III",
+                "Content": "Эти вещи... для чего они?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "You'll regret that...",
+                "Title": "Низкий уровень HP I",
+                "Content": "Ты пожалеешь об этом...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I shall not yield...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Я не уступлю...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I will wipe them out!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Я истреблю их!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Don't push yourself.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Не нужно заходить так далеко.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Allow me to finish this.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Позвольте мне закончить.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "No escape... from fate.",
+                "Title": "Без сознания I",
+                "Content": "От судьбы... не скрыться...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "My time has come...",
+                "Title": "Без сознания II",
+                "Content": "Настал мой час...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "My curse to bear...",
+                "Title": "Без сознания III",
+                "Content": "Моё бремя проклятия...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Feeble!",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Бесполезно!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "In your dreams!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "И не мечтай!",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "You will regret this!",
+                "Title": "Получен тяжёлый удар II",
+                "Content": "Тебе же хуже!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "What exactly is teamwork?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Что означает... работать в команде?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Understood. I just have to stand here, right?",
+                "Title": "Присоединяется к группе II",
+                "Content": "Поняла. Мне нужно просто стоять здесь, да?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "I will do as you command.",
+                "Title": "Присоединяется к группе III",
+                "Content": "...Я сделаю так, как ты прикажешь.",
                 "Tips": []
             }
         ]
@@ -491,15 +491,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340014,
-                "Name": "Frostflower Dew",
-                "Desc": "This Lantern Rite gift that Shenhe received is a set of elegant formal attire that her master, Cloud Retainer had commissioned for her. Red ropes still adorn her arms, but the bitter cold in Shenhe's heart has faded.",
+                "Name": "Росы морозных цветов",
+                "Desc": "Подарок, который Шэнь Хэ получила на Праздник морских фонарей. Это элегантное парадное одеяние, которое заказала для неё Хранитель Облаков. Красные шнуры всё ещё покрывают её руки, но холод в сердце Шэнь Хэ ослаб.",
                 "Icon": "UI_AvatarIcon_ShenheCostumeDai",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "The World's Shackles",
-                "Desc": "Shenhe's outfit. These elegant garments have accompanied her through long years of training. The red ropes that surround her body are fetters and wards simultaneously.",
+                "Name": "Мировые оковы",
+                "Desc": "Наряд Шэнь Хэ. Этот элегантный наряд сопровождал её на протяжении долгих лет обучения. Красные шнуры, опутывающие её тело, - одновременно и оковы, и обереги.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -507,9 +507,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108372,
             "JD": 108371,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' ATK by 274 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Shenhe's specialty. Perhaps this comes from her desire to recreate a flavor that lives only in her memories, but Shenhe has poured much time and effort into both making and plating this dish. The smooth noodles and delectable soup make a great impression indeed, but the most indelible aspects are the dedication and heart put into this dish...",
+            "Name": "<b>Сердечная лапша</b>",
+            "Eff": "Увеличивает силу атаки всех членов отряда на 274 ед. на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Шэнь Хэ. Шэнь Хэ потратила много времени и усилий на приготовление и сервировку этого блюда. Возможно, это связано с её желанием воссоздать вкус, который живёт в её воспоминаниях. Нежную текстуру лапши и восхитительный вкус бульона действительно трудно забыть. Ну а самым незабываемым, пожалуй, является забота и тёплые чувства, которые она вложила в приготовление этого блюда.",
             "Recipe": {
                 "110001": 4,
                 "100064": 2,
@@ -518,8 +518,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The early onset of white hair is often correlated to one's sorrows. Since \"comb\" and \"scatter\" are similarly read in Liyue's language, they believe that combing one's hair is the same as scattering one's misfortunes.",
+            "Name": "<b>Гребень</b>",
+            "Desc": "Именная карта.<br>В былые времена белые волосы ассоциировались с печалями. Слова «расчесать» и «расчищать» похожи по звучанию, поэтому в Ли Юэ есть поверье, что расчёсывание волос может отогнать несчастья.",
             "Pic": "UI_NameCardPic_Shenhe_P"
         }
     }

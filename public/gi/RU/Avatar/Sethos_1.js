@@ -806,14 +806,14 @@ var _AvatarSkillPConfig_ = {
             "3": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Royal Reed Archery",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 3 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, the power of Electro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off an arrow carrying the power of lightning that deals <color style='color:#FFACFF;'>Electro DMG</color>.<br> · Charge Level 2: Fires off a <color style='color:#FFD780;'>Shadowpiercing Shot</color> which can pierce enemies, dealing <color style='color:#FFACFF;'>Electro DMG</color> to enemies along its path. After the Shadowpiercing Shot is fully charged, Sethos cannot move around.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "Королевское мастерство стрельбы",
+                        "Desc": "<color style='color:#FFD780;'>Обычная атака:</color><br>До трёх выстрелов из лука.<br><br><color style='color:#FFD780;'>Заряженная атака:</color><br>Более меткий <color style='color:#FFD780;'>прицельный выстрел</color> с увеличенным уроном.<br>Во время прицеливания наконечник стрелы заряжается силой Электро. Эффект зависит от длительности заряда стрелы:<br> ·  Уровень заряда 1: Выпускает стрелу, наполненную силой молнии, которая наносит <color style='color:#FFACFF;'>Электро урон</color>.<br> ·  Уровень заряда 2: выпускает <color style='color:#FFD780;'>Пронзающий тени выстрел</color>, который пронзает цели и наносит <color style='color:#FFACFF;'>Электро урон</color> врагам на его пути. После того как Пронзающий тени выстрел был полностью заряжен, Сетос не может передвигаться.<br><br><color style='color:#FFD780;'>Атака в падении:</color><br>Выпускает град стрел в воздухе, которые при приземлении персонажа наносят урон по площади.",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "Урон атаки 1",
                                 "ParamLevelList": [
                                     "52.614%",
                                     "56.897%",
@@ -833,7 +833,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "Урон атаки 2",
                                 "ParamLevelList": [
                                     "23.796%+26.608%",
                                     "25.733%+28.774%",
@@ -853,7 +853,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "Урон атаки 3",
                                 "ParamLevelList": [
                                     "73.987%",
                                     "80.0%",
@@ -873,7 +873,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "Прицельный выстрел",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -893,7 +893,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot Charge Level 1",
+                                "Desc": "Уровень заряда 1",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -913,27 +913,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Shadowpiercing Shot DMG",
+                                "Desc": "Урон Пронзающего тени выстрела",
                                 "ParamLevelList": [
-                                    "140.0% ATK+134.56% Elemental Mastery",
-                                    "150.5% ATK+144.652% Elemental Mastery",
-                                    "161.0% ATK+154.744% Elemental Mastery",
-                                    "175.0% ATK+168.2% Elemental Mastery",
-                                    "185.5% ATK+178.292% Elemental Mastery",
-                                    "196.0% ATK+188.384% Elemental Mastery",
-                                    "210.0% ATK+201.84% Elemental Mastery",
-                                    "224.0% ATK+215.296% Elemental Mastery",
-                                    "238.0% ATK+228.752% Elemental Mastery",
-                                    "252.0% ATK+242.208% Elemental Mastery",
-                                    "266.0% ATK+255.664% Elemental Mastery",
-                                    "280.0% ATK+269.12% Elemental Mastery",
-                                    "297.5% ATK+285.94% Elemental Mastery",
-                                    "315.0% ATK+302.76% Elemental Mastery",
-                                    "332.5% ATK+319.58% Elemental Mastery"
+                                    "140.0% силы атаки + 134.56% мастерства стихий",
+                                    "150.5% силы атаки + 144.652% мастерства стихий",
+                                    "161.0% силы атаки + 154.744% мастерства стихий",
+                                    "175.0% силы атаки + 168.2% мастерства стихий",
+                                    "185.5% силы атаки + 178.292% мастерства стихий",
+                                    "196.0% силы атаки + 188.384% мастерства стихий",
+                                    "210.0% силы атаки + 201.84% мастерства стихий",
+                                    "224.0% силы атаки + 215.296% мастерства стихий",
+                                    "238.0% силы атаки + 228.752% мастерства стихий",
+                                    "252.0% силы атаки + 242.208% мастерства стихий",
+                                    "266.0% силы атаки + 255.664% мастерства стихий",
+                                    "280.0% силы атаки + 269.12% мастерства стихий",
+                                    "297.5% силы атаки + 285.94% мастерства стихий",
+                                    "315.0% силы атаки + 302.76% мастерства стихий",
+                                    "332.5% силы атаки + 319.58% мастерства стихий"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "Урон в падении",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -953,7 +953,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "Урон низкого/высокого удара",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -975,14 +975,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Ancient Rite: The Thundering Sands",
-                        "Desc": "Gathers the might of thunder, dealing <color style='color:#FFACFF;'>AoE Electro DMG</color> and quickly retreating. If this attack triggers Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or Electro Swirl reactions, Sethos recovers a certain amount of Elemental Energy.<br><br><i>\"The God indwelt Priest, the Magi who turned pits to springs, the singers of the sea of sand still spread their stories... But I know those are not legends, for they are our ancestors.\"</i>",
+                        "Name": "Древний обряд: Громогласный рёв песка",
+                        "Desc": "Собрав мощь грома, наносит <color style='color:#FFACFF;'>Электро урон по площади</color> и стремительно отступает. Если данная атака активирует реакции Заряжен, Сверхпроводник, Перегрузка, Стимуляция, Обострение, Вегетация или Электро Рассеивание, Сетос восстанавливает некоторое количество энергии.<br><br><i>«Питаемый силой божества жрец, чародеи, что превратили ямы в источники - певцы пустыни до сих пор передают сказания о них... Но я знаю, что это вовсе не легенды, поскольку они - наши предки».</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Sethos_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "Урон навыка",
                                 "ParamLevelList": [
                                     "115.6%",
                                     "124.27%",
@@ -1002,116 +1002,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Energy Regeneration",
+                                "Desc": "Восстановление энергии",
                                 "ParamLevelList": [
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0",
-                                    "12.0"
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед.",
+                                    "12.0 ед."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Secret Rite: Twilight Shadowpiercer",
-                        "Desc": "Perform a secret rite, entering the \"Twilight Meditation\" state, during which Sethos's Normal Attacks will be converted into enemy-piercing <color style='color:#FFD780;'>Dusk Bolts</color>: Deal <color style='color:#FFACFF;'>Electro DMG</color> to opponents in its path, with DMG increased based on Sethos's Elemental Mastery.<br>DMG dealt by Dusk Bolts is considered Charged Attack DMG.<br>This effect will be canceled when Sethos leaves the field.<br><br><i>The archives of the Temple of Silence preserve many tomes left behind by Akhtamun, from the era of King Deshret. Many secret rituals of great power are recorded within, but even among the Temple of Silence, very few could master them.</i>",
+                        "Name": "Тайный ритуал: Сумеречный пронзитель теней",
+                        "Desc": "Выполняет тайный ритуал и входит в состояние Сумрачной медитации. В этом состоянии обычные атаки Сетоса превращаются в пронзающие врагов <color style='color:#FFD780;'>Болты сумрака</color>: они наносят <color style='color:#FFACFF;'>Электро урон</color> врагам на пути, а их урон увеличивается пропорционально мастерству стихий Сетоса.<br>Урон Болтов сумрака считается уроном заряженной атаки.<br>Эффект исчезает, когда Сетос покидает поле боя.<br><br><i>В архивах Храма Молчания хранится множество книг, оставленных Ахтамуном со времён царя Дешрета. В них описано множество могущественных тайных ритуалов, но даже в Храме Молчания лишь немногие смогли овладеть ими.</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Sethos_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Dusk Bolt DMG Increase",
+                                "Desc": "Увеличение урона Болта сумрака",
                                 "ParamLevelList": [
-                                    "196.16% Elemental Mastery",
-                                    "210.872% Elemental Mastery",
-                                    "225.584% Elemental Mastery",
-                                    "245.2% Elemental Mastery",
-                                    "259.912% Elemental Mastery",
-                                    "274.624% Elemental Mastery",
-                                    "294.24% Elemental Mastery",
-                                    "313.856% Elemental Mastery",
-                                    "333.472% Elemental Mastery",
-                                    "353.088% Elemental Mastery",
-                                    "372.704% Elemental Mastery",
-                                    "392.32% Elemental Mastery",
-                                    "416.84% Elemental Mastery",
-                                    "441.36% Elemental Mastery",
-                                    "465.88% Elemental Mastery"
+                                    "196.16% мастерства стихий",
+                                    "210.872% мастерства стихий",
+                                    "225.584% мастерства стихий",
+                                    "245.2% мастерства стихий",
+                                    "259.912% мастерства стихий",
+                                    "274.624% мастерства стихий",
+                                    "294.24% мастерства стихий",
+                                    "313.856% мастерства стихий",
+                                    "333.472% мастерства стихий",
+                                    "353.088% мастерства стихий",
+                                    "372.704% мастерства стихий",
+                                    "392.32% мастерства стихий",
+                                    "416.84% мастерства стихий",
+                                    "441.36% мастерства стихий",
+                                    "465.88% мастерства стихий"
                                 ]
                             },
                             {
-                                "Desc": "Twilight Meditation Duration",
+                                "Desc": "Длительность Сумрачной медитации",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек.",
+                                    "8.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "Время отката",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек.",
+                                    "15.0 сек."
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "Потребление энергии",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -1135,56 +1135,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Black Kite's Enigma",
-                        "Desc": "When Aiming, the charging time is decreased by 0.285s based on each point of Sethos's current Elemental Energy. Charging time can be reduced to a minimum of 0.3s through this method and a maximum of 20 Energy can be tallied. If a <color style='color:#FFD780;'>Shadowpiercing Shot</color> is fired, consume the tallied amount of Elemental Energy; if it is a Charge Level 1 shot, then consume 50% of the tallied amount of Elemental Energy.",
+                        "Name": "Загадка чёрного коршуна",
+                        "Desc": "Время заряда во время прицеливания сокращается на 0,285 сек. за каждую единицу текущей энергии Сетоса. Время заряда таким способом можно сократить не менее чем на 0,3 сек., причём засчитывается до 20 единиц энергии. При этом <color style='color:#FFD780;'>Пронзающий тени выстрел</color> расходует засчитанное количество энергии, тогда как выстрел уровня заряда 1 расходует 50% от засчитанного количества энергии.",
                         "Icon": "UI_Talent_S_Sethos_05"
                     },
                     {
-                        "Name": "The Sand King's Boon",
-                        "Desc": "Sethos gains the \"Scorching Sandshade\" effect, increasing the DMG dealt by <color style='color:#FFD780;'>Shadowpiercing Shots</color> by 600% of Sethos's Elemental Mastery.<br>The Scorching Sandshade effect will be canceled when any of the following conditions are met:<br> ·  5s after a Shadowpiercing Shot first hits an opponent.<br> ·  After 4 Shadowpiercing Shots strike opponents.<br><br> When a Shadowpiercing Shot affected by Scorching Sandshade first hits an opponent, Sethos will regain Scorching Sandshade after 15s.",
+                        "Name": "Милость короля песков",
+                        "Desc": "Сетос получает эффект Тени палящих песков: урон <color style='color:#FFD780;'>Пронзающих тени выстрелов</color> повышается на 600% от его мастерства стихий.<br>Эффект Тени палящих песков исчезает при следующих условиях:<br> ·  Через 5 сек после того, как Пронзающий тени выстрел впервые поражает противника.<br> ·  После того как 4 Пронзающих тени выстрела поражают противников.<br><br>Через 15 сек. после того, как Пронзающий тени выстрел, выпущенный во время действия Тени палящих песков, впервые поражает противника, Сетос вновь получает эффект Тени палящих песков.",
                         "Icon": "UI_Talent_S_Sethos_06"
                     },
                     {
-                        "Name": "Thoth's Revelation",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Sumeru</color> on the mini-map.",
+                        "Name": "Отражённое откровение",
+                        "Desc": "Отмечает <color style='color:#FFD780;'>диковинки Сумеру</color> на мини-карте.",
                         "Icon": "UI_Talent_S_Tighnari_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Sealed Shrine's Spiritsong",
-                        "Desc": "The CRIT Rate of <color style='color:#FFD780;'>Shadowpiercing Shot</color> is increased by 15%.",
+                        "Name": "Песнопения запечатанного святилища",
+                        "Desc": "Шанс крит. попадания <color style='color:#FFD780;'>Пронзающего тени выстрела</color> увеличивается на 15%.",
                         "Icon": "UI_Talent_S_Sethos_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Papyrus Scripture of Silent Secrets",
-                        "Desc": "When Sethos uses <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> or meets any of the following conditions, he gains a 15% <color style='color:#FFACFF;'>Electro DMG Bonus</color> for 10s:<br> ·  Consuming Elemental Energy through the Passive Talent \"Black Kite's Enigma.\" You must first unlock \"Black Kite's Enigma.\"<br> ·  Regaining Elemental Energy via <color style='color:#FFD780;'>Ancient Rite: The Thundering Sands</color>.<br>When triggered multiple times, this <color style='color:#FFACFF;'>Electro DMG Bonus</color> effect can stack twice. Each stack duration is counted independently.",
+                        "Name": "Папирус безмолвных тайн",
+                        "Desc": "Сетос на 10 сек. получает 15% <color style='color:#FFACFF;'>бонус Электро урона</color>, применив <color style='color:#FFD780;'>Тайный ритуал: Сумеречный пронзитель теней</color> или выполняя одно из следующих условий:<br> ·  Расходуя энергию посредством пассивного таланта Загадка чёрного коршуна. Требуется разблокировать пассивный талант Загадка чёрного коршуна.<br> ·  Восстанавливая энергию с помощью навыка <color style='color:#FFD780;'>Тайный ритуал: Сумеречный пронзитель теней</color>.<br>В случае повторной активации данный <color style='color:#FFACFF;'>бонус Электро урона</color> может складываться до 2 раз. Отсчёт времени каждого уровня происходит отдельно",
                         "Icon": "UI_Talent_S_Sethos_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Ode to the Moonrise Sage",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Royal Reed Archery</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Ода мудреца восходящей луны",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Королевское мастерство стрельбы</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Sethos_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Beneficent Plumage",
-                        "Desc": "When <color style='color:#FFD780;'>Shadowpiercing Shot</color> or <color style='color:#FFD780;'>Dusk Bolt</color> strike 2 or more opponents, all nearby party members gain 80 Elemental Mastery for 10s.",
+                        "Name": "Коллекция благожелательных перьев",
+                        "Desc": "Когда <color style='color:#FFD780;'>Пронзающий тени выстрел</color> или <color style='color:#FFD780;'>Болт сумрака</color> поражают 2 и более противников, все члены отряда поблизости на 10 сек. получают 80 ед. мастерства стихий.",
                         "Icon": "UI_Talent_S_Sethos_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Record of the Desolate God's Burning Sands",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Secret Rite: Twilight Shadowpiercer</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "Хроники божества пылающих песков",
+                        "Desc": "Увеличивает уровень навыка <color style='color:#FFD780;'>Тайный ритуал: Сумеречный пронзитель теней</color> на 3.<br>Макс. уровень: 15",
                         "Icon": "UI_Talent_U_Sethos_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Pylon of the Sojourning Sun Temple",
-                        "Desc": "After <color style='color:#FFD780;'>Shadowpiercing Shot</color> strikes an opponent, the Elemental Energy consumed by the Passive Talent \"Black Kite's Enigma\" will be returned. This effect can be triggered up to once every 15s. You must first unlock the Passive Talent \"Black Kite's Enigma.\"",
+                        "Name": "Книга храма Блуждающего солнца",
+                        "Desc": "После попадания <color style='color:#FFD780;'>Пронзающего тени выстрела</color> по врагу энергия, израсходованная пассивным талантом Загадка чёрного коршуна, будет возвращена. Этот эффект может возникнуть не чаще одного раза в 15 сек. Требуется разблокировать пассивный талант Загадка чёрного коршуна.",
                         "Icon": "UI_Talent_S_Sethos_04"
                     }
                 ]

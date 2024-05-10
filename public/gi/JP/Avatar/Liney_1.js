@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Card Force Translocation",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 4 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will run across the arrowhead before being fired. Different effects will occur based on the time spent charging.<br> · Charge Level 1: Fires off a Pyro-infused arrow, dealing <color style='color:#FF9999;'>Pyro DMG</color>.<br> · Charge Level 2: Fires off a Prop Arrow that deals <color style='color:#FF9999;'>Pyro DMG</color>, and upon hit, it will summon a Grin-Malkin Hat.<br>When firing the Prop Arrow, and when Lyney has more than 60% HP, he will consume a portion of his HP to obtain 1 Prop Surplus stack. Max 5 stacks. The effect will be removed after the character spends 30s out of combat.<br>The lowest Lyney can drop to through this method is 60% of his Max HP.<br><br><color style='color:#FFD780;'>Grin-Malkin Hat</color><br> · Can taunt nearby opponents and attract their attacks. Each opponent can only be taunted by the Hat once every 5s.<br> · The Hat will inherit a percentage of Lyney's Max HP.<br> · If destroyed, or if its duration expires, it will fire off a <color style='color:#FFD780;'>Pyrotechnic Strike</color> at 1 nearby opponent, dealing <color style='color:#FF9999;'>Pyro DMG</color>.<br>Only 1 Hat can exist at any given time.<br><br><color style='color:#FFD780;'>Arkhe: Pneuma</color><br>At certain intervals, the Prop Arrow will cause a Spiritbreath Thorn to descend upon its hit location, dealing Pneuma-aligned <color style='color:#FF9999;'>Pyro DMG</color>.",
+                        "Name": "通常攻撃 · フォース · カード",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大4段の連続射撃を行う。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、炎の力が矢先に集まり、攻撃と共に発射される。チャージの時間により、異なる効果を発動する。<br> · 1段チャージ：炎元素が集まった矢を放ち、<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br> · 2段チャージ：プロップアローを放ち、<color style='color:#FF9999;'>炎元素ダメージ</color>を与え、命中後に「ファニーキャット · ハット」を1個召喚する。<br>プロップアローを発射する時、リネのHPが60%を超えている場合、リネは一定のHPを消費して「プロップ残数」を1層獲得する。最大5層まで。戦闘状態が解除されてから30秒後、該当効果はクリアされる。<br>この方法によるHP消費によって、リネの残りHPが60%を下回ることはない。<br><br><color style='color:#FFD780;'>ファニーキャット · ハット</color><br> · 周囲の敵を挑発し、攻撃を引き付ける。各敵は5秒毎に一度だけ、ファニーキャット · ハットに挑発される。<br> · 耐久度はリネのHP上限によって決まる。<br> · 破壊された時、または継続時間終了後、周囲の敵1体に向かって<color style='color:#FFD780;'>クラッカーバレット</color>を放ち、<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br>ファニーキャット · ハットは同時に最大1個まで存在可能。<br><br><color style='color:#FFD780;'>アルケー：プネウマ</color><br>プロップアローが命中した位置に霊息の棘を降らせ、プネウマを帯びた<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。一定時間ごとに発動が可能。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "38.786%",
                                     "41.943%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "38.012%",
                                     "41.106%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "27.262%+27.262%",
                                     "29.481%+29.481%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "56.932%",
                                     "61.566%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot Charge Level 1",
+                                "Desc": "1段チャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Prop Arrow DMG",
+                                "Desc": "プロップアローのダメージ",
                                 "ParamLevelList": [
                                     "172.8%",
                                     "185.76%",
@@ -202,27 +202,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "HP Cost",
+                                "Desc": "HP消費",
                                 "ParamLevelList": [
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP",
-                                    "20.0% Max HP"
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限",
+                                    "20.0%HP上限"
                                 ]
                             },
                             {
-                                "Desc": "Grin-Malkin Hat Inherited HP",
+                                "Desc": "ファニーキャット · ハットのHP継承",
                                 "ParamLevelList": [
                                     "64.0%",
                                     "68.8%",
@@ -242,27 +242,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Grin-Malkin Hat Duration",
+                                "Desc": "ファニーキャット · ハットの継続時間",
                                 "ParamLevelList": [
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s",
-                                    "4.0s"
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒",
+                                    "4.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Pyrotechnic Strike DMG",
+                                "Desc": "クラッカーバレットのダメージ",
                                 "ParamLevelList": [
                                     "212.0%",
                                     "227.9%",
@@ -282,7 +282,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn DMG",
+                                "Desc": "霊息の棘のダメージ",
                                 "ParamLevelList": [
                                     "27.552%",
                                     "29.618%",
@@ -302,36 +302,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Spiritbreath Thorn Interval",
+                                "Desc": "霊息の棘の間隔",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Bewildering Lights",
-                        "Desc": "Lyney does a flourish with his hat, unleashing a firework surprise!<br>When used, he will clear all current Prop Surplus stacks and deal <color style='color:#FF9999;'>AoE Pyro DMG</color> to opponents in front of him. DMG will be increased according to the stacks cleared, and this will also regenerate Lyney's HP based on his Max HP.<br><br>When a Grin-Malkin Hat created by Lyney is on the field, the fireworks will cause it to explode, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color> equal to that of a Pyrotechnic Strike.<br>The DMG dealt through the Grin-Malkin Hat in this way is considered Charged Attack DMG.<br><br><i>\"Everyone knows that magicians will intentionally misdirect the audience... Ah, yes, while you were looking my way, the hat and assistant over there have both disappeared... Fascinating, is it not?\"</i>",
+                        "Name": "ビウィルダー · ライト",
+                        "Desc": "リネがハットを振り回し、サプライズクラッカーを炸裂させる。<br>発動時、獲得済みの「プロップ残数」をクリアし、前方の敵に<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。クリアした層数によって、与えるダメージがアップする。さらに、リネのHP上限を基にリネのHPを回復する。<br><br>フィールド上にリネが創造したファニーキャット · ハットが存在している場合、クラッカーはそれを激しく爆発させ、クラッカーバレットのダメージに相当する<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br>この方法で起爆させたファニーキャット · ハットによるダメージは重撃ダメージとみなされる。<br><br><i>「ご存知の通り、マジシャンの常套手段はわざと観客の注意を引くこと…そう、こっちを見ているうちに、あそこのハットと助手が消えてしまっている。どう？面白いでしょう？」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Liney_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "167.2%",
                                     "179.74%",
@@ -351,76 +351,76 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Skill DMG Bonus",
+                                "Desc": "スキルダメージアップ効果",
                                 "ParamLevelList": [
-                                    "53.2% ATK/Stack",
-                                    "57.19% ATK/Stack",
-                                    "61.18% ATK/Stack",
-                                    "66.5% ATK/Stack",
-                                    "70.49% ATK/Stack",
-                                    "74.48% ATK/Stack",
-                                    "79.8% ATK/Stack",
-                                    "85.12% ATK/Stack",
-                                    "90.44% ATK/Stack",
-                                    "95.76% ATK/Stack",
-                                    "101.08% ATK/Stack",
-                                    "106.4% ATK/Stack",
-                                    "113.05% ATK/Stack",
-                                    "119.7% ATK/Stack",
-                                    "126.35% ATK/Stack"
+                                    "53.2%攻撃力/層",
+                                    "57.19%攻撃力/層",
+                                    "61.18%攻撃力/層",
+                                    "66.5%攻撃力/層",
+                                    "70.49%攻撃力/層",
+                                    "74.48%攻撃力/層",
+                                    "79.8%攻撃力/層",
+                                    "85.12%攻撃力/層",
+                                    "90.44%攻撃力/層",
+                                    "95.76%攻撃力/層",
+                                    "101.08%攻撃力/層",
+                                    "106.4%攻撃力/層",
+                                    "113.05%攻撃力/層",
+                                    "119.7%攻撃力/層",
+                                    "126.35%攻撃力/層"
                                 ]
                             },
                             {
-                                "Desc": "HP Regeneration",
+                                "Desc": "HP回復",
                                 "ParamLevelList": [
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack",
-                                    "20.0%/Stack"
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層",
+                                    "20.0%/層"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Wondrous Trick: Miracle Parade",
-                        "Desc": "Unleashing his magic, Lyney turns himself into a Grin-Malkin Cat that can move around quickly. (Not to be mistaken for the Grin-Malkin Hat. They're two different props!)<br>When the Grin-Malkin Cat gets close to opponents, it will send flames falling down on them, dealing at most 1 instance of <color style='color:#FF9999;'>Pyro DMG</color> to each opponent. When the duration ends, he will dismiss the Grin-Malkin Cat and ignite fireworks that deal <color style='color:#FF9999;'>AoE Pyro DMG</color>, summon 1 Grin-Malkin Hat, and grant himself 1 Prop Surplus stack.<br><br>Grin-Malkin Cat can be actively canceled.<br><br><i>\"Watch closely now. This is a time for miracles, and it belongs to just the two of us!\"</i>",
+                        "Name": "大魔術 · ミラクルパレード",
+                        "Desc": "リネがマジックを披露し、素早く移動する「ファニーハット · キャット」と化す（これは「ファニーキャット · ハット」じゃなくて、別々の舞台道具だから注意してね！）。<br>ファニーハット · キャットが敵に接近する時、周囲の敵に向かって炎を降らせ、敵1体につき<color style='color:#FF9999;'>炎元素ダメージ</color>を最大1回与える。継続時間終了時、リネはファニーハット · キャットを解除し、鮮やかなクラッカーを炸裂させ、<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。さらにファニーキャット · ハットを1個召喚し、「プロップ残数」を1層獲得する。<br><br>「ファニーハット · キャット」は手動で解除が可能。<br><br><i>「それじゃ、見せてあげよう。よ～く見ててね、これは僕たちだけの、唯一無二のミラクルタイムだ！」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Liney_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "154.0%",
                                     "165.55%",
@@ -440,7 +440,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Explosive Firework DMG",
+                                "Desc": "クラッカー起爆のダメージ",
                                 "ParamLevelList": [
                                     "414.0%",
                                     "445.05%",
@@ -460,47 +460,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s",
-                                    "3.0s"
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒",
+                                    "3.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -524,56 +524,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Perilous Performance",
-                        "Desc": "If Lyney consumes HP when firing off a <color style='color:#FFD780;'>Prop Arrow</color>, the Grin-Malkin hat summoned by the arrow will, upon hitting an opponent, restore 3 Energy to Lyney and increase DMG dealt by 80% of his ATK.",
+                        "Name": "息を呑むパフォーマンス",
+                        "Desc": "リネが<color style='color:#FFD780;'>プロップアロー</color>を発射することでHPを消費した時、そのプロップアローによって召喚されたファニーキャット · ハットが敵に命中すると、リネの元素エネルギーが3ポイント回復、また攻撃力の80%を基に与えるダメージを上げる。",
                         "Icon": "UI_Talent_S_Liney_05"
                     },
                     {
-                        "Name": "Conclusive Ovation",
-                        "Desc": "The DMG Lyney deals to opponents affected by <color style='color:#FF9999;'>Pyro</color> will receive the following buffs:<br> · Increases the DMG dealt by 60%.<br> · Each <color style='color:#FF9999;'>Pyro</color> party member other than Lyney will cause the DMG dealt to increase by an additional 20%.<br>Lyney can deal up to 100% increased DMG to opponents affected by <color style='color:#FF9999;'>Pyro</color> in this way.",
+                        "Name": "フィナーレの喝采",
+                        "Desc": "<color style='color:#FF9999;'>炎元素</color>の影響を受けている敵にリネが与えるダメージは、以下のようにアップする。<br> · ダメージ+60%。<br> · チーム内にリネ以外の<color style='color:#FF9999;'>炎元素</color>タイプのキャラクターが一人存在するごとに、さらに+20%。<br>上記の方法により、<color style='color:#FF9999;'>炎元素</color>の影響を受けている敵に与えるリネのダメージアップは最大100%までとなる。",
                         "Icon": "UI_Talent_S_Liney_06"
                     },
                     {
-                        "Name": "Trivial Observations",
-                        "Desc": "Displays the location of nearby <color style='color:#FFD780;'>resources unique to Fontaine</color> on the mini-map.",
+                        "Name": "鋭い観察術",
+                        "Desc": "ミニマップで周囲の<color style='color:#FFD780;'>フォンテーヌ地域の特産</color>の位置を表示する。",
                         "Icon": "UI_Talent_S_Liney_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Whimsical Wonders",
-                        "Desc": "Lyney can have 2 <color style='color:#FFD780;'>Grin-Malkin Hats</color> present at once.<br>Additionally, Prop Arrows will summon 2 Grin-Malkin Hats and grant Lyney 1 extra stack of Prop Surplus. This effect can occur once every 15s.",
+                        "Name": "奇想天外の芸当",
+                        "Desc": "<color style='color:#FFD780;'>ファニーキャット · ハット</color>が同時に最大2個まで存在可能になる。<br>また、プロップアローは命中時にファニーキャット · ハットを2個召喚し、追加で「プロップ残数」を1層重ねる。この効果は15秒毎に1回のみ発動可能。",
                         "Icon": "UI_Talent_S_Liney_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Loquacious Cajoling",
-                        "Desc": "When Lyney is on the field, he will gain a stack of Crisp Focus every 2s. Each stack will increase his CRIT DMG by 20%. Max 3 stacks. This effect will be canceled when Lyney leaves the field.",
+                        "Name": "巧言令色の誘引",
+                        "Desc": "リネがフィールドに存在する時、2秒毎に「一意専心」効果を1層獲得し、リネの会心ダメージ+20%。この効果は最大3層まで重ね掛け可能、リネが退場する時に解除される。",
                         "Icon": "UI_Talent_S_Liney_03"
                     },
                     {
                         "Level": 3,
-                        "Name": "Prestidigitation",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Normal Attack: Card Force Translocation</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "玄妙敏速の手品",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃 · フォース · カード</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Liney_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Well-Versed, Well-Rehearsed",
-                        "Desc": "After an opponent is hit by Lyney's <color style='color:#FF9999;'>Pyro</color> Charged Attack, this opponent's <color style='color:#FF9999;'>Pyro RES</color> will be decreased by 20% for 6s.",
+                        "Name": "熟知熟練の方策",
+                        "Desc": "リネが放った<color style='color:#FF9999;'>炎元素</color>の重撃が敵に命中した後、その敵の<color style='color:#FF9999;'>炎元素耐性</color>-20%、継続時間6秒。",
                         "Icon": "UI_Talent_S_Liney_02"
                     },
                     {
                         "Level": 5,
-                        "Name": "To Pierce Enigmas",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Wondrous Trick: Miracle Parade</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "隠密強襲の通則",
+                        "Desc": "<color style='color:#FFD780;'>大魔術 · ミラクルパレード</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Liney_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Guarded Smile",
-                        "Desc": "When Lyney fires a <color style='color:#FFD780;'>Prop Arrow</color>, he will fire a Pyrotechnic Strike: Reprised that will deal 80% of a Pyrotechnic Strike's DMG. This DMG is considered Charged Attack DMG.",
+                        "Name": "本心相違の微笑",
+                        "Desc": "リネが<color style='color:#FFD780;'>プロップアロー</color>を発射する時、クラッカーバレット · 重奏を1発放ち、クラッカーバレットの80%分のダメージを与える。このダメージは重撃ダメージと見なされる。",
                         "Icon": "UI_Talent_S_Liney_04"
                     }
                 ]

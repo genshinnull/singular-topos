@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Guhua Style",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 고화 검법",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "46.612%",
                                     "50.406%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "47.644%",
                                     "51.522%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "28.552%+28.552%",
                                     "30.876%+30.876%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "55.986%",
                                     "60.543%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "35.862%+35.862%",
                                     "38.781%+38.781%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "47.3%+56.158%",
                                     "51.15%+60.729%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Guhua Sword: Fatal Rainscreen",
-                        "Desc": "Xingqiu performs twin strikes with his sword, dealing <color style='color:#80C0FF;'>Hydro DMG</color>. At the same time, this ability creates the maximum number of Rain Swords, which will orbit your active character.<br>The Rain Swords have the following properties:<br> · When a character takes DMG, the Rain Sword will shatter, reducing the amount of DMG taken.<br> · Increases the character's resistance to interruption.<br><br>20% of Xingqiu's <color style='color:#80C0FF;'>Hydro DMG Bonus</color> will be converted to additional DMG Reduction for the Rain Swords.<br><br>The maximum amount of additional DMG Reduction that can be gained this way is 24%.<br>The initial maximum number of Rain Swords is 3.<br>Using this ability applies the <color style='color:#80C0FF;'>Wet</color> status onto the character.<br><br><i>\"Easier to slay a rain dragon than to sever the rain.\"</i>",
+                        "Name": "고화검 · 화우농산",
+                        "Desc": "연속으로 검을 두 번 휘둘러 전방의 적에게 <color style='color:#80C0FF;'>물 원소 피해</color>를 주고 현재 필드에 있는 캐릭터 주변을 맴도는 최대 수량의 우렴검을 생성한다.<br>우렴검은 아래의 특성을 가진다:<br> · 캐릭터가 피격 시 우렴검은 파괴되고 받는 피해가 감소한다.<br> · 캐릭터의 경직 저항력이 증가한다.<br>행추 <color style='color:#80C0FF;'>물 원소 피해 보너스</color>의 20%가 우렴검의 추가 피해 감소로 전환된다.<br><br>이런 방식을 통해 최대 24%의 추가 피해 감소 효과를 획득할 수 있다.<br>초기 우렴검은 최대 3개 생성된다.<br>발동하는 순간 캐릭터에게 <color style='color:#80C0FF;'>습기</color> 효과를 부여한다.<br><br><i>「교룡 베기는 쉬우나, 빗줄기를 그리긴 어렵다」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Xingqiu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "168.0%+191.2%",
                                     "180.6%+205.54%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Damage Reduction Ratio",
+                                "Desc": "피해 감소 비율",
                                 "ParamLevelList": [
                                     "20.0%",
                                     "21.0%",
@@ -251,56 +251,56 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s",
-                                    "21.0s"
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초",
+                                    "21.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Guhua Sword: Raincutter",
-                        "Desc": "Initiate Rainbow Bladework and fight using an illusory sword rain, while creating the maximum number of Rain Swords.<br><br><color style='color:#FFD780;'>Rainbow Bladework</color><br> · Your active character's Normal Attacks will trigger consecutive sword rain attacks, dealing <color style='color:#80C0FF;'>Hydro DMG</color>.<br> · Rain Swords will remain at the maximum number throughout the ability's duration.<br><br><i>The \"Way of the Rain Cutter\" is one of the esoteric secret techniques of the Guhua Sect.</i>",
+                        "Name": "고화검 · 재우유홍",
+                        "Desc": "홍검세를 펼쳐 환영 검의 비를 만들어내 최대 개수의 「우렴검」을 생성한다.<br><br><color style='color:#FFD780;'>홍검세</color><br> · 현재 필드 위에 있는 자신의 캐릭터가 일반 공격 시 검의 비 연속 공격과 함께 <color style='color:#80C0FF;'>물 원소 피해</color>를 준다.<br> · 「우렴검」의 개수는 항상 최대 개수를 유지한다.<br><br><i>「재우법(裁雨法)」은 남에게 전수하지 않는 고화파의 절대 비기 중 하나이다</i>",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_E_Xingqiu_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Sword Rain DMG",
+                                "Desc": "검의 비 피해",
                                 "ParamLevelList": [
                                     "54.272%",
                                     "58.342%",
@@ -320,47 +320,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -384,56 +384,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Hydropathic",
-                        "Desc": "When a Rain Sword is shattered or when its duration expires, it regenerates the current character's HP based on 6% of Xingqiu's Max HP.",
+                        "Name": "물 창조의 비결",
+                        "Desc": "우렴검이 공격을 받아 부서지거나 지속 시간 종료 시 현재 캐릭터의 HP를 행추 HP 최대치의 6%만큼 회복한다",
                         "Icon": "UI_Talent_S_Xingqiu_05"
                     },
                     {
-                        "Name": "Blades Amidst Raindrops",
-                        "Desc": "Xingqiu gains a 20% <color style='color:#80C0FF;'>Hydro DMG Bonus</color>.",
+                        "Name": "허와 실",
+                        "Desc": "행추가 <color style='color:#80C0FF;'>물 원소 피해 보너스</color>를 20% 획득한다",
                         "Icon": "UI_Talent_S_Xingqiu_06"
                     },
                     {
-                        "Name": "Flash of Genius",
-                        "Desc": "When Xingqiu crafts Character Talent Materials, he has a 25% chance to refund a portion of the crafting materials used.",
+                        "Name": "번뜩이는 영감",
+                        "Desc": "캐릭터 특성 소재 합성 시 25%의 확률로 일부 합성 재료를 반환한다",
                         "Icon": "UI_Talent_Combine_Talent"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "The Scent Remained",
-                        "Desc": "Increases the maximum number of Rain Swords by 1.",
+                        "Name": "장막의 잔향",
+                        "Desc": "우렴검의 최대 수량이 1개 증가한다",
                         "Icon": "UI_Talent_S_Xingqiu_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Rainbow Upon the Azure Sky",
-                        "Desc": "Extends the duration of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color> by 3s.<br>Decreases the <color style='color:#80C0FF;'>Hydro RES</color> of opponents hit by sword rain attacks by 15% for 4s.",
+                        "Name": "맑은 하늘의 무지개",
+                        "Desc": "<color style='color:#FFD780;'>고화검 · 재우유홍</color>의 지속 시간이 3초 증가한다.<br>검의 비의 공격을 받은 적은 <color style='color:#80C0FF;'>물 원소 내성</color>이 15% 감소한다. 지속 시간: 4초",
                         "Icon": "UI_Talent_S_Xingqiu_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Weaver of Verses",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "시로 짠 비단",
+                        "Desc": "<color style='color:#FFD780;'>고화검 · 재우유홍</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Xingqiu_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Evilsoother",
-                        "Desc": "Throughout the duration of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color>, the DMG dealt by <color style='color:#FFD780;'>Guhua Sword: Fatal Rainscreen</color> is increased by 50%.",
+                        "Name": "교룡 베기",
+                        "Desc": "<color style='color:#FFD780;'>고화검 · 재우유홍</color> 효과가 지속되는 동안 <color style='color:#FFD780;'>고화검 · 화우농산</color>으로 주는 피해가 50% 증가한다",
                         "Icon": "UI_Talent_S_Xingqiu_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Embrace of Rain",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Guhua Sword: Fatal Rainscreen</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "우심폐문",
+                        "Desc": "<color style='color:#FFD780;'>고화검 · 화우농산</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Xingqiu_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Hence, Call Them My Own Verses",
-                        "Desc": "Activating 2 of <color style='color:#FFD780;'>Guhua Sword: Raincutter</color>'s sword rain attacks greatly enhances the third sword rain attack. On hit, the third sword rain attack also regenerates 3 Energy for Xingqiu.",
+                        "Name": "만문 집결",
+                        "Desc": "<color style='color:#FFD780;'>고화검 · 재우유홍</color> 검의 비 공격을 2회 발동할 때마다 다음 검의 비 공격을 대폭 강화하고 적에게 명중 시 행추의 원소 에너지를 3pt 회복한다",
                         "Icon": "UI_Talent_S_Xingqiu_04"
                     }
                 ]

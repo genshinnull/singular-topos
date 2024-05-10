@@ -4,501 +4,501 @@ var _AvatarFetterConfig_ = {
     "21": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Amber is an Outrider of the Knights of Favonius. In an age where Outriders are becoming obsolete, she continues on with her responsibilities.<br>It takes a newcomer only a few days to feel right at home with this passionate girl.<br>Whether it's before the Good Hunter's signboard, the banks of Cider Lake, or the tree tops at Windrise, one can find traces of this vigilant Outrider in red anywhere. <br>Once spotted by her, no suspicious individual can ever escape her interrogation.",
+                "Title": "キャラクター詳細",
+                "Content": "アンバーは、西風騎士団の偵察騎士である。偵察騎士がすでに没落した今でも、彼女は一人でその職務を全うしている。<br>初めてモンドに来た人でも、3日しないうちにこの炎のように熱い少女と打ち解けられる。<br>「鹿狩り」の看板の前、シードル湖の岸辺、風立ちの地のオークの木の上など、人が踏み込めないような場所でも、この機敏な赤い騎士はその足跡を残した。<br>そのため、彼女が目をつけた「不審者」は、彼女の尋問から逃れることはできない。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "From a young age, Amber has always had boundless energy and a positive outlook on life.<br>Each day, she burns with a fiery enthusiasm that sees her go about her life like a whirlwind, smashing through any obstacle that stands in her way.<br>At times, however, her excessive energy can make her quite the troublemaker.<br>Needless to say, she was quite a handful when she was young. Her infamous deeds include accidentally dropping a bird's nest on her grandpa's head while trying to steal the eggs from it and setting a Dendro Slime's leaves on fire, causing it to scurry about like a wild animal. These minor offenses gained her some notoriety among hunters' camps.<br>Somehow, Amber was always able to escape the scene of the crime whenever she caused an incident, and not even a veteran Outrider could catch up with her. Invariably, it was Amber's grandpa who ended up on damage control duty each time his granddaughter's misbehavior caused yet another incident.<br>To Amber, her grandpa's silent, unconditional love was like a warm breeze that wrapped around her like a blanket. She knew that it was because of this love that he accepted her and took responsibility for her deeds, and she embraced it silently.<br>But it was only on the day that her grandpa resigned from the Knights of Favonius that she finally understood the full extent of the responsibility he had borne all those years.",
+                "Title": "キャラクターストーリー1",
+                "Content": "幼い頃から、アンバーはずっとパワーと元気に満ちている。<br>燃える炎のようなパワーを持つ彼女は、風のように素早く動き、目の前の困難を解決する。<br>しかし、溢れるパワーは時折、彼女を思わぬトラブルメーカーにしてしまう。<br>幼い頃のアンバーは、このせいでいくつもトラブルを起こした。鳥の卵を取り出そうとして、うっかりその巣を祖父の頭に落としたり、草スライムの葉っぱに火をつけ、暴れたスライムが狩人たちを驚かせたり、様々な問題を起こした。<br>しかし、トラブルを起こしたアンバーは、いつも素早く現場から逃げ去り、ベテランの偵察騎士でも彼女に追いつけないほどだった。<br>アンバーがトラブルを起こす度に、彼女の祖父はいつも何も言わずに、彼女のやらかしたことを片付けるのだ。<br>この言葉のない気遣いを、アンバーはいつもばつ悪そうに笑いながら、受け入れていた。<br>祖父が騎士団を去るあの日まで、アンバーは祖父が担ってきた「責任」を知らなかった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Amber's grandpa was once the leader of a mercenary group. He came from Liyue Harbor and was tasked with protecting merchant caravans as they traversed Teyvat. One day, on a routine escort job, the caravan fell prey to a savage monster attack. he was the only survivor, saved by a doctor from the Knights of Favonius.<br>Too ashamed to return home and anxious to repay the debt, Amber's grandpa joined the Knights of Favonius.<br>Before long, he single-handedly founded the Outriders, trained each one of them personally, and began leading them on missions.<br>It also wasn't long before he found love in the foreign land of Mondstadt and started a family.<br>Years later, Amber was born into that family. During the day, she would crouch by the window and secretly watch him training the Outriders. At night, she would sneak into the yard and practice the moves he had taught that day.<br>Amber's grandpa was touched by her enthusiasm, and decided to teach her everything he knew.<br>\"When Mondstadt accepted me, it became my homeland. Then, I decided to watch over this new home of mine. Maybe one day, you will inherit this responsibility... Hah, but then, who knows what the future holds?\"<br>As the coarse skin of her grandpa's palm rubbed against her head, a bewildered but earnest Amber nodded energetically in response.",
+                "Title": "キャラクターストーリー2",
+                "Content": "アンバーの祖父は璃月港から来た傭兵の首領で、大陸を跨るキャラバン隊の護衛を担当していた。ある運搬任務で、キャラバンが巨大な魔物に襲われ、彼一人だけが西風騎士団の医師に助けられた。<br>故郷に戻る顔がないと思ったアンバーの祖父は恩返しのため、そのまま西風騎士団に加入した。<br>彼は騎士団のために偵察騎士小隊を作り、自ら騎士たちを訓練し、引率していった。<br>やがて、彼はこの土地で最愛の人と出会い、自分の家庭を作った。<br>時が経ち、幼いアンバーは偵察騎士を訓練する祖父の姿を眺めていた。朝になると木に登って、騎士たちの訓練を見て、夕方になるとこっそりと見たことを庭で復習する。<br>もちろん、アンバーの祖父はそれを知っており、自分の経験やコツを好奇心旺盛な賢い孫娘に教えた。<br>「モンドがわたしを受け入れたから、わたしはこの土地を守ることにした。いつか、お前も責任を背負う日が来る…かもしれないな」<br>頭をなでる祖父の手のぬくもりを感じながら、彼女は力強く頷いた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Something happened one day four years ago that profoundly changed Amber.<br>That day, her grandpa left his coat of arms and sword in his office and simply disappeared, leaving no note and telling no one he was leaving.<br>He had been the beating heart and the backbone of the Outrider division, and without his leadership they rapidly became undisciplined and lost their edge.<br>A few failed operations later, the Outrider division was facing obsoletion. In the end, it was preserved as a part of the Knights' organization, but in name only. Experienced members either transferred to another detachment or resigned, and so few outriders stayed that they simply did not have enough people to fulfill their daily patrol duties.<br>On top of this, rumors that Amber's grandpa had defected made recovery even more difficult for the struggling Outrider division.<br>Amber personally experienced this entire episode, having just been admitted to the Outriders before it all began. With the decline of her squad, she experienced true loss and disappointment for the first time in her life. No longer her carefree former self, she was filled with a new determination: She was going to grow up and become a true outrider as quickly as possible, no matter what it took.<br>She had never made an actual plan before, and lacked the maturity to know where to start. But what she did have was confidence and courage — and lots of it.<br>She wanted to show she had inherited her grandpa's determination, and she wanted to find out where he had gone.<br>But more importantly, she wanted to inherit her grandpa's former role and become a loyal protector of her homeland.",
+                "Title": "キャラクターストーリー3",
+                "Content": "4年前の出来事をきっかけに、アンバーは大きく変わった。<br>あの日、彼女の祖父は騎士紋章と剣を騎士団に残し、何も言わずに去っていった。手紙も何もなかった。<br>元々、祖父に頼りっきりだった偵察騎士小隊は、支柱を失い散り散りとなった。<br>収穫のない任務を数回経た後、偵察騎士の存在感はますます薄くなった。小隊の制度は保てていたが、実際はすでに壊滅的な状況であった。<br>経験豊富な騎士たちは別の隊に異動するか、騎士を辞めて家に帰った。「偵察騎士小隊」のメンバーはどんどん少なくなり、日常の見回り任務もこなせなくなった。<br>更に悪いことに、去った祖父を「反逆者」だと考える人がいた。それにより、偵察騎士の評判はますます下がった。<br>当時、偵察騎士になったばかりのアンバーは、小隊の崩壊を目の当たりにし、初めて落胆と悔しさを味わった。早く一人前になりたい、本物の偵察騎士になりたいと彼女は願った。<br>きちんとした計画も、熟練の技もないが、彼女には自信と勇気がある。<br>彼女は偵察騎士を受け継ぎ、祖父の行き先を調べたいと思った。<br>そして何より大切なのは、祖父の責任を受け継ぎ、この土地を守ることだった。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Life in the Knights of Favonius was not easy for Amber in the beginning.<br>Being as young as she was and having just lived through the trauma of losing her grandpa, the senior knights made a point of taking special care of her.<br>However, for a girl as desperate to excel as she was, being taken care of by others implied that she wasn't yet mature enough to stand on her own two feet.<br>Accordingly, she voraciously sought out extra responsibilities and made this as visible as possible to her seniors.<br>Finally, during an intense engagement with some monsters, the seniors noticed her bravery and resourcefulness in the heat of battle.<br>That was the moment when they realized that their little girl was growing up.<br>As she matured, she also became more at ease with herself. Whatever feedback she met with, be it praise, rebuke, silence, or taunting, her response was always the same.<br>\"For sure, I may still have a way to go before I catch up with my seniors. But one day, I'm gonna be the best Outrider ever!\"<br>Amber is not prone to too much deliberation, preferring instead to speak her mind, truthfully and frankly, at every occasion.<br>She firmly believes that she will not disappoint her grandpa.",
+                "Title": "キャラクターストーリー4",
+                "Content": "アンバーの騎士団での生活は、最初からうまくいっていたわけではなかった。<br>幼い上、祖父が行方不明になったばかりのアンバーは、よくベテラン騎士たちの世話になった。<br>しかし、この強がりな少女にとって、「世話される」ことは、自分がまだ半人前だということを意味する。<br>こうして、少女は自分自身に与えた責任を背負い、先輩たちに見守られる中、真剣に職務を行った。<br>やがて、ある魔物殲滅の戦闘で、先輩たちはアンバーの勇敢さと機敏さを目の当たりにした。<br>彼らはその時初めて、目の前の「少し腕の立つ女の子」が成長したことに気づいた。<br>しかし、沈黙や気遣い、そして皮肉に対し、アンバーの返事はいつも同じだ——<br>「先輩たちと比べてまだまだ経験が足りないけど、わたしは最も優秀な偵察騎士になるから！」<br>落ち込みも迷いもなく、彼女は自分の思いを素直に、率直に話した。<br>彼女は祖父の願いを絶対に裏切らないと、強く誓っていた。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Today, Amber is still the firecracker she always was, burning with endless passion and energy.<br>Now that she's all grown up, Amber holds firm to her grandpa's teachings as she spreads her Wind Glider's wings and watches over the City of Freedom with the eye of an eagle and the cautious cunning of rabbit.<br>The \"Crimson Knight\" is known throughout Mondstadt.<br>The people are delighted to see the mischievous little girl they remember growing up to be a guardian they can rely on.<br>\"Never fear, Outrider Amber is here!\"<br>Her self-confidence is simply unshakable:<br>\"I am Outrider Amber, the one and only Outrider — which makes me the best one out there!\"",
+                "Title": "キャラクターストーリー5",
+                "Content": "今のアンバーは依然、炎のような少女であり、果てしない情熱とパワーが燃え盛っている。<br>守られていた子供時代から成長し、祖父の教えを胸に、アンバーは今日も風に乗り、鷹のような鋭い目とウサギのような機敏さでモンドの自由を守っている。<br>「炎のような赤い騎士」は、モンドの誰もが知っている。<br>人々はあのやんちゃなアンバーが、頼れる守護者になることを喜んで見守っている。<br>「心配しないで、わたしは偵察騎士アンバーよ！」彼女の誇りは揺らがない。<br>「わたしは唯一で、一番優秀な偵察騎士アンバー！」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Amber's Journal",
-                "Content": "Amber doesn't make writing a daily diary a habit, only electing to write special or memorable events down in her journal.<br>\"I finally caught that magical bird! It's called a Rami... something. I don't remember. But I've been chasing it for three days, and I've only been able to sit down for a proper meal today. That magical bird was a really cunning one, burrowing in the thick forest like that. Good thing I didn't give up! Best of all, Master Jean gave me special permission to pluck a feather plume from it as my reward. Hehe, I'll wear it at my side every single day!\"<br>\"I'm sure I followed the cookbook to the letter and grilled the meat for six minutes. But while the outside is charred, the inside isn't cooked yet... Did I not control the heat properly? But I really am hungry, so I'll just have to try again tomorrow. One day, I'll make the best steak, and I'll call it... the Outrider's Champion Steak!\"<br>\"I met a strange outlander today. I was suspicious at first, but as it turns out, this outlander is both reliable and capable. Ugh, come to think of it, what would I do if an enemy that strong showed up? ...I musn't fall behind. I must train harder!\"",
+                "Title": "アンバーの冒険ノート",
+                "Content": "アンバーは毎日日記を書く習慣がない。特別なことがあった日だけがこの冒険日記の出番である。<br>「今日は魔鳥を捕まえた！名前はラミなんだっけ。ここ3日はずっと追っていたから、今日はやっとちゃんとご飯を食べるようになったよ。魔鳥はずるいよ、茂る森に隠れていたの。でもわたしは諦めなかった！それとジンさんはご褒美として特別にわたしに一枚の羽根をくれたの！これからは毎日腰につけるんだ、へへっ！」<br>「レシピ通りに6分焼いたのに、なんで表面が焦げたんだろう、でも中身は火が通ってない…火加減のコントロールに失敗しちゃったわけ？でもお腹が空いたから、明日もう一度やってみよう。いつか世界一美味しい焼き肉を作ってみせる！よし、決めた！名前は、偵察騎士ステーキ！」<br>「今日は変な異邦人と出会った。最初は怪しい人だと思ったが、意外とすごくて頼もしい人だった。えっと…でももしそのようなすごい人が悪い人だったら困るね。あっ、ダメダメ、負けてたまるか！わたしも頑張らないと！！」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Amber once believed that if she took on her grandpa's post, she would understand why he left Mondstadt.<br>However, even when she officially became an Outrider, she was no closer to unraveling the mystery behind his wordless departure.<br>Her grandpa had left nothing for her to find either, indicating that she would have to forge her own path.<br>Amber floundered for a while, until she flipped through an old book of fables that she would eventually come to treasure.<br>\"What you lacked was not wind, but courage. It is courage that has allowed you to become the first flying birds of this world.\"<br>Amber realized that she shouldn't wait for directions from someone else, but that she should be like those courageous birds that spread their wings and flew into the blue skies.<br>\"There must be something that only I can do. There must be.\"<br>The moment she realized this, a Vision began to shine brightly at her hip.",
+                "Title": "神の目",
+                "Content": "祖父の跡を継げば、祖父がモンドを離れた真相にたどり着けるとアンバーは信じていた。<br>だが、正式な偵察騎士になっても、彼女は祖父が別れを告げずにモンドを離れた真相を、明かすことができなかった。<br>祖父がアンバーに残したものはなかった。アンバーは自ら道を切り開くしかなかった。<br>あの日まで、アンバーは迷っていた。彼女が、その後自分の宝物となる寓話の本を開く日まで。<br>「大事なのは、強き風ではなく勇気だ。それが君たちをこの世界で初めて飛ぶ鳥にした」<br>アンバーは気づいた。誰かの導きを待つのではなく、自分が勇気を持つ鳥になり、空へ羽ばたくべきだと。<br>「わたししかやらない」ことがきっとある。「わたしにしかできない」こともきっとある。<br>そのことを悟った瞬間、「神の目」がアンバーの腰に現れ、光を放った。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Outrider Amber reporting for duty! Just say the word if you ever need my help!",
+                "Title": "初めまして…",
+                "Content": "偵察騎士アンバー、参上しました！今後何か必要なことがあれば、何でもお申しつけください！",
                 "Tips": []
             },
             {
-                "Title": "Chat: Hobbies",
-                "Content": "I feel like running.",
+                "Title": "世間話 · 趣味",
+                "Content": "少し体を動かしたいなぁ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Longings",
-                "Content": "Jean will be upset if she catches us lazing around like this.",
+                "Title": "世間話 · 心配",
+                "Content": "ジンさんにサボっているところを見つかったら、ドヤされちゃうよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: New Discoveries",
-                "Content": "Hey, there's something strange over there... C'mon, let's take a look!",
+                "Title": "世間話 · 新たな発見",
+                "Content": "向こうに何か変なものがあるみたい…見に行かないの？見に行かないの？",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Worries",
-                "Content": "Oh no, it's raining... now my uniform will get all wet...",
+                "Title": "雨の日 · 心配",
+                "Content": "雨だ…リボンが濡れちゃうよ…",
                 "Tips": []
             },
             {
-                "Title": "When It Rains: Reminder",
-                "Content": "It's raining again... This will hinder our vision, we must remain vigilant!",
+                "Title": "雨の日 · 注意",
+                "Content": "雨か…視界が悪いね。気をつけてね。",
                 "Tips": []
             },
             {
-                "Title": "After the Rain",
-                "Content": "Wow~ This weather is awesome!",
+                "Title": "雨上がり…",
+                "Content": "うわ～本当にいい天気。",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "If only the wind was a little stronger...",
+                "Title": "晴れの日…",
+                "Content": "う～ん…もう少し風があればいいのにな。",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy: Pleasant",
-                "Content": "This breeze... so refreshing!",
+                "Title": "風の日 · 心地よい",
+                "Content": "本当に気持ちいいなぁ…",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy: Relax",
-                "Content": "I love this kind of weather, ahh... so relaxing~",
+                "Title": "風の日 · リラックス",
+                "Content": "こういう天気大好き。あ～、気持ちいい～",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning! Want to go on a jog?",
+                "Title": "おはよう…",
+                "Content": "おはよう！一緒に朝のランニングに行かない？",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Can I get lunch with you?",
+                "Title": "こんにちは…",
+                "Content": "お昼ご飯、一緒に食べてもいいの？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "It's getting late, should I light a torch?",
+                "Title": "こんばんは…",
+                "Content": "暗くなってきたよ。松明をつけようか？",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Agreed, getting rest is essential! Let's meet here tomorrow then. See ya!",
+                "Title": "おやすみ…",
+                "Content": "うん、休憩も大切だよ！じゃあ約束だよ、また明日ね！",
                 "Tips": []
             },
             {
-                "Title": "About Amber",
-                "Content": "Mondstadt Gliding Champion, yep, that's me! Gliding Champion!",
+                "Title": "アンバー自身について…",
+                "Content": "モンドの飛行チャンピオンとは私のことだよ！",
                 "Tips": []
             },
             {
-                "Title": "About Us: Contests",
-                "Content": "Remember that I don't go easy on anyone, even you!",
+                "Title": "試合について…",
+                "Content": "あんただからって、試合では手加減しないんだからね！",
                 "Tips": []
             },
             {
-                "Title": "About Us: Gliding",
-                "Content": "When I'm teaching you to glide, I feel like I can go even faster than usual... Huh? What are you laughing at? I'll prove it! We can race — right now!",
+                "Title": "飛行について…",
+                "Content": "飛び方のコツを教えてあげるよ…あんたと一緒に飛ぶ時、いつもより速く飛べる気がするの…あっ、何がおかしいの？もういい、勝負だよ、今から勝負しよう！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "My Vision... Is a sign that the Archons believe in me. Yes, I must become the best Outrider I can possibly be!",
+                "Title": "「神の目」について…",
+                "Content": "「神の目」は神様がわたしのことを認めてくれた証でしょ。うん、わたし、一番優秀な偵察騎士になるんだから！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "The view from the Cathedral's clock tower is amazing! You should check it out.",
+                "Title": "シェアしたいこと…",
+                "Content": "ほらっ、大教会の時計台に上ってみよう。すっごい良い景色だよ！",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Look, there's a pigeon over there! *giggle* I wish I could fly alongside them.",
+                "Title": "興味のあること…",
+                "Content": "見て、あそこにハトがいる！ふふっ、あの子たちと一緒に飛びたいな。",
                 "Tips": []
             },
             {
-                "Title": "About Jean: Help",
-                "Content": "After the Grand Master left on his expedition, all the affairs of the Knights of Favonius, both big and small, have been left up to Jean. If only there was more I could do to help her...",
+                "Title": "ジンについて · 協力",
+                "Content": "大団長が出征した後、仕事を全部ジンさんがすることになったんだよね。わたしがもっとジンさんの役に立てたらいいのに…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Jean: Care",
-                "Content": "Jean might still be working? We should invite her for coffee... Let's go.",
+                "Title": "ジンについて · 心遣い",
+                "Content": "ジンさん、まだ仕事しているの？…一緒にコーヒーを飲もうって誘いに行こうよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa: Listening to Stories",
-                "Content": "When you have time, we should go see Lisa! Last time I saw her, she was telling me about a story involving a treasure in the Dragonspine area. But, we got cut off before she could finish. I can't wait to hear the rest of her story!",
+                "Title": "リサについて · 物語",
+                "Content": "時間があったら、一緒にリサさんのところに行こうよ！この前、リサさんがドラゴンスパインの宝物の話をしてくれたんだけど、半分しか聞けなかったんだ。だから、その続きが聞きたいの！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa: Admiration",
-                "Content": "If Lisa's not sleeping, she'll be reading! I don't know how she does it, I wouldn't be able to sit still for that long.",
+                "Title": "リサについて · 感心",
+                "Content": "リサさんって寝ている時以外はずっと本を読んでいるみたい！本当にすごいなぁ。わたしなんかそんなに長時間座っていられないよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya: Concerns",
-                "Content": "...I'm feeling uneasy all of a sudden! Was that Kaeya with you earlier? Did he give you any trouble?",
+                "Title": "ガイアについて · 心配",
+                "Content": "…何か嫌な予感がする！さっきまでガイア先輩がいたでしょ？迷惑かけられなかった？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaeya: Culprit",
-                "Content": "There's something weird-looking about the dandelions in the garden... Hmm, I bet Kaeya had something to do with this!",
+                "Title": "ガイアについて · 元凶",
+                "Content": "花畑の蒲公英がしおれてる。もうッ……きっとまたガイア先輩の仕業だよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Bennett",
-                "Content": "Hmm? Bennett... I feel like I've heard that name before... Oh! Yes, he's that hot-blooded guy from the Adventurers' Guild, right! I tend to come across him way out in the wild from time to time, he seems to really love treasure hunting.",
+                "Title": "ベネットについて…",
+                "Content": "ん？ベネット…どこかで聞いたような…あっ！冒険者協会にいたあの熱い男の子だね！うん、たまに秘境の周辺で彼を見かけるけど、宝探しに夢中みたいだよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Klee",
-                "Content": "Klee? She can be a bit cheeky sometimes, but everyone in the Knights of Favonius likes her. Although... I really ought to keep a closer eye on her if I wanna keep her from getting put in confinement by Jean again.",
+                "Title": "クレーについて…",
+                "Content": "クレーね、たまにいたずらするけど、騎士団のみんなは彼女のことが大好きだよ！むっ…またジンさんを困らせないよう、彼女のことはしっかり見張っておいたほうがよさそうね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Albedo",
-                "Content": "Albedo spends most of his time in his workshop, tinkering away with all of his awesome stuff. But, when you see him in person, you can never quite tell what he is thinking, not a clue at all.",
+                "Title": "アルベドについて…",
+                "Content": "アルベドはいつも自分の工房にこもって、すごいものを作ってるの。でも彼に会うたび何を考えているのか分からないのよね。う～ん、分からない…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle",
-                "Content": "You wanna know about Noelle? She's super resilient. Still, since she's younger than us, we should look out for her.",
+                "Title": "ノエルについて…",
+                "Content": "ノエル？彼女はとても粘り強いんだ。先輩として、彼女の面倒も見てあげないとね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Eula",
-                "Content": "Eula is a great friend of mine! You just need to get used to her sense of humor and you'll get along fine! The only reason she's misunderstood by so many people is her family name. How can I get them to see her for who she really is?",
+                "Title": "エウルアについて…",
+                "Content": "エウルアはわたしの友達だよ！彼女の冗談に慣れれば、いい人だってことが分かるはず！エウルアは自分の名前のせいで、誤解されることが多いの。どうすればみんなに分かってもらえるのかな…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Collei",
-                "Content": "Collei wrote to me saying that her Eleazar has been completely cured... I'm so happy for her! I wish I could fly to her side right now and give her the biggest hug! She also said she misses everyone in Mondstadt, and that once she's ready, she'll come visit us in person and tell us all about her progress... Oh, it would be great if she could make it in time for the next Ludi Harpastum. Aaah I can't wait to see her again!",
+                "Title": "コレイについて…",
+                "Content": "コレイからの手紙でね、「魔鱗病」が完治したことを知らせてくれたんだ…本当にうれしいよ！今すぐにでも飛んで行って、ぎゅっと抱きしめてあげたい。あの子、モンドのみんなにすごく会いたいって手紙に書いててね。いつか一人前になったら、直接自分の成長を見せに来るんだって…次のバドルドー祭に間に合うといいな。もう、本当に待ち遠しいよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Akasha Pulses, the Kalpa Flame Rises\""
                 ]
             },
             {
-                "Title": "About Mika",
-                "Content": "Oh! Mika's a veteran of Eula's team. When he first arrived, it was always \"Yes, Commander!\" every time he spoke to me — I guess it must have been because he saw how close I was with Eula. But then, even after I told him I was actually an Outrider, he still called me \"Ma'am\"... It was so embarrassing. We have completely different responsibilities, after all. I definitely could never match his expertise in cartography.",
+                "Title": "ミカについて…",
+                "Content": "あっ！ミカはエウルアの隊の古参隊員なんだ。最初はわたしがエウルアと仲がいいのを見たからか、わたしのことをずっと長官って呼んでたの。偵察の心得を話してあげたら、今度は先輩って呼ぶようになって…なんだかわたしのほうが恥ずかしくなっちゃったんだ…職務は違うけど、ミカの地図を作る腕は、わたしじゃ到底かなわないものだよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Amber: I",
-                "Content": "I'm a pro at hunting, you know! How about I show you some of my skills? Or even better... how about a little competition?",
+                "Title": "アンバーを知る · 1",
+                "Content": "狩りならわたしも得意だよ！どう？わたしの腕を見たくない？それとも…狩りで試合をする？",
                 "Tips": []
             },
             {
-                "Title": "More About Amber: II",
-                "Content": "I'll share my ultimate Gliding Champion secret with you! The most important thing to remember, is to have courage!",
+                "Title": "アンバーを知る · 2",
+                "Content": "飛行チャンピオンとしての経験則を教えてあげるよ！一番大切なものはね、勇気を持つことだよ！",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Amber: III",
-                "Content": "I'm really not that good with riddles. I always try to avoid the riddles stand during Ludi Harpastum... What about you?",
+                "Title": "アンバーを知る · 3",
+                "Content": "実は謎解きって得意じゃないの。バドルドー祭で謎解きの屋台を見つけても近づかないの…あんたはどう？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Amber: IV",
-                "Content": "I joined the Knights because of my grandpa, I stayed because of Jean. And now, you're the one that showed me the world beyond Mondstadt. I couldn't be happier.",
+                "Title": "アンバーを知る · 4",
+                "Content": "わたしはおじいちゃんのために騎士団に入って、ジンさんのために団に残っているの。…そして今は、あんたがわたしにモンド以外の空を見せてくれた。とっても嬉しいよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Amber: V",
-                "Content": "I would like to explore the other worlds beyond. I wanna see how deep the rabbit hole goes! You'll keep me company, right?",
+                "Title": "アンバーを知る · 5",
+                "Content": "わたしはやっぱりもっと遠くの世界に行きたいな。大空の果てを見てみたいの！あんたもわたしについて来てくれるよね？そうでしょ？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Amber's Hobbies",
-                "Content": "Baron Bunny, today is another squeaky clean day!",
+                "Title": "アンバーの趣味…",
+                "Content": "ウサギ伯爵、今日も素敵な一日だね！",
                 "Tips": []
             },
             {
-                "Title": "Amber's Troubles",
-                "Content": "Oh... Do you have any idea how to make a decent Moon Pie?",
+                "Title": "アンバーの悩み…",
+                "Content": "うーん…どうしたら美味しいムーンパイを作れるか知ってる？",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Jean makes the most amazing cup of coffee! You'll have to try it sometime.",
+                "Title": "好きな食べ物…",
+                "Content": "ジンさんの淹れてくれたコーヒーって本当にいい香りなんだよ！今度飲んでみてね。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I can handle anything and everything! As long as it isn't cold Wolfhook juice... Ugh, yuck...",
+                "Title": "嫌いな食べ物…",
+                "Content": "ググプラムのジュースじゃなければ…うっ…それ以外なら大丈夫！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Wow! This is delicious, you're an amazing cook!",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "わぁ、これ本当に美味しいよ。さすが旅人だね！",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I wish I was as good at cooking as you...",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "わたしも、あんたみたいな料理の腕があったらいいのになぁ…",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Uh, I'm just not used to this taste, sorry! Nothing to do with you of course!",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "この味は、ちょっとわたしの口に合わないかも。ごめんね！別に旅人のせいじゃないよ！",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Hey, happy birthday! Here, I have a gift for you: an exclusive, custom-made version of Baron Bunny that I sewed for you myself. Uh... don't worry, \"custom-made\" means that it won't explode!",
+                "Title": "誕生日…",
+                "Content": "エヘヘ、誕生日おめでとう！ほら、これあげる。わたしが作った特製 · ウサギ伯爵だよ……安心して、特製なんだから、爆発なんかしないよ！",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Yeah! As fast as riding the wind!",
+                "Title": "突破した感想 · 起",
+                "Content": "わぁっ！まるで風に乗った時みたいに体が軽い！",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "At this speed, no one can keep up with me!",
+                "Title": "突破した感想 · 承",
+                "Content": "このスピード、誰も追いつけないでしょ！",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The skies over Mondstadt seem to have gotten smaller... or is it that my sight reaches further than ever before?",
+                "Title": "突破した感想 · 転",
+                "Content": "モンドの空が狭くなったような…ううん、わたしの視野が広くなったのかな？",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "It seems that now... I've improved so much compared to when we first met! Hehe, thank you so much! Let me treat you to a Sticky Honey Roast! Let's go, let's go!",
+                "Title": "突破した感想 · 結",
+                "Content": "今のわたし…知り合ったばかりの頃よりも成長したでしょ。えへへっ、ありがとね！そうだ、ニンジンとお肉のハニーソテーを奢ってあげる。さあ、行こうっ！",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Get them!",
+                "Title": "元素スキル · 1",
+                "Content": "頼んだわよ～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Go go Baron Bunny!",
+                "Title": "元素スキル · 2",
+                "Content": "ウサギ伯爵、出撃！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "♪Hmm~ hmm~ hmm~ hmm~ hmm~",
+                "Title": "元素スキル · 3",
+                "Content": "へんっふん～",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "No one escapes my sights!",
+                "Title": "元素爆発 · 1",
+                "Content": "百発百中！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Let it rain!",
+                "Title": "元素爆発 · 2",
+                "Content": "雨のような…矢を！",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "No escape!",
+                "Title": "元素爆発 · 3",
+                "Content": "もう逃げ道はないよ！",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "I'll race you there!",
+                "Title": "ダッシュ開始 · 1",
+                "Content": "試合をしよ～",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: II",
-                "Content": "Betcha can't keep up with me!",
+                "Title": "ダッシュ開始 · 2",
+                "Content": "ついてこれるかな？",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: I",
-                "Content": "Told you I'd win.",
+                "Title": "ダッシュ終了 · 1",
+                "Content": "逃げられないって言ったでしょ。",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: II",
-                "Content": "That's more like it!",
+                "Title": "ダッシュ終了 · 2",
+                "Content": "この感覚、たまらないよね！",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "Get ready for the Gliding Champion of Mondstadt!",
+                "Title": "風の翼を広げる · 1",
+                "Content": "わたしはモンドの飛行チャンピオンなんだから！",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: II",
-                "Content": "I won't let you down!",
+                "Title": "風の翼を広げる · 2",
+                "Content": "任せてちょうだい！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Opening a chest is like unwrapping a gift!",
+                "Title": "宝箱を開ける · 1",
+                "Content": "宝箱を開ける瞬間ってワクワクするね！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Another target tracked down by Outrider Amber!",
+                "Title": "宝箱を開ける · 2",
+                "Content": "偵察騎士、目標発見！",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Wow, these will come in handy!",
+                "Title": "宝箱を開ける · 3",
+                "Content": "わぁ——いいものばっかり！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "I'll never surrender!",
+                "Title": "HP低下 · 1",
+                "Content": "…負けを認めるわけないでしょ！",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Ouch! Meanie...",
+                "Title": "HP低下 · 2",
+                "Content": "イタタ…コイツ…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "*panting* Ugh... You'll... pay for that!",
+                "Title": "HP低下 · 3",
+                "Content": "ナメないでよ！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Take cover!",
+                "Title": "仲間HP低下 · 1",
+                "Content": "気をつけて！",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Hey... Need some help?",
+                "Title": "仲間HP低下 · 2",
+                "Content": "ねぇ…大丈夫？手を貸そうか？",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "Tired...",
+                "Title": "戦闘不能 · 1",
+                "Content": "疲れた…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Must keep... training...",
+                "Title": "戦闘不能 · 2",
+                "Content": "訓練…まだ足りないの…？",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "You got me...",
+                "Title": "戦闘不能 · 3",
+                "Content": "今回は…負けだよ…",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Hey!",
+                "Title": "ダメージを受ける · 1",
+                "Content": "本当にしぶといんだから！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh, not so hard!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "イッター！",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "That's cheating!",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "反則だよ！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Leave it to me!",
+                "Title": "チーム加入 · 1",
+                "Content": "任せて！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "At the ready!",
+                "Title": "チーム加入 · 2",
+                "Content": "準備完了！",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Outrider Amber, reporting!",
+                "Title": "チーム加入 · 3",
+                "Content": "偵察騎士参上！",
                 "Tips": []
             }
         ]
@@ -510,15 +510,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340007,
-                "Name": "100% Outrider",
-                "Desc": "Amber's outfit. This is a more formal — but no less cool — version of the Outrider's uniform!",
+                "Name": "100%偵察騎士",
+                "Desc": "アンバーの衣装。今回のは、よりフォーマルでカッコいい偵察騎士の制服だよ！",
                 "Icon": "UI_AvatarIcon_AmborCostumeWic",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "5-Star Outrider",
-                "Desc": "Amber's outfit. An Outrider's uniform made for maximum mobility.",
+                "Name": "「満点の偵察騎士」",
+                "Desc": "アンバーの衣装。機動性の高い偵察騎士の服装。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -526,16 +526,16 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108010,
             "JD": 108009,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Amber's specialty. One side is obviously uncooked. The other side gives off a subtle scent of something burnt. Close your eyes and have a big mouthful, just to keep Amber happy if nothing else.",
+            "Name": "<b>偵察騎士ステーキ！</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の10%を回復し、さらにHPを150回復する。",
+            "Desc": "アンバーのオリジナル料理。片面は血の色をしており、もう片面からは焦げた肉の微妙な香りを放っている。目を閉じて一気に食べると、アンバーは喜んでくれるだろう。",
             "Recipe": {
                 "100061": 2
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"It's Baron Bunny!\"",
+            "Name": "<b>アンバー·ウサギ</b>",
+            "Desc": "名刺の飾り紋。<br>「ウサギ伯爵だよ！」",
             "Pic": "UI_NameCardPic_Ambor_P"
         }
     }

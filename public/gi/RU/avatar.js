@@ -4,12 +4,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Keqing",
         "_id": 42,
-        "Name": "Keqing",
-        "Desc": "The Yuheng of the Liyue Qixing. Keqing has much to say about Rex Lapis's unilateral approach to policymaking in Liyue — but in truth, gods admire skeptics such as her quite a lot.",
-        "Title": "Driving Thunder",
-        "Constellation": "Trulla Cementarii",
+        "Name": "Кэ Цин",
+        "Desc": "Нефритовое Равновесие группировки Цисин в Ли Юэ. У неё есть что сказать против «Властелина Камня, правящего Ли Юэ лишь словом», но, оказывается, боги любят таких скептиков, как она.",
+        "Title": "Раскаты грома",
+        "Constellation": "Громовой Стилет",
         "Nation": "Liyue",
-        "Belong": "Liyue Qixing",
+        "Belong": "Цисин",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -54,9 +54,9 @@ var __AvatarInfoConfig = [
             "_KR": "Lee Bo-hee"
         },
         "NA": [
-            "Sethos",
+            "Clorinde",
             "Sigewinne",
-            "Clorinde"
+            "Sethos"
         ],
         "NW": [
             15513,
@@ -74,12 +74,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Clorinde",
         "_id": 98,
-        "Name": "Clorinde",
-        "Desc": "An undefeated Champion Duelist. Sword in hand, she defends justice in the Court of Fontaine.",
-        "Title": "Candlebearer, Shadowhunter",
-        "Constellation": "Rapperia",
+        "Name": "Клоринда",
+        "Desc": "Непобедимый судебный дуэлянт. Мечом в руках она защищает правосудие Кур-де-Фонтейна.",
+        "Title": "Хранительница света, теневая охотница",
+        "Constellation": "Рапира",
         "Nation": "Fontaine",
-        "Belong": "Trial Court",
+        "Belong": "Суд",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Sword",
@@ -127,10 +127,10 @@ var __AvatarInfoConfig = [
     {
         "_name": "Sethos",
         "_id": 97,
-        "Name": "Sethos",
+        "Name": "Сетос",
         "Desc": "",
-        "Title": "Wisdom's Measure",
-        "Constellation": "Basileos Delta",
+        "Title": "Мера мудрости",
+        "Constellation": "Картуш",
         "Nation": "Sumeru",
         "Belong": "???",
         "Grade": 4,
@@ -180,10 +180,10 @@ var __AvatarInfoConfig = [
     {
         "_name": "Sigewinne",
         "_id": 95,
-        "Name": "Sigewinne",
+        "Name": "Сиджвин",
         "Desc": "",
-        "Title": "Wondrous Dragonheir",
-        "Constellation": "Nereides",
+        "Title": "Преображённая дочь дракона",
+        "Constellation": "Нереида",
         "Nation": "Fontaine",
         "Belong": "???",
         "Grade": 5,
@@ -233,12 +233,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Arlecchino",
         "_id": 96,
-        "Name": "Arlecchino",
-        "Desc": "\"The Knave,\" Fourth of the Fatui Harbingers. A poised, ruthless diplomat. To the children in the House of the Hearth, she is their feared yet dependable \"Father.\"",
-        "Title": "Dire Balemoon",
-        "Constellation": "Ignis Purgatorius",
+        "Name": "Арлекино",
+        "Desc": "Слуга, четвёртая из Предвестников Фатуи. Опытный, безжалостный дипломат. «Отец», которого боятся и на которого полагаются дети Дома очага.",
+        "Title": "Роковая луна",
+        "Constellation": "Очищающий Огонь",
         "Nation": "Fatui",
-        "Belong": "Fatui",
+        "Belong": "Фатуи",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -286,12 +286,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Chiori",
         "_id": 94,
-        "Name": "Chiori",
-        "Desc": "The owner of Chioriya Boutique. A tailor renowned throughout Fontaine.",
-        "Title": "The Thundering Seamstress",
-        "Constellation": "Cisoria",
+        "Name": "Тиори",
+        "Desc": "Хозяйка «Дома Тиори». Дизайнер одежды, известный во всём Фонтейне.",
+        "Title": "Громоподобная закройщица",
+        "Constellation": "Портновские Ножницы",
         "Nation": "Inazuma",
-        "Belong": "Court of Fontaine",
+        "Belong": "Кур-де-Фонтейн",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -339,12 +339,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Liuyun",
         "_id": 93,
-        "Name": "Xianyun",
-        "Desc": "One of the Mighty and Illuminated Adepti of Jueyun, known as \"Cloud Retainer.\" Expert in all kinds of mechanical contraptions, her heart now turns towards the affairs of the mortal world, through which she walks under the name \"Xianyun.\"",
-        "Title": "Passerine Herald",
-        "Constellation": "Grus Serena",
+        "Name": "Сянь Юнь",
+        "Desc": "Просветлённый Адепт, которого называют титулом Хранитель Облаков. Никто не сравнится с ней в искусстве механики. Заинтересовавшись мирской жизнью и кулинарией, она поселилась среди людей под именем Сянь Юнь.",
+        "Title": "Вестница небес",
+        "Constellation": "Вольный Журавль",
         "Nation": "Liyue",
-        "Belong": "Mt. Aocang",
+        "Belong": "Гора Аоцан",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -392,12 +392,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Gaming",
         "_id": 92,
-        "Name": "Gaming",
-        "Desc": "Guard of the Sword and Strongbox Secure Transport Agency, and the head of the \"Mighty Mythical Beasts\" Wushou troupe.",
-        "Title": "Leonine Vanguard",
-        "Constellation": "Leo Expergiscens",
+        "Name": "Ка Мин",
+        "Desc": "Наёмник охранного предприятия «Меч и ножны» и руководитель танцевального коллектива «Великие мифические звери».",
+        "Title": "Львиный авангард",
+        "Constellation": "Пробудившийся Лев",
         "Nation": "Liyue",
-        "Belong": "Sword and Strongbox Secure Transport Agency",
+        "Belong": "Охранное предприятие «Меч и ножны»",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -445,12 +445,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Navia",
         "_id": 91,
-        "Name": "Navia",
-        "Desc": "The current President of Spina di Rosula, who is lovely, dutiful, and a great boss.",
-        "Title": "Helm of the Radiant Rose",
-        "Constellation": "Rosa Multiflora",
+        "Name": "Навия",
+        "Desc": "Действующая глава Спина-ди-Росула, лучший и самый ответственный босс.",
+        "Title": "Штурвал цветущей розы",
+        "Constellation": "Дикая Роза",
         "Nation": "Fontaine",
-        "Belong": "Spina di Rosula",
+        "Belong": "Спина-ди-Росула",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -498,12 +498,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Chevreuse",
         "_id": 90,
-        "Name": "Chevreuse",
-        "Desc": "The captain of the Special Security and Surveillance Patrol, who wears justice as an ever-present seal upon her heart. Her musket shall only ever point at the guilty.",
-        "Title": "Executor of Justice",
-        "Constellation": "Sclopetum Ensiferum",
+        "Name": "Шеврёз",
+        "Desc": "Командир Особого патруля с неизменной жаждой справедливости, направляет свой мушкет только на преступников.",
+        "Title": "Вершитель правосудия",
+        "Constellation": "Мушкет",
         "Nation": "Fontaine",
-        "Belong": "Special Security and Surveillance Patrol",
+        "Belong": "Особый патруль",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -551,12 +551,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Furina",
         "_id": 89,
-        "Name": "Furina",
-        "Desc": "The absolute focus of the stage of judgment, until the final applause sounds.",
-        "Title": "Endless Solo of Solitude",
-        "Constellation": "Animula Choragi",
+        "Name": "Фурина",
+        "Desc": "В центре внимания на сцене театра правосудия вплоть до финального занавеса и оваций.",
+        "Title": "Бесконечный танец одиночества",
+        "Constellation": "Капельмейстер",
         "Nation": "Fontaine",
-        "Belong": "Court of Fontaine",
+        "Belong": "Кур-де-Фонтейн",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -604,12 +604,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Charlotte",
         "_id": 88,
-        "Name": "Charlotte",
-        "Desc": "Indefatigable reporter of The Steambird, constantly on the hunt for the \"truth.\"",
-        "Title": "Lens of Verity",
-        "Constellation": "Hualina Veritas",
+        "Name": "Шарлотта",
+        "Desc": "Исполненная энергии журналистка «Паровой птицы», проводящая всё своё время в поисках правды.",
+        "Title": "Объективная реальность",
+        "Constellation": "Отражение Истины",
         "Nation": "Fontaine",
-        "Belong": "The Steambird",
+        "Belong": "«Паровая птица»",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -657,12 +657,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Neuvillette",
         "_id": 87,
-        "Name": "Neuvillette",
-        "Desc": "The Chief Justice of Fontaine, known as the Iudex, is renowned for his unassailable impartiality.",
-        "Title": "Ordainer of Inexorable Judgment",
-        "Constellation": "??? / Leviathan Judicator",
+        "Name": "Нёвиллет",
+        "Desc": "Верховный судья Фонтейна, или же юдекс, прославился своей безукоризненной беспристрастностью.",
+        "Title": "Распорядитель неумолимого суда",
+        "Constellation": "??? / Левиафан-вершитель",
         "Nation": "Fontaine",
-        "Belong": "Court of Fontaine",
+        "Belong": "Кур-де-Фонтейн",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Catalyst",
@@ -710,12 +710,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Wriothesley",
         "_id": 86,
-        "Name": "Wriothesley",
-        "Desc": "Duke of the Fortress of Meropide, Lord Incognito of the murky depths.",
-        "Title": "Emissary of Solitary Iniquity",
-        "Constellation": "Cerberus",
+        "Name": "Ризли",
+        "Desc": "Герцог крепости Меропид, повелитель тёмных глубин.",
+        "Title": "Эмиссар заточённых злодеяний",
+        "Constellation": "Сторожевой Пёс",
         "Nation": "Fontaine",
-        "Belong": "Fortress of Meropide",
+        "Belong": "Крепость Меропид",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Catalyst",
@@ -763,12 +763,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Freminet",
         "_id": 85,
-        "Name": "Freminet",
-        "Desc": "A reserved young man who is well-versed in diving. Beneath his distant, icy demeanor lies a pure heart bereft of all flaws.",
-        "Title": "Yearning for Unseen Depths",
-        "Constellation": "Automaton",
+        "Name": "Фремине",
+        "Desc": "Сдержанный молодой человек, мастер подводного плавания. За его отстранённой, ледяной наружностью скрывается чистая душа без единого порока.",
+        "Title": "Тоска по невиданным глубинам",
+        "Constellation": "Автоматон",
         "Nation": "Fontaine",
-        "Belong": "Hotel Bouffes d'ete",
+        "Belong": "Особняк «Буфф д'эте»",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -816,12 +816,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Liney",
         "_id": 84,
-        "Name": "Lyney",
-        "Desc": "A famed Fontainian magician who possesses great stage presence as well as gift of the gab. Audiences are enthralled by his exquisite skills, and they hang on to his every clever word.",
-        "Title": "Spectacle of Phantasmagoria",
-        "Constellation": "Felis Fuscus",
+        "Name": "Лини",
+        "Desc": "Известный маг-иллюзионист из Фонтейна, отличающийся красноречием и актёрским мастерством. Завораживает публику ловкостью рук и своими речами.",
+        "Title": "Зрелищные фантасмагории",
+        "Constellation": "Пятнистый Кот",
         "Nation": "Fontaine",
-        "Belong": "Hotel Bouffes d'ete",
+        "Belong": "Особняк «Буфф д'эте»",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -869,12 +869,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Linette",
         "_id": 83,
-        "Name": "Lynette",
-        "Desc": "A magic assistant of few words, her emotions are as inscrutable as any cat's.",
-        "Title": "Elegance in the Shadows",
-        "Constellation": "Felis Alba",
+        "Name": "Линетт",
+        "Desc": "Немногословная ассистентка иллюзиониста, редко выражающая эмоции. Она похожа на кошку тем, как сложно разобраться в её характере.",
+        "Title": "Изящество среди теней",
+        "Constellation": "Белохвостая Кошка",
         "Nation": "Fontaine",
-        "Belong": "Hotel Bouffes d'ete",
+        "Belong": "Особняк «Буфф д'эте»",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -1006,12 +1006,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Momoka",
         "_id": 61,
-        "Name": "Kirara",
-        "Desc": "A courier for Komaniya Express, a delivery company in Inazuma. A nekomata who loves her job and human society.",
-        "Title": "Cat Upon the Eaves",
-        "Constellation": "Arcella",
+        "Name": "Кирара",
+        "Desc": "Курьер инадзумской компании доставки «Комания экспресс». Эта нэкомата обожает свою работу и общество людей.",
+        "Title": "Кошка на гребне крыши",
+        "Constellation": "Ларец",
         "Nation": "Inazuma",
-        "Belong": "Komaniya Express",
+        "Belong": "«Комания экспресс»",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -1059,12 +1059,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Baizhuer",
         "_id": 82,
-        "Name": "Baizhu",
-        "Desc": "The owner of Bubu Pharmacy, who is rarely seen without the white snake named Changsheng. His medicinal knowledge is encyclopedic, and his personal intrigues subtle.",
-        "Title": "Beyond Mortality",
-        "Constellation": "Lagenaria",
+        "Name": "Бай Чжу",
+        "Desc": "Владелец хижины «Бубу» в Ли Юэ. На его плечах всегда возлежит белая змея по имени Чан Шэн. Искусный лекарь со своими скрытыми намерениями.",
+        "Title": "Преодоление бренности",
+        "Constellation": "Сосуд Лекаря",
         "Nation": "Liyue",
-        "Belong": "Bubu Pharmacy",
+        "Belong": "Хижина «Бубу»",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Catalyst",
@@ -1103,8 +1103,8 @@ var __AvatarInfoConfig = [
         "Version": "3.6",
         "Fetter": 82,
         "_CV": {
-            "_CH": "秦且歌 & 王晓彤",
-            "_EN": "遊佐浩二 & 庄子裕衣",
+            "_CH": "秦且歌&王晓彤",
+            "_EN": "遊佐浩二&庄子裕衣",
             "_JP": "Sean Durrie & Xanthe Huynh",
             "_KR": "Yi Ho-san & Jang Mi"
         }
@@ -1112,12 +1112,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Kaveh",
         "_id": 81,
-        "Name": "Kaveh",
-        "Desc": "A renowned architect from Sumeru who perhaps cares a bit too much about too many things. He is an aesthete troubled by reality.",
-        "Title": "Empyrean Reflection",
-        "Constellation": "Paradisaea",
+        "Name": "Кавех",
+        "Desc": "Знаменитый архитектор из Сумеру, поглощённый заботами. Эстет, обеспокоенный реальностью.",
+        "Title": "Отражение эмпирея",
+        "Constellation": "Райская Птица",
         "Nation": "Sumeru",
-        "Belong": "Independent Design Studio",
+        "Belong": "Независимое архитектурное бюро",
         "Grade": 4,
         "Type": "Male",
         "Weapon": "Claymore",
@@ -1165,12 +1165,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Mika",
         "_id": 80,
-        "Name": "Mika",
-        "Desc": "A young knight born to an ordinary family. He serves as a Front-Line Surveyor in his Company. He is a low-key and cautious character.",
-        "Title": "Coordinates of Clear Frost",
-        "Constellation": "Palumbus",
+        "Name": "Мика",
+        "Desc": "Молодой рыцарь из обычной семьи. Он служит передовым геодезистом отряда. Застенчив и осторожен.",
+        "Title": "Картограф чистого инея",
+        "Constellation": "Лесной Голубь",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Pole",
@@ -1218,12 +1218,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Dehya",
         "_id": 79,
-        "Name": "Dehya",
-        "Desc": "A member of the Eremites, a mercenary organization that roams the sands of Sumeru. Valiant and powerful, she enjoys great fame amongst her fellow Eremites.",
-        "Title": "Flame-Mane",
-        "Constellation": "Mantichora",
+        "Name": "Дэхья",
+        "Desc": "Член Пустынников, группы наёмников из Сумеру. Сильная и смелая, она пользуется безупречной репутацией среди Пустынников.",
+        "Title": "Пламенная Грива",
+        "Constellation": "Мантикора",
         "Nation": "Sumeru",
-        "Belong": "The Eremites",
+        "Belong": "Пустынники",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -1271,12 +1271,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Alhatham",
         "_id": 78,
-        "Name": "Alhaitham",
-        "Desc": "The current scribe of the Sumeru Akademiya, a man endowed with extraordinary intelligence and talent. He lives free — free from the searching eyes of ordinary people, anyway.",
-        "Title": "Admonishing Instruction",
-        "Constellation": "Vultur Volans",
+        "Name": "Аль-Хайтам",
+        "Desc": "Нынешний секретарь Академии Сумеру, наделённый выдающимся умом и способностями. Свободолюбивый человек, которого не найти, если он сам того не пожелает.",
+        "Title": "Голос разума",
+        "Constellation": "Сокол",
         "Nation": "Sumeru",
-        "Belong": "Sumeru Akademiya",
+        "Belong": "Академия Сумеру",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Sword",
@@ -1324,12 +1324,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Yaoyao",
         "_id": 77,
-        "Name": "Yaoyao",
-        "Desc": "Streetward Rambler's youngest disciple. A gentle and caring \"little adult.\"",
-        "Title": "Burgeoning Grace",
-        "Constellation": "Osmanthus",
+        "Name": "Яо Яо",
+        "Desc": "Младшая ученица Владыки Песен и Скитаний, добрый и заботливый «маленький взрослый».",
+        "Title": "Бутон изящества",
+        "Constellation": "Османтус",
         "Nation": "Liyue",
-        "Belong": "Streetward Rambler's Abode",
+        "Belong": "Обитель Владыки Песен и Скитаний",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Pole",
@@ -1377,12 +1377,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Faruzan",
         "_id": 76,
-        "Name": "Faruzan",
-        "Desc": "A researcher from \"one hundred years ago.\" She enjoys self-identifying as everyone's senior, and has significant knowledge of ancient scripts and machines of all kinds.",
-        "Title": "Enigmatic Machinist",
-        "Constellation": "Flosculi Implexi",
+        "Name": "Фарузан",
+        "Desc": "Исследовательница из «прошлого века». Ей нравится считать себя старше всех. Она обладает обширными познаниями о старинных письменах и древних механизмах.",
+        "Title": "Загадочный механик",
+        "Constellation": "Переплетённые Цветы",
         "Nation": "Sumeru",
-        "Belong": "Haravatat",
+        "Belong": "Хараватат",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -1430,12 +1430,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Wanderer",
         "_id": 75,
-        "Name": "Wanderer",
-        "Desc": "A wayfaring figure whose identity is a mystery. He dresses like a mountain ascetic, but he certainly does not act the part.",
-        "Title": "Eons Adrift",
-        "Constellation": "Peregrinus",
+        "Name": "Странник",
+        "Desc": "Скиталец, личность которого остаётся загадкой. Носит одежды горного отшельника, но высказываниями и действиями на ищущих просветления совсем не похож.",
+        "Title": "Затерявшийся в вечности",
+        "Constellation": "Пилигрим",
         "Nation": "Sumeru",
-        "Belong": "None",
+        "Belong": "-",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Catalyst",
@@ -1483,12 +1483,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Layla",
         "_id": 74,
-        "Name": "Layla",
-        "Desc": "A Rtawahist student who specializes in Theoretical Astrology. Heavily prone to somnambulism and locked in a grinding war with sleep deprivation, the problem of restful slumber is a most troubling one to her.",
-        "Title": "Fantastical Evening Star",
-        "Constellation": "Luscinia",
+        "Name": "Лайла",
+        "Desc": "Студентка, которая изучает теоретическую астрологию в даршане Ртавахист. Нередко ходит во сне и страдает от хронического недосыпания.",
+        "Title": "Дивная вечерняя звезда",
+        "Constellation": "Соловей",
         "Nation": "Sumeru",
-        "Belong": "Rtawahist",
+        "Belong": "Ртавахист",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -1536,12 +1536,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Nahida",
         "_id": 73,
-        "Name": "Nahida",
-        "Desc": "A caged bird secluded within the confines of the Sanctuary of Surasthana who can only see the world in her dreams.",
-        "Title": "Physic of Purity",
-        "Constellation": "Sapientia Oromasdis",
+        "Name": "Нахида",
+        "Desc": "Узница глубин Храма Сурастаны, которая созерцает мир только в сновидениях.",
+        "Title": "Средоточие чистоты",
+        "Constellation": "Госпожа Мудрости",
         "Nation": "Sumeru",
-        "Belong": "Sumeru City",
+        "Belong": "Сумеру",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Catalyst",
@@ -1589,12 +1589,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Candace",
         "_id": 72,
-        "Name": "Candace",
-        "Desc": "A descendant of King Deshret with an amber left eye. The defender of Aaru Village.",
-        "Title": "Golden Vow",
-        "Constellation": "Sagitta Scutum",
+        "Name": "Кандакия",
+        "Desc": "Наследница царя Дешрета с левым глазом цвета янтаря, защитница деревни Аару.",
+        "Title": "Позолоченная клятва",
+        "Constellation": "Щит Заступницы",
         "Nation": "Sumeru",
-        "Belong": "Aaru Village",
+        "Belong": "Деревня Аару",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -1642,12 +1642,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Cyno",
         "_id": 71,
-        "Name": "Cyno",
-        "Desc": "The General Mahamatra in charge of supervising the researchers of the Akademiya. It is said that when he gets down to work, the General Mahamatra is even more efficient than the \"Great Vayuvyastra\" made by the Kshahrewar.",
-        "Title": "Judicator of Secrets",
-        "Constellation": "Lupus Aureus",
+        "Name": "Сайно",
+        "Desc": "Генерал махаматра, который осуществляет надзор над всеми учёными Академии. Говорят, в работе он по эффективности превосходит «Великую Ваювьястру» Кшахревара.",
+        "Title": "Вершитель таинств",
+        "Constellation": "Золотой Шакал",
         "Nation": "Sumeru",
-        "Belong": "Temple of Silence",
+        "Belong": "Храм Молчания",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Pole",
@@ -1695,12 +1695,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Nilou",
         "_id": 70,
-        "Name": "Nilou",
-        "Desc": "The star of the Zubayr Theater. She is full of warmth and innocence, and her dances are lively and elegant.",
-        "Title": "Dance of Lotuslight",
-        "Constellation": "Lotos Somno",
+        "Name": "Нилу",
+        "Desc": "Знаменитая танцовщица Театра Зубаира. Изящная красавица с чистой и открытой душой.",
+        "Title": "Танец лотоса",
+        "Constellation": "Водяная Лилия",
         "Nation": "Sumeru",
-        "Belong": "Zubayr Theater",
+        "Belong": "Театр Зубаира",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -1748,12 +1748,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Tighnari",
         "_id": 69,
-        "Name": "Tighnari",
-        "Desc": "A young researcher well-versed in botany who currently serves as a Forest Watcher in Avidya Forest. He is a straight shooter with a warm heart — and a dab hand at guiding even the dullest of pupils.",
-        "Title": "Verdant Strider",
-        "Constellation": "Vulpes Zerda",
+        "Name": "Тигнари",
+        "Desc": "Молодой учёный, досконально освоивший ботанику. В настоящее время служит лесным стражем в лесу Авидья. Искренний и добросердечный, он умеет обучать даже самых непонятливых учеников.",
+        "Title": "Зелёный странник",
+        "Constellation": "Фенек",
         "Nation": "Sumeru",
-        "Belong": "Gandharva Ville",
+        "Belong": "Гандхарва",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -1801,12 +1801,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Dori",
         "_id": 68,
-        "Name": "Dori",
-        "Desc": "An elusive merchant who has a fondness for glittering Mora.",
-        "Title": "Treasure of Dream Garden",
-        "Constellation": "Magicae Lucerna",
+        "Name": "Дори",
+        "Desc": "Неуловимая негоциантка из Сумеру, которая больше всего любит блеск монет.",
+        "Title": "Сокровище сада снов",
+        "Constellation": "Волшебная Лампа",
         "Nation": "Sumeru",
-        "Belong": "The Palace of Alcazarzaray",
+        "Belong": "Дворец Алькасар-сарай",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Claymore",
@@ -1854,12 +1854,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Collei",
         "_id": 67,
-        "Name": "Collei",
-        "Desc": "A trainee ranger active in Avidya Forest. Behind her enthusiastic words and actions hides a slightly introverted personality.",
-        "Title": "Sprout of Rebirth",
-        "Constellation": "Leptailurus Cervarius",
+        "Name": "Коллеи",
+        "Desc": "Стажёр Лесного дозора в лесу Авидья. За её энергичной речью и действиями скрывается довольно закрытая личность.",
+        "Title": "Росток возрождения",
+        "Constellation": "Сервал",
         "Nation": "Sumeru",
-        "Belong": "Gandharva Ville",
+        "Belong": "Гандхарва",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -1991,12 +1991,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Heizo",
         "_id": 59,
-        "Name": "Shikanoin Heizou",
-        "Desc": "A young prodigy detective from the Tenryou Commission. His senses are sharp and his thoughts are clear.",
-        "Title": "Analytical Harmony",
-        "Constellation": "Cervus Minor",
+        "Name": "Хэйдзо",
+        "Desc": "Талантливый молодой детектив из комиссии Тэнрё. Отличается ясным умом и острым восприятием.",
+        "Title": "Невозмутимое спокойствие",
+        "Constellation": "Малый Олень",
         "Nation": "Inazuma",
-        "Belong": "Tenryou Commission",
+        "Belong": "Комиссия Тэнрё",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Catalyst",
@@ -2044,12 +2044,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Shinobu",
         "_id": 65,
-        "Name": "Kuki Shinobu",
-        "Desc": "The capable and reliable Arataki Gang deputy leader. Please note: capable and reliable are not appellations for the \"Arataki Gang,\" but for their deputy leader in specific.",
-        "Title": "Mender of Tribulations",
-        "Constellation": "Tribulatio Demptio",
+        "Name": "Синобу",
+        "Desc": "Способная и надёжная помощница главаря банды Аратаки. Пожалуйста, обратите внимание, что «способная и надёжная» относится не к самой банде, а именно к помощнице главаря.",
+        "Title": "Избавительница",
+        "Constellation": "Приговор Проблемам",
         "Nation": "Inazuma",
-        "Belong": "Arataki Gang",
+        "Belong": "Банда Аратаки",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -2097,12 +2097,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Yelan",
         "_id": 60,
-        "Name": "Yelan",
-        "Desc": "A mysterious person who claims to work for the Ministry of Civil Affairs, but is a \"non-entity\" on the Ministry of Civil Affairs' list.",
-        "Title": "Valley Orchid",
-        "Constellation": "Umbrabilis Orchis",
+        "Name": "Е Лань",
+        "Desc": "Таинственная девушка, утверждающая, что работает в Департаменте по делам граждан, но в списках Департамента её нет.",
+        "Title": "Орхидея долины",
+        "Constellation": "Призрачная Орхидея",
         "Nation": "Liyue",
-        "Belong": "Yanshang Teahouse",
+        "Belong": "Чайный дом «Яньшан»",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Bow",
@@ -2150,12 +2150,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Ayato",
         "_id": 66,
-        "Name": "Kamisato Ayato",
-        "Desc": "The young but highly accomplished head of the Yashiro Commission's Kamisato Clan. Cultured and polite, he is a man of many ways and means.",
-        "Title": "Pillar of Fortitude",
-        "Constellation": "Cypressus Custos",
+        "Name": "Аято",
+        "Desc": "Молодой и всесторонне одарённый глава комиссии Ясиро из клана Камисато. Он вежливый и предупредительный человек, у которого для любой проблемы найдётся множество решений.",
+        "Title": "Оплот стойкости",
+        "Constellation": "Оберегающий Кипарис",
         "Nation": "Inazuma",
-        "Belong": "Yashiro Commission",
+        "Belong": "Комиссия Ясиро",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Sword",
@@ -2203,12 +2203,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Yae",
         "_id": 58,
-        "Name": "Yae Miko",
-        "Desc": "Lady Guuji of the Grand Narukami Shrine. Also serves as the editor-in-chief of Yae Publishing House. Unimaginable intelligence and cunning are hidden under her beautiful appearance.",
-        "Title": "Astute Amusement",
-        "Constellation": "Divina Vulpes",
+        "Name": "Яэ Мико",
+        "Desc": "Гудзи Великого храма Наруками, а также главный редактор издательского дома Яэ. За прекрасной внешностью скрывается неожиданный ум и хитрость.",
+        "Title": "Озорное лукавство",
+        "Constellation": "Божественная Кицунэ",
         "Nation": "Inazuma",
-        "Belong": "Grand Narukami Shrine",
+        "Belong": "Великий храм Наруками",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -2256,12 +2256,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Yunjin",
         "_id": 64,
-        "Name": "Yun Jin",
-        "Desc": "A renowned Liyue opera singer who is skilled in both playwriting and singing. Her style is one-of-a-kind, exquisite and delicate, much like the person herself.",
-        "Title": "Stage Lucida",
-        "Constellation": "Opera Grandis",
+        "Name": "Юнь Цзинь",
+        "Desc": "Прославленная оперная певица Ли Юэ, которая искусна как в написании пьес, так и в пении. Её неповторимый стиль, изысканный и нежный, - это отражение глубин её души.",
+        "Title": "Изящество на сцене",
+        "Constellation": "Большая Опера",
         "Nation": "Liyue",
-        "Belong": "Yun-Han Opera Troupe",
+        "Belong": "Оперная труппа Юнь Хань",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -2300,7 +2300,7 @@ var __AvatarInfoConfig = [
         "Version": "2.4",
         "Fetter": 64,
         "_CV": {
-            "_CH": "贺文潇&杨扬",
+            "_CH": "贺文潇 & 杨扬",
             "_EN": "小岩井ことり & Yang Yang",
             "_JP": "Judy Alice Lee & Yang Yang",
             "_KR": "Sah Moon-young & Yang Yang"
@@ -2309,12 +2309,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Shenhe",
         "_id": 63,
-        "Name": "Shenhe",
-        "Desc": "An adepti disciple with a most unusual air about her. Having spent much time cultivating in isolation in Liyue's mountains, she has become every bit as cool and distant as the adepti themselves.",
-        "Title": "Lonesome Transcendence",
-        "Constellation": "Crista Doloris",
+        "Name": "Шэнь Хэ",
+        "Desc": "Ученица Адептов, утратившая связь с внешним миром. Годы затворнической жизни в горах Ли Юэ сделали её такой же отстранённой и холодной, как сами Адепты.",
+        "Title": "Одиночество превосходства",
+        "Constellation": "Гребень Скорби",
         "Nation": "Liyue",
-        "Belong": "Cloud Retainer's Abode",
+        "Belong": "Обитель Хранителя Облаков",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -2362,12 +2362,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Itto",
         "_id": 57,
-        "Name": "Arataki Itto",
-        "Desc": "The first and greatest head of the Arataki Gang, famed throughout Inazuma City's Hanamizaka... Wait, what? You've never heard of them? Are you trying to be funny here?",
-        "Title": "Hanamizaka Heroics",
-        "Constellation": "Taurus Iracundus",
+        "Name": "Итто",
+        "Desc": "Первый и величайший предводитель банды Аратаки, прославленной по всей Ханамидзаке города Инадзумы. Что, вы никогда о ней не слышали? Нарываетесь?",
+        "Title": "Герой Ханамидзаки",
+        "Constellation": "Небесный Бык",
         "Nation": "Inazuma",
-        "Belong": "Arataki Gang",
+        "Belong": "Банда Аратаки",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Claymore",
@@ -2415,12 +2415,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Gorou",
         "_id": 55,
-        "Name": "Gorou",
-        "Desc": "The great general of Watatsumi Island's forces. He is deeply trusted by his subordinates.",
-        "Title": "Canine Warrior",
-        "Constellation": "Canis Bellatoris",
+        "Name": "Горо",
+        "Desc": "Великий генерал армии Ватацуми. Пользуется безграничным доверием своих подчинённых.",
+        "Title": "Пёс войны",
+        "Constellation": "Сиба-ину",
         "Nation": "Inazuma",
-        "Belong": "Watatsumi Island",
+        "Belong": "Ватацуми",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -2468,12 +2468,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Tohma",
         "_id": 50,
-        "Name": "Thoma",
-        "Desc": "The Kamisato Clan's housekeeper. A well-known \"fixer\" in Inazuma.",
-        "Title": "Protector From Afar",
-        "Constellation": "Rubeum Scutum",
+        "Name": "Тома",
+        "Desc": "Управляющий клана Камисато. Известный в Инадзуме «местный авторитет».",
+        "Title": "Защитник издалека",
+        "Constellation": "Красный Щит",
         "Nation": "Inazuma",
-        "Belong": "Yashiro Commission",
+        "Belong": "Комиссия Ясиро",
         "Grade": 4,
         "Type": "Male",
         "Weapon": "Pole",
@@ -2521,12 +2521,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Aloy",
         "_id": 62,
-        "Name": "Aloy",
-        "Desc": "Formerly an outcast, now a hunter of unparalleled skill. Ready to do the right thing at any time.",
-        "Title": "Savior From Another World",
-        "Constellation": "Nora Fortis",
+        "Name": "Элой",
+        "Desc": "В прошлом изгой, а теперь охотница с непревзойденным чутьём. Её лук всегда наготове ради правого дела.",
+        "Title": "Спасительница из другого мира",
+        "Constellation": "Нора Фортис",
         "Nation": "OtherRealm",
-        "Belong": "Wandering Heroine",
+        "Belong": "Мятежник",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -2567,19 +2567,19 @@ var __AvatarInfoConfig = [
         "_CV": {
             "_CH": "沐霏",
             "_EN": "高垣彩陽",
-            "_JP": "—",
+            "_JP": "——",
             "_KR": "Jo Hyeon-jung"
         }
     },
     {
         "_name": "Sara",
         "_id": 56,
-        "Name": "Kujou Sara",
-        "Desc": "A general of the Tenryou Commission. Bold, decisive, and skilled in battle.",
-        "Title": "Crowfeather Kaburaya",
-        "Constellation": "Flabellum",
+        "Name": "Сара",
+        "Desc": "Действующий генерал комиссии Тэнрё. Сурова, решительна и отважна в бою.",
+        "Title": "Кабурая вороньего пера",
+        "Constellation": "Веер",
         "Nation": "Inazuma",
-        "Belong": "Tenryou Commission",
+        "Belong": "Комиссия Тэнрё",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Bow",
@@ -2627,12 +2627,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Kokomi",
         "_id": 54,
-        "Name": "Sangonomiya Kokomi",
-        "Desc": "The Divine Priestess of Watatsumi Island. All of the island's affairs are at this young lady's fingertips.",
-        "Title": "Pearl of Wisdom",
-        "Constellation": "Dracaena Somnolenta",
+        "Name": "Кокоми",
+        "Desc": "Божественная Жрица острова Ватацуми. Все дела острова находятся в руках этой молодой леди.",
+        "Title": "Жемчужина мудрости",
+        "Constellation": "Спящий Дракон",
         "Nation": "Inazuma",
-        "Belong": "Watatsumi Island",
+        "Belong": "Ватацуми",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -2680,12 +2680,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Shougun",
         "_id": 52,
-        "Name": "Raiden Shogun",
-        "Desc": "Her Excellency, the Almighty Narukami Ogosho, who promised the people of Inazuma an unchanging Eternity.",
-        "Title": "Plane of Euthymia",
-        "Constellation": "Imperatrix Umbrosa",
+        "Name": "Райдэн",
+        "Desc": "Её превосходительство Наруками Огосё, пообещавшая неизменную вечность для жителей Инадзумы.",
+        "Title": "Царство эвтюмии",
+        "Constellation": "Бренный Мир",
         "Nation": "Inazuma",
-        "Belong": "Inazuma City",
+        "Belong": "Инадзума",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -2733,12 +2733,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Sayu",
         "_id": 53,
-        "Name": "Sayu",
-        "Desc": "A pint-sized ninja attached to the Shuumatsuban, who always seems sleep-deprived.",
-        "Title": "Mujina Ninja",
-        "Constellation": "Nyctereutes Minor",
+        "Name": "Саю",
+        "Desc": "Вечно сонный миниатюрный ниндзя из тайной организации Сюмацубан.",
+        "Title": "Мудзина-ниндзя",
+        "Constellation": "Малый Мудзина",
         "Nation": "Inazuma",
-        "Belong": "Shuumatsuban",
+        "Belong": "Сюмацубан",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Claymore",
@@ -2786,12 +2786,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Yoimiya",
         "_id": 49,
-        "Name": "Yoimiya",
-        "Desc": "Owner of Naganohara Fireworks. Known as the \"Queen of the Summer Festival,\" she excels in her craft of creating fireworks that symbolize people's hopes and dreams.",
-        "Title": "Frolicking Flames",
-        "Constellation": "Carassius Auratus",
+        "Name": "Ёимия",
+        "Desc": "Владелица «Фейерверков Наганохары», также известна как «Королева праздника лета». Будучи мастером своего дела, она воплощает надежды и мечты людей в своих фейерверках.",
+        "Title": "Пляшущие огоньки",
+        "Constellation": "Золотая Рыбка",
         "Nation": "Inazuma",
-        "Belong": "Naganohara Fireworks",
+        "Belong": "Фейерверки Наганохары",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -2839,12 +2839,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Ayaka",
         "_id": 2,
-        "Name": "Kamisato Ayaka",
-        "Desc": "Daughter of the Yashiro Commission's Kamisato Clan. Dignified and elegant, as well as wise and strong.",
-        "Title": "Frostflake Heron",
-        "Constellation": "Grus Nivis",
+        "Name": "Аяка",
+        "Desc": "Наследница клана Камисато комиссии Ясиро. Благородна и изящна, мудра и сильна.",
+        "Title": "Инеевая цапля",
+        "Constellation": "Снежный Журавль",
         "Nation": "Inazuma",
-        "Belong": "Yashiro Commission",
+        "Belong": "Комиссия Ясиро",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Sword",
@@ -2976,12 +2976,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Kazuha",
         "_id": 47,
-        "Name": "Kaedehara Kazuha",
-        "Desc": "A wandering samurai from Inazuma who is currently with Liyue's Crux Fleet. A gentle and carefree soul whose heart hides a great many burdens from the past.",
-        "Title": "Scarlet Leaves Pursue Wild Waves",
-        "Constellation": "Acer Palmatum",
+        "Name": "Кадзуха",
+        "Desc": "Ронин-самурай из Инадзумы, который нашёл приют на флоте Южного Креста в Ли Юэ. Этот добрый и беззаботный молодой человек многое пережил в прошлом.",
+        "Title": "Багряные листья и неистовые волны",
+        "Constellation": "Рыжий Клён",
         "Nation": "Inazuma",
-        "Belong": "The Crux",
+        "Belong": "Южный Крест",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -3029,12 +3029,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Eula",
         "_id": 51,
-        "Name": "Eula",
-        "Desc": "The Spindrift Knight, a scion of the old aristocracy, and the Captain of the Knights of Favonius Reconnaissance Company. The reason for which a descendant of the ancient nobles might join the Knights remains a great mystery in Mondstadt to this very day.",
-        "Title": "Dance of the Shimmering Wave",
-        "Constellation": "Aphros Delos",
+        "Name": "Эола",
+        "Desc": "Рыцарь Морская пена из старинного рода аристократов Мондштадта, капитан разведывательного отряда рыцарей Ордо Фавониус. Являясь потомком древней аристократии, она присоединилась к рыцарям Ордо Фавониус, их заклятым врагам. Причины этого поступка и по сей день остаются загадкой для всего Мондштадта.",
+        "Title": "Танец морской пены",
+        "Constellation": "Морская Пена",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -3082,12 +3082,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Feiyan",
         "_id": 48,
-        "Name": "Yanfei",
-        "Desc": "A well-known legal adviser active in Liyue Harbor. A brilliant young lady in whose veins runs the blood of an illuminated beast.",
-        "Title": "Wise Innocence",
-        "Constellation": "Bestia Iustitia",
+        "Name": "Янь Фэй",
+        "Desc": "Известный консультант по юридическим вопросам из Ли Юэ. Проницательная девушка, в чьих венах течёт кровь Божественного зверя.",
+        "Title": "Непорочная мудрость",
+        "Constellation": "Волшебный Зверь",
         "Nation": "Liyue",
-        "Belong": "Yanfei Legal Consultancy",
+        "Belong": "Юридическая консультация Янь Фэй",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -3135,12 +3135,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Rosaria",
         "_id": 45,
-        "Name": "Rosaria",
-        "Desc": "A sister of the church, though you wouldn't know it if it weren't for her attire. Known for her sharp, cold words and manner, she often works alone.",
-        "Title": "Thorny Benevolence",
-        "Constellation": "Spinea Corona",
+        "Name": "Розария",
+        "Desc": "Кроме одеяния, ничто не напоминает о её принадлежности церкви. Известна своими холодными речами и дерзкими поступками. Всегда действует одна.",
+        "Title": "Венец милости",
+        "Constellation": "Терновый Венец",
         "Nation": "Mondstadt",
-        "Belong": "Church of Favonius",
+        "Belong": "Церковь Фавония",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Pole",
@@ -3188,12 +3188,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Hutao",
         "_id": 46,
-        "Name": "Hu Tao",
-        "Desc": "The 77th Director of the Wangsheng Funeral Parlor. She took over the business at a rather young age.",
-        "Title": "Fragrance in Thaw",
-        "Constellation": "Papilio Charontis",
+        "Name": "Ху Тао",
+        "Desc": "Хозяйка ритуального бюро «Ваншэн» в семьдесят седьмом поколении. Она унаследовала этот бизнес в достаточно юном возрасте.",
+        "Title": "Весенний аромат",
+        "Constellation": "Бабочка Харона",
         "Nation": "Liyue",
-        "Belong": "Wangsheng Funeral Parlor",
+        "Belong": "Ритуальное бюро «Ваншэн»",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -3241,12 +3241,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Xiao",
         "_id": 26,
-        "Name": "Xiao",
-        "Desc": "A yaksha adeptus who defends Liyue. Also heralded as the \"Conqueror of Demons\" and \"Vigilant Yaksha.\"",
-        "Title": "Vigilant Yaksha",
-        "Constellation": "Alatus Nemeseos",
+        "Name": "Сяо",
+        "Desc": "Бессмертный дух Якса, охраняющий гавань Ли Юэ. Также зовётся Охотником на демонов или Защитником Якса.",
+        "Title": "Защитник Якса",
+        "Constellation": "Златокрылая Птица",
         "Nation": "Liyue",
-        "Belong": "Liyue Adeptus",
+        "Belong": "Адепты Ли Юэ",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Pole",
@@ -3294,12 +3294,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Albedo",
         "_id": 38,
-        "Name": "Albedo",
-        "Desc": "A genius known as the Kreideprinz, he is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius.",
-        "Title": "Kreideprinz",
-        "Constellation": "Princeps Cretaceus",
+        "Name": "Альбедо",
+        "Desc": "Гений, именуемый Принцем мела. Главный алхимик и глава исследовательской команды Ордо Фавониус.",
+        "Title": "Принц мела",
+        "Constellation": "Меловой Принцепс",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -3347,12 +3347,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Ganyu",
         "_id": 37,
-        "Name": "Ganyu",
-        "Desc": "The secretary at Yuehai Pavilion. The blood of the qilin, an illuminated beast, flows within her veins.",
-        "Title": "Plenilune Gaze",
-        "Constellation": "Sinae Unicornis",
+        "Name": "Гань Юй",
+        "Desc": "Главный секретарь павильона Лунного моря. В её жилах течёт кровь мифического зверя цилиня.",
+        "Title": "Взгляд полнолуния",
+        "Constellation": "Священная Лань",
         "Nation": "Liyue",
-        "Belong": "Yuehai Pavilion",
+        "Belong": "Павильон Лунного моря",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -3400,12 +3400,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Xinyan",
         "_id": 44,
-        "Name": "Xinyan",
-        "Desc": "Liyue's sole rock 'n' roll musician. She rebels against ossified prejudices using her music and passionate singing.",
-        "Title": "Blazing Riff",
-        "Constellation": "Fila Ignium",
+        "Name": "Синь Янь",
+        "Desc": "Единственный рок-музыкант Ли Юэ. Своей вдохновляющей музыкой и пением она выражает протест предубеждениям.",
+        "Title": "Пламенная мелодия",
+        "Constellation": "Сандаловая Мандолина",
         "Nation": "Liyue",
-        "Belong": "\"The Red Strings\"",
+        "Belong": "«Алая струна»",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Claymore",
@@ -3453,12 +3453,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Diona",
         "_id": 39,
-        "Name": "Diona",
-        "Desc": "A young lady who has inherited trace amounts of non-human blood. She is the incredibly popular bartender of the Cat's Tail tavern.",
-        "Title": "Kätzlein Cocktail",
-        "Constellation": "Feles",
+        "Name": "Диона",
+        "Desc": "Молодая девушка, унаследовавшая остаточную долю нечеловеческой крови. Она невероятно популярный бармен таверны «Кошкин хвост».",
+        "Title": "Кошкин коктейль",
+        "Constellation": "Милый Котёнок",
         "Nation": "Mondstadt",
-        "Belong": "The Cat's Tail",
+        "Belong": "Таверна «Кошкин хвост»",
         "Grade": 4,
         "Type": "Loli",
         "Weapon": "Bow",
@@ -3506,12 +3506,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Tartaglia",
         "_id": 33,
-        "Name": "Tartaglia",
-        "Desc": "No. 11 of The Harbingers, also known as \"Childe.\" His name is highly feared on the battlefield.",
-        "Title": "Childe",
-        "Constellation": "Monoceros Caeli",
+        "Name": "Тарталья",
+        "Desc": "Номер одиннадцать из Предвестников Фатуи, искусный воин, также известный под именем Чайльд.",
+        "Title": "Чайльд",
+        "Constellation": "Небесный Кит",
         "Nation": "Fatui",
-        "Belong": "Fatui",
+        "Belong": "Фатуи",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Bow",
@@ -3559,12 +3559,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Zhongli",
         "_id": 30,
-        "Name": "Zhongli",
-        "Desc": "A mysterious expert contracted by the Wangsheng Funeral Parlor. Extremely knowledgeable in all things.",
-        "Title": "Vago Mundo",
-        "Constellation": "??? / Lapis Dei",
+        "Name": "Чжун Ли",
+        "Desc": "Приглашённый специалист ритуального бюро «Ваншэн». Необычайно загадочен и сведущ во всех делах.",
+        "Title": "Бренный скиталец",
+        "Constellation": "??? / Властелин Камня",
         "Nation": "Liyue",
-        "Belong": "Liyue Harbor",
+        "Belong": "Ли Юэ",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Pole",
@@ -3612,12 +3612,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Sucrose",
         "_id": 43,
-        "Name": "Sucrose",
-        "Desc": "An alchemist filled with curiosity about all things. She researches bio-alchemy.",
-        "Title": "Harmless Sweetie",
-        "Constellation": "Ampulla",
+        "Name": "Сахароза",
+        "Desc": "Алхимик, преисполненная любопытством по отношению ко всему на свете. Она занимается исследованием биоалхимии.",
+        "Title": "Безобидная карамелька",
+        "Constellation": "Горячая Колба",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -3665,12 +3665,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Mona",
         "_id": 41,
-        "Name": "Mona",
-        "Desc": "A mysterious young astrologer who proclaims herself to be \"Astrologist Mona Megistus,\" and who possesses abilities to match the title. Erudite, but prideful.",
-        "Title": "Astral Reflection",
-        "Constellation": "Astrolabos",
+        "Name": "Мона",
+        "Desc": "Таинственный молодой астролог, которая представляется как «великий астролог Мона Мегистус» и на самом деле достойна этого звания. Эрудирована и горделива.",
+        "Title": "Звёздное отражение",
+        "Constellation": "Багровая Заря",
         "Nation": "Mondstadt",
-        "Belong": "Mondstadt",
+        "Belong": "Мондштадт",
         "Grade": 5,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -3718,12 +3718,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Chongyun",
         "_id": 36,
-        "Name": "Chongyun",
-        "Desc": "A young exorcist from a family of exorcists. He does everything he can to suppress his abundance of yang energy.",
-        "Title": "Frozen Ardor",
-        "Constellation": "Nubis Caesor",
+        "Name": "Чун Юнь",
+        "Desc": "Молодой экзорцист из семьи экзорцистов. Изо всех сил старается подавить свою энергию Ян.",
+        "Title": "Морозная пылкость",
+        "Constellation": "Тяжесть Небес",
         "Nation": "Liyue",
-        "Belong": "Tianheng Thaumaturges",
+        "Belong": "Экзорцист с горы Тяньхэн",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -3771,12 +3771,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Qiqi",
         "_id": 35,
-        "Name": "Qiqi",
-        "Desc": "An apprentice and herb gatherer at Bubu Pharmacy. An undead with a bone-white complexion, she seldom has much in the way of words or emotion.",
-        "Title": "Icy Resurrection",
-        "Constellation": "Pristina Nola",
+        "Name": "Ци Ци",
+        "Desc": "Ученица и сборщица трав из хижины «Бубу». Зомби с бледным лицом, разговаривает или проявляет эмоции очень редко...",
+        "Title": "Ледяное воскрешение",
+        "Constellation": "Звон Колокольчика",
         "Nation": "Liyue",
-        "Belong": "Bubu Pharmacy",
+        "Belong": "Хижина «Бубу»",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Sword",
@@ -3824,12 +3824,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Noel",
         "_id": 34,
-        "Name": "Noelle",
-        "Desc": "A maid who faithfully serves the Knights of Favonius. She dreams of joining their ranks someday.",
-        "Title": "Chivalric Blossom",
-        "Constellation": "Parma Cordis",
+        "Name": "Ноэлль",
+        "Desc": "Горничная Ордо Фавониус, которая страстно мечтает однажды пополнить ряды ордена.",
+        "Title": "Нераспустившийся цветок",
+        "Constellation": "Душевный Щит",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Claymore",
@@ -3877,12 +3877,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Bennett",
         "_id": 32,
-        "Name": "Bennett",
-        "Desc": "A good-natured adventurer from Mondstadt who's unfortunately extremely unlucky.",
-        "Title": "Trial by Fire",
-        "Constellation": "Rota Calamitas",
+        "Name": "Беннет",
+        "Desc": "Добросердечный и порядочный искатель приключений из Мондштадта, который, к несчастью, сказочно невезуч.",
+        "Title": "Испытание огнём",
+        "Constellation": "Дорога Опасностей",
         "Nation": "Mondstadt",
-        "Belong": "Adventurers' Guild",
+        "Belong": "Искатели приключений",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -3930,12 +3930,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Fischl",
         "_id": 31,
-        "Name": "Fischl",
-        "Desc": "A mysterious girl who calls herself \"Prinzessin der Verurteilung\" and travels with a night raven named Oz.",
-        "Title": "Prinzessin der Verurteilung!",
-        "Constellation": "Corvus",
+        "Name": "Фишль",
+        "Desc": "Таинственная девушка, называющая себя «Принцессой осуждения» и путешествующая в сопровождении ворона по имени Оз.",
+        "Title": "Принцесса осуждения",
+        "Constellation": "Призрачный Ворон",
         "Nation": "Mondstadt",
-        "Belong": "Adventurers' Guild",
+        "Belong": "Искатели приключений",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -3974,7 +3974,7 @@ var __AvatarInfoConfig = [
         "Version": "1.0",
         "Fetter": 31,
         "_CV": {
-            "_CH": "Mace & 赵悦程",
+            "_CH": "Mace&赵悦程",
             "_EN": "内田真礼 & 増谷康紀",
             "_JP": "Brittany Cox & Ben Pronsky",
             "_KR": "Park Go-woon & Lee Hyeon"
@@ -3983,12 +3983,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Klee",
         "_id": 29,
-        "Name": "Klee",
-        "Desc": "An explosives expert and a regular at the Knights of Favonius's confinement room. Also known as Fleeing Sunlight.",
-        "Title": "Fleeing Sunlight",
-        "Constellation": "Trifolium",
+        "Name": "Кли",
+        "Desc": "Эксперт по взрывчатке и частый гость темницы Ордо Фавониус. Также известна как «Ускользающее солнце».",
+        "Title": "Ускользающее солнце",
+        "Constellation": "Четырёхлистный Клевер",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 5,
         "Type": "Loli",
         "Weapon": "Catalyst",
@@ -4036,12 +4036,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Ningguang",
         "_id": 27,
-        "Name": "Ningguang",
-        "Desc": "The Tianquan of the Liyue Qixing. Her wealth is unsurpassed in all of Teyvat.",
-        "Title": "Eclipsing Star",
-        "Constellation": "Opus Aequilibrium",
+        "Name": "Нин Гуан",
+        "Desc": "Воля Небес группировки Цисин. Её богатство не сравнимо ни с чьим в Тейвате.",
+        "Title": "Лунное затмение",
+        "Constellation": "Небесная Сфера",
         "Nation": "Liyue",
-        "Belong": "Liyue Qixing",
+        "Belong": "Цисин",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -4089,12 +4089,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Xingqiu",
         "_id": 25,
-        "Name": "Xingqiu",
-        "Desc": "A young man carrying a longsword who is frequently seen at book booths. He has a chivalrous heart and yearns for justice and fairness for all.",
-        "Title": "Juvenile Galant",
-        "Constellation": "Fabulae Textile",
+        "Name": "Син Цю",
+        "Desc": "Молодой любитель книг с благородным сердцем и длинным мечом.",
+        "Title": "Галантный юноша",
+        "Constellation": "Пёстрый Гобелен",
         "Nation": "Liyue",
-        "Belong": "Feiyun Commerce Guild",
+        "Belong": "Торговая гильдия «Фэйюнь»",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Sword",
@@ -4142,12 +4142,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Beidou",
         "_id": 24,
-        "Name": "Beidou",
-        "Desc": "Captain of her crew, The Crux. She's quite an unbound and forthright woman.",
-        "Title": "Uncrowned Lord of the Ocean",
-        "Constellation": "Victor Mare",
+        "Name": "Бэй Доу",
+        "Desc": "Капитан флота Южного Креста. Она весьма рисковая и прямолинейная леди.",
+        "Title": "Владычица морей",
+        "Constellation": "Дракон Морей",
         "Nation": "Liyue",
-        "Belong": "The Crux",
+        "Belong": "Южный Крест",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Claymore",
@@ -4195,12 +4195,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Xiangling",
         "_id": 23,
-        "Name": "Xiangling",
-        "Desc": "A renowned chef from Liyue. She's extremely passionate about cooking and excels at making her signature hot and spicy dishes.",
-        "Title": "Exquisite Delicacy",
-        "Constellation": "Trulla",
+        "Name": "Сян Лин",
+        "Desc": "Знаменитый шеф-повар Ли Юэ. Она со всей страстью относится к приготовлению еды, а её острые блюда известны на весь Тейват.",
+        "Title": "Миллион вкусов",
+        "Constellation": "Поварской Черпак",
         "Nation": "Liyue",
-        "Belong": "Wanmin Restaurant",
+        "Belong": "Ресторан «Народный выбор»",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Pole",
@@ -4248,12 +4248,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Venti",
         "_id": 22,
-        "Name": "Venti",
-        "Desc": "One of the many bards of Mondstadt, who freely wanders the city's streets and alleys.",
-        "Title": "Windborne Bard",
-        "Constellation": "Carmen Dei",
+        "Name": "Венти",
+        "Desc": "Обычный бард, слоняющийся по улочкам Мондштадта.",
+        "Title": "Поэт ветров",
+        "Constellation": "Бог Песен",
         "Nation": "Mondstadt",
-        "Belong": "Mondstadt",
+        "Belong": "Мондштадт",
         "Grade": 5,
         "Type": "Boy",
         "Weapon": "Bow",
@@ -4301,12 +4301,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Ambor",
         "_id": 21,
-        "Name": "Amber",
-        "Desc": "Always energetic and full of life, Amber's the best — albeit only — Outrider of the Knights of Favonius.",
-        "Title": "Gliding Champion",
-        "Constellation": "Lepus",
+        "Name": "Эмбер",
+        "Desc": "Энергичная и весёлая Эмбер. Лучший и единственный скаут Ордо Фавониус.",
+        "Title": "Чемпион полётов",
+        "Constellation": "Озорной Кролик",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Bow",
@@ -4354,12 +4354,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Razor",
         "_id": 20,
-        "Name": "Razor",
-        "Desc": "A boy who lives among the wolves in Wolvendom of Mondstadt, away from human civilization. As agile as lightning.",
-        "Title": "Wolf Boy",
-        "Constellation": "Lupus Minor",
+        "Name": "Рэйзор",
+        "Desc": "Мальчик, живущий среди волков в Вольфендоме у Мондштадта, вдали от цивилизации. Ловок как молния.",
+        "Title": "Инстинкт стаи",
+        "Constellation": "Проворный Волчонок",
         "Nation": "Mondstadt",
-        "Belong": "Wolvendom",
+        "Belong": "Вольфендом",
         "Grade": 4,
         "Type": "Boy",
         "Weapon": "Claymore",
@@ -4407,12 +4407,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Diluc",
         "_id": 16,
-        "Name": "Diluc",
-        "Desc": "The tycoon of a winery empire in Mondstadt, unmatched in every possible way.",
-        "Title": "Dark Side of Dawn",
-        "Constellation": "Noctua",
+        "Name": "Дилюк",
+        "Desc": "Магнат, построивший непревзойдённую винную империю в Мондштадте.",
+        "Title": "Тёмный рассвет",
+        "Constellation": "Мудрая Сова",
         "Nation": "Mondstadt",
-        "Belong": "Dawn Winery",
+        "Belong": "Винокурня «Рассвет»",
         "Grade": 5,
         "Type": "Male",
         "Weapon": "Claymore",
@@ -4460,12 +4460,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Kaeya",
         "_id": 15,
-        "Name": "Kaeya",
-        "Desc": "An accomplished swordsman and a strategic thinker in the Knights of Favonius, rumored to hail from beyond Mondstadt.",
-        "Title": "Frostwind Swordsman",
-        "Constellation": "Pavo Ocellus",
+        "Name": "Кэйа",
+        "Desc": "Капитан Ордо Фавониус выглядит довольно экзотично. Несмотря на дружелюбие и приветливость, от него веет странным холодком.",
+        "Title": "Зимний клинок",
+        "Constellation": "Павлинье Перо",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 4,
         "Type": "Male",
         "Weapon": "Sword",
@@ -4513,12 +4513,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Barbara",
         "_id": 14,
-        "Name": "Barbara",
-        "Desc": "Every citizen of Mondstadt adores Barbara. She learned the word \"idol\" from a magazine.",
-        "Title": "Shining Idol",
-        "Constellation": "Crater",
+        "Name": "Барбара",
+        "Desc": "Все жители Мондштадта боготворят Барбару, но слово «идол» она узнала из модного журнала.",
+        "Title": "Сияющая звёздочка",
+        "Constellation": "Золотой Кубок",
         "Nation": "Mondstadt",
-        "Belong": "Church of Favonius",
+        "Belong": "Церковь Фавония",
         "Grade": 4,
         "Type": "Girl",
         "Weapon": "Catalyst",
@@ -4566,12 +4566,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Lisa",
         "_id": 6,
-        "Name": "Lisa",
-        "Desc": "The languid but knowledgeable Librarian of the Knights of Favonius, deemed by Sumeru Akademiya to be their most distinguished graduate in the past two centuries.",
-        "Title": "Witch of Purple Rose",
-        "Constellation": "Tempus Fugit",
+        "Name": "Лиза",
+        "Desc": "Ленивый, но безгранично эрудированный библиотекарь Ордо Фавониус. Лучшая выпускница Академии Сумеру за последние несколько веков.",
+        "Title": "Пурпурная ведьма",
+        "Constellation": "Песочные Часы",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 4,
         "Type": "Lady",
         "Weapon": "Catalyst",
@@ -4619,12 +4619,12 @@ var __AvatarInfoConfig = [
     {
         "_name": "Qin",
         "_id": 3,
-        "Name": "Jean",
-        "Desc": "The righteous and rigorous Dandelion Knight, and Acting Grand Master of Mondstadt's Knights of Favonius.",
-        "Title": "Dandelion Knight",
-        "Constellation": "Leo Minor",
+        "Name": "Джинн",
+        "Desc": "Справедливый и искренний Рыцарь Одуванчик, действующий магистр Ордо Фавониус.",
+        "Title": "Рыцарь Одуванчик",
+        "Constellation": "Благородная Львица",
         "Nation": "Mondstadt",
-        "Belong": "Knights of Favonius",
+        "Belong": "Ордо Фавониус",
         "Grade": 5,
         "Type": "Lady",
         "Weapon": "Sword",
@@ -4867,8 +4867,8 @@ var _changelog = {
 var _WeaponConfig = [
     {
         "_id": "15513",
-        "Name": "Silvershower Heartstrings",
-        "Desc": "Legendary bow of the fairies. Whether on the stage or the battlefield, it can easily touch the hearts of the listener.",
+        "Name": "Сердечные струны дождя",
+        "Desc": "Легендарный лук фей. Он одинаково легко трогает сердца слушателей со сцены и на поле боя.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4891,7 +4891,7 @@ var _WeaponConfig = [
             112097,
             112082
         ],
-        "EquipAffixName": "Dryas's Nocturne",
+        "EquipAffixName": "Ночная песнь дриад",
         "EquipAffixID": 115513,
         "Extra": [],
         "Story": 195513,
@@ -4900,8 +4900,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15512",
-        "Name": "The First Great Magic",
-        "Desc": "A stage prop once used by a past \"Great Magician.\" Its final secret was that it was also a weapon beyond the pale.",
+        "Name": "Первый великий фокус",
+        "Desc": "Сценический реквизит, в прошлом используемый «великим иллюзионистом». И его тайна наконец-таки была раскрыта - на самом деле это необыкновенное оружие.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4924,7 +4924,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "Parsifal the Great",
+        "EquipAffixName": "Славься, Парсифаль!",
         "EquipAffixID": 115512,
         "Extra": [],
         "Story": 195512,
@@ -4933,8 +4933,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15511",
-        "Name": "Hunter's Path",
-        "Desc": "This gilded bow was made using precious white branches. It has felled countless wicked beasts attempting to infiltrate the woods.",
+        "Name": "Охотничья тропа",
+        "Desc": "Этот позолоченный лук, выполненный из драгоценных белых ветвей, сразил бесчисленное множество злых тварей, которые попытались вторгнуться в лес.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4957,7 +4957,7 @@ var _WeaponConfig = [
             112064,
             112067
         ],
-        "EquipAffixName": "At the End of the Beast-Paths",
+        "EquipAffixName": "Конец звериной тропы",
         "EquipAffixID": 115511,
         "Extra": [],
         "Story": 195511,
@@ -4966,8 +4966,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15509",
-        "Name": "Thundering Pulse",
-        "Desc": "A longbow that was a gift from the Shogun. Eternal lightning crackles all around it.",
+        "Name": "Громовой пульс",
+        "Desc": "Лук, дарованный сёгуном. Его окружают непрестанно потрескивающие молнии.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -4990,7 +4990,7 @@ var _WeaponConfig = [
             112052,
             112013
         ],
-        "EquipAffixName": "Rule by Thunder",
+        "EquipAffixName": "Правило грома",
         "EquipAffixID": 115509,
         "Extra": [],
         "Story": 195509,
@@ -4999,8 +4999,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15508",
-        "Name": "Aqua Simulacra",
-        "Desc": "This longbow's color is unpredictable. Under the light, it takes on a lustrous, watery blue.",
+        "Name": "Аква симулякрум",
+        "Desc": "Лук, цвет которого непредсказуем. На свету отливает нежной синевой воды.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5023,7 +5023,7 @@ var _WeaponConfig = [
             112019,
             112055
         ],
-        "EquipAffixName": "The Cleansing Form",
+        "EquipAffixName": "Очищающая форма",
         "EquipAffixID": 115508,
         "Extra": [],
         "Story": 195508,
@@ -5032,8 +5032,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15507",
-        "Name": "Polar Star",
-        "Desc": "A pristine bow that is as sharp as the glaciers of the far north.",
+        "Name": "Полярная звезда",
+        "Desc": "Белоснежный лук, пронзительный, как льды суровой зимы.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5056,7 +5056,7 @@ var _WeaponConfig = [
             112058,
             112055
         ],
-        "EquipAffixName": "Daylight's Augury",
+        "EquipAffixName": "Знамение полярного дня",
         "EquipAffixID": 115507,
         "Extra": [],
         "Story": 195507,
@@ -5065,8 +5065,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15503",
-        "Name": "Elegy for the End",
-        "Desc": "A bow as lovely as any bard's lyre, its arrows pierce the heart like a lamenting sigh.",
+        "Name": "Элегия погибели",
+        "Desc": "В изящности этот лук не уступает лире барда. Словно вздох печали, выпущенные из него стрелы разят точно в сердце.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5089,7 +5089,7 @@ var _WeaponConfig = [
             112016,
             112034
         ],
-        "EquipAffixName": "The Parting Refrain",
+        "EquipAffixName": "Песнь разлуки",
         "EquipAffixID": 115503,
         "Extra": [],
         "Story": 195503,
@@ -5098,8 +5098,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15502",
-        "Name": "Amos' Bow",
-        "Desc": "An extremely ancient bow that has retained its power despite its original master being long gone. It draws power from everyone and everything in the world, and the further away you are from that which your heart desires, the more powerful it is.",
+        "Name": "Лук Амоса",
+        "Desc": "Необычайно древний лук, который до сих пор сохранил силу своего давно ушедшего хозяина. Он поглощает энергию всего и всех на свете. Чем дальше вы от желаемой цели, тем мощнее выпущенные им стрелы.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5122,7 +5122,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "Strong-Willed",
+        "EquipAffixName": "Волевая стрела",
         "EquipAffixID": 115502,
         "Extra": [],
         "Story": 195502,
@@ -5131,8 +5131,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15501",
-        "Name": "Skyward Harp",
-        "Desc": "A greatbow that symbolizes Dvalin's affiliation with the Anemo Archon. The sound of the bow firing is music to the Anemo Archon's ears. It contains the power of the sky and wind within.",
+        "Name": "Небесное крыло",
+        "Desc": "Длинный лук, символ дружбы между Двалином и Анемо Архонтом. Звук спущенной тетивы исполнен любовью Анемо Архонта, питающей его силой небес и ветров.",
         "Type": 5,
         "Rank": 5,
         "Icons": [
@@ -5155,7 +5155,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "Echoing Ballad",
+        "EquipAffixName": "Эхо небесной поэзии",
         "EquipAffixID": 115501,
         "Extra": [],
         "Story": 195501,
@@ -5164,8 +5164,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15427",
-        "Name": "Range Gauge",
-        "Desc": "A measuring instrument that you can rarely find nowadays. It is capable of firing arrows.",
+        "Name": "Дальномер",
+        "Desc": "Измерительный инструмент, который в наше время нигде не найти. Способен выпускать стрелы.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5188,7 +5188,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "Masons' Ditty",
+        "EquipAffixName": "Запевка каменщиков",
         "EquipAffixID": 115427,
         "Extra": [],
         "Story": 195427,
@@ -5197,8 +5197,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15426",
-        "Name": "Cloudforged",
-        "Desc": "A prototype for a standard-issue weapon the Yuheng commissioned from Blackcliff Forge after having analyzed the ancient mechanisms that protected the adeptal abode upon Tianheng.",
+        "Name": "Ткач облаков",
+        "Desc": "Экспериментальный вариант стандартного оружия, выкованный в кузнице Черногорья по поручению Нефритового Равновесия после того, как были изучены охранявшие обитель Тяньхэн древние механизмы.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5221,7 +5221,7 @@ var _WeaponConfig = [
             112100,
             112034
         ],
-        "EquipAffixName": "Crag-Chiseled Forge",
+        "EquipAffixName": "Высеченные из скал террасы",
         "EquipAffixID": 115426,
         "Extra": [],
         "Story": 195426,
@@ -5230,8 +5230,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15425",
-        "Name": "Song of Stillness",
-        "Desc": "A strange longbow that resembles a sea creature. Its string makes no sound at all.",
+        "Name": "Мелодия покоя",
+        "Desc": "Диковинного вида лук, похожий на морское создание. Его тетива абсолютно беззвучна.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5254,7 +5254,7 @@ var _WeaponConfig = [
             112088,
             112013
         ],
-        "EquipAffixName": "Benthic Pulse",
+        "EquipAffixName": "Пульсация глубин",
         "EquipAffixID": 115425,
         "Extra": [],
         "Story": 195425,
@@ -5263,8 +5263,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15424",
-        "Name": "Scion of the Blazing Sun",
-        "Desc": "An ancient longbow that is a remnant of King Deshret's ancient era. An indecipherable ancient text and solemn patterns have been carved into it.",
+        "Name": "Наследник слепящего солнца",
+        "Desc": "Старинный длинный лук эпохи правления царя Дешрета. На нём выгравированы таинственные древние символы и величественные узоры.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5287,7 +5287,7 @@ var _WeaponConfig = [
             112079,
             112061
         ],
-        "EquipAffixName": "The Way of Sunfire",
+        "EquipAffixName": "Путь слепящего солнца",
         "EquipAffixID": 115424,
         "Extra": [],
         "Story": 195424,
@@ -5296,8 +5296,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15419",
-        "Name": "Ibis Piercer",
-        "Desc": "A golden bow forged from the description in the story. If you use it as a normal weapon, you can also view it as a part of a fictional world that has made it off the pages.",
+        "Name": "Клюв ибиса",
+        "Desc": "Золотой лук, выкованный по описанию из истории. Если использовать его как обычное оружие, он словно становится частичкой вымышленного мира, сошедшей со страниц книги.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5320,7 +5320,7 @@ var _WeaponConfig = [
             112079,
             112067
         ],
-        "EquipAffixName": "Secret Wisdom's Favor",
+        "EquipAffixName": "Благоволение тайной мудрости",
         "EquipAffixID": 115419,
         "Extra": [],
         "Story": 195419,
@@ -5329,8 +5329,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15418",
-        "Name": "End of the Line",
-        "Desc": "This seems to be a now-extinct fish. Its body is sufficiently elastic that a string may be attached to it to let it serve as a bow.",
+        "Name": "Иссушитель",
+        "Desc": "Рыба, принадлежащая к вымершему виду. Если к её гибкому телу прикрепить тетиву, она может послужить в качестве лука.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5353,7 +5353,7 @@ var _WeaponConfig = [
             112064,
             112061
         ],
-        "EquipAffixName": "Net Snapper",
+        "EquipAffixName": "Разрывающий сети",
         "EquipAffixID": 115418,
         "Extra": [],
         "Story": 195418,
@@ -5362,8 +5362,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15417",
-        "Name": "King's Squire",
-        "Desc": "A weapon you obtained from an Aranara tale. It has taken on the shape of a bow that can shoot the enemies of the forest down.",
+        "Name": "Приближённый короля",
+        "Desc": "Оружие, полученное из истории аранар. Оно приняло форму лука, который способен поражать врагов леса стрелами.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5386,7 +5386,7 @@ var _WeaponConfig = [
             112064,
             112013
         ],
-        "EquipAffixName": "Labyrinth Lord's Instruction",
+        "EquipAffixName": "Учения владыки лабиринта",
         "EquipAffixID": 115417,
         "Extra": [],
         "Story": 195417,
@@ -5395,8 +5395,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15416",
-        "Name": "Mouun's Moon",
-        "Desc": "A lovely warbow made from seashells and coral. A mournful brilliance flows along its moonlight-colored arms.",
+        "Name": "Луна Моун",
+        "Desc": "Прелестный лук, украшенный перламутром и кораллами. На его плечах цвета луны переливается печальное сияние.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5419,7 +5419,7 @@ var _WeaponConfig = [
             112052,
             112055
         ],
-        "EquipAffixName": "Watatsumi Wavewalker",
+        "EquipAffixName": "Укротитель волн Ватацуми",
         "EquipAffixID": 115416,
         "Extra": [],
         "Story": 195416,
@@ -5428,8 +5428,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15415",
-        "Name": "Predator",
-        "Desc": "A uniquely-designed bow. This should not belong in this world.",
+        "Name": "Хищник",
+        "Desc": "Конструкция этого лука абсолютно уникальна, словно бы он не принадлежит этому миру.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5452,7 +5452,7 @@ var _WeaponConfig = [
             112052,
             112013
         ],
-        "EquipAffixName": "Strong Strike",
+        "EquipAffixName": "Сильная атака",
         "EquipAffixID": 115415,
         "Extra": [],
         "Story": 195415,
@@ -5461,8 +5461,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15414",
-        "Name": "Hamayumi",
-        "Desc": "A certain shrine maiden once owned this warbow. It was made with surpassing skill, and is both intricate and sturdy.",
+        "Name": "Хамаюми",
+        "Desc": "Боевой лук, когда-то принадлежавший одной жрице. Изысканный и прочный, он был изготовлен с использованием непревзойденной техники.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5485,7 +5485,7 @@ var _WeaponConfig = [
             112052,
             112013
         ],
-        "EquipAffixName": "Full Draw",
+        "EquipAffixName": "Ничья",
         "EquipAffixID": 115414,
         "Extra": [],
         "Story": 195414,
@@ -5494,8 +5494,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15413",
-        "Name": "Windblume Ode",
-        "Desc": "A bow adorned with nameless flowers that bears the earnest hopes of an equally nameless person.",
+        "Name": "Ода анемонии",
+        "Desc": "Украшенный безымянными цветами лук несёт заветные желания такого же безымянного человека.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5518,7 +5518,7 @@ var _WeaponConfig = [
             112022,
             112040
         ],
-        "EquipAffixName": "Windblume Wish",
+        "EquipAffixName": "Желание анемонии",
         "EquipAffixID": 115413,
         "Extra": [],
         "Story": 195413,
@@ -5527,8 +5527,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15412",
-        "Name": "Mitternachts Waltz",
-        "Desc": "A bow painted the color of transgression and nights of illusion.",
+        "Name": "Вальс Нирваны Ночи",
+        "Desc": "Лук, окрашенный в цвета греха и диких ночных фантазий.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5551,7 +5551,7 @@ var _WeaponConfig = [
             112016,
             112037
         ],
-        "EquipAffixName": "Evernight Duet",
+        "EquipAffixName": "Дуэт полярной ночи",
         "EquipAffixID": 115412,
         "Extra": [],
         "Story": 195412,
@@ -5560,8 +5560,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15411",
-        "Name": "Fading Twilight",
-        "Desc": "A precious bow made of platinum, inlaid with an orb that shimmers with the light of eventide.",
+        "Name": "Гаснущие сумерки",
+        "Desc": "Драгоценный лук из платины, инкрустированный мерцающей сферой цвета зари.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5584,7 +5584,7 @@ var _WeaponConfig = [
             112031,
             112010
         ],
-        "EquipAffixName": "Radiance of the Deeps",
+        "EquipAffixName": "Сияние бездны",
         "EquipAffixID": 115411,
         "Extra": [],
         "Story": 195411,
@@ -5593,8 +5593,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15410",
-        "Name": "Alley Hunter",
-        "Desc": "An intricate, opulent longbow. It once belonged to a gentleman thief who was never caught.",
+        "Name": "Охотник во тьме",
+        "Desc": "Мастерски исполненный роскошный лук. Принадлежал он благородному вору, которого никто так и не поймал.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5617,7 +5617,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "Oppidan Ambush",
+        "EquipAffixName": "Уличная засада",
         "EquipAffixID": 115410,
         "Extra": [],
         "Story": 195410,
@@ -5626,8 +5626,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15409",
-        "Name": "The Viridescent Hunt",
-        "Desc": "A pure green hunting bow. This once belonged to a certain hunter whose home was the forest.",
+        "Name": "Зелёный лук",
+        "Desc": "Лук чистого тёмно-зеленого цвета. Он принадлежал охотнику, который жил в лесу.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5650,7 +5650,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "Verdant Wind",
+        "EquipAffixName": "Зелёный ветер",
         "EquipAffixID": 115409,
         "Extra": [],
         "Story": 195409,
@@ -5659,8 +5659,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15408",
-        "Name": "Blackcliff Warbow",
-        "Desc": "A bow made of blackcliff that features extremely sturdy bow limbs. It requires an archer with a strong bow arm to use.",
+        "Name": "Черногорский боевой лук",
+        "Desc": "Весьма крепкий лук из чёрного камня. Только лучники с сильными руками смогут им воспользоваться.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5683,7 +5683,7 @@ var _WeaponConfig = [
             112031,
             112040
         ],
-        "EquipAffixName": "Press the Advantage",
+        "EquipAffixName": "Преследование побеждённых",
         "EquipAffixID": 115408,
         "Extra": [],
         "Story": 195408,
@@ -5692,8 +5692,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15407",
-        "Name": "Compound Bow",
-        "Desc": "An exotic metallic bow from a distant land. Though extremely difficult to maintain, it is easy to nock and fires with tremendous force.",
+        "Name": "Составной лук",
+        "Desc": "Экзотичный металлический составной лук, привезённый издалека. Сложен в уходе, но прост в обращении.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5716,7 +5716,7 @@ var _WeaponConfig = [
             112043,
             112034
         ],
-        "EquipAffixName": "Infusion Arrow",
+        "EquipAffixName": "Заряженная стрела",
         "EquipAffixID": 115407,
         "Extra": [],
         "Story": 195407,
@@ -5725,8 +5725,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15406",
-        "Name": "Prototype Crescent",
-        "Desc": "A prototype longbow discovered in the Blackcliff Forge. The arrow fired from this bow glimmers like a ray of moonlight.",
+        "Name": "Прототип: Полумесяц",
+        "Desc": "Древний лук, обнаруженный в кузнице Черногорья. Выпущенная из этого лука стрела сияет, как луна после захода солнца.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5749,7 +5749,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "Unreturning",
+        "EquipAffixName": "Невозвратный",
         "EquipAffixID": 115406,
         "Extra": [],
         "Story": 195406,
@@ -5758,8 +5758,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15405",
-        "Name": "Rust",
-        "Desc": "A completely rusted iron greatbow. The average person would lack the strength to even lift it, let alone fire it.",
+        "Name": "Ржавый лук",
+        "Desc": "Полностью проржавевший железный лук. У многих даже не получится поднять его, не говоря уж о стрельбе.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5782,7 +5782,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "Rapid Firing",
+        "EquipAffixName": "Быстрая стрельба",
         "EquipAffixID": 115405,
         "Extra": [],
         "Story": 195405,
@@ -5791,8 +5791,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15404",
-        "Name": "Royal Bow",
-        "Desc": "An old longbow that belonged to the erstwhile aristocratic rulers of Mondstadt. Countless generations later, the bowstring is still tight and can still fire arrows with great force.",
+        "Name": "Королевский лук",
+        "Desc": "Древний лук правителя Мондштадта. Спустя века, тетива на нём всё ещё крепко натянута и готова пускать стрелы.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5815,7 +5815,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "Focus",
+        "EquipAffixName": "Сосредоточенный",
         "EquipAffixID": 115404,
         "Extra": [],
         "Story": 195404,
@@ -5824,8 +5824,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15403",
-        "Name": "Sacrificial Bow",
-        "Desc": "A ceremonial hunting bow that has become petrified over time. The trinkets on it are still visible. It grants the wielder the power to withstand the winds of time.",
+        "Name": "Церемониальный лук",
+        "Desc": "Декоративный церемониальный лук, со временем покрывшийся камнем, но украшения на нём всё ещё можно разобрать. Позволяет владельцу выстоять под суровостью песков времени.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5848,7 +5848,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Composed",
+        "EquipAffixName": "Безмятежный",
         "EquipAffixID": 115403,
         "Extra": [],
         "Story": 195403,
@@ -5857,8 +5857,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15402",
-        "Name": "The Stringless",
-        "Desc": "A bow that once served as an extraordinary instrument. It is no longer capable of getting people up and dancing.",
+        "Name": "Бесструнный",
+        "Desc": "Когда-то этот лук был восхитительным музыкальным инструментом, но больше под его музыку никто не запляшет.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5881,7 +5881,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "Arrowless Song",
+        "EquipAffixName": "Песнь без стрел",
         "EquipAffixID": 115402,
         "Extra": [],
         "Story": 195402,
@@ -5890,8 +5890,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15401",
-        "Name": "Favonius Warbow",
-        "Desc": "A standard-issue recurve bow of the Knights of Favonius. Only the best archers can unleash its full potential.",
+        "Name": "Боевой лук Фавония",
+        "Desc": "Лук, входящий в стандартную экипировку рыцарей Ордо Фавониус, но только самые опытные лучники могут использовать весь его потенциал.",
         "Type": 5,
         "Rank": 4,
         "Icons": [
@@ -5914,7 +5914,7 @@ var _WeaponConfig = [
             112025,
             112040
         ],
-        "EquipAffixName": "Windfall",
+        "EquipAffixName": "Дружественный бриз",
         "EquipAffixID": 115401,
         "Extra": [],
         "Story": 195401,
@@ -5923,8 +5923,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15306",
-        "Name": "Ebony Bow",
-        "Desc": "A longbow made of ebony wood with stiffer limbs than ordinary bows. It is also a far more powerful weapon.",
+        "Name": "Эбеновый лук",
+        "Desc": "Лук, сделанный из эбенового дерева. Плечи этого лука намного крепче обычного. Он и сам по себе намного мощнее.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -5947,7 +5947,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "Decimate",
+        "EquipAffixName": "Истребитель",
         "EquipAffixID": 115306,
         "Extra": [],
         "Story": 195306,
@@ -5956,8 +5956,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15305",
-        "Name": "Messenger",
-        "Desc": "A basic wooden bow. It is said to have once been used as a tool for long-distance communication.",
+        "Name": "Посыльный",
+        "Desc": "Простой деревянный лук. Говорят, что когда-то такие луки использовали для дистанционного общения.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -5980,7 +5980,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "Archer's Message",
+        "EquipAffixName": "Шальная почта",
         "EquipAffixID": 115305,
         "Extra": [],
         "Story": 195305,
@@ -5989,8 +5989,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15304",
-        "Name": "Slingshot",
-        "Desc": "A bow, despite the name. After countless experiments and improvements to the design, the creator of the ultimate slingshot found himself to have made what was actually a bow.",
+        "Name": "Рогатка",
+        "Desc": "На самом деле это лук. Его создатель хотел сделать рогатку, но после кучи доработок и поправок у него получился лук.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6013,7 +6013,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "Slingshot",
+        "EquipAffixName": "Рогатка",
         "EquipAffixID": 115304,
         "Extra": [],
         "Story": 195304,
@@ -6022,8 +6022,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15303",
-        "Name": "Recurve Bow",
-        "Desc": "It is said that this bow can shoot down eagles in flight, but ultimately how true that is depends on the skill of the archer.",
+        "Name": "Изогнутый лук",
+        "Desc": "Говорят, этот лук может сбить орла в полёте, но всё же многое зависит и от навыка самого лучника.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6046,7 +6046,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "Cull the Weak",
+        "EquipAffixName": "Жатва",
         "EquipAffixID": 115303,
         "Extra": [],
         "Story": 195303,
@@ -6055,8 +6055,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15302",
-        "Name": "Sharpshooter's Oath",
-        "Desc": "This superior bow once belonged to a master archer. However, it gives off a strong scent, thus making it unsuitable for hunting.",
+        "Name": "Клятва стрелка",
+        "Desc": "Когда-то этот превосходный лук принадлежал профессиональному охотнику, однако его стойкий запах делает его бесполезным для охоты.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6079,7 +6079,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Precise",
+        "EquipAffixName": "Меткий",
         "EquipAffixID": 115302,
         "Extra": [],
         "Story": 195302,
@@ -6088,8 +6088,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "15301",
-        "Name": "Raven Bow",
-        "Desc": "Ravens are known to be the ferrymen of the dead. This bow's limb is decorated with raven feathers, which forebode the imminent death of its target.",
+        "Name": "Лук ворона",
+        "Desc": "Как известно, вороны - проводники мёртвых. Этот лук украшен их перьями, предвещающими скорую смерть любой цели.",
         "Type": 5,
         "Rank": 3,
         "Icons": [
@@ -6112,7 +6112,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "Bane of Flame and Water",
+        "EquipAffixName": "Погибель пламени и воды",
         "EquipAffixID": 115301,
         "Extra": [],
         "Story": 195301,
@@ -6121,8 +6121,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14515",
-        "Name": "Crane's Echoing Call",
-        "Desc": "A fan carved from pure jade, around which swirls an ancient aura of adeptal energy.",
+        "Name": "Звонкий клич журавля",
+        "Desc": "Изысканное оружие в форме веера, вырезанное из чистого нефрита. Окутано аурой древней силы Адептов.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6145,7 +6145,7 @@ var _WeaponConfig = [
             112097,
             112010
         ],
-        "EquipAffixName": "Cloudfall Axiom",
+        "EquipAffixName": "Секрет облачных канонов",
         "EquipAffixID": 114515,
         "Extra": [],
         "Story": 194515,
@@ -6154,8 +6154,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14514",
-        "Name": "Tome of the Eternal Flow",
-        "Desc": "A manual that was once passed down from generation to generation within an underwater priory. Today, none know of its existence.",
+        "Name": "Обряд вечного течения",
+        "Desc": "Книга наставлений, когда-то передававшаяся из поколения в поколение в подводной обители. Сегодня о ней никому не известно.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6178,7 +6178,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "Aeon Wave",
+        "EquipAffixName": "Волна вечности",
         "EquipAffixID": 114514,
         "Extra": [],
         "Story": 194514,
@@ -6187,8 +6187,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14513",
-        "Name": "Cashflow Supervision",
-        "Desc": "A floating device that can monitor certain phenomena. It was picked up and modified to serve other purposes following its abandonment.",
+        "Name": "Казначейский надзор",
+        "Desc": "Парящее устройство, способное отслеживать и контролировать некоторые явления. После списания его нашли и модифицировали для иных целей.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6211,7 +6211,7 @@ var _WeaponConfig = [
             112094,
             112082
         ],
-        "EquipAffixName": "Golden Blood-Tide",
+        "EquipAffixName": "Золотая волна крови",
         "EquipAffixID": 114513,
         "Extra": [],
         "Story": 194513,
@@ -6220,8 +6220,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14512",
-        "Name": "Tulaytullah's Remembrance",
-        "Desc": "A bell crafted of deep sapphire and sterling silver. Its echoes are as crisp as they are distant.",
+        "Name": "Воспоминания Тулайтуллы",
+        "Desc": "Колокольчик, вырезанный из тёмного сапфира и покрытый чистым серебром. Его хрустальный звон разносится далёким эхом.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6244,7 +6244,7 @@ var _WeaponConfig = [
             112064,
             112061
         ],
-        "EquipAffixName": "Bygone Azure Teardrop",
+        "EquipAffixName": "Ушедшая сапфировая слеза",
         "EquipAffixID": 114512,
         "Extra": [],
         "Story": 194512,
@@ -6253,8 +6253,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14511",
-        "Name": "A Thousand Floating Dreams",
-        "Desc": "This lamp illuminates the dreams that float up over a thousand nights, and in its emerald-green light flows a song of ancient days.",
+        "Name": "Сновидения тысячи ночей",
+        "Desc": "Эта лампа освещает сновидения тысячи ночей, а в её изумрудном сиянии льётся песнь древности.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6277,7 +6277,7 @@ var _WeaponConfig = [
             112073,
             112061
         ],
-        "EquipAffixName": "A Thousand Nights' Dawnsong",
+        "EquipAffixName": "Песнь тысячи рассветов",
         "EquipAffixID": 114511,
         "Extra": [],
         "Story": 194511,
@@ -6286,8 +6286,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14509",
-        "Name": "Kagura's Verity",
-        "Desc": "The bells used when performing the Kagura Dance, blessed by the Guuji herself. The scent of the Sacred Sakura tree lingers on it.",
+        "Name": "Истина кагура",
+        "Desc": "Божественные колокольчики, используемые в ритуальном танце кагура, благословлены самой Гудзи. Вокруг них витает аромат цветков Священной сакуры.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6310,7 +6310,7 @@ var _WeaponConfig = [
             112058,
             112055
         ],
-        "EquipAffixName": "Kagura Dance of the Sacred Sakura",
+        "EquipAffixName": "Кагура Священной сакуры",
         "EquipAffixID": 114509,
         "Extra": [],
         "Story": 194509,
@@ -6319,8 +6319,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14506",
-        "Name": "Everlasting Moonglow",
-        "Desc": "A string of lovely jasper from the deep sea. It shines with a pure radiance like that of the moon, and just as ever-distant.",
+        "Name": "Вечное лунное сияние",
+        "Desc": "Яшма из морских глубин. Камень сияет прозрачным светом, подобно луне. И подобно луне, ведёт свою историю с давних времён.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6343,7 +6343,7 @@ var _WeaponConfig = [
             112052,
             112055
         ],
-        "EquipAffixName": "Byakuya Kougetsu",
+        "EquipAffixName": "Бякуя когэцу",
         "EquipAffixID": 114506,
         "Extra": [],
         "Story": 194506,
@@ -6352,8 +6352,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14505",
-        "Name": "Jadefall's Splendor",
-        "Desc": "A ritual vessel carved from jade that reflects the luster of the skies and the clear waters.",
+        "Name": "Великолепие лазурного свода",
+        "Desc": "Церемониальный предмет, вырезанный из прекрасного нефрита изумрудного цвета, отражает сияние неба и чистых вод.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6376,7 +6376,7 @@ var _WeaponConfig = [
             112079,
             112061
         ],
-        "EquipAffixName": "Primordial Jade Regalia",
+        "EquipAffixName": "Камень воли",
         "EquipAffixID": 114505,
         "Extra": [],
         "Story": 194505,
@@ -6385,8 +6385,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14504",
-        "Name": "Memory of Dust",
-        "Desc": "A stone dumbbell containing distant memories. Its endless transformations reveal the power within.",
+        "Name": "Память о пыли",
+        "Desc": "Камень, содержащий далёкие воспоминания. Нескончаемые изменения обнажили его внутреннюю силу.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6409,7 +6409,7 @@ var _WeaponConfig = [
             112043,
             112007
         ],
-        "EquipAffixName": "Golden Majesty",
+        "EquipAffixName": "Золочёное величество",
         "EquipAffixID": 114504,
         "Extra": [],
         "Story": 194504,
@@ -6418,8 +6418,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14502",
-        "Name": "Lost Prayer to the Sacred Winds",
-        "Desc": "An educational tome written by anonymous early inhabitants who worshiped the wind. It has been blessed by the wind for its faithfulness and influence over the millennia.",
+        "Name": "Молитва святым ветрам",
+        "Desc": "Сборник молитв, написанный коренными жителями континента, которые поклонялись ветру. В течение тысячелетий эта книга, наделённая благословением ветров, накопила необычайную магическую силу.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6442,7 +6442,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "Boundless Blessing",
+        "EquipAffixName": "Опека ветров",
         "EquipAffixID": 114502,
         "Extra": [],
         "Story": 194502,
@@ -6451,8 +6451,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14501",
-        "Name": "Skyward Atlas",
-        "Desc": "A cloud atlas symbolizing Dvalin and his former master, the Anemo Archon. It details the winds and clouds of the northern regions and contains the powers of the sky and wind.",
+        "Name": "Небесный атлас",
+        "Desc": "Облачный атлас, символ Двалина и его повелителя, Анемо Архонта. Детально описывает облака и воздушные потоки северного региона, питающие его силой небес и ветров.",
         "Type": 3,
         "Rank": 5,
         "Icons": [
@@ -6475,7 +6475,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "Wandering Clouds",
+        "EquipAffixName": "Благословение облаков",
         "EquipAffixID": 114501,
         "Extra": [],
         "Story": 194501,
@@ -6484,8 +6484,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14426",
-        "Name": "Ballad of the Boundless Blue",
-        "Desc": "An anthology of exquisite poetry. It contains quite a few poems beloved by Mondstadters, concerning the skies, dandelions, and other such topics.",
+        "Name": "Песнь необъятной лазури",
+        "Desc": "Сборник стихов в изящном переплёте. В нём немало произведений, посвящённых небосводу, одуванчикам и другим излюбленным мондштадтцами темам.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6508,7 +6508,7 @@ var _WeaponConfig = [
             112043,
             112037
         ],
-        "EquipAffixName": "Azure Skies",
+        "EquipAffixName": "Лазурные небеса",
         "EquipAffixID": 114426,
         "Extra": [],
         "Story": 194426,
@@ -6517,8 +6517,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14425",
-        "Name": "Flowing Purity",
-        "Desc": "A strangely-shaped anthology of scripts. All the scripts written by Coppelius are recorded within.",
+        "Name": "Сверкание чистых вод",
+        "Desc": "Сборник сценариев причудливой формы. В нём все сценарии за авторством Коппелиуса.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6541,7 +6541,7 @@ var _WeaponConfig = [
             112091,
             112082
         ],
-        "EquipAffixName": "Unfinished Masterpiece",
+        "EquipAffixName": "Неоконченный шедевр",
         "EquipAffixID": 114425,
         "Extra": [],
         "Story": 194425,
@@ -6550,8 +6550,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14424",
-        "Name": "Sacrificial Jade",
-        "Desc": "An ancient jade pendant that gleams like clear water. It seems to have been used in ancient ceremonies.",
+        "Name": "Жертвенный нефрит",
+        "Desc": "Древний нефритовый кулон, искрящийся словно чистый ручей. Похоже, его использовали в древних церемониях.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6574,7 +6574,7 @@ var _WeaponConfig = [
             112028,
             112010
         ],
-        "EquipAffixName": "Jade Circulation",
+        "EquipAffixName": "Нефритовый круговорот",
         "EquipAffixID": 114424,
         "Extra": [],
         "Story": 194424,
@@ -6583,8 +6583,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14417",
-        "Name": "Fruit of Fulfillment",
-        "Desc": "A fruit you obtained from an Aranara tale. It holds the potential to conquer any crisis.",
+        "Name": "Плод восполнения",
+        "Desc": "Плод, полученный из истории аранар. В нём заключены силы для преодоления любого бедствия.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6607,7 +6607,7 @@ var _WeaponConfig = [
             112019,
             112061
         ],
-        "EquipAffixName": "Full Circle",
+        "EquipAffixName": "Полный круг",
         "EquipAffixID": 114417,
         "Extra": [],
         "Story": 194417,
@@ -6616,8 +6616,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14416",
-        "Name": "Wandering Evenstar",
-        "Desc": "This was originally a device used by researchers to observe and perform calculations on celestial phenomena. It serves as a conduit and catalyst.",
+        "Name": "Скитающаяся звезда",
+        "Desc": "Изначально это был инструмент, который исследователи использовали для наблюдения и расчётов небесных явлений. Теперь он направляет энергию и служит катализатором.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6640,7 +6640,7 @@ var _WeaponConfig = [
             112064,
             112061
         ],
-        "EquipAffixName": "Wildling Nightstar",
+        "EquipAffixName": "Звезда диких лесов",
         "EquipAffixID": 114416,
         "Extra": [],
         "Story": 194416,
@@ -6649,8 +6649,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14415",
-        "Name": "Oathsworn Eye",
-        "Desc": "A national treasure of Byakuyakoku stored in the Dainichi Mikoshi. With the coming of the Serpent God, this item was used to notarize great oaths and wishes.",
+        "Name": "Око клятвы",
+        "Desc": "Реликвия Бякуякоку, которая хранилась в Дайнити Микоси. После прихода бога-змея она стала доказательством великой клятвы и чаяний Энканомии.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6673,7 +6673,7 @@ var _WeaponConfig = [
             112058,
             112055
         ],
-        "EquipAffixName": "People of the Faltering Light",
+        "EquipAffixName": "Народ мерцающих глубин",
         "EquipAffixID": 114415,
         "Extra": [],
         "Story": 194415,
@@ -6682,8 +6682,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14414",
-        "Name": "Hakushin Ring",
-        "Desc": "A catalyst that carries the memory of the Kitsune Saiguu of ancient times. However, this device is but an impoverished vessel for the full breadth of her thought.",
+        "Name": "Кольцо Хакусин",
+        "Desc": "Катализатор, в котором заточены воспоминания о кицунэ Сайгу с древнейших времен. Однако этих воспоминаний так много, что вместить их все в одном сосуде не представлялось возможным.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6706,7 +6706,7 @@ var _WeaponConfig = [
             112052,
             112010
         ],
-        "EquipAffixName": "Sakura Saiguu",
+        "EquipAffixName": "Дворец сакуры",
         "EquipAffixID": 114414,
         "Extra": [],
         "Story": 194414,
@@ -6715,8 +6715,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14413",
-        "Name": "Dodoco Tales",
-        "Desc": "A children's book filled with childish short stories at which one cannot help but laugh.<br>Even those readers who have long reached adulthood cannot help but be absorbed by the innocent, naive little adventures portrayed within.",
+        "Name": "Истории Додоко",
+        "Desc": "Книга, состоящая из увлекательных детских историй, которые невольно вызывают улыбку на лице.<br>Даже взрослые читатели не могут не погрузиться с головой в рассказанные здесь невинные и наивные маленькие приключения.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6739,7 +6739,7 @@ var _WeaponConfig = [
             112022,
             112007
         ],
-        "EquipAffixName": "Dodoventure!",
+        "EquipAffixName": "Додоприключения!",
         "EquipAffixID": 114413,
         "Extra": [],
         "Story": 194413,
@@ -6748,8 +6748,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14412",
-        "Name": "Frostbearer",
-        "Desc": "A fruit that possesses a strange, frosty will. A faint sense of agony emanates from it.",
+        "Name": "Плод вечной мерзлоты",
+        "Desc": "Загадочный плод, обладающий холодным сознанием. Он источает слабый аромат горечи.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6772,7 +6772,7 @@ var _WeaponConfig = [
             112025,
             112040
         ],
-        "EquipAffixName": "Frost Burial",
+        "EquipAffixName": "Морозное погребение",
         "EquipAffixID": 114412,
         "Extra": [],
         "Story": 194412,
@@ -6781,8 +6781,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14410",
-        "Name": "Wine and Song",
-        "Desc": "A songbook from the bygone aristocratic era, whose composer has become forgotten. It chronicles the tale of a certain heroic outlaw.",
+        "Name": "Вино и песни",
+        "Desc": "Сборник песен давно минувшей эпохи аристократии. В нём автор, чьё имя кануло в лету, ведёт сказ об одном благородном разбойнике.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6805,7 +6805,7 @@ var _WeaponConfig = [
             112022,
             112037
         ],
-        "EquipAffixName": "Ever-Changing",
+        "EquipAffixName": "Тысяча форм",
         "EquipAffixID": 114410,
         "Extra": [],
         "Story": 194410,
@@ -6814,8 +6814,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14409",
-        "Name": "Eye of Perception",
-        "Desc": "A dim black glaze pearl that is said to have the power to read the purity of one's heart.",
+        "Name": "Око сознания",
+        "Desc": "Тёмная жемчужина, покрытая чёрной глазурью. Легенда гласит, что в её силах разглядеть самую суть человека.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6838,7 +6838,7 @@ var _WeaponConfig = [
             112028,
             112007
         ],
-        "EquipAffixName": "Echo",
+        "EquipAffixName": "Эхо",
         "EquipAffixID": 114409,
         "Extra": [],
         "Story": 194409,
@@ -6847,8 +6847,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14408",
-        "Name": "Blackcliff Agate",
-        "Desc": "A mysterious catalyst made of a material known as \"blackcliff.\" It has an ominous crimson glow that seems to pulse in synchronization with the tremors from deep within the earth.",
+        "Name": "Черногорский агат",
+        "Desc": "Загадочный катализатор, сделанный из черногорского камня. Его зловещее малиновое сияние пульсирует в такт подземным толчкам.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6871,7 +6871,7 @@ var _WeaponConfig = [
             112031,
             112010
         ],
-        "EquipAffixName": "Press the Advantage",
+        "EquipAffixName": "Преследование побеждённых",
         "EquipAffixID": 114408,
         "Extra": [],
         "Story": 194408,
@@ -6880,8 +6880,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14407",
-        "Name": "Mappa Mare",
-        "Desc": "A nautical chart featuring nearby currents and climates that somehow found its way into Liyue via foreign traders.",
+        "Name": "Морской атлас",
+        "Desc": "Привезённая иностранными торговцами в Ли Юэ карта морских течений и ветров.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6904,7 +6904,7 @@ var _WeaponConfig = [
             112043,
             112004
         ],
-        "EquipAffixName": "Infusion Scroll",
+        "EquipAffixName": "Заряженный свиток",
         "EquipAffixID": 114407,
         "Extra": [],
         "Story": 194407,
@@ -6913,8 +6913,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14406",
-        "Name": "Prototype Amber",
-        "Desc": "A dully gilded catalyst secretly guarded in the Blackcliff Forge. It seems to glow with the very light from the sky.",
+        "Name": "Прототип: Янтарь",
+        "Desc": "Древний катализатор, обнаруженный в кузнице Черногорья. От него исходит сияние звёзд, солнца и луны.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6937,7 +6937,7 @@ var _WeaponConfig = [
             112028,
             112013
         ],
-        "EquipAffixName": "Gilding",
+        "EquipAffixName": "Позолота",
         "EquipAffixID": 114406,
         "Extra": [],
         "Story": 194406,
@@ -6946,8 +6946,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14405",
-        "Name": "Solar Pearl",
-        "Desc": "A dull, golden pearl made of an unknown substance that harbors the light of the sun and the moon and pulses with a warm strength.",
+        "Name": "Солнечная жемчужина",
+        "Desc": "Грубая золотая жемчужина из неизвестного материала, скрывающая в себе силу солнца и луны. Пульсирует тёплой энергией.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -6970,7 +6970,7 @@ var _WeaponConfig = [
             112031,
             112040
         ],
-        "EquipAffixName": "Solar Shine",
+        "EquipAffixName": "Божественный Свет",
         "EquipAffixID": 114405,
         "Extra": [],
         "Story": 194405,
@@ -6979,8 +6979,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14404",
-        "Name": "Royal Grimoire",
-        "Desc": "A book that once belonged to a court mage of Mondstadt who served the nobility. It contains faithful and comprehensive historical accounts as well as magic spells.",
+        "Name": "Королевский гримуар",
+        "Desc": "Книга, когда-то принадлежавшая королевскому магу Мондштадта. Содержит подробные исторические данные и заклинания.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7003,7 +7003,7 @@ var _WeaponConfig = [
             112016,
             112034
         ],
-        "EquipAffixName": "Focus",
+        "EquipAffixName": "Сосредоточенный",
         "EquipAffixID": 114404,
         "Extra": [],
         "Story": 194404,
@@ -7012,8 +7012,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14403",
-        "Name": "Sacrificial Fragments",
-        "Desc": "A weathered script, the text of which is no longer legible. A cursed item eroded by the winds of time.",
+        "Name": "Церемониальные мемуары",
+        "Desc": "Ветхий том, текст которого уже, увы, не прочитать. Проклятая вещь, изъеденная ветрами времени.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7036,7 +7036,7 @@ var _WeaponConfig = [
             112025,
             112037
         ],
-        "EquipAffixName": "Composed",
+        "EquipAffixName": "Безмятежный",
         "EquipAffixID": 114403,
         "Extra": [],
         "Story": 194403,
@@ -7045,8 +7045,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14402",
-        "Name": "The Widsith",
-        "Desc": "A heavy notebook filled with musical scores. Though suffering from moth damage and heavy wear-and-tear, there is still much power to be found among the hand-written words within.",
+        "Name": "Песнь странника",
+        "Desc": "Эта тяжёлая книга содержит огромное количество песен. Рукописный текст внушает уважение, хоть книга и была поедена молью.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7069,7 +7069,7 @@ var _WeaponConfig = [
             112022,
             112007
         ],
-        "EquipAffixName": "Debut",
+        "EquipAffixName": "Дебют",
         "EquipAffixID": 114402,
         "Extra": [],
         "Story": 194402,
@@ -7078,8 +7078,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14401",
-        "Name": "Favonius Codex",
-        "Desc": "A secret tome that belonged to the scholars of the Knights of Favonius. It describes the logic and power of elements and matter.",
+        "Name": "Кодекс Фавония",
+        "Desc": "Тайный гримуар, принадлежащий учёным Ордо Фавониус. Описывает силу и логику элементов и материи.",
         "Type": 3,
         "Rank": 4,
         "Icons": [
@@ -7102,7 +7102,7 @@ var _WeaponConfig = [
             112016,
             112010
         ],
-        "EquipAffixName": "Windfall",
+        "EquipAffixName": "Дружественный бриз",
         "EquipAffixID": 114401,
         "Extra": [],
         "Story": 194401,
@@ -7111,8 +7111,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14306",
-        "Name": "Amber Bead",
-        "Desc": "A catalyst carved out of amber that gains a warm halo under the sun.",
+        "Name": "Янтарная жемчужина",
+        "Desc": "Катализатор, вырезанный из янтаря. Приятно светится на солнце.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7135,7 +7135,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "Elemental Mastery",
+        "EquipAffixName": "Мастер стихий",
         "EquipAffixID": 114306,
         "Extra": [],
         "Story": 194306,
@@ -7144,8 +7144,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14305",
-        "Name": "Twin Nephrite",
-        "Desc": "A jade pendant formed by piecing together two jade stones.",
+        "Name": "Парный нефрит",
+        "Desc": "Ожерелье с замочком из двух кусочков нефрита.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7168,7 +7168,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "Guerilla Tactics",
+        "EquipAffixName": "Партизанская тактика",
         "EquipAffixID": 114305,
         "Extra": [],
         "Story": 194305,
@@ -7177,8 +7177,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14304",
-        "Name": "Emerald Orb",
-        "Desc": "A catalyst carved out of the hard jade from Jueyun Karst north of Liyue. Small, light, and durable, it is known more colloquially as the \"jade ball.\"",
+        "Name": "Изумрудный шар",
+        "Desc": "Катализатор, вырезанный из твёрдого нефрита, добываемого в Заоблачном пределе на севере Ли Юэ. Он маленький, лёгкий и прочный.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7201,7 +7201,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "Rapids",
+        "EquipAffixName": "Воронка",
         "EquipAffixID": 114304,
         "Extra": [],
         "Story": 194304,
@@ -7210,8 +7210,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14303",
-        "Name": "Otherworldly Story",
-        "Desc": "A cheap fantasy novel with no value whatsoever. Any claim that it possesses the power of catalysis is also pure fantasy.",
+        "Name": "Потусторонняя история",
+        "Desc": "Дешёвая фантастика. Если использовать в качестве катализатора, можно понять, что силы её - тоже фантастика.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7234,7 +7234,7 @@ var _WeaponConfig = [
             112025,
             112007
         ],
-        "EquipAffixName": "Energy Shower",
+        "EquipAffixName": "Дождь энергии",
         "EquipAffixID": 114303,
         "Extra": [],
         "Story": 194303,
@@ -7243,8 +7243,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14302",
-        "Name": "Thrilling Tales of Dragon Slayers",
-        "Desc": "A fictional story of a band of five heroes who go off on a dragon hunt. It is poorly written and structurally incoherent. Its value lies in the many lessons that can be learned from failure.",
+        "Name": "Эпос о драконоборцах",
+        "Desc": "Художественная история о пяти героях, собравшихся охотиться на дракона. Написано очень плохо, без какой-либо структуры. Суть книги в том, чтобы научить людей, как важно избегать ошибок.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7267,7 +7267,7 @@ var _WeaponConfig = [
             112022,
             112010
         ],
-        "EquipAffixName": "Heritage",
+        "EquipAffixName": "Наследие",
         "EquipAffixID": 114302,
         "Extra": [],
         "Story": 194302,
@@ -7276,8 +7276,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "14301",
-        "Name": "Magic Guide",
-        "Desc": "Version 12. A reprint featuring corrections to Version 11 and brand-new additions based on recent developments.",
+        "Name": "Руководство по магии",
+        "Desc": "12-е издание. Копия 11-го издания, содержащая исправления, согласно последним разработкам.",
         "Type": 3,
         "Rank": 3,
         "Icons": [
@@ -7300,7 +7300,7 @@ var _WeaponConfig = [
             112016,
             112004
         ],
-        "EquipAffixName": "Bane of Storm and Tide",
+        "EquipAffixName": "Погибель бури и волны",
         "EquipAffixID": 114301,
         "Extra": [],
         "Story": 194301,
@@ -7309,8 +7309,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13512",
-        "Name": "Crimson Moon's Semblance",
-        "Desc": "A keen-edged weapon, luster dazzling as the crimson moon. It is said that an ancient dynasty once regarded it as a ritual object that could bridge two worlds, but none still remember the beliefs and ceremonies of that bygone age.",
+        "Name": "Очертания алой луны",
+        "Desc": "Этот острый меч отливает алым лунным блеском. Говорят, во времена древней династии он служил ритуальным орудием для молитв, способным объединить два мира, но нынешние люди давно забыли эти традиции и верования.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7333,7 +7333,7 @@ var _WeaponConfig = [
             112100,
             112085
         ],
-        "EquipAffixName": "Ashen Sun's Shadow",
+        "EquipAffixName": "Тень пепельного солнца",
         "EquipAffixID": 113512,
         "Extra": [],
         "Story": 193512,
@@ -7342,8 +7342,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13511",
-        "Name": "Staff of the Scarlet Sands",
-        "Desc": "One of a paired set of scepters fashioned from obsidian. Legend has it that these staves grant the right to lead the people of the desert, but no retainer now lives who can verify the proper appearance of these regalia.",
+        "Name": "Посох алых песков",
+        "Desc": "Один из пары обсидиановых скипетров. Легенда гласит, что эти посохи дают право вести народ пустыни, но подданных, которые опознали бы эти регалии, не осталось.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7366,7 +7366,7 @@ var _WeaponConfig = [
             112070,
             112061
         ],
-        "EquipAffixName": "Heat Haze at Horizon's End",
+        "EquipAffixName": "Марево на горизонте",
         "EquipAffixID": 113511,
         "Extra": [],
         "Story": 193511,
@@ -7375,8 +7375,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13509",
-        "Name": "Engulfing Lightning",
-        "Desc": "A naginata used to \"cut grass.\" Any army that stands before this weapon will probably be likewise cut down...",
+        "Name": "Сияющая жатва",
+        "Desc": "Нагината для лёгкого «срезания травы». С такой же лёгкостью соберёт свою жатву с вражеской армии.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7399,7 +7399,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "Timeless Dream: Eternal Stove",
+        "EquipAffixName": "Сон вне времени: Печь вечности",
         "EquipAffixID": 113509,
         "Extra": [],
         "Story": 193509,
@@ -7408,8 +7408,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13507",
-        "Name": "Calamity Queller",
-        "Desc": "A keenly honed weapon forged from some strange crystal. Its faint blue light seems to whisper of countless matters now past.",
+        "Name": "Усмиритель бед",
+        "Desc": "Отточенное оружие, выкованное из странного кристалла. Его слабый голубой свет, кажется, шепчет о бесчисленных событиях прошлого.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7432,7 +7432,7 @@ var _WeaponConfig = [
             112028,
             112040
         ],
-        "EquipAffixName": "Extinguishing Precept",
+        "EquipAffixName": "Завет погибели",
         "EquipAffixID": 113507,
         "Extra": [],
         "Story": 193507,
@@ -7441,8 +7441,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13505",
-        "Name": "Primordial Jade Winged-Spear",
-        "Desc": "A jade polearm made by the archons, capable of slaying ancient beasts.",
+        "Name": "Нефритовый коршун",
+        "Desc": "Это копьё создали Архонты для борьбы с чудовищами доисторических морей.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7465,7 +7465,7 @@ var _WeaponConfig = [
             112031,
             112034
         ],
-        "EquipAffixName": "Eagle Spear of Justice",
+        "EquipAffixName": "Птица справедливости",
         "EquipAffixID": 113505,
         "Extra": [],
         "Story": 193505,
@@ -7474,8 +7474,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13504",
-        "Name": "Vortex Vanquisher",
-        "Desc": "This sharp polearm can seemingly pierce through anything. When swung, one can almost see the rift it tears in the air.",
+        "Name": "Покоритель вихря",
+        "Desc": "Острое копьё, которое, похоже, может пронзить что угодно. При взмахе можно увидеть, будто в месте, где наконечник касается воздуха, появляется брешь.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7498,7 +7498,7 @@ var _WeaponConfig = [
             112043,
             112037
         ],
-        "EquipAffixName": "Golden Majesty",
+        "EquipAffixName": "Золочёное величество",
         "EquipAffixID": 113504,
         "Extra": [],
         "Story": 193504,
@@ -7507,8 +7507,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13502",
-        "Name": "Skyward Spine",
-        "Desc": "A polearm that symbolizes Dvalin's firm resolve. The upright shaft of this weapon points towards the heavens, clad in the might of sky and wind.",
+        "Name": "Небесная ось",
+        "Desc": "Длинное копьё, символ твёрдой воли дракона ветра. Тянущееся вверх древко указывает на небесный свод, питающий его силой небес и ветров.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7531,7 +7531,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "Black Wing",
+        "EquipAffixName": "Клык, пронзивший тьму",
         "EquipAffixID": 113502,
         "Extra": [],
         "Story": 193502,
@@ -7540,8 +7540,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13501",
-        "Name": "Staff of Homa",
-        "Desc": "A \"firewood staff\" that was once used in ancient and long-lost rituals.",
+        "Name": "Посох Хомы",
+        "Desc": "Алый посох, использовавшийся в давно утраченном древнем ритуале.",
         "Type": 4,
         "Rank": 5,
         "Icons": [
@@ -7564,7 +7564,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Reckless Cinnabar",
+        "EquipAffixName": "Безрассудная бабочка",
         "EquipAffixID": 113501,
         "Extra": [],
         "Story": 193501,
@@ -7573,8 +7573,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13427",
-        "Name": "Prospector's Drill",
-        "Desc": "A long-handled drill that you can rarely find nowadays. It was often used in delving and in carving stones.",
+        "Name": "Бур рудоискателя",
+        "Desc": "Длинный бур, который в наше время нигде не найти. Его часто использовали для поиска ценных руд и резьбе по камню.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7597,7 +7597,7 @@ var _WeaponConfig = [
             112094,
             112085
         ],
-        "EquipAffixName": "Masons' Ditty",
+        "EquipAffixName": "Запевка каменщиков",
         "EquipAffixID": 113427,
         "Extra": [],
         "Story": 193427,
@@ -7606,8 +7606,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13426",
-        "Name": "Dialogues of the Desert Sages",
-        "Desc": "A caduceus symbolizing the glory of alchemy, made from special alloys to match its special status. It is exceedingly rigid and heavy, and would probably hurt pretty bad if used as a cudgel.",
+        "Name": "Диалог пустынных мудрецов",
+        "Desc": "Символизирующий славу алхимии кадуцей, который ввиду своего особого статуса был изготовлен из особого сплава. Удары этим чрезвычайно жёстким и неимоверно тяжёлым жезлом несомненно очень болезненны.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7630,7 +7630,7 @@ var _WeaponConfig = [
             112097,
             112055
         ],
-        "EquipAffixName": "Principle of Equilibrium",
+        "EquipAffixName": "Принцип равновесия",
         "EquipAffixID": 113426,
         "Extra": [],
         "Story": 193426,
@@ -7639,8 +7639,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13425",
-        "Name": "Rightful Reward",
-        "Desc": "A sharp spear. Only its tip remains freshly bloodstained.",
+        "Name": "Справедливая награда",
+        "Desc": "Острое копьё. Наконечник его обагрён свежей кровью.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7663,7 +7663,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "Tip of the Spear",
+        "EquipAffixName": "Остриё копья",
         "EquipAffixID": 113425,
         "Extra": [],
         "Story": 193425,
@@ -7672,8 +7672,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13424",
-        "Name": "Ballad of the Fjords",
-        "Desc": "A polearm used by those seeking to catch fish in the tundra. It lets none escape.",
+        "Name": "Баллада фьордов",
+        "Desc": "Древковое оружие рыбаков ледяной пустыни. Теперь от вас не уйдёт никакая добыча.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7696,7 +7696,7 @@ var _WeaponConfig = [
             112079,
             112040
         ],
-        "EquipAffixName": "Tales of the Tundra",
+        "EquipAffixName": "Истории тундры",
         "EquipAffixID": 113424,
         "Extra": [],
         "Story": 193424,
@@ -7705,8 +7705,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13419",
-        "Name": "Missive Windspear",
-        "Desc": "A beacon that shows the direction of the wind. Not every idyll carried on the breeze remains a gentle thing...",
+        "Name": "Копьё послания ветров",
+        "Desc": "Штандарт, указующий путь ветру. Не всегда идиллия ветров остаётся такой же нежной, как и в начале...",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7729,7 +7729,7 @@ var _WeaponConfig = [
             112019,
             112004
         ],
-        "EquipAffixName": "The Wind Unattained",
+        "EquipAffixName": "Недошедший ветер",
         "EquipAffixID": 113419,
         "Extra": [],
         "Story": 193419,
@@ -7738,8 +7738,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13417",
-        "Name": "Moonpiercer",
-        "Desc": "A weapon you obtained from an Aranara tale. It is shaped like a giant arrow and can be used as a spear.",
+        "Name": "Пронзающий луну",
+        "Desc": "Оружие, полученное из истории аранар. Оно приняло форму гигантской стрелы и может использоваться в качестве копья.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7762,7 +7762,7 @@ var _WeaponConfig = [
             112070,
             112034
         ],
-        "EquipAffixName": "Stillwood Moonshadow",
+        "EquipAffixName": "Лунные тени чащобы",
         "EquipAffixID": 113417,
         "Extra": [],
         "Story": 193417,
@@ -7771,8 +7771,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13416",
-        "Name": "Wavebreaker's Fin",
-        "Desc": "A naginata forged from luminescent material deep in the ocean depths. It was once the possession of the tengu race.",
+        "Name": "Режущий волны плавник",
+        "Desc": "Нагината из сверкающего материала с морского дна. Когда-то принадлежала народу тэнгу.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7795,7 +7795,7 @@ var _WeaponConfig = [
             112058,
             112046
         ],
-        "EquipAffixName": "Watatsumi Wavewalker",
+        "EquipAffixName": "Укротитель волн Ватацуми",
         "EquipAffixID": 113416,
         "Extra": [],
         "Story": 193416,
@@ -7804,8 +7804,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13415",
-        "Name": "\"The Catch\"",
-        "Desc": "In the distant past, this was the beloved spear of a famed Inazuman bandit.",
+        "Name": "«Улов»",
+        "Desc": "В далёком прошлом это копьё принадлежало знаменитому инадзумскому разбойнику.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7828,7 +7828,7 @@ var _WeaponConfig = [
             112049,
             112055
         ],
-        "EquipAffixName": "Shanty",
+        "EquipAffixName": "Песня матроса",
         "EquipAffixID": 113415,
         "Extra": [],
         "Story": 193415,
@@ -7837,8 +7837,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13414",
-        "Name": "Kitain Cross Spear",
-        "Desc": "A special lance that was once used by a famed warrior who guarded the Tatarigami on Yashiori Island.",
+        "Name": "Крест-копьё Китаин",
+        "Desc": "Копьё, что раньше принадлежало прославленному воину, который охранял Татаригами на острове Ясиори.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7861,7 +7861,7 @@ var _WeaponConfig = [
             112049,
             112037
         ],
-        "EquipAffixName": "Samurai Conduct",
+        "EquipAffixName": "Мастерство самурая",
         "EquipAffixID": 113414,
         "Extra": [],
         "Story": 193414,
@@ -7870,8 +7870,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13409",
-        "Name": "Dragonspine Spear",
-        "Desc": "A spear created from the fang of a dragon. It is oddly warm to the touch.",
+        "Name": "Копьё Драконьего хребта",
+        "Desc": "Копьё из драконьих клыков. От него исходит необычное тепло.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7894,7 +7894,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "Frost Burial",
+        "EquipAffixName": "Морозное погребение",
         "EquipAffixID": 113409,
         "Extra": [],
         "Story": 193409,
@@ -7903,8 +7903,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13408",
-        "Name": "Royal Spear",
-        "Desc": "This polearm was once cherished by a member of the old nobility that governed Mondstadt long ago. Although it has never seen the light of day, it is still incomparably sharp.",
+        "Name": "Королевское копьё",
+        "Desc": "Некогда это копьё было любимым оружием одного мондштадтского аристократа. Хотя оно никогда не видело солнечного света, это копьё и поныне остро.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7927,7 +7927,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "Focus",
+        "EquipAffixName": "Сосредоточенный",
         "EquipAffixID": 113408,
         "Extra": [],
         "Story": 193408,
@@ -7936,8 +7936,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13407",
-        "Name": "Favonius Lance",
-        "Desc": "A polearm made in the style of the Knights of Favonius. Its shaft is straight, and its tip flows lightly like the wind.",
+        "Name": "Копьё Фавония",
+        "Desc": "Копьё, состоящее на вооружении рыцарей Ордо Фавониус. Лёгкий ветерок ласкает направленный в небеса наконечник.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7960,7 +7960,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "Windfall",
+        "EquipAffixName": "Дружественный бриз",
         "EquipAffixID": 113407,
         "Extra": [],
         "Story": 193407,
@@ -7969,8 +7969,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13406",
-        "Name": "Lithic Spear",
-        "Desc": "A spear forged from the rocks of the Guyun Stone Forest. Its hardness knows no equal.",
+        "Name": "Каменное копьё",
+        "Desc": "Копьё тонкой работы, выточенное из утёсов каменного леса Гуюнь. На свете нет ничего твёрже, чем его наконечник.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -7993,7 +7993,7 @@ var _WeaponConfig = [
             112043,
             112013
         ],
-        "EquipAffixName": "Lithic Axiom: Unity",
+        "EquipAffixName": "Наставления камня: Единство",
         "EquipAffixID": 113406,
         "Extra": [],
         "Story": 193406,
@@ -8002,8 +8002,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13405",
-        "Name": "Deathmatch",
-        "Desc": "A sharp crimson polearm that was once a gladiator's priceless treasure. Its awl has been stained by the blood of countless beasts and men.",
+        "Name": "Смертельный бой",
+        "Desc": "Один гладиатор очень дорожил этим копьём. Остриё его познало кровь бесчисленного множества людей и тварей.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8026,7 +8026,7 @@ var _WeaponConfig = [
             112022,
             112040
         ],
-        "EquipAffixName": "Gladiator",
+        "EquipAffixName": "Гладиатор",
         "EquipAffixID": 113405,
         "Extra": [],
         "Story": 193405,
@@ -8035,8 +8035,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13404",
-        "Name": "Blackcliff Pole",
-        "Desc": "A weapon made of blackcliff and aerosiderite. There is a dark crimson glow on its cold black sheen.",
+        "Name": "Черногорская пика",
+        "Desc": "Оружие, сделанное из чёрного камня и метеоритного железа. Его холодный клинок отливает кроваво-красным цветом.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8059,7 +8059,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "Press the Advantage",
+        "EquipAffixName": "Преследование побеждённых",
         "EquipAffixID": 113404,
         "Extra": [],
         "Story": 193404,
@@ -8068,8 +8068,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13403",
-        "Name": "Crescent Pike",
-        "Desc": "An exotic weapon with an extremely long blade on the top and a crescent blade at the bottom. It found its way into Liyue through foreign traders. With practice, it can deal heavy damage.",
+        "Name": "Пика полумесяца",
+        "Desc": "Экзотичное оружие с длинным лезвием на одном конце и полукруглым лезвием на другом. Попало в Ли Юэ благодаря иностранным торговцам. В умелых руках может наносить огромный урон.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8092,7 +8092,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "Infusion Needle",
+        "EquipAffixName": "Заряженная игла",
         "EquipAffixID": 113403,
         "Extra": [],
         "Story": 193403,
@@ -8101,8 +8101,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13402",
-        "Name": "Prototype Starglitter",
-        "Desc": "A hooked spear discovered hidden away in the Blackcliff Forge. The glimmers along the sharp edge are like stars in the night.",
+        "Name": "Прототип: Звёздный блеск",
+        "Desc": "Древнее копьё, обнаруженное в кузнице Черногорья. Самоцветы на лезвии этого копья сверкают, словно звёзды в ночном небе.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8125,7 +8125,7 @@ var _WeaponConfig = [
             112043,
             112007
         ],
-        "EquipAffixName": "Magic Affinity",
+        "EquipAffixName": "Влечение магии",
         "EquipAffixID": 113402,
         "Extra": [],
         "Story": 193402,
@@ -8134,8 +8134,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13401",
-        "Name": "Dragon's Bane",
-        "Desc": "A polearm decorated with an entwining golden dragon. Light and sharp, this weapon may very well kill dragons with ease.",
+        "Name": "Гроза драконов",
+        "Desc": "Копьё, декорированное извивающимся золотым драконом. Будучи лёгким и острым, это копьё может с лёгкостью убить дракона.",
         "Type": 4,
         "Rank": 4,
         "Icons": [
@@ -8158,7 +8158,7 @@ var _WeaponConfig = [
             112028,
             112010
         ],
-        "EquipAffixName": "Bane of Flame and Water",
+        "EquipAffixName": "Погибель пламени и воды",
         "EquipAffixID": 113401,
         "Extra": [],
         "Story": 193401,
@@ -8167,8 +8167,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13304",
-        "Name": "The Flagstaff",
-        "Desc": "Reserve",
+        "Name": "Флагшток",
+        "Desc": "Зарезервировано",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8191,7 +8191,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "TBD",
+        "EquipAffixName": "Не утверждено",
         "EquipAffixID": 113304,
         "Extra": [],
         "Story": 193304,
@@ -8200,8 +8200,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13303",
-        "Name": "Black Tassel",
-        "Desc": "An exceptionally powerful polearm that also offers a simple but elegant solution to the issue of the easily stained white tassel.",
+        "Name": "Чёрная кисть",
+        "Desc": "Простое решение проблемы Белой кисти, которую чересчур легко запачкать.",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8224,7 +8224,7 @@ var _WeaponConfig = [
             112043,
             112013
         ],
-        "EquipAffixName": "Bane of the Soft",
+        "EquipAffixName": "Бич мягкотелых",
         "EquipAffixID": 113303,
         "Extra": [],
         "Story": 193303,
@@ -8233,8 +8233,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13302",
-        "Name": "Halberd",
-        "Desc": "A polearm with an axe blade mounted on top that can deal quite a lot of damage. It's favored by the Millelith officers.",
+        "Name": "Алебарда Миллелита",
+        "Desc": "Длинное древко с прикреплённым лезвием на одном конце. Любимое оружие офицеров Миллелита.",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8257,7 +8257,7 @@ var _WeaponConfig = [
             112028,
             112040
         ],
-        "EquipAffixName": "Heavy",
+        "EquipAffixName": "Сокрушающий удар",
         "EquipAffixID": 113302,
         "Extra": [],
         "Story": 193302,
@@ -8266,8 +8266,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "13301",
-        "Name": "White Tassel",
-        "Desc": "A standard-issue weapon of the Millelith soldiers. It has a sturdy shaft and sharp spearhead. It's a reliable weapon.",
+        "Name": "Белая кисть",
+        "Desc": "Стандартное вооружение Миллелитов. Имеет крепкое древко и острый наконечник.",
         "Type": 4,
         "Rank": 3,
         "Icons": [
@@ -8290,7 +8290,7 @@ var _WeaponConfig = [
             112031,
             112034
         ],
-        "EquipAffixName": "Sharp",
+        "EquipAffixName": "Зоркий",
         "EquipAffixID": 113301,
         "Extra": [],
         "Story": 193301,
@@ -8299,8 +8299,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12512",
-        "Name": "Verdict",
-        "Desc": "A weapon once used by a young maiden who forsook her family name, stained with the blood of enemies and loved ones both.",
+        "Name": "Вердикт",
+        "Desc": "Когда-то этот клинок был оружием благородной девы, отказавшейся от своего рода. Запятнан кровью врагов и близких людей.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8323,7 +8323,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "Many Oaths of Dawn and Dusk",
+        "EquipAffixName": "Клятвы рассветов и сумерек",
         "EquipAffixID": 112512,
         "Extra": [],
         "Story": 192512,
@@ -8332,8 +8332,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12511",
-        "Name": "Beacon of the Reed Sea",
-        "Desc": "A large, flat-tipped sword designed in to fit as the weapon of an ancient king or some ceremonial instrument.",
+        "Name": "Маяк тростникового моря",
+        "Desc": "Древний меч с закруглённым остриём. Похоже, это оружие принадлежало королю и использовалось в неких ритуалах.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8356,7 +8356,7 @@ var _WeaponConfig = [
             112076,
             112067
         ],
-        "EquipAffixName": "Desert Watch",
+        "EquipAffixName": "Пустынный дозор",
         "EquipAffixID": 112511,
         "Extra": [],
         "Story": 192511,
@@ -8365,8 +8365,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12510",
-        "Name": "Redhorn Stonethresher",
-        "Desc": "According to its previous owner, this weapon is the \"Mighty Redhorn Stoic Stonethreshing Gilded Goldcrushing Lion Lord\" that can send any monster packing with its tail between its legs.",
+        "Name": "Краснорогий камнеруб",
+        "Desc": "По словам его предыдущего владельца, это «Могучее золочёное краснорогое орудие Короля Львов, разрубающее камни и разрезающее золото» может обратить в бегство любого монстра.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8389,7 +8389,7 @@ var _WeaponConfig = [
             112058,
             112046
         ],
-        "EquipAffixName": "Gokadaiou Otogibanashi",
+        "EquipAffixName": "Гокадайо Отогибанаси",
         "EquipAffixID": 112510,
         "Extra": [],
         "Story": 192510,
@@ -8398,8 +8398,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12504",
-        "Name": "The Unforged",
-        "Desc": "Capable of driving away evil spirits and wicked people alike, this edgeless claymore seems to possess divine might.",
+        "Name": "Некованый",
+        "Desc": "Двуручный меч без острия, способный изгонять нечистую силу и карать предателей. Он будто наделён божественной силой.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8422,7 +8422,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "Golden Majesty",
+        "EquipAffixName": "Золочёное величество",
         "EquipAffixID": 112504,
         "Extra": [],
         "Story": 192504,
@@ -8431,8 +8431,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12503",
-        "Name": "Song of Broken Pines",
-        "Desc": "A greatsword as light as the sigh of grass in the breeze, yet as merciless to the corrupt as a typhoon.",
+        "Name": "Песнь разбитых сосен",
+        "Desc": "Двуручный меч. Лёгкий, словно ласкающий траву ветерок, но готов сокрушающим ураганом обрушиться на зло.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8455,7 +8455,7 @@ var _WeaponConfig = [
             112016,
             112007
         ],
-        "EquipAffixName": "Rebel's Banner-Hymn",
+        "EquipAffixName": "Гимн мятежников",
         "EquipAffixID": 112503,
         "Extra": [],
         "Story": 192503,
@@ -8464,8 +8464,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12502",
-        "Name": "Wolf's Gravestone",
-        "Desc": "A longsword used by the Wolf Knight. Originally just a heavy sheet of iron given to the knight by a blacksmith from the city, it became endowed with legendary power owing to his friendship with the wolves.",
+        "Name": "Волчья погибель",
+        "Desc": "Двуручный меч рыцаря Ордо Бореалис. Изначально это был просто лист металла из лавки кузнеца. Однако он был наделён легендарной силой в знак дружбы между кузнецом и волками.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8488,7 +8488,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "Wolfish Tracker",
+        "EquipAffixName": "Волк-охотник",
         "EquipAffixID": 112502,
         "Extra": [],
         "Story": 192502,
@@ -8497,8 +8497,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12501",
-        "Name": "Skyward Pride",
-        "Desc": "A claymore that symbolizes the pride of Dvalin soaring through the skies. When swung, it emits a deep hum as the full force of Dvalin's command of the sky and the wind is unleashed.",
+        "Name": "Небесное величие",
+        "Desc": "Двуручный меч, символ власти Двалина над небесами. Дыхание дракона питает его силой небес и ветров.",
         "Type": 2,
         "Rank": 5,
         "Icons": [
@@ -8521,7 +8521,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Sky-ripping Dragon Spine",
+        "EquipAffixName": "Дракон, пронзивший небо",
         "EquipAffixID": 112501,
         "Extra": [],
         "Story": 192501,
@@ -8530,8 +8530,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12427",
-        "Name": "Portable Power Saw",
-        "Desc": "An old-school power saw that you can rarely find nowadays. It was once a cutting tool trusted by workers all around.",
+        "Name": "Переносная мотопила",
+        "Desc": "Мотопила старого образца, которую в наше время нигде не найти. Когда-то на этот инструмент полагались все рабочие.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8554,7 +8554,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "Sea Shanty",
+        "EquipAffixName": "Матросская песня",
         "EquipAffixID": 112427,
         "Extra": [],
         "Story": 192427,
@@ -8563,8 +8563,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12426",
-        "Name": "\"Ultimate Overlord's Mega Magic Sword\"",
-        "Desc": "A magical sword that can only be wielded by the ultimate overlord who rules the seas. As it has been made with special water-resistant materials, it will not get ruined by water damage even after being immersed. Why, one might even call it invincible!",
+        "Name": "«Магический супермеч высшего владыки»",
+        "Desc": "Магический супермеч, который может использовать только высший владыка, покоривший моря и океаны. Он сделан из особого водонепроницаемого материала, потому его можно использовать даже под водой. Выходит, он неуязвимый? Можно сказать и так!",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8587,7 +8587,7 @@ var _WeaponConfig = [
             112094,
             112085
         ],
-        "EquipAffixName": "Melussistance!",
+        "EquipAffixName": "Мы верим в тебя!",
         "EquipAffixID": 112426,
         "Extra": [],
         "Story": 192426,
@@ -8596,8 +8596,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12425",
-        "Name": "Tidal Shadow",
-        "Desc": "An exquisitely-crafted, standard-model sword forged for the high-ranking officers and flagship captains of Fontaine's old navy.",
+        "Name": "Тень волны",
+        "Desc": "Стандартный клинок изящной формы, изготавливаемый специально для старших офицеров и капитанов флагманских кораблей старого морского флота Фонтейна.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8620,7 +8620,7 @@ var _WeaponConfig = [
             112091,
             112085
         ],
-        "EquipAffixName": "White Cruising Wave",
+        "EquipAffixName": "Надвигающаяся белая волна",
         "EquipAffixID": 112425,
         "Extra": [],
         "Story": 192425,
@@ -8629,8 +8629,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12424",
-        "Name": "Talking Stick",
-        "Desc": "Most people will find this obsidian-inlaid club quite convincing indeed.",
+        "Name": "Говорящая палица",
+        "Desc": "Что может быть убедительнее весомых доводов? Только тяжёлая дубина, инкрустированная обсидианом.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8653,7 +8653,7 @@ var _WeaponConfig = [
             112076,
             112004
         ],
-        "EquipAffixName": "\"The Silver Tongue\"",
+        "EquipAffixName": "«Острый язык»",
         "EquipAffixID": 112424,
         "Extra": [],
         "Story": 192424,
@@ -8662,8 +8662,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12418",
-        "Name": "Mailed Flower",
-        "Desc": "A graceful and elegant greatsword that is decorated with flowers and ribbons.",
+        "Name": "Цветок в латах",
+        "Desc": "Изящный двуручный меч, украшенный цветами и лентами.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8686,7 +8686,7 @@ var _WeaponConfig = [
             112076,
             112055
         ],
-        "EquipAffixName": "Whispers of Wind and Flower",
+        "EquipAffixName": "Тайный язык ветра и цветов",
         "EquipAffixID": 112418,
         "Extra": [],
         "Story": 192418,
@@ -8695,8 +8695,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12417",
-        "Name": "Forest Regalia",
-        "Desc": "A weapon you obtained from an Aranara tale. It has taken on the shape of a greatsword that shall cut down the foes of the forest.",
+        "Name": "Регалия леса",
+        "Desc": "Оружие, полученное из истории аранар. Оно приняло форму двуручного меча, который способен пронзать врагов леса.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8719,7 +8719,7 @@ var _WeaponConfig = [
             112070,
             112067
         ],
-        "EquipAffixName": "Forest Sanctuary",
+        "EquipAffixName": "Благословение чащи",
         "EquipAffixID": 112417,
         "Extra": [],
         "Story": 192417,
@@ -8728,8 +8728,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12416",
-        "Name": "Akuoumaru",
-        "Desc": "The beloved sword of the legendary \"Akuou.\" The blade is huge and majestic, but is surprisingly easy to wield.",
+        "Name": "Акуомару",
+        "Desc": "Любимый меч Акуо - «злого тирана». Лезвие его огромно и величественно, но вопреки ожиданиям, в руке меч очень лёгок.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8752,7 +8752,7 @@ var _WeaponConfig = [
             112058,
             112046
         ],
-        "EquipAffixName": "Watatsumi Wavewalker",
+        "EquipAffixName": "Укротитель волн Ватацуми",
         "EquipAffixID": 112416,
         "Extra": [],
         "Story": 192416,
@@ -8761,8 +8761,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12415",
-        "Name": "Makhaira Aquamarine",
-        "Desc": "An ancient greatsword that gleams like the waters themselves. A thousand years of sand erosion has not dulled its unnaturally sharp edge one bit.",
+        "Name": "Аквамарин Махайры",
+        "Desc": "Древний двуручный меч, отливающий мерцанием волн. Его лезвие осталось исключительно острым даже после тысячелетий, проведённых в песках.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8785,7 +8785,7 @@ var _WeaponConfig = [
             112070,
             112037
         ],
-        "EquipAffixName": "Desert Pavilion",
+        "EquipAffixName": "Чертоги в пустыне",
         "EquipAffixID": 112415,
         "Extra": [],
         "Story": 192415,
@@ -8794,8 +8794,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12414",
-        "Name": "Katsuragikiri Nagamasa",
-        "Desc": "A blade that was once made in Tatarasuna. Heavy and tough.",
+        "Name": "Кацурагикири Нагамаса",
+        "Desc": "Клинок, выкованный в Татарасуне. Тяжёлый и прочный.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8818,7 +8818,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "Samurai Conduct",
+        "EquipAffixName": "Мастерство самурая",
         "EquipAffixID": 112414,
         "Extra": [],
         "Story": 192414,
@@ -8827,8 +8827,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12412",
-        "Name": "Luxurious Sea-Lord",
-        "Desc": "The great king of the ocean. Having been air-dried, it makes for a fine weapon as well as emergency sustenance.",
+        "Name": "Благодатный владыка вод",
+        "Desc": "Великий владыка океана. После просушки становится отличным оружием или аварийным пайком.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8851,7 +8851,7 @@ var _WeaponConfig = [
             112043,
             112004
         ],
-        "EquipAffixName": "Oceanic Victory",
+        "EquipAffixName": "Победа океана",
         "EquipAffixID": 112412,
         "Extra": [],
         "Story": 192412,
@@ -8860,8 +8860,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12411",
-        "Name": "Snow-Tombed Starsilver",
-        "Desc": "An ancient greatsword that was stored between frescoes. Forged from Starsilver, it has the power to cleave through ice and snow.",
+        "Name": "Заснеженное звёздное серебро",
+        "Desc": "Древний меч, сохранившийся среди настенных фресок. Он сделан из звёздного серебра и обладает силой, способной расколоть самый твёрдый лёд.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8884,7 +8884,7 @@ var _WeaponConfig = [
             112016,
             112004
         ],
-        "EquipAffixName": "Frost Burial",
+        "EquipAffixName": "Морозное погребение",
         "EquipAffixID": 112411,
         "Extra": [],
         "Story": 192411,
@@ -8893,8 +8893,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12410",
-        "Name": "Lithic Blade",
-        "Desc": "A greatsword carved and chiseled from the very bedrock of Liyue.",
+        "Name": "Каменный меч",
+        "Desc": "Массивный двуручный меч, вырубленный из каменного основания Ли Юэ.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8917,7 +8917,7 @@ var _WeaponConfig = [
             112031,
             112013
         ],
-        "EquipAffixName": "Lithic Axiom: Unity",
+        "EquipAffixName": "Наставления камня: Единство",
         "EquipAffixID": 112410,
         "Extra": [],
         "Story": 192410,
@@ -8926,8 +8926,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12409",
-        "Name": "Serpent Spine",
-        "Desc": "A rare weapon whose origin is the ancient ocean. One can hear the sound of the ageless waves as one swings it.",
+        "Name": "Меч драконьей кости",
+        "Desc": "Редкое оружие, произошедшее из древнего океана. Взмахните им, чтобы услышать шум вечных волн.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8950,7 +8950,7 @@ var _WeaponConfig = [
             112043,
             112040
         ],
-        "EquipAffixName": "Wavesplitter",
+        "EquipAffixName": "Рассекающий волны",
         "EquipAffixID": 112409,
         "Extra": [],
         "Story": 192409,
@@ -8959,8 +8959,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12408",
-        "Name": "Blackcliff Slasher",
-        "Desc": "An extremely sturdy greatsword from the Blackcliff Forge. It has a dark crimson color from the blade to pommel.",
+        "Name": "Черногорская бритва",
+        "Desc": "Крепкий двуручный меч из кузницы Черногорья. Лезвие отливает зловещим красным цветом.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -8983,7 +8983,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "Press the Advantage",
+        "EquipAffixName": "Преследование побеждённых",
         "EquipAffixID": 112408,
         "Extra": [],
         "Story": 192408,
@@ -8992,8 +8992,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12407",
-        "Name": "Whiteblind",
-        "Desc": "An exotic sword with one section of the blade left blunt. It made its way into Liyue via the hands of foreign traders. Incredibly powerful in the hands of someone who knows how to use it.",
+        "Name": "Белая тень",
+        "Desc": "Экзотичный меч с тупой секцией на лезвии, который оказался в Ли Юэ благодаря иностранным торговцам. Невероятно мощный в руках того, кто знает, как им пользоваться.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9016,7 +9016,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "Infusion Blade",
+        "EquipAffixName": "Заряженное лезвие",
         "EquipAffixID": 112407,
         "Extra": [],
         "Story": 192407,
@@ -9025,8 +9025,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12406",
-        "Name": "Prototype Archaic",
-        "Desc": "An ancient greatsword discovered in the Blackcliff Forge. It swings with such an immense force that one feels it could cut straight through reality itself.",
+        "Name": "Прототип: Архаичный",
+        "Desc": "Древний двуручный меч, обнаруженный в кузнице Черногорья. Он производит впечатление меча, который может разрубить пополам саму реальность.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9049,7 +9049,7 @@ var _WeaponConfig = [
             112043,
             112007
         ],
-        "EquipAffixName": "Crush",
+        "EquipAffixName": "Громила",
         "EquipAffixID": 112406,
         "Extra": [],
         "Story": 192406,
@@ -9058,8 +9058,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12405",
-        "Name": "Rainslasher",
-        "Desc": "A fluorescent greatsword with no sharp edge that crushes enemies with brute force and raw power.",
+        "Name": "Дождерез",
+        "Desc": "Светящийся двуручный меч с затупленным остриём, который неистово крушит врагов своей массой.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9082,7 +9082,7 @@ var _WeaponConfig = [
             112028,
             112010
         ],
-        "EquipAffixName": "Bane of Storm and Tide",
+        "EquipAffixName": "Погибель бури и волны",
         "EquipAffixID": 112405,
         "Extra": [],
         "Story": 192405,
@@ -9091,8 +9091,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12404",
-        "Name": "Royal Greatsword",
-        "Desc": "An old greatsword that belonged to the erstwhile rulers of Mondstadt. It is made from the finest-quality materials and has stood the test of time. A weapon for use by the nobility only.",
+        "Name": "Королевский двуручный меч",
+        "Desc": "Старинный меч, который носили с собой древние правители Мондштадта. Выкован из материалов высочайшего качества, которые позволили ему выстоять испытание временем. Боевой меч знати, и никого больше.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9115,7 +9115,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "Focus",
+        "EquipAffixName": "Сосредоточенный",
         "EquipAffixID": 112404,
         "Extra": [],
         "Story": 192404,
@@ -9124,8 +9124,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12403",
-        "Name": "Sacrificial Greatsword",
-        "Desc": "A ceremonial greatsword that has become petrified over time. The trinkets on it are still visible. It grants the wielder the power to withstand the winds of time.",
+        "Name": "Церемониальный двуручный меч",
+        "Desc": "Декоративный церемониальный двуручный меч, со временем покрывшийся камнем, но украшения на нём всё ещё можно разобрать. Позволяет владельцу выстоять под суровостью песков времени.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9148,7 +9148,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "Composed",
+        "EquipAffixName": "Безмятежный",
         "EquipAffixID": 112403,
         "Extra": [],
         "Story": 192403,
@@ -9157,8 +9157,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12402",
-        "Name": "The Bell",
-        "Desc": "A heavy greatsword. A clock is embedded within it, though its internal mechanisms have long been damaged.",
+        "Name": "Меч-колокол",
+        "Desc": "Тяжёлый двуручный меч со встроенными часами, механизмы которых уже давно изношены.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9181,7 +9181,7 @@ var _WeaponConfig = [
             112016,
             112040
         ],
-        "EquipAffixName": "Rebellious Guardian",
+        "EquipAffixName": "Бунтарский защитник",
         "EquipAffixID": 112402,
         "Extra": [],
         "Story": 192402,
@@ -9190,8 +9190,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12401",
-        "Name": "Favonius Greatsword",
-        "Desc": "A heavy ceremonial sword of the Knights of Favonius. It channels elemental power easily and is highly destructive.",
+        "Name": "Двуручный меч Фавония",
+        "Desc": "Тяжёлый церемониальный меч Ордо Фавониус. С лёгкостью направляет элементальную энергию и обладает высокой разрушительной силой.",
         "Type": 2,
         "Rank": 4,
         "Icons": [
@@ -9214,7 +9214,7 @@ var _WeaponConfig = [
             112025,
             112034
         ],
-        "EquipAffixName": "Windfall",
+        "EquipAffixName": "Дружественный бриз",
         "EquipAffixID": 112401,
         "Extra": [],
         "Story": 192401,
@@ -9223,8 +9223,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12306",
-        "Name": "Skyrider Greatsword",
-        "Desc": "A reliable steel sword. The legendary Skyrider once tried to ride it as a flying sword... for the second time.",
+        "Name": "Большой меч небесного всадника",
+        "Desc": "Надёжный стальной меч. Однажды некто пытался заставить его летать... снова.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9247,7 +9247,7 @@ var _WeaponConfig = [
             112043,
             112037
         ],
-        "EquipAffixName": "Courage",
+        "EquipAffixName": "Храбрый",
         "EquipAffixID": 112306,
         "Extra": [],
         "Story": 192306,
@@ -9256,8 +9256,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12305",
-        "Name": "Debate Club",
-        "Desc": "A handy club made of fine steel. The most persuasive line of reasoning in any debater's arsenal.",
+        "Name": "Дубина переговоров",
+        "Desc": "Удобная дубина, сделанная из качественной стали. Фундамент «рационального убеждения».",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9280,7 +9280,7 @@ var _WeaponConfig = [
             112028,
             112007
         ],
-        "EquipAffixName": "Blunt Conclusion",
+        "EquipAffixName": "Говори как есть",
         "EquipAffixID": 112305,
         "Extra": [],
         "Story": 192305,
@@ -9289,8 +9289,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12304",
-        "Name": "Quartz",
-        "Desc": "A simple but heavy greatsword made of polished black quartz with a golden gilt. It has an air of elegance and dignity about it.",
+        "Name": "Кварц",
+        "Desc": "Довольно простой и тяжёлый двуручный меч, сделанный из полированного чёрного кварца с небольшой позолотой. Показывает элегантность и достоинство владельца.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9313,7 +9313,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "Residual Heat",
+        "EquipAffixName": "Остаточное тепло",
         "EquipAffixID": 112304,
         "Extra": [],
         "Story": 192304,
@@ -9322,8 +9322,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12303",
-        "Name": "White Iron Greatsword",
-        "Desc": "A claymore made from white iron. Lightweight without compromising on power. Effective even when wielded by one of average strength, it is extremely deadly in the hands of a physically stronger wielder.",
+        "Name": "Меч из белого железа",
+        "Desc": "Двуручный меч, выкованный из белого железа. Такой материал делает его одновременно сильным и лёгким. Подходит даже для человека среднего телосложения, однако его мощь всё же растёт с силой владельца.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9346,7 +9346,7 @@ var _WeaponConfig = [
             112025,
             112004
         ],
-        "EquipAffixName": "Cull the Weak",
+        "EquipAffixName": "Жатва",
         "EquipAffixID": 112303,
         "Extra": [],
         "Story": 192303,
@@ -9355,8 +9355,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12302",
-        "Name": "Bloodtainted Greatsword",
-        "Desc": "A steel sword that is said to have been coated with dragon blood, rendering it invulnerable to damage. This effect is not extended to its wielder, however.",
+        "Name": "Меч драконьей крови",
+        "Desc": "Стальной меч, по легенде запятнанный кровью дракона, что делает его невосприимчивым к повреждениям. Однако это свойство не распространяется на его владельца.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9379,7 +9379,7 @@ var _WeaponConfig = [
             112022,
             112013
         ],
-        "EquipAffixName": "Bane of Fire and Thunder",
+        "EquipAffixName": "Погибель огня и грома",
         "EquipAffixID": 112302,
         "Extra": [],
         "Story": 192302,
@@ -9388,8 +9388,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "12301",
-        "Name": "Ferrous Shadow",
-        "Desc": "A replica of the famed sword of Arundolyn, the Lion of Light. Feel the power of a legendary hero as you hold this sword in your hand! Imagine yourself as the great warrior himself! Note: Daydreaming not recommended in live combat.",
+        "Name": "Металлическая тень",
+        "Desc": "Копия знаменитого меча Арундолина, Льва Света. Возьмите его в руки и почувствуйте силу легендарного героя! Внимание: много мечтать вредно для вашего здоровья.",
         "Type": 2,
         "Rank": 3,
         "Icons": [
@@ -9412,7 +9412,7 @@ var _WeaponConfig = [
             112016,
             112040
         ],
-        "EquipAffixName": "Unbending",
+        "EquipAffixName": "Непоколебимый",
         "EquipAffixID": 112301,
         "Extra": [],
         "Story": 192301,
@@ -9421,8 +9421,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11515",
-        "Name": "Absolution",
-        "Desc": "A rapier once wielded by a deceiver who had forsaken everything. In the past, it was primarily used as a tool when he had to disguise his identity.",
+        "Name": "Отпущение грехов",
+        "Desc": "Рапира, которая некогда принадлежала отрёкшемуся от всего и вся плуту и в основном служила ему инструментом для маскировки.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9445,7 +9445,7 @@ var _WeaponConfig = [
             112094,
             112085
         ],
-        "EquipAffixName": "Deathly Pact",
+        "EquipAffixName": "Пакт смерти",
         "EquipAffixID": 111515,
         "Extra": [],
         "Story": 191515,
@@ -9454,8 +9454,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11514",
-        "Name": "Uraku Misugiri",
-        "Desc": "This famous blade was once created by the hand of Urakusai, the renowned literatus. Legend has it that it has never cut any living creature in all these hundreds of years.",
+        "Name": "Ураку мисугири",
+        "Desc": "Знаменитый клинок, собственноручно выкованный прославленным литератором Уракусаем. Согласно легенде, за все эти столетия он не навредил ни единому живому существу.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9478,7 +9478,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "Brocade Bloom, Shrine Sword",
+        "EquipAffixName": "Парчовый цветок и меч святилища",
         "EquipAffixID": 111514,
         "Extra": [],
         "Story": 191514,
@@ -9487,8 +9487,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11513",
-        "Name": "Splendor of Tranquil Waters",
-        "Desc": "A scepter around which swirls pure water. In days long past, it once symbolized the highest authority over the seas.",
+        "Name": "Блеск тихих вод",
+        "Desc": "Скипетр, окружённый чистейшей водой. В былые времена он символизировал высочайшую власть над морями.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9511,7 +9511,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "Dawn and Dusk by the Lake",
+        "EquipAffixName": "Рассвет и закат у озера",
         "EquipAffixID": 111513,
         "Extra": [],
         "Story": 191513,
@@ -9520,8 +9520,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11512",
-        "Name": "Light of Foliar Incision",
-        "Desc": "This gilded blade was made using precious white branches. It was once used to destroy countless poisons that infested the forest.",
+        "Name": "Свет лиственного разреза",
+        "Desc": "Этот позолоченный клинок, выполненный из драгоценных белых ветвей, когда-то рассекал бесчисленные ядовитые пары, которые отравляли лес.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9544,7 +9544,7 @@ var _WeaponConfig = [
             112076,
             112067
         ],
-        "EquipAffixName": "Whitemoon Bristle",
+        "EquipAffixName": "Остриё белой луны",
         "EquipAffixID": 111512,
         "Extra": [],
         "Story": 191512,
@@ -9553,8 +9553,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11511",
-        "Name": "Key of Khaj-Nisut",
-        "Desc": "One of a paired set of scepters fashioned from obsidian. They say that this can be used as a key to open the gate to a paradise that lies at the end of the ocean of sand.",
+        "Name": "Ключ Хадж-нисут",
+        "Desc": "Один из пары обсидиановых скипетров. Согласно легенде, он открывает врата в рай, который сокрыт на краю песчаного моря.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9577,7 +9577,7 @@ var _WeaponConfig = [
             112073,
             112067
         ],
-        "EquipAffixName": "Sunken Song of the Sands",
+        "EquipAffixName": "Погребённая поэма дюн",
         "EquipAffixID": 111511,
         "Extra": [],
         "Story": 191511,
@@ -9586,8 +9586,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11510",
-        "Name": "Haran Geppaku Futsu",
-        "Desc": "A famed work by the Futsu line of smiths. The name \"Haran\" comes from the manner in which it resembles the violent, roiling waves.",
+        "Name": "Харан гэппаку фуцу",
+        "Desc": "Произведение искусства рода кузнецов Фуцу. «Харан» в названии связано со сходством клинка с неистовыми морскими валами.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9610,7 +9610,7 @@ var _WeaponConfig = [
             112019,
             112046
         ],
-        "EquipAffixName": "Honed Flow",
+        "EquipAffixName": "Поток клинков",
         "EquipAffixID": 111510,
         "Extra": [],
         "Story": 191510,
@@ -9619,8 +9619,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11509",
-        "Name": "Mistsplitter Reforged",
-        "Desc": "A sword that blazes with a fierce violet light. The name \"Reforged\" comes from it having been broken once before.",
+        "Name": "Рассекающий туман",
+        "Desc": "Меч, пылающий зловещим фиолетовым светом. Однажды он уже был сломан, но затем его выковали заново.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9643,7 +9643,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "Mistsplitter's Edge",
+        "EquipAffixName": "Лезвие рассекателя тумана",
         "EquipAffixID": 111509,
         "Extra": [],
         "Story": 191509,
@@ -9652,8 +9652,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11505",
-        "Name": "Primordial Jade Cutter",
-        "Desc": "A ceremonial sword masterfully carved from pure jade. There almost seems to be an audible sigh in the wind as it is swung.",
+        "Name": "Драгоценный омут",
+        "Desc": "Ритуальный меч, искусно вырезанный из чистейшего нефрита и покрытый изящными гравировками. Иногда кажется, что при взмахе им можно услышать тихий вздох ветра.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9676,7 +9676,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "Protector's Virtue",
+        "EquipAffixName": "Добродетель защитника",
         "EquipAffixID": 111505,
         "Extra": [],
         "Story": 191505,
@@ -9685,8 +9685,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11504",
-        "Name": "Summit Shaper",
-        "Desc": "A symbol of a legendary pact, this sharp blade once cut off the peak of a mountain.",
+        "Name": "Кромсатель пиков",
+        "Desc": "Говорят, этот клинок - символ легендарного контракта. Когда-то его острым лезвием была срезана вершина горы.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9709,7 +9709,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "Golden Majesty",
+        "EquipAffixName": "Золочёное величество",
         "EquipAffixID": 111504,
         "Extra": [],
         "Story": 191504,
@@ -9718,8 +9718,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11503",
-        "Name": "Freedom-Sworn",
-        "Desc": "A straight sword, azure as antediluvian song, and as keen as the oaths of freedom taken in the Land of Wind.",
+        "Name": "Клятва свободы",
+        "Desc": "Цвет этого меча напоминает о древних песнопениях, а его острота подобна словам данной в царстве ветров клятвы свободы.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9742,7 +9742,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "Revolutionary Chorale",
+        "EquipAffixName": "Песнь восстания",
         "EquipAffixID": 111503,
         "Extra": [],
         "Story": 191503,
@@ -9751,8 +9751,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11502",
-        "Name": "Skyward Blade",
-        "Desc": "The sword of a knight that symbolizes the restored honor of Dvalin. The blessings of the Anemo Archon rest on the fuller of the blade, imbuing the sword with the powers of the sky and the wind.",
+        "Name": "Небесный меч",
+        "Desc": "Меч рыцаря, символ вернувшего свою честь Двалина. Благословения Анемо Архонта питают его силой небес и ветров.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9775,7 +9775,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Sky-Piercing Fang",
+        "EquipAffixName": "Клык, пронзивший небеса",
         "EquipAffixID": 111502,
         "Extra": [],
         "Story": 191502,
@@ -9784,8 +9784,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11501",
-        "Name": "Aquila Favonia",
-        "Desc": "The soul of the Knights of Favonius. Millennia later, it still calls on the winds of swift justice to vanquish all evil — just like the last heroine who wielded it.",
+        "Name": "Меч Сокола",
+        "Desc": "Дух рыцарей Ордо Фавониус. Спустя века он всё ещё взывает к ветрам правосудия, чтобы наказать зло, словно героиня легенд, что была когда-то его владельцем.",
         "Type": 1,
         "Rank": 5,
         "Icons": [
@@ -9808,7 +9808,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "Falcon's Defiance",
+        "EquipAffixName": "Неповиновение Сокола",
         "EquipAffixID": 111501,
         "Extra": [],
         "Story": 191501,
@@ -9817,8 +9817,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11429",
-        "Name": "Sword of Narzissenkreuz",
-        "Desc": "A sacred blade indwelt with great enough reason and will to create and destroy a universe, or a dream.",
+        "Name": "Меч Нарциссенкрейца",
+        "Desc": "Священный клинок, наделённый достаточным разумом и волей, чтобы создать и разрушить вселенную или мечту.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9841,7 +9841,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "\"Holy Sword\"",
+        "EquipAffixName": "«Чудесный меч»",
         "EquipAffixID": 111429,
         "Extra": [],
         "Story": 0,
@@ -9850,8 +9850,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11428",
-        "Name": "Sword of Narzissenkreuz",
-        "Desc": "A sword whose power faded when the story ended. It will now embark upon a new journey with the power that remains within it, which commemorates a certain great dream.",
+        "Name": "Меч Нарциссенкрейца",
+        "Desc": "Меч, чья воля и сила угасла с концом его истории. Теперь он отправится в новое путешествие. Остатки силы в нём помнят великую мечту.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9874,7 +9874,7 @@ var _WeaponConfig = [
             112094,
             112082
         ],
-        "EquipAffixName": "Hero's Blade",
+        "EquipAffixName": "Меч героя",
         "EquipAffixID": 111428,
         "Extra": [],
         "Story": 191428,
@@ -9883,8 +9883,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11427",
-        "Name": "The Dockhand's Assistant",
-        "Desc": "A convenient cutting tool that you can rarely find nowadays. You can replace the blades as they are dulled by usage.",
+        "Name": "Верфь",
+        "Desc": "Удобный режущий инструмент, который в наше время нигде не найти. Затупившиеся лезвия можно заменить.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9907,7 +9907,7 @@ var _WeaponConfig = [
             112094,
             112082
         ],
-        "EquipAffixName": "Sea Shanty",
+        "EquipAffixName": "Матросская песня",
         "EquipAffixID": 111427,
         "Extra": [],
         "Story": 191427,
@@ -9916,8 +9916,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11426",
-        "Name": "Fleuve Cendre Ferryman",
-        "Desc": "A handy length of abandoned copper pipe that was once used as a weapon. It was famous — or infamous, depending — in some circles.",
+        "Name": "Перевозчик Флёв Сандр",
+        "Desc": "Выброшенный кусок медной трубы, который в прошлом использовался как оружие. Популярная в одних кругах, в других она снискала дурную славу.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9940,7 +9940,7 @@ var _WeaponConfig = [
             112088,
             112082
         ],
-        "EquipAffixName": "Ironbone",
+        "EquipAffixName": "Железная кость",
         "EquipAffixID": 111426,
         "Extra": [],
         "Story": 191426,
@@ -9949,8 +9949,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11425",
-        "Name": "Finale of the Deep",
-        "Desc": "This longsword is as silent as the mysterious ocean depths. It is even more ancient than its stylings might imply.",
+        "Name": "Грандиозный финал глубин",
+        "Desc": "Длинный меч, столь же загадочный и молчаливый, как и морские глубины. Куда более древний, чем можно заключить по его виду.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -9973,7 +9973,7 @@ var _WeaponConfig = [
             112088,
             112046
         ],
-        "EquipAffixName": "An End Sublime",
+        "EquipAffixName": "Финальное благородство",
         "EquipAffixID": 111425,
         "Extra": [],
         "Story": 191425,
@@ -9982,8 +9982,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11424",
-        "Name": "Wolf-Fang",
-        "Desc": "Legend has it that this longsword was once used by a wandering knight in the distant past.",
+        "Name": "Волчий клык",
+        "Desc": "Легендарный длинный меч странствующих рыцарей далёкого прошлого.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10006,7 +10006,7 @@ var _WeaponConfig = [
             112025,
             112007
         ],
-        "EquipAffixName": "Northwind Wolf",
+        "EquipAffixName": "Волк северного ветра",
         "EquipAffixID": 111424,
         "Extra": [],
         "Story": 191424,
@@ -10015,8 +10015,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11422",
-        "Name": "Toukabou Shigure",
-        "Desc": "A rather special oil-paper umbrella. While long wanderings may make one used to the wind and the rain, there might be some fun in admiring a rainy scene beneath this parasol.",
+        "Name": "Токабо сигурэ",
+        "Desc": "Несколько необычный зонт из промасленной бумаги. В странствиях привыкаешь к непогоде, но в любовании дождливым пейзажем из-под этого зонта есть своя прелесть.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10039,7 +10039,7 @@ var _WeaponConfig = [
             112073,
             112046
         ],
-        "EquipAffixName": "Kaidan: Rainfall Earthbinder",
+        "EquipAffixName": "Кайдан: Объединяющий землю и дождь",
         "EquipAffixID": 111422,
         "Extra": [],
         "Story": 191422,
@@ -10048,8 +10048,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11421",
-        "Name": "Prized Isshin Blade",
-        "Desc": "An ominous purple aura clings to this bizarre blade. Its wicked aura and hostility have both decreased greatly.",
+        "Name": "Легендарный клинок Иссин",
+        "Desc": "Зловещая пурпурная аура окружает этот диковинный меч. Скрывающаяся в нём коварная мощь и жестокость уже не так сильны, как когда-то.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10072,7 +10072,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "Wandering Striker",
+        "EquipAffixName": "Блуждающий клинок",
         "EquipAffixID": 111421,
         "Extra": [],
         "Story": 0,
@@ -10081,8 +10081,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11420",
-        "Name": "Prized Isshin Blade",
-        "Desc": "The battered cursed blade shows its true form. Yet any innate endowment it might have had has been ground to dust during its journey.",
+        "Name": "Легендарный клинок Иссин",
+        "Desc": "Проклятый клинок, усыпанный сколами и зазубринами, обнажил свою истинную форму. Долгие странствия давно стёрли его врождённые силы в пыль.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10105,7 +10105,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "Wandering Striker",
+        "EquipAffixName": "Блуждающий клинок",
         "EquipAffixID": 111420,
         "Extra": [],
         "Story": 0,
@@ -10114,8 +10114,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11419",
-        "Name": "Prized Isshin Blade",
-        "Desc": "An ominous purple aura clings to this bizarre blade. It has the power to control its wielder's heart and mind.",
+        "Name": "Легендарный клинок Иссин",
+        "Desc": "Зловещая пурпурная аура окружает этот диковинный меч. Он способен подчинить себе душу и разум своего хозяина.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10138,7 +10138,7 @@ var _WeaponConfig = [
             0,
             0
         ],
-        "EquipAffixName": "Wandering Striker",
+        "EquipAffixName": "Блуждающий клинок",
         "EquipAffixID": 111419,
         "Extra": [],
         "Story": 0,
@@ -10147,8 +10147,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11418",
-        "Name": "Xiphos' Moonlight",
-        "Desc": "This ancient double-edged sword glimmers with moonlight. It is said that a now-silent Jinni dwells within it.",
+        "Name": "Лунное сияние ксифоса",
+        "Desc": "Древний обоюдоострый меч, сверкающий лунным светом. Говорят, что в нём живёт умолкший джинн.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10171,7 +10171,7 @@ var _WeaponConfig = [
             112073,
             112067
         ],
-        "EquipAffixName": "Jinni's Whisper",
+        "EquipAffixName": "Шёпот джинна",
         "EquipAffixID": 111418,
         "Extra": [],
         "Story": 191418,
@@ -10180,8 +10180,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11417",
-        "Name": "Sapwood Blade",
-        "Desc": "A weapon you obtained from an Aranara tale. It has taken on the shape of a blade that can cut down the foes of the forest.",
+        "Name": "Деревянный клинок",
+        "Desc": "Оружие, полученное из истории аранар. Оно приняло форму меча, который способен пронзать врагов леса.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10204,7 +10204,7 @@ var _WeaponConfig = [
             112070,
             112067
         ],
-        "EquipAffixName": "Forest Sanctuary",
+        "EquipAffixName": "Благословение чащи",
         "EquipAffixID": 111417,
         "Extra": [],
         "Story": 191417,
@@ -10213,8 +10213,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11416",
-        "Name": "Kagotsurube Isshin",
-        "Desc": "This famed blade was born in a nation to the far north. But in the name of \"Isshin,\" it was stained with many a dark deed on its home-bound journey.",
+        "Name": "Кагоцурубэ Иссин",
+        "Desc": "Клинок, который родился в государстве далеко на севере. На пути домой его запятнала скверна бесчисленных злодеяний лишь ради одного слова - «Иссин».",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10237,7 +10237,7 @@ var _WeaponConfig = [
             112019,
             112055
         ],
-        "EquipAffixName": "Isshin Art Clarity",
+        "EquipAffixName": "Ясность искусства Иссин",
         "EquipAffixID": 111416,
         "Extra": [],
         "Story": 191416,
@@ -10246,8 +10246,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11415",
-        "Name": "Cinnabar Spindle",
-        "Desc": "A sword made from materials that do not belong in this world. The power within might even be able to withstand the corruption of a venom that could corrode a mighty dragon.",
+        "Name": "Киноварное веретено",
+        "Desc": "Материалы, из которых сделан этот меч, явно не принадлежат этому миру. Он выдержит даже сильнейший яд, способный разъесть могучего дракона.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10270,7 +10270,7 @@ var _WeaponConfig = [
             112025,
             112007
         ],
-        "EquipAffixName": "Spotless Heart",
+        "EquipAffixName": "Добродетель",
         "EquipAffixID": 111415,
         "Extra": [],
         "Story": 191415,
@@ -10279,8 +10279,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11414",
-        "Name": "Amenoma Kageuchi",
-        "Desc": "A blade custom made for a famed samurai who could strike down a tengu warrior, known for their incredible agility, in midair.",
+        "Name": "Амэнома Кагэути",
+        "Desc": "Клинок, сделанный специально для знаменитого самурая, который мог сразить ловкого тэнгу прямо в воздухе.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10303,7 +10303,7 @@ var _WeaponConfig = [
             112049,
             112046
         ],
-        "EquipAffixName": "Iwakura Succession",
+        "EquipAffixName": "Наследие Ивакуры",
         "EquipAffixID": 111414,
         "Extra": [],
         "Story": 191414,
@@ -10312,8 +10312,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11413",
-        "Name": "Festering Desire",
-        "Desc": "A creepy straight sword that almost seems to yearn for life. It drips with a shriveling venom that could even corrupt a mighty dragon.",
+        "Name": "Осквернённое желание",
+        "Desc": "Зловещий меч, жаждущий жизни. Он пропитан сильным ядом, способным осквернить даже могучего дракона.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10336,7 +10336,7 @@ var _WeaponConfig = [
             112016,
             112034
         ],
-        "EquipAffixName": "Undying Admiration",
+        "EquipAffixName": "Бессмертное восхищение",
         "EquipAffixID": 111413,
         "Extra": [],
         "Story": 191413,
@@ -10345,8 +10345,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11412",
-        "Name": "Sword of Descension",
-        "Desc": "A sword of unique craftsmanship. It does not appear to belong to this world.",
+        "Name": "Меч нисхождения",
+        "Desc": "Меч уникальной формы. Кажется, что он не принадлежит этому миру.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10369,7 +10369,7 @@ var _WeaponConfig = [
             112022,
             112037
         ],
-        "EquipAffixName": "Descension",
+        "EquipAffixName": "Пришествие",
         "EquipAffixID": 111412,
         "Extra": [],
         "Story": 191412,
@@ -10378,8 +10378,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11410",
-        "Name": "The Alley Flash",
-        "Desc": "A straight sword as black as the night. It once belonged to a thief who roamed the benighted streets.",
+        "Name": "Вспышка во тьме",
+        "Desc": "Чёрный как ночь клинок. Его хозяином был грабитель, который орудовал в тёмных переулках.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10402,7 +10402,7 @@ var _WeaponConfig = [
             112016,
             112010
         ],
-        "EquipAffixName": "Itinerant Hero",
+        "EquipAffixName": "Странствующий рыцарь",
         "EquipAffixID": 111410,
         "Extra": [],
         "Story": 191410,
@@ -10411,8 +10411,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11409",
-        "Name": "The Black Sword",
-        "Desc": "A pitch-black longsword that thirsts for violence and conflict. It is said that this weapon can cause its user to become drunk on the red wine of slaughter.",
+        "Name": "Чёрный меч",
+        "Desc": "Этот чёрный как смоль меч жаждет кровопролития. Говорят, что в пылу резни его владелец пьянеет, словно от вина.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10435,7 +10435,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Justice",
+        "EquipAffixName": "Справедливость",
         "EquipAffixID": 111409,
         "Extra": [],
         "Story": 191409,
@@ -10444,8 +10444,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11408",
-        "Name": "Blackcliff Longsword",
-        "Desc": "A sword made of a material known as \"blackcliff.\" It has a dark crimson glow on its black blade.",
+        "Name": "Черногорский длинный меч",
+        "Desc": "Этот меч сделан из обломков скал Черногорья. Его тёмное лезвие имеет кровавое свечение.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10468,7 +10468,7 @@ var _WeaponConfig = [
             112031,
             112013
         ],
-        "EquipAffixName": "Press the Advantage",
+        "EquipAffixName": "Преследование побеждённых",
         "EquipAffixID": 111408,
         "Extra": [],
         "Story": 191408,
@@ -10477,8 +10477,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11407",
-        "Name": "Iron Sting",
-        "Desc": "An exotic long-bladed rapier that somehow found its way into Liyue via foreign traders. It is light, agile, and sharp.",
+        "Name": "Стальное жало",
+        "Desc": "Экзотическая рапира, каким-то образом попавшая в Ли Юэ. Скорее всего, её привёз какой-то торговец. Она лёгкая и очень острая.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10501,7 +10501,7 @@ var _WeaponConfig = [
             112043,
             112040
         ],
-        "EquipAffixName": "Infusion Stinger",
+        "EquipAffixName": "Заряженное жало",
         "EquipAffixID": 111407,
         "Extra": [],
         "Story": 191407,
@@ -10510,8 +10510,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11406",
-        "Name": "Prototype Rancour",
-        "Desc": "An ancient longsword discovered in the Blackcliff Forge that cuts through rocks like a hot knife through butter.",
+        "Name": "Прототип: Злоба",
+        "Desc": "Древний меч, обнаруженный в кузнице Черногорья. Режет камень словно масло.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10534,7 +10534,7 @@ var _WeaponConfig = [
             112028,
             112034
         ],
-        "EquipAffixName": "Smashed Stone",
+        "EquipAffixName": "Расколотый камень",
         "EquipAffixID": 111406,
         "Extra": [],
         "Story": 191406,
@@ -10543,8 +10543,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11405",
-        "Name": "Lion's Roar",
-        "Desc": "A sharp blade with extravagant carvings that somehow does not compromise on durability and sharpness. It roars like a lion as it cuts through the air.",
+        "Name": "Драконий рык",
+        "Desc": "Роскошная гравировка никак не повлияла на прочность и остроту этого меча. Звук от взмахов напоминает рык дракона.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10567,7 +10567,7 @@ var _WeaponConfig = [
             112031,
             112037
         ],
-        "EquipAffixName": "Bane of Fire and Thunder",
+        "EquipAffixName": "Погибель огня и грома",
         "EquipAffixID": 111405,
         "Extra": [],
         "Story": 191405,
@@ -10576,8 +10576,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11404",
-        "Name": "Royal Longsword",
-        "Desc": "An old longsword that belonged to the erstwhile rulers of Mondstadt. Exquisitely crafted, the carvings and embellishments testify to the stature of its owner.",
+        "Name": "Меч аристократов",
+        "Desc": "Старинный меч, который носили с собой древние правители Мондштадта. Изысканно выполненная резьба и инкрустация подчёркивают высокий статус его владельца.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10600,7 +10600,7 @@ var _WeaponConfig = [
             112016,
             112007
         ],
-        "EquipAffixName": "Focus",
+        "EquipAffixName": "Сосредоточенный",
         "EquipAffixID": 111404,
         "Extra": [],
         "Story": 191404,
@@ -10609,8 +10609,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11403",
-        "Name": "Sacrificial Sword",
-        "Desc": "A ceremonial sword that has become petrified over time. The trinkets on it are still visible. It grants the wielder the power to withstand the winds of time.",
+        "Name": "Церемониальный меч",
+        "Desc": "Декоративный церемониальный меч, со временем покрывшийся камнем, но украшения на нём всё ещё можно разобрать. Позволяет владельцу выстоять под суровостью песков времени.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10633,7 +10633,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "Composed",
+        "EquipAffixName": "Безмятежный",
         "EquipAffixID": 111403,
         "Extra": [],
         "Story": 191403,
@@ -10642,8 +10642,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11402",
-        "Name": "The Flute",
-        "Desc": "Beneath its rusty exterior is a lavishly decorated thin blade. It swings as swiftly as the wind.",
+        "Name": "Меч-флейта",
+        "Desc": "Под всей этой ржавчиной скрывается роскошно украшенный меч. Режет плоть так же легко, как воздух.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10666,7 +10666,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Chord",
+        "EquipAffixName": "Аккорд",
         "EquipAffixID": 111402,
         "Extra": [],
         "Story": 191402,
@@ -10675,8 +10675,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11401",
-        "Name": "Favonius Sword",
-        "Desc": "A standard-issue longsword of the Knights of Favonius. When you're armed with this agile and sharp weapon, channeling the power of the elements has never been so easy!",
+        "Name": "Меч Фавония",
+        "Desc": "Стандартный длинный меч на вооружении рыцарей Ордо Фавониус. Легко позволяет проводить через себя энергию стихий.",
         "Type": 1,
         "Rank": 4,
         "Icons": [
@@ -10699,7 +10699,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "Windfall",
+        "EquipAffixName": "Дружественный бриз",
         "EquipAffixID": 111401,
         "Extra": [],
         "Story": 191401,
@@ -10708,8 +10708,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11306",
-        "Name": "Skyrider Sword",
-        "Desc": "A reliable steel sword. The legendary Skyrider once tried to ride it as a flying sword...",
+        "Name": "Меч небесного всадника",
+        "Desc": "Надёжный стальной меч. Однажды некто пытался заставить его летать...",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10732,7 +10732,7 @@ var _WeaponConfig = [
             112043,
             112034
         ],
-        "EquipAffixName": "Determination",
+        "EquipAffixName": "Решительность",
         "EquipAffixID": 111306,
         "Extra": [],
         "Story": 191306,
@@ -10741,8 +10741,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11305",
-        "Name": "Fillet Blade",
-        "Desc": "A sharp filleting knife. The blade is long, thin, and incredibly sharp.",
+        "Name": "Филейный нож",
+        "Desc": "Острый филейный нож. Имеет длинное, тонкое и невероятно острое лезвие.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10765,7 +10765,7 @@ var _WeaponConfig = [
             112028,
             112037
         ],
-        "EquipAffixName": "Gash",
+        "EquipAffixName": "Решительный",
         "EquipAffixID": 111305,
         "Extra": [],
         "Story": 191305,
@@ -10774,8 +10774,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11304",
-        "Name": "Dark Iron Sword",
-        "Desc": "A perfectly ordinary iron sword, just slightly darker than most.",
+        "Name": "Тёмный железный меч",
+        "Desc": "На самом деле это просто немного тёмный железный меч.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10798,7 +10798,7 @@ var _WeaponConfig = [
             112031,
             112007
         ],
-        "EquipAffixName": "Overloaded",
+        "EquipAffixName": "Перегружен",
         "EquipAffixID": 111304,
         "Extra": [],
         "Story": 191304,
@@ -10807,8 +10807,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11303",
-        "Name": "Traveler's Handy Sword",
-        "Desc": "A handy steel sword which contains scissors, a magnifying glass, tinder, and other useful items in its sheath.",
+        "Name": "Меч путешественника",
+        "Desc": "Удобный стальной меч, в ножнах которого также можно найти ножницы, лупу, трутницу и много чего ещё.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10831,7 +10831,7 @@ var _WeaponConfig = [
             112025,
             112010
         ],
-        "EquipAffixName": "Journey",
+        "EquipAffixName": "Путешествие",
         "EquipAffixID": 111303,
         "Extra": [],
         "Story": 191303,
@@ -10840,8 +10840,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11302",
-        "Name": "Harbinger of Dawn",
-        "Desc": "A sword that once shone like the sun. The wielder of this sword will be blessed with a \"feel-good\" buff. The reflective material on the blade has long worn off.",
+        "Name": "Предвестник зари",
+        "Desc": "Меч, некогда испускавший солнечный свет. Владелец этого меча получит благословение «Хорошего Самочувствия». Отражающая поверхность меча давно стёрлась.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10864,7 +10864,7 @@ var _WeaponConfig = [
             112022,
             112004
         ],
-        "EquipAffixName": "Vigorous",
+        "EquipAffixName": "Энергичный",
         "EquipAffixID": 111302,
         "Extra": [],
         "Story": 191302,
@@ -10873,8 +10873,8 @@ var _WeaponConfig = [
     },
     {
         "_id": "11301",
-        "Name": "Cool Steel",
-        "Desc": "A reliable steel-forged weapon that serves as a testament to the great adventures of its old master.",
+        "Name": "Холодное лезвие",
+        "Desc": "Стальной меч, на который можно положиться. Служит доказательством великих завоеваний своего прежнего владельца.",
         "Type": 1,
         "Rank": 3,
         "Icons": [
@@ -10897,7 +10897,7 @@ var _WeaponConfig = [
             112016,
             112013
         ],
-        "EquipAffixName": "Bane of Water and Ice",
+        "EquipAffixName": "Погибель воды и льда",
         "EquipAffixID": 111301,
         "Extra": [],
         "Story": 191301,
@@ -10910,92 +10910,92 @@ var _RelicConfig = [
     {
         "ID": 15036,
         "Icon": "UI_RelicIcon_15036",
-        "Name": "Unfinished Reverie",
+        "Name": "Незаконченные грёзы",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "After leaving combat for 3s, DMG dealt increased by 50%. In combat, if no Burning opponents are nearby for more than 6s, this DMG Bonus will decrease by 10% per second until it reaches 0%. When a Burning opponent exists, it will increase by 10% instead until it reaches 50%. This effect still triggers if the equipping character is off-field."
+                "Skill": "Урон персонажа после того, как он покидает поле боя на 3 сек., повышается на 50%. В бою, если поблизости не менее 6 сек. нет врагов со статусом Горение, персонаж начнёт терять 10% увеличения урона в секунду, пока оно не упадёт до 0%. Если поблизости есть враги со статусом Горение, урон будет увеличиваться на 10% в секунду, пока не достигнет 50%. Этот эффект срабатывает, даже если экипированный персонаж не на поле боя."
             }
         ],
         "Parts": [
-            "Dark Fruit of Bright Flowers",
-            "Faded Emerald Tail",
-            "Moment of Attainment",
-            "The Wine-Flask Over Which the Plan Was Hatched",
-            "Crownless Crown"
+            "Тёмный плод ярких цветов",
+            "Блёклый изумрудный хвост",
+            "Момент обретения",
+            "Чаша замысла",
+            "Невенчанная корона"
         ],
         "Extra": []
     },
     {
         "ID": 15035,
         "Icon": "UI_RelicIcon_15035",
-        "Name": "Fragment of Harmonic Whimsy",
+        "Name": "Фрагмент гармонической фантазии",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "When the value of a Bond of Life increases or decreases, this character deals 18% increased DMG for 6s. Max 3 stacks."
+                "Skill": "Когда значение Долга жизни увеличивается или уменьшается, наносимый персонажем урон увеличивается на 18% на 6 сек. Эффект может складываться до 3 раз."
             }
         ],
         "Parts": [
-            "Harmonious Symphony Prelude",
-            "Ancient Sea's Nocturnal Musing",
-            "The Grand Jape of the Turning of Fate",
-            "Ichor Shower Rhapsody",
-            "Whimsical Dance of the Withered"
+            "Увертюра стройной симфонии",
+            "Ночные раздумья древнего моря",
+            "Скерцо поворотов судьбы",
+            "Неистовая рапсодия ихора",
+            "Вальс увядших фантазий"
         ],
         "Extra": []
     },
     {
         "ID": 15034,
         "Icon": "UI_RelicIcon_15034",
-        "Name": "Nighttime Whispers in the Echoing Woods",
+        "Name": "Ночной шёпот в Лесу откликающегося эха",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "After using an Elemental Skill, gain a 20% Geo DMG Bonus for 10s. While under a shield granted by the Crystallize reaction, the above effect will be increased by 150%, and this additional increase disappears 1s after that shield is lost."
+                "Skill": "После использования элементального навыка бонус Гео урона на 10 сек. увеличивается на 20%. Если персонаж находится под защитой щита, созданного реакцией Кристалл, этот эффект увеличивается на 150%. Через 1 сек. после потери щита это дополнительное увеличение исчезает."
             }
         ],
         "Parts": [
-            "Selfless Floral Accessory",
-            "Honest Quill",
-            "Faithful Hourglass",
-            "Magnanimous Ink Bottle",
-            "Compassionate Ladies' Hat"
+            "Бескорыстный цветок",
+            "Искреннее перо",
+            "Верные песочные часы",
+            "Великодушная чернильница",
+            "Милостивая шляпка"
         ],
         "Extra": []
     },
     {
         "ID": 15033,
         "Icon": "UI_RelicIcon_15033",
-        "Name": "Song of Days Past",
+        "Name": "Песнь былых времён",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Healing Bonus +15%."
+                "Skill": "Повышает бонус лечения на 15%."
             },
             {
                 "Num": 4,
-                "Skill": "When the equipping character heals a party member, the Yearning effect will be created for 6s, which records the total amount of healing provided (including overflow healing). When the duration expires, the Yearning effect will be transformed into the \"Waves of Days Past\" effect: When your active party member hits an opponent with a Normal Attack, Charged Attack, Plunging Attack, Elemental Skill, or Elemental Burst, the DMG dealt will be increased by 8% of the total healing amount recorded by the Yearning effect. The \"Waves of Days Past\" effect is removed after it has taken effect 5 times or after 10s. A single instance of the Yearning effect can record up to 15,000 healing, and only a single instance can exist at once, but it can record the healing from multiple equipping characters. Equipping characters on standby can still trigger this effect."
+                "Skill": "Экипированный персонаж при лечении членов отряда на 6 сек. создаёт эффект Стремления, который регистрирует осуществлённое лечение (в том числе избыточное). С завершением длительности Стремление превращается в Волны былых времён: при попадании обычной атаки, заряженной атаки, атаки в падении, элементального навыка или взрыва стихии вашего активного персонажа по противнику наносимый урон увеличивается на 8% от общего количества лечения, зарегистрированного Стремлением. После 5 активаций или через 10 сек. эффект Волн былых времён исчезает. Однократный эффект Стремления регистрирует до 15 000 ед. HP. Одновременно может существовать только одно Стремление, но оно регистрирует лечение, предоставляемое несколькими экипированными персонажами сразу. Этот эффект активируется, даже если экипированный персонаж не на поле боя."
             }
         ],
         "Parts": [
-            "Forgotten Oath of Days Past",
-            "Recollection of Days Past",
-            "Echoing Sound From Days Past",
-            "Promised Dream of Days Past",
-            "Poetry of Days Past"
+            "Забытая клятва былых времён",
+            "Воспоминания о былых временах",
+            "Отзвуки былых времён",
+            "Обещанный сон былых времён",
+            "Поэзия былых времён"
         ],
         "Extra": [
             "- The entire team shares the number of instances of DMG increase. When an instance of DMG hits multiple enemies, the remaining number of instances will be consumed according to the number of enemies hit.<br>- After <b>Healing Recording</b> ends and transforms into <b>DMG Increase</b>, the next wave of <b>Healing Recording</b> can be triggered immediately after 0.5s.<br>- The DMG increase is added to the <b>Base Multiplier</b>, i.e. the (ATK * Multiplier + DMG Increase + Spread/Aggravate DMG) multiplier."
@@ -11004,467 +11004,467 @@ var _RelicConfig = [
     {
         "ID": 15032,
         "Icon": "UI_RelicIcon_15032",
-        "Name": "Golden Troupe",
+        "Name": "Золотая труппа",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases Elemental Skill DMG by 20%."
+                "Skill": "Увеличивает урон элементального навыка на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Increases Elemental Skill DMG by 25%. Additionally, when not on the field, Elemental Skill DMG will be further increased by 25%. This effect will be cleared 2s after taking the field."
+                "Skill": "Увеличивает урон элементального навыка на 25%. Кроме того, когда персонаж не на поле боя, урон элементального навыка дополнительно увеличивается на 25%. Через 2 сек. после вступления в бой эффект исчезает."
             }
         ],
         "Parts": [
-            "Golden Song's Variation",
-            "Golden Bird's Shedding",
-            "Golden Era's Prelude",
-            "Golden Night's Bustle",
-            "Golden Troupe's Reward"
+            "Вариация золотой песни",
+            "Перо золотой птицы",
+            "Предзнаменование золотой эпохи",
+            "Суета золотой ночи",
+            "Награда Золотой труппы"
         ],
         "Extra": []
     },
     {
         "ID": 15031,
         "Icon": "UI_RelicIcon_15031",
-        "Name": "Marechaussee Hunter",
+        "Name": "Охотник Сумеречного двора",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Normal and Charged Attack DMG +15%"
+                "Skill": "Увеличивает урон обычной и заряженной атаки на 15%."
             },
             {
                 "Num": 4,
-                "Skill": "When current HP increases or decreases, CRIT Rate will be increased by 12% for 5s. Max 3 stacks."
+                "Skill": "Увеличивает шанс крит. попадания на 12% на 5 сек., когда текущее HP увеличивается или снижается. Эффект может складываться до 3 раз."
             }
         ],
         "Parts": [
-            "Hunter's Brooch",
-            "Masterpiece's Overture",
-            "Moment of Judgment",
-            "Forgotten Vessel",
-            "Veteran's Visage"
+            "Брошь охотника",
+            "Увертюра шедевра",
+            "Мгновение правосудия",
+            "Забытый сосуд",
+            "Лик старого солдата"
         ],
         "Extra": []
     },
     {
         "ID": 15030,
         "Icon": "UI_RelicIcon_15030",
-        "Name": "Vourukasha's Glow",
+        "Name": "Сияние Вурукаши",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "HP +20%"
+                "Skill": "Увеличивает НР на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Elemental Skill and Elemental Burst DMG will be increased by 10%. After the equipping character takes DMG, the aforementioned DMG Bonus is increased by 80% for 5s. This effect increase can have 5 stacks. The duration of each stack is counted independently. These effects can be triggered even when the equipping character is not on the field."
+                "Skill": "Увеличивает урон элементального навыка и взрыва стихии на 10%. Если экипированный персонаж получает урон, этот эффект повышения урона увеличивается на 80% на 5 сек. Эффект может складываться до 5 раз. Отсчёт времени каждого уровня происходит отдельно. Эти эффекты активируются, даже если экипированный персонаж не на поле боя."
             }
         ],
         "Parts": [
-            "Stamen of Khvarena's Origin",
-            "Vibrant Pinion",
-            "Ancient Abscission",
-            "Feast of Boundless Joy",
-            "Heart of Khvarena's Brilliance"
+            "Тычинка истока Хварны",
+            "Самоцветное перо",
+            "Древнее увядание",
+            "Пир необузданного веселья",
+            "Сердце светозарности Хварны"
         ],
         "Extra": []
     },
     {
         "ID": 15029,
         "Icon": "UI_RelicIcon_15029",
-        "Name": "Nymph's Dream",
+        "Name": "Сон нимфы",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Hydro DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Гидро урона."
             },
             {
                 "Num": 4,
-                "Skill": "After Normal, Charged, and Plunging Attacks, Elemental Skills, and Elemental Bursts hit opponents, 1 stack of Mirrored Nymph will be triggered, lasting 8s. When under the effect of 1, 2, or 3 or more Mirrored Nymph stacks, ATK will be increased by 7%/16%/25%, and Hydro DMG Bonus will be increased by 4%/9%/15%. Mirrored Nymph stacks created by Normal, Charged, and Plunging Attacks, Elemental Skills, and Elemental Bursts exist independently."
+                "Skill": "Попадания обычной атакой, заряженной атакой, атакой в падении, элементальным навыком и взрывом стихии по противнику на 8 сек. создают 1 уровень Отражения нимфы. Когда действуют 1/2/3 и более уровня Отражения нимфы, сила атаки повышается на 7%/16%/25%, а бонус Гидро урона на 4%/9%/15%. Уровни Отражения нимфы, созданные обычными атаками, заряженными атаками, атаками в падении, элементальными навыками и взрывами стихии, существуют независимо друг от друга."
             }
         ],
         "Parts": [
-            "Odyssean Flower",
-            "Wicked Mage's Plumule",
-            "Nymph's Constancy",
-            "Heroes' Tea Party",
-            "Fell Dragon's Monocle"
+            "Цветок странствий",
+            "Перо злого мага",
+            "Постоянство нимфы",
+            "Чаепитие героев",
+            "Монокль свирепого дракона"
         ],
         "Extra": []
     },
     {
         "ID": 15028,
         "Icon": "UI_RelicIcon_15028",
-        "Name": "Flower of Paradise Lost",
+        "Name": "Цветок потерянного рая",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases Elemental Mastery by 80."
+                "Skill": "Увеличивает мастерство стихий на 80 ед."
             },
             {
                 "Num": 4,
-                "Skill": "The equipping character's Bloom, Hyperbloom, and Burgeon reaction DMG are increased by 40%. Additionally, after the equipping character triggers Bloom, Hyperbloom, or Burgeon, they will gain another 25% bonus to the effect mentioned prior. Each stack of this lasts 10s. Max 4 stacks simultaneously. This effect can only be triggered once per second. The character who equips this can still trigger its effects when not on the field."
+                "Skill": "Увеличивает урон реакций Бутонизация, Вегетация и Цветение экипированного этим набором персонажа на 40%. Кроме того, активация реакций Бутонизация, Вегетация и Цветение экипированным этим набором персонажем усилит этот эффект на 25%. Каждое суммирование длится 10 сек. Эффект складывается до 4 раз, может возникнуть раз в 1 сек. и активируется, даже если экипированный этим набором персонаж не активен."
             }
         ],
         "Parts": [
-            "Ay-Khanoum's Myriad",
-            "Wilting Feast",
-            "A Moment Congealed",
-            "Secret-Keeper's Magic Bottle",
-            "Amethyst Crown"
+            "Великолепие Ай-Ханум",
+            "Угасающий пир",
+            "Застывшее мгновение",
+            "Магический сосуд хранителя тайн",
+            "Аметистовый венец"
         ],
         "Extra": []
     },
     {
         "ID": 15027,
         "Icon": "UI_RelicIcon_15027",
-        "Name": "Desert Pavilion Chronicle",
+        "Name": "Хроники Чертогов в пустыне",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Anemo DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Анемо урона."
             },
             {
                 "Num": 4,
-                "Skill": "When Charged Attacks hit opponents, the equipping character's Normal Attack SPD will increase by 10% while Normal, Charged, and Plunging Attack DMG will increase by 40% for 15s."
+                "Skill": "Попадание заряженной атакой на 15 сек. повышает скорость обычной атаки на 10%, а урон обычной атаки, заряженной атаки и атаки в падении - на 40%."
             }
         ],
         "Parts": [
-            "The First Days of the City of Kings",
-            "End of the Golden Realm",
-            "Timepiece of the Lost Path",
-            "Defender of the Enchanting Dream",
-            "Legacy of the Desert High-Born"
+            "Рождение города королей",
+            "Конец золотого царства",
+            "Часы потерянного пути",
+            "Хранитель дивной мечты",
+            "Наследие пустынной знати"
         ],
         "Extra": []
     },
     {
         "ID": 15026,
         "Icon": "UI_RelicIcon_15026",
-        "Name": "Gilded Dreams",
+        "Name": "Позолоченные сны",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases Elemental Mastery by 80."
+                "Skill": "Увеличивает мастерство стихий на 80 ед."
             },
             {
                 "Num": 4,
-                "Skill": "Within 8s of triggering an Elemental Reaction, the character equipping this will obtain buffs based on the Elemental Type of the other party members. ATK is increased by 14% for each party member whose Elemental Type is the same as the equipping character, and Elemental Mastery is increased by 50 for every party member with a different Elemental Type. Each of the aforementioned buffs will count up to 3 characters. This effect can be triggered once every 8s. The character who equips this can still trigger its effects when not on the field."
+                "Skill": "На 8 сек. после вызова элементальной реакции согласно элементам других персонажей в отряде экипированный этими артефактами персонаж получает следующие усиления: сила атаки повышается на 14% за каждого персонажа с таким же элементом, как у экипированного персонажа; мастерство стихий повышается на 50 ед. за каждого персонажа с иным элементом. Каждое из этих усилений при подсчёте включает до 3 персонажей. Эффект может возникнуть один раз в 8 сек. Срабатывает, даже если экипированный этими артефактами персонаж не на поле боя."
             }
         ],
         "Parts": [
-            "Dreaming Steelbloom",
-            "Feather of Judgment",
-            "The Sunken Years",
-            "Honeyed Final Feast",
-            "Shadow of the Sand King"
+            "Сон железного цветка",
+            "Перо суждения",
+            "Золотые годы",
+            "Последний медовый пир",
+            "Тень Короля песков"
         ],
         "Extra": []
     },
     {
         "ID": 15025,
         "Icon": "UI_RelicIcon_15025",
-        "Name": "Deepwood Memories",
+        "Name": "Воспоминания дремучего леса",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Dendro DMG Bonus +15%."
+                "Skill": "Даёт 15% бонус Дендро урона."
             },
             {
                 "Num": 4,
-                "Skill": "After Elemental Skills or Bursts hit opponents, the targets' Dendro RES will be decreased by 30% for 8s. This effect can be triggered even if the equipping character is not on the field."
+                "Skill": "Попадание элементальным навыком или взрывом стихии снижает Дендро сопротивление врага на 30% на 8 сек. Этот эффект срабатывает, даже если экипированный этими артефактами персонаж не на поле боя."
             }
         ],
         "Parts": [
-            "Labyrinth Wayfarer",
-            "Scholar of Vines",
-            "A Time of Insight",
-            "Lamp of the Lost",
-            "Laurel Coronet"
+            "Странник лабиринта",
+            "Мудрец лозы",
+            "Час осмысления",
+            "Лампа заблудших",
+            "Лавровый венец"
         ],
         "Extra": []
     },
     {
         "ID": 15024,
         "Icon": "UI_RelicIcon_15024",
-        "Name": "Echoes of an Offering",
+        "Name": "Отголоски подношения",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "When Normal Attacks hit opponents, there is a 36% chance that it will trigger Valley Rite, which will increase Normal Attack DMG by 70% of ATK. This effect will be dispelled 0.05s after a Normal Attack deals DMG. If a Normal Attack fails to trigger Valley Rite, the odds of it triggering the next time will increase by 20%. This trigger can occur once every 0.2s."
+                "Skill": "Попадания обычной атакой с 36% шансом активируют Ритуал долины: урон обычной атаки повышается на 70% от силы атаки. Через 0,05 сек. после нанесения урона обычной атакой эффект исчезает. Если обычной атаке не удалось активировать этот эффект, шанс его активации следующим попаданием возрастает на 20%. Шанс активации возникает не чаще одного раза в 0,2 сек."
             }
         ],
         "Parts": [
-            "Soulscent Bloom",
-            "Jade Leaf",
-            "Symbol of Felicitation",
-            "Chalice of the Font",
-            "Flowing Rings"
+            "Цветок призрачного аромата",
+            "Нефритовый листок",
+            "Символ подношения",
+            "Чаша истока",
+            "Серьги текучести"
         ],
         "Extra": []
     },
     {
         "ID": 15023,
         "Icon": "UI_RelicIcon_15023",
-        "Name": "Vermillion Hereafter",
+        "Name": "Киноварное загробье",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "After using an Elemental Burst, this character will gain the Nascent Light effect, increasing their ATK by 8% for 16s. When the character's HP decreases, their ATK will further increase by 10%. This further increase can occur this way a maximum of 4 times. This effect can be triggered once every 0.8s. Nascent Light will be dispelled when the character leaves the field. If an Elemental Burst is used again during the duration of Nascent Light, the original Nascent Light will be dispelled."
+                "Skill": "После активации взрыва стихии на 16 сек. создаёт Скрытое сияние, которое повышает силу атаки на 8%. Сила атаки персонажа увеличивается ещё на 10%, когда он теряет HP. Этот эффект может возникнуть максимум 4 раза и не чаще, чем раз в 0,8 сек. Скрытое сияние исчезает, когда персонаж покидает поле боя. При повторной активации взрыва стихии существующее Скрытое сияние снимается."
             }
         ],
         "Parts": [
-            "Flowering Life",
-            "Feather of Nascent Light",
-            "Solar Relic",
-            "Moment of the Pact",
-            "Thundering Poise"
+            "Цветение жизни",
+            "Перо скрытого сияния",
+            "Солнечная реликвия",
+            "Мгновение договора",
+            "Громогласный облик"
         ],
         "Extra": []
     },
     {
         "ID": 15022,
         "Icon": "UI_RelicIcon_15022",
-        "Name": "Ocean-Hued Clam",
+        "Name": "Моллюск морских красок",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Healing Bonus +15%."
+                "Skill": "Повышает бонус лечения на 15%."
             },
             {
                 "Num": 4,
-                "Skill": "When the character equipping this artifact set heals a character in the party, a Sea-Dyed Foam will appear for 3 seconds, accumulating the amount of HP recovered from healing (including overflow healing). At the end of the duration, the Sea-Dyed Foam will explode, dealing DMG to nearby opponents based on 90% of the accumulated healing. (This DMG is calculated similarly to Reactions such as Electro-Charged, and Superconduct, but is not affected by Elemental Mastery, Character Levels, or Reaction DMG Bonuses). Only one Sea-Dyed Foam can be produced every 3.5 seconds. Each Sea-Dyed Foam can accumulate up to 30,000 HP (including overflow healing). There can be no more than one Sea-Dyed Foam active at any given time. This effect can still be triggered even when the character who is using this artifact set is not on the field."
+                "Skill": "Экипированный этим набором артефактов персонаж при лечении соратников создаёт на 3 сек. Пузырь морских красок. Пузырь регистрирует восстановленное при лечении HP (в том числе избыточное, когда лечение превышает максимум здоровья). После окончания действия Пузырь взрывается и наносит окружающим врагам урон в размере 90% учтённого объёма лечения (урон рассчитывается так же, как для эффектов Заряжен и Сверхпроводник, но на него не действуют бонусы мастерства стихий, уровня и реакций). Пузырь морских красок можно создавать не чаще чем раз в 3,5 сек. Пузырь может записать до 30 000 восстановленного HP, в том числе HP избыточного лечения. Для отряда не может существовать больше одного Пузыря морских красок одновременно. Этот эффект действует, даже если персонаж, экипированный набором артефактов, не находится на поле боя."
             }
         ],
         "Parts": [
-            "Sea-Dyed Blossom",
-            "Deep Palace's Plume",
-            "Cowry of Parting",
-            "Pearl Cage",
-            "Crown of Watatsumi"
+            "Цветок морских красок",
+            "Перо глубинного дворца",
+            "Раковина разлуки",
+            "Жемчужная клетка",
+            "Корона Ватацуми"
         ],
         "Extra": []
     },
     {
         "ID": 15021,
         "Icon": "UI_RelicIcon_15021",
-        "Name": "Husk of Opulent Dreams",
+        "Name": "Кокон сладких грёз",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "DEF +30%"
+                "Skill": "Увеличивает защиту на 30%."
             },
             {
                 "Num": 4,
-                "Skill": "A character equipped with this Artifact set will obtain the Curiosity effect in the following conditions: When on the field, the character gains 1 stack after hitting an opponent with a Geo attack, triggering a maximum of once every 0.3s. When off the field, the character gains 1 stack every 3s. Curiosity can stack up to 4 times, each providing 6% DEF and a 6% Geo DMG Bonus. When 6 seconds pass without gaining a Curiosity stack, 1 stack is lost."
+                "Skill": "Персонаж, экипированный этим набором артефактов, получает эффект Любопытства в следующих ситуациях: 1 уровень Любопытства даётся активному персонажу после попадания по противнику атакой Гео (не чаще чем раз в 0,3 сек.); когда персонаж находится вне поля боя, он получает 1 ур. Любопытства каждые 3 сек. Любопытство может складываться до 4 ур., каждый ур. прибавляет 6% к защите и 6% к Гео урону. Если персонаж не получает Любопытство в течение 6 сек., то он теряет 1 накопленный уровень Любопытства."
             }
         ],
         "Parts": [
-            "Bloom Times",
-            "Plume of Luxury",
-            "Song of Life",
-            "Calabash of Awakening",
-            "Skeletal Hat"
+            "Пора расцвета",
+            "Перо чертога",
+            "Песнь жизни",
+            "Тыква пробуждения",
+            "Шляпа телесности"
         ],
         "Extra": []
     },
     {
         "ID": 15020,
         "Icon": "UI_RelicIcon_15020",
-        "Name": "Emblem of Severed Fate",
+        "Name": "Эмблема рассечённой судьбы",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Energy Recharge +20%"
+                "Skill": "Увеличивает скорость восстановления энергии на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Increases Elemental Burst DMG by 25% of Energy Recharge. A maximum of 75% bonus DMG can be obtained in this way."
+                "Skill": "Увеличивает урон взрыва стихий на величину, равную 25% от значения восстановления энергии. Эффект можно увеличить максимум до 75%."
             }
         ],
         "Parts": [
-            "Magnificent Tsuba",
-            "Sundered Feather",
-            "Storm Cage",
-            "Scarlet Vessel",
-            "Ornate Kabuto"
+            "Великолепная цуба",
+            "Обрезанное перо",
+            "Клетка грозовых облаков",
+            "Алый сосуд",
+            "Украшенный кабуто"
         ],
         "Extra": []
     },
     {
         "ID": 15019,
         "Icon": "UI_RelicIcon_15019",
-        "Name": "Shimenawa's Reminiscence",
+        "Name": "Воспоминания Симэнавы",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "When casting an Elemental Skill, if the character has 15 or more Energy, they lose 15 Energy and Normal/Charged/Plunging Attack DMG is increased by 50% for 10s. This effect will not trigger again during that duration."
+                "Skill": "При использовании элементального навыка, если у персонажа 15 или более единиц энергии, он теряет 15 единиц энергии, а урон обычной атаки, заряженной атаки и атаки в падении увеличивается на 50% в течение 10 сек. Эффект нельзя активировать повторно в течение этого времени."
             }
         ],
         "Parts": [
-            "Entangling Bloom",
-            "Shaft of Remembrance",
-            "Morning Dew's Moment",
-            "Hopeful Heart",
-            "Capricious Visage"
+            "Опутывающий цветок",
+            "Стрела воспоминаний",
+            "Мгновение росы",
+            "Полное надежд сердце",
+            "Непостоянный лик"
         ],
         "Extra": []
     },
     {
         "ID": 15018,
         "Icon": "UI_RelicIcon_15018",
-        "Name": "Pale Flame",
+        "Name": "Бледный огонь",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Physical DMG is increased by 25%."
+                "Skill": "Увеличивает физ. урон на 25%."
             },
             {
                 "Num": 4,
-                "Skill": "When an Elemental Skill hits an opponent, ATK is increased by 9% for 7s. This effect stacks up to 2 times and can be triggered once every 0.3s. Once 2 stacks are reached, the 2-set effect is increased by 100%."
+                "Skill": "Когда элементальный навык попадает по врагам, атака увеличивается на 9% в течение 7 сек. Эффект может складываться до 2 раз и возникнуть не чаще 1 раза за 0,3 сек. На 2 уровне складывания эффект набора из 2 вещей увеличивается на 100%."
             }
         ],
         "Parts": [
-            "Stainless Bloom",
-            "Wise Doctor's Pinion",
-            "Moment of Cessation",
-            "Surpassing Cup",
-            "Mocking Mask"
+            "Незапятнанный цветок",
+            "Перо мудрого лекаря",
+            "Замершее мгновение",
+            "Превосходящая чаша",
+            "Смеющаяся маска"
         ],
         "Extra": []
     },
     {
         "ID": 15017,
         "Icon": "UI_RelicIcon_15017",
-        "Name": "Tenacity of the Millelith",
+        "Name": "Стойкость Миллелита",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "HP +20%"
+                "Skill": "Увеличивает НР на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "When an Elemental Skill hits an opponent, the ATK of all nearby party members is increased by 20% and their Shield Strength is increased by 30% for 3s. This effect can be triggered once every 0.5s. This effect can still be triggered even when the character who is using this artifact set is not on the field."
+                "Skill": "Когда элементальный навык попадает по врагам, атака всех находящихся поблизости персонажей в отряде, увеличивается на 20%, а прочность их щита увеличивается на 30%. Эффект длится 3 сек. и может возникнуть 1 раз в 0,5 сек. Этот эффект может быть активирован, даже если персонаж, экипированный этим набором артефактов, не находится на поле боя."
             }
         ],
         "Parts": [
-            "Flower of Accolades",
-            "Ceremonial War-Plume",
-            "Orichalceous Time-Dial",
-            "Noble's Pledging Vessel",
-            "General's Ancient Helm"
+            "Цветок почестей",
+            "Боевое перо командира",
+            "Золотые часы",
+            "Золотой кубок клятвы",
+            "Древний шлем генерала"
         ],
         "Extra": []
     },
     {
         "ID": 15016,
         "Icon": "UI_RelicIcon_15016",
-        "Name": "Heart of Depth",
+        "Name": "Сердце глубин",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Hydro DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Гидро урона."
             },
             {
                 "Num": 4,
-                "Skill": "After using Elemental Skill, increases Normal Attack and Charged Attack DMG by 30% for 15s."
+                "Skill": "Увеличивает урон обычной и заряженной атаки на 30% в течение 15 сек. после использования элементального навыка."
             }
         ],
         "Parts": [
-            "Gilded Corsage",
-            "Gust of Nostalgia",
-            "Copper Compass",
-            "Goblet of Thundering Deep",
-            "Wine-Stained Tricorne"
+            "Позолоченная брошь",
+            "Порыв ностальгии",
+            "Медный компас",
+            "Кубок оглушающих глубин",
+            "Треуголка в пятнах вина"
         ],
         "Extra": []
     },
     {
         "ID": 15015,
         "Icon": "UI_RelicIcon_15015",
-        "Name": "Retracing Bolide",
+        "Name": "Встречная комета",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases Shield Strength by 35%."
+                "Skill": "Увеличивает прочность щита на 35%."
             },
             {
                 "Num": 4,
-                "Skill": "While protected by a shield, gain an additional 40% Normal and Charged Attack DMG."
+                "Skill": "Под защитой щита увеличивает урон обычной и заряженной атаки на 40%."
             }
         ],
         "Parts": [
-            "Summer Night's Bloom",
-            "Summer Night's Finale",
-            "Summer Night's Moment",
-            "Summer Night's Waterballoon",
-            "Summer Night's Mask"
+            "Цветок равноденствия",
+            "Конец равноденствия",
+            "Час равноденствия",
+            "Шар равноденствия",
+            "Маска равноденствия"
         ],
         "Extra": []
     },
     {
         "ID": 15014,
         "Icon": "UI_RelicIcon_15014",
-        "Name": "Archaic Petra",
+        "Name": "Архаичный камень",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Gain a 15% Geo DMG Bonus."
+                "Skill": "Даёт 15% бонус Гео урона."
             },
             {
                 "Num": 4,
-                "Skill": "Upon obtaining an Elemental Shard created through a Crystallize Reaction, all party members gain a 35% DMG Bonus for that particular element for 10s. Only one form of Elemental DMG Bonus can be gained in this manner at any one time."
+                "Skill": "Подобранный элементальный осколок, образованный реакцией Кристалл, даёт 35% бонус элементального урона соответствующего элемента всем членам отряда на 10 сек. Одновременно можно иметь бонус урона только одного элемента."
             }
         ],
         "Parts": [
-            "Flower of Creviced Cliff",
-            "Feather of Jagged Peaks",
-            "Sundial of Enduring Jade",
-            "Goblet of Chiseled Crag",
-            "Mask of Solitude Basalt"
+            "Цветок скальных трещин",
+            "Перо зубчатых пиков",
+            "Часы из прочного нефрита",
+            "Кубок из резного камня",
+            "Маска из одинокого базальта"
         ],
         "Extra": []
     },
     {
         "ID": 15013,
         "Icon": "UI_RelicIcon_15013",
-        "Name": "Prayers to Springtime",
+        "Name": "Шаман льда",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "Affected by Cryo for 40% less time."
+                "Skill": "Уменьшает длительность полученного Крио эффекта на 40%."
             }
         ],
         "Parts": [
-            "Tiara of Frost"
+            "Тиара холода"
         ],
         "Extra": []
     },
     {
         "ID": 15012,
         "Icon": "UI_RelicIcon_15012",
-        "Name": "Prayers to the Firmament",
+        "Name": "Шаман ветра",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "Affected by Anemo for 40% less time."
+                "Skill": "Уменьшает длительность полученного Анемо эффекта на 40%."
             }
         ],
         "Parts": [
-            "Tiara of Gales"
+            "Тиара ветра"
         ],
         "Extra": [
             "Obsolete"
@@ -11473,160 +11473,160 @@ var _RelicConfig = [
     {
         "ID": 15011,
         "Icon": "UI_RelicIcon_15011",
-        "Name": "Prayers for Wisdom",
+        "Name": "Шаман молнии",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "Affected by Electro for 40% less time."
+                "Skill": "Уменьшает длительность полученного Электро эффекта на 40%."
             }
         ],
         "Parts": [
-            "Tiara of Thunder"
+            "Тиара грома"
         ],
         "Extra": []
     },
     {
         "ID": 15010,
         "Icon": "UI_RelicIcon_15010",
-        "Name": "Prayers for Destiny",
+        "Name": "Шаман воды",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "Affected by Hydro for 40% less time."
+                "Skill": "Уменьшает длительность полученного Гидро эффекта на 40%."
             }
         ],
         "Parts": [
-            "Tiara of Torrents"
+            "Тиара воды"
         ],
         "Extra": []
     },
     {
         "ID": 15009,
         "Icon": "UI_RelicIcon_15009",
-        "Name": "Prayers for Illumination",
+        "Name": "Шаман огня",
         "Skills": [
             {
                 "Num": 1,
-                "Skill": "Affected by Pyro for 40% less time."
+                "Skill": "Уменьшает длительность полученного Пиро эффекта на 40%."
             }
         ],
         "Parts": [
-            "Tiara of Flame"
+            "Тиара огня"
         ],
         "Extra": []
     },
     {
         "ID": 15008,
         "Icon": "UI_RelicIcon_15008",
-        "Name": "Bloodstained Chivalry",
+        "Name": "Рыцарь крови",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Physical DMG +25%"
+                "Skill": "Увеличивает физ. урон на 25%."
             },
             {
                 "Num": 4,
-                "Skill": "After defeating an opponent, increases Charged Attack DMG by 50%, and reduces its Stamina cost to 0 for 10s."
+                "Skill": "После победы над противником увеличивает урон заряженной атаки на 50% и обнуляет стоимость выносливости заряженной атаки на 10 сек."
             }
         ],
         "Parts": [
-            "Bloodstained Flower of Iron",
-            "Bloodstained Black Plume",
-            "Bloodstained Final Hour",
-            "Bloodstained Chevalier's Goblet",
-            "Bloodstained Iron Mask"
+            "Железное сердце рыцаря крови",
+            "Перо рыцаря крови",
+            "Час долга рыцаря крови",
+            "Кубок рыцаря крови",
+            "Железная маска рыцаря крови"
         ],
         "Extra": []
     },
     {
         "ID": 15007,
         "Icon": "UI_RelicIcon_15007",
-        "Name": "Noblesse Oblige",
+        "Name": "Церемония древней знати",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Elemental Burst DMG +20%"
+                "Skill": "Увеличивает урон взрыва стихии на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Using an Elemental Burst increases all party members' ATK by 20% for 12s. This effect cannot stack."
+                "Skill": "Активация взрыва стихии увеличивает силу атаки всех членов отряда на 20% в течение 12 сек. Эффект не складывается."
             }
         ],
         "Parts": [
-            "Royal Flora",
-            "Royal Plume",
-            "Royal Pocket Watch",
-            "Royal Silver Urn",
-            "Royal Masque"
+            "Королевский цветок",
+            "Королевское перо",
+            "Королевские карманные часы",
+            "Королевская серебряная фляжка",
+            "Королевская маска"
         ],
         "Extra": []
     },
     {
         "ID": 15006,
         "Icon": "UI_RelicIcon_15006",
-        "Name": "Crimson Witch of Flames",
+        "Name": "Горящая алая ведьма",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Pyro DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Пиро урона."
             },
             {
                 "Num": 4,
-                "Skill": "Increases Overloaded, Burning, and Burgeon DMG by 40%. Increases Vaporize and Melt DMG by 15%. Using Elemental Skill increases the 2-Piece Set Bonus by 50% of its starting value for 10s. Max 3 stacks."
+                "Skill": "Увеличивает урон реакций Перегрузка, Горение и Цветение на 40%, а урон реакций Пар и Таяние на 15%. Использование элементального навыка увеличивает эффект набора из 2 предметов на 50% на 10 сек. Может складываться до 3 раз."
             }
         ],
         "Parts": [
-            "Witch's Flower of Blaze",
-            "Witch's Ever-Burning Plume",
-            "Witch's End Time",
-            "Witch's Heart Flames",
-            "Witch's Scorching Hat"
+            "Ведьмин огненный цветок",
+            "Пылающее ведьмино перо",
+            "Ведьмин последний час",
+            "Пламя ведьминого сердца",
+            "Тлеющая ведьмина шляпа"
         ],
         "Extra": []
     },
     {
         "ID": 15005,
         "Icon": "UI_RelicIcon_15005",
-        "Name": "Thundering Fury",
+        "Name": "Громогласный рёв ярости",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Electro DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Электро урона."
             },
             {
                 "Num": 4,
-                "Skill": "Increases DMG caused by Overloaded, Electro-Charged, Superconduct, and Hyperbloom by 40%, and the DMG Bonus conferred by Aggravate is increased by 20%. When Quicken or the aforementioned Elemental Reactions are triggered, Elemental Skill CD is decreased by 1s. Can only occur once every 0.8s."
+                "Skill": "Увеличивает урон реакций Перегрузка, Заряжен, Сверхпроводник и Вегетация на 40%. Урон от реакции Обострение увеличивается на 20%. При активации этих реакций, а также реакции Стимуляция, время отката элементального навыка уменьшается на 1 сек. Эффект может возникнуть не чаще 1 раза за 0.8 сек."
             }
         ],
         "Parts": [
-            "Thunderbird's Mercy",
-            "Survivor of Catastrophe",
-            "Hourglass of Thunder",
-            "Omen of Thunderstorm",
-            "Thunder Summoner's Crown"
+            "Милосердие Громовой птицы",
+            "Переживший катастрофу",
+            "Песочные часы грома",
+            "Предвестник бури",
+            "Корона призывателя грома"
         ],
         "Extra": []
     },
     {
         "ID": 15004,
         "Icon": "UI_RelicIcon_15004",
-        "Name": "Glacier and Snowfield",
+        "Name": "Снег и лёд",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Cryo DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Крио урона."
             },
             {
                 "Num": 4,
-                "Skill": "Increases Superconduct DMG by 100%. Increases Melt DMG by 15%. Using an Elemental Burst increases Cryo DMG Bonus by 30% for 10s."
+                "Skill": "Увеличивает урон статуса Сверхпроводник на 100%, а урон статуса Таяние - на 15%. Взрыв стихии увеличивает Крио урон на 30% в течение 10 сек."
             }
         ],
         "Parts": [
-            "Heart of Frost",
-            "Plume of Snow",
-            "Glacial Sand",
-            "Goblet of Aquilo",
-            "Crown of Glacier"
+            "Сердце зимнего леса",
+            "Перо снежных равнин",
+            "Часы песчаных льдов",
+            "Кубок северных ветров",
+            "Корона мёрзлых рек"
         ],
         "Extra": [
             "Obsolete"
@@ -11635,460 +11635,460 @@ var _RelicConfig = [
     {
         "ID": 15003,
         "Icon": "UI_RelicIcon_15003",
-        "Name": "Wanderer's Troupe",
+        "Name": "Странствующий ансамбль",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases Elemental Mastery by 80."
+                "Skill": "Увеличивает мастерство стихий на 80 ед."
             },
             {
                 "Num": 4,
-                "Skill": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
+                "Skill": "Увеличивает урон заряженной атаки на 35%, если персонаж использует катализатор или стрелковое оружие."
             }
         ],
         "Parts": [
-            "Troupe's Dawnlight",
-            "Bard's Arrow Feather",
-            "Concert's Final Hour",
-            "Wanderer's String-Kettle",
-            "Conductor's Top Hat"
+            "Рассвет ансамбля",
+            "Оперение стрелы барда",
+            "Окончание концерта",
+            "Фляжка странника",
+            "Цилиндр дирижёра"
         ],
         "Extra": []
     },
     {
         "ID": 15002,
         "Icon": "UI_RelicIcon_15002",
-        "Name": "Viridescent Venerer",
+        "Name": "Изумрудная тень",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Anemo DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Анемо урона."
             },
             {
                 "Num": 4,
-                "Skill": "Increases Swirl DMG by 60%. Decreases opponent's Elemental RES to the element infused in the Swirl by 40% for 10s."
+                "Skill": "Увеличивает урон Рассеивания на 60%. При взаимодействии Рассеивания с другим элементом, также понижает сопротивление противника к соответствующему элементу на 40% в течение 10 сек."
             }
         ],
         "Parts": [
-            "In Remembrance of Viridescent Fields",
-            "Viridescent Arrow Feather",
-            "Viridescent Venerer's Determination",
-            "Viridescent Venerer's Vessel",
-            "Viridescent Venerer's Diadem"
+            "Воспоминания об изумрудных лугах",
+            "Оперение стрелы изумрудного охотника",
+            "Решимость изумрудного охотника",
+            "Сосуд изумрудного охотника",
+            "Венок изумрудного охотника"
         ],
         "Extra": []
     },
     {
         "ID": 15001,
         "Icon": "UI_RelicIcon_15001",
-        "Name": "Gladiator's Finale",
+        "Name": "Конец гладиатора",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "If the wielder of this artifact set uses a Sword, Claymore or Polearm, increases their Normal Attack DMG by 35%."
+                "Skill": "Увеличивает урон обычной атаки на 35%, если персонаж использует одноручное, двуручное или древковое оружие."
             }
         ],
         "Parts": [
-            "Gladiator's Nostalgia",
-            "Gladiator's Destiny",
-            "Gladiator's Longing",
-            "Gladiator's Intoxication",
-            "Gladiator's Triumphus"
+            "Ностальгия гладиатора",
+            "Судьба гладиатора",
+            "Стремление гладиатора",
+            "Пьянство гладиатора",
+            "Триумф гладиатора"
         ],
         "Extra": []
     },
     {
         "ID": 14004,
         "Icon": "UI_RelicIcon_14004",
-        "Name": "Maiden Beloved",
+        "Name": "Возлюбленная юная дева",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Character Healing Effectiveness +15%"
+                "Skill": "Увеличивает эффективность лечения на 15%."
             },
             {
                 "Num": 4,
-                "Skill": "Using an Elemental Skill or Burst increases healing received by all party members by 20% for 10s."
+                "Skill": "Увеличивает получаемое лечение всех членов отряда на 20% в течение 10 сек. после использования элементального навыка или взрыва стихии."
             }
         ],
         "Parts": [
-            "Maiden's Distant Love",
-            "Maiden's Heart-stricken Infatuation",
-            "Maiden's Passing Youth",
-            "Maiden's Fleeting Leisure",
-            "Maiden's Fading Beauty"
+            "Далёкая душа юной девы",
+            "Тоска юной девы",
+            "Уходящая молодость юной девы",
+            "Досуг юной девы",
+            "Увядающая красота юной девы"
         ],
         "Extra": []
     },
     {
         "ID": 14003,
         "Icon": "UI_RelicIcon_14003",
-        "Name": "Lavawalker",
+        "Name": "Ступающий по лаве",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Pyro RES increased by 40%."
+                "Skill": "Повышает Пиро сопротивление на +40%."
             },
             {
                 "Num": 4,
-                "Skill": "Increases DMG against opponents affected by Pyro by 35%."
+                "Skill": "Увеличивает урон против врагов, находящихся под действием Пиро, на 35%."
             }
         ],
         "Parts": [
-            "Lavawalker's Resolution",
-            "Lavawalker's Salvation",
-            "Lavawalker's Torment",
-            "Lavawalker's Epiphany",
-            "Lavawalker's Wisdom"
+            "Решительность ступающего по лаве",
+            "Спасение ступающего по лаве",
+            "Муки ступающего по лаве",
+            "Просветление ступающего по лаве",
+            "Мудрость ступающего по лаве"
         ],
         "Extra": []
     },
     {
         "ID": 14002,
         "Icon": "UI_RelicIcon_14002",
-        "Name": "Thundersoother",
+        "Name": "Усмиряющий гром",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Electro RES increased by 40%."
+                "Skill": "Повышает Электро сопротивление на +40%."
             },
             {
                 "Num": 4,
-                "Skill": "Increases DMG against opponents affected by Electro by 35%."
+                "Skill": "Увеличивает урон против врагов, находящихся под действием Электро, на 35%."
             }
         ],
         "Parts": [
-            "Thundersoother's Heart",
-            "Thundersoother's Plume",
-            "Hour of Soothing Thunder",
-            "Thundersoother's Goblet",
-            "Thundersoother's Diadem"
+            "Сердце усмиряющего гром",
+            "Перо усмиряющего гром",
+            "Время усмиряющего гром",
+            "Бокал усмиряющего гром",
+            "Корона усмиряющего гром"
         ],
         "Extra": []
     },
     {
         "ID": 14001,
         "Icon": "UI_RelicIcon_14001",
-        "Name": "Blizzard Strayer",
+        "Name": "Заблудший в метели",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Cryo DMG Bonus +15%"
+                "Skill": "Даёт 15% бонус Крио урона."
             },
             {
                 "Num": 4,
-                "Skill": "When a character attacks an opponent affected by Cryo, their CRIT Rate is increased by 20%. If the opponent is Frozen, CRIT Rate is increased by an additional 20%."
+                "Skill": "Атаки по противникам с эффектом Крио увеличивают шанс крит. попадания на 20%. Если противник имеет статус Заморозка, то дополнительно увеличивает шанс крит. попадания на 20%."
             }
         ],
         "Parts": [
-            "Snowswept Memory",
-            "Icebreaker's Resolve",
-            "Frozen Homeland's Demise",
-            "Frost-Weaved Dignity",
-            "Broken Rime's Echo"
+            "Занесённая снегом память",
+            "Решимость крушителя льда",
+            "Гибель замёрзшей родины",
+            "Морозная гордость",
+            "Эхо осколков инея"
         ],
         "Extra": []
     },
     {
         "ID": 10013,
         "Icon": "UI_RelicIcon_10013",
-        "Name": "Traveling Doctor",
+        "Name": "Целитель",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases incoming healing by 20%."
+                "Skill": "Увеличивает получаемое лечение на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Using Elemental Burst restores 20% HP."
+                "Skill": "Использование взрыва стихии восстанавливает 20% HP."
             }
         ],
         "Parts": [
-            "Traveling Doctor's Silver Lotus",
-            "Traveling Doctor's Owl Feather",
-            "Traveling Doctor's Pocket Watch",
-            "Traveling Doctor's Medicine Pot",
-            "Traveling Doctor's Handkerchief"
+            "Серебряный лотос целителя",
+            "Совиное перо целителя",
+            "Карманные часы целителя",
+            "Чайничек целителя",
+            "Платок целителя"
         ],
         "Extra": []
     },
     {
         "ID": 10012,
         "Icon": "UI_RelicIcon_10012",
-        "Name": "Scholar",
+        "Name": "Учёный",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Energy Recharge +20%"
+                "Skill": "Увеличивает скорость восстановления энергии на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Gaining Elemental Particles or Orbs gives 3 Energy to all party members who have a bow or a catalyst equipped. Can only occur once every 3s."
+                "Skill": "Получение элементальных сфер или частиц восстанавливает 3 ед. энергии членам отряда, экипированным стрелковым оружием или катализатором. Может возникнуть раз в 3 сек."
             }
         ],
         "Parts": [
-            "Scholar's Bookmark",
-            "Scholar's Quill Pen",
-            "Scholar's Clock",
-            "Scholar's Ink Cup",
-            "Scholar's Lens"
+            "Закладка учёного",
+            "Перо учёного",
+            "Часы учёного",
+            "Чернильница учёного",
+            "Очки учёного"
         ],
         "Extra": []
     },
     {
         "ID": 10011,
         "Icon": "UI_RelicIcon_10011",
-        "Name": "Lucky Dog",
+        "Name": "Везунчик",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "DEF increased by 100."
+                "Skill": "Увеличивает защиту на 100 ед."
             },
             {
                 "Num": 4,
-                "Skill": "Picking up Mora restores 300 HP."
+                "Skill": "Поднятие монет восстанавливает 300 HP."
             }
         ],
         "Parts": [
-            "Lucky Dog's Clover",
-            "Lucky Dog's Eagle Feather",
-            "Lucky Dog's Hourglass",
-            "Lucky Dog's Goblet",
-            "Lucky Dog's Silver Circlet"
+            "Клевер везунчика",
+            "Орлиное перо везунчика",
+            "Песочные часы везунчика",
+            "Кубок везунчика",
+            "Серебряная корона везунчика"
         ],
         "Extra": []
     },
     {
         "ID": 10010,
         "Icon": "UI_RelicIcon_10010",
-        "Name": "Adventurer",
+        "Name": "Искатель приключений",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Max HP increased by 1000."
+                "Skill": "Увеличивает макс. HP на 1000 ед."
             },
             {
                 "Num": 4,
-                "Skill": "Opening a chest regenerates 30% Max HP over 5s."
+                "Skill": "В течение 5 сек. после открытия любого сундука восстанавливает 30% HP."
             }
         ],
         "Parts": [
-            "Adventurer's Flower",
-            "Adventurer's Tail Feather",
-            "Adventurer's Pocket Watch",
-            "Adventurer's Golden Goblet",
-            "Adventurer's Bandana"
+            "Цветок искателя приключений",
+            "Перо искателя приключений",
+            "Часы искателя приключений",
+            "Кубок искателя приключений",
+            "Повязка искателя приключений"
         ],
         "Extra": []
     },
     {
         "ID": 10009,
         "Icon": "UI_RelicIcon_10009",
-        "Name": "The Exile",
+        "Name": "Изгнанник",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Energy Recharge +20%"
+                "Skill": "Увеличивает скорость восстановления энергии на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Using an Elemental Burst regenerates 2 Energy for all party members (excluding the wearer) every 2s for 6s. This effect cannot stack."
+                "Skill": "Использование взрыва стихии восстанавливает 2 ед. энергии остальным членам отряда (но не выбранному персонажу) каждые 2 сек. в течение 6 сек. Эффект не может складываться."
             }
         ],
         "Parts": [
-            "Exile's Flower",
-            "Exile's Feather",
-            "Exile's Pocket Watch",
-            "Exile's Goblet",
-            "Exile's Circlet"
+            "Цветок изгнанника",
+            "Перо изгнанника",
+            "Карманные часы изгнанника",
+            "Кубок изгнанника",
+            "Корона изгнанника"
         ],
         "Extra": []
     },
     {
         "ID": 10008,
         "Icon": "UI_RelicIcon_10008",
-        "Name": "Gambler",
+        "Name": "Азартный игрок",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases Elemental Skill DMG by 20%."
+                "Skill": "Увеличивает урон элементального навыка на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Defeating an opponent has a 100% chance to remove Elemental Skill CD. Can only occur once every 15s."
+                "Skill": "Победа над противником со 100% шансом восстанавливает время отката элементального навыка. Может возникнуть раз в 15 сек."
             }
         ],
         "Parts": [
-            "Gambler's Brooch",
-            "Gambler's Feather Accessory",
-            "Gambler's Pocket Watch",
-            "Gambler's Dice Cup",
-            "Gambler's Earrings"
+            "Брошь азартного игрока",
+            "Перо азартного игрока",
+            "Карманные часы азартного игрока",
+            "Стакан для костей азартного игрока",
+            "Серёжки азартного игрока"
         ],
         "Extra": []
     },
     {
         "ID": 10007,
         "Icon": "UI_RelicIcon_10007",
-        "Name": "Instructor",
+        "Name": "Инструктор",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Increases Elemental Mastery by 80."
+                "Skill": "Увеличивает мастерство стихий на 80 ед."
             },
             {
                 "Num": 4,
-                "Skill": "Upon triggering an Elemental Reaction, increases all party members' Elemental Mastery by 120 for 8s."
+                "Skill": "Вызов элементальной реакции увеличивает мастерство стихий всех членов отряда на 120 ед. в течение 8 сек."
             }
         ],
         "Parts": [
-            "Instructor's Brooch",
-            "Instructor's Feather Accessory",
-            "Instructor's Pocket Watch",
-            "Instructor's Tea Cup",
-            "Instructor's Cap"
+            "Брошь инструктора",
+            "Перо инструктора",
+            "Карманные часы инструктора",
+            "Чайная кружка инструктора",
+            "Кепка инструктора"
         ],
         "Extra": []
     },
     {
         "ID": 10006,
         "Icon": "UI_RelicIcon_10006",
-        "Name": "Martial Artist",
+        "Name": "Воин",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "Normal and Charged Attack DMG +15%"
+                "Skill": "Увеличивает урон обычной и заряженной атаки на 15%."
             },
             {
                 "Num": 4,
-                "Skill": "After using Elemental Skill, increases Normal Attack and Charged Attack DMG by 25% for 8s."
+                "Skill": "Увеличивает урон обычной и заряженной атаки на 25% в течение 8 сек. после использования элементального навыка."
             }
         ],
         "Parts": [
-            "Martial Artist's Red Flower",
-            "Martial Artist's Feather Accessory",
-            "Martial Artist's Water Hourglass",
-            "Martial Artist's Wine Cup",
-            "Martial Artist's Bandana"
+            "Алый цветок воина",
+            "Перо воина",
+            "Водяные часы воина",
+            "Винный бокал воина",
+            "Повязка воина"
         ],
         "Extra": []
     },
     {
         "ID": 10005,
         "Icon": "UI_RelicIcon_10005",
-        "Name": "Berserker",
+        "Name": "Берсерк",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "CRIT Rate +12%"
+                "Skill": "Увеличивает шанс крит. попадания на 12%."
             },
             {
                 "Num": 4,
-                "Skill": "When HP is below 70%, CRIT Rate increases by an additional 24%."
+                "Skill": "Увеличивает шанс крит. попадания на 24% при HP ниже 70%."
             }
         ],
         "Parts": [
-            "Berserker's Rose",
-            "Berserker's Indigo Feather",
-            "Berserker's Timepiece",
-            "Berserker's Bone Goblet",
-            "Berserker's Battle Mask"
+            "Роза берсерка",
+            "Перо берсерка",
+            "Часы берсерка",
+            "Костяной кубок берсерка",
+            "Боевая маска берсерка"
         ],
         "Extra": []
     },
     {
         "ID": 10004,
         "Icon": "UI_RelicIcon_10004",
-        "Name": "Tiny Miracle",
+        "Name": "Маленькое чудо",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "All Elemental RES increased by 20%."
+                "Skill": "Увеличивает сопротивление ко всем элементам на 20%."
             },
             {
                 "Num": 4,
-                "Skill": "Incoming elemental DMG increases corresponding Elemental RES by 30% for 10s. Can only occur once every 10s."
+                "Skill": "Получаемый элементальный урон повышает сопротивление к соответствующему элементу на 30% в течение 10 сек. Может возникнуть раз в 10 сек."
             }
         ],
         "Parts": [
-            "Tiny Miracle's Flower",
-            "Tiny Miracle's Feather",
-            "Tiny Miracle's Hourglass",
-            "Tiny Miracle's Goblet",
-            "Tiny Miracle's Earrings"
+            "Цветок маленького чуда",
+            "Перо маленького чуда",
+            "Песочные часы маленького чуда",
+            "Чашка маленького чуда",
+            "Серёжки маленького чуда"
         ],
         "Extra": []
     },
     {
         "ID": 10003,
         "Icon": "UI_RelicIcon_10003",
-        "Name": "Defender's Will",
+        "Name": "Воля защитника",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "DEF +30%"
+                "Skill": "Увеличивает защиту на 30%."
             },
             {
                 "Num": 4,
-                "Skill": "For each different element present in your own party, the wearer's Elemental RES to that corresponding element is increased by 30%."
+                "Skill": "За каждого члена вашего отряда с неповторяющимся элементом повышает сопротивление к соответствующему элементу на 30%."
             }
         ],
         "Parts": [
-            "Guardian's Flower",
-            "Guardian's Sigil",
-            "Guardian's Clock",
-            "Guardian's Vessel",
-            "Guardian's Band"
+            "Цветок защитника",
+            "Брошь защитника",
+            "Часы защитника",
+            "Фляжка защитника",
+            "Повязка защитника"
         ],
         "Extra": []
     },
     {
         "ID": 10002,
         "Icon": "UI_RelicIcon_10002",
-        "Name": "Brave Heart",
+        "Name": "Душа храбреца",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "Increases DMG by 30% against opponents with more than 50% HP."
+                "Skill": "Увеличивает на 30% урон против врагов с HP выше 50%."
             }
         ],
         "Parts": [
-            "Medal of the Brave",
-            "Prospect of the Brave",
-            "Fortitude of the Brave",
-            "Outset of the Brave",
-            "Crown of the Brave"
+            "Брошь храбреца",
+            "Надежды храбреца",
+            "Стойкость храбреца",
+            "Проводы храбреца",
+            "Венок храбреца"
         ],
         "Extra": []
     },
     {
         "ID": 10001,
         "Icon": "UI_RelicIcon_10001",
-        "Name": "Resolution of Sojourner",
+        "Name": "Решимость временщика",
         "Skills": [
             {
                 "Num": 2,
-                "Skill": "ATK +18%."
+                "Skill": "Увеличивает силу атаки на 18%."
             },
             {
                 "Num": 4,
-                "Skill": "Increases Charged Attack CRIT Rate by 30%."
+                "Skill": "Увеличивает шанс крит. попадания заряженной атаки на 30%."
             }
         ],
         "Parts": [
-            "Heart of Comradeship",
-            "Feather of Homecoming",
-            "Sundial of the Sojourner",
-            "Goblet of the Sojourner",
-            "Crown of Parting"
+            "Сердце товарищества",
+            "Перо возвращения домой",
+            "Солнечные часы временщика",
+            "Кубок временщика",
+            "Венок расставания"
         ],
         "Extra": []
     }
@@ -12097,663 +12097,663 @@ var _RelicConfig = [
 var _MaterialConfig = {
     "100021": {
         "Icon": "UI_ItemIcon_100021",
-        "Text": "<b></b>"
+        "Text": "<b>Волчий крюк</b>"
     },
     "100022": {
         "Icon": "UI_ItemIcon_100022",
-        "Text": "<b></b>"
+        "Text": "<b>Валяшка</b>"
     },
     "100023": {
         "Icon": "UI_ItemIcon_100023",
-        "Text": "<b></b>"
+        "Text": "<b>Сесилия</b>"
     },
     "100024": {
         "Icon": "UI_ItemIcon_100024",
-        "Text": "<b></b>"
+        "Text": "<b>Ветряная астра</b>"
     },
     "100025": {
         "Icon": "UI_ItemIcon_100025",
-        "Text": "<b></b>"
+        "Text": "<b>Гриб филанемо</b>"
     },
     "100027": {
         "Icon": "UI_ItemIcon_100027",
-        "Text": "<b></b>"
+        "Text": "<b>Заоблачный перчик</b>"
     },
     "100028": {
         "Icon": "UI_ItemIcon_100028",
-        "Text": "<b></b>"
+        "Text": "<b>Полуночный нефрит</b>"
     },
     "100029": {
         "Icon": "UI_ItemIcon_100029",
-        "Text": "<b></b>"
+        "Text": "<b>Шелковица</b>"
     },
     "100030": {
         "Icon": "UI_ItemIcon_100030",
-        "Text": "<b></b>"
+        "Text": "<b>Глазурная лилия</b>"
     },
     "100031": {
         "Icon": "UI_ItemIcon_100031",
-        "Text": "<b></b>"
+        "Text": "<b>Цветок цинсинь</b>"
     },
     "100033": {
         "Icon": "UI_ItemIcon_100033",
-        "Text": "<b></b>"
+        "Text": "<b>Звёздная ракушка</b>"
     },
     "100034": {
         "Icon": "UI_ItemIcon_100034",
-        "Text": "<b></b>"
+        "Text": "<b>Стеклянные колокольчики</b>"
     },
     "100055": {
         "Icon": "UI_ItemIcon_100055",
-        "Text": "<b></b>"
+        "Text": "<b>Трава-светяшка</b>"
     },
     "100056": {
         "Icon": "UI_ItemIcon_100056",
-        "Text": "<b></b>"
+        "Text": "<b>Лилия калла</b>"
     },
     "100057": {
         "Icon": "UI_ItemIcon_100057",
-        "Text": "<b></b>"
+        "Text": "<b>Семена одуванчика</b>"
     },
     "100058": {
         "Icon": "UI_ItemIcon_100058",
-        "Text": "<b></b>"
+        "Text": "<b>Кор ляпис</b>"
     },
     "101201": {
         "Icon": "UI_ItemIcon_101201",
-        "Text": "<b></b>"
+        "Text": "<b>Оникабуто</b>"
     },
     "101202": {
         "Icon": "UI_ItemIcon_101202",
-        "Text": "<b></b>"
+        "Text": "<b>Цвет сакуры</b>"
     },
     "101203": {
         "Icon": "UI_ItemIcon_101203",
-        "Text": "<b></b>"
+        "Text": "<b>Кристальный костный мозг</b>"
     },
     "101204": {
         "Icon": "UI_ItemIcon_101204",
-        "Text": "<b></b>"
+        "Text": "<b>Кровоцвет</b>"
     },
     "101205": {
         "Icon": "UI_ItemIcon_101205",
-        "Text": "<b></b>"
+        "Text": "<b>Трава наку</b>"
     },
     "101206": {
         "Icon": "UI_ItemIcon_101206",
-        "Text": "<b></b>"
+        "Text": "<b>Морской гриб</b>"
     },
     "101207": {
         "Icon": "UI_ItemIcon_101207",
-        "Text": "<b></b>"
+        "Text": "<b>Жемчужина Санго</b>"
     },
     "101208": {
         "Icon": "UI_ItemIcon_101208",
-        "Text": "<b></b>"
+        "Text": "<b>Плод облачной травы</b>"
     },
     "101209": {
         "Icon": "UI_ItemIcon_101209",
-        "Text": "<b></b>"
+        "Text": "<b>Светящийся гриб</b>"
     },
     "101213": {
         "Icon": "UI_ItemIcon_101213",
-        "Text": "<b></b>"
+        "Text": "<b>Грибы руккхашава</b>"
     },
     "101214": {
         "Icon": "UI_ItemIcon_101214",
-        "Text": "<b></b>"
+        "Text": "<b>Падисара</b>"
     },
     "101215": {
         "Icon": "UI_ItemIcon_101215",
-        "Text": "<b></b>"
+        "Text": "<b>Лотос нилотпала</b>"
     },
     "101217": {
         "Icon": "UI_ItemIcon_101217",
-        "Text": "<b></b>"
+        "Text": "<b>Лотос кальпалата</b>"
     },
     "101220": {
         "Icon": "UI_ItemIcon_101220",
-        "Text": "<b></b>"
+        "Text": "<b>Красноплодник</b>"
     },
     "101222": {
         "Icon": "UI_ItemIcon_101222",
-        "Text": "<b></b>"
+        "Text": "<b>Личинка песчаного жировика</b>"
     },
     "101223": {
         "Icon": "UI_ItemIcon_101223",
-        "Text": "<b></b>"
+        "Text": "<b>Цветы скорби</b>"
     },
     "101224": {
         "Icon": "UI_ItemIcon_101224",
-        "Text": "<b></b>"
+        "Text": "<b>Тришираит</b>"
     },
     "101225": {
         "Icon": "UI_ItemIcon_101225",
-        "Text": "<b></b>"
+        "Text": "<b>Скарабей</b>"
     },
     "101232": {
         "Icon": "UI_ItemIcon_101232",
-        "Text": "<b></b>"
+        "Text": "<b>Берилловая ракушка</b>"
     },
     "101233": {
         "Icon": "UI_ItemIcon_101233",
-        "Text": "<b></b>"
+        "Text": "<b>Ромарин</b>"
     },
     "101235": {
         "Icon": "UI_ItemIcon_101235",
-        "Text": "<b></b>"
+        "Text": "<b>Ламповый колокольчик</b>"
     },
     "101236": {
         "Icon": "UI_ItemIcon_101236",
-        "Text": "<b></b>"
+        "Text": "<b>Радужная роза</b>"
     },
     "101237": {
         "Icon": "UI_ItemIcon_101237",
-        "Text": "<b></b>"
+        "Text": "<b>Темнозвёздник</b>"
     },
     "101238": {
         "Icon": "UI_ItemIcon_101238",
-        "Text": "<b></b>"
+        "Text": "<b>Лилия озёрного света</b>"
     },
     "101239": {
         "Icon": "UI_ItemIcon_101239",
-        "Text": "<b></b>"
+        "Text": "<b>Миниатюрный детектор</b>"
     },
     "101240": {
         "Icon": "UI_ItemIcon_101240",
-        "Text": "<b></b>"
+        "Text": "<b>Источник первой росы</b>"
     },
     "101241": {
         "Icon": "UI_ItemIcon_101241",
-        "Text": "<b></b>"
+        "Text": "<b>Нефрит чистой воды</b>"
     },
     "104303": {
         "Icon": "UI_ItemIcon_104303",
-        "Text": "<b></b><br>Mondstadt / Mon Thu Sun"
+        "Text": "<b>Философия о «Свободе»</b><br>Mondstadt / Mon Thu Sun"
     },
     "104306": {
         "Icon": "UI_ItemIcon_104306",
-        "Text": "<b></b><br>Mondstadt / Tue Fri Sun"
+        "Text": "<b>Философия о «Борьбе»</b><br>Mondstadt / Tue Fri Sun"
     },
     "104309": {
         "Icon": "UI_ItemIcon_104309",
-        "Text": "<b></b><br>Mondstadt / Wed Sat Sun"
+        "Text": "<b>Философия о «Поэзии»</b><br>Mondstadt / Wed Sat Sun"
     },
     "104312": {
         "Icon": "UI_ItemIcon_104312",
-        "Text": "<b></b><br>Liyue / Mon Thu Sun"
+        "Text": "<b>Философия о «Процветании»</b><br>Liyue / Mon Thu Sun"
     },
     "104315": {
         "Icon": "UI_ItemIcon_104315",
-        "Text": "<b></b><br>Liyue / Tue Fri Sun"
+        "Text": "<b>Философия об «Усердии»</b><br>Liyue / Tue Fri Sun"
     },
     "104318": {
         "Icon": "UI_ItemIcon_104318",
-        "Text": "<b></b><br>Liyue / Wed Sat Sun"
+        "Text": "<b>Философия о «Золоте»</b><br>Liyue / Wed Sat Sun"
     },
     "104322": {
         "Icon": "UI_ItemIcon_104322",
-        "Text": "<b></b><br>Inazuma / Mon Thu Sun"
+        "Text": "<b>Философия о «Бренности»</b><br>Inazuma / Mon Thu Sun"
     },
     "104325": {
         "Icon": "UI_ItemIcon_104325",
-        "Text": "<b></b><br>Inazuma / Tue Fri Sun"
+        "Text": "<b>Философия об «Изяществе»</b><br>Inazuma / Tue Fri Sun"
     },
     "104328": {
         "Icon": "UI_ItemIcon_104328",
-        "Text": "<b></b><br>Inazuma / Wed Sat Sun"
+        "Text": "<b>Философия о «Свете»</b><br>Inazuma / Wed Sat Sun"
     },
     "104331": {
         "Icon": "UI_ItemIcon_104331",
-        "Text": "<b></b><br>Sumeru / Mon Thu Sun"
+        "Text": "<b>Философия о «Наставлениях»</b><br>Sumeru / Mon Thu Sun"
     },
     "104334": {
         "Icon": "UI_ItemIcon_104334",
-        "Text": "<b></b><br>Sumeru / Tue Fri Sun"
+        "Text": "<b>Философия об «Остроумии»</b><br>Sumeru / Tue Fri Sun"
     },
     "104337": {
         "Icon": "UI_ItemIcon_104337",
-        "Text": "<b></b><br>Sumeru / Wed Sat Sun"
+        "Text": "<b>Философия о «Честности»</b><br>Sumeru / Wed Sat Sun"
     },
     "104340": {
         "Icon": "UI_ItemIcon_104340",
-        "Text": "<b></b><br>Fontaine / Mon Thu Sun"
+        "Text": "<b>Философия о «Беспристрастии»</b><br>Fontaine / Mon Thu Sun"
     },
     "104343": {
         "Icon": "UI_ItemIcon_104343",
-        "Text": "<b></b><br>Fontaine / Tue Fri Sun"
+        "Text": "<b>Философия о «Справедливости»</b><br>Fontaine / Tue Fri Sun"
     },
     "104346": {
         "Icon": "UI_ItemIcon_104346",
-        "Text": "<b></b><br>Fontaine / Wed Sat Sun"
+        "Text": "<b>Философия о «Порядке»</b><br>Fontaine / Wed Sat Sun"
     },
     "112004": {
         "Icon": "UI_ItemIcon_112004",
-        "Text": "<b></b>"
+        "Text": "<b>Концентрат слайма</b>"
     },
     "112007": {
         "Icon": "UI_ItemIcon_112007",
-        "Text": "<b></b>"
+        "Text": "<b>Зловещая маска</b>"
     },
     "112010": {
         "Icon": "UI_ItemIcon_112010",
-        "Text": "<b></b>"
+        "Text": "<b>Свиток запретного проклятья</b>"
     },
     "112013": {
         "Icon": "UI_ItemIcon_112013",
-        "Text": "<b></b>"
+        "Text": "<b>Старый наконечник стрелы</b>"
     },
     "112016": {
         "Icon": "UI_ItemIcon_112016",
-        "Text": "<b></b>"
+        "Text": "<b>Чёрный кристаллический рог</b>"
     },
     "112019": {
         "Icon": "UI_ItemIcon_112019",
-        "Text": "<b></b>"
+        "Text": "<b>Смертельная статуэтка</b>"
     },
     "112022": {
         "Icon": "UI_ItemIcon_112022",
-        "Text": "<b></b>"
+        "Text": "<b>Ростки артерий земли</b>"
     },
     "112025": {
         "Icon": "UI_ItemIcon_112025",
-        "Text": "<b></b>"
+        "Text": "<b>Ядро хаоса</b>"
     },
     "112028": {
         "Icon": "UI_ItemIcon_112028",
-        "Text": "<b></b>"
+        "Text": "<b>Пучок туманной травы</b>"
     },
     "112031": {
         "Icon": "UI_ItemIcon_112031",
-        "Text": "<b></b>"
+        "Text": "<b>Церемониальный нож инспектора</b>"
     },
     "112034": {
         "Icon": "UI_ItemIcon_112034",
-        "Text": "<b></b>"
+        "Text": "<b>Шеврон офицера</b>"
     },
     "112037": {
         "Icon": "UI_ItemIcon_112037",
-        "Text": "<b></b>"
+        "Text": "<b>Печать золотого ворона</b>"
     },
     "112040": {
         "Icon": "UI_ItemIcon_112040",
-        "Text": "<b></b>"
+        "Text": "<b>Элементальный нектар</b>"
     },
     "112043": {
         "Icon": "UI_ItemIcon_112043",
-        "Text": "<b></b>"
+        "Text": "<b>Окаменевшие останки</b>"
     },
     "112046": {
         "Icon": "UI_ItemIcon_112046",
-        "Text": "<b></b>"
+        "Text": "<b>Прославленная гарда</b>"
     },
     "112049": {
         "Icon": "UI_ItemIcon_112049",
-        "Text": "<b></b>"
+        "Text": "<b>Око хаоса</b>"
     },
     "112052": {
         "Icon": "UI_ItemIcon_112052",
-        "Text": "<b></b>"
+        "Text": "<b>Поляризационная призма</b>"
     },
     "112055": {
         "Icon": "UI_ItemIcon_112055",
-        "Text": "<b></b>"
+        "Text": "<b>Призрачное ядро</b>"
     },
     "112058": {
         "Icon": "UI_ItemIcon_112058",
-        "Text": "<b></b>"
+        "Text": "<b>Скрытый дьявольский коготь</b>"
     },
     "112061": {
         "Icon": "UI_ItemIcon_112061",
-        "Text": "<b></b>"
+        "Text": "<b>Пыль кристаллоцистов</b>"
     },
     "112064": {
         "Icon": "UI_ItemIcon_112064",
-        "Text": "<b></b>"
+        "Text": "<b>Здоровое ядро плесенника</b>"
     },
     "112067": {
         "Icon": "UI_ItemIcon_112067",
-        "Text": "<b></b>"
+        "Text": "<b>Златотканый красный шёлк</b>"
     },
     "112070": {
         "Icon": "UI_ItemIcon_112070",
-        "Text": "<b></b>"
+        "Text": "<b>Анкер хаоса</b>"
     },
     "112073": {
         "Icon": "UI_ItemIcon_112073",
-        "Text": "<b></b>"
+        "Text": "<b>Блестящая призма</b>"
     },
     "112076": {
         "Icon": "UI_ItemIcon_112076",
-        "Text": "<b></b>"
+        "Text": "<b>Меченая оболочка</b>"
     },
     "112079": {
         "Icon": "UI_ItemIcon_112079",
-        "Text": "<b></b>"
+        "Text": "<b>Распустившийся цветок странника</b>"
     },
     "112082": {
         "Icon": "UI_ItemIcon_112082",
-        "Text": "<b></b>"
+        "Text": "<b>Ксенохромный кристалл</b>"
     },
     "112085": {
         "Icon": "UI_ItemIcon_112085",
-        "Text": "<b></b>"
+        "Text": "<b>Изощрённая динамическая шестерня</b>"
     },
     "112088": {
         "Icon": "UI_ItemIcon_112088",
-        "Text": "<b></b>"
+        "Text": "<b>Новорождённый фантазм мутных вод</b>"
     },
     "112091": {
         "Icon": "UI_ItemIcon_112091",
-        "Text": "<b></b>"
+        "Text": "<b>Чужеродное ядро</b>"
     },
     "112094": {
         "Icon": "UI_ItemIcon_112094",
-        "Text": "<b></b>"
+        "Text": "<b>Постоянство сенешаля</b>"
     },
     "112097": {
         "Icon": "UI_ItemIcon_112097",
-        "Text": "<b></b>"
+        "Text": "<b>Глубинный плавник</b>"
     },
     "112100": {
         "Icon": "UI_ItemIcon_112100",
-        "Text": "<b></b>"
+        "Text": "<b>Неугасающий эфес</b>"
     },
     "113001": {
         "Icon": "UI_ItemIcon_113001",
-        "Text": "<b></b>"
+        "Text": "<b>Семя урагана</b>"
     },
     "113002": {
         "Icon": "UI_ItemIcon_113002",
-        "Text": "<b></b>"
+        "Text": "<b>Призма молнии</b>"
     },
     "113003": {
         "Icon": "UI_ItemIcon_113003",
-        "Text": "<b></b>"
+        "Text": "<b>Перо из хвоста Двалина</b>"
     },
     "113004": {
         "Icon": "UI_ItemIcon_113004",
-        "Text": "<b></b>"
+        "Text": "<b>Коготь Двалина</b>"
     },
     "113005": {
         "Icon": "UI_ItemIcon_113005",
-        "Text": "<b></b>"
+        "Text": "<b>Вздох Двалина</b>"
     },
     "113006": {
         "Icon": "UI_ItemIcon_113006",
-        "Text": "<b></b>"
+        "Text": "<b>Хвост Борея</b>"
     },
     "113007": {
         "Icon": "UI_ItemIcon_113007",
-        "Text": "<b></b>"
+        "Text": "<b>Кольцо Борея</b>"
     },
     "113008": {
         "Icon": "UI_ItemIcon_113008",
-        "Text": "<b></b>"
+        "Text": "<b>Шкатулка с духом Борея</b>"
     },
     "113009": {
         "Icon": "UI_ItemIcon_113009",
-        "Text": "<b></b>"
+        "Text": "<b>Базальтовая колонна</b>"
     },
     "113010": {
         "Icon": "UI_ItemIcon_113010",
-        "Text": "<b></b>"
+        "Text": "<b>Инеевое ядро</b>"
     },
     "113011": {
         "Icon": "UI_ItemIcon_113011",
-        "Text": "<b></b>"
+        "Text": "<b>Пылающее семя</b>"
     },
     "113012": {
         "Icon": "UI_ItemIcon_113012",
-        "Text": "<b></b>"
+        "Text": "<b>Очищающее сердце</b>"
     },
     "113013": {
         "Icon": "UI_ItemIcon_113013",
-        "Text": "<b></b>"
+        "Text": "<b>Рог небесного кита</b>"
     },
     "113014": {
         "Icon": "UI_ItemIcon_113014",
-        "Text": "<b></b>"
+        "Text": "<b>Осколок дьявольского меча</b>"
     },
     "113015": {
         "Icon": "UI_ItemIcon_113015",
-        "Text": "<b></b>"
+        "Text": "<b>Тень воина</b>"
     },
     "113016": {
         "Icon": "UI_ItemIcon_113016",
-        "Text": "<b></b>"
+        "Text": "<b>Незрелый нефрит</b>"
     },
     "113017": {
         "Icon": "UI_ItemIcon_113017",
-        "Text": "<b></b>"
+        "Text": "<b>Корона лорда драконов</b>"
     },
     "113018": {
         "Icon": "UI_ItemIcon_113018",
-        "Text": "<b></b>"
+        "Text": "<b>Ветвь кровавой яшмы</b>"
     },
     "113019": {
         "Icon": "UI_ItemIcon_113019",
-        "Text": "<b></b>"
+        "Text": "<b>Позолоченная чешуя</b>"
     },
     "113020": {
         "Icon": "UI_ItemIcon_113020",
-        "Text": "<b></b>"
+        "Text": "<b>Цветение кристалла</b>"
     },
     "113022": {
         "Icon": "UI_ItemIcon_113022",
-        "Text": "<b></b>"
+        "Text": "<b>Ядро марионетки</b>"
     },
     "113023": {
         "Icon": "UI_ItemIcon_113023",
-        "Text": "<b></b>"
+        "Text": "<b>Сердце бесконечного механизма</b>"
     },
     "113024": {
         "Icon": "UI_ItemIcon_113024",
-        "Text": "<b></b>"
+        "Text": "<b>Тлеющая жемчужина</b>"
     },
     "113025": {
         "Icon": "UI_ItemIcon_113025",
-        "Text": "<b></b>"
+        "Text": "<b>Расплавленный миг</b>"
     },
     "113026": {
         "Icon": "UI_ItemIcon_113026",
-        "Text": "<b></b>"
+        "Text": "<b>Бабочка адского пламени</b>"
     },
     "113027": {
         "Icon": "UI_ItemIcon_113027",
-        "Text": "<b></b>"
+        "Text": "<b>Пепельное сердце</b>"
     },
     "113028": {
         "Icon": "UI_ItemIcon_113028",
-        "Text": "<b></b>"
+        "Text": "<b>Роса отречения</b>"
     },
     "113029": {
         "Icon": "UI_ItemIcon_113029",
-        "Text": "<b></b>"
+        "Text": "<b>Штормовой жемчуг</b>"
     },
     "113030": {
         "Icon": "UI_ItemIcon_113030",
-        "Text": "<b></b>"
+        "Text": "<b>Эмблема Разрыва</b>"
     },
     "113031": {
         "Icon": "UI_ItemIcon_113031",
-        "Text": "<b></b>"
+        "Text": "<b>Ложный плавник Дракона глубин</b>"
     },
     "113032": {
         "Icon": "UI_ItemIcon_113032",
-        "Text": "<b></b>"
+        "Text": "<b>Мудра зловещего генерала</b>"
     },
     "113033": {
         "Icon": "UI_ItemIcon_113033",
-        "Text": "<b></b>"
+        "Text": "<b>Слёзы очищения божества бедствий</b>"
     },
     "113034": {
         "Icon": "UI_ItemIcon_113034",
-        "Text": "<b></b>"
+        "Text": "<b>Смысл эонов</b>"
     },
     "113035": {
         "Icon": "UI_ItemIcon_113035",
-        "Text": "<b></b>"
+        "Text": "<b>Рунический клык</b>"
     },
     "113036": {
         "Icon": "UI_ItemIcon_113036",
-        "Text": "<b></b>"
+        "Text": "<b>Клюв короля плесенников</b>"
     },
     "113037": {
         "Icon": "UI_ItemIcon_113037",
-        "Text": "<b></b>"
+        "Text": "<b>Плод грома</b>"
     },
     "113038": {
         "Icon": "UI_ItemIcon_113038",
-        "Text": "<b></b>"
+        "Text": "<b>Вечный механизм</b>"
     },
     "113039": {
         "Icon": "UI_ItemIcon_113039",
-        "Text": "<b></b>"
+        "Text": "<b>Светопроводящий тетраэдр</b>"
     },
     "113040": {
         "Icon": "UI_ItemIcon_113040",
-        "Text": "<b></b>"
+        "Text": "<b>Подавленная лоза</b>"
     },
     "113041": {
         "Icon": "UI_ItemIcon_113041",
-        "Text": "<b></b>"
+        "Text": "<b>Нити марионетки</b>"
     },
     "113042": {
         "Icon": "UI_ItemIcon_113042",
-        "Text": "<b></b>"
+        "Text": "<b>Зеркало Мусин</b>"
     },
     "113043": {
         "Icon": "UI_ItemIcon_113043",
-        "Text": "<b></b>"
+        "Text": "<b>Пустой колокольчик</b>"
     },
     "113044": {
         "Icon": "UI_ItemIcon_113044",
-        "Text": "<b></b>"
+        "Text": "<b>Псевдотычинки</b>"
     },
     "113045": {
         "Icon": "UI_ItemIcon_113045",
-        "Text": "<b></b>"
+        "Text": "<b>Кольцо вечного мрака</b>"
     },
     "113046": {
         "Icon": "UI_ItemIcon_113046",
-        "Text": "<b></b>"
+        "Text": "<b>Объявший небосвод папоротник</b>"
     },
     "113047": {
         "Icon": "UI_ItemIcon_113047",
-        "Text": "<b></b>"
+        "Text": "<b>Первозданный цветок оазиса</b>"
     },
     "113048": {
         "Icon": "UI_ItemIcon_113048",
-        "Text": "<b></b>"
+        "Text": "<b>Вечный янтарь</b>"
     },
     "113049": {
         "Icon": "UI_ItemIcon_113049",
-        "Text": "<b></b>"
+        "Text": "<b>Запасная деталь чудного механизма: Коппелия</b>"
     },
     "113050": {
         "Icon": "UI_ItemIcon_113050",
-        "Text": "<b></b>"
+        "Text": "<b>Запасная деталь чудного механизма: Коппелиус</b>"
     },
     "113051": {
         "Icon": "UI_ItemIcon_113051",
-        "Text": "<b></b>"
+        "Text": "<b>Приговор императора</b>"
     },
     "113052": {
         "Icon": "UI_ItemIcon_113052",
-        "Text": "<b></b>"
+        "Text": "<b>Турбийон</b>"
     },
     "113053": {
         "Icon": "UI_ItemIcon_113053",
-        "Text": "<b></b>"
+        "Text": "<b>Рог Фонтмера</b>"
     },
     "113054": {
         "Icon": "UI_ItemIcon_113054",
-        "Text": "<b></b>"
+        "Text": "<b>Тёмная шёлковая нить</b>"
     },
     "113055": {
         "Icon": "UI_ItemIcon_113055",
-        "Text": "<b></b>"
+        "Text": "<b>Тёмный глаз вихря</b>"
     },
     "113056": {
         "Icon": "UI_ItemIcon_113056",
-        "Text": "<b></b>"
+        "Text": "<b>Тёмная масса</b>"
     },
     "113057": {
         "Icon": "UI_ItemIcon_113057",
-        "Text": "<b></b>"
+        "Text": "<b>Вода, не достигшая перехода</b>"
     },
     "113058": {
         "Icon": "UI_ItemIcon_113058",
-        "Text": "<b></b>"
+        "Text": "<b>Облачные доспехи</b>"
     },
     "113059": {
         "Icon": "UI_ItemIcon_113059",
-        "Text": "<b></b>"
+        "Text": "<b>Фрагмент золотой мелодии</b>"
     },
     "113060": {
         "Icon": "UI_ItemIcon_113060",
-        "Text": "<b></b>"
+        "Text": "<b>???</b>"
     },
     "114004": {
         "Icon": "UI_ItemIcon_114004",
-        "Text": "<b></b>"
+        "Text": "<b>Осколок мечты Декарабиана</b>"
     },
     "114008": {
         "Icon": "UI_ItemIcon_114008",
-        "Text": "<b></b>"
+        "Text": "<b>Ностальгия арктического волка</b>"
     },
     "114012": {
         "Icon": "UI_ItemIcon_114012",
-        "Text": "<b></b>"
+        "Text": "<b>Мечты львиного клыка</b>"
     },
     "114016": {
         "Icon": "UI_ItemIcon_114016",
-        "Text": "<b></b>"
+        "Text": "<b>Останки богов Гуюнь</b>"
     },
     "114020": {
         "Icon": "UI_ItemIcon_114020",
-        "Text": "<b></b>"
+        "Text": "<b>Примо эликсир Заоблачного моря</b>"
     },
     "114024": {
         "Icon": "UI_ItemIcon_114024",
-        "Text": "<b></b>"
+        "Text": "<b>Обломок чёрного сидерита</b>"
     },
     "114028": {
         "Icon": "UI_ItemIcon_114028",
-        "Text": "<b></b>"
+        "Text": "<b>Золотая ветвь внешних морей</b>"
     },
     "114032": {
         "Icon": "UI_ItemIcon_114032",
-        "Text": "<b></b>"
+        "Text": "<b>Доблесть Наруками</b>"
     },
     "114036": {
         "Icon": "UI_ItemIcon_114036",
-        "Text": "<b></b>"
+        "Text": "<b>Маска кидзин</b>"
     },
     "114040": {
         "Icon": "UI_ItemIcon_114040",
-        "Text": "<b></b>"
+        "Text": "<b>Золотой амулет лесной росы</b>"
     },
     "114044": {
         "Icon": "UI_ItemIcon_114044",
-        "Text": "<b></b>"
+        "Text": "<b>Истина цветущего оазиса</b>"
     },
     "114048": {
         "Icon": "UI_ItemIcon_114048",
-        "Text": "<b></b>"
+        "Text": "<b>Прошлое пылающей мощи</b>"
     },
     "114052": {
         "Icon": "UI_ItemIcon_114052",
-        "Text": "<b></b>"
+        "Text": "<b>Эхо отзвука древней струны</b>"
     },
     "114056": {
         "Icon": "UI_ItemIcon_114056",
-        "Text": "<b></b>"
+        "Text": "<b>Эссенция чистой капли росы</b>"
     },
     "114060": {
         "Icon": "UI_ItemIcon_114060",
-        "Text": "<b></b>"
+        "Text": "<b>Золотой кубок непорочного моря</b>"
     }
 }
 

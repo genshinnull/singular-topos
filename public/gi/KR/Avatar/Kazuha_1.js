@@ -66,14 +66,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Garyuu Bladework",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact. If this Plunging Attack is triggered by Chihayaburu, it will be converted to Plunging Attack: Midare Ranzan.<br><br><color style='color:#FFD780;'>Plunging Attack: Midare Ranzan</color><br>When a Plunging Attack is performed using the effects of the Elemental Skill Chihayaburu, Plunging Attack DMG is converted to <color style='color:#80FFD7;'>Anemo DMG</color> and will create a small wind tunnel via a secret blade technique that pulls in nearby objects and opponents.",
+                        "Name": "일반 공격 · 아류 검술",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>검으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 순간적으로 전방을 향해 검을 2번 휘두른다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다. 만약 해당 낙하 공격이 치하야부루에 의해 발동됐으면 낙하 공격 · 폭풍 베기로 전환된다.<br><br><color style='color:#FFD780;'>낙하 공격 · 폭풍 베기</color><br>원소전투 스킬 · 치하야부루를 발동하여 낙하 공격을 하면 주는 피해는 <color style='color:#80FFD7;'>바람 원소 피해</color>로 전환된다. 낙하 시 비검에 의해 생성되는 풍혈이 주변의 물체와 적을 끌어당긴다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "44.978%",
                                     "48.639%",
@@ -93,7 +93,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "45.236%",
                                     "48.918%",
@@ -113,7 +113,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "25.8%+30.96%",
                                     "27.9%+33.48%",
@@ -133,7 +133,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "60.716%",
                                     "65.658%",
@@ -153,27 +153,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
-                                    "25.37%×3",
-                                    "27.435%×3",
-                                    "29.5%×3",
-                                    "32.45%×3",
-                                    "34.515%×3",
-                                    "36.875%×3",
-                                    "40.12%×3",
-                                    "43.365%×3",
-                                    "46.61%×3",
-                                    "50.15%×3",
-                                    "54.206%×3",
-                                    "58.976%×3",
-                                    "63.746%×3",
-                                    "68.517%×3",
-                                    "73.721%×3"
+                                    "25.37%x3",
+                                    "27.435%x3",
+                                    "29.5%x3",
+                                    "32.45%x3",
+                                    "34.515%x3",
+                                    "36.875%x3",
+                                    "40.12%x3",
+                                    "43.365%x3",
+                                    "46.61%x3",
+                                    "50.15%x3",
+                                    "54.206%x3",
+                                    "58.976%x3",
+                                    "63.746%x3",
+                                    "68.517%x3",
+                                    "73.721%x3"
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "43.0%+74.648%",
                                     "46.5%+80.724%",
@@ -193,27 +193,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0",
-                                    "20.0"
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt",
+                                    "20.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -233,7 +233,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -255,14 +255,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Chihayaburu",
-                        "Desc": "Unleashes a secret technique as fierce as the rushing wind that pulls objects and opponents towards Kazuha's current position before launching opponents within the AoE, dealing <color style='color:#80FFD7;'>Anemo DMG</color> and lifting Kazuha into the air on a rushing gust of wind.<br>Within 10s of remaining airborne after casting Chihayaburu, Kazuha can unleash a powerful Plunging Attack known as Midare Ranzan.<br><br><color style='color:#FFD780;'>Press</color><br>Can be used in mid-air.<br><br><color style='color:#FFD780;'>Hold</color><br>Charges up before unleashing greater <color style='color:#80FFD7;'>Anemo DMG</color> over a larger AoE than Press Mode.<br><br><color style='color:#FFD780;'>Plunging Attack: Midare Ranzan</color><br>When a Plunging Attack is performed using the effects of the Elemental Skill Chihayaburu, Plunging Attack DMG is converted to <color style='color:#80FFD7;'>Anemo DMG</color>. On landing, Kazuha creates a small wind tunnel via a secret blade technique that pulls in nearby objects and opponents.<br>Midare Ranzan's DMG is considered Plunging Attack DMG.<br><br><i>\"Wind in branches grieves<br>Bygone ages, gods of old<br>Withered autumn leaves\"</i>",
+                        "Name": "치하야부루",
+                        "Desc": "바람처럼 격양된 비검을 펼치면 적과 주변 물체를 끌어당기고 범위 내의 적에게 <color style='color:#80FFD7;'>바람 원소 피해</color>를 주고 용트림 같은 세찬 기류가 솟아오른다.<br>카에데하라 카즈하의 원소전투 스킬 · 치하야부루에 의해 공중에 뜬 상태에서 10초 내로 낙하 공격을 하면 강력한 낙하 공격 · 폭풍 베기를 발동한다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>공중에서 발동한다.<br><br><color style='color:#FFD780;'>홀드</color><br>힘을 모은 후 발동하며 짧게 누를 때보다 더 큰 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>낙하 공격 · 폭풍 베기</color><br>원소전투 스킬 · 치하야부루 발동에 의한 낙하 공격은 주는 피해가 <color style='color:#80FFD7;'>바람 원소 피해</color>로 전환되며, 낙하 시 비검에 의해 생성되는 풍혈이 주변의 물체와 적을 끌어당긴다.<br><br>폭풍 베기로 주는 피해는 낙하 공격 피해로 간주한다.<br><br><i>「단풍소매에 슬픈 바람이 불면. 신의 세상은 만년이요, 인간 세상은 백년이니, 가을 산이 붉게 물드네」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Kazuha_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press Skill DMG",
+                                "Desc": "짧은 터치 스킬 피해",
                                 "ParamLevelList": [
                                     "192.0%",
                                     "206.4%",
@@ -282,27 +282,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "짧은 터치 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초",
+                                    "6.0초"
                                 ]
                             },
                             {
-                                "Desc": "Hold Skill DMG",
+                                "Desc": "차지 스킬 피해",
                                 "ParamLevelList": [
                                     "260.8%",
                                     "280.36%",
@@ -322,36 +322,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "홀드 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초",
+                                    "9.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Kazuha Slash",
-                        "Desc": "The signature technique of Kazuha's self-styled bladework — a single slash that strikes with the force of the first winds of autumn, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>The blade's passage will leave behind a field named \"Autumn Whirlwind\" that periodically deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> to opponents within its range.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If Autumn Whirlwind comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>\"I see eternity go by in an instant, the autumns of many years from a single leaf. Thus I shall slice this maple in a flash, and ask a question of the ages.\"</i>",
+                        "Name": "카즈하의 일도",
+                        "Desc": "아류의 오의를 발동할 때 강풍이 불어와 <color style='color:#80FFD7;'>바람 원소 범위 피해</color>를 준다.<br>칼 바람이 불어와 「바람 부는 가을 들판」이라는 이름의 영역을 남기고 해당 영역에 있는 적에게 간헐적으로 <color style='color:#80FFD7;'>바람 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>원소 전환</color><br>만약 바람 부는 가을 들판 지속 시간 동안에 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>에 닿으면 상응하는 원소 속성을 획득하고 추가로 해당 속성 피해를 준다.<br>원소 전환은 스킬이 발동되는 동안 1회만 발생한다.<br><br><i>「잠시 동안 만세를 바라보니, 잎새만 봐도 가을이 온 것을 알 수 있네, 단풍잎을 베고 싶다고 세상의 질문에 답을 했네——」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kazuha_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Slashing DMG",
+                                "Desc": "참격 피해",
                                 "ParamLevelList": [
                                     "262.4%",
                                     "282.08%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DoT",
+                                "Desc": "지속 피해",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -391,7 +391,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Additional Elemental DMG",
+                                "Desc": "부가 원소 피해",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -411,47 +411,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초",
+                                    "8.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -475,56 +475,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Soumon Swordsmanship",
-                        "Desc": "If <color style='color:#FFD780;'>Chihayaburu</color> comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> when cast, this <color style='color:#FFD780;'>Chihayaburu</color> will absorb that element and if Plunging Attack: Midare Ranzan is used before the effect expires, it will deal an additional 200% ATK of the absorbed elemental type as DMG. This will be considered Plunging Attack DMG.<br>Elemental Absorption may only occur once per use of <color style='color:#FFD780;'>Chihayaburu</color>.",
+                        "Name": "상문 검법",
+                        "Desc": "<color style='color:#FFD780;'>치하야부루</color> 발동 시 <color style='color:#80C0FF;'>물 원소</color>/<color style='color:#FF9999;'>불 원소</color>/<color style='color:#99FFFF;'>얼음 원소</color>/<color style='color:#FFACFF;'>번개 원소</color>를 접촉하면, <color style='color:#FFD780;'>치하야부루</color>의 낙하 공격 · 폭풍 베기에 원소 전환이 발생하고 추가로 공격력 200%만큼의 해당 원소 피해를 준다. 해당 피해는 낙하 공격 피해로 간주한다. 매번 <color style='color:#FFD780;'>치하야부루</color>의 스킬 효과에서 원소 전환은 단 한 번만 발생한다",
                         "Icon": "UI_Talent_S_Kazuha_05"
                     },
                     {
-                        "Name": "Poetics of Fuubutsu",
-                        "Desc": "Upon triggering a Swirl reaction, Kaedehara Kazuha will grant all party members a 0.04% Elemental DMG Bonus to the element absorbed by Swirl for every point of Elemental Mastery he has for 8s. Bonuses for different elements obtained through this method can co-exist.",
+                        "Name": "바람 속 시 낭송",
+                        "Desc": "카에데하라 카즈하가 확산 반응을 일으키면 카에데하라 카즈하의 원소 마스터리 1pt당 파티 내 모든 캐릭터에게 확산 반응에 해당하는 원소 피해 보너스를 0.04% 제공한다. 지속 시간: 8초. 이러한 방법으로 획득한 여러 원소 피해 보너스는 공존할 수 있다",
                         "Icon": "UI_Talent_S_Kazuha_06"
                     },
                     {
-                        "Name": "Cloud Strider",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "안개 낀 솔바람",
+                        "Desc": "파티 내 자신의 캐릭터의 대시 시 소모하는 스태미나가 20% 감소한다.<br>같은 효과의 고유 특성과 중첩되지 않는다",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Scarlet Hills",
-                        "Desc": "Decreases <color style='color:#FFD780;'>Chihayaburu</color>'s CD by 10%.<br>Using <color style='color:#FFD780;'>Kazuha Slash</color> resets the CD of <color style='color:#FFD780;'>Chihayaburu</color>.",
+                        "Name": "붉게 물든 산",
+                        "Desc": "<color style='color:#FFD780;'>치하야부루</color>의 재사용 대기시간이 10% 감소한다.<br><color style='color:#FFD780;'>카즈하의 일도</color>를 발동하면 <color style='color:#FFD780;'>치하야부루</color>의 재사용 대기시간이 초기화된다",
                         "Icon": "UI_Talent_S_Kazuha_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Yamaarashi Tailwind",
-                        "Desc": "The Autumn Whirlwind field created by <color style='color:#FFD780;'>Kazuha Slash</color> has the following effects:<br> ·  Increases Kaedehara Kazuha's own Elemental Mastery by 200 for its duration.<br> ·  Increases the Elemental Mastery of characters within the field by 200.<br><br>The Elemental Mastery-increasing effects of this Constellation do not stack.",
+                        "Name": "산바람의 잔심",
+                        "Desc": "<color style='color:#FFD780;'>카즈하의 일도</color> 바람 부는 가을 들판의 효과:<br> · 지속 시간 내에 카에데하라 카즈하의 원소 마스터리가 200pt 증가한다.<br> · 필드 상의 캐릭터 원소 마스터리가 200pt 증가한다.<br><br>해당 운명의 자리로 인한 원소 마스터리 버프 효과는 중첩되지 않는다",
                         "Icon": "UI_Talent_S_Kazuha_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Maple Monogatari",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Chihayaburu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "단풍 소매 기담",
+                        "Desc": "<color style='color:#FFD780;'>치하야부루</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Kazuha_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Oozora Genpou",
-                        "Desc": "When Kaedehara Kazuha's Energy is lower than 45, he obtains the following effects:<br> · Pressing or Holding <color style='color:#FFD780;'>Chihayaburu</color> regenerates 3 or 4 Energy for Kaedehara Kazuha, respectively.<br> · When gliding, Kaedehara Kazuha regenerates 2 Energy per second.",
+                        "Name": "대공환법",
+                        "Desc": "카에데하라 카즈하의 원소 에너지가 45pt 미만일 경우 아래와 같은 효과가 있다:<br> · 짧은 터치와 홀드로 <color style='color:#FFD780;'>치하야부루</color>를 발동할 시 카에데하라 카즈하의 원소 에너지는 각각 3, 4pt가 회복된다.<br> · 카에데하라 카즈하는 활강 상태일 때 원소 에너지를 1초마다 2pt씩 회복한다",
                         "Icon": "UI_Talent_S_Kazuha_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Wisdom of Bansei",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kazuha Slash</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "만세집",
+                        "Desc": "<color style='color:#FFD780;'>카즈하의 일도</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Kazuha_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Crimson Momiji",
-                        "Desc": "After using <color style='color:#FFD780;'>Chihayaburu</color> or <color style='color:#FFD780;'>Kazuha Slash</color>, Kaedehara Kazuha gains an <color style='color:#80FFD7;'>Anemo Infusion</color> for 5s. Additionally, each point of Elemental Mastery will increase the DMG dealt by Kaedehara Kazuha's Normal, Charged, and Plunging Attacks by 0.2%.",
+                        "Name": "심홍의 단풍",
+                        "Desc": "카에데하라 카즈하가 <color style='color:#FFD780;'>치하야부루</color> 혹은 <color style='color:#FFD780;'>카즈하의 일도</color>를 발동한 후 5초 동안 <color style='color:#80FFD7;'>바람 원소 부여 효과</color>를 얻는다. 또한 카에데하라 카즈하의 원소 마스터리 포인트로 일반 공격, 강공격, 낙하 공격이 주는 피해가 0.2% 증가한다",
                         "Icon": "UI_Talent_S_Kazuha_04"
                     }
                 ]

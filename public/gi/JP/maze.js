@@ -22,80 +22,80 @@ var _overall = [
 var _effects = [
     {
         "_id": 1,
-        "Name": "Crackling Cage",
-        "Desc": "A Plasma Field will be generated at the edge of the challenge area once the challenge begins. While within the field, characters will be hit by a lightning strike once every <color style='color:#f39001'>2</color>s and take Electro DMG. The area covered by the field will gradually expand as the challenge proceeds.",
+        "Name": "雷の檻JP0B",
+        "Desc": "挑戦開始後、フィールドの周りにプラズマの力場が発生する。キャラクターがプラズマの力場の中にいる時、<color style='color:#f39001'>2</color>秒毎に落雷を受け、雷元素ダメージを受ける。プラズマの力場は挑戦の進捗につれて、フィールドの中心へと蔓延する。",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     },
     {
         "_id": 2,
-        "Name": "Perilous Pyrotechnics",
-        "Desc": "Defeated opponents will drop unstable High-Energy Crystal Cores that will explode when characters get close to them, dealing Geo DMG to nearby characters and opponents.",
+        "Name": "危険なクラッカーJP0B",
+        "Desc": "敵が倒されると不安定な高エネルギーの晶核をドロップする。キャラクターが晶核に近づくと爆発し、周囲のキャラクターと敵に岩元素ダメージを与える。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 3,
-        "Name": "Candescent Chaos",
-        "Desc": "A Chaos Cluster will chase characters around once the challenge begins. When the Chaos Cluster touches a character or opponents, it will deal immense DMG to them. If it touches a character, it will disappear. The size and DMG dealt by these clusters will gradually bleed away and grow smaller, but its speed will also gradually increase.",
+        "Name": "混沌のライトJP0B",
+        "Desc": "挑戦開始後、キャラクターを追尾する混沌のエネルギー塊が出現する。エネルギー塊がキャラクターまたは敵に触れると、大ダメージを与える。触れた対象がキャラクターの場合、エネルギー塊は消失する。エネルギー塊の大きさとダメージは時間につれて縮小するが、スピードは段々とアップする。",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 4,
-        "Name": "Desolation",
-        "Desc": "A Dendro Cluster will chase characters around once the challenge begins. When the Cluster touches a character or opponents, it will deal immense Dendro DMG to them. If it touches a character, it will disappear. The size and DMG dealt by these clusters will gradually bleed away and grow smaller, but its speed will also gradually increase.",
+        "Name": "荒涼エフェクトJP0B",
+        "Desc": "挑戦開始後、キャラクターを追尾する草元素のエネルギー塊が出現する。エネルギー塊がキャラクターまたは敵に触れると、大量の草元素ダメージを与える。触れた対象がキャラクターの場合、エネルギー塊は消失する。エネルギー塊の大きさとダメージは時間につれて縮小するが、スピードは段々とアップする。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 5,
-        "Name": "Performance Restricted Zone",
-        "Desc": "Danger zones that constantly move will appear when the challenge begins. When a character is in these dangerous areas, you will take True DMG from the Prohibition for every 2s you stay within a danger zone.",
+        "Name": "パフォーマンスの禁区JP0B",
+        "Desc": "挑戦開始後、常に動く危険エリアが出現する。キャラクターが危険エリアにいる時、2秒毎に禁令打撃を1回受け、確定ダメージを受ける。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 6,
-        "Name": "Tough Fight Scene",
-        "Desc": "Elite opponents will have Attendants that will defend them. Each Attendant will increase the elite opponent's Element RES and Physical RES by <color style='color:#f39001'>10%</color>. The Attendants will restore the elite opponent's HP every <color style='color:#f39001'>10</color>s, with each Attendant restoring <color style='color:#f39001'>5%</color> HP. When there are no Attendants, the elite opponent will lose the aforementioned enhancement and restoration effects.",
+        "Name": "ハードなアクションJP0B",
+        "Desc": "精鋭の敵と護衛役の従者がいる。従者1体につき、精鋭の敵の全元素耐性と物理耐性+<color style='color:#f39001'>10%</color>。<color style='color:#f39001'>10</color>秒ごとに、従者1体につき、精鋭の敵のHPを<color style='color:#f39001'>5%</color>回復する。フィールド上に従者がいない時、精鋭の敵は上記強化効果と回復効果を失う。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 7,
-        "Name": "Horrific Explosion",
-        "Desc": "Some opponents will enter the field with time bombs on them that will explode after a period of time, dealing DMG to nearby characters. After a time bomb-equipped opponent is defeated, the bomb will be transferred to the last opponent to take the field with its timing reset. However, the maximum explosion timer will decrease each time it is transferred, and the DMG will also increase.",
+        "Name": "恐怖の爆発JP0B",
+        "Desc": "一部の敵はタイマー爆弾を持って登場する。一定時間後に爆弾は爆発し、近くのキャラクターにダメージを与える。爆弾を持つ敵が倒された後、爆弾はフィールド上にいる最も近い他の敵に移動し、カウントダウンをリセットする。ただし、移動するたびに爆弾の残り時間が減少し、与えるダメージもアップされる。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 8,
-        "Name": "Enemy Stunt Double",
-        "Desc": "The HP of all opponents affected by this will periodically change: After changing, all their HP values will be the same as the HP of the affected opponent with the highest current HP.",
+        "Name": "敵の代役JP0B",
+        "Desc": "一定時間ごとに、この効果の影響を受けているフィールド上すべての敵のHPが以下のように変化する。変化後のHPは、上記の敵のうち、現在HPが最も高い敵と同じ。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 9,
-        "Name": "Last Stand",
-        "Desc": "Opponents under this effect gain <color style='color:#f39001'>25%</color> ATK. For each opponent defeated, all opponents on the field deal <color style='color:#f39001'>20%</color> increased DMG to characters. Max <color style='color:#f39001'>3</color> stacks.",
+        "Name": "強烈な対抗JP0B",
+        "Desc": "この効果の影響を受けている敵の攻撃力+<color style='color:#f39001'>25%</color>。敵を1体倒すたびに、フィールド上すべての敵がキャラクターに与えるダメージ+<color style='color:#f39001'>20%</color>、最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 10,
-        "Name": "Thrilling Duel",
-        "Desc": "When the active character is within the Duel Zone of an elite opponent, that character's DMG will be increased by <color style='color:#f39001'>40%</color>. When they are outside a Duel Zone, they will take DMG every <color style='color:#f39001'>2</color>s.",
+        "Name": "スリル満載の決闘JP0B",
+        "Desc": "フィールド上キャラクターが精鋭の敵の決闘領域内にいる時、該当キャラクターの与えるダメージ+<color style='color:#f39001'>40%</color>。一方、決闘領域の外にいる時、該当キャラクターは<color style='color:#f39001'>2</color>秒毎にダメージを受ける。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 11,
-        "Name": "Cunning Foe",
-        "Desc": "Opponents affected by this will deal increased DMG to the Ley Line Monolith.",
+        "Name": "狡猾な相手JP0B",
+        "Desc": "この効果の影響を受けている敵が地脈鎮石に与えるダメージがアップする。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_01"
     },
     {
         "_id": 12,
-        "Name": "Treacherous Thunder",
-        "Desc": "A period of time after the challenge begins, thunder will descend and strike your characters.",
+        "Name": "危険な落雷JP0B",
+        "Desc": "挑戦開始から一定時間後、落雷が生成されキャラクターを攻撃する。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     },
     {
         "_id": 13,
-        "Name": "Survival Pressure",
-        "Desc": "A period of time after the challenge begins, all party members will continuously lose small amounts of HP.",
+        "Name": "生存プレッシャーJP0B",
+        "Desc": "挑戦開始から一定時間後、チーム全員は持続的にHPをわずかに失う。JP0B",
         "Icon": "UI_Icon_RoleCombat_Buff_02"
     }
 ]
@@ -103,152 +103,152 @@ var _effects = [
 var _events = [
     {
         "_id": 1,
-        "Name": "Companion: A Thousand Encounters",
-        "Desc": "When future Events are drawn, one of the selectable events is guaranteed to be a <color style='color:#f39001'>Companion Event</color>",
+        "Name": "仲間·数多の出会いJP0B",
+        "Desc": "イベントを引く時、選択待ちイベントに<color style='color:#f39001'>仲間イベント</color>が必ず含まれるJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 2,
-        "Name": "Surprise: Reroll!",
-        "Desc": "Gain <color style='color:#f39001'>2</color> chances to reroll selectable events",
+        "Name": "サプライズ·リロールJP0B",
+        "Desc": "選択待ちイベントのリセット回数を<color style='color:#f39001'>2</color>回獲得JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 3,
-        "Name": "Boon: A Thousand Wonders",
-        "Desc": "Selectable events are increased by <color style='color:#f39001'>1</color> when choosing a Wondrous Boon Event",
+        "Name": "援助·数多のワンダーJP0B",
+        "Desc": "ワンダー援助イベントを選択する時、選択待ちイベントが<color style='color:#f39001'>1</color>個増えるJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 4,
-        "Name": "Surprise: A Thousand Mysteries",
-        "Desc": "Selectable events increase by <color style='color:#f39001'>1</color> when choosing a Mystery Cache Event",
+        "Name": "サプライズ·数多のミステリーJP0B",
+        "Desc": "ミステリー収穫イベントを選択する時、選択待ちイベントが<color style='color:#f39001'>1</color>個増えるJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 5,
-        "Name": "Boon: Ingenious Choice",
-        "Desc": "When choosing a Wondrous Boon Event, you can reset selectable events <color style='color:#f39001'>1</color> times",
+        "Name": "援助·巧妙な選択JP0B",
+        "Desc": "ワンダー援助イベントを選択する時、選択待ちイベントを<color style='color:#f39001'>1</color>回リセット可能JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 6,
-        "Name": "Surprise: Keen Choice",
-        "Desc": "When choosing a Mystery Cache Event, you can reset selectable events <color style='color:#f39001'>1</color> times",
+        "Name": "サプライズ·鋭い選択JP0B",
+        "Desc": "ミステリー収穫イベントを選択する時、選択待ちイベントを<color style='color:#f39001'>1</color>回リセット可能JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 7,
-        "Name": "Surprise: Prearranged Program",
-        "Desc": "<color style='color:#f39001'>1</color> additional selectable event options",
+        "Name": "サプライズ·予備プログラムJP0B",
+        "Desc": "選択待ちイベントが<color style='color:#f39001'>1</color>件増加JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 8,
-        "Name": "Companion: Rotating Cast",
-        "Desc": "When inviting characters to join the Deployable Team after a Combat Event finishes, you can reset the selectable lineup <color style='color:#f39001'>1</color> times",
+        "Name": "仲間·機敏な編成JP0B",
+        "Desc": "戦闘イベント終了後、キャラクターを出撃可能なチームに招待する時、選択待ち編成を<color style='color:#f39001'>1</color>回リセット可能JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 9,
-        "Name": "Companion: A Thousand Thespians",
-        "Desc": "Increase the invitable lineup of characters who may join your Deployable Team by <color style='color:#f39001'>1</color> after Combat Event finishes",
+        "Name": "仲間·数多の役者JP0B",
+        "Desc": "戦闘イベント終了後、キャラクターを出撃可能なチームに招待する時、選択待ち編成のキャラクターが<color style='color:#f39001'>1</color>名増加するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 10,
-        "Name": "Surprise: A Thousand Benefits",
-        "Desc": "Obtain <color style='color:#f39001'>15</color> more Fantasia Flowers after a Combat Event finishes",
+        "Name": "サプライズ·数多の収穫JP0B",
+        "Desc": "戦闘イベント終了後、獲得できる「幻戯の花」+<color style='color:#f39001'>15</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 11,
-        "Name": "Boon: Passionate Support",
-        "Desc": "You are <color style='color:#f39001'>guaranteed</color> to trigger support enhancement effects the next <color style='color:#f39001'>2</color> times you choose Companion or Wondrous Boon Events",
+        "Name": "援助·情熱的な応援JP0B",
+        "Desc": "この後<color style='color:#f39001'>2</color>回まで、仲間イベントやワンダー援助イベントを選択する時、<color style='color:#f39001'>必ず</color>応援強化効果が発動するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_04"
     },
     {
         "_id": 1001,
-        "Name": "Companion: Impromptu Encore",
-        "Desc": "Randomly return <color style='color:#f39001'>1</color> characters with 0 Vigor to Standby Characters, but characters will begin the current Combat Event with <color style='color:#f39001'>50%</color> HP",
+        "Name": "仲間·即興再演JP0B",
+        "Desc": "「活力」が0になったランダム<color style='color:#f39001'>1</color>名のキャラクターが待機キャラに戻る。なお、該当のキャラクターはHP<color style='color:#f39001'>50%</color>でこの戦闘挑戦を開始するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1002,
-        "Name": "Companion: Congenial Comeback",
-        "Desc": "Restores 1 Vigor to <color style='color:#f39001'>1</color> random characters, but the character(s) will lose <color style='color:#f39001'>5%</color> of their Max HP each time they deal a CRIT Hit, triggering up to once every 1s",
+        "Name": "仲間·情熱の再演JP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>名のキャラクターの「活力」を1ポイント回復する。なお、この戦闘挑戦において、キャラクターが会心ダメージを与えるたびに、HP上限<color style='color:#f39001'>5%</color>のHPを失う。この効果は1秒毎に1回のみ発動JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1003,
-        "Name": "Boon: Trump Card",
-        "Desc": "All Fantasia Flowers in your possession are consumed. Gain <color style='color:#f39001'>1</color> random Wondrous Boons",
+        "Name": "援助·切り札アイテムJP0B",
+        "Desc": "現在所持中の「幻戯の花」をすべて失い、ランダムでワンダー援助を<color style='color:#f39001'>1</color>個獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 1004,
-        "Name": "Companion: Star-Studded Cast",
-        "Desc": "All Fantasia Flowers in your possession are consumed. <color style='color:#f39001'>1</color> characters are randomly invited to join your Deployable Team",
+        "Name": "仲間·華麗な編成JP0B",
+        "Desc": "現在所持中の「幻戯の花」をすべて失い、ランダムで<color style='color:#f39001'>1</color>名のキャラクターを招待して出撃可能なチームに加えるJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_03"
     },
     {
         "_id": 2001,
-        "Name": "Boon: Consecutive Countermeasures",
-        "Desc": "Gain <color style='color:#f39001'>1</color> random Wondrous Boons, but skip inviting new characters to your Deployable Team after the current Combat Event ends",
+        "Name": "援助·バーストショット対策JP0B",
+        "Desc": "ランダムでワンダー援助を<color style='color:#f39001'>1</color>個獲得する。なお、現在の戦闘イベント終了後のキャラクター招待をスキップするJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2002,
-        "Name": "Companion: Variable Cast",
-        "Desc": "Invite <color style='color:#f39001'>1</color> random characters to join your Deployable Team, but skip over inviting new characters after the current Combat Event ends",
+        "Name": "仲間·柔軟な編成JP0B",
+        "Desc": "ランダムでキャラクターを<color style='color:#f39001'>1</color>名招待し、出撃可能なチームに加える。なお、現在の戦闘イベント終了後のキャラクター招待をスキップするJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2003,
-        "Name": "Companion: Overtime Performance",
-        "Desc": "Restore <color style='color:#f39001'>1</color> Vigor to <color style='color:#f39001'>1</color> random Deployable characters, but gain <color style='color:#f39001'>30</color> fewer Fantasia Flowers after the Combat Event finishes",
+        "Name": "仲間·オーバータイム出演JP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>名の出撃可能なキャラクターが「活力」を<color style='color:#ffb54e'>1</color>ポイント回復する。なお、戦闘イベント終了後、獲得できる「幻戯の花」-<color style='color:#f39001'>30</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 2004,
-        "Name": "Companion: Role Reprisal",
-        "Desc": "<color style='color:#f39001'>1</color> random characters with 0 Vigor return to Standby Characters, but you gain <color style='color:#f39001'>20</color> fewer Fantasia Flowers after the Combat Event finishes",
+        "Name": "仲間·特別再演JP0B",
+        "Desc": "「活力」が0になったランダム<color style='color:#f39001'>1</color>名のキャラクターが待機キャラに戻る。なお、戦闘イベント終了後、獲得できる「幻戯の花」-<color style='color:#f39001'>20</color>JP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_01"
     },
     {
         "_id": 3001,
-        "Name": "Surprise: Intermission Award",
-        "Desc": "Randomly obtain one of the following: <color style='color:#f39001'>20</color>/<color style='color:#f39001'>60</color>/<color style='color:#f39001'>90</color> Fantasia Flowers",
+        "Name": "サプライズ·幕間報酬JP0B",
+        "Desc": "ランダムで以下の報酬を獲得：「幻戯の花」を<color style='color:#f39001'>20</color>獲得する/「幻戯の花」を<color style='color:#f39001'>60</color>獲得する/「幻戯の花」を<color style='color:#f39001'>90</color>獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3002,
-        "Name": "Prize: Try Your Luck",
-        "Desc": "There is a chance to gain <color style='color:#f39001'>0</color> Fantasia Flowers.",
+        "Name": "プレゼント·運試しJP0B",
+        "Desc": "一定の確率で「幻戯の花」を<color style='color:#f39001'>0</color>獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3003,
-        "Name": "Companion: Spontaneous Encore",
-        "Desc": "Randomly restore 1 Vigor to <color style='color:#f39001'>1</color> or <color style='color:#f39001'>2</color> characters",
+        "Name": "仲間·即興アンコールJP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>名、または<color style='color:#f39001'>2</color>名のキャラクターの「活力」を1ポイント回復するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3004,
-        "Name": "Boon: Wondrous Gift Box",
-        "Desc": "Gain <color style='color:#f39001'>1</color> random Wondrous Boons",
+        "Name": "援助·ギフトボックスJP0B",
+        "Desc": "ランダムで<color style='color:#f39001'>1</color>個のワンダー援助を獲得するJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3005,
-        "Name": "Companion: Raring to Go",
-        "Desc": "Randomly return <color style='color:#f39001'>2</color> characters with 0 Vigor back to Standby Characters",
+        "Name": "仲間·晴れやかな気分JP0B",
+        "Desc": "「活力」が0になったランダム<color style='color:#f39001'>2</color>名のキャラクターが待機キャラに戻るJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     },
     {
         "_id": 3006,
-        "Name": "Companion: Cool Color Combo",
-        "Desc": "Randomly return <color style='color:#f39001'>4</color> characters of a random Element with 0 Vigor back to Standby Characters",
+        "Name": "仲間·配色のバランスJP0B",
+        "Desc": "元素タイプがランダム、かつ「活力」が0になった<color style='color:#f39001'>4</color>名のキャラクターが待機キャラに戻るJP0B",
         "Icon": "UI_Img_RoleCombat_RoleEvent_FunctionIcon_02"
     }
 ]
@@ -256,142 +256,142 @@ var _events = [
 var _blessings = [
     {
         "_id": 1,
-        "Name": "Performing Straight Through, with Gusto",
-        "Desc1": "After a character defeats an opponent, they gain a <color style='color:#f39001'>10%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>15</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times, each stack is independent",
-        "Desc2": "After a character defeats an opponent, they gain a <color style='color:#f39001'>15%</color> All Elemental and Physical DMG bonus for <color style='color:#f39001'>15</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times, each stack is independent",
+        "Name": "盛大なアイキャッチJP0B",
+        "Desc1": "敵を倒した後、該当キャラクターの全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>10%</color>、継続時間<color style='color:#f39001'>15</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
+        "Desc2": "敵を倒した後、該当キャラクターの全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>15%</color>、継続時間<color style='color:#f39001'>15</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_01"
     },
     {
         "_id": 2,
-        "Name": "Unbroken Dance",
-        "Desc1": "After defeating an opponent, all party members regain <color style='color:#f39001'>30%</color> of their max HP. This effect can be triggered up to once every <color style='color:#f39001'>20</color>s",
-        "Desc2": "After defeating an opponent, all party members regain <color style='color:#f39001'>45%</color> of their max HP. This effect can be triggered up to once every <color style='color:#f39001'>20</color>s",
+        "Name": "連綿と続くステップJP0B",
+        "Desc1": "敵を倒した後、チーム全員のHPを回復する。回復量はキャラクターのHP上限の<color style='color:#f39001'>30%</color>に相当する。この効果は<color style='color:#f39001'>20</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "敵を倒した後、チーム全員のHPを回復する。回復量はキャラクターのHP上限の<color style='color:#f39001'>45%</color>に相当する。この効果は<color style='color:#f39001'>20</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_02"
     },
     {
         "_id": 3,
-        "Name": "Myriad Multicolored Decorations",
-        "Desc1": "When an opponent is defeated, there is a <color style='color:#f39001'>50%</color> chance to unleash an Elemental shockwave at the opponent's location, randomly dealing AoE Pyro/Hydro/Electro/Cryo/Dendro/Geo/Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>10</color>s.",
-        "Desc2": "When an opponent is defeated, there is a <color style='color:#f39001'>50%</color> chance to unleash an <color style='color:#f39001'>enhanced</color> Elemental shockwave at the opponent's location, randomly dealing AoE Pyro/Hydro/Electro/Cryo/Dendro/Geo/Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>10</color>s.",
+        "Name": "カラフルな飾りJP0B",
+        "Desc1": "敵を倒した時、<color style='color:#f39001'>50%</color>の確率で敵の位置に元素衝撃波を放ち、ランダムに炎/水/雷/氷/草/岩/風元素範囲ダメージを与える。この効果は<color style='color:#f39001'>10</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "敵を倒した時、<color style='color:#f39001'>50%</color>の確率で敵の位置に<color style='color:#f39001'>強化された</color>元素衝撃波を放ち、ランダムに炎/水/雷/氷/草/岩/風元素範囲ダメージを与える。この効果は<color style='color:#f39001'>10</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_03"
     },
     {
         "_id": 4,
-        "Name": "High Spirits",
-        "Desc1": "DMG dealt by all party members is increased by <color style='color:#f39001'>3%</color>. For each point of Vigor characters in the party have, DMG dealt is further increased by <color style='color:#f39001'>3%</color>, up to a maximum of <color style='color:#f39001'>27%</color>",
-        "Desc2": "DMG dealt by all party members is increased by <color style='color:#f39001'>4.5%</color>. For each point of Vigor characters in the party have, DMG dealt is further increased by <color style='color:#f39001'>4.5%</color>, up to a maximum of <color style='color:#f39001'>40.5%</color>",
+        "Name": "ハイテンションJP0B",
+        "Desc1": "チーム全員の与えるダメージ+<color style='color:#f39001'>3%</color>。チーム内のキャラクターの「活力」が1につき、与えるダメージがさらに+<color style='color:#f39001'>3%</color>、最大<color style='color:#f39001'>27%</color>までJP0B",
+        "Desc2": "チーム全員の与えるダメージ+<color style='color:#f39001'>4.5%</color>。チーム内のキャラクターの「活力」が1につき、与えるダメージがさらに+<color style='color:#f39001'>4.5%</color>、最大<color style='color:#f39001'>40.5%</color>までJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_04"
     },
     {
         "_id": 5,
-        "Name": "Tit-for-Tat Counterplay",
-        "Desc1": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>30%</color> increased CRIT Rate and <color style='color:#f39001'>60%</color> increased CRIT DMG, but they take <color style='color:#f39001'>30%</color> more DMG",
-        "Desc2": "(Only takes effect in Battle: Climactic Showdowns) For <color style='color:#f39001'>30</color>s after characters take the field, their Normal Attacks, Charged Attacks, and Plunging Attacks gain <color style='color:#f39001'>45%</color> increased CRIT Rate and <color style='color:#f39001'>60%</color> increased CRIT DMG, but they take <color style='color:#f39001'>30%</color> more DMG",
+        "Name": "激しい競演JP0B",
+        "Desc1": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>30%</color>、会心ダメージ+<color style='color:#f39001'>60%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
+        "Desc2": "（「戦闘·強敵対決」でのみ発動）キャラクター登場後の<color style='color:#f39001'>30</color>秒間、通常攻撃、重撃、落下攻撃の会心率+<color style='color:#f39001'>45%</color>、会心ダメージ+<color style='color:#f39001'>60%</color>。なお、受けるダメージ+<color style='color:#f39001'>30%</color>JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_05"
     },
     {
         "_id": 6,
-        "Name": "Falling Action",
-        "Desc1": "A teamwide tally will be kept after Elemental Bursts are used. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and all party members will regain <color style='color:#f39001'>10</color> Elemental Energy",
-        "Desc2": "A teamwide tally will be kept after Elemental Bursts are used. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and all party members will regain <color style='color:#f39001'>15</color> Elemental Energy",
+        "Name": "緩やかなシナリオJP0B",
+        "Desc1": "元素爆発を発動した後、チームに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、チーム全員の元素エネルギーを<color style='color:#f39001'>10</color>ポイント回復するJP0B",
+        "Desc2": "元素爆発を発動した後、チームに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、チーム全員の元素エネルギーを<color style='color:#f39001'>15</color>ポイント回復するJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_07"
     },
     {
         "_id": 7,
-        "Name": "Rising Action",
-        "Desc1": "Character's ATK is increased by <color style='color:#f39001'>20%</color> for <color style='color:#f39001'>3</color>s after receiving healing",
-        "Desc2": "Character's ATK is increased by <color style='color:#f39001'>30%</color> for <color style='color:#f39001'>3</color>s after receiving healing",
+        "Name": "奮い立つシナリオJP0B",
+        "Desc1": "治療を受けた後の<color style='color:#f39001'>3</color>秒間、キャラクターの攻撃力+<color style='color:#f39001'>20%</color>JP0B",
+        "Desc2": "治療を受けた後の<color style='color:#f39001'>3</color>秒間、キャラクターの攻撃力+<color style='color:#f39001'>30%</color>JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_08"
     },
     {
         "_id": 8,
-        "Name": "Wind Visual Effects",
-        "Desc1": "After the active character triggers a Swirl reaction on an opponent, CRIT DMG increases by <color style='color:#f39001'>10%</color> for <color style='color:#f39001'>6</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times and is removed when the character leaves the field",
-        "Desc2": "After the active character triggers a Swirl reaction on an opponent, CRIT DMG increases by <color style='color:#f39001'>15%</color> for <color style='color:#f39001'>6</color>s. This effect can stack up to <color style='color:#f39001'>3</color> times and is removed when the character leaves the field",
+        "Name": "強風エフェクトJP0B",
+        "Desc1": "フィールド上のキャラクターが敵に拡散反応を起こした後、会心ダメージ+<color style='color:#f39001'>10%</color>、継続時間<color style='color:#f39001'>6</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。キャラクターが退場時に解除されるJP0B",
+        "Desc2": "フィールド上のキャラクターが敵に拡散反応を起こした後、会心ダメージ+<color style='color:#f39001'>15%</color>、継続時間<color style='color:#f39001'>6</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。キャラクターが退場時に解除されるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_06"
     },
     {
         "_id": 9,
-        "Name": "Whirlwind Lighting Effects",
-        "Desc1": "A tally will be kept for characters after they trigger a Swirl reaction on an opponent. When the tally reaches <color style='color:#f39001'>3</color>, the count will be reset and a vortex shockwave will be unleashed at the opponent's position, dealing AoE Anemo DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
-        "Desc2": "A tally will be kept for characters after they trigger a Swirl reaction on an opponent. When the tally reaches <color style='color:#f39001'>3</color>, the count will be reset and an <color style='color:#f39001'>enhanced</color> Vortex Shockwave will be unleashed at the opponent's position, dealing AoE Anemo DMG. This effect can be triggered up to once every 6s",
+        "Name": "烈風エフェクトJP0B",
+        "Desc1": "敵に拡散反応を起こした後、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>3</color>に達すると、カウントをクリアし、敵の位置にサイクロン衝撃波を放ち、風元素範囲ダメージを与える。この効果は<color style='color:#f39001'>6</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "敵に拡散反応を起こした後、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>3</color>に達すると、カウントをクリアし、敵の位置に<color style='color:#f39001'>強化された</color>サイクロン衝撃波を放ち、風元素範囲ダメージを与える。この効果は6秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_09"
     },
     {
         "_id": 10,
-        "Name": "Pyrotechnic Special Effects",
-        "Desc1": "A tally will be kept for the active character when they use Normal, Charged, or Plunging Attacks to deal Pyro DMG to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an Infernal Shockwave will be unleashed at the opponent's position, dealing AoE Pyro DMG. This effect can be triggered up to once every <color=f39001>3</color>s, and the count will be cleared when the character leaves the field",
-        "Desc2": "A tally will be kept for the active character when they use Normal, Charged, or Plunging Attacks to deal Pyro DMG to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an <color style='color:#f39001'>enhanced</color> Infernal Shockwave will be unleashed at the opponent's position, dealing AoE Pyro DMG. This effect can be triggered up to once every <color=f39001>3</color>s, and the count will be cleared when the character leaves the field",
+        "Name": "爆燃エフェクトJP0B",
+        "Desc1": "フィールド上のキャラクターが通常攻撃、重撃、または落下攻撃で敵に炎元素ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に烈焔衝撃波を放ち、炎元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
+        "Desc2": "フィールド上のキャラクターが通常攻撃、重撃、または落下攻撃で敵に炎元素ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に<color style='color:#f39001'>強化された</color>烈焔衝撃波を放ち、炎元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_10"
     },
     {
         "_id": 11,
-        "Name": "Lightning Lighting Effects",
-        "Desc1": "The active character receives <color style='color:#f39001'>15%</color> more DMG; when they receive healing, call down Thunderstrikes on up to 5 nearby opponents, dealing Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s.",
-        "Desc2": "The active character receives <color style='color:#f39001'>15%</color> more DMG; when they receive healing, call down <color style='color:#f39001'>enhanced</color> Thunderstrikes on up to 5 nearby opponents, dealing Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s.",
+        "Name": "雷霆エフェクトJP0B",
+        "Desc1": "フィールド上キャラクターの受けるダメージ+<color style='color:#f39001'>15%</color>。フィールド上のキャラクターが治療を受けた時、近くの5体までの敵に落雷を落とし、雷元素ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "フィールド上キャラクターの受けるダメージ+<color style='color:#f39001'>15%</color>。フィールド上のキャラクターが治療を受けた時、近くの5体までの敵に<color style='color:#f39001'>強化された</color>落雷を落とし、雷元素ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_11"
     },
     {
         "_id": 12,
-        "Name": "Sword of Damocles Decoration",
-        "Desc1": "Mark opponents hit by the Elemental Skills of non-active characters for <color style='color:#f39001'>6</color>s. When active characters hit marked opponents with attacks of the same Elemental Type, a Radiant Blade descends on them, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>2</color>s. When a non-active character takes the field, any marks they applied to opponents are removed",
-        "Desc2": "Mark opponents hit by the Elemental Skills of non-active characters for <color style='color:#f39001'>6</color>s. When active characters hit marked opponents with attacks of the same Elemental Type, an <color style='color:#f39001'>enhanced</color> Radiant Blade descends on them, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>2</color>s. When a non-active character takes the field, any marks they applied to opponents are removed",
+        "Name": "吊り下げ剣飾JP0B",
+        "Desc1": "待機中のキャラクターの元素スキルが敵に命中した時、その敵に<color style='color:#f39001'>6</color>秒間継続するマークを付与する。フィールド上キャラクターが同じ元素タイプの攻撃でマークされている敵に命中した時、その敵に輝光の剣を降らせ、物理ダメージを与える。この効果は<color style='color:#f39001'>2</color>秒毎に1回のみ発動可能。待機中のキャラクターが登場時、該当キャラクターが敵に付与したマークはクリアされるJP0B",
+        "Desc2": "待機中のキャラクターの元素スキルが敵に命中した時、その敵に<color style='color:#f39001'>6</color>秒間継続するマークを付与する。フィールド上キャラクターが同じ元素タイプの攻撃でマークされている敵に命中した時、その敵に<color style='color:#f39001'>強化された</color>輝光の剣を降らせ、物理ダメージを与える。この効果は<color style='color:#f39001'>2</color>秒毎に1回のみ発動可能。待機中のキャラクターが登場時、該当キャラクターが敵に付与したマークはクリアされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_12"
     },
     {
         "_id": 13,
-        "Name": "Lightning Focus",
-        "Desc1": "When the attacks of the active character hit an opponent and they have more than <color style='color:#f39001'>70%</color> Elemental Energy, unleash a Boltburst Shockwave at the opponent's position that deals AoE Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
-        "Desc2": "When the attacks of the active character hit an opponent and they have more than <color style='color:#f39001'>70%</color> Elemental Energy, unleash an <color style='color:#f39001'>enhanced</color> Boltburst Shockwave at the opponent's position that deals AoE Electro DMG. This effect can be triggered up to once every <color style='color:#f39001'>6</color>s",
+        "Name": "雷光フォーカスJP0B",
+        "Desc1": "元素エネルギーが<color style='color:#f39001'>70%</color>を超えているフィールド上キャラクターの攻撃が敵に命中したとき、敵の位置に雷暴衝撃波を放ち、雷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>6</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "元素エネルギーが<color style='color:#f39001'>70%</color>を超えているフィールド上キャラクターの攻撃が敵に命中したとき、敵の位置に<color style='color:#f39001'>強化された</color>雷暴衝撃波を放ち、雷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>6</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_13"
     },
     {
         "_id": 14,
-        "Name": "Stunning Stage Lighting",
-        "Desc1": "A tally will be kept for the active character when they deal a CRIT Hit to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an elemental shockwave will be unleashed at the opponent's position, randomly dealing AoE Pyro, Hydro, Electro, or Cryo DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s, and the count will be cleared when the character leaves the field",
-        "Desc2": "A tally will be kept for the active character when they deal a CRIT Hit to an opponent. When the tally reaches <color style='color:#f39001'>4</color>, the count will be reset and an <color style='color:#f39001'>enhanced</color> elemental shockwave will be unleashed at the opponent's position, randomly dealing AoE Pyro, Hydro, Electro, or Cryo DMG. This effect can be triggered up to once every <color style='color:#f39001'>3</color>s, and the count will be cleared when the character leaves the field",
+        "Name": "煌めくライトJP0B",
+        "Desc1": "フィールド上のキャラクターが敵に会心ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に元素衝撃波を放ち、ランダムに炎/水/雷/氷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
+        "Desc2": "フィールド上のキャラクターが敵に会心ダメージを与えた時、該当キャラクターに対してカウントが行われる。カウントが<color style='color:#f39001'>4</color>に達すると、カウントをクリアし、敵の位置に<color style='color:#f39001'>強化された</color>元素衝撃波を放ち、ランダムに炎/水/雷/氷元素範囲ダメージを与える。この効果は<color style='color:#f39001'>3</color>秒毎に1回のみ発動可能。キャラクターが退場する時、カウントはリセットされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_14"
     },
     {
         "_id": 15,
-        "Name": "Flickering Shock",
-        "Desc1": "When Overloaded is triggered on an opponent, a shockwave will be unleashed at the opponent's position, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>4</color>s",
-        "Desc2": "When Overloaded is triggered on an opponent, an <color style='color:#f39001'>enhanced</color> shockwave will be unleashed at the opponent's position, dealing Physical DMG. This effect can be triggered up to once every <color style='color:#f39001'>4</color>s",
+        "Name": "閃光衝撃JP0B",
+        "Desc1": "敵に過負荷反応を起こした時、敵の位置に衝撃波を放ち、物理ダメージを与える。この効果は<color style='color:#f39001'>4</color>秒毎に1回のみ発動可能JP0B",
+        "Desc2": "敵に過負荷反応を起こした時、敵の位置に<color style='color:#f39001'>強化された</color>衝撃波を放ち、物理ダメージを与える。この効果は<color style='color:#f39001'>4</color>秒毎に1回のみ発動可能JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_15"
     },
     {
         "_id": 22,
-        "Name": "Revenge Sequence",
-        "Desc1": "After the value of their Bond of Life increases or decreases, that character's ATK increases by <color style='color:#f39001'>12%</color> for <color style='color:#f39001'>8</color>s. Max <color style='color:#f39001'>4</color> stacks, each stack is independent",
-        "Desc2": "After the value of their Bond of Life increases or decreases, that character's ATK increases by <color style='color:#f39001'>18%</color> for <color style='color:#f39001'>8</color>s. Max <color style='color:#f39001'>4</color> stacks, each stack is independent",
+        "Name": "復讐シーンJP0B",
+        "Desc1": "命の契約の数値が増減した後、該当キャラクターの攻撃力+<color style='color:#f39001'>12%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>4</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
+        "Desc2": "命の契約の数値が増減した後、該当キャラクターの攻撃力+<color style='color:#f39001'>18%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>4</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_22"
     },
     {
         "_id": 23,
-        "Name": "Moment to Shine",
-        "Desc1": "Characters gain a <color style='color:#f39001'>18%</color> All Elemental and Physical DMG Bonus for <color style='color:#f39001'>5</color>s after triggering an Overloaded reaction on opponents",
-        "Desc2": "Characters gain a <color style='color:#f39001'>27%</color> All Elemental and Physical DMG Bonus for <color style='color:#f39001'>5</color>s after triggering an Overloaded reaction on opponents",
+        "Name": "輝く瞬間JP0B",
+        "Desc1": "キャラクターが敵に過負荷反応を起こした後、全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>18%</color>、継続時間<color style='color:#f39001'>5</color>秒JP0B",
+        "Desc2": "キャラクターが敵に過負荷反応を起こした後、全元素ダメージおよび物理ダメージ+<color style='color:#f39001'>27%</color>、継続時間<color style='color:#f39001'>5</color>秒JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_23"
     },
     {
         "_id": 24,
-        "Name": "Burning Passion",
-        "Desc1": "When a character triggers Vaporize, Melt, Overloaded, Burning, Burgeon, Pyro Swirl, or Pyro Crystallize reactions on an opponent, the affected opponents' All Elemental RES and Physical RES is reduced by <color style='color:#f39001'>10%</color> for <color style='color:#f39001'>3</color>s",
-        "Desc2": "When a character triggers Vaporize, Melt, Overloaded, Burning, Burgeon, Pyro Swirl, or Pyro Crystallize reactions on an opponent, the affected opponents' All Elemental RES and Physical RES is reduced by <color style='color:#f39001'>15%</color> for <color style='color:#f39001'>3</color>s",
+        "Name": "灼熱の情熱JP0B",
+        "Desc1": "キャラクターが敵に蒸発、溶解、過負荷、燃焼、烈開花、炎元素拡散、炎元素結晶反応を起こした後、敵の全元素耐性および物理耐性-<color style='color:#f39001'>10%</color>、継続時間<color style='color:#f39001'>3</color>秒JP0B",
+        "Desc2": "キャラクターが敵に蒸発、溶解、過負荷、燃焼、烈開花、炎元素拡散、炎元素結晶反応を起こした後、敵の全元素耐性および物理耐性-<color style='color:#f39001'>15%</color>、継続時間<color style='color:#f39001'>3</color>秒JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_24"
     },
     {
         "_id": 25,
-        "Name": "Tightly Plotted",
-        "Desc1": "For <color style='color:#f39001'>8</color>s after the active character uses an Elemental Skill, the CRIT Rate for that character's Normal Attacks increases by <color style='color:#f39001'>10%</color> and CRIT DMG increases by <color style='color:#f39001'>20%</color>",
-        "Desc2": "For <color style='color:#f39001'>8</color>s after the active character uses an Elemental Skill, the CRIT Rate for that character's Normal Attacks increases by <color style='color:#f39001'>15%</color> and CRIT DMG increases by <color style='color:#f39001'>30%</color>",
+        "Name": "緻密な筋立てJP0B",
+        "Desc1": "フィールド上のキャラクターが元素スキルを発動した後の<color style='color:#f39001'>8</color>秒間、該当キャラクターの通常攻撃の会心率+<color style='color:#f39001'>10%</color>、会心ダメージ+<color style='color:#f39001'>20%</color>JP0B",
+        "Desc2": "フィールド上のキャラクターが元素スキルを発動した後の<color style='color:#f39001'>8</color>秒間、該当キャラクターの通常攻撃の会心率+<color style='color:#f39001'>15%</color>、会心ダメージ+<color style='color:#f39001'>30%</color>JP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_25"
     },
     {
         "_id": 26,
-        "Name": "Pivotal Moment",
-        "Desc1": "After this character receives healing, the DMG their Elemental Skill deals is increased by <color style='color:#F39000FF'>8%</color> for <color style='color:#f39001'>8</color>s. Up to <color style='color:#f39001'>3</color> stacks, each stack is independent",
-        "Desc2": "After this character receives healing, the DMG their Elemental Skill deals is increased by <color style='color:#F39000FF'>12%</color> for <color style='color:#f39001'>8</color>s. Up to <color style='color:#f39001'>3</color> stacks, each stack is independent",
+        "Name": "キーモーメントJP0B",
+        "Desc1": "キャラクターが治療を受けた後、該当キャラクターの元素スキルダメージ+<color style='color:#f39001'>8%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
+        "Desc2": "キャラクターが治療を受けた後、該当キャラクターの元素スキルダメージ+<color style='color:#f39001'>12%</color>、継続時間<color style='color:#f39001'>8</color>秒。この効果は最大<color style='color:#f39001'>3</color>層まで重ね掛け可能。継続時間は層ごとに独立してカウントされるJP0B",
         "Icon": "UI_Icon_RoleCombat_FightBuff_26"
     }
 ]
@@ -399,246 +399,246 @@ var _blessings = [
 var _slips = [
     {
         "_id": 1,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"A swordsman's blade and their heart are linked.<br>To change one's spirit is to change one's sword.<br>The sword of one who seeks to defend is calm and controlled, while a blade of fury is keen and spiteful.\"<br>— Shifting Forms of Favonius Bladework (I)<br><br>To hold regret and sorrow within oneself is unspeakable agony, to roast your very soul.<br>Do not allow your soul to be scorched, charred black by flame.<br>A mind consumed by misery and agony is a lure for tragedy and destruction.<br>Know, then, to nourish your heart as if it were a flower to be cared for.<br>A spring of sweet waters lies within the depths of your soul — and even amid despair, there is hope."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「剣士の剣と心はつながっている。<br>心が変われば、己の剣も変わる。<br>守護の心をもって振りかざした剣は穏やかで制御できるが、怒りを込めて振りかざした剣は鋭く荒々しい。」<br>――西風剣術流変·序<br><br>恨みと哀しみは心を焦がし、苦痛は誰にも打ち明けられない。<br>くれぐれも、魂が炎に包まれ、黒焦げになることのないように。<br>悲嘆と苦痛に陥る思考は悲劇と破滅を招きやすい。<br>いつも花を育てるように己の心に水をまくとよい。<br>甘露は汝の魂の奥に潜んでいる。絶望の中にも希望がある。"
     },
     {
         "_id": 2,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"There is time for you and me, enough to hesitate a hundred times.<br>Dally and daydream a hundred times, before one eats one's bread and tea.<br>Shake one's head and give up a hundred times, as the wrinkles climb to your eyes and no teeth remain to adorn your mouth.\"<br>— Breeze Amidst the Forest: Spins-In-Circles Simon<br><br>If you fall to stagnation, the way forward and back will be obscured.<br>At such times, any rash decision is merely an opportunity for future misfortune to ambush you.<br>Know that stopping to think things over is no sign of weakness, but always remember that your body is subject to the ticking clock.<br>And when the timepiece rings, you must make your move."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「お互いに時間はある。百回迷ってもいい。<br>百回迷い、百回空想するのだ…パンを平らげ、熱いお茶を飲み干す前に。<br>百回頭を振り、百回あきらめる。目尻には皺が寄り、口にはもう歯がない。」<br>――森の風·堂々巡りのサイモン<br><br>物事が膠着状態に陥り、進路も退路もはっきり見えない。<br>そんな時に慌てて決断すれば、将来の不幸の種を生む。<br>立ち止まってよく考えることは、臆病ではない。<br>但し、寿命の時計はずっとチクタク時を刻んでいることを忘れずに。<br>時報が鳴ったら、最後の一歩を踏み出さなければならない。"
     },
     {
         "_id": 3,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"It would appear that the hilichurls possess no concept of either the past or future, living only in the present.<br>They do not intentionally store food for survival, nor do they honor the memory of their deceased forebears.\"<br>— Hilichurl Cultural Customs (II)<br><br>Random little things can bring great happiness, inspiring laughter and smiles into which sunlight seeps.<br>Yet one can never have too much joy, and thus, the happiness of the present should be treasured.<br>Our lives are made up of countless fleeting \"present\" moments that pass us by.<br>Even hilichurls, therefore, know the meaning of \"living in the present.\"<br>Seize these beautiful moments and string them together into joys still greater."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「ヒルチャールたちには『過去』と『未来』の概念がないようで、『今』だけを生きている。<br>彼らは意識的に今後のために食料を蓄えないし、亡くなった先祖たちを偲ばない。」<br>――ヒルチャール習慣考察·2<br><br>偶然の些細な出来事が喜びをもたらし、笑い声に陽の光がさす。<br>喜びはいくらあっても困らない。だから今の楽しい気持ちを大切にすべきだ。<br>人の一生は、飛ぶように過ぎ去る無数の「今」から成り立っている。<br>「今を生きる」という道理は、ヒルチャールでさえ知っている。<br>この素晴らしい瞬間をつかめば、幸せをたぐり寄せられるだろう。JP0Z"
     },
     {
         "_id": 4,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"The newly built holy place was vast and elegant. The artisans had poured all their talent and imagination into its construction.<br>The believers, overcome by euphoria, could not know that a single brick was missing from beneath the freshly painted altar.<br>Even the lead artisan had forgotten about this.<br>But in a mere three years, the whole structure would collapse in a storm for want of that single missing brick.\"<br>— Tales of the Holy Place<br><br>What we wish in our hearts to make reality, we pour all our soul into making perfect.<br>But beware the flaws that lie beneath a shining surface.<br>The surface of the sea is often calmest just before a tidal wave, and disaster needs but an instant to strike.<br>The flight of birds signals the coming tempest, and the mountains roar before an avalanche.<br>All evils have their portents, so be sure to keep your eyes wide open."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「新しく落成した聖堂は大きく優雅で、職人たちが持てる全ての才能と想像力を注ぎ込んだものだ。<br>感激のあまりうっとりしている信者たちは、まだ塗料も乾いていない聖座の下にレンガが一個足りないことなど知るよしもなかった。<br>職人頭自身もそのことを忘れていた。<br>わずか三年後…そのレンガが欠けていたために、聖堂は嵐で倒壊することになる。」<br>――聖堂春秋<br><br>心に描いていた理想が現実のものになると、目の前の諸々が非の打ち所のないように見える。<br>しかしリスクは物事の完璧なイメージの下に隠れていることに注意せねばならない。<br>津波の前は風がなく、波も穏やかなことが多いが、災いは一瞬で訪れる。<br>鳥が群れを成して飛ぶのが嵐の予兆であるように、山間の大きな音が雪崩をもたらすように…<br>——あらゆる不幸な出来事には兆候がある。しかと目を光らせていなければならない。"
     },
     {
         "_id": 5,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Apples and sunsettias are the most common and economical fruits available on the markets during harvest season.<br>Between the two, apples have the longer ripening period, and are consequently sweeter, possessing greater sugar content.\"<br>— Mondstadt Botanical Yearbook<br><br>Having persevered to the very end, the light of dawn is but a heartbeat away.<br>Your lengthy exhaustion shall receive succor, and the future is suffused with honeyed sweetness.<br>The fruit of your sweating brow is about to ripen — you need only reach out and pluck it.<br>The harvest reaped by the hardworking is the most marvelous tale in this world.<br>So rejoice and be merry, for this labor shall soon be your richest reward."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「収穫シーズンの市場で一番よく見られる果物が、リンゴと夕暮れの実だ。<br>夕暮れの実に比べてリンゴの盛果期は長く、糖度も糖含量も高い。」<br>――モンド植物研究年鑑<br><br>最後の肝心な段階まで持ちこたえてきた。夜明けの光まであと一歩だ。<br>長い間の疲れは癒され、将来甘い香りを放つだろう。<br>汗水垂らして育ててきた果実は熟し、あとは摘み取るだけだ。<br>努力した人が報われるのはこの世で何より素晴らしい物語だ。<br>喜び勇んで奮い立て。この苦労は貴重な財産となるだろう。"
     },
     {
         "_id": 6,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"All I have said above is based on daily experience, but what of things beyond that basis?<br>Just as the wise have said, once intelligence departs the borders of experience, it enters the realm of flighty fantasy,<br>And thus, this tome can provide no answers to such questions.\"<br>— Along with Divinity (IX)<br><br>It is futile to agonize over things that have yet to come to pass.<br>Rather than hesitate, why not take the first step, boldly pushing forward?<br>The path ahead may be fraught with unknown difficulties, but it matters not.<br>In this, your past experiences shall be your greatest teacher."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「以上で述べたことはすべて日常経験に基づく判断である。では経験以外のことは？<br>哲人たちが言ったように、理性はひとたび経験の境界を超えると、ぼんやりとした空想と成り果てる。<br>そうなれば、本書で答えられる問題でもなくなってしまう。」<br>――神性と共に·9<br><br>まだ起きてもいないことについて、悩んでも無駄だ。<br>ためらうより、勇敢に一歩を踏み出すほうがいい。<br>行く先ではで未知の困難に出くわすだろうが、丈夫だ。<br>蓄積されてきた経験が最高の教師となるだろう。"
     },
     {
         "_id": 7,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Watching the rose blooms as they twist and twine<br>Like arms scatt'ring gold seeds they do thrust out<br>Their red skirts flowing in the wind do wind<br>Withered  — their gold the yard is strewn about.\"<br>— Breeze Upon the Lake: A Midsummer Night's Song<br><br>Do not allow trivial everyday drudgery to trip you up,<br>Nor should you let those boring anxieties take over your life.<br>Strike out, while the fire in your heart yet burns!<br>Bloom at the most opportune time like the rose,<br>Even if the price is that you must wither, shall it not have been worth it?"
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「見よ、辺りをつたう満開のバラが、<br>黄金を振りまこうと腕を伸ばすのを。<br>赤いスカートが風に吹かれて舞い上がり、<br>散り…金の糸を庭いっぱいにこぼす。」<br>――湖の風·真夏の夜の歌<br><br>こまごまとした煩わしい日常が、足にまとわりつくことのないように。<br>生活がくだらない心配事で埋め尽くされることのないように。<br>心の炎が消えないうちに、行動を起こそう。<br>最も美しい季節に咲く、バラの花のように。<br>たとえ代償として散ることになろうとも、惜しくはない。"
     },
     {
         "_id": 8,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Don't fret, my friend.\"<br>Said the sly fox with a chuckle,<br><br>\"Just stay in that tree hollow first. Once you've digested that fruit in your tummy and return to how you were, you'll be able to get out just fine.\"<br>— Mondstadt Fables Omnibus (XII): The Tale of Two Foxes<br><br>The answer to intractable troubles can prove beyond the scope of your best efforts.<br>But perhaps it is not a question of ability, but one of timing.<br>In your darkest hour, the light at the end of the tunnel may be seen most clearly, and all the problems that beset you may be effortlessly solved.<br>Come, friend. No need to be anxious about such things. Simply let time bring you an answer."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「『慌てることはないさ。』<br>ずる賢い狐は軽く笑って言った。<br><br>『ひとまず木のうろで待ってなよ。お腹の中の果物が消化されて元の姿に戻れば、自然と出て来られるさ。』」<br>――モンド動物寓話集·12·二匹の狐の物語<br><br>一時的に解決しにくい苦境に陥り、知恵を絞っても答えが出ない。<br>能力が足りないわけではないのかもしれない…まだその時機が来ていないだけで。<br>希望の光が見えてくれば、目の前のあらゆる問題は自然と解決されるだろう。<br>友よ、焦って不安になる必要はない。時が解決してくれるのを待とう。"
     },
     {
         "_id": 9,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"At last, when aristocratic rule was established,<br>The wondrous era brought about by their trailblazing would end.<br>The people remembered their heroic ancestors with fondness,<br>But they had to, at last, confront the dark reality facing them.\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (I)<br><br>Nostalgia is a tempting prospect when plagued by difficulty and doubt.<br>Yet no matter how one yearns and reminiscences, those past joys have long turned to smoke and mist.<br>If you lack the courage to step forward, the path to the future shall never open."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「貴族の統治体制の確立とともに、<br>開拓と進取の素晴らしき時代はついに終わった。<br>どれほど勇敢で誉れ高き先祖を懐かしんでも、<br>人々は結局、暗く滅入るような目の前の現実と向き合わねばならない。」<br>――王と貴族の歴史·僭主、貴族と反逆者·1<br><br>困難に陥り当惑しているときは、往々にして過去の日々を懐かしく思い出すものだ。<br>だがどれほど懐かしんでも、過去の喜びは煙と化してしまった。<br>勇敢に足を踏み出さなければ、未来へと続く道は拓けないだろう。"
     },
     {
         "_id": 10,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Weep not for the withered leaf,<br>In spring winds shall it sprout again.<br>And even the dew of autumn's dawn,<br>Must fall as nourishing rain.\"<br>— Breeze Amidst the Forest: Third Autumn Wind Song<br><br>They say that fate is fickle, but the seasons turn as they ever have.<br>Know that shriveled glory is but a pale shade of living.<br>Things in life cannot be forced into being, so one might as well go with the flow and embrace what comes.<br>Whether laughter or tears, all are part and parcel of living."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「散った落ち葉を嘆くことはない。<br>来年の春風が吹けば、新しい芽が出るだろう。<br>秋の朝、次第に消えゆく露が、<br>やがて山林を潤す雨となって降り注ぐように。」<br>――森の風·秋風の曲その三<br><br>運命は無常といわれるが、四季はいつも変わらずに巡る。<br>一時の栄枯盛衰など、所詮人生の一面にすぎない。<br>世の中の物事は無理に求められるものではないのだから、自然に委ねてみてはどうだろう。<br>笑いも涙も、つまるところ人生の味である。"
     },
     {
         "_id": 11,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Once, I quarreled much with this world,<br>But the flame of my rage has since been quelled by life.<br>That was the epitaph I once wrote for myself,<br>But those are all empty words now,<br>For the good doctor has plucked that terrible, harmful button from my throat.\"<br>— Breeze Amidst the Forest: Anecdotal Anthology Part VI<br><br>When unfortunate incidents occur, good luck waves at you from secret places.<br>You will find an opportunity for a \"turnaround\" hidden in the most unexpected of corners.<br>What comes after can only be \"better and best.\"<br>Perhaps taking the opportunity to sort things out at home will result in unexpected gains?"
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「この世界とは幾度も口論してきた。<br>今や我が怒りは、命の灯火とともに静まってしまった。<br>これはもともと自分用に書いたエピタフである。<br>しかし、今となってはこの文は無駄になった。<br>名医が私の喉の中に、ある災いの元を挟み出したからだ。」<br>――森の風·滑稽話集その六<br><br>不運な出来事があったとき、幸運は陰からひそかに手招きする。<br>「転機」とは往々にして、思いもよらない片隅に隠れているものだ。<br>次に起きるのはもっとマシなことや、良いことばかりだろう。<br>この機会に住まいを整理してみると、意外な収穫があるかもしれない。"
     },
     {
         "_id": 12,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Just yesterday he was a high and mighty tyrant, claiming to hold the peoples' fate in his hands.<br>Yet today, he has transformed into an earnest believer, begging for the Anemo Archon's forgiveness.<br>Let us throw him into the dungeons!<br>For did he not spend his life before in opulent luxury, nothing more than a prisoner to desire?\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (XII)<br><br>Dissatifaction with present circumstances is suffocating, leading to much inward lamentation.<br>Fortune favors those who reach out early, so make preparations to make that stitch in time.<br>If you wait until sunset's final rays shine upon the treetops and the springwater beneath your feet is but parched riverbed...<br>At that point, no amount of inspired action will salvage the situation."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「昨日までの彼は雲の上にいる僭主であり、民の運命を左右する総督だった。<br>それが今日は一転して敬虔な信者となり、風神の許しを乞うこととなった。<br>やはり、地下牢にぶち込むのがいいだろう。<br>栄華に満ちた彼の半生は、欲望の囚人にすぎなかったのだった。」<br>――王と貴族の歴史·僭主、貴族と反逆者·12<br><br>現状への不満は人を苦悶させる。そして、いつも無常を嘆くことになるのだ。<br>幸運は早めに手を伸ばした者に訪れる。速やかに現状を変えるべきだ。<br>落日の残照が梢を照らし、足下の泉が干上がるまで待っているのでは…<br>「その時」に慌てて行動しても、手遅れだ。"
     },
     {
         "_id": 13,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Slimes can indeed be eaten. Not directly, of course, but in the form of thick, chewy ramen — after stretching one out multiple times, of course.<br>Consecrated Scorpions from a distant nation, deprived of head and tail and generously sprinkled with numbing Mist Grass Pollen, can be as delicious as crabs.<br>And have you seen the cross-cut atop a Geo Fungus's head? That's the surest sign of edibility!\"<br>— Monstrous Gastronomy: Preface<br><br>People often say that you should not eat mushrooms you find growing by the road.<br>Yet how often they forget the basic principles of how to survive in dire circumstances.<br>Open your mind! Use what is before you to cut a path forward.<br>Surely, something preferable to being forced to eat monsters will happen to you."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「スライムは確かに食べられる。しかしそのまま食べるのではなく、何度も何度も引き伸ばして、もっちりとコシのある麺にして食べるのだ。<br>異国の聖骸サソリは、頭と尾を切り落とし、麻痺効果のある霧虚ろの花粉を振りかけると、カニのようになって美味である。<br>岩キノコンの頭にある十字の切り込みに気づいただろうか？それは食べられる目印でもある。」<br>――魔物食用ハンドブック·序<br><br>道端に生えている野生のキノコは食べてはいけないと言われる。<br>しかしそれは、窮地に陥ってどん底に至っても必ず這い上がれるものだという道理を見落とした考えだ。<br>考え方を変え、目の前にあるものを利用して生きる望みを繋がねばならないこともある。<br>魔物を食べさせられるよりも、楽しいことが起きるだろう。"
     },
     {
         "_id": 14,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"'I love everyone. Youths brown- or golden-eyed, overbearing friends, and even those considered mediocre.<br>Why, for these many loving gazes to slip away from my side like fine Dandelion Wine spilled to the ground undrunk... Such a thing would be completely intolerable!<br>How could you, then, accuse me of being fickle in my affections?'<br>'No, my friend. If you love all people, that just means that you have never learned what it means to truly love.'\"<br>— Breeze Upon the Lake: Anecdotal Anthology Part VII<br><br>Overflowing synonymity often proves shallow and thin-spread, while experiences born of purity cut deeper.<br>Focus on what you're looking forward to most, and you'll be rewarded far more than you imagine.<br>Embrace sincere hope in your heart, and see the future of your dreams run toward you."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「『私は万人を愛している。茶色の瞳の少年も金色の瞳の少年も、威張り散らす友人も、凡庸な者も愛している。<br>まだ飲んでいない美味しい蒲公英酒を千杯も地面にこぼすように、愛を込めた千のまなざしが私のもとからこっそり逃げ去ってしまうのは…とても耐えられない。<br>なぜ浮気性と私を責めるのか？』<br>『いや、友よ、もし万人を愛しているのなら、それは本当の愛を知らないだけだ。』」<br>――湖の風·滑稽話集その七<br><br>はびこる同義語はたいてい浅く薄っぺらいものだが、一方で純粋さがもたらす体験はそれよりも深い。<br>憧れのために集中して努力すれば、予想をはるかに上回る報いが得られるだろう。<br>誠実に期待の心を抱いていれば、夢に見た未来が駆けてくるだろう。"
     },
     {
         "_id": 15,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Pike the Fox stole an apple pie and a bottle of grape wine.<br>A masterful digger was Pike.<br>Pike got a new necktie and woolen stockings.<br>These were secured on account of a cute little friend.<br>Now, Pike's friend suggested that they stop their hole-digging. Instead, they should move into a tall, impressive building, and there make acquaintance with refined company.<br>No problem, Pike said. One last job, and we'll retire.<br>Ker-thunk! The metal cage descended from on high, trapping Pike and his friend, and the howl of hunting hounds set them a-trembling.<br>What should they do? Pike looked this way and that frantically.<br>Quick, his friend shouted, quick! Dig a hole! Our way out is underground! Come on!\"<br>— Mondstadt Fables Omnibus (IV): Pike the Fox<br><br>Though you may hold sweet, mellow wine in your hand, the wine in another's cup seems finer still.<br>Still, do not forget the fundamental differences that exist between yourself and others.<br>Polish the dust-lined pearl in your heart, for that is a precious thing.<br>And just like that fox's fine friend, be a fine \"you.\""
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「狐のパーカーはアップルパイ一個とワインを一本盗んだ。<br>狐のパーカーは穴掘りの名手だった。<br>狐のパーカーは新しいネクタイと、毛糸の靴下を手に入れた。<br>これは狐のパーカーが可愛い友達と知り合いになったからだ。<br>狐の友達は、これからは穴を掘らず、高い建物に引っ越して、優雅な友達を作るべきだと提案した。<br>『わかったよ』と狐のパーカーは言った。『今回を最後にやめるから。』<br>ドスン！鉄の檻が空から降ってきて、狐のパーカーと友達は閉じ込められ、猟犬の吠え声にぶるぶる震えた。<br>『どうしよう？』狐のパーカーは顔を上げて四方を見回した。<br>友達は言った。『急いで！早く穴を掘って、下から逃げだそう、早く！』」<br>――モンデ動物寓話集·4·狐のパーカー<br><br>美酒を持っていても、他人の杯はより美味しそうに見えるものだ。<br>しかし、自分と他人を区別する根本的なところを忘れてはならない。<br>心の中にある埃をかぶった真珠を常に磨こう。それは貴重なものである。<br>すごい狐の友達のように、すごい自分になるのだ。"
     },
     {
         "_id": 16,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"'There's no point being careful only after having been trapped in a cage.'<br>The cat said to the nightingale hung by by the windowsill.<br>'Even if you should never sing again during the day, it would make no difference.'\"<br>— Mondstadt Fables Omnibus (VI): The Caged Bird<br><br>Regret is futile once misfortune has already befallen you.<br>A thousand \"if onlys\" will not change the present situation.<br>Friend, do not let self-blame and regret halt your steps.<br>You can only save yourself by actively working your way out."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「『今さら用心しても遅いよ。君はもう籠の中に閉じ込められているんだからね。』<br>窓際にかかった籠の中のナイチンゲールに向かって、猫が言った。<br>『これからは昼に歌を歌わなくなったって、何の変わりもないよ。』」<br>――モンド動物寓話集·6·籠の中の鳥<br><br>いったん不幸に見舞われてしまえば、いくら後悔しても始まらない。<br>もしもを千回言ったところで、現状は変えられない。<br>友よ、自責と悔恨に立ち止まってはならない。<br>苦境の中にあっても、前向きに対応しなければ自分は救えない。"
     },
     {
         "_id": 17,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"The child was about to depart, and his destitute mother could only bring a hand-drawn likeness of the god as a votive offering.<br>So simple and crude was the portrait that it would be worth nothing on the market.<br>Still, O Anemo Archon, please protect him. Protect that child,<br>For even in so meager a gift is held a mother's true heart.\"<br>— Breeze Amidst the Forest: Ode to the Thousand Winds<br><br>Wealth can add color to your life,<br>But it cannot add true happiness.<br>The value of an item lies not in its appearance,<br>For love and sincerity are the truest treasures."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「わが子が遠くへ旅立とうとしているのに、貧しい母親は手描きの神像しか捧げるものを持たない。<br>粗末でみすぼらしい絵は、市場に持って行ったとしても一文の値打ちもないだろう。<br>だが風神よ、どうか彼を守りたまえ。<br>たとえささやかな捧げ物でも、そこには母親の真心が宿っているのだ。」<br>――森の風·千の風の詩<br><br>富は生活に彩りを添えるかもしれないが、<br>人生に真の幸せをもたらしはしない。<br>物事の価値は表面的なもので決まるわけではない。<br>愛と真心こそが何より大切な宝物なのだから。"
     },
     {
         "_id": 18,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"She once threw down the tyrant's tall tower, and she once broke the chains of slavery,<br>Countless other great deeds did she perform, but she has departed.<br>For the sake of our freedom and future, forget not her story!\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (V)<br><br>History's mighty heroes have forged the lives we lead today,<br>And their stories give us the courage to face our struggles.<br>When such difficulties bog us down, it may behoove us to think upon our forebears!<br>Perhaps their sagas can be to us a font of wisdom and strength."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「かつて彼女は暴君の塔を倒し、奴隷の枷を壊した。<br>数知れぬ偉大な功績を残した彼女は、もういない。<br>だが、彼女の物語を決して忘れてはならない。我々の自由と明日のために。」<br>――王と貴族の歴史·僭主、貴族と反逆者·5<br><br>歴史上の偉大な英雄が今の私たちの生活を築いてくれた。<br>彼らの歩みは私たちに困難に立ち向かう勇気を与えてくれる。<br>苦境に陥ったときは、先人のことを考えてみるといい。<br>彼らの物語から知恵と力を汲み取れるかもしれない。"
     },
     {
         "_id": 19,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"When you hear the gentle breeze blowing over the fields, that is my voice calling you, brother.<br>Take my hand and journey with me, for to wander alone in distant lands is lonely indeed.<br>Let us pass through forests and long nights together, until we return to the homeland we've yearned for.\"<br>— Breeze Upon the Lake: The Wayfarer's Song<br><br>Refreshing springs and flowers, the summer breeze, familiar streets...<br>Every person has a \"homeland\" in their hearts that belongs only to them.<br>When you feel exhausted, slow down a little and look to the past.<br>It is the past, after all, that grants us the strength to move forward."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「そよ風が野原を吹き抜ける音が聞こえたなら、それは私があなたを呼んでいる声だ、兄弟よ。<br>異郷をさすらうのがいかに孤独なことか。さあ、手を取り合って旅をしよう。<br>暗い森と長い夜を共にくぐり抜け、長く待ち望んだ故郷へと帰るまで。」<br>――湖の風·旅人の歌<br><br>清く澄んだ泉と花束、夏のそよ風と見慣れた通り。<br>誰もが、記憶の中に自分だけの故郷を持っている。<br>疲れた時は足を止めて過去を振り返ってみよう。<br>その過去こそが、前に進む力を与えてくれたのだから。"
     },
     {
         "_id": 20,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"The Seneschal called upon all his oratory powers in his appeal to the people to repair the holy sanctuary.<br>He would speak differently to different congregations.<br>To the old, he spoke of the divine might and saving grace. To the young, he painted a picture of prospective prosperity that would be purchased by the planned procurement of the property.<br>Till at last, the repairs were agreed upon by all.\"<br>— Tales of the Holy Place<br><br>The road ahead is a tangle of unexpected circumstances.<br>Sticking to dusty old strictures will only lead to further difficulties.<br>As such, be adaptable — use different strategies tailored to your situation to achieve victory."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「人々にこの聖堂の建設を呼びかけるため、主教は演説の才能を存分に発揮した。<br>信者に合わせて、異なる言い回しを用いたのだ。<br>老人に対しては、神業の偉大さと救いの恩を説き、青年に対しては、聖堂の完成後にもたらされる繁栄と将来を力説した。<br>そしてついに、聖堂の建設計画は信者たちから満場一致の賛同を得た。」<br>――聖堂春秋<br><br>前進する中で、予想もしない事態に出くわすこともある。<br>古いしきたりにこだわっていると、しばしば苦境に陥ってしまう。<br>状況に応じて、臨機応変な対策を取るのが勝利への道だ。"
     },
     {
         "_id": 21,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"It thought that its time had come, and so put the heavy purse down.<br>Pretending to forget its master's command, it looked for a brief, sweet dream, or perhaps an eternal peace.<br>But as it lay down, it realized that the food for which it had been searching, the key to surviving this great snowfall...<br>Had at some point been hung upon its own tail.\"— Wolfhook and Weasel Thief's 200-Step Winter<br><br>Ill fortune often brings anxiety, and it will whisper ceaselessly in your ear.<br>It will tell you that you must keep your eyes on the prize, that you should keep moving toward it.<br>But rushing forward in a panic may instead make your wish impossible to realize.<br>Perhaps you lacked the needed calm or ignored vital help that might have been close to hand—<br>Like a wolfhook that got caught on your coat at some unknown point, becoming the perfect sustenance in time of dire need."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「もはやこれまでかもしれないと、彼は重い財布を手放した。<br>主人の命令を忘れたふりをして、美しい夢にひとときを…あるいは永遠の静けさを求めた。<br>しかし横たわったとき、ずっと探していた食べ物が、この大雪を乗り切る鍵が…<br>いつのまにか自分の尻尾に引っ掛かっていたことに気づいた。」<br>――ググプラムと宝盗イタチの二百歩の冬<br><br>悪い巡り合わせはしばしば焦りを呼び、耳元でこう囁く…<br>目標をしっかりと見定め、一歩も間違わずに進めと。<br>しかし恐る恐る前に進んだところで、思い通りにはいかない。<br>平静さに欠けていたのか、身近にある肝心な助けを見落としていたのか――<br>いつの間にか、上着に引っ掛かっていたググプラムが、窮地を脱するための救いの食料となることもある。"
     },
     {
         "_id": 22,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"The walls circling the tower were too grand, too majestic, and so the bricks and tiles needed were as numerous as grains of sand upon a beach.<br>Surely, who would notice if a few sandgrains were missing? So thinking, the artisan tarried.<br>He would do a little every day, note the work he had done, and leave the rest for tomorrow.<br>Yet, the 'tomorrows' left to him were numbered.<br>The warriors who lifted high rebellion's song would enter through those gaps, saving them seven-tenths of the losses they might have otherwise suffered storming the walls...<br>The artisan watched this from afar, the secret delight in his heart mixed with fear and apprehension.<br>Fortune had smiled upon him this time, for his laxity had inadvertently birthed great beneficence.<br>But what about next time?\"<br>— The Ones the Wind Forgot: Decarabian's People<br><br>To cast one's hopes upon tomorrow in exchange for a brief moment of peace...<br>That something is tried and true is an intoxicating thought.<br>But what if the \"you\" of tomorrow is also waiting on opportunities created in the past?<br>Waiting for all the previously invested effort that has been built up for this moment to bring about some transformation?<br>This test of promise-keeping could only ever be approached one way.<br>Know that delay and regret are inseparable twins.<br>Perhaps it is best to take action immediately, both today and tomorrow."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「塔を取り囲む城壁はあまりにも壮大で、使われる煉瓦は海の砂のようなものだ。<br>海の砂が何粒か足りなくても、普通の人はまず気づかない。職人はそう考えて、のんびりしていた。<br>毎日成果を点検して、終わらなかった分は明日に回す。<br>だが彼に残された『明日』に余裕はなかった。<br>反逆の戦士たちは隙間を通り抜け、城壁を攻略することなく七割が死傷した…<br>遠くから眺めていた職人の心中には、ひそかな喜びと恐怖が入り交じっていた。<br>今回は幸運が彼に味方し、意図せぬ遅れが善意の結果につながった。<br>だが次回は？」<br>――烈風が忘れし者·孤王の臣民たち<br><br>希望を明日に託し、束の間の安心と引き換える…<br>何度やっても失敗しなければ、結果に酔いしれてしまう。<br>でももし明日の自分が、過去のきっかけを待っていたら？<br>その時まで積み上げてきた過去の努力が、ちょうど脱皮するのを期待していたら？<br>この約束を守る試練の方向は一つしかない。<br>先延ばしと後悔は、いつも一緒の双子のようなものだ。<br>今後何をするにしても、すぐに行動に移すべきかもしれない。JP1M"
     },
     {
         "_id": 23,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"All is silent,<br>Upon Starsnatch Cliff.<br>No winds are heard,<br>On the treetops,<br>No shape of birds,<br>So swiftly stop and rest,<br>Hurry not to press on.\"<br>— Breeze Amidst the Forest: Traveler's Night-Song<br><br>To persevere is no doubt important, but only rest can fight one's fatigue.<br>Though your labors shall bear fruit, do not overlook the beauty that lies before you.<br>Rest as needed. Do not miss out on such joys near at hand."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「星拾いの崖の頂上は、<br>一切が静まりかえっている。<br>どの梢にも、<br>小鳥の姿は見えず、<br>風の音も聞こえない。<br>足を止めてひと休みしよう。<br>慌ただしく前に進もうとせずに。」<br>――森の風·旅人の夜の歌<br><br>進み続けることは大切だが、ひと休みすれば疲れが取れる。<br>苦労すれば収穫はあるが、今の美しさを見逃してしまいがちだ。<br>ほどほどに足を止めて、小休止しよう。身近な幸せを見逃さないように。"
     },
     {
         "_id": 24,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"That the people of Vindagnyr revered the gods thusly is beyond doubt. Yet they were just as surely duped and deceived if they believed their duty to the gods beneficial to their lives in this world. The end that fate had decreed for them could not be called 'beautiful,' no matter how you look at it.\"<br>Along with Divinity (III)<br><br>You go forward with dreams and hope in your heart, but not without an indistinct sense of unease.<br>If you desire guidance or answers, rely not on that which is external and illusory.<br>The world is filled with a cacophony of views, but among them, your inner voice alone can know that which is truest."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「このように、フィンドニールの人々が神に対して敬虔であることは、疑う余地もない。しかし一方で、もし神に義務を尽くすことがこの世で生きていくのに有利だと思っているならば、きっと騙されているに違いない。運命が定めた彼らの結末は、どの角度から見ても素晴らしいとは言えないのである。」<br>――神性と共に·3<br><br>夢と希望を胸に抱いて前に進んでも、心の中にはまだ、かすかな不安がある。<br>導きと答えを渇望するなら、漠然とした「外のもの」に頼る必要はない。<br>世の中に溢れる数多の言葉の中で、心の声だけが真実だからだ。"
     },
     {
         "_id": 25,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Cover the flatbread with delicious mushrooms, cheese, and vegetables, and then roast it. The heated cheese can be pulled into long, thin threads, which makes for addictive bites. The fresh 'shrooms and crisp vegetables shall tread upon the path of cheese, hand in hand, and dance on the tip of your tongue.\"<br>— Mondstadt Gourmet Anthology (I): Mushroom Pizza<br><br>To hold regret and sorrow within oneself is unspeakable agony, to roast your very soul.<br>But just as Mushroom Pizza must go through the flames,<br>To become as fragrant as it is, persist, persist resolutely in your path.<br>One day, that hard work shall become something worthy of dance and song."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「生地の上に美味しいキノコ、チーズ、野菜をまんべんなくのせ、よく焼く。熱々のチーズが細長く糸を引き、かぶりつくと癖になる。新鮮なキノコと甘みのある野菜が手をつなぎ、柔らかいチーズのカーペットでステップを踏み、舌の上で踊っているようだ。」<br>――モンド美食集·1·キノコピザ<br><br>恨みと哀しみは心を焦がし、苦しみは誰にも打ち明けられない。<br>しかしキノコピザのように、激しい火で炙られることによってこそ、<br>甘くよい香りを放つようになるものもある。さあ、固い意思を持って前進しよう。<br>いつか、錬磨の日々も懐かしき舞曲になるだろう。"
     },
     {
         "_id": 26,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"This plain bathes in an everlasting breeze. An ancient, monumental tree left behind by a heroine from a bygone era speaks softly amidst the winds.\"<br>— Mondstadt Travel Guide: Windrise<br><br>As our ancestors said, in barren soil are the seeds of tomorrow buried.<br>Dreams and hope will eventually penetrate that dark, hardened earth, growing into a tree that touches the skies.<br>Enjoy the present moment, for this journey shall nourish the future."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「止むことのないそよ風がこの野原を撫でている。かつての英雄が残した巨木が微かにざわめく。」<br>――モンド観光ガイド·風立ちの地<br><br>先人が言ったように、痩せた土壌にも未来の種が埋もれている。<br>夢と希望はやがて暗い地中から堅い地面を突き破り、空高くそびえる大木に成長するだろう。<br>今の経験を大切にしよう。この旅は未来の滋養になるのだから。"
     },
     {
         "_id": 27,
         "Name": "",
-        "Desc": "(The handwriting here is exquisite, to the point of seeming like some sort of printout. This doesn't look like a fortune slip...)<br>To be honest, we weren't the most familiar of people in the organization Alice founded. But I find that things and people around me have changed much in the many years that followed... and now, you are amongst the few I am most acquainted with.<br>I must confess that I did not initially understand what Alice saw in you. Being \"interesting\" was the measuring stick, said she, and being the \"most interesting\" was the only criterion for being invited to join. Later, I realized that I had only thought that I had understood your stories. That your acuity for the world's operating principles could perhaps sometimes surpass that of astrology. Sometimes, that is!<br>I, too, have grown old, and I do not know how long I have left. So yes, I admit that I really do miss you, just a little. Not that I would actually go over to keep you company or anything, though."
+        "Desc": "（美しく華やかで、活字体のような筆跡。おみくじの文のようには見えない…）<br>実はもともと私たちはアリスが設立した結社内であまり馴染みがないと思っていた。でも何年も経って、周りの人や物事が急速に変化していることに気づいた。あなたはもう私が一番よく知っている人の一人だ。<br>最初はアリスがあなたの何を気に入ったのか分からなかった。なにしろ彼女は「面白い」が基準で、「一番面白い」が仲間に入れる唯一の基準だと言っていたから。のちに分かった。あなたが書いた物語を、私は当初理解したと思い込んでいただけだと。あなたは世界の法則を鋭く読んでいて、たまに占星術よりも当たっているかもしれない。たまにだが。<br>私ももう歳で、あとどのくらい生きられるか分からない。もちろん私もちょっと言ってみただけだ。あなたが少し恋しいのは本当だが、だからといってあなたのお供をするつもりはない。JP0Z"
     },
     {
         "_id": 28,
         "Name": "",
-        "Desc": "(Cutesy-looking handwriting. This seems nothing like a fortune slip...)<br>I travel around Teyvat every so often to see if any landscape-altering changes have happened in the meantime, rewriting my seven-nation travel guide once sufficiently few people remember my name.<br>But I've been feeling tired of late for some reason. Might be the coming of spring.<br>In Mondstadt, I met a girl who looked very much like you when you were little. I walked with her for a bit out of boredom, and as it turned out, she just so happened to be returning a book to the library. One of yours, in fact.<br>So I got it in my head to brag a little — I do have signed copies in my possession, after all! Didn't expect her to say that she didn't like your stories.<br>Thinking that she hadn't understood, I explained that the boar, the wolf, and the forest were all symbols. That they were each stand-ins, making the story a most deep mystery indeed.<br>You know what she said? \"I know that. But the world has changed.\"<br>Ah, how I wish you were there at that moment! You'd have it out with her right there and then, and you'd end off by saying: \"Well who's the author here, you or me?\" But for some reason, I said nothing at all.<br>She looked askance at me for a few moments before pulling a hanky out and wiping the sweat born from the sweltering spring off my face. Then she waved, and disappeared completely into the crowd, bouncing pigtails and all.<br>I was so furious, you know — why, it almost brought me to tears! Really, what's a little girl's word on the state of the wider world, anyway? And so I must go see for myself. On that note, I shan't tarry here thinking about you too much. Today is a good day for traveling, after all."
+        "Desc": "（可愛らしい筆跡。おみくじの文のようには見えない…）<br>地形を変えるような天変地異が起きていないか、一定時間ごとにテイワットを見て回っている。私のことを覚えている人が少なくなったら、七国のガイドブックを書き直すつもりだから。<br>でも最近は少し疲れている…なぜかは分からない。春が来たからかもしれない。<br>モンドで、子供の頃のあなたとよく似た女の子に会った。暇だったからその子について行くと、図書館に本を返しに行くところだった。ちょうどあなたが書いた物語だった。<br>あなたのサイン入りの本を持っていたことを思い出し、子供の前で見せびらかそうとした。でも彼女はあなたの話が好きではないと言った。<br>私は彼女が理解できていないだけだと思って、猪と狼と森は象徴なのだと説明した。実はそれぞれ象徴しているものがあって、どれも奥深いのだと。<br>でも彼女は「そんなことは分かっているわ。でも世界はもう変わってしまったじゃない」と言った。<br>その時あなたもその場にいて、女の子に説明してくれればどれほどよかったか。きっと、最後にあなたはこう言っただろう。「あら、あなたと私、どっちがよく分かっているっていう？」。でも、なぜだか私は何も言えなかった。<br>彼女は首をかしげて、言葉に詰まった私をしばらく見つめた。それからハンカチで私の顔の汗を拭いた。春になって、暑くなってきたから。彼女は手を振って、くるりと背を向けると人ごみの中に消えた。ぴょんぴょおん跳ねるおさげは、すぐ見えなくなった。<br>私は泣きそうになるくらい、腹が立った。女の子が変わったと言ったから変わった、ではいけない。自分の目で確かめに行かないと。だからもう、あまりあなたを恋しがったりしない。今日は旅に出るにはいい日だから。"
     },
     {
         "_id": 29,
         "Name": "",
-        "Desc": "(Messy handwriting. This doesn't seem much like a fortune slip...)<br>In truth, I said all I wished to say to you in the end, but Alice still advised me to write a little, saying that what I cannot say aloud, I can always write, surely. That is the case, though I have spoken directly into peoples' minds for so long... that I never practiced my penmanship anyway.<br>No need to worry if I've pried into any of your innermost thoughts, I've never done anything like that. If that does not reassure you, let me share one of my secrets with you. Having been suffocated by my inability to speak, I wound up being an incredibly talkative person at first. Alice noted that those who used their real mouths to blather on with had far fewer problems than I, since I would set my head abuzz and give myself quite a headache whenever I spoke. She advised me to speak more steadily and present an air of mystery and nobility — which is how I wound up speaking the way you remember.<br>I'm off, in any case. There's not much to worry about here with you — so why don't you watch over me instead?"
+        "Desc": "（めちゃくちゃな筆跡。おみくじの文のようには見えない…）<br>実はあなたに言いたいことは、全部最後に言った。でもアリスにやっぱり書けと言われた。口で言えないのなら、書いたほうがいいだろうと。確かにそれはその通りだけど、いつも人の頭の中で話しているから、字を書く練習というのはあまりしたことがない。<br>心の中で考えている事が私に覗かれるのではと心配しなくてもいい。そんなことはしたことがないから。それでも心配なら、私の秘密を教えてあげる。実は、離せないことが息苦しかった私は、最初は信じられないくらいおしゃべりだった。本当の口を使っておしゃべりをする人は、私よりはるかに問題が少ないと彼女は言った。でも、私はちょっと話をすると頭ががんがん痛む。彼女は私に少し落ち着いて、神秘的で高貴な様子で話すことを提案した。だから私は今こんなスタイルで話している。<br>じゃあ、今日はこんなところで。あなたが心配することは何もないから。ただ、私のために、祈ってて。"
     },
     {
         "_id": 30,
         "Name": "",
-        "Desc": "(Neat handwriting. This does not look like a fortune-telling slip...)<br>Barbie's gotten old, letting her emotions get in the way of proper writing. Not so I — as the first Mayor, I requested Alice to help me settle various trifling matters in Snezhnaya. And in exchange, she asked that I pen a passage in here.<br>I do not believe in any world after death, so we must live our best while we still draw breath. As such, I do not think you will read a word I write here — I write to myself alone.<br>Neither of us ever had any magic or combat training. We are simply ordinary. As such, we might be able to come to an understanding, though I believe otherwise. Alice was too ██ing good to you. Back in the day, she dragged me through waterways, blowing furnaces up, catching a cat within a Domain... The process was complicated and far from straightforward, but in any case, it was meant to protect the people around us.<br>You might have wondered, is this the price of getting along with this gaggle of mad women? I doubt you would agree with that assessment, nor would I. Those were, after all, the most precious days of our time together, were they not?"
+        "Desc": "（整った筆跡。おみくじの文のようには見えない…）<br>バーべは年を取って感情的になって、ちゃんとした文章が書けなくなった。でも私は違う。初代市長として、スネージナヤの細々した処理を手伝ってほしいとアリスに要請した。その代わり、彼女に何か書くよう言われた。<br>私は死後の世界を信じていないから、生きている間に全力を尽くさないといけない。だから私が書いたものをあなたが見るとは思っていない。私は自分に向けて書いているのだ。<br>私たちは二人とも、何の力も持たず、戦闘訓練も受けていない普通の人間だから、お互いに分かり合えたのかしら。でも実はそうでもないとも思う。アリスはあなたに██してくれたから。彼女が当時私を捕まえて下水道に潜ったり、高炉を爆破したり、秘境で猫を捕まえたりしたのは…紆余曲折あって複雑な過程があったんだけど、とにかく周りの人々を守るためだった。<br>そんなじゃじゃ馬たちと仲良くするために、これは必要な代価だと思う？あなたはそうは思わないだろう。私も思わない。私たちが一緒に経験した、一番貴重な時間なのにね。"
     },
     {
         "_id": 31,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"In amongst the darkness of the trees, soft patches of white could be seen weaving between the shadows.<br>With unfaltering trust, I followed the fox round and about, soon emerging from the dark forest in a seemingly faraway land.<br>There, in the moonlight, a sea of dandelions lay before me, stretching as far as the eye could see.\"<br>— The Fox in the Dandelion Sea (IV)<br><br>Everyone has moments where they feel trapped by doubt.<br>Believe in your heart and where it leads you, and go forth even amidst uncertainty.<br>Someday, you too will become like a dandelion,<br>Unfettered, floating and flying free toward your distant dream.<br>The path to the future is not paved with only tears and moonlight."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「林の黒い影の間に、柔らかな白い影が時折、見え隠れする。<br>狐を信じて、その後を着いてグルグルとさ迷っていると、やがて暗い林から抜け出した。<br>目の前に、月光に照らされた、終わりの見えない蒲公英の海が広がっている。」<br>――蒲公英の海の狐·4<br><br>誰でも、道に迷ってしまう時はある。<br>心の導きを信じて、迷いながらも前に進もう。<br>いつの日か、あなたもタンポポの綿毛のように、<br>自由気ままに、夢みた希望の彼方へと飛んでいけるだろう。<br>未来への道は、涙と月明かりだけではない。"
     },
     {
         "_id": 32,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"As things are I can no longer say,<br>Which is night and which is day.<br>If the dawn wind shall sing no more,<br>What shall we pray or sing hymns for?<br><br>O mine heart, you must like Ragnvindr be,<br>Exorcise the night and light the morn,<br>And let freedom's flowers bloom brilliantly,<br>Their torch across the plains by the west wind borne.\"— Breeze Upon the Lake: Songs of Dawnlight Part VI<br><br>Any choice you make will change the present situation.<br>Do not be troubled by this, however, and step out ahead boldly onto the road ahead.<br>Carry hope in your heart and press on resolutely, just as the legendary knights once did.<br>And where the sun sets, the morning wind shall bring about a new day."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「今や、もう見分けがつかない。<br>どこまでが夜で、どこからが夜明けなのか。<br>朝の風が歌わなくなれば、<br>捧げる祈りも賛辞もなくなるのだろうか。<br><br>心よ、ラグヴィンドのように、<br>疾く闇夜を追い出し、朝の光に炎をともせ。<br>自由の花を燦然と咲かせよ、<br>西風が吹き抜ける野原に咲き乱れるように。」<br>――湖の風·曙光の歌その六<br><br>どんな選択をしても、現状は変わる。<br>しかし、それを心配する必要はない。勇敢に足を踏み出し、旅に出よう。<br>伝説の騎士のように、希望を抱いて、力強く前に進もう。<br>太陽が沈んでも、朝の風がまたその地へ新しい一日を運んできてくれる。"
     },
     {
         "_id": 33,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"You witch, you who ensnares human hearts, now let me atone for my sin.<br>Let me fall along with you, should you go to the Anemo Archon's punishment,<br>For the destruction reflected in your eyes is greater than all the hymns in this world.\"<br>— The Mondstadt Tower (III)<br>In pursuing a beautiful dream, one may find it as elusive as Inès's enchanting song.<br>Know that obstinate is not derogatory by any means, for it is only another way of saying \"conviction.\"<br>But remember that the meaning of such a pursuit lies in the journey itself.<br>Do not forget the beautiful vision you beheld at the beginning amidst your chase."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「君は人心を惑わす魔女、私に罪を償わせる。<br>もしもあなたが風神の罰を受けにゆくなら、私も共に堕ちてみせよう。<br>私の瞳に映る破滅は、この世のいかなる聖歌にも勝るから。」<br>――モンドタワー·3<br><br>美しい夢を追いかけているのに、夢は依然としてイネスの歌声のようにぼんやりして捉えようがない。<br>執着は決して悪いものではない。別の言い方をすれば信念だから。<br>ただし、いつも心に刻んでおいたほうがいい。夢を追い求める旅は、旅そのものに意義があるのだと。<br>あまりに長く追いかけすぎて、初めはどんな景色を見るために出発したのか、忘れてはならない。"
     },
     {
         "_id": 34,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"The mellifluous sound of the lyre and the sweet dawn dreams,<br>Bar my love's homeward steps, it seems.<br>Dandelion, dandelion, bear my song to her ears,<br>And should this sigh, this evening breeze she hear,<br>Might the form I yearn for yet return?\"<br>— Breeze Upon the Lake: Song of Spring and Rose<br><br>Circumstances may not match your expectations, but in them also lurk new opportunities.<br>As long as you hold hope for the future in your heart, joyful days shall come again, right on schedule."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「のどかな琴の音と朝日の幸せな夢は、<br>愛する人が帰路につくのを妨げてくれた。<br>タンポポよ、彼女に私の歌声を届けておくれ。<br>彼女がこのため息と、この夕風の音を聞けば、<br>私は夢にまで見たあの姿と再び会えるだろうか？」<br>――湖の風·清泉と薔薇の歌<br><br>物事は初めの期待通りにはいかないかもしれないが、そこには新しいチャンスが同じように潜んでいる。<br>未来への希望を抱き続けていれば、いつかは期待通りの幸せな日がやって来るだろう。"
     },
     {
         "_id": 35,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Of these, Sweet Madame was a delicacy greatly loved by the early people of Mondstadt. All a family would need after a hard day's work was a little honey-marinated, roasted Fowl accompanied by a gentle evening breeze, and they could enjoy a delicious meal together. The Sweet Flower juices would seep into the tender meat, making for a dish most delectable.\"<br>— History of Kings and Clans: The Cultivation of Mondstadt (V)<br><br>Your long labors shall at last be rewarded, and days of relaxation shall soon arrive.<br>Go, enjoy song and merriment with the friends who accompanied you.<br>After all, neither fine treasure nor food can surpass the wondrous time you spent together."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「鳥肉のスイートフラワー漬け焼きはモンドの先人にとりわけ愛された美食である。一日労働に勤しんだ後、軽やかな夜風に吹かれて、蜜に漬け込んだ鳥肉を焼けば、家族と一緒に美味しい料理を楽しめる。きめ細かく柔らかい鳥肉にスイートフラワーの蜜が染み込んで、香ばしく美味しい。」<br>――王と貴族の歴史·モンドの開拓時代·5<br><br>長い間の努力がついに報われ、余暇と休息の日がまもなくやって来る。<br>友に歩んでくれた友人と、甘い歌声や笑いを分かち合おう。<br>財宝も美食も、共に過ごした素晴らしい時間にはかなわない。"
     },
     {
         "_id": 36,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"Hear you now these words I speak unto you. You are highborn. A ruling scion. Fresh leaves on a laurel crown. Nobility. Speak slowly, think deeply, and do not shout, lest you be taken for a shameless ignoramus.\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (III)<br><br>The days of the aristocracy are long dead and gone, but the instructive words from those days remain incisive.<br>Do not pride yourself on trivial achievements, or indulge yourself on impoverished benefits.<br>Arrogance blinds you in both eyes, such that you cannot see disaster staring you in the face.<br>Remain humble and maintain control — that is how you will achieve still greater things."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「今から言うことをよく聞きなさい。あなたは高貴な王族の出身だ。統治者の子であり、月桂冠の若葉であり、貴族だ。話すときはゆっくりと、深く考えを巡らせるべきであり、大声で叫んだりしてはいけない。愚か者、恥知らずと思われないように。」<br>――王と貴族の歴史·僭主、貴族と反逆者·3<br><br>貴族の時代がとうに過ぎ去っても、教え諭す言葉は相変わらず重い。<br>些細な成果で得意になり、わずかな利益のために勝手気ままをしてはならない。<br>傲慢な態度は目を曇らせ、すぐ目の前の災難を見えなくしてしまう。<br>謙遜と自制を保ってこそ、より大きな成果を上げられるのだ。"
     },
     {
         "_id": 37,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"There is a row of lush grape fields, astride that yonder lake.<br>The wind upon that land lies still, sweet fragrance to awake.<br><br>Yet darkened dusk is soon to fall, the storm shall shred the vines.<br>Harvest now, come one, come all, lest we drink the bitter wines.\"<br>— Breeze Amidst the Forest: Harvest Song<br><br>Just as flowers do not spring from the soil without cause, so too is it with how all and sundry denounce any gains made without putting in the work.<br>No amount of sighs will free you from a muck of trouble, and fields watered with negativity bear harvests of disaster.<br>Do not revel in indolence's sweet stupor, for it forges the shackles of defeat and lures people to terrible downfall."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「あの湖のほとりに、青々としたブドウ畑がある。<br>風は広い大地に留まり、農園は芳醇な香りに包まれている。<br>夕闇が迫り、豪雨はいまにも畑に攻め入りそうである。<br>仲間たちよ、早く実を刈り取りたまえ。美酒が苦くならないように。」<br>――森の風·豊穣の歌<br><br>何も無い土地に花が咲くことはないように、労せずして利益を得る人々は非難される。<br>嘆いても苦難の泥沼からは抜け出せず、弱気は災いとひどい結果を招く。<br>甘い怠惰に酔ってはならない。それは人を堕落させ、成功の足枷となるだけだ。"
     },
     {
         "_id": 38,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"The keen blade that pierced him was forged from the gladiator's shackles. All that the nobility leaned upon became the root of their downfall.\"<br>— History of Kings and Clans: Tyrants, Heirs, and Rebels (XI)<br><br>The problem before you is complex and unusual, as impregnable as a tower.<br>But do not lose your way, for the answer is hidden within nonetheless.<br>Just as a blade can be forged from chains, so are your surroundings your secret strength."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「彼を突き刺した剣は、剣闘士の手枷と足枷から作られたものだ。貴族が頼みにしてきたものは、彼ら自身を滅ぼす原因となった。」<br>――王と貴族の歴史·僭主、貴族と反逆者·11<br><br>目下の問題は非常に複雑で、高い塔のように難攻不落だ。<br>だが、それに困惑してはならない。答えはその中にこそ隠されているからだ。<br>剣が手枷と足枷から作られたように、周囲には思わぬ力が隠れている。"
     },
     {
         "_id": 39,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"No wisdom in this world is set in stone and squirreled away. All knowledge should be discovered by those who come after. In this search, phenomena shall present propositions, while experimentation and induction shall birth the conclusion to said proposition.\"<br>— Alchemy 101: Preface<br><br>Knowledge stored in books does not wisdom make, no more than the reflection in a lake is the real thing.<br>Fools drink themselves into hypothetical stupors, while the sagacious seek truth earnestly.<br>Do not be deceived by false paralysis, but do not make reckless decisions either.<br>Cool rationality is the font of hope within chaos."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「世の中に石に刻まれた『隠された知恵』などは存在しない。あらゆる知恵は後から来た者が探すべきだ。探している間に現象が命題を作りあげ、命題を検証して結論が導き出される。」<br>――錬金初級·序論<br><br>本の中の知識は知恵ではなく、湖に映る影は実際の姿ではない。<br>愚者は空想に酔いしれ、賢者は真実を探求しに出かける。<br>偽りに騙されてはならない。慌てて結論を出してもならない。<br>冷静で理知的な頭脳を持ってこそ、混乱の中から希望を見つけ出せる。"
     },
     {
         "_id": 40,
-        "Name": "Season Fortune Slip",
-        "Desc": "\"The gentle breeze arrives, as grass and tree slowly revive.<br>Birds in chorus, flowers bloom, nature springs alive.<br>Ah, my love, listen now as to you my innermost feelings I confide.\"<br>— Breeze Amidst the Forest: Early Spring Series Part III<br><br>Spring sneaks up silently, and all things are renewed.<br>If you wish to gain something from it, then set out on your journey immediately.<br>Fortune favors the bold, so fear not the road ahead. Do not tarry for too long, or you may regret it."
+        "Name": "今期のおみくじJP0B",
+        "Desc": "「そよ風が吹き、草木は日ごとに伸びている。<br>鳥たちが優しく歌い、花が咲き乱れる。<br>恋人よ、私の心からの言葉を聞いてくれ。」<br>――森の風·早春集その三<br><br>春が静かに訪れ、万物はよみがえる。<br>何か収穫を求めるなら、旅に出るべきだ。<br>幸運は勇敢な人贔屓だから、前途を心配することはない。<br>あまり長くためらって、後悔しないように。"
     }
 ]
 
 var _bgm = [
     {
         "_id": 1,
-        "Name": "Witches' Tea Party"
+        "Name": "魔女のお茶会JP0B"
     },
     {
         "_id": 2,
-        "Name": "Surging Reminiscence"
+        "Name": "滄波の追想"
     },
     {
         "_id": 3,
-        "Name": "The Rotating Realm"
+        "Name": "歯車の王国"
     },
     {
         "_id": 4,
-        "Name": "Rhythm of Inquiry"
+        "Name": "探究のリズム"
     },
     {
         "_id": 5,
-        "Name": "Magick Without Tears"
+        "Name": "涙なき魔術"
     },
     {
         "_id": 6,
-        "Name": "Happy Journey"
+        "Name": "楽しい旅"
     },
     {
         "_id": 7,
-        "Name": "Angel's Share"
+        "Name": "エンジェルズシェア"
     },
     {
         "_id": 8,
-        "Name": "Journey of Hope"
+        "Name": "希望の旅"
     },
     {
         "_id": 9,
-        "Name": "Melody of Hidden Seeds"
+        "Name": "生命の谷のメロディー"
     },
     {
         "_id": 10,
-        "Name": "Coruscating Street"
+        "Name": "星灯りに染まる街"
     }
 ]
 

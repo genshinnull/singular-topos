@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Dawnstar Piercer",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive spear strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+                        "Name": "일반 공격 · 별의 포획자",
+                        "Desc": "<color style='color:#FFD780;'>일반 공격</color><br>창으로 최대 5번 공격한다.<br><br><color style='color:#FFD780;'>강공격</color><br>일정 스태미나를 소모해 전방으로 돌진하며 경로상의 적에게 피해를 준다.<br><br><color style='color:#FFD780;'>낙하 공격</color><br>공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_03",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1단 공격 피해",
                                 "ParamLevelList": [
                                     "43.258%",
                                     "46.779%",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2단 공격 피해",
                                 "ParamLevelList": [
                                     "40.248%",
                                     "43.524%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3단 공격 피해",
                                 "ParamLevelList": [
                                     "53.32%",
                                     "57.66%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4단 공격 피해",
                                 "ParamLevelList": [
                                     "26.316%+26.316%",
                                     "28.458%+28.458%",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5단 공격 피해",
                                 "ParamLevelList": [
                                     "65.618%",
                                     "70.959%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "강공격 피해",
                                 "ParamLevelList": [
                                     "110.673%",
                                     "119.682%",
@@ -142,27 +142,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "강공격 스태미나 소모",
                                 "ParamLevelList": [
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0",
-                                    "25.0"
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt",
+                                    "25.0pt"
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "낙하 기간 피해",
                                 "ParamLevelList": [
                                     "63.932%",
                                     "69.136%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "저공/고공 추락 충격 피해",
                                 "ParamLevelList": [
                                     "127.838%/159.676%",
                                     "138.243%/172.673%",
@@ -204,14 +204,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Spring Spirit Summoning",
-                        "Desc": "The frosted dew, silvery and dense, shall exorcise all demons.<br>Grants all nearby party members the Icy Quill effect and deals <color style='color:#99FFFF;'>Cryo DMG</color> in different ways based on whether it is pressed or held.<br><br><color style='color:#FFD780;'>Press</color><br>Rushes forward together with a Talisman Spirit, dealing <color style='color:#99FFFF;'>Cryo DMG</color> to opponents along the path.<br><br><color style='color:#FFD780;'>Hold</color><br>Commands the Talisman Spirit to deal <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br><br><color style='color:#FFD780;'>Icy Quill</color><br>When Normal, Charged, and Plunging Attacks, Elemental Skills, and Elemental Bursts deal <color style='color:#99FFFF;'>Cryo DMG</color> to opponents, the DMG dealt is increased based on Shenhe's current ATK.<br><br>The Icy Quill's effects will be cleared once its duration ends or after being triggered a certain number of times. When held rather than pressed, the Icy Quill's effect lasts longer and can be triggered more times.<br>When one <color style='color:#99FFFF;'>Cryo DMG</color> instance strikes multiple opponents, the effect is triggered multiple times based on the number of opponents hit. The number of times the effect is triggered is calculated independently for each party member with the Icy Quill.<br><br><i>The power of the spirits is no falsehood. Burdened with her orders, the divine maiden hurries on!</i>",
+                        "Name": "위령 소환 구사술",
+                        "Desc": "겹겹이 응결된 은빛 서리가 모든 요마를 퇴치하리.<br>근처 파티 내 모든 캐릭터에게 「얼음의 깃」 효과를 부여하고 짧은 터치, 홀드에 따라 각기 다른 방식으로 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>짧은 터치</color><br>「녹령」과 함께 앞으로 돌진해 경로상의 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><color style='color:#FFD780;'>홀드</color><br>「녹령」에게 율령을 내려 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br><br><color style='color:#FFD780;'>얼음의 깃</color><br>일반 공격, 강공격, 낙하 공격, 원소전투 스킬과 원소폭발 피해가 적에게 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 주면, 신학의 공격력을 기반으로 주는 피해가 증가한다.<br><br>「얼음의 깃」 효과는 지속 시간 종료 또는 일정 횟수 발동 후 사라진다. 홀드로 부여한 「얼음의 깃」은 짧은 터치보다 지속 시간이 길고 발동 횟수가 많다.<br>1회의 <color style='color:#99FFFF;'>얼음 원소 피해</color>로 동시에 다수의 적에게 명중 시, 명중한 적의 수에 따라 발동 횟수를 소모한다. 파티 내에 「얼음의 깃」을 보유한 캐릭터의 발동 횟수는 따로 계산된다.<br><br><i>「영의 위력엔 거짓이 없다. 신녀는 명을 받으면 달려온다」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Shenhe_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press Skill DMG",
+                                "Desc": "짧은 터치 스킬 피해",
                                 "ParamLevelList": [
                                     "139.2%",
                                     "149.64%",
@@ -231,7 +231,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold Skill DMG",
+                                "Desc": "차지 스킬 피해",
                                 "ParamLevelList": [
                                     "188.8%",
                                     "202.96%",
@@ -251,116 +251,116 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DMG Bonus",
+                                "Desc": "피해량 증가",
                                 "ParamLevelList": [
-                                    "45.656% ATK",
-                                    "49.08% ATK",
-                                    "52.504% ATK",
-                                    "57.07% ATK",
-                                    "60.494% ATK",
-                                    "63.918% ATK",
-                                    "68.484% ATK",
-                                    "73.05% ATK",
-                                    "77.615% ATK",
-                                    "82.181% ATK",
-                                    "86.746% ATK",
-                                    "91.312% ATK",
-                                    "97.019% ATK",
-                                    "102.726% ATK",
-                                    "108.433% ATK"
+                                    "공격력의 45.656%",
+                                    "공격력의 49.08%",
+                                    "공격력의 52.504%",
+                                    "공격력의 57.07%",
+                                    "공격력의 60.494%",
+                                    "공격력의 63.918%",
+                                    "공격력의 68.484%",
+                                    "공격력의 73.05%",
+                                    "공격력의 77.615%",
+                                    "공격력의 82.181%",
+                                    "공격력의 86.746%",
+                                    "공격력의 91.312%",
+                                    "공격력의 97.019%",
+                                    "공격력의 102.726%",
+                                    "공격력의 108.433%"
                                 ]
                             },
                             {
-                                "Desc": "Press/Hold Duration",
+                                "Desc": "짧은 터치/홀드 지속 시간",
                                 "ParamLevelList": [
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s",
-                                    "10.0s/15.0s"
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초",
+                                    "10.0초/15.0초"
                                 ]
                             },
                             {
-                                "Desc": "Press/Hold Trigger Quota",
+                                "Desc": "짧은 터치/홀드 발동 횟수",
                                 "ParamLevelList": [
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0",
-                                    "5.0/7.0"
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회",
+                                    "5.0회/7.0회"
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "짧은 터치 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초",
+                                    "10.0초"
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "홀드 재사용 대기시간",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초",
+                                    "15.0초"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Divine Maiden's Deliverance",
-                        "Desc": "Unleashes the power of the Talisman Spirit, allowing it to roam free in this plane, dealing <color style='color:#99FFFF;'>AoE Cryo DMG</color>.<br>The Talisman Spirit then creates a field that decreases the <color style='color:#99FFFF;'>Cryo RES</color> and Physical RES of opponents within it. It also deals periodic <color style='color:#99FFFF;'>Cryo DMG</color> to opponents within the field.<br><br><i>The way of the adepti is not defined only by the mysterious and fantastical. Only by observing the changes in the heavens and the earth, and understanding the laws of cause and effect in this realm, may its essence be understood.</i>",
+                        "Name": "신녀 강령 비결",
+                        "Desc": "「녹령」이 속세를 누비도록 그 힘을 개방해 <color style='color:#99FFFF;'>얼음 원소 범위 피해</color>를 준다.<br>「녹령」이 영역을 만들어 영역 내 적의 <color style='color:#99FFFF;'>얼음 원소 내성</color>과 물리 내성을 감소시키고, 적에게 지속적으로 <color style='color:#99FFFF;'>얼음 원소 피해</color>를 준다.<br><br><i>「선도를 수행하는 법은 허와 실에 따르지 않고, 오직 천지의 변화를 살피는 데 있으니, 속세의 인과를 깨우쳐야 비로소 본질을 깨달을 수 있다」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_E_Shenhe_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "스킬 피해",
                                 "ParamLevelList": [
                                     "100.8%",
                                     "108.36%",
@@ -380,7 +380,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "RES Decrease",
+                                "Desc": "내성 감소",
                                 "ParamLevelList": [
                                     "6.0%",
                                     "7.0%",
@@ -400,7 +400,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DoT",
+                                "Desc": "지속 피해",
                                 "ParamLevelList": [
                                     "33.12%",
                                     "35.604%",
@@ -420,47 +420,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "지속 시간",
                                 "ParamLevelList": [
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s",
-                                    "12.0s"
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초",
+                                    "12.0초"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "재사용 대기시간",
                                 "ParamLevelList": [
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s",
-                                    "20.0s"
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초",
+                                    "20.0초"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "원소 에너지",
                                 "ParamLevelList": [
                                     "80.0",
                                     "80.0",
@@ -484,56 +484,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Deific Embrace",
-                        "Desc": "An active character within the field created by <color style='color:#FFD780;'>Divine Maiden's Deliverance</color> gains 15% <color style='color:#99FFFF;'>Cryo DMG Bonus</color>.",
+                        "Name": "대동미라존법",
+                        "Desc": "<color style='color:#FFD780;'>신녀 강령 비결</color> 영역 내에 있는 필드 위 캐릭터의 <color style='color:#99FFFF;'>얼음 원소 피해 보너스</color>가 15% 증가한다",
                         "Icon": "UI_Talent_S_Shenhe_05"
                     },
                     {
-                        "Name": "Spirit Communion Seal",
-                        "Desc": "After Shenhe uses <color style='color:#FFD780;'>Spring Spirit Summoning</color>, she will grant all nearby party members the following effects:<br> ·  Press: Elemental Skill and Elemental Burst DMG increased by 15% for 10s.<br> ·  Hold: Normal, Charged, and Plunging Attack DMG increased by 15% for 15s.",
+                        "Name": "박령통진법인",
+                        "Desc": "신학이 <color style='color:#FFD780;'>위령 소환 구사술</color> 발동 시, 주변의 파티 내 모든 캐릭터가 아래의 효과를 획득한다.<br> · 짧은 터치: 원소전투 스킬과 원소폭발로 주는 피해가 15% 증가한다. 지속 시간: 10초.<br> · 홀드: 일반 공격, 강공격, 낙하 공격으로 주는 피해가 15% 증가한다. 지속 시간: 15초",
                         "Icon": "UI_Talent_S_Shenhe_06"
                     },
                     {
-                        "Name": "Precise Comings and Goings",
-                        "Desc": "Gains 25% more rewards when dispatched on a Liyue Expedition for 20 hours.",
+                        "Name": "정확 깔끔한 행동",
+                        "Desc": "리월에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다",
                         "Icon": "UI_Talent_Expedition_Liyue"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Clarity of Heart",
-                        "Desc": "<color style='color:#FFD780;'>Spring Spirit Summoning</color> can be used 1 more time.",
+                        "Name": "심재",
+                        "Desc": "<color style='color:#FFD780;'>위령 소환 구사술</color>의 사용 가능 횟수가 1회 증가한다",
                         "Icon": "UI_Talent_S_Shenhe_02"
                     },
                     {
                         "Level": 2,
-                        "Name": "Centered Spirit",
-                        "Desc": "<color style='color:#FFD780;'>Divine Maiden's Deliverance</color> lasts for 6 seconds longer. Active characters within the skill's field deal 15% increased <color style='color:#99FFFF;'>Cryo</color> CRIT DMG.",
+                        "Name": "정몽",
+                        "Desc": "<color style='color:#FFD780;'>신녀 강령 비결</color>의 지속 시간이 6초 증가한다. 영역 내에 있는 필드 위 캐릭터의 <color style='color:#99FFFF;'>얼음 원소 피해</color>의 치명타 피해가 15% 증가한다",
                         "Icon": "UI_Talent_S_Shenhe_01"
                     },
                     {
                         "Level": 3,
-                        "Name": "Seclusion",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Spring Spirit Summoning</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "잠허",
+                        "Desc": "<color style='color:#FFD780;'>위령 소환 구사술</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Shenhe_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Insight",
-                        "Desc": "When characters under the effect of <color style='color:#FFD780;'>Icy Quill</color> applied by Shenhe trigger its DMG Bonus effects, Shenhe will gain a Skyfrost Mantra stack:<br> ·  When Shenhe uses <color style='color:#FFD780;'>Spring Spirit Summoning</color>, she will consume all stacks of Skyfrost Mantra, increasing the DMG of that Spring Spirit Summoning by 5% for each stack consumed.<br> ·  Max 50 stacks. Stacks last for 60s.",
+                        "Name": "통관",
+                        "Desc": "신학이 부여한 <color style='color:#FFD780;'>「얼음의 깃」</color> 상태인 캐릭터가 「얼음의 깃」의 피해 증가 효과 발동 시, 신학이 「서리의 주문」을 1스택 획득한다.<br> · 신학이 <color style='color:#FFD780;'>위령 소환 구사술</color> 발동 시 모든 「서리의 주문」이 사라지고, 사라진 스택에 따라 1스택당 위령 소환 구사술이 주는 피해가 5% 증가한다.<br> · 최대 중첩수: 50회. 지속 시간: 60초",
                         "Icon": "UI_Talent_S_Shenhe_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Divine Attainment",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Divine Maiden's Deliverance</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "화신",
+                        "Desc": "<color style='color:#FFD780;'>신녀 강령 비결</color>의 스킬 레벨+3<br>최대 Lv.15까지 상승",
                         "Icon": "UI_Talent_U_Shenhe_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Mystical Abandon",
-                        "Desc": "When characters trigger <color style='color:#FFD780;'>Icy Quill</color>'s effects using Normal and Charged Attack DMG, it does not count toward the Trigger Quota.",
+                        "Name": "망현",
+                        "Desc": "캐릭터가 일반 공격 피해와 강공격 피해로 <color style='color:#FFD780;'>「얼음의 깃」</color> 효과를 발동하면, 「얼음의 깃」의 효과 발동 횟수가 차감되지 않는다",
                         "Icon": "UI_Talent_S_Shenhe_04"
                     }
                 ]

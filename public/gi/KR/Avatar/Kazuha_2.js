@@ -4,471 +4,471 @@ var _AvatarFetterConfig_ = {
     "47": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Most people who meet Kaedehara Kazuha for the first time might be inclined to assume that he is just a trainee sailor with the Crux Fleet.<br>After all, he is a gentle soul who enjoys reciting poetry when idle, and who speaks to everyone in a leisurely manner. Who could tell that he is a wanted man throughout Inazuma?<br>Even Beidou, ever the good judge of character, could not tell that Kazuha could wield a sword with the skill of a seasoned warrior when she first decided to take him in.<br>Who knows if it was the storms of life that smoothed out his rough edges, or if his natural restraint has kept his edge sheathed.",
+                "Title": "캐릭터 상세정보",
+                "Content": "카에데하라 카즈하를 처음 본 사람들은 대부분 그가 「남십자」 함대의 견습 선원일 거라고 생각한다.<br>온화한 성격에 한가할 때 시를 즐겨 읊고 대화할 땐 여유로워 보이는 이 소년이 이나즈마 막부에서 지명 수배 중인 위험인물이란 걸 누가 상상이나 할까?<br>사람 좀 볼 줄 안다는 북두도 카즈하를 받아들이기 전까지 이 부드러운 소년의 칼날이 이렇게 날카로운 줄은 몰랐으니, 한마디로 수많은 전투를 겪은 베테랑다웠다.<br>비바람이 소년의 거친 성격을 마모시킨 건지, 아니면 태생적으로 내향적인지는 모르겠지만, 그는 자신의 칼끝을 숨기고 있다",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "The Crux, an armed fleet from Liyue, spends much of the year on the high seas, and its sailors are quite used to the vagaries of life in other nations. So they were more curious than surprised when an outlander began serving as a sailor on their flagship, the Alcor.<br>The sailor in question was picked up when the Alcor docked at the Inazuman port of Ritou.<br>Beidou had made friends with this young man, and when he came on board, she told her crew, \"This guy's gonna be staying with us for a while. Take care of him, now.\"<br>The sailors trusted Beidou's judgment and admired the newcomer for his martial prowess, not to mention his ability to predict the weather, so they were happy to overlook his reticence to discuss his past, and welcomed him aboard.<br>Still, their curiosity did not abate, and they would often find all sorts of excuses to try and ply him for information about his experiences.<br>\"I've heard that they make some sweet blades there in Inazuma and that the bigger the fish you are, the swankier the sword. So, uh... how's yours measure up?\"<br>\"...\"<br>Kazuha would remain silent in the face of all such queries.<br>Over time, after countless attempts to garner a response proved futile, the sailors would simply give up asking.<br>Eventually, it was an off-the-cuff remark from Chief Mate, Juza, just a few days later that finally managed to elicit a reply.<br>\"Hey, Inazuma boy. What are the lads supposed to call you if they don't even know your name?\"<br>The young sailor wiped the sweat from his brow with his callused hands.<br>\"My name is Kaedehara Kazuha, a wandering samurai. I am in your debt for taking me in, so just call me 'Kazuha.'\"",
+                "Title": "캐릭터 스토리1",
+                "Content": "리월의 무장 함대 「남십자」의 선원들은 오랜 항해 덕에 모두가 이국적인 분위기에 익숙하며, 기함 「사조성」호엔 다른 나라 출신의 선원도 있다.<br>그는 「사조성」호가 이나즈마 항구에 머물다 섬을 떠나려고 할 때 승선했으며,<br>선장 북두와 친분이 있어 그가 배에 오를 때 북두는 선원들에게 「이 형제는 우리 배에서 며칠 머물 거야. 다들 잘 부탁해」라고 했다.<br>선원들은 북두의 안목을 믿기도 하고 이 이나즈마인의 무예와 날씨를 예측하는 능력 또한 높이 평가했기에 그가 개인사를 쉬쉬해도 그를 배에 태우는 데 동의했다.<br>하지만 그들은 거기서 그치지 않고 계속 이유를 찾아가며 카즈하의 경력에 대해 캐물었다.<br>「이나즈마의 칼이 그렇게 좋다며? 대단한 사람일수록 더 좋은 칼을 쓴다던데, 네 칼은 어때? 좋은 칼이야?」<br>「……」<br>이런 물음에도 그는 꿋꿋이 침묵했다.<br>계속된 시도에도 대답 한번 듣지 못하자 선원들은 포기할 수밖에 없었다.<br>그러고 며칠 후 1등 항해사 중재의 원망 섞인 한마디에 예상치 못한 대답이 돌아왔다.<br>「이봐, 이나즈마에서 온 친구! 이름도 안 알려준 것 같은데 우리 형제들이 널 뭐라고 불러야 하는 거야…?」<br>선원은 굳은살이 가득한 손을 올려 땀을 닦았다.<br>「제 성은 카에데하라고 이름은 카즈하예요. 원래는 떠돌이 무사였죠. 절 받아주셔서 감사해요. 그냥 카즈하라고 불러주세요」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "호감도 Lv.2 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Kazuha was not born a commoner. He hails from an Inazuman noble house of old, the last son of the Kaedehara Clan.<br>Inazuma City is home to many illustrious clans, and the Kaedehara name was once one of the most renowned among them. But fortune is fickle, and the Kaedeharas' fortunes had already collapsed by the time they were Kazuha's to inherit.<br>As the young master of the house, Kazuha could do nothing but watch as his family's future crumbled around him. But as helpless as this made him feel, when the moment came that the home was officially repossessed and the last attendant was finally dismissed, he breathed a sigh of relief: As far as he was concerned, this was a golden opportunity to begin leading a free and wandering life.<br>He had always longed to roam the mountains and forests, and had held a deep admiration for the beauty and authenticity of nature since his youth.<br>To Kazuha, nature had never been silent. It had always spoken to him, conveying its feelings in its own unique language.<br>When the wind ceases to speak and the world falls silent, that is the calm before the skies begin to weep. When silent springs suddenly leap into activity, it is the omen of a great earthquake.<br>These are the unique poetics that nature has bestowed upon him, and Kazuha was never one to be preoccupied with luxury anyway — so if the burden of family responsibility should drop from his shoulders, why not go wandering, and travel light?<br>Thus did Kazuha strike out on his journey, like a falling leaf in the yard carried away by the wind.",
+                "Title": "캐릭터 스토리2",
+                "Content": "카즈하는 원래 서민이 아니라 옛 이나즈마 귀족——카에데하라 가문의 마지막 후손이다.<br>귀족들이 즐비했던 이나즈마성에서도 카에데하라 성씨는 그 위세가 대단했다. 하지만 세상은 변하는 법, 가업이 카즈하의 손에 들어왔을 때 가세는 이미 기울어진 상태였다.<br>당시 어린 도련님이었던 카즈하는 어쩔 도리가 없었다. 하지만 집을 저당 잡히고 가복조차 뿔뿔이 흩어지는 상황에서 카즈하는 도리어 안도의 한숨을 쉬며 이 기회에 세상을 유랑해보는 것도 좋겠다고 생각했다.<br>어려서부터 자연의 아름다움과 진실을 깨달은 카즈하는 자유롭게 산림을 떠도는 것이 오랜 소원이었다.<br>카즈하에게 자연은 침묵의 존재가 아닌 독특한 언어로 마음을 표현하는 존재였다.<br>바람 소리가 멎고 만물이 고요해지는 건 하늘이 눈물 흘리기 전의 고요함이었고, 맑은 샘물이 갑자기 솟구치는 건 대지의 진노와 노여움의 징조였다.<br>이는 자연이 카즈하에게 선물한 독특한 시성(詩性)으로 그는 본디 날 때부터 부귀영화에는 관심이 없었다. 가문이라는 무겁던 짐을 내려놓고 그는 가볍게 길에 올랐다.<br>마당에 떨어진 낙엽이 바람을 타고 먼 곳으로 흩어지듯 카즈하의 여정은 시작됐다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "호감도 Lv.3 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "All travelers who outdoors roam need some skill to call their own. For Kazuha, this is his ability to read the sounds of nature.<br>After leaving Inazuma City, Kazuha wandered here and there. Things were different now: all of nature was his treasured home, and the sounds of wind and water beneath the sight of drifting clouds set his heart at ease.<br>All that he saw on the road filled him with curiosity. It was in this state of mind that Kazuha arrived at a mountain in the south.<br>It was early summer, and the frequent and heavy rainfall had turned the mountain roads to mud. Seeing that night was soon to fall, Kazuha decided to find somewhere to shelter from the rain. No sooner had he had this thought than he turned around to see a small straw hut at the far end of the road.<br>The traveling merchant with whom he was traveling at that time whooped for joy at the sight of the hut: \"Kazuha, look! We'll have a roof over our heads tonight!\"<br>But Kazuha did not speak. He paused and listened intently for a long while before he finally replied: \"If you were to ask my opinion... it may be best to stay away.\"<br>But the merchant did not wish to remain in the rain. He left Kazuha and made his way to the house.<br>Upon knocking at the door, the traveling merchant was met by a lovely woman who offered him shelter, tea, food, and even bedding for the night.<br>Perhaps it was the excellent food, but the merchant quickly became drowsy and fell asleep immediately after finishing his meal.<br>When he awoke the following morning, there was no roof over his head. The bright sunlight pierced his eyes, and all he could see was Kazuha standing nearby, looking down at him and smiling.<br>Before the merchant could speak, he vomited a great pile of leaves and mud. And as for the bedding upon which he had slept so soundly, ah, it too was mud.<br>Kazuha smiled and said: \"The wind is weaker where there are houses. Yet here stood a hut, and there was no change in the mountain breeze. I think you might have been the victim of a bake-danuki's prank. Never mind. Next time, listen more closely to the wind and tread with care.\"",
+                "Title": "캐릭터 스토리3",
+                "Content": "길을 떠나는 나그네에게 있어 어느 정도의 재주는 필수다. 바람의 소리를 듣고 구름을 관찰하는 능력, 그것이 카즈하의 비법이다.<br>이나즈마성을 떠난 후, 카즈하는 사방을 떠돌았고 여정에 오르며 모든 것이 달라졌다. 대지, 산, 바다가 그의 가장 가까운 보금자리였고 구름 밑을 거닐며 바람과 물소리를 들었다. 몸과 마음 모든 게 편안했다.<br>길에서 만난 모든 것을 새롭게 느끼며 여행하던 카즈하는 남쪽 산등성이에 도착했다.<br>초여름 비가 내려 산길은 질퍽했고 날이 어둑해지자 비를 피할 곳을 찾던 중 먼 곳에 있는 초암을 발견했다.<br>우연히 만나 동행하던 행상이 그 초암을 발견하고는 기뻐서 소리쳤다. 「카즈하, 저기 봐! 묵을 곳이 있어!」<br>카즈하는 말없이 조용히 귀를 기울이며 가지 않는 게 좋겠다고 대답했다….<br>하지만 행상은 비를 피하고자, 카즈하를 두고 혼자 초암으로 향했다.<br>행상이 문을 두드리자 아름다운 부인이 나와 차와 맛있는 음식 그리고 이불을 가져다주었다.<br>행상은 음식이 너무 맛있었는지 먹다가 쓰러지듯 잠들었다.<br>이튿날 새벽, 눈을 뜨자 머리 위의 지붕은 온데간데없고 눈부시게 빛나는 햇빛 아래서 미소 띤 카즈하가 그를 내려다보고 있었다.<br>그리고 행상이 입을 열려는 그때, 입속에서 나뭇잎과 진흙이 쏟아져 나왔다. 그가 누워있던 곳에도 이불은커녕 질척이는 진흙뿐이었다.<br>카즈하는 웃으며 「집이 있다면 다른 곳보다 바람 소리가 작게 들려야 하죠. 바람 소리는 그대론데 뜬금없이 초암만 놓여있다니, 아마 너구리 요괴에게 홀린 것 같은데요? 휴… 역시 밖을 돌아다닐 땐, 바람 소리를 많이 듣고 조심해야겠네요」라고 말했다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "호감도 Lv.4 달성 후 개방"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Kazuha made many friends during his travels. One of them was particularly close to his heart, and for a time, the two journeyed together.<br>But they too would part, for their destinations were different.<br>To have met merely by chance and then form such a strong bond, there must be a fated connection between them... so, although they would part ways for now, surely they would meet again. Or so Kazuha thought.<br>But something happened soon thereafter that would shatter his calm disposition — the Almighty Shogun promulgated the Vision Hunt Decree and swore to retrieve all Visions.<br>All who wielded them, including Kazuha, were stricken with panic, concealing their identities and going into hiding.<br>It was then that Kazuha received shocking news: Someone had dared to call for a \"duel before the throne,\" and that someone was none other than Kazuha's dear friend.<br>The defeated party in a duel before the throne would face punishment at the hand of the Shogun herself. His friend was prepared to risk all to come before the throne, partly for the chance to fight against a strong foe, but also to demonstrate the meaning of courage to all.<br>And yet, to call for this challenge now, of all times... Kazuha feared that his punishment, should he fail, would be absolute: The Almighty Shogun would unleash her lightning upon him in its full fury, and it would surely take his life.<br>Even the normally calm Kazuha could not restrain himself. He drew his sword and stormed into Tenshukaku like a whirlwind... But alas, he arrived too late.<br>His friend's sword lay shattered in pieces, his Vision now an empty husk. Now a wanted man himself, Kazuha fled with grief in his heart.<br>From that moment on, the days of peaceful wanderings were over, and Kazuha's life became an unending series of battles.<br>Kazuha did not fear battle, of course, but the constant fighting left him feeling lost and perplexed.<br>He did not regret having set out on his doomed rescue mission, nor did he begrudge his friend for leaving him, but he could not help but think...<br>\"Is this endless conflict truly the only way to assert one's ideals?\"",
+                "Title": "캐릭터 스토리4",
+                "Content": "카즈하는 여행을 하며 다양한 친구들을 만났고 그중 한 명과는 친분이 두터워져 한때 동행하기도 했다.<br>하지만 둘은 목적지가 달라 중간에 헤어졌다.<br>우연한 계기로 만나게 됐는데도 서로를 아꼈던 걸 보면 둘의 인연이 꽤 깊다는 것을 알 수 있었다. 카즈하는 지금은 헤어지지만, 언젠가 다시 만날지도 모른다고 생각했다.<br>하지만 그 후에 생긴 일은 이 여유로운 마음을 산산조각냈다——신의 눈을 쫓겠다는 라이덴 쇼군의 안수령 공포.<br>카즈하를 비롯해 신의 눈을 가진 자들은 두려움에 떨며 이름을 숨기고, 도망칠 수밖에 없었다.<br>바로 그때, 어떤 사람이 「어전시합」을 일으켰다는 놀라운 소식이 들려왔고 그는 바로 카즈하의 친구였다.<br>「어전시합」의 패자는 쇼군의 처벌을 받는다. 이런 위험을 무릅쓰면서까지 카즈하의 친구가 시합에 나선 건 강자를 이기기 위함과 동시에 자신의 용기를 보여주기 위해서였다.<br>하지만 이런 상황에 「어전시합」에서 패한다면 쇼군의 위력에 생명을 빼앗길지도 몰랐다.<br>항상 담담하던 카즈하는 더 이상 담대할 수 없었다. 재빨리 검을 빼 들고 천수각으로 갔지만, 이미 늦은 뒤였다….<br>검은 부러지고, 신의 눈은 껍데기만 남아있었고 이를 갖고 도망친 카즈하는 막부의 지명 수배까지 받게 되었다.<br>이때부터 카즈하는 거부할 수 없는 싸움에 휘말려 여유로운 생활을 할 수 없었다.<br>싸움이 두렵진 않았지만, 끝없이 계속되는 싸움이 그를 망연자실하게 했다.<br>카즈하는 아무것도 남지 않은 구출을 후회하지도, 장렬하게 전사하고 자신을 혼자 남겨둔 친구를 원망하지도 않았다. 그저…<br>「도의를 위해선, 누군가와 싸울 수밖에 없는 것인가?」라는 의문에 휩싸일 뿐…",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Autumn Winds, Scarlet Leaves\""
+                    "호감도 Lv.5 달성 후 개방",
+                    "「가을바람에 흩날리는 단풍」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "The Crux Fleet became Kazuha's new home, and he drifted on the ocean wherever it took him.<br>Trouble still found him from time to time, but no issue was insurmountable with the support of the Crux crew.<br>From his vantage point on the Alcor's crow's nest, gazing out at the azure sea and sky, he finally had the space to think over the tumultuous events of his past and what it all meant to him.<br>\"Every samurai wishes to live their life with passion and to claim the greatest reputation possible using the sword in their hands.\"<br>\"But there will always be those whose base desires lead them astray from the path of justice and virtue, and whose blades leave an endless trail of enmity in their wake.\"<br>\"Surely the heavens did not give us fleshly forms and the gods did not watch over our lives all so that we might take up arms against one another.\"<br>\"Then, this sword I wield is not meant to slay, but to save...\"<br>\"Yes, this shall be my path as a samurai, and I shall defend it all my days.\"<br>As he reached the conclusion of his thoughts, Kazuha was suddenly inspired to pen down a few verses to serve as a maxim for himself thereafter... but before he could get started, he was interrupted by an irate voice from down below:<br>\"Hey, Kazuha, quit gawking at the sky — get down here and lend a hand!\"<br>It seemed the maxim would have to wait for another day. Whatever the helmsman, Sea Drake, needed help with clearly couldn't wait.",
+                "Title": "캐릭터 스토리5",
+                "Content": "현재 카즈하는 「남십자」 함대를 집 삼아 세상을 떠돌고 있다.<br>가끔 귀찮은 일이 생기긴 하지만, 「남십자」의 모두가 그를 지지하기에 곤란한 일들도 쉽게 처리할 수 있었다.<br>높디높은 「사조성」호의 관측대에 앉아 푸른 바다와 하늘을 바라보며 그는 과거의 격동적이던 나날을 되돌아보았다.<br>검으로 명예를 얻는 삶, 무사는 모두 이런 뜨거운 삶을 바란다.<br>하지만 그 중엔 항상 욕망의 유혹을 견디지 못하고 「인(仁)」과 「의(義)」를 벗어나 칼을 휘두르다가 끝없는 원한을 남기곤 한다.<br>하늘이 우리에게 피와 살을 내리고, 신이 우리를 보호하는 건 결코 우리가 싸우길 바라서가 아니야.<br>내가 쥔 것은 살육을 위한 검이 아니라 사람을 살리기 위한 검이어야 해.<br>무사는 도(道)를 지켜야 하고 이게 바로 내 「도(道)」야.<br>이런 생각에 잠기니 카즈하는 시를 짓고 싶어졌다. 그렇게 좌우명을 지으려던 찰나, 갑판에서 불만 섞인 목소리가 들려왔다.<br>「카즈하, 하늘 좀 그만 보고 빨리 내려와서 도와줘!」<br>조타수 해룡이 그를 불렀다. 좌우명은 다음에 지어야겠다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             },
             {
-                "Title": "Vision Shell",
-                "Content": "Kazuha was just as surprised as everybody else when the Vision briefly lit up during that great battle.<br>For in all the time that he had spent searching high and low trying to find someone who might rekindle it, never had he imagined that he could be the one to cause its light to shine once more. It was almost as if his late friend were lending him his aid from behind the scenes.<br>This empty shell of a Vision not only proved this, but had also brought him many fateful encounters along the way:<br>He had been aided by the resistance, saved and taken in by Captain Beidou, and he had even met the fabled Traveler...<br>In life there were seasons of hopelessness and desperation, but there were also moments of great serendipity.<br>His journey was like the rise and fall of a mountain path — at times, the struggle was all but too much to bear, but there would always be moments when he would touch the clouds.",
+                "Title": "신의 눈 껍데기",
+                "Content": "그 대전에서 「신의 눈」이 반짝이는 바람에 카즈하 자신도 놀랐다.<br>「신의 눈」을 다시 밝히기 위해 다른 사람들을 찾아다녔던 카즈하는 자신이 그 신의 눈을 밝힐 거라곤 생각지 못했고, 그 광경은 마치 카즈하의 옛 친구가 그의 뒤를 지켜주는 것 같았다.<br>「신의 눈」의 껍데기는 이 점을 증명해줄 뿐 아니라, 카즈하에게 새로운 인연도 남겼다——<br>여행 중 저항군에게 도움을 받고, 북두 누님에게 거둬지며, 소문 속 여행자와도 만났다….<br>인생사 좌절하고 정처 없이 떠돌 때도 있지만, 적시에 우연한 인연을 마주칠 때도 있다.<br>인생은 산길처럼 오르막 내리막의 연속, 고난 속에서 헤매기도 하지만, 언젠가 정상에 올라 구름에 닿을 날이 올 것이다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Omnipresence Over Mortals\""
+                    "호감도 Lv.4 달성 후 개방",
+                    "「천수백안의 세상」 스토리 클리어"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The morning mist covered the mountains like a blanket as Kazuha trod a small trail alone.<br>The world was silent. Not a single feather flapped, and not a single cicada sang.<br>Even the roiling waves seemed to have fallen into slumber, leaving just the faint whisper of the wind audible against the silence. Kazuha stuck out his tongue — the air tasted heavy and gloomy.<br>This told him that it would soon rain.<br>He peered into the distance and spotted a plume of smoke up ahead. Below it were several straw huts. Tonight, it seemed, he would have a roof over his head.<br>He informed the owner of the house that a storm was coming. At first, he was met with skepticism, but come noon the rains arrived right on cue.<br>In awe of this wanderer's skill, the master of the house eagerly offered him lodging.<br>The storm raged into the night. Kazuha held his quilt close, and as he listened to the onslaught of rain against the autumn leaves, his mind began to wander.<br>In the time since the Kaedehara Clan's fortune had faded away and he had set off on his journey, Kazuha had traveled across many of Inazuma's islands and had become intimately acquainted with the plight of the wanderer.<br>Moving between islands usually necessitated traveling by sea. Kazuha would make these trips alone, in a small, slow boat, making things all the more perilous when he had to battle against strong headwinds or violent thunderstorms...<br>And yet, there was limitless fascination to be found in this same journey of his, where the vast sky and boundless earth was his home, and all living things that inhabited them were his friends.<br>If one's heart is empty, all under heaven is empty.<br>But if one's heart is pure, all under heaven is pure.<br>With his sword in his hand and his chosen path in his heart, he could go on his way with a song on his lips and with nothing to fear, no matter the perils he may face.<br>Kazuha slept soundly that night, his mind at rest having made peace with his feelings.<br>The next day, he awoke to the sound of birds... and a shining Vision lying upon his chest.",
+                "Title": "신의 눈",
+                "Content": "이른 새벽 절벽엔 안개가 자욱하고 오솔길은 카즈하 홀로 거닐고 있었다.<br>날개짓 소리, 곤충 소리 하나 없이 모든 게 고요했다.<br>파도조차 잠든 듯 바람 소리만이 울려 퍼지자 카즈하는 혀를 내밀어 공기 중의 축축하고 무거운 맛을 느꼈다.<br>카즈하는 곧 비가 올 거라는 것을 알았다.<br>고개를 들어 길 끝을 바라보자, 밥 짓는 연기가 나는 초가집이 보였다. 오늘 밤은 묵을 곳이 있어 보였다.<br>그는 초가집 주인에게 곧 비가 많이 내릴 거라고 말했지만 처음에 주인은 믿지 않았고 그렇게 시간이 흘러 한낮이 되자 장대비가 쏟아져 내렸다.<br>그제서야 주인은 이 낭인의 능력에 놀라며, 정성껏 카즈하를 대접했다.<br>창밖에선 여전히 비가 내렸고 카즈하는 이불 위에 누워 빗방울이 단풍잎 위로 떨어지는 소리를 들으며 생각에 잠겼다.<br>카에데하라가의 재산이 바닥나고 여행길에 오른 그는 이미 여러 섬을 유랑하며 여행의 어려움을 느끼고 있었다.<br>이나즈마의 섬과 섬 사이를 오갈 때는 바다를 건너야 했고 카즈하 혼자 작은 배를 타고 가다 돌풍이나 천둥 번개를 만나기라도 하면 여행은 더욱 험난해졌다….<br>다만, 카즈하는 발 닿는 곳 어디든 집으로 삼고, 세상 만물을 시우(詩友)로 삼았기에 항상 즐거웠다.<br>마음이 「공허」하면 천지 만물 모든 게 「텅 빈」 것 같고,<br>마음이 「정결」하면 천지 만물 역시 「깨끗」해진다.<br>손에 검을 쥐고 마음엔 도를 품으면 노래하며 나아갈 수 있고, 아무리 험난한 길이라도 두렵지 않다.<br>이렇게 마음을 다잡은 카즈하는 만족스러워하며 깊은 잠에 빠졌다.<br>다음날, 카즈하가 새소리에 눈을 떴을 때, 품속에선 신의 눈이 빛나고 있었다",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "호감도 Lv.6 달성 후 개방"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "\"Come driving rain or winds that churn, I shall return, by blade alone, armed, if barefoot, to my home...\" I am Kaedehara Kazuha, a wanderer who roams the land. Since we are both travelers, let us journey together for a time.",
+                "Title": "첫 만남…",
+                "Content": "「흩날리는 비바람 속에서 검을 들고 맨발로 걷네」…. 내 이름은 카에데하라 카즈하, 사방을 떠도는 낭인이지. 우리 둘 다 여행 중이니 동행하는 게 어때?",
                 "Tips": []
             },
             {
-                "Title": "Chat: Nature",
-                "Content": "This scenery is wonderful... Surely enough to convince anyone to become a wanderer.",
+                "Title": "잡담 · 자유",
+                "Content": "이렇게 멋진 경치를 봤으니, 당연히 자유롭게 여행하고 싶지!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Playing a Tune",
-                "Content": "There are leaves around — and I know just the tune to accompany them, if you wish to hear it.",
+                "Title": "잡담 · 연주",
+                "Content": "마침 옆에 나뭇잎이 있네. 한 곡 연주해줄게",
                 "Tips": []
             },
             {
-                "Title": "Chat: Bladework",
-                "Content": "Wherever in this world I roam, I carry memories of my home... This blade... It is the last link I have to the land of my birth.",
+                "Title": "잡담 · 검술",
+                "Content": "흩날리는 비바람 속에서 고향을 그리워하네. 이 검은… 나와 고향 사이의 유일한 연결고리야",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Taking a stroll in the middle of a downpour certainly rouses the spirit... but it's best to dry your clothes as soon as possible after the rain stops.",
+                "Title": "비가 올 때…",
+                "Content": "폭우 속을 거닐다 보면 정신이 맑아지지만, 비가 그치면 얼른 옷을 말리는 게 좋아",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Compared to the storms I've encountered out at sea, this is really quite tame.",
+                "Title": "번개가 칠 때…",
+                "Content": "바다에서 만나는 천둥에 비하면, 이 정도는 아무것도 아니지",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "I love it when it snows. The world falls completely silent... and I can sleep undisturbed.",
+                "Title": "눈이 올 때…",
+                "Content": "난 눈이 좋아. 눈 내린 세상은 정말 조용해서 내 단꿈을 방해하는 사람이 없거든",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Clear weather all around brightens the heart.",
+                "Title": "햇살이 좋을 때…",
+                "Content": "구름 한 점 없이 상쾌해",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "The birdsong at daybreak is nature's gift to us. Let us go. Our journey begins anew.",
+                "Title": "아침 인사…",
+                "Content": "아침의 새소리는 대자연의 선물이지. 출발하자! 우리의 여정도 시작하자고",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "...The midday sun has a way of making one yearn for a moment of sleep. What say we find ourselves a place to rest?",
+                "Title": "점심 인사…",
+                "Content": "정오의 햇볕을 쬐고 있자면 잠이 온단 말이야. 잠깐 쉴까?",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "I gaze up at the moon and lend my ear to the gentle breeze, with wine in my cup and peace in my heart... Have a wonderful evening.",
+                "Title": "저녁 인사…",
+                "Content": "고개를 들면 달이 보이고, 귓가엔 바람이 스치니. 수중에 술과 평온한 마음….<br>아름다운 밤이야",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "The wind has ceased... The world is silent, so now is the best time to rest well. See you tomorrow.",
+                "Title": "굿나잇…",
+                "Content": "바람이 멈췄어….<br>조용해서 쉴 맛 나네. 내일 보자",
                 "Tips": []
             },
             {
-                "Title": "About Kaedehara Kazuha: Sailing",
-                "Content": "In truth, not every night out at sea is filled with wind and waves. When the weather is clear, the moonlight flows over the rippling water, and schools of fish circle the ship's hull. At moments like that, when I look out into the distance from the prow, I feel like this journey is worth it... The only thing that takes away from that feeling is the sailors' singing. They're so loud... don't they need to sleep?",
+                "Title": "카에데하라 카즈하 자신에 대해 · 항해",
+                "Content": "사실 바다라고 밤마다 파도가 휘몰아치는 건 아니야. 날이 좋을 땐 찰랑이는 물결에 달빛이 비치고 배 주변에 고기떼도 모여들지. 뱃머리에 앉아서 먼 곳을 바라보면, 이 여정이 아주 값지다는 생각이 들어…. 선원들의 노랫소리가 너무 커서 아쉽긴하지만, 다들 잠도 안 자나?",
                 "Tips": []
             },
             {
-                "Title": "About Kaedehara Kazuha: Samurai Nobility",
-                "Content": "The Kaedehara Clan was once a famed samurai clan. It's a pity that by the time the noble name passed to me, the title itself was all that was left. But it is enough for me. A samurai has no need of a lavish life — we find all that we need in wine, song, and the blade in our hands.",
+                "Title": "카에데하라 카즈하 자신에 대해 · 귀족 무사",
+                "Content": "카에데하라 가문도 예전엔 엄청 유명한 무사 집안이야. 아쉽게도 지금은 귀족이라는 껍데기만 남고 몹시 가난해졌지만…. 그래도 난 만족해. 무사한테 필요한 건 부귀한 삶이 아닌 시와 술 그리고 검이니까",
                 "Tips": []
             },
             {
-                "Title": "About Us: Going Out to Sea",
-                "Content": "What say you join me out at sea someday when the weather's fine?",
+                "Title": "우리에 대해 · 출항",
+                "Content": "날 좋을 때 바다로 나가보지 않을래?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Frank Speech",
-                "Content": "I like frank people, because we can freely speak our minds to one another. There is no need to hide anything that you wish to say. I hear the voices of all things in nature, and that includes yours.",
+                "Title": "우리에 대해 · 자유로운 대화",
+                "Content": "난 쿨한 사람이 좋아. 그런 사람과는 하고 싶은 말을 숨김없이 할 수 있잖아. 난 자연 속 만물의 소리를 들을 수 있어. 그 중엔 네 소리도 포함되지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "As I see it, a Vision is the proof of one's strength, not the source of it. It symbolizes the mortal desire to always keep moving forward, but in this endeavor, we samurai place our faith in our blades alone.",
+                "Title": "「신의 눈」에 대해…",
+                "Content": "내가 볼 때 신의 눈은 힘을 「증명」하는 거지, 힘의 「원천」이 아니야. 신의 눈은 계속 나아가고자 하는 인간의 소망을 상징하지만, 우리 무사들의 저력은 바로 손에 쥔 검이라고",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Bamboo Blades",
-                "Content": "Ah, you'd like to learn the art of the sword? Let me see... Alright — here, take this. It's a bamboo blade I just made. With these, we can practice sparring without having to worry about getting injured.",
+                "Title": "공유하고 싶은 것 · 죽도",
+                "Content": "검도를 배우고 싶다면, 흠… 이걸 받아. 내가 방금 만든 죽도인데, 이걸 사용하면 우리 둘 다 다칠 일 없을 거야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Maple Leaves",
-                "Content": "\"On this mountain path, where the red leaves lifeless lie... My heart calls for a companion, echoing the deer's cry...\" Hm... I do love maple leaves, but it is a shame that so many goodbyes seem to happen when they turn red.",
+                "Title": "공유하고 싶은 것 · 단풍",
+                "Content": "「깊은 산속 떨어진 단풍을 밟으니 서글픈 사슴의 울음이 들려오네」…. 난 단풍이 좋아. 하지만 단풍이 붉게 물들 때면 항상 이별이 오곤 하지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Farewell, dear gulls, please calm your cries. From this day forth, I am a wanderer once more.",
+                "Title": "흥미있는 일…",
+                "Content": "갈매기야! 그만 울어! 오늘부턴 나도 떠돌이라고",
                 "Tips": []
             },
             {
-                "Title": "About Beidou",
-                "Content": "I owe Beidou my life. She took me in when I fled from Inazuma and gave me the courage to return there at the most difficult time of my life. She is a comrade in whom I and all the other sailors can place our trust.",
+                "Title": "북두에 대해…",
+                "Content": "북두 누님은 내 은인이셔. 이나즈마에서 도망친 날 거두시고 내가 제일 어려울 때 이나즈마로 돌아갈 용기를 주셨지. 누님은 나와 선원들이 뒤를 맡길 수 있는 믿음직한 전우야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Gorou",
-                "Content": "When I was a wanted man, the resistance gave me a lot of help. The time I spent with Gorou was brief, but he left a deep impression on me. He's the type of person who says whatever's on his mind. He shares the highs and lows of his subordinates, and is never afraid to draw his sword for the sake of a friend. That's the kind of person I can really get along with.",
+                "Title": "고로에 대해…",
+                "Content": "내가 지명 수배로 쫒기고 있을 때 저항군의 도움을 많이 받았어. 고로와는 그때 잠깐 봤는데도 기억이 강렬하게 남았지. 할 말은 하는 성격에 기쁠 때나 괴로울 때나 부하들과 함께하고, 친구를 위해서 어떤 위험이든 무릅쓰는데 나랑 아주 잘 맞더라고",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "She defeated my friend in a duel before the throne, which I accept as proof of her great strength. But she uses that strength to serve as an oppressor's lackey, leading the Kujou Clan's troops to relentlessly seek out and confiscate Visions. This... I cannot forgive.",
+                "Title": "쿠죠 사라에 대해 · 태도…",
+                "Content": "어전시합에서 내 친구를 이기다니, 실력만큼은 인정해. 하지만 그런 힘으로 앞잡이 짓이나 하며 쿠죠군을 선동해 「신의 눈」을 회수하는 건 절대 용서 못 해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara: Changing Perspective",
-                "Content": "I see... So she does have her own ideals that she is fighting for. But I have to wonder: can the Kujou family flourish as they did before once this storm has passed?",
+                "Title": "쿠죠 사라에 대해 · 관점 변화…",
+                "Content": "그렇구나, 그녀도 자신만의 신념은 있는 모양이네. 다만 소란이 잠잠해진 뒤에도 「쿠죠」 가문이 예전처럼 번성할 수 있을진 의문이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "I've asked myself this question many times since leaving Inazuma. Do I simply resent the Raiden Shogun because of what happened in that duel? Because of the lethal stroke she dealt my dear friend? I've thought about this a good long time, and I believe the answer is no. My friend died an honorable death in that duel, and the Shogun was not unjustified in her conduct. My dissatisfaction with her has its roots in the Vision Hunt Decree. No one has the right to rob another of their hopes and dreams — not even a god.",
+                "Title": "라이덴 쇼군에 대해…",
+                "Content": "이나즈마를 떠난 뒤부터 반성하며 나 자신에게 여러 번 되물었어. 라이덴 쇼군에 대한 불만이 그때의 어전시합에서 그녀가 내 친구를 베어버리던 모습 때문인지.<br>오랜 시간 생각한 결과, 아니란 걸 깨달았어. 내 친구는 그 시합에서 정정당당하게 싸우다가 죽은 거고, 라이덴 쇼군이 그를 벤 것 역시 잘못된 게 아니었지. 내가 그녀에게 불만을 가진 이유는 「안수령(眼狩令)」 때문이야. 그 누구도 타인의 소망을 박탈할 자격은 없어. 설령 「신」이라 할지라도 말이야",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Autumn Winds, Scarlet Leaves\""
                 ]
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "I'm sure everyone living in Inazuma has heard of the \"Shirasagi Himegimi.\" The lady of the Kamisato Clan is as perfect as a person can be, though our paths have seldom crossed. I wonder what she thinks of the state of Inazuma today?",
+                "Title": "카미사토 아야카에 대해…",
+                "Content": "이나즈마에 사는 사람이라면 「백로공주」라는 이름은 다들 들어봤을 거야. 카미사토 가문의 아가씨인데 그야말로 완벽하다고 할 수 있지. 개인적인 친분은 없어. 그녀는 지금의 이나즈마를 어떻게 생각하려나",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "The last time she commissioned Captain Beidou to ship fireworks to Liyue, I unloaded the shipment myself. They were so heavy! I doubt that anyone besides her could make such huge fireworks.",
+                "Title": "요이미야에 대해…",
+                "Content": "저번에 요이미야가 누님한테 리월로 불꽃을 운반해달라고 했을 때 내가 직접 짐을 내렸었어. 얼마나 무겁던지! 그렇게 큰 불꽃을 만들 수 있는 사람은 요이미야가 유일할걸?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sangonomiya Kokomi",
-                "Content": "During my time with the Resistance, there was no one among our ranks who wouldn't look up to Her Excellency. As someone with a great passion for military matters, victory at all costs isn't really part of her ethos. She'd always try to limit the casualties to the minimum while planning her next move. By some accounts, it also seems that she seeks to take charge of both internal and foreign affairs for Watatsumi Island. Wouldn't that be too much to expect of herself though?",
+                "Title": "산고노미야 코코미에 대해…",
+                "Content": "내가 저항군에 있을 때, 주변의 동료들은 모두 산고노미야 님을 존경했어. 그분은 병력을 아끼는 마음으로 사상자가 많이 나오는 계획은 되도록 피하셨지. 그래서 항상 최소한의 대가로 승리할 수 있었어. 와타츠미섬의 정무와 외교까지 총괄하신다던데, 너무 바쁘시지 않을까…",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Shikanoin Heizou",
-                "Content": "Don't be deceived by his happy-go-lucky disposition. As soon as he gets working on a case, that restless energy he carries around turns into a razor-sharp focus. It's quite remarkable to witness.",
+                "Title": "시카노인 헤이조에 대해…",
+                "Content": "내 탐정 친구는 평소에는 소탈하고 즉흥적인 성격이지만, 사건을 처리할 때는 그를 둘러싸고 있던 활기 넘치는 바람조차 예리하고 날카로워진다니까. 정말 존경스러워",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha: I",
-                "Content": "You'd like to know more about me, you say? Well, as you see, I am but a wandering samurai that you could have run into just about anywhere.",
+                "Title": "카에데하라 카즈하에 대해 알기 · 첫 번째",
+                "Content": "나에 대해 알고 싶다고? 보다시피 난 흔히 볼 수 있는 떠돌이 무사일 뿐이야",
                 "Tips": []
             },
             {
-                "Title": "About Kaedehara Kazuha: II",
-                "Content": "I have a very keen sense of hearing. My ears pick up all sorts of sounds: the wind through the mountain passes, the parting clouds, the sound of foxes chewing on apples in the forest, the sound of crabs blowing bubbles... This is nature's favor, it allows me to sense danger long before it draws near.",
+                "Title": "카에데하라 카즈하에 대해 알기 · 두 번째",
+                "Content": "난 귀가 아주 예민해서 이런저런 소리를 들을 수 있어. 예를 들면 산을 스치는 바람 소리라던가, 구름이 걷히는 소리, 숲속의 여우가 사과를 먹는 소리, 그리고 꽃게가 거품을 내는 소리 같은 거 말이야…. 이건 내게 위험을 미리 일러주는 자연의 보살핌이지",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha: III",
-                "Content": "I used to love the rain when I was small. The sound of it would lull me into a peaceful sleep. But since I've grown older, my feelings have become more... complicated. I still like to listen to the rain today, but whenever I see the storm clouds start to gather, my heart sinks and I can't help but wonder: \"Hm... will some nice person let me stay the night today?\" Listening to the rain in drenched clothes is hardly peaceful — hehe... nothing can be when you're constantly interrupting yourself by sneezing.",
+                "Title": "카에데하라 카즈하에 대해 알기 · 세 번째",
+                "Content": "어렸을 땐 비 오는 걸 좋아했어. 빗소리를 들으면 항상 편안한 꿈을 꿨거든. 하지만 지금은 비만 생각하면 마음이 복잡해져…. 빗소리는 여전히 좋아하지만, 먹구름을 볼 때면 「오늘 날 재워줄 좋은 사람이 있을까」라는 생각부터 하게 되거든. 흠뻑 젖은 채로 빗소리를 듣고 있다 보면, 재채기 소리에 무드가 다 깨지기도 해",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha: IV",
-                "Content": "I never stay in a single place for very long. Stagnancy dulls both my connection with nature and the blade I wield. While I am still able to, I want to travel far and wide and meet all sorts of different people.",
+                "Title": "카에데하라 카즈하에 대해 알기 · 네 번째",
+                "Content": "난 한곳에 오래 머무르지 않아. 안 그러면 「자연」과 멀어지고 검술도 둔해지거든. 항해할 수 있을 때 세계 각지를 돌며 다양한 사람을 만나보고 싶어",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha: V",
-                "Content": "Don't worry — even if the day comes for us to go our separate ways, I am certain that we will meet again, in some corner of the world. The fate that brings people together is not a cord so easily cut.",
+                "Title": "카에데하라 카즈하에 대해 알기 · 다섯 번째",
+                "Content": "걱정 마. 언젠가 우리가 각자의 길로 가더라도 분명 다시 만나게 될 테니까. 사람 사이의 「인연」은 그렇게 쉽게 끊어지지 않아",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Kaedehara Kazuha's Hobbies",
-                "Content": "I like falling asleep on a warm rock that's been soaking in the mid-afternoon sun, then waking up and continuing on my journey with no particular aim in mind. So long as I have my blade by my side, there is nowhere I cannot go.",
+                "Title": "카에데하라 카즈하의 취미…",
+                "Content": "정오의 햇볕에 따뜻해진 바위에서 한숨 자면, 깨어났을 때 목적없는 여정을 계속할 수 있어. 난 검만 있다면 어디든 갈 수 있다고",
                 "Tips": []
             },
             {
-                "Title": "Kaedehara Kazuha's Troubles",
-                "Content": "The sounds of nature turn into a clamor of noise during stormy weather. It becomes a constant buzz in my ears. If it happens at night, I end up tossing and turning all night long without getting a wink of sleep. It's quite the headache...",
+                "Title": "카에데하라 카즈하의 고민…",
+                "Content": "폭풍이 몰아칠 때면 「자연」의 소리도 소란스러워서 귀가 먹먹해져. 밤에 그러면, 뒤척이다 잠을 한숨도 못 자서 골머리 앓는다니까",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "The most easily obtainable food source when you're out at sea is, of course, fish. So it goes without saying that a seafaring adventurer must give careful consideration to how to cook a tasty fish-based meal... If the chance arises, I'd like you to try some of my cooking.",
+                "Title": "좋아하는 음식…",
+                "Content": "바다에서 가장 쉽게 얻을 수 있는 식자재는 바로 생선이야. 생선을 맛있게 요리하는 방법은 바다 위를 모험하는 모든 사람의 고민이지. 기회 되면 너한테도 내 솜씨 좀 보여주고 싶네",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I am not particularly fond of food that is thrown together in a hurry without much care and attention. The way I see it, if your meal consists of a single fish, you should grill it to perfection. Eating is supposed to be an enjoyable experience, so how can we stand to be so slapdash about it?",
+                "Title": "싫어하는 음식…",
+                "Content": "난 막만든 건 별로 안 좋아해. 평범한 생선이라도 가능한 한 맛있게 먹어 줘야지. 음식이라면 응당 몸도 마음도 좋아지라고 먹는 건데 대충 때워서야 되겠어?",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "That you can make fish taste as delicious as this is proof of your outstanding culinary prowess.",
+                "Title": "선물 획득 · 첫 번째",
+                "Content": "생선으로 이런 맛을 낼 수 있다니, 솜씨가 대단하네",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Your cooking not only fills the stomach, it also soothes my soul.",
+                "Title": "선물 획득 · 두 번째",
+                "Content": "네 요리는 배를 채워줄 뿐 아니라 큰 위로가 되어주기도 해",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Perhaps you should get some rest? A weary mind is a recipe for flavorless food.",
+                "Title": "선물 획득 · 세 번째",
+                "Content": "좀 쉴래? 마음이 힘들면 요리도 맛을 잃기 마련이야",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "I heard it was your birthday, so I wrote a haiku for you. Unfortunately, I'm not the most talented in this area, and after trying for several evenings, I was still only able to come up with the first two lines... I guess I'll just share what I've got so far, then. \"Sun and moon rejoice / Birds of dawn sing songs anew\"... Wait, don't say a word, I think the final line is coming to me... Yes, how about... \"Far from home, with you.\" Anyway, Happy Birthday. Let's go and get you some cake, shall we?",
+                "Title": "생일…",
+                "Content": "하암… 오늘이 네 생일이란 걸 알고 특별히 시를 한 수 지었는데, 재능이 없어서 며칠 밤을 생각했는데도 두 줄밖에 못 썼지 뭐야.<br>일단 읊어줄게. 「세월이 흘러 해가 바뀌고, 학과 구름이 생일을 축하해주네」…. 어, 잠깐 조용히 해봐. 영감이 떠올랐어. 마지막은… 「타향에 옛 벗이 있네」, 어때?<br>생일 축하해. 같이… 간식 먹으러 가자",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "My blade grows keener.",
+                "Title": "돌파의 느낌 · 기",
+                "Content": "이 검, 더 날카로워졌어",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "The sound of snow as it lands on the ground is so faint as to be practically nonexistent... But now, my senses are sharper than ever, and I believe I should be able to discern it.",
+                "Title": "돌파의 느낌 · 승",
+                "Content": "눈 내리는 소리는 아주 작아서 안 들리지만… 지금의 나라면, 들릴지도 모르겠어",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "The waves rise high out in the open seas. I, too, must reach new heights of strength.",
+                "Title": "돌파의 느낌 · 전",
+                "Content": "파도가 거칠게 몰아치고 있어. 나도 더 강해져야지",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "As one travels the world, sorrows and frustrations are bound to journey with you. But I find that I've grown since meeting you, both in martial arts and in strength of character. I am confident that I will be more at ease in life from this point forth.",
+                "Title": "돌파의 느낌 · 결",
+                "Content": "세상을 살다 보면 다양한 고민이 있기 마련이지. 하지만 너와 만난 뒤로 무예든 내면이든 새롭게 성장했어. 앞으로의 인생도 더 자유롭겠지?",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Tch!",
+                "Title": "원소전투 스킬 · 첫 번째",
+                "Content": "일어나라!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Huh!",
+                "Title": "원소전투 스킬 · 두 번째",
+                "Content": "하앗!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Wind strider!",
+                "Title": "원소전투 스킬 · 세 번째",
+                "Content": "바람을 타고!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: IV",
-                "Content": "Into the wind.",
+                "Title": "원소전투 스킬 · 네 번째",
+                "Content": "바람과 함께",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: V",
-                "Content": "The wind knows me.",
+                "Title": "원소전투 스킬 · 다섯 번째",
+                "Content": "바람이 맘을 알아주네",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: VI",
-                "Content": "One with nature!",
+                "Title": "원소전투 스킬 · 여섯 번째",
+                "Content": "자유롭게!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Clouds hide... the bird's call!",
+                "Title": "원소폭발 · 첫 번째",
+                "Content": "구름이 숨고… 기러기가 우네!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "As one with wind and cloud.",
+                "Title": "원소폭발 · 두 번째",
+                "Content": "바람을 타고 구름이 가도록",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Fallen leaves... adorn my night.",
+                "Title": "원소폭발 · 세 번째",
+                "Content": "낙엽이 지는 게 안타깝도다",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Time to go.",
+                "Title": "대시 시작 · 첫 번째",
+                "Content": "출발할 때가 됐어",
                 "Tips": []
             },
             {
-                "Title": "Deploying Wind Glider: I",
-                "Content": "I follow the wind.",
+                "Title": "바람의 날개 사용 · 첫 번째",
+                "Content": "풍향을 따라",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Brings a smile to my face.",
+                "Title": "보물상자 오픈 · 첫 번째",
+                "Content": "만족스러워",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "A fateful offering.",
+                "Title": "보물상자 오픈 · 두 번째",
+                "Content": "세상이 주는 선물이야",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Who says there aren't benefits to a life of wandering?",
+                "Title": "보물상자 오픈 · 세 번째",
+                "Content": "우연히 발견한 보물은 여행의 묘미지",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Huh, not bad...",
+                "Title": "HP 부족 · 첫 번째",
+                "Content": "후, 제법이네…",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I must remain calm.",
+                "Title": "HP 부족 · 두 번째",
+                "Content": "침착하자",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Stay focused!",
+                "Title": "HP 부족 · 세 번째",
+                "Content": "집중해!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "My turn to aid you!",
+                "Title": "동료 HP 감소 · 첫 번째",
+                "Content": "내가 지켜줄 차례야!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "I've got your back.",
+                "Title": "동료 HP 감소 · 두 번째",
+                "Content": "뒤는 내게 맡겨",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "So many regrets...",
+                "Title": "전투 불능 · 첫 번째",
+                "Content": "유감이야…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Never... again...",
+                "Title": "전투 불능 · 두 번째",
+                "Content": "다음엔… 절대…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "This is... the end...",
+                "Title": "전투 불능 · 세 번째",
+                "Content": "끝난 건가…",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "It's...fine.",
+                "Title": "강공격 피격 · 첫 번째",
+                "Content": "괜찮…아",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "That hurt!",
+                "Title": "강공격 피격 · 두 번째",
+                "Content": "아파!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Want me to come along?",
+                "Title": "파티 가입 · 첫 번째",
+                "Content": "나도 껴줄라고?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Alright, let's head off.",
+                "Title": "파티 가입 · 두 번째",
+                "Content": "빨리 출발하자",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Sounds good to me.",
+                "Title": "파티 가입 · 세 번째",
+                "Content": "이대로 하지",
                 "Tips": []
             }
         ]
@@ -480,8 +480,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Falling Leaves",
-                "Desc": "Kaedehara Kazuha's outfit. The maple leaf patterns are the hallmark of this wandering samurai's clothes.",
+                "Name": "하늘 끝의 단풍",
+                "Desc": "카에데하라 카즈하의 코스튬. 단풍 문양의 낭인 복장이다",
                 "Icon": "",
                 "Quality": 0
             }
@@ -489,17 +489,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108301,
             "JD": 108269,
-            "Name": "<b></b>",
-            "Eff": "Restores 16% of Max HP and an additional 1,350 HP to the selected character.",
-            "Desc": "Kaedehara Kazuha's specialty. Made from fish that have been dried on the ship. Kazuha claims that they were completely ordinary fish. But this flavor... this must surely be the definition of free, all-embracing nature, no?",
+            "Name": "<b>우기청호</b>",
+            "Eff": "선택한 캐릭터 HP 최대치의 16%를 회복하고 추가로 HP를 1350pt 회복한다",
+            "Desc": "카에데하라 카즈하의 특제 요리. 항행하는 배에서 꼬박 하룻밤을 말린 생선으로 제작했다고 한다. 카즈하는 평범한 어포라고 말했지만 이 맛은… 삼라만상을 포용한 소탈함일까?",
             "Recipe": {
                 "100084": 1,
                 "100075": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"The pine-song ripples as red leaves billow.\"",
+            "Name": "<b>카에데하라 카즈하·가을의 단풍 사냥</b>",
+            "Desc": "명함 스킨.<br>「솔바람에 흩날리는 단풍」",
             "Pic": "UI_NameCardPic_Kazuha_P"
         }
     }

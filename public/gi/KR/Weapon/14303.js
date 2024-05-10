@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "원소 입자 또는 원소 구슬 획득 시 HP를 <color style='color:#99FFFFFF'>1%</color> / <color style='color:#99FFFFFF'>1.25%</color> / <color style='color:#99FFFFFF'>1.5%</color> / <color style='color:#99FFFFFF'>1.75%</color> / <color style='color:#99FFFFFF'>2%</color>  회복한다"
                 ]
             }
         }

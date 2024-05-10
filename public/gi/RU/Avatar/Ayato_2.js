@@ -4,460 +4,460 @@ var _AvatarFetterConfig_ = {
     "66": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "As clan head of the Kamisato Clan, one of the great clans of the Tri-Commission, Kamisato Ayato is a household name in Inazuma.<br>However, people do not have quite the same clear impression of him as they do of the Shirasagi Himegimi, the elegant and kind Ayaka.<br>Most only know that he is an important figure in the Shogunate and the head of a famed noble house. But as for the details, there's little that they can say for sure.<br>Some people say that \"the Yashiro Commission's festivals and events are ever meticulous and have been full of consideration for the people. Surely the Commissioner's hand is in all such matters.\"<br>But others also say \"ah, but there is much to politics that should never see the light of day. And how could he have kept such a lofty position without a few tricks up his sleeve, hmm?\"<br>Ayato himself is unfazed by such comments.<br>\"Well, I consider myself merely a serious, dutiful public servant who owes his allegiance to the Almighty Shogun.\"",
+                "Title": "О персонаже",
+                "Content": "В Инадзуме, пожалуй, не найдётся никого, кто бы не знал имени главы одного из великих кланов трикомиссии Камисато Аято. Невзирая на это, образ его в глазах населения, в отличие от Сирасаги Химэгими, доброй и элегантной Аяки, куда более размыт. Большинству известно, что он важный человек сёгуната, и что возглавляет знаменитый и почитаемый клан, но когда дело доходит до подробностей, никто не может сказать ничего конкретного. Некоторые говорят, что «комиссия Ясиро основательно подходит к организации каждого праздничного мероприятия и не обделяет вниманием ни одного из жителей». Иные же беспардонно замечают: «Политика, знаете ли, дело грязное. Такую высокую должность не удержать, ежели сам хитрить не мастак». Аято особого значения таким высказываниям не придаёт:<br>«Я?.. Всего лишь добросовестный и усердный служащий в подчинении у всемогущего Сёгуна».",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Kamisato Ayato, as the eldest son of Inazuman nobility, was greatly loved from the moment he was born.<br>Though his parents were too busy to always spend time with him, they took good care of him, and in any case the \"young master\" never lacked for people around to look after his every need.<br>When he was somewhat older, he would, at his father's request, begin a complex and strict training regimen as the family successor.<br>But not all went as well as they might have hoped, and the pressures in the court and at home would weigh heavily on his father's health, resulting in an early passing.<br>The young Ayato was thus thrust into a battle for the survival of the clan's position.<br>In those days, none were impressed by this inexperienced youngster. Ayato went from being an elegant and refined princeling to \"the poor young master of the Kamisato Clan\" amongst the people, and \"that greenhorn\" amongst his political opponents.<br>Time, however, would prove these people wrong.<br>With extraordinary courage and some first-rate tactics, he did not leave the clan to languish. No, indeed, the Kamisato Clan's position would grow more stable than ever.<br>The heavy workload, malicious deceptions, and attempts to frame him at every turn he parried away, even turning them to his own advantage.<br>The passage of time has only increased the standing of the Yashiro Commission's Kamisato Clan in the Shogunate and with the people.<br>Today, Ayato is a clan head that a great house like the Kamisato Clan would be proud of, and a Yashiro Commissioner acknowledged by all.",
+                "Title": "История персонажа 1",
+                "Content": "Камисато Аято, старший сын благородного рода Инадзумы, с самого рождения был окружён любовью. Хоть родители его из-за чрезвычайной занятости проводить всё время вместе с сыном не могли, они всё равно окружали его заботой, а в людях, к которым молодой господин мог обратиться с любой просьбой, никогда не было недостатка. Когда Аято немного подрос, то по воле отца приступил к строгому и трудному обучению, чтобы однажды стать преемником клана. Но из-за непредвиденных обстоятельств, давления государственных дел и бремени возрождения клана отец Аято, невзирая на молодой возраст, слёг и скончался. Клану грозил неминуемый крах, и юный Аято был вынужден ринуться в борьбу за его спасение. В те времена на первые шаги неоперившегося юнца смотрели с нескрываемым пессимизмом. Утопавший в роскоши молодой аристократ в устах народа во мгновение ока превратился в «бедного молодого хозяина Камисато», а политические соперники так вообще насмехались над «этим никчёмным молокососом». Но время рассудило иначе. Благодаря феноменальной храбрости и первоклассной тактике он не только предотвратил падение клана, но даже укрепил его положение. Он справлялся с тяжёлой работой, злонамеренным обманом и вездесущими кознями, нередко обращая их себе на пользу. Со временем репутация клана Камисато в сёгунате и среди народа лишь возросла. Сегодня Аято - достойный лидер клана Камисато и всеми признанный глава комиссии Ясиро.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "The Yashiro Commission is in charge of ritual matters on Narukami Island, and must also attend to matters of cultural leisure in such a manner that deities and the people alike are pleased — and they do, honoring their commission.<br>But with greater responsibilities come greater amounts of work.<br>Fortunately, his sister Ayaka shares much of the clan's responsibilities, with most of the interactions between the Commission and the people falling to her, allowing Ayato to spend most of his time on matters of governance.<br>Dealing with Shogunate officials is no easy matter. People come from different Commissions and clans, and their perspectives are very different. Any single task grows harder as the number of people involved grows.<br>Ayato's great strength lies in his ability to handle such matters. The way he sees it, people are driven by interest. Find leverage, and the other side will cooperate.<br>Find some goal that will bring the other party around to your logic, then pacify them with a few choice platitudes for the occasion, and most problems can be resolved.<br>And when dealing with the stubborn, one merely needs to appeal to a higher power to bear — after all, what mortal could gainsay the light of heaven itself, no matter how high their status or arrogant their attitude?<br>Over time, the knowledgeable and decorous Kamisato clan head gained quite the name for himself in the Shogunate.<br>\"Hmm... this matter seems quite hard to handle. Should we ask the Yashiro Commissioner?\"<br>So people would often say.<br>However, while Ayato is indeed full of ways and means, he will not simply help at any given moment.<br>Firstly, not every task is related to the Yashiro Commission. Secondly, it is simply not worth it for the Kamisato Clan to get itself involved for the sake of others' petty profit.<br>Mostly, Ayato will simply tag along as a junior figure, teacup in hand, doing little more than smiling.<br>\"Ah, come now, Sir Nagaoka. We are all loyal servants of the Almighty Shogun. Nothing more to it. We just need to be open with each other, and I'm sure we can resolve this issue together.\"",
+                "Title": "История персонажа 2",
+                "Content": "Комиссия Ясиро отвечает за проведение ритуальных церемоний на Наруками. Культурные и развлекательные мероприятия острова она обязана проводить так, чтобы как божества, так и люди были довольны. К счастью, Аяка участвует во многих делах клана, и общение между комиссией и населением по большей части ложится на неё, что позволяет Аято сосредоточиться на государственных делах. Работать со служащими сёгуната подчас крайне непросто. Выходцы из других кланов и комиссий придерживаются самых разных позиций, а чем больше людей участвует в выполнении задания, тем сложнее оно становится. Улаживание таких проблем - конёк Аято. По его мнению, всеми движут их собственные интересы. Найди рычаги влияния на другую сторону, и она пойдёт на уступки. Большинство проблем можно решить, если найти цель, которая введёт оппонента в вашу логическую цепочку, сказать ему несколько банальностей и любезно предложить парочку незначительных услуг. А в случае с упрямцами достаточно обратиться ко влиянию свыше - никто, несмотря на их статус или высокомерие, не станет оспаривать власть небес.<br>«Хм... какое запутанное дело. Может, посоветуемся с главой комиссии Аято?» - нередко говорят в его окружении.<br>Хоть у Аято действительно найдётся множество решений для любой проблемы, оказывать помощь он не спешит. Во-первых, далеко не все дела находятся в ведении комиссии Ясиро. Во-вторых, участвовать в решении проблем ради мелкой выгоды других клану Камисато попросту невыгодно. Обычно в таких случаях Аято смиренно следует за «старшим» и только с улыбкой попивает чай.<br>«Ах, ну что вы, господин Нагаока. Все мы - верные слуги сёгуна, не более. Давайте говорить друг с другом откровенно, и мы обязательно решим этот вопрос».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Being limited by his station and work, Ayato does not often appear in public, nor does he have much time for any sort of leisurely walk. However, these obstacles cannot hinder him from learning of new and interesting things.<br>Perhaps in the morning, he might spy one of the Yae Publishing House staff poking her head around the place, seemingly here to \"report for work.\" In which case, he may as well pretend not to notice, all the better to hear what new methods she has for skipping work... and then \"accidentally\" let slip his newfound knowledge to Guuji Yae.<br>In a meeting with those old fogeys at Tenshukaku, there is no need to speak too quickly. After all, watching grown people argue till they are red in the face over petty issues is quite amusing.<br>While walking through the streets, he might suddenly consider a certain unique snack stand. Going up to the owner, he'd ask if they are selling anything new, how business is going, buy a drink or two to try... and if he finds it interesting, he'll buy a few back for the rest of the household.<br>Lately, he also lent some encouragement to the young oni who frequents Hanamizaka due to the latter's bug-fighting troubles — out of the goodness of his heart, of course. He also discovered that this crimson oni did not know what the name \"Ayato\" signified... which was fine, of course. No need to explain such things.<br>On the way home, he might pass Chinju Forest and see passers-by having tricks played on them by the bake-danuki, in which case he will point the illusion out. If the bake-danuki should hone their changeling skills further on his account, why, they should thank him for the inspiration.<br>And of course, even one so talented as Thoma might sometimes struggle to think of what to make for dinner. Such occasions are perfect for a hot pot game! After all, Ayaka always puts the most unexpected things into the pot — and how proud he is of his sister for that!<br>Yes, these things are indeed the spice of the Yashiro Commissioner's life.",
+                "Title": "История персонажа 3",
+                "Content": "Из-за ограничений, которые налагают должность и обязанности, Аято практически не появляется на людях, а времени на неспешные прогулки у него почти не бывает. Впрочем, это не мешает ему узнавать обо всём новом и интересном. Иногда во время утренних тренировок с мечом Аято видит, как, украдкой озираясь, работница издательского дома Яэ якобы по служебным вопросам слоняется у входа в комиссию. Тогда он притворится, будто ничего не видел - любопытно же, какую отговорку для своих прогулов она придумает на этот раз? - и позже ненароком обмолвится об этом Гудзи Яэ. На заседании со старцами в Тэнсюкаку следует говорить помедленнее. Всё-таки забавно видеть, как эти раскрасневшиеся старички едва ли не дерутся за мелкие выгоды. Приметив по дороге необычную лавку с закусками, Аято подойдёт к её хозяину и спросит, продаётся ли чего нового, хорошо ли идут дела, и купит на пробу напиток. А если напиток окажется действительно любопытным, то возьмёт парочку с собой, чтобы угостить домашних. А ещё в Ханамидзаку последнее время зачастил один молодой óни. У парня возникли проблемы с боевыми жуками, и Аято, чтобы вернуть ему запал, из добрых побуждений решил его приободрить. В разговоре с багровым óни выяснилось, что тот и слыхом не слыхивал, кто такой Аято. Что, само собой разумеется, хорошо. По пути домой через лес Тиндзю Аято иногда наблюдает, как бакэ-дануки разыгрывают очередного прохожего, и тогда не может не указать бедолаге на иллюзию. Ну а если благодаря ему бакэ-дануки отточат навыки превращения... что же, им должно только благодарить его. А время от времени даже талантливейший Тома не может придумать, чего бы приготовить на ужин. Такие случаи прекрасно подходят для игры в сябу-сябу! Как не гордиться находчивостью Аяки, если она всякий раз подкладывает самые неожиданные ингредиенты? Из таких мелочей и складывается досуг главы комиссии Ясиро.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Between the butler and the housekeeper, the Kamisato estate is always spick and span, inside and out... except for one location.<br>Kamisato Ayato's table is always a terrible mess after he uses it.<br>Books are strewn about, open and even dumped face-down on the table, while documents of uneven size are stacked haphazardly. The ink on the inkstone is never really properly kept, and one might even sometimes find chess pieces or cards under the table.<br>Each time the clan head gets off work, the servants always need some time to clean his study up.<br>In the process, they discovered that assorted notes are often clipped between these pages. Upon closer inspection, they are written in different hands, and their content also varies.<br>\"Clan Head, the servants have sent a new batch of flowers. I have placed them in a flower vase in a corner of the table. Please take care not to knock it over again.\"<br>\"Clan Head, a shrine maiden from the Grand Narukami Shrine came over today, saying that the Lady Guuji wishes to see you. It seems important, as it involves the requisitioning of land in Ritou. She invites you to the Shrine to discuss the details.\"<br>\"Lord Commissioner, the Momoyo flowers have not withered. The branches grow yet. Do not worry.\"<br>\"Dear Brother, I learned a new recipe while attending festivities with the Traveler. Considering that {M#he}{F#she} is from another land, do you think... that I might need to make some changes to said recipe?\"<br>\"Clan Head, the servants have been reluctant to tell you this, so allow this old lady to say it. If you wish to eat something, please leave it to our housekeeper. Also, please refrain from using the ingredients in the kitchen... How could we make you cook for yourself, after all?\"<br>Ayato's work often sees him leaving home early and returning late. As such, the people of the Kamisato Estate will communicate with him through these means.<br>This was a method that Ayato came up with himself, and this is how the Kamisato household is run, via these small notes.<br>Unfortunately, their use has seen the clan head's already messy table become messier still... Oh well, just a small sacrifice. Nothing worth writing home about.",
+                "Title": "История персонажа 4",
+                "Content": "Благодаря удвоенным усилиям дворецкого и управляющего во всём имении Камисато царит безукоризненная чистота... за исключением одного-единственного места. Камисато Аято постоянно оставляет на своём рабочем столе жуткий бардак. Книги разбросаны, некоторые лежат раскрытыми обложкой вверх, документы разных размеров кое-как сложены друг на друга, использованные тушечницы не убраны, а под столом порой можно обнаружить шахматные фигуры и карты. В отсутствие хозяина прислуга принимается за уборку, а времени на неё уходит немало. Прибираясь, они как-то обнаружили, что беспорядочные листы перемежаются с карточками. При более близком рассмотрении оказалось, что в них разным почерком написаны заметки.<br>«Господин, слуги выслали свежую партию цветов. Я поместил их в вазу на углу стола. Пожалуйста, постарайтесь не опрокинуть её опять».<br>«Господин, сегодня приходила жрица Великого храма Наруками с сообщением, что госпожа Гудзи желает видеть вас. Видимо, это важно, поскольку касается изъятия земли на Рито. Она приглашает вас обсудить подробности в святилище».<br>«Господин, цветы Момоё не завяли. Ветви продолжают расти. Не беспокойтесь».<br>«Дорогой брат! Посещая праздничные мероприятия вместе с {M#путешественником}{F#путешественницей}, я узнала новый рецепт. Учитывая, что {M#он}{F#она} из другой страны, не думаешь ли ты... что этот рецепт следовало бы несколько изменить?»<br>«Господин, слуги не осмеливаются сказать вам об этом, поэтому позвольте мне, пожилой женщине, донести до вас следующее. Если вы желаете перекусить, поручите это управляющему. Прошу вас, не используйте ингредиенты на кухне. Разве мы можем допустить, чтобы вы сами брались за готовку?»<br>Из-за большой загруженности Аято часто уходит совсем рано, а возвращается поздним вечером. Таким образом слуги имения Камисато общаются с хозяином во время его отсутствия. Использовать карточки придумал сам Аято, и можно сказать, что на них держится жизнь всего особняка. К сожалению, из-за них на столе главы клана творится ещё больший беспорядок... Впрочем, такой незначительной жертвой можно и пренебречь.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "In Inazuma, people will sometimes pray to deities by offering certain kinds of cypress leaves.<br>But as such rituals lack scale, they are often forgotten amidst the many, both large and small, that are conducted throughout the land.<br>Though some time has passed, Ayato still remembers his mother mentioning that though these cypresses are evergreen, their leaves are not needle-like.<br>Instead, they have large, crisp leaves that will not wither and fall even when new ones grow.<br>As such, it is associated with the concept of \"prosperity,\" and was often used in ancient times as ritual plating for food offerings.<br>Today, people no longer use leaves as mats upon which to spread food, but the habit of offering cypress leaves persists nonetheless.<br>Perhaps it was just a hobby of hers, or perhaps she was just well-read in general, but whatever the case, his mother always had a great deal to say about festival affairs.<br>\"Perhaps the Kamisato Clan of the Yashiro Commission were born to protect the deities.\"<br>In his younger years, Ayato had not fully agreed with this statement.<br>He believed that the Kamisato Clan was the Kamisato Clan, and that it belonged to the family's members. That was the reason for its existence, and any service to the gods was a job, a matter of circumstance.<br>But such presumptuous words could never be said out loud, and in any case, Ayato could not bear to interrupt his mother when she looked so excited.<br>No matter how long she would go on, Ayato would always sit in front of her and listen in silence, even if his legs might fall asleep in the process.<br>With the passing of years, Ayato's days would be taken up by swordsmanship and books. The one giving the \"lessons\" was now his father, and the lesson content would turn from ritual affairs to matters that the clan's successor should be concerned with.<br>His duty to the clan would be something that would occupy yet more space in Ayato's life. Nor was the Raiden Shogun just a mere symbol as she was in his childhood. Now, she was the Ogosho, the mighty defender of Inazuma's eternal peace.<br>\"The Kamisato Clan stands today because of Narukami's mercy. As such, the Clan must defend the road to Eternity, and follow the Shogun eternally.\"<br>\"This was our agreement, and it is the unchanging rule of our clan. Remember this well.\"<br>As for the specifics of what happened, Ayato had already gleaned some of them from reading their ancestral teachings. It was the Kamisato elders' failings that had resulted in the nationally-important Raiden Gokaden to suffer great loss. If not for Guuji Yae's intervention on their behalf, causing the Shogun to show them mercy, the Kamisato Clan may have joined others in falling from grace and ceasing to exist.<br>This was the grace of Her Excellency, and at the same time, it was a warning from Her servant.<br>As such, Ayato never snubbed his father's teachings. Though he still believed in protecting his clan above all else, he also understood that Inazuma was sustained by the Electro Archon's protection. Only peace in Inazuma could guarantee the longevity and prosperity of the clan.<br>No matter how things might change in Inazuma, the Kamisato Clan alone would never betray the Almighty Narukami.<br>Even if his heart said differently, he could only bury it deep beneath well-maintained appearances.<br>Just as his mother said back then—<br>\"The divinely-protected cypress will sprout new leaves from ancient branches.<br>So, too, can the camellia in the courtyard remain fragrant even in the most bitter winter.\"",
+                "Title": "История персонажа 5",
+                "Content": "Некоторые в Инадзуме молятся богам, поднося листья кипариса определённого вида. Но, теряясь среди множества больших и малых церемоний страны, эти скромные ритуалы зачастую проходят незамеченными. Даже спустя долгое время память Аято хранит слова матери о том, что, хоть этот кипарис - дерево вечнозелёное, листья его на иглы не похожи. Его крупные листья с отчётливыми прожилками не опадают, даже когда прорастают новые. Таким образом, они означают «процветание» и в давние времена служили вместилищем для подношения пищи. Ныне еду в листья не кладут, но привычка подносить листья кипариса тем не менее осталась. Было это увлечением матери, или же она просто обладала широкими познаниями, но о церемониальных действах она могла говорить часами.<br>«Возможно, клан Камисато из поколения в поколение управляет комиссией Ясиро потому, что был рождён защищать божеств».<br>Молодой Аято с этим утверждением не был вполне согласен. Он считал, что клан принадлежит самому себе, а служение богам - работа, которая есть дело преходящее. Но Аято не позволял себе выказывать подобных дерзких мыслей, особенно когда мать говорила так увлечённо. Сколь долго бы ни тянулся её рассказ, Аято всё сидел перед ней и слушал, даже если затекали ноги. Летели годы, Аято рос, а дни его стали занимать уроки фехтования и книги. Теперь «уроки» давал ему отец, а содержание их сменилось с церемоний и ритуалов на необходимые для преемника клана знания. Клановые обязанности стали ещё большей частью жизни Аято. Из зыбкого образа из далёкого детства сёгун Райдэн превратилась в настоящего бога, могущественную покровительницу вечного мира Инадзумы Наруками Огосё.<br>«Клан Камисато занимает своё положение и по сей день по милости Наруками. Из этого следует, что клан Камисато обязан защищать путь вечности и неизменно следовать за сёгуном. Таково данное обещание, и таково непреложное правило клана. Никогда не забывай этого».<br>Причину этому Аято отчасти уже знал из наставлений предков клана. Из-за их халатности серьёзно пострадали столь важные для государства Райдэн гокадэн. Если бы Гудзи Яэ не вмешалась и не попросила сёгуна о снисхождении, Камисато могла постигнуть участь других опальных кланов, которые прекратили своё существование. Это была милость её превосходительства, но и в то же время предостережение её слугам. Поэтому естественно, что Аято не пренебрегал наставлениями своего отца. Хоть он и верил, что нет ничего важнее защиты клана, он также понимал одну истину: Инадзума существует лишь благодаря покровительству Электро Архонта, и только мир в стране может гарантировать клану долгую жизнь и процветание. Как бы ситуация в Инадзуме ни сложилась, один лишь клан Камисато никогда не предаст всемогущую Наруками. Если сердце скажет иначе, оно окажется погребённым в тёмных реках глубоко под непроницаемой личиной. Как говорила когда-то мать, из старых ветвей оберегаемого богами кипариса прорастут молодые листья. Тогда и камелия в саду сохранит благоухание в суровую зиму.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Yumemiru Pen Case",
-                "Content": "Even Kamisato Ayato himself could not have expected that calligraphy practice, which he had found most boring in his youth, would eventually become a favored pastime of his.<br>He had slogged through much penmanship practice to better play the part of the Kamisato Clan's eldest son.<br>But nowadays, he transcribes a few poems from time to time to clear his mind and think in silence.<br>Of course, this also lets him seem like he is busy with official business even while idle, all the better to avoid seeing some people and doing certain things.<br>With time's passing, it became agreed among the servants waiting on him that he not only liked to play chess but was also fond of calligraphy.<br>Such talk would spread widely via word of mouth. As such, Ayato often receives excellent brushes as gifts during festivals or birthdays.<br>Some of the more speculative have even bought him exquisite and expensive quill pens from overseas.<br>Ayato has never attempted to clarify this matter, but instead had a lovely wooden case made in which he stores such stationery.<br>He has always been interested in all things new, and trying out these new pens is indeed fun.<br>Moreover, these gifts often say much about the person who sent them. Such information thus becomes one of the means by which Ayato can get a handle on them.<br>That said, though he claims to have bought this case to store stationery, there are three pens that Ayato has never placed inside it.<br>One of them, slim and well-crafted, is placed on his desk. It shows signs of some wear and tear, but it writes well, and is used for writing petitions.<br>The second is stored in a drawer at the bottom, its fine tip having seen much loving use in the past when Ayato was practicing calligraphy. Its beginner-friendly nature also saw it borrowed quite often by Thoma and Ayaka back in the day.<br>As for the third, it is stored deep within a wooden cabinet used to store antiques, sealed within a silk bag. Excellent of make and design, it was presented to him by his mother during his adulthood ceremony.",
+                "Title": "Футляр из юмэмиру",
+                "Content": "Камисато Аято и сам не подозревал, что каллиграфия, которую он в юности считал ужасно скучной, однажды станет его излюбленным досугом. В прошлом он упорно трудился в чистописании, чтобы сделать свой почерк достойным наследника клана. Теперь же он время от времени переписывает стихотворения, чтобы очистить разум и подумать в тишине. Также в свободное время это помогает Аято выглядеть занятым, когда возникает надобность кого-нибудь принять или что-то выполнить, но делать этого не хочется. Со временем слуги, которые обеспечивали его повседневные нужды, дружно заключили, что хозяину нравятся не только шахматы, но и каллиграфия. Молва об этом разошлась по всей Инадзуме, и после этого уже ни один праздник или день рождения не проходил без того, чтобы Аято не преподнесли отличных кистей в подарок. Особо предприимчивые особы даже осуществляют поездки в другие государства с тем, чтобы привезти Аято изысканные и дорогие перья. Аято не пытался выяснить, почему так происходит, а просто заказал деревянный футляр тонкой работы, где и стал хранить все подобные канцелярские принадлежности. Кроме того, такие вещи нередко могут рассказать многое о дарящих, помогая Аято получить влияние над ними. Хоть Аято и говорит, что купил этот футляр для хранения писчих принадлежностей, есть три особенные кисти, которые он никогда в него не складывал. Первая - мастерски изготовленная тонкая кисть, которая обычно лежит у него на столе. Она уже несколько изношена, но писать ею легко и приятно. Ею, как правило, пишутся официальные документы. Вторая, с истончившимся кончиком, хранится в нижнем ящике. Аято любил использовать её, когда упражнялся в каллиграфии. Она хорошо подходит для новичков в искусстве красивого письма, и поэтому её часто одалживают Тома и Аяка. Ну а третья заботливо уложена в шёлковый мешочек и спрятана глубоко в недрах шкафчика с антиквариатом. Эту искусно выполненную из великолепных материалов кисть подарила Аято мать в день его церемонии совершеннолетия.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "One night, many years ago, Ayato's gravely-ill father summoned him into his presence.<br>That night, his father seemed a little different from the illness-weathered figure he had become. His expression was solemn, and yet the concern in his eyes was all too clear.<br>Forcing himself to stay alert, he asked Ayato: was his training done? Had he eaten enough for dinner? How was his swordsmanship progressing?<br>As Ayato replied, his father nodded with a smile, seemingly satisfied. Yet, his expression would quickly darken, as if there was something he wanted to, but could not say.<br>After much hesitation, and under his wife's melancholic gaze, his father would finally speak, his voice heavy:<br>\"Ayato... Remember, no matter what happens to the Kamisato Clan in the future, you are our eldest son, Ayaka's elder brother... A successor the Kamisato Clan is proud to have.\"<br>After reminding his father to rest well, Ayato would take leave of his parents and return to his bedroom.<br>The moment he opened the door, he saw the shining Vision lying on his desk.<br>Ayato had heard since he was young that Visions are signs of the gods' favor, born of human wishes.<br>Since his youth, he had longed to become the family's pillar, not for any great work, but to ensure that the clan would prosper, and to protect them.<br>That this Vision should appear now... meant that, perhaps, the time had come for him to take up this burden.<br>So thinking, Ayato did not call for the servants to light the lamps. Instead, he merely sat down beside the table.<br>Many things flowed through his mind then like a tide:<br>His father was gravely ill, and his mother was also unwell. The clan was leaderless, and its competitors eyed its position and power hungrily, as they had for some time now.<br>His sister was still young, and he had to ensure that she grew up safely. The Shogunate courts were like a sea full of hidden reefs. One had to tread most carefully there...<br>They could not let go of the Shuumatsuban, command over which had passed down through the family for generations. As for the servants, some few might still be trusted should the Kamisato Clan's strength wane...<br>And as for Thoma, who had come from a different land, though he was a friend and useful ally both, would he consider other options should the Kamisato Clan truly fall?<br>These scattered thoughts would gradually straighten themselves out in Ayato's mind, and at their center was his still-unchanged conviction—<br>He would use any means at his disposal to secure the safety of his family and its future. Obstacles to that goal would be cleared away, no matter the cost.<br>That night, the Vision was the only light that accompanied him.<br>And when the first light of the next dawn alighted upon the desk, the young heir was already prepared to face the world.",
+                "Title": "Глаз Бога",
+                "Content": "Одной ночью много лет назад прикованный к постели отец призвал Аято к себе. Что-то переменилось в его изнурённом болезнью, усталом лице: оно приняло торжественное выражение, но глаза смотрели с едва скрываемым беспокойством. Превозмогая слабость, он спросил Аято, закончил ли он на сегодня тренировки, хорошо ли поужинал, преуспел ли в фехтовании... Аято по очереди отвечал на вопросы, а отец со слабой улыбкой удовлетворённо кивал, но вдруг опять помрачнел, будто хотел что-то сказать, но не мог. Он долго колебался, но, увидев в глазах жены тоску, наконец тяжело молвил:<br>«Аято... Помни, что бы с кланом Камисато ни случилось, ты наш старший сын, старший брат Аяки... и преемник, которым можно гордиться».<br>Попросив отца побольше отдыхать, он поклонился родителям и направился в свою спальню. Стоило ему открыть дверь, как он увидел на столе светящийся Глаз Бога. Аято с детства знал, что они означают благосклонность богов, родившуюся из желаний людей. Ещё с малых лет он жаждал стать опорой своей семьи, но не для великих свершений, а ради процветания и защиты клана. А появление Глаза Бога в такие времена могло значить... что время взять на себя ответственность уже пришло. Размышляя об этом, Аято не стал звать слуг зажечь лампы, а просто сел за стол. Мысли о нынешнем положении дел хлынули бурным потоком: отец тяжело болен, здоровье матери пошатнулось, клан остался без главы, а соперники уже давно зарятся на его власть и положение. Сестра ещё мала, и необходимо сделать всё, чтобы она росла в безопасности. Правящие круги сёгуната подобны полному рифами морю, где нужно всегда быть настороже... Терять Сюмацубан, которым они управляли многие поколения, было непозволительно. Что же касается слуг, то скольким можно будет доверять, когда клан Камисато потеряет своё могущество?.. И Тома. Хоть он и был другом и полезным союзником, он чужеземец, и после падения клана у него могут возникнуть другие планы... Постепенно этот водоворот мыслей пришёл в порядок, выстроившись вокруг неизменного убеждения Аято: он использует все доступные средства ради безопасности и будущего клана. Любой, кто встанет на пути, будет устранён любой ценой. В ту ночь комнату Аято освещал только Глаз Бога. Когда на стол упали первые лучи рассвета, молодой преемник был готов ко всему.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Greetings. Ayaka has mentioned you on numerous occasions — alas, my schedule has been rather busier than anticipated recently, which belated our first meeting until today. Kamisato Ayato, head of the Kamisato Clan. Delighted to make your acquaintance.",
+                "Title": "Привет...",
+                "Content": "Здравствуй. Аяка несколько раз упоминала о тебе. Увы, в последнее время мой график был несколько более загруженным, чем обычно, из-за чего наша первая встреча состоялась лишь сегодня. Камисато Аято, глава клана Камисато. Рад с тобой познакомиться.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Spoiled",
-                "Content": "I'm sure I've forgotten something... Not to worry, I'll simply send someone to fetch it. As soon as I remember what it was.",
+                "Title": "Поболтаем: Избалованность",
+                "Content": "Кажется, я что-то забыл... Ничего страшного, пошлю кого-нибудь. Только сначала вспомню, за чем именно.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Reel Them In",
-                "Content": "Everything's in place, and they've taken the bait... Yes. Now to start reeling them in...",
+                "Title": "Поболтаем: Подсечка",
+                "Content": "Всё готово, они заглотили наживку... Да. Теперь пора подсекать...",
                 "Tips": []
             },
             {
-                "Title": "Chat: Perverse Pleasure",
-                "Content": "I have to stifle a smile every time I remember the look on my retainers' faces when I informed them of my plans today... Panic-stricken, but unable to muster the courage to say anything in opposition, hehe. Yes, this was a fine idea.",
+                "Title": "Поболтаем: Сомнительные удовольствия",
+                "Content": "Мне приходится сдерживать улыбку при воспоминании о выражении лиц моих слуг, когда я сообщил им о своих планах на сегодня... Они охвачены паникой, но при этом не в силах набраться храбрости, чтобы возразить мне, хе-хе. Да, это была прекрасная идея.",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Let's take shelter for the time being. Don't worry, one of my people will be here with umbrellas momentarily.",
+                "Title": "Когда идёт дождь...",
+                "Content": "Давай укроемся от дождя. Не волнуйся, кто-нибудь из моих слуг сейчас принесёт зонты.",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Ayaka was always scared of thunder as a child — until one day, mother told her that the sound of thunder is the voice of the Almighty Shogun. After that, she would start focusing intensely every time she heard the sound of thunder, as if by concentrating hard enough, she'd be able to hear exactly what Her Excellency was saying.",
+                "Title": "Когда гремит гром...",
+                "Content": "В детстве Аяка боялась грома, пока однажды мать не сказала ей, что звук грома - это голос Наруками Огосё. После этого она начинала усиленно вслушиваться каждый раз, когда звучали раскаты грома. Как будто, если бы она сосредоточилась достаточно сильно, то смогла бы услышать, что говорит её превосходительство.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "When It Snows",
-                "Content": "This view reminds me of another time it snowed... that was a long time ago.",
+                "Title": "Когда идёт снег...",
+                "Content": "Этот вид напоминает мне о другом дне, когда шёл снег... Но это было очень давно.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Opportunities to bask in the sunlight like this are few and far between.",
+                "Title": "Когда светит солнце...",
+                "Content": "Редко выпадает подобная возможность погреться на солнышке.",
                 "Tips": []
             },
             {
-                "Title": "When It's Windy",
-                "Content": "Sometimes, what appears at first to be nothing but a passing breeze can ultimately be that which alters the course of events... Hehe.",
+                "Title": "Когда дует ветер...",
+                "Content": "Порой то, что на первый взгляд кажется всего лишь мимолётным дуновением ветерка, в конечном счёте может изменить ход событий... Хе-хе.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Most people hunker down against a strong headwind. Only a few people know how to utilize it to their advantage.",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Большинство людей пригибаются при сильном встречном ветре. Лишь немногие знают, как использовать это в своих интересах.",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Good morning. A little sword practice while the day is young is good for the body and mind. I tend to avoid having anything scheduled during these hours... What do you say? Fancy crossing blades with me?",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро. Небольшая тренировка с мечом в начале дня полезна для тела и ума. Я стараюсь ничего не планировать на утренние часы... Что скажешь? Хочешь скрестить со мной клинки?",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "If there's anything in particular you'd like for lunch, just let one of my staff know in advance. As my honored guest, I'm sure they will do their utmost to accommodate you.",
+                "Title": "Добрый день...",
+                "Content": "Если хочешь на обед что-то конкретное, просто дай знать моим слугам. Они сделают всё, что ты попросишь, ты ведь мой почётный гость.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Given the hour of your call, perhaps you might stay for dinner?",
+                "Title": "Добрый вечер...",
+                "Content": "Раз уж ты {M#пришёл}{F#пришла} ко мне так поздно, может, останешься на ужин?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Good Night",
-                "Content": "Ready to retire for the night, are we? Yes, go on then, you are excused. I'm not tired yet, so... Oh, it's you? Um, I have a few things to attend to. You should go and get some sleep.",
+                "Title": "Спокойной ночи...",
+                "Content": "Пора спать? Тогда идите, вы свободны. Я ещё не устал, так что... А, это ты? Мне нужно закончить ещё кое-какие дела. А вот тебе следует хорошенько поспать.",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayato: Price to Pay",
-                "Content": "Everything comes at a cost. And if you aspire to things that most could never dream of, then naturally, there will be an unimaginable price to pay.",
+                "Title": "О Камисато Аято: Цена",
+                "Content": "За всё приходится платить. И если ты стремишься к вещам, о которых большинство даже никогда и не мечтало, то, естественно, придётся заплатить невообразимую цену.",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayato: Methodology",
-                "Content": "I'm no stickler for doing things in a certain way. Whatever method you use, the important thing is that it delivers acceptable results.",
+                "Title": "О Камисато Аято: Методы",
+                "Content": "Я не сторонник того, чтобы делать что-то определённым образом. Какой бы метод ты ни использовал, важно, чтобы результаты были приемлемыми.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Most Entertaining",
-                "Content": "Hehe, I heard about the little job you pulled at the Tenryou Commission. Most entertaining... It takes a special kind of person to get old man Kujou riled up enough to start tearing his hair out. Ahh... Oh, to have been a fly on the wall.",
+                "Title": "О нас: Веселье",
+                "Content": "Хе-хе, я слышал, что ты натворил{F#а} в комиссии Тэнрё. Как же весело... Нужно быть особенным человеком, чтобы заставить старину Кудзё рвать на себе волосы от гнева. Ах, если бы только я мог увидеть это собственными глазами.",
                 "Tips": [
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Us: Trust",
-                "Content": "Trusting another person isn't easy, especially for someone of high status. Place your trust in the wrong person, and it can quite literally cost you your life. But you have placed your trust in me, and of course I will not let you down.",
+                "Title": "О нас: Доверие",
+                "Content": "Доверять другому человеку нелегко, особенно человеку с высоким статусом. Доверься не тому, и это может в буквальном смысле стоить тебе жизни. Но ты {M#доверился}{F#доверилась} мне, и, конечно же, я тебя не подведу.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "A Vision is an eminently useful tool, so it only makes sense to put it to good use. Also, I like to think it's happiest in my possession because it has the chance to shine away in all its glory.",
+                "Title": "Глаз Бога...",
+                "Content": "Раз уж есть такой полезный инструмент, как Глаз Бога, то почему бы не использовать его для дела. Я надеюсь, что он засияет в моих руках.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "If you throw fallen flowers onto the stove, the searing heat infuses them with one final spark of vitality, and for a brief moment, they radiate a more glorious glow than the flames themselves... it was a short life they lived, but it was by no means a wasted one.",
+                "Title": "Давай поделимся...",
+                "Content": "Если бросить опавшие цветы в пламя, обжигающий жар наполнит их последней искрой жизненной силы, и на короткое мгновение они вспыхнут великолепным сиянием, которое ярче, чем сам огонь... Они прожили короткую жизнь, но она не была потрачена впустую.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "When it comes to pets... Mm, yes, I'm definitely more of a dog person myself. Cats are very independent, which has its merits, but you'll only find obedience in dogs. They'll do whatever you tell them to. Hehe, what can I say — I suppose I find loyalty to be quite an attractive quality.",
+                "Title": "Интересные вещи...",
+                "Content": "Если говорить о домашних животных... Мм, да, я определённо больше люблю собак. Кошки очень независимы, в чём тоже есть своё очарование, но беспрекословное послушание есть только у собак. Они сделают всё, что ты им скажешь. Хе-хе, полагаю, я нахожу лояльность довольно привлекательным качеством.",
                 "Tips": []
             },
             {
-                "Title": "About Kamisato Ayaka",
-                "Content": "I am confident in Ayaka's abilities. But I want her to be able to hold on to her innocence. She shouldn't have to get personally involved in power struggles, or confront the darker side of life head-on. As her older brother, it's my job to shield her from all of that... Heh, just... between the two of us, of course. Sorry, that got a little more private a little more quickly than I'd intended.",
+                "Title": "О Камисато Аяке...",
+                "Content": "Я уверен в способностях Аяки. Но я хочу, чтобы она смогла сохранить свою невинность. Ей не следовало лично участвовать в борьбе за власть или сталкиваться лицом к лицу с тёмной стороной жизни. Я её старший брат, и моя задача - защищать её от всего этого... Хех, просто... Пусть это будет только между нами двумя. Извини, разговор стал слишком личный.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Thoma",
-                "Content": "There is no doubt in my mind about Thoma's loyalty to the Kamisato Clan. A long time ago, partly to see where he stood, I advised him that he would be better off leaving if he didn't want to get drawn into the never-ending disputes that plague public life. Still, he chose to stay, and in all the time he's been with us, he's spared me much worry. There are very few people I trust completely these days, but Thoma is one of them.",
+                "Title": "О Томе...",
+                "Content": "У меня нет никаких сомнений в преданности Томы клану Камисато. Давным-давно, отчасти для того, чтобы испытать его, я посоветовал ему уйти, если он не хочет быть втянутым в бесконечные споры, которые мешают общественной жизни. Тем не менее, он решил остаться, и за всё то время, что он с нами, он избавил меня от многих забот. Я могу полностью довериться немногому числу людей, но Тома - один из них.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Sayu",
-                "Content": "She looks awfully idle the majority of the time, and yet when it counts, she always rises to the occasion and provides indispensable assistance. Of course, you'd know far more about that than me, wouldn't you?",
+                "Title": "О Саю...",
+                "Content": "Большую часть времени она кажется ужасно ленивой, но в нужный момент она всегда приходит на помощь. Думаю, ты знаешь об этом даже больше, чем я.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yoimiya",
-                "Content": "Ah, the fireworks store owner. Yes, a most... spirited young lady. The Kamisato Clan is on rather close terms with her. She is around the same age as Ayaka, and the two get along very well. I trust her direct and outspoken disposition won't lead Ayaka astray. Ayaka has always been staunchly true to herself, ever since she was a young child.",
+                "Title": "О Ёимии...",
+                "Content": "А, владелица магазина фейерверков. Да, очень... энергичная молодая девушка. Она примерно того же возраста, что и Аяка, и они очень хорошо ладят. Её прямота и откровенный характер не смогут сбить Аяку с истинного пути. Аяка с детства всегда была непоколебимо верна себе.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About the Raiden Shogun",
-                "Content": "The cost of pursuing eternity has been great for the Almighty Shogun... and for all of Inazuma. These wounds will take time to heal, and as someone with a mediating role to play in the political process, I will be sure to fulfill that which is required of me.",
+                "Title": "О сёгуне Райдэн...",
+                "Content": "Цена стремления к Вечности дорого обошлась и всемогущему сёгуну, и всей Инадзуме. Для заживления этих ран понадобится время, и как человек, играющий посредническую роль в политическом процессе, я обязательно выполню то, что от меня требуется.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"Omnipresence Over Mortals\""
                 ]
             },
             {
-                "Title": "About Yae Miko",
-                "Content": "Lady Guuji has been kind to us in the Kamisato Clan, but she has never quite taken to me personally. I trust you'll have heard the way she refers to me... \"the Yashiro rascal\" and other such flattering monikers. We run into each other semi-regularly, given the overlap in our work, and despite whatever private thoughts we each may have, our working relationship is quite a harmonious one. I have no great objection to this state of affairs — working with intelligent people always makes things highly efficient. In any case... However objectionable she might find me, she would be forced to admit that without me, she would have no one to help execute her weird and wonderful ideas.",
+                "Title": "О Яэ Мико...",
+                "Content": "Госпожа Гудзи всегда была добра к клану Камисато, но она никогда мне не симпатизировала. Наверняка ты слышал{F#а}, как она меня называет... «негодяй из Ясиро» и другие не менее «лестные» прозвища. Из-за занятости мы редко сталкиваемся, и, в отличие от личных отношений, наши рабочие отношения вполне гармоничны. Я не против, работать с умными людьми всегда намного эффективнее. К тому же, с какой неприязнью она бы ко мне ни относилась, она вынуждена признать, что только я могу помочь воплотить её «замечательные» идеи.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kujou Sara",
-                "Content": "Old man Kujou capitalized on a golden opportunity to create a most formidable weapon indeed. The only flaw in his plan being, he is now no longer able to wield the weapon of his creation.",
+                "Title": "О Кудзё Саре...",
+                "Content": "Старик Кудзё сумел создать самое грозное оружие. Только он просчитался и теперь не может владеть собственным клинком.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Kaedehara Kazuha",
-                "Content": "Once upon a time, the Kaedehara Clan was a subordinate branch of the Kamisato Clan. My forebears may have failed to save his family from decline, but even today I have a duty to support him. Now, naturally, there is nothing I can do to restore his clan's former fortunes. But as for helping him avoid arrest by the Tenryou Commission, that is well within my capabilities...",
+                "Title": "О Кадзухе...",
+                "Content": "Когда-то давно клан Каэдэхара подчинялся клану Камисато. Мои предки, возможно, и не смогли спасти его семью от упадка, но даже сегодня я обязан поддерживать его. Теперь, естественно, я уже не смогу восстановить былое благосостояние его клана. Но вот помочь избежать ареста комиссией Тэнрё вполне мне по силам...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Arataki Itto",
-                "Content": "Now he's an interesting case. Pitting docile Onikabuto against each other in battle... heh, that's a first... I was only speaking in polite platitudes when I gave him that little pep talk, but to my surprise he started calling me \"bro\"... To this day, he calls me \"my bro Ayato\" without the faintest idea of my true identity. It's quite alright by me, though, I have nothing against his... unique character.",
+                "Title": "Об Аратаки Итто...",
+                "Content": "А вот он довольно интересный. Идея устраивать бои послушных оникабуто довольно... Я сказал всего лишь пару вежливых банальностей, когда произносил небольшую ободряющую речь, но, к моему удивлению, он начал называть меня «братан»... По сей день он зовёт меня «братан Аято», не имея ни малейшего представления о том, какой я на самом деле. Впрочем, меня это вполне устраивает, я ничего не имею против его... эксцентричности.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang",
-                "Content": "I have heard a thing or two about how Her Eminence, the Tianquan operates. On the subject, I also happen to have a limited-edition copy of Liyue Millennial, if you're interested? What do you say, shall I have someone fetch it, so we can play a game?",
+                "Title": "О Нин Гуан...",
+                "Content": "Я кое-что слышал о методах госпожи Воле Небес. Кстати, у меня тут есть экземпляр ограниченного тиража «Тысяча лет в Ли Юэ». Тебе интересно? Я могу послать кого-нибудь за ним, чтобы мы могли сыграть.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kamisato Ayato: I",
-                "Content": "You want to know about me? Hmm. Things aren't always a case of the more you know, the better. Plenty of proverbs to corroborate that, as I'm sure you're aware. Maybe we'll have the chance to talk more next time.",
+                "Title": "Узнать больше о Камисато Аято I",
+                "Content": "Хочешь знать обо мне больше? Хм. Не всегда бывает так, что чем больше ты знаешь, тем лучше. Это подтверждает множество поговорок. Может, обсудим подробнее в следующий раз.",
                 "Tips": []
             },
             {
-                "Title": "More About Kamisato Ayato: II",
-                "Content": "Strange tastes, you say...? You seem to misunderstand me. Let me be quite clear: Most of the time, I simply enjoy watching people's facial contortions when they're put in an awkward position. Watching them squirm, you might say. Is that so strange? I would have thought you tease your little friend here on a regular basis for precisely that purpose, no?",
+                "Title": "Узнать больше о Камисато Аято II",
+                "Content": "Странные пристрастия, говоришь?.. Кажется, ты меня неверно понял{F#а}. Позволь объяснить: мне всего лишь нравится смотреть, как искажаются лица людей, попавших в неловкое положение. Как их кривит от смущения. Разве это странно? Разве ты не дразнишь подобным образом свою летающую подружку?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Kamisato Ayato: III",
-                "Content": "The Tri-Commission may appear calm and well-run, but I can assure you it is quite tumultuous beneath the placid surface. There is no pleasure to be had in mixing with the powers that be. I shall spare you the details. Just know that... I have never done anything to dishonor the Kamisato Clan. Neither in the past, when I was working to bring stability to our clan, nor here in the present, where I am working for the sake of all of Inazuma.",
+                "Title": "Узнать больше о Камисато Аято III",
+                "Content": "Со стороны может казаться, что Трикомиссией просто управлять, но могу заверить тебя, под спокойной поверхностью скрывается настоящая буря. Нет никакого удовольствия в общении с сильными мира сего. Избавлю тебя от подробностей. Просто знай... Я никогда не делал ничего, что могло бы опозорить клан Камисато. Ни в прошлом, когда я пытался обеспечить стабильность клана, ни в настоящем, когда я работаю на благо всей Инадзумы.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Kamisato Ayato: IV",
-                "Content": "You want to know about the Shuumatsuban? I suppose there's no harm in divulging a detail or two to you. It's a secret unit that reports directly to the head of the Kamisato Clan. Accordingly, after my father passed, it came to me. There are certain situations I cannot directly involve myself in, and in these cases, being able to rely on the Shuumatsuban is often instrumental in achieving a resolution. Most of its members are orphans whom we take in and raise from a young age. This way, loyalty is guaranteed to the greatest extent possible, and we are spared a great deal of worry.",
+                "Title": "Узнать больше о Камисато Аято IV",
+                "Content": "Хочешь узнать больше о Сюмацубан? Полагаю, я могу раскрыть тебе пару деталей. Это секретное подразделение, которое подчиняется непосредственно главе клана Камисато. Соответственно, после смерти моего отца оно перешло ко мне. Бывают ситуации, когда я не могу вмешиваться напрямую, и тогда я полагаюсь на Сюмацубан. Большинство его членов - сироты, которых мы воспитываем с раннего возраста. Таким образом, их преданность нам невероятна, и мы избавлены от лишних волнений.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Kamisato Ayato: V",
-                "Content": "Do I have other tricks up my sleeve beyond the Shuumatsuban? Well, naturally. If even the cunning bunny burrows thrice, then what of the cunning human? But anyway, I've shared enough of my secrets. I think it's time I heard your story. Oh, and... you can spare the part about traveling in Teyvat. Tell me about before that.",
+                "Title": "Узнать больше о Камисато Аято V",
+                "Content": "Есть ли у меня в рукаве другие козыри, помимо Сюмацубан? Ну конечно. Если даже у хитрого зайца есть три норы, то что уж говорить о хитрых людях? Но я уже достаточно поделился секретами. Думаю, настало время мне узнать твои. Да, кстати... можешь не рассказывать о путешествии по Тейвату. Расскажи мне о том, что было до этого.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Kamisato Ayato's Hobbies",
-                "Content": "Hobbies... I had one or two as a child, but these days most of my time is taken up by my official duties, so they don't count... Hmm? Some people treat work as a hobby, you say? Goodness me. How very... exceptional.",
+                "Title": "Хобби Камисато Аято...",
+                "Content": "Хобби... В детстве у меня была парочка, но сейчас большую часть моего времени занимают служебные обязанности, поэтому они не считаются... Хм? Говоришь, некоторые относятся к работе как к хобби? С ума сойти. Как... необычно.",
                 "Tips": []
             },
             {
-                "Title": "Kamisato Ayato's Troubles",
-                "Content": "Troubles? Whenever something's troubling me, it must be dealt with swiftly and comprehensively. And whenever someone is troubling me... Hehe...",
+                "Title": "Беспокойство Камисато Аято...",
+                "Content": "Беспокойства? Всякий раз, когда меня что-то беспокоит, я быстро с этим разбираюсь. Если меня беспокоит человек... Хе-хе...",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food: Personal Preference",
-                "Content": "Variety is the spice of life. In that sense, the Milk Tea Medley they started serving over in Hanamizaka recently isn't half bad. You should try it sometime. Other than that... I don't have any particular preferences when it comes to the food I eat on a daily basis. I have dedicated staff to arrange my daily meal plan, and whatever they serve, I eat.",
+                "Title": "Любимая еда: Личные предпочтения",
+                "Content": "Новизна вносит разнообразие в скучную повседневность. Новый чай с молоком, который продают в Ханамидзаке, не так уж и плох. Тебе стоит попробовать. А так... У меня нет особых предпочтений в ежедневной пище. Мои слуги занимаются моим питанием, и всё, что они подают, я ем.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food: Trying New Things",
-                "Content": "You couldn't perchance tell me your own tastes, could you? ...Ah, I see. Okay, I've made a note of that. Now I know what to say the next time I get asked about it.",
+                "Title": "Любимая еда: Пробуя новое",
+                "Content": "Ты не мог{F#ла} бы рассказать мне о своих вкусах? ...Понятно. Хорошо, я запомнил. Теперь я знаю, что ответить в следующий раз.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "Hmm... it looks like I mixed up my salt and my sugar. Savory Mizu Manjuu. Yes, this can work. I'll give them to Thoma.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Хм... Кажется, я перепутал соль и сахар. Солёный мидзу мандзю... Да, пожалуй, отдам его Томе.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Very novel indeed. Haha, it meets my requirements perfectly...",
+                "Title": "Подарок I",
+                "Content": "Действительно очень необычно. Ха-ха, это полностью соответствует моим требованиям...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "I see. So this is your take on this dish...",
+                "Title": "Подарок II",
+                "Content": "Ясно. Так вот как ты видишь это блюдо...",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Here's a suggestion: Try using this dish in the hot pot game next time you play.",
+                "Title": "Подарок III",
+                "Content": "Дам тебе совет: попробуй использовать это блюдо при следующей игре в сябу-сябу.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Happy Birthday! Now, how would you like to be Yashiro Commissioner for a day, hmm? All the work has been handled already, so you can focus on simply enjoying the feeling of having an enormous amount of executive power at your fingertips. Don't worry, the retainers won't dare question it, I'll be with you the entire time, hehe.",
+                "Title": "День рождения...",
+                "Content": "С днём рождения! Не хочешь стать на денёк главой комиссии Ясиро? Вся работа уже сделана, так что можешь просто наслаждаться огромной властью. Не волнуйся, слуги не станут задавать вопросов, я буду с тобой всё время, хе-хе.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "Did I just grow more competent? Goodness, how marvelous...",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Я стал сильнее? Архонты, как чудесно...",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "At the end of the day, power is only a source of comfort when it is concentrated in one's own hands.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "В конце концов, власть является источником комфорта только тогда, когда она сосредоточена в твоих собственных руках.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Hehe, I'm sure certain people are starting to grow rather nervous right about now...",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Хе-хе, уверен, некоторые уже начинают нервничать.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I've had very few chances to kick back and put my feet up since taking over leadership of the clan. But things have felt curiously different since having you around. Hmm... Yes, it feels rather like basking in the sun.",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Я почти не отдыхаю с тех пор, как стал главой клана. Но когда ты рядом, всё по-другому. Хм... Да, будто на солнышке греешься.",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Be still.",
+                "Title": "Элементальный навык I",
+                "Content": "Спокойно.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Cascade.",
+                "Title": "Элементальный навык II",
+                "Content": "Водопад.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Mind the deluge.",
+                "Title": "Взрыв стихии I",
+                "Content": "Осторожно, потоп.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Hmph... The depths beckon.",
+                "Title": "Взрыв стихии II",
+                "Content": "Хм.. Глубины манят.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Kamisato Art: Suiyuu!",
+                "Title": "Взрыв стихии III",
+                "Content": "Искусство Камисато... Суйю!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "All yours, should you have any use for them.",
+                "Title": "Открытие сундука I",
+                "Content": "Если это полезно, то я возьму.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Oh... so you collect these?",
+                "Title": "Открытие сундука II",
+                "Content": "О... Так ты это собираешь?",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Mm, yes, very nice.",
+                "Title": "Открытие сундука III",
+                "Content": "Мм, да, здорово.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "This is getting interesting...",
+                "Title": "Низкий уровень HP I",
+                "Content": "Становится интереснее...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Alright. Time to get serious.",
+                "Title": "Низкий уровень HP II",
+                "Content": "Ладно, теперь серьёзно.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "One of us has to go.",
+                "Title": "Низкий уровень HP III",
+                "Content": "Один из нас падёт.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Time to withdraw.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Пора выходить.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Pace yourself before you erase yourself.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Больше никакого авантюризма.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "But the plan... was watertight...",
+                "Title": "Без сознания I",
+                "Content": "Но план... был безупречным...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "I'm feeling a little washed-out...",
+                "Title": "Без сознания II",
+                "Content": "Счастье не вечно...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Such is life...",
+                "Title": "Без сознания III",
+                "Content": "Такова жизнь...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "That's far enough.",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Достаточно.",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "I may have overestimated myself...",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Возможно, я переоценил себя...",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "What's that? Join you for a walk? Why not.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Что такое? Хочешь прогуляться вместе? Почему бы и нет.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Very well, I shall put my official duties to one side for the moment.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Хорошо, я отложу свои официальные обязанности в сторону.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Hmm... Well, this ought to be entertaining.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Ха... Должно быть весело.",
                 "Tips": []
             }
         ]
@@ -469,8 +469,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Silk Splendor",
-                "Desc": "Kamisato Ayato's outfit. The kimono itself is made using uncommon fabrics, and its patterning recalls a mountain spring, giving off a feeling of calm and stability that matches its wearer.",
+                "Name": "Шёлковое великолепие",
+                "Desc": "Костюм Камисато Аято. Кимоно сшито из редкой ткани, а рисунок на нём напоминает горный источник, такой же спокойный и торжественный, как и владелец костюма.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -478,9 +478,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108387,
             "JD": 108299,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Shield Strength by 35% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Kamisato Ayato's specialty. The arrangement is exquisite and elegant, much like the manner in which Ayato handles all his affairs. Any more, and it would have been excessive. Any less, and it would have proved a sight squandered. As you sample the dish, you find that its flavor is identical to that of Uyuu Restaurant's — amazing. But as you reach your chopsticks for that crystalline camellia, Ayato stops you... \"That was something I made during sword practice. It's just a decoration.\"",
+            "Name": "<b>Изящная безмятежность</b>",
+            "Eff": "Увеличивает прочность щита всех членов отряда на 35% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Камисато Аято. Та элегантность, с которой Аято ведёт дела, не обошла и это блюдо. Будь в нём одним ингредиентом больше, оно было бы переполненным, а одним меньше - скудным. Распробовав его, вы изумляетесь, насколько оно походит на блюда ресторана «Призрачная беседка»... Вы собираетесь подхватить палочками сверкающий цветок камелии, но Аято останавливает вас... «Я срезал этот цветок, когда упражнялся с мечом. Он всего лишь украшение».",
             "Recipe": {
                 "100093": 4,
                 "101211": 2,
@@ -489,8 +489,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>The camellia alights upon the mirrored pond, sending ripples throughout the water.",
+            "Name": "<b>Лёгкая зыбь</b>",
+            "Desc": "Именная карта.<br>Лёгкой зыбью откликнулся пруд, когда на зеркальную гладь опустилась камелия.",
             "Pic": "UI_NameCardPic_Ayato_P"
         }
     }

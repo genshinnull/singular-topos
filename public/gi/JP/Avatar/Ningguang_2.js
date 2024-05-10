@@ -4,496 +4,496 @@ var _AvatarFetterConfig_ = {
     "27": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "The \"Liyue Qixing\" controls all of the commerce that takes place in Liyue Harbor. Its highly-revered position is also coveted by many. Their primary ruling is to play things safe and keep a low profile.<br>The \"Tianquan\" of the Qixing, Ningguang, is the only exception. <br>She is seen as an excellent merchant in the eyes of her rivals, a friendly elder sister to kids, a socialite at the banquets of Yujing Terrace, and a connoisseur of desserts... Ningguang is the talk of the town, and everyone seems to know everything about her. However, they all seem to tell a different story of Ningguang, with great discrepancies between the versions.<br>Still, if there's one thing all the rumors about her agree on, it's that Ningguang is someone truly extraordinary.",
+                "Title": "キャラクター詳細",
+                "Content": "「璃月七星」は璃月港のビジネスを管理している。高い位置にいると、自ずと狙いの的になることが多い。そのため、何事も慎重であるべきというのは彼らの共通認識であり、顔を晒すのは彼らが好むやり方ではない。<br>しかし、七星の中の「天権」星 · 凝光は唯一の例外である。<br>凄腕の商人、優しいお姉さん、玉京台の宴会で見かける美女、スイーツ業界一のコメンテーター…凝光の話になると、誰もが彼女について語れるが、話の内容はどれも異なっている。<br>ただ「凝光様はすごい人」ということだけが、どの話にも見受けられる共通点である。",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Up above Liyue Harbor, there is a floating palace held up by Plaustrite. It is known as the \"Jade Chamber,\" and it belongs to Ningguang.<br>On a clear day, one can see almost all of Liyue Harbor from the decks outside the palace gates.<br>Whenever Ningguang has important business matters to handle, she invariably comes to this floating palace. She strictly forbids anyone from accessing the premises except for her three trusted confidants. Her confidants sort through the relevant information, summarize it and hang the summaries on the wall, while Ningguang rests against the railings, enjoying the view of Liyue and quietly mulling everything over.<br>She is certain to arrive at the perfect solution before her confidants have finished adding everything to the wall. Once she has made her decision she shreds everything and throws it out of the window, creating something of a snowstorm of paper.<br>The handwriting on the shredded pieces of paper stands out like ink in the snow to all of the merchants in Liyue Harbor.<br>For they know that whenever Ningguang's shredded snow falls, a huge change is about to descend on the business community.",
+                "Title": "キャラクターストーリー1",
+                "Content": "璃月港の上空には、浮石で駆動する空中宮殿が浮いている。それは凝光の産業、「群玉閣」である。<br>晴れた日には、宮門外のデッキから璃月港の景色を見下ろすことができる。<br>何か大きな問題を処理せねばならない時、凝光は3名の腹心を連れてこの空中宮殿に来る。腹心たちに資料を整理させ、結果が出次第、要点をまとめて壁に貼ってもらうのだ。一方、凝光自身は手すりに凭れて璃月の景色を眺めながら、静かに考え事をする。<br>そうして、壁が資料で貼り尽くされる前に、凝光は必ず解決策を思いつく。その後、彼女は全ての書類を粉々にし、まるで粉雪を降らすかの如く、大量のくずとなった紙を窓の外に捨てるのだ。<br>紙くずに染みた筆跡は、璃月港にいる全ての商人にとって、雪の上の墨を零したように目立って見えた。<br>そして、この「粉雪」が降る度に、璃月港の商売合戦に大きな変化が訪れる。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "好感度Lv.2後に解放"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "\"Ningguang knows everything,\" foreigners will often find the Liyue locals warning them.<br>Loophole-hunting guilds, market-manipulating hoarders, smugglers coming ashore with their illicit goods... The Tianquan knows all the details, good, bad, and ugly.<br>Once, an alchemist from Sumeru was traveling in Liyue and unwittingly happened across the records of a certain noctilucous jade transaction involving the Blackcliff Forge ten years prior. That night, someone from Ningguang's inner circle knocked on his window and invited him to join Ningguang in the Jade Chamber for a talk.<br>Rumor has it that Ningguang has enchanted the Jade Chamber in such a way that allows her to eavesdrop on everyone in the city's private conversations...<br>The truth is that Ningguang's eyes and ears are in fact the children who play on the streets in Liyue Harbor.<br>Between them, they are aware of every confidential meeting, every private conversation, and every new visitor to the city. When Ningguang gathers them around, her promise of delicious treats proves to be an irresistible incentive, and so they tell her everything they know.<br>Once she has finished carefully cross-referencing everything she has learned from the children against other sources, there is no secret hidden from her in Liyue Harbor.<br>She understands the value of reciprocity more than anyone, which is why she is more than willing to invest time in mingling with the common folk.<br>On top of that, she does actually like seeing the children smile.",
+                "Title": "キャラクターストーリー2",
+                "Content": "「凝光様は何でも知っている」。璃月の住人はよく外部の者にそう警告する。<br>法の抜け穴をつく商会、売り惜しみする悪徳商人、禁制品をこっそり持って帰る船隊…「天権」はこれらのことを全て把握している。<br>昔、とあるスメールの錬金術師が、璃月留学中に偶然、黒岩場の10年前の取引の帳簿を見てしまった。そして、その日の夜のうちに、凝光の近侍が彼の部屋を訪れ、彼を「群玉閣」へと誘ったらしい。<br>あの巨大な空中宮殿「群玉閣」には凝光の魔法がかかっており、璃月港にいる人々の言葉をすべて集め、一つ一つ凝光に聞かせているという噂もある。<br>しかし、凝光の本当の「耳」は、璃月港の街で無邪気に遊ぶ子供たちである。<br>見知らぬ人の来訪、秘密の会話などは全て子供たちに見られている。そして子供たちが「凝光お姉さん」の周りに集まる時、凝光の手にある菓子によって、彼らは持っている情報を全て凝光に渡すのだ。<br>凝光が子供の言葉に隠された真実を見つけた時、この璃月港で彼女の知らない事はなくなるのだろう。<br>彼女は誰よりも「人情」の価値を知っているからこそ、市井に時間を使うようにしているのだ。<br>もちろん、個人的な感情も少し含まれている——彼女は子供たちの笑顔が大好きなのである。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "好感度Lv.3後に解放"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Ningguang's attitude to making money is largely the same as anyone else's: You can never have enough.<br>But money to her is more than just a sign of wealth — each Mora is a trophy of a hard-won victory.<br>Ningguang is kind and friendly toward the common folk, but this is a side of her that none of her business associates could ever hope to see.<br>To her, the business world is a playground, and the zero-sum games are the most exciting. Each round she wins against a wealthy merchant brings a gleeful smile to her face as they sigh and reluctantly hand over the Mora, and nothing makes her happier than seeing the guilds bow to her wishes.<br>Every victory in this game adds to the wealth of the Liyue Qixing. Liyue Harbor prospers as a result, and this in turn creates more business opportunities and more profit for Ningguang. Every member of the Liyue Qixing is more than happy with this perfect cycle of interlocking interests.<br>People often ask Ningguang why she is still doing business in Liyue Harbor when she has already acquired such vast wealth.<br>\"Vast wealth is a wonderful thing.\"<br>Ningguang patiently replies, never able to understand why people would ask such foolish questions.<br>\"Adding another Mora to the pot can hardly make it any less wonderful, now, can it?\"",
+                "Title": "キャラクターストーリー3",
+                "Content": "金を稼ぐことにおいて、凝光は多くの人と同じ、金は多いに越したことはないと考えている。<br>彼女にとって、稼いだ金は自身の富であると同時に、勝利の象徴でもある。<br>凝光は、民衆に対しては優しいが、相手が同業者になると話は別である。<br>ビジネスの場での競争は、彼女にとってはかけがえのない刺激的なゲームであり、商人たちが仕方ないと言って渡してきたモラは彼女の笑顔を濃くする。そして、商会が彼女の言うことを聞く様子を見る度に、彼女の機嫌がよくなるのだ。<br>重なる勝利は「璃月七星」の財力を強くし、璃月港の経済の日々の発展は、凝光に更なるビジネスゲームと利益をもたらす。この双方にとって好都合な展開は、「璃月七星」全員を満足させた。<br>すでに巨万の富を持っているのに、なぜまだビジネスの場から引退しないのかと凝光に聞いてくる人はよくいる。<br>「巨万の富？それはもちろんいいことでしょう」<br>変わった質問に、凝光は困惑する。<br>「でも、モラは多いほうがいいに決まっている…そうでしょう？」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Everyone living in Liyue Harbor has to abide by the rules. Those who do so will see their interests protected, while those who violate the rules will be punished accordingly.<br>The rules are rooted in ancient laws set down by Morax, Liyue Harbor's divine protector, and they are absolute. Over the millennia, each Tianquan has introduced amendments to the rules to ensure they are well aligned with current societal needs.<br>The laws are compiled and published along with a 279-page commentary, and a copy is given to each citizen of Liyue.<br>Ningguang likes it this way: Law and order is good for business, and she understands the intricacies of the laws that forge the order better than anyone else.<br>However, there was a certain ship captain by the name of Beidou who acted with flagrant disregard for the rules, smuggling contraband goods by leveraging her exotic cargo and exclusive business intelligence. To Ningguang, captain Beidou was the black sheep of Liyue Harbor's business community.<br>As Tianquan, it fell to Ningguang to impose heavy fines on Beidou each time she transgressed the rules. But much to her consternation, Beidou seemed to take these fines in her stride, like water off a duck's back.<br>Outside of the official channels, too, Ningguang tried to find ways to implore Beidou to change her ways and stop putting the Qixing in such a difficult position. In response, Beidou simply explained away her actions as \"enacting justice,\" \"helping the poor\" and \"keeping the sailors in their jobs.\" As a firm believer in the principle of live and let live, Beidou had no time for Ningguang's advice.<br>In the end, Ningguang agreed to disagree and gave up trying to convince the stubborn Beidou to change.",
+                "Title": "キャラクターストーリー4",
+                "Content": "規則を守って暮らすのが璃月での決まり事である。規則は人々の利益を守るもので、それを守らない人々には処罰が与えられる。<br>これらの規則は璃月の守護神「モラクス」が最初に作った法律であり、絶対的な信憑性を持つ。そして、璃月の数千年の歴史の中で、歴代の「天権」が法律の解釈を担当するのだ。これらの法律は本にまとめられ、279ページの解釈付録をつけて全ての璃月の住人に配られる。<br>凝光は規則に守られた璃月港が大好きだ。それは、きちんと整った秩序はビジネスをよりパワーアップさせるからであり、彼女本人が誰よりも秩序の細部を理解しているからでもある。<br>しかし、ある「北斗」という名の船長は、珍妙な貨物と唯一無二の情報を武器とし、何度も規則を破った。凝光の中では、彼女は璃月の規則を破る厄介者である。<br>凝光は「天権」として、規則を破った北斗に重い処罰を与えてきたが、いつも平然として受け入れている北斗に彼女は少し驚いたものだ。<br>立場上のためだけでなく、彼女自身も個人的に、何度も北斗にやり方を変えるよう遠回しに言及していたが、北斗にいつも「人助け」、「助太刀に入った」、「船隊を養うため」などの理由でごまかされてしまう。<br>時間が経つにつれて、「頑固者」という言葉以外で、凝光がこの船長を評価することはなくなった、",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "好感度Lv.5後に解放"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Being the charming and wealthy woman that she is, Ningguang has never had a shortage of suitors.<br>It seems that every eligible bachelor, from the young esquires of Yujing Terrace, to accomplished young businessmen, to renowned sea captains, has at some point invested substantial energy into trying to win Ningguang's affection. One rumor even has it that a wealthy businessman from the Court of Fontaine signed a major trade deal with Liyue Harbor for the sole reason that it would mean he could see Ningguang more often.<br>Ningguang treats all her suitors with an equal measure of kindness and grace, but also keeps them at distance — enough to keep them interested but not push them away. Curiosity got the better of everyone in town, and now everyone wants to know: Who is Ningguang's lover? <br>Little do they know, Ningguang has no love for finite things, and will certainly not be bound by something that is finite.<br>The Jade Chamber, a floating palace above Liyue Harbor, belongs to Ningguang alone. It started out about the size of a room, but has since grown so large that in the moonlight it casts its shadow over the whole of Liyue.<br>A portion of Ningguang's seemingly limitless wealth goes towards hiring skilled craftsmen to continue the expansion and refurbishment of the Jade Chamber, ensuring that it becomes ever more extravagant as time goes by.<br>To Ningguang, the Jade Chamber is a symbol of her wealth and power, and a sign that her business is flourishing.<br>Save for Mora, it is the thing Ningguang loves most in the world — because it is infinite.<br>One day, she insists, it will cast its shadow over all the seven nations of Teyvat.",
+                "Title": "キャラクターストーリー5",
+                "Content": "凝光のような魅力的で富に溢れる女性を、もちろん男たちが放っておくわけがない。<br>玉京台出身の貴公子、若い事業家、七つの国を周遊する船長、誰もが凝光の笑顔を得るためにあの手この手を尽くした。噂によると、あるフォンテーヌ廷のオーナーは、偶然凝光と言葉を交わしただけで、璃月港との貿易ルートを開けと部下に命令したという。なんでも、ただ彼女と話す機会がもっと欲しいためだけだということだ。<br>凝光は、こういった男たちにはいつも礼儀正しく、優雅に振る舞いながら、適度な距離を保つ。そのため、凝光様を射止めるのは一体誰なのかという話題は度々、港に上がった。<br>——凝光は「有限」なものを愛さないし、「有限」に囚われるつもりもない。<br>「群玉閣」、この璃月港の上空を飛ぶ、凝光だけの宮殿は最初は一部屋ほどの大きさだったが、今では璃月上空の月を隠せるほど広くなった。<br>凝光が稼いだ金の一部はいつも「群玉閣」に使われる。トップクラスの職人を招聘して、「群玉閣」をより広く、華やかにするのである。<br>凝光にとって、「群玉閣」は彼女の権威と力の象徴であり、彼女のビジネスが良好な証でもある。<br>まるで「無限」を思わせるこの場所は、モラの次に凝光が愛するものだ。<br>いつか「群玉閣」の影は七国を覆うと彼女は信じている。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             },
             {
-                "Title": "Chess Game: Liyue Millennial",
-                "Content": "Ningguang invented a form of chess to pass the time.<br>This chessboard not only contains to-scale reproductions of Liyue Harbor's natural and urban geography, vendors, tea houses, shops, hotels and miscellaneous stores, but it also contains six, ten and twelve-sided dice (among others). Players use the dice to determine how far their chess pieces move, and landing on various locations will trigger different events. Victory in-game is decided by the number of counters in each player's hands.<br>The rules can change at any time according to Ningguang's fancies, and when playing with others, she will always follow the newest rule set that she has on hand.<br>When she's truly feeling the spirit, she will even design new rules on the spot — no one has yet beaten her at this game, and she has now reached the 32.6th edition of her rulebook.<br>She marketed the 8th edition of the game to the general public, believing it to be the easiest to understand, but it proved to still be far too complicated for ordinary folk.<br>Nonetheless, people flock to purchase sets on account of the beauty and intricacy of the model pieces.<br>In truth, more people buy it for the models than for the game.",
+                "Title": "ボードゲーム「璃月千年」",
+                "Content": "凝光は暇つぶしに棋戯ゲームを開発した。<br>璃月港の街の地形を元に作った棋盤に露店、茶館、商店、食堂と店舗があるほか、6面、10面、12面のサイコロがついている。プレイヤーはサイコロを振って進むマスを決める。止まったところによって様々なイベントが発生する。ゲーム終了時に所持チップで勝敗を決める。<br>凝光の機嫌によって、ルールは常に変わる。他人と遊ぶ時のルールは、凝光が持っている最新版を基準にしている。<br>機嫌が良い時はその場で紙を持ち出しルールを更新することもある。——今まで凝光に勝った者はいない。ちなみに最新バージョンはVer.32.6である。<br>市場に流通しているもののうち、凝光が最もわかりやすいと評価したのはVer8.0である。だが一般市民にとって、このルールは相変わらず複雑である。<br>でも棋の設計が極めて美しいため、買う人が後を絶たない。<br>実は、このような目的で購入した人は、実際に棋をプレイした人よりも多い。",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "好感度Lv.4後に解放"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "No one knows how Visions are created — they have always seemed to just appear out of thin air, leaving the countless unacknowledged in the lurch without a clue as to how to get one.<br>As for Visions left behind after their users die, they are masterless husks without any elemental power, nor is any method of reawakening them known, save for a tiny chance that it may resonate with another — and only one such \"other\" at a time...<br>Ningguang's first thought upon seeing such an object a subconscious \"oh, look, a new business opportunity.\"<br>Putting this up for sale would surely have the rich shelling out for it. And if they can't resonate with it, why, they'll just use it to keep up appearances. A sound call either way...<br>And if there should be a way to collect such empty shells, could this not become a long term business?<br>Playing with the jewel in one hand, Ningguang began writing plans for an auction in the other, her smile widening as she thought about the riches to be had — and at that moment, the Vision shone forth its light.<br>Ningguang's smile froze as the Vision activated.<br>Her attendants, coming upon the sight of their mistress, awakened Vision in hand, began to congratulate her on having obtained a priceless treasure.<br>Ningguang, for her part, seemed annoyed instead.<br>\"What's there to be happy about? Once broken, considered sold!\"",
+                "Title": "神の目",
+                "Content": "「神の目」はどういう風に誕生するのか、誰も知らない。神の目はいつも突然現れる。逆に、いくら求めても現れてくれないこともある。<br>持ち主のいない「神の目」の抜け殻は、使用者が死んだ後に残ったもの。中に元素力はなく、それを呼び起こすこともほぼ不可能である。低い確率で人と共鳴できるが、試す機会は限られている…<br>凝光はこの抜け殻を見た時、頭にアイデアが浮かんだ。これが新しい商機なのだ。<br>この抜け殻を競売に出したら、金持ちはきっと大金をかける。たとえ共鳴できなくても、飾りとして自慢できるはずだ…<br>抜け殻の入手ルートが分かれば、うまい話になるじゃないかと凝光は考えていた。<br>凝光は「神の目」の抜け殻をいじりながら、競売の計画書を書いている。これから次々に入ってくるお金のことを考えると、彼女は思わずニヤッと笑った。だがその時、抜け殻が急に光り出した。<br>「神の目」の覚醒と共に、凝光の笑顔はどんどん消えていく。<br>部屋に入った近侍が凝光の手にある「神の目」を見て、「凝光様おめでとうございます」と連呼した。<br>だが、凝光は機嫌悪そうにこう言った：<br>「何がめでたいの？開封済は、売り物にはならないわよ！？」",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "好感度Lv.6後に解放"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "I am Ningguang, Tianquan of Qixing. You wish to trade? You be my personal bodyguard, and I will show you how to get ahead in Liyue.",
+                "Title": "初めまして…",
+                "Content": "私は七星の「天権」、凝光。ねえ、取引しない？あなたが私の護衛になる代わりに、私が璃月で頭角を現わすコツを教えてあげる。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Antiques",
-                "Content": "Even if an antique is priceless, the happiness it brings lasts for only the moment that you obtain it.",
+                "Title": "世間話 · 骨董品",
+                "Content": "お城が買えるほど貴重な骨董品でも、人が得る快楽はそれを手にしたほんの一瞬だけよ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Trade War",
-                "Content": "In a trade war, the perfect hunter leaves no trace.",
+                "Title": "世間話 · 商戦",
+                "Content": "商戦の中で、完璧な狩人は痕跡を残さないわ。",
                 "Tips": []
             },
             {
-                "Title": "Chat: Investments",
-                "Content": "We should look for a new investment. Mora doesn't grow on trees.",
+                "Title": "世間話 · 投資",
+                "Content": "新しい投資先でも探そうかしら。モラは多いに越したことないわ。",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Huh, it's raining. Fetch an umbrella for me, would you?",
+                "Title": "雨の日…",
+                "Content": "あら、雨ね。傘はよろしく。",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Nothing more than regular snowfall. One day I'll take you to see the \"snow\" that falls over Liyue.",
+                "Title": "雪の日…",
+                "Content": "ただの雪景色じゃない。私が「雪の砕け散る様」を見せてあげましょうか？",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "Calm weather? Do not trust your eyes. Your eyes can lie to you.",
+                "Title": "晴れの日…",
+                "Content": "今日は平和だと？ははっ、その目は信じない方がいいわ、目は嘘をつくから。",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Gales like this can be the demise of fishermen, not to mention... Heh, never mind.",
+                "Title": "暴風の日…",
+                "Content": "こんな風の強い日は漁師にとって災難をもたらす、そして…ふふっ、何でもないわ。",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning. Report your affairs, in order of priority.",
+                "Title": "おはよう…",
+                "Content": "おはよう。重要性の高い案件から報告しなさい。",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Liuli Pavilion or Xinyue Kiosk. Which would you prefer to go to for lunch?",
+                "Title": "こんにちは…",
+                "Content": "「琉璃亭」と「新月軒」、あなたはどちらがお気に入りかしら？",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "The tea house has no more rooms? Then come, sit in the Jade Chamber... if you can afford the price.",
+                "Title": "こんばんは…",
+                "Content": "茶屋が満席？なら「群玉閣」にいらっしゃい。まあ…お代が支払えるならね。",
                 "Tips": [
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "Good Night",
-                "Content": "Sure. Go rest. If anything important comes up, I will be sure to send for you.",
+                "Title": "おやすみ…",
+                "Content": "ええ、休みなさい。何かあったら、お知らせするから。",
                 "Tips": []
             },
             {
-                "Title": "About Ningguang: Worldview",
-                "Content": "Be it simple price negotiation or a full-blown trade war, momentum and bargaining chips are but minor factors. To win, you need to be first to find out what cards your opponent is holding.",
+                "Title": "凝光自身について · 観点",
+                "Content": "値段交渉もビジネス戦略も、勢いと手段は二の次よ。勝利を手にしたいのなら、まずは相手の手の内を読みなさい。",
                 "Tips": []
             },
             {
-                "Title": "About Ningguang: Impression",
-                "Content": "Your impressions of me have changed? Haha, well, at first I required your strength, so naturally I had to be as cordial as possible. But now that we are partners bound by contract, we may do away with such pretentious formalities.",
+                "Title": "凝光自身について · 印象",
+                "Content": "私の印象が変わったと？ふふ…あの時は、あなたの力が必要だったから、親切にして当然よ。でも今は、あなたを大事な「契約」仲間だと思ってるから。仲間同士、嘘偽りはいらないでしょ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Us: Rumors",
-                "Content": "I suppose you've heard enough rumors about me. Hehe... What kind of person am I? I shall leave that for you to decide... Of course, your judgment will become a part of the rumor.",
+                "Title": "噂話について…",
+                "Content": "私に関する噂、あなたもよく聞いてるわよね。ふふふっ、私がどんな人物かはその目で見極めなさい…もちろん、あなたの意見も噂の一部になるけど。",
                 "Tips": []
             },
             {
-                "Title": "About Us: Observing",
-                "Content": "You've been with me for some time now. Have you learned to observe? Then observe me. Observe me right down to my very core.",
+                "Title": "観察について…",
+                "Content": "こんなに一緒にいたのだから、あなたは「観察」を学べたかしら？では、試しに私を「観察」してみなさい。私の腹心になるまでね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About Us: Jade Chamber",
-                "Content": "Come forward, stand beside me. Do you see the Jade Chamber? At first it was just a room, and now it clouds Liyue. When the time comes that it hangs above all of the seven nations, you shall stand by my side on that day too.",
+                "Title": "群玉閣について…",
+                "Content": "傍に来なさい。「群玉閣」は見える？最初はひとつの部屋ほどの広さだったけど、今はこの璃月の上空を覆うことができるようになった。いつか、その規模が七国を包めるようになったら、その時はあなたも、私の傍にいなさい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"Farewell, Archaic Lord\""
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "There's no need to use a Vision in affairs that Mora can solve. As far as affairs only a Vision can solve go, I know of only one...",
+                "Title": "「神の目」について…",
+                "Content": "モラで解決できることは、「神の目」を使うまでもない。モラで解決できないようなことに関しては…今まで一回しかなかったわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share: Banker",
-                "Content": "Gamblers always place their bets on the next dice roll... But the bankers always have the last laugh, and they never touch a single die.",
+                "Title": "シェアしたいこと · 荘家",
+                "Content": "博徒はいつも、希望を次の賽の目に託すけど…最後に儲かるのは、一度も賽に触れていない荘家よ。",
                 "Tips": []
             },
             {
-                "Title": "Something to Share: Goal",
-                "Content": "The departure of Rex Lapis will be no small test for both the Qixing and the city of Liyue. Seldom has any matter kept me tossing and turning at night like recent events.<br>Nevertheless, I shall not lose sight of my goal. There will come a day when the shadow cast by the Jade Chamber reaches every end of Teyvat.",
+                "Title": "シェアしたいこと · 目標",
+                "Content": "帝君がいなくなったことは、璃月にとっても七星にとっても大きな試練。私だって、いろいろ悩んでうまく眠れなくなるのは久しぶりよ。<br>でも私は、私の目標を諦めない。いつか、群玉閣で七国を覆えるようにするわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "Interesting Things",
-                "Content": "In Liyue's ancient texts, there's no shortage of mentioning the beauty of the glaze lily, but in the modern era, the flower is on the brink of extinction. Now they can only be found in Yujing Terrace, and as such come with a hefty price tag.",
+                "Title": "興味のあること…",
+                "Content": "璃月の古典文学に「琉璃百合」に対する賛美がたくさんあるけど、今は絶滅危惧種になっていて、「玉京台」でしか見られなくなっているわ。有名でなかなか手に入らないから、余計に値が上がったのよね。",
                 "Tips": []
             },
             {
-                "Title": "About Beidou: Fines",
-                "Content": "That... captain. She clearly receives the adoration of many, but will always be the first to disregard the rules. The fines she has paid would be enough to buy her a whole new ship...",
+                "Title": "北斗について · 罰金",
+                "Content": "あの…船長ね。たくさんの人から尊敬されているくせに、いつも真っ先にルールを無視するのよね。彼女が支払った罰金は新しい遠洋漁船が買えるくらいよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Beidou: Attitude",
-                "Content": "Perhaps you've never heard me speak like this. All that can be said has been said — both the good and the bad — but she still does as she pleases. Forget it. Keep Beidou out of my sight.",
+                "Title": "北斗について · 態度",
+                "Content": "どんなに言葉を尽くしても、相手が我が道を行くなんてこと、あなたはまだ経験したことないかもしれないわね。いい、なるべくあの北斗船長とは会わせないでちょうだい。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Zhongli",
-                "Content": "Zhongli... Of the Wangsheng Funeral Parlor. He's very versed in a great deal of affairs. Although... such excellent pawns are of no use to me until I know their weaknesses.",
+                "Title": "鍾離について…",
+                "Content": "鍾離…「往生堂」に尊敬されているあの先生は他人の知らないことをよく知っている…彼の弱点を把握するまで、いくら優秀な駒とはいえ、まだ使えそうにないわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "The second son of the Feiyun Commerce Guild. People like him can't stand the sight of me, which is only to be expected. I have no intention of troubling him either. Those who have different beliefs should not work together.",
+                "Title": "行秋について…",
+                "Content": "飛雲商会の次男坊、ああいう性格の人が私のことを気に食わないのは分かるし、私も彼を困らせたりしない。「道同じからざれば、相い為に謀らず」というのはこのことよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "That girl from Wanmin Restaurant... Her suspicion towards me is always written all over her face... Hehe, I wonder what face she would make if only she knew how much I helped finance that restaurant...",
+                "Title": "香菱について…",
+                "Content": "「万民堂」の小娘ね…いつも私を疑っているのは顔を見れば分かるわ。ふふっ、ここ数年私が「万民堂」に送った資金援助の額をあの子が知ったら、どんな顔するんでしょうね？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "One cannot afford to be overly reliant on others — even when it comes to Ganyu. There is a Liyue saying which goes, \"even the most meticulous can fall prey to happenstance.\" When there are important affairs to deal with, it is always safer to investigate and resolve them personally.",
+                "Title": "甘雨について…",
+                "Content": "たとえ甘雨でも、頼り過ぎてはいけないわよ。「上手の手から水が漏る」ということわざがあるように、大事なことほど自分の手で成し、自分の目で見てこそ安心できるの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yaoyao",
-                "Content": "I presume you mean the girl whom Ganyu has taken under her wing. Do not worry, I have no plans to make this matter public. I am content to extend some leniency to the odd bit of mischievous maneuvering by that boat captain. One thing, though — Yaoyao seems to have become somewhat enamored with seafood lately. You should try to convince her to include some more fruits and vegetables in her diet.",
+                "Title": "ヨォーヨについて…",
+                "Content": "甘雨が世話してる娘のことかしら？ふふっ、心配しないで、他の人に言うつもりはないわ。あの船長もたまには正しいことするのね。そういえば、ヨォーヨは最近海鮮ばかり食べてるみたいよ、野菜も食べさせるよう甘雨に言ってくれないかしら。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "The Yuheng... She has changed a lot recently. But is Liyue better off with the Yuheng we have now, or the Yuheng we used to know? Only time will tell.",
+                "Title": "刻晴について…",
+                "Content": "「玉衡」ね…最近ずいぶんと変わったのよね。璃月にとってかつての彼女のほうが良かったのか、それとも今の彼女のほうがいいのか、もう少し時間が経たないと判断できないと思うわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A New Star Approaches\""
                 ]
             },
             {
-                "Title": "About Jean",
-                "Content": "The Acting Grand Master of Mondstadt, a strict and impeccable woman. Her flawless etiquette knows no fault, even her letters are meticulously written and creased according to the prescribed rules. It is such easily overlooked details that offer a glimpse into the true qualities of one's character.",
+                "Title": "ジンについて…",
+                "Content": "モンドの代理団長、きっと真面目で繊細な女性なんでしょうね。その適切な言葉遣いだけでなく、手紙のたたみ方さえきちんとしてるわ。見落としてしまいそうな場所にこそ、その人の本当の品格が宿るのよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yanfei",
-                "Content": "Yanfei? I suppose you could say she's a dear rival of mine... Were she not so deft at explaining the meanders of the law and providing her clients with all sorts of cunning suggestions, it would take me many more months to identify existing loopholes in the legal codices and tighten them one by one.",
+                "Title": "煙緋について…",
+                "Content": "煙緋？彼女はある意味、頼もしいライバルね。彼女が「巧妙」に法律を解釈し、人々に様々な助言をしたからこそ、私もこうして法律の抜け穴を見つけて、法典を改善することができているの。彼女がいなかったら、どれほどの時間を要していたかわからないわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Shenhe",
-                "Content": "How is Miss Shenhe doing as of late? Please, look out for her whenever you can. I am most grateful to both of you for your assistance with rebuilding the Jade Chamber. Ahem, and on a more personal note — please know that if you are ever free, a cup of the finest tea will always be waiting for you here.",
+                "Title": "申鶴について…",
+                "Content": "申鶴さんは元気かしら？彼女の面倒を見てくれてご苦労様。あなたたちが群玉閣の再建を手伝ってくれたこと、ずっと心にとめているし、感謝している。さて、社交辞令はここまでにしましょう。お茶も用意してあるし、暇な時はもっとここに来てもいいのよ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"The Crane Returns on the Wind\""
                 ]
             },
             {
-                "Title": "About Yun Jin",
-                "Content": "Yun Jin... Are you able to appreciate her performances? It might be difficult at first, but I would encourage you to give it a chance. The reason I decided to invest into her opera troupe is quite simple: Elegant art forms like these deserve to be passed down to future generations.",
+                "Title": "雲菫について…",
+                "Content": "雲菫ね…どう、彼女の劇には慣れたかしら？最初は理解が難しいかもしれないけど、腰を据えてじっくり味わってみた方がいいわよ。私が彼女の劇団に投資したのはね、ただこの優雅な芸術がずっと継承されていくべきだと思ったからなの。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yelan",
-                "Content": "She's a very interesting character. I can say with the utmost confidence that she is someone I trust unreservedly. She handles herself impeccably, which means she stays beyond reproach. Hehe, since you both have high intelligence in common, hopefully you will get along very well.",
+                "Title": "夜蘭について…",
+                "Content": "彼女は面白い人よ。私にとって、信頼の置ける人物ね。八面玲瓏で、才能も申し分ない。ふふっ、同じ賢い者同士、あなたたちが良い関係を築けるといいわね。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xianyun",
-                "Content": "I plan to have Lady Xianyun over for a casual conversation over tea in a few days. I happen to have in my possession a number of mechanical devices, and I would be most interested to hear her insights on their design and use. It would also be a fine opportunity to hear about her experiences as an adeptus adapting to a new life in Liyue Harbor. All I require now is a suitable candidate to deliver the invitation to her on my behalf... Would you be interested, Traveler?",
+                "Title": "閑雲について…",
+                "Content": "近いうちに、閑雲さんを茶室に誘う予定なの。ちょうど、仕掛けのおもちゃをいくつか収集したばかりだから、彼女の考えを聞いてみたいと思って。もちろんこれを機に、仙人の璃月港における暮らしの逸話についても伺うつもりよ。それで、この招待状を私の代わりに届けてくれる人についてなのだけれど…あなたには心当たりがあるかしら？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4",
                     "Complete \"A Thousand Moonlit Miles\""
                 ]
             },
             {
-                "Title": "More About Ningguang: I",
-                "Content": "Seeing as it's you, there's no need to keep up the formalities. You can be a little more casual. But I still ask that you respect my time. If you have something to say, be concise — I have no time to waste.",
+                "Title": "凝光を知る · 1",
+                "Content": "あなたなら、複雑なしきたりを守る必要はないわ。楽にしなさい。でも私の時間も大事にしてほしいから、説明は簡潔にお願いね。",
                 "Tips": []
             },
             {
-                "Title": "More About Ningguang: II",
-                "Content": "I've always believed that children are the most naive and innocent. The reports they give me are of the most value. So what about you? What will you have for me?",
+                "Title": "凝光を知る · 2",
+                "Content": "子供は無邪気だから、彼らからもらった情報は一番価値があるものだと思っているけど、あなたはどうなの？あなたが私にくれるものは、どんなものかしら？",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Ningguang: III",
-                "Content": "I've been thinking about something lately. If I were to keep you in Liyue, perhaps... at the right time, I might be able to leverage this city to... For now, it's mere conjecture. I should really consider whether the investment is worth it some more.",
+                "Title": "凝光を知る · 3",
+                "Content": "最近あることを考えているわ。もしあなたを璃月に足止めできたら、いつか…もしかしたらこの都市の…ふふっ、考えただけよ。この投資は割に合うかどうか、まだ考える必要があるわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Ningguang: IV",
-                "Content": "You can learn from me, and use Mora to make things a little easier for yourself. But remember, relationships built on Mora can only be relied on for a time. Hehe... and that is why I have never brought Mora into our relationship.",
+                "Title": "凝光を知る · 4",
+                "Content": "モラを使って便宜を図るという私のやり方を学ぶといいわ。でもこれだけは覚えておいて、モラで作った関係は一時的なものよ。ふふっ、それは私がモラであなたを試すようなことをしない理由でもあるわ。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Ningguang: V",
-                "Content": "This is truly a great investment. Sure, no Mora has been made from it, but the time I've spent with you is already a solid return. Haha, seems I win again — I put my money on the right person.",
+                "Title": "凝光を知る · 5",
+                "Content": "いい投資だったわ。モラの収益はそんなにないけど、あなたと過ごした時間はいい見返りになった。ふふっ、どうやら私はまた勝ったようね——だって、あなたに賭けてたんだから。",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Ningguang's Hobbies",
-                "Content": "Care for a game of Liyue Millennial? It'll give me an opportunity to see exactly how good you are as a player.",
+                "Title": "凝光の趣味…",
+                "Content": "「璃月千年」をやってみない？あなたの棋士としての実力を見せてもらうわ。",
                 "Tips": []
             },
             {
-                "Title": "Ningguang's Troubles",
-                "Content": "Concerns? If I told you of the concerns of the Liyue Qixing, do you think your shoulders could bear the burden? And, if you ever made the mistake of mentioning them to others...",
+                "Title": "凝光の悩み…",
+                "Content": "悩み…ふーん？「璃月七星」の悩みを教えたら、あなたは受け止められる？それに、もしあなたがうっかり言ってしまった時は…",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "A slow-boiled soup of leftover chicken and pork bones drenched over some cabbage leaves. I have few culinary requirements. Having a few staple dishes like this is enough.",
+                "Title": "好きな食べ物…",
+                "Content": "鶏と豚骨を弱火で煮込んだ出汁を柔らかい白菜の芯にかける。食に対する執着はそんなにないから、普段はそういうものを食べたら、もう満足よ。",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I've come across those who demand golden crab for every meal. Though it all seems so grandiose, I really have no desire for such frivolousness. If you're ever thinking of taking me out for such a dinner, you'd be better off just giving the Mora to me directly.",
+                "Title": "嫌いな食べ物…",
+                "Content": "宴席で「黄金ガニ」という高貴な料理を必ず頼む人を見たことがあるけど、何とも言えないわ。あの料理で私を招待するくらいなら、直接モラを私に渡した方がマシよ。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Mmm... You have surpassed my expectations, again.",
+                "Title": "贈り物を受け取る · 1",
+                "Content": "悪くないわ。あなたっていつも、私の予想を超えてくるのね。",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "With some things, if you haven't grasped the essentials, all the hard work in the world can go to waste... Know what I mean?",
+                "Title": "贈り物を受け取る · 2",
+                "Content": "肝心な要素を掴めていなければ、せっかくの努力も水の泡よ…分かる？",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Ugh... It's the thought that counts.",
+                "Title": "贈り物を受け取る · 3",
+                "Content": "気持ちは受け取っておくわ。",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "{M#These are some of Liyue's finest brocades, woven from Silk Flowers. This one is for you, and this one... I hope that someday soon, you will be able to give it to your sister, and I hope that she'll like it. I wish you both a happy birthday.}{F#This is one of Liyue's finest brocades, woven from Silk Flowers. You can use it to have some clothing made, and have a happy birthday.}",
+                "Title": "誕生日…",
+                "Content": "{M#これは上質な霓裳花で織った生地、これはあなたの分で、あとこっちは…妹さんが見つかったらこれで彼女に服を作ってあげなさい。誕生日、おめでとう。}{F#これは上質な霓裳花で織った生地、新しい服でも作って、いい誕生日を過ごしなさい。}",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "There's no style in resorting to violence. It's simply the worst of all the bad decisions you could make.",
+                "Title": "突破した感想 · 起",
+                "Content": "「武闘」は知的さに欠ける、下策中の下策よ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Cashing in time and Mora for power... Interesting. This shows their true value.",
+                "Title": "突破した感想 · 承",
+                "Content": "時間とモラを引き換えに「力」を手に入れる、ね。面白い、その価値を認めるわ。",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "What is it that you hold so dear that is making you so persistent...? No, don't tell me. Give me more time to understand you myself.",
+                "Title": "突破した感想 · 転",
+                "Content": "あなたはどんな気持ちで頑張ってきたのかしら…シーッ、言わないで。見抜くのにもう少し時間をちょうだい。",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I'm usually not so quick to place my trust in others, but it seems I will no longer be able to make such claims. You've done splendidly. If only I had more like you... No, perhaps... you alone are enough.",
+                "Title": "突破した感想 · 結",
+                "Content": "誰かを肯定するなんてめったにしないけど、どうやら褒めずにいられないようね。ふふっ、あなたはよくやってくれたわ。もしあなたのような人が私の部下にもっといたら…ううん、あなた一人で十分かもね。",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "It's nothing.",
+                "Title": "元素スキル · 1",
+                "Content": "取るに足らないわ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Don't waste my time.",
+                "Title": "元素スキル · 2",
+                "Content": "無駄な努力をやめたら？",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Hmph! Give up.",
+                "Title": "元素スキル · 3",
+                "Content": "フン、諦めなさい。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Your life is mine.",
+                "Title": "元素爆発 · 1",
+                "Content": "その命、頂いたわ。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Submit!",
+                "Title": "元素爆発 · 2",
+                "Content": "降参しなさい。",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Goodbye!",
+                "Title": "元素爆発 · 3",
+                "Content": "ふふっ、さようなら。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "A keen eye.",
+                "Title": "宝箱を開ける · 1",
+                "Content": "なかなかの慧眼ね。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "We can't have treasure unaccounted for.",
+                "Title": "宝箱を開ける · 2",
+                "Content": "地道に一歩一歩。",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Wealth... why settle for less than more?",
+                "Title": "宝箱を開ける · 3",
+                "Content": "財宝は多ければ多いほどいいわね。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "You dare to hit me?",
+                "Title": "HP低下 · 1",
+                "Content": "私を傷つけるなんて。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I'll remember that.",
+                "Title": "HP低下 · 2",
+                "Content": "その顔、覚えたわ。",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Urgh!",
+                "Title": "HP低下 · 3",
+                "Content": "フン。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "You're out of moves.",
+                "Title": "仲間HP低下 · 1",
+                "Content": "この状況、あなたに勝算はあまりないと思うけど。",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Given the circumstances, I'm happy to help.",
+                "Title": "仲間HP低下 · 2",
+                "Content": "こうなったら、私が手を貸してあげるわ。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "We are all but pawns...",
+                "Title": "戦闘不能 · 1",
+                "Content": "この世の中にいる人は全員駒よ…",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "The victor has been decided...",
+                "Title": "戦闘不能 · 2",
+                "Content": "勝負はついた…どうすることもできないわね。",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Is this the end of Tianquan?",
+                "Title": "戦闘不能 · 3",
+                "Content": "これが、「天権」の終焉…？",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ugh... rude.",
+                "Title": "ダメージを受ける · 1",
+                "Content": "無礼者。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Ugh! You wait!",
+                "Title": "重ダメージを受ける · 1",
+                "Content": "待ちなさい。",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: II",
-                "Content": "Ugh! Blood repays blood!",
+                "Title": "重ダメージを受ける · 2",
+                "Content": "血で血を洗おうかしら。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Understood.",
+                "Title": "チーム加入 · 1",
+                "Content": "わかったわ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Let's make haste.",
+                "Title": "チーム加入 · 2",
+                "Content": "時間を無駄にしちゃいけないわ。",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Don't disappoint me.",
+                "Title": "チーム加入 · 3",
+                "Content": "私を失望させないでね。",
                 "Tips": []
             }
         ]
@@ -505,15 +505,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340002,
-                "Name": "Orchid's Evening Gown",
-                "Desc": "Ningguang's formal wear. The long cyan skirt traces her elegant curves, and the butterfly wings at her ankles lend the outfit a touch of light grace.",
+                "Name": "紗の幽蘭",
+                "Desc": "凝光の礼服。紺色のドレスは彼女の優雅で美しい曲線を描き、足首を飾っている蝶の羽はたおやかさを演出している。",
                 "Icon": "UI_AvatarIcon_NingguangCostumeFloral",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Gold Leaf and Pearly Jade",
-                "Desc": "Ningguang's outfit. Intricate embroidery is the hallmark of this graceful dress.",
+                "Name": "璣玉瓊金",
+                "Desc": "凝光の衣装。優雅な雰囲気をかもしだし、精緻な刺繍が施された上品なドレス。",
                 "Icon": "",
                 "Quality": 0
             }
@@ -521,17 +521,17 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108139,
             "JD": 108094,
-            "Name": "<b></b>",
-            "Eff": "Revives a character and restores 10% of Max HP, then restores an additional 150 HP.",
-            "Desc": "Ningguang's specialty. The pastry is perfectly soft and waxy, as is the consistency of the meat, and the honey-like meat juices ooze out as you squeeze it. Wherever did the high and mighty Tianquan Lady Ningguang learn to make this dish?",
+            "Name": "<b>乾坤モラミート</b>",
+            "Eff": "選択したキャラを復活させ、HP上限の10%を回復し、さらにHPを150回復する。",
+            "Desc": "凝光のオリジナル料理。皮はちょうどいい柔らかさ、肉は上質なものしか使わない、蜜のような肉汁がジュワッっとあふれてくるのがたまらない一品。「天権」凝光様は一体どこでこの料理を学んだだろう？",
             "Recipe": {
                 "100061": 1,
                 "110001": 1
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>They say that \"more's the pity that phoenixes are few.\" But seriously, one Ningguang is more than enough...",
+            "Name": "<b>凝光·鳳儀</b>",
+            "Desc": "名刺の飾り紋。<br> 「麒麟や鳳凰に会いたくてもめったに会えない故、悩む」。もう一人の方はともかく、凝光様みたいな方は一人で十分です…",
             "Pic": "UI_NameCardPic_Ningguang_P"
         }
     }

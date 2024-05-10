@@ -4,447 +4,447 @@ var _AvatarFetterConfig_ = {
     "14": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Barbara is the Deaconess of the Church of Favonius, as well as the shining idol of Mondstadt.<br>\"The sight of Barbara makes all my problems disappear.\" This is quite a common saying among the citizens of Mondstadt.<br>In fact, Barbara can do much more than just put people in a better mood: Her healing powers extend to flesh wounds and other physical ailments.<br>Barbara is known to have access to miraculous healing powers through her Hydro Vision.<br>However, Barbara herself knows that hard work is the most miraculous magic of all.",
+                "Title": "О персонаже",
+                "Content": "Барбара является пастором церкви Фавония и всеми любимой сияющей звёздочкой Мондштадта.<br>«Завидев Барбару, все неприятности уходят прочь».<br>Это довольно распространённая поговорка среди жителей Мондштадта.<br>Барбара залечивает раны и снимает боль как душевную, так и физическую.<br>Всем известно, что Гидро Глаз Бога даёт Барбаре возможность использовать чудодейственную исцеляющую магию.<br>Однако по мнению самой Барбары, самое чудесное волшебство - это усердие и труд.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Every citizen of Mondstadt adores Barbara.<br>However, this has not always been the case. At first, Barbara's songs sounded strange to the citizens of Mondstadt, and many struggled to see the appeal.<br>This was because for the longest time, the folk songs of bards were the only popular songs known in Mondstadt.<br>Fortunately, Mondstadt stayed true to its reputation as the City of Freedom, and the people ultimately embraced the new while continuing to cherish the old.<br>People accepted Barbara's songs, and over time her positive energy rubbed off on them. Soon, they could be heard humming her tunes all around Mondstadt.<br>\"Albert, would you stop please! You're completely out of tune!\"",
+                "Title": "История персонажа 1",
+                "Content": "Все жители Мондштадта обожают Барбару... Однако так было не всегда.<br>Поначалу песни Барбары были странными для ушей мондштадтцев, и некоторые из них особо не впечатлились.<br>Так случилось по той причине, что популярными песнями в Мондштадте долгое время считались исполняемые бардами народные песни.<br>К счастью, Мондштадт известен как город свободы, и люди охотно принимают новое, одновременно лелея старое.<br>Песни Барбары были приняты в мгновение ока, а её энергия и жизнерадостность распространились среди жителей быстрее, чем любая зараза.<br>Вскоре её песни напевали на каждом углу.<br>«Альберт, перестань, пожалуйста! Ты не попадаешь в ноты!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Barbara's feelings on her own success are mixed.<br>To the extent that an idol's duty is to make everyone adore her, she has done a fantastic job.<br>There is no doubting that she has made the right choice.<br>However, an idol is also expected to spread joy and relieve people's spiritual fatigue... Has she really accomplished that?<br>She sang for blind Glory, encouraging her to believe that her lover would one day return. She sang, too, for sick Anna, promising her that her illness would one day be cured.<br>Yet, the smiles on their faces never last long after the songs end.<br>This has led Barbara to become somewhat disillusioned and doubtful.",
+                "Title": "История персонажа 2",
+                "Content": "Однако достижения Барбары вызывали у неё смешанные чувства.<br>Долг идола - всем нравиться. И ради этой цели она проделала фантастическую работу.<br>Она сделала правильный выбор.<br>Тем не менее идол должен облегчать боль и страдания, приносить людям бодрость и веселье... Смогла ли она этого добиться?<br>Она пела песни утешения слепой Глории о том, что её возлюбленный однажды вернётся.<br>Она пела песни для больной Анны о том, что её болезнь будет излечена.<br>Тем не менее улыбки на их лицах не задерживались надолго.<br>Это терзало душу Барбары.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Barbara has always been a bright and optimistic girl since she was young. Though at times she can be a bit clumsy and mess things up, she always bounces right back and has another go.<br>Barbara is the complete opposite of her sister, who is seen by all as the pride of her family.<br>Unlike Barbara, her sister has always been the very definition of success in all aspects.<br>Initially, all Barbara had ever wanted was to surpass her sister in at least one thing, even if only once.<br>However, be it swordplay, her grades, or anything else, she was never able to compare.<br>Even for someone as optimistic as her, she found herself to be upset and down.<br>\"Hard work is the most miraculous magic. But when even that doesn't work... what then?\"",
+                "Title": "История персонажа 3",
+                "Content": "С самого детства Барбара была оптимистичной девушкой.<br>Хотя временами она бывает слегка неуклюжа, и может что-то испортить, но она всегда может просто успокоиться и взяться за дело ещё раз.<br>Барбара - полная противоположность своей сестре, гордости семьи.<br>В отличие от Барбары, её сестра всегда была определением слова «успех» во всех аспектах.<br>Когда-то единственным желанием Барбары было превзойти свою сестру в чём угодно хотя бы раз.<br>Даже будучи такой оптимисткой, она чувствовала себя подавленно.<br>«Усердие - это самое чудесное волшебство. Но что, если даже оно не сработает?»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "Barbara has never once considered giving up.<br>Her determination and resilience even surprised her father, Seamus Pegg, the Cardinal of Daybreak.<br>Barbara only allows herself to be depressed for 30 seconds.<br>After that, she forces herself to brighten up, no matter what.<br>\"I'm not so good in combat, so I'll be sure to support those who are.\"<br>Under her father's counsel, Barbara became a healer.<br>She is as radiant as the sick and injured are pained.<br>Her desire to be recognized gradually transformed into a simple desire to help others.",
+                "Title": "История персонажа 4",
+                "Content": "Барбара никогда не сдаётся.<br>Её стойкость и целеустремлённость удивили даже её отца, Шеймуса, Кардинала рассвета.<br>Барбара позволяет себе впасть в депрессию только на 30 секунд. После этого она несмотря ни на что встаёт и приводит себя в порядок.<br>«Я не могу постоять за себя в бою, поэтому я положусь на своих друзей».<br>По совету отца Барбара стала целительницей.<br>Её добродушие сияет для раненых и больных.<br>Желание быть признанной постепенно переросло в желание быть полезной для других.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "\"Thank you\" are the two words that Barbara hears most often.<br>When she feels lost, she will suddenly find that there is someone wanting to hold her hand.<br>\"Thanks for being here with me. I feel so much better.\"<br>To Barbara, the greatest reward is seeing the smiles on people's faces.<br>Therefore, whenever she is massaging her swollen calves or drinking tea to care for her sore throat, Barbara recalls all those who have been kind to her.<br>\"It's the encouragement I receive from others that keeps me going.\"<br>Just maybe, the smiles she receives are proof that her songs really can heal people.<br>Her ambition to surpass her sister and become the most popular person in all of Mondstadt hasn't been abandoned by Barbara, it is simply buried deep inside her heart.<br>\"If only I excelled more, perhaps I could be of help to Jean.\"<br>This is what she believes.<br>\"Okay... Go Barbara, go!\"",
+                "Title": "История персонажа 5",
+                "Content": "«Спасибо». Это слово Барбара слышит в свой адрес больше всего.<br>Однажды она ощущала себя потерянной, и кто-то схватил её руку. «Спасибо, что вы с нами. Мы чувствуем себя намного лучше».<br>Самой большой наградой для Барбары являются улыбки на лицах людей, которым она помогает.<br>Поэтому всякий раз, когда она массирует свои опухшие икры или пьёт чай, чтобы вылечить больное горло, Барбара вспоминает всех, кто был добр к ней.<br>«Благодаря всеобщему одобрению я двигаюсь вперёд».<br>Может быть, улыбки - это доказательство исцеления, может быть, песни действительно могут лечить.<br>Однако Барбара не оставила желания превзойти сестру и стать самой популярной личностью во всём Мондштадте. Она лишь похоронила его глубоко в сердце.<br>Она верит в то, что только став лучше, она сможет помогать Джинн...<br>«Барбара, вперёд!»",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
-                "Title": "Alice's Idol Magazine",
-                "Content": "\"...Idol?\"<br>The first time that Barbara heard this strange word, she was visibly confused.<br>\"But... aren't The Seven the ones that people are supposed to worship?\"<br>\"Yes, but not exclusively...\" replied Alice, an elder of the Hexenzirkel, as she groomed the young girl for stardom. \"Read this, it contains everything you will need to know.\"<br>\"Idol Magazine\" was the name of the assigned reading material. Barbara had no idea what world this magazine had come from, but by reading it she found out that there was indeed such thing as an \"idol,\" and that it mainly involved working hard at getting everyone to like you.<br>She also discovered that an outstanding idol is capable of not just bringing joy to themselves, but also bringing spiritual healing to others through the power of song and dance.<br>Barbara set about learning one new song after another, dancing to the beat as she went. Finally, she found happiness, and she found it in the smiling faces of others.<br>Some time later, when Alice anxiously relayed to Barbara that plans for \"Teyvat Idols!\" were falling through, Barbara was starting to make a name for herself through her performances in Mondstadt.<br>\"Hmm... Well, if I'm the only one left... I guess you can leave it to me to define what it really means to be an idol!\"<br>Driven by this ever so slightly selfish ambition to spread joy and healing to others, Barbara is slyly swotting up on new tunes behind the scenes to this very day.",
+                "Title": "Журнал «Идол Алисы»",
+                "Content": "«...Идол?»<br>Услышав это слово впервые, Барбара очень смутилась.<br>«Но разве мы не должны молиться семи Архонтам?»<br>«Верно, но не только им», - ответила Алиса, одна из старейших участниц Ведьмина шабаша, готовя молодую девушку к мировой славе.<br>«Вот. Прочти, и тебе всё станет ясно».<br>Опорным материалом оказался вышедший не пойми из каких миров журнал «Альманах идолов». Из него Барбара почерпнула, что и правда есть такая профессия, «идол», и заключалась она в том, чтобы быть предметом всеобщего обожания.<br>Также она выяснила, что выдающийся идол способен не только веселиться, но и излечивать сердца людей силой песни и танца.<br>Барбара, притопывая в ритм, разучивала новые мелодии одну за одной. Наконец, в улыбках людей она нашла собственное счастье.<br>Позже, когда Алиса с печальным лицом сообщила ей, что супергруппе «Титаны Тейвата» не быть, выступления Барбары в Мондштадте уже приобрели некоторую популярность.<br>«Хм... Раз уж никого больше нет... Значит, показать всем, что значит идол, остаётся именно мне!»<br>Движимая маленьким шальным честолюбием приносить радость и лечить души, Барбара тайком разучивает новые песни и по сей день.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "The story of how Barbara obtained her Vision is hardly the typical tale of high-stakes heroism.<br>She had just joined the church and was looking after a little boy with a high and persisting fever.<br>Nothing Barbara could think of would console the boy and bring an end to his relentless tears.<br>Someone remarked that while the boy had already taken his medicine, there was no way to cure the pain of missing one's family.<br>Another suggested that Barbara sing a song for the boy to raise his spirits.<br>Barbara had never sung a song in her life up until this point, but how could she shy away from it in a moment like this?<br>\"Never having sung before is no reason to abandon a child in their time of need,\" Barbara thought to herself.<br>And so, Barbara took the boy in her arms and sang him a song: a lullaby, the only song she knew.<br>It was an unceremonious beginning to her singing career. After quickly realizing that she barely knew any of the words, she had to resort to humming the tune instead.<br>Nevertheless, her voice began to soothe the child, and so she kept singing. She sang the same song, over and over again, until her throat was dry and her voice was hoarse. Finally, the boy fell asleep. Exhausted, Barbara lay down by the wall and fell straight asleep herself.<br>Early the next morning, Barbara awoke to discover that the boy's fever had come down. Perhaps it was because she had sung for him, or perhaps it had something to do with the Vision which had mysteriously appeared next to her hand at some point during the night.<br>Barbara was not preoccupied with the Vision, however. It was the sight of the boy smiling once again that filled her heart with joy.<br>Barbara received her Vision for the simple but beautiful wish that took hold in her heart that night: A dream of healing the sick through the power of song.",
+                "Title": "Глаз Бога",
+                "Content": "Ради своего Глаза Бога Барбара никаких выдающихся поступков не совершала.<br>В то время она только присоединилась к церкви и ухаживала за маленьким мальчиком, которого изводил жар.<br>Никакие уговоры Барбары не могли унять его слёз.<br>Одни уверяли, что тоску по семье не вылечит ни одно лекарство.<br>А кто-то предложил ободрить мальчика, спев ему песню.<br>Барбара никогда в жизни не пела, но и оставить мальчика в такой момент не могла.<br>Она взяла больного ребёнка на руки и запела ту единственную колыбельную, которую помнила.<br>Поначалу выходило неуклюже, почти все слова позабылись, и она просто напевала мелодию.<br>Тем не менее мальчик немного успокоился. Барбара продолжала напевать эту песню снова и снова, пока не пересохло в горле и не надломился голос. Мальчик в объятьях наконец тихо заснул, а Барбара, выбившись из сил, прислонилась к стенке и задремала.<br>На следующий день ранним утром она обнаружила, что жар отступил. Быть может, благодаря её пению, а может, из-за невесть откуда появившегося рядом Глаза Бога.<br>Но Барбара особого значения ему не придала. По-настоящему наполнила её сердце радостью улыбка мальчика.<br>Глаз Бога Барбара получила из-за простого, но прекрасного желания исцелять силой песни.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Tada! *giggles* Barbara is here~ Leave the healing to me, I will not disappoint you!",
+                "Title": "Привет...",
+                "Content": "Та-да! А вот и Барбара! Оставь лечение мне, я тебя не подведу!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Sleepiness",
-                "Content": "*yawn* All this standing around is making me so sleepy...",
+                "Title": "Поболтаем: Сон",
+                "Content": "*Зевает* Если мы будем и дальше так стоять, то я усну...",
                 "Tips": []
             },
             {
-                "Title": "Chat: Encouragement",
-                "Content": "Everyone is working super hard, we should be too!",
+                "Title": "Поболтаем: Энергичность",
+                "Content": "Все работают не покладая рук, нам тоже не следует лениться!",
                 "Tips": []
             },
             {
-                "Title": "Chat: Keeping One Refreshed",
-                "Content": "Are you tired? Try my new spicy energy drink, I'm sure it'll wake you up!",
+                "Title": "Поболтаем: Секрет бодрости",
+                "Content": "Совсем устал{F#а}? Попробуй мой новый пряный напиток, он сразу поднимет тебя на ноги!",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "Don't stay out in the rain for too long, you'll catch a cold!",
+                "Title": "Когда идёт дождь...",
+                "Content": "Не стой долго под дождём, а то простудишься!",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Whoa!",
+                "Title": "Когда гремит гром...",
+                "Content": "Ай!",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "Ooh, snowflakes! Look at them dance!",
+                "Title": "Когда идёт снег...",
+                "Content": "Ох, снежинки! Посмотри, как они танцуют!",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "This weather is so amazing! I could burst into song.",
+                "Title": "Когда светит солнце...",
+                "Content": "Погода такая замечательная! Мне хочется петь!",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "Don't worry! I will not... be blown away!",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "Не бойся, меня не сдует!",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Morning~ Let's do our best today.",
+                "Title": "Доброе утро...",
+                "Content": "Доброе утро! Давай сегодня всё сделаем на отлично.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Oh? You want to hear me sing...? Sorry, the show is... It hasn't started yet.",
+                "Title": "Добрый день...",
+                "Content": "Что? Ты хочешь послушать, как я пою? Прости, но... шоу ещё не началось.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "I really want to eat some spicy squid at Good Hunter... but my stomach, er... Never mind...",
+                "Title": "Добрый вечер...",
+                "Content": "Я очень хочу поесть острого кальмара в «Хорошем охотнике», но мой желудок... Эм, не обращай внимания...",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "We had a great day today! Get some rest.",
+                "Title": "Спокойной ночи...",
+                "Content": "У нас сегодня был отличный день! А теперь хорошенько отдохни.",
                 "Tips": []
             },
             {
-                "Title": "About Barbara",
-                "Content": "\"To the wind that guides me: When I'm exhausted, bless me with the strength to keep going forward. When I'm uncertain, bless me with the wisdom to distinguish good from evil. When I suffer from injustice, bless me with the courage to fight back...\" ...Oops, my apologies, I was just doing my prayers. *giggles* You need something?",
+                "Title": "О Барбаре...",
+                "Content": "«Взываю к направляющим нас ветрам, дайте мне сил встать и двигаться дальше, когда я паду. Даруй мне мудрость отличить зло от добра, когда я потеряю свой путь. Даруй мне храбрость, когда я столкнусь с несправедливостью...» Ох, прости, я просто молилась. Тебе что-нибудь нужно?",
                 "Tips": []
             },
             {
-                "Title": "About Us: Hopes",
-                "Content": "My dream is to bring a smile to the faces of all the people in my life! As long as I can help you on your journey, I'm happy~",
+                "Title": "О нас: Надежды",
+                "Content": "Я мечтаю подарить улыбку всем окружающим! Я очень рада, что могу быть полезной в твоём путешествии.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Dreams",
-                "Content": "Thank you for being with me for all this time, I can feel that I'm getting closer to my dream. Hope we can keep this up in the future~!",
+                "Title": "О нас: Мечты",
+                "Content": "Спасибо, что ты всё это время был{F#а} со мной. Я чувствую, что становлюсь ближе к своей мечте. Надеюсь, это не изменится и в будущем!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Everyone has their own desires. To bring together and fulfill those desires and make everyone happy — that is the purpose my Archon has bestowed upon me.",
+                "Title": "Глаз Бога...",
+                "Content": "У каждого есть свои желания. Объединить и исполнить эти желания, и сделать всех счастливыми - такую цель мне даровал мой Архонт.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Something to Share",
-                "Content": "I could never get bored of the breathtakingly beautiful nature that surrounds Mondstadt. I've heard that there are blue trees that exist by the sea shore near Inazuma City. I just need to save up a little more, and... What's that? You want to know what I'm saving up for? *chuckles* That's my little secret.",
+                "Title": "Давай поделимся...",
+                "Content": "Мне никогда не надоест любоваться захватывающей природой, окружающей Мондштадт. Но я слышала, что на берегу моря недалеко от Инадзумы растут голубые деревья. Мне просто нужно накопить ещё немного, и... Что? Хочешь знать, на что я коплю? Хе-хе, это мой маленький секретик.",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Sunflowers always face the sun. They're so bright. In fact, my mother sent me a sunflower-style dress... I wonder when I'll finally get to wear it on stage?",
+                "Title": "Интересные вещи...",
+                "Content": "Подсолнухи такие яркие, и они всегда обращены к солнцу. Кстати, моя мама прислала мне платье с подсолнухами... Интересно, когда выпадет возможность надеть его на выступление?",
                 "Tips": []
             },
             {
-                "Title": "About Jean",
-                "Content": "Acting Grand Master... Leader of the Knights of Favonius... Everyone seems to like her a lot. Oh? Me? I... Of course I have nothing but admiration for her!",
+                "Title": "О Джинн...",
+                "Content": "Действующий магистр... Лидер Ордо Фавониус... Она всем очень нравится. Что? Как к ней отношусь я? Ну... Конечно, я ей только восхищаюсь!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Lisa",
-                "Content": "I always take good care of Lisa. If she ever wants to become a star, she'll have my unconditional support, I'll cheer at the top of my lungs until my voice goes hoarse... Hmm, that might scare off her other fans though...",
+                "Title": "О Лизе...",
+                "Content": "Я всегда хорошо забочусь о Лизе. Если она когда-нибудь захочет стать звездой, то она может рассчитывать на мою безоговорочную поддержку. Я буду болеть за неё изо всех сил, пока не охрипну... Хм, хотя это может отпугнуть других её поклонников...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Amber",
-                "Content": "I've seen Amber rushing out of Mondstadt on a mission countless times. Being an Outrider doesn't look easy.",
+                "Title": "Об Эмбер...",
+                "Content": "Я много раз наблюдала, как Эмбер сломя голову бежит из города на задание. Наверное, работа скаута не из лёгких.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Diluc",
-                "Content": "Oh, Master Diluc? Last time, when I was performing at Angel's Share, he kept frowning... Maybe he doesn't like my singing?",
+                "Title": "О Дилюке...",
+                "Content": "Господин Дилюк? В последний раз, когда я выступала в «Доле ангелов», он весь вечер хмурился... Может быть, ему не нравится, как я пою?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Venti",
-                "Content": "Venti's voice is amazing! But all the songs he sings and the ones I'm good at are very different. I tried to learn them but... the melodies are just so complicated.",
+                "Title": "О Венти...",
+                "Content": "У Венти великолепный голос, но песни, которые поёт он, и которые умею петь я, сильно отличаются. Я пыталась выучить хотя бы одну, но... у его песен очень сложные мелодии.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Bennett",
-                "Content": "Bennett always comes to the cathedral covered in scrapes and bruises... Though it clearly never bothers him a bit, given the big grin he always has on his face. He really should take better care of himself.",
+                "Title": "О Беннете...",
+                "Content": "Я постоянно вижу Беннета в соборе, покрытого шрамами и синяками... Но судя по его широкой улыбке, они его не сильно волнуют. Но всё равно, ему нужно быть осторожнее.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Varka",
-                "Content": "My father left on the expedition with Grand Master Varka... I hope they are okay. Oh, what am I worried about? The Grand Master is none other than the Knight of Boreas, of course they will be fine! Still, I will be sure to pray for their safe return.",
+                "Title": "О Варке...",
+                "Content": "Мой отец уехал в экспедицию вместе с магистром Варкой... Надеюсь, с ними всё в порядке. Ох, о чём я беспокоюсь? Магистр ордена - не кто иной, как Рыцарь Бореалис! Конечно, с ними всё будет хорошо! Но, как бы то ни было, я обязательно буду молиться об их благополучном возвращении.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Rosaria",
-                "Content": "Sister Rosaria is hard to get to know, especially given she never joins in on prayers, but... Oh, I'm sure she believes in the Anemo Archon! Although, I still don't really have the courage to try to talk to her...",
+                "Title": "О Розарии...",
+                "Content": "С сестрой Розарией сложно сблизиться, особенно учитывая то, что она редко присоединяется к молитве... Но я уверена, что она верит в Анемо Архонта! Хотя у меня так и не хватает смелости заговорить с ней...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Noelle",
-                "Content": "Noelle is just the cutest! She's so kind and patient, you just feel totally relaxed when you're around her. ...Oh yeah, and she makes the tastiest snacks! Best part is, they're also healthy. Hehehe!",
+                "Title": "О Ноэлль...",
+                "Content": "Ноэлль просто милашка! Она так добра и терпелива. Находясь с ней рядом, ты можешь почувствовать себя очень беззаботно... Ах да! Ещё она умеет готовить вкуснейшие сладости! А самое главное - они все не вредны для здоровья! Хи-хи!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Barbara: I",
-                "Content": "Knights look so cool when they swing their sword in combat! Don't you think so? I tried using a sword before but... *sigh* Uh, let's just say I have zero talent with a sword.",
+                "Title": "Узнать больше о Барбаре I",
+                "Content": "Рыцари выглядят безумно красиво, когда они машут своими мечами на поле боя! Правда же? Я тоже как-то раз пробовала помахать мечом... Ох, давай просто скажем, что за меч мне лучше не браться.",
                 "Tips": []
             },
             {
-                "Title": "More About Barbara: II",
-                "Content": "I want to heal everyone. This simple thought was all the motivation I needed to become a Deaconess. As long as I'm able to help everyone, I'll be content.",
+                "Title": "Узнать больше о Барбаре II",
+                "Content": "Я хочу вылечить всех. Этой простой цели хватило для того, чтобы я стала пастором. Я довольна, пока мне удаётся помогать другим.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Barbara: III",
-                "Content": "Being an idol, I learned from Alice that \"A true idol should always try to heal the soul of the people...\" Yes, I completely agree.",
+                "Title": "Узнать больше о Барбаре III",
+                "Content": "Будучи идолом, я научилась одной вещи у Алисы: «Настоящий идол должен исцелять души людей...» Я совершенно с этим согласна!",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Barbara: IV",
-                "Content": "I'm doing my best everyday... I hope my efforts earn the trust of the people of Mondstadt.",
+                "Title": "Узнать больше о Барбаре IV",
+                "Content": "Я каждый день стараюсь изо всех сил... Надеюсь, что мои старания заслужат доверие жителей Мондштадта.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Barbara: V",
-                "Content": "Every time I get on stage I always start to doubt myself — can I really heal every person in Mondstadt? But I look at you now, and I feel that as long as we keep marching forward, maybe one day I might just— Huh? I've already healed you? Well, one's not enough! I've already healed a lot of people? I suppose...",
+                "Title": "Узнать больше о Барбаре V",
+                "Content": "Каждый раз выходя на сцену, я начинаю сомневаться в себе. Получится ли у меня исцелить всех людей в Мондштадте? Но сейчас я смотрю на тебя и чувствую, что, пока мы продолжаем идти вперёд, может быть, однажды я смогу... Что? Я уже вылечила тебя? Что ж, одного раза мало! Говоришь, я уже многих вылечила? Возможно...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Barbara's Hobbies",
-                "Content": "The smiles on the faces of the people I've helped keeps me going.",
+                "Title": "Хобби Барбары...",
+                "Content": "Улыбки на лицах людей, которым я помогаю, заставляют меня идти вперёд.",
                 "Tips": []
             },
             {
-                "Title": "Barbara's Troubles",
-                "Content": "My companions keep getting injured, but I'm unable to share the burden of their pain. The only thing I can do is my absolute very best to heal their wounds! I'll make sure that everyone is healthy.",
+                "Title": "Беспокойство Барбары...",
+                "Content": "Мои товарищи то и дело получают раны, но я не могу разделить бремя их боли. Единственное, что я могу сделать, это как можно лучше залечить их ранения! Я позабочусь о том, чтобы все были здоровы.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "Do you like spicy dried fish? I have two in my bag. Here, have one!",
+                "Title": "Любимая еда...",
+                "Content": "Тебе нравится острая сушёная рыба? У меня с собой есть две рыбки... Вот, держи одну!",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "I don't like anything bitter, especially... ugh, bitter gourd.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Я не люблю горькое, особенно... горькую тыкву.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "It's a rare pleasure to eat food that suits my tastes so well. Today is a blessed day! Hehehe.",
+                "Title": "Подарок I",
+                "Content": "Отведать блюдо, которое приходится мне по вкусу - удовольствие редкое. Сегодня мой счастливый день!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Thank you for cooking these for me. This time around, you are the one healing me!",
+                "Title": "Подарок II",
+                "Content": "Спасибо, что приготовил{F#а} это специально для меня. В этот раз ты помогаешь мне исцелиться!",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Oh, uh, oh dear...",
+                "Title": "Подарок III",
+                "Content": "Ой-ой...",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "Here you go! This is the gift I got for your birthday, along with my exclusive autograph! Hehe, when my next song comes out, I'll make sure you're the first one to hear it! Happy birthday!",
+                "Title": "День рождения...",
+                "Content": "Держи! Это подарок на твой день рождения с моим эксклюзивным автографом! Хе-хе, когда выйдет моя следующая песня, я позабочусь о том, чтобы ты её услышал{F#а} перв{F#ой}{M#ым}! С днём рождения!",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "A dance from Barbara, to bring you more healing!",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "Танец Барбары зарядит тебя здоровьем!",
                 "Tips": [
                     "Unlocks at ascension phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Aw, thank you so much for your support! Oh no, I'm too excited, my heart just can't stop racing!",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Ой, большое спасибо тебе за твою поддержку! О нет, я слишком взволнована, моё сердце стучит так громко!",
                 "Tips": [
                     "Unlocks at ascension phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Please, tell me how I can be stronger! Just leave it up to you? No, no, that won't do! I want to help too!",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Прошу, скажи мне, как стать сильнее! Просто предоставить это тебе? Нет, нет, так не пойдёт! Я тоже хочу помочь!",
                 "Tips": [
                     "Unlocks at ascension phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "Traveling with you, I have discovered that the world is my stage! Thank you so much! *giggles* Ok! Let's shout it out one more time! Three, two, one — Go Barbara, go!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Путешествуя с тобой, я осознала, что моя сцена - это весь мир! Большое тебе спасибо! Хи-хи, хорошо! Давай крикнем это ещё раз. Три, два, один, Барбара - вперёд!",
                 "Tips": [
                     "Unlocks at ascension phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "I'll protect us!",
+                "Title": "Элементальный навык I",
+                "Content": "Вы все под моей защитой!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Let's dance!",
+                "Title": "Элементальный навык II",
+                "Content": "Потанцуем!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Let the show begin!",
+                "Title": "Элементальный навык III",
+                "Content": "Да начнётся шоу!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "♪La la-la-la-la~",
+                "Title": "Взрыв стихии I",
+                "Content": "♪М-ммм-ммм-ммм...",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Ready, steady, go!",
+                "Title": "Взрыв стихии II",
+                "Content": "На старт, внимание, марш!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Come on, we can do it!",
+                "Title": "Взрыв стихии III",
+                "Content": "Смелее, мы сможем!",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Go Barbara, go!",
+                "Title": "Начало спринта I",
+                "Content": "Давай, Барбара, давай!",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: I",
-                "Content": "*pant*... I'm fine!",
+                "Title": "Конец спринта I",
+                "Content": "*тяжело дышит* Со мной всё в порядке!",
                 "Tips": []
             },
             {
-                "Title": "Sprint End: II",
-                "Content": "*pant* Keep going...",
+                "Title": "Конец спринта II",
+                "Content": "Продолжаем...",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "This is the kind of surprise I could sing about.",
+                "Title": "Открытие сундука I",
+                "Content": "О такой неожиданности я могла бы спеть.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Oh, look at it sparkle!",
+                "Title": "Открытие сундука II",
+                "Content": "Посмотри, как сверкает!",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "Hmm hmm hmm♪ Things are going so smoothly today~",
+                "Title": "Открытие сундука III",
+                "Content": "Хм-хм-хм ♪ Сегодня удачный день!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "Don't worry about me!",
+                "Title": "Низкий уровень HP I",
+                "Content": "Обо мне не беспокойся!",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "I can't stop now, they need me!",
+                "Title": "Низкий уровень HP II",
+                "Content": "Я не могу остановиться сейчас! Как они без меня?",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "Gotta keep trying!",
+                "Title": "Низкий уровень HP III",
+                "Content": "Сдаваться нельзя!",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "I don't want to see you hurt...",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Не хочу, чтобы тебе было больно...",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "Please, let me tend to your wounds!",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Пожалуйста, позволь обработать твои раны!",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "I feel... a little weak...",
+                "Title": "Без сознания I",
+                "Content": "Мне как-то... нехорошо...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "Why has everyone stopped singing?",
+                "Title": "Без сознания II",
+                "Content": "Почему все перестали петь?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "Sister...",
+                "Title": "Без сознания III",
+                "Content": "Сестра...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Ouchie!",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Ой...",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "Oh no!",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "О не-е-ет!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "I'll take care of it.",
+                "Title": "Присоединяется к группе I",
+                "Content": "Я позабочусь об этом.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "Wish me luck!",
+                "Title": "Присоединяется к группе II",
+                "Content": "Пожелай мне удачи!",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "We can do this!",
+                "Title": "Присоединяется к группе III",
+                "Content": "Мы сможем!",
                 "Tips": []
             }
         ]
@@ -456,15 +456,15 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 340000,
-                "Name": "Summertime Sparkle",
-                "Desc": "Barbara's beach attire. This pretty skirt brims with summer vitality and carries with it a cool ocean breeze.",
+                "Name": "Летний блеск",
+                "Desc": "Пляжный наряд Барбары. Прекрасная юбка наполнена энергией лета и пропитана свежим воздухом океана.",
                 "Icon": "UI_AvatarIcon_BarbaraCostumeSummertime",
                 "Quality": 4
             },
             {
                 "ID": 0,
-                "Name": "Innocent Longing",
-                "Desc": "Barbara's outfit. A Deaconess's uniform from the Church of Favonius with a unique Barbara streak running through it.",
+                "Name": "Невинные надежды",
+                "Desc": "Наряд Барбары. Форма пастора церкви Фавония, сшитая специально для Барбары.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -472,9 +472,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108040,
             "JD": 108039,
-            "Name": "<b></b>",
-            "Eff": "Decreases all party members' sprinting Stamina consumption by 25% for 1500s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Barbara's specialty. Carrots cut into cute little stars make this dish... Wait, AHH, where did this spiciness come from!?",
+            "Name": "<b>Острое рагу</b>",
+            "Eff": "Уменьшает потребление выносливости всеми членами отряда во время спринта на 25% в течение 1500 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Барбары. Морковь, нарезанная в виде звёздочек, делает это блюдо... Что за...?! Почему оно такое острое???",
             "Recipe": {
                 "100061": 2,
                 "110002": 2,
@@ -482,8 +482,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>When Barbara sings, her melodic voice flows like the tender healing of a clear spring.",
+            "Name": "<b>Мелодия</b>",
+            "Desc": "Именная карта.<br>Мелодия Барбары словно целебный родник: поставит на ноги и утолит вашу жажду.",
             "Pic": "UI_NameCardPic_Barbara_P"
         }
     }

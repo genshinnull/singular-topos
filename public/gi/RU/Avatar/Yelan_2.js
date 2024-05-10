@@ -4,458 +4,458 @@ var _AvatarFetterConfig_ = {
     "60": {
         "StoryList": [
             {
-                "Title": "Character Details",
-                "Content": "Liyue's Ministry of Civil Affairs is an organization marked by transparency — from ordinary staff members of the Eight Trades to prominent officials of Yujing Terrace, every employee has their basic information documented in the Ministry's lists.<br>Yelan, despite claiming to work for the Ministry, is the sole exception. Most of her colleagues have never heard of her, nor is her name anywhere to be found on any rosters.<br>This does say something about her character — elusive, enigmatic, and erratic.<br>She is a ghost who walks in the middle of many crises under various names. But before the storms can come to an end, she has already disappeared without a trace.<br>Sometimes, she will pick a side in some conflict to offer her help, but those who receive her aid would be fools to celebrate prematurely, for they soon find that the same help has been extended to their opponents.<br>Having stepped into her trap, many have vowed to take revenge, yet none are able to tell what she is planning, let alone know where she stands.<br>Many believe that she is a spy who works for some mysterious organization, and that her forte is stirring things up in the dark, which she then relies on to attain what she wants.<br>Some even go as far as saying that she is a frenetic follower of disorder who neither serves any organization nor holds any meaningful purposes.<br>Even if she does, all she wants is to add fuel to the already spreading flame and drag everyone down into a world of madness created by her.<br>With so many theories and guesses circulating, she has become a mystery. As for the truth, you could only hope to get an answer from Yelan herself.<br>But unfortunately, this is no easy task either — for it is always she who finds you when she wishes to, not the other way around.",
+                "Title": "О персонаже",
+                "Content": "Работа Департамента по делам граждан Ли Юэ полностью прозрачна. От рядовых сотрудников террасы Юйцзин до прямых подчинённых Цисин - вся информация документируется. Единственным исключением является Е Лань, которая утверждает, что работает в департаменте. Большинство её коллег никогда о ней не слышали, и её имени нет ни в одном реестре. Это вполне соотносится с её характером - загадочным, непредсказуемым, непостоянным. Подобно призраку, она появляется в самой гуще событий, каждый раз под разными именами, и исчезает до окончания бури. Иногда она помогает одной из конфликтующих сторон, но стоит им обрадоваться, как они понимают, что такую же помощь получили и соперники. Попав в её ловушку, многие поклялись отомстить, но никому не удаётся разгадать её намерения, и уж тем более никто не знает её местонахождение. Некоторые полагают, что она шпионка, работающая на какую-то таинственную организацию и умеющая извлекать выгоду из тёмных делишек. Другие считают её нарушительницей порядка, которая не служит никакой организации и не преследует никаких значимых целей. Даже если бы цели и были, всё, чего она хочет, - это подлить масла в уже разгорающееся пламя и затащить всех в созданный ею безумный мир. Благодаря всем этим слухам она сама по себе стала загадкой. В чём правда, ответить, пожалуй, может только сама Е Лань. К сожалению, это тоже непростая задача, потому что она сама решает, где и когда найти вас, а не наоборот.",
                 "Tips": []
             },
             {
-                "Title": "Character Story 1",
-                "Content": "Pharmacies in Liyue Harbor occasionally receive curious patients.<br>On some days, it might be a Sumeru mercenary, on other days, a Fontaine adventurer, and there might even be some Mondstadt fisher who accidentally fell into water and bumped her head against a rock...<br>These people are of different ages, statuses, and origins, but there is something equally peculiar to them, that is, they all share a slight addiction to pain.<br>They like the stinging sensation when pharmacists apply herbal remedies to their wounds and enjoy the dull pain caused by pressure on their bruises.<br>They even seem to care little if anesthetic is used or not when they are put through painful therapies.<br>Surprised by their extraordinary endurance, novice pharmacists are sufficiently distracted, such that they fail to notice that all their patients are actually the same person.<br>They are, all of them, Yelan in disguise. A master in this art, she always manages to avoid attention.<br>As for the wounds on her person, these are the inevitable result of her constant exposure to danger from mission to mission.<br>Despite the curious job, Yelan herself is not very curious about the world.<br>She eats, sleeps, and lives just like everyone else, but few things can really pique her interest.<br>She is well-read, but she is no avid reader. She always knows what to say to achieve the best result, yet she takes no pleasure in playing mind games.<br>She travels far and roams the lands, yet the traveling and roaming are bland to her.<br>In Yelan's eyes, these things are not hobbies, but a means to an end.<br>She even prefers to roll the dice to decide how she will pass the time.<br>Just as someone who is so used to spicy food might lose the ability to enjoy ordinary dishes, Yelan finds that only spicy cuisine can bring her satisfaction.<br>\"Blandness is synonymous with blindness, while thrills afford clarity.\"<br>Acting upon said philosophy, she chooses an acute style of life, venturing into many places while hiding in the shadows.<br>She dances with danger, secrets, and a strong sense of achievement — these are the vivid proof of her existence.",
+                "Title": "История персонажа 1",
+                "Content": "Аптеки в гавани Ли Юэ иногда принимают любопытных пациентов. Это может быть наёмник из Сумеру или искатель приключений из Фонтейна. А может быть и рыбачка из Мондштадта, которая случайно упала в воду и ударилась головой о камень. Все они разного возраста, телосложения и происхождения, но их объединяет одно - все они испытывают лёгкое пристрастие к боли. Им нравится жжение, когда аптекари наносят на их раны снадобья из трав, им нравится тупая боль, когда те давят на их синяки. Даже кажется, что им всё равно, используется ли анестезия, когда их подвергают болезненным процедурам. Удивлённые необычайной стойкостью, начинающие аптекари настолько увлекаются, что не замечают, что все их пациенты - это один и тот же человек. Все они - переодетая Е Лань. Владея искусством маскировки, она всегда остаётся незамеченной. Что касается травм, то они являются результатом её бесконечно опасной деятельности. Несмотря на интересную работу, сама Е Лань не очень интересуется миром вокруг. Она ест, спит и живёт, как и все остальные, но мало что может вызвать у неё интерес. Она хорошо начитана, но её нельзя назвать заядлой читательницей. Она всегда знает, что сказать, чтобы достичь наилучшего результата, но не получает удовольствия от игр разума. Она путешествует в далёкие земли, но путешествия ей скучны. В глазах Е Лань это не удовольствие, а средство достижения цели. Она даже предпочитает бросать кости, чтобы решить, как провести время. Как человек, привыкший к острой пище, может потерять способность наслаждаться обычными блюдами, так и Е Лань считает, что только острая кухня может принести ей удовлетворение. «Заурядность - синоним апатии, в то время как острые ощущения дают ясность». Руководствуясь этой философией, она выбирает острый стиль жизни, блуждая и скрываясь в тени. Только в компании опасности, тайны и успеха Е Лань может почувствовать подлинность своего существования.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
-                "Title": "Character Story 2",
-                "Content": "Shorn of her masks, Yelan is a special intelligence officer who reports directly to the Tianquan Ningguang.<br>The title itself is not entirely accurate, for it only covers the scope of her work but not her relationship with the Tianquan.<br>Deep in her heart, Yelan does not think of herself as anyone's subordinate. The way she sees it, she is not so much working for Ningguang as making good on her end of the deal, or rather... she is honoring a certain pact.<br>She plucks the fruits of intelligence from the tree of danger for Ningguang, and in return, all she asks for is danger itself and the sense of achievement.<br>None know when their collaboration began.<br>The only thing certain is that Yelan has long made her presence felt in lands outside Liyue.<br>From other nations in Teyvat to even the perilous Abyss...<br>Every secret and perilous demesne shall become a garden where orchids bloom.<br>Stealthily she roams the night, stars shining upon her in the skies.",
+                "Title": "История персонажа 2",
+                "Content": "Без своих масок Е Лань - офицер разведки, подчиняющийся непосредственно Воле Небес Нин Гуан. Пожалуй, это звание не совсем точное, потому что оно охватывает только сферу её работы, но не отношения с Волей Небес. В глубине души Е Лань не считает себя чьей-либо подчинённой. Её сотрудничество с Нин Гуан больше похоже на сделку, чем на отношения между начальницей и подчинённой, или даже скорее на... контракт. Она срывает плоды интеллекта с древа опасности для Нин Гуан, а взамен получает чувство риска и ощущение выполненного дела. Никто не знает, когда началось их сотрудничество. Единственное, в чём можно быть уверенным, так это в том, что следы Е Лань уже давно распространяются за пределами Ли Юэ, в других странах Тейвата и даже в самой Бездне... Любая таинственная пещера может стать садом цветущих орхидей. Крадучись бродит она в ночи, а над головой её сияют звёзды.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
-                "Title": "Character Story 3",
-                "Content": "Yelan spends much of her time patrolling and roaming The Chasm, where she often stares into the darkness deep below.<br>Her family's history dates far back into an ancient age, and her ancestors once fought in The Chasm against a great cataclysm.<br>Wanton death was dealt during that battle, and even a yaksha met their end there. Only a few survived the grueling bloodshed.<br>One of her ancestors died, while the other went insane, constituting a huge blow to her family.<br>Yelan has always wanted to find out what happened back then. Despite her better judgment, she can't help feeling attracted to The Chasm.<br>It almost feels like something that runs in her blood — something inexplicably ominous — has been summoning her to The Chasm.<br>Perhaps she will plunge into that darkness one day, and the ill fate that once befell her ancestors shall find her too.<br>The ominous calling that runs in the family shuts down her fear and turns on her craving for danger. This may be the reason for the peculiarities in her character, Yelan presumed.<br>She had never doubted it until she came of age, until the seal on The Chasm was lifted.<br>With the help of her companions, she unveiled the hidden past of her ancestors.<br>That moment marked a new chapter in her life:<br>In the past, she was a wild beast driven by pure instinct. Drawn to danger, she walked into darkness.<br>From that moment on, she has found the true meaning of her instinct.<br>That which hides inside her, that constant calling, is not only a source of worry but also a light of guidance.<br>It is the blood of heroes which has been howling for 500 years.<br>She has no fear, for the courage within her makes her strong. She craves danger, for the heir of heroes is meant for a great adventure.<br>Some day, she will embark on the path her ancestors once took.<br>She is the descendant of heroes, and she shall become the hero for many who will come after her.",
+                "Title": "История персонажа 3",
+                "Content": "Е Лань проводит большую часть своего времени, бродя по Разлому и вглядываясь в глубочайшую тьму внизу. История её семьи уходит далеко в прошлое. Её предки когда-то сражались в Разломе с великим бедствием. Многие погибли бессмысленной смертью, и даже Якса нашёл там свой конец. Лишь немногие пережили ожесточённое кровопролитие. Один из её предков умер, а второй сошёл с ума, что стало огромным ударом для всей семьи. Е Лань всегда хотела узнать правду о том, что произошло тогда. И пусть здравый смысл останавливает её, она не может избавиться от влечения к Разлому. Что-то в её крови, необъяснимо зловещее, зовёт её спуститься в пропасть. Возможно, однажды она погрузится в эту тьму, и злой рок, постигший её предков, найдёт и её. Зловещий зов крови заглушает её страх и пробуждает в ней тягу к опасности. Возможно, в этом и кроется причина особенностей её характера, как считает Е Лань. Она думала так до тех пор, пока не стала взрослой, до того дня, когда была снята печать с Разлома. С помощью спутников она узнала прошлое своих предков. Это был переломный момент. В прошлом она была диким зверем, ведомым чистым инстинктом. Привлечённая опасностью, она шагнула во тьму. Но теперь она нашла истинный источник своего инстинкта. Зов крови не только беспокоил, но и направлял её. Это кровь героев, которая бурлит уже пятьсот лет. У неё нет страха, потому что мужество делает её сильнее. Она жаждет опасности, потому что потомку героев суждено пережить великое приключение. Когда-нибудь она встанет на путь, по которому когда-то шли её предки. Она потомок героев и станет героем для всех, кто придёт после неё.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Perilous Trail\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Опасная тропа»"
                 ]
             },
             {
-                "Title": "Character Story 4",
-                "Content": "The Ministry of Civil Affairs has a Special Attention List.<br>The list isn't long, but everyone on it is truly extraordinary:<br>For instance, the unbound and forthright leader of the armed fleet and the capable outland traveler with a broad range of skills.<br>The list even includes some reclusive adepti in Liyue whose names still bear great weight today...<br>These people could easily bring storms upon Liyue, their intentions notwithstanding.<br>As such, the Ministry of Civil Affairs, ever on guard against risk, still watches them closely.<br>On top of that, there is also a more classified Secret Intelligence List.<br>Those on it are the real threats to Liyue.<br>So who are they exactly?<br>The Fatui Harbingers? Figures from the Abyss Order?<br>Or perhaps, are even the names of gods listed there?<br>Other than the Qixing, Yelan is likely to be the only one who can answer these questions, for she is the very person who compiled the two lists.<br>The results of such work please her greatly, and day after day, she perfects the lists, as crows embellishing their nests with shining trinkets.<br>That said, while both are equally obsessed with collecting, Yelan must sweat and even bleed to secure what she is after, while crows need only flap their wings to achieve their aim.<br>Fortunately, this does not bother her at all, for she believes that the intelligence is worth whatever cost she is going to pay.<br>One day, the information will come in handy — Liyue will never plunge into disaster without any clue of the danger like it once did 500 years ago.<br>She will see to it that Liyue is not caught unprepared.",
+                "Title": "История персонажа 4",
+                "Content": "У Департамента по делам граждан есть Особый список. Он невелик, но в него входят поистине необычные люди: например, несгибаемый и гордый лидер вооружённого флота и чужеземн{F#ая}{M#ый} путешественни{F#ца}{M#к}, обладающ{F#ая}{M#ий} особыми способностями. В список даже входит одинокий адепт из Ли Юэ, чьё имя до сих пор имеет большой вес... Такие люди с лёгкостью могут навлечь неприятности, даже не имея на то намерений. В целях предотвращения несчастных случаев Департамент по делам граждан уделяет им особое внимание. Также существует ещё более засекреченный Список секретных разведданных. Люди в этом списке представляют реальную угрозу для Ли Юэ. Чьи имена там написаны? Предвестников Фатуи? Ордена Бездны? Или, может быть, имена богов? Кроме Цисин, пожалуй, только Е Лань может ответить на эти вопросы, ведь именно она составляла оба списка. Результаты работы радуют её, и день за днём она редактирует списки, словно ворон, перебирающий свои блестящие безделушки. Только вот ворону хватает всего лишь пары взмахов крыльями, а Е Лань добывает результаты потом и кровью. К счастью, её это нисколько не беспокоит. Она считает, что любая цена, сколь бы она ни была высокой, стоит этой информации. Однажды она обязательно пригодится. Ли Юэ больше не попадёт в неожиданную беду, как пятьсот лет назад. Пока она здесь, Ли Юэ не застанут врасплох.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5",
-                    "Complete \"Perilous Trail\""
+                    "Уровень дружбы 5",
+                    "Завершите главу «Опасная тропа»"
                 ]
             },
             {
-                "Title": "Character Story 5",
-                "Content": "Don't play dice at Yanshang Teahouse.<br>If you can't help yourself, play with someone you know.<br>If a lady whom you've never seen before invites you to a game, just ignore her.<br>Heed this earnest advice from veteran gamblers.<br>Do not try your luck with that terrifying woman unless you want to have a gloomy day.<br>The invincible lady of Yanshang Teahouse is none other than Yelan herself, and one of her guises is that of the owner of this teahouse.<br>A while ago when she came back from abroad, Liyue had just weathered the Osial crisis, and the Fatui who had occupied Yanshang Teahouse were now largely out of the game.<br>Yelan seized the opportunity to take it over, turning the teahouse into a secret base.<br>On the one hand, with people from all walks of life to be found here, the teahouse serves as an ideal source of intel. On the other hand, as Yelan has no issue with occasionally giving herself a break, she will pretend to be a regular customer, drinking some tea and playing a few rounds of some game.<br>Every round of finger-guessing is a tiny adventure, and every roll of dice sends sporadic thrills down her spine. Even the smallest challenge is something she can never get enough of.<br>As an intelligence operative, Yelan takes pride in her skills — she is confident that she can read her opponents' eyes and roll the dice such that they fall outside the rules but well within her designs.<br>If there is a draw, that could only mean one thing: Her opponents are cheating too.<br>Don't try to reason with her. The very concept of \"reasoning\" is simply foreign to the Yanshang Teahouse, nor does it exist in Yelan's vocabulary.<br>Be good and choose between the pain of losing and the disgrace of cheating.<br>You want to have neither, huh? Then why don't you turn the clock back to the very beginning? <br>Don't play dice at Yanshang Teahouse!",
+                "Title": "История персонажа 5",
+                "Content": "Не играйте в кости в чайном доме «Яньшан». Если не можете удержаться, то хотя бы играйте со знакомыми. Если незнакомая женщина предложит вам сыграть, игнорируйте её. Прислушайтесь к совету опытного игрока. Не испытывайте удачу, если не хотите испортить себе весь день. Непобедимая хозяйка чайного дома - не кто иная, как сама Е Лань, и одно из её обличий - владелица этого заведения. Однажды, когда она вернулась из другой страны, в Ли Юэ разразился кризис, и Фатуи, которые владели чайным домом «Яньшан», спешно уехали. Воспользовавшись случаем, Е Лань превратила его в свою секретную базу. С одной стороны, поскольку здесь можно встретить людей из всех слоёв общества, чайный дом служит идеальным источником информации. С другой стороны, она не прочь время от времени отдохнуть, выпив чаю и сыграв в кости с посетителями. Каждая игра - маленькое приключение, каждый бросок костей пускает мурашки по спине. Она никогда не откажется от предложения сыграть. Будучи разведчицей, Е Лань гордится своими навыками. Она уверена, что может читать по глазам противника и бросать кости так, чтобы выпадали нужные ей грани. Если выходит ничья, то это означает только одно - её соперники тоже жульничают. Бесполезно пытаться её урезонить. Само понятие «довода» чуждо для чайного дома «Яньшан», также его нет и в словаре Е Лань. Лучше быть паинькой и выбрать между поражением или обвинением в жульничестве. Не хотите выбирать? Тогда почему бы не вернуться к самому началу. Не играйте в кости в чайном доме «Яньшан»!",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6",
-                    "Complete \"Perilous Trail\""
+                    "Уровень дружбы 6",
+                    "Завершите главу «Опасная тропа»"
                 ]
             },
             {
-                "Title": "The Fascinating Bracelet and the Whitesilk Mantle",
-                "Content": "Throughout Yelan's intelligence career so far, there has been one memorable operation that fuses both failure and success together.<br>One could say that it was a failure because she lost a family heirloom named the \"Fascinating Bracelet\" during that operation.<br>The inside of the jade bracelet is engraved with a spell passed through her line that turns the heirloom into a simple communication device. However, the spell requires a pair of such vessels to work. Now that only one bracelet is left, it is no more than a mere accessory.<br>However, the operation also proved a success for Yelan because her enemy did not get the upper hand, either. And this enemy of hers was no ordinary character — it was none other than \"Regrator,\" Ninth of the Fatui Harbingers.<br>Yelan infiltrated a secret trade route that was run by Regrator behind the scenes, intercepting the goods and picking the most precious one of them as compensation for her bracelet.<br>Now, there once existed a strange mystical beast in times of old. A robe made from its fur would be worth a fortune, and due to its rarity, such a robe is exceptionally hard to procure.<br>In fact, the beast is so powerful that although it died centuries ago, its body remains intact today, and its fur still emits a mysterious fragrance.<br>Regrator had intended it as an offer to the Tsaritsa, yet Yelan unexpectedly intercepted it.<br>Not only that, she also rejected the style that Snezhnayans had chosen for their Tsaritsa — she yanked the fur off, combined it with Liyue's Ramie yarn, and made a rather fashionable sleeved mantle for herself.<br>This series of happenings could be seen as significant or insignificant — depending on one's perspective. Ultimately, it all boils down to three words: gains and losses.<br>The cycle of gaining and losing is a rather accurate summary of Yelan's life.<br>None of that really bothers her though. Instead, she takes immense pleasure from it.",
+                "Title": "Элегантный браслет и накидка из белого шёлка",
+                "Content": "Из всей разведывательной карьеры Е Лань выделяется одна запоминающаяся операция, которая обернулась одновременно и успехом, и неудачей. Неудачей, потому что Е Лань потеряла семейную реликвию - нефритовый элегантный браслет. На внутренней стороне браслета выгравировано заклинание, которое превращает семейную реликвию в устройство связи. Однако для работы заклинания требуется два таких устройства. Теперь, когда остался только один браслет, он превратился в обычный аксессуар. А успех в том, что противник также не сумел получить преимущество, а ведь это был сам Девятый Предвестник Фатуи, Панталоне. Е Лань проникла на скрытый торговый путь, которым тайно управлял Панталоне, и перехватила товары. А самую ценную вещь она забрала в качестве компенсации за потерянный браслет. В незапамятные времена существовал необычный мифический зверь. Накидка, сшитая из его меха, стоила бы целое состояние, а из-за редкости зверя её было бы невероятно трудно достать. Зверь настолько силён, что, хотя он и умер несколько веков назад, его тело осталось нетронутым, а мех до сих пор источает таинственный аромат. Панталоне собирался подарить его Царице, но Е Лань неожиданно перехватила его. Более того, ей не понравился фасон в стиле Снежной, выбранный для Царицы. Она сняла мех, совместила его с волокном из местного растения Ли Юэ и сшила себе модную накидку с рукавами. Это происшествие может считаться как значительным, так и незначительным - в зависимости от точки зрения. В конечном счёте, всё сводится к двум словам: приобретение и потеря. Цикл приобретений и потерь - довольно точное описание всей жизни Е Лань. Однако её это не беспокоит. Вместо этого, она получает огромное удовольствие.",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4",
-                    "Complete \"Perilous Trail\""
+                    "Уровень дружбы 4",
+                    "Завершите главу «Опасная тропа»"
                 ]
             },
             {
-                "Title": "Vision",
-                "Content": "Yelan wasn't always on her own. Many years ago, she once had a team who watched each others' backs.<br>There were a small group of people who for various reasons chose to tread a path in the dark with her.<br>But back then, Yelan had not yet realized that her clever tricks and ingenious traps, the skills that she took pride in, could not solve everything for her.<br>Enemies with a strong sense of self-control would not bite her bait, opponents with cunning and calculating minds would not fall for her schemes, and those with overwhelming power would simply strong-arm their way out of her traps.<br>Therefore, Yelan and her team paid the price — one by one, they perished along the way, though they had long foreseen and prepared themselves for such a fate...<br>Still, after a mission to investigate the Abyss, Yelan eventually found herself left alone. For the first time in her life, she stopped, for a long, long time.<br>This state of affairs persisted until one day, when Ningguang visited her in her wood hut personally.<br>\"You haven't been back to Liyue Harbor for a while. Something must've happened. I can understand if you want to quit.\"<br>Ningguang stood outside the door, with a serious look on her face but her voice still casual and relaxed.<br>\"But it's alright. I work with those I trust, and I trust those I work with. I'm willing to believe that you're here trying to find a way out. All postures, aggressive or defensive, are all means to an end, anyway.\"<br>There was no response, but only a suffocating silence. A long time passed before Ningguang finally heard an answer from behind her:<br>\"We both made a mistake: We shouldn't have involved ordinary folk in what we do.\"<br>\"Ordinary folk?\"<br>Even as Ningguang was formulating thoughts, a flash of blue shot towards her, stopping as it passed her by.<br>In a display of great control from the archer, the arrow quickly shattered into pearls of water and broke into glistening shards of light before touching the ground.<br>Ningguang turned around and saw Yelan walking up, a bow in hand, blood dripping down from her fingertips.<br>One could only imagine the days and nights of grueling training in archery Yelan had gone through for all her fingers to bleed.<br>Knowing Yelan well, Ningguang also understood that she must have been through an uncommonly tough situation. Only that could explain Yelan's uncommon determination to lock herself up for this grueling re-training.<br>Yelan aimed at the mountain in the distance, a gesture that was also an answer to Ningguang.<br>She released the arrow. Like lightning it shot into the skies, piercing through clouds with might that could shatter the dome of heaven itself. As if responding to the call of an unknown power, waters in the mountains growled and howled, then swirled their way upward in the form of countless arrows.<br>When they met halfway in the sky, they exploded into a curtain of water, bringing down a squalling shower like those that adorned summer nights.<br>As the sky cleared, there was no rainbow, no butterflies to be seen, only a faint pillar of light that fell into Yelan's palm.<br>According to Ningguang, the Vision carries a message: \"From today onward, leave all matters to the extraordinary Yelan.\"",
+                "Title": "Глаз Бога",
+                "Content": "Е Лань не всегда была сама по себе. Когда-то у неё тоже была команда, на которую можно было положиться. Нашлись те, кто захотел вместе с ней прокладывать путь во тьме. Но в то время Е Лань ещё не понимала, что её хитроумные ловушки, уловки и приманки не могли решить всех проблем. Противники с большим самообладанием не клюнут на приманку, хитрый враг не попадётся на уловку, а сильный вырвется из ловушки. Команда Е Лань дорого поплатилась за это знание. Один за другим все они погибли, пусть и готовились к этой участи... После задания по исследованию Бездны Е Лань осталась совсем одна. Впервые в своей жизни она надолго остановилась, пока однажды её не навестила Нин Гуан лично. <br>«Ты уже давно не возвращаешься в Ли Юэ. Должно быть, что-то произошло. Я пойму, если ты захочешь оставить работу, - Нин Гуан стояла за дверью с напряжённым выражением лица, но её голос оставался небрежным и расслабленным. - Но всё в порядке. Я работаю с теми, кому доверяю, и доверяю тем, с кем работаю. Я верю, что ты пытаешься найти выход. Для достижения цели все средства хороши - и отступление, и нападение». <br>За дверью всё ещё стояла гробовая тишина. Ответа не последовало. Прошло много времени, прежде чем Нин Гуан наконец услышала ответ за своей спиной: «Мы обе совершили ошибку. Не стоило вовлекать в это обычных людей». <br>«Обычных людей?»<br>Пока Нин Гуан собиралась с мыслями, к ней метнулась голубая вспышка. Благодаря великолепному контролю лучницы, стрела быстро разбилась на жемчужины воды и блестящие осколки света, прежде чем коснуться земли. Нин Гуан обернулась и увидела приближающуюся Е Лань с луком в руке, с кончиков её пальцев капала кровь. Можно было только представить, через какие изнурительные тренировки проходила Е Лань, упражняясь в стрельбе, что даже пальцы её кровоточили. Нин Гуан, хорошо знавшая её, поняла, что она в необычайно тяжёлом положении. Только это могло бы объяснить, почему она решила уйти от всех и посвятить себя изнурительным тренировкам. Словно подтверждая мысли Нин Гуан, Е Лань нацелилась на далёкую гору и выпустила стрелу. Подобно молнии, она взметнулась в небеса, пронзая облака с такой силой, словно могла бы разрушить небосвод. Будто отвечая на зов неведомой силы, родниковая вода в горах забурлила и зарычала, взмывая в небо в виде бесчисленных стрел. Взлетев ввысь, стрелы переплелись и взорвались, обрушившись ливнем, подобным тому, что украшает летние ночи. Но когда небо прояснилось, не было ни радуги, ни бабочек, только луч света падал на ладонь Е Лань. По словам Нин Гуан, этот Глаз Бога и был посланием: «Отныне и впредь предоставь все дела необычной Е Лань».",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
         "VoiceList": [
             {
-                "Title": "Hello",
-                "Content": "Hello, Traveler. Call me Yelan. I think you may need my help, and I just so happen to be interested in some information you have. In other words — you scratch my back, I'll scratch yours.",
+                "Title": "Привет...",
+                "Content": "Здравствуй, путешественни{F#ца}{M#к}. Зови меня Е Лань. Кажется, тебе нужна моя помощь, а мне как раз требуется кое-какая информация, которой ты располагаешь. Словом, давай выручим друг друга.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Tip-Off",
-                "Content": "I got a new letter from an informant. Looks like the situation has changed again.",
+                "Title": "Поболтаем: Секретные сведения",
+                "Content": "Я получила письмо от осведомителя. Кажется, ситуация снова изменилась.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Truancy",
-                "Content": "Good roll... Alright, maybe I'll take one more day off, and knock out the rest of the work once I'm feeling up to it.",
+                "Title": "Поболтаем: Прогул",
+                "Content": "Хороший бросок... Ладно, возможно, возьму ещё один выходной, а к работе вернусь, когда появится настроение.",
                 "Tips": []
             },
             {
-                "Title": "Chat: Identity",
-                "Content": "Navigating the world is a whole lot easier with a few different identities to choose from. Need me to come up with some for you?",
+                "Title": "Поболтаем: Личность",
+                "Content": "Ориентироваться в мире намного проще, когда у тебя есть несколько личностей. Хочешь, придумаю и тебе?",
                 "Tips": []
             },
             {
-                "Title": "When It Rains",
-                "Content": "It's raining again? Oh, this isn't good... If the rain washes away the traces, it's gonna set us back a long way...",
+                "Title": "Когда идёт дождь...",
+                "Content": "Опять дождь? Это плохо... Если дождь смоет следы, то мы вернёмся на шаг назад...",
                 "Tips": []
             },
             {
-                "Title": "When Thunder Strikes",
-                "Content": "Only innocent children and timid adults are scared of thunder. But you're not either of those... are you?",
+                "Title": "Когда гремит гром...",
+                "Content": "Только невинные дети и трусливые взрослые боятся грома. Но ты не относишься ни к тем, ни к другим... Верно?",
                 "Tips": []
             },
             {
-                "Title": "When It Snows",
-                "Content": "It's getting a little cold... Time to bundle up.",
+                "Title": "Когда идёт снег...",
+                "Content": "Становится холоднее... Больше нельзя укрывать только плечи.",
                 "Tips": []
             },
             {
-                "Title": "When the Sun Is Out",
-                "Content": "This blinding sunlight is such a pain... No way I can get a nap in this weather.",
+                "Title": "Когда светит солнце...",
+                "Content": "Ослепительный свет раздражает. В такую погоду никак не вздремнуть.",
                 "Tips": []
             },
             {
-                "Title": "When the Wind Is Blowing",
-                "Content": "There's a restlessness in the wind... Hmm...",
+                "Title": "Когда дует сильный ветер...",
+                "Content": "В ветре чувствуется беспокойство... Хм...",
                 "Tips": []
             },
             {
-                "Title": "Good Morning",
-                "Content": "Mmm~ So early... I usually get up at noon if I don't have any urgent work.",
+                "Title": "Доброе утро...",
+                "Content": "Ммм, так рано? Если нет срочной работы, обычно я встаю к обеду.",
                 "Tips": []
             },
             {
-                "Title": "Good Afternoon",
-                "Content": "Ah, I'm getting sleepy. Think I'll take a nap... Don't wake me. I'll wake up naturally when it's time to work.",
+                "Title": "Добрый день...",
+                "Content": "Ах, спать хочется. Пожалуй, вздремну немного... Не буди меня. Когда пора работать, я всегда просыпаюсь сама.",
                 "Tips": []
             },
             {
-                "Title": "Good Evening",
-                "Content": "Good evening. Have you had dinner? What did you have, how was it? Oh... Just making conversation. Don't think anything of it.",
+                "Title": "Добрый вечер...",
+                "Content": "Добрый вечер. Ты уже поужинал{F#а}? Было вкусно? О... Я просто поддерживаю разговор. Не думай об этом.",
                 "Tips": []
             },
             {
-                "Title": "Good Night",
-                "Content": "Come on now, drink your milk and go to sleep. What? You're not a kid? Hehe... Alright, well, I'll just leave it right here, it's yours if you want it. I usually fall asleep well after midnight. Full disclosure — if you're a sleep talker, I can't promise I won't take notes, kay?",
+                "Title": "Спокойной ночи...",
+                "Content": "Давай, попей молочка и ложись спать. Что? Ты не ребёнок? Хе-хе... Ладно, тогда я просто оставлю молоко здесь, выпей, если хочешь. Обычно я засыпаю далеко за полночь. Если ты разговариваешь во сне, то не могу обещать, что не стану записывать.",
                 "Tips": []
             },
             {
-                "Title": "About Yelan: Duties",
-                "Content": "The Qixing know Liyue like the back of their hands. But there's certain information out there that can only be obtained using more specialized methods. That's my area of expertise, so I generally take care of all those assignments myself.",
+                "Title": "О Е Лань: Обязанности",
+                "Content": "Цисин знают Ли Юэ как свои пять пальцев. Но определённую информацию можно получить только с помощью особенных методов. Я разбираюсь в этом, поэтому обычно берусь за такие задания сама.",
                 "Tips": []
             },
             {
-                "Title": "About Yelan: Rumors",
-                "Content": "Some say the boss of Yanshang Teahouse is a young entrepreneur who got rich overnight; some say there's a sickly and frail senior employee of the Ministry of Civil Affairs living as a hermit outside the city; others say you should stay away from restricted areas, or you'll get haunted by a blue ghost... Obviously, most civilians have never heard the name Yelan before. So you can safely laugh off all these rumors.",
+                "Title": "О Е Лань: Слухи",
+                "Content": "Говорят, что владелец чайного дома «Яньшан» - молодой предприниматель, разбогатевший за одну ночь; говорят, что за городом живёт отшельником болезненный высокопоставленный сотрудник Департамента по делам граждан; говорят, что следует держаться подальше от запретных зон, иначе вас будет преследовать синий призрак... Очевидно, что большинство никогда не слышало о Е Лань. Можешь смело отшучиваться от всех этих слухов.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Us: Relationship",
-                "Content": "Huh? What's that look on your face for? You don't have to be on guard around me. I never scheme against people who have my stamp of approval.",
+                "Title": "О нас: Отношения",
+                "Content": "А? Что за выражение лица? Тебе не нужно быть настороже рядом со мной. Я никогда не строю козни против людей, получивших моё одобрение.",
                 "Tips": []
             },
             {
-                "Title": "About Us: Deception",
-                "Content": "Don't be too ready to believe people when they cross their heart and hope to die. Sweet talkers only say what you want to hear. And think twice before meeting someone else's gaze — your eyes speak volumes about what you're thinking. When it comes down to it, we're friends, and if somebody ever conned you, I'd feel like I'd been cheated, too.",
+                "Title": "О нас: Обман",
+                "Content": "Не жди, что все будут говорить правду, обычно люди говорят то, что ты хочешь услышать. И подумай дважды, прежде чем встретиться с кем-то взглядом - глаза прекрасно выдают мысли. Мы всё-таки друзья, и если тебя обманут, то и я буду чувствовать себя глупо.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "About the Vision",
-                "Content": "Wherever there's important information to be found, the stakes involved in extracting it are often fatal. It doesn't matter how big or reliable the team under you may be, you can never completely rule out the risk. The bottom line is, have enough force at your fingertips to control the situation. I got lucky — I got my Vision just a few days after realizing that. Otherwise... you'd probably be talking to a very disheveled-looking ghost right now.",
+                "Title": "Глаз Бога...",
+                "Content": "Добыча важной информации зачастую бывает смертельно опасной. Неважно, насколько большая и надёжная у тебя команда, полностью исключить риск невозможно. Суть в том, чтобы иметь достаточно сил для контроля ситуации. Мне повезло, я получила Глаз Бога всего спустя пару дней после осознания этой истины. Иначе... С тобой бы сейчас разговаривал зачуханный призрак.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "Anything to Share: Blocking Out Noise",
-                "Content": "If you grind Loach Pearls down to size, they make excellent earplugs. They're very sound-proof — you can sleep away blissfully even when there's someone screaming right in your ear... Of course, I hope for your sake that you don't ever need them for that kind of reason.",
+                "Title": "Давай поделимся: Заглушить шум",
+                "Content": "Если отшлифовать жемчужины аксолотля до нужного размера, из них получаются отличные затычки для ушей. Они звуконепроницаемы, можно спокойно спать, даже когда кто-то орёт прямо в ухо. Конечно, надеюсь, тебе никогда такие не понадобятся.",
                 "Tips": []
             },
             {
-                "Title": "Anything to Share: Fascinating Bracelet",
-                "Content": "The bracelet on my right hand? I suppose there's no harm in telling you... It contains a kind of magic used by our clan, and it can send simple messages. The meaning of those messages is buried in the blue light, and only I can decipher them.",
+                "Title": "Давай поделимся: Элегантный браслет",
+                "Content": "Браслет на моей правой руке? Полагаю, тебе я могу рассказать... Он содержит своего рода магию, используемую нашим кланом, и может отправлять простые сообщения. Смысл этих посланий скрыт в голубом свете, и только я могу их расшифровать.",
                 "Tips": []
             },
             {
-                "Title": "Anything to Share: Pursuing the Target",
-                "Content": "When I'm tracking a target, I like to put psychological pressure on them. In the process of trying to shake me off, they will start to panic, bring in reinforcements, alter their plan... they keep going like this until eventually, they've exposed everything I need to know. Heh...",
+                "Title": "Давай поделимся: Стремление к цели",
+                "Content": "Когда я выслеживаю цель, мне нравится оказывать на неё психологическое давление. Пытаясь избавиться от меня, она паникует, ищет подкрепление, меняет планы... Пока не выдаёт то, что мне нужно знать. Хех...",
                 "Tips": []
             },
             {
-                "Title": "Interesting Things",
-                "Content": "Do you know much about Weasel Thieves? They're not especially intelligent creatures, but once you tame them, they can be trained to steal things and even pick locks. Pretty clear-cut case, isn't it — if even animals can be used as pawns with the right methods, the same has to be all the more true of people, who are constantly plotting and scheming against one another to begin with.",
+                "Title": "Интересные вещи...",
+                "Content": "Ты много знаешь о хорьках-барахольщиках? Они не особо умные, но если их приручить, то они могут красть вещи и даже взламывать замки. Яркий пример! Если метод правильный, то даже животных можно использовать в качестве пешек. То же самое верно и в отношении людей, которые и так постоянно строят козни и интриги друг против друга.",
                 "Tips": []
             },
             {
-                "Title": "About Ningguang: Relationship",
-                "Content": "I got to know Ningguang a long time ago, before she was a Qixing, and we worked together for a while. Maybe I'm partly to thank for the fact that she became a Qixing so quickly. Hehe, who can say? Anyway, she was the one who recommended this job to me. It was a good choice, I'm very well-suited to it.",
+                "Title": "О Нин Гуан: Отношения",
+                "Content": "Я познакомилась с Нин Гуан давным-давно, ещё до того, как она стала частью Цисин. Некоторое время мы работали вместе. Возможно, она присоединилась к Цисин так быстро отчасти благодаря мне. Хе-хе, кто знает? В общем, именно она рекомендовала мне эту работу. Хороший выбор, она мне отлично подходит.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ningguang: Expectations",
-                "Content": "Ningguang is good to work with. But I have to be mindful of our identities when I'm out in public. When I meet a Qixing as an employee of the Ministry of Civil Affairs, they're \"Sir\" or \"Lady\" to me.",
+                "Title": "О Нин Гуан: Ожидания",
+                "Content": "С Нин Гуан приятно работать. Но я должна не забывать о разнице наших статусов на публике. Когда я встречаю Цисин в качестве работника Департамента по делам граждан, то обязана обращаться «господин» или «госпожа».",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Ganyu",
-                "Content": "Ah, the secretary... I could never work non-stop like she does, certainly not at that level of efficiency. I guess being half-adeptus must have its perks. Imagine not needing sleep to regain your energy levels...",
+                "Title": "О Гань Юй...",
+                "Content": "А, секретарь... Я бы никогда не смогла работать без остановки, как она, и уж точно не с такой эффективностью. Думаю, в том, чтобы быть наполовину адептом, есть свои преимущества. Представь, можно не спать и всё равно быть энергичной...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Keqing",
-                "Content": "I don't really like people who cram their schedules full, because it doesn't leave any room for negotiation. If something happens that they didn't anticipate, it throws their plans into oblivion, impacting not just themselves but their coworkers, too. But the Yuheng is different. She works in a very methodical way. I always enjoy working with her.",
+                "Title": "О Кэ Цин...",
+                "Content": "Не люблю тех, кто забивает своё расписание до предела, не оставляя ни капли свободного времени. Если случится что-то непредвиденное, все планы рушатся, что влияет не только на них самих, но и их коллег. Но Нефритовое Равновесие другая. Она всё делает по порядку. Мне нравится работать с ней.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Yanfei",
-                "Content": "I like Yanfei a lot. And I'm not talking about our friendship — as a high-profile legal consultant, important intel in Liyue Harbor is constantly flowing in her direction. Whenever I help her out, I always get some invaluable leads in return. I gotta say though, sometimes I think she respects me a little too much.",
+                "Title": "О Янь Фэй...",
+                "Content": "Мне очень нравится Янь Фэй. И я говорю не о нашей дружбе. Она знаменитый консультант по юриспруденции, а потому через неё проходит множество ценной информации в Ли Юэ. Всякий раз, когда помогаю ей, я получаю взамен важные подсказки. Но её уважение ко мне кажется слегка чрезмерным.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiao",
-                "Content": "The elders in my clan once said that we must always show the utmost respect to the Vigilant Yaksha. Apparently, the only time that our ancestor would gain some temporary relief from his insanity was when passing by the Wangshu Inn. It must have been the comforting effect of his presence that wards off evil spirits. That said, if I ever have the honor of fighting side by side with the Conqueror of Demons, I will focus only on the mission. I cannot let myself be distracted by concerns about his status.",
+                "Title": "О Сяо...",
+                "Content": "Старейшины моего клана говорили, что мы всегда должны выражать уважение Защитнику Яксе. Говорят, что один из моих предков, страдающий сумасшествием, успокаивался, лишь проходя мимо постоялого двора «Ваншу». Должно быть, это потому, что Якса отгоняет злых духов. Тем не менее, если мне когда-нибудь выпадет честь сражаться бок о бок с Охотником на демонов, я буду думать только о задании. Я не могу позволить себе отвлекаться из-за его статуса.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xiangling",
-                "Content": "Ah, Xiangling, the lovely little chef. Her ingredients are always top quality, easily as good as Liuli Pavilion and Xinyue Kiosk. Sometimes I go to her for dried Jueyun Chilis... She doesn't seem to understand why I eat them in the way that I do, and I don't feel like trying to explain it to her, either. It's just a family tradition.",
+                "Title": "О Сян Лин...",
+                "Content": "Ах, Сян Лин, наш прелестный маленький шеф-повар. Её ингредиенты всегда лучшего качества, не уступающие «Глазурному павильону» и шатру «Синьюэ». Иногда я хожу к ней за сушёным заоблачным перчиком... Похоже, она не понимает то, как я его ем, а я не хочу объяснять. Это семейная традиция.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Xingqiu",
-                "Content": "Of course I remember him — the young master of the Feiyun Commerce Guild. I have dealings with his family all the time. Who knows... maybe one day, he'll be outsmarting everyone around him, too.",
+                "Title": "О Син Цю...",
+                "Content": "Конечно, я помню его, молодого господина из торговой гильдии «Фэйюнь». Я постоянно общаюсь с его семьей. Кто знает... может быть, однажды он тоже перехитрит всех вокруг.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "About Tartaglia",
-                "Content": "The Fatui harbinger? He helped me out once — unwittingly. I was planning a deep-reaching investigation into the former owner of the Yanshang Teahouse, but our harbinger friend got to him first. He showed up demanding payment of his debt, and also exposed his accounting fraud, which got him thrown in jail. That made it very easy for me to take over Yanshang Teahouse myself, and it's proven to be a very useful base.",
+                "Title": "О Тарталье...",
+                "Content": "Предвестник Фатуи? Однажды он помог мне, сам того не желая. Я планировала провести расследование в отношении бывшего владельца чайного дома «Яньшан», но наш дорогой Предвестник добрался до него раньше, потребовал возвращения долга и обвинил в мошенничестве, из-за чего хозяина бросили за решётку. Это позволило мне завладеть чайным домом «Яньшан», который оказался очень полезной базой.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yelan: I",
-                "Content": "The reason I'm willing to bet on you is because of your special status. I think it'll bring me a lot of leads that can get me closer to the truth... Heh, so, got any news for me today?",
+                "Title": "Узнать больше о Е Лань I",
+                "Content": "Я готова сделать на тебя ставку из-за твоего особенного положения. Ты наверняка сможешь помочь мне получить зацепки, которые приведут меня к правде... Хех, что ж, есть какие-либо новости?",
                 "Tips": []
             },
             {
-                "Title": "More About Yelan: II",
-                "Content": "Exchanging information has to be a two-way thing, so I guess I can tell you something about my past. Thanks to my family's connections, I learned some useful skills from the Millelith scouts very early on. Although there are things working against you every step of the way when you're gathering intelligence, as long as I keep myself alive, I'll always emerge as the winner in the end...",
+                "Title": "Узнать больше о Е Лань II",
+                "Content": "Обмен информацией должен быть взаимным, так что я расскажу тебе немного о своём прошлом. Благодаря связям моей семьи, я довольно рано научилась некоторым полезным навыкам у Миллелитов. Хотя собирать информацию довольно сложно, пока я жива, я всегда побеждаю...",
                 "Tips": [
                     "Unlocks at Friendship Lv. 3"
                 ]
             },
             {
-                "Title": "More About Yelan: III",
-                "Content": "Clues are links in a chain. You have to trace them all the way back to where everything began before there can be a resolution. To that end, I need to keep my eyes and ears on every part of society, and often, that means having to be more than one person. People sometimes describe me as \"one person, many faces\" and so on... I take it as a compliment.",
+                "Title": "Узнать больше о Е Лань III",
+                "Content": "Подсказки цепляются одна за другую, словно звенья. Если проследить их, то можно добраться до первопричины. Поэтому я должна прислушиваться ко всем слоям общества, и часто это означает, что придётся использовать разные личности. Люди иногда называют меня многоликой или вроде того... Я воспринимаю это как комплимент.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 4"
                 ]
             },
             {
-                "Title": "More About Yelan: IV",
-                "Content": "Someone once warned me to be careful about digging up certain things from the past. Dig too deep and you might find yourself standing in your own grave, they say... Well, I'm not about to stop, least of all because of anything anyone else has to say. Sure, I can't change the facts, but if it's a choice between the cold, hard truth and blissful unawareness, I'll take the former. What about you? Which would you choose?",
+                "Title": "Узнать больше о Е Лань IV",
+                "Content": "Однажды меня предупредили, чтобы я была осторожней, копаясь в делах прошлого. Если копну слишком глубоко, то могу лишиться жизни. Что ж, я не собираюсь останавливаться, и уж точно не из-за чьих-то угроз. Да, я не могу изменить факты, но, если нужно выбрать между холодной и жестокой правдой и блаженным неведением, я выберу первое. А ты? Что бы ты выбрал{F#а}?",
                 "Tips": [
                     "Unlocks at Friendship Lv. 5"
                 ]
             },
             {
-                "Title": "More About Yelan: V",
-                "Content": "Tell me something. If I'm gonna stay around, what kind of person do you want me to be to you? Someone you work with? A competitor, who challenges you to sharpen your game? Just another name on your long list of acquaintances, or... somebody more important than that? Depending on what you're hoping for, I can either play that part or become that person.",
+                "Title": "Узнать больше о Е Лань V",
+                "Content": "Кстати, если ты хочешь, чтобы я осталась с тобой, какой образ мне принять? Соратницы? Конкурента, который бросает вызов? Очередного имени в списке знакомых или... Кого-то более важного? В зависимости от твоего желания, я могу как сыграть эту роль, так и стать ею.",
                 "Tips": [
                     "Unlocks at Friendship Lv. 6"
                 ]
             },
             {
-                "Title": "Yelan's Hobbies",
-                "Content": "In my free time, I live life completely at random. It's quite simple: I make a list of things to do, then I roll the dice to decide which one I'm going to do next. It's a surprisingly fun game, and it's really broadened my mind... in that sense, it's been quite helpful where my job is concerned.",
+                "Title": "Хобби Е Лань...",
+                "Content": "В свободное время я не строю никаких планов. Всё просто: я составляю список дел, затем бросаю кости, чтобы решить, за что взяться прежде всего. Забавная игра, расширяет границы мышления. Для работы тоже весьма полезно.",
                 "Tips": []
             },
             {
-                "Title": "Yelan's Troubles",
-                "Content": "My physical fitness isn't actually that great compared with some trained martial artists. It's a hereditary thing that runs in my family. So before getting into really important work, I adjust my schedule to make sure I get enough rest, wait till I have built up enough energy, then strive to finish everything that needs doing in one go. Outside of work, I try my best to live life at a calm and carefree pace. So I'll always decline to take on any strenuous physical labor.",
+                "Title": "Беспокойство Е Лань...",
+                "Content": "По сравнению с некоторыми мастерами боевых искусств моя физическая подготовка далеко не так хороша. Это наследственная черта. Прежде чем приступить к важной работе, я корректирую график, чтобы обязательно успеть отдохнуть и набраться сил, а потом сделать всё за один раз. Вне работы я стараюсь поддерживать спокойный темп жизни. Так что от физической работы я предпочитаю отказываться.",
                 "Tips": []
             },
             {
-                "Title": "Favorite Food",
-                "Content": "I like to grind dried Jueyun Chilis and Violetgrass stamens into powder, mix them in with some Yunlai White Tea leaves, and then brew a strong pot of tea. It has the most powerful fragrance that makes you instantly fall in love with it. I prefer drinks like this with a long-lasting aftertaste to things like coffee and spirits.",
+                "Title": "Любимая еда...",
+                "Content": "Мне нравится измельчать сушёный заоблачный перчик и стеклянные колокольчики, затем смешивать их с чайными листьями и заваривать крепкий чай. Он обладает сильным ароматом, который никого не оставит равнодушным. Я предпочитаю этот напиток кофе или алкоголю.",
                 "Tips": []
             },
             {
-                "Title": "Least Favorite Food",
-                "Content": "You have to be very careful with sweets. That powerful sense of satisfaction... it weakens your willpower and makes you relaxed. It only takes a few bites to get addicted, and with long-term consumption, you'll slowly but surely lose your edge.",
+                "Title": "Нелюбимая еда...",
+                "Content": "Со сладостями следует быть осторожнее. Мощное чувство удовлетворения... ослабляет силу воли. Всего пара кусочков, и уже можно стать зависимым. А при длительном употреблении и поглупеть можно.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: I",
-                "Content": "Hm, not bad. Almost good enough to bribe me with.",
+                "Title": "Подарок I",
+                "Content": "Хм, неплохо. Почти достаточно, чтобы меня подкупить.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: II",
-                "Content": "Once you get accustomed to spicy food, everything else tastes bland. That's just the way it is.",
+                "Title": "Подарок II",
+                "Content": "Когда привыкнешь к острой еде, всё остальное кажется пресным. Ничего не поделать.",
                 "Tips": []
             },
             {
-                "Title": "Receiving a Gift: III",
-                "Content": "Shall we roll some dice? Whoever gets the lowest number... gets to eat it.",
+                "Title": "Подарок III",
+                "Content": "Бросим кости? Кто выкинет меньше... Тот и съест.",
                 "Tips": []
             },
             {
-                "Title": "Birthday",
-                "Content": "If I was to tell you that maybe you shouldn't celebrate too hard today, because you'll let your guard down, and someone out there might just be waiting for that moment to make their move on you... it probably wouldn't go down very well. So, relax and take it easy today. Oh, and you should stop by the Yanshang Teahouse — I whipped up some treats especially for you. Not sweet ones, of course. Just the tiniest little hint of chili.",
+                "Title": "День рождения...",
+                "Content": "Если бы я сказала, что, возможно, не стоит сегодня сильно праздновать, потому что это может ослабить твою бдительность, а кто-то наверняка только и ждёт подходящего момента, чтобы напасть... это бы прозвучало не очень. Так что расслабься и отдыхай. А, и обязательно загляни в чайный дом «Яньшан», я подготовила угощения специально для тебя. Не сладкие, конечно же. И с малюсенькой щепоткой перца.",
                 "Tips": []
             },
             {
-                "Title": "Feelings About Ascension: Intro",
-                "Content": "In my line of work, combat skills are essential.",
+                "Title": "Чувство возвышения: Начало",
+                "Content": "В моей работе боевые навыки очень важны.",
                 "Tips": [
                     "Unlocks at Ascension Phase 1"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Building Up",
-                "Content": "Sometimes, you have to strike hard and fast at just the right moment to expose the lies while avoiding any unwanted interference.",
+                "Title": "Чувство возвышения: Нарастание",
+                "Content": "Только если мы действуем быстро, точно и беспощадно, мы можем разоблачить ложь и устранить помехи на пути.",
                 "Tips": [
                     "Unlocks at Ascension Phase 2"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Climax",
-                "Content": "Finding the truth might sound simple, but it takes perseverance to stick to the trail of clues and it takes strength to follow them deep into dangerous territory.",
+                "Title": "Чувство возвышения: Кульминация",
+                "Content": "Поиск истины может показаться простым, но требуется настойчивость, чтобы идти по следу, и сила, чтобы проникнуть вглубь опасной территории.",
                 "Tips": [
                     "Unlocks at Ascension Phase 4"
                 ]
             },
             {
-                "Title": "Feelings About Ascension: Conclusion",
-                "Content": "I have long regarded you as my most important informant. Naturally, I need to be fully prepared to face whatever risks come with the final answer when you bring it to me. Come on, let's go get it!",
+                "Title": "Чувство возвышения: Окончание",
+                "Content": "Я давно уже считаю тебя своим самым важным осведомителем. Естественно, я должна быть полностью готова к рискам, связанным с окончательным ответом. Давай добудем его!",
                 "Tips": [
                     "Unlocks at Ascension Phase 6"
                 ]
             },
             {
-                "Title": "Elemental Skill: I",
-                "Content": "Busted.",
+                "Title": "Элементальный навык I",
+                "Content": "Поймала.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: II",
-                "Content": "Gotcha.",
+                "Title": "Элементальный навык II",
+                "Content": "Попались.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Skill: III",
-                "Content": "Quietly now.",
+                "Title": "Элементальный навык III",
+                "Content": "Тише.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: I",
-                "Content": "Game's up, fun's over!",
+                "Title": "Взрыв стихии I",
+                "Content": "Игра окончена, конец веселью!",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: II",
-                "Content": "Here comes the catch.",
+                "Title": "Взрыв стихии II",
+                "Content": "А вот и подвох.",
                 "Tips": []
             },
             {
-                "Title": "Elemental Burst: III",
-                "Content": "Things are about to get dicey.",
+                "Title": "Взрыв стихии III",
+                "Content": "Кости брошены.",
                 "Tips": []
             },
             {
-                "Title": "Sprint Start: I",
-                "Content": "Take it easy.",
+                "Title": "Начало спринта I",
+                "Content": "Полегче.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: I",
-                "Content": "Easy money.",
+                "Title": "Открытие сундука I",
+                "Content": "Лёгкая нажива.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: II",
-                "Content": "Treasure... one way to draw your target out of hiding.",
+                "Title": "Открытие сундука II",
+                "Content": "Сокровище... один из способов выманить цель из укрытия.",
                 "Tips": []
             },
             {
-                "Title": "Opening Treasure Chest: III",
-                "Content": "A chest full of valuables... and a trove of potential clues.",
+                "Title": "Открытие сундука III",
+                "Content": "Сундук, полный ценных вещей... и множества потенциальных зацепок.",
                 "Tips": []
             },
             {
-                "Title": "Low HP: I",
-                "Content": "What a drag...",
+                "Title": "Низкий уровень HP I",
+                "Content": "Какое разочарование...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: II",
-                "Content": "Winging it wasn't the best idea...",
+                "Title": "Низкий уровень HP II",
+                "Content": "Это была плохая идея...",
                 "Tips": []
             },
             {
-                "Title": "Low HP: III",
-                "Content": "I didn't factor this in...",
+                "Title": "Низкий уровень HP III",
+                "Content": "Я не учла этого...",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: I",
-                "Content": "Get back, I'll finish this job.",
+                "Title": "Низкий уровень HP компаньона I",
+                "Content": "Хватит, отойдите.",
                 "Tips": []
             },
             {
-                "Title": "Ally at Low HP: II",
-                "Content": "You're running cold, allow me.",
+                "Title": "Низкий уровень HP компаньона II",
+                "Content": "Об остальном позабочусь я.",
                 "Tips": []
             },
             {
-                "Title": "Fallen: I",
-                "Content": "What are... the odds?",
+                "Title": "Без сознания I",
+                "Content": "Каковы... шансы?",
                 "Tips": []
             },
             {
-                "Title": "Fallen: II",
-                "Content": "How was I... so wrong...",
+                "Title": "Без сознания II",
+                "Content": "Как я могла... так ошибиться...",
                 "Tips": []
             },
             {
-                "Title": "Fallen: III",
-                "Content": "But the truth... is still unknown...",
+                "Title": "Без сознания III",
+                "Content": "Но истина... ещё не открыта...",
                 "Tips": []
             },
             {
-                "Title": "Light Hit Taken: I",
-                "Content": "Gutsy.",
+                "Title": "Получен лёгкий удар I",
+                "Content": "Дерзко.",
                 "Tips": []
             },
             {
-                "Title": "Heavy Hit Taken: I",
-                "Content": "No...",
+                "Title": "Получен тяжёлый удар I",
+                "Content": "Нет...",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: I",
-                "Content": "Who's our target this time?",
+                "Title": "Присоединяется к группе I",
+                "Content": "Кто наша цель на этот раз?",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: II",
-                "Content": "It's time to pull the trigger.",
+                "Title": "Присоединяется к группе II",
+                "Content": "Пора браться за дело.",
                 "Tips": []
             },
             {
-                "Title": "Joining Party: III",
-                "Content": "Let's go get ourselves some answers.",
+                "Title": "Присоединяется к группе III",
+                "Content": "Давай найдём ответы.",
                 "Tips": []
             }
         ]
@@ -467,8 +467,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "The Waning Point",
-                "Desc": "Yelan's outfit. It has lurked alongside its wearer in the shadows over many a year, to the point where the outfit almost has a mysterious temper of its own, like an orchid blooming at midnight.",
+                "Name": "Тускнеющий свет",
+                "Desc": "Наряд Е Лань. Эта одежда так долго скрывалась в тени вместе со своей хозяйкой, что и сама начала походить на орхидею, цветущую в полночь.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -476,9 +476,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108389,
             "JD": 108196,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' Shield Strength by 35% for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Yelan's specialty. Amongst the ingredients here is the new tea, Dipped Dew, delivered from Qiaoying Village right to the Teahouse, which was then quickly fried together with freshly-caught river shrimp. The look is sightly, the scent of distant tea, and the taste both tender and springy... Wait a moment. Why's she coming over with that plate of chilli?",
+            "Name": "<b>Креветки в росе</b>",
+            "Eff": "Увеличивает прочность щита всех членов отряда на 35% на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Е Лань. Среди ингредиентов есть особый чай «Влага росы». Его доставляют прямиком из деревни Цяоин и обжаривают со свежими речными креветками. Тонкий чайный аромат, свежий весенний вкус... Минутку! А зачем она принесла целую тарелку перца?",
             "Recipe": {
                 "100093": 4,
                 "110001": 3,
@@ -486,8 +486,8 @@ var _AvatarCostumeConfig_ = {
             }
         },
         "Namecard": {
-            "Name": "<b></b>",
-            "Desc": "Namecard style.<br>\"Dice are always quite hard to make 'fair.' That goes double for dice with shoddier workmanship. The weighting on each numbered side will almost certainly be unbalanced.\"",
+            "Name": "<b>Бросок</b>",
+            "Desc": "Именная карта.<br>«Непросто изготовить сбалансированные кости. На дурно сделанных кубиках разные грани имеют разный вес».",
             "Pic": "UI_NameCardPic_Yelan_P"
         }
     }

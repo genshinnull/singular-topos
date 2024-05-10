@@ -5,7 +5,7 @@ var _WeaponAffixPConfig_ = {
         "Ver": {
             "L": {
                 "Affix": [
-                    " "
+                    "원소전투 스킬 발동 후 「연회」 효과가 발동된다. 공격이 적에게 명중하면 공격력의 <color style='color:#99FFFFFF'>80%</color> / <color style='color:#99FFFFFF'>100%</color> / <color style='color:#99FFFFFF'>120%</color> / <color style='color:#99FFFFFF'>140%</color> / <color style='color:#99FFFFFF'>160%</color> 에 해당하는 범위 피해를 준다. 해당 효과는 15초 동안 지속되거나, 3회의 범위 피해 발동 시 사라진다. 2초마다 해당 방식으로 최대 1회의 범위 피해를 주고 12초마다 연회를 최대 1회 발동할 수 있다"
                 ]
             }
         }

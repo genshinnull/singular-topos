@@ -15,14 +15,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Firework Flare-Up",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 consecutive shots with a bow.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Performs a more precise <color style='color:#FFD780;'>Aimed Shot</color> with increased DMG.<br>While aiming, flames will accumulate on the arrowhead before being fired off as an attack. Has different effects based on how long the energy has been charged:<br> · Charge Level 1: Fires off a flaming arrow that deals <color style='color:#FF9999;'>Pyro DMG</color>.<br> · Charge Level 2: Generates a maximum of 3 Kindling Arrows based on time spent charging, releasing them as part of this Aimed Shot. Kindling Arrows will home in on nearby opponents, dealing <color style='color:#FF9999;'>Pyro DMG</color> on hit.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+                        "Name": "通常攻撃 · 打ち上げ花火",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>最大5段の連続射撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>ダメージがより高く、より精確な<color style='color:#FFD780;'>狙い撃ち</color>を発動する。<br>照準時、炎が矢先に集まり、攻撃と共に発射される。チャージの時間により、異なる効果を発動する。<br> · 1段チャージ：烈火が集まった矢を放ち、<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br> · 2段チャージ：チャージの時間により、最大3枚の焔硝の矢を生成し、発射と共に放たれる。焔硝の矢は近くの敵を追跡し、命中時に<color style='color:#FF9999;'>炎元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与え、落下時に範囲ダメージを与える。",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_A_02",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "35.64%×2",
                                     "38.07%×2",
@@ -42,7 +42,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "68.376%",
                                     "73.038%",
@@ -62,7 +62,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "88.889%",
                                     "94.949%",
@@ -82,7 +82,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "46.42%×2",
                                     "49.585%×2",
@@ -102,7 +102,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "105.864%",
                                     "113.082%",
@@ -122,7 +122,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aimed Shot",
+                                "Desc": "狙い撃ち",
                                 "ParamLevelList": [
                                     "43.86%",
                                     "47.43%",
@@ -142,7 +142,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Fully-Charged Aimed Shot",
+                                "Desc": "フルチャージ狙い撃ち",
                                 "ParamLevelList": [
                                     "124.0%",
                                     "133.3%",
@@ -162,7 +162,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Kindling Arrow DMG",
+                                "Desc": "焔硝の矢ダメージ",
                                 "ParamLevelList": [
                                     "16.4%",
                                     "17.63%",
@@ -182,7 +182,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "56.829%",
                                     "61.454%",
@@ -202,7 +202,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "113.634%/141.934%",
                                     "122.883%/153.487%",
@@ -224,83 +224,83 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Niwabi Fire-Dance",
-                        "Desc": "Yoimiya waves a sparkler and causes a ring of saltpeter to surround her.<br><br><color style='color:#FFD780;'>Niwabi Enshou</color><br>During this time, arrows fired by Yoimiya's Normal Attack will be Blazing Arrows, and their DMG will be increased and converted to <color style='color:#FF9999;'>Pyro DMG</color>. During this time, Normal Attack: Firework Flare-Up will not generate Kindling Arrows at Charge Level 2.<br><br>This effect will deactivate when Yoimiya leaves the field.<br><br><i>\"Niwabi\" is a form of incense firework created by Yoimiya herself. Its ability to be lit without any prior training or preparation has made it a real hit. After many fire-related incidents, the Tenryou Commission ordered the use of \"Niwabi\" banned, but small, bright sparks can often still be seen springing up at night. If seen from above, they look almost like little twinkling stars.</i>",
+                        "Name": "焔硝の庭火舞い",
+                        "Desc": "線香花火を振り、花火の焔硝を宵宮が纏う。<br><br><color style='color:#FFD780;'>庭火の焔硝</color><br>継続時間内、宵宮の通常攻撃で発射した矢は熾焔の矢となる。<color style='color:#FF9999;'>炎元素ダメージ</color>に変化し、通常攻撃のダメージがアップする。継続時間中、「通常攻撃 · 打ち上げ花火」の2段チャージで焔硝の矢を生成できなくなる。<br><br>この効果は宵宮が退場する時に解除される。<br><br><i>「庭火」は宵宮が独自に開発した線香花火。事前の準備や練習なしに楽しむことができるため、非常に人気がある。天領奉行は城内で庭火をやることを禁止したが、この小さな火花は今も夜によく灯る。高いところから見下ろすと、輝く星空の様に美しい。</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_S_Yoimiya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Blazing Arrow DMG",
+                                "Desc": "熾焔の矢ダメージ",
                                 "ParamLevelList": [
-                                    "137.909% Normal Attack DMG",
-                                    "140.179% Normal Attack DMG",
-                                    "142.449% Normal Attack DMG",
-                                    "145.4% Normal Attack DMG",
-                                    "147.67% Normal Attack DMG",
-                                    "149.94% Normal Attack DMG",
-                                    "152.891% Normal Attack DMG",
-                                    "155.842% Normal Attack DMG",
-                                    "158.793% Normal Attack DMG",
-                                    "161.744% Normal Attack DMG",
-                                    "164.695% Normal Attack DMG",
-                                    "167.646% Normal Attack DMG",
-                                    "170.597% Normal Attack DMG",
-                                    "173.548% Normal Attack DMG",
-                                    "176.499% Normal Attack DMG"
+                                    "137.909%通常攻撃ダメージ",
+                                    "140.179%通常攻撃ダメージ",
+                                    "142.449%通常攻撃ダメージ",
+                                    "145.4%通常攻撃ダメージ",
+                                    "147.67%通常攻撃ダメージ",
+                                    "149.94%通常攻撃ダメージ",
+                                    "152.891%通常攻撃ダメージ",
+                                    "155.842%通常攻撃ダメージ",
+                                    "158.793%通常攻撃ダメージ",
+                                    "161.744%通常攻撃ダメージ",
+                                    "164.695%通常攻撃ダメージ",
+                                    "167.646%通常攻撃ダメージ",
+                                    "170.597%通常攻撃ダメージ",
+                                    "173.548%通常攻撃ダメージ",
+                                    "176.499%通常攻撃ダメージ"
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s",
-                                    "18.0s"
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒",
+                                    "18.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Ryuukin Saxifrage",
-                        "Desc": "Yoimiya leaps into the air along with her original creation, the \"Ryuukin Saxifrage,\" and fires forth blazing rockets bursting with surprises that deal <color style='color:#FF9999;'>AoE Pyro DMG</color> and mark one of the hit opponents with Aurous Blaze.<br><br><color style='color:#FFD780;'>Aurous Blaze</color><br>All Normal/Charged/Plunging Attacks, Elemental Skills, and Elemental Bursts by any party member other than Yoimiya that hit an opponent marked by Aurous Blaze will trigger an explosion, dealing <color style='color:#FF9999;'>AoE Pyro DMG</color>.<br>When an opponent affected by Aurous Blaze is defeated before its duration expires, the effect will pass on to another nearby opponent, who will inherit the remaining duration.<br><br>One Aurous Blaze explosion can be triggered every 2s. When Yoimiya is down, Aurous Blaze effects created through her skills will be deactivated.<br><br><i>Fireworks are man-made starlight, comets fired into the sky. Though they last for but an instant, the memory of their brilliance shall surely live on.</i>",
+                        "Name": "琉金の雲間草",
+                        "Desc": "宵宮が独自で生み出した花火「琉金の雲間草」と共に空へと舞い上がり、前方へ驚きに満ちた火の矢を発射する。<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与え、命中した敵の中の1体に「琉金の炎」を付着させる。<br><br><color style='color:#FFD780;'>琉金の炎</color><br>チーム全員（宵宮自身を除く）の通常攻撃、重撃、落下攻撃、元素スキル、元素爆発が琉金の炎状態の敵に命中すると、爆発が起き<color style='color:#FF9999;'>炎元素範囲ダメージ</color>を与える。<br>琉金の炎状態の敵が継続時間中に倒れると、琉金の炎は近くの敵1体に移り、継続時間も継承される。<br><br>琉金の炎による爆発は2秒毎に1回のみ発生可能。宵宮が戦闘不能になると、自身が発動した琉金の炎の効果はクリアされる。<br><br><i>花火は人が創り出した星の光、空に向かって進む彗星である。たとえ一瞬でも、その鮮やかな光は人々の心の中に残り続ける。</i>",
                         "Num": 1,
                         "Lock": 10.0,
                         "Icon": "Skill_E_Yoimiya_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Skill DMG",
+                                "Desc": "スキルダメージ",
                                 "ParamLevelList": [
                                     "127.2%",
                                     "136.74%",
@@ -320,7 +320,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Aurous Blaze Explosion DMG",
+                                "Desc": "琉金の炎爆発ダメージ",
                                 "ParamLevelList": [
                                     "122.0%",
                                     "131.15%",
@@ -340,47 +340,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s",
-                                    "10.0s"
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒",
+                                    "10.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -404,56 +404,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Tricks of the Trouble-Maker",
-                        "Desc": "During <color style='color:#FFD780;'>Niwabi Fire-Dance</color>, shots from Yoimiya's Normal Attack will increase her <color style='color:#FF9999;'>Pyro DMG Bonus</color> by 2% on hit. This effect lasts for 3s and can have a maximum of 10 stacks.",
+                        "Name": "袖火百景図",
+                        "Desc": "<color style='color:#FFD780;'>焔硝の庭火舞い</color>の効果継続時間中、宵宮の通常攻撃が命中すると、<color style='color:#FF9999;'>炎元素ダメージ</color>+2%、継続時間3秒、最大10重まで。",
                         "Icon": "UI_Talent_S_Yoimiya_05"
                     },
                     {
-                        "Name": "Summer Night's Dawn",
-                        "Desc": "Using <color style='color:#FFD780;'>Ryuukin Saxifrage</color> causes nearby party members (not including Yoimiya) to gain a 10% ATK increase for 15s. Additionally, a further ATK Bonus will be added on based on the number of \"Tricks of the Trouble-Maker\" stacks Yoimiya possesses when using <color style='color:#FFD780;'>Ryuukin Saxifrage</color>. Each stack increases this ATK Bonus by 1%.",
+                        "Name": "炎昼の風物詩",
+                        "Desc": "<color style='color:#FFD780;'>琉金の雲間草</color>を発動した後の15秒内、周囲のチーム全員（宵宮自身を除く）の攻撃力+10%。また、宵宮が<color style='color:#FFD780;'>琉金の雲間草</color>を発動時に固有天賦「袖火百景図」の重ねた数をもとに、1重ごとにさらに攻撃力を1%アップする。",
                         "Icon": "UI_Talent_S_Yoimiya_06"
                     },
                     {
-                        "Name": "Blazing Match",
-                        "Desc": "When Yoimiya crafts Decoration, Ornament, and Landscape-type Furnishings, she has a 100% chance to refund a portion of the materials used.",
+                        "Name": "炎色の配合法",
+                        "Desc": "建材、置物、景観の調度品を製作する時、100%の確率で一部の材料が返還される。",
                         "Icon": "UI_Talent_S_Yoimiya_07"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Agate Ryuukin",
-                        "Desc": "The Aurous Blaze created by <color style='color:#FFD780;'>Ryuukin Saxifrage</color> lasts for an extra 4s.<br>Additionally, when an opponent affected by Aurous Blaze is defeated within its duration, Yoimiya's ATK is increased by 20% for 20s.",
+                        "Name": "紅玉の琉金",
+                        "Desc": "<color style='color:#FFD780;'>琉金の雲間草</color>の琉金の炎の継続時間+4秒。<br>また、宵宮自身が発動した琉金の炎の影響を受けた敵が継続時間内に倒されると、宵宮の攻撃力+20%、継続時間20秒。",
                         "Icon": "UI_Talent_S_Yoimiya_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "A Procession of Bonfires",
-                        "Desc": "When Yoimiya's <color style='color:#FF9999;'>Pyro DMG</color> scores a CRIT Hit, Yoimiya will gain a 25% <color style='color:#FF9999;'>Pyro DMG Bonus</color> for 6s.<br>This effect can be triggered even when Yoimiya is not the active character.",
+                        "Name": "万燈の火",
+                        "Desc": "宵宮の<color style='color:#FF9999;'>炎元素ダメージ</color>で会心が発生した後の6秒間、宵宮の<color style='color:#FF9999;'>炎元素ダメージ</color>+25%。<br>宵宮が待機している場合にも効果を発動できる。",
                         "Icon": "UI_Talent_S_Yoimiya_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Trickster's Flare",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Niwabi Fire-Dance</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "鼠花火の手品",
+                        "Desc": "<color style='color:#FFD780;'>焔硝の庭火舞い</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Yoimiya_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Pyrotechnic Professional",
-                        "Desc": "When Yoimiya's own Aurous Blaze triggers an explosion, <color style='color:#FFD780;'>Niwabi Fire-Dance</color>'s CD is decreased by 1.2s.",
+                        "Name": "花火職人の心得",
+                        "Desc": "宵宮自身が発動した琉金の炎が爆発を起こすと、<color style='color:#FFD780;'>焔硝の庭火舞い</color>のクールタイム-1.2秒。",
                         "Icon": "UI_Talent_S_Yoimiya_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "A Summer Festival's Eve",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Ryuukin Saxifrage</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "真夏の宵祭り錦絵",
+                        "Desc": "<color style='color:#FFD780;'>琉金の雲間草</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Yoimiya_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Naganohara Meteor Swarm",
-                        "Desc": "During <color style='color:#FFD780;'>Niwabi Fire-Dance</color>, Yoimiya's Normal Attacks have a 50% chance of firing an extra Blazing Arrow that deals 60% of its original DMG. This DMG is considered Normal Attack DMG.",
+                        "Name": "長野原龍勢流星群",
+                        "Desc": "<color style='color:#FFD780;'>焔硝の庭火舞い</color>の継続時間中、宵宮自身の通常攻撃は50%の確率で熾焔の矢を1本追加で発射し、本来の60%分のダメージを与える。このダメージは通常攻撃ダメージとみなされる。",
                         "Icon": "UI_Talent_S_Yoimiya_04"
                     }
                 ]

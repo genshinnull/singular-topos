@@ -66,14 +66,14 @@ var _AvatarSkillPConfig_ = {
             "L": {
                 "BattleSkills": [
                     {
-                        "Name": "Normal Attack: Garyuu Bladework",
-                        "Desc": "<color style='color:#FFD780;'>Normal Attack</color><br>Performs up to 5 rapid strikes.<br><br><color style='color:#FFD780;'>Charged Attack</color><br>Consumes a certain amount of Stamina to unleash 2 rapid sword strikes.<br><br><color style='color:#FFD780;'>Plunging Attack</color><br>Plunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact. If this Plunging Attack is triggered by Chihayaburu, it will be converted to Plunging Attack: Midare Ranzan.<br><br><color style='color:#FFD780;'>Plunging Attack: Midare Ranzan</color><br>When a Plunging Attack is performed using the effects of the Elemental Skill Chihayaburu, Plunging Attack DMG is converted to <color style='color:#80FFD7;'>Anemo DMG</color> and will create a small wind tunnel via a secret blade technique that pulls in nearby objects and opponents.",
+                        "Name": "通常攻撃 · 我流剣術",
+                        "Desc": "<color style='color:#FFD780;'>通常攻撃</color><br>剣による最大5段の連続攻撃を行う。<br><br><color style='color:#FFD780;'>重撃</color><br>一定のスタミナを消費し、前方に斬撃を2回放つ。<br><br><color style='color:#FFD780;'>落下攻撃</color><br>空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。千早振る後の落下攻撃は、落下攻撃 · 乱れ嵐斬へと変わる。<br><br><color style='color:#FFD780;'>落下攻撃 · 乱れ嵐斬</color><br>元素スキル · 千早振る後の落下攻撃のダメージは<color style='color:#80FFD7;'>風元素ダメージ</color>に変わる。落下時に秘剣で風穴を生成し、近くの敵と物体を引き寄せる。",
                         "Num": 1,
                         "Lock": 5.0,
                         "Icon": "Skill_A_01",
                         "ParamDesc": [
                             {
-                                "Desc": "1-Hit DMG",
+                                "Desc": "1段ダメージ",
                                 "ParamLevelList": [
                                     "44.978%",
                                     "48.639%",
@@ -93,7 +93,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "2-Hit DMG",
+                                "Desc": "2段ダメージ",
                                 "ParamLevelList": [
                                     "45.236%",
                                     "48.918%",
@@ -113,7 +113,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "3-Hit DMG",
+                                "Desc": "3段ダメージ",
                                 "ParamLevelList": [
                                     "25.8%+30.96%",
                                     "27.9%+33.48%",
@@ -133,7 +133,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "4-Hit DMG",
+                                "Desc": "4段ダメージ",
                                 "ParamLevelList": [
                                     "60.716%",
                                     "65.658%",
@@ -153,7 +153,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "5-Hit DMG",
+                                "Desc": "5段ダメージ",
                                 "ParamLevelList": [
                                     "25.37%×3",
                                     "27.435%×3",
@@ -173,7 +173,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack DMG",
+                                "Desc": "重撃ダメージ",
                                 "ParamLevelList": [
                                     "43.0%+74.648%",
                                     "46.5%+80.724%",
@@ -193,7 +193,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Charged Attack Stamina Cost",
+                                "Desc": "重撃スタミナ消費",
                                 "ParamLevelList": [
                                     "20.0",
                                     "20.0",
@@ -213,7 +213,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Plunge DMG",
+                                "Desc": "落下期間のダメージ",
                                 "ParamLevelList": [
                                     "81.833%",
                                     "88.494%",
@@ -233,7 +233,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Low/High Plunge DMG",
+                                "Desc": "低空/高空落下攻撃ダメージ",
                                 "ParamLevelList": [
                                     "163.632%/204.385%",
                                     "176.951%/221.022%",
@@ -255,14 +255,14 @@ var _AvatarSkillPConfig_ = {
                         ]
                     },
                     {
-                        "Name": "Chihayaburu",
-                        "Desc": "Unleashes a secret technique as fierce as the rushing wind that pulls objects and opponents towards Kazuha's current position before launching opponents within the AoE, dealing <color style='color:#80FFD7;'>Anemo DMG</color> and lifting Kazuha into the air on a rushing gust of wind.<br>Within 10s of remaining airborne after casting Chihayaburu, Kazuha can unleash a powerful Plunging Attack known as Midare Ranzan.<br><br><color style='color:#FFD780;'>Press</color><br>Can be used in mid-air.<br><br><color style='color:#FFD780;'>Hold</color><br>Charges up before unleashing greater <color style='color:#80FFD7;'>Anemo DMG</color> over a larger AoE than Press Mode.<br><br><color style='color:#FFD780;'>Plunging Attack: Midare Ranzan</color><br>When a Plunging Attack is performed using the effects of the Elemental Skill Chihayaburu, Plunging Attack DMG is converted to <color style='color:#80FFD7;'>Anemo DMG</color>. On landing, Kazuha creates a small wind tunnel via a secret blade technique that pulls in nearby objects and opponents.<br>Midare Ranzan's DMG is considered Plunging Attack DMG.<br><br><i>\"Wind in branches grieves<br>Bygone ages, gods of old<br>Withered autumn leaves\"</i>",
+                        "Name": "千早振る",
+                        "Desc": "旋風の如く秘剣を振り、敵と物体を引き寄せる。範囲内の敵をノックバックし、<color style='color:#80FFD7;'>風元素ダメージ</color>を与え、気流に乗って空中に舞い上がる。<br>楓原万葉が元素スキル · 千早振るによる効果で空中に舞い上がった後、落下攻撃を10秒以内に放つと強力な落下攻撃 · 乱れ嵐斬へと変わる。<br><br><color style='color:#FFD780;'>一回押し</color><br>空中でも発動可能。<br><br><color style='color:#FFD780;'>長押し</color><br>力を溜めた後に発動する。一回押しより広い範囲に、より高威力の<color style='color:#80FFD7;'>風元素ダメージ</color>を与える。<br><br><color style='color:#FFD780;'>落下攻撃 · 乱れ嵐斬</color><br>元素スキル · 千早振る後の落下攻撃のダメージは<color style='color:#80FFD7;'>風元素ダメージ</color>へと変わる。落下時に秘剣で風穴を生成し、近くの敵と物体を引き寄せる。<br>乱れ嵐斬のダメージは落下攻撃によるダメージとみなされる。<br><br><i>「楓揺れ、神代の如く、散る紅葉。」</i>",
                         "Num": 1,
                         "Lock": 8.0,
                         "Icon": "Skill_S_Kazuha_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Press Skill DMG",
+                                "Desc": "一回押しスキルダメージ",
                                 "ParamLevelList": [
                                     "192.0%",
                                     "206.4%",
@@ -282,27 +282,27 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Press CD",
+                                "Desc": "一回押しクールタイム",
                                 "ParamLevelList": [
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s",
-                                    "6.0s"
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒",
+                                    "6.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Hold Skill DMG",
+                                "Desc": "長押しスキルダメージ",
                                 "ParamLevelList": [
                                     "260.8%",
                                     "280.36%",
@@ -322,36 +322,36 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Hold CD",
+                                "Desc": "長押しクールタイム",
                                 "ParamLevelList": [
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s",
-                                    "9.0s"
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒",
+                                    "9.0秒"
                                 ]
                             }
                         ]
                     },
                     {
-                        "Name": "Kazuha Slash",
-                        "Desc": "The signature technique of Kazuha's self-styled bladework — a single slash that strikes with the force of the first winds of autumn, dealing <color style='color:#80FFD7;'>AoE Anemo DMG</color>.<br>The blade's passage will leave behind a field named \"Autumn Whirlwind\" that periodically deals <color style='color:#80FFD7;'>AoE Anemo DMG</color> to opponents within its range.<br><br><color style='color:#FFD780;'>Elemental Absorption</color><br>If Autumn Whirlwind comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color>, it will deal additional elemental DMG of that type.<br>Elemental Absorption may only occur once per use.<br><br><i>\"I see eternity go by in an instant, the autumns of many years from a single leaf. Thus I shall slice this maple in a flash, and ask a question of the ages.\"</i>",
+                        "Name": "万葉の一刀",
+                        "Desc": "我流の奥義で嵐のような一振りを繰り出し、<color style='color:#80FFD7;'>風元素範囲ダメージ</color>を与える。<br>太刀風は「流風秋野」と呼ばれる領域を創り出し、中にいる敵に<color style='color:#80FFD7;'>風元素ダメージ</color>を一定時間ごとに与える。<br><br><color style='color:#FFD780;'>元素変化</color><br>流風秋野の継続時間中に<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>に接触すると、接触した元素の属性を獲得し、該当元素の付加ダメージを追加で与える。<br>元素変化はスキル継続中に1回のみ発生する。<br><br><i>「刹那の光は世を照らし、一葉にて秋を知る。拙者がこの楓の葉で壁を切り拓き、時代を問う者となるでござる——」</i>",
                         "Num": 1,
                         "Lock": 15.0,
                         "Icon": "Skill_E_Kazuha_01",
                         "ParamDesc": [
                             {
-                                "Desc": "Slashing DMG",
+                                "Desc": "斬撃ダメージ",
                                 "ParamLevelList": [
                                     "262.4%",
                                     "282.08%",
@@ -371,7 +371,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "DoT",
+                                "Desc": "継続ダメージ",
                                 "ParamLevelList": [
                                     "120.0%",
                                     "129.0%",
@@ -391,7 +391,7 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Additional Elemental DMG",
+                                "Desc": "付加元素ダメージ",
                                 "ParamLevelList": [
                                     "36.0%",
                                     "38.7%",
@@ -411,47 +411,47 @@ var _AvatarSkillPConfig_ = {
                                 ]
                             },
                             {
-                                "Desc": "Duration",
+                                "Desc": "継続時間",
                                 "ParamLevelList": [
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s",
-                                    "8.0s"
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒",
+                                    "8.0秒"
                                 ]
                             },
                             {
-                                "Desc": "CD",
+                                "Desc": "クールタイム",
                                 "ParamLevelList": [
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s",
-                                    "15.0s"
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒",
+                                    "15.0秒"
                                 ]
                             },
                             {
-                                "Desc": "Energy Cost",
+                                "Desc": "元素エネルギー",
                                 "ParamLevelList": [
                                     "60.0",
                                     "60.0",
@@ -475,56 +475,56 @@ var _AvatarSkillPConfig_ = {
                 ],
                 "PassiveSkills": [
                     {
-                        "Name": "Soumon Swordsmanship",
-                        "Desc": "If <color style='color:#FFD780;'>Chihayaburu</color> comes into contact with <color style='color:#80C0FF;'>Hydro</color>/<color style='color:#FF9999;'>Pyro</color>/<color style='color:#99FFFF;'>Cryo</color>/<color style='color:#FFACFF;'>Electro</color> when cast, this <color style='color:#FFD780;'>Chihayaburu</color> will absorb that element and if Plunging Attack: Midare Ranzan is used before the effect expires, it will deal an additional 200% ATK of the absorbed elemental type as DMG. This will be considered Plunging Attack DMG.<br>Elemental Absorption may only occur once per use of <color style='color:#FFD780;'>Chihayaburu</color>.",
+                        "Name": "相聞剣法",
+                        "Desc": "<color style='color:#FFD780;'>千早振る</color>を発動時、<color style='color:#80C0FF;'>水元素</color>/<color style='color:#FF9999;'>炎元素</color>/<color style='color:#99FFFF;'>氷元素</color>/<color style='color:#FFACFF;'>雷元素</color>と接触した場合、その<color style='color:#FFD780;'>千早振る</color>後の落下攻撃 · 乱れ嵐斬に元素変化が起き、攻撃力200%分の該当元素ダメージを追加で与える。このダメージは落下攻撃とみなされる。<color style='color:#FFD780;'>千早振る</color>のスキル効果中、元素変化は1回のみ発生する。",
                         "Icon": "UI_Talent_S_Kazuha_05"
                     },
                     {
-                        "Name": "Poetics of Fuubutsu",
-                        "Desc": "Upon triggering a Swirl reaction, Kaedehara Kazuha will grant all party members a 0.04% Elemental DMG Bonus to the element absorbed by Swirl for every point of Elemental Mastery he has for 8s. Bonuses for different elements obtained through this method can co-exist.",
+                        "Name": "風物の詩吟",
+                        "Desc": "楓原万葉が拡散反応を起こした後、楓原万葉の元素熟知の数値が1につき、チーム全員に対し、拡散された元素のダメージ+0.04%、継続時間8秒。この方法で獲得した異なる元素ダメージアップ効果は共存する。",
                         "Icon": "UI_Talent_S_Kazuha_06"
                     },
                     {
-                        "Name": "Cloud Strider",
-                        "Desc": "Decreases sprinting Stamina consumption for your own party members by 20%.<br>Not stackable with Passive Talents that provide the exact same effects.",
+                        "Name": "霞立つ松風",
+                        "Desc": "チーム内の自身のキャラクター全員がダッシュに消費するスタミナ-20%。<br>同じ効果を持つ固有天賦との重ね掛け不可。",
                         "Icon": "UI_Talent_Explosion_Sprint"
                     }
                 ],
                 "Constellations": [
                     {
                         "Level": 1,
-                        "Name": "Scarlet Hills",
-                        "Desc": "Decreases <color style='color:#FFD780;'>Chihayaburu</color>'s CD by 10%.<br>Using <color style='color:#FFD780;'>Kazuha Slash</color> resets the CD of <color style='color:#FFD780;'>Chihayaburu</color>.",
+                        "Name": "千山紅葉",
+                        "Desc": "<color style='color:#FFD780;'>千早振る</color>のクールタイム-10%。<br><color style='color:#FFD780;'>万葉の一刀</color>を発動した時、<color style='color:#FFD780;'>千早振る</color>のクールタイムがリセットされる。",
                         "Icon": "UI_Talent_S_Kazuha_01"
                     },
                     {
                         "Level": 2,
-                        "Name": "Yamaarashi Tailwind",
-                        "Desc": "The Autumn Whirlwind field created by <color style='color:#FFD780;'>Kazuha Slash</color> has the following effects:<br> ·  Increases Kaedehara Kazuha's own Elemental Mastery by 200 for its duration.<br> ·  Increases the Elemental Mastery of characters within the field by 200.<br><br>The Elemental Mastery-increasing effects of this Constellation do not stack.",
+                        "Name": "山嵐残心",
+                        "Desc": "<color style='color:#FFD780;'>万葉の一刀</color>の流風秋野で下記の効果を発動する。<br> · 継続時間内、楓原万葉自身の元素熟知+200。<br> · 流風秋野の中にいるフィールド上キャラクターの元素熟知+200。<br><br>この命ノ星座による元素熟知アップ効果は重ね掛けできない。",
                         "Icon": "UI_Talent_S_Kazuha_02"
                     },
                     {
                         "Level": 3,
-                        "Name": "Maple Monogatari",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Chihayaburu</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "楓袖奇譚",
+                        "Desc": "<color style='color:#FFD780;'>千早振る</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Kazuha_01"
                     },
                     {
                         "Level": 4,
-                        "Name": "Oozora Genpou",
-                        "Desc": "When Kaedehara Kazuha's Energy is lower than 45, he obtains the following effects:<br> · Pressing or Holding <color style='color:#FFD780;'>Chihayaburu</color> regenerates 3 or 4 Energy for Kaedehara Kazuha, respectively.<br> · When gliding, Kaedehara Kazuha regenerates 2 Energy per second.",
+                        "Name": "大空幻法",
+                        "Desc": "楓原万葉の元素エネルギーが45以下の時、下記の効果を獲得する。<br> · 一回押し/長押しで<color style='color:#FFD780;'>千早振る</color>を発動した時、元素エネルギーを3/4回復する。<br> · 滑翔状態の時、1秒毎に元素エネルギーを2回復する。",
                         "Icon": "UI_Talent_S_Kazuha_03"
                     },
                     {
                         "Level": 5,
-                        "Name": "Wisdom of Bansei",
-                        "Desc": "Increases the Level of <color style='color:#FFD780;'>Kazuha Slash</color> by 3.<br>Maximum upgrade level is 15.",
+                        "Name": "万世集",
+                        "Desc": "<color style='color:#FFD780;'>万葉の一刀</color>のスキルLv.+3。<br>最大Lv.15まで。",
                         "Icon": "UI_Talent_U_Kazuha_02"
                     },
                     {
                         "Level": 6,
-                        "Name": "Crimson Momiji",
-                        "Desc": "After using <color style='color:#FFD780;'>Chihayaburu</color> or <color style='color:#FFD780;'>Kazuha Slash</color>, Kaedehara Kazuha gains an <color style='color:#80FFD7;'>Anemo Infusion</color> for 5s. Additionally, each point of Elemental Mastery will increase the DMG dealt by Kaedehara Kazuha's Normal, Charged, and Plunging Attacks by 0.2%.",
+                        "Name": "血赤の紅葉",
+                        "Desc": "楓原万葉が<color style='color:#FFD780;'>千早振る</color>または<color style='color:#FFD780;'>万葉の一刀</color>を発動した後の5秒間、<color style='color:#80FFD7;'>風元素付与</color>を獲得する、また楓原万葉の元素熟知の数値が1につき、自身の通常攻撃、重撃、落下攻撃のダメージ+0.2%。",
                         "Icon": "UI_Talent_S_Kazuha_04"
                     }
                 ]

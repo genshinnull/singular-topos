@@ -12,49 +12,49 @@ var _AvatarFetterConfig_ = {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 2"
+                    "Уровень дружбы 2"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 3"
+                    "Уровень дружбы 3"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 5"
+                    "Уровень дружбы 5"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 4"
+                    "Уровень дружбы 4"
                 ]
             },
             {
                 "Title": "???",
                 "Content": "???",
                 "Tips": [
-                    "Unlocks at Friendship Lv. 6"
+                    "Уровень дружбы 6"
                 ]
             }
         ],
@@ -423,8 +423,8 @@ var _AvatarCostumeConfig_ = {
         "Costumes": [
             {
                 "ID": 0,
-                "Name": "Golden Sandstrider",
-                "Desc": "Sethos's outfit. The lapel is the shade of golden sand, embodying the vast desert that raised him, as well as his faith.",
+                "Name": "Путник золотого песка",
+                "Desc": "Наряд Сетоса. Полы цвета золотого песка олицетворяют его веру и бескрайнюю пустыню, взрастившую его.",
                 "Icon": "",
                 "Quality": 0
             }
@@ -432,9 +432,9 @@ var _AvatarCostumeConfig_ = {
         "Dish": {
             "ID": 108679,
             "JD": 108396,
-            "Name": "<b></b>",
-            "Eff": "Increases all party members' ATK by 114 for 300s. In Co-Op Mode, this effect only applies to your own character(s).",
-            "Desc": "Sethos's specialty. A subtle coarseness gives the pastry a satisfying, chewy texture. The grilled meat is seasoned in a way that makes it stand out from the usual recipes you'd find in a market, its delicious novelty taking your taste buds by storm. Sensing your desire for more, the unaffected youth sitting to one side gives you a wink and says: \"Secret recipe — you won't find it anywhere else.\"",
+            "Name": "<b>Ароматный мясной рулетик</b>",
+            "Eff": "Увеличивает силу атаки всех членов отряда на 114 ед. на 300 сек. В совместном режиме этот эффект применяется только к вашим персонажам.",
+            "Desc": "Особое блюдо Сетоса. Хрустящая выпечка с грубоватой текстурой приятно жуётся, а жареное мясо, приправленное чем-то уникальным, выделяется среди обычных рецептов, которые можно найти на рынке. Удивительная новинка буквально покоряет ваши вкусовые рецепторы. Молодой человек рядом замечает ваше желание попробовать, подмигивя, он говорит: «Секретный рецепт! Такого больше нигде не найдёте».",
             "Recipe": {
                 "100061": 2,
                 "110001": 2,
